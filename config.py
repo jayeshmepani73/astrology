@@ -8,11 +8,23 @@ BIRTH = {
     "minute": 37,
     "second": 0,
     "timezone": "Asia/Kolkata",
-    "latitude": 23.241999,
-    "longitude": 69.666992
+    "latitude": 23.250000,
+    "longitude": 69.666667
 }
 
+import swisseph as swe
+from astronomy.time_utils import to_jd_utc
+
+# Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
+# Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
+# Target: ~23° 53' 40" for Sept 16, 2002.
+jd_birth, _ = to_jd_utc(BIRTH)
+swe.set_sid_mode(swe.SIDM_LAHIRI) # Standard Lahiri (matches AstroSage)
+AYANAMSA_DEG = swe.get_ayanamsa_ut(jd_birth)
 AYANAMSA = "LAHIRI"
+
+print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")
+print(f"AYANAMSA: {AYANAMSA}")
 
 DIVISIONS = [
     1,2,3,4,5,6,7,8,9,10,11,12,16,20,24,27,30,40,45,60,

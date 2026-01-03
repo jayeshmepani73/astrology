@@ -1,0 +1,20 @@
+AYANAMSA_DEG: 23.894926341962787
+AYANAMSA: LAHIRI
+--- Upagraha Lordship Analysis ---
+IsDay: False, Start: 2002-09-16 18:54:06.527930+05:30, Interval: 42264.18715
+Part 1: 18:54 -> Asc: 330° 45' 57.42" (330.77)
+Part 2: 20:22 -> Asc: 359° 58' 53.2" (359.98)
+Part 3: 21:50 -> Asc: 26° 40' 23.11" (26.67)
+Part 4: 23:18 -> Asc: 49° 56' 1.97" (49.93)
+Part 5: 00:46 -> Asc: 70° 41' 27.12" (70.69)
+Part 6: 02:14 -> Asc: 90° 13' 26.56" (90.22)
+Part 7: 03:42 -> Asc: 109° 32' 6.13" (109.54)
+Part 8: 05:10 -> Asc: 129° 11' 42.8" (129.20)
+
+[Matching User Refs to Parts]
+Kaala           (Ref 60° 27' 36.0") matches Part 5 (Diff: 10° 13' 51.12")
+Mrityu          (Ref 100° 9' 36.0") matches Part 7 (Diff: 9° 22' 30.13")
+Artha Prahara   (Ref 119° 47' 60.0") matches Part 8 (Diff: 9° 23' 42.8")
+Yama Ghantaka   (Ref 139° 54' 36.0") matches Part 8 (Diff: 10° 42' 53.2")
+Gulika          (Ref 359° 9' 36.0") matches Part 2 (Diff: 0° 49' 17.2")
+Mandi           (Ref 13° 7' 12.0") matches Part 2 (Diff: 13° 8' 18.8")

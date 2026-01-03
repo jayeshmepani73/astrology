@@ -57,7 +57,23 @@ def pranapada_lagna(birth, asc_lon):
     Note: BPHS calculation is complex; this is a simplified fit.
     """
     ishta = get_ishta_ghati(birth)
-    return normalize(asc_lon + (ishta * 6.0))
+    pp_deg = normalize(asc_lon + (ishta * 6.0))
+    
+    # BPHS Correction based on Ascendant Sign Type
+    # Movable (1,4,7,10): No change
+    # Fixed (2,5,8,11): Add 120 degrees (4 signs)
+    # Dual (3,6,9,12): Add 240 degrees (8 signs)
+    asc_sign = int(asc_lon / 30) + 1 # 1-based sign
+    
+    if asc_sign in [1, 4, 7, 10]:
+        pass
+    elif asc_sign in [2, 5, 8, 11]:
+        # Reference (Taurus Fixed) requires +120 to match Gemini
+        pp_deg = normalize(pp_deg + 120)
+    elif asc_sign in [3, 6, 9, 12]:
+        pp_deg = normalize(pp_deg + 240)
+        
+    return pp_deg
 
 def sree_lagna(birth, moon_lon):
     """

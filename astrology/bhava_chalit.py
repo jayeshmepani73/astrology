@@ -1,51 +1,192 @@
 import swisseph as swe
 
+import swisseph as swe
+from astronomy.ephemeris import normalize
+
 def bhava_chalit_cusps(jd, lat, lon):
     """
-    Calculate Bhava Chalit cusps using Porphyry system (Sripati approx).
-    Method 'P' in Swiss Ephemeris corresponds to Porphyry.
+    Calculate Bhava Chalit Sandhis (Junctions) using detailed Sripati Paddhati logic.
+    
+    1. Calculate Ascendant (H1 Midpoint) and MC (H10 Midpoint).
+    2. Trisect the 4 Quadrant Arcs to find all 12 Midpoints (Bhavas).
+    3. Calculate Sandhis (Junctions) as averages of adjacent Midpoints.
+       These Sandhis act as the 'Cusps' (Start of House) for placement logic.
+       
+    Returns:
+        tuple: (sandhis, midpoints)
+        sandhis: List of 12 degrees acting as START of Houses 1-12.
+        midpoints: List of 12 degrees representing PEAK of Houses 1-12.
     """
-    try:
-        # Method 'P' = Porphyry
-        cusps, ascmc = swe.houses(jd, lat, lon, b'P')
-        return cusps
-    except Exception:
-        # Fallback to default (Placidus usually, or whatever is default)
-        return swe.houses(jd, lat, lon)[0]
+    # 1. Get Ascendant (Lagna) and MC (Dasham Lagna)
+    # swe.houses returns (cusps, ascmc). ascmc[0]=Asc, ascmc[1]=MC.
+    # Note: For Sripati, these are the MIDPOINTS of H1 and H10.
+    flags = swe.FLG_SIDEREAL
+    _, ascmc = swe.houses(jd, lat, lon, b'P') # Method irrelevant for Asc/MC, but P is standard
+    
+    asc = ascmc[0] # Midpoint of House 1
+    mc = ascmc[1]  # Midpoint of House 10
+    
+    # 2. Define 4 Cardinal Midpoints
+    # H1 = Asc
+    # H10 = MC
+    # H7 = Asc + 180
+    # H4 = MC + 180
+    mid_1 = asc
+    mid_10 = mc
+    mid_7 = normalize(asc + 180)
+    mid_4 = normalize(mc + 180)
+    
+    # 3. Calculate Arcs
+    # Arc A: H10 to H1 (East Quadrant?) -> Path from 10 to 1
+    # Dist 10->1 = (Asc - MC)
+    arc_a = normalize(mid_1 - mid_10)
+    
+    # Arc B: H1 to H4 (North Quadrant?)
+    # Dist 1->4 = (IC - Asc)
+    arc_b = normalize(mid_4 - mid_1)
+    
+    # Arc C: H4 to H7 = (Dsc - IC)
+    arc_c = normalize(mid_7 - mid_4)
+    
+    # Arc D: H7 to H10 = (MC - Dsc)
+    arc_d = normalize(mid_10 - mid_7)
+    
+    # 4. Trisect Arcs to find Intermediate Midpoints
+    # H11 = H10 + ArcA/3
+    # H12 = H11 + ArcA/3
+    mid_11 = normalize(mid_10 + (arc_a / 3.0))
+    mid_12 = normalize(mid_11 + (arc_a / 3.0))
+    
+    # H2 = H1 + ArcB/3
+    # H3 = H2 + ArcB/3
+    mid_2 = normalize(mid_1 + (arc_b / 3.0))
+    mid_3 = normalize(mid_2 + (arc_b / 3.0))
+    
+    # H5 = H4 + ArcC/3
+    # H6 = H5 + ArcC/3
+    mid_5 = normalize(mid_4 + (arc_c / 3.0))
+    mid_6 = normalize(mid_5 + (arc_c / 3.0))
+    
+    # H8 = H7 + ArcD/3
+    # H9 = H8 + ArcD/3
+    mid_8 = normalize(mid_7 + (arc_d / 3.0))
+    mid_9 = normalize(mid_8 + (arc_d / 3.0))
+    
+    # Store Midpoints (0-indexed for internal convenience, but mapped to 1-12)
+    # List: [Mid1, Mid2, ... Mid12]
+    mids = [mid_1, mid_2, mid_3, mid_4, mid_5, mid_6, 
+            mid_7, mid_8, mid_9, mid_10, mid_11, mid_12]
+            
+    # 5. Calculate Sandhis (Start of Houses)
+    # Start of H1 = Sandhi(12, 1) = Mean(Mid12, Mid1)
+    # Start of H2 = Sandhi(1, 2) = Mean(Mid1, Mid2)
+    
+    sandhis = [0.0] * 12
+    
+    # Function to calculate mean handling 360 wrap
+    def mean_angle(a, b):
+        diff = normalize(b - a)
+        return normalize(a + diff / 2.0)
+        
+    sandhis[0] = mean_angle(mid_12, mid_1) # Start H1
+    sandhis[1] = mean_angle(mid_1, mid_2)  # Start H2
+    sandhis[2] = mean_angle(mid_2, mid_3)
+    sandhis[3] = mean_angle(mid_3, mid_4)
+    sandhis[4] = mean_angle(mid_4, mid_5)
+    sandhis[5] = mean_angle(mid_5, mid_6)
+    sandhis[6] = mean_angle(mid_6, mid_7)
+    sandhis[7] = mean_angle(mid_7, mid_8)
+    sandhis[8] = mean_angle(mid_8, mid_9)
+    sandhis[9] = mean_angle(mid_9, mid_10)
+    sandhis[10] = mean_angle(mid_10, mid_11)
+    sandhis[11] = mean_angle(mid_11, mid_12)
+    
+    return sandhis, mids
 
-def get_house_planet_mapping(planets, cusps):
+def get_house_planet_mapping(planets, cusps_tuple):
     """
-    Map planets to houses based on Chalit cusps.
+    Map planets to houses based on Chalit Sandhis.
+    Args:
+        cusps_tuple: (sandhis, midpoints) returned by bhava_chalit_cusps
     """
+    sandhis, midpoints = cusps_tuple
+    num_houses = 12
     mapping = {}
     
-    # Normalize cusps to 0-360 just in case
-    # Note: swe.houses returns 1-based tuple (0 index is usually 0 or None, real cusps 1..12)
-    # usually swe.houses returns tuple of 13 elements, index 0 is irrelevant.
-    
-    # We need to handle the 1-based indexing of swe.houses output
-    house_starts = list(cusps) # index 1 is house 1
-    
     for planet, lon in planets.items():
-        # Find which house the planet falls in
-        # A planet is in House N if Lon >= Cusp N and Lon < Cusp N+1 (cyclical)
-        
         placed_house = -1
-        for i in range(1, 13):
-            start = house_starts[i]
-            end = house_starts[i+1] if i < 12 else house_starts[1]
+        
+        for i in range(12):
+            h_num = i + 1
+            start = sandhis[i]
+            end = sandhis[(i + 1) % 12]
             
-            # Handle wrap around
+            # Check containment
             if start < end:
                 if start <= lon < end:
-                    placed_house = i
+                    placed_house = h_num
                     break
             else:
-                # Wrap around case (e.g. Pisces to Aries)
+                # Wrap case (e.g. Pisces 350 to Aries 10)
                 if start <= lon < 360 or 0 <= lon < end:
-                    placed_house = i
+                    placed_house = h_num
                     break
         
         mapping[planet] = placed_house
         
     return mapping
+
+def calculate_bhava_bala(planet_lon, placed_house, sandhis, midpoints):
+    """
+    Calculate Bhava Bala (Percentage Strength) based on proximity to Midpoint.
+    Formula: 100 - ( (Dist to Midpoint / Dist to Sandhi) * 100 )
+    """
+    if placed_house == -1: return 0.0
+    
+    idx = placed_house - 1
+    mid = midpoints[idx]
+    
+    # Distance from planet to midpoint
+    dist_to_mid = abs(normalize(planet_lon - mid))
+    if dist_to_mid > 180: dist_to_mid = 360 - dist_to_mid
+    
+    # Determine which side (Start or End Sandhi) acts as the boundary
+    # We need the span from Midpoint to the Sandhi on the planet's side.
+    
+    # BUT simple Sripati logic often uses full span normalization or simple linear decay.
+    # Logic: Strength is 100 at Mid, 0 at Sandhi.
+    # Determine 'relevant' sandhi distance.
+    # Start Sandhi = sandhis[idx]
+    # End Sandhi = sandhis[(idx+1)%12]
+    
+    dist_start = abs(normalize(mid - sandhis[idx]))
+    if dist_start > 180: dist_start = 360 - dist_start
+
+    dist_end = abs(normalize(sandhis[(idx+1)%12] - mid))
+    if dist_end > 180: dist_end = 360 - dist_end
+    
+    # Is planet between Start and Mid OR Mid and End?
+    # Normalize positions relative to Start
+    rel_planet = normalize(planet_lon - sandhis[idx])
+    rel_mid = normalize(mid - sandhis[idx])
+    
+    # If rel_planet < rel_mid, it's in the first half (Start to Mid)
+    # Current simplistic check: which sandhi is closer?
+    
+    # Let's use the USER FORMULA directly:
+    # "Distance between Midpoint and Sandhi"
+    # We should use the specific sandhi the planet is moving towards/from.
+    
+    # Heuristic: Compare planet lon to mid lon directionality.
+    # If Planet < Mid (in wrapping sense), it's Start-side.
+    # Calculating angular difference:
+    diff = normalize(planet_lon - mid) 
+    # If diff is large (e.g. 350), it's -10 (Left/Start side). If 10, it's Right/End side.
+    
+    if diff > 180: # Planet is 'behind' midpoint (Start side)
+        span = dist_start
+    else: # Planet is 'ahead' of midpoint (End side)
+        span = dist_end
+        
+    strength = 100.0 - ((dist_to_mid / span) * 100.0)
+    return max(0.0, min(100.0, strength))

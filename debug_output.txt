@@ -1,0 +1,38 @@
+AYANAMSA_DEG: 23.894926341962787
+AYANAMSA: LAHIRI
+Calculating Planetary Positions...
+Calculating Upagrahas and Special Bodies...
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+Generating Divisional Charts (26)...
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+DEBUG: Upagraha Calc - IsDay=False, Start=2002-09-16 18:54:06.527930+05:30, Interval=42264.18715
+Generating Recast Charts (Sun, Moon)...
+Calculating Arudha Padas...
+Calculating KP Sub-Lords...
+Calculating Bhava Chalit (Sripati)...
+Calculating Special Lagnas...
+Calculating Sphutas...
+[SUCCESS] All charts and datasets from non_divisional_charts.py have been integrated and exported.

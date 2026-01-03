@@ -1,6 +1,6 @@
 import swisseph as swe
 from .time_utils import to_jd_utc
-from config import AYANAMSA
+from config import AYANAMSA, AYANAMSA_DEG
 
 # Map config string to swisseph SIDM constant
 SIDM_MAP = {
@@ -18,7 +18,7 @@ PLANETS = {
     "Jupiter": swe.JUPITER,
     "Venus": swe.VENUS,
     "Saturn": swe.SATURN,
-    "Rahu": swe.TRUE_NODE
+    "Rahu": swe.MEAN_NODE
 }
 
 def normalize(x): return x % 360
@@ -29,19 +29,34 @@ def to_dms(deg):
     s = round((deg - d - m/60) * 3600, 2)
     return f"{d}° {m}' {s}\""
 
+def _set_ayanamsa(jd):
+    """Set Sidereal Mode based on Config."""
+    try:
+        if AYANAMSA_DEG is not None:
+            # User forcing a specific value.
+            # set_sid_mode(SIDM_USER, t0, ayan_t0). 
+            # t0 = Reference Date (JD), ayan_t0 = Value at t0
+            swe.set_sid_mode(swe.SIDM_USER, jd, AYANAMSA_DEG)
+            return
+    except ImportError:
+        pass
+    except AttributeError:
+        pass
+        
+    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI)
+    swe.set_sid_mode(sid_mode)
+
 def get_planets(birth):
     jd, _ = to_jd_utc(birth)
     
     # Set Sidereal Mode
-    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI)
-    swe.set_sid_mode(sid_mode)
+    _set_ayanamsa(jd)
     
     out = {}
     flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
     
     for p, pid in PLANETS.items():
         # result is (data_tuple, return_flags)
-        # data_tuple is (longitude, latitude, distance, speed_long, speed_lat, speed_dist)
         out[p] = normalize(swe.calc_ut(jd, pid, flags)[0][0])
         
     out["Ketu"] = normalize(out["Rahu"] + 180)
@@ -51,8 +66,7 @@ def get_ascendant(birth):
     jd, _ = to_jd_utc(birth)
     
     # Set Sidereal Mode for consistency
-    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI)
-    swe.set_sid_mode(sid_mode)
+    _set_ayanamsa(jd)
     ayanamsa = swe.get_ayanamsa_ut(jd)
     
     _, ascmc = swe.houses(jd, birth["latitude"], birth["longitude"])

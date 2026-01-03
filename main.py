@@ -1,7 +1,7 @@
 from config import BIRTH, DIVISIONS
 from astronomy.ephemeris import get_planets, get_ascendant, to_dms, get_julian_day
 from astrology.chara_karaka import chara_karakas
-from exporters.json_exporter import export_chart, export_generic_data
+from exporters.json_exporter import export_chart, export_generic_data, export_bhava_chart
 
 # Import new modules
 from astrology.arudha import all_arudhas
@@ -9,19 +9,44 @@ from astrology.kp import kp_sub_and_sublord
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
 from astrology.special_lagnas import hora_lagna, ghati_lagna, pranapada_lagna, vighati_lagna, indu_lagna, sree_lagna
 from astrology.sphutas import calculate_sphutas
-from astrology.upagraha import time_based_upagrahas
+from astrology.upagraha import time_based_upagrahas, aprakasha_upagrahas
 
 def main():
     print("Calculating Planetary Positions...")
     planets = get_planets(BIRTH)
     asc = get_ascendant(BIRTH)
-    jd = get_julian_day(BIRTH) # You might need to ensure this function exists or import logic
+    jd = get_julian_day(BIRTH)
+    
+    # Calculate Upagrahas & Special Lagnas for Integration
+    print("Calculating Upagrahas and Special Bodies...")
+    time_upagrahas = time_based_upagrahas(BIRTH)
+    aprakasha = aprakasha_upagrahas(planets["Sun"])
+    
+    # Calculate Pranapada specially for D1 integration
+    pp_lon = pranapada_lagna(BIRTH, asc)
+    
+    # Create a master body list for D1
+    # This ensures Pranapada and all Upagrahas appear in D1.json
+    all_bodies_d1 = {**planets, **time_upagrahas, **aprakasha}
+    all_bodies_d1["Pranapada"] = pp_lon
     
     # 1. Standard Divisional Charts
     print(f"Generating Divisional Charts ({len(DIVISIONS)})...")
     for d in DIVISIONS:
-        export_chart(d, planets, asc)
-        
+        # Pass the master list to export_chart for D1
+        if d == 1:
+            export_chart(d, all_bodies_d1, asc)
+        else:
+            export_chart(d, planets, asc)
+
+    # 1.1 Recast Charts (Sun Chart, Moon Chart)
+    print("Generating Recast Charts (Sun, Moon)...")
+    # Sun Chart: Ascendant = Sun Position
+    export_chart(1, all_bodies_d1, planets["Sun"], filename="Sun_Chart", chart_name="Surya Lagna (Sun Chart)")
+    
+    # Moon Chart: Ascendant = Moon Position
+    export_chart(1, all_bodies_d1, planets["Moon"], filename="Moon_Chart", chart_name="Chandra Lagna (Moon Chart)")
+    
     # 2. Arudha Lagna & Padas
     print("Calculating Arudha Padas...")
     arudhas = all_arudhas(asc, planets)
@@ -34,16 +59,16 @@ def main():
     export_generic_data("KP_System", kp_data)
     
     # 4. Bhava Chalit
-    print("Calculating Bhava Chalit...")
-    cusps = bhava_chalit_cusps(jd, BIRTH["latitude"], BIRTH["longitude"])
-    # Convert tuple to list for processing if needed
-    mapping = get_house_planet_mapping(planets, cusps)
-    bhava_data = {
-        "cusps": {i+1: to_dms(c) for i, c in enumerate(cusps)},
-        "planet_mapping": mapping
-    }
-    export_generic_data("Bhava_Chalit", bhava_data)
+    # 4. Bhava Chalit
+    print("Calculating Bhava Chalit (Sripati)...")
+    sandhis, midpoints = bhava_chalit_cusps(jd, BIRTH["latitude"], BIRTH["longitude"])
+    mapping = get_house_planet_mapping(planets, (sandhis, midpoints))
     
+    # Export Chart Format (NEW style)
+    # Pass sandhis as 'cusps' for compatibility, or update exporter signature?
+    # Existing exporter takes 'cusps' list. Sandhis are the Starts.
+    export_bhava_chart(sandhis, mapping, planets, midpoints=midpoints)
+
     # 5. Special Lagnas
     print("Calculating Special Lagnas...")
     sun_lon = planets["Sun"]
@@ -53,22 +78,19 @@ def main():
         "Hora Lagna": to_dms(hora_lagna(BIRTH, sun_lon)),
         "Ghati Lagna": to_dms(ghati_lagna(BIRTH, sun_lon)),
         "Vighati Lagna": to_dms(vighati_lagna(BIRTH, sun_lon)),
-        "Pranapada Lagna": to_dms(pranapada_lagna(BIRTH, asc)),
+        "Pranapada Lagna": to_dms(pp_lon), # Used calculated PP
         "Indu Lagna": to_dms(indu_lagna(asc, moon_lon)),
         "Sree Lagna": to_dms(sree_lagna(BIRTH, moon_lon))
     }
     export_generic_data("Special_Lagnas", special)
     
-    # 6. Sphutas (Sensitive Points)
+    # 6. Sphutas
     print("Calculating Sphutas...")
-    # Need Gulika from time_based_upagrahas
-    upagrahas = time_based_upagrahas(BIRTH)
-    gulika_lon = upagrahas.get("Gulika", 0.0)
-    
+    gulika_lon = time_upagrahas.get("Gulika", 0.0)
     sphutas = calculate_sphutas(planets, asc, gulika_lon)
     export_generic_data("Sphutas", {k: to_dms(v) for k,v in sphutas.items()})
 
-    print("✅ All charts and datasets from non_divisional_charts.py have been integrated and exported.")
+    print("[SUCCESS] All charts and datasets from non_divisional_charts.py have been integrated and exported.")
 
 if __name__ == "__main__":
     main()
