@@ -1,0 +1,180 @@
+{
+  "chart": "Bhava Chalit (Sripati)",
+  "system": "Sripati Paddhati (Manual)",
+  "ayanamsa": "LAHIRI",
+  "houses": [
+    {
+      "house": 1,
+      "cusp_longitude": "61\u00b0 11' 40.33\"",
+      "cusp_sign": "Gemini",
+      "planetary_positions": [
+        {
+          "planet": "Saturn",
+          "longitude": "64\u00b0 38' 3.37\"",
+          "nakshatra": "Mrigashirsha",
+          "pada": 4,
+          "nakshalord": "Mars",
+          "bhava_bala": 19.98,
+          "strength_desc": "20.0%"
+        }
+      ],
+      "midpoint_longitude": "78\u00b0 24' 50.06\""
+    },
+    {
+      "house": 2,
+      "cusp_longitude": "91\u00b0 11' 40.33\"",
+      "cusp_sign": "Cancer",
+      "planetary_positions": [
+        {
+          "planet": "Jupiter",
+          "longitude": "105\u00b0 42' 11.79\"",
+          "nakshatra": "Pushya",
+          "pada": 4,
+          "nakshalord": "Saturn",
+          "bhava_bala": 86.48,
+          "strength_desc": "86.5%"
+        }
+      ],
+      "midpoint_longitude": "103\u00b0 58' 30.6\""
+    },
+    {
+      "house": 3,
+      "cusp_longitude": "116\u00b0 45' 20.88\"",
+      "cusp_sign": "Cancer",
+      "planetary_positions": [
+        {
+          "planet": "Mars",
+          "longitude": "137\u00b0 39' 15.3\"",
+          "nakshatra": "Purva Phalguni",
+          "pada": 2,
+          "nakshalord": "Venus",
+          "bhava_bala": 36.48,
+          "strength_desc": "36.5%"
+        }
+      ],
+      "midpoint_longitude": "129\u00b0 32' 11.15\""
+    },
+    {
+      "house": 4,
+      "cusp_longitude": "142\u00b0 19' 1.42\"",
+      "cusp_sign": "Leo",
+      "planetary_positions": [
+        {
+          "planet": "Sun",
+          "longitude": "149\u00b0 48' 36.79\"",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1,
+          "nakshalord": "Sun",
+          "bhava_bala": 58.63,
+          "strength_desc": "58.6%"
+        },
+        {
+          "planet": "Mercury",
+          "longitude": "169\u00b0 9' 4.53\"",
+          "nakshatra": "Hasta",
+          "pada": 3,
+          "nakshalord": "Moon",
+          "bhava_bala": 18.39,
+          "strength_desc": "18.4%"
+        }
+      ],
+      "midpoint_longitude": "155\u00b0 5' 51.69\""
+    },
+    {
+      "house": 5,
+      "cusp_longitude": "172\u00b0 19' 1.42\"",
+      "cusp_sign": "Virgo",
+      "planetary_positions": [
+        {
+          "planet": "Venus",
+          "longitude": "192\u00b0 31' 44.23\"",
+          "nakshatra": "Swati",
+          "pada": 2,
+          "nakshalord": "Rahu",
+          "bhava_bala": 82.62,
+          "strength_desc": "82.6%"
+        }
+      ],
+      "midpoint_longitude": "189\u00b0 32' 11.15\""
+    },
+    {
+      "house": 6,
+      "cusp_longitude": "206\u00b0 45' 20.88\"",
+      "cusp_sign": "Libra",
+      "planetary_positions": [
+        {
+          "planet": "Ketu",
+          "longitude": "228\u00b0 45' 53.35\"",
+          "nakshatra": "Jyeshta",
+          "pada": 1,
+          "nakshalord": "Mercury",
+          "bhava_bala": 72.18,
+          "strength_desc": "72.2%"
+        }
+      ],
+      "midpoint_longitude": "223\u00b0 58' 30.6\""
+    },
+    {
+      "house": 7,
+      "cusp_longitude": "241\u00b0 11' 40.33\"",
+      "cusp_sign": "Sagittarius",
+      "planetary_positions": [],
+      "midpoint_longitude": "258\u00b0 24' 50.06\""
+    },
+    {
+      "house": 8,
+      "cusp_longitude": "271\u00b0 11' 40.33\"",
+      "cusp_sign": "Capricorn",
+      "planetary_positions": [
+        {
+          "planet": "Moon",
+          "longitude": "275\u00b0 41' 50.26\"",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 3,
+          "nakshalord": "Sun",
+          "bhava_bala": 35.23,
+          "strength_desc": "35.2%"
+        }
+      ],
+      "midpoint_longitude": "283\u00b0 58' 30.6\""
+    },
+    {
+      "house": 9,
+      "cusp_longitude": "296\u00b0 45' 20.88\"",
+      "cusp_sign": "Capricorn",
+      "planetary_positions": [],
+      "midpoint_longitude": "309\u00b0 32' 11.15\""
+    },
+    {
+      "house": 10,
+      "cusp_longitude": "322\u00b0 19' 1.42\"",
+      "cusp_sign": "Aquarius",
+      "planetary_positions": [],
+      "midpoint_longitude": "335\u00b0 5' 51.69\""
+    },
+    {
+      "house": 11,
+      "cusp_longitude": "352\u00b0 19' 1.42\"",
+      "cusp_sign": "Pisces",
+      "planetary_positions": [],
+      "midpoint_longitude": "9\u00b0 32' 11.15\""
+    },
+    {
+      "house": 12,
+      "cusp_longitude": "26\u00b0 45' 20.88\"",
+      "cusp_sign": "Aries",
+      "planetary_positions": [
+        {
+          "planet": "Rahu",
+          "longitude": "48\u00b0 45' 53.35\"",
+          "nakshatra": "Rohini",
+          "pada": 3,
+          "nakshalord": "Moon",
+          "bhava_bala": 72.18,
+          "strength_desc": "72.2%"
+        }
+      ],
+      "midpoint_longitude": "43\u00b0 58' 30.6\""
+    }
+  ]
+}

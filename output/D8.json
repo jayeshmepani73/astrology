@@ -1,0 +1,172 @@
+{
+  "chart": "D8",
+  "system": "Parashari",
+  "ayanamsa": "LAHIRI",
+  "source": "Derived from D1",
+  "houses": [
+    {
+      "house": 1,
+      "rashi": "Scorpio",
+      "planetary_positions": [
+        {
+          "planet": "Asc",
+          "longitude": "54\u00b0 31' 8.33\"",
+          "degree": "16\u00b0 9' 6.61\"",
+          "nakshatra": "Mrigashirsha",
+          "pada": 1,
+          "nakshalord": "Mars"
+        },
+        {
+          "planet": "Jupiter",
+          "longitude": "105\u00b0 42' 11.79\"",
+          "degree": "5\u00b0 37' 34.32\"",
+          "nakshatra": "Pushya",
+          "pada": 4,
+          "nakshalord": "Saturn",
+          "is_retrograde": false,
+          "is_combust": false
+        }
+      ]
+    },
+    {
+      "house": 2,
+      "rashi": "Sagittarius",
+      "planetary_positions": [
+        {
+          "planet": "Mars",
+          "longitude": "137\u00b0 39' 15.3\"",
+          "degree": "21\u00b0 14' 2.41\"",
+          "nakshatra": "Purva Phalguni",
+          "pada": 2,
+          "nakshalord": "Venus",
+          "is_retrograde": false,
+          "is_combust": true
+        }
+      ]
+    },
+    {
+      "house": 3,
+      "rashi": "Capricorn",
+      "planetary_positions": [
+        {
+          "planet": "Venus",
+          "longitude": "192\u00b0 31' 44.23\"",
+          "degree": "10\u00b0 13' 53.84\"",
+          "nakshatra": "Swati",
+          "pada": 2,
+          "nakshalord": "Rahu",
+          "is_retrograde": false,
+          "is_combust": false
+        }
+      ]
+    },
+    {
+      "house": 4,
+      "rashi": "Aquarius",
+      "planetary_positions": [
+        {
+          "planet": "Moon",
+          "longitude": "275\u00b0 41' 50.26\"",
+          "degree": "15\u00b0 34' 42.1\"",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 3,
+          "nakshalord": "Sun",
+          "is_retrograde": false,
+          "is_combust": false
+        },
+        {
+          "planet": "Mercury",
+          "longitude": "169\u00b0 9' 4.53\"",
+          "degree": "3\u00b0 12' 36.21\"",
+          "nakshatra": "Hasta",
+          "pada": 3,
+          "nakshalord": "Moon",
+          "is_retrograde": true,
+          "is_combust": false
+        }
+      ]
+    },
+    {
+      "house": 5,
+      "rashi": "Pisces",
+      "planetary_positions": [
+        {
+          "planet": "Sun",
+          "longitude": "149\u00b0 48' 36.79\"",
+          "degree": "28\u00b0 28' 54.29\"",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1,
+          "nakshalord": "Sun"
+        }
+      ]
+    },
+    {
+      "house": 6,
+      "rashi": "Aries",
+      "planetary_positions": [
+        {
+          "planet": "Ketu",
+          "longitude": "228\u00b0 45' 53.35\"",
+          "degree": "0\u00b0 7' 6.81\"",
+          "nakshatra": "Jyeshta",
+          "pada": 1,
+          "nakshalord": "Mercury",
+          "is_retrograde": true,
+          "is_combust": false
+        }
+      ]
+    },
+    {
+      "house": 7,
+      "rashi": "Taurus",
+      "planetary_positions": []
+    },
+    {
+      "house": 8,
+      "rashi": "Gemini",
+      "planetary_positions": []
+    },
+    {
+      "house": 9,
+      "rashi": "Cancer",
+      "planetary_positions": [
+        {
+          "planet": "Saturn",
+          "longitude": "64\u00b0 38' 3.37\"",
+          "degree": "7\u00b0 4' 27.0\"",
+          "nakshatra": "Mrigashirsha",
+          "pada": 4,
+          "nakshalord": "Mars",
+          "is_retrograde": false,
+          "is_combust": false
+        }
+      ]
+    },
+    {
+      "house": 10,
+      "rashi": "Leo",
+      "planetary_positions": []
+    },
+    {
+      "house": 11,
+      "rashi": "Virgo",
+      "planetary_positions": []
+    },
+    {
+      "house": 12,
+      "rashi": "Libra",
+      "planetary_positions": [
+        {
+          "planet": "Rahu",
+          "longitude": "48\u00b0 45' 53.35\"",
+          "degree": "0\u00b0 7' 6.81\"",
+          "nakshatra": "Rohini",
+          "pada": 3,
+          "nakshalord": "Moon",
+          "is_retrograde": true,
+          "is_combust": false
+        }
+      ]
+    }
+  ]
+}

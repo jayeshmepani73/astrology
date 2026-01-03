@@ -1,7 +1,6 @@
 import json, os
 from astronomy.ephemeris import to_dms
 from astrology.divisional import divisional
-from astrology.upagraha import aprakasha_upagrahas, time_based_upagrahas
 from astrology.nakshatra import get_nakshatra_info
 from config import AYANAMSA, BIRTH
 
@@ -10,40 +9,32 @@ SIGNS = [
     "Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"
 ]
 
-def export_chart(division, planets, asc, out_dir="output", filename=None, chart_name=None):
+def export_chart(division, planets, asc, planetary_states=None, out_dir="output", filename=None, chart_name=None):
     houses_data = {i: [] for i in range(12)}
     
-    # Aprakasha Upagrahas (Sun-based)
-    sun_lon = planets["Sun"]
-    # Check if 'Dhuma' is already in planets (optimization)
-    if "Dhuma" not in planets:
-        aprakasha = aprakasha_upagrahas(sun_lon)
-        # Time-based in export removed? Ideally passed in 'planets' if pre-calculated
-        # But to be safe, calculation logic here might be redundant if passed in.
-        # Let's assume 'planets' contains EVERYTHING user wants to plot.
-        # If not, we merge.
-        all_bodies = {**planets, **aprakasha}
-        # time_based needs birth? Avoid recalc if not needed, but safe to keep for now if not passed
-        try:
-            time_based = time_based_upagrahas(BIRTH) 
-            all_bodies.update(time_based)
-        except:
-            pass
-    else:
-        all_bodies = planets
+    # Use passed planets dictionary directly
+    # Assumes caller has merged Upagrahas if needed (like in D1)
+    all_bodies = planets
 
     for p, lon in all_bodies.items():
         s, d = divisional(lon, division)
         nak_name, pada, nak_lord = get_nakshatra_info(lon)
         
-        houses_data[s].append({
+        planet_entry = {
             "planet": p,
             "longitude": to_dms(lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,
             "pada": pada,
             "nakshalord": nak_lord
-        })
+        }
+        
+        # Add planetary states if available (retrograde/combust)
+        if planetary_states and p in planetary_states:
+            planet_entry["is_retrograde"] = planetary_states[p]["is_retrograde"]
+            planet_entry["is_combust"] = planetary_states[p]["is_combust"]
+        
+        houses_data[s].append(planet_entry)
 
     # Determine Ascendant Sign for the chosen division
     asc_sign, d = divisional(asc, division)

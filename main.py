@@ -7,9 +7,11 @@ from exporters.json_exporter import export_chart, export_generic_data, export_bh
 from astrology.arudha import all_arudhas
 from astrology.kp import kp_sub_and_sublord
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
-from astrology.special_lagnas import hora_lagna, ghati_lagna, pranapada_lagna, vighati_lagna, indu_lagna, sree_lagna
+from astrology.special_lagnas import hora_lagna, ghati_lagna, vighati_lagna, indu_lagna, sree_lagna
 from astrology.sphutas import calculate_sphutas
-from astrology.upagraha import time_based_upagrahas, aprakasha_upagrahas
+import astrology.upagraha as upagraha_module
+from astrology.pranapada import compute_pranapada
+from astronomy.retro_combust import compute_retrograde_and_combust
 
 def main():
     print("Calculating Planetary Positions...")
@@ -17,35 +19,43 @@ def main():
     asc = get_ascendant(BIRTH)
     jd = get_julian_day(BIRTH)
     
-    # Calculate Upagrahas & Special Lagnas for Integration
-    print("Calculating Upagrahas and Special Bodies...")
-    time_upagrahas = time_based_upagrahas(BIRTH)
-    aprakasha = aprakasha_upagrahas(planets["Sun"])
+    # -------------------------------------------------------------------------
+    # 4. Upagrahas (11 Strict Parāśarī)
+    # -------------------------------------------------------------------------
+    print("Calculating Upagrahas (Strict Parāśarī)...")
+    sun_lon = planets["Sun"]
+    upagrahas = upagraha_module.compute_all_upagrahas(sun_lon, BIRTH)
     
     # Calculate Pranapada specially for D1 integration
-    pp_lon = pranapada_lagna(BIRTH, asc)
+    # Using 'natal' Sun as default per BPHS strict preference
+    pp_data = compute_pranapada(BIRTH, sun_reference='natal')
+    pp_lon = pp_data['pranapada_deg']
+    
+    # Planetary States (Retrograde & Combustion) - compute early for chart integration
+    print("Calculating Planetary States (Retrograde/Combustion)...")
+    planetary_states = compute_retrograde_and_combust(jd, use_nodes='mean')
     
     # Create a master body list for D1
     # This ensures Pranapada and all Upagrahas appear in D1.json
-    all_bodies_d1 = {**planets, **time_upagrahas, **aprakasha}
+    all_bodies_d1 = {**planets, **upagrahas} # Merged upagrahas
     all_bodies_d1["Pranapada"] = pp_lon
     
     # 1. Standard Divisional Charts
     print(f"Generating Divisional Charts ({len(DIVISIONS)})...")
     for d in DIVISIONS:
-        # Pass the master list to export_chart for D1
+        # Pass the master list to export_chart for D1 with planetary states
         if d == 1:
-            export_chart(d, all_bodies_d1, asc)
+            export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states)
         else:
-            export_chart(d, planets, asc)
+            export_chart(d, planets, asc, planetary_states=planetary_states)
 
     # 1.1 Recast Charts (Sun Chart, Moon Chart)
     print("Generating Recast Charts (Sun, Moon)...")
     # Sun Chart: Ascendant = Sun Position
-    export_chart(1, all_bodies_d1, planets["Sun"], filename="Sun_Chart", chart_name="Surya Lagna (Sun Chart)")
+    export_chart(1, all_bodies_d1, planets["Sun"], planetary_states=planetary_states, filename="Sun_Chart", chart_name="Surya Lagna (Sun Chart)")
     
     # Moon Chart: Ascendant = Moon Position
-    export_chart(1, all_bodies_d1, planets["Moon"], filename="Moon_Chart", chart_name="Chandra Lagna (Moon Chart)")
+    export_chart(1, all_bodies_d1, planets["Moon"], planetary_states=planetary_states, filename="Moon_Chart", chart_name="Chandra Lagna (Moon Chart)")
     
     # 2. Arudha Lagna & Padas
     print("Calculating Arudha Padas...")
@@ -86,9 +96,17 @@ def main():
     
     # 6. Sphutas
     print("Calculating Sphutas...")
-    gulika_lon = time_upagrahas.get("Gulika", 0.0)
+    gulika_lon = upagrahas.get("Gulika", 0.0)
     sphutas = calculate_sphutas(planets, asc, gulika_lon)
     export_generic_data("Sphutas", {k: to_dms(v) for k,v in sphutas.items()})
+
+    # 7. Chara Karakas (Jaimini)
+    print("Calculating Chara Karakas...")
+    karakas = chara_karakas(planets)
+    export_generic_data("Chara_Karakas", karakas)
+    
+    # 8. Export Planetary States JSON (separate reference file)
+    export_generic_data("Planetary_States", planetary_states)
 
     print("[SUCCESS] All charts and datasets from non_divisional_charts.py have been integrated and exported.")
 

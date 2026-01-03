@@ -1,0 +1,62 @@
+{
+  "Sun": {
+    "nakshatra": "Uttara Phalguni",
+    "nakshatra_lord": "Sun",
+    "sub_lord": "Rahu",
+    "sub_sub_lord": "Saturn"
+  },
+  "Moon": {
+    "nakshatra": "Uttara Ashadha",
+    "nakshatra_lord": "Sun",
+    "sub_lord": "Mercury",
+    "sub_sub_lord": "Venus"
+  },
+  "Mars": {
+    "nakshatra": "Purva Phalguni",
+    "nakshatra_lord": "Venus",
+    "sub_lord": "Mars",
+    "sub_sub_lord": "Saturn"
+  },
+  "Mercury": {
+    "nakshatra": "Hasta",
+    "nakshatra_lord": "Moon",
+    "sub_lord": "Mercury",
+    "sub_sub_lord": "Jupiter"
+  },
+  "Jupiter": {
+    "nakshatra": "Pushya",
+    "nakshatra_lord": "Saturn",
+    "sub_lord": "Jupiter",
+    "sub_sub_lord": "Ketu"
+  },
+  "Venus": {
+    "nakshatra": "Swati",
+    "nakshatra_lord": "Rahu",
+    "sub_lord": "Saturn",
+    "sub_sub_lord": "Jupiter"
+  },
+  "Saturn": {
+    "nakshatra": "Mrigashirsha",
+    "nakshatra_lord": "Mars",
+    "sub_lord": "Venus",
+    "sub_sub_lord": "Mercury"
+  },
+  "Rahu": {
+    "nakshatra": "Rohini",
+    "nakshatra_lord": "Moon",
+    "sub_lord": "Mercury",
+    "sub_sub_lord": "Mars"
+  },
+  "Ketu": {
+    "nakshatra": "Jyeshta",
+    "nakshatra_lord": "Mercury",
+    "sub_lord": "Ketu",
+    "sub_sub_lord": "Sun"
+  },
+  "Ascendant": {
+    "nakshatra": "Mrigashirsha",
+    "nakshatra_lord": "Mars",
+    "sub_lord": "Rahu",
+    "sub_sub_lord": "Jupiter"
+  }
+}

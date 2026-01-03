@@ -1,18 +1,39 @@
-from astronomy.ephemeris import normalize, get_ascendant
-from astronomy.sun_times import get_interval_and_start, get_birth_datetime
+"""
+
+Strict Parāśarī computation of ALL classical Upagrahas (11 total).
+
+Sources:
+- Brihat Parashara Hora Shastra (Ch. 3)
+- Phaladipika
+- Uttara Kalamrita
+- Jagannatha Hora (reference behavior)
+
+Groups:
+A) Dhumādi (Sun-based) → 5
+B) Gulikādi (Time-based) → 6
+"""
+
 import datetime
+import swisseph as swe
 
-# ==============================================================================
-# APRAKASHA UPAGRAHAS (Sun-based offsets)
-# ==============================================================================
+# Note: Adjusted imports to match project structure
+from astronomy.ephemeris import normalize
+from astronomy.sun_times import get_interval_and_start, get_birth_datetime
 
-def aprakasha_upagrahas(sun_lon):
-    dhuma = normalize(sun_lon + 133.333333)
+# =============================================================================
+# A. DHUMĀDI GROUP (Sun-based) — 5
+# =============================================================================
+
+def dhumadi_upagrahas(sun_long):
+    """
+    Pure longitude-based shadow points (BPHS 3.64–66).
+    """
+    dhuma = normalize(sun_long + 133.3333333333)
     vyatipata = normalize(360.0 - dhuma)
-    parivesha = normalize(180.0 + vyatipata)
+    parivesha = normalize(vyatipata + 180.0)
     indrachapa = normalize(360.0 - parivesha)
-    upaketu = normalize(indrachapa + 16.666667)
-    
+    upaketu = normalize(indrachapa + 16.6666666667)
+
     return {
         "Dhuma": dhuma,
         "Vyatipata": vyatipata,
@@ -21,106 +42,118 @@ def aprakasha_upagrahas(sun_lon):
         "Upaketu": upaketu
     }
 
-# ==============================================================================
-# TIME-BASED UPAGRAHAS (Gulika, Mandi, etc.)
-# ==============================================================================
-# Gulika: 8-part division. Lord of Saturn's part.
-# Mandi: Rising at specific Ghati. 
-# Tables for Day/Night.
+# =============================================================================
+# B. GULIKĀDI GROUP (Time-based) — 6
+# =============================================================================
 
-# Generic Upagraha Calculation
-# Planets mapping: Sun=0, Moon=1, Mars=2, Merc=3, Jup=4, Ven=5, Sat=6
-# Matches Python weekday + 1 (Sunday=0 for Vedic) if 0=Sun. 
-# Python: Mon=0 -> +1 = 1(Mon). Sun=6 -> +1=7%7=0(Sun). Correct.
+SUN, MOON, MARS, MERCURY, JUPITER, VENUS, SATURN = range(7)
 
-PLANET_ORDER = [0, 1, 2, 3, 4, 5, 6] # Sun to Sat
+MANDI_GHATI_DAY = {
+    SUN: 26, MOON: 22, MARS: 18,
+    MERCURY: 14, JUPITER: 10, VENUS: 6, SATURN: 2
+}
 
-def _upagraha_longitude(time_dt, birth):
-    """Calculate ascendant at a specific time for upagraha longitude."""
-    import swisseph as swe
-    from config import AYANAMSA
+MANDI_GHATI_NIGHT = {
+    SUN: 10, MOON: 6, MARS: 2,
+    MERCURY: 26, JUPITER: 22, VENUS: 18, SATURN: 14
+}
+
+def _ascendant_at_time(dt, birth):
     from astronomy.ephemeris import SIDM_MAP
-    
-    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI)
-    swe.set_sid_mode(sid_mode)
-    
-    # Convert Local Time to UTC for Swisseph
-    if time_dt.tzinfo is not None:
-        time_u = time_dt.astimezone(datetime.timezone.utc)
-    else:
-        time_u = time_dt 
+    from config import AYANAMSA
 
-    jd = swe.julday(time_u.year, time_u.month, time_u.day,
-                    time_u.hour + time_u.minute/60 + time_u.second/3600)
-                    
-    ayanamsa = swe.get_ayanamsa_ut(jd)
+    swe.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI))
+
+    if dt.tzinfo:
+        dt = dt.astimezone(datetime.timezone.utc)
+
+    jd = swe.julday(
+        dt.year, dt.month, dt.day,
+        dt.hour + dt.minute / 60 + dt.second / 3600
+    )
+
+    ayan = swe.get_ayanamsa_ut(jd)
     _, ascmc = swe.houses(jd, birth["latitude"], birth["longitude"])
-    return normalize(ascmc[0] - ayanamsa)
+    return normalize(ascmc[0] - ayan)
 
-# MANDI: Rise time in Ghatis (out of 30).
-MANDI_GHATI_DAY = {0: 26, 1: 22, 2: 18, 3: 14, 4: 10, 5: 6, 6: 2}
-MANDI_GHATI_NIGHT = {0: 10, 1: 6, 2: 2, 3: 26, 4: 22, 5: 18, 6: 14}
+def _planetary_part_index(planet, weekday, is_day):
+    # Night: Starts from 5th Lord (BPHS Standard)
+    start = weekday if is_day else (weekday + 4) % 7
+    lord = start
+    for part in range(1, 8):
+        if lord == planet:
+            return part
+        lord = (lord + 1) % 7
+    raise RuntimeError("Invalid planetary cycle")
 
-def get_mandi(birth, weekday, is_day, start, interval):
-    """Calculate Mandi longitude."""
-    ghati_val = MANDI_GHATI_DAY[weekday] if is_day else MANDI_GHATI_NIGHT[weekday]
-    
-    # Proportion of day/night (assuming 30 ghatis total standard)
-    seconds_offset = interval * (ghati_val / 30.0)
-    mandi_time = start + datetime.timedelta(seconds=seconds_offset)
-    
-    return _upagraha_longitude(mandi_time, birth)
+def _portion_time(start, interval, part, position="middle"):
+    base = interval / 8.0
+    if position == "beginning":
+        offset = base * (part - 1)
+    elif position == "middle":
+        offset = base * (part - 0.5)
+    else:
+        # End or other
+        offset = base * (part - 0.000001)
+    return start + datetime.timedelta(seconds=offset)
 
-def get_upagraha_part_index(target_planet_id, weekday_vedic, is_day):
-    """
-    Find which 1-based part index (1..8) belongs to target_planet_id.
-    Day: Start = weekday_vedic.
-    Night: Start = (weekday_vedic + 4) % 7 (5th from day lord).
-    Sequence: Sun, Moon, Mars, Mer, Jup, Ven, Sat (Cyclic).
-    8th part is lordless -> returns None? Or handled?
-    Text says "seven ruled by planets, the eighth lordless".
-    So we iterate 7 parts. If target found, return index.
-    """
-    start_lord = weekday_vedic if is_day else (weekday_vedic + 4) % 7
-    
-    current_lord = start_lord
-    for part_num in range(1, 8):
-        if current_lord == target_planet_id:
-            return part_num
-        current_lord = (current_lord + 1) % 7
-        
-    return None # Target not found in 7 parts? Should always be found as all 7 planets rule 1 part each.
-
-def get_time_upagraha(birth, target_planet_id, weekday, is_day, start, interval):
-    part_idx = get_upagraha_part_index(target_planet_id, weekday, is_day)
-    
-    if part_idx is None:
-        # Should not happen for valid planets
-        return 0.0
-        
-    # Time = Start + (Duration / 8) * (PartIdx - 1)
-    seconds_offset = (interval / 8.0) * (part_idx - 1)
-    calc_time = start + datetime.timedelta(seconds=seconds_offset)
-    
-    return _upagraha_longitude(calc_time, birth)
-
-def time_based_upagrahas(birth):
+def gulikadi_upagrahas(birth):
     interval, start, is_day = get_interval_and_start(birth)
-    print(f"DEBUG: Upagraha Calc - IsDay={is_day}, Start={start}, Interval={interval}")
     birth_dt = get_birth_datetime(birth)
-    
-    # Vedic Weekday: Sun=0, Mon=1 ... Sat=6
-    # Python: Mon=0 ... Sun=6
-    wd_py = birth_dt.weekday()
-    wd_vedic = (wd_py + 1) % 7
-    
-    # IDs: Sun=0, Mon=1, Mar=2, Mer=3, Jup=4, Ven=5, Sat=6
-    
-    return {
-        "Gulika": get_time_upagraha(birth, 6, wd_vedic, is_day, start, interval), # Saturn
-        "Mandi": get_mandi(birth, wd_vedic, is_day, start, interval), # Special logic
-        "Kaala": get_time_upagraha(birth, 0, wd_vedic, is_day, start, interval), # Sun
-        "Mrityu": get_time_upagraha(birth, 2, wd_vedic, is_day, start, interval), # Mars
-        "Artha Prahara": get_time_upagraha(birth, 3, wd_vedic, is_day, start, interval), # Mercury
-        "Yama Ghantaka": get_time_upagraha(birth, 4, wd_vedic, is_day, start, interval) # Jupiter
-    }
+
+    weekday = (birth_dt.weekday() + 1) % 7  # Sun=0
+
+    result = {}
+
+    result["Gulika"] = _ascendant_at_time(
+        _portion_time(start, interval,
+            _planetary_part_index(SATURN, weekday, is_day),
+            "beginning"),
+        birth
+    )
+
+    result["Kaala"] = _ascendant_at_time(
+        _portion_time(start, interval,
+            _planetary_part_index(SUN, weekday, is_day)),
+        birth
+    )
+
+    result["Mrityu"] = _ascendant_at_time(
+        _portion_time(start, interval,
+            _planetary_part_index(MARS, weekday, is_day)),
+        birth
+    )
+
+    result["Artha Prahara"] = _ascendant_at_time(
+        _portion_time(start, interval,
+            _planetary_part_index(MERCURY, weekday, is_day)),
+        birth
+    )
+
+    result["Yama Ghantaka"] = _ascendant_at_time(
+        _portion_time(start, interval,
+            _planetary_part_index(JUPITER, weekday, is_day)),
+        birth
+    )
+
+    ghati = (
+        MANDI_GHATI_DAY[weekday] if is_day
+        else MANDI_GHATI_NIGHT[weekday]
+    )
+    mandi_time = start + datetime.timedelta(seconds=interval * (ghati / 30))
+    result["Mandi"] = _ascendant_at_time(mandi_time, birth)
+
+    return result
+
+# =============================================================================
+# MASTER WRAPPER — ALL 11
+# =============================================================================
+
+def compute_all_upagrahas(sun_longitude, birth):
+    """
+    Returns all 11 classical Parāśarī upagrahas.
+    """
+    out = {}
+    out.update(dhumadi_upagrahas(sun_longitude))
+    out.update(gulikadi_upagrahas(birth))
+    return out

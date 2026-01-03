@@ -1,0 +1,35 @@
+AYANAMSA_DEG: 23.894926341962787
+AYANAMSA: LAHIRI
+--- Pranapada Natal Sun ---
+{'debug': {'birth_dt_iso': '2002-09-16T23:37:00+05:30',
+           'elapsed_seconds': 61127.856648,
+           'elapsed_vighatis': 2546.994027,
+           'sign_type_adj_deg': 240.0,
+           'sun_longitude_used': 149.81021829577128,
+           'sun_sign_index': 4,
+           'sunrise_ref_iso': '2002-09-16T06:38:12.143352+05:30',
+           'used_sun_datetime': '2002-09-16T23:37:00+05:30',
+           'used_sun_reference': 'natal',
+           'x_deg': 53.98805400000015,
+           'x_signs': 169.7996018,
+           'x_signs_mod': 1.799601800000005},
+ 'pranapada_deg': 83.79827229577143,
+ 'pranapada_deg_in_sign': 23.798272295771426,
+ 'pranapada_sign_index': 2}
+
+--- Pranapada Sunrise Sun ---
+{'debug': {'birth_dt_iso': '2002-09-16T23:37:00+05:30',
+           'elapsed_seconds': 61127.856648,
+           'elapsed_vighatis': 2546.994027,
+           'sign_type_adj_deg': 240.0,
+           'sun_longitude_used': 149.12053262832973,
+           'sun_sign_index': 4,
+           'sunrise_ref_iso': '2002-09-16T06:38:12.143352+05:30',
+           'used_sun_datetime': '2002-09-16T06:38:12.143352+05:30',
+           'used_sun_reference': 'sunrise',
+           'x_deg': 53.98805400000015,
+           'x_signs': 169.7996018,
+           'x_signs_mod': 1.799601800000005},
+ 'pranapada_deg': 83.10858662832987,
+ 'pranapada_deg_in_sign': 23.108586628329874,
+ 'pranapada_sign_index': 2}
