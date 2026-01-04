@@ -3,218 +3,218 @@
     "name": "Rajju",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Wandering nature; fond of travel; restless; mixed outcomes (can be cruel/mischievous).",
-    "rule": "“Formed when all seven classical planets occupy Movable (Chara) signs (Aries, Cancer, Libra, Capricorn).”"
+    "description": "Rajju Yoga ('Rope') is an Asraya Nabhasa Yoga formed when all planets occupy Movable (Chara) signs. Natives are fond of travel, ambitious, and charming, but may exhibit restlessness or cruelty. They traverse many lands and seek to expand their horizons constantly.",
+    "rule": "All seven classical planets occupy Movable signs (Aries, Cancer, Libra, Capricorn)."
   },
   {
     "name": "Musala",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Stable, determined, wealthy, honored, firm disposition.",
-    "rule": "“Formed when all planets are in Fixed signs (Taurus, Leo, Scorpio, Aquarius).”"
+    "description": "Musala Yoga ('Pestle') is an Asraya Nabhasa Yoga formed when all planets occupy Fixed (Sthira) signs. Individuals are stable, determined, trustworthy, and firm in their convictions. They accumulate wealth, are honored by authority, and enjoy family happiness.",
+    "rule": "All seven classical planets occupy Fixed signs (Taurus, Leo, Scorpio, Aquarius)."
   },
   {
     "name": "Nala",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Skillful, variable outcomes, helpful to relatives; fluctuating fortunes.",
-    "rule": "“Formed when all planets occupy Dual (Mutable) signs (Gemini, Virgo, Sagittarius, Pisces).”"
+    "description": "Nala Yoga ('Reed') is an Asraya Nabhasa Yoga formed when all planets occupy Dual (Mutable) signs. Natives are versatile, adaptable, and skillful. They are helpful to relatives and generally charming, though their fortunes may vary.",
+    "rule": "All seven classical planets occupy Dual signs (Gemini, Virgo, Sagittarius, Pisces)."
   },
   {
     "name": "Maal",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Dala yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac; one of two Dala yogas)"
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "name": "Sarpa",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Crooked, cruel, miserable, dependent, destitute.",
-    "rule": "“Malefics occupying Kendras; benefics not in Kendras.”"
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "name": "Gada",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Wealth, capability in rites; classical positive capabilities.",
-    "rule": "“Planets occupy two adjacent Kendras (specific contiguous houses).”"
+    "description": "Gada Yoga ('Mace') is an Akriti Nabhasa Yoga formed when all planets occupy two adjacent Kendras (1st and 4th, 4th and 7th, etc.). Natives are strong, determined, and mentally balanced. They are wealthy, capable in religious rites, skillful in scriptures and music, and generally live a prosperous life dedicated to higher pursuits. They possess a protective and commanding presence.",
+    "rule": "All planets occupy two adjacent Kendras."
   },
   {
     "name": "Sakat",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "name": "Shringataka",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "“Planets occupying trines (1/5/9) forming a mountain / peak pattern.”"
+    "description": "Shringataka Yoga ('Mountain Peak' or 'Horn') is an Akriti Nabhasa Yoga where all planets occupy the Trikonas (1, 5, 9). Natives are blessed with noble spouses, wealth, and happiness. They are often natural leaders, courageous, and dear to authority figures (kings). The formation resembles a mountain peak, giving them stability and high status.",
+    "rule": "All planets occupy the Trikonas (1st, 5th, 9th houses)."
   },
   {
     "name": "Vihaga",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "“Planets only in 4 & 10 houses pattern (bird-like shape).”"
+    "description": "Vihaga Yoga ('Bird') is an Akriti Nabhasa Yoga where all planets are in the 4th and 10th houses. Natives have a restless, wandering spirit and are fond of roaming. They may work as messengers, pilots, or wanderers. They can be prone to disputes or shameless behavior and generally lead a nomadic or unsettled life, constantly seeking new horizons.",
+    "rule": "All planets occupy the 4th and 10th houses only."
   },
   {
     "name": "Hal",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Hala Yoga ('Plough') is an Akriti Nabhasa Yoga formed when planets occupy trines from a house other than Lagna (e.g., 2, 6, 10). Natives are often agriculturists, land-owners, or managers of resources. They are wealthy but their life is restricted to their routine or land. They may be gluttonous or liked by friends, grounded in material reality.",
+    "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10)."
   },
   {
     "name": "Vajra",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Brave and charming; early & late happiness, final lack of desire.",
-    "rule": "“Benefics in 1st and 7th; Malefics in 4th and 10th.”"
+    "description": "Vajra Yoga ('Thunderbolt') is an Akriti Nabhasa Yoga where benefics occupy 1st and 7th, and malefics occupy 4th and 10th. Natives are brave, handsome, and happy in early and late life, but may face challenges or lack of desire in the middle. They are resilient like a diamond but may suffer from internal contradictions.",
+    "rule": "Benefics in 1st and 7th; Malefics in 4th and 10th houses."
   },
   {
     "name": "Yuva",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Yava Yoga ('Barley') is an Akriti Nabhasa Yoga where malefics occupy 1st and 7th, and benefics occupy 4th and 10th. Natives observe fasts, perform auspicious acts, are happy, wealthy, and have good sons. Success often peaks in mid-life. They are charitable and firm in disposition.",
+    "rule": "Malefics in 1st and 7th; Benefics in 4th and 10th houses."
   },
   {
     "name": "Kamala",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "High virtue, long life, famous, ruler/commands respect.",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "name": "Vapi",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Accumulates wealth, lasting happiness, free from eye issues.",
-    "rule": "All planets occupy Panapharas (2,5,8,11) or Apoklimas."
+    "description": "Vapi Yoga ('Stepwell') is an Akriti Nabhasa Yoga where all planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12). Natives are skilled in accumulating wealth, enjoy lasting happiness, and are free from eye troubles. They hoard money and are capable custodians, providing depth and sustenance to others.",
+    "rule": "All planets occupy signs other than angles (Kendras)."
   },
   {
     "name": "Shakra",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "name": "Danda",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Akriti yogas)",
-    "rule": "Planets occupy 4 continuous houses starting from 10th."
+    "description": "Danda Yoga ('Staff') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 10th house. Natives may be separated from their families, facing servitude or lack of independence. However, they may be spiritually inclined or disciplined workers.",
+    "rule": "All planets occupy four continuous houses starting from the 10th house."
   },
   {
     "name": "Gola",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Gola Yoga ('Sphere') is a Sankhya Nabhasa Yoga formed when all planets occupy only one sign. Natives are destitute, indolent, short-lived, and devoid of relatives and wealth. They may rely on others for support and lack direction.",
+    "rule": "All planets occupy only one sign."
   },
   {
     "name": "Yuga",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Yuga Yoga ('Pair') is a Sankhya Nabhasa Yoga formed when all planets occupy only two signs. It suggests a life of struggle, contradictory values, and social alienation. Natives may be heretical or devoid of wealth.",
+    "rule": "All planets occupy only two signs."
   },
   {
     "name": "Sula",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Sula Yoga ('Trident') is a Sankhya Nabhasa Yoga formed when all planets occupy only three signs. Natives are sharp, aggressive, often lazy or devoid of wealth, but can be brave in battles or confrontations. They have a piercing intellect.",
+    "rule": "All planets occupy only three signs."
   },
   {
     "name": "Kedara",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Kedara Yoga ('Field') is a Sankhya Nabhasa Yoga formed when all planets occupy only four signs. These individuals are helpful, truthful, and often wealthy through agriculture or land ownership. They are grounded and productive.",
+    "rule": "All planets occupy only four signs."
   },
   {
     "name": "Paasha",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Pasha Yoga ('Noose') is a Sankhya Nabhasa Yoga formed when all planets occupy only five signs. Natives are talkative, skillful, and have many servants or followers, but may face imprisonment or restricting emotional bonds.",
+    "rule": "All planets occupy only five signs."
   },
   {
     "name": "Daam",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Damini Yoga ('Garland') is a Sankhya Nabhasa Yoga formed when all planets occupy only six signs. Natives are helpful, wealthy in livestock or assets, famous, and enjoy many pleasures. They are generous and well-liked.",
+    "rule": "All planets occupy only six signs."
   },
   {
     "name": "Veena",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "(Specific results not detailed; part of Sankhya yogas)",
-    "rule": "(Archetypal planetary placements across the zodiac)"
+    "description": "Veena Yoga ('Lute') is a Sankhya Nabhasa Yoga formed when all planets occupy seven signs. Natives are fond of music and fine arts, wealthy, happy, learned, and friendly. They are culturally refined and skilled.",
+    "rule": "All seven planets occupy seven distinct signs."
   },
   {
     "name": "Ruchaka",
     "category": "Mahapurusha",
     "system": "Parashara",
-    "description": "Valorous, powerful, military command, bold, reddish complexion.",
-    "rule": "Mars in own or exaltation sign in a Kendra (1st/4th/7th/10th house)"
+    "description": "Ruchaka Yoga is a Pancha Mahapurusha Yoga formed by Mars. The native is bold, courageous, strong, and victorious over enemies. They possess physical vitality, leadership qualities, and are often commanders or pioneers. They enjoy land, wealth, and a high reputation.",
+    "rule": "Mars in own (Aries, Scorpio) or exaltation (Capricorn) sign in a Kendra from Lagna."
   },
   {
     "name": "Bhadra",
     "category": "Mahapurusha",
     "system": "Parashara",
-    "description": "Confer boldness, virtue, rulership, etc. (detailed features)",
-    "rule": "Mercury in own or exaltation sign in a Kendra (1st/4th/7th/10th house)"
+    "description": "Bhadra Yoga is a Pancha Mahapurusha Yoga formed by Mercury. The native is highly intelligent, eloquent, long-lived, and skilled in arts and sciences. They are successful in business or communication, possessing a sharp intellect and a youthful appearance.",
+    "rule": "Mercury in own (Gemini, Virgo) or exaltation (Virgo) sign in a Kendra from Lagna."
   },
   {
     "name": "Hamsa",
     "category": "Mahapurusha",
     "system": "Parashara",
-    "description": "Confer boldness, virtue, rulership, etc. (detailed features)",
-    "rule": "Jupiter in own or exaltation sign in a Kendra (1st/4th/7th/10th house)"
+    "description": "Hamsa Yoga is a Pancha Mahapurusha Yoga formed by Jupiter. The native is virtuous, wise, physically attractive, and spiritually inclined. They are respected by all, righteous, and live a life of comfort and dignity. It creates a 'Swan-like' purity.",
+    "rule": "Jupiter in own (Sagittarius, Pisces) or exaltation (Cancer) sign in a Kendra from Lagna."
   },
   {
     "name": "Malavya",
     "category": "Mahapurusha",
     "system": "Parashara",
-    "description": "Confer boldness, virtue, rulership, etc. (detailed features)",
-    "rule": "Venus in own or exaltation sign in a Kendra (1st/4th/7th/10th house)"
+    "description": "Malavya Yoga is a Pancha Mahapurusha Yoga formed by Venus. The native is wealthy, enjoys all luxuries, vehicles, and sensory pleasures. They are artistic, beautiful/handsome, and have a happy domestic life. They command considerable material resources.",
+    "rule": "Venus in own (Taurus, Libra) or exaltation (Pisces) sign in a Kendra from Lagna."
   },
   {
     "name": "Sasa",
     "category": "Mahapurusha",
     "system": "Parashara",
-    "description": "Confer boldness, virtue, rulership, etc. (detailed features)",
-    "rule": "Saturn in own or exaltation sign in a Kendra (1st/4th/7th/10th house)"
+    "description": "Sasa Yoga is a Pancha Mahapurusha Yoga formed by Saturn. The native is disciplined, powerful, and may be a leader of the masses or wanderer. They are enduring, strict, and may have a somewhat harsh but authoritative nature. Success comes through perseverance.",
+    "rule": "Saturn in own (Capricorn, Aquarius) or exaltation (Libra) sign in a Kendra from Lagna."
   },
   {
     "name": "Kendra/Kona Rajayoga",
     "category": "Raja",
     "system": "Parashara",
-    "description": "The native will become a king and be famous",
-    "rule": "If a Lord of a Kendra and a Lord of a Kona exchange or aspect each other (directly or in kendras/konas)"
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "name": "Gaja-Kesari",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Strength to overcome enemies, lasting fame, intelligence.",
-    "rule": "“Jupiter in a Kendra from Moon (or Lagna per variants), well placed and not combust.”"
+    "description": "Gaja-Kesari Yoga is a powerful Raja Yoga formed by Jupiter and the Moon. It destroys enemies and bestows enduring fame, intelligence, and high status. The native is polite, generous, and enjoys a long, illustrious life.",
+    "rule": "Jupiter in a Kendra from the Moon."
   },
   {
     "name": "Amal (Chandra-Deva) Yoga",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Yields long-lasting fame and kingly honors",
-    "rule": "Only benefic in the 10th from Lagna or Moon"
+    "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
+    "rule": "Benefic planet (Jupiter, Venus, Mercury) in the 10th house from Moon or Lagna."
   },
   {
     "name": "Parvata Yoga",
@@ -227,8 +227,8 @@
     "name": "Chamar Yoga",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Gives kingly status",
-    "rule": "Exalted Lagna-lord with Jupiter’s aspect, or two benefics in key houses"
+    "description": "Chamara Yoga is a Raja Yoga that makes the native grow in prosperity like a waxing moon. They are philosophical, eloquent, and born to rule or lead. Longevity and fame are assured. They possess the fly-whisk (Chamara) of royalty.",
+    "rule": "Lagna Lord exalted/own sign in Kendra, aspected by Jupiter."
   },
   {
     "name": "Shankha Yoga",
@@ -241,22 +241,22 @@
     "name": "Shrinath",
     "category": "Raja",
     "system": "Parashara",
-    "description": "(Specific results not detailed; auspicious yoga)",
-    "rule": "(Described in BPHS)"
+    "description": "Shrinatha Yoga is a powerful Raja Yoga associated with Lord Vishnu. It bestows immense fame, wealth, and spiritual merit. The native achieves a high position, is virtuous, and is favored by the divine.",
+    "rule": "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction."
   },
   {
     "name": "Khadga",
     "category": "Raja",
     "system": "Parashara",
-    "description": "(Specific results not detailed; auspicious yoga)",
-    "rule": "2nd lord in 9th, 9th in 2nd, Lagna lord in Kendra."
+    "description": "Khadga Yoga ('Sword') makes the native brave, learned, and powerful. They destroy enemies, possess good fortune, and success comes through bold actions. They are influential and skilled in political maneuvering.",
+    "rule": "2nd Lord in 9th, 9th Lord in 2nd, and Lagna Lord in a Kendra."
   },
   {
     "name": "Lakshmi",
     "category": "Raja",
     "system": "Parashara",
-    "description": "(Specific results not detailed; auspicious yoga)",
-    "rule": "9th Lord in Kendra/Trikona (strong) and Lagna Lord strong."
+    "description": "Lakshmi Yoga is a powerful Dhana Yoga named after the Goddess of Wealth. It grants immense fortune, noble nature, attractiveness, and high social standing. The native is learned and protected.",
+    "rule": "9th Lord exalted/own sign in Kendra/Trikona, and Lagna Lord is strong."
   },
   {
     "name": "Daridra Yoga (Poverty)",
@@ -283,36 +283,36 @@
     "name": "Hari (Trimurti)",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Granting learning, wealth and sons",
-    "rule": "Benefic placements relative to specific house-lords"
+    "description": "Hari Yoga is part of the Trimurti Yogas, related to Lord Vishnu. It bestows happiness, contentment, and a charitable nature. The native is learned, eloquent, and enjoys family bliss and wealth.",
+    "rule": "Benefics in 2nd, 8th, and 12th houses from the 2nd Lord."
   },
   {
     "name": "Hara (Trimurti)",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Granting learning, wealth and sons",
-    "rule": "Benefic placements relative to specific house-lords"
+    "description": "Hara Yoga is part of the Trimurti Yogas, related to Lord Shiva. It relates to the 7th house and public interactions. The native is ambitious, victorious, and transformative, though they may face challenges in partnerships.",
+    "rule": "Jupiter, Moon, and Mercury in 4th, 9th, and 8th from the 7th Lord."
   },
   {
     "name": "Brahma (Trimurti)",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Granting learning, wealth and sons",
-    "rule": "Benefic placements relative to specific house-lords"
+    "description": "Brahma Yoga is part of the Trimurti Yogas, related to Lord Brahma (Creation). It indicates a creator, a scholar, or an initiator. The native is ambitious, truthful, and potentially healthy and long-lived.",
+    "rule": "Sun, Venus, Mars in 4th, 10th, 11th from Lagna Lord; OR Lagna Lord strong and benefics in Kendras/Trikonas."
   },
   {
     "name": "Lagna-Adhi Yoga",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Makes one “great”",
-    "rule": "Benefics in 2nd and 12th from Lagna with no malefic influence"
+    "description": "Lagna Adhi Yoga creates a leader and a scholar. The native is long-lived, victorious over enemies, and enjoys high status. It signifies a rise to power through intelligence and strategy.",
+    "rule": "Benefics (Jupiter, Mercury, Venus) in 6th, 7th, and 8th from Lagna."
   },
   {
-    "name": "(Unnamed Raja Yoga)",
+    "name": "Jaimini Raja Yoga",
     "category": "Raja",
     "system": "Jaimini",
-    "description": "The person becomes a Raja or his equal",
-    "rule": "If the 2nd, 4th and 5th Bhavas (houses) are equal to the Karaka or occupied by benefics"
+    "description": "Jaimini Raja Yoga confers high political or executive power. It is formed by the mutual aspect or conjunction of the Atmakaraka and Putrakaraka, or Atmakaraka and Amatyakaraka. It indicates a rise to leadership.",
+    "rule": "Conjunction/Aspect of Atmakaraka with Putrakaraka, Amatyakaraka, or 5th Lord."
   },
   {
     "name": "(Unnamed Rajayoga)",
@@ -325,15 +325,15 @@
     "name": "Daridro Vipareethe",
     "category": "Dosha",
     "system": "Jaimini",
-    "description": "The person will be poor",
-    "rule": "If evil planets occupy benefic houses (signs) and benefics occupy cruel houses (signs)"
+    "description": "Daridra Yoga is an inauspicious combination leading to poverty, debt, or financial instability. The native may struggle to accumulate wealth despite hard work. Often caused by the Lords of wealth houses (2, 11) going to Dusthanas (6, 8, 12).",
+    "rule": "Lords of 2nd or 11th in 6th, 8th, or 12th houses."
   },
   {
-    "name": "(Unnamed Agriculture Yoga)",
+    "name": "Agriculture Yoga (Jaimini)",
     "category": "Special",
     "system": "Jaimini",
-    "description": "The person lives by agriculture (ploughing)",
-    "rule": "If malefics occupy the 3rd and 6th from the Karakamsa"
+    "description": "This placement in the Jaimini system indicates a profession or success related to agriculture, farming, or land management. The presence of malefics in the 3rd and 6th houses (Upachayas) from Karakamsa gives the drive and hard-working nature required for cultivating land.",
+    "rule": "Malefic planets occupying the 3rd and 6th houses from the Karakamsa."
   },
   {
     "name": "(Unnamed Agrarian Success)",
@@ -367,8 +367,8 @@
     "name": "Kala-Sarpa-Like Conditions",
     "category": "Dosha",
     "system": "Nadi",
-    "description": "(Echoing Parashara’s categories under different names)",
-    "rule": "(Detailed Nadi samhitā citations not easily accessible)"
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "name": "Preeti",
@@ -381,147 +381,147 @@
     "name": "Ayushman",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga imbues the native with vitality, longevity, and a robust constitution. It favors a life dedicated to justice and policy-making. The native often possesses a firm disposition and enjoys the fruits of their labor for a long duration",
+    "description": "3rd Nitya Yoga: Ayushman. Blesses the native with long life, wealth, physical strength, and leadership qualities.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Saubhagya",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "As the name suggests, this yoga brings prosperity and opportunities. Natives are gregarious, speak auspicious words, and are often fond of sweet scents. It indicates a life where wealth is acquired through fair means and luck favors the individual in critical moments",
+    "description": "4th Nitya Yoga: Saubhagya. Indicates amazing fortune, talents, attractiveness, and a significant impact on others.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Shobhana",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga confers physical beauty, intelligence, and a pure heart. The native is often sexually attractive (\"passionate with sex\") and prudent in their tasks. They are gifted with virtues and often have attractive spouses",
+    "description": "5th Nitya Yoga: Shobhana. The native is beautiful, prudent, thorough in tasks, and has a virtuous spouse.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Sukarma",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Indicating \"good deeds,\" this yoga produces efficient workers who are proficient in business and religious activities. They are compassionate, respectful to society, and often accumulate wealth through ethical means",
+    "description": "7th Nitya Yoga: Sukarma. The native is religious, compassionate, a decent worker, and earns respect through righteous deeds.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Dhriti",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga grants the power to endure and remain calm under pressure. Natives enjoy the prosperity of others (or through partners) and are often pampered. It signifies a stable, grounded personality capable of focus",
+    "description": "8th Nitya Yoga: Dhriti. Grants patience, sound health, wisdom, and a peaceful family life.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Vriddhi",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga signifies expansion and development. Natives are intellectual and discriminating, with their lives showing a constant upward trajectory in professional and personal spheres. It is auspicious for trade and commerce",
+    "description": "11th Nitya Yoga: Vriddhi. Signifies growth, expansion, intelligence, and financial prowess.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Dhruva",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Symbolizing the Pole Star, this yoga grants a stable, persistent, and dependable personality. The native is able to focus intensely and is often wealthy, with a strong ability to persevere in long-term goals",
+    "description": "12th Nitya Yoga: Dhruva. Implies stability, permanence, steadfastness, and reliability.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Harshana",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Natives are intellectual and delight in cheerfulness and humor. They are often learned in various subjects (\"Shastras\") and maintain a blissful demeanor, finding joy in life's activities",
+    "description": "14th Nitya Yoga: Harshana. A highly benefic yoga making the native happy, intelligent, and dominant.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Siddhi",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga produces individuals who are clever, talented in multiple areas, and act as protectors of others. They are victorious in their undertakings and skilled in the occult or specialized knowledge",
+    "description": "16th Nitya Yoga: Siddhi. Brings success, accomplishment, divine blessings, and mastery.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Shiva",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Related to Lord Shiva, this yoga confers a calm, learned, and spiritual nature. The native is respected by authorities (\"pleased by seniors and government\") and is often wealthy and well-versed in scriptures",
+    "description": "20th Nitya Yoga: Shiva. Represents higher wisdom, leadership, victory, and spiritual growth.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Siddha",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Distinct from Siddhi, Siddha indicates a helpful, pleasing personality with an interest in ritual and holiness. They are accomplished in manners and possess a dedicated nature",
+    "description": "21st Nitya Yoga: Siddha. Brings fame, wealth, religious merit, and a sincere nature.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Sadhya",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Natives are well-behaved, polite, and accomplished in manners. They navigate social situations with grace and are capable of mediation",
+    "description": "22nd Nitya Yoga: Sadhya. Makes the native determined, patient, diplomatic, and successful.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Shubha",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "This yoga grants a lustrous body and character. The native is well-off and fair, though they may suffer from health issues. They generally possess a righteous disposition",
+    "description": "23rd Nitya Yoga: Shubha. Blesses with truthfulness, beauty, righteousness, and health.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Shukla",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "While the name implies brightness, the results can be mixed. It can indicate a talkative, unreliable, or fickle mind (\"tottering and changeable\"). However, they are often artistic or creative",
+    "description": "24th Nitya Yoga: Shukla. Indicates dependability, artistic talent, and a pure, bright nature.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Brahma",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "Named after the Creator, this yoga confers ambition, truthfulness, and good judgment. The native is responsible and possesses deep perception and knowledge",
+    "description": "25th Nitya Yoga: Brahma. Symbolizes great wisdom, virtue, ambition, and respect.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Indra",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "The native possesses leadership qualities, is obliging, and wealthy. They have a curiosity for training and knowledge, often rising to positions of authority",
+    "description": "26th Nitya Yoga: Indra. Signifies courage, authority, leadership, and king-like status.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Vishkumbha",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "Interpreted as a \"poisonous pot,\" this is a mixed yoga. While it brings challenges and tests resilience, natives often possess a lovely appearance and are fond of family. They are financially secure and can influence others, essentially overcoming the \"poison\" to find success",
+    "description": "1st Nitya Yoga: Vishkumbha. Though literally 'poison pot', natives are often financially secure and influential, overcoming initial hurdles to achieve success.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Atiganda",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "This is a challenging yoga indicating obstructions and hardships. Natives may be prone to anger (\"unforgiving and annoyed\") and may face difficulties with their mother or family honor. However, these trials often promote inner strength and innovation",
+    "description": "6th Nitya Yoga: Atiganda. A difficult yoga indicating emotional instability and obstacles, but fostering deep resilience and artistic sensitivity.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Shoola",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "Symbolizing pain or conflict, this yoga can make the native argumentative and angry. However, it also grants the power to manage disputes and hones conflict-resolution abilities",
-    "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
+    "description": "Sula Yoga ('Trident') is a Sankhya Nabhasa Yoga formed when all planets occupy only three signs. Natives are sharp, aggressive, often lazy or devoid of wealth, but can be brave in battles or confrontations. They have a piercing intellect.",
+    "rule": "All planets occupy only three signs."
   },
   {
     "name": "Ganda",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "This yoga signals danger and worry. Natives may have imperfect ethics or a worrying personality. It draws attention to potential risks, forcing the native to navigate life with extreme caution",
+    "description": "10th Nitya Yoga: Ganda. A challenging yoga indicating health worries and obstacles, but potential for spiritual growth through adversity.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
     "name": "Vyaghata",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "Natives may be unkind or determined to hurt others. It is a yoga of severe blows",
+    "description": "13th Nitya Yoga: Vyaghata. Indicates sudden disruptions and hurdles, but builds great resilience and multi-talentedness.",
     "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
   },
   {
@@ -556,8 +556,8 @@
     "name": "Kemadruma Yoga",
     "category": "Dosha",
     "system": "Parashara",
-    "description": "Sorrowful/unrighteous deeds, poverty, dependency; seen as rogue/scammer.",
-    "rule": "No planets in 2nd or 12th from Moon (isolated); mitigated if Moon is in a kendra."
+    "description": "Kemadruma Yoga happens when no planets are in the 2nd or 12th from the Moon. It cancels other yogas and can cause poverty or struggle, but is often cancelled by planetary presence in Kendras.",
+    "rule": "No planets (excluding Sun) in 2nd or 12th from Moon."
   },
   {
     "name": "Chandra Mangala Yoga",
@@ -577,57 +577,50 @@
     "category": "Nitya (Malefic)",
     "system": "Parashara / Panchang",
     "name": "Vyatipata",
-    "description": "Calamity; mishaps, setbacks, fickle, untrustworthy.",
-    "rule": "Soli-Lunar longitudinal sum."
+    "description": "17th Nitya Yoga: Vyatipata. Generally inauspicious for material undertakings, indicating spiritual potential through calamity. Excellent for meditation.",
+    "rule": "Soli-Lunar longitudinal sum creates a specific alignment."
   },
   {
     "category": "Nitya (Mixed)",
     "system": "Parashara / Panchang",
     "name": "Variyan",
-    "description": "Comfort; luxury loving, lazy, lascivious.",
-    "rule": "Soli-Lunar longitudinal sum."
+    "description": "18th Nitya Yoga: Variyan. A highly auspicious yoga ruled by Kubera. It indicates wealth, luxury, and artistic talent.",
+    "rule": "Soli-Lunar longitudinal sum creates a specific alignment."
   },
   {
     "category": "Nitya (Malefic)",
     "system": "Parashara / Panchang",
     "name": "Parigha",
-    "description": "Iron Bar; acts as a barrier, struggles, short-tempered.",
-    "rule": "Soli-Lunar longitudinal sum."
+    "description": "19th Nitya Yoga: Parigha. Signifies a 'Barrier'. The native faces obstacles but develops immense strength to break them. Problem-solver.",
+    "rule": "Soli-Lunar longitudinal sum creates a specific alignment."
   },
   {
     "category": "Nitya (Malefic)",
     "system": "Parashara / Panchang",
     "name": "Vaidhriti",
-    "description": "Divisive; critical, dangerous, overwhelming mentally/physically.",
-    "rule": "Soli-Lunar longitudinal sum."
-  },
-  {
-    "category": "Category",
-    "system": "System",
-    "name": "Yoga Name",
-    "description": "Classical Description/Effects",
-    "rule": "Formation Basis rule"
+    "description": "27th Nitya Yoga: Vaidhriti. An inauspicious yoga indicating weakness or lack of support, but gives a helpful spirit and capacity for selfless service.",
+    "rule": "Soli-Lunar longitudinal sum creates a specific alignment."
   },
   {
     "category": "Nabhasa (Dala)",
     "system": "Parashara",
     "name": "Mala",
-    "description": "Ever happy, robes/pleasures, splendorous, attractive.",
-    "rule": "All benefics in Kendras; Malefics not in Kendras."
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Sakata (Nabhasa)",
-    "description": "Poverty, disease, lean body, devoid of friends.",
-    "rule": "Planets occupy only the 1st and 7th houses."
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Hala",
-    "description": "Agriculturalist, servant, eats a lot, poor, agitated.",
-    "rule": "“Planets in particular trinal/house pattern (plough shape).”"
+    "description": "Hala Yoga ('Plough') is an Akriti Nabhasa Yoga formed when planets occupy trines from a house other than Lagna (e.g., 2, 6, 10). Natives are often agriculturists, land-owners, or managers of resources. They are wealthy but their life is restricted to their routine or land. They may be gluttonous or liked by friends, grounded in material reality.",
+    "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10)."
   },
   {
     "category": "Nabhasa (Akriti)",
@@ -640,106 +633,106 @@
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Yava",
-    "description": "Auspicious acts, wealthy, charitable, happy mid-life.",
-    "rule": "Benefics in 4th/10th; Malefics in 1st/7th."
+    "description": "Yava Yoga ('Barley') is an Akriti Nabhasa Yoga where malefics occupy 1st and 7th, and benefics occupy 4th and 10th. Natives observe fasts, perform auspicious acts, are happy, wealthy, and have good sons. Success often peaks in mid-life. They are charitable and firm in disposition.",
+    "rule": "Malefics in 1st and 7th; Benefics in 4th and 10th houses."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Yupa",
-    "description": "Spiritual, sacrificial nature.",
-    "rule": "Planets occupy 4 continuous houses starting from Lagna."
+    "description": "Yupa Yoga ('Sacrificial Post') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from Lagna. Natives are spiritually learned, perform sacrifices/rituals, are self-controlled, and distinct in their virtues. They uphold dharma and tradition.",
+    "rule": "All planets occupy four continuous houses starting from the Lagna."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Shara",
-    "description": "Manufacturer (arrows), prison guard.",
-    "rule": "Planets occupy 4 continuous houses starting from 4th."
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Shakti",
-    "description": "Lazy but skillful warrior.",
-    "rule": "Planets occupy 4 continuous houses starting from 7th."
+    "description": "Shakti Yoga ('Power' or 'Spear') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 7th house. Natives may be poor, lazy, or unhappy, but can be long-lived and skilled in war or conflict. They struggle for wealth but possess endurance.",
+    "rule": "All planets occupy four continuous houses starting from the 7th house."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Nauka",
-    "description": "Wealthy but miserly, earns through water.",
-    "rule": "Planets occupy 7 continuous houses starting from Lagna."
+    "description": "Nauka Yoga ('Boat') is an Akriti Nabhasa Yoga formed when all planets occupy the seven houses from Lagna continuously. Natives rely on water-related livelihoods, trade, or transport. They are wealthy but may be miserly or greedy, navigating the waters of commerce effectively.",
+    "rule": "All planets occupy the seven houses from Lagna consecutively (1-7)."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Koota",
-    "description": "Liar, poor, jailer.",
-    "rule": "Planets occupy 7 continuous houses starting from 4th."
+    "description": "Koota Yoga ('Fort') is an Akriti Nabhasa Yoga where all planets occupy the seven houses from the 4th house continuously. Natives may be untruthful, jailers or living in fortresses/hills, and possibly poor. They are guarded and secretive.",
+    "rule": "All planets occupy the seven houses from the 4th house consecutively."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Chatra",
-    "description": "Intelligent, happy end of life.",
-    "rule": "Planets occupy 7 continuous houses starting from 7th."
+    "description": "Chatra Yoga ('Umbrella') is an Akriti Nabhasa Yoga where all planets occupy the seven houses from the 7th house continuously. Natives help their kin, are kind, dear to kings, and enjoy a long, happy life. They provide protection and shelter to others.",
+    "rule": "All planets occupy the seven houses from the 7th house consecutively."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Chapa",
-    "description": "Thief, brave, happy in mid-life.",
-    "rule": "Planets occupy 7 continuous houses starting from 10th."
+    "description": "Chapa Yoga ('Bow') is an Akriti Nabhasa Yoga where all planets occupy the seven houses from the 10th house continuously. Natives may be skilled in stealth, keeping secrets, or wandering. They can be brave but unpredictable.",
+    "rule": "All planets occupy the seven houses from the 10th house consecutively."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Chakra",
-    "description": "Emperor or king of kings (very powerful).",
-    "rule": "“Planets in six alternate houses starting from Lagna (1,3,5,7,9,11).”"
+    "description": "Chakra Yoga ('Wheel') is an Akriti Nabhasa Yoga where all planets occupy six alternate houses starting from Lagna (odd houses). Natives become emperors or highly revered leaders, wearing symbols of authority. They have a commanding, royal presence.",
+    "rule": "All planets occupy six alternate signs commencing from the Lagna."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Samudra",
-    "description": "Wealthy, precious stones, well-disposed.",
-    "rule": "“Planets in six alternate houses starting from the 2nd (2,4,6,8,10,12).”"
+    "description": "Samudra Yoga ('Ocean') is an Akriti Nabhasa Yoga where all planets occupy six alternate houses starting from the 2nd (even houses). Natives are wealthy, possess gems and stones, are popular, and enjoy pleasures. They are emotionally deep and universally liked.",
+    "rule": "All planets occupy six alternate signs commencing from the 2nd house."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Ardhachandra",
-    "description": "Partial moon-like prosperity, gentle/virtuous.",
-    "rule": "Benefics in 6th/7th from Lagna/Moon; empty houses elsewhere."
+    "description": "Ardhachandra Yoga ('Half Moon') is an Akriti Nabhasa Yoga where all planets occupy seven continuous houses starting from a Panaphara or Apoklima. Natives are leaders of armies, splendid, strong, and honored by kings. They have a magnetic personality and command respect.",
+    "rule": "All planets occupy seven continuous houses starting from a non-Kendra house."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Neddibheda",
-    "description": "Pierced pot poverty, unstable.",
-    "rule": "Planets in two adjacent signs."
+    "description": "Neddibheda indicates instability and fluctuation. The planetary formation ('pierced pot') suggests difficulty in retaining wealth, but the native may still experience bursts of fortune. Requires careful management.",
+    "rule": "Planets clustered in two adjacent signs (variation of Yuga) not in Kendras."
   },
   {
     "category": "Nabhasa (Sankhya)",
     "system": "Parashara",
     "name": "Pasha",
-    "description": "Talkative, many servants, risk of imprisonment.",
-    "rule": "“Planets occupy 5 signs (Pasha).”"
+    "description": "Pasha Yoga ('Noose') is a Sankhya Nabhasa Yoga formed when all planets occupy only five signs. Natives are talkative, skillful, and have many servants or followers, but may face imprisonment or restricting emotional bonds.",
+    "rule": "All planets occupy only five signs."
   },
   {
     "category": "Nabhasa (Sankhya)",
     "system": "Parashara",
     "name": "Damini",
-    "description": "Famous, helpful, wealthy.",
-    "rule": "“Planets occupy 6 signs (Damini).”"
+    "description": "Damini Yoga ('Garland') is a Sankhya Nabhasa Yoga formed when all planets occupy only six signs. Natives are helpful, wealthy in livestock or assets, famous, and enjoy many pleasures. They are generous and well-liked.",
+    "rule": "All planets occupy only six signs."
   },
   {
     "category": "Solar",
     "system": "Parashara",
     "name": "Vesi",
-    "description": "Eloquent, truthful, wealthy (if benefic); harsh (if malefic).",
-    "rule": "Planet (excl. Moon/Nodes) in 2nd from Sun."
+    "description": "Vesi Yoga is formed when planets (excluding Moon) occupy the 2nd house from the Sun. The native is truthful, lazy but happy, and possesses long sight or good vision. Results vary by planet.",
+    "rule": "Planets (excluding Moon) in 2nd from Sun."
   },
   {
     "category": "Solar",
@@ -752,8 +745,8 @@
     "category": "Solar",
     "system": "Parashara",
     "name": "Ubhayachari",
-    "description": "Equal to a king, balanced personality, wealthy.",
-    "rule": "Planets in both 2nd and 12th from Sun."
+    "description": "Ubhayachari Yoga is a solar yoga where planets (other than Moon) occupy both the 2nd and 12th houses from the Sun. The native is balanced, wealthy, famous, and has a strong physique. They are liked by all and enjoy kingly comforts.",
+    "rule": "Planets (excluding Moon) in both 2nd and 12th from Sun."
   },
   {
     "category": "Solar",
@@ -766,15 +759,15 @@
     "category": "Lunar",
     "system": "Parashara",
     "name": "Sunapha",
-    "description": "Self-made wealth, intelligence, fame.",
-    "rule": "Planet (excl. Sun) in 2nd from Moon."
+    "description": "Sunapha Yoga is a lunar yoga where planets (excluding Sun) are in the 2nd house from the Moon. This brings self-made wealth, intelligence, and fame. The native enjoys a comfortable life.",
+    "rule": "Planets (excluding Sun) in 2nd from Moon."
   },
   {
     "category": "Lunar",
     "system": "Parashara",
     "name": "Anapha",
-    "description": "Good health, polite, renown, sensory pleasures.",
-    "rule": "Planet (excl. Sun) in 12th from Moon."
+    "description": "Anapha Yoga is a lunar yoga where planets (excluding Sun) are in the 12th house from the Moon. The native is healthy, polite, renowned, and enjoys sensory pleasures and peace of mind.",
+    "rule": "Planets (excluding Sun) in 12th from Moon."
   },
   {
     "category": "Lunar",
@@ -787,8 +780,8 @@
     "category": "Lunar",
     "system": "Parashara",
     "name": "Kemadruma",
-    "description": "Severe misfortune, loneliness, poverty, mental anguish.",
-    "rule": "No planets in 2nd/12th from Moon & no planets in Kendras from Moon/Lagna."
+    "description": "Kemadruma Yoga happens when no planets are in the 2nd or 12th from the Moon. It cancels other yogas and can cause poverty or struggle, but is often cancelled by planetary presence in Kendras.",
+    "rule": "No planets (excluding Sun) in 2nd or 12th from Moon."
   },
   {
     "category": "Lunar",
@@ -808,176 +801,176 @@
     "category": "Lunar",
     "system": "Parashara",
     "name": "Sakata (Lunar)",
-    "description": "Fortune fluctuates like a wheel, cycles of misery/happiness.",
-    "rule": "Moon in 6th/8th/12th from Jupiter (unless in Kendra)."
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "category": "Lunar",
     "system": "Parashara",
     "name": "Pushkala",
-    "description": "Extremely wealthy, eloquent, honored by kings.",
-    "rule": "Moon's sign lord (with Lagna lord) in Kendra; Lagna strong planet-occupied."
+    "description": "Pushkala Yoga makes the native eloquent, wealthy, and famous. They are honored by kings or government and possess a magnetic personality. The yoga signifies speech and status.",
+    "rule": "Lord of the sign occupied by the Moon intersects with the Lagna Lord in a Kendra or Trikona, and Lagna is strong."
   },
   {
     "category": "Raja Yoga",
     "system": "Parashara",
     "name": "Dharma-Karmadhipati",
-    "description": "Success, high status (Action + Grace union).",
-    "rule": "Conjunction/Exchange of Kendra lord and Trikona lord."
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Vipareeta",
     "system": "Parashara",
     "name": "Harsha",
-    "description": "Invincible, healthy, defeats enemies.",
-    "rule": "6th lord in 6th, 8th, or 12th house."
+    "description": "Harsha Yoga is a Vipareeta Raja Yoga formed by the 6th Lord. It makes the native invincible, physically strong, and feared by enemies. They are wealthy, possess a strong constitution, and overcome diseases.",
+    "rule": "6th Lord occupying the 6th, 8th, or 12th house."
   },
   {
     "category": "Vipareeta",
     "system": "Parashara",
     "name": "Sarala",
-    "description": "Fearless, long-lived, prosperous.",
-    "rule": "8th lord in 6th, 8th, or 12th house."
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Vipareeta",
     "system": "Parashara",
     "name": "Vimala",
-    "description": "Frugal, independent, spiritual.",
-    "rule": "12th lord in 6th, 8th, or 12th house."
+    "description": "Vimala Yoga is a Vipareeta Raja Yoga formed by the 12th Lord. The native is frugal, independent, and accumulates wealth. They are spiritually inclined, happy, and known for their good conduct.",
+    "rule": "12th Lord occupying the 6th, 8th, or 12th house."
   },
   {
     "category": "Raja Yoga",
     "system": "Parashara",
     "name": "Neechabhanga",
-    "description": "Rises from low position to emperor status.",
-    "rule": "Dispositor of debilitated planet in Kendra from Lagna/Moon."
+    "description": "Neechabhanga Raja Yoga occurs when the debilitation of a planet is cancelled and converted into a powerful source of strength. The native initially faces low status, struggle, or humiliation but rises to emperor-like status, wealth, and power through perseverance and divine grace.",
+    "rule": "Debilitated planet's dispositor or exaltation-lord is in Kendra from Lagna/Moon."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Chamara",
-    "description": "Royal status, scholar, long life.",
-    "rule": "Lagna Lord exalted in Kendra aspected by Jup OR 2 benefics in key houses."
+    "description": "Chamara Yoga is a Raja Yoga that makes the native grow in prosperity like a waxing moon. They are philosophical, eloquent, and born to rule or lead. Longevity and fame are assured. They possess the fly-whisk (Chamara) of royalty.",
+    "rule": "Lagna Lord exalted/own sign in Kendra, aspected by Jupiter."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Srinatha",
-    "description": "Lordly status equal to Indra.",
-    "rule": "7th Lord exalted in 10th, and 10th Lord with 9th Lord."
+    "description": "Shrinatha Yoga is a powerful Raja Yoga associated with Lord Vishnu. It bestows immense fame, wealth, and spiritual merit. The native achieves a high position, is virtuous, and is favored by the divine.",
+    "rule": "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Kalanidhi",
-    "description": "\"Treasure of Arts,\" excellence in writing/arts.",
-    "rule": "Jupiter in 2nd/5th associated with/aspected by Mercury & Venus."
+    "description": "Kalanidhi Yoga ('Treasure of Arts') blesses the native with exceptional skill in fine arts, writing, learning, and eloquence. They are highly intelligent, good-natured, and respected by the learned.",
+    "rule": "Jupiter is in the 2nd or 5th house and is associated with or aspected by Mercury and Venus."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Saraswati",
-    "description": "Learned, skilled in poetry/music, rich.",
-    "rule": "Mercury, Jupiter, Venus in Kendras, Trikonas, or 2nd house."
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Kalpadruma",
-    "description": "Bestows all worldly wealth.",
-    "rule": "Lagna Lord, its dispositor, that dispositor's dispositor in Kendras/Trikonas."
+    "description": "Kalpadruma Yoga is a rare combination for imperial status. The native becomes a powerful ruler or leader, pious, strong-willed, and historically significant, enjoying all comforts and war capabilities.",
+    "rule": "Check the Lagna Lord, its dispositor, that dispositor's dispositor in Rasi, and that one's dispositor in Navamsa: all must be in Kendra/Trikona/Exaltation."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Vishnu",
-    "description": "Fortunes from foreign lands, eloquent, devotee.",
-    "rule": "9th & 10th lords in 2nd; Navamsa lord of 9th also in 2nd."
+    "description": "Vishnu Yoga creates a native who is fortunate, long-lived, witty, and a devotee of Lord Vishnu. They enjoy worldly comforts, high status, and are often influential in foreign lands.",
+    "rule": "Lords of 9th and 10th in the 2nd house, and the Lord of the 9th's Navamsa is also in the 2nd."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Harihara Brahma",
-    "description": "Truthful, eminent scholar.",
-    "rule": "Benefics in 8/12 from 2nd lord; OR Jup/Moon/Merc in 4/9/8 from 7th lord."
+    "description": "Hari-Hara-Brahma Yoga yields a truthful, learned, and eloquent native. They are well-versed in Vedas or higher knowledge, helpful to others, and enjoy happiness and family bliss.",
+    "rule": "Benefics in 2/8/12 from 2nd Lord; OR Jupiter/Moon/Mercury in 4/9/8 from 7th Lord."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Matsya",
-    "description": "Ocean of love, intuitive, astrologer.",
-    "rule": "Malefics in Lagna/9th; mixed in 5th; Malefics in 4th/8th."
+    "description": "Matsya Yoga ('Fish') makes the native a renowned astrologer or seer. They are compassionate, intuitive, love water, and possess deep, hidden knowledge. They are an 'ocean of love' and stable in character.",
+    "rule": "Malefics in Lagna and 9th; Mixed planets in 5th; Malefics in 4th and 8th."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Koorma",
-    "description": "Stable fame, leader.",
-    "rule": "Benefics in 5/6/7 in own/exaltation/friendly signs."
+    "description": "Koorma Yoga ('Tortoise') makes the native a stable leader, righteous, happy, and helpful to friends. They enjoy permanent fame and moderate wealth but great respect.",
+    "rule": "Benefics in 5th, 6th, and 7th houses, occupying their own, exaltation, or friendly signs."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Dhenu",
-    "description": "Abundance of food, wealth, education.",
-    "rule": "2nd Lord with benefic in good house, or 2nd occupied by benefics."
+    "description": "Dhenu Yoga ('Cow') signifies abundance and plenty. It is a Dhana Yoga formed involving the 2nd lord. The native possesses gold, grains, and wealth, commands a large family, and lives a luxurious life.",
+    "rule": "Benefic 2nd Lord associated with other benefics in good houses."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Garuda",
-    "description": "Feared by enemies, strong, danger from poison.",
-    "rule": "Lord of Moon's Navamsa exalted; day birth in Shukla Paksha."
+    "description": "Garuda Yoga makes the native brave, bold, and feared by enemies. They are strong-willed, but may face danger from poison or weapons. They achieve success through valor and swift action, much like the divine eagle.",
+    "rule": "Lord of the Navamsa occupied by the Moon is exalted; usually requires day birth in Shukla Paksha."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Gandharva",
-    "description": "Unparalleled skill in music/arts.",
-    "rule": "10th lord in Kama Trikona (3,7,11), Sun exalted, Moon in 9th."
+    "description": "Gandharva Yoga bestows unparalleled skill in music, dance, and fine arts. The native is sensuous, loves luxury and fine clothing, and gains fame through artistic pursuits. They live a life of enjoyment and fame.",
+    "rule": "10th Lord in a Kama Trikona (3, 7, 11), Sun exalted, Moon in the 9th house."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Amala",
-    "description": "Lasting fame, spotless character.",
-    "rule": "Benefic in 10th from Lagna or Moon."
+    "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
+    "rule": "Benefic planet (Jupiter, Venus, Mercury) in the 10th house from Moon or Lagna."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Parvata",
-    "description": "Wealthy, prosperous, humorous, passionate leader.",
-    "rule": "All 4 kendras occupied by benefics (or 6th/8th empty)."
+    "description": "Parvata Yoga makes the native wealthy, eloquent, charitable, and a leader of their community. They possess landed property and enjoy lasting fame and happiness.",
+    "rule": "Benefics in Kendras, and 7th/8th houses vacant or benefic; OR Lagna & 12th lords in mutual Kendras aspected by benefics."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Shankha",
-    "description": "Competitive success, wealthy, children.",
-    "rule": "Strong Lagna-lord; 5th & 6th lords mutual placements."
+    "description": "Shankha Yoga grants wealth, good spouse and children, and a charitable nature. The native is intelligent, long-lived, and principled, often engaged in humanitarian work.",
+    "rule": "Lagna Lord strong, and 5th/6th lords in mutual Kendras; OR Lagna/10th lords in Movable signs, 9th lord strong."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Chatussagara",
-    "description": "Peer respect, long healthy life, prosperous.",
-    "rule": "All kendras (1/4/7/10) occupied by planets."
+    "description": "Chatussagara Yoga is a powerful planetary configuration where all four Kendra (angular) houses are occupied by planets. It grants specific protection and fame. The native earns good reputation, health, and prosperity, and is equal to a ruler.",
+    "rule": "Planets occupying all four Kendras (1, 4, 7, 10)."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Vasumathi",
-    "description": "Hard-working, lavish wealth, independence.",
-    "rule": "Benefics in upachayas (3/6/10/11) from Lagna or Moon."
+    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
+    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Rajalakshana",
-    "description": "Great stature, revered physique, high personage.",
-    "rule": "Jupiter, Venus, Mercury, Moon in Lagna or Kendra."
+    "description": "Rajalakshana Yoga endows the native with the qualities and bearing of a king. They are dignified, wealthy, and command respect naturally.",
+    "rule": "Benefics (Jupiter, Venus, Mercury, Moon) in Kendras."
   },
   {
     "category": "Named",
@@ -990,43 +983,43 @@
     "category": "Named",
     "system": "Parashara",
     "name": "Kahala",
-    "description": "Stubborn/daring leader of army/villages.",
-    "rule": "4th/9th lords in mutual kendras; exchange strengthens."
+    "description": "Hala Yoga ('Plough') is an Akriti Nabhasa Yoga formed when planets occupy trines from a house other than Lagna (e.g., 2, 6, 10). Natives are often agriculturists, land-owners, or managers of resources. They are wealthy but their life is restricted to their routine or land. They may be gluttonous or liked by friends, grounded in material reality.",
+    "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10)."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Mridanga",
-    "description": "Drum-like rhythm in life, elevated status.",
-    "rule": "Planets exalted/own in trikona/kendra sequence."
+    "description": "Mridanga Yoga raises the native to a royal status. They possess authority, are happy, and command respect. The name implies a life filled with the 'music' of celebration and fame. They are influential and enjoy the support of rulers.",
+    "rule": "Lagna Lord strong, and other planets in own/exaltation signs in Kendras/Trikonas."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Mahabhagya",
-    "description": "King/Queen-like luck, liberal, generous.",
-    "rule": "Male: Sun/Moon/Lagna in odd signs, day birth. Female: Even signs, night birth."
+    "description": "Mahabhagya Yoga ('Great Fortune') causes the native to be extremely lucky, generous, famous, and king-like. They give freely and enjoy high status and the favor of superiors. Destiny strongly supports them.",
+    "rule": "Male: Sun, Moon, Lagna in odd signs, day birth. Female: Sun, Moon, Lagna in even signs, night birth."
   },
   {
     "category": "Arishta",
     "system": "Parashara",
     "name": "Kalasarpa",
-    "description": "Struggle, delays, mental unrest, potential for sudden rise.",
-    "rule": "All planets hemmed between Rahu and Ketu."
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Arishta",
     "system": "Parashara",
     "name": "Sarpa Dosha",
-    "description": "Problems with progeny, delays in children; adverse effects on lineage.",
-    "rule": "“Rahu/Ketu placements adversely affecting 5th/9th or progeny-houses (textual Nadi/Parashara variants).”"
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Arishta",
     "system": "Parashara",
     "name": "Daridra",
-    "description": "Penury right from birth, begging for food.",
-    "rule": "Lord of 11th in Dusthana; Lord of 2nd in Dusthana/Debilitated."
+    "description": "Daridra Yoga is an inauspicious combination leading to poverty, debt, or financial instability. The native may struggle to accumulate wealth despite hard work. Often caused by the Lords of wealth houses (2, 11) going to Dusthanas (6, 8, 12).",
+    "rule": "Lords of 2nd or 11th in 6th, 8th, or 12th houses."
   },
   {
     "category": "Arishta",
@@ -1053,617 +1046,617 @@
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Poornargala",
-    "description": "National/international distinction, wealth.",
-    "rule": "Yogada in cardinal sign + three argalas (2/4/11 occupied)."
+    "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
+    "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Tripadargala",
-    "description": "Well-placed/wealthy life.",
-    "rule": "Yogada in fixed sign + two argalas."
+    "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+    "rule": "Planets in 2nd, 4th, or 11th from a significator."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Ardhargala",
-    "description": "Good position/reputation.",
-    "rule": "Yogada in dual sign + one argala."
+    "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
+    "rule": "Yogada in a dual sign receiving Argala from one source."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Padargala",
-    "description": "Catalyzes reputation.",
-    "rule": "5th/9th argala from Yogada (benefic/exalted occupied)."
+    "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+    "rule": "Planets in 2nd, 4th, or 11th from a significator."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Koteswara",
-    "description": "Fabulous riches/govt post.",
-    "rule": "Indu Lagna (9th lords from Asc/Moon) benefic/exalted occupied."
+    "description": "Koteswara Yoga is a 'Millionaire Yoga'. The native accumulates vast riches and is learned. Success often comes through higher knowledge or leadership. They build substantial assets.",
+    "rule": "Sun and Jupiter in mutual Kendras; or Jupiter and Ketu conjunction."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Sreemanta",
-    "description": "Fabulously rich/high post.",
-    "rule": "Tara Lagna exalted/strong."
+    "description": "Sreemanta Yoga bestows immense wealth, ensuring the native is 'born with a golden spoon'. They are intelligent, highly prosperous, and play a significant role in society. Wealth comes effortlessly.",
+    "rule": "Arudha Lagna in Kendra/Kona; OR Lord of 2nd in Lagna/7th."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Amatya",
-    "description": "Career elevation.",
-    "rule": "Jupiter/Venus/Moon in 5th from Asc/7th lord."
+    "description": "Amatya Yoga involves the Amatyakaraka (Career Significator). Strong placement indicates a high-ranking official, advisor, or minister. It ensures professional success and administrative power.",
+    "rule": "Amatyakaraka in Kendra/Trikona or aspecting the 10th Lord."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Senadhipa",
-    "description": "Army chief.",
-    "rule": "Malefics in 3rd/6th from Asc/7th lord."
+    "description": "Senadhipati Yoga makes the native a commander or leader of forces. They are strategic, brave, and capable of executing large-scale operations.",
+    "rule": "Malefics in 3rd/6th from Ascendant or 7th Lord (Jaimini context)."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Manipravala",
-    "description": "Wealth; reversal=poverty.",
-    "rule": "Benefic 2nd/malefic 3rd etc. from Asc/7th lord."
+    "description": "Manipravala Rajya Yoga indicates a blend of skills leading to kingship or high authority. The native may manage large territories or organizations.",
+    "rule": "Specific Jaimini planetary placements involving Atmakaraka and benefic aspects."
   },
   {
     "category": "Argala",
     "system": "Jaimini",
     "name": "Subhargala",
-    "description": "Good finances/reputation.",
-    "rule": "Planets in 2/4/11 from aspecting planet."
+    "description": "Subhargala Yoga is formed by the presence of natural benefics in Argala houses (2, 4, 11). This brings financial prosperity, good reputation, and general well-being.",
+    "rule": "Benefic planets in 2nd, 4th, or 11th from the aspecting planet."
   },
   {
     "category": "General",
     "system": "Jaimini",
     "name": "Kevala",
-    "description": "Varies: Cruel or fortunate.",
-    "rule": "Moon-sign lord aspects Asc/Moon."
+    "description": "Kevala Yoga in Jaimini suggests a specific or exclusive source of strength. When the Subhapati (Moon sign lord) connects with the Lagna or HL/GL, it creates a focused channel for prosperity and strength.",
+    "rule": "Moon-Sign Lord aspects Lagna, Hora Lagna, or Ghatika Lagna."
   },
   {
     "category": "General",
     "system": "Jaimini",
     "name": "Yogada",
-    "description": "Eloquent, intellectual, progeny via 5th lord.",
-    "rule": "Lagna/Hora/Ghatika link via conjunction/aspect."
+    "description": "A Yogada planet is a 'Giver of Yoga'. It is a planet that links the Lagna (Self) with the Hora Lagna (Wealth) or Ghatika Lagna (Power), thereby unifying effort with status and gain.",
+    "rule": "Planet aspecting/conjoining Lagna and HL or GL."
   },
   {
     "category": "Specific",
     "system": "Jaimini",
     "name": "Karakamsa (12th)",
-    "description": "Higher regions (spiritual).",
-    "rule": "Benefics in 12th from Karakamsa."
+    "description": "Placement of planets in the 12th from Karakamsa indicates the nature of spiritual liberation (Moksha) or post-death trajectory. Benefics here (like Ketu) suggest high spiritual attainment.",
+    "rule": "Planets in the 12th house from Karakamsa."
   },
   {
     "category": "Specific",
     "system": "Jaimini",
     "name": "Karakamsa (2nd)",
-    "description": "Professions: Politics (Sun) or Metallurgy (Mars).",
-    "rule": "Planet in 2nd from Karakamsa."
+    "description": "Placement in the 2nd from Karakamsa indicates the source of livelihood and wealth. Specific planets give specific careers (e.g., Sun: Government, Moon: Arts/Liquid).",
+    "rule": "Planets in the 2nd house from Karakamsa."
   },
   {
     "category": "Pair",
     "system": "Nadi",
     "name": "Jeevatma Samyoga",
-    "description": "High status, government favor, spirituality.",
-    "rule": "Sun + Jupiter conjunction."
+    "description": "Jeevatma Samyoga, formed by Sun and Jupiter, aligns the soul with divine wisdom. The native is a spiritual guide, royal advisor, or highly respected teacher. They possess deep sattvic qualities and leadership.",
+    "rule": "Conjunction of Sun and Jupiter."
   },
   {
     "category": "Pair",
     "system": "Nadi",
     "name": "Dharma-Karma",
-    "description": "Professional success and justice.",
-    "rule": "Jupiter + Saturn conjunction."
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Pair",
     "system": "Nadi",
     "name": "Bahu Vidya",
-    "description": "Knowledge of many sciences/foreign concepts.",
-    "rule": "Mercury + Rahu conjunction."
+    "description": "Bahu Vidya Yoga grants knowledge in multiple disciplines. The native is versatile, intelligent, and may be skilled in languages, sciences, or arts. It indicates a restless but brilliant mind.",
+    "rule": "Conjunction or aspect of Mercury and Rahu."
   },
   {
     "category": "Pair",
     "system": "Nadi",
     "name": "Bhrigu-Mangala",
-    "description": "Passion, wealth, potential for multiple relationships.",
+    "description": "The union of Mars (Passion) and Venus (Love) creates a highly passionate, creative, and possibly seductive nature. The native is driven by desires, enjoys luxury, and may have skill in technical or artistic crafts.",
     "rule": "Mars + Venus conjunction."
   },
   {
     "category": "Raja",
     "system": "Nadi",
     "name": "Pratapa Rajayoga",
-    "description": "Extraordinary status/fame, male issue via worship; father's popularity.",
+    "description": "Extraordinary status/fame, male issue via worship; father's popularity. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "Sun exalted in Aries + Jupiter, Moon aspect from 7th; or Sun+Moon+Mars+Jupiter."
   },
   {
     "category": "Raja",
     "system": "Nadi",
     "name": "Maharaja Yoga",
-    "description": "Good name/fame, father's status, one high-status son.",
+    "description": "Good name/fame, father's status, one high-status son. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Sun exalted + Jupiter + Ketu; or Venus + Sun + Jupiter in Aries."
   },
   {
     "category": "Raja",
     "system": "Nadi",
     "name": "Guru Chandra",
-    "description": "High reputation via mother's blessings.",
+    "description": "Jupiter and Moon conjunction or aspect creates a person of high reputation, supported by mother and elders. It gives emotional stability, wisdom, and fame.",
     "rule": "Moon in Taurus, Jupiter in Virgo (waxing Moon)."
   },
   {
     "category": "Wealth/Life",
     "system": "Nadi",
     "name": "Life + Power",
-    "description": "Egoistic/prideful, short-tempered husband (female chart).",
+    "description": "Egoistic/prideful, short-tempered husband (female chart). This Nadi combination unites the energies of Jupiter (Wisdom, Expansion, Life Force, Respect) and Mars (Energy, Logic, Land, Technology). The native blends these qualities in their life path.",
     "rule": "Mars exalted in Capricorn + Jupiter aspect."
   },
   {
     "category": "Wealth/Life",
     "system": "Nadi",
     "name": "Egoism Control",
-    "description": "Pride subdued, administrative power later weak.",
+    "description": "Pride subdued, administrative power later weak. This Nadi combination unites the energies of Mars (Energy, Logic, Land, Technology) and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
     "rule": "Mars exalted + Rahu approach from Aquarius."
   },
   {
     "category": "Wealth/Life",
     "system": "Nadi",
     "name": "Wealth Extraction",
-    "description": "Wealthy connoisseur, multiple houses/earnings.",
+    "description": "Wealthy connoisseur, multiple houses/earnings. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Mars exalted + Moon + Venus."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
-    "name": "Trayeeshwari",
-    "description": "Wife as Lakshmi/Saraswati/Parvati embodiment.",
-    "rule": "Venus/Mercury/Moon amshas above Ketu."
+    "name": "Vasumati Yoga (Trayeeshwari)",
+    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
+    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Moksha Karma",
-    "description": "Husband's moksha path; native wanderer early life.",
+    "description": "Husband's moksha path; native wanderer early life. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
     "rule": "Saturn 9th from Ketu; Rahu next to Jupiter + Moon."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Handicapped Wife",
-    "description": "Wife handicapped/rupture; career in finance.",
+    "description": "Wife handicapped/rupture; career in finance. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
     "rule": "Mars + Mercury enemies; Saturn aspects."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Marriage After Abroad",
-    "description": "Marriage post-foreign return; wife career-girl.",
+    "description": "Marriage post-foreign return; wife career-girl. This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus exalted in Pisces + Saturn; Rahu south."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Master/Dictator Wife",
-    "description": "Commanding working wife.",
+    "description": "Commanding working wife. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars in Leo; Jupiter north, Rahu north."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Good Family Background",
-    "description": "Proud/jewelry-storing traveler.",
+    "description": "Proud/jewelry-storing traveler. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Moon."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Courageous Wife",
-    "description": "Courageous, cardiac/intestinal issues.",
+    "description": "Courageous, cardiac/intestinal issues. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Mars."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Rupture Husband-Wife",
-    "description": "Inevitable separation.",
+    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
     "rule": "Venus + Sun + Mercury."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Educated Wife",
-    "description": "Knowledgeable/steadfast family manager.",
+    "description": "Knowledgeable/steadfast family manager. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Jupiter."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Career Wife",
-    "description": "Fair government support.",
+    "description": "Fair government support. This combination brings together Saturn (Karma, Work, Delay, Masses), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Saturn."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Fortune Naga Dosha",
-    "description": "Good family/fortune, male issue troubles.",
+    "description": "Good family/fortune, male issue troubles. This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Rahu."
   },
   {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Orthopaedic Debility",
-    "description": "Kidney/uterus/nervous issues.",
+    "description": "Kidney/uterus/nervous issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Ketu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Capricious Travel",
-    "description": "Long-distance travel, fair fortune.",
+    "description": "Long-distance travel, fair fortune. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Sun."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Artistic Accusations",
-    "description": "Artistic, husband accusations/desperation.",
+    "description": "Artistic, husband accusations/desperation. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Mars."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Intuitive Discord",
-    "description": "Intuitive/intelligent, husband extra-marital.",
+    "description": "Intuitive/intelligent, husband extra-marital. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Mercury."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Capricious Guide",
-    "description": "Capricious guide post-accusations.",
+    "description": "Capricious guide post-accusations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Jupiter."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Good Natured Distant",
-    "description": "Frequent colds, far career.",
+    "description": "Frequent colds, far career. This combination brings together Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Saturn."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Non-Concordant Suicide",
-    "description": "Psychological aberrations/suicidal.",
+    "description": "Psychological aberrations/suicidal. This combination brings together Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Rahu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Capricious Divine",
-    "description": "Later divine-mindedness.",
+    "description": "Later divine-mindedness. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Ketu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Short-Tempered Stylish",
-    "description": "Big family, excess heat.",
+    "description": "Big family, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Sun."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Beautiful Hasty",
-    "description": "Artistic/hasty/capricious.",
+    "description": "Artistic/hasty/capricious. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Moon."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Intelligent Perseverant",
-    "description": "Calculative/courageous.",
+    "description": "Calculative/courageous. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Mercury."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Dictatorship Admin",
-    "description": "Temporary power, heart surgery.",
+    "description": "Temporary power, heart surgery. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Jupiter."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Hard-Working Desperation",
-    "description": "Criticism-sensitive, excess heat.",
+    "description": "Criticism-sensitive, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Saturn."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Good Name Hasty",
-    "description": "Emotional/unfair speech.",
+    "description": "Emotional/unfair speech. This combination brings together Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Rahu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Swallows Anger",
-    "description": "Prevents husband's affairs, minor quarrels.",
+    "description": "Prevents husband's affairs, minor quarrels. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Ketu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Respectable Intelligent",
-    "description": "Big family/respectable.",
+    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
     "rule": "Venus + Mercury + Sun."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Artistic Nasty-Minded",
-    "description": "Accusations, cold/cough, bad growths.",
+    "description": "Accusations, cold/cough, bad growths. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Moon."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Intelligent Calculative",
-    "description": "(General intelligence).",
+    "description": "(General intelligence). This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Mars."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Educational Teacher",
-    "description": "Magnet-like attraction, cajoles work.",
+    "description": "Magnet-like attraction, cajoles work. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Jupiter."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Intelligent Business",
-    "description": "Luxury/fortune, trade in wife's name.",
+    "description": "Luxury/fortune, trade in wife's name. This combination brings together Mercury (Intellect, Business, Speech, Education), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Saturn."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Good Name Secret",
-    "description": "Intelligent secret life (sister's).",
+    "description": "Intelligent secret life (sister's). This combination brings together Mercury (Intellect, Business, Speech, Education), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Rahu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Bluff Master",
-    "description": "Secret savings, genital surgery.",
+    "description": "Secret savings, genital surgery. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Ketu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Pious Attractive",
-    "description": "Glowing/attractive features.",
+    "description": "Glowing/attractive features. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Sun."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Respectable Travel",
-    "description": "Wide/abroad travel, artistic.",
+    "description": "Wide/abroad travel, artistic. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Moon."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Proud Obedient",
-    "description": "Expects obedience, husband prospers via her.",
+    "description": "Expects obedience, husband prospers via her. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Mars."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Awaiting Opportunities",
-    "description": "Good education/knowledgeable.",
+    "description": "Good education/knowledgeable. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Mercury."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Educated Righteous",
-    "description": "Efficient supervisor, likes ghee.",
+    "description": "Efficient supervisor, likes ghee. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Saturn."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Questionable Greed",
-    "description": "Questionable conduct/greed.",
+    "description": "Questionable conduct/greed. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Rahu."
   },
   {
     "category": "Mixed",
     "system": "Nadi",
     "name": "Respect Elders",
-    "description": "Divine perception, stingy/mantras.",
+    "description": "Divine perception, stingy/mantras. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Ketu."
   },
   {
     "category": "Progeny",
     "system": "Nadi",
     "name": "Bahuputra",
-    "description": "Many healthy children, good relations.",
+    "description": "Many healthy children, good relations. This Nadi combination unites the energies of Rahu (Unconventional, Foreign, Shadow, Amplification) and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
     "rule": "Rahu in 5th (non-Saturn navamsa)."
   },
   {
     "category": "Progeny",
     "system": "Nadi",
     "name": "Dattaputra",
-    "description": "Adoption due to conception troubles.",
-    "rule": "Mars/Saturn in 5th + Mercury aspects."
+    "description": "Aputra Yoga in Jaimini astrology indicates challenges regarding progeny. It may signify few children, delay in childbirth, or worries concerning children. This is typically analyzed through the Putrakaraka and 5th house.",
+    "rule": "Affliction to Putrakaraka or 5th house from Atmakaraka."
   },
   {
     "category": "Progeny",
     "system": "Nadi",
     "name": "Aputra",
-    "description": "No children.",
-    "rule": "5th lord in dusthana (6/8/12)."
+    "description": "Aputra Yoga in Jaimini astrology indicates challenges regarding progeny. It may signify few children, delay in childbirth, or worries concerning children. This is typically analyzed through the Putrakaraka and 5th house.",
+    "rule": "Affliction to Putrakaraka or 5th house from Atmakaraka."
   },
   {
     "category": "Progeny",
     "system": "Nadi",
     "name": "Suputra",
-    "description": "Worthy son, wish fulfillment pains.",
+    "description": "Jeevatma Samyoga, formed by Sun and Jupiter, aligns the soul with divine wisdom. The native is a spiritual guide, royal advisor, or highly respected teacher. They possess deep sattvic qualities and leadership.",
     "rule": "Jupiter as 5th lord + favorable Sun."
   },
   {
     "category": "Progeny",
     "system": "Nadi",
     "name": "Sarpasapa",
-    "description": "Child loss via serpent/curse.",
-    "rule": "Rahu in 5th + Mars aspect."
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Other",
     "system": "Nadi",
     "name": "Rasika",
-    "description": "Amorous/music lover; or demon-minded.",
+    "description": "Amorous/music lover; or demon-minded. This Nadi combination unites the energies of Moon (Mind, Travel, Change, Mother) and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
     "rule": "Moon + Rahu conjunction."
   },
   {
     "category": "Other",
     "system": "Nadi",
     "name": "Maha Matsya (Nadi)",
-    "description": "Royal comforts/luxury, wife gastric issues.",
+    "description": "Royal comforts/luxury, wife gastric issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus exalted in Pisces + Saturn, Rahu/Ketu surround."
   },
   {
     "category": "Other",
     "system": "Nadi",
     "name": "Karma Bhanga",
-    "description": "Initial position then humiliation/greed.",
+    "description": "Initial position then humiliation/greed. This Nadi combination unites the energies of Saturn (Karma, Work, Delay, Masses) and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Saturn exalted in Libra + Venus exchange."
   },
   {
     "category": "Other",
     "system": "Nadi",
     "name": "Kartari",
-    "description": "Endangering situations.",
+    "description": "Endangering situations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
     "rule": "Jupiter debilitated between Rahu/Mars."
   },
   {
     "category": "Other",
     "system": "Nadi",
     "name": "Reform",
-    "description": "Evil-minded improves post-sufferings.",
+    "description": "Evil-minded improves post-sufferings. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "Mars debilitated + Moon-Jupiter/Sun-Ketu exchange."
   },
   {
     "category": "Nabhasa (Dala)",
     "system": "Parashara",
     "name": "Mala (Maal)",
-    "description": "Pleasure, conveyances, happiness (generally auspicious).",
-    "rule": "“Benefics occupying Kendras while malefics are excluded from Kendras.”"
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Sakata (Sakat)",
-    "description": "Poverty, disease, friendless — adverse wheel-like fortune.",
-    "rule": "“Planets in certain opposite houses (classical pattern ‘Sakata’).”"
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Yava (Barley)",
-    "description": "Wealthy, charitable, happy in middle life.",
-    "rule": "“Benefics in 4th and 10th; Malefics in 1st and 7th.”"
+    "description": "Yava Yoga ('Barley') is an Akriti Nabhasa Yoga where malefics occupy 1st and 7th, and benefics occupy 4th and 10th. Natives observe fasts, perform auspicious acts, are happy, wealthy, and have good sons. Success often peaks in mid-life. They are charitable and firm in disposition.",
+    "rule": "Malefics in 1st and 7th; Benefics in 4th and 10th houses."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Kamala (Lotus)",
-    "description": "High virtue, long life, very famous — ruler-like.",
-    "rule": "“All planets occupy the four Kendras (1,4,7,10).”"
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Vapi (Well)",
-    "description": "Accumulates wealth, lasting happiness.",
-    "rule": "“All planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12).”"
+    "description": "Vapi Yoga ('Stepwell') is an Akriti Nabhasa Yoga where all planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12). Natives are skilled in accumulating wealth, enjoy lasting happiness, and are free from eye troubles. They hoard money and are capable custodians, providing depth and sustenance to others.",
+    "rule": "All planets occupy signs other than angles (Kendras)."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Yupa / Shara / Shakti / Danda",
-    "description": "Varied: spiritual/sacrificial nature; craftsman/prison guard/warrior; or miserable indigent depending on pattern.",
-    "rule": "“Planets occupy four continuous houses starting from 1st (Yupa), 4th (Shara), 7th (Shakti), or 10th (Danda).”"
+    "description": "Pasha Yoga ('Noose') is a Sankhya Nabhasa Yoga formed when all planets occupy only five signs. Natives are talkative, skillful, and have many servants or followers, but may face imprisonment or restricting emotional bonds.",
+    "rule": "All planets occupy only five signs."
   },
   {
     "category": "Nabhasa (Akriti)",
     "system": "Parashara",
     "name": "Nauka / Koota / Chatra / Chapa",
-    "description": "Nauka: wealth via water; Koota: liar/poor; Chatra: intelligent/happy end; Chapa: thief/brave",
-    "rule": "“Planets occupy seven continuous houses starting from 1st, 4th, 7th, or 10th respectively.”"
+    "description": "Nauka Yoga ('Boat') is an Akriti Nabhasa Yoga formed when all planets occupy the seven houses from Lagna continuously. Natives rely on water-related livelihoods, trade, or transport. They are wealthy but may be miserly or greedy, navigating the waters of commerce effectively.",
+    "rule": "All planets occupy the seven houses from Lagna consecutively (1-7)."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Ruchaka (Mars)",
-    "description": "Valor, leadership, military/police command; strength and boldness.",
-    "rule": "“Mars in own or exaltation sign and placed in a Kendra (1/4/7/10) from Lagna.”"
+    "description": "Ruchaka Yoga is a Pancha Mahapurusha Yoga formed by Mars. The native is bold, courageous, strong, and victorious over enemies. They possess physical vitality, leadership qualities, and are often commanders or pioneers. They enjoy land, wealth, and a high reputation.",
+    "rule": "Mars in own (Aries, Scorpio) or exaltation (Capricorn) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Bhadra (Mercury)",
-    "description": "Intellect, eloquence, commerce, scholarship.",
-    "rule": "“Mercury in own/exaltation sign in a Kendra.”"
+    "description": "Bhadra Yoga is a Pancha Mahapurusha Yoga formed by Mercury. The native is highly intelligent, eloquent, long-lived, and skilled in arts and sciences. They are successful in business or communication, possessing a sharp intellect and a youthful appearance.",
+    "rule": "Mercury in own (Gemini, Virgo) or exaltation (Virgo) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Hamsa (Jupiter)",
-    "description": "Wisdom, morality, spiritual leadership; honored status.",
-    "rule": "“Jupiter in own/exaltation sign in a Kendra.”"
+    "description": "Hamsa Yoga is a Pancha Mahapurusha Yoga formed by Jupiter. The native is virtuous, wise, physically attractive, and spiritually inclined. They are respected by all, righteous, and live a life of comfort and dignity. It creates a 'Swan-like' purity.",
+    "rule": "Jupiter in own (Sagittarius, Pisces) or exaltation (Cancer) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Malavya (Venus)",
-    "description": "Luxury, beauty, arts, marital harmony.",
-    "rule": "“Venus in own/exaltation sign in a Kendra.”"
+    "description": "Malavya Yoga is a Pancha Mahapurusha Yoga formed by Venus. The native is wealthy, enjoys all luxuries, vehicles, and sensory pleasures. They are artistic, beautiful/handsome, and have a happy domestic life. They command considerable material resources.",
+    "rule": "Venus in own (Taurus, Libra) or exaltation (Pisces) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Sasa (Saturn)",
-    "description": "Discipline, leadership of masses, persistence (austere leadership).",
-    "rule": "“Saturn in own/exaltation sign in a Kendra.”"
+    "description": "Sasa Yoga is a Pancha Mahapurusha Yoga formed by Saturn. The native is disciplined, powerful, and may be a leader of the masses or wanderer. They are enduring, strict, and may have a somewhat harsh but authoritative nature. Success comes through perseverance.",
+    "rule": "Saturn in own (Capricorn, Aquarius) or exaltation (Libra) sign in a Kendra from Lagna."
   },
   {
     "category": "Moon/Sun Yogas",
     "system": "Parashara",
     "name": "Kemadruma (Moon isolation)",
-    "description": "Severe loneliness, poverty, mental anguish.",
-    "rule": "“Moon has no planets in the 2nd or 12th from it and no planets in its Kendras; isolated Moon.”"
+    "description": "Kemadruma Yoga happens when no planets are in the 2nd or 12th from the Moon. It cancels other yogas and can cause poverty or struggle, but is often cancelled by planetary presence in Kendras.",
+    "rule": "No planets (excluding Sun) in 2nd or 12th from Moon."
   },
   {
     "category": "Raja/Dhana (Kendra–Trikona)",
     "system": "Parashara / Jaimini",
     "name": "Dharma-Karmadhipati Yoga (Raja Yoga)",
-    "description": "Power, authority, success in career; classical Rajayoga.",
-    "rule": "“Conjunction or mutual aspect between the lord of a Kendra and the lord of a Trikona.”"
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Vipareeta Raja (Dusthana)",
@@ -1676,8 +1669,8 @@
     "category": "Vipareeta Raja (Dusthana)",
     "system": "Parashara",
     "name": "Sarala (Vipareeta 8th)",
-    "description": "Fearless, long-lived, prosperous.",
-    "rule": "“Lord of 8th placed in 6/8/12 producing Vipareeta Raja results.”"
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Vipareeta Raja (Dusthana)",
@@ -1697,15 +1690,15 @@
     "category": "Misc named",
     "system": "Parashara",
     "name": "Chamara (Chamara) Yoga",
-    "description": "Royal status, scholar, long life.",
-    "rule": "“Lagna Lord exalted in Kendra aspected by Jupiter OR two benefics in Lagna/7/9/10.”"
+    "description": "Chamara Yoga is a Raja Yoga that makes the native grow in prosperity like a waxing moon. They are philosophical, eloquent, and born to rule or lead. Longevity and fame are assured. They possess the fly-whisk (Chamara) of royalty.",
+    "rule": "Lagna Lord exalted/own sign in Kendra, aspected by Jupiter."
   },
   {
     "category": "Misc named",
     "system": "Parashara",
     "name": "Srinatha Yoga",
-    "description": "Lordly status equal to Indra (applies to some Lagnas).",
-    "rule": "“7th Lord exalted in 10th and 10th Lord with 9th Lord (classical conditional rule).”"
+    "description": "Shrinatha Yoga is a powerful Raja Yoga associated with Lord Vishnu. It bestows immense fame, wealth, and spiritual merit. The native achieves a high position, is virtuous, and is favored by the divine.",
+    "rule": "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction."
   },
   {
     "category": "Misc named",
@@ -1718,15 +1711,15 @@
     "category": "Misc named",
     "system": "Parashara",
     "name": "Saraswati Yoga",
-    "description": "Learned, skilled in poetry/music, rich.",
-    "rule": "“Mercury, Jupiter, and Venus in Kendras, Trikonas, or 2nd house.”"
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Arishta / Dosha",
     "system": "Parashara / Nadi",
     "name": "Kala-Sarpa Yoga (12 types)",
-    "description": "Struggle, delays, mental unrest; karmic lessons; sometimes sudden rise after struggle.",
-    "rule": "“All planets hemmed between Rahu and Ketu (i.e., all planets lie between the lunar nodes); 12 named axis-types (Ananta, Kulika, Vasuki, …).”"
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Arishta / Dosha",
@@ -1746,7 +1739,7 @@
     "category": "Multi-planet",
     "system": "Parashara / Nadi",
     "name": "3-Planet Conjunctions (general)",
-    "description": "Multi-tasker talents; mixture of attributes of the three planets; complex results.",
+    "description": "Multi-tasker talents; mixture of attributes of the three planets; complex results. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "“Three-planet conjunctions (e.g., Sun-Moon-Mars: brave but may be harsh); see tabular conjunction effects.”"
   },
   {
@@ -1760,29 +1753,29 @@
     "category": "Jaimini (Argala/Padas)",
     "system": "Jaimini",
     "name": "Pad/Ardh/Poornargala Rajayogas",
-    "description": "Fame, government posts, leadership — per precise argala/pāda counts.",
-    "rule": "“Jaimini Sutras: Padargala/Ardhargala/Poornargala — formed by specific sign/argala occupancy and Karaka relations (SU references summarized in file).”"
+    "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
+    "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses."
   },
   {
     "category": "Nadi (family/health)",
     "system": "Nadi",
-    "name": "Many named spouse/progeny/health yogas (Trayeeshwari; Handicapped Wife Yoga; Marriage After Abroad; Fortune Naga Dosha; etc.)",
-    "description": "Specific spouse/progeny/health outcomes (each Nadi entry gives detail).",
-    "rule": "“Formed by precise conjunction/aspect/degree rules in Nadi tables — e.g., Venus±Sun±Moon±Mars±Saturn in specific houses/degree patterns (see Nadi tables pages 8–12).”"
+    "name": "Vasumati Yoga (Trayeeshwari)",
+    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
+    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
   },
   {
     "category": "Nadi (planetary pairs)",
     "system": "Nadi",
-    "name": "Jeevatma Samyoga (Sun+Jupiter)",
-    "description": "Grants high status, government favor & spirituality.",
+    "name": "Jeevatma Samyoga",
+    "description": "Jeevatma Samyoga, formed by Sun and Jupiter, aligns the soul with divine wisdom. The native is a spiritual guide, royal advisor, or highly respected teacher. They possess deep sattvic qualities and leadership.",
     "rule": "“Sun + Jupiter pair in Nadi planetary pairs table → Jeevatma Samyoga (file).”"
   },
   {
     "category": "Nadi (planetary pairs)",
     "system": "Nadi",
     "name": "Dharma–Karma Yoga (Jupiter+Saturn)",
-    "description": "Professional success and justice. The soul of work.",
-    "rule": "“Jupiter + Saturn pair in Nadi planetary pairs table → Dharma-Karma Yoga.”"
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Nitya (Panchang)",
@@ -1816,15 +1809,15 @@
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Vasumathi Yoga",
-    "description": "Hard-working/revered, lavish wealth/independence, charitable purpose.",
-    "rule": "Benefits in upachaya houses (3,6,10,11) from Lagna or Moon; house positions key."
+    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
+    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Rajalakshana Yoga",
-    "description": "Great stature/qualities, revered physique, high personage/respect.",
-    "rule": "Jupiter, Venus, Mercury, Moon in Lagna or kendra; mutual aspects."
+    "description": "Rajalakshana Yoga endows the native with the qualities and bearing of a king. They are dignified, wealthy, and command respect naturally.",
+    "rule": "Benefics (Jupiter, Venus, Mercury, Moon) in Kendras."
   },
   {
     "category": "Misfortune Yogas",
@@ -1837,71 +1830,71 @@
     "category": "Misfortune Yogas",
     "system": "Parashara",
     "name": "Sakata Yoga",
-    "description": "Fortune loss then recovery; stubborn/insignificant, poverty/misery from relatives.",
-    "rule": "Moon in 6th, 8th, or 12th from Jupiter; aspect by malefics delays recovery."
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Amala Yoga",
-    "description": "Lasting fame/spotless character, prosperous/healthy life.",
-    "rule": "Benefic in 10th from Moon or Lagna; kendra placement from both ideal."
+    "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
+    "rule": "Benefic planet (Jupiter, Venus, Mercury) in the 10th house from Moon or Lagna."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Kahala Yoga",
-    "description": "Stubborn/daring leader of army/villages; uninformed but bold.",
-    "rule": "4th and 9th lords in mutual kendras; exchange (parivartana) strengthens."
+    "description": "Hala Yoga ('Plough') is an Akriti Nabhasa Yoga formed when planets occupy trines from a house other than Lagna (e.g., 2, 6, 10). Natives are often agriculturists, land-owners, or managers of resources. They are wealthy but their life is restricted to their routine or land. They may be gluttonous or liked by friends, grounded in material reality.",
+    "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10)."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Lakshmi Yoga",
-    "description": "Tremendous wealth/fortune, noble/learned nature.",
-    "rule": "9th lord exalted/own sign in kendra/trikona; Lagna lord strong."
+    "description": "Lakshmi Yoga is a powerful Dhana Yoga named after the Goddess of Wealth. It grants immense fortune, noble nature, attractiveness, and high social standing. The native is learned and protected.",
+    "rule": "9th Lord exalted/own sign in Kendra/Trikona, and Lagna Lord is strong."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Dharma Karmadhipati Yoga",
-    "description": "Wealth/achievements via destiny/career; respected dharma path.",
-    "rule": "9th and 10th lords conjunct, aspect, or exchange; strong in D1/Navamsa."
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Hamsa Yoga",
-    "description": "Fascinating physique (conch/lotus legs), handsome/ethical, loved for purity. Wisdom, high moral character, spiritual insight.",
-    "rule": "Jupiter in own/exalted sign in a kendra (1,4,7,10) from Lagna."
+    "description": "Hamsa Yoga is a Pancha Mahapurusha Yoga formed by Jupiter. The native is virtuous, wise, physically attractive, and spiritually inclined. They are respected by all, righteous, and live a life of comfort and dignity. It creates a 'Swan-like' purity.",
+    "rule": "Jupiter in own (Sagittarius, Pisces) or exaltation (Cancer) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Malavya Yoga",
-    "description": "Dignified/happy life, proportioned body, wealthy with wife/children. Surrounded by luxury, fine arts, beauty.",
-    "rule": "Venus in own/exalted sign in a kendra (1,4,7,10) from Lagna."
+    "description": "Malavya Yoga is a Pancha Mahapurusha Yoga formed by Venus. The native is wealthy, enjoys all luxuries, vehicles, and sensory pleasures. They are artistic, beautiful/handsome, and have a happy domestic life. They command considerable material resources.",
+    "rule": "Venus in own (Taurus, Libra) or exaltation (Pisces) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Sasa Yoga",
-    "description": "Superiority over servants, rules village/town/kingdom; questionable character, rage-prone. Leader of masses, disciplined, persistent.",
-    "rule": "Saturn in own/exalted sign in a kendra (1,4,7,10) from Lagna."
+    "description": "Sasa Yoga is a Pancha Mahapurusha Yoga formed by Saturn. The native is disciplined, powerful, and may be a leader of the masses or wanderer. They are enduring, strict, and may have a somewhat harsh but authoritative nature. Success comes through perseverance.",
+    "rule": "Saturn in own (Capricorn, Aquarius) or exaltation (Libra) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Ruchaka Yoga",
-    "description": "Strong leader physique, long fame, ancient lore fluency, charitable/long life. Valorous, physically powerful, victorious.",
-    "rule": "Mars exalted/own in a kendra (1,4,7,10) from Lagna."
+    "description": "Ruchaka Yoga is a Pancha Mahapurusha Yoga formed by Mars. The native is bold, courageous, strong, and victorious over enemies. They possess physical vitality, leadership qualities, and are often commanders or pioneers. They enjoy land, wealth, and a high reputation.",
+    "rule": "Mars in own (Aries, Scorpio) or exaltation (Capricorn) sign in a Kendra from Lagna."
   },
   {
     "category": "Pancha Mahapurusha",
     "system": "Parashara",
     "name": "Bhadra Yoga",
-    "description": "Strong lion-like face/chest, reserved/helpful to relatives, long life. Genius, eloquence, excels in intellect/trade.",
-    "rule": "Mercury in own/exalted in a kendra (1,4,7,10) from Lagna; benefic conjunctions."
+    "description": "Bhadra Yoga is a Pancha Mahapurusha Yoga formed by Mercury. The native is highly intelligent, eloquent, long-lived, and skilled in arts and sciences. They are successful in business or communication, possessing a sharp intellect and a youthful appearance.",
+    "rule": "Mercury in own (Gemini, Virgo) or exaltation (Virgo) sign in a Kendra from Lagna."
   },
   {
     "category": "Solar Yogas",
@@ -1914,64 +1907,64 @@
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Mahabhagya Yoga",
-    "description": "Strong character, family happiness, liberal/generous, king-like long life.",
-    "rule": "Sun/Moon/Lagna in odd/even signs per gender/time of birth; mutual aspects."
+    "description": "Mahabhagya Yoga ('Great Fortune') causes the native to be extremely lucky, generous, famous, and king-like. They give freely and enjoy high status and the favor of superiors. Destiny strongly supports them.",
+    "rule": "Male: Sun, Moon, Lagna in odd signs, day birth. Female: Sun, Moon, Lagna in even signs, night birth."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Pushkala Yoga",
-    "description": "Extremely wealthy, eloquent/motivational speech, fame/honor from kings.",
-    "rule": "Moon's sign lord (with Lagna lord) in kendra; Lagna strong and planet-occupied."
+    "description": "Pushkala Yoga makes the native eloquent, wealthy, and famous. They are honored by kings or government and possess a magnetic personality. The yoga signifies speech and status.",
+    "rule": "Lord of the sign occupied by the Moon intersects with the Lagna Lord in a Kendra or Trikona, and Lagna is strong."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Ardhachandra Yoga",
-    "description": "Partial moon-like prosperity, gentle/virtuous.",
-    "rule": "Benefits in 6th and 7th from Lagna/Moon; empty houses elsewhere."
+    "description": "Ardhachandra Yoga ('Half Moon') is an Akriti Nabhasa Yoga where all planets occupy seven continuous houses starting from a Panaphara or Apoklima. Natives are leaders of armies, splendid, strong, and honored by kings. They have a magnetic personality and command respect.",
+    "rule": "All planets occupy seven continuous houses starting from a non-Kendra house."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Chakra Yoga",
-    "description": "Wheel-like fame, scholarly/royal. An emperor or king of kings.",
-    "rule": "Planets in 1,5,9 only; OR planets in six alternate houses (1,3,5,7,9,11)."
+    "description": "Chakra Yoga ('Wheel') is an Akriti Nabhasa Yoga where all planets occupy six alternate houses starting from Lagna (odd houses). Natives become emperors or highly revered leaders, wearing symbols of authority. They have a commanding, royal presence.",
+    "rule": "All planets occupy six alternate signs commencing from the Lagna."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Kamala Yoga",
-    "description": "Lotus-like purity/wealth, devotional. High virtue, long life, very famous, becomes a ruler.",
-    "rule": "Benefits in kendras only; trikonas empty. OR all planets in all four Kendras (1,4,7,10)."
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Musala Yoga",
-    "description": "Rod-like harshness, wicked/traveler. Stable, determined, accumulates wealth, honored.",
-    "rule": "All planets in one sign; malefic dominance. OR all planets in Fixed (Sthira) signs."
+    "description": "Musala Yoga ('Pestle') is an Asraya Nabhasa Yoga formed when all planets occupy Fixed (Sthira) signs. Individuals are stable, determined, trustworthy, and firm in their convictions. They accumulate wealth, are honored by authority, and enjoy family happiness.",
+    "rule": "All seven classical planets occupy Fixed signs (Taurus, Leo, Scorpio, Aquarius)."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Nala Yoga",
-    "description": "Skillful and intelligent but may have uneven physique, helpful to relatives.",
-    "rule": "All planets in Dual (Dvisvabhava) signs."
+    "description": "Nala Yoga ('Reed') is an Asraya Nabhasa Yoga formed when all planets occupy Dual (Mutable) signs. Natives are versatile, adaptable, and skillful. They are helpful to relatives and generally charming, though their fortunes may vary.",
+    "rule": "All seven classical planets occupy Dual signs (Gemini, Virgo, Sagittarius, Pisces)."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Rajju Yoga",
-    "description": "Fond of wandering, cruel/mischievous but charming, fortune in foreign lands.",
-    "rule": "All planets in Movable (Chara) signs."
+    "description": "Rajju Yoga ('Rope') is an Asraya Nabhasa Yoga formed when all planets occupy Movable (Chara) signs. Natives are fond of travel, ambitious, and charming, but may exhibit restlessness or cruelty. They traverse many lands and seek to expand their horizons constantly.",
+    "rule": "All seven classical planets occupy Movable signs (Aries, Cancer, Libra, Capricorn)."
   },
   {
     "category": "Nabhasa/Akriti",
     "system": "Parashara",
     "name": "Neddibheda Yoga",
-    "description": "Pierced pot poverty, unstable.",
-    "rule": "Planets in two adjacent signs."
+    "description": "Neddibheda indicates instability and fluctuation. The planetary formation ('pierced pot') suggests difficulty in retaining wealth, but the native may still experience bursts of fortune. Requires careful management.",
+    "rule": "Planets clustered in two adjacent signs (variation of Yuga) not in Kendras."
   },
   {
     "category": "Vipareeta Raja",
@@ -1984,8 +1977,8 @@
     "category": "Vipareeta Raja",
     "system": "Parashara",
     "name": "Sarala Yoga",
-    "description": "Straightforward success, longevity. Fearless, long-lived, prosperous.",
-    "rule": "8th lord in 8th, 6th, or 12th house."
+    "description": "Shara Yoga ('Arrow') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from the 4th house. Natives are skilled in manufacturing (traditionally arrows), can be cruel or sharp-tongued, and may be prone to conflict. They are focused on career and partnerships.",
+    "rule": "All planets occupy four continuous houses starting from the 4th house."
   },
   {
     "category": "Vipareeta Raja",
@@ -2019,8 +2012,8 @@
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Mridanga Yoga",
-    "description": "Drum-like rhythm in life, elevated status.",
-    "rule": "Planets exalted/own in trikona/kendra sequence."
+    "description": "Mridanga Yoga raises the native to a royal status. They possess authority, are happy, and command respect. The name implies a life filled with the 'music' of celebration and fame. They are influential and enjoy the support of rulers.",
+    "rule": "Lagna Lord strong, and other planets in own/exaltation signs in Kendras/Trikonas."
   },
   {
     "category": "Raja/Dhana Yogas",
@@ -2033,435 +2026,435 @@
     "category": "Raja/Dhana Yogas",
     "system": "Nadi",
     "name": "Raja Yoga (General)",
-    "description": "Governmental support, straightforward/internal knowledge.",
+    "description": "Governmental support, straightforward/internal knowledge. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "Sun exalted + Jupiter aspected by Moon; or Sun + Mercury in Aries."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Nadi",
     "name": "Dharma-Karma Yoga",
-    "description": "Righteous mother/native, holy place visits.",
-    "rule": "Moon exalted in Taurus + Saturn/Jupiter aspect; or Moon+Jupiter+Mars/Mercury."
+    "description": "This is the premier Raja Yoga in Vedic Astrology, formed by the relationship between the Lords of Kendras (Action/Power) and Konas (Grace/Fortune). It blends personal effort with divine blessing to produce high status, political power, professional success, and fame. The native rises to a position of authority.",
+    "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
   },
   {
     "category": "Raja/Dhana Yogas",
     "system": "Nadi",
     "name": "Guru Chandra Yoga",
-    "description": "High reputation via mother's blessings.",
+    "description": "Jupiter and Moon conjunction or aspect creates a person of high reputation, supported by mother and elders. It gives emotional stability, wisdom, and fame.",
     "rule": "Moon in Taurus, Jupiter in Virgo (waxing Moon)."
   },
   {
     "category": "Wealth/Life Yogas",
     "system": "Nadi",
     "name": "Life + Power Yoga",
-    "description": "Egoistic/prideful, short-tempered husband (female chart).",
+    "description": "Egoistic/prideful, short-tempered husband (female chart). This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "Mars exalted in Capricorn + Jupiter aspect; or Mars exalted + Sun."
   },
   {
     "category": "Wealth/Life Yogas",
     "system": "Nadi",
     "name": "Egoism Control Yoga",
-    "description": "Pride subdued, quarrels with brother, administrative power later weak.",
+    "description": "Pride subdued, quarrels with brother, administrative power later weak. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Mars exalted + Rahu approach from Aquarius; or Mars exalted + Moon + Venus, Saturn-Venus exchange."
   },
   {
     "category": "Wealth/Life Yogas",
     "system": "Nadi",
     "name": "Wealth Extraction Yoga",
-    "description": "Wealthy connoisseur, multiple houses/earnings.",
+    "description": "Wealthy connoisseur, multiple houses/earnings. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Mars exalted + Moon + Venus."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
-    "name": "Trayeeshwari Yoga",
-    "description": "Wife as Lakshmi/Saraswati/Parvati embodiment.",
-    "rule": "Venus/Mercury/Moon amshas above Ketu; Venus key."
+    "name": "Vasumati Yoga (Trayeeshwari)",
+    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
+    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Moksha Karma Yoga",
-    "description": "Husband's moksha path; native wanderer early life.",
+    "description": "Husband's moksha path; native wanderer early life. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
     "rule": "Saturn 9th from Ketu; Rahu next to Jupiter + Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Handicapped Wife Yoga",
-    "description": "Wife handicapped/rupture; career in finance.",
+    "description": "Wife handicapped/rupture; career in finance. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Mars + Mercury enemies south, Moon south, Saturn aspects; Venus exalted + Moon aspect."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Marriage After Abroad Yoga",
-    "description": "Marriage post–foreign return; wife career–girl.",
+    "description": "Marriage post–foreign return; wife career–girl. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus exalted in Pisces + Saturn; Rahu south, Ketu north, Jupiter between."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Master/Dictator Wife Yoga",
-    "description": "Commanding working wife.",
+    "description": "Commanding working wife. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars in Leo; Jupiter north, Rahu north aspect."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Good Family Background Yoga",
-    "description": "Proud/jewelry-storing traveler.",
+    "description": "Proud/jewelry-storing traveler. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Courageous Wife Health Yoga",
-    "description": "Courageous, cardiac/intestinal issues.",
+    "description": "Courageous, cardiac/intestinal issues. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Mars."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Rupture Husband-Wife Yoga",
-    "description": "Inevitable separation.",
+    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
     "rule": "Venus + Sun + Mercury."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Educated Wife Yoga",
-    "description": "Knowledgeable/steadfast family manager.",
+    "description": "Knowledgeable/steadfast family manager. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Jupiter."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Career Wife Yoga",
-    "description": "Fair government support.",
+    "description": "Fair government support. This combination brings together Saturn (Karma, Work, Delay, Masses), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Saturn."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Fortune Naga Dosha Yoga",
-    "description": "Good family/fortune, male issue troubles (worship remedy).",
+    "description": "Good family/fortune, male issue troubles (worship remedy). This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Rahu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Orthopaedic Debility Yoga",
-    "description": "Kidney/uterus/nervous issues.",
+    "description": "Kidney/uterus/nervous issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Sun + Ketu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Capricious Travel Yoga",
-    "description": "Long-distance travel, fair fortune.",
+    "description": "Long-distance travel, fair fortune. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Sun."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Artistic Accusations Yoga",
-    "description": "Artistic, husband accusations/desperation.",
+    "description": "Artistic, husband accusations/desperation. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Mars."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Intuitive Discord Yoga",
-    "description": "Intuitive/intelligent, husband extra-marital.",
+    "description": "Intuitive/intelligent, husband extra-marital. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Mercury."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Capricious Guide Yoga",
-    "description": "Capricious guide post-accusations.",
+    "description": "Capricious guide post-accusations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Jupiter."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Good Natured Distant Career",
-    "description": "Frequent colds, far career.",
+    "description": "Frequent colds, far career. This combination brings together Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Saturn."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Non-Concordant Suicide Yoga",
-    "description": "Psychological aberrations/suicidal.",
+    "description": "Psychological aberrations/suicidal. This combination brings together Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Rahu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Capricious Divine Yoga",
-    "description": "Later divine-mindedness.",
+    "description": "Later divine-mindedness. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Moon + Ketu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Short-Tempered Stylish Yoga",
-    "description": "Big family, excess heat.",
+    "description": "Big family, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Sun."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Beautiful Hasty Courage Yoga",
-    "description": "Artistic/hasty/capricious.",
+    "description": "Artistic/hasty/capricious. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Intelligent Perseverant Yoga",
-    "description": "Calculate/courageous.",
+    "description": "Calculate/courageous. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Mercury."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Dictatorship Admin Yoga",
-    "description": "Temporary power, heart surgery.",
+    "description": "Temporary power, heart surgery. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Jupiter."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Hard-Working Desperation Yoga",
-    "description": "Criticism-sensitive, excess heat.",
+    "description": "Criticism-sensitive, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Saturn."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Good Name Hasty Yoga",
-    "description": "Emotional/unfair speech.",
+    "description": "Emotional/unfair speech. This combination brings together Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Rahu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Swallows Anger Quarrel Yoga",
-    "description": "Prevents husband's affairs, minor quarrels.",
+    "description": "Prevents husband's affairs, minor quarrels. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mars + Ketu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Respectable Intelligent Yoga",
-    "description": "Big family/respectable.",
+    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
     "rule": "Venus + Mercury + Sun."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Artistic Nasty-Minded Yoga",
-    "description": "Accusations, cold/cough, bad growths.",
+    "description": "Accusations, cold/cough, bad growths. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Intelligent Calculate Yoga",
-    "description": "(General intelligence).",
+    "description": "(General intelligence). This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Mars."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Educational Teacher Yoga",
-    "description": "Magnet-like attraction, cajoles work.",
+    "description": "Magnet-like attraction, cajoles work. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Jupiter."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Intelligent Business Yoga",
-    "description": "Luxury/fortune, trade in wife's name.",
+    "description": "Luxury/fortune, trade in wife's name. This combination brings together Mercury (Intellect, Business, Speech, Education), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Saturn."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Good Name Secret Affairs Yoga",
-    "description": "Intelligent secret life (sister's).",
+    "description": "Intelligent secret life (sister's). This combination brings together Mercury (Intellect, Business, Speech, Education), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Rahu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Bluff Master Savings Yoga",
-    "description": "Secret savings, genital surgery.",
+    "description": "Secret savings, genital surgery. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Mercury + Ketu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Pious Attractive Yoga",
-    "description": "Glowing/attractive features.",
+    "description": "Glowing/attractive features. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Sun."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Respectable Travel Yoga",
-    "description": "Wide/abroad travel, artistic.",
+    "description": "Wide/abroad travel, artistic. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Moon."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Proud Obedient Husband Yoga",
-    "description": "Expects obedience, husband prospers via her.",
+    "description": "Expects obedience, husband prospers via her. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Mars."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Awaiting Opportunities Yoga",
-    "description": "Good education/knowledgeable.",
+    "description": "Good education/knowledgeable. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Mercury."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Educated Righteous Yoga",
-    "description": "Efficient supervisor, likes ghee.",
+    "description": "Efficient supervisor, likes ghee. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Saturn."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Questionable Greed Yoga",
-    "description": "Questionable conduct/greed.",
+    "description": "Questionable conduct/greed. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Rahu."
   },
   {
     "category": "Marriage/Family",
     "system": "Nadi",
     "name": "Respect Elders Renunciate Yoga",
-    "description": "Divine perception, stingy/mantras.",
+    "description": "Divine perception, stingy/mantras. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus + Jupiter + Ketu."
   },
   {
     "category": "Progeny/Health",
     "system": "Nadi",
     "name": "Bahuputra Yoga",
-    "description": "Many healthy children, good relations.",
+    "description": "Many healthy children, good relations. This Nadi combination unites the energies of Rahu (Unconventional, Foreign, Shadow, Amplification) and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
     "rule": "Rahu in 5th house (non-Saturn navamsa)."
   },
   {
     "category": "Progeny/Health",
     "system": "Nadi",
     "name": "Dattaputra Yoga",
-    "description": "Adoption due to conception troubles.",
-    "rule": "Mars/Saturn in 5th + Mercury aspects."
+    "description": "Aputra Yoga in Jaimini astrology indicates challenges regarding progeny. It may signify few children, delay in childbirth, or worries concerning children. This is typically analyzed through the Putrakaraka and 5th house.",
+    "rule": "Affliction to Putrakaraka or 5th house from Atmakaraka."
   },
   {
     "category": "Progeny/Health",
     "system": "Nadi",
     "name": "Aputra Yoga",
-    "description": "No children.",
-    "rule": "5th lord in dusthana (6,8,12)."
+    "description": "Aputra Yoga in Jaimini astrology indicates challenges regarding progeny. It may signify few children, delay in childbirth, or worries concerning children. This is typically analyzed through the Putrakaraka and 5th house.",
+    "rule": "Affliction to Putrakaraka or 5th house from Atmakaraka."
   },
   {
     "category": "Progeny/Health",
     "system": "Nadi",
     "name": "Suputra Yoga",
-    "description": "Worthy son, wish fulfillment pains.",
+    "description": "Jeevatma Samyoga, formed by Sun and Jupiter, aligns the soul with divine wisdom. The native is a spiritual guide, royal advisor, or highly respected teacher. They possess deep sattvic qualities and leadership.",
     "rule": "Jupiter as 5th lord + favorable Sun."
   },
   {
     "category": "Progeny/Health",
     "system": "Nadi",
     "name": "Sarpasapa Yoga",
-    "description": "Child loss via serpent/curse.",
-    "rule": "Rahu in 5th + Mars aspect; variants with Saturn/Mercury."
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Chamara Yoga",
-    "description": "Royal status, scholar, long life.",
-    "rule": "Lagna Lord exalted in Kendra aspected by Jupiter OR two benefits in Lagna/7th/9th/10th."
+    "description": "Chamara Yoga is a Raja Yoga that makes the native grow in prosperity like a waxing moon. They are philosophical, eloquent, and born to rule or lead. Longevity and fame are assured. They possess the fly-whisk (Chamara) of royalty.",
+    "rule": "Lagna Lord exalted/own sign in Kendra, aspected by Jupiter."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Rasika Yoga",
-    "description": "Amorous/music lover; or demon-minded/low intellect.",
+    "description": "Amorous/music lover; or demon-minded/low intellect. This Nadi combination unites the energies of Moon (Mind, Travel, Change, Mother) and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
     "rule": "Planetary aspects (general); or Moon + Rahu conjunction."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Maha Matsya Yoga",
-    "description": "Royal comforts/luxury, wife gastric issues.",
+    "description": "Royal comforts/luxury, wife gastric issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Venus exalted in Pisces + Saturn, Rahu/Ketu surround."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Karma Bhanga Yoga",
-    "description": "Initial position then humiliation/greed.",
+    "description": "Initial position then humiliation/greed. This Nadi combination unites the energies of Saturn (Karma, Work, Delay, Masses) and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
     "rule": "Saturn exalted in Libra + Venus exchange, Aquarius enemies."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Kartari Yoga",
-    "description": "Endangering situations.",
+    "description": "Endangering situations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
     "rule": "Jupiter debilitated between Rahu and Mars."
   },
   {
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Reform Yoga",
-    "description": "Evil-minded improves post-sufferings.",
+    "description": "Evil-minded improves post-sufferings. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
     "rule": "Mars debilitated + Moon-Jupiter/Sun-Ketu exchange."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Poornargala Rajayoga",
-    "description": "National/international distinction, wealth.",
-    "rule": "Yogada planet (AP 3-6) in cardinal sign + three argalas (2,4,11 houses occupied), virodhas (12,10,3) vacant."
+    "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
+    "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Tripadargala Rajayoga",
-    "description": "Well-placed/wealthy life.",
-    "rule": "Yogada in fixed sign + two argalas occupied, virodhas vacant."
+    "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+    "rule": "Planets in 2nd, 4th, or 11th from a significator."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Ardhargala Rajayoga",
-    "description": "Good position/reputation.",
-    "rule": "Yogada in dual sign + one argala occupied, virodha vacant."
+    "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
+    "rule": "Yogada in a dual sign receiving Argala from one source."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Padargala Rajayoga",
-    "description": "Catalyzes reputation.",
-    "rule": "5th/9th argala from yogada benefit/exalted malefic occupied, virodha vacant; or benefits in 7th+5th/9th."
+    "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+    "rule": "Planets in 2nd, 4th, or 11th from a significator."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Raja Yoga from Drekkana Lagna (DL)",
-    "description": "Fulfills yogas if strong.",
-    "rule": "DL exalted/aspected by Moon; spoiled by Moon-Rahu/Saturn aspects."
+    "description": "Nala Yoga ('Reed') is an Asraya Nabhasa Yoga formed when all planets occupy Dual (Mutable) signs. Natives are versatile, adaptable, and skillful. They are helpful to relatives and generally charming, though their fortunes may vary.",
+    "rule": "All seven classical planets occupy Dual signs (Gemini, Virgo, Sagittarius, Pisces)."
   },
   {
     "category": "Raja Yogas",
@@ -2481,22 +2474,22 @@
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Koteswara Yoga from Indu Lagna",
-    "description": "Fabulous riches/govt post.",
-    "rule": "Indu Lagna (9th lords from Asc/Moon directional) benefit/exalted occupied."
+    "description": "Koteswara Yoga is a 'Millionaire Yoga'. The native accumulates vast riches and is learned. Success often comes through higher knowledge or leadership. They build substantial assets.",
+    "rule": "Sun and Jupiter in mutual Kendras; or Jupiter and Ketu conjunction."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Raja Yoga from Tripravana Lagna",
-    "description": "High status; poverty/danger if malefic.",
-    "rule": "Tripravana Lagna (Asc lord + Moon + Asc lord modulo 12) benefit/exalted."
+    "description": "Nala Yoga ('Reed') is an Asraya Nabhasa Yoga formed when all planets occupy Dual (Mutable) signs. Natives are versatile, adaptable, and skillful. They are helpful to relatives and generally charming, though their fortunes may vary.",
+    "rule": "All seven classical planets occupy Dual signs (Gemini, Virgo, Sagittarius, Pisces)."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Sreemanta Yoga from Tara Lagna",
-    "description": "Fabulously rich/high post.",
-    "rule": "Tara Lagna (Vimshottari elapsed to months / dasa years +1 from Asc) exalted/debilitated planet/lord, waxing Moon, or dasa lord exalted."
+    "description": "Sreemanta Yoga bestows immense wealth, ensuring the native is 'born with a golden spoon'. They are intelligent, highly prosperous, and play a significant role in society. Wealth comes effortlessly.",
+    "rule": "Arudha Lagna in Kendra/Kona; OR Lord of 2nd in Lagna/7th."
   },
   {
     "category": "Wealth/Poverty",
@@ -2565,8 +2558,8 @@
     "category": "Karakamsa Yogas",
     "system": "Jaimini",
     "name": "2nd from Karakamsa",
-    "description": "Professions: Sun=politics, Moon-Venus=luxurious erudite.",
-    "rule": "Specific planet in 2nd house from Karakamsa (e.g., Mars 0-10°=metallurgy)."
+    "description": "Placement in the 2nd from Karakamsa indicates the source of livelihood and wealth. Specific planets give specific careers (e.g., Sun: Government, Moon: Arts/Liquid).",
+    "rule": "Planets in the 2nd house from Karakamsa."
   },
   {
     "category": "Karakamsa Yogas",
@@ -2600,8 +2593,8 @@
     "category": "Karakamsa Yogas",
     "system": "Jaimini",
     "name": "12th from Karakamsa",
-    "description": "Higher regions (benefics).",
-    "rule": "Benefits in 12th house from Karakamsa."
+    "description": "Placement of planets in the 12th from Karakamsa indicates the nature of spiritual liberation (Moksha) or post-death trajectory. Benefics here (like Ketu) suggest high spiritual attainment.",
+    "rule": "Planets in the 12th house from Karakamsa."
   },
   {
     "category": "Nabhasa",
@@ -2614,8 +2607,8 @@
     "category": "Nabhasa",
     "system": "Parashara",
     "name": "Sakata Yoga (Cart)",
-    "description": "Suffers from poverty, disease, lean body. May live by transport.",
-    "rule": "Planets occupy only the 1st and 7th houses."
+    "description": "Sakata Yoga ('Cart') is an Akriti Nabhasa Yoga formed when all planets are in the 1st and 7th houses. Natives may face significant life fluctuations, resilience issues, or financial instability ('wheel of fortune'). They might engage in transport trades, hard labor, or travel-heavy professions. Relationships may be stressed due to the opposition of planetary forces.",
+    "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only."
   },
   {
     "category": "Nabhasa",
@@ -2635,8 +2628,8 @@
     "category": "Nabhasa",
     "system": "Parashara",
     "name": "Hala Yoga (Plough)",
-    "description": "Agriculturalist or servant. Eats a lot, poor, miserable, agitated.",
-    "rule": "Planets occupy trines other than 1,5,9 (e.g., 2,6,10 or 3,7,11)."
+    "description": "Hala Yoga ('Plough') is an Akriti Nabhasa Yoga formed when planets occupy trines from a house other than Lagna (e.g., 2, 6, 10). Natives are often agriculturists, land-owners, or managers of resources. They are wealthy but their life is restricted to their routine or land. They may be gluttonous or liked by friends, grounded in material reality.",
+    "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10)."
   },
   {
     "category": "Nabhasa",
@@ -2649,64 +2642,64 @@
     "category": "Nabhasa",
     "system": "Parashara",
     "name": "Yava Yoga (Barley)",
-    "description": "Performs auspicious acts, wealthy, charitable, happy in middle portion of life.",
-    "rule": "Benefits in 4th and 10th; Malefics in 1st and 7th."
+    "description": "Yava Yoga ('Barley') is an Akriti Nabhasa Yoga where malefics occupy 1st and 7th, and benefics occupy 4th and 10th. Natives observe fasts, perform auspicious acts, are happy, wealthy, and have good sons. Success often peaks in mid-life. They are charitable and firm in disposition.",
+    "rule": "Malefics in 1st and 7th; Benefics in 4th and 10th houses."
   },
   {
     "category": "Nabhasa",
     "system": "Parashara",
     "name": "Vapi Yoga (Well)",
-    "description": "Capable of accumulating wealth, creating lasting happiness, free from eye afflictions.",
-    "rule": "All planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12)."
+    "description": "Vapi Yoga ('Stepwell') is an Akriti Nabhasa Yoga where all planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12). Natives are skilled in accumulating wealth, enjoy lasting happiness, and are free from eye troubles. They hoard money and are capable custodians, providing depth and sustenance to others.",
+    "rule": "All planets occupy signs other than angles (Kendras)."
   },
   {
     "category": "Nabhasa",
     "system": "Parashara",
     "name": "Dola Yogas (Maal, Sarpa)",
-    "description": "Mala Yoga: Ever happy, endowed with conveyances, robes, pleasures, splendorous. Sarpa Yoga: Crooked, cruel, miserable, dependent.",
-    "rule": "Mala: All benefits occupy Kendras, malefics not in Kendras. Sarpa: All malefics occupy three Kendras, benefits not in Kendras."
+    "description": "Mala Yoga ('Garland') is a Dala Nabhasa Yoga formed when only benefic planets occupy the Kendras. This yoga confers a life of splendor, luxury, and happiness. The native is virtuous, respected, and enjoys good food, clothes, and vehicles.",
+    "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Gola Yoga",
-    "description": "Destitute, indolent.",
-    "rule": "All planets in 1 sign."
+    "description": "Gola Yoga ('Sphere') is a Sankhya Nabhasa Yoga formed when all planets occupy only one sign. Natives are destitute, indolent, short-lived, and devoid of relatives and wealth. They may rely on others for support and lack direction.",
+    "rule": "All planets occupy only one sign."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Yuga Yoga",
-    "description": "Heretic, poor.",
-    "rule": "Planets in 2 signs."
+    "description": "Yuga Yoga ('Pair') is a Sankhya Nabhasa Yoga formed when all planets occupy only two signs. It suggests a life of struggle, contradictory values, and social alienation. Natives may be heretical or devoid of wealth.",
+    "rule": "All planets occupy only two signs."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Shoola Yoga",
-    "description": "Violent, angry.",
-    "rule": "Planets in 3 signs."
+    "description": "Sula Yoga ('Trident') is a Sankhya Nabhasa Yoga formed when all planets occupy only three signs. Natives are sharp, aggressive, often lazy or devoid of wealth, but can be brave in battles or confrontations. They have a piercing intellect.",
+    "rule": "All planets occupy only three signs."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Kedara Yoga",
-    "description": "Agriculturalist, wealthy.",
-    "rule": "Planets in 4 signs."
+    "description": "Kedara Yoga ('Field') is a Sankhya Nabhasa Yoga formed when all planets occupy only four signs. These individuals are helpful, truthful, and often wealthy through agriculture or land ownership. They are grounded and productive.",
+    "rule": "All planets occupy only four signs."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Pasha Yoga",
-    "description": "Talkative, many servants, risk of imprisonment.",
-    "rule": "Planets in 5 signs."
+    "description": "Pasha Yoga ('Noose') is a Sankhya Nabhasa Yoga formed when all planets occupy only five signs. Natives are talkative, skillful, and have many servants or followers, but may face imprisonment or restricting emotional bonds.",
+    "rule": "All planets occupy only five signs."
   },
   {
     "category": "Sankhya Nabhasa",
     "system": "Parashara",
     "name": "Damini/Veena Yoga",
-    "description": "Famous, helpful, wealthy. Lover of arts, music, skilled.",
-    "rule": "Planets in 6 signs (Damini) or 7 signs (Veena)."
+    "description": "Damini Yoga ('Garland') is a Sankhya Nabhasa Yoga formed when all planets occupy only six signs. Natives are helpful, wealthy in livestock or assets, famous, and enjoy many pleasures. They are generous and well-liked.",
+    "rule": "All planets occupy only six signs."
   },
   {
     "category": "Named Yogas",
@@ -2754,8 +2747,8 @@
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Khadga Yoga",
-    "description": "Learned, influential, grateful.",
-    "rule": "2nd lord in 9th, 9th in 2nd, Lagna lord in Kendra."
+    "description": "Khadga Yoga ('Sword') makes the native brave, learned, and powerful. They destroy enemies, possess good fortune, and success comes through bold actions. They are influential and skilled in political maneuvering.",
+    "rule": "2nd Lord in 9th, 9th Lord in 2nd, and Lagna Lord in a Kendra."
   },
   {
     "category": "Named Yogas",
@@ -2768,15 +2761,15 @@
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Garuda Yoga",
-    "description": "Feared by enemies, strong, danger from poison.",
-    "rule": "Lord of Moon's Navamsa is exalted; day birth in Shukla Paksha (waxing moon)."
+    "description": "Garuda Yoga makes the native brave, bold, and feared by enemies. They are strong-willed, but may face danger from poison or weapons. They achieve success through valor and swift action, much like the divine eagle.",
+    "rule": "Lord of the Navamsa occupied by the Moon is exalted; usually requires day birth in Shukla Paksha."
   },
   {
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Gandharva Yoga",
-    "description": "Unparalleled skill in music/arts.",
-    "rule": "10th lord in Kama Trikona (3,7,11), Sun exalted, Moon in 9th."
+    "description": "Gandharva Yoga bestows unparalleled skill in music, dance, and fine arts. The native is sensuous, loves luxury and fine clothing, and gains fame through artistic pursuits. They live a life of enjoyment and fame.",
+    "rule": "10th Lord in a Kama Trikona (3, 7, 11), Sun exalted, Moon in the 9th house."
   },
   {
     "category": "Conjunction Yogas",
@@ -2796,8 +2789,8 @@
     "category": "Arishta Yogas",
     "system": "Parashara",
     "name": "Kalasarpa Yoga",
-    "description": "Struggle, delays, mental unrest, but potential for sudden rise. 12 types (Ananta, Kulika, etc.).",
-    "rule": "All planets hemmed between Rahu and Ketu."
+    "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+    "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
   },
   {
     "category": "Raja Yogas",
@@ -2837,15 +2830,15 @@
   {
     "category": "Nadi Planetary Pairs",
     "system": "Nadi",
-    "name": "Bahu Vidya Yoga (Mercury+Rahu)",
-    "description": "Knowledge of many sciences/foreign concepts.",
+    "name": "Bahu Vidya Yoga",
+    "description": "Mercury and Rahu together indicate 'Bahu Vidya' or knowledge of many sciences, including foreign languages, astrology, or technical fields. It gives a sharp, investigative mind but can lead to nervous anxiety or cunningness.",
     "rule": "Conjunction or strong association of Mercury and Rahu."
   },
   {
     "category": "Nadi Planetary Pairs",
     "system": "Nadi",
-    "name": "Bhrigu-Mangala Yoga (Mars+Venus)",
-    "description": "Passion, wealth, potential for multiple relationships.",
+    "name": "Bhrigu-Mangala Yoga",
+    "description": "The union of Mars (Passion) and Venus (Love) creates a highly passionate, creative, and possibly seductive nature. The native is driven by desires, enjoys luxury, and may have skill in technical or artistic crafts.",
     "rule": "Conjunction or strong association of Mars and Venus."
   },
   {
@@ -2992,8 +2985,8 @@
     "category": "Nitya Yogas",
     "system": "Panchang",
     "name": "Shoola Nitya Yoga",
-    "description": "Trident/Thorn. Argumentative, angry, power to manage disputes, conflict-resolution.",
-    "rule": "Based on sum of longitudes of Sun and Moon (13°20' segment)."
+    "description": "Sula Yoga ('Trident') is a Sankhya Nabhasa Yoga formed when all planets occupy only three signs. Natives are sharp, aggressive, often lazy or devoid of wealth, but can be brave in battles or confrontations. They have a piercing intellect.",
+    "rule": "All planets occupy only three signs."
   },
   {
     "category": "Nitya Yogas",
@@ -3043,5 +3036,68 @@
     "name": "Vaidhriti Yoga",
     "description": "Divisive. Critical, can make native dangerous, conniving, overwhelming mentally/physically.",
     "rule": "Based on sum of longitudes of Sun and Moon (13°20' segment)."
+  },
+  {
+    "name": "Ketu Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 7-year period of Ketu is a time of detachment, spiritual growth, and sudden changes. Material losses or confusion may occur to direct the soul inward. Interest in occult, astrology, or liberation increases. Health needs watching.",
+    "rule": "Active for 7 years."
+  },
+  {
+    "name": "Venus Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 20-year period of Venus is generally a time of enjoyment, romance, and material comfort. Marriage, purchase of vehicles/homes, and artistic success are highlighted. Wealth accumulates, and social status rises.",
+    "rule": "Active for 20 years."
+  },
+  {
+    "name": "Sun Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 6-year period of the Sun brings focus on career, authority, and the father. One gains power, government favor, and vitality. Ego and leadership issues come to the forefront. It is a time for shining in one's field.",
+    "rule": "Active for 6 years."
+  },
+  {
+    "name": "Moon Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 10-year period of the Moon focuses on the mind, emotions, and mother. Travel, public interaction, and fluctuations in fortune are common. Peace of mind depends heavily on Moon's placement.",
+    "rule": "Active for 10 years."
+  },
+  {
+    "name": "Mars Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 7-year period of Mars is a time of high energy, ambition, and technical progress. Land/property dealings, surgery, or litigation may occur. It is good for competitive success but risks accidents or haste.",
+    "rule": "Active for 7 years."
+  },
+  {
+    "name": "Rahu Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 18-year period of Rahu is a roller-coaster of worldly ambition, foreign travel, and sudden rise or fall. Illusion, obsession, and unconventional success are themes. Massive material gain is possible.",
+    "rule": "Active for 18 years."
+  },
+  {
+    "name": "Jupiter Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 16-year period of Jupiter is a golden period for wisdom, expansion, and family. Birth of children, higher education, wealth, and spiritual progress are favored. One gains respect and stability.",
+    "rule": "Active for 16 years."
+  },
+  {
+    "name": "Saturn Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 19-year period of Saturn demands hard work, discipline, and service. Delays and obstacles test patience, but deep foundations for long-term success are laid. Status increases through endurance.",
+    "rule": "Active for 19 years."
+  },
+  {
+    "name": "Mercury Mahadasha",
+    "category": "Dasha",
+    "system": "Vimshottari",
+    "description": "The 17-year period of Mercury emphasizes communication, business, intellect, and learning. Writing, trading, and networking bring success. Nervous energy may be high, but adaptability leads to gain.",
+    "rule": "Active for 17 years."
   }
 ]
