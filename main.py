@@ -44,10 +44,9 @@ def main():
     print(f"Generating Divisional Charts ({len(DIVISIONS)})...")
     for d in DIVISIONS:
         # Pass the master list to export_chart for D1 with planetary states
-        if d == 1:
-            export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states)
-        else:
-            export_chart(d, planets, asc, planetary_states=planetary_states)
+        # Pass the master list to export_chart for all divisions (D1..D300)
+        # This ensures Upagrahas and Pranapada appear in all divisional charts.
+        export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states)
 
     # 1.1 Recast Charts (Sun Chart, Moon Chart)
     print("Generating Recast Charts (Sun, Moon)...")

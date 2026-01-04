@@ -15,13 +15,30 @@
           "nakshatra": "Mrigashirsha",
           "pada": 1,
           "nakshalord": "Mars"
+        },
+        {
+          "planet": "Artha Prahara",
+          "longitude": "99\u00b0 51' 45.21\"",
+          "degree": "26\u00b0 42' 4.99\"",
+          "nakshatra": "Pushya",
+          "pada": 2,
+          "nakshalord": "Saturn"
         }
       ]
     },
     {
       "house": 2,
       "rashi": "Pisces",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Pranapada",
+          "longitude": "83\u00b0 47' 53.78\"",
+          "degree": "1\u00b0 9' 30.73\"",
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
+        }
+      ]
     },
     {
       "house": 3,
@@ -31,7 +48,24 @@
     {
       "house": 4,
       "rashi": "Taurus",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Dhuma",
+          "longitude": "283\u00b0 8' 36.79\"",
+          "degree": "15\u00b0 26' 42.86\"",
+          "nakshatra": "Shravana",
+          "pada": 1,
+          "nakshalord": "Moon"
+        },
+        {
+          "planet": "Indrachapa",
+          "longitude": "103\u00b0 8' 36.79\"",
+          "degree": "15\u00b0 26' 42.86\"",
+          "nakshatra": "Pushya",
+          "pada": 3,
+          "nakshalord": "Saturn"
+        }
+      ]
     },
     {
       "house": 5,
@@ -46,6 +80,30 @@
           "nakshalord": "Rahu",
           "is_retrograde": false,
           "is_combust": false
+        },
+        {
+          "planet": "Upaketu",
+          "longitude": "119\u00b0 48' 36.79\"",
+          "degree": "25\u00b0 26' 42.86\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        },
+        {
+          "planet": "Gulika",
+          "longitude": "359\u00b0 58' 53.2\"",
+          "degree": "29\u00b0 33' 16.89\"",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        },
+        {
+          "planet": "Yama Ghantaka",
+          "longitude": "119\u00b0 18' 21.95\"",
+          "degree": "13\u00b0 20' 46.79\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -81,7 +139,32 @@
     {
       "house": 8,
       "rashi": "Virgo",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Vyatipata",
+          "longitude": "76\u00b0 51' 23.21\"",
+          "degree": "14\u00b0 33' 17.14\"",
+          "nakshatra": "Ardra",
+          "pada": 4,
+          "nakshalord": "Rahu"
+        },
+        {
+          "planet": "Parivesha",
+          "longitude": "256\u00b0 51' 23.21\"",
+          "degree": "14\u00b0 33' 17.14\"",
+          "nakshatra": "Purva Ashadha",
+          "pada": 2,
+          "nakshalord": "Venus"
+        },
+        {
+          "planet": "Mandi",
+          "longitude": "16\u00b0 25' 5.43\"",
+          "degree": "4\u00b0 2' 10.35\"",
+          "nakshatra": "Bharani",
+          "pada": 1,
+          "nakshalord": "Venus"
+        }
+      ]
     },
     {
       "house": 9,
@@ -158,12 +241,30 @@
     {
       "house": 11,
       "rashi": "Sagittarius",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Mrityu",
+          "longitude": "80\u00b0 32' 25.66\"",
+          "degree": "12\u00b0 58' 15.88\"",
+          "nakshatra": "Punarvasu",
+          "pada": 1,
+          "nakshalord": "Jupiter"
+        }
+      ]
     },
     {
       "house": 12,
       "rashi": "Capricorn",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Kaala",
+          "longitude": "38\u00b0 41' 54.81\"",
+          "degree": "28\u00b0 45' 55.53\"",
+          "nakshatra": "Krittika",
+          "pada": 4,
+          "nakshalord": "Sun"
+        }
+      ]
     }
   ]
 }

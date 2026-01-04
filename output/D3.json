@@ -51,6 +51,22 @@
           "nakshalord": "Rahu",
           "is_retrograde": false,
           "is_combust": false
+        },
+        {
+          "planet": "Mrityu",
+          "longitude": "80\u00b0 32' 25.66\"",
+          "degree": "1\u00b0 37' 16.99\"",
+          "nakshatra": "Punarvasu",
+          "pada": 1,
+          "nakshalord": "Jupiter"
+        },
+        {
+          "planet": "Pranapada",
+          "longitude": "83\u00b0 47' 53.78\"",
+          "degree": "11\u00b0 23' 41.34\"",
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
         }
       ]
     },
@@ -67,6 +83,22 @@
           "nakshalord": "Mercury",
           "is_retrograde": true,
           "is_combust": false
+        },
+        {
+          "planet": "Upaketu",
+          "longitude": "119\u00b0 48' 36.79\"",
+          "degree": "29\u00b0 25' 50.36\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        },
+        {
+          "planet": "Yama Ghantaka",
+          "longitude": "119\u00b0 18' 21.95\"",
+          "degree": "27\u00b0 55' 5.85\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -81,13 +113,38 @@
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun"
+        },
+        {
+          "planet": "Parivesha",
+          "longitude": "256\u00b0 51' 23.21\"",
+          "degree": "20\u00b0 34' 9.64\"",
+          "nakshatra": "Purva Ashadha",
+          "pada": 2,
+          "nakshalord": "Venus"
         }
       ]
     },
     {
       "house": 5,
       "rashi": "Taurus",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Dhuma",
+          "longitude": "283\u00b0 8' 36.79\"",
+          "degree": "9\u00b0 25' 50.36\"",
+          "nakshatra": "Shravana",
+          "pada": 1,
+          "nakshalord": "Moon"
+        },
+        {
+          "planet": "Kaala",
+          "longitude": "38\u00b0 41' 54.81\"",
+          "degree": "26\u00b0 5' 44.44\"",
+          "nakshatra": "Krittika",
+          "pada": 4,
+          "nakshalord": "Sun"
+        }
+      ]
     },
     {
       "house": 6,
@@ -108,12 +165,30 @@
     {
       "house": 7,
       "rashi": "Cancer",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Artha Prahara",
+          "longitude": "99\u00b0 51' 45.21\"",
+          "degree": "29\u00b0 35' 15.62\"",
+          "nakshatra": "Pushya",
+          "pada": 2,
+          "nakshalord": "Saturn"
+        }
+      ]
     },
     {
       "house": 8,
       "rashi": "Leo",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Mandi",
+          "longitude": "16\u00b0 25' 5.43\"",
+          "degree": "19\u00b0 15' 16.29\"",
+          "nakshatra": "Bharani",
+          "pada": 1,
+          "nakshalord": "Venus"
+        }
+      ]
     },
     {
       "house": 9,
@@ -134,7 +209,16 @@
     {
       "house": 10,
       "rashi": "Libra",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Vyatipata",
+          "longitude": "76\u00b0 51' 23.21\"",
+          "degree": "20\u00b0 34' 9.64\"",
+          "nakshatra": "Ardra",
+          "pada": 4,
+          "nakshalord": "Rahu"
+        }
+      ]
     },
     {
       "house": 11,
@@ -149,6 +233,22 @@
           "nakshalord": "Saturn",
           "is_retrograde": false,
           "is_combust": false
+        },
+        {
+          "planet": "Indrachapa",
+          "longitude": "103\u00b0 8' 36.79\"",
+          "degree": "9\u00b0 25' 50.36\"",
+          "nakshatra": "Pushya",
+          "pada": 3,
+          "nakshalord": "Saturn"
+        },
+        {
+          "planet": "Gulika",
+          "longitude": "359\u00b0 58' 53.2\"",
+          "degree": "29\u00b0 56' 39.61\"",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },

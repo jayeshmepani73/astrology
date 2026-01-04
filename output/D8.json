@@ -6,7 +6,7 @@
   "houses": [
     {
       "house": 1,
-      "rashi": "Scorpio",
+      "rashi": "Gemini",
       "planetary_positions": [
         {
           "planet": "Asc",
@@ -17,37 +17,27 @@
           "nakshalord": "Mars"
         },
         {
-          "planet": "Jupiter",
-          "longitude": "105\u00b0 42' 11.79\"",
-          "degree": "5\u00b0 37' 34.32\"",
+          "planet": "Artha Prahara",
+          "longitude": "99\u00b0 51' 45.21\"",
+          "degree": "18\u00b0 54' 1.66\"",
           "nakshatra": "Pushya",
-          "pada": 4,
-          "nakshalord": "Saturn",
-          "is_retrograde": false,
-          "is_combust": false
+          "pada": 2,
+          "nakshalord": "Saturn"
         }
       ]
     },
     {
       "house": 2,
-      "rashi": "Sagittarius",
+      "rashi": "Cancer",
       "planetary_positions": [
         {
-          "planet": "Mars",
-          "longitude": "137\u00b0 39' 15.3\"",
-          "degree": "21\u00b0 14' 2.41\"",
-          "nakshatra": "Purva Phalguni",
-          "pada": 2,
-          "nakshalord": "Venus",
-          "is_retrograde": false,
-          "is_combust": true
-        }
-      ]
-    },
-    {
-      "house": 3,
-      "rashi": "Capricorn",
-      "planetary_positions": [
+          "planet": "Sun",
+          "longitude": "149\u00b0 48' 36.79\"",
+          "degree": "28\u00b0 28' 54.29\"",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1,
+          "nakshalord": "Sun"
+        },
         {
           "planet": "Venus",
           "longitude": "192\u00b0 31' 44.23\"",
@@ -57,78 +47,52 @@
           "nakshalord": "Rahu",
           "is_retrograde": false,
           "is_combust": false
+        },
+        {
+          "planet": "Dhuma",
+          "longitude": "283\u00b0 8' 36.79\"",
+          "degree": "15\u00b0 8' 54.29\"",
+          "nakshatra": "Shravana",
+          "pada": 1,
+          "nakshalord": "Moon"
+        },
+        {
+          "planet": "Indrachapa",
+          "longitude": "103\u00b0 8' 36.79\"",
+          "degree": "15\u00b0 8' 54.29\"",
+          "nakshatra": "Pushya",
+          "pada": 3,
+          "nakshalord": "Saturn"
+        }
+      ]
+    },
+    {
+      "house": 3,
+      "rashi": "Leo",
+      "planetary_positions": [
+        {
+          "planet": "Jupiter",
+          "longitude": "105\u00b0 42' 11.79\"",
+          "degree": "5\u00b0 37' 34.32\"",
+          "nakshatra": "Pushya",
+          "pada": 4,
+          "nakshalord": "Saturn",
+          "is_retrograde": false,
+          "is_combust": false
+        },
+        {
+          "planet": "Mandi",
+          "longitude": "16\u00b0 25' 5.43\"",
+          "degree": "11\u00b0 20' 43.45\"",
+          "nakshatra": "Bharani",
+          "pada": 1,
+          "nakshalord": "Venus"
         }
       ]
     },
     {
       "house": 4,
-      "rashi": "Aquarius",
-      "planetary_positions": [
-        {
-          "planet": "Moon",
-          "longitude": "275\u00b0 41' 50.26\"",
-          "degree": "15\u00b0 34' 42.1\"",
-          "nakshatra": "Uttara Ashadha",
-          "pada": 3,
-          "nakshalord": "Sun",
-          "is_retrograde": false,
-          "is_combust": false
-        },
-        {
-          "planet": "Mercury",
-          "longitude": "169\u00b0 9' 4.53\"",
-          "degree": "3\u00b0 12' 36.21\"",
-          "nakshatra": "Hasta",
-          "pada": 3,
-          "nakshalord": "Moon",
-          "is_retrograde": true,
-          "is_combust": false
-        }
-      ]
-    },
-    {
-      "house": 5,
-      "rashi": "Pisces",
-      "planetary_positions": [
-        {
-          "planet": "Sun",
-          "longitude": "149\u00b0 48' 36.79\"",
-          "degree": "28\u00b0 28' 54.29\"",
-          "nakshatra": "Uttara Phalguni",
-          "pada": 1,
-          "nakshalord": "Sun"
-        }
-      ]
-    },
-    {
-      "house": 6,
-      "rashi": "Aries",
-      "planetary_positions": [
-        {
-          "planet": "Ketu",
-          "longitude": "228\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 7' 6.81\"",
-          "nakshatra": "Jyeshta",
-          "pada": 1,
-          "nakshalord": "Mercury",
-          "is_retrograde": true,
-          "is_combust": false
-        }
-      ]
-    },
-    {
-      "house": 7,
-      "rashi": "Taurus",
-      "planetary_positions": []
-    },
-    {
-      "house": 8,
-      "rashi": "Gemini",
-      "planetary_positions": []
-    },
-    {
-      "house": 9,
-      "rashi": "Cancer",
+      "rashi": "Virgo",
       "planetary_positions": [
         {
           "planet": "Saturn",
@@ -143,19 +107,144 @@
       ]
     },
     {
-      "house": 10,
-      "rashi": "Leo",
+      "house": 5,
+      "rashi": "Libra",
       "planetary_positions": []
+    },
+    {
+      "house": 6,
+      "rashi": "Scorpio",
+      "planetary_positions": [
+        {
+          "planet": "Upaketu",
+          "longitude": "119\u00b0 48' 36.79\"",
+          "degree": "28\u00b0 28' 54.29\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        },
+        {
+          "planet": "Yama Ghantaka",
+          "longitude": "119\u00b0 18' 21.95\"",
+          "degree": "24\u00b0 26' 55.6\"",
+          "nakshatra": "Ashlesha",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        }
+      ]
+    },
+    {
+      "house": 7,
+      "rashi": "Sagittarius",
+      "planetary_positions": [
+        {
+          "planet": "Vyatipata",
+          "longitude": "76\u00b0 51' 23.21\"",
+          "degree": "14\u00b0 51' 5.71\"",
+          "nakshatra": "Ardra",
+          "pada": 4,
+          "nakshalord": "Rahu"
+        },
+        {
+          "planet": "Parivesha",
+          "longitude": "256\u00b0 51' 23.21\"",
+          "degree": "14\u00b0 51' 5.71\"",
+          "nakshatra": "Purva Ashadha",
+          "pada": 2,
+          "nakshalord": "Venus"
+        }
+      ]
+    },
+    {
+      "house": 8,
+      "rashi": "Capricorn",
+      "planetary_positions": [
+        {
+          "planet": "Mercury",
+          "longitude": "169\u00b0 9' 4.53\"",
+          "degree": "3\u00b0 12' 36.21\"",
+          "nakshatra": "Hasta",
+          "pada": 3,
+          "nakshalord": "Moon",
+          "is_retrograde": true,
+          "is_combust": false
+        },
+        {
+          "planet": "Mrityu",
+          "longitude": "80\u00b0 32' 25.66\"",
+          "degree": "14\u00b0 19' 25.29\"",
+          "nakshatra": "Punarvasu",
+          "pada": 1,
+          "nakshalord": "Jupiter"
+        }
+      ]
+    },
+    {
+      "house": 9,
+      "rashi": "Aquarius",
+      "planetary_positions": [
+        {
+          "planet": "Kaala",
+          "longitude": "38\u00b0 41' 54.81\"",
+          "degree": "9\u00b0 35' 18.51\"",
+          "nakshatra": "Krittika",
+          "pada": 4,
+          "nakshalord": "Sun"
+        },
+        {
+          "planet": "Pranapada",
+          "longitude": "83\u00b0 47' 53.78\"",
+          "degree": "10\u00b0 23' 10.24\"",
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
+        }
+      ]
+    },
+    {
+      "house": 10,
+      "rashi": "Pisces",
+      "planetary_positions": [
+        {
+          "planet": "Gulika",
+          "longitude": "359\u00b0 58' 53.2\"",
+          "degree": "29\u00b0 51' 5.63\"",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        }
+      ]
     },
     {
       "house": 11,
-      "rashi": "Virgo",
-      "planetary_positions": []
+      "rashi": "Aries",
+      "planetary_positions": [
+        {
+          "planet": "Mars",
+          "longitude": "137\u00b0 39' 15.3\"",
+          "degree": "21\u00b0 14' 2.41\"",
+          "nakshatra": "Purva Phalguni",
+          "pada": 2,
+          "nakshalord": "Venus",
+          "is_retrograde": false,
+          "is_combust": true
+        }
+      ]
     },
     {
       "house": 12,
-      "rashi": "Libra",
+      "rashi": "Taurus",
       "planetary_positions": [
+        {
+          "planet": "Moon",
+          "longitude": "275\u00b0 41' 50.26\"",
+          "degree": "15\u00b0 34' 42.1\"",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 3,
+          "nakshalord": "Sun",
+          "is_retrograde": false,
+          "is_combust": false
+        },
         {
           "planet": "Rahu",
           "longitude": "48\u00b0 45' 53.35\"",
@@ -163,6 +252,16 @@
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
+          "is_retrograde": true,
+          "is_combust": false
+        },
+        {
+          "planet": "Ketu",
+          "longitude": "228\u00b0 45' 53.35\"",
+          "degree": "0\u00b0 7' 6.81\"",
+          "nakshatra": "Jyeshta",
+          "pada": 1,
+          "nakshalord": "Mercury",
           "is_retrograde": true,
           "is_combust": false
         }

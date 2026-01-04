@@ -1,6 +1,4 @@
 """
-pranapada.py (updated)
-
 Compute Pranapada (प्राणपद) per classical BPHS rules.
 
 Changes from previous:

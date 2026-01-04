@@ -3,60 +3,100 @@
     "nakshatra": "Uttara Phalguni",
     "nakshatra_lord": "Sun",
     "sub_lord": "Rahu",
-    "sub_sub_lord": "Saturn"
+    "sub_sub_lord": "Saturn",
+    "degrees_in_nak": 3.143552,
+    "minutes_in_nak": 188.613096,
+    "sub_index": 3,
+    "minutes_into_sub": 35.279763
   },
   "Moon": {
     "nakshatra": "Uttara Ashadha",
     "nakshatra_lord": "Sun",
     "sub_lord": "Mercury",
-    "sub_sub_lord": "Venus"
+    "sub_sub_lord": "Venus",
+    "degrees_in_nak": 9.030629,
+    "minutes_in_nak": 541.837712,
+    "sub_index": 6,
+    "minutes_into_sub": 35.171045
   },
   "Mars": {
     "nakshatra": "Purva Phalguni",
     "nakshatra_lord": "Venus",
     "sub_lord": "Mars",
-    "sub_sub_lord": "Saturn"
+    "sub_sub_lord": "Saturn",
+    "degrees_in_nak": 4.320917,
+    "minutes_in_nak": 259.255018,
+    "sub_index": 3,
+    "minutes_into_sub": 19.255018
   },
   "Mercury": {
     "nakshatra": "Hasta",
     "nakshatra_lord": "Moon",
     "sub_lord": "Mercury",
-    "sub_sub_lord": "Jupiter"
+    "sub_sub_lord": "Jupiter",
+    "degrees_in_nak": 9.151257,
+    "minutes_in_nak": 549.075437,
+    "sub_index": 5,
+    "minutes_into_sub": 82.40877
   },
   "Jupiter": {
     "nakshatra": "Pushya",
     "nakshatra_lord": "Saturn",
     "sub_lord": "Jupiter",
-    "sub_sub_lord": "Ketu"
+    "sub_sub_lord": "Ketu",
+    "degrees_in_nak": 12.369942,
+    "minutes_in_nak": 742.196494,
+    "sub_index": 8,
+    "minutes_into_sub": 48.86316
   },
   "Venus": {
     "nakshatra": "Swati",
     "nakshatra_lord": "Rahu",
     "sub_lord": "Saturn",
-    "sub_sub_lord": "Jupiter"
+    "sub_sub_lord": "Jupiter",
+    "degrees_in_nak": 5.862286,
+    "minutes_in_nak": 351.737166,
+    "sub_index": 2,
+    "minutes_into_sub": 125.0705
   },
   "Saturn": {
     "nakshatra": "Mrigashirsha",
     "nakshatra_lord": "Mars",
     "sub_lord": "Venus",
-    "sub_sub_lord": "Mercury"
+    "sub_sub_lord": "Mercury",
+    "degrees_in_nak": 11.300937,
+    "minutes_in_nak": 678.056245,
+    "sub_index": 6,
+    "minutes_into_sub": 118.056245
   },
   "Rahu": {
     "nakshatra": "Rohini",
     "nakshatra_lord": "Moon",
     "sub_lord": "Mercury",
-    "sub_sub_lord": "Mars"
+    "sub_sub_lord": "Mars",
+    "degrees_in_nak": 8.76482,
+    "minutes_in_nak": 525.889196,
+    "sub_index": 5,
+    "minutes_into_sub": 59.22253
   },
   "Ketu": {
     "nakshatra": "Jyeshta",
     "nakshatra_lord": "Mercury",
     "sub_lord": "Ketu",
-    "sub_sub_lord": "Sun"
+    "sub_sub_lord": "Sun",
+    "degrees_in_nak": 2.098153,
+    "minutes_in_nak": 125.889196,
+    "sub_index": 1,
+    "minutes_into_sub": 12.555863
   },
   "Ascendant": {
     "nakshatra": "Mrigashirsha",
     "nakshatra_lord": "Mars",
     "sub_lord": "Rahu",
-    "sub_sub_lord": "Jupiter"
+    "sub_sub_lord": "Jupiter",
+    "degrees_in_nak": 1.185646,
+    "minutes_in_nak": 71.138762,
+    "sub_index": 1,
+    "minutes_into_sub": 24.472095
   }
 }
