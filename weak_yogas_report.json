@@ -1,0 +1,3398 @@
+[
+  {
+    "index": 0,
+    "name": "Rajju",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 1,
+    "name": "Musala",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 2,
+    "name": "Nala",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 3,
+    "name": "Maal",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 4,
+    "name": "Sarpa",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 5,
+    "name": "Gada",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 6,
+    "name": "Sakat",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 7,
+    "name": "Shringataka",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 8,
+    "name": "Vihaga",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 9,
+    "name": "Hal",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 10,
+    "name": "Vajra",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 11,
+    "name": "Yuva",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 12,
+    "name": "Kamala",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 13,
+    "name": "Vapi",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 14,
+    "name": "Shakra",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 15,
+    "name": "Danda",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 16,
+    "name": "Gola",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 17,
+    "name": "Yuga",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 18,
+    "name": "Sula",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 19,
+    "name": "Kedara",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 20,
+    "name": "Paasha",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 21,
+    "name": "Daam",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 22,
+    "name": "Veena",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 23,
+    "name": "Ruchaka",
+    "category": "Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 24,
+    "name": "Bhadra",
+    "category": "Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 25,
+    "name": "Hamsa",
+    "category": "Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 26,
+    "name": "Malavya",
+    "category": "Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 27,
+    "name": "Sasa",
+    "category": "Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 28,
+    "name": "Kendra/Kona Rajayoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 29,
+    "name": "Gaja-Kesari",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 30,
+    "name": "Amal (Chandra-Deva) Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 31,
+    "name": "Parvata Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 32,
+    "name": "Chamar Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 33,
+    "name": "Shankha Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 34,
+    "name": "Shrinath",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 35,
+    "name": "Khadga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 36,
+    "name": "Lakshmi",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 37,
+    "name": "Daridra Yoga (Poverty)",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 38,
+    "name": "(Unnamed Poverty Dosha)",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 39,
+    "name": "Kalpa-Druma Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 40,
+    "name": "Hari (Trimurti)",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 41,
+    "name": "Hara (Trimurti)",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 42,
+    "name": "Brahma (Trimurti)",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 43,
+    "name": "Lagna-Adhi Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 44,
+    "name": "(Unnamed Raja Yoga)",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 45,
+    "name": "(Unnamed Rajayoga)",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 46,
+    "name": "Daridro Vipareethe",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 47,
+    "name": "(Unnamed Agriculture Yoga)",
+    "category": "Special",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 48,
+    "name": "(Unnamed Agrarian Success)",
+    "category": "Special",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 49,
+    "name": "Royal Yogas",
+    "category": "Raja/Dosha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 50,
+    "name": "Miserly/Purity Doshas",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 51,
+    "name": "Adhana (Poverty Dosha)",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 52,
+    "name": "Kala-Sarpa-Like Conditions",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 74,
+    "name": "Vyaghata",
+    "category": "Nitya (Malefic)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 75,
+    "name": "Gajakesari Yoga",
+    "category": "Raja/Dhana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 76,
+    "name": "Sunapha Yoga",
+    "category": "Raja/Dhana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 77,
+    "name": "Anapha Yoga",
+    "category": "Raja/Dhana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 78,
+    "name": "Dhurdhua Yoga",
+    "category": "Raja/Dhana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 79,
+    "name": "Kemadruma Yoga",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 80,
+    "name": "Chandra Mangala Yoga",
+    "category": "Dosha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 81,
+    "name": "Adhi Yoga",
+    "category": "Raja/Dhana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 82,
+    "name": "Vyatipata",
+    "category": "Nitya (Malefic)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 83,
+    "name": "Variyan",
+    "category": "Nitya (Mixed)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 84,
+    "name": "Parigha",
+    "category": "Nitya (Malefic)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 85,
+    "name": "Vaidhriti",
+    "category": "Nitya (Malefic)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 86,
+    "name": "Yoga Name",
+    "category": "Category",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 87,
+    "name": "Mala",
+    "category": "Nabhasa (Dala)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 88,
+    "name": "Sakata (Nabhasa)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 89,
+    "name": "Hala",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 90,
+    "name": "Vajra (Akriti)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 91,
+    "name": "Yava",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 92,
+    "name": "Yupa",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 93,
+    "name": "Shara",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 94,
+    "name": "Shakti",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 95,
+    "name": "Nauka",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 96,
+    "name": "Koota",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 97,
+    "name": "Chatra",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 98,
+    "name": "Chapa",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 99,
+    "name": "Chakra",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 100,
+    "name": "Samudra",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 101,
+    "name": "Ardhachandra",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 102,
+    "name": "Neddibheda",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 103,
+    "name": "Pasha",
+    "category": "Nabhasa (Sankhya)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 104,
+    "name": "Damini",
+    "category": "Nabhasa (Sankhya)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 105,
+    "name": "Vesi",
+    "category": "Solar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 106,
+    "name": "Vasi",
+    "category": "Solar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 107,
+    "name": "Ubhayachari",
+    "category": "Solar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 108,
+    "name": "Budhaditya",
+    "category": "Solar",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 109,
+    "name": "Sunapha",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 110,
+    "name": "Anapha",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 111,
+    "name": "Durudhara",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 112,
+    "name": "Kemadruma",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 113,
+    "name": "Chandra-Mangala",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 114,
+    "name": "Adhi (Chandradhi)",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 115,
+    "name": "Sakata (Lunar)",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 116,
+    "name": "Pushkala",
+    "category": "Lunar",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 117,
+    "name": "Dharma-Karmadhipati",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 118,
+    "name": "Harsha",
+    "category": "Vipareeta",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 119,
+    "name": "Sarala",
+    "category": "Vipareeta",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 120,
+    "name": "Vimala",
+    "category": "Vipareeta",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 121,
+    "name": "Neechabhanga",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 122,
+    "name": "Chamara",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 123,
+    "name": "Srinatha",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 124,
+    "name": "Kalanidhi",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 125,
+    "name": "Saraswati",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 126,
+    "name": "Kalpadruma",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 127,
+    "name": "Vishnu",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 128,
+    "name": "Harihara Brahma",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 129,
+    "name": "Matsya",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 130,
+    "name": "Koorma",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 131,
+    "name": "Dhenu",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 132,
+    "name": "Garuda",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 133,
+    "name": "Gandharva",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 134,
+    "name": "Amala",
+    "category": "Named",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 135,
+    "name": "Parvata",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 136,
+    "name": "Shankha",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 137,
+    "name": "Chatussagara",
+    "category": "Named",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 138,
+    "name": "Vasumathi",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 139,
+    "name": "Rajalakshana",
+    "category": "Named",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 140,
+    "name": "Vanchana Chora Bheethi",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 141,
+    "name": "Kahala",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 142,
+    "name": "Mridanga",
+    "category": "Named",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 143,
+    "name": "Mahabhagya",
+    "category": "Named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 144,
+    "name": "Kalasarpa",
+    "category": "Arishta",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 145,
+    "name": "Sarpa Dosha",
+    "category": "Arishta",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 146,
+    "name": "Daridra",
+    "category": "Arishta",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 147,
+    "name": "Gulika Dosha",
+    "category": "Arishta",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 148,
+    "name": "AK-AmK Connection",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 149,
+    "name": "Moon-Venus",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 150,
+    "name": "Poornargala",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 151,
+    "name": "Tripadargala",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 152,
+    "name": "Ardhargala",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 153,
+    "name": "Padargala",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 154,
+    "name": "Koteswara",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 155,
+    "name": "Sreemanta",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 156,
+    "name": "Amatya",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 157,
+    "name": "Senadhipa",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 158,
+    "name": "Manipravala",
+    "category": "Raja Yoga",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 159,
+    "name": "Subhargala",
+    "category": "Argala",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 160,
+    "name": "Kevala",
+    "category": "General",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 161,
+    "name": "Yogada",
+    "category": "General",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 162,
+    "name": "Karakamsa (12th)",
+    "category": "Specific",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 163,
+    "name": "Karakamsa (2nd)",
+    "category": "Specific",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 164,
+    "name": "Jeevatma Samyoga",
+    "category": "Pair",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 165,
+    "name": "Dharma-Karma",
+    "category": "Pair",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 166,
+    "name": "Bahu Vidya",
+    "category": "Pair",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 167,
+    "name": "Bhrigu-Mangala",
+    "category": "Pair",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 168,
+    "name": "Pratapa Rajayoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 169,
+    "name": "Maharaja Yoga",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 170,
+    "name": "Guru Chandra",
+    "category": "Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 171,
+    "name": "Life + Power",
+    "category": "Wealth/Life",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 172,
+    "name": "Egoism Control",
+    "category": "Wealth/Life",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 173,
+    "name": "Wealth Extraction",
+    "category": "Wealth/Life",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 174,
+    "name": "Trayeeshwari",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 175,
+    "name": "Moksha Karma",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 176,
+    "name": "Handicapped Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 177,
+    "name": "Marriage After Abroad",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 178,
+    "name": "Master/Dictator Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 179,
+    "name": "Good Family Background",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 180,
+    "name": "Courageous Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 181,
+    "name": "Rupture Husband-Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 182,
+    "name": "Educated Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 183,
+    "name": "Career Wife",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 184,
+    "name": "Fortune Naga Dosha",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 185,
+    "name": "Orthopaedic Debility",
+    "category": "Marriage",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 186,
+    "name": "Capricious Travel",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 187,
+    "name": "Artistic Accusations",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 188,
+    "name": "Intuitive Discord",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 189,
+    "name": "Capricious Guide",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 190,
+    "name": "Good Natured Distant",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 191,
+    "name": "Non-Concordant Suicide",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 192,
+    "name": "Capricious Divine",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 193,
+    "name": "Short-Tempered Stylish",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 194,
+    "name": "Beautiful Hasty",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 195,
+    "name": "Intelligent Perseverant",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 196,
+    "name": "Dictatorship Admin",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 197,
+    "name": "Hard-Working Desperation",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 198,
+    "name": "Good Name Hasty",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 199,
+    "name": "Swallows Anger",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 200,
+    "name": "Respectable Intelligent",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 201,
+    "name": "Artistic Nasty-Minded",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 202,
+    "name": "Intelligent Calculative",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 203,
+    "name": "Educational Teacher",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 204,
+    "name": "Intelligent Business",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 205,
+    "name": "Good Name Secret",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 206,
+    "name": "Bluff Master",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 207,
+    "name": "Pious Attractive",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 208,
+    "name": "Respectable Travel",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 209,
+    "name": "Proud Obedient",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 210,
+    "name": "Awaiting Opportunities",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 211,
+    "name": "Educated Righteous",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 212,
+    "name": "Questionable Greed",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 213,
+    "name": "Respect Elders",
+    "category": "Mixed",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 214,
+    "name": "Bahuputra",
+    "category": "Progeny",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 215,
+    "name": "Dattaputra",
+    "category": "Progeny",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 216,
+    "name": "Aputra",
+    "category": "Progeny",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 217,
+    "name": "Suputra",
+    "category": "Progeny",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 218,
+    "name": "Sarpasapa",
+    "category": "Progeny",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 219,
+    "name": "Rasika",
+    "category": "Other",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 220,
+    "name": "Maha Matsya (Nadi)",
+    "category": "Other",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 221,
+    "name": "Karma Bhanga",
+    "category": "Other",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 222,
+    "name": "Kartari",
+    "category": "Other",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 223,
+    "name": "Reform",
+    "category": "Other",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 224,
+    "name": "Mala (Maal)",
+    "category": "Nabhasa (Dala)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 225,
+    "name": "Sakata (Sakat)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 226,
+    "name": "Yava (Barley)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 227,
+    "name": "Kamala (Lotus)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 228,
+    "name": "Vapi (Well)",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 230,
+    "name": "Nauka / Koota / Chatra / Chapa",
+    "category": "Nabhasa (Akriti)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 231,
+    "name": "Ruchaka (Mars)",
+    "category": "Pancha Mahapurusha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 232,
+    "name": "Bhadra (Mercury)",
+    "category": "Pancha Mahapurusha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 233,
+    "name": "Hamsa (Jupiter)",
+    "category": "Pancha Mahapurusha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 234,
+    "name": "Malavya (Venus)",
+    "category": "Pancha Mahapurusha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 235,
+    "name": "Sasa (Saturn)",
+    "category": "Pancha Mahapurusha",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 236,
+    "name": "Kemadruma (Moon isolation)",
+    "category": "Moon/Sun Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 237,
+    "name": "Dharma-Karmadhipati Yoga (Raja Yoga)",
+    "category": "Raja/Dhana (Kendra\u2013Trikona)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 238,
+    "name": "Harsha (Vipareeta 6th)",
+    "category": "Vipareeta Raja (Dusthana)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 239,
+    "name": "Sarala (Vipareeta 8th)",
+    "category": "Vipareeta Raja (Dusthana)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 240,
+    "name": "Vimala (Vipareeta 12th)",
+    "category": "Vipareeta Raja (Dusthana)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 242,
+    "name": "Chamara (Chamara) Yoga",
+    "category": "Misc named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 243,
+    "name": "Srinatha Yoga",
+    "category": "Misc named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 244,
+    "name": "Kalanidhi Yoga",
+    "category": "Misc named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 245,
+    "name": "Saraswati Yoga",
+    "category": "Misc named",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 246,
+    "name": "Kala-Sarpa Yoga (12 types)",
+    "category": "Arishta / Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 247,
+    "name": "Gulika effects",
+    "category": "Arishta / Dosha",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 248,
+    "name": "Sannyasa / Pravrajya Yoga",
+    "category": "Sanyasa / Conjunction",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 249,
+    "name": "3-Planet Conjunctions (general)",
+    "category": "Multi-planet",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 250,
+    "name": "AK\u2013AmK Supreme Raja Yoga",
+    "category": "Jaimini (Karakas)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 251,
+    "name": "Pad/Ardh/Poornargala Rajayogas",
+    "category": "Jaimini (Argala/Padas)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 252,
+    "name": "Many named spouse/progeny/health yogas (Trayeeshwari; Handicapped Wife Yoga; Marriage After Abroad; Fortune Naga Dosha; etc.)",
+    "category": "Nadi (family/health)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 253,
+    "name": "Jeevatma Samyoga (Sun+Jupiter)",
+    "category": "Nadi (planetary pairs)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 254,
+    "name": "Dharma\u2013Karma Yoga (Jupiter+Saturn)",
+    "category": "Nadi (planetary pairs)",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 256,
+    "name": "Durudhara/Dhurdhua Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 258,
+    "name": "Chatussagara Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 259,
+    "name": "Vasumathi Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 260,
+    "name": "Rajalakshana Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 261,
+    "name": "Vanchana Chora Bheethi Yoga",
+    "category": "Misfortune Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 262,
+    "name": "Sakata Yoga",
+    "category": "Misfortune Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 263,
+    "name": "Amala Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 264,
+    "name": "Kahala Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 265,
+    "name": "Lakshmi Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 266,
+    "name": "Dharma Karmadhipati Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 273,
+    "name": "Mahabhagya Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 274,
+    "name": "Pushkala Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 275,
+    "name": "Ardhachandra Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 276,
+    "name": "Chakra Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 277,
+    "name": "Kamala Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 278,
+    "name": "Musala Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 279,
+    "name": "Nala Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 280,
+    "name": "Rajju Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 281,
+    "name": "Neddibheda Yoga",
+    "category": "Nabhasa/Akriti",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 282,
+    "name": "Harsha Yoga",
+    "category": "Vipareeta Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 283,
+    "name": "Sarala Yoga",
+    "category": "Vipareeta Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 284,
+    "name": "Vimala Yoga",
+    "category": "Vipareeta Raja",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 285,
+    "name": "Vesi Yoga",
+    "category": "Solar Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 286,
+    "name": "Vasi Yoga",
+    "category": "Solar Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 287,
+    "name": "Ubhayachari Yoga",
+    "category": "Solar Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 288,
+    "name": "Mridanga Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 289,
+    "name": "Dhana Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 290,
+    "name": "Raja Yoga (General)",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 291,
+    "name": "Dharma-Karma Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 292,
+    "name": "Guru Chandra Yoga",
+    "category": "Raja/Dhana Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 293,
+    "name": "Life + Power Yoga",
+    "category": "Wealth/Life Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 294,
+    "name": "Egoism Control Yoga",
+    "category": "Wealth/Life Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 295,
+    "name": "Wealth Extraction Yoga",
+    "category": "Wealth/Life Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 296,
+    "name": "Trayeeshwari Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 297,
+    "name": "Moksha Karma Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 298,
+    "name": "Handicapped Wife Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 299,
+    "name": "Marriage After Abroad Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 300,
+    "name": "Master/Dictator Wife Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 301,
+    "name": "Good Family Background Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 302,
+    "name": "Courageous Wife Health Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 303,
+    "name": "Rupture Husband-Wife Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 304,
+    "name": "Educated Wife Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 305,
+    "name": "Career Wife Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 306,
+    "name": "Fortune Naga Dosha Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 307,
+    "name": "Orthopaedic Debility Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 308,
+    "name": "Capricious Travel Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 309,
+    "name": "Artistic Accusations Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 310,
+    "name": "Intuitive Discord Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 311,
+    "name": "Capricious Guide Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 312,
+    "name": "Good Natured Distant Career",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 313,
+    "name": "Non-Concordant Suicide Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 314,
+    "name": "Capricious Divine Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 315,
+    "name": "Short-Tempered Stylish Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 316,
+    "name": "Beautiful Hasty Courage Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 317,
+    "name": "Intelligent Perseverant Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 318,
+    "name": "Dictatorship Admin Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 319,
+    "name": "Hard-Working Desperation Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 320,
+    "name": "Good Name Hasty Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 321,
+    "name": "Swallows Anger Quarrel Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 322,
+    "name": "Respectable Intelligent Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 323,
+    "name": "Artistic Nasty-Minded Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 324,
+    "name": "Intelligent Calculate Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 325,
+    "name": "Educational Teacher Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 326,
+    "name": "Intelligent Business Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 327,
+    "name": "Good Name Secret Affairs Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 328,
+    "name": "Bluff Master Savings Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 329,
+    "name": "Pious Attractive Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 330,
+    "name": "Respectable Travel Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 331,
+    "name": "Proud Obedient Husband Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 332,
+    "name": "Awaiting Opportunities Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 333,
+    "name": "Educated Righteous Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 334,
+    "name": "Questionable Greed Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 335,
+    "name": "Respect Elders Renunciate Yoga",
+    "category": "Marriage/Family",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 336,
+    "name": "Bahuputra Yoga",
+    "category": "Progeny/Health",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 337,
+    "name": "Dattaputra Yoga",
+    "category": "Progeny/Health",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 338,
+    "name": "Aputra Yoga",
+    "category": "Progeny/Health",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 339,
+    "name": "Suputra Yoga",
+    "category": "Progeny/Health",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 340,
+    "name": "Sarpasapa Yoga",
+    "category": "Progeny/Health",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 341,
+    "name": "Chamara Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 342,
+    "name": "Rasika Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 343,
+    "name": "Maha Matsya Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 344,
+    "name": "Karma Bhanga Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 345,
+    "name": "Kartari Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 346,
+    "name": "Reform Yoga",
+    "category": "Other Nadi",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 347,
+    "name": "Poornargala Rajayoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 348,
+    "name": "Tripadargala Rajayoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 349,
+    "name": "Ardhargala Rajayoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 350,
+    "name": "Padargala Rajayoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 351,
+    "name": "Raja Yoga from Drekkana Lagna (DL)",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 352,
+    "name": "Raja Yoga from Hora Lagna",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 353,
+    "name": "Raja Yoga from Divya Lagna",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 354,
+    "name": "Koteswara Yoga from Indu Lagna",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 355,
+    "name": "Raja Yoga from Tripravana Lagna",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 356,
+    "name": "Sreemanta Yoga from Tara Lagna",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 357,
+    "name": "Dhana Yoga from Tara Lagna",
+    "category": "Wealth/Poverty",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 358,
+    "name": "Nirdhana Yoga from Tara Lagna",
+    "category": "Wealth/Poverty",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 359,
+    "name": "Amatya Yoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 360,
+    "name": "Senadhipa Yoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 361,
+    "name": "Manipravala Raja Yoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 362,
+    "name": "Subhargala Yoga",
+    "category": "Argala Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 363,
+    "name": "Kevala Results (AP-3)",
+    "category": "Karaka Results",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 364,
+    "name": "Yogada Results (AP-4/5/6)",
+    "category": "Karaka Results",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 365,
+    "name": "Karakamsa Lagna Results",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 366,
+    "name": "2nd from Karakamsa",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 368,
+    "name": "4th from Karakamsa",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 369,
+    "name": "7th from Karakamsa",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 370,
+    "name": "9th from Karakamsa",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 371,
+    "name": "12th from Karakamsa",
+    "category": "Karakamsa Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 372,
+    "name": "Gada Yoga (Mace)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 373,
+    "name": "Sakata Yoga (Cart)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 374,
+    "name": "Vihaga Yoga (Bird)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 375,
+    "name": "Shringataka Yoga (Mountain Peak)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 376,
+    "name": "Hala Yoga (Plough)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 378,
+    "name": "Yava Yoga (Barley)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 379,
+    "name": "Vapi Yoga (Well)",
+    "category": "Nabhasa",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 381,
+    "name": "Gola Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 382,
+    "name": "Yuga Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 383,
+    "name": "Shoola Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 384,
+    "name": "Kedara Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 385,
+    "name": "Pasha Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 386,
+    "name": "Damini/Veena Yoga",
+    "category": "Sankhya Nabhasa",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 387,
+    "name": "Brahma Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 388,
+    "name": "Vishnu Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 389,
+    "name": "Shiva Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 390,
+    "name": "Harihara Brahma Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 391,
+    "name": "Matsya (Fish) Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 392,
+    "name": "Koorma (Tortoise) Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 393,
+    "name": "Khadga Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 394,
+    "name": "Dhenu Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 395,
+    "name": "Garuda Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 396,
+    "name": "Gandharva Yoga",
+    "category": "Named Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 397,
+    "name": "Multi-Planet Conjunctions",
+    "category": "Conjunction Yogas",
+    "reasons": [
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 398,
+    "name": "Sanyasa Yoga",
+    "category": "Sanyasa Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 399,
+    "name": "Kalasarpa Yoga",
+    "category": "Arishta Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 400,
+    "name": "AK-AmK Raja Yoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 401,
+    "name": "Moon-Venus Raja Yoga",
+    "category": "Raja Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 402,
+    "name": "Wealth from AL",
+    "category": "Arudha Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 403,
+    "name": "Reputation from AL",
+    "category": "Arudha Yogas",
+    "reasons": [
+      "Weak Description",
+      "Weak Rule"
+    ]
+  },
+  {
+    "index": 404,
+    "name": "Upapada Lagna (UL) Yoga",
+    "category": "Arudha Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 405,
+    "name": "Bahu Vidya Yoga (Mercury+Rahu)",
+    "category": "Nadi Planetary Pairs",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 406,
+    "name": "Bhrigu-Mangala Yoga (Mars+Venus)",
+    "category": "Nadi Planetary Pairs",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 407,
+    "name": "Parivartana Yoga",
+    "category": "Parivartana",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 408,
+    "name": "Preeti Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 409,
+    "name": "Ayushman Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 410,
+    "name": "Saubhagya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 411,
+    "name": "Shobhana Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 412,
+    "name": "Sukarma Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 413,
+    "name": "Diriti Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 414,
+    "name": "Vriddhi Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 415,
+    "name": "Dhruva Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 416,
+    "name": "Harshana Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 417,
+    "name": "Siddhi Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 418,
+    "name": "Shiva Nitya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 419,
+    "name": "Siddha Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 420,
+    "name": "Sadhya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 421,
+    "name": "Shubha Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 422,
+    "name": "Shukla Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 423,
+    "name": "Brahma Nitya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 424,
+    "name": "Indra Nitya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 425,
+    "name": "Vishkumbha Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 426,
+    "name": "Atiganda Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 427,
+    "name": "Shoola Nitya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 428,
+    "name": "Ganda Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 429,
+    "name": "Vyaghata Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 430,
+    "name": "Vajra Nitya Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 431,
+    "name": "Vyatipata Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 432,
+    "name": "Variyan Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 433,
+    "name": "Parigha Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  },
+  {
+    "index": 434,
+    "name": "Vaidhriti Yoga",
+    "category": "Nitya Yogas",
+    "reasons": [
+      "Weak Description"
+    ]
+  }
+]
