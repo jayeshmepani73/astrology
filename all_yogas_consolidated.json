@@ -157,8 +157,8 @@
     "name": "Veena",
     "category": "Nabhasa",
     "system": "Parashara",
-    "description": "Veena Yoga ('Lute') is a Sankhya Nabhasa Yoga formed when all planets occupy seven signs. Natives are fond of music and fine arts, wealthy, happy, learned, and friendly. They are culturally refined and skilled.",
-    "rule": "All seven planets occupy seven distinct signs."
+    "description": "Damini Yoga ('Garland') is a Sankhya Nabhasa Yoga formed when all planets occupy only six signs. Natives are helpful, wealthy in livestock or assets, famous, and enjoy many pleasures. They are generous and well-liked.",
+    "rule": "All planets occupy only six signs."
   },
   {
     "name": "Ruchaka",
@@ -210,13 +210,6 @@
     "rule": "Jupiter in a Kendra from the Moon."
   },
   {
-    "name": "Amal (Chandra-Deva) Yoga",
-    "category": "Raja",
-    "system": "Parashara",
-    "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
-    "rule": "Benefic planet (Jupiter, Venus, Mercury) in the 10th house from Moon or Lagna."
-  },
-  {
     "name": "Parvata Yoga",
     "category": "Raja",
     "system": "Parashara",
@@ -266,13 +259,6 @@
     "rule": "Lord of 2nd in evil house, Lord of 11th also afflicted, and 2nd house occupied by malefic. OR Evil planets in benefit houses and benefits in cruel houses (Jaimini)."
   },
   {
-    "name": "(Unnamed Poverty Dosha)",
-    "category": "Dosha",
-    "system": "Parashara",
-    "description": "Similar doshas occur when wealth-lords are in dusthana or combust",
-    "rule": "Wealth-lords are in dusthana (6th/8th/12th) or combust"
-  },
-  {
     "name": "Kalpa-Druma Yoga",
     "category": "Raja",
     "system": "Parashara",
@@ -297,8 +283,8 @@
     "name": "Brahma (Trimurti)",
     "category": "Raja",
     "system": "Parashara",
-    "description": "Brahma Yoga is part of the Trimurti Yogas, related to Lord Brahma (Creation). It indicates a creator, a scholar, or an initiator. The native is ambitious, truthful, and potentially healthy and long-lived.",
-    "rule": "Sun, Venus, Mars in 4th, 10th, 11th from Lagna Lord; OR Lagna Lord strong and benefics in Kendras/Trikonas."
+    "description": "Brahma Yoga confers great wisdom, learning, and longevity. The native is respected by scholars and priests, possesses a pure nature, and enjoys good health. It indicates a life dedicated to higher knowledge and spiritual truth, often leading to fame in educational fields.",
+    "rule": "Jupiter/Venus in Kendras from 9th/11th Lords; Mercury in Kendra from Lagna/10th."
   },
   {
     "name": "Lagna-Adhi Yoga",
@@ -315,11 +301,11 @@
     "rule": "Conjunction/Aspect of Atmakaraka with Putrakaraka, Amatyakaraka, or 5th Lord."
   },
   {
-    "name": "(Unnamed Rajayoga)",
+    "name": "Senadhipa Yoga",
     "category": "Raja",
     "system": "Jaimini",
-    "description": "Rajayogas arise",
-    "rule": "If the 3rd and 6th from the Atmakaraka (Soul Karaka) are “equal or joined by malefics”"
+    "description": "Senadhipa Yoga creates a 'Commander of Forces'. Formed by malefics in the 3rd and 6th houses (Upachayas) from the Lagna or 7th Lord, it gives the grit, tactical mind, and physical valor required to lead armies or large teams.",
+    "rule": "Malefics in 3rd or 6th from Ascendant or 7th Lord."
   },
   {
     "name": "Daridro Vipareethe",
@@ -336,25 +322,11 @@
     "rule": "Malefic planets occupying the 3rd and 6th houses from the Karakamsa."
   },
   {
-    "name": "(Unnamed Agrarian Success)",
+    "name": "Karakamsa-Guru Krishi Yoga",
     "category": "Special",
     "system": "Jaimini",
-    "description": "Yields high agrarian success",
-    "rule": "Guru in the 9th from Karakamsa"
-  },
-  {
-    "name": "Royal Yogas",
-    "category": "Raja/Dosha",
-    "system": "Nadi",
-    "description": "(Echoing Parashara’s categories under different names)",
-    "rule": "(Detailed Nadi samhitā citations not easily accessible)"
-  },
-  {
-    "name": "Miserly/Purity Doshas",
-    "category": "Dosha",
-    "system": "Nadi",
-    "description": "(Echoing Parashara’s categories under different names)",
-    "rule": "(Detailed Nadi samhitā citations not easily accessible)"
+    "description": "This yoga is derived from Jaimini Sutras (1.2.67: 'Same gurow viseshena'). When Jupiter (Guru) occupies the 9th house ('Same') from the Karakamsa Lagna, it creates a powerful yoga for success in agriculture and land ownership. The native becomes a distinguished landlord, possessing vast tracts of land or managing substantial agricultural resources. It signifies prosperity derived directly from the earth and a righteous, expanding influence in their domain.",
+    "rule": "Jupiter in the 9th house from Karakamsa."
   },
   {
     "name": "Adhana (Poverty Dosha)",
@@ -444,8 +416,8 @@
     "name": "Shiva",
     "category": "Nitya (Benevolent)",
     "system": "Parashara",
-    "description": "20th Nitya Yoga: Shiva. Represents higher wisdom, leadership, victory, and spiritual growth.",
-    "rule": "(Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')"
+    "description": "Shiva Yoga makes the native a conqueror and a commander of forces. They are virtuous, possess deep spiritual insight, and are often victorious in battles or litigation. The native is wealthy, holds a high position in government or military, and has a commanding presence.",
+    "rule": "5th Lord in 9th, 9th Lord in 10th, 10th Lord in 5th."
   },
   {
     "name": "Siddha",
@@ -507,7 +479,7 @@
     "name": "Shoola",
     "category": "Nitya (Malefic)",
     "system": "Parashara",
-    "description": "Sula Yoga ('Trident') is a Sankhya Nabhasa Yoga formed when all planets occupy only three signs. Natives are sharp, aggressive, often lazy or devoid of wealth, but can be brave in battles or confrontations. They have a piercing intellect.",
+    "description": "9th Nitya Yoga: Shoola. Indicates challenges and obstacles, but also bravery and spiritual depth.",
     "rule": "All planets occupy only three signs."
   },
   {
@@ -892,22 +864,22 @@
     "category": "Named",
     "system": "Parashara",
     "name": "Harihara Brahma",
-    "description": "Hari-Hara-Brahma Yoga yields a truthful, learned, and eloquent native. They are well-versed in Vedas or higher knowledge, helpful to others, and enjoy happiness and family bliss.",
-    "rule": "Benefics in 2/8/12 from 2nd Lord; OR Jupiter/Moon/Mercury in 4/9/8 from 7th Lord."
+    "description": "Harihara Brahma Yoga combines the preservation and destruction aspects of divinity, creating a truthful, eminent scholar. The native is influential, persuasive in speech, and desires to do good for the world. They may establish institutions or be master debaters.",
+    "rule": "Benefics in 8th/12th from 2nd Lord; OR Jupiter/Moon/Mercury in 4th/9th/8th from 7th Lord."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Matsya",
-    "description": "Matsya Yoga ('Fish') makes the native a renowned astrologer or seer. They are compassionate, intuitive, love water, and possess deep, hidden knowledge. They are an 'ocean of love' and stable in character.",
-    "rule": "Malefics in Lagna and 9th; Mixed planets in 5th; Malefics in 4th and 8th."
+    "description": "Matsya Yoga ('Fish') makes the native kind, powerful, and an ocean of love. They occupy a unique position in society, often related to astrology, occult, or spiritual counseling. They navigate life's waters with intuition.",
+    "rule": "Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th."
   },
   {
     "category": "Named",
     "system": "Parashara",
     "name": "Koorma",
-    "description": "Koorma Yoga ('Tortoise') makes the native a stable leader, righteous, happy, and helpful to friends. They enjoy permanent fame and moderate wealth but great respect.",
-    "rule": "Benefics in 5th, 6th, and 7th houses, occupying their own, exaltation, or friendly signs."
+    "description": "Koorma Yoga ('Tortoise') gives stability, righteousness, and happy domestic life. The native is steadfast, reliable, and rises slowly but permanently to a position of fame and leadership.",
+    "rule": "Benefics in 5th, 6th, and 7th houses in own/exaltation signs."
   },
   {
     "category": "Named",
@@ -1039,8 +1011,8 @@
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Moon-Venus",
-    "description": "Distinct Raja Yoga effects.",
-    "rule": "Mutual aspect or conjunction of Moon and Venus."
+    "description": "Yukta Yoga, formed by the conjunction of the Moon and Venus, is a powerful configuration for social magnetism and material comfort. The Moon (mind) and Venus (desire/beauty) blending together creates a native who is inherently charming, artistic, and skilled in navigating human relationships. They often enjoy a life filled with luxuries, fine clothes, and vehicles. While it can indicate a fluctuating mind or romantic indulgences, it generally ensures that the native is never without support or resources. It is a signature of popularity and grace.",
+    "rule": "Conjunction of Moon and Venus."
   },
   {
     "category": "Raja Yoga",
@@ -1088,22 +1060,22 @@
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Amatya",
-    "description": "Amatya Yoga involves the Amatyakaraka (Career Significator). Strong placement indicates a high-ranking official, advisor, or minister. It ensures professional success and administrative power.",
-    "rule": "Amatyakaraka in Kendra/Trikona or aspecting the 10th Lord."
+    "description": "Amatya Yoga involves the Amatyakaraka (Career Significator). It raises the native to the level of a minister or high advisor. The person becomes a key decision-maker, valued for their intellect and administrative skills.",
+    "rule": "Amatyakaraka strong in Kendra/Trikona or associated with Atmakaraka."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Senadhipa",
-    "description": "Senadhipati Yoga makes the native a commander or leader of forces. They are strategic, brave, and capable of executing large-scale operations.",
-    "rule": "Malefics in 3rd/6th from Ascendant or 7th Lord (Jaimini context)."
+    "description": "Senadhipa Yoga creates a 'Commander of Forces'. Formed by malefics in the 3rd and 6th houses (Upachayas) from the Lagna or 7th Lord, it gives the grit, tactical mind, and physical valor required to lead armies or large teams.",
+    "rule": "Malefics in 3rd or 6th from Ascendant or 7th Lord."
   },
   {
     "category": "Raja Yoga",
     "system": "Jaimini",
     "name": "Manipravala",
-    "description": "Manipravala Rajya Yoga indicates a blend of skills leading to kingship or high authority. The native may manage large territories or organizations.",
-    "rule": "Specific Jaimini planetary placements involving Atmakaraka and benefic aspects."
+    "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
+    "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna."
   },
   {
     "category": "Argala",
@@ -1165,7 +1137,7 @@
     "category": "Pair",
     "system": "Nadi",
     "name": "Bhrigu-Mangala",
-    "description": "The union of Mars (Passion) and Venus (Love) creates a highly passionate, creative, and possibly seductive nature. The native is driven by desires, enjoys luxury, and may have skill in technical or artistic crafts.",
+    "description": "Bhrigu-Mangala Yoga creates intense passion and creativity. The native is romantic, artistic, and physically attractive. They pursue their desires with energy. Can indicate mixed results in marriage due to the fiery nature, but excellent for arts and performance.",
     "rule": "Mars + Venus conjunction."
   },
   {
@@ -1190,305 +1162,11 @@
     "rule": "Moon in Taurus, Jupiter in Virgo (waxing Moon)."
   },
   {
-    "category": "Wealth/Life",
-    "system": "Nadi",
-    "name": "Life + Power",
-    "description": "Egoistic/prideful, short-tempered husband (female chart). This Nadi combination unites the energies of Jupiter (Wisdom, Expansion, Life Force, Respect) and Mars (Energy, Logic, Land, Technology). The native blends these qualities in their life path.",
-    "rule": "Mars exalted in Capricorn + Jupiter aspect."
-  },
-  {
-    "category": "Wealth/Life",
-    "system": "Nadi",
-    "name": "Egoism Control",
-    "description": "Pride subdued, administrative power later weak. This Nadi combination unites the energies of Mars (Energy, Logic, Land, Technology) and Rahu (Unconventional, Foreign, Shadow, Amplification). The native blends these qualities in their life path.",
-    "rule": "Mars exalted + Rahu approach from Aquarius."
-  },
-  {
-    "category": "Wealth/Life",
-    "system": "Nadi",
-    "name": "Wealth Extraction",
-    "description": "Wealthy connoisseur, multiple houses/earnings. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Mars exalted + Moon + Venus."
-  },
-  {
     "category": "Marriage",
     "system": "Nadi",
     "name": "Vasumati Yoga (Trayeeshwari)",
     "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
     "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Moksha Karma",
-    "description": "Husband's moksha path; native wanderer early life. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
-    "rule": "Saturn 9th from Ketu; Rahu next to Jupiter + Moon."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Handicapped Wife",
-    "description": "Wife handicapped/rupture; career in finance. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
-    "rule": "Mars + Mercury enemies; Saturn aspects."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Marriage After Abroad",
-    "description": "Marriage post-foreign return; wife career-girl. This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus exalted in Pisces + Saturn; Rahu south."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Master/Dictator Wife",
-    "description": "Commanding working wife. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars in Leo; Jupiter north, Rahu north."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Good Family Background",
-    "description": "Proud/jewelry-storing traveler. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Moon."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Courageous Wife",
-    "description": "Courageous, cardiac/intestinal issues. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Mars."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Rupture Husband-Wife",
-    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
-    "rule": "Venus + Sun + Mercury."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Educated Wife",
-    "description": "Knowledgeable/steadfast family manager. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Jupiter."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Career Wife",
-    "description": "Fair government support. This combination brings together Saturn (Karma, Work, Delay, Masses), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Saturn."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Fortune Naga Dosha",
-    "description": "Good family/fortune, male issue troubles. This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Rahu."
-  },
-  {
-    "category": "Marriage",
-    "system": "Nadi",
-    "name": "Orthopaedic Debility",
-    "description": "Kidney/uterus/nervous issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Ketu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Capricious Travel",
-    "description": "Long-distance travel, fair fortune. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Sun."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Artistic Accusations",
-    "description": "Artistic, husband accusations/desperation. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Mars."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Intuitive Discord",
-    "description": "Intuitive/intelligent, husband extra-marital. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Mercury."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Capricious Guide",
-    "description": "Capricious guide post-accusations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Jupiter."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Good Natured Distant",
-    "description": "Frequent colds, far career. This combination brings together Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Saturn."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Non-Concordant Suicide",
-    "description": "Psychological aberrations/suicidal. This combination brings together Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Rahu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Capricious Divine",
-    "description": "Later divine-mindedness. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Ketu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Short-Tempered Stylish",
-    "description": "Big family, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Sun."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Beautiful Hasty",
-    "description": "Artistic/hasty/capricious. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Moon."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Intelligent Perseverant",
-    "description": "Calculative/courageous. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Mercury."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Dictatorship Admin",
-    "description": "Temporary power, heart surgery. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Jupiter."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Hard-Working Desperation",
-    "description": "Criticism-sensitive, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Saturn."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Good Name Hasty",
-    "description": "Emotional/unfair speech. This combination brings together Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Rahu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Swallows Anger",
-    "description": "Prevents husband's affairs, minor quarrels. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Ketu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Respectable Intelligent",
-    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
-    "rule": "Venus + Mercury + Sun."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Artistic Nasty-Minded",
-    "description": "Accusations, cold/cough, bad growths. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Moon."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Intelligent Calculative",
-    "description": "(General intelligence). This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Mars."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Educational Teacher",
-    "description": "Magnet-like attraction, cajoles work. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Jupiter."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Intelligent Business",
-    "description": "Luxury/fortune, trade in wife's name. This combination brings together Mercury (Intellect, Business, Speech, Education), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Saturn."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Good Name Secret",
-    "description": "Intelligent secret life (sister's). This combination brings together Mercury (Intellect, Business, Speech, Education), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Rahu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Bluff Master",
-    "description": "Secret savings, genital surgery. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Ketu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Pious Attractive",
-    "description": "Glowing/attractive features. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Sun."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Respectable Travel",
-    "description": "Wide/abroad travel, artistic. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Moon."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Proud Obedient",
-    "description": "Expects obedience, husband prospers via her. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Mars."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Awaiting Opportunities",
-    "description": "Good education/knowledgeable. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Mercury."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Educated Righteous",
-    "description": "Efficient supervisor, likes ghee. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Saturn."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Questionable Greed",
-    "description": "Questionable conduct/greed. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Rahu."
-  },
-  {
-    "category": "Mixed",
-    "system": "Nadi",
-    "name": "Respect Elders",
-    "description": "Divine perception, stingy/mantras. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Ketu."
   },
   {
     "category": "Progeny",
@@ -1536,8 +1214,8 @@
     "category": "Other",
     "system": "Nadi",
     "name": "Maha Matsya (Nadi)",
-    "description": "Royal comforts/luxury, wife gastric issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus exalted in Pisces + Saturn, Rahu/Ketu surround."
+    "description": "Matsya Yoga ('Fish') makes the native kind, powerful, and an ocean of love. They occupy a unique position in society, often related to astrology, occult, or spiritual counseling. They navigate life's waters with intuition.",
+    "rule": "Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th."
   },
   {
     "category": "Other",
@@ -1736,13 +1414,6 @@
     "rule": "“Formation: Four or more planets in a single house/sign; nature of sanyasi determined by strongest planet.”"
   },
   {
-    "category": "Multi-planet",
-    "system": "Parashara / Nadi",
-    "name": "3-Planet Conjunctions (general)",
-    "description": "Multi-tasker talents; mixture of attributes of the three planets; complex results. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
-    "rule": "“Three-planet conjunctions (e.g., Sun-Moon-Mars: brave but may be harsh); see tabular conjunction effects.”"
-  },
-  {
     "category": "Jaimini (Karakas)",
     "system": "Jaimini",
     "name": "AK–AmK Supreme Raja Yoga",
@@ -1757,20 +1428,6 @@
     "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses."
   },
   {
-    "category": "Nadi (family/health)",
-    "system": "Nadi",
-    "name": "Vasumati Yoga (Trayeeshwari)",
-    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
-    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
-  },
-  {
-    "category": "Nadi (planetary pairs)",
-    "system": "Nadi",
-    "name": "Jeevatma Samyoga",
-    "description": "Jeevatma Samyoga, formed by Sun and Jupiter, aligns the soul with divine wisdom. The native is a spiritual guide, royal advisor, or highly respected teacher. They possess deep sattvic qualities and leadership.",
-    "rule": "“Sun + Jupiter pair in Nadi planetary pairs table → Jeevatma Samyoga (file).”"
-  },
-  {
     "category": "Nadi (planetary pairs)",
     "system": "Nadi",
     "name": "Dharma–Karma Yoga (Jupiter+Saturn)",
@@ -1781,7 +1438,7 @@
     "category": "Nitya (Panchang)",
     "system": "Parashara / classical Panchang",
     "name": "27 Nitya Yogas (e.g., Preeti, Ayushman, Shubha, Brahma, etc.)",
-    "description": "Daily temperamental coloring: some benevolent (Preeti, Shubha), some malefic (Atiganda, Vaidhriti, Vyatipata).",
+    "description": "25th Nitya Yoga: Brahma. Symbolizes great wisdom, virtue, ambition, and respect.",
     "rule": "“Derived from sum of longitudes of Sun & Moon; there are 27 Nitya yogas each spanning 13°20' (full list in file).”"
   },
   {
@@ -1895,13 +1552,6 @@
     "name": "Bhadra Yoga",
     "description": "Bhadra Yoga is a Pancha Mahapurusha Yoga formed by Mercury. The native is highly intelligent, eloquent, long-lived, and skilled in arts and sciences. They are successful in business or communication, possessing a sharp intellect and a youthful appearance.",
     "rule": "Mercury in own (Gemini, Virgo) or exaltation (Virgo) sign in a Kendra from Lagna."
-  },
-  {
-    "category": "Solar Yogas",
-    "system": "Parashara",
-    "name": "Budha-Aditya Yoga",
-    "description": "Highly intelligent/skilled, self-respecting/comfortable life, revered peers. High intelligence, administrative capability.",
-    "rule": "Mercury conjunct Sun; non-combust Mercury for full effect."
   },
   {
     "category": "Raja/Dhana Yogas",
@@ -2019,8 +1669,8 @@
     "category": "Raja/Dhana Yogas",
     "system": "Parashara",
     "name": "Dhana Yoga",
-    "description": "Wealth accumulation.",
-    "rule": "2nd and 11th lords conjunct in 2,5,9,11 or a kendra."
+    "description": "Maha Dhana Yoga involving the lords of the 2nd (accumulated wealth) and 11th (gains) houses is one of the most potent indicators of financial success. When these two lords conjoin or mutually aspect, they create a 'circuit of wealth' where earnings are effectively retained and multiplied. The native possesses an innate acumen for handling money, banking, or commercial ventures. Unlike simple Dhana yogas, this combination often suggests wealth that grows continuously throughout life.",
+    "rule": "Conjunction or mutual aspect of 2nd and 11th Lords."
   },
   {
     "category": "Raja/Dhana Yogas",
@@ -2042,307 +1692,6 @@
     "name": "Guru Chandra Yoga",
     "description": "Jupiter and Moon conjunction or aspect creates a person of high reputation, supported by mother and elders. It gives emotional stability, wisdom, and fame.",
     "rule": "Moon in Taurus, Jupiter in Virgo (waxing Moon)."
-  },
-  {
-    "category": "Wealth/Life Yogas",
-    "system": "Nadi",
-    "name": "Life + Power Yoga",
-    "description": "Egoistic/prideful, short-tempered husband (female chart). This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Sun (Authority, Soul, Governance, Father). The native blends these qualities in their life path.",
-    "rule": "Mars exalted in Capricorn + Jupiter aspect; or Mars exalted + Sun."
-  },
-  {
-    "category": "Wealth/Life Yogas",
-    "system": "Nadi",
-    "name": "Egoism Control Yoga",
-    "description": "Pride subdued, quarrels with brother, administrative power later weak. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Mars exalted + Rahu approach from Aquarius; or Mars exalted + Moon + Venus, Saturn-Venus exchange."
-  },
-  {
-    "category": "Wealth/Life Yogas",
-    "system": "Nadi",
-    "name": "Wealth Extraction Yoga",
-    "description": "Wealthy connoisseur, multiple houses/earnings. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Mars exalted + Moon + Venus."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Vasumati Yoga (Trayeeshwari)",
-    "description": "Vasumati (or Vasumathi) Yoga ensures the native is not dependent on others. They command abundant wealth and resources. The Upachaya houses (3, 6, 10, 11) allow for continuous growth of fortune.",
-    "rule": "Benefics occupying Upachayas (3, 6, 10, 11) from Lagna or Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Moksha Karma Yoga",
-    "description": "Husband's moksha path; native wanderer early life. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Saturn (Karma, Work, Delay, Masses). The native blends these qualities in their life path.",
-    "rule": "Saturn 9th from Ketu; Rahu next to Jupiter + Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Handicapped Wife Yoga",
-    "description": "Wife handicapped/rupture; career in finance. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Mars + Mercury enemies south, Moon south, Saturn aspects; Venus exalted + Moon aspect."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Marriage After Abroad Yoga",
-    "description": "Marriage post–foreign return; wife career–girl. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus exalted in Pisces + Saturn; Rahu south, Ketu north, Jupiter between."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Master/Dictator Wife Yoga",
-    "description": "Commanding working wife. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars in Leo; Jupiter north, Rahu north aspect."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Good Family Background Yoga",
-    "description": "Proud/jewelry-storing traveler. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Courageous Wife Health Yoga",
-    "description": "Courageous, cardiac/intestinal issues. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Mars."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Rupture Husband-Wife Yoga",
-    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
-    "rule": "Venus + Sun + Mercury."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Educated Wife Yoga",
-    "description": "Knowledgeable/steadfast family manager. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Jupiter."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Career Wife Yoga",
-    "description": "Fair government support. This combination brings together Saturn (Karma, Work, Delay, Masses), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Saturn."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Fortune Naga Dosha Yoga",
-    "description": "Good family/fortune, male issue troubles (worship remedy). This combination brings together Rahu (Unconventional, Foreign, Shadow, Amplification), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Rahu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Orthopaedic Debility Yoga",
-    "description": "Kidney/uterus/nervous issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Sun + Ketu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Capricious Travel Yoga",
-    "description": "Long-distance travel, fair fortune. This combination brings together Moon (Mind, Travel, Change, Mother), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Sun."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Artistic Accusations Yoga",
-    "description": "Artistic, husband accusations/desperation. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Mars."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Intuitive Discord Yoga",
-    "description": "Intuitive/intelligent, husband extra-marital. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Mercury."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Capricious Guide Yoga",
-    "description": "Capricious guide post-accusations. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Jupiter."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Good Natured Distant Career",
-    "description": "Frequent colds, far career. This combination brings together Moon (Mind, Travel, Change, Mother), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Saturn."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Non-Concordant Suicide Yoga",
-    "description": "Psychological aberrations/suicidal. This combination brings together Moon (Mind, Travel, Change, Mother), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Rahu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Capricious Divine Yoga",
-    "description": "Later divine-mindedness. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Moon + Ketu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Short-Tempered Stylish Yoga",
-    "description": "Big family, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Sun."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Beautiful Hasty Courage Yoga",
-    "description": "Artistic/hasty/capricious. This combination brings together Mars (Energy, Logic, Land, Technology), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Intelligent Perseverant Yoga",
-    "description": "Calculate/courageous. This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Mercury."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Dictatorship Admin Yoga",
-    "description": "Temporary power, heart surgery. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Jupiter."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Hard-Working Desperation Yoga",
-    "description": "Criticism-sensitive, excess heat. This combination brings together Mars (Energy, Logic, Land, Technology), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Saturn."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Good Name Hasty Yoga",
-    "description": "Emotional/unfair speech. This combination brings together Mars (Energy, Logic, Land, Technology), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Rahu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Swallows Anger Quarrel Yoga",
-    "description": "Prevents husband's affairs, minor quarrels. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mars + Ketu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Respectable Intelligent Yoga",
-    "description": "The combination of Sun, Mercury, and Venus creates a highly intelligent, artistic, and refined individual. They are polite, have a 'Respectable Intelligent' nature, and often gain from government or high-level associations. They appreciate beauty and possess good communication skills.",
-    "rule": "Venus + Mercury + Sun."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Artistic Nasty-Minded Yoga",
-    "description": "Accusations, cold/cough, bad growths. This combination brings together Mercury (Intellect, Business, Speech, Education), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Intelligent Calculate Yoga",
-    "description": "(General intelligence). This combination brings together Mars (Energy, Logic, Land, Technology), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Mars."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Educational Teacher Yoga",
-    "description": "Magnet-like attraction, cajoles work. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Jupiter."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Intelligent Business Yoga",
-    "description": "Luxury/fortune, trade in wife's name. This combination brings together Mercury (Intellect, Business, Speech, Education), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Saturn."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Good Name Secret Affairs Yoga",
-    "description": "Intelligent secret life (sister's). This combination brings together Mercury (Intellect, Business, Speech, Education), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Rahu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Bluff Master Savings Yoga",
-    "description": "Secret savings, genital surgery. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Mercury + Ketu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Pious Attractive Yoga",
-    "description": "Glowing/attractive features. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Sun (Authority, Soul, Governance, Father), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Sun."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Respectable Travel Yoga",
-    "description": "Wide/abroad travel, artistic. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Moon (Mind, Travel, Change, Mother), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Moon."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Proud Obedient Husband Yoga",
-    "description": "Expects obedience, husband prospers via her. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mars (Energy, Logic, Land, Technology), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Mars."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Awaiting Opportunities Yoga",
-    "description": "Good education/knowledgeable. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Mercury (Intellect, Business, Speech, Education), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Mercury."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Educated Righteous Yoga",
-    "description": "Efficient supervisor, likes ghee. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Saturn."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Questionable Greed Yoga",
-    "description": "Questionable conduct/greed. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Rahu (Unconventional, Foreign, Shadow, Amplification), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Rahu."
-  },
-  {
-    "category": "Marriage/Family",
-    "system": "Nadi",
-    "name": "Respect Elders Renunciate Yoga",
-    "description": "Divine perception, stingy/mantras. This combination brings together Jupiter (Wisdom, Expansion, Life Force, Respect), Ketu (Detachment, Spiritual, Obstacles, Liberation), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus + Jupiter + Ketu."
   },
   {
     "category": "Progeny/Health",
@@ -2397,8 +1746,8 @@
     "category": "Other Nadi",
     "system": "Nadi",
     "name": "Maha Matsya Yoga",
-    "description": "Royal comforts/luxury, wife gastric issues. This combination brings together Ketu (Detachment, Spiritual, Obstacles, Liberation), Rahu (Unconventional, Foreign, Shadow, Amplification), Saturn (Karma, Work, Delay, Masses), and Venus (Luxury, Art, Beauty, Wealth). The native blends these qualities in their life path.",
-    "rule": "Venus exalted in Pisces + Saturn, Rahu/Ketu surround."
+    "description": "Matsya Yoga ('Fish') makes the native kind, powerful, and an ocean of love. They occupy a unique position in society, often related to astrology, occult, or spiritual counseling. They navigate life's waters with intuition.",
+    "rule": "Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th."
   },
   {
     "category": "Other Nadi",
@@ -2460,15 +1809,15 @@
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Raja Yoga from Hora Lagna",
-    "description": "Power via aspects.",
-    "rule": "Planets (Mars/Mercury/Sun) aspect Lagna/Hora/Ghatika Lagna."
+    "description": "Hora Lagna is the seat of financial power and longevity. Raja Yogas occurring from the Hora Lagna grant immense material status, administrative capability, and the power to sustain large organizations or governments.",
+    "rule": "Benefics or Yogadas aspecting the Hora Lagna."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Raja Yoga from Divya Lagna",
-    "description": "Benefic elevation.",
-    "rule": "Divya Lagna (Asc lord + yogada longitude from Asc) exalted/benefic occupied/aspected."
+    "description": "Divya Lagna ('Divine Ascendant') is a special calculation used to assess high-level power. A Raja Yoga formed in relation to this point indicates politically or spiritually significant leadership, often 'divinely ordained' or coming with great suddenness.",
+    "rule": "Divya Lagna Lord exalted or associated with Yogada planets."
   },
   {
     "category": "Raja Yogas",
@@ -2495,36 +1844,29 @@
     "category": "Wealth/Poverty",
     "system": "Jaimini",
     "name": "Dhana Yoga from Tara Lagna",
-    "description": "High finances.",
-    "rule": "Tara Lagna own/friendly occupied, lord own/friend, dasa lord own/friend."
+    "description": "This Dhana Yoga is reckoned from the Tara Lagna (Nakshatra Lagna). It indicates specific sources of wealth and financial stability coming from the direction of the Moon's influence. Benefic associations here promise easy accumulation of assets and liquid wealth.",
+    "rule": "Benefics in the 11th from Tara Lagna or favorable associations with the Tara Lagna Lord."
   },
   {
     "category": "Wealth/Poverty",
     "system": "Jaimini",
     "name": "Nirdhana Yoga from Tara Lagna",
-    "description": "Poverty.",
-    "rule": "Tara Lagna inimical occupied, lord inimical."
+    "description": "A poverty (Nirdhana) combination reckoned from Tara Lagna. When the Tara Lagna or its lord is afflicted by enemies or depleted planets, it indicates financial drains, loss of assets, or difficulty in retaining wealth despite earnings.",
+    "rule": "Tara Lagna occupied by inimical planets or its lord in Debilitation/Enemy sign."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Amatya Yoga",
-    "description": "Career elevation.",
-    "rule": "Jupiter/Venus/Moon in 5th from Ascendant or 7th lord."
-  },
-  {
-    "category": "Raja Yogas",
-    "system": "Jaimini",
-    "name": "Senadhipa Yoga",
-    "description": "Army chief.",
-    "rule": "Malefics in 3rd or 6th from Ascendant or 7th lord."
+    "description": "Amatya Yoga involves the Amatyakaraka (Career Significator). It raises the native to the level of a minister or high advisor. The person becomes a key decision-maker, valued for their intellect and administrative skills.",
+    "rule": "Amatyakaraka strong in Kendra/Trikona or associated with Atmakaraka."
   },
   {
     "category": "Raja Yogas",
     "system": "Jaimini",
     "name": "Manipravala Raja Yoga",
-    "description": "Wealth; reversal=poverty.",
-    "rule": "Graha chakra: Benefic in 2nd, malefic in 3rd, benefic in 4th, etc. from Asc/7th lord; 2nd & 4th benefits required."
+    "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
+    "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna."
   },
   {
     "category": "Argala Yogas",
@@ -2572,8 +1914,8 @@
     "category": "Karakamsa Yogas",
     "system": "Jaimini",
     "name": "4th from Karakamsa",
-    "description": "Vehicles/houses: Moon-Venus=palatial; Mars=burns.",
-    "rule": "Planet in 4th from Karakamsa (e.g., exalted=palatial)."
+    "description": "Planetary influence on the 4th house from Karakamsa determines the native's residence and vehicles. Moon and Venus here promise palatial mansions; exalted planets give high-rise buildings. It defines the quality of one's physical comfort and home.",
+    "rule": "Planets in the 4th house from Karakamsa."
   },
   {
     "category": "Karakamsa Yogas",
@@ -2586,8 +1928,8 @@
     "category": "Karakamsa Yogas",
     "system": "Jaimini",
     "name": "9th from Karakamsa",
-    "description": "Virtuous (benefic)/ungrateful (malefic).",
-    "rule": "Benefic aspect/association within 0-10° yields virtue."
+    "description": "The 9th house from Karakamsa dictates one's spiritual path and Dharma. Benefics here make the native truthful, devoted to Gurus, and righteous. Malefics may indicate an ungrateful nature or a difficult spiritual journey regardless of material success.",
+    "rule": "Planets in the 9th house from Karakamsa."
   },
   {
     "category": "Karakamsa Yogas",
@@ -2705,8 +2047,8 @@
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Brahma Yoga",
-    "description": "Great learning, longevity.",
-    "rule": "Jupiter and Venus in Kendras from 9th/11th lords, Mercury in Kendra from Lagna/10th."
+    "description": "Brahma Yoga confers great wisdom, learning, and longevity. The native is respected by scholars and priests, possesses a pure nature, and enjoys good health. It indicates a life dedicated to higher knowledge and spiritual truth, often leading to fame in educational fields.",
+    "rule": "Jupiter/Venus in Kendras from 9th/11th Lords; Mercury in Kendra from Lagna/10th."
   },
   {
     "category": "Named Yogas",
@@ -2719,29 +2061,29 @@
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Shiva Yoga",
-    "description": "Conqueror, commander, virtuous.",
-    "rule": "5th lord in 9th, 9th in 10th, 10th in 5th."
+    "description": "Shiva Yoga makes the native a conqueror and a commander of forces. They are virtuous, possess deep spiritual insight, and are often victorious in battles or litigation. The native is wealthy, holds a high position in government or military, and has a commanding presence.",
+    "rule": "5th Lord in 9th, 9th Lord in 10th, 10th Lord in 5th."
   },
   {
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Harihara Brahma Yoga",
-    "description": "Truthful, eminent scholar.",
-    "rule": "Benefits in 8th/12th from 2nd lord; OR Jupiter/Moon/Mercury in 4th/9th/8th from 7th lord."
+    "description": "Harihara Brahma Yoga combines the preservation and destruction aspects of divinity, creating a truthful, eminent scholar. The native is influential, persuasive in speech, and desires to do good for the world. They may establish institutions or be master debaters.",
+    "rule": "Benefics in 8th/12th from 2nd Lord; OR Jupiter/Moon/Mercury in 4th/9th/8th from 7th Lord."
   },
   {
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Matsya (Fish) Yoga",
-    "description": "Ocean of love, intuitive, astrologer.",
-    "rule": "Malefics in Lagna/9th; mixed in 5th; Malefics in 4th/8th."
+    "description": "Matsya Yoga ('Fish') makes the native kind, powerful, and an ocean of love. They occupy a unique position in society, often related to astrology, occult, or spiritual counseling. They navigate life's waters with intuition.",
+    "rule": "Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th."
   },
   {
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Koorma (Tortoise) Yoga",
-    "description": "Stable fame, leader.",
-    "rule": "Benefits in 5th/6th/7th in own/exaltation/friendly signs."
+    "description": "Koorma Yoga ('Tortoise') gives stability, righteousness, and happy domestic life. The native is steadfast, reliable, and rises slowly but permanently to a position of fame and leadership.",
+    "rule": "Benefics in 5th, 6th, and 7th houses in own/exaltation signs."
   },
   {
     "category": "Named Yogas",
@@ -2754,8 +2096,8 @@
     "category": "Named Yogas",
     "system": "Parashara",
     "name": "Dhenu Yoga",
-    "description": "Abundance of food, wealth, education.",
-    "rule": "2nd Lord with a benefit in good house, or 2nd house occupied by benefits."
+    "description": "Dhenu Yoga ('Cow') signifies abundance and plenty. It is a Dhana Yoga formed involving the 2nd lord. The native possesses gold, grains, and wealth, commands a large family, and lives a luxurious life.",
+    "rule": "Benefic 2nd Lord associated with other benefics in good houses."
   },
   {
     "category": "Named Yogas",
@@ -2770,13 +2112,6 @@
     "name": "Gandharva Yoga",
     "description": "Gandharva Yoga bestows unparalleled skill in music, dance, and fine arts. The native is sensuous, loves luxury and fine clothing, and gains fame through artistic pursuits. They live a life of enjoyment and fame.",
     "rule": "10th Lord in a Kama Trikona (3, 7, 11), Sun exalted, Moon in the 9th house."
-  },
-  {
-    "category": "Conjunction Yogas",
-    "system": "Parashara",
-    "name": "Multi-Planet Conjunctions",
-    "description": "Varies by combination (e.g., Sun-Moon-Mars: brave but harsh; Sun-Moon-Mars-Mercury: writer, thief, sickly).",
-    "rule": "Conjunction of 3 or 4 planets in one sign."
   },
   {
     "category": "Sanyasa Yogas",
@@ -2800,20 +2135,6 @@
     "rule": "Conjunction or mutual aspect between Atmakaraka (AK) and Amatyakaraka (AmK)."
   },
   {
-    "category": "Raja Yogas",
-    "system": "Jaimini",
-    "name": "Moon-Venus Raja Yoga",
-    "description": "Distinct Raja Yoga in Jaimini system.",
-    "rule": "Mutual aspect or conjunction of Moon and Venus."
-  },
-  {
-    "category": "Arudha Yogas",
-    "system": "Jaimini",
-    "name": "Wealth from AL",
-    "description": "Indicates sources of gain.",
-    "rule": "Benefits in the 11th from Arudha Lagna (AL)."
-  },
-  {
     "category": "Arudha Yogas",
     "system": "Jaimini",
     "name": "Reputation from AL",
@@ -2824,8 +2145,8 @@
     "category": "Arudha Yogas",
     "system": "Jaimini",
     "name": "Upapada Lagna (UL) Yoga",
-    "description": "Ensures a happy marriage.",
-    "rule": "Benefits in the Upapada Lagna (Arudha of 12th house)."
+    "description": "The Upapada Lagna (UL) signifies marriage. Benefic influences on the UL ensure a happy, stable marriage and a noble spouse. It creates harmony in the domestic sphere.",
+    "rule": "Benefics in the Upapada Lagna or aspecting it."
   },
   {
     "category": "Nadi Planetary Pairs",
@@ -2838,7 +2159,7 @@
     "category": "Nadi Planetary Pairs",
     "system": "Nadi",
     "name": "Bhrigu-Mangala Yoga",
-    "description": "The union of Mars (Passion) and Venus (Love) creates a highly passionate, creative, and possibly seductive nature. The native is driven by desires, enjoys luxury, and may have skill in technical or artistic crafts.",
+    "description": "Bhrigu-Mangala Yoga creates intense passion and creativity. The native is romantic, artistic, and physically attractive. They pursue their desires with energy. Can indicate mixed results in marriage due to the fiery nature, but excellent for arts and performance.",
     "rule": "Conjunction or strong association of Mars and Venus."
   },
   {
@@ -2922,8 +2243,8 @@
     "category": "Nitya Yogas",
     "system": "Panchang",
     "name": "Shiva Nitya Yoga",
-    "description": "Benevolent. Calm, learned, spiritual, respected by authorities, wealthy, scriptural knowledge.",
-    "rule": "Based on sum of longitudes of Sun and Moon (13°20' segment)."
+    "description": "Shiva Yoga makes the native a conqueror and a commander of forces. They are virtuous, possess deep spiritual insight, and are often victorious in battles or litigation. The native is wealthy, holds a high position in government or military, and has a commanding presence.",
+    "rule": "5th Lord in 9th, 9th Lord in 10th, 10th Lord in 5th."
   },
   {
     "category": "Nitya Yogas",
@@ -2957,7 +2278,7 @@
     "category": "Nitya Yogas",
     "system": "Panchang",
     "name": "Brahma Nitya Yoga",
-    "description": "Divine. Ambitious, truthful, good judgment, responsible, deep perception/knowledge.",
+    "description": "25th Nitya Yoga: Brahma. Symbolizes great wisdom, virtue, ambition, and respect.",
     "rule": "Based on sum of longitudes of Sun and Moon (13°20' segment)."
   },
   {
@@ -3041,63 +2362,63 @@
     "name": "Ketu Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 7-year period of Ketu is a time of detachment, spiritual growth, and sudden changes. Material losses or confusion may occur to direct the soul inward. Interest in occult, astrology, or liberation increases. Health needs watching.",
-    "rule": "Active for 7 years."
+    "description": "The 7-year period of Ketu Mahadasha acts as a spiritual bridge, forcing detachment from material illusions to focus on the inner self. It is a time of sudden insights, interest in occult sciences (astrology, mantra), and chaotic changes that break ego attachments. While material struggles or confusion can occur, they are divinely ordained for liberation. Health needs care, especially regarding undiagnosable ailments.",
+    "rule": "The 7-year major period ruled by the South Node (Ketu), focusing on Moksha and detachment."
   },
   {
     "name": "Venus Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 20-year period of Venus is generally a time of enjoyment, romance, and material comfort. Marriage, purchase of vehicles/homes, and artistic success are highlighted. Wealth accumulates, and social status rises.",
-    "rule": "Active for 20 years."
+    "description": "The 20-year period of Venus Mahadasha is the peak of material pleasure, romance, and artistic fruition. It governs relationships, marriage, vehicles, and luxuries. The native often acquires wealth, perfumes, clothes, and enjoys the company of the opposite sex. If afflicted, it can lead to excess indulgence, but generally, it is a period of grace, charm, and social elevation.",
+    "rule": "The 20-year major period ruled by Venus (Shukra), focusing on Kama (desire), relationships, and luxury."
   },
   {
     "name": "Sun Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 6-year period of the Sun brings focus on career, authority, and the father. One gains power, government favor, and vitality. Ego and leadership issues come to the forefront. It is a time for shining in one's field.",
-    "rule": "Active for 6 years."
+    "description": "The 6-year period of Sun Mahadasha illuminates the soul and career. It is a period of authority, government favor, and high vitality. The native seeks recognition and may attain leadership positions. Relationships with the father are highlighted. It focuses on the development of the ego, will to power, and public reputation.",
+    "rule": "The 6-year major period ruled by the Sun (Surya), focusing on Atma (soul), authority, and career."
   },
   {
     "name": "Moon Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 10-year period of the Moon focuses on the mind, emotions, and mother. Travel, public interaction, and fluctuations in fortune are common. Peace of mind depends heavily on Moon's placement.",
-    "rule": "Active for 10 years."
+    "description": "The 10-year period of Moon Mahadasha brings focus to the psyche, emotions, and the home environment. It is a period of fluctuation, travel, and interaction with the public or masses. Mental peace becomes the primary goal. Gains through women or mother figures are likely. The mind becomes sensitive and receptive to environment.",
+    "rule": "The 10-year major period ruled by the Moon (Chandra), focusing on Manas (mind), emotions, and public life."
   },
   {
     "name": "Mars Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 7-year period of Mars is a time of high energy, ambition, and technical progress. Land/property dealings, surgery, or litigation may occur. It is good for competitive success but risks accidents or haste.",
-    "rule": "Active for 7 years."
+    "description": "The 7-year period of Mars Mahadasha is characterized by high energy, drive, and technical accomplishment. This period is excellent for sports, military, engineering, or competitive exams. However, it also brings the risk of accidents, surgeries, or disputes due to impulsiveness. Land and property acquisitions are generally favorable.",
+    "rule": "The 7-year major period ruled by Mars (Mangala), focusing on energy, courage, and land."
   },
   {
     "name": "Rahu Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 18-year period of Rahu is a roller-coaster of worldly ambition, foreign travel, and sudden rise or fall. Illusion, obsession, and unconventional success are themes. Massive material gain is possible.",
-    "rule": "Active for 18 years."
+    "description": "The 18-year period of Rahu Mahadasha is a time of immense ambition and unconventional expansion. The native aims for the sky, often breaking social norms. Foreign travel, interaction with foreigners, and sudden mass-scale success are possible. It can also bring illusions, fears, or obsession if uncontrolled, but offers material growth.",
+    "rule": "The 18-year major period ruled by the North Node (Rahu), focusing on material expansion and foreign connection."
   },
   {
     "name": "Jupiter Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 16-year period of Jupiter is a golden period for wisdom, expansion, and family. Birth of children, higher education, wealth, and spiritual progress are favored. One gains respect and stability.",
-    "rule": "Active for 16 years."
+    "description": "The 16-year period of Jupiter Mahadasha is a time of wisdom, expansion, and saturation. It brings divine grace, birth of children, higher education, and respect from elders. The native gravitates towards dharma, teaching, or counseling. It provides stability and optimism, broadening the native's horizon and financial base.",
+    "rule": "The 16-year major period ruled by Jupiter (Guru), focusing on Dharma, wisdom, and progeny."
   },
   {
     "name": "Saturn Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 19-year period of Saturn demands hard work, discipline, and service. Delays and obstacles test patience, but deep foundations for long-term success are laid. Status increases through endurance.",
-    "rule": "Active for 19 years."
+    "description": "The 19-year period of Saturn Mahadasha is the school of patience and karma. It enforces discipline, hard work, and responsibility. Success comes slowly but is long-lasting. It may bring isolation or heavy labor, but it matures the native. Service to the less fortunate, endurance, and structural building are key themes.",
+    "rule": "The 19-year major period ruled by Saturn (Shani), focusing on Karma, discipline, and endurance."
   },
   {
     "name": "Mercury Mahadasha",
     "category": "Dasha",
     "system": "Vimshottari",
-    "description": "The 17-year period of Mercury emphasizes communication, business, intellect, and learning. Writing, trading, and networking bring success. Nervous energy may be high, but adaptability leads to gain.",
-    "rule": "Active for 17 years."
+    "description": "The 17-year period of Mercury Mahadasha stimulates the intellect, commerce, and communication. It is ideal for students, writers, traders, and astrologers. Networking, humor, and adaptability are heightened. The nervous system is active, and the native seeks to learn and classify information for practical gain.",
+    "rule": "The 17-year major period ruled by Mercury (Budha), focusing on intellect, trade, and communication."
   }
 ]

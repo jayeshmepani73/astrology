@@ -1,0 +1,689 @@
+Yoga Name Audit Report
+File analyzed: ../all_yogas_cleaned.json
+Total yogas: 436
+Suspicious names: 114
+
+Name: (Unnamed Poverty Dosha)
+Keywords: poverty, unnamed, dosha
+Category: Dosha
+System: Parashara
+Rule: Wealth-lords are in dusthana (6th/8th/12th) or combust
+--------------------------------------------------
+Name: 3-Planet Conjunctions (general)
+Keywords: conjunction, planet
+Category: Multi-planet
+System: Parashara / Nadi
+Rule: “Three-planet conjunctions (e.g., Sun-Moon-Mars: brave but may be harsh); see tabular conjunction effects.”
+--------------------------------------------------
+Name: Adhana (Poverty Dosha)
+Keywords: poverty, dosha
+Category: Dosha
+System: Nadi
+Rule: (Detailed Nadi samhitā citations not easily accessible)
+--------------------------------------------------
+Name: Agriculture Yoga (Jaimini)
+Keywords: agriculture
+Category: Special
+System: Jaimini
+Rule: Malefic planets occupying the 3rd and 6th houses from the Karakamsa.
+--------------------------------------------------
+Name: Artistic Accusations
+Keywords: accusations
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Mars.
+--------------------------------------------------
+Name: Artistic Accusations Yoga
+Keywords: accusations
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Mars.
+--------------------------------------------------
+Name: Artistic Nasty-Minded
+Keywords: nasty, mind
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Moon.
+--------------------------------------------------
+Name: Artistic Nasty-Minded Yoga
+Keywords: nasty, mind
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Moon.
+--------------------------------------------------
+Name: Awaiting Opportunities
+Keywords: awaiting, opportunities
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Mercury.
+--------------------------------------------------
+Name: Awaiting Opportunities Yoga
+Keywords: awaiting, opportunities
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Mercury.
+--------------------------------------------------
+Name: Beautiful Hasty
+Keywords: hasty
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Moon.
+--------------------------------------------------
+Name: Beautiful Hasty Courage Yoga
+Keywords: hasty
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Moon.
+--------------------------------------------------
+Name: Bluff Master
+Keywords: master, bluff
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Ketu.
+--------------------------------------------------
+Name: Bluff Master Savings Yoga
+Keywords: master, bluff, savings
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Ketu.
+--------------------------------------------------
+Name: Capricious Divine
+Keywords: capricious, divine
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Ketu.
+--------------------------------------------------
+Name: Capricious Divine Yoga
+Keywords: capricious, divine
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Ketu.
+--------------------------------------------------
+Name: Capricious Guide
+Keywords: capricious, guide
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Jupiter.
+--------------------------------------------------
+Name: Capricious Guide Yoga
+Keywords: capricious, guide
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Jupiter.
+--------------------------------------------------
+Name: Capricious Travel
+Keywords: capricious, travel
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Sun.
+--------------------------------------------------
+Name: Capricious Travel Yoga
+Keywords: capricious, travel
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Sun.
+--------------------------------------------------
+Name: Career Wife
+Keywords: wife, career
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Saturn.
+--------------------------------------------------
+Name: Career Wife Yoga
+Keywords: wife, career
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Saturn.
+--------------------------------------------------
+Name: Courageous Wife
+Keywords: wife, courageous
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Mars.
+--------------------------------------------------
+Name: Courageous Wife Health Yoga
+Keywords: wife, courageous, health
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Mars.
+--------------------------------------------------
+Name: Daridra Yoga (Poverty)
+Keywords: poverty
+Category: Dosha
+System: Parashara
+Rule: Lord of 2nd in evil house, Lord of 11th also afflicted, and 2nd house occupied by malefic. OR Evil planets in benefit houses and benefits in cruel houses (Jaimini).
+--------------------------------------------------
+Name: Dharma Karmadhipati Yoga
+Keywords: karma
+Category: Raja/Dhana Yogas
+System: Parashara
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karma
+Keywords: karma
+Category: Pair
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karma Yoga
+Keywords: karma
+Category: Raja/Dhana Yogas
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karmadhipati
+Keywords: karma
+Category: Raja Yoga
+System: Parashara
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karmadhipati Yoga (Raja Yoga)
+Keywords: karma
+Category: Raja/Dhana (Kendra–Trikona)
+System: Parashara / Jaimini
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma–Karma Yoga (Jupiter+Saturn)
+Keywords: karma
+Category: Nadi (planetary pairs)
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dictatorship Admin
+Keywords: dictator, admin
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Jupiter.
+--------------------------------------------------
+Name: Dictatorship Admin Yoga
+Keywords: dictator, admin
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Jupiter.
+--------------------------------------------------
+Name: Educated Righteous
+Keywords: educated, righteous
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Saturn.
+--------------------------------------------------
+Name: Educated Righteous Yoga
+Keywords: educated, righteous
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Saturn.
+--------------------------------------------------
+Name: Educated Wife
+Keywords: wife, educated
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Jupiter.
+--------------------------------------------------
+Name: Educated Wife Yoga
+Keywords: wife, educated
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Jupiter.
+--------------------------------------------------
+Name: Educational Teacher
+Keywords: education, teacher
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Jupiter.
+--------------------------------------------------
+Name: Educational Teacher Yoga
+Keywords: education, teacher
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Jupiter.
+--------------------------------------------------
+Name: Egoism Control
+Keywords: egoism, control
+Category: Wealth/Life
+System: Nadi
+Rule: Mars exalted + Rahu approach from Aquarius.
+--------------------------------------------------
+Name: Egoism Control Yoga
+Keywords: egoism, control
+Category: Wealth/Life Yogas
+System: Nadi
+Rule: Mars exalted + Rahu approach from Aquarius; or Mars exalted + Moon + Venus, Saturn-Venus exchange.
+--------------------------------------------------
+Name: Fortune Naga Dosha
+Keywords: fortune, naga, dosha
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Rahu.
+--------------------------------------------------
+Name: Fortune Naga Dosha Yoga
+Keywords: fortune, naga, dosha
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Rahu.
+--------------------------------------------------
+Name: Gada Yoga (Mace)
+Keywords: mace
+Category: Nabhasa
+System: Parashara
+Rule: Planets occupy two adjacent Kendras (e.g., 1st & 4th, or 4th & 7th).
+--------------------------------------------------
+Name: Good Family Background
+Keywords: family, good, family, background
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Moon.
+--------------------------------------------------
+Name: Good Family Background Yoga
+Keywords: family, good, family, background
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Moon.
+--------------------------------------------------
+Name: Good Name Hasty
+Keywords: good, hasty
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Rahu.
+--------------------------------------------------
+Name: Good Name Hasty Yoga
+Keywords: good, hasty
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Rahu.
+--------------------------------------------------
+Name: Good Name Secret
+Keywords: good
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Rahu.
+--------------------------------------------------
+Name: Good Name Secret Affairs Yoga
+Keywords: good, affairs
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Rahu.
+--------------------------------------------------
+Name: Good Natured Distant
+Keywords: good, distant
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Saturn.
+--------------------------------------------------
+Name: Good Natured Distant Career
+Keywords: good, career, distant
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Saturn.
+--------------------------------------------------
+Name: Gulika Dosha
+Keywords: dosha
+Category: Arishta
+System: Parashara
+Rule: Gulika (son of Saturn) conjunct a planet (e.g., with Sun = harm to father).
+--------------------------------------------------
+Name: Hala Yoga (Plough)
+Keywords: plough
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10).
+--------------------------------------------------
+Name: Handicapped Wife
+Keywords: wife
+Category: Marriage
+System: Nadi
+Rule: Mars + Mercury enemies; Saturn aspects.
+--------------------------------------------------
+Name: Handicapped Wife Yoga
+Keywords: wife
+Category: Marriage/Family
+System: Nadi
+Rule: Mars + Mercury enemies south, Moon south, Saturn aspects; Venus exalted + Moon aspect.
+--------------------------------------------------
+Name: Hard-Working Desperation
+Keywords: king, desperation
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Saturn.
+--------------------------------------------------
+Name: Hard-Working Desperation Yoga
+Keywords: king, desperation
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Saturn.
+--------------------------------------------------
+Name: Intelligent Business
+Keywords: intelligent, business
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Saturn.
+--------------------------------------------------
+Name: Intelligent Business Yoga
+Keywords: intelligent, business
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Saturn.
+--------------------------------------------------
+Name: Intelligent Calculate Yoga
+Keywords: intelligent, calculate
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Mars.
+--------------------------------------------------
+Name: Intelligent Calculative
+Keywords: intelligent
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Mars.
+--------------------------------------------------
+Name: Intelligent Perseverant
+Keywords: intelligent, perseverant
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Mercury.
+--------------------------------------------------
+Name: Intelligent Perseverant Yoga
+Keywords: intelligent, perseverant
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Mercury.
+--------------------------------------------------
+Name: Intuitive Discord
+Keywords: intuitive, discord
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Mercury.
+--------------------------------------------------
+Name: Intuitive Discord Yoga
+Keywords: intuitive, discord
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Mercury.
+--------------------------------------------------
+Name: Kamala (Lotus)
+Keywords: lotus
+Category: Nabhasa (Akriti)
+System: Parashara
+Rule: Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras.
+--------------------------------------------------
+Name: Karma Bhanga
+Keywords: karma
+Category: Other
+System: Nadi
+Rule: Saturn exalted in Libra + Venus exchange.
+--------------------------------------------------
+Name: Karma Bhanga Yoga
+Keywords: karma
+Category: Other Nadi
+System: Nadi
+Rule: Saturn exalted in Libra + Venus exchange, Aquarius enemies.
+--------------------------------------------------
+Name: Life + Power
+Keywords: life, power
+Category: Wealth/Life
+System: Nadi
+Rule: Mars exalted in Capricorn + Jupiter aspect.
+--------------------------------------------------
+Name: Life + Power Yoga
+Keywords: life, power
+Category: Wealth/Life Yogas
+System: Nadi
+Rule: Mars exalted in Capricorn + Jupiter aspect; or Mars exalted + Sun.
+--------------------------------------------------
+Name: Marriage After Abroad
+Keywords: marriage
+Category: Marriage
+System: Nadi
+Rule: Venus exalted in Pisces + Saturn; Rahu south.
+--------------------------------------------------
+Name: Marriage After Abroad Yoga
+Keywords: marriage
+Category: Marriage/Family
+System: Nadi
+Rule: Venus exalted in Pisces + Saturn; Rahu south, Ketu north, Jupiter between.
+--------------------------------------------------
+Name: Master/Dictator Wife
+Keywords: master, dictator, wife
+Category: Marriage
+System: Nadi
+Rule: Venus + Mars in Leo; Jupiter north, Rahu north.
+--------------------------------------------------
+Name: Master/Dictator Wife Yoga
+Keywords: master, dictator, wife
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars in Leo; Jupiter north, Rahu north aspect.
+--------------------------------------------------
+Name: Miserly/Purity Doshas
+Keywords: dosha
+Category: Dosha
+System: Nadi
+Rule: (Detailed Nadi samhitā citations not easily accessible)
+--------------------------------------------------
+Name: Moksha Karma
+Keywords: moksha, karma
+Category: Marriage
+System: Nadi
+Rule: Saturn 9th from Ketu; Rahu next to Jupiter + Moon.
+--------------------------------------------------
+Name: Moksha Karma Yoga
+Keywords: moksha, karma
+Category: Marriage/Family
+System: Nadi
+Rule: Saturn 9th from Ketu; Rahu next to Jupiter + Moon.
+--------------------------------------------------
+Name: Multi-Planet Conjunctions
+Keywords: conjunction, planet
+Category: Conjunction Yogas
+System: Parashara
+Rule: Conjunction of 3 or 4 planets in one sign.
+--------------------------------------------------
+Name: Non-Concordant Suicide
+Keywords: suicide
+Category: Mixed
+System: Nadi
+Rule: Venus + Moon + Rahu.
+--------------------------------------------------
+Name: Non-Concordant Suicide Yoga
+Keywords: suicide
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Moon + Rahu.
+--------------------------------------------------
+Name: Orthopaedic Debility
+Keywords: orthopaedic, debility
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Ketu.
+--------------------------------------------------
+Name: Orthopaedic Debility Yoga
+Keywords: orthopaedic, debility
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Ketu.
+--------------------------------------------------
+Name: Pious Attractive
+Keywords: pious, attractive
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Sun.
+--------------------------------------------------
+Name: Pious Attractive Yoga
+Keywords: pious, attractive
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Sun.
+--------------------------------------------------
+Name: Proud Obedient
+Keywords: obedient
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Mars.
+--------------------------------------------------
+Name: Proud Obedient Husband Yoga
+Keywords: husband, obedient
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Mars.
+--------------------------------------------------
+Name: Questionable Greed
+Keywords: questionable, greed
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Rahu.
+--------------------------------------------------
+Name: Questionable Greed Yoga
+Keywords: questionable, greed
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Rahu.
+--------------------------------------------------
+Name: Respect Elders
+Keywords: elders
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Ketu.
+--------------------------------------------------
+Name: Respect Elders Renunciate Yoga
+Keywords: renunciate, elders
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Ketu.
+--------------------------------------------------
+Name: Respectable Intelligent
+Keywords: intelligent
+Category: Mixed
+System: Nadi
+Rule: Venus + Mercury + Sun.
+--------------------------------------------------
+Name: Respectable Intelligent Yoga
+Keywords: intelligent
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mercury + Sun.
+--------------------------------------------------
+Name: Respectable Travel
+Keywords: travel
+Category: Mixed
+System: Nadi
+Rule: Venus + Jupiter + Moon.
+--------------------------------------------------
+Name: Respectable Travel Yoga
+Keywords: travel
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Jupiter + Moon.
+--------------------------------------------------
+Name: Royal Yogas
+Keywords: royal
+Category: Raja/Dosha
+System: Nadi
+Rule: (Detailed Nadi samhitā citations not easily accessible)
+--------------------------------------------------
+Name: Rupture Husband-Wife
+Keywords: wife, rupture, husband
+Category: Marriage
+System: Nadi
+Rule: Venus + Sun + Mercury.
+--------------------------------------------------
+Name: Rupture Husband-Wife Yoga
+Keywords: wife, rupture, husband
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Sun + Mercury.
+--------------------------------------------------
+Name: Sakata Yoga (Cart)
+Keywords: cart
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy the 1st and 7th houses (Lagna and Descendant) only.
+--------------------------------------------------
+Name: Sarpa Dosha
+Keywords: dosha
+Category: Arishta
+System: Parashara
+Rule: Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras.
+--------------------------------------------------
+Name: Short-Tempered Stylish
+Keywords: stylish
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Sun.
+--------------------------------------------------
+Name: Short-Tempered Stylish Yoga
+Keywords: stylish
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Sun.
+--------------------------------------------------
+Name: Shringataka Yoga (Mountain Peak)
+Keywords: mountain
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy the Trikonas (1st, 5th, 9th).
+--------------------------------------------------
+Name: Sukarma
+Keywords: karma
+Category: Nitya (Benevolent)
+System: Parashara
+Rule: (Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')
+--------------------------------------------------
+Name: Sukarma Yoga
+Keywords: karma
+Category: Nitya Yogas
+System: Panchang
+Rule: Based on sum of longitudes of Sun and Moon (13°20' segment).
+--------------------------------------------------
+Name: Swallows Anger
+Keywords: swallows, anger
+Category: Mixed
+System: Nadi
+Rule: Venus + Mars + Ketu.
+--------------------------------------------------
+Name: Swallows Anger Quarrel Yoga
+Keywords: swallows, anger, quarrel
+Category: Marriage/Family
+System: Nadi
+Rule: Venus + Mars + Ketu.
+--------------------------------------------------
+Name: Vajra Yoga (Thunderbolt)
+Keywords: thunderbolt
+Category: Nabhasa
+System: Parashara
+Rule: Benefits in 1st and 7th; Malefics in 4th and 10th.
+--------------------------------------------------
+Name: Vihaga Yoga (Bird)
+Keywords: bird
+Category: Nabhasa
+System: Parashara
+Rule: Planets occupy only the 4th and 10th houses.
+--------------------------------------------------
+Name: Wealth Extraction
+Keywords: wealth, extraction
+Category: Wealth/Life
+System: Nadi
+Rule: Benefics in the 11th from Arudha Lagna.
+--------------------------------------------------
+Name: Wealth Extraction Yoga
+Keywords: wealth, extraction
+Category: Wealth/Life Yogas
+System: Nadi
+Rule: Benefics in the 11th from Arudha Lagna.
+--------------------------------------------------
+Name: Wealth from AL
+Keywords: wealth
+Category: Arudha Yogas
+System: Jaimini
+Rule: Benefics in the 11th from Arudha Lagna.
+--------------------------------------------------
+Name: Yava (Barley)
+Keywords: barley
+Category: Nabhasa (Akriti)
+System: Parashara
+Rule: Malefics in 1st and 7th; Benefics in 4th and 10th houses.
+--------------------------------------------------
+Name: Yava Yoga (Barley)
+Keywords: barley
+Category: Nabhasa
+System: Parashara
+Rule: Malefics in 1st and 7th; Benefics in 4th and 10th houses.
+--------------------------------------------------

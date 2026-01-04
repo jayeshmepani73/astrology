@@ -1,0 +1,149 @@
+Yoga Name Audit Report
+File analyzed: all_yogas_cleaned.json
+Total yogas: 346
+Suspicious names: 24
+
+Name: Adhana (Poverty Dosha)
+Keywords: poverty, dosha
+Category: Dosha
+System: Nadi
+Rule: (Detailed Nadi samhitā citations not easily accessible)
+--------------------------------------------------
+Name: Agriculture Yoga (Jaimini)
+Keywords: agriculture
+Category: Special
+System: Jaimini
+Rule: Malefic planets occupying the 3rd and 6th houses from the Karakamsa.
+--------------------------------------------------
+Name: Daridra Yoga (Poverty)
+Keywords: poverty
+Category: Dosha
+System: Parashara
+Rule: Lord of 2nd in evil house, Lord of 11th also afflicted, and 2nd house occupied by malefic. OR Evil planets in benefit houses and benefits in cruel houses (Jaimini).
+--------------------------------------------------
+Name: Dharma Karmadhipati Yoga
+Keywords: karma
+Category: Raja/Dhana Yogas
+System: Parashara
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karma
+Keywords: karma
+Category: Pair
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karma Yoga
+Keywords: karma
+Category: Raja/Dhana Yogas
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karmadhipati
+Keywords: karma
+Category: Raja Yoga
+System: Parashara
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma-Karmadhipati Yoga (Raja Yoga)
+Keywords: karma
+Category: Raja/Dhana (Kendra–Trikona)
+System: Parashara / Jaimini
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Dharma–Karma Yoga (Jupiter+Saturn)
+Keywords: karma
+Category: Nadi (planetary pairs)
+System: Nadi
+Rule: Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).
+--------------------------------------------------
+Name: Gada Yoga (Mace)
+Keywords: mace
+Category: Nabhasa
+System: Parashara
+Rule: Planets occupy two adjacent Kendras (e.g., 1st & 4th, or 4th & 7th).
+--------------------------------------------------
+Name: Gulika Dosha
+Keywords: dosha
+Category: Arishta
+System: Parashara
+Rule: Gulika (son of Saturn) conjunct a planet (e.g., with Sun = harm to father).
+--------------------------------------------------
+Name: Hala Yoga (Plough)
+Keywords: plough
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10).
+--------------------------------------------------
+Name: Kamala (Lotus)
+Keywords: lotus
+Category: Nabhasa (Akriti)
+System: Parashara
+Rule: Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras.
+--------------------------------------------------
+Name: Karma Bhanga
+Keywords: karma
+Category: Other
+System: Nadi
+Rule: Saturn exalted in Libra + Venus exchange.
+--------------------------------------------------
+Name: Karma Bhanga Yoga
+Keywords: karma
+Category: Other Nadi
+System: Nadi
+Rule: Saturn exalted in Libra + Venus exchange, Aquarius enemies.
+--------------------------------------------------
+Name: Sakata Yoga (Cart)
+Keywords: cart
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy the 1st and 7th houses (Lagna and Descendant) only.
+--------------------------------------------------
+Name: Sarpa Dosha
+Keywords: dosha
+Category: Arishta
+System: Parashara
+Rule: Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras.
+--------------------------------------------------
+Name: Shringataka Yoga (Mountain Peak)
+Keywords: mountain
+Category: Nabhasa
+System: Parashara
+Rule: All planets occupy the Trikonas (1st, 5th, 9th).
+--------------------------------------------------
+Name: Sukarma
+Keywords: karma
+Category: Nitya (Benevolent)
+System: Parashara
+Rule: (Longitudinal calculations based on the sum of the longitudes of the Sun and the Moon; spanning 13°20')
+--------------------------------------------------
+Name: Sukarma Yoga
+Keywords: karma
+Category: Nitya Yogas
+System: Panchang
+Rule: Based on sum of longitudes of Sun and Moon (13°20' segment).
+--------------------------------------------------
+Name: Vajra Yoga (Thunderbolt)
+Keywords: thunderbolt
+Category: Nabhasa
+System: Parashara
+Rule: Benefits in 1st and 7th; Malefics in 4th and 10th.
+--------------------------------------------------
+Name: Vihaga Yoga (Bird)
+Keywords: bird
+Category: Nabhasa
+System: Parashara
+Rule: Planets occupy only the 4th and 10th houses.
+--------------------------------------------------
+Name: Yava (Barley)
+Keywords: barley
+Category: Nabhasa (Akriti)
+System: Parashara
+Rule: Malefics in 1st and 7th; Benefics in 4th and 10th houses.
+--------------------------------------------------
+Name: Yava Yoga (Barley)
+Keywords: barley
+Category: Nabhasa
+System: Parashara
+Rule: Malefics in 1st and 7th; Benefics in 4th and 10th houses.
+--------------------------------------------------
