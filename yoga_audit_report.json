@@ -1,0 +1,8073 @@
+{
+  "summary": {
+    "file": "all_yogas_cleaned.json",
+    "total_entries": 354,
+    "unique_name_normalized": 261,
+    "systems": {
+      "Parashara": 221,
+      "": 1,
+      "Jaimini": 50,
+      "Nadi": 37,
+      "Parashara / Panchang": 4,
+      "Parashara / Jaimini": 1,
+      "Parashara / Nadi": 2,
+      "Parashara / classical Panchang": 1,
+      "Nadi/Parashara": 1,
+      "Panchang": 27,
+      "Vimshottari": 9
+    },
+    "entries_missing_system_or_category": [
+      {
+        "index": 41,
+        "name": "Lagnadhi Yoga",
+        "system": "",
+        "category": "",
+        "desc_len": 436,
+        "rule_len": 37,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "",
+          "Parashara"
+        ],
+        "categories_for_same_name": [
+          "",
+          "Classical/BPHS"
+        ],
+        "flags": [
+          "missing_system",
+          "missing_category",
+          "duplicate_name",
+          "same_name_multiple_systems",
+          "rule_may_be_too_brief"
+        ],
+        "note": "Missing system/category fields; likely should be Parashara; also duplicated with another Lagnadhi entry."
+      }
+    ],
+    "duplicate_name_groups": [
+      {
+        "norm_name": "rajju",
+        "size": 2,
+        "examples": [
+          "Rajju",
+          "Rajju Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "musala",
+        "size": 2,
+        "examples": [
+          "Musala",
+          "Musala Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "nala",
+        "size": 2,
+        "examples": [
+          "Nala",
+          "Nala Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "kamala",
+        "size": 2,
+        "examples": [
+          "Kamala",
+          "Kamala Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "gola",
+        "size": 2,
+        "examples": [
+          "Gola",
+          "Gola Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "yuga",
+        "size": 2,
+        "examples": [
+          "Yuga",
+          "Yuga Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "kedara",
+        "size": 2,
+        "examples": [
+          "Kedara",
+          "Kedara Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "ruchaka",
+        "size": 2,
+        "examples": [
+          "Ruchaka",
+          "Ruchaka Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "bhadra",
+        "size": 2,
+        "examples": [
+          "Bhadra",
+          "Bhadra Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "hamsa",
+        "size": 2,
+        "examples": [
+          "Hamsa",
+          "Hamsa Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "malavya",
+        "size": 2,
+        "examples": [
+          "Malavya",
+          "Malavya Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "sasa",
+        "size": 2,
+        "examples": [
+          "Sasa",
+          "Sasa Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "parvata",
+        "size": 2,
+        "examples": [
+          "Parvata Yoga",
+          "Parvata"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shankha",
+        "size": 2,
+        "examples": [
+          "Shankha Yoga",
+          "Shankha"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "khadga",
+        "size": 2,
+        "examples": [
+          "Khadga",
+          "Khadga Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "lakshmi",
+        "size": 2,
+        "examples": [
+          "Lakshmi",
+          "Lakshmi Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "lagnadhi",
+        "size": 2,
+        "examples": [
+          "Lagnadhi Yoga",
+          "Lagnadhi Yoga"
+        ],
+        "systems": [
+          "",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "senadhipa",
+        "size": 2,
+        "examples": [
+          "Senadhipa Yoga",
+          "Senadhipa"
+        ],
+        "systems": [
+          "Jaimini"
+        ]
+      },
+      {
+        "norm_name": "preeti",
+        "size": 2,
+        "examples": [
+          "Preeti",
+          "Preeti Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "ayushman",
+        "size": 2,
+        "examples": [
+          "Ayushman",
+          "Ayushman Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "saubhagya",
+        "size": 2,
+        "examples": [
+          "Saubhagya",
+          "Saubhagya Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shobhana",
+        "size": 2,
+        "examples": [
+          "Shobhana",
+          "Shobhana Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "sukarma",
+        "size": 2,
+        "examples": [
+          "Sukarma",
+          "Sukarma Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "vriddhi",
+        "size": 2,
+        "examples": [
+          "Vriddhi",
+          "Vriddhi Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "dhruva",
+        "size": 2,
+        "examples": [
+          "Dhruva",
+          "Dhruva Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "harshana",
+        "size": 2,
+        "examples": [
+          "Harshana",
+          "Harshana Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "siddhi",
+        "size": 2,
+        "examples": [
+          "Siddhi",
+          "Siddhi Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shiva",
+        "size": 2,
+        "examples": [
+          "Shiva",
+          "Shiva Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "siddha",
+        "size": 2,
+        "examples": [
+          "Siddha",
+          "Siddha Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "sadhya",
+        "size": 2,
+        "examples": [
+          "Sadhya",
+          "Sadhya Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shubha",
+        "size": 2,
+        "examples": [
+          "Shubha",
+          "Shubha Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shukla",
+        "size": 2,
+        "examples": [
+          "Shukla",
+          "Shukla Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "brahma",
+        "size": 2,
+        "examples": [
+          "Brahma",
+          "Brahma Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "vishkumbha",
+        "size": 2,
+        "examples": [
+          "Vishkumbha",
+          "Vishkumbha Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "atiganda",
+        "size": 2,
+        "examples": [
+          "Atiganda",
+          "Atiganda Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "shoola",
+        "size": 2,
+        "examples": [
+          "Shoola",
+          "Shoola Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "ganda",
+        "size": 2,
+        "examples": [
+          "Ganda",
+          "Ganda Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "vyaghata",
+        "size": 2,
+        "examples": [
+          "Vyaghata",
+          "Vyaghata Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "sunapha",
+        "size": 2,
+        "examples": [
+          "Sunapha Yoga",
+          "Sunapha"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "anapha",
+        "size": 2,
+        "examples": [
+          "Anapha Yoga",
+          "Anapha"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "kemadruma",
+        "size": 2,
+        "examples": [
+          "Kemadruma Yoga",
+          "Kemadruma"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "vyatipata",
+        "size": 2,
+        "examples": [
+          "Vyatipata",
+          "Vyatipata Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara / Panchang"
+        ]
+      },
+      {
+        "norm_name": "variyan",
+        "size": 2,
+        "examples": [
+          "Variyan",
+          "Variyan Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara / Panchang"
+        ]
+      },
+      {
+        "norm_name": "parigha",
+        "size": 2,
+        "examples": [
+          "Parigha",
+          "Parigha Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara / Panchang"
+        ]
+      },
+      {
+        "norm_name": "vaidhriti",
+        "size": 2,
+        "examples": [
+          "Vaidhriti",
+          "Vaidhriti Yoga"
+        ],
+        "systems": [
+          "Panchang",
+          "Parashara / Panchang"
+        ]
+      },
+      {
+        "norm_name": "chakra",
+        "size": 2,
+        "examples": [
+          "Chakra",
+          "Chakra Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "ardhachandra",
+        "size": 2,
+        "examples": [
+          "Ardhachandra",
+          "Ardhachandra Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "neddibheda",
+        "size": 2,
+        "examples": [
+          "Neddibheda",
+          "Neddibheda Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "pasha",
+        "size": 2,
+        "examples": [
+          "Pasha",
+          "Pasha Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      },
+      {
+        "norm_name": "vesi",
+        "size": 2,
+        "examples": [
+          "Vesi",
+          "Vesi Yoga"
+        ],
+        "systems": [
+          "Parashara"
+        ]
+      }
+    ],
+    "nadi_entries_total": 37,
+    "nadi_entries_without_sage_attribution": [
+      {
+        "index": 47,
+        "name": "Adhana (Poverty Dosha)",
+        "system": "Nadi",
+        "category": "Dosha",
+        "desc_len": 487,
+        "rule_len": 51,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Dosha"
+        ],
+        "flags": [
+          "nadi_no_sage_attribution"
+        ],
+        "note": "Name says 'Poverty Dosha' but description begins 'Maha Dhana Yoga' and rule is a standard Dhana yoga; likely mislabeled."
+      },
+      {
+        "index": 48,
+        "name": "Kala-Sarpa-Like Conditions",
+        "system": "Nadi",
+        "category": "Dosha",
+        "desc_len": 245,
+        "rule_len": 64,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Dosha"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 159,
+        "name": "Jeevatma Samyoga",
+        "system": "Nadi",
+        "category": "Pair",
+        "desc_len": 209,
+        "rule_len": 31,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Pair"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 160,
+        "name": "Dharma-Karma",
+        "system": "Nadi",
+        "category": "Pair",
+        "desc_len": 312,
+        "rule_len": 99,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Pair",
+          "Raja/Dhana Yogas"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 161,
+        "name": "Bahu Vidya",
+        "system": "Nadi",
+        "category": "Pair",
+        "desc_len": 1133,
+        "rule_len": 87,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Nadi Planetary Pairs",
+          "Pair"
+        ],
+        "flags": [
+          "duplicate_name",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 163,
+        "name": "Pratapa Rajayoga",
+        "system": "Nadi",
+        "category": "Raja",
+        "desc_len": 332,
+        "rule_len": 79,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Raja"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 164,
+        "name": "Maharaja Yoga",
+        "system": "Nadi",
+        "category": "Raja",
+        "desc_len": 864,
+        "rule_len": 110,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Raja"
+        ],
+        "flags": [
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 165,
+        "name": "Guru Chandra",
+        "system": "Nadi",
+        "category": "Raja",
+        "desc_len": 1257,
+        "rule_len": 103,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Raja",
+          "Raja/Dhana Yogas"
+        ],
+        "flags": [
+          "duplicate_name",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 166,
+        "name": "Vasumati Yoga (Trayeeshwari)",
+        "system": "Nadi",
+        "category": "Marriage",
+        "desc_len": 1206,
+        "rule_len": 109,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Marriage"
+        ],
+        "flags": [
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 167,
+        "name": "Bahuputra",
+        "system": "Nadi",
+        "category": "Progeny",
+        "desc_len": 232,
+        "rule_len": 33,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 168,
+        "name": "Dattaputra",
+        "system": "Nadi",
+        "category": "Progeny",
+        "desc_len": 220,
+        "rule_len": 55,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 169,
+        "name": "Aputra",
+        "system": "Nadi",
+        "category": "Progeny",
+        "desc_len": 220,
+        "rule_len": 55,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 170,
+        "name": "Suputra",
+        "system": "Nadi",
+        "category": "Progeny",
+        "desc_len": 209,
+        "rule_len": 36,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 171,
+        "name": "Sarpasapa",
+        "system": "Nadi",
+        "category": "Progeny",
+        "desc_len": 245,
+        "rule_len": 64,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 172,
+        "name": "Rasika",
+        "system": "Nadi",
+        "category": "Other",
+        "desc_len": 231,
+        "rule_len": 24,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 173,
+        "name": "Maha Matsya (Nadi)",
+        "system": "Nadi",
+        "category": "Other",
+        "desc_len": 222,
+        "rule_len": 65,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 174,
+        "name": "Karma Bhanga",
+        "system": "Nadi",
+        "category": "Other",
+        "desc_len": 216,
+        "rule_len": 41,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 175,
+        "name": "Kartari",
+        "system": "Nadi",
+        "category": "Other",
+        "desc_len": 259,
+        "rule_len": 38,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 176,
+        "name": "Reform",
+        "system": "Nadi",
+        "category": "Other",
+        "desc_len": 351,
+        "rule_len": 50,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 204,
+        "name": "Dharma–Karma Yoga (Jupiter+Saturn)",
+        "system": "Nadi",
+        "category": "Nadi (planetary pairs)",
+        "desc_len": 312,
+        "rule_len": 99,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Nadi (planetary pairs)"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 239,
+        "name": "Raja Yoga (General)",
+        "system": "Nadi",
+        "category": "Raja/Dhana Yogas",
+        "desc_len": 328,
+        "rule_len": 66,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Raja/Dhana Yogas"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 240,
+        "name": "Dharma-Karma Yoga",
+        "system": "Nadi",
+        "category": "Raja/Dhana Yogas",
+        "desc_len": 312,
+        "rule_len": 99,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Pair",
+          "Raja/Dhana Yogas"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 241,
+        "name": "Guru Chandra Yoga",
+        "system": "Nadi",
+        "category": "Raja/Dhana Yogas",
+        "desc_len": 1257,
+        "rule_len": 103,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Raja",
+          "Raja/Dhana Yogas"
+        ],
+        "flags": [
+          "duplicate_name",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 242,
+        "name": "Bahuputra Yoga",
+        "system": "Nadi",
+        "category": "Progeny/Health",
+        "desc_len": 232,
+        "rule_len": 39,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 243,
+        "name": "Dattaputra Yoga",
+        "system": "Nadi",
+        "category": "Progeny/Health",
+        "desc_len": 220,
+        "rule_len": 55,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 244,
+        "name": "Aputra Yoga",
+        "system": "Nadi",
+        "category": "Progeny/Health",
+        "desc_len": 220,
+        "rule_len": 55,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 245,
+        "name": "Suputra Yoga",
+        "system": "Nadi",
+        "category": "Progeny/Health",
+        "desc_len": 209,
+        "rule_len": 36,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 246,
+        "name": "Sarpasapa Yoga",
+        "system": "Nadi",
+        "category": "Progeny/Health",
+        "desc_len": 245,
+        "rule_len": 64,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Progeny",
+          "Progeny/Health"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 247,
+        "name": "Chamara Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 229,
+        "rule_len": 59,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi",
+          "Parashara"
+        ],
+        "categories_for_same_name": [
+          "Named",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "same_name_multiple_systems",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ],
+        "note": "Same Chamara Yoga appears under Parashara and Nadi systems with identical rule/description; system attribution inconsistent."
+      },
+      {
+        "index": 248,
+        "name": "Rasika Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 245,
+        "rule_len": 56,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 249,
+        "name": "Maha Matsya Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 222,
+        "rule_len": 65,
+        "duplicate_group_size": 1,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other Nadi"
+        ],
+        "flags": [
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 250,
+        "name": "Karma Bhanga Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 216,
+        "rule_len": 59,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 251,
+        "name": "Kartari Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 259,
+        "rule_len": 42,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "rule_may_be_too_brief",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 252,
+        "name": "Reform Yoga",
+        "system": "Nadi",
+        "category": "Other Nadi",
+        "desc_len": 351,
+        "rule_len": 50,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Other",
+          "Other Nadi"
+        ],
+        "flags": [
+          "duplicate_name",
+          "description_not_in_depth",
+          "nadi_no_sage_attribution"
+        ]
+      },
+      {
+        "index": 307,
+        "name": "Bahu Vidya Yoga",
+        "system": "Nadi",
+        "category": "Nadi Planetary Pairs",
+        "desc_len": 1133,
+        "rule_len": 87,
+        "duplicate_group_size": 2,
+        "systems_for_same_name": [
+          "Nadi"
+        ],
+        "categories_for_same_name": [
+          "Nadi Planetary Pairs",
+          "Pair"
+        ],
+        "flags": [
+          "duplicate_name",
+          "nadi_no_sage_attribution"
+        ]
+      }
+    ],
+    "description_depth_stats": {
+      "count_desc_under_300": 121,
+      "count_desc_under_400": 157,
+      "min_desc_len": 201,
+      "median_desc_len": 822,
+      "max_desc_len": 1465
+    },
+    "high_confidence_issues_indices": [
+      22,
+      41,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      58,
+      60,
+      61,
+      62,
+      63,
+      66,
+      67,
+      69,
+      70,
+      117,
+      247,
+      310,
+      311,
+      312,
+      313,
+      314,
+      316,
+      317,
+      318,
+      319,
+      321,
+      322,
+      323,
+      324,
+      327,
+      328,
+      330,
+      331
+    ]
+  },
+  "audit": [
+    {
+      "index": 0,
+      "name": "Rajju",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 264,
+      "rule_len": 83,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Musala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 259,
+      "rule_len": 80,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Nala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 231,
+      "rule_len": 83,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Maal",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Sarpa",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Gada",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1064,
+      "rule_len": 93,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 6,
+      "name": "Sakat",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Shringataka",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1046,
+      "rule_len": 108,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 8,
+      "name": "Vihaga",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1069,
+      "rule_len": 98,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 9,
+      "name": "Hal",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 347,
+      "rule_len": 79,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Vajra",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1164,
+      "rule_len": 117,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 11,
+      "name": "Yuva",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 281,
+      "rule_len": 57,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Kamala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Vapi",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 532,
+      "rule_len": 88,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 14,
+      "name": "Shakra",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Danda",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 278,
+      "rule_len": 71,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Gola",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 230,
+      "rule_len": 33,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Yuga",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 214,
+      "rule_len": 34,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Sula",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 238,
+      "rule_len": 36,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Kedara",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 227,
+      "rule_len": 35,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 20,
+      "name": "Paasha",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 222,
+      "rule_len": 35,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 21,
+      "name": "Daam",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 217,
+      "rule_len": 34,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 22,
+      "name": "Veena Yoga (Lute)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 336,
+      "rule_len": 53,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ],
+      "note": "Description says 'Distinct from Vallaki'; many references treat Veena/Vina as synonym of Vallaki; verify and adjust aliases."
+    },
+    {
+      "index": 23,
+      "name": "Ruchaka",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "desc_len": 1196,
+      "rule_len": 115,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 24,
+      "name": "Bhadra",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "desc_len": 1322,
+      "rule_len": 113,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 25,
+      "name": "Hamsa",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "desc_len": 1306,
+      "rule_len": 120,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 26,
+      "name": "Malavya",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "desc_len": 1281,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 27,
+      "name": "Sasa",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "desc_len": 1353,
+      "rule_len": 118,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 28,
+      "name": "Kendra/Kona Rajayoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 29,
+      "name": "Gaja-Kesari",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 998,
+      "rule_len": 102,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": []
+    },
+    {
+      "index": 30,
+      "name": "Parvata Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 1008,
+      "rule_len": 128,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 31,
+      "name": "Chamar Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 229,
+      "rule_len": 59,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 32,
+      "name": "Shankha Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 966,
+      "rule_len": 114,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 33,
+      "name": "Shrinath",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 201,
+      "rule_len": 60,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 34,
+      "name": "Khadga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 211,
+      "rule_len": 61,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 35,
+      "name": "Lakshmi",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 1236,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 36,
+      "name": "Daridra Yoga (Poverty)",
+      "system": "Parashara",
+      "category": "Dosha",
+      "desc_len": 1031,
+      "rule_len": 101,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Dosha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 37,
+      "name": "Kalpa-Druma Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 1004,
+      "rule_len": 111,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": []
+    },
+    {
+      "index": 38,
+      "name": "Hari (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 994,
+      "rule_len": 87,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": []
+    },
+    {
+      "index": 39,
+      "name": "Hara (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 864,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": []
+    },
+    {
+      "index": 40,
+      "name": "Brahma (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "desc_len": 1006,
+      "rule_len": 98,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": []
+    },
+    {
+      "index": 41,
+      "name": "Lagnadhi Yoga",
+      "system": "",
+      "category": "",
+      "desc_len": 436,
+      "rule_len": 37,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "",
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "missing_system",
+        "missing_category",
+        "duplicate_name",
+        "same_name_multiple_systems",
+        "rule_may_be_too_brief"
+      ],
+      "note": "Missing system/category fields; likely should be Parashara; also duplicated with another Lagnadhi entry."
+    },
+    {
+      "index": 42,
+      "name": "Jaimini Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja",
+      "desc_len": 211,
+      "rule_len": 77,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 43,
+      "name": "Senadhipa Yoga",
+      "system": "Jaimini",
+      "category": "Raja",
+      "desc_len": 225,
+      "rule_len": 50,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja Yoga"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 44,
+      "name": "Daridro Vipareethe",
+      "system": "Jaimini",
+      "category": "Dosha",
+      "desc_len": 241,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Dosha"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 45,
+      "name": "Agriculture Yoga (Jaimini)",
+      "system": "Jaimini",
+      "category": "Special",
+      "desc_len": 272,
+      "rule_len": 68,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Special"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 46,
+      "name": "Karakamsa-Guru Krishi Yoga",
+      "system": "Jaimini",
+      "category": "Special",
+      "desc_len": 460,
+      "rule_len": 40,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Special"
+      ],
+      "flags": [
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 47,
+      "name": "Adhana (Poverty Dosha)",
+      "system": "Nadi",
+      "category": "Dosha",
+      "desc_len": 487,
+      "rule_len": 51,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Dosha"
+      ],
+      "flags": [
+        "nadi_no_sage_attribution"
+      ],
+      "note": "Name says 'Poverty Dosha' but description begins 'Maha Dhana Yoga' and rule is a standard Dhana yoga; likely mislabeled."
+    },
+    {
+      "index": 48,
+      "name": "Kala-Sarpa-Like Conditions",
+      "system": "Nadi",
+      "category": "Dosha",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Dosha"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 49,
+      "name": "Preeti",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 873,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 50,
+      "name": "Ayushman",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 920,
+      "rule_len": 104,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 51,
+      "name": "Saubhagya",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 934,
+      "rule_len": 96,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 52,
+      "name": "Shobhana",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 841,
+      "rule_len": 103,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 53,
+      "name": "Sukarma",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 873,
+      "rule_len": 95,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 54,
+      "name": "Dhriti",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 875,
+      "rule_len": 105,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 55,
+      "name": "Vriddhi",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 840,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 56,
+      "name": "Dhruva",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 857,
+      "rule_len": 114,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 57,
+      "name": "Harshana",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 828,
+      "rule_len": 113,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 58,
+      "name": "Siddhi",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 860,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 59,
+      "name": "Shiva",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 984,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Nitya (Benevolent)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 60,
+      "name": "Siddha",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 1135,
+      "rule_len": 116,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 61,
+      "name": "Sadhya",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 859,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 62,
+      "name": "Shubha",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 861,
+      "rule_len": 115,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 63,
+      "name": "Shukla",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 883,
+      "rule_len": 108,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 64,
+      "name": "Brahma",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 843,
+      "rule_len": 114,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Nitya (Benevolent)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 65,
+      "name": "Indra",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "desc_len": 838,
+      "rule_len": 113,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 66,
+      "name": "Vishkumbha",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "desc_len": 882,
+      "rule_len": 93,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 67,
+      "name": "Atiganda",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "desc_len": 996,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 68,
+      "name": "Shoola",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "desc_len": 909,
+      "rule_len": 110,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 69,
+      "name": "Ganda",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "desc_len": 916,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 70,
+      "name": "Vyaghata",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "desc_len": 902,
+      "rule_len": 110,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 71,
+      "name": "Gajakesari Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "desc_len": 998,
+      "rule_len": 102,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana"
+      ],
+      "flags": []
+    },
+    {
+      "index": 72,
+      "name": "Sunapha Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "desc_len": 860,
+      "rule_len": 100,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 73,
+      "name": "Anapha Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "desc_len": 822,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 74,
+      "name": "Dhurdhua Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "desc_len": 751,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana"
+      ],
+      "flags": []
+    },
+    {
+      "index": 75,
+      "name": "Kemadruma Yoga",
+      "system": "Parashara",
+      "category": "Dosha",
+      "desc_len": 968,
+      "rule_len": 91,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Dosha",
+        "Lunar"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 76,
+      "name": "Chandra Mangala Yoga",
+      "system": "Parashara",
+      "category": "Dosha",
+      "desc_len": 1321,
+      "rule_len": 90,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Dosha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 77,
+      "name": "Adhi Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "desc_len": 1465,
+      "rule_len": 95,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana"
+      ],
+      "flags": []
+    },
+    {
+      "index": 78,
+      "name": "Vyatipata",
+      "system": "Parashara / Panchang",
+      "category": "Nitya (Malefic)",
+      "desc_len": 938,
+      "rule_len": 121,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 79,
+      "name": "Variyan",
+      "system": "Parashara / Panchang",
+      "category": "Nitya (Mixed)",
+      "desc_len": 863,
+      "rule_len": 107,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Mixed)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 80,
+      "name": "Parigha",
+      "system": "Parashara / Panchang",
+      "category": "Nitya (Malefic)",
+      "desc_len": 938,
+      "rule_len": 124,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 81,
+      "name": "Vaidhriti",
+      "system": "Parashara / Panchang",
+      "category": "Nitya (Malefic)",
+      "desc_len": 875,
+      "rule_len": 105,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 82,
+      "name": "Mala",
+      "system": "Parashara",
+      "category": "Nabhasa (Dala)",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Dala)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 83,
+      "name": "Sakata (Nabhasa)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 84,
+      "name": "Hala",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 347,
+      "rule_len": 79,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 85,
+      "name": "Vajra (Akriti)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 1164,
+      "rule_len": 117,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 86,
+      "name": "Yava",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 281,
+      "rule_len": 57,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 87,
+      "name": "Yupa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 272,
+      "rule_len": 66,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 88,
+      "name": "Shara",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 864,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 89,
+      "name": "Shakti",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 276,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 90,
+      "name": "Nauka",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 276,
+      "rule_len": 67,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 91,
+      "name": "Koota",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 237,
+      "rule_len": 69,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 92,
+      "name": "Chatra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 251,
+      "rule_len": 69,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 93,
+      "name": "Chapa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 223,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 94,
+      "name": "Chakra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 248,
+      "rule_len": 65,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 95,
+      "name": "Samudra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 260,
+      "rule_len": 69,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 96,
+      "name": "Ardhachandra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 270,
+      "rule_len": 76,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 97,
+      "name": "Neddibheda",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 214,
+      "rule_len": 75,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 98,
+      "name": "Pasha",
+      "system": "Parashara",
+      "category": "Nabhasa (Sankhya)",
+      "desc_len": 222,
+      "rule_len": 35,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Sankhya)",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 99,
+      "name": "Damini",
+      "system": "Parashara",
+      "category": "Nabhasa (Sankhya)",
+      "desc_len": 217,
+      "rule_len": 34,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Sankhya)"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 100,
+      "name": "Vesi",
+      "system": "Parashara",
+      "category": "Solar",
+      "desc_len": 1137,
+      "rule_len": 119,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 101,
+      "name": "Vasi",
+      "system": "Parashara",
+      "category": "Solar",
+      "desc_len": 1130,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 102,
+      "name": "Ubhayachari",
+      "system": "Parashara",
+      "category": "Solar",
+      "desc_len": 1057,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 103,
+      "name": "Budhaditya",
+      "system": "Parashara",
+      "category": "Solar",
+      "desc_len": 1314,
+      "rule_len": 105,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar"
+      ],
+      "flags": []
+    },
+    {
+      "index": 104,
+      "name": "Sunapha",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 860,
+      "rule_len": 100,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 105,
+      "name": "Anapha",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 822,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 106,
+      "name": "Durudhara",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 864,
+      "rule_len": 110,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 107,
+      "name": "Kemadruma",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 968,
+      "rule_len": 91,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Dosha",
+        "Lunar"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 108,
+      "name": "Chandra-Mangala",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 1321,
+      "rule_len": 90,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar"
+      ],
+      "flags": []
+    },
+    {
+      "index": 109,
+      "name": "Adhi (Chandradhi)",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 1112,
+      "rule_len": 111,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 110,
+      "name": "Sakata (Lunar)",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 111,
+      "name": "Pushkala",
+      "system": "Parashara",
+      "category": "Lunar",
+      "desc_len": 1092,
+      "rule_len": 120,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 112,
+      "name": "Dharma-Karmadhipati",
+      "system": "Parashara",
+      "category": "Raja Yoga",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 113,
+      "name": "Harsha",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "desc_len": 1235,
+      "rule_len": 94,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta",
+        "Vipareeta Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 114,
+      "name": "Sarala",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "desc_len": 621,
+      "rule_len": 85,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta"
+      ],
+      "flags": []
+    },
+    {
+      "index": 115,
+      "name": "Vimala",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "desc_len": 1142,
+      "rule_len": 95,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta",
+        "Vipareeta Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 116,
+      "name": "Neechabhanga",
+      "system": "Parashara",
+      "category": "Raja Yoga",
+      "desc_len": 1168,
+      "rule_len": 107,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": []
+    },
+    {
+      "index": 117,
+      "name": "Chamara",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 229,
+      "rule_len": 59,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems",
+        "description_not_in_depth"
+      ],
+      "note": "Same Chamara Yoga appears under Parashara and Nadi systems with identical rule/description; system attribution inconsistent."
+    },
+    {
+      "index": 118,
+      "name": "Srinatha",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 201,
+      "rule_len": 60,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 119,
+      "name": "Kalanidhi",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 910,
+      "rule_len": 78,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 120,
+      "name": "Saraswati",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 459,
+      "rule_len": 85,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 121,
+      "name": "Kalpadruma",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 1004,
+      "rule_len": 111,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named"
+      ],
+      "flags": []
+    },
+    {
+      "index": 122,
+      "name": "Vishnu",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 920,
+      "rule_len": 70,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 123,
+      "name": "Harihara Brahma",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 961,
+      "rule_len": 176,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 124,
+      "name": "Matsya",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 222,
+      "rule_len": 65,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 125,
+      "name": "Koorma",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 972,
+      "rule_len": 92,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named"
+      ],
+      "flags": []
+    },
+    {
+      "index": 126,
+      "name": "Dhenu",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 1046,
+      "rule_len": 108,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 127,
+      "name": "Garuda",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 213,
+      "rule_len": 97,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 128,
+      "name": "Gandharva",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 211,
+      "rule_len": 75,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 129,
+      "name": "Amala",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 224,
+      "rule_len": 78,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 130,
+      "name": "Parvata",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 1008,
+      "rule_len": 128,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 131,
+      "name": "Shankha",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 966,
+      "rule_len": 114,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 132,
+      "name": "Chatussagara",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 908,
+      "rule_len": 66,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 133,
+      "name": "Vasumathi",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 1206,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 134,
+      "name": "Rajalakshana",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 1063,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 135,
+      "name": "Vanchana Chora Bheethi",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 920,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misfortune Yogas",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 136,
+      "name": "Kahala Yoga (Parashara)",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 410,
+      "rule_len": 66,
+      "duplicate_group_size": 3,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS",
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 137,
+      "name": "Mridanga",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 233,
+      "rule_len": 81,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 138,
+      "name": "Mahabhagya",
+      "system": "Parashara",
+      "category": "Named",
+      "desc_len": 206,
+      "rule_len": 100,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 139,
+      "name": "Kala Sarpa Yoga (Dosha)",
+      "system": "Parashara",
+      "category": "Arishta",
+      "desc_len": 614,
+      "rule_len": 50,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta"
+      ],
+      "flags": []
+    },
+    {
+      "index": 140,
+      "name": "Sarpa Dosha",
+      "system": "Parashara",
+      "category": "Arishta",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 141,
+      "name": "Daridra",
+      "system": "Parashara",
+      "category": "Arishta",
+      "desc_len": 1031,
+      "rule_len": 101,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta"
+      ],
+      "flags": []
+    },
+    {
+      "index": 142,
+      "name": "Gulika Dosha",
+      "system": "Parashara",
+      "category": "Arishta",
+      "desc_len": 915,
+      "rule_len": 115,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta"
+      ],
+      "flags": []
+    },
+    {
+      "index": 143,
+      "name": "AK-AmK Connection",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 1154,
+      "rule_len": 126,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": []
+    },
+    {
+      "index": 144,
+      "name": "Moon-Venus",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 552,
+      "rule_len": 30,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 145,
+      "name": "Poornargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 302,
+      "rule_len": 73,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 146,
+      "name": "Tripadargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 228,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 147,
+      "name": "Ardhargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 224,
+      "rule_len": 55,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 148,
+      "name": "Padargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 228,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 149,
+      "name": "Koteswara",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 1025,
+      "rule_len": 102,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": []
+    },
+    {
+      "index": 150,
+      "name": "Sreemanta",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 1064,
+      "rule_len": 105,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": []
+    },
+    {
+      "index": 151,
+      "name": "Amatya",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 220,
+      "rule_len": 68,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga",
+        "Raja Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 152,
+      "name": "Senadhipa",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 225,
+      "rule_len": 50,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja Yoga"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 153,
+      "name": "Manipravala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "desc_len": 265,
+      "rule_len": 84,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 154,
+      "name": "Subhargala",
+      "system": "Jaimini",
+      "category": "Argala",
+      "desc_len": 878,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Argala",
+        "Argala Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 155,
+      "name": "Kevala",
+      "system": "Jaimini",
+      "category": "General",
+      "desc_len": 1006,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "General"
+      ],
+      "flags": []
+    },
+    {
+      "index": 156,
+      "name": "Yogada",
+      "system": "Jaimini",
+      "category": "General",
+      "desc_len": 939,
+      "rule_len": 88,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "General"
+      ],
+      "flags": []
+    },
+    {
+      "index": 157,
+      "name": "Karakamsa (12th)",
+      "system": "Jaimini",
+      "category": "Specific",
+      "desc_len": 1322,
+      "rule_len": 120,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Specific"
+      ],
+      "flags": []
+    },
+    {
+      "index": 158,
+      "name": "Karakamsa (2nd)",
+      "system": "Jaimini",
+      "category": "Specific",
+      "desc_len": 1419,
+      "rule_len": 111,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Specific"
+      ],
+      "flags": []
+    },
+    {
+      "index": 159,
+      "name": "Jeevatma Samyoga",
+      "system": "Nadi",
+      "category": "Pair",
+      "desc_len": 209,
+      "rule_len": 31,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Pair"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 160,
+      "name": "Dharma-Karma",
+      "system": "Nadi",
+      "category": "Pair",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Pair",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 161,
+      "name": "Bahu Vidya",
+      "system": "Nadi",
+      "category": "Pair",
+      "desc_len": 1133,
+      "rule_len": 87,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Nadi Planetary Pairs",
+        "Pair"
+      ],
+      "flags": [
+        "duplicate_name",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 162,
+      "name": "Bhrigu-Mangala",
+      "system": "Nadi",
+      "category": "Pair",
+      "desc_len": 263,
+      "rule_len": 25,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Nadi Planetary Pairs",
+        "Pair"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 163,
+      "name": "Pratapa Rajayoga",
+      "system": "Nadi",
+      "category": "Raja",
+      "desc_len": 332,
+      "rule_len": 79,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 164,
+      "name": "Maharaja Yoga",
+      "system": "Nadi",
+      "category": "Raja",
+      "desc_len": 864,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Raja"
+      ],
+      "flags": [
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 165,
+      "name": "Guru Chandra",
+      "system": "Nadi",
+      "category": "Raja",
+      "desc_len": 1257,
+      "rule_len": 103,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 166,
+      "name": "Vasumati Yoga (Trayeeshwari)",
+      "system": "Nadi",
+      "category": "Marriage",
+      "desc_len": 1206,
+      "rule_len": 109,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Marriage"
+      ],
+      "flags": [
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 167,
+      "name": "Bahuputra",
+      "system": "Nadi",
+      "category": "Progeny",
+      "desc_len": 232,
+      "rule_len": 33,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 168,
+      "name": "Dattaputra",
+      "system": "Nadi",
+      "category": "Progeny",
+      "desc_len": 220,
+      "rule_len": 55,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 169,
+      "name": "Aputra",
+      "system": "Nadi",
+      "category": "Progeny",
+      "desc_len": 220,
+      "rule_len": 55,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 170,
+      "name": "Suputra",
+      "system": "Nadi",
+      "category": "Progeny",
+      "desc_len": 209,
+      "rule_len": 36,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 171,
+      "name": "Sarpasapa",
+      "system": "Nadi",
+      "category": "Progeny",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 172,
+      "name": "Rasika",
+      "system": "Nadi",
+      "category": "Other",
+      "desc_len": 231,
+      "rule_len": 24,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 173,
+      "name": "Maha Matsya (Nadi)",
+      "system": "Nadi",
+      "category": "Other",
+      "desc_len": 222,
+      "rule_len": 65,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 174,
+      "name": "Karma Bhanga",
+      "system": "Nadi",
+      "category": "Other",
+      "desc_len": 216,
+      "rule_len": 41,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 175,
+      "name": "Kartari",
+      "system": "Nadi",
+      "category": "Other",
+      "desc_len": 259,
+      "rule_len": 38,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 176,
+      "name": "Reform",
+      "system": "Nadi",
+      "category": "Other",
+      "desc_len": 351,
+      "rule_len": 50,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 177,
+      "name": "Mala (Maal)",
+      "system": "Parashara",
+      "category": "Nabhasa (Dala)",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Dala)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 178,
+      "name": "Sakata (Sakat)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 179,
+      "name": "Yava (Barley)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 281,
+      "rule_len": 57,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 180,
+      "name": "Kamala (Lotus)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 181,
+      "name": "Vapi (Well)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 532,
+      "rule_len": 88,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 182,
+      "name": "Yupa / Shara / Shakti / Danda",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 222,
+      "rule_len": 35,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 183,
+      "name": "Nauka / Koota / Chatra / Chapa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "desc_len": 276,
+      "rule_len": 67,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 184,
+      "name": "Ruchaka (Mars)",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1196,
+      "rule_len": 115,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Pancha Mahapurusha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 185,
+      "name": "Bhadra (Mercury)",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1322,
+      "rule_len": 113,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Pancha Mahapurusha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 186,
+      "name": "Hamsa (Jupiter)",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1306,
+      "rule_len": 120,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Pancha Mahapurusha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 187,
+      "name": "Malavya (Venus)",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1281,
+      "rule_len": 112,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Pancha Mahapurusha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 188,
+      "name": "Sasa (Saturn)",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1353,
+      "rule_len": 118,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Pancha Mahapurusha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 189,
+      "name": "Kemadruma (Moon isolation)",
+      "system": "Parashara",
+      "category": "Moon/Sun Yogas",
+      "desc_len": 968,
+      "rule_len": 91,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Moon/Sun Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 190,
+      "name": "Dharma-Karmadhipati Yoga (Raja Yoga)",
+      "system": "Parashara / Jaimini",
+      "category": "Raja/Dhana (Kendra–Trikona)",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara / Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana (Kendra–Trikona)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 191,
+      "name": "Harsha (Vipareeta 6th)",
+      "system": "Parashara",
+      "category": "Vipareeta Raja (Dusthana)",
+      "desc_len": 1235,
+      "rule_len": 94,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta Raja (Dusthana)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 192,
+      "name": "Sarala Yoga (Viparita)",
+      "system": "Parashara",
+      "category": "Vipareeta Raja (Dusthana)",
+      "desc_len": 520,
+      "rule_len": 85,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta Raja",
+        "Vipareeta Raja (Dusthana)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 193,
+      "name": "Vimala (Vipareeta 12th)",
+      "system": "Parashara",
+      "category": "Vipareeta Raja (Dusthana)",
+      "desc_len": 1142,
+      "rule_len": 95,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta Raja (Dusthana)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 194,
+      "name": "Neechabhanga Raja Yoga",
+      "system": "Parashara",
+      "category": "Neechabhanga",
+      "desc_len": 1168,
+      "rule_len": 107,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Neechabhanga"
+      ],
+      "flags": []
+    },
+    {
+      "index": 195,
+      "name": "Chamara (Chamara) Yoga",
+      "system": "Parashara",
+      "category": "Misc named",
+      "desc_len": 229,
+      "rule_len": 59,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 196,
+      "name": "Srinatha Yoga",
+      "system": "Parashara",
+      "category": "Misc named",
+      "desc_len": 201,
+      "rule_len": 60,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 197,
+      "name": "Kalanidhi Yoga",
+      "system": "Parashara",
+      "category": "Misc named",
+      "desc_len": 910,
+      "rule_len": 78,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 198,
+      "name": "Saraswati Yoga",
+      "system": "Parashara",
+      "category": "Misc named",
+      "desc_len": 290,
+      "rule_len": 70,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misc named",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 199,
+      "name": "Kala-Sarpa Yoga (12 types)",
+      "system": "Parashara / Nadi",
+      "category": "Arishta / Dosha",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara / Nadi"
+      ],
+      "categories_for_same_name": [
+        "Arishta / Dosha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 200,
+      "name": "Gulika effects",
+      "system": "Parashara",
+      "category": "Arishta / Dosha",
+      "desc_len": 915,
+      "rule_len": 115,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta / Dosha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 201,
+      "name": "Sannyasa / Pravrajya Yoga",
+      "system": "Parashara / Nadi",
+      "category": "Sanyasa / Conjunction",
+      "desc_len": 966,
+      "rule_len": 126,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara / Nadi"
+      ],
+      "categories_for_same_name": [
+        "Sanyasa / Conjunction"
+      ],
+      "flags": []
+    },
+    {
+      "index": 202,
+      "name": "AK–AmK Supreme Raja Yoga",
+      "system": "Jaimini",
+      "category": "Jaimini (Karakas)",
+      "desc_len": 1154,
+      "rule_len": 126,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Jaimini (Karakas)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 203,
+      "name": "Pad/Ardh/Poornargala Rajayogas",
+      "system": "Jaimini",
+      "category": "Jaimini (Argala/Padas)",
+      "desc_len": 302,
+      "rule_len": 73,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Jaimini (Argala/Padas)"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 204,
+      "name": "Dharma–Karma Yoga (Jupiter+Saturn)",
+      "system": "Nadi",
+      "category": "Nadi (planetary pairs)",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Nadi (planetary pairs)"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 205,
+      "name": "27 Nitya Yogas (e.g., Preeti, Ayushman, Shubha, Brahma, etc.)",
+      "system": "Parashara / classical Panchang",
+      "category": "Nitya (Panchang)",
+      "desc_len": 843,
+      "rule_len": 114,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara / classical Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Panchang)"
+      ],
+      "flags": []
+    },
+    {
+      "index": 206,
+      "name": "Durudhara Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 446,
+      "rule_len": 55,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 207,
+      "name": "Adhi Yoga (Chandradhi)",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1112,
+      "rule_len": 111,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 208,
+      "name": "Chatussagara Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 908,
+      "rule_len": 66,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 209,
+      "name": "Vasumathi Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1206,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 210,
+      "name": "Rajalakshana Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1063,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 211,
+      "name": "Vanchana Chora Bheethi Yoga",
+      "system": "Parashara",
+      "category": "Misfortune Yogas",
+      "desc_len": 920,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misfortune Yogas",
+        "Named"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 212,
+      "name": "Sakata Yoga",
+      "system": "Parashara",
+      "category": "Misfortune Yogas",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Misfortune Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 213,
+      "name": "Amala Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 224,
+      "rule_len": 78,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 214,
+      "name": "Kahala Yoga (Parashara)",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 410,
+      "rule_len": 66,
+      "duplicate_group_size": 3,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS",
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 215,
+      "name": "Lakshmi Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1236,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 216,
+      "name": "Dharma Karmadhipati Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 217,
+      "name": "Hamsa Yoga",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1306,
+      "rule_len": 120,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 218,
+      "name": "Malavya Yoga",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1281,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 219,
+      "name": "Sasa Yoga",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1353,
+      "rule_len": 118,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 220,
+      "name": "Ruchaka Yoga",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1196,
+      "rule_len": 115,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 221,
+      "name": "Bhadra Yoga",
+      "system": "Parashara",
+      "category": "Pancha Mahapurusha",
+      "desc_len": 1322,
+      "rule_len": 113,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Mahapurusha",
+        "Pancha Mahapurusha"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 222,
+      "name": "Mahabhagya Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 206,
+      "rule_len": 100,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 223,
+      "name": "Pushkala Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1092,
+      "rule_len": 120,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Lunar",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 224,
+      "name": "Ardhachandra Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 270,
+      "rule_len": 76,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 225,
+      "name": "Chakra Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 248,
+      "rule_len": 65,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 226,
+      "name": "Kamala Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 227,
+      "name": "Musala Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 259,
+      "rule_len": 80,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 228,
+      "name": "Nala Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 231,
+      "rule_len": 83,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 229,
+      "name": "Rajju Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 264,
+      "rule_len": 83,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 230,
+      "name": "Neddibheda Yoga",
+      "system": "Parashara",
+      "category": "Nabhasa/Akriti",
+      "desc_len": 214,
+      "rule_len": 75,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Akriti)",
+        "Nabhasa/Akriti"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 231,
+      "name": "Harsha Yoga",
+      "system": "Parashara",
+      "category": "Vipareeta Raja",
+      "desc_len": 1235,
+      "rule_len": 94,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta",
+        "Vipareeta Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 232,
+      "name": "Sarala Yoga (Viparita)",
+      "system": "Parashara",
+      "category": "Vipareeta Raja",
+      "desc_len": 520,
+      "rule_len": 85,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta Raja",
+        "Vipareeta Raja (Dusthana)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 233,
+      "name": "Vimala Yoga",
+      "system": "Parashara",
+      "category": "Vipareeta Raja",
+      "desc_len": 1142,
+      "rule_len": 95,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Vipareeta",
+        "Vipareeta Raja"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 234,
+      "name": "Vesi Yoga",
+      "system": "Parashara",
+      "category": "Solar Yogas",
+      "desc_len": 1137,
+      "rule_len": 119,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 235,
+      "name": "Vasi Yoga",
+      "system": "Parashara",
+      "category": "Solar Yogas",
+      "desc_len": 1130,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 236,
+      "name": "Ubhayachari Yoga",
+      "system": "Parashara",
+      "category": "Solar Yogas",
+      "desc_len": 1057,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Solar",
+        "Solar Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 237,
+      "name": "Mridanga Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 233,
+      "rule_len": 81,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 238,
+      "name": "Dhana Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 487,
+      "rule_len": 51,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 239,
+      "name": "Raja Yoga (General)",
+      "system": "Nadi",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 328,
+      "rule_len": 66,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 240,
+      "name": "Dharma-Karma Yoga",
+      "system": "Nadi",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Pair",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 241,
+      "name": "Guru Chandra Yoga",
+      "system": "Nadi",
+      "category": "Raja/Dhana Yogas",
+      "desc_len": 1257,
+      "rule_len": 103,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Raja",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 242,
+      "name": "Bahuputra Yoga",
+      "system": "Nadi",
+      "category": "Progeny/Health",
+      "desc_len": 232,
+      "rule_len": 39,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 243,
+      "name": "Dattaputra Yoga",
+      "system": "Nadi",
+      "category": "Progeny/Health",
+      "desc_len": 220,
+      "rule_len": 55,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 244,
+      "name": "Aputra Yoga",
+      "system": "Nadi",
+      "category": "Progeny/Health",
+      "desc_len": 220,
+      "rule_len": 55,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 245,
+      "name": "Suputra Yoga",
+      "system": "Nadi",
+      "category": "Progeny/Health",
+      "desc_len": 209,
+      "rule_len": 36,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 246,
+      "name": "Sarpasapa Yoga",
+      "system": "Nadi",
+      "category": "Progeny/Health",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Progeny",
+        "Progeny/Health"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 247,
+      "name": "Chamara Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 229,
+      "rule_len": 59,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ],
+      "note": "Same Chamara Yoga appears under Parashara and Nadi systems with identical rule/description; system attribution inconsistent."
+    },
+    {
+      "index": 248,
+      "name": "Rasika Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 245,
+      "rule_len": 56,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 249,
+      "name": "Maha Matsya Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 222,
+      "rule_len": 65,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other Nadi"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 250,
+      "name": "Karma Bhanga Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 216,
+      "rule_len": 59,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 251,
+      "name": "Kartari Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 259,
+      "rule_len": 42,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 252,
+      "name": "Reform Yoga",
+      "system": "Nadi",
+      "category": "Other Nadi",
+      "desc_len": 351,
+      "rule_len": 50,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Other",
+        "Other Nadi"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 253,
+      "name": "Poornargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 302,
+      "rule_len": 73,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 254,
+      "name": "Tripadargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 228,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 255,
+      "name": "Ardhargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 224,
+      "rule_len": 55,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 256,
+      "name": "Padargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 228,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 257,
+      "name": "Raja Yoga from Drekkana Lagna (DL)",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 231,
+      "rule_len": 83,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 258,
+      "name": "Raja Yoga from Hora Lagna",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 216,
+      "rule_len": 45,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 259,
+      "name": "Raja Yoga from Divya Lagna",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 255,
+      "rule_len": 59,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 260,
+      "name": "Koteswara Yoga from Indu Lagna",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 1025,
+      "rule_len": 102,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 261,
+      "name": "Raja Yoga from Tripravana Lagna",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 231,
+      "rule_len": 83,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 262,
+      "name": "Sreemanta Yoga from Tara Lagna",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 1064,
+      "rule_len": 105,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 263,
+      "name": "Dhana Yoga from Tara Lagna",
+      "system": "Jaimini",
+      "category": "Wealth/Poverty",
+      "desc_len": 262,
+      "rule_len": 88,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Wealth/Poverty"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 264,
+      "name": "Nirdhana Yoga from Tara Lagna",
+      "system": "Jaimini",
+      "category": "Wealth/Poverty",
+      "desc_len": 234,
+      "rule_len": 79,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Wealth/Poverty"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 265,
+      "name": "Amatya Yoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 220,
+      "rule_len": 68,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yoga",
+        "Raja Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 266,
+      "name": "Manipravala Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 265,
+      "rule_len": 84,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 267,
+      "name": "Subhargala Yoga",
+      "system": "Jaimini",
+      "category": "Argala Yogas",
+      "desc_len": 878,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Argala",
+        "Argala Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 268,
+      "name": "Kevala Results (AP-3)",
+      "system": "Jaimini",
+      "category": "Karaka Results",
+      "desc_len": 1006,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karaka Results"
+      ],
+      "flags": []
+    },
+    {
+      "index": 269,
+      "name": "Yogada Results (AP-4/5/6)",
+      "system": "Jaimini",
+      "category": "Karaka Results",
+      "desc_len": 939,
+      "rule_len": 88,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karaka Results"
+      ],
+      "flags": []
+    },
+    {
+      "index": 270,
+      "name": "Karakamsa Lagna Results",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 1224,
+      "rule_len": 103,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 271,
+      "name": "2nd from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 1419,
+      "rule_len": 111,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 272,
+      "name": "3rd from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 1089,
+      "rule_len": 142,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 273,
+      "name": "4th from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 247,
+      "rule_len": 40,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 274,
+      "name": "7th from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 1176,
+      "rule_len": 102,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 275,
+      "name": "9th from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 251,
+      "rule_len": 40,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 276,
+      "name": "12th from Karakamsa",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "desc_len": 1322,
+      "rule_len": 120,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Karakamsa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 277,
+      "name": "Gada Yoga (Mace)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1064,
+      "rule_len": 93,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 278,
+      "name": "Sakata Yoga (Cart)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 279,
+      "name": "Vihaga Yoga (Bird)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1069,
+      "rule_len": 98,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 280,
+      "name": "Shringataka Yoga (Mountain Peak)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1046,
+      "rule_len": 108,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 281,
+      "name": "Hala Yoga (Plough)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 347,
+      "rule_len": 79,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 282,
+      "name": "Vajra Yoga (Thunderbolt)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 1164,
+      "rule_len": 117,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": []
+    },
+    {
+      "index": 283,
+      "name": "Yava Yoga (Barley)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 281,
+      "rule_len": 57,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 284,
+      "name": "Vapi Yoga (Well)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 532,
+      "rule_len": 88,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Nabhasa (Akriti)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 285,
+      "name": "Dola Yogas (Maal, Sarpa)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "desc_len": 238,
+      "rule_len": 76,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 286,
+      "name": "Gola Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 230,
+      "rule_len": 33,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 287,
+      "name": "Yuga Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 214,
+      "rule_len": 34,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 288,
+      "name": "Shoola Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 909,
+      "rule_len": 110,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 289,
+      "name": "Kedara Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 227,
+      "rule_len": 35,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 290,
+      "name": "Pasha Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 222,
+      "rule_len": 35,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nabhasa (Sankhya)",
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 291,
+      "name": "Damini/Veena Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "desc_len": 217,
+      "rule_len": 34,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Sankhya Nabhasa"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 292,
+      "name": "Brahma Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 1006,
+      "rule_len": 98,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Nitya (Benevolent)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 293,
+      "name": "Vishnu Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 920,
+      "rule_len": 70,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 294,
+      "name": "Shiva Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 984,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Nitya (Benevolent)"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 295,
+      "name": "Harihara Brahma Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 961,
+      "rule_len": 176,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 296,
+      "name": "Matsya (Fish) Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 222,
+      "rule_len": 65,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 297,
+      "name": "Koorma (Tortoise) Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 972,
+      "rule_len": 92,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 298,
+      "name": "Khadga Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 211,
+      "rule_len": 61,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named Yogas",
+        "Raja"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 299,
+      "name": "Dhenu Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 1046,
+      "rule_len": 108,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name"
+      ]
+    },
+    {
+      "index": 300,
+      "name": "Garuda Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 213,
+      "rule_len": 97,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 301,
+      "name": "Gandharva Yoga",
+      "system": "Parashara",
+      "category": "Named Yogas",
+      "desc_len": 211,
+      "rule_len": 75,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Named",
+        "Named Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 302,
+      "name": "Sanyasa Yoga",
+      "system": "Parashara",
+      "category": "Sanyasa Yogas",
+      "desc_len": 966,
+      "rule_len": 126,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Sanyasa Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 303,
+      "name": "Sarpa Yoga (Nabhasa)",
+      "system": "Parashara",
+      "category": "Arishta Yogas",
+      "desc_len": 245,
+      "rule_len": 64,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Arishta Yogas"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 304,
+      "name": "AK-AmK Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "desc_len": 1154,
+      "rule_len": 126,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Raja Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 305,
+      "name": "Reputation from AL",
+      "system": "Jaimini",
+      "category": "Arudha Yogas",
+      "desc_len": 1077,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Arudha Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 306,
+      "name": "Upapada Lagna (UL) Yoga",
+      "system": "Jaimini",
+      "category": "Arudha Yogas",
+      "desc_len": 883,
+      "rule_len": 90,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Jaimini"
+      ],
+      "categories_for_same_name": [
+        "Arudha Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 307,
+      "name": "Bahu Vidya Yoga",
+      "system": "Nadi",
+      "category": "Nadi Planetary Pairs",
+      "desc_len": 1133,
+      "rule_len": 87,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Nadi Planetary Pairs",
+        "Pair"
+      ],
+      "flags": [
+        "duplicate_name",
+        "nadi_no_sage_attribution"
+      ]
+    },
+    {
+      "index": 308,
+      "name": "Bhrigu-Mangala Yoga",
+      "system": "Nadi",
+      "category": "Nadi Planetary Pairs",
+      "desc_len": 263,
+      "rule_len": 52,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Nadi"
+      ],
+      "categories_for_same_name": [
+        "Nadi Planetary Pairs",
+        "Pair"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 309,
+      "name": "Parivartana Yoga",
+      "system": "Nadi/Parashara",
+      "category": "Parivartana",
+      "desc_len": 919,
+      "rule_len": 107,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Nadi/Parashara"
+      ],
+      "categories_for_same_name": [
+        "Parivartana"
+      ],
+      "flags": []
+    },
+    {
+      "index": 310,
+      "name": "Preeti Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 873,
+      "rule_len": 99,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 311,
+      "name": "Ayushman Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 920,
+      "rule_len": 104,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 312,
+      "name": "Saubhagya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 934,
+      "rule_len": 96,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 313,
+      "name": "Shobhana Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 841,
+      "rule_len": 103,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 314,
+      "name": "Sukarma Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 873,
+      "rule_len": 95,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 315,
+      "name": "Diriti Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 875,
+      "rule_len": 105,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 316,
+      "name": "Vriddhi Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 840,
+      "rule_len": 101,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 317,
+      "name": "Dhruva Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 857,
+      "rule_len": 114,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 318,
+      "name": "Harshana Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 828,
+      "rule_len": 113,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 319,
+      "name": "Siddhi Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 860,
+      "rule_len": 109,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 320,
+      "name": "Shiva Nitya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 872,
+      "rule_len": 113,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 321,
+      "name": "Siddha Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 1135,
+      "rule_len": 116,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 322,
+      "name": "Sadhya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 859,
+      "rule_len": 112,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 323,
+      "name": "Shubha Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 861,
+      "rule_len": 115,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 324,
+      "name": "Shukla Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 883,
+      "rule_len": 108,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Benevolent)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 325,
+      "name": "Brahma Nitya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 843,
+      "rule_len": 114,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 326,
+      "name": "Indra Nitya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 838,
+      "rule_len": 113,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 327,
+      "name": "Vishkumbha Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 882,
+      "rule_len": 93,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 328,
+      "name": "Atiganda Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 996,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 329,
+      "name": "Shoola Nitya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 909,
+      "rule_len": 110,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 330,
+      "name": "Ganda Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 916,
+      "rule_len": 106,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 331,
+      "name": "Vyaghata Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 902,
+      "rule_len": 110,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ],
+      "note": "Same Nitya Yoga appears under both 'Panchang' and 'Parashara' systems; likely system attribution issue."
+    },
+    {
+      "index": 332,
+      "name": "Vajra Nitya Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 880,
+      "rule_len": 109,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya Yogas"
+      ],
+      "flags": []
+    },
+    {
+      "index": 333,
+      "name": "Vyatipata Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 938,
+      "rule_len": 121,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 334,
+      "name": "Variyan Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 863,
+      "rule_len": 107,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Mixed)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 335,
+      "name": "Parigha Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 938,
+      "rule_len": 124,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 336,
+      "name": "Vaidhriti Yoga",
+      "system": "Panchang",
+      "category": "Nitya Yogas",
+      "desc_len": 875,
+      "rule_len": 105,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "Panchang",
+        "Parashara / Panchang"
+      ],
+      "categories_for_same_name": [
+        "Nitya (Malefic)",
+        "Nitya Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    },
+    {
+      "index": 337,
+      "name": "Ketu Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 420,
+      "rule_len": 90,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": []
+    },
+    {
+      "index": 338,
+      "name": "Venus Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 377,
+      "rule_len": 103,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 339,
+      "name": "Sun Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 326,
+      "rule_len": 97,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 340,
+      "name": "Moon Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 328,
+      "rule_len": 106,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 341,
+      "name": "Mars Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 335,
+      "rule_len": 87,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 342,
+      "name": "Rahu Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 337,
+      "rule_len": 111,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 343,
+      "name": "Jupiter Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 324,
+      "rule_len": 90,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 344,
+      "name": "Saturn Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 320,
+      "rule_len": 95,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 345,
+      "name": "Mercury Mahadasha",
+      "system": "Vimshottari",
+      "category": "Dasha",
+      "desc_len": 312,
+      "rule_len": 99,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Vimshottari"
+      ],
+      "categories_for_same_name": [
+        "Dasha"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 346,
+      "name": "Kahala Yoga (Parashara)",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 347,
+      "rule_len": 79,
+      "duplicate_group_size": 3,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS",
+        "Named",
+        "Raja/Dhana Yogas"
+      ],
+      "flags": [
+        "duplicate_name",
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 347,
+      "name": "Shakra Yoga (Sakata)",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 368,
+      "rule_len": 70,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 348,
+      "name": "Asubha Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 231,
+      "rule_len": 18,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 349,
+      "name": "Bheri Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 294,
+      "rule_len": 65,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 350,
+      "name": "Sarada Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 239,
+      "rule_len": 56,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 351,
+      "name": "Kusuma Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 253,
+      "rule_len": 49,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth",
+        "rule_may_be_too_brief"
+      ]
+    },
+    {
+      "index": 352,
+      "name": "Adhana Yoga (Conception)",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 304,
+      "rule_len": 52,
+      "duplicate_group_size": 1,
+      "systems_for_same_name": [
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "description_not_in_depth"
+      ]
+    },
+    {
+      "index": 353,
+      "name": "Lagnadhi Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "desc_len": 566,
+      "rule_len": 63,
+      "duplicate_group_size": 2,
+      "systems_for_same_name": [
+        "",
+        "Parashara"
+      ],
+      "categories_for_same_name": [
+        "",
+        "Classical/BPHS"
+      ],
+      "flags": [
+        "duplicate_name",
+        "same_name_multiple_systems"
+      ]
+    }
+  ]
+}

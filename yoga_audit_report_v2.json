@@ -1,0 +1,3580 @@
+{
+  "file": "all_yogas_v2.json",
+  "generated_at": "2026-01-05",
+  "summary": {
+    "total": 169,
+    "systems": {
+      "Parashara": 137,
+      "Jaimini": 31,
+      "Nadi": 1
+    },
+    "unique_names": 161,
+    "duplicate_name_groups": 8,
+    "nadi_entries": 1,
+    "nadi_related_entries": 2,
+    "avg_description_words": 89.6,
+    "pct_descriptions_under_60_words": 47.9,
+    "pct_rules_under_10_words": 16.0,
+    "nitya_count": 21,
+    "nitya_missing": [
+      "Vishkambha",
+      "Vajra",
+      "Vyatipata",
+      "Variyana",
+      "Parigha",
+      "Brahma",
+      "Vaidhriti"
+    ]
+  },
+  "issue_counts": {
+    "description_short": 81,
+    "cancellation_rules_empty": 169,
+    "strength_conditions_empty": 169,
+    "name_description_mismatch": 26,
+    "duplicate_name": 16,
+    "rule_short": 27,
+    "source_chapter_unspecified": 144,
+    "nadi_attribution_missing": 1,
+    "source_text_unspecified": 1,
+    "source_chapter_missing": 1,
+    "category_description_conflict": 4,
+    "possibly_not_a_named_yoga": 3
+  },
+  "per_yoga": [
+    {
+      "index": 0,
+      "name": "Rajju",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 41
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Musala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 37
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Nala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Maal",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Mala",
+          "canonical_name": "maal",
+          "canonical_desc": "mala"
+        },
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Sarpa",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Gada",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Sakat",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Sakata",
+          "canonical_name": "sakat",
+          "canonical_desc": "sakata"
+        },
+        {
+          "type": "description_short",
+          "words": 56
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Shringataka",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Vihaga",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Hal",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Hala",
+          "canonical_name": "hal",
+          "canonical_desc": "hala"
+        },
+        {
+          "type": "description_short",
+          "words": 59
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Vajra",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Yuva",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Yava",
+          "canonical_name": "yuva",
+          "canonical_desc": "yava"
+        },
+        {
+          "type": "description_short",
+          "words": 46
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Kamala",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 16
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Vapi",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Shakra",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Sakata",
+          "canonical_name": "shakra",
+          "canonical_desc": "sakata"
+        },
+        {
+          "type": "description_short",
+          "words": 56
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Danda",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            15,
+            141
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 42
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Gola",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Yuga",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Sula",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Kedara",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "Paasha",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Pasha",
+          "canonical_name": "paasha",
+          "canonical_desc": "pasha"
+        },
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "Daam",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Damini",
+          "canonical_name": "daam",
+          "canonical_desc": "damini"
+        },
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "name": "Veena Yoga (Lute)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 50
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "name": "Ruchaka",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "name": "Bhadra",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "name": "Hamsa",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "name": "Malavya",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "name": "Sasa",
+      "system": "Parashara",
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "name": "Kendra/Kona Rajayoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 49
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "name": "Gaja-Kesari",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "name": "Parvata Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "name": "Chamar Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Chamara",
+          "canonical_name": "chamar",
+          "canonical_desc": "chamara"
+        },
+        {
+          "type": "description_short",
+          "words": 40
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "name": "Shankha Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "name": "Shrinath",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Shrinatha",
+          "canonical_name": "shrinath",
+          "canonical_desc": "shrinatha"
+        },
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "name": "Khadga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 30
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "name": "Lakshmi",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "name": "Daridra Yoga (Poverty)",
+      "system": "Parashara",
+      "category": "Dosha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "name": "Kalpa-Druma Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "name": "Hari (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "name": "Hara (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "name": "Brahma (Trimurti)",
+      "system": "Parashara",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "name": "Jaimini Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "name": "Senadhipa Yoga",
+      "system": "Jaimini",
+      "category": "Raja",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "name": "Daridro Vipareethe",
+      "system": "Jaimini",
+      "category": "Dosha",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Daridra",
+          "canonical_name": "daridrovipareethe",
+          "canonical_desc": "daridra"
+        },
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "name": "Agriculture Yoga (Jaimini)",
+      "system": "Jaimini",
+      "category": "Special",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 42
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "name": "Karakamsa-Guru Krishi Yoga",
+      "system": "Jaimini",
+      "category": "Special",
+      "issues": [
+        {
+          "type": "rule_short",
+          "words": 7
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "name": "Preeti",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "name": "Ayushman",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "name": "Saubhagya",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "name": "Shobhana",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "name": "Sukarma",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "name": "Dhriti",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "name": "Vriddhi",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "name": "Dhruva",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "name": "Harshana",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "name": "Siddhi",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "name": "Shiva",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "name": "Siddha",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "name": "Sadhya",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "name": "Shubha",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "name": "Shukla",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "name": "Indra",
+      "system": "Parashara",
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "name": "Vishkumbha",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "name": "Atiganda",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "name": "Shoola",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "name": "Ganda",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "name": "Vyaghata",
+      "system": "Parashara",
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "name": "Sunapha Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "name": "Anapha Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "name": "Dhurdhua Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Durudhara",
+          "canonical_name": "dhurdhua",
+          "canonical_desc": "durudhara"
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "name": "Kemadruma Yoga",
+      "system": "Parashara",
+      "category": "Dosha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "name": "Chandra Mangala Yoga",
+      "system": "Parashara",
+      "category": "Dosha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "name": "Adhi Yoga",
+      "system": "Parashara",
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "name": "Mala",
+      "system": "Parashara",
+      "category": "Nabhasa (Dala)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "name": "Sakata (Nabhasa)",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 56
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "name": "Hala",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 59
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "name": "Yava",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 46
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "name": "Yupa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            77,
+            138
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "name": "Sara",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            78,
+            139
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 19
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "name": "Shakti",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            79,
+            140
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 47
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "name": "Nauka",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            80,
+            142
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "name": "Koota",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            81,
+            143
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "name": "Chatra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            82,
+            144
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 42
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "name": "Chapa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            83,
+            145
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 36
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "name": "Chakra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 37
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "name": "Samudra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 40
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "name": "Ardhachandra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 41
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "name": "Neddibheda",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 27
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "name": "Pasha",
+      "system": "Parashara",
+      "category": "Nabhasa (Sankhya)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "name": "Damini",
+      "system": "Parashara",
+      "category": "Nabhasa (Sankhya)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "name": "Vesi",
+      "system": "Parashara",
+      "category": "Solar",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "name": "Vasi",
+      "system": "Parashara",
+      "category": "Solar",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Vosi",
+          "canonical_name": "vasi",
+          "canonical_desc": "vosi"
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "name": "Ubhayachari",
+      "system": "Parashara",
+      "category": "Solar",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "name": "Budhaditya",
+      "system": "Parashara",
+      "category": "Solar",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "name": "Durudhara",
+      "system": "Parashara",
+      "category": "Lunar",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Hara",
+          "canonical_name": "durudhara",
+          "canonical_desc": "hara"
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "name": "Pushkala",
+      "system": "Parashara",
+      "category": "Lunar",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "name": "Dharma-Karmadhipati",
+      "system": "Parashara",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 49
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "name": "Harsha",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "name": "Sarala",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "name": "Vimala",
+      "system": "Parashara",
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "name": "Neechabhanga",
+      "system": "Parashara",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Neechabhanga Raja",
+          "canonical_name": "neechabhanga",
+          "canonical_desc": "neechabhangaraja"
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "name": "Chamara",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "nadi_attribution_missing"
+        },
+        {
+          "type": "description_short",
+          "words": 40
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "name": "Srinatha",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Shrinatha",
+          "canonical_name": "srinatha",
+          "canonical_desc": "shrinatha"
+        },
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "name": "Kalanidhi",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "name": "Saraswati",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "name": "Vishnu",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "name": "Harihara Brahma",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "name": "Matsya",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "name": "Koorma",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "name": "Dhenu",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "name": "Garuda",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 36
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "name": "Gandharva",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "name": "Amala",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "name": "Chatussagara",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "name": "Vasumathi",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "name": "Rajalakshana",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "name": "Vanchana Chora Bheethi",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "name": "Kahala Yoga (Parashara)",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "name": "Mridanga",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "name": "Mahabhagya",
+      "system": "Parashara",
+      "category": "Named",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 32
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "name": "Kala Sarpa Yoga (Dosha)",
+      "system": "Parashara",
+      "category": "Arishta",
+      "issues": [
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "name": "Sarpa Dosha",
+      "system": "Parashara",
+      "category": "Arishta",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "name": "Gulika Dosha",
+      "system": "Parashara",
+      "category": "Arishta",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "name": "AK-AmK Connection",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "name": "Moon-Venus",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Yukta",
+          "canonical_name": "moonvenus",
+          "canonical_desc": "yukta"
+        },
+        {
+          "type": "rule_short",
+          "words": 5
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "name": "Poornargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 44
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "name": "Tripadargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "name": "Ardhargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "name": "Padargala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "name": "Koteswara",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "name": "Sreemanta",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "name": "Amatya",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 132,
+      "name": "Manipravala",
+      "system": "Jaimini",
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 42
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "name": "Subhargala",
+      "system": "Jaimini",
+      "category": "Argala",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "name": "Kevala",
+      "system": "Jaimini",
+      "category": "General",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 135,
+      "name": "Yogada",
+      "system": "Jaimini",
+      "category": "General",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "name": "Karakamsa (12th)",
+      "system": "Jaimini",
+      "category": "Specific",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "name": "Bhrigu-Mangala",
+      "system": "Nadi",
+      "category": "Pair",
+      "issues": [
+        {
+          "type": "source_text_unspecified"
+        },
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "rule_short",
+          "words": 3
+        },
+        {
+          "type": "source_chapter_missing"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 138,
+      "name": "Yupa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            77,
+            138
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Pasha",
+          "canonical_name": "yupa",
+          "canonical_desc": "pasha"
+        },
+        {
+          "type": "category_description_conflict",
+          "detail": "category_akriti_but_description_mentions_sankhya"
+        },
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "name": "Sara",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            78,
+            139
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Pasha",
+          "canonical_name": "sara",
+          "canonical_desc": "pasha"
+        },
+        {
+          "type": "category_description_conflict",
+          "detail": "category_akriti_but_description_mentions_sankhya"
+        },
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 140,
+      "name": "Shakti",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            79,
+            140
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Pasha",
+          "canonical_name": "shakti",
+          "canonical_desc": "pasha"
+        },
+        {
+          "type": "category_description_conflict",
+          "detail": "category_akriti_but_description_mentions_sankhya"
+        },
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "name": "Danda",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            15,
+            141
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Pasha",
+          "canonical_name": "danda",
+          "canonical_desc": "pasha"
+        },
+        {
+          "type": "category_description_conflict",
+          "detail": "category_akriti_but_description_mentions_sankhya"
+        },
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "name": "Nauka",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            80,
+            142
+          ]
+        },
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "rule_short",
+          "words": 8
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "name": "Koota",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            81,
+            143
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Nauka",
+          "canonical_name": "koota",
+          "canonical_desc": "nauka"
+        },
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "name": "Chatra",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            82,
+            144
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Nauka",
+          "canonical_name": "chatra",
+          "canonical_desc": "nauka"
+        },
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "name": "Chapa",
+      "system": "Parashara",
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "type": "duplicate_name",
+          "group_indexes": [
+            83,
+            145
+          ]
+        },
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Nauka",
+          "canonical_name": "chapa",
+          "canonical_desc": "nauka"
+        },
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "name": "Neechabhanga Raja Yoga",
+      "system": "Parashara",
+      "category": "Neechabhanga",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "name": "Gulika effects",
+      "system": "Parashara",
+      "category": "Arishta / Dosha",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "name": "AK–AmK Supreme Raja Yoga",
+      "system": "Jaimini",
+      "category": "Jaimini (Karakas)",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "name": "Pad/Ardh/Poornargala Rajayogas",
+      "system": "Jaimini",
+      "category": "Jaimini (Argala/Padas)",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 44
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "name": "Poornargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 44
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "name": "Tripadargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "name": "Ardhargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "name": "Padargala Rajayoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 33
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "name": "Manipravala Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 42
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "name": "Kevala Results (AP-3)",
+      "system": "Jaimini",
+      "category": "Karaka Results",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Kevala",
+          "canonical_name": "kevalaresults",
+          "canonical_desc": "kevala"
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        },
+        {
+          "type": "possibly_not_a_named_yoga",
+          "detail": "name_contains_results"
+        }
+      ]
+    },
+    {
+      "index": 156,
+      "name": "Yogada Results (AP-4/5/6)",
+      "system": "Jaimini",
+      "category": "Karaka Results",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        },
+        {
+          "type": "possibly_not_a_named_yoga",
+          "detail": "name_contains_results"
+        }
+      ]
+    },
+    {
+      "index": 157,
+      "name": "Karakamsa Lagna Results",
+      "system": "Jaimini",
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        },
+        {
+          "type": "possibly_not_a_named_yoga",
+          "detail": "name_contains_results"
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "name": "Dola Yogas (Maal, Sarpa)",
+      "system": "Parashara",
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Mala",
+          "canonical_name": "dolayogas",
+          "canonical_desc": "mala"
+        },
+        {
+          "type": "description_short",
+          "words": 38
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 159,
+      "name": "Damini/Veena Yoga",
+      "system": "Parashara",
+      "category": "Sankhya Nabhasa",
+      "issues": [
+        {
+          "type": "name_description_mismatch",
+          "desc_starts_with": "Damini",
+          "canonical_name": "daminiveena",
+          "canonical_desc": "damini"
+        },
+        {
+          "type": "description_short",
+          "words": 35
+        },
+        {
+          "type": "rule_short",
+          "words": 6
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "name": "Sanyasa Yoga",
+      "system": "Parashara",
+      "category": "Sanyasa Yogas",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 161,
+      "name": "AK-AmK Raja Yoga",
+      "system": "Jaimini",
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 162,
+      "name": "Upapada Lagna (UL) Yoga",
+      "system": "Jaimini",
+      "category": "Arudha Yogas",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 163,
+      "name": "Asubha Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 34
+        },
+        {
+          "type": "rule_short",
+          "words": 3
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "name": "Bheri Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 52
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 165,
+      "name": "Sarada Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 39
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 166,
+      "name": "Kusuma Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 43
+        },
+        {
+          "type": "rule_short",
+          "words": 9
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 167,
+      "name": "Adhana Yoga (Conception)",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "description_short",
+          "words": 47
+        },
+        {
+          "type": "rule_short",
+          "words": 7
+        },
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    },
+    {
+      "index": 168,
+      "name": "Lagnadhi Yoga",
+      "system": "Parashara",
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "type": "source_chapter_unspecified"
+        },
+        {
+          "type": "cancellation_rules_empty"
+        },
+        {
+          "type": "strength_conditions_empty"
+        }
+      ]
+    }
+  ]
+}

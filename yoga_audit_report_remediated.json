@@ -1,0 +1,5727 @@
+{
+  "summary": {
+    "file": "all_yogas_remediated.json",
+    "total_entries": 200,
+    "systems": {
+      "Parashara": 131,
+      "Jaimini": 46,
+      "Nadi": 22,
+      "Parashara / Nadi": 1,
+      "Nadi/Parashara": 1
+    },
+    "unique_names": 200,
+    "issues_total": 741,
+    "entries_with_critical": 200,
+    "entries_with_high": 8,
+    "entries_with_medium": 78,
+    "entries_with_low": 200
+  },
+  "audit": [
+    {
+      "name": "Rajju",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Musala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Nala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Maal",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Kamala', 'Mala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Sarpa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Sarpa Dosha']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Gada",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sakat",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Shakra', 'Sakata (Nabhasa)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Shringataka",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vihaga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Hal",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Hala']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Vajra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Yuva",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Yava']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Kamala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Maal', 'Mala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Vapi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shakra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Sakat', 'Sakata (Nabhasa)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Danda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Gola",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Yuga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Sula",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Kedara",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Paasha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Pasha', 'Yupa / Shara / Shakti / Danda']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Daam",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Damini', 'Damini/Veena Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Veena Yoga (Lute)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Ruchaka",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Bhadra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Hamsa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Malavya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sasa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Mahapurusha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kendra/Kona Rajayoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Dharma-Karmadhipati']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Gaja-Kesari",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Parvata Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chamar Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Chamara']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Shankha Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shrinath",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Srinatha']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Khadga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Lakshmi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Daridra Yoga (Poverty)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kalpa-Druma Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Hari (Trimurti)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Hara (Trimurti)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Shara', 'Durudhara']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Brahma (Trimurti)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Jaimini Raja Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Senadhipa Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Daridro Vipareethe",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Agriculture Yoga (Jaimini)",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Special",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Karakamsa-Guru Krishi Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Special",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Dhana Yoga (Nadi - Adhana)",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Dhana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "high",
+          "code": "CATEGORY_MISMATCH",
+          "message": "category='Dhana' is not included in categories=['Dosha']."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Kala-Sarpa-Like Conditions",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Nadi': ['Sarpasapa']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Preeti",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Ayushman",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Saubhagya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shobhana",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sukarma",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Dhriti",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vriddhi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Dhruva",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Harshana",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Siddhi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shiva",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Siddha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sadhya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shubha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shukla",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Indra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Benevolent)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vishkumbha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Atiganda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shoola",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Ganda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vyaghata",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nitya (Malefic)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sunapha Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Anapha Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Dhurdhua Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kemadruma Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chandra Mangala Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Adhi Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja/Dhana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Mala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Dala)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Maal', 'Kamala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Sakata (Nabhasa)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Sakat', 'Shakra']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Hala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Hal']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Yava",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Yuva']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Yupa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Shara",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Hara (Trimurti)', 'Durudhara']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Shakti",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Nauka",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Nauka / Koota / Chatra / Chapa']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Koota",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chatra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chapa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chakra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Samudra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Ardhachandra",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Neddibheda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Pasha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Sankhya)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Paasha', 'Yupa / Shara / Shakti / Danda']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Damini",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Sankhya)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Daam', 'Damini/Veena Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Vesi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Solar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vasi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Solar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Ubhayachari",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Solar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Budhaditya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Solar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Durudhara",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Lunar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Hara (Trimurti)', 'Shara']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Pushkala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Lunar",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Dharma-Karmadhipati",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Kendra/Kona Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Harsha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sarala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vimala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Vipareeta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Neechabhanga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Neechabhanga Raja Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Chamara",
+      "systems": [
+        "Nadi",
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Chamar Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Srinatha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Shrinath']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Kalanidhi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Saraswati",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vishnu",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Harihara Brahma",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Matsya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Koorma",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Dhenu",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Garuda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Gandharva",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Amala",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Chatussagara",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vasumathi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Rajalakshana",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Vanchana Chora Bheethi",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kahala Yoga (Parashara)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Mridanga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Mahabhagya",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Named",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kala Sarpa Yoga (Dosha)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Arishta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sarpa Dosha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Arishta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Sarpa']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Gulika Dosha",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Arishta",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Gulika effects']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "AK-AmK Connection",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['AK–AmK Supreme Raja Yoga', 'AK-AmK Raja Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Moon-Venus",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Poornargala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Pad/Ardh/Poornargala Rajayogas', 'Poornargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Tripadargala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Padargala', 'Tripadargala Rajayoga', 'Padargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Ardhargala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Ardhargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Padargala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Tripadargala Rajayoga', 'Padargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Koteswara",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Koteswara Yoga from Indu Lagna']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Sreemanta",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Sreemanta Yoga from Tara Lagna']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Amatya",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Manipravala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yoga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Manipravala Raja Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Subhargala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Argala",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kevala",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "General",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Kevala Results (AP-3)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Yogada",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "General",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Yogada Results (AP-4/5/6)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Karakamsa (12th)",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Specific",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['12th from Karakamsa']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Jeevatma Samyoga",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Pair",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Dharma-Karma",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Pair",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Bahu Vidya",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Pair",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Bhrigu-Mangala",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Pair",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Pratapa Rajayoga",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Maharaja Yoga",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Guru Chandra",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Raja",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Vasumati Yoga (Trayeeshwari)",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Marriage",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Bahuputra",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Progeny",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Dattaputra",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Progeny",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Nadi': ['Aputra']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Aputra",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Progeny",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Nadi': ['Dattaputra']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Suputra",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Progeny",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 6
+    },
+    {
+      "name": "Sarpasapa",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Progeny",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Nadi': ['Kala-Sarpa-Like Conditions']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Rasika Yoga",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Other Nadi",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Maha Matsya (Nadi)",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Other",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Karma Bhanga",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Other",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Kartari",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Other",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Reform",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Other",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Yupa / Shara / Shakti / Danda",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Paasha', 'Pasha']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 6
+    },
+    {
+      "name": "Nauka / Koota / Chatra / Chapa",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa (Akriti)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Nauka']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Neechabhanga Raja Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Neechabhanga",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Neechabhanga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Gulika effects",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Arishta / Dosha",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Gulika Dosha']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Sannyasa / Pravrajya Yoga",
+      "systems": [
+        "Parashara / Nadi"
+      ],
+      "category": "Sanyasa / Conjunction",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "AK–AmK Supreme Raja Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Jaimini (Karakas)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['AK-AmK Connection', 'AK-AmK Raja Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Pad/Ardh/Poornargala Rajayogas",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Jaimini (Argala/Padas)",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Poornargala', 'Poornargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Raja Yoga (General)",
+      "systems": [
+        "Nadi"
+      ],
+      "category": "Raja/Dhana Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "critical",
+          "code": "NADI_SAGE_UNSPECIFIED",
+          "message": "Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha)."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Poornargala Rajayoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Poornargala', 'Pad/Ardh/Poornargala Rajayogas']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Tripadargala Rajayoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Padargala', 'Padargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Ardhargala Rajayoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Ardhargala']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Padargala Rajayoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Padargala', 'Tripadargala Rajayoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Raja Yoga from Drekkana Lagna (DL)",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Raja Yoga from Tripravana Lagna']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Raja Yoga from Hora Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Raja Yoga from Divya Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Koteswara Yoga from Indu Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Koteswara']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Raja Yoga from Tripravana Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Raja Yoga from Drekkana Lagna (DL)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Sreemanta Yoga from Tara Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Sreemanta']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Dhana Yoga from Tara Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Wealth/Poverty",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Nirdhana Yoga from Tara Lagna",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Wealth/Poverty",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Manipravala Raja Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Manipravala']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Kevala Results (AP-3)",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karaka Results",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Kevala']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Yogada Results (AP-4/5/6)",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karaka Results",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Yogada']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 6
+    },
+    {
+      "name": "Karakamsa Lagna Results",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "2nd from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "3rd from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "4th from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "7th from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "9th from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "12th from Karakamsa",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Karakamsa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['Karakamsa (12th)']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Dola Yogas (Maal, Sarpa)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Maal', 'Kamala', 'Mala']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Damini/Veena Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Sankhya Nabhasa",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "high",
+          "code": "COMBINED_NAME",
+          "message": "Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Parashara': ['Daam', 'Damini']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 6
+    },
+    {
+      "name": "Sanyasa Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Sanyasa Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "AK-AmK Raja Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Raja Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "medium",
+          "code": "VAGUE_RULE_LANGUAGE",
+          "message": "Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria."
+        },
+        {
+          "severity": "medium",
+          "code": "DUPLICATE_RULE",
+          "message": "Same rule appears under other names in system 'Jaimini': ['AK-AmK Connection', 'AK–AmK Supreme Raja Yoga']. Check for synonym/incorrect mapping."
+        }
+      ],
+      "issue_count": 5
+    },
+    {
+      "name": "Reputation from AL",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Arudha Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Upapada Lagna (UL) Yoga",
+      "systems": [
+        "Jaimini"
+      ],
+      "category": "Arudha Yogas",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "medium",
+          "code": "LIKELY_NOT_NAMED_YOGA",
+          "message": "Name looks like a generic rule/result label rather than a traditionally 'special named' yoga."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Parivartana Yoga",
+      "systems": [
+        "Nadi/Parashara"
+      ],
+      "category": "Parivartana",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Asubha Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        },
+        {
+          "severity": "low",
+          "code": "RULE_TOO_SHORT",
+          "message": "Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.)."
+        }
+      ],
+      "issue_count": 4
+    },
+    {
+      "name": "Bheri Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Sarada Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Kusuma Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Adhana Yoga (Conception)",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    },
+    {
+      "name": "Lagnadhi Yoga",
+      "systems": [
+        "Parashara"
+      ],
+      "category": "Classical/BPHS",
+      "issues": [
+        {
+          "severity": "critical",
+          "code": "SOURCES_UNSPECIFIED",
+          "message": "All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness."
+        },
+        {
+          "severity": "low",
+          "code": "STRENGTH_RULES_EMPTY",
+          "message": "strength_conditions is empty; not 'in-depth' for practical application."
+        },
+        {
+          "severity": "low",
+          "code": "CANCELLATION_RULES_EMPTY",
+          "message": "cancellation_rules is empty; many yogas have exceptions/cancellations in practice."
+        }
+      ],
+      "issue_count": 3
+    }
+  ]
+}

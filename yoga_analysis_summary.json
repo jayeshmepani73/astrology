@@ -1,0 +1,109 @@
+{
+  "file": "all_yogas_remediated.json",
+  "total_entries": 200,
+  "system_counts": {
+    "Parashara": 131,
+    "Jaimini": 46,
+    "Nadi": 22,
+    "Parashara / Nadi": 1,
+    "Nadi/Parashara": 1
+  },
+  "nadi_entries_count": 22,
+  "nadi_entries_missing_sage": [
+    "Dhana Yoga (Nadi - Adhana)",
+    "Kala-Sarpa-Like Conditions",
+    "Chamara",
+    "Jeevatma Samyoga",
+    "Dharma-Karma",
+    "Bahu Vidya",
+    "Pratapa Rajayoga",
+    "Maharaja Yoga",
+    "Guru Chandra",
+    "Vasumati Yoga (Trayeeshwari)",
+    "Bahuputra",
+    "Dattaputra",
+    "Aputra",
+    "Suputra",
+    "Sarpasapa",
+    "Rasika Yoga",
+    "Maha Matsya (Nadi)",
+    "Karma Bhanga",
+    "Kartari",
+    "Reform",
+    "Raja Yoga (General)"
+  ],
+  "non_named_like_entries": [
+    "Karakamsa-Guru Krishi Yoga",
+    "Karakamsa (12th)",
+    "Raja Yoga from Drekkana Lagna (DL)",
+    "Raja Yoga from Hora Lagna",
+    "Raja Yoga from Divya Lagna",
+    "Koteswara Yoga from Indu Lagna",
+    "Raja Yoga from Tripravana Lagna",
+    "Sreemanta Yoga from Tara Lagna",
+    "Dhana Yoga from Tara Lagna",
+    "Nirdhana Yoga from Tara Lagna",
+    "Karakamsa Lagna Results",
+    "2nd from Karakamsa",
+    "3rd from Karakamsa",
+    "4th from Karakamsa",
+    "7th from Karakamsa",
+    "9th from Karakamsa",
+    "12th from Karakamsa",
+    "Reputation from AL",
+    "Upapada Lagna (UL) Yoga",
+    "Lagnadhi Yoga"
+  ],
+  "combined_name_entries": [
+    "Kendra/Kona Rajayoga",
+    "Yupa / Shara / Shakti / Danda",
+    "Nauka / Koota / Chatra / Chapa",
+    "Sannyasa / Pravrajya Yoga",
+    "Pad/Ardh/Poornargala Rajayogas",
+    "Yogada Results (AP-4/5/6)",
+    "Damini/Veena Yoga"
+  ],
+  "nabhasa_missing_from_bphs_list": [
+    "Vallaki"
+  ],
+  "nabhasa_rule_mismatches_against_bphs_translation": [
+    {
+      "expected": "Kamala",
+      "found": "Kamala",
+      "problem": "Rule matches Maala-style benefic-in-kendras; BPHS states Kamala = all planets in Kendras.",
+      "source": "jyotishvidya ch35 lines 70-73"
+    },
+    {
+      "expected": "Sara (Akriti)",
+      "found": "Shara",
+      "problem": "Entry 'Shara' is not the BPHS Sara yoga; rule describes unrelated benefic placements + Trimurti confusion.",
+      "source": "jyotishvidya ch35 lines 74-77"
+    }
+  ],
+  "schema_quality": {
+    "names_unique": true,
+    "missing_required_fields": {},
+    "all_strength_conditions_empty": true,
+    "all_cancellation_rules_empty": true,
+    "all_sources_text_unspecified": true,
+    "category_mismatches": [
+      {
+        "name": "Dhana Yoga (Nadi - Adhana)",
+        "category": "Dhana",
+        "categories": [
+          "Dosha"
+        ]
+      }
+    ],
+    "system_values_outside_allowed": [
+      {
+        "name": "Sannyasa / Pravrajya Yoga",
+        "system": "Parashara / Nadi"
+      },
+      {
+        "name": "Parivartana Yoga",
+        "system": "Nadi/Parashara"
+      }
+    ]
+  }
+}

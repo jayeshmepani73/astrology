@@ -1,0 +1,742 @@
+name,severity,code,message,systems,category
+12th from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+2nd from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+3rd from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+4th from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+7th from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+9th from Karakamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+AK-AmK Connection,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+AK-AmK Raja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+AK–AmK Supreme Raja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Jaimini (Karakas)
+Adhana Yoga (Conception),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Adhi Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja/Dhana
+Agriculture Yoga (Jaimini),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Special
+Amala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Amatya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Anapha Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja/Dhana
+Aputra,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Progeny
+Aputra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Progeny
+Ardhachandra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Ardhargala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Ardhargala Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Asubha Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Atiganda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Malefic)
+Ayushman,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Bahu Vidya,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Pair
+Bahu Vidya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Pair
+Bahuputra,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Progeny
+Bahuputra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Progeny
+Bhadra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Mahapurusha
+Bheri Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Bhrigu-Mangala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Pair
+Brahma (Trimurti),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Budhaditya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Solar
+Chakra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Chamar Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Chamara,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).","Nadi,Parashara",Named
+Chamara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,"Nadi,Parashara",Named
+Chandra Mangala Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Dosha
+Chapa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Chatra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Chatussagara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Daam,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Damini,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Sankhya)
+Damini/Veena Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Sankhya Nabhasa
+Danda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Daridra Yoga (Poverty),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Dosha
+Daridro Vipareethe,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Dosha
+Dattaputra,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Progeny
+Dattaputra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Progeny
+Dhana Yoga (Nadi - Adhana),critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Dhana
+Dhana Yoga (Nadi - Adhana),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Dhana
+Dhana Yoga from Tara Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Wealth/Poverty
+Dharma-Karma,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Pair
+Dharma-Karma,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Pair
+Dharma-Karmadhipati,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja Yoga
+Dhenu,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Dhriti,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Dhruva,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Dhurdhua Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja/Dhana
+"Dola Yogas (Maal, Sarpa)",critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Durudhara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Lunar
+Gada,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Gaja-Kesari,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Ganda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Malefic)
+Gandharva,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Garuda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Gola,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Gulika Dosha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Arishta
+Gulika effects,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Arishta / Dosha
+Guru Chandra,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Raja
+Guru Chandra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Raja
+Hal,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Hala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Hamsa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Mahapurusha
+Hara (Trimurti),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Hari (Trimurti),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Harihara Brahma,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Harsha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Vipareeta
+Harshana,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Indra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Jaimini Raja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja
+Jeevatma Samyoga,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Pair
+Jeevatma Samyoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Pair
+Kahala Yoga (Parashara),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Kala Sarpa Yoga (Dosha),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Arishta
+Kala-Sarpa-Like Conditions,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Dosha
+Kala-Sarpa-Like Conditions,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Dosha
+Kalanidhi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Kalpa-Druma Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Kamala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Karakamsa (12th),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Specific
+Karakamsa Lagna Results,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karakamsa Yogas
+Karakamsa-Guru Krishi Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Special
+Karma Bhanga,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Other
+Karma Bhanga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Other
+Kartari,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Other
+Kartari,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Other
+Kedara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Kemadruma Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Dosha
+Kendra/Kona Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Kevala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,General
+Kevala Results (AP-3),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karaka Results
+Khadga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Koorma,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Koota,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Koteswara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Koteswara Yoga from Indu Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Kusuma Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Lagnadhi Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Lakshmi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Maal,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Maha Matsya (Nadi),critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Other
+Maha Matsya (Nadi),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Other
+Mahabhagya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Maharaja Yoga,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Raja
+Maharaja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Raja
+Mala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Dala)
+Malavya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Mahapurusha
+Manipravala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Manipravala Raja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Matsya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Moon-Venus,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Mridanga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Musala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Nala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Nauka,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Nauka / Koota / Chatra / Chapa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Neddibheda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Neechabhanga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja Yoga
+Neechabhanga Raja Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Neechabhanga
+Nirdhana Yoga from Tara Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Wealth/Poverty
+Paasha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Pad/Ardh/Poornargala Rajayogas,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Jaimini (Argala/Padas)
+Padargala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Padargala Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Parivartana Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi/Parashara,Parivartana
+Parvata Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Pasha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Sankhya)
+Poornargala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Poornargala Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Pratapa Rajayoga,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Raja
+Pratapa Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Raja
+Preeti,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Pushkala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Lunar
+Raja Yoga (General),critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Raja/Dhana Yogas
+Raja Yoga (General),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Raja/Dhana Yogas
+Raja Yoga from Divya Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Raja Yoga from Drekkana Lagna (DL),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Raja Yoga from Hora Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Raja Yoga from Tripravana Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Rajalakshana,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Rajju,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Rasika Yoga,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Other Nadi
+Rasika Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Other Nadi
+Reform,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Other
+Reform,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Other
+Reputation from AL,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Arudha Yogas
+Ruchaka,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Mahapurusha
+Sadhya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Sakat,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Sakata (Nabhasa),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Samudra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Sannyasa / Pravrajya Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara / Nadi,Sanyasa / Conjunction
+Sanyasa Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Sanyasa Yogas
+Sarada Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Classical/BPHS
+Sarala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Vipareeta
+Saraswati,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Sarpa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Sarpa Dosha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Arishta
+Sarpasapa,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Progeny
+Sarpasapa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Progeny
+Sasa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Mahapurusha
+Saubhagya,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Senadhipa Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja
+Shakra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Shakti,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Shankha Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Shara,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Shiva,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Shobhana,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Shoola,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Malefic)
+Shrinath,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja
+Shringataka,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Shubha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Shukla,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Siddha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Siddhi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Sreemanta,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Sreemanta Yoga from Tara Lagna,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Srinatha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Subhargala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Argala
+Sukarma,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Sula,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Sunapha Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Raja/Dhana
+Suputra,critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Progeny
+Suputra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Progeny
+Tripadargala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yoga
+Tripadargala Rajayoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Raja Yogas
+Ubhayachari,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Solar
+Upapada Lagna (UL) Yoga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Arudha Yogas
+Vajra,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Vanchana Chora Bheethi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Vapi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Vasi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Solar
+Vasumathi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Vasumati Yoga (Trayeeshwari),critical,NADI_SAGE_UNSPECIFIED,"Nadi yoga has no explicit sage attribution (e.g., Bhrigu/Agastya/Vashishtha).",Nadi,Marriage
+Vasumati Yoga (Trayeeshwari),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Nadi,Marriage
+Veena Yoga (Lute),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Vesi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Solar
+Vihaga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Vimala,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Vipareeta
+Vishkumbha,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Malefic)
+Vishnu,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Named
+Vriddhi,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Benevolent)
+Vyaghata,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nitya (Malefic)
+Yava,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Yogada,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,General
+Yogada Results (AP-4/5/6),critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Jaimini,Karaka Results
+Yuga,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Yupa,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Yupa / Shara / Shakti / Danda,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa (Akriti)
+Yuva,critical,SOURCES_UNSPECIFIED,All sources have text='Unspecified' (no book/verse reference). Cannot verify correctness.,Parashara,Nabhasa
+Damini/Veena Yoga,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Parashara,Sankhya Nabhasa
+Dhana Yoga (Nadi - Adhana),high,CATEGORY_MISMATCH,category='Dhana' is not included in categories=['Dosha'].,Nadi,Dhana
+Kendra/Kona Rajayoga,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Parashara,Raja
+Nauka / Koota / Chatra / Chapa,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Parashara,Nabhasa (Akriti)
+Pad/Ardh/Poornargala Rajayogas,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Jaimini,Jaimini (Argala/Padas)
+Sannyasa / Pravrajya Yoga,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Parashara / Nadi,Sanyasa / Conjunction
+Yogada Results (AP-4/5/6),high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Jaimini,Karaka Results
+Yupa / Shara / Shakti / Danda,high,COMBINED_NAME,Name contains '/' suggesting multiple yogas merged into one entry; rules/effects may differ and should be separated.,Parashara,Nabhasa (Akriti)
+12th from Karakamsa,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Karakamsa (12th)']. Check for synonym/incorrect mapping.,Jaimini,Karakamsa Yogas
+12th from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+2nd from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+3rd from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+4th from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+7th from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+9th from Karakamsa,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+AK-AmK Connection,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['AK–AmK Supreme Raja Yoga', 'AK-AmK Raja Yoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yoga
+AK-AmK Connection,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Raja Yoga
+AK-AmK Raja Yoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['AK-AmK Connection', 'AK–AmK Supreme Raja Yoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yogas
+AK-AmK Raja Yoga,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Raja Yogas
+AK–AmK Supreme Raja Yoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['AK-AmK Connection', 'AK-AmK Raja Yoga']. Check for synonym/incorrect mapping.",Jaimini,Jaimini (Karakas)
+AK–AmK Supreme Raja Yoga,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Jaimini (Karakas)
+Aputra,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Nadi': ['Dattaputra']. Check for synonym/incorrect mapping.,Nadi,Progeny
+Ardhargala,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Ardhargala Rajayoga']. Check for synonym/incorrect mapping.,Jaimini,Raja Yoga
+Ardhargala Rajayoga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Ardhargala']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Chamar Yoga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Chamara']. Check for synonym/incorrect mapping.,Parashara,Raja
+Chamara,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Chamar Yoga']. Check for synonym/incorrect mapping.,"Nadi,Parashara",Named
+Daam,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Damini', 'Damini/Veena Yoga']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Damini,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Daam', 'Damini/Veena Yoga']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Sankhya)
+Damini/Veena Yoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Daam', 'Damini']. Check for synonym/incorrect mapping.",Parashara,Sankhya Nabhasa
+Dattaputra,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Nadi': ['Aputra']. Check for synonym/incorrect mapping.,Nadi,Progeny
+Dhana Yoga from Tara Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Wealth/Poverty
+Dhana Yoga from Tara Lagna,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Wealth/Poverty
+Dharma-Karmadhipati,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Kendra/Kona Rajayoga']. Check for synonym/incorrect mapping.,Parashara,Raja Yoga
+"Dola Yogas (Maal, Sarpa)",medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Maal', 'Kamala', 'Mala']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Durudhara,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Hara (Trimurti)', 'Shara']. Check for synonym/incorrect mapping.",Parashara,Lunar
+Gulika Dosha,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Gulika effects']. Check for synonym/incorrect mapping.,Parashara,Arishta
+Gulika effects,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Gulika Dosha']. Check for synonym/incorrect mapping.,Parashara,Arishta / Dosha
+Gulika effects,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Parashara,Arishta / Dosha
+Hal,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Hala']. Check for synonym/incorrect mapping.,Parashara,Nabhasa
+Hala,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Hal']. Check for synonym/incorrect mapping.,Parashara,Nabhasa (Akriti)
+Hara (Trimurti),medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Shara', 'Durudhara']. Check for synonym/incorrect mapping.",Parashara,Raja
+Kala-Sarpa-Like Conditions,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Nadi': ['Sarpasapa']. Check for synonym/incorrect mapping.,Nadi,Dosha
+Kamala,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Maal', 'Mala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Karakamsa (12th),medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['12th from Karakamsa']. Check for synonym/incorrect mapping.,Jaimini,Specific
+Karakamsa (12th),medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Specific
+Karakamsa Lagna Results,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karakamsa Yogas
+Karakamsa-Guru Krishi Yoga,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Special
+Kendra/Kona Rajayoga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Dharma-Karmadhipati']. Check for synonym/incorrect mapping.,Parashara,Raja
+Kevala,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Kevala Results (AP-3)']. Check for synonym/incorrect mapping.,Jaimini,General
+Kevala Results (AP-3),medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Kevala']. Check for synonym/incorrect mapping.,Jaimini,Karaka Results
+Kevala Results (AP-3),medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karaka Results
+Koteswara,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Koteswara Yoga from Indu Lagna']. Check for synonym/incorrect mapping.,Jaimini,Raja Yoga
+Koteswara Yoga from Indu Lagna,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Koteswara']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Koteswara Yoga from Indu Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Maal,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Kamala', 'Mala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Mala,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Maal', 'Kamala', 'Dola Yogas (Maal, Sarpa)']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Dala)
+Manipravala,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Manipravala Raja Yoga']. Check for synonym/incorrect mapping.,Jaimini,Raja Yoga
+Manipravala,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Raja Yoga
+Manipravala Raja Yoga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Manipravala']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Manipravala Raja Yoga,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Jaimini,Raja Yogas
+Nauka,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Nauka / Koota / Chatra / Chapa']. Check for synonym/incorrect mapping.,Parashara,Nabhasa (Akriti)
+Nauka / Koota / Chatra / Chapa,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Nauka']. Check for synonym/incorrect mapping.,Parashara,Nabhasa (Akriti)
+Neechabhanga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Neechabhanga Raja Yoga']. Check for synonym/incorrect mapping.,Parashara,Raja Yoga
+Neechabhanga,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Parashara,Raja Yoga
+Neechabhanga Raja Yoga,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Neechabhanga']. Check for synonym/incorrect mapping.,Parashara,Neechabhanga
+Neechabhanga Raja Yoga,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Parashara,Neechabhanga
+Nirdhana Yoga from Tara Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Wealth/Poverty
+Paasha,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Pasha', 'Yupa / Shara / Shakti / Danda']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Pad/Ardh/Poornargala Rajayogas,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Poornargala', 'Poornargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Jaimini (Argala/Padas)
+Padargala,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Tripadargala Rajayoga', 'Padargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yoga
+Padargala Rajayoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Padargala', 'Tripadargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yogas
+Pasha,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Paasha', 'Yupa / Shara / Shakti / Danda']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Sankhya)
+Poornargala,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Pad/Ardh/Poornargala Rajayogas', 'Poornargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yoga
+Poornargala Rajayoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Poornargala', 'Pad/Ardh/Poornargala Rajayogas']. Check for synonym/incorrect mapping.",Jaimini,Raja Yogas
+Raja Yoga from Divya Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Raja Yoga from Drekkana Lagna (DL),medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Raja Yoga from Tripravana Lagna']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Raja Yoga from Drekkana Lagna (DL),medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Raja Yoga from Hora Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Raja Yoga from Tripravana Lagna,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Raja Yoga from Drekkana Lagna (DL)']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Raja Yoga from Tripravana Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Reputation from AL,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Arudha Yogas
+Sakat,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Shakra', 'Sakata (Nabhasa)']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Sakata (Nabhasa),medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Sakat', 'Shakra']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Akriti)
+Sarpa,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Sarpa Dosha']. Check for synonym/incorrect mapping.,Parashara,Nabhasa
+Sarpa Dosha,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Sarpa']. Check for synonym/incorrect mapping.,Parashara,Arishta
+Sarpasapa,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Nadi': ['Kala-Sarpa-Like Conditions']. Check for synonym/incorrect mapping.,Nadi,Progeny
+Shakra,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Sakat', 'Sakata (Nabhasa)']. Check for synonym/incorrect mapping.",Parashara,Nabhasa
+Shara,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Hara (Trimurti)', 'Durudhara']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Akriti)
+Shrinath,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Srinatha']. Check for synonym/incorrect mapping.,Parashara,Raja
+Sreemanta,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Sreemanta Yoga from Tara Lagna']. Check for synonym/incorrect mapping.,Jaimini,Raja Yoga
+Sreemanta Yoga from Tara Lagna,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Sreemanta']. Check for synonym/incorrect mapping.,Jaimini,Raja Yogas
+Sreemanta Yoga from Tara Lagna,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Raja Yogas
+Srinatha,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Shrinath']. Check for synonym/incorrect mapping.,Parashara,Named
+Suputra,medium,VAGUE_RULE_LANGUAGE,"Rule uses vague language (e.g., 'favorable', 'etc', 'like') without defining criteria.",Nadi,Progeny
+Tripadargala,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Padargala', 'Tripadargala Rajayoga', 'Padargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yoga
+Tripadargala Rajayoga,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Jaimini': ['Tripadargala', 'Padargala', 'Padargala Rajayoga']. Check for synonym/incorrect mapping.",Jaimini,Raja Yogas
+Upapada Lagna (UL) Yoga,medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Arudha Yogas
+Yava,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Yuva']. Check for synonym/incorrect mapping.,Parashara,Nabhasa (Akriti)
+Yogada,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Yogada Results (AP-4/5/6)']. Check for synonym/incorrect mapping.,Jaimini,General
+Yogada Results (AP-4/5/6),medium,DUPLICATE_RULE,Same rule appears under other names in system 'Jaimini': ['Yogada']. Check for synonym/incorrect mapping.,Jaimini,Karaka Results
+Yogada Results (AP-4/5/6),medium,LIKELY_NOT_NAMED_YOGA,Name looks like a generic rule/result label rather than a traditionally 'special named' yoga.,Jaimini,Karaka Results
+Yupa / Shara / Shakti / Danda,medium,DUPLICATE_RULE,"Same rule appears under other names in system 'Parashara': ['Paasha', 'Pasha']. Check for synonym/incorrect mapping.",Parashara,Nabhasa (Akriti)
+Yuva,medium,DUPLICATE_RULE,Same rule appears under other names in system 'Parashara': ['Yava']. Check for synonym/incorrect mapping.,Parashara,Nabhasa
+12th from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+12th from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+2nd from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+2nd from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+3rd from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+3rd from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+4th from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+4th from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+7th from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+7th from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+9th from Karakamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+9th from Karakamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+AK-AmK Connection,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+AK-AmK Connection,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+AK-AmK Raja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+AK-AmK Raja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+AK–AmK Supreme Raja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Jaimini (Karakas)
+AK–AmK Supreme Raja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Jaimini (Karakas)
+Adhana Yoga (Conception),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Adhana Yoga (Conception),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Adhi Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja/Dhana
+Adhi Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja/Dhana
+Agriculture Yoga (Jaimini),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Special
+Agriculture Yoga (Jaimini),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Special
+Amala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Amala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Amatya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Amatya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Anapha Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja/Dhana
+Anapha Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja/Dhana
+Aputra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Progeny
+Aputra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Progeny
+Ardhachandra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Ardhachandra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Ardhargala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Ardhargala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Ardhargala Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Ardhargala Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Asubha Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Asubha Yoga,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Classical/BPHS
+Asubha Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Atiganda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Malefic)
+Atiganda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Malefic)
+Ayushman,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Ayushman,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Bahu Vidya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Pair
+Bahu Vidya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Pair
+Bahuputra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Progeny
+Bahuputra,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Nadi,Progeny
+Bahuputra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Progeny
+Bhadra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Mahapurusha
+Bhadra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Mahapurusha
+Bheri Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Bheri Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Bhrigu-Mangala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Pair
+Bhrigu-Mangala,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Nadi,Pair
+Bhrigu-Mangala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Pair
+Brahma (Trimurti),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Brahma (Trimurti),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Budhaditya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Solar
+Budhaditya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Solar
+Chakra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Chakra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Chamar Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Chamar Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Chamara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,"Nadi,Parashara",Named
+Chamara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,"Nadi,Parashara",Named
+Chandra Mangala Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Dosha
+Chandra Mangala Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Dosha
+Chapa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Chapa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Chatra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Chatra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Chatussagara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Chatussagara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Daam,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Daam,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Daam,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Damini,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Sankhya)
+Damini,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa (Sankhya)
+Damini,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Sankhya)
+Damini/Veena Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Sankhya Nabhasa
+Damini/Veena Yoga,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Sankhya Nabhasa
+Damini/Veena Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Sankhya Nabhasa
+Danda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Danda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Daridra Yoga (Poverty),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Dosha
+Daridra Yoga (Poverty),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Dosha
+Daridro Vipareethe,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Dosha
+Daridro Vipareethe,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Dosha
+Dattaputra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Progeny
+Dattaputra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Progeny
+Dhana Yoga (Nadi - Adhana),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Dhana
+Dhana Yoga (Nadi - Adhana),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Dhana
+Dhana Yoga from Tara Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Wealth/Poverty
+Dhana Yoga from Tara Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Wealth/Poverty
+Dharma-Karma,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Pair
+Dharma-Karma,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Pair
+Dharma-Karmadhipati,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja Yoga
+Dharma-Karmadhipati,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja Yoga
+Dhenu,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Dhenu,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Dhriti,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Dhriti,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Dhruva,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Dhruva,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Dhurdhua Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja/Dhana
+Dhurdhua Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja/Dhana
+"Dola Yogas (Maal, Sarpa)",low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+"Dola Yogas (Maal, Sarpa)",low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Durudhara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Lunar
+Durudhara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Lunar
+Gada,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Gada,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Gaja-Kesari,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Gaja-Kesari,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Ganda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Malefic)
+Ganda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Malefic)
+Gandharva,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Gandharva,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Garuda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Garuda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Gola,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Gola,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Gola,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Gulika Dosha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Arishta
+Gulika Dosha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Arishta
+Gulika effects,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Arishta / Dosha
+Gulika effects,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Arishta / Dosha
+Guru Chandra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Raja
+Guru Chandra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Raja
+Hal,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Hal,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Hala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Hala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Hamsa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Mahapurusha
+Hamsa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Mahapurusha
+Hara (Trimurti),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Hara (Trimurti),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Hari (Trimurti),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Hari (Trimurti),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Harihara Brahma,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Harihara Brahma,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Harsha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Vipareeta
+Harsha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Vipareeta
+Harshana,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Harshana,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Indra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Indra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Jaimini Raja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja
+Jaimini Raja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja
+Jeevatma Samyoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Pair
+Jeevatma Samyoga,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Nadi,Pair
+Jeevatma Samyoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Pair
+Kahala Yoga (Parashara),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Kahala Yoga (Parashara),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Kala Sarpa Yoga (Dosha),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Arishta
+Kala Sarpa Yoga (Dosha),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Arishta
+Kala-Sarpa-Like Conditions,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Dosha
+Kala-Sarpa-Like Conditions,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Dosha
+Kalanidhi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Kalanidhi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Kalpa-Druma Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Kalpa-Druma Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Kamala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Kamala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Karakamsa (12th),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Specific
+Karakamsa (12th),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Specific
+Karakamsa Lagna Results,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karakamsa Yogas
+Karakamsa Lagna Results,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karakamsa Yogas
+Karakamsa-Guru Krishi Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Special
+Karakamsa-Guru Krishi Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Special
+Karma Bhanga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Other
+Karma Bhanga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Other
+Kartari,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Other
+Kartari,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Nadi,Other
+Kartari,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Other
+Kedara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Kedara,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Kedara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Kemadruma Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Dosha
+Kemadruma Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Dosha
+Kendra/Kona Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Kendra/Kona Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Kevala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,General
+Kevala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,General
+Kevala Results (AP-3),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karaka Results
+Kevala Results (AP-3),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karaka Results
+Khadga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Khadga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Koorma,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Koorma,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Koota,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Koota,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Koteswara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Koteswara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Koteswara Yoga from Indu Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Koteswara Yoga from Indu Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Kusuma Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Kusuma Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Lagnadhi Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Lagnadhi Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Lakshmi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Lakshmi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Maal,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Maal,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Maha Matsya (Nadi),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Other
+Maha Matsya (Nadi),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Other
+Mahabhagya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Mahabhagya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Maharaja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Raja
+Maharaja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Raja
+Mala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Dala)
+Mala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Dala)
+Malavya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Mahapurusha
+Malavya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Mahapurusha
+Manipravala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Manipravala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Manipravala Raja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Manipravala Raja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Matsya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Matsya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Moon-Venus,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Moon-Venus,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Jaimini,Raja Yoga
+Moon-Venus,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Mridanga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Mridanga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Musala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Musala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Nala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Nala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Nauka,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Nauka,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Nauka / Koota / Chatra / Chapa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Nauka / Koota / Chatra / Chapa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Neddibheda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Neddibheda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Neechabhanga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja Yoga
+Neechabhanga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja Yoga
+Neechabhanga Raja Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Neechabhanga
+Neechabhanga Raja Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Neechabhanga
+Nirdhana Yoga from Tara Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Wealth/Poverty
+Nirdhana Yoga from Tara Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Wealth/Poverty
+Paasha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Paasha,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Paasha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Pad/Ardh/Poornargala Rajayogas,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Jaimini (Argala/Padas)
+Pad/Ardh/Poornargala Rajayogas,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Jaimini (Argala/Padas)
+Padargala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Padargala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Padargala Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Padargala Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Parivartana Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi/Parashara,Parivartana
+Parivartana Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi/Parashara,Parivartana
+Parvata Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Parvata Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Pasha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Sankhya)
+Pasha,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa (Sankhya)
+Pasha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Sankhya)
+Poornargala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Poornargala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Poornargala Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Poornargala Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Pratapa Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Raja
+Pratapa Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Raja
+Preeti,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Preeti,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Pushkala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Lunar
+Pushkala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Lunar
+Raja Yoga (General),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Raja/Dhana Yogas
+Raja Yoga (General),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Raja/Dhana Yogas
+Raja Yoga from Divya Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Raja Yoga from Divya Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Raja Yoga from Drekkana Lagna (DL),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Raja Yoga from Drekkana Lagna (DL),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Raja Yoga from Hora Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Raja Yoga from Hora Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Raja Yoga from Tripravana Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Raja Yoga from Tripravana Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Rajalakshana,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Rajalakshana,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Rajju,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Rajju,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Rasika Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Other Nadi
+Rasika Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Other Nadi
+Reform,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Other
+Reform,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Other
+Reputation from AL,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Arudha Yogas
+Reputation from AL,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Arudha Yogas
+Ruchaka,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Mahapurusha
+Ruchaka,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Mahapurusha
+Sadhya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Sadhya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Sakat,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Sakat,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Sakata (Nabhasa),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Sakata (Nabhasa),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Samudra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Samudra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Sannyasa / Pravrajya Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara / Nadi,Sanyasa / Conjunction
+Sannyasa / Pravrajya Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara / Nadi,Sanyasa / Conjunction
+Sanyasa Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Sanyasa Yogas
+Sanyasa Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Sanyasa Yogas
+Sarada Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Classical/BPHS
+Sarada Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Classical/BPHS
+Sarala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Vipareeta
+Sarala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Vipareeta
+Saraswati,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Saraswati,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Sarpa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Sarpa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Sarpa Dosha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Arishta
+Sarpa Dosha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Arishta
+Sarpasapa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Progeny
+Sarpasapa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Progeny
+Sasa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Mahapurusha
+Sasa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Mahapurusha
+Saubhagya,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Saubhagya,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Senadhipa Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja
+Senadhipa Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja
+Shakra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Shakra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Shakti,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Shakti,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Shankha Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Shankha Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Shara,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Shara,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Shiva,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Shiva,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Shobhana,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Shobhana,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Shoola,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Malefic)
+Shoola,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Malefic)
+Shrinath,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja
+Shrinath,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja
+Shringataka,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Shringataka,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Shubha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Shubha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Shukla,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Shukla,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Siddha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Siddha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Siddhi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Siddhi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Sreemanta,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Sreemanta,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Sreemanta Yoga from Tara Lagna,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Sreemanta Yoga from Tara Lagna,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Srinatha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Srinatha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Subhargala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Argala
+Subhargala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Argala
+Sukarma,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Sukarma,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Sula,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Sula,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Sula,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Sunapha Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Raja/Dhana
+Sunapha Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Raja/Dhana
+Suputra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Progeny
+Suputra,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Nadi,Progeny
+Suputra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Progeny
+Tripadargala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yoga
+Tripadargala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yoga
+Tripadargala Rajayoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Raja Yogas
+Tripadargala Rajayoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Raja Yogas
+Ubhayachari,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Solar
+Ubhayachari,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Solar
+Upapada Lagna (UL) Yoga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Arudha Yogas
+Upapada Lagna (UL) Yoga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Arudha Yogas
+Vajra,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Vajra,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Vanchana Chora Bheethi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Vanchana Chora Bheethi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Vapi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Vapi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Vasi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Solar
+Vasi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Solar
+Vasumathi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Vasumathi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Vasumati Yoga (Trayeeshwari),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Nadi,Marriage
+Vasumati Yoga (Trayeeshwari),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Nadi,Marriage
+Veena Yoga (Lute),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Veena Yoga (Lute),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Vesi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Solar
+Vesi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Solar
+Vihaga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Vihaga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Vimala,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Vipareeta
+Vimala,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Vipareeta
+Vishkumbha,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Malefic)
+Vishkumbha,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Malefic)
+Vishnu,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Named
+Vishnu,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Named
+Vriddhi,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Benevolent)
+Vriddhi,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Benevolent)
+Vyaghata,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nitya (Malefic)
+Vyaghata,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nitya (Malefic)
+Yava,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Yava,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Yogada,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,General
+Yogada,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,General
+Yogada Results (AP-4/5/6),low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Jaimini,Karaka Results
+Yogada Results (AP-4/5/6),low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Jaimini,Karaka Results
+Yuga,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Yuga,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa
+Yuga,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
+Yupa,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Yupa,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Yupa / Shara / Shakti / Danda,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa (Akriti)
+Yupa / Shara / Shakti / Danda,low,RULE_TOO_SHORT,"Rule is very short; may not be self-explanatory without definitions (planets considered, aspects, nodes, etc.).",Parashara,Nabhasa (Akriti)
+Yupa / Shara / Shakti / Danda,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa (Akriti)
+Yuva,low,CANCELLATION_RULES_EMPTY,cancellation_rules is empty; many yogas have exceptions/cancellations in practice.,Parashara,Nabhasa
+Yuva,low,STRENGTH_RULES_EMPTY,strength_conditions is empty; not 'in-depth' for practical application.,Parashara,Nabhasa
