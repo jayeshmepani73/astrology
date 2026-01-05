@@ -51,48 +51,14 @@
       "description": "The AK-AmK Raja Yoga is the premier Raja Yoga in Jaimini astrology, formed by the connection between Atmakaraka (AK—planet with highest degree, representing soul) and Amatyakaraka (AmK—second highest degree, representing career/minister). Per Jaimini Sutras, this connection aligns soul purpose with professional path. **Formation**: (1) AK and AmK conjunct in same house (Rashi or Navamsha—strongest); (2) AK and AmK in mutual aspect; (3) AmK in Kendra/Trikona/11th from AK. **Weakened when**: AK and AmK in 6th/8th/12th from each other indicates struggles. **Effects per Jaimini texts**: Propels native into leadership and positions of authority; natural leadership qualities and ability to inspire; elevated success, recognition, and status; close association with government, administration; sharp intellect, wisdom, effective decision-making; influential mentors and professional connections; career aligns with soul's deepest purpose; profound satisfaction from professional achievements. **Strongest during**: Mahadasha of either AK or AmK planet. **Career**: Government, administration, advisory roles, leadership positions, management, politics.",
       "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) conjunct, aspecting, or in favorable houses from each other.",
       "aliases": [
-        "AK-AmK Connection"
+        "AK-AmK Connection",
+        "Jaimini Raja Yoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
         "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yoga",
-      "system": "Jaimini",
-      "name": "Amatya",
-      "description": "Amatya Yoga involves the Amatyakaraka (Career Significator). It raises the native to the level of a minister or high advisor. The person becomes a key decision-maker, valued for their intellect and administrative skills.",
-      "rule": "Amatyakaraka strong in Kendra/Trikona or associated with Atmakaraka.",
-      "aliases": [
-        "Amatya",
-        "Amatya Yoga"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga",
-        "Raja Yogas"
       ],
       "sources": [
         {
@@ -119,46 +85,14 @@
       "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
       "rule": "Yogada in a dual sign receiving Argala from one source.",
       "aliases": [
-        "Ardhargala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yogas",
-      "system": "Jaimini",
-      "name": "Ardhargala Rajayoga",
-      "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
-      "rule": "Yogada in a dual sign receiving Argala from one source.",
-      "aliases": [
+        "Ardhargala",
         "Ardhargala Rajayoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
-        "Raja Yogas"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -210,39 +144,6 @@
       ]
     },
     {
-      "name": "Jaimini Raja Yoga",
-      "category": "Raja",
-      "system": "Jaimini",
-      "description": "Jaimini Raja Yoga confers high political or executive power. It is formed by the mutual aspect or conjunction of the Atmakaraka and Putrakaraka, or Atmakaraka and Amatyakaraka. It indicates a rise to leadership.",
-      "rule": "Conjunction/Aspect of Atmakaraka with Putrakaraka, Amatyakaraka, or 5th Lord.",
-      "aliases": [
-        "Jaimini Raja Yoga"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Karakamsa-Guru Krishi Yoga",
       "category": "Special",
       "system": "Jaimini",
@@ -276,149 +177,20 @@
       ]
     },
     {
-      "category": "General",
-      "system": "Jaimini",
-      "name": "Kevala",
-      "description": "Kevala Yoga is a Jaimini astrology concept related to planets that achieve a special 'alone' or 'isolated' status by lacking Argala (intervention) from other planets. Per Jaimini Sutras, a planet becomes Kevala when it has no Argala from the 2nd, 4th, and 11th houses AND no Virodha Argala (obstruction) to cancel any existing Argala. **Formation**: Planet in a house with no planets in 2nd, 4th, 11th from it; OR any existing Argala is cancelled by Virodha Argala (planets in 12th, 10th, 3rd). **Effects**: A Kevala planet operates independently, without external support or obstruction; the significations of that planet manifest purely without modification; can indicate isolation in the matters of that planet's signification; the dasha of a Kevala planet brings results solely based on that planet's nature and position. **Application**: Used in Jaimini timing to identify planets whose periods bring unmodified results—either very pure manifestation of planetary nature or isolation in related areas.",
-      "rule": "Planet without Argala (intervention from 2nd, 4th, 11th) or with cancelled Argala. Jaimini concept for timing.",
-      "aliases": [
-        "Kevala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "General"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yoga",
-      "system": "Jaimini",
-      "name": "Koteswara",
-      "description": "Koteswara Yoga is a supreme Dhana (wealth) Yoga from Jaimini astrology, analyzed from the Indu Lagna (Dhana Lagna/Wealth Ascendant). The term 'Koteswara' means 'Lord of Crores' (multimillionaire). **Formation**: Strong benefics, particularly Jupiter and Venus, in Indu Lagna or aspecting it; exalted planets in Indu Lagna; benefics in the 2nd and 11th from Indu Lagna; Indu Lagna lord strong and well-placed. **Indu Lagna calculation**: Based on Kala values of 9th lords from Lagna and Moon (Sun=30, Moon=16, Mars=6, Mercury=8, Jupiter=10, Venus=12, Saturn=1); total divided by 12, remainder counted from Moon. **Effects**: The native achieves wealth measured in crores (tens of millions); significant financial prosperity during dashas of planets in/aspecting Indu Lagna; multiple income sources; capacity to maintain and grow wealth; status as a wealthy person recognized in society; success in business, investments, banking. **Strongest when**: Multiple benefics influence Indu Lagna; Indu Lagna lord in own/exalted sign.",
-      "rule": "Strong benefics in or aspecting Indu Lagna. Calculated from 9th lord Kala values. Jaimini wealth yoga.",
-      "aliases": [
-        "Koteswara"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "category": "Raja Yoga",
       "system": "Jaimini",
       "name": "Manipravala",
       "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
       "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna.",
       "aliases": [
-        "Manipravala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yogas",
-      "system": "Jaimini",
-      "name": "Manipravala Raja Yoga",
-      "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
-      "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna.",
-      "aliases": [
+        "Manipravala",
         "Manipravala Raja Yoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
-        "Raja Yogas"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "If the same positions are dominated by malefics or the relevant lords are weak/afflicted, the yoga’s promise becomes mixed or reverses (status without stability, wealth with disputes, etc.)."
-      ],
-      "strength_conditions": [
-        "Stronger when the relevant pada/Argala positions are occupied/aspected by strong benefics and when the concerned houses (especially 10th/11th significations) are themselves strong.",
-        "Daśā timing is judged via Jaimini daśās (e.g., Chara) and the periods of the influencing planets/signs."
-      ]
-    },
-    {
-      "category": "Jaimini (Argala/Padas)",
-      "system": "Jaimini",
-      "name": "Pad/Ardh/Poornargala Rajayogas",
-      "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
-      "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses.",
-      "aliases": [
-        "Pad/Ardh/Poornargala Rajayogas"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Jaimini (Argala/Padas)"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -445,46 +217,14 @@
       "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
       "rule": "Planets in 2nd, 4th, or 11th from a significator.",
       "aliases": [
-        "Padargala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yogas",
-      "system": "Jaimini",
-      "name": "Padargala Rajayoga",
-      "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
-      "rule": "Planets in 2nd, 4th, or 11th from a significator.",
-      "aliases": [
+        "Padargala",
         "Padargala Rajayoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
-        "Raja Yogas"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -511,46 +251,14 @@
       "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
       "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses.",
       "aliases": [
-        "Poornargala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yogas",
-      "system": "Jaimini",
-      "name": "Poornargala Rajayoga",
-      "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
-      "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses.",
-      "aliases": [
+        "Poornargala",
         "Poornargala Rajayoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
-        "Raja Yogas"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -678,46 +386,14 @@
       "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
       "rule": "Planets in 2nd, 4th, or 11th from a significator.",
       "aliases": [
-        "Tripadargala"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yogas",
-      "system": "Jaimini",
-      "name": "Tripadargala Rajayoga",
-      "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
-      "rule": "Planets in 2nd, 4th, or 11th from a significator.",
-      "aliases": [
+        "Tripadargala",
         "Tripadargala Rajayoga"
       ],
       "systems": [
         "Jaimini"
       ],
       "categories": [
-        "Raja Yogas"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -751,72 +427,6 @@
       ],
       "categories": [
         "Arudha Yogas"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "General",
-      "system": "Jaimini",
-      "name": "Yogada",
-      "description": "Yogada is a pivotal concept in Jaimini astrology referring to a planet that simultaneously creates a relationship between the Lagna, Hora Lagna, and Ghatika Lagna through association or aspect. The Yogada planet becomes the primary significator for both wealth (Hora Lagna) and power/authority (Ghatika Lagna). **Effects**: The native achieves remarkable success, wealth, and authority; the dasha of the Yogada planet brings peak achievements; recognition in both material and positional spheres; comprehensive success rather than specialized; ability to combine resources and authority effectively. **Finding Yogada**: The planet that aspects or associates with all three special lagnas—Lagna (self), Hora Lagna (wealth), and Ghatika Lagna (power)—becomes the Yogada. If no single planet qualifies, the strongest benefic influencing these lagnas approximates Yogada effects. This concept is central to timing success in Jaimini astrology.",
-      "rule": "Planet that associates with/aspects Lagna, Hora Lagna, and Ghatika Lagna simultaneously.",
-      "aliases": [
-        "Yogada"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "General"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Raja Yoga",
-      "system": "Jaimini",
-      "name": "Yukta",
-      "description": "Yukta Yoga, formed by the conjunction of the Moon and Venus, is a powerful configuration for social magnetism and material comfort. The Moon (mind) and Venus (desire/beauty) blending together creates a native who is inherently charming, artistic, and skilled in navigating human relationships. They often enjoy a life filled with luxuries, fine clothes, and vehicles. While it can indicate a fluctuating mind or romantic indulgences, it generally ensures that the native is never without support or resources. It is a signature of popularity and grace.",
-      "rule": "Conjunction of Moon and Venus.",
-      "aliases": [
-        "Yukta"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja Yoga"
       ],
       "sources": [
         {
@@ -1027,7 +637,7 @@
       "system": "Parashara",
       "name": "Ardhachandra",
       "description": "Ardhachandra Yoga ('Half Moon') is an Akriti Nabhasa Yoga where all planets occupy seven continuous houses starting from a Panaphara or Apoklima. Natives are leaders of armies, splendid, strong, and honored by kings. They have a magnetic personality and command respect.",
-      "rule": "All planets occupy seven continuous houses starting from a non-Kendra house.",
+      "rule": "All planets occupy continuous houses from 2nd to 8th (seven houses starting from 2nd, excluding 1st and 9th-12th).",
       "aliases": [
         "Ardhachandra",
         "Ardhachandra Yoga"
@@ -1904,39 +1514,6 @@
       ],
       "categories": [
         "Arishta"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Affliction/dosha tends to be mitigated when strong benefics aspect/conjoin the afflicted factors, when the Lagna/Lagna lord and Moon are strong, and when strong auspicious yogas coexist and dominate the chart.",
-        "Even when present, timing and intensity depend on daśā activation; outside the relevant daśās, the indications may remain latent or mild."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Arishta / Dosha",
-      "system": "Parashara",
-      "name": "Gulika effects",
-      "description": "Gulika (also called Mandi) is the most malefic of the Upagrahas (shadow sub-planets) in Vedic astrology. It represents the accumulated negative karma and poison (vish) that comes from past actions. Gulika's position indicates areas of life where chronic difficulties, delays, and karmic debts manifest. **Effects by house position**: **1st house**: Health issues, self-sabotaging tendencies; **4th house**: Difficulties with mother, property, peace of mind; **7th house**: Delayed or troubled marriage; **8th house**: Hidden enemies, sudden setbacks; **10th house**: Career obstacles, reputation troubles; **12th house**: Hidden expenses, imprisonment, exile. **Remedies**: Worship of Lord Shiva (Gulika is Saturn's son); recitation of Maha Mrityunjaya Mantra; fasting on Saturdays; charitable activities especially feeding the poor. Understanding Gulika's placement helps identify and remediate karmic weak points.",
-      "rule": "Calculated from Saturn's position relative to sunrise. Malefic effects intensified when with or aspecting benefics.",
-      "aliases": [
-        "Gulika effects"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Arishta / Dosha"
       ],
       "sources": [
         {
@@ -3022,87 +2599,20 @@
       ]
     },
     {
-      "category": "Nabhasa (Akriti)",
-      "system": "Parashara",
-      "name": "Neddibheda",
-      "description": "Neddibheda indicates instability and fluctuation. The planetary formation ('pierced pot') suggests difficulty in retaining wealth, but the native may still experience bursts of fortune. Requires careful management.",
-      "rule": "Planets clustered in two adjacent signs (variation of Yuga) not in Kendras.",
-      "aliases": [
-        "Neddibheda",
-        "Neddibheda Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Nabhasa (Akriti)",
-        "Nabhasa/Akriti"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "category": "Raja Yoga",
       "system": "Parashara",
       "name": "Neechabhanga",
       "description": "Neechabhanga Raja Yoga ('Cancellation of Debilitation Leading to Royal Status') is a powerful raja yoga formed when a debilitated planet's weakness is cancelled through specific supportive placements, transforming it into a source of remarkable strength and success. **Formation conditions (any one suffices)**: (1) The lord of the sign occupied by the debilitated planet is in Kendra from Lagna or Moon; (2) The planet that would be exalted in the debilitation sign is in Kendra from Lagna or Moon; (3) The debilitated planet itself occupies a Kendra; (4) The debilitated planet is aspected by the sign lord; (5) The debilitated planet is conjunct an exalted planet; (6) The lord of the debilitation sign is exalted. **Effects**: The native rises from humble, difficult, or disadvantaged circumstances to achieve remarkable success; initial struggles transform into ultimate triumph; exceptional resilience and determination; success often greater than those born with natural advantages; recognition and wealth achieved through overcoming obstacles. This yoga illustrates the Vedic principle that weakness, when properly supported, can become extraordinary strength.",
       "rule": "Debilitated planet with cancellation conditions met (sign lord in Kendra, exaltation lord in Kendra, etc.).",
       "aliases": [
-        "Neechabhanga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Raja Yoga"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusthānas and are themselves weak, the yoga’s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/mūlatrikoṇa, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Neechabhanga",
-      "system": "Parashara",
-      "name": "Neechabhanga Raja Yoga",
-      "description": "Neechabhanga Raja Yoga ('Cancellation of Debilitation Leading to Royal Status') is a powerful raja yoga formed when a debilitated planet's weakness is cancelled through specific supportive placements, transforming it into a source of remarkable strength and success. **Formation conditions (any one suffices)**: (1) The lord of the sign occupied by the debilitated planet is in Kendra from Lagna or Moon; (2) The planet that would be exalted in the debilitation sign is in Kendra from Lagna or Moon; (3) The debilitated planet itself occupies a Kendra; (4) The debilitated planet is aspected by the sign lord; (5) The debilitated planet is conjunct an exalted planet; (6) The lord of the debilitation sign is exalted. **Effects**: The native rises from humble, difficult, or disadvantaged circumstances to achieve remarkable success; initial struggles transform into ultimate triumph; exceptional resilience and determination; success often greater than those born with natural advantages; recognition and wealth achieved through overcoming obstacles. This yoga illustrates the Vedic principle that weakness, when properly supported, can become extraordinary strength.",
-      "rule": "Debilitated planet with cancellation conditions met (sign lord in Kendra, exaltation lord in Kendra, etc.).",
-      "aliases": [
+        "Neechabhanga",
         "Neechabhanga Raja Yoga"
       ],
       "systems": [
         "Parashara"
       ],
       "categories": [
-        "Neechabhanga"
+        "Raja Yoga"
       ],
       "sources": [
         {
@@ -4535,750 +4045,65 @@
       ]
     },
     {
-      "name": "Maala Yoga",
-      "name_iast": "Mālā",
-      "name_sanskrit": "माला",
-      "systems": [
-        "Parashara (BPHS)"
+      "name": "Duradhura Yoga",
+      "category": "Lunar/Chandra",
+      "system": "Parashara",
+      "description": "Duradhura Yoga ('Flanked') is a Lunar Yoga from BPHS Chapter 37. It forms when planets (excluding Sun, Rahu, Ketu) occupy BOTH the 2nd and 12th houses from the Moon. This is a highly favorable yoga indicating prosperity, wealth, fame, learning, valor, and charitable disposition. The native enjoys vehicles and is generous. Effects vary based on the planets involved - benefics (Jupiter, Venus, Mercury) bring more favorable results, while malefics (Mars, Saturn) may introduce challenges alongside the benefits.",
+      "rule": "Planets (excluding Sun, Rahu, Ketu) occupy both the 2nd AND 12th houses from Moon.",
+      "aliases": [
+        "Duradhura",
+        "Durudhura",
+        "Durudhara Yoga"
       ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Dala"
-      },
-      "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
-      "source_refs": [
+      "systems": [
+        "Parashara"
+      ],
+      "categories": [
+        "Lunar/Chandra",
+        "Chandra Yogas"
+      ],
+      "sources": [
         {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "37 (Lunar Yogas)"
         }
+      ],
+      "nadi_attribution": null,
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "Stronger when benefics occupy both positions",
+        "Effects manifest during dasha of Moon or the flanking planets"
       ]
     },
     {
-      "name": "Sarpa Yoga",
-      "name_iast": "Sarpa",
-      "name_sanskrit": "सर्प",
+      "name": "Dhana Yoga (Lunar)",
+      "category": "Lunar/Chandra",
+      "system": "Parashara",
+      "description": "Dhana Yoga from Moon is a wealth-giving Lunar Yoga from BPHS Chapter 37. It forms when benefic planets occupy the Upachaya houses (3rd, 6th, 10th, 11th) from the Moon. The native gains wealth through their own efforts and becomes prosperous.",
+      "rule": "Benefic planets in Upachaya houses (3rd, 6th, 10th, 11th) from Moon.",
+      "aliases": [
+        "Dhana Yoga",
+        "Chandra Dhana Yoga"
+      ],
       "systems": [
-        "Parashara (BPHS)"
+        "Parashara"
       ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Dala"
-      },
-      "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
-      "source_refs": [
+      "categories": [
+        "Lunar/Chandra",
+        "Dhana"
+      ],
+      "sources": [
         {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "37 (Lunar Yogas)"
         }
-      ]
-    },
-    {
-      "name": "Gada Yoga",
-      "name_iast": "Gadā",
-      "name_sanskrit": "गदा",
-      "systems": [
-        "Parashara (BPHS)"
       ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Sakata Yoga",
-      "name_iast": "Śakaṭa",
-      "name_sanskrit": "शकट",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Vihaga Yoga",
-      "name_iast": "Vihaga",
-      "name_sanskrit": "विहग",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Sringataka Yoga",
-      "name_iast": "Śṛṅgāṭaka",
-      "name_sanskrit": "शृङ्गाटक",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Hala Yoga",
-      "name_iast": "Hala",
-      "name_sanskrit": "हल",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Vajra Yoga",
-      "name_iast": "Vajra",
-      "name_sanskrit": "वज्र",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Yava Yoga",
-      "name_iast": "Yava",
-      "name_sanskrit": "यव",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Vapi Yoga",
-      "name_iast": "Vāpī",
-      "name_sanskrit": "वापी",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Yupa Yoga",
-      "name_iast": "Yūpa",
-      "name_sanskrit": "यूप",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Sara Yoga",
-      "name_iast": "Śara",
-      "name_sanskrit": "शर",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Sakthi Yoga",
-      "name_iast": "Śakti",
-      "name_sanskrit": "शक्ति",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Danda Yoga",
-      "name_iast": "Daṇḍa",
-      "name_sanskrit": "दण्ड",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Nauka Yoga",
-      "name_iast": "Naukā",
-      "name_sanskrit": "नौका",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Koota Yoga",
-      "name_iast": "Kūṭa",
-      "name_sanskrit": "कूट",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Chatra Yoga",
-      "name_iast": "Chatra",
-      "name_sanskrit": "छत्र",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Chapa Yoga",
-      "name_iast": "Cāpa",
-      "name_sanskrit": "चाप",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Ardha Chandra Yoga",
-      "name_iast": "Ardha-candra",
-      "name_sanskrit": "अर्धचन्द्र",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Samudra Yoga",
-      "name_iast": "Samudra",
-      "name_sanskrit": "समुद्र",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Akriti"
-      },
-      "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Soola Yoga",
-      "name_iast": "Śūla",
-      "name_sanskrit": "शूल",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Sankhya"
-      },
-      "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Pasa Yoga",
-      "name_iast": "Pāśa",
-      "name_sanskrit": "पाश",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Sankhya"
-      },
-      "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Dama Yoga",
-      "name_iast": "Dāma",
-      "name_sanskrit": "दाम",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Nabhasa",
-        "subgroup": "Sankhya"
-      },
-      "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "35",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
-        }
-      ]
-    },
-    {
-      "name": "Subha Yoga",
-      "name_iast": "Śubha",
-      "name_sanskrit": "शुभ",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)",
-        "subgroup": "Lagna/2nd/12th benefic influence"
-      },
-      "definition_summary": "If the ascendant is joined by benefics (or benefics are in 2nd/12th as defined), the yoga is termed auspicious.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Amalakirti Yoga",
-      "name_iast": "Amalākīrti",
-      "name_sanskrit": "अमलकीर्ति",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "10th house from Lagna or Moon influenced only by benefics (as defined in BPHS Ch 36).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Sankha Yoga",
-      "name_iast": "Śaṅkha",
-      "name_sanskrit": "शङ्ख",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "Named yoga in BPHS Chapter 36.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Mriganga Yoga",
-      "aka": [
-        "Mridanga Yoga (variant reading in some traditions/editions)"
-      ],
-      "name_iast": "Mṛgāṅga",
-      "name_sanskrit": "मृगङ्ग",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "When Lagna lord is strong and planets are in kendras/trines in own/exaltation (as defined in BPHS Ch 36).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Matsya Yoga",
-      "name_iast": "Matsya",
-      "name_sanskrit": "मत्स्य",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "Named yoga in BPHS Ch 36.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Kurma Yoga",
-      "name_iast": "Kūrma",
-      "name_sanskrit": "कूर्म",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "Benefics in 5/6/7 (proper dignity/amsha) and malefics in 1/3/11 (proper dignity) as defined in BPHS Ch 36.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Kalpadruma Yoga",
-      "name_iast": "Kalpadruma",
-      "name_sanskrit": "कल्पद्रुम",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "Multi-lord chain (Lagna lord → sign lord → next sign lord → navamsha lord) all placed in kendra/trine/own-exaltation (as defined in BPHS Ch 36).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Parijata Yoga",
-      "name_iast": "Pārijāta",
-      "name_sanskrit": "पारिजात",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      },
-      "definition_summary": "Named yoga described in BPHS Ch 36 (see text).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Hari Yoga",
-      "name_iast": "Hari",
-      "name_sanskrit": "हरि",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Trimurti-type (BPHS Ch 36)"
-      },
-      "definition_summary": "Benefics placed 12th/8th from 2nd lord (as per BPHS Ch 36 definition).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "36",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
-        }
-      ]
-    },
-    {
-      "name": "Duradhara Yoga",
-      "name_iast": "Duradharā",
-      "name_sanskrit": "दुरधरा",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Moon Yogas (BPHS Ch 37)"
-      },
-      "definition_summary": "Planets (excluding Sun) in both 2nd and 12th from Moon.",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "37",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
-        }
-      ]
-    },
-    {
-      "name": "Vosi Yoga",
-      "name_iast": "Vośi",
-      "name_sanskrit": "वोशि",
-      "systems": [
-        "Parashara (BPHS)"
-      ],
-      "classification": {
-        "group": "Sun Yogas (BPHS Ch 38)"
-      },
-      "definition_summary": "Planets (excluding Moon) in 12th from the Sun form Vośi (as defined).",
-      "source_refs": [
-        {
-          "system": "Parashara (BPHS)",
-          "text": "BPHS",
-          "chapter": "38",
-          "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/"
-        }
-      ]
-    },
-    {
-      "name": "Kartari Yoga",
-      "name_iast": "Kartārī",
-      "name_sanskrit": "कर्तारी",
-      "systems": [
-        "Jaimini"
-      ],
-      "classification": {
-        "group": "Jaimini named yogas (verified in accessible editions)"
-      },
-      "definition_summary": "Kartari is referenced by name in Jaimini tradition editions accessible online; see cited Jaimini Sutras sources.",
-      "source_refs": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras (online editions)",
-          "url": "https://www.scribd.com/document/27970892/Jaimini-Sutras-of-Maharishi-Jaimini-Astrology-Book-Text"
-        }
-      ]
-    },
-    {
-      "name": "Amia Yoga",
-      "aka": [
-        "(Sometimes conflated with Amala/spotless-fame yogas in later traditions; keep text-specific spelling)"
-      ],
-      "name_iast": "Āmiā (as in cited Bhrigu Sutras edition)",
-      "systems": [
-        "Nadi (Bhrigu Sutras)"
-      ],
-      "classification": {
-        "group": "Bhrigu Sutras named yogas"
-      },
-      "definition_summary": "Yoga name appearing explicitly in Bhrigu Sutras contents/text in the accessible edition used.",
-      "source_refs": [
-        {
-          "system": "Nadi (Bhrigu Sutras)",
-          "text": "Bhrigu Sutras",
-          "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
-        }
+      "nadi_attribution": null,
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "Stronger with exalted or own-sign benefics"
       ]
     }
   ]
