@@ -1,0 +1,359 @@
+# Yoga Enrichment Checklist (346 Entries)
+
+**Total:** 346 | **Enriched:** 75 | **Remaining:** 271
+
+---
+
+## ✅ Enriched Yogas (Comprehensive Descriptions)
+
+- [x] **Adhana (Poverty Dosha)** (Dosha) - 1387 chars
+- [x] **Adhi Yoga** (Raja/Dhana) - 1465 chars
+- [x] **Bhadra** (Mahapurusha) - 1322 chars
+- [x] **Bhadra (Mercury)** (Pancha Mahapurusha) - 1322 chars
+- [x] **Bhadra Yoga** (Pancha Mahapurusha) - 1322 chars
+- [x] **Budhaditya** (Solar) - 1314 chars
+- [x] **Chandra-Mangala** (Lunar) - 1501 chars
+- [x] **Daridra** (Arishta) - 1387 chars
+- [x] **Dhana Yoga** (Raja/Dhana Yogas) - 487 chars
+- [x] **Dharma Karmadhipati Yoga** (Raja/Dhana Yogas) - 312 chars
+- [x] **Dharma-Karma** (Pair) - 312 chars
+- [x] **Dharma-Karma Yoga** (Raja/Dhana Yogas) - 312 chars
+- [x] **Dharma-Karmadhipati** (Raja Yoga) - 312 chars
+- [x] **Dharma-Karmadhipati Yoga (Raja Yoga)** (Raja/Dhana (Kendra–Trikona)) - 312 chars
+- [x] **Dharma–Karma Yoga (Jupiter+Saturn)** (Nadi (planetary pairs)) - 312 chars
+- [x] **Durudhara** (Lunar) - 1114 chars
+- [x] **Gada** (Nabhasa) - 383 chars
+- [x] **Gaja-Kesari** (Raja) - 1280 chars
+- [x] **Hal** (Nabhasa) - 347 chars
+- [x] **Hala** (Nabhasa (Akriti)) - 347 chars
+- [x] **Hala Yoga (Plough)** (Nabhasa) - 347 chars
+- [x] **Hamsa** (Mahapurusha) - 1306 chars
+- [x] **Hamsa (Jupiter)** (Pancha Mahapurusha) - 1306 chars
+- [x] **Hamsa Yoga** (Pancha Mahapurusha) - 1306 chars
+- [x] **Harsha** (Vipareeta) - 1140 chars
+- [x] **Jupiter Mahadasha** (Dasha) - 324 chars
+- [x] **Kahala** (Named) - 347 chars
+- [x] **Kahala Yoga** (Raja/Dhana Yogas) - 347 chars
+- [x] **Kalasarpa** (Arishta) - 1325 chars
+- [x] **Karakamsa-Guru Krishi Yoga** (Special) - 460 chars
+- [x] **Kendra/Kona Rajayoga** (Raja) - 312 chars
+- [x] **Ketu Mahadasha** (Dasha) - 420 chars
+- [x] **Lakshmi** (Raja) - 1236 chars
+- [x] **Lakshmi Yoga** (Raja/Dhana Yogas) - 1236 chars
+- [x] **Maharaja Yoga** (Raja) - 327 chars
+- [x] **Malavya** (Mahapurusha) - 1281 chars
+- [x] **Malavya (Venus)** (Pancha Mahapurusha) - 1281 chars
+- [x] **Malavya Yoga** (Pancha Mahapurusha) - 1281 chars
+- [x] **Mars Mahadasha** (Dasha) - 335 chars
+- [x] **Mercury Mahadasha** (Dasha) - 312 chars
+- [x] **Moon Mahadasha** (Dasha) - 328 chars
+- [x] **Moon-Venus** (Raja Yoga) - 552 chars
+- [x] **Pad/Ardh/Poornargala Rajayogas** (Jaimini (Argala/Padas)) - 302 chars
+- [x] **Poornargala** (Raja Yoga) - 302 chars
+- [x] **Poornargala Rajayoga** (Raja Yogas) - 302 chars
+- [x] **Pratapa Rajayoga** (Raja) - 332 chars
+- [x] **Rahu Mahadasha** (Dasha) - 337 chars
+- [x] **Raja Yoga (General)** (Raja/Dhana Yogas) - 328 chars
+- [x] **Reform** (Other) - 351 chars
+- [x] **Reform Yoga** (Other Nadi) - 351 chars
+- [x] **Ruchaka** (Mahapurusha) - 1196 chars
+- [x] **Ruchaka (Mars)** (Pancha Mahapurusha) - 1196 chars
+- [x] **Ruchaka Yoga** (Pancha Mahapurusha) - 1196 chars
+- [x] **Sakat** (Nabhasa) - 368 chars
+- [x] **Sakata (Lunar)** (Lunar) - 368 chars
+- [x] **Sakata (Nabhasa)** (Nabhasa (Akriti)) - 368 chars
+- [x] **Sakata (Sakat)** (Nabhasa (Akriti)) - 368 chars
+- [x] **Sakata Yoga** (Misfortune Yogas) - 368 chars
+- [x] **Sakata Yoga (Cart)** (Nabhasa) - 368 chars
+- [x] **Sarala** (Vipareeta) - 1149 chars
+- [x] **Saraswati** (Named) - 1359 chars
+- [x] **Sasa** (Mahapurusha) - 1353 chars
+- [x] **Sasa (Saturn)** (Pancha Mahapurusha) - 1353 chars
+- [x] **Sasa Yoga** (Pancha Mahapurusha) - 1353 chars
+- [x] **Saturn Mahadasha** (Dasha) - 320 chars
+- [x] **Shakra** (Nabhasa) - 368 chars
+- [x] **Shringataka** (Nabhasa) - 345 chars
+- [x] **Sun Mahadasha** (Dasha) - 326 chars
+- [x] **Vajra** (Nabhasa) - 320 chars
+- [x] **Vapi** (Nabhasa) - 308 chars
+- [x] **Vapi (Well)** (Nabhasa (Akriti)) - 308 chars
+- [x] **Vapi Yoga (Well)** (Nabhasa) - 308 chars
+- [x] **Venus Mahadasha** (Dasha) - 377 chars
+- [x] **Vihaga** (Nabhasa) - 347 chars
+- [x] **Vimala** (Vipareeta) - 1222 chars
+
+---
+
+## ⏳ Remaining Yogas (Brief Descriptions)
+
+- [ ] **12th from Karakamsa** (Karakamsa Yogas) - 188 chars
+- [ ] **27 Nitya Yogas (e.g., Preeti, Ayushman, Shubha, Brahma, etc.)** (Nitya (Panchang)) - 80 chars
+- [ ] **2nd from Karakamsa** (Karakamsa Yogas) - 165 chars
+- [ ] **3rd from Karakamsa** (Karakamsa Yogas) - 109 chars
+- [ ] **4th from Karakamsa** (Karakamsa Yogas) - 247 chars
+- [ ] **7th from Karakamsa** (Karakamsa Yogas) - 51 chars
+- [ ] **9th from Karakamsa** (Karakamsa Yogas) - 251 chars
+- [ ] **AK-AmK Connection** (Raja Yoga) - 50 chars
+- [ ] **AK-AmK Raja Yoga** (Raja Yogas) - 50 chars
+- [ ] **AK–AmK Supreme Raja Yoga** (Jaimini (Karakas)) - 59 chars
+- [ ] **Adhi (Chandradhi)** (Lunar) - 58 chars
+- [ ] **Adhi Yoga (Chandradhi)** (Raja/Dhana Yogas) - 120 chars
+- [ ] **Agriculture Yoga (Jaimini)** (Special) - 272 chars
+- [ ] **Amala** (Named) - 224 chars
+- [ ] **Amala Yoga** (Raja/Dhana Yogas) - 224 chars
+- [ ] **Amatya** (Raja Yoga) - 220 chars
+- [ ] **Amatya Yoga** (Raja Yogas) - 220 chars
+- [ ] **Anapha** (Lunar) - 183 chars
+- [ ] **Anapha Yoga** (Raja/Dhana) - 93 chars
+- [ ] **Aputra** (Progeny) - 220 chars
+- [ ] **Aputra Yoga** (Progeny/Health) - 220 chars
+- [ ] **Ardhachandra** (Nabhasa (Akriti)) - 270 chars
+- [ ] **Ardhachandra Yoga** (Nabhasa/Akriti) - 270 chars
+- [ ] **Ardhargala** (Raja Yoga) - 224 chars
+- [ ] **Ardhargala Rajayoga** (Raja Yogas) - 224 chars
+- [ ] **Atiganda** (Nitya (Malefic)) - 146 chars
+- [ ] **Atiganda Yoga** (Nitya Yogas) - 89 chars
+- [ ] **Ayushman** (Nitya (Benevolent)) - 113 chars
+- [ ] **Ayushman Yoga** (Nitya Yogas) - 70 chars
+- [ ] **Bahu Vidya** (Pair) - 191 chars
+- [ ] **Bahu Vidya Yoga** (Nadi Planetary Pairs) - 224 chars
+- [ ] **Bahuputra** (Progeny) - 232 chars
+- [ ] **Bahuputra Yoga** (Progeny/Health) - 232 chars
+- [ ] **Bhrigu-Mangala** (Pair) - 263 chars
+- [ ] **Bhrigu-Mangala Yoga** (Nadi Planetary Pairs) - 263 chars
+- [ ] **Brahma** (Nitya (Benevolent)) - 80 chars
+- [ ] **Brahma (Trimurti)** (Raja) - 272 chars
+- [ ] **Brahma Nitya Yoga** (Nitya Yogas) - 80 chars
+- [ ] **Brahma Yoga** (Named Yogas) - 272 chars
+- [ ] **Chakra** (Nabhasa (Akriti)) - 248 chars
+- [ ] **Chakra Yoga** (Nabhasa/Akriti) - 248 chars
+- [ ] **Chamar Yoga** (Raja) - 229 chars
+- [ ] **Chamara** (Named) - 229 chars
+- [ ] **Chamara (Chamara) Yoga** (Misc named) - 229 chars
+- [ ] **Chamara Yoga** (Other Nadi) - 229 chars
+- [ ] **Chandra Mangala Yoga** (Dosha) - 90 chars
+- [ ] **Chapa** (Nabhasa (Akriti)) - 223 chars
+- [ ] **Chatra** (Nabhasa (Akriti)) - 251 chars
+- [ ] **Chatussagara** (Named) - 242 chars
+- [ ] **Chatussagara Yoga** (Raja/Dhana Yogas) - 83 chars
+- [ ] **Daam** (Nabhasa) - 217 chars
+- [ ] **Damini** (Nabhasa (Sankhya)) - 217 chars
+- [ ] **Damini/Veena Yoga** (Sankhya Nabhasa) - 217 chars
+- [ ] **Danda** (Nabhasa) - 278 chars
+- [ ] **Daridra Yoga (Poverty)** (Dosha) - 93 chars
+- [ ] **Daridro Vipareethe** (Dosha) - 241 chars
+- [ ] **Dattaputra** (Progeny) - 220 chars
+- [ ] **Dattaputra Yoga** (Progeny/Health) - 220 chars
+- [ ] **Dhana Yoga from Tara Lagna** (Wealth/Poverty) - 262 chars
+- [ ] **Dhenu** (Named) - 200 chars
+- [ ] **Dhenu Yoga** (Named Yogas) - 200 chars
+- [ ] **Dhriti** (Nitya (Benevolent)) - 90 chars
+- [ ] **Dhruva** (Nitya (Benevolent)) - 87 chars
+- [ ] **Dhruva Yoga** (Nitya Yogas) - 69 chars
+- [ ] **Dhurdhua Yoga** (Raja/Dhana) - 75 chars
+- [ ] **Diriti Yoga** (Nitya Yogas) - 84 chars
+- [ ] **Dola Yogas (Maal, Sarpa)** (Nabhasa) - 238 chars
+- [ ] **Durudhara/Dhurdhua Yoga** (Raja/Dhana Yogas) - 76 chars
+- [ ] **Gada Yoga (Mace)** (Nabhasa) - 82 chars
+- [ ] **Gajakesari Yoga** (Raja/Dhana) - 92 chars
+- [ ] **Ganda** (Nitya (Malefic)) - 137 chars
+- [ ] **Ganda Yoga** (Nitya Yogas) - 85 chars
+- [ ] **Gandharva** (Named) - 211 chars
+- [ ] **Gandharva Yoga** (Named Yogas) - 211 chars
+- [ ] **Garuda** (Named) - 213 chars
+- [ ] **Garuda Yoga** (Named Yogas) - 213 chars
+- [ ] **Gola** (Nabhasa) - 230 chars
+- [ ] **Gola Yoga** (Sankhya Nabhasa) - 230 chars
+- [ ] **Gulika Dosha** (Arishta) - 67 chars
+- [ ] **Gulika effects** (Arishta / Dosha) - 77 chars
+- [ ] **Guru Chandra** (Raja) - 155 chars
+- [ ] **Guru Chandra Yoga** (Raja/Dhana Yogas) - 155 chars
+- [ ] **Hara (Trimurti)** (Raja) - 222 chars
+- [ ] **Hari (Trimurti)** (Raja) - 193 chars
+- [ ] **Harihara Brahma** (Named) - 263 chars
+- [ ] **Harihara Brahma Yoga** (Named Yogas) - 263 chars
+- [ ] **Harsha (Vipareeta 6th)** (Vipareeta Raja (Dusthana)) - 90 chars
+- [ ] **Harsha Yoga** (Vipareeta Raja) - 64 chars
+- [ ] **Harshana** (Nitya (Benevolent)) - 100 chars
+- [ ] **Harshana Yoga** (Nitya Yogas) - 72 chars
+- [ ] **Indra** (Nitya (Benevolent)) - 87 chars
+- [ ] **Indra Nitya Yoga** (Nitya Yogas) - 90 chars
+- [ ] **Jaimini Raja Yoga** (Raja) - 211 chars
+- [ ] **Jeevatma Samyoga** (Pair) - 209 chars
+- [ ] **Kala-Sarpa Yoga (12 types)** (Arishta / Dosha) - 245 chars
+- [ ] **Kala-Sarpa-Like Conditions** (Dosha) - 245 chars
+- [ ] **Kalanidhi** (Named) - 198 chars
+- [ ] **Kalanidhi Yoga** (Misc named) - 73 chars
+- [ ] **Kalasarpa Yoga** (Arishta Yogas) - 245 chars
+- [ ] **Kalpa-Druma Yoga** (Raja) - 57 chars
+- [ ] **Kalpadruma** (Named) - 201 chars
+- [ ] **Kamala** (Nabhasa) - 238 chars
+- [ ] **Kamala (Lotus)** (Nabhasa (Akriti)) - 238 chars
+- [ ] **Kamala Yoga** (Nabhasa/Akriti) - 238 chars
+- [ ] **Karakamsa (12th)** (Specific) - 188 chars
+- [ ] **Karakamsa (2nd)** (Specific) - 165 chars
+- [ ] **Karakamsa Lagna Results** (Karakamsa Yogas) - 80 chars
+- [ ] **Karma Bhanga** (Other) - 216 chars
+- [ ] **Karma Bhanga Yoga** (Other Nadi) - 216 chars
+- [ ] **Kartari** (Other) - 259 chars
+- [ ] **Kartari Yoga** (Other Nadi) - 259 chars
+- [ ] **Kedara** (Nabhasa) - 227 chars
+- [ ] **Kedara Yoga** (Sankhya Nabhasa) - 227 chars
+- [ ] **Kemadruma** (Lunar) - 191 chars
+- [ ] **Kemadruma (Moon isolation)** (Moon/Sun Yogas) - 191 chars
+- [ ] **Kemadruma Yoga** (Dosha) - 191 chars
+- [ ] **Kevala** (General) - 203 chars
+- [ ] **Kevala Results (AP-3)** (Karaka Results) - 51 chars
+- [ ] **Khadga** (Raja) - 211 chars
+- [ ] **Khadga Yoga** (Named Yogas) - 211 chars
+- [ ] **Koorma** (Named) - 187 chars
+- [ ] **Koorma (Tortoise) Yoga** (Named Yogas) - 187 chars
+- [ ] **Koota** (Nabhasa (Akriti)) - 237 chars
+- [ ] **Koteswara** (Raja Yoga) - 181 chars
+- [ ] **Koteswara Yoga from Indu Lagna** (Raja Yogas) - 181 chars
+- [ ] **Lagna-Adhi Yoga** (Raja) - 186 chars
+- [ ] **Maal** (Nabhasa) - 238 chars
+- [ ] **Maha Matsya (Nadi)** (Other) - 222 chars
+- [ ] **Maha Matsya Yoga** (Other Nadi) - 222 chars
+- [ ] **Mahabhagya** (Named) - 206 chars
+- [ ] **Mahabhagya Yoga** (Raja/Dhana Yogas) - 206 chars
+- [ ] **Mala** (Nabhasa (Dala)) - 238 chars
+- [ ] **Mala (Maal)** (Nabhasa (Dala)) - 238 chars
+- [ ] **Manipravala** (Raja Yoga) - 265 chars
+- [ ] **Manipravala Raja Yoga** (Raja Yogas) - 265 chars
+- [ ] **Matsya** (Named) - 222 chars
+- [ ] **Matsya (Fish) Yoga** (Named Yogas) - 222 chars
+- [ ] **Mridanga** (Named) - 233 chars
+- [ ] **Mridanga Yoga** (Raja/Dhana Yogas) - 233 chars
+- [ ] **Musala** (Nabhasa) - 259 chars
+- [ ] **Musala Yoga** (Nabhasa/Akriti) - 259 chars
+- [ ] **Nala** (Nabhasa) - 231 chars
+- [ ] **Nala Yoga** (Nabhasa/Akriti) - 231 chars
+- [ ] **Nauka** (Nabhasa (Akriti)) - 276 chars
+- [ ] **Nauka / Koota / Chatra / Chapa** (Nabhasa (Akriti)) - 276 chars
+- [ ] **Neddibheda** (Nabhasa (Akriti)) - 214 chars
+- [ ] **Neddibheda Yoga** (Nabhasa/Akriti) - 214 chars
+- [ ] **Neechabhanga** (Raja Yoga) - 281 chars
+- [ ] **Neechabhanga Raja Yoga** (Neechabhanga) - 103 chars
+- [ ] **Nirdhana Yoga from Tara Lagna** (Wealth/Poverty) - 234 chars
+- [ ] **Paasha** (Nabhasa) - 222 chars
+- [ ] **Padargala** (Raja Yoga) - 228 chars
+- [ ] **Padargala Rajayoga** (Raja Yogas) - 228 chars
+- [ ] **Parigha** (Nitya (Malefic)) - 136 chars
+- [ ] **Parigha Yoga** (Nitya Yogas) - 92 chars
+- [ ] **Parivartana Yoga** (Parivartana) - 79 chars
+- [ ] **Parvata** (Named) - 160 chars
+- [ ] **Parvata Yoga** (Raja) - 77 chars
+- [ ] **Pasha** (Nabhasa (Sankhya)) - 222 chars
+- [ ] **Pasha Yoga** (Sankhya Nabhasa) - 222 chars
+- [ ] **Preeti** (Nitya (Benevolent)) - 250 chars
+- [ ] **Preeti Yoga** (Nitya Yogas) - 79 chars
+- [ ] **Pushkala** (Lunar) - 175 chars
+- [ ] **Pushkala Yoga** (Raja/Dhana Yogas) - 175 chars
+- [ ] **Raja Yoga from Divya Lagna** (Raja Yogas) - 255 chars
+- [ ] **Raja Yoga from Drekkana Lagna (DL)** (Raja Yogas) - 231 chars
+- [ ] **Raja Yoga from Hora Lagna** (Raja Yogas) - 216 chars
+- [ ] **Raja Yoga from Tripravana Lagna** (Raja Yogas) - 231 chars
+- [ ] **Rajalakshana** (Named) - 137 chars
+- [ ] **Rajalakshana Yoga** (Raja/Dhana Yogas) - 137 chars
+- [ ] **Rajju** (Nabhasa) - 264 chars
+- [ ] **Rajju Yoga** (Nabhasa/Akriti) - 264 chars
+- [ ] **Rasika** (Other) - 231 chars
+- [ ] **Rasika Yoga** (Other Nadi) - 245 chars
+- [ ] **Reputation from AL** (Arudha Yogas) - 79 chars
+- [ ] **Sadhya** (Nitya (Benevolent)) - 90 chars
+- [ ] **Sadhya Yoga** (Nitya Yogas) - 75 chars
+- [ ] **Samudra** (Nabhasa (Akriti)) - 260 chars
+- [ ] **Sannyasa / Pravrajya Yoga** (Sanyasa / Conjunction) - 51 chars
+- [ ] **Sanyasa Yoga** (Sanyasa Yogas) - 81 chars
+- [ ] **Sarala (Vipareeta 8th)** (Vipareeta Raja (Dusthana)) - 290 chars
+- [ ] **Sarala Yoga** (Vipareeta Raja) - 290 chars
+- [ ] **Saraswati Yoga** (Misc named) - 290 chars
+- [ ] **Sarpa** (Nabhasa) - 245 chars
+- [ ] **Sarpa Dosha** (Arishta) - 245 chars
+- [ ] **Sarpasapa** (Progeny) - 245 chars
+- [ ] **Sarpasapa Yoga** (Progeny/Health) - 245 chars
+- [ ] **Saubhagya** (Nitya (Benevolent)) - 114 chars
+- [ ] **Saubhagya Yoga** (Nitya Yogas) - 69 chars
+- [ ] **Senadhipa** (Raja Yoga) - 225 chars
+- [ ] **Senadhipa Yoga** (Raja) - 225 chars
+- [ ] **Shakti** (Nabhasa (Akriti)) - 276 chars
+- [ ] **Shankha** (Named) - 169 chars
+- [ ] **Shankha Yoga** (Raja) - 55 chars
+- [ ] **Shara** (Nabhasa (Akriti)) - 290 chars
+- [ ] **Shiva** (Nitya (Benevolent)) - 271 chars
+- [ ] **Shiva Nitya Yoga** (Nitya Yogas) - 271 chars
+- [ ] **Shiva Yoga** (Named Yogas) - 271 chars
+- [ ] **Shobhana** (Nitya (Benevolent)) - 105 chars
+- [ ] **Shobhana Yoga** (Nitya Yogas) - 73 chars
+- [ ] **Shoola** (Nitya (Malefic)) - 97 chars
+- [ ] **Shoola Nitya Yoga** (Nitya Yogas) - 238 chars
+- [ ] **Shoola Yoga** (Sankhya Nabhasa) - 238 chars
+- [ ] **Shrinath** (Raja) - 201 chars
+- [ ] **Shringataka Yoga (Mountain Peak)** (Nabhasa) - 77 chars
+- [ ] **Shubha** (Nitya (Benevolent)) - 86 chars
+- [ ] **Shubha Yoga** (Nitya Yogas) - 87 chars
+- [ ] **Shukla** (Nitya (Benevolent)) - 93 chars
+- [ ] **Shukla Yoga** (Nitya Yogas) - 62 chars
+- [ ] **Siddha** (Nitya (Benevolent)) - 84 chars
+- [ ] **Siddha Yoga** (Nitya Yogas) - 83 chars
+- [ ] **Siddhi** (Nitya (Benevolent)) - 87 chars
+- [ ] **Siddhi Yoga** (Nitya Yogas) - 81 chars
+- [ ] **Sreemanta** (Raja Yoga) - 197 chars
+- [ ] **Sreemanta Yoga from Tara Lagna** (Raja Yogas) - 197 chars
+- [ ] **Srinatha** (Named) - 201 chars
+- [ ] **Srinatha Yoga** (Misc named) - 201 chars
+- [ ] **Subhargala** (Argala) - 165 chars
+- [ ] **Subhargala Yoga** (Argala Yogas) - 59 chars
+- [ ] **Sukarma** (Nitya (Benevolent)) - 124 chars
+- [ ] **Sukarma Yoga** (Nitya Yogas) - 91 chars
+- [ ] **Sula** (Nabhasa) - 238 chars
+- [ ] **Sunapha** (Lunar) - 186 chars
+- [ ] **Sunapha Yoga** (Raja/Dhana) - 80 chars
+- [ ] **Suputra** (Progeny) - 209 chars
+- [ ] **Suputra Yoga** (Progeny/Health) - 209 chars
+- [ ] **Tripadargala** (Raja Yoga) - 228 chars
+- [ ] **Tripadargala Rajayoga** (Raja Yogas) - 228 chars
+- [ ] **Ubhayachari** (Solar) - 231 chars
+- [ ] **Ubhayachari Yoga** (Solar Yogas) - 75 chars
+- [ ] **Upapada Lagna (UL) Yoga** (Arudha Yogas) - 166 chars
+- [ ] **Vaidhriti** (Nitya (Malefic)) - 150 chars
+- [ ] **Vaidhriti Yoga** (Nitya Yogas) - 91 chars
+- [ ] **Vajra (Akriti)** (Nabhasa (Akriti)) - 68 chars
+- [ ] **Vajra Nitya Yoga** (Nitya Yogas) - 90 chars
+- [ ] **Vajra Yoga (Thunderbolt)** (Nabhasa) - 100 chars
+- [ ] **Vanchana Chora Bheethi** (Named) - 51 chars
+- [ ] **Vanchana Chora Bheethi Yoga** (Misfortune Yogas) - 68 chars
+- [ ] **Variyan** (Nitya (Mixed)) - 117 chars
+- [ ] **Variyan Yoga** (Nitya Yogas) - 81 chars
+- [ ] **Vasi** (Solar) - 67 chars
+- [ ] **Vasi Yoga** (Solar Yogas) - 80 chars
+- [ ] **Vasumathi** (Named) - 194 chars
+- [ ] **Vasumathi Yoga** (Raja/Dhana Yogas) - 194 chars
+- [ ] **Vasumati Yoga (Trayeeshwari)** (Marriage) - 194 chars
+- [ ] **Veena** (Nabhasa) - 217 chars
+- [ ] **Vesi** (Solar) - 189 chars
+- [ ] **Vesi Yoga** (Solar Yogas) - 77 chars
+- [ ] **Vihaga Yoga (Bird)** (Nabhasa) - 85 chars
+- [ ] **Vimala (Vipareeta 12th)** (Vipareeta Raja (Dusthana)) - 59 chars
+- [ ] **Vimala Yoga** (Vipareeta Raja) - 60 chars
+- [ ] **Vishkumbha** (Nitya (Malefic)) - 159 chars
+- [ ] **Vishkumbha Yoga** (Nitya Yogas) - 96 chars
+- [ ] **Vishnu** (Named) - 181 chars
+- [ ] **Vishnu Yoga** (Named Yogas) - 57 chars
+- [ ] **Vriddhi** (Nitya (Benevolent)) - 91 chars
+- [ ] **Vriddhi Yoga** (Nitya Yogas) - 73 chars
+- [ ] **Vyaghata** (Nitya (Malefic)) - 120 chars
+- [ ] **Vyaghata Yoga** (Nitya Yogas) - 92 chars
+- [ ] **Vyatipata** (Nitya (Malefic)) - 152 chars
+- [ ] **Vyatipata Yoga** (Nitya Yogas) - 87 chars
+- [ ] **Yava** (Nabhasa (Akriti)) - 281 chars
+- [ ] **Yava (Barley)** (Nabhasa (Akriti)) - 281 chars
+- [ ] **Yava Yoga (Barley)** (Nabhasa) - 281 chars
+- [ ] **Yogada** (General) - 181 chars
+- [ ] **Yogada Results (AP-4/5/6)** (Karaka Results) - 84 chars
+- [ ] **Yuga** (Nabhasa) - 214 chars
+- [ ] **Yuga Yoga** (Sankhya Nabhasa) - 214 chars
+- [ ] **Yupa** (Nabhasa (Akriti)) - 272 chars
+- [ ] **Yupa / Shara / Shakti / Danda** (Nabhasa (Akriti)) - 222 chars
+- [ ] **Yuva** (Nabhasa) - 281 chars
