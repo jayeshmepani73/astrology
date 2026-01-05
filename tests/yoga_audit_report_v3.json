@@ -1,0 +1,1115 @@
+{
+  "summary": {
+    "generated_at": "2026-01-05T09:41:20.972399+00:00",
+    "entry_count": 164,
+    "system_counts": {
+      "Parashara": 126,
+      "Jaimini": 31,
+      "Nadi": 1,
+      "Nitya": 6
+    },
+    "category_counts_top10": {
+      "Nabhasa": 24,
+      "Named": 19,
+      "Nitya (Benevolent)": 16,
+      "Raja": 14,
+      "Nabhasa (Akriti)": 13,
+      "Raja Yoga": 12,
+      "Raja Yogas": 6,
+      "Classical/BPHS": 6,
+      "Nitya": 6,
+      "Mahapurusha": 5
+    },
+    "description_word_stats": {
+      "min": 16,
+      "p10": 33,
+      "median": 88,
+      "p90": 158,
+      "max": 200,
+      "below_80": 79,
+      "below_120": 105
+    },
+    "issue_counts": {
+      "SYSTEM_FIELD_MISMATCH": 1,
+      "NITYA_WRONG_SYSTEM": 1,
+      "SUNMOON_CALC_WRONG_SYSTEM": 1,
+      "DUPLICATE_RULE_CLUSTERS": 1,
+      "DHARMA_KARMADHIPATI_TOO_GENERIC": 1,
+      "SARPA_DOSHA_CONFLATED": 1,
+      "DAMINI_VEENA_CONFLATED": 1,
+      "TYPO_LAGNA": 1,
+      "DESCRIPTION_DEPTH": 1,
+      "RULE_DEPTH": 1
+    }
+  },
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "SYSTEM_FIELD_MISMATCH",
+      "message": "Top-level \"system\" must be one of the values in \"systems\" (found mismatches).",
+      "entries": [
+        {
+          "name": "Vajra (Nitya)",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        },
+        {
+          "name": "Vyatipata",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        },
+        {
+          "name": "Variyana",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        },
+        {
+          "name": "Parigha",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        },
+        {
+          "name": "Brahma (Nitya)",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        },
+        {
+          "name": "Vaidhriti",
+          "system": "Nitya",
+          "systems": [
+            "Panchang"
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "NITYA_WRONG_SYSTEM",
+      "message": "Nitya Yogas appear under Parashara system; these should be under Panchang (or removed if out-of-scope).",
+      "entries": [
+        {
+          "name": "Preeti",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Ayushman",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Saubhagya",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Shobhana",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Sukarma",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Dhriti",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Vriddhi",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Dhruva",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Harshana",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Siddhi",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Shiva",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Siddha",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Sadhya",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Shubha",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Shukla",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Indra",
+          "system": "Parashara",
+          "category": "Nitya (Benevolent)"
+        },
+        {
+          "name": "Vishkumbha",
+          "system": "Parashara",
+          "category": "Nitya (Malefic)"
+        },
+        {
+          "name": "Atiganda",
+          "system": "Parashara",
+          "category": "Nitya (Malefic)"
+        },
+        {
+          "name": "Shoola",
+          "system": "Parashara",
+          "category": "Nitya (Malefic)"
+        },
+        {
+          "name": "Ganda",
+          "system": "Parashara",
+          "category": "Nitya (Malefic)"
+        },
+        {
+          "name": "Vyaghata",
+          "system": "Parashara",
+          "category": "Nitya (Malefic)"
+        }
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "SUNMOON_CALC_WRONG_SYSTEM",
+      "message": "Rules referencing Sun–Moon longitude summation are Panchang Nitya Yogas; should not be attributed to Parashara/Jaimini/Nadi.",
+      "entries": [
+        {
+          "name": "Preeti",
+          "system": "Parashara",
+          "rule": "2nd of 27 Nitya Yogas calculated from combined Sun-Moon longitude (13°20'-26°40'). Ruled by Vishnu."
+        },
+        {
+          "name": "Ayushman",
+          "system": "Parashara",
+          "rule": "3rd of 27 Nitya Yogas calculated from combined Sun-Moon longitude (26°40'-40°). Ruled by Chandra (Moon)."
+        },
+        {
+          "name": "Saubhagya",
+          "system": "Parashara",
+          "rule": "4th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (40°-53°20'). Ruled by Brahma."
+        },
+        {
+          "name": "Shobhana",
+          "system": "Parashara",
+          "rule": "5th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (53°20'-66°40'). Ruled by Brihaspati."
+        },
+        {
+          "name": "Sukarma",
+          "system": "Parashara",
+          "rule": "7th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (80°-93°20'). Ruled by Indra."
+        },
+        {
+          "name": "Dhriti",
+          "system": "Parashara",
+          "rule": "8th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (93°20'-106°40'). Ruled by Jal (Water)."
+        },
+        {
+          "name": "Vriddhi",
+          "system": "Parashara",
+          "rule": "11th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (133°20'-146°40'). Ruled by Surya."
+        },
+        {
+          "name": "Dhruva",
+          "system": "Parashara",
+          "rule": "12th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (146°40'-160°). Ruled by Bhumi (Earth). Stable."
+        },
+        {
+          "name": "Harshana",
+          "system": "Parashara",
+          "rule": "14th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (173°20'-186°40'). Ruled by Bhaga. Auspicious."
+        },
+        {
+          "name": "Siddhi",
+          "system": "Parashara",
+          "rule": "16th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (200°-213°20'). Ruled by Ganesha. Success."
+        },
+        {
+          "name": "Sadhya",
+          "system": "Parashara",
+          "rule": "22nd of 27 Nitya Yogas calculated from combined Sun-Moon longitude (280°-293°20'). Ruled by Savita. Achievement."
+        },
+        {
+          "name": "Shubha",
+          "system": "Parashara",
+          "rule": "23rd of 27 Nitya Yogas calculated from combined Sun-Moon longitude (293°20'-306°40'). Ruled by Lakshmi. Auspicious."
+        },
+        {
+          "name": "Shukla",
+          "system": "Parashara",
+          "rule": "24th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (306°40'-320°). Ruled by Parvati. Purity."
+        },
+        {
+          "name": "Indra",
+          "system": "Parashara",
+          "rule": "26th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (333°20'-346°40'). Ruled by Pitris. Authority."
+        },
+        {
+          "name": "Vishkumbha",
+          "system": "Parashara",
+          "rule": "1st of 27 Nitya Yogas calculated from combined Sun-Moon longitude (0°-13°20'). Ruled by Yama."
+        },
+        {
+          "name": "Atiganda",
+          "system": "Parashara",
+          "rule": "6th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (66°40'-80°). Ruled by Chandra. Malefic."
+        },
+        {
+          "name": "Shoola",
+          "system": "Parashara",
+          "rule": "9th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (106°40'-120°). Ruled by Sarpa. Challenging."
+        },
+        {
+          "name": "Ganda",
+          "system": "Parashara",
+          "rule": "10th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (120°-133°20'). Ruled by Agni. Malefic."
+        },
+        {
+          "name": "Vyaghata",
+          "system": "Parashara",
+          "rule": "13th of 27 Nitya Yogas calculated from combined Sun-Moon longitude (160°-173°20'). Ruled by Vayu. Challenging."
+        }
+      ]
+    },
+    {
+      "severity": "WARN",
+      "code": "DUPLICATE_RULE_CLUSTERS",
+      "message": "Multiple entries share the exact same rule within a system (often indicates duplicates/variants or conflation). Review these clusters.",
+      "entries": [
+        {
+          "system": "Jaimini",
+          "rule": "Planets in 2nd, 4th, or 11th from a significator.",
+          "items": [
+            {
+              "index": 123,
+              "name": "Tripadargala",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 125,
+              "name": "Padargala",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 140,
+              "name": "Tripadargala Rajayoga",
+              "category": "Raja Yogas"
+            },
+            {
+              "index": 142,
+              "name": "Padargala Rajayoga",
+              "category": "Raja Yogas"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "All planets occupy the 1st and 7th houses (Lagna and Descendant) only.",
+          "items": [
+            {
+              "index": 6,
+              "name": "Sakat",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 14,
+              "name": "Sakata",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 73,
+              "name": "Sakata (Nabhasa)",
+              "category": "Nabhasa (Akriti)"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) conjunct, aspecting, or in favorable houses from each other.",
+          "items": [
+            {
+              "index": 120,
+              "name": "AK-AmK Connection",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 137,
+              "name": "AK–AmK Supreme Raja Yoga",
+              "category": "Jaimini (Karakas)"
+            },
+            {
+              "index": 150,
+              "name": "AK-AmK Raja Yoga",
+              "category": "Raja Yogas"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses.",
+          "items": [
+            {
+              "index": 122,
+              "name": "Poornargala",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 138,
+              "name": "Pad/Ardh/Poornargala Rajayogas",
+              "category": "Jaimini (Argala/Padas)"
+            },
+            {
+              "index": 139,
+              "name": "Poornargala Rajayoga",
+              "category": "Raja Yogas"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Benefics (Mercury, Jupiter, Venus, Moon) in Kendras; no Malefics in Kendras.",
+          "items": [
+            {
+              "index": 3,
+              "name": "Mala",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 147,
+              "name": "Dola Yogas (Maal, Sarpa)",
+              "category": "Nabhasa"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras.",
+          "items": [
+            {
+              "index": 4,
+              "name": "Sarpa",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 118,
+              "name": "Sarpa Dosha",
+              "category": "Arishta"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "All planets occupy triangular houses other than the 1/5/9 set (e.g., 2, 6, 10).",
+          "items": [
+            {
+              "index": 9,
+              "name": "Hal",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 74,
+              "name": "Hala",
+              "category": "Nabhasa (Akriti)"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "All planets occupy only five signs.",
+          "items": [
+            {
+              "index": 20,
+              "name": "Paasha",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 86,
+              "name": "Pasha",
+              "category": "Nabhasa (Sankhya)"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "All planets occupy only six signs.",
+          "items": [
+            {
+              "index": 21,
+              "name": "Damini",
+              "category": "Nabhasa"
+            },
+            {
+              "index": 148,
+              "name": "Damini/Veena Yoga",
+              "category": "Sankhya Nabhasa"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9).",
+          "items": [
+            {
+              "index": 28,
+              "name": "Kendra/Kona Rajayoga",
+              "category": "Raja"
+            },
+            {
+              "index": 93,
+              "name": "Dharma-Karmadhipati",
+              "category": "Raja Yoga"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Lagna Lord exalted/own sign in Kendra, aspected by Jupiter.",
+          "items": [
+            {
+              "index": 31,
+              "name": "Chamar Yoga",
+              "category": "Raja"
+            },
+            {
+              "index": 98,
+              "name": "Chamara",
+              "category": "Named"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction.",
+          "items": [
+            {
+              "index": 33,
+              "name": "Shrinath",
+              "category": "Raja"
+            },
+            {
+              "index": 99,
+              "name": "Srinatha",
+              "category": "Named"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Benefic planets in 4th, 8th, and 9th houses from the 7th Lord. Alternate name for Shiva component of Trimurti.",
+          "items": [
+            {
+              "index": 39,
+              "name": "Hara (Trimurti)",
+              "category": "Raja"
+            },
+            {
+              "index": 91,
+              "name": "Hara",
+              "category": "Lunar"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Debilitated planet with cancellation conditions met (sign lord in Kendra, exaltation lord in Kendra, etc.).",
+          "items": [
+            {
+              "index": 97,
+              "name": "Neechabhanga",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 135,
+              "name": "Neechabhanga Raja Yoga",
+              "category": "Neechabhanga"
+            }
+          ]
+        },
+        {
+          "system": "Parashara",
+          "rule": "Calculated from Saturn's position relative to sunrise. Malefic effects intensified when with or aspecting benefics.",
+          "items": [
+            {
+              "index": 119,
+              "name": "Gulika Dosha",
+              "category": "Arishta"
+            },
+            {
+              "index": 136,
+              "name": "Gulika effects",
+              "category": "Arishta / Dosha"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Yogada in a dual sign receiving Argala from one source.",
+          "items": [
+            {
+              "index": 124,
+              "name": "Ardhargala",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 141,
+              "name": "Ardhargala Rajayoga",
+              "category": "Raja Yogas"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna.",
+          "items": [
+            {
+              "index": 129,
+              "name": "Manipravala",
+              "category": "Raja Yoga"
+            },
+            {
+              "index": 143,
+              "name": "Manipravala Raja Yoga",
+              "category": "Raja Yogas"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Planet without Argala (intervention from 2nd, 4th, 11th) or with cancelled Argala. Jaimini concept for timing.",
+          "items": [
+            {
+              "index": 131,
+              "name": "Kevala",
+              "category": "General"
+            },
+            {
+              "index": 144,
+              "name": "Kevala Results (AP-3)",
+              "category": "Karaka Results"
+            }
+          ]
+        },
+        {
+          "system": "Jaimini",
+          "rule": "Planet that associates with/aspects Lagna, Hora Lagna, and Ghatika Lagna simultaneously.",
+          "items": [
+            {
+              "index": 132,
+              "name": "Yogada",
+              "category": "General"
+            },
+            {
+              "index": 145,
+              "name": "Yogada Results (AP-4/5/6)",
+              "category": "Karaka Results"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "DHARMA_KARMADHIPATI_TOO_GENERIC",
+      "message": "Dharma-Karmadhipati Yoga is defined generically as Kendra–Trikona relationship; typically it specifically refers to 9th–10th lord association. Verify and tighten the rule.",
+      "entries": [
+        {
+          "name": "Dharma-Karmadhipati",
+          "rule": "Relation (Conjunction/Aspect/Exchange) between a Kendra Lord (1,4,7,10) and a Trikona Lord (1,5,9)."
+        }
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "SARPA_DOSHA_CONFLATED",
+      "message": "\"Sarpa Dosha\" entry appears to duplicate \"Sarpa Yoga (Nabhasa)\" rule/description; if intended as Kala Sarpa Dosha, rule must be Rahu–Ketu enclosure. Consider removing or correcting.",
+      "entries": [
+        {
+          "name": "Sarpa Dosha",
+          "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras.",
+          "description_start": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a chal"
+        }
+      ]
+    },
+    {
+      "severity": "ERROR",
+      "code": "DAMINI_VEENA_CONFLATED",
+      "message": "Entry name/aliases conflate Damini and Veena (distinct Sankhya Nabhasa yogas). Split or rename; ensure rule and aliases match.",
+      "entries": [
+        {
+          "name": "Damini/Veena Yoga",
+          "rule": "All planets occupy only six signs.",
+          "aliases": [
+            "Damini/Veena Yoga",
+            "Daama",
+            "Dama",
+            "Vallaki"
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "WARN",
+      "code": "TYPO_LAGNA",
+      "message": "Spelling/typo found (\"Lager\" instead of \"Lagna\").",
+      "entries": [
+        {
+          "name": "Amala",
+          "issue": "Contains \"Lager\" (should be \"Lagna\")"
+        }
+      ]
+    },
+    {
+      "severity": "INFO",
+      "code": "DESCRIPTION_DEPTH",
+      "message": "Descriptions under 80 words (may not meet \"very detailed\" requirement).",
+      "entries": [
+        {
+          "name": "Rajju",
+          "words": 41
+        },
+        {
+          "name": "Musala",
+          "words": 37
+        },
+        {
+          "name": "Nala",
+          "words": 35
+        },
+        {
+          "name": "Mala",
+          "words": 38
+        },
+        {
+          "name": "Sarpa",
+          "words": 39
+        },
+        {
+          "name": "Sakat",
+          "words": 56
+        },
+        {
+          "name": "Hal",
+          "words": 59
+        },
+        {
+          "name": "Yava",
+          "words": 46
+        },
+        {
+          "name": "Kamala",
+          "words": 16
+        },
+        {
+          "name": "Sakata",
+          "words": 56
+        },
+        {
+          "name": "Danda",
+          "words": 42
+        },
+        {
+          "name": "Gola",
+          "words": 38
+        },
+        {
+          "name": "Yuga",
+          "words": 35
+        },
+        {
+          "name": "Sula",
+          "words": 39
+        },
+        {
+          "name": "Kedara",
+          "words": 34
+        },
+        {
+          "name": "Paasha",
+          "words": 34
+        },
+        {
+          "name": "Damini",
+          "words": 35
+        },
+        {
+          "name": "Veena Yoga (Lute)",
+          "words": 50
+        },
+        {
+          "name": "Kendra/Kona Rajayoga",
+          "words": 49
+        },
+        {
+          "name": "Chamar Yoga",
+          "words": 40
+        },
+        {
+          "name": "Shrinath",
+          "words": 33
+        },
+        {
+          "name": "Khadga",
+          "words": 30
+        },
+        {
+          "name": "Jaimini Raja Yoga",
+          "words": 33
+        },
+        {
+          "name": "Senadhipa Yoga",
+          "words": 39
+        },
+        {
+          "name": "Daridro Vipareethe",
+          "words": 39
+        },
+        {
+          "name": "Agriculture Yoga (Jaimini)",
+          "words": 42
+        },
+        {
+          "name": "Karakamsa-Guru Krishi Yoga",
+          "words": 69
+        },
+        {
+          "name": "Sakata (Nabhasa)",
+          "words": 56
+        },
+        {
+          "name": "Hala",
+          "words": 59
+        },
+        {
+          "name": "Yupa",
+          "words": 39
+        },
+        {
+          "name": "Sara",
+          "words": 19
+        },
+        {
+          "name": "Shakti",
+          "words": 47
+        },
+        {
+          "name": "Nauka",
+          "words": 43
+        },
+        {
+          "name": "Koota",
+          "words": 38
+        },
+        {
+          "name": "Chatra",
+          "words": 42
+        },
+        {
+          "name": "Chapa",
+          "words": 36
+        },
+        {
+          "name": "Chakra",
+          "words": 37
+        },
+        {
+          "name": "Samudra",
+          "words": 40
+        },
+        {
+          "name": "Ardhachandra",
+          "words": 41
+        },
+        {
+          "name": "Neddibheda",
+          "words": 27
+        },
+        {
+          "name": "Pasha",
+          "words": 34
+        },
+        {
+          "name": "Dharma-Karmadhipati",
+          "words": 49
+        },
+        {
+          "name": "Chamara",
+          "words": 40
+        },
+        {
+          "name": "Srinatha",
+          "words": 33
+        },
+        {
+          "name": "Saraswati",
+          "words": 68
+        },
+        {
+          "name": "Matsya",
+          "words": 35
+        },
+        {
+          "name": "Garuda",
+          "words": 36
+        },
+        {
+          "name": "Gandharva",
+          "words": 34
+        },
+        {
+          "name": "Amala",
+          "words": 38
+        },
+        {
+          "name": "Kahala Yoga (Parashara)",
+          "words": 67
+        },
+        {
+          "name": "Mridanga",
+          "words": 39
+        },
+        {
+          "name": "Mahabhagya",
+          "words": 32
+        },
+        {
+          "name": "Sarpa Dosha",
+          "words": 39
+        },
+        {
+          "name": "Poornargala",
+          "words": 44
+        },
+        {
+          "name": "Tripadargala",
+          "words": 33
+        },
+        {
+          "name": "Ardhargala",
+          "words": 34
+        },
+        {
+          "name": "Padargala",
+          "words": 33
+        },
+        {
+          "name": "Amatya",
+          "words": 34
+        },
+        {
+          "name": "Manipravala",
+          "words": 42
+        },
+        {
+          "name": "Bhrigu-Mangala",
+          "words": 39
+        },
+        {
+          "name": "Pad/Ardh/Poornargala Rajayogas",
+          "words": 44
+        },
+        {
+          "name": "Poornargala Rajayoga",
+          "words": 44
+        },
+        {
+          "name": "Tripadargala Rajayoga",
+          "words": 33
+        },
+        {
+          "name": "Ardhargala Rajayoga",
+          "words": 34
+        },
+        {
+          "name": "Padargala Rajayoga",
+          "words": 33
+        },
+        {
+          "name": "Manipravala Raja Yoga",
+          "words": 42
+        },
+        {
+          "name": "Dola Yogas (Maal, Sarpa)",
+          "words": 38
+        },
+        {
+          "name": "Damini/Veena Yoga",
+          "words": 35
+        },
+        {
+          "name": "Asubha Yoga",
+          "words": 34
+        },
+        {
+          "name": "Bheri Yoga",
+          "words": 52
+        },
+        {
+          "name": "Sarada Yoga",
+          "words": 39
+        },
+        {
+          "name": "Kusuma Yoga",
+          "words": 43
+        },
+        {
+          "name": "Adhana Yoga (Conception)",
+          "words": 47
+        },
+        {
+          "name": "Vajra (Nitya)",
+          "words": 40
+        },
+        {
+          "name": "Vyatipata",
+          "words": 28
+        },
+        {
+          "name": "Variyana",
+          "words": 29
+        },
+        {
+          "name": "Parigha",
+          "words": 27
+        },
+        {
+          "name": "Brahma (Nitya)",
+          "words": 26
+        },
+        {
+          "name": "Vaidhriti",
+          "words": 27
+        }
+      ]
+    },
+    {
+      "severity": "INFO",
+      "code": "RULE_DEPTH",
+      "message": "Rules under 10 words (may not be self-explanatory).",
+      "entries": [
+        {
+          "name": "Gola",
+          "words": 6
+        },
+        {
+          "name": "Yuga",
+          "words": 6
+        },
+        {
+          "name": "Sula",
+          "words": 6
+        },
+        {
+          "name": "Kedara",
+          "words": 6
+        },
+        {
+          "name": "Paasha",
+          "words": 6
+        },
+        {
+          "name": "Damini",
+          "words": 6
+        },
+        {
+          "name": "Veena Yoga (Lute)",
+          "words": 9
+        },
+        {
+          "name": "Karakamsa-Guru Krishi Yoga",
+          "words": 7
+        },
+        {
+          "name": "Sara",
+          "words": 9
+        },
+        {
+          "name": "Pasha",
+          "words": 6
+        },
+        {
+          "name": "Kala Sarpa Yoga (Dosha)",
+          "words": 9
+        },
+        {
+          "name": "Yukta",
+          "words": 5
+        },
+        {
+          "name": "Tripadargala",
+          "words": 9
+        },
+        {
+          "name": "Padargala",
+          "words": 9
+        },
+        {
+          "name": "Amatya",
+          "words": 9
+        },
+        {
+          "name": "Bhrigu-Mangala",
+          "words": 3
+        },
+        {
+          "name": "Tripadargala Rajayoga",
+          "words": 9
+        },
+        {
+          "name": "Padargala Rajayoga",
+          "words": 9
+        },
+        {
+          "name": "Damini/Veena Yoga",
+          "words": 6
+        },
+        {
+          "name": "Asubha Yoga",
+          "words": 3
+        },
+        {
+          "name": "Kusuma Yoga",
+          "words": 9
+        },
+        {
+          "name": "Adhana Yoga (Conception)",
+          "words": 7
+        }
+      ]
+    }
+  ]
+}
