@@ -1,0 +1,1547 @@
+{
+    "meta": {
+        "scope": "Special-named yogas only (explicitly named in source texts).",
+        "systems_included": [
+            "Parashara (BPHS)",
+            "Jaimini",
+            "Nadi (Bhrigu Sutras - sage-attributed)"
+        ],
+        "parashara_source_basis": [
+            {
+                "text": "Brihat Parashara Hora Shastra (BPHS)",
+                "chapters_used": [
+                    "35",
+                    "36",
+                    "37",
+                    "38",
+                    "75"
+                ],
+                "primary_urls": [
+                    "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/",
+                    "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/",
+                    "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/",
+                    "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/",
+                    "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                ]
+            }
+        ],
+        "jaimini_source_basis": [
+            {
+                "text": "Jaimini Sutras (online editions)",
+                "note": "Only yogas explicitly named in the editions I could verify are included here.",
+                "evidence_refs": [
+                    "turn6search2",
+                    "turn6search7"
+                ]
+            }
+        ],
+        "nadi_source_basis": [
+            {
+                "text": "Bhrigu Sutras (sage-attributed)",
+                "note": "Only explicitly named yoga items verified in accessible text/PDF are included.",
+                "primary_url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+            }
+        ]
+    },
+    "yogas": [
+        {
+            "name": "Rajju Yoga",
+            "name_iast": "Rajju",
+            "name_sanskrit": "रज्जु",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Ashraya"
+            },
+            "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Musala Yoga",
+            "name_iast": "Musala",
+            "name_sanskrit": "मुसल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Ashraya"
+            },
+            "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Nala Yoga",
+            "name_iast": "Nala",
+            "name_sanskrit": "नल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Ashraya"
+            },
+            "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Maala Yoga",
+            "name_iast": "Mālā",
+            "name_sanskrit": "माला",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Dala"
+            },
+            "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Sarpa Yoga",
+            "name_iast": "Sarpa",
+            "name_sanskrit": "सर्प",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Dala"
+            },
+            "definition_summary": "A named Nabhasa yoga listed under BPHS Chapter 35 (Nabhasa Yogas).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Gada Yoga",
+            "name_iast": "Gadā",
+            "name_sanskrit": "गदा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Sakata Yoga",
+            "name_iast": "Śakaṭa",
+            "name_sanskrit": "शकट",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Vihaga Yoga",
+            "name_iast": "Vihaga",
+            "name_sanskrit": "विहग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Sringataka Yoga",
+            "name_iast": "Śṛṅgāṭaka",
+            "name_sanskrit": "शृङ्गाटक",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Hala Yoga",
+            "name_iast": "Hala",
+            "name_sanskrit": "हल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Vajra Yoga",
+            "name_iast": "Vajra",
+            "name_sanskrit": "वज्र",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Yava Yoga",
+            "name_iast": "Yava",
+            "name_sanskrit": "यव",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Kamala Yoga",
+            "name_iast": "Kamala",
+            "name_sanskrit": "कमल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Vapi Yoga",
+            "name_iast": "Vāpī",
+            "name_sanskrit": "वापी",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Yupa Yoga",
+            "name_iast": "Yūpa",
+            "name_sanskrit": "यूप",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Sara Yoga",
+            "name_iast": "Śara",
+            "name_sanskrit": "शर",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Sakthi Yoga",
+            "name_iast": "Śakti",
+            "name_sanskrit": "शक्ति",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Danda Yoga",
+            "name_iast": "Daṇḍa",
+            "name_sanskrit": "दण्ड",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Nauka Yoga",
+            "name_iast": "Naukā",
+            "name_sanskrit": "नौका",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Koota Yoga",
+            "name_iast": "Kūṭa",
+            "name_sanskrit": "कूट",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Chatra Yoga",
+            "name_iast": "Chatra",
+            "name_sanskrit": "छत्र",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Chapa Yoga",
+            "name_iast": "Cāpa",
+            "name_sanskrit": "चाप",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Ardha Chandra Yoga",
+            "name_iast": "Ardha-candra",
+            "name_sanskrit": "अर्धचन्द्र",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Chakra Yoga",
+            "name_iast": "Cakra",
+            "name_sanskrit": "चक्र",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Samudra Yoga",
+            "name_iast": "Samudra",
+            "name_sanskrit": "समुद्र",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Akriti"
+            },
+            "definition_summary": "A named Akriti-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Gola Yoga",
+            "name_iast": "Gola",
+            "name_sanskrit": "गोल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Yuga Yoga",
+            "name_iast": "Yuga",
+            "name_sanskrit": "युग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Soola Yoga",
+            "name_iast": "Śūla",
+            "name_sanskrit": "शूल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Kedara Yoga",
+            "name_iast": "Kedāra",
+            "name_sanskrit": "केदार",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Pasa Yoga",
+            "name_iast": "Pāśa",
+            "name_sanskrit": "पाश",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Dama Yoga",
+            "name_iast": "Dāma",
+            "name_sanskrit": "दाम",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Veena Yoga",
+            "name_iast": "Vīṇā",
+            "name_sanskrit": "वीणा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Nabhasa",
+                "subgroup": "Sankhya"
+            },
+            "definition_summary": "A named Sankhya-type Nabhasa yoga in BPHS Chapter 35.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "35",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/"
+                }
+            ]
+        },
+        {
+            "name": "Subha Yoga",
+            "name_iast": "Śubha",
+            "name_sanskrit": "शुभ",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)",
+                "subgroup": "Lagna/2nd/12th benefic influence"
+            },
+            "definition_summary": "If the ascendant is joined by benefics (or benefics are in 2nd/12th as defined), the yoga is termed auspicious.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Asubha Yoga",
+            "name_iast": "Aśubha",
+            "name_sanskrit": "अशुभ",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)",
+                "subgroup": "Lagna/2nd/12th malefic influence"
+            },
+            "definition_summary": "If the ascendant is joined by malefics (or malefics are in 2nd/12th as defined), the yoga is termed inauspicious.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Gajakesari Yoga",
+            "name_iast": "Gajakeśarī",
+            "name_sanskrit": "गजकेसरी",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Jupiter in a kendra from Lagna or Moon, associated/aspected by benefics, and not debilitated/combust/enemy-house.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Amalakirti Yoga",
+            "name_iast": "Amalākīrti",
+            "name_sanskrit": "अमलकीर्ति",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "10th house from Lagna or Moon influenced only by benefics (as defined in BPHS Ch 36).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Parvata Yoga",
+            "name_iast": "Parvata",
+            "name_sanskrit": "पर्वत",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Defined in BPHS Chapter 36 (Parvata-saṃjñaka yoga condition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Kahala Yoga",
+            "name_iast": "Kāhala",
+            "name_sanskrit": "काहल",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Defined in BPHS Chapter 36 (4th lord and Jupiter in kendras with strong Lagna lord; or 4th lord own/exalted with 10th lord).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Chamara Yoga",
+            "name_iast": "Cāmara",
+            "name_sanskrit": "चामर",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Chapter 36 (not expanded here; see chapter text).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Sankha Yoga",
+            "name_iast": "Śaṅkha",
+            "name_sanskrit": "शङ्ख",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Chapter 36.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Bheri Yoga",
+            "name_iast": "Bherī",
+            "name_sanskrit": "भेरी",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Chapter 36 (two alternative formations).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Mriganga Yoga",
+            "aka": [
+                "Mridanga Yoga (variant reading in some traditions/editions)"
+            ],
+            "name_iast": "Mṛgāṅga",
+            "name_sanskrit": "मृगङ्ग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "When Lagna lord is strong and planets are in kendras/trines in own/exaltation (as defined in BPHS Ch 36).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Srinatha Yoga",
+            "name_iast": "Śrīnātha",
+            "name_sanskrit": "श्रीनाथ",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Ch 36 (see text for exact lordship condition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Sarada Yoga",
+            "name_iast": "Śārada",
+            "name_sanskrit": "शारद",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Ch 36 (multi-condition formation as given).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Matsya Yoga",
+            "name_iast": "Matsya",
+            "name_sanskrit": "मत्स्य",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Ch 36.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Kurma Yoga",
+            "name_iast": "Kūrma",
+            "name_sanskrit": "कूर्म",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Benefics in 5/6/7 (proper dignity/amsha) and malefics in 1/3/11 (proper dignity) as defined in BPHS Ch 36.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Khadga Yoga",
+            "name_iast": "Khaḍga",
+            "name_sanskrit": "खड्ग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Chapter 36 (see chapter text).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Lakshmi Yoga",
+            "name_iast": "Lakṣmī",
+            "name_sanskrit": "लक्ष्मी",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "9th lord strong and placed in kendra/mūlatrikoṇa/own/exalted with strong Lagna lord (as defined in BPHS Ch 36).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Kusuma Yoga",
+            "name_iast": "Kusuma",
+            "name_sanskrit": "कुसुम",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Lagna fixed; Venus in kendra; Moon in trine with benefics; Saturn in a house of honor (as defined in BPHS Ch 36).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Kalanidhi Yoga",
+            "name_iast": "Kalānidhi",
+            "name_sanskrit": "कलानिधि",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga in BPHS Chapter 36 (see chapter text for exact formation).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Kalpadruma Yoga",
+            "name_iast": "Kalpadruma",
+            "name_sanskrit": "कल्पद्रुम",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Multi-lord chain (Lagna lord → sign lord → next sign lord → navamsha lord) all placed in kendra/trine/own-exaltation (as defined in BPHS Ch 36).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Parijata Yoga",
+            "name_iast": "Pārijāta",
+            "name_sanskrit": "पारिजात",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Named yoga described in BPHS Ch 36 (see text).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Hari Yoga",
+            "name_iast": "Hari",
+            "name_sanskrit": "हरि",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Trimurti-type (BPHS Ch 36)"
+            },
+            "definition_summary": "Benefics placed 12th/8th from 2nd lord (as per BPHS Ch 36 definition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Hara Yoga",
+            "name_iast": "Hara",
+            "name_sanskrit": "हर",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Trimurti-type (BPHS Ch 36)"
+            },
+            "definition_summary": "Benefics placed 4th/9th/8th from 7th lord (as per BPHS Ch 36 definition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Brahma Yoga",
+            "name_iast": "Brahmā",
+            "name_sanskrit": "ब्रह्मा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Trimurti-type (BPHS Ch 36)"
+            },
+            "definition_summary": "Planets in 4th/10th/11th from Lagna lord (as per BPHS Ch 36 definition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Lagna Adhi Yoga",
+            "name_iast": "Lagnādhiyoga",
+            "name_sanskrit": "लग्नाधियोग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Misc (BPHS Ch 36)"
+            },
+            "definition_summary": "Benefics in 7th & 8th from Lagna, free of malefic aspect/conjunction (as per BPHS Ch 36 definition).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "36",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+                }
+            ]
+        },
+        {
+            "name": "Adhi Yoga",
+            "name_iast": "Adhiyoga",
+            "name_sanskrit": "अधियोग",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Moon Yogas (BPHS Ch 37)"
+            },
+            "definition_summary": "Benefics in 6th/7th/8th from the Moon (as defined).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "37",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
+                }
+            ]
+        },
+        {
+            "name": "Sunapha Yoga",
+            "name_iast": "Sunaphā",
+            "name_sanskrit": "सुनफा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Moon Yogas (BPHS Ch 37)"
+            },
+            "definition_summary": "A planet (excluding Sun) in 2nd from Moon.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "37",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
+                }
+            ]
+        },
+        {
+            "name": "Anapha Yoga",
+            "name_iast": "Anaphā",
+            "name_sanskrit": "अनफा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Moon Yogas (BPHS Ch 37)"
+            },
+            "definition_summary": "A planet (excluding Sun) in 12th from Moon.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "37",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
+                }
+            ]
+        },
+        {
+            "name": "Duradhara Yoga",
+            "name_iast": "Duradharā",
+            "name_sanskrit": "दुरधरा",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Moon Yogas (BPHS Ch 37)"
+            },
+            "definition_summary": "Planets (excluding Sun) in both 2nd and 12th from Moon.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "37",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
+                }
+            ]
+        },
+        {
+            "name": "Kemadruma Yoga",
+            "name_iast": "Kemadruma",
+            "name_sanskrit": "केमद्रुम",
+            "systems": [
+                "Parashara (BPHS)",
+                "Jaimini"
+            ],
+            "classification": {
+                "group": "Moon Yogas (BPHS Ch 37); also referenced in Jaimini tradition"
+            },
+            "definition_summary": "BPHS defines Kemadruma under Moon Yogas; Jaimini sources also reference Kemadruma by name in accessible editions.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "37",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/"
+                },
+                {
+                    "system": "Jaimini",
+                    "text": "Jaimini Sutras (online editions)",
+                    "chapter_or_section": "as per cited edition",
+                    "url": "https://www.scribd.com/document/27970892/Jaimini-Sutras-of-Maharishi-Jaimini-Astrology-Book-Text"
+                }
+            ]
+        },
+        {
+            "name": "Vesi Yoga",
+            "name_iast": "Veśi",
+            "name_sanskrit": "वेशि",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Sun Yogas (BPHS Ch 38)"
+            },
+            "definition_summary": "Planets (excluding Moon) in 2nd from the Sun form Veśi (as defined).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "38",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/"
+                }
+            ]
+        },
+        {
+            "name": "Vosi Yoga",
+            "name_iast": "Vośi",
+            "name_sanskrit": "वोशि",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Sun Yogas (BPHS Ch 38)"
+            },
+            "definition_summary": "Planets (excluding Moon) in 12th from the Sun form Vośi (as defined).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "38",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/"
+                }
+            ]
+        },
+        {
+            "name": "Ubhayachari Yoga",
+            "name_iast": "Ubhayacara",
+            "name_sanskrit": "उभयचर",
+            "systems": [
+                "Parashara (BPHS)"
+            ],
+            "classification": {
+                "group": "Sun Yogas (BPHS Ch 38)"
+            },
+            "definition_summary": "Planets (excluding Moon) in both 2nd and 12th from the Sun form Ubhayacara (as defined).",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "38",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/"
+                }
+            ]
+        },
+        {
+            "name": "Ruchaka Yoga",
+            "name_iast": "Rucaka",
+            "name_sanskrit": "रुचक",
+            "systems": [
+                "Parashara (BPHS)",
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Pancha Mahapurusha (BPHS Ch 75)"
+            },
+            "definition_summary": "One of the five Mahāpuruṣa yogas named in BPHS Ch 75; also appears by name in Bhrigu Sutras contents.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "75",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                },
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "section": "contents / yoga items",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        },
+        {
+            "name": "Bhadra Yoga",
+            "name_iast": "Bhadra",
+            "name_sanskrit": "भद्र",
+            "systems": [
+                "Parashara (BPHS)",
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Pancha Mahapurusha (BPHS Ch 75)"
+            },
+            "definition_summary": "One of the five Mahāpuruṣa yogas named in BPHS Ch 75; also appears by name in Bhrigu Sutras contents.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "75",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                },
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "section": "contents / yoga items",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        },
+        {
+            "name": "Hamsa Yoga",
+            "name_iast": "Haṃsa",
+            "name_sanskrit": "हंस",
+            "systems": [
+                "Parashara (BPHS)",
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Pancha Mahapurusha (BPHS Ch 75)"
+            },
+            "definition_summary": "One of the five Mahāpuruṣa yogas named in BPHS Ch 75; also appears by name in Bhrigu Sutras contents.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "75",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                },
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "section": "contents / yoga items",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        },
+        {
+            "name": "Malavya Yoga",
+            "name_iast": "Mālavya",
+            "name_sanskrit": "मालव्य",
+            "systems": [
+                "Parashara (BPHS)",
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Pancha Mahapurusha (BPHS Ch 75)"
+            },
+            "definition_summary": "One of the five Mahāpuruṣa yogas named in BPHS Ch 75; also appears by name in Bhrigu Sutras contents.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "75",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                },
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "section": "contents / yoga items",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        },
+        {
+            "name": "Sasa Yoga",
+            "name_iast": "Śaśa",
+            "name_sanskrit": "शश",
+            "systems": [
+                "Parashara (BPHS)",
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Pancha Mahapurusha (BPHS Ch 75)"
+            },
+            "definition_summary": "One of the five Mahāpuruṣa yogas named in BPHS Ch 75; also appears by name in Bhrigu Sutras contents.",
+            "source_refs": [
+                {
+                    "system": "Parashara (BPHS)",
+                    "text": "BPHS",
+                    "chapter": "75",
+                    "url": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
+                },
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "section": "contents / yoga items",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        },
+        {
+            "name": "Kartari Yoga",
+            "name_iast": "Kartārī",
+            "name_sanskrit": "कर्तारी",
+            "systems": [
+                "Jaimini"
+            ],
+            "classification": {
+                "group": "Jaimini named yogas (verified in accessible editions)"
+            },
+            "definition_summary": "Kartari is referenced by name in Jaimini tradition editions accessible online; see cited Jaimini Sutras sources.",
+            "source_refs": [
+                {
+                    "system": "Jaimini",
+                    "text": "Jaimini Sutras (online editions)",
+                    "url": "https://www.scribd.com/document/27970892/Jaimini-Sutras-of-Maharishi-Jaimini-Astrology-Book-Text"
+                }
+            ]
+        },
+        {
+            "name": "Amia Yoga",
+            "aka": [
+                "(Sometimes conflated with Amala/spotless-fame yogas in later traditions; keep text-specific spelling)"
+            ],
+            "name_iast": "Āmiā (as in cited Bhrigu Sutras edition)",
+            "systems": [
+                "Nadi (Bhrigu Sutras)"
+            ],
+            "classification": {
+                "group": "Bhrigu Sutras named yogas"
+            },
+            "definition_summary": "Yoga name appearing explicitly in Bhrigu Sutras contents/text in the accessible edition used.",
+            "source_refs": [
+                {
+                    "system": "Nadi (Bhrigu Sutras)",
+                    "text": "Bhrigu Sutras",
+                    "url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
+                }
+            ]
+        }
+    ]
+}
