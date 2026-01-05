@@ -44,12 +44,14 @@ ENRICHED_DATA = {
         "rule": "Malefics in 1st and 7th; Benefics in 4th and 10th houses."
     },
     "kamala": {
-        "description": "Kamala Yoga ('Lotus') is an Akriti Nabhasa Yoga where all planets occupy the four Kendras. Natives are highly virtuous, long-lived, famous, and command respect like a king. They are pure in heart and deed, enjoying wide renown and administrative capability. Their presence is graceful and commanding.",
-        "rule": "All planets occupy the four Kendras (1st, 4th, 7th, 10th)."
+        "name": "Kamala Yoga (Lotus)",
+        "description": "Kamala Yoga ('Lotus') is a rare Akriti Nabhasa Yoga formed when all planets occupy the four Kendras (1st, 4th, 7th, 10th). This creates a powerful, balanced structure resembling a lotus. **Effects per BPHS**: The native is illustrious, commanding, and pure in character; enjoys wide fame and virtues; performs auspicious deeds; long-lived and happy; sovereign or leader of men. **Note**: Distinct from Mala Yoga (benefics in Kendras). Kamala requires ALL planets in the 4 angles.",
+        "rule": "All 7 planets occupy the four Kendra houses (1, 4, 7, 10)."
     },
     "vapi": {
-        "description": "Vapi Yoga ('Stepwell') is an Akriti Nabhasa Yoga where all planets occupy Panapharas (2,5,8,11) or Apoklimas (3,6,9,12). Natives are skilled in accumulating wealth, enjoy lasting happiness, and are free from eye troubles. They hoard money and are capable custodians, providing depth and sustenance to others.",
-        "rule": "All planets occupy signs other than angles (Kendras)."
+        "name": "Vapi Yoga (Stepwell)",
+        "description": "Vapi Yoga ('Stepwell'/’Reservoir’) is a Sankhya/Nabhasa Yoga formed when all planets are placed either in Panapharas (2, 5, 8, 11) or in Apoklimas (3, 6, 9, 12), and NOT in Kendras. **Effects per BPHS**: The native is prone to accumulating wealth and hoarding money (like a reservoir); skilled in earnings; enjoys moderate happiness; may have eye issues (if 2nd/12th afflicted) or be free from them (interpretation varies); capable custodian of resources; long-lasting prosperity but may lack the dynamic fame of Kendra-based yogas.",
+        "rule": "All planets occupy Panapharas (2,5,8,11) OR Apoklimas (3,6,9,12). No planets in Kendras."
     },
     "yupa": {
         "description": "Yupa Yoga ('Sacrificial Post') is an Akriti Nabhasa Yoga where all planets occupy four continuous houses starting from Lagna. Natives are spiritually learned, perform sacrifices/rituals, are self-controlled, and distinct in their virtues. They uphold dharma and tradition.",
@@ -122,8 +124,9 @@ ENRICHED_DATA = {
         "rule": "All planets occupy only six signs."
     },
     "veena": {
-        "description": "Veena Yoga ('Lute') is a Sankhya Nabhasa Yoga formed when all planets occupy seven signs. Natives are fond of music and fine arts, wealthy, happy, learned, and friendly. They are culturally refined and skilled.",
-        "rule": "All seven planets occupy seven distinct signs."
+        "name": "Veena Yoga (Lute)",
+        "description": "Veena Yoga ('Lute/Lyre') is a Sankhya Nabhasa Yoga formed when all seven planets occupy exactly seven different signs. **Effects per BPHS**: The native is fond of music, fine arts, and singing; wealthy and happy; learned and skillful; has many friends and servants; enjoys a life of comfort and culture. **Note**: Distinct from Vallaki. The defining feature is the spread of planets across 7 signs.",
+        "rule": "All 7 planets occupy 7 distinct signs (Sankhya Yoga)."
     },
 
     # --- Nabhasa Yogas (Asraya - Positional) ---
@@ -268,9 +271,9 @@ ENRICHED_DATA = {
         "rule": "Lord of the 6th house placed in the 6th, 8th, or 12th house from Lagna."
     },
     "sarala": {
-        "name": "Sarala Yoga",
-        "description": "Sarala Yoga is a significant Viparita Raja Yoga formed when the lord of the 8th house (sudden changes, transformations, hidden matters, longevity) is placed in the 6th, 8th, or 12th house. This configuration transforms the challenging 8th house significations into beneficial outcomes. When the 8th lord is in the 6th house, natives achieve victory over enemies and obstacles, often excelling in healing professions (doctors, surgeons, emergency responders) where they deal with critical situations. They possess remarkable resilience, thriving under pressure with strong willpower to handle crises. This placement also indicates longevity and potential gains through litigation. When the 8th lord is in the 12th house, natives develop deep spiritual inclinations and interest in occult sciences, metaphysics, and past-life studies. It intensifies intuition, dreams, and psychic abilities. They may gain from foreign connections, multinational corporations, or overseas ventures. Classical texts like Phaladeepika and Kalamritam describe these natives as achieving good character, wisdom, and success in enterprises through transforming adversities.",
-        "rule": "Lord of the 8th house placed in the 6th, 8th, or 12th house from Lagna."
+        "name": "Sarala Yoga (Viparita)",
+        "description": "Sarala Yoga is a significant Viparita Raja Yoga formed when the Lord of the 8th House (Ayusthana)—governing longevity, sudden events, and transformation—is placed in the 6th, 8th, or 12th house (Dusthana) alone. **Effects per Phaladeepika**: This specific placement confers fearlessness, long life, learnedness, and prosperity to the native. They conquer enemies and challenges, achieving success through difficult circumstances. It creates a 'reversal' of the 8th house's potentially destructive energy into resilience. **Note**: Distinct from 'Shara' (Arrow) Nabhasa Yoga. Sarala is strictly the 8th Lord Viparita Yoga.",
+        "rule": "8th Lord occupies the 6th, 8th, or 12th house (Dusthana) without malefic association."
     },
     "vimala": {
         "name": "Vimala Yoga",
@@ -285,9 +288,14 @@ ENRICHED_DATA = {
         "rule": "No planets in the 2nd and 12th houses from Moon; no planets conjunct or directly aspecting Moon."
     },
     "kalasarpa": {
-        "name": "Kala Sarpa Dosha",
-        "description": "Kala Sarpa Dosha is a significant astrological condition occurring when all seven major planets (Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn) are positioned between Rahu (North Node) and Ketu (South Node), creating a 'serpent-like' hemming alignment. This is believed to bring various challenges linked to past karma, with effects depending on which houses Rahu and Ketu occupy—creating 12 distinct types: **Anant** (Rahu 1st, Ketu 7th) - mental unrest, relationship strain, slow career; **Kulik** (Rahu 2nd, Ketu 8th) - financial instability, family disputes, health concerns; **Vasuki** (Rahu 3rd, Ketu 9th) - sibling disputes, blocked destiny; **Shankhpal** (Rahu 4th, Ketu 10th) - domestic unhappiness, career obstacles; **Padam** (Rahu 5th, Ketu 11th) - education struggles, partnership issues; **Mahapadam** (Rahu 6th, Ketu 12th) - litigation, hidden enemies; **Takshak** (Rahu 7th, Ketu 1st) - marital discord; **Karkotak** (Rahu 8th, Ketu 2nd) - wealth accumulation difficulty, career hindrances; **Shankhchood** (Rahu 9th, Ketu 3rd) - lack of elder support; **Ghatak** (Rahu 10th, Ketu 4th) - professional setbacks; **Vishdhar** (Rahu 11th, Ketu 5th) - foreign success; **Sheshnag** (Rahu 12th, Ketu 6th) - sleep issues, hidden enemies. Remedies include Kaal Sarp Dosh Shanti Puja at temples like Trimbakeshwar.",
-        "rule": "All seven planets hemmed between Rahu and Ketu in the birth chart."
+        "name": "Kala Sarpa Yoga (Dosha)",
+        "description": "Kala Sarpa Yoga ('Serpent of Time') forms when all seven planets (Sun to Saturn) are hemmed between Rahu and Ketu in the chart. **Condition**: All planets must be within the arc from Rahu to Ketu (or Ketu to Rahu). **Effects**: Traditionally considered a functional impediment or 'Dosha', it signifies a life of struggle, ups-and-downs, and karmic restrictions until around age 40-42. However, it can also produce extreme highs and success if other Raja Yogas are present (e.g., Jawaharlal Nehru). It acts as an intensifying filter for the chart. **Note**: Distinct from 'Sarpa' Nabhasa Yoga (Malefics in Kendras).",
+        "rule": "All 7 planets situated between Rahu and Ketu axis."
+    },
+     "adhana": {
+        "name": "Adhana Yoga (Conception)",
+        "description": "Adhana Yogas relate to the time of conception or prenatal epoch. In some contexts, 'Adhana' can be misread as 'Adhana' (deficiency) in wealth context, but primarily refers to birth viability. **Correction**: If referring to 'No Wealth', correct term is 'Daridra' or 'Kemadruma'. If 'Adhi', see Adhi Yoga.",
+        "rule": "Yogas determining the viability of conception/birth."
     },
 
     # --- Major Classical Yogas (BPHS, Phaladeepika, Mansagari) ---
@@ -303,8 +311,8 @@ ENRICHED_DATA = {
     },
     "saraswati": {
         "name": "Saraswati Yoga",
-        "description": "Saraswati Yoga is a highly auspicious planetary combination named after Goddess Saraswati—the deity of wisdom, learning, music, and arts. It forms when three benefic planets—Jupiter (Guru), Mercury (Budha), and Venus (Shukra)—are all strong, well-placed, and unafflicted, ideally in Kendra (1st, 4th, 7th, 10th), Trikona (1st, 5th, 9th), or the 2nd house. Jupiter must be strong (in own sign Sagittarius/Pisces, exalted in Cancer, or friendly sign), Mercury supports intellect and logic, and Venus enhances creative expression and aesthetics. The combination should be free from afflictions by Rahu, Ketu, Saturn, or Mars, and not debilitated or combust. Natives achieve unmatched academic brilliance with enhanced grasping power, learning speed, and memory—excelling in studies and competitive exams. They possess supreme wisdom, exceptional intelligence, and natural aptitude for complex subjects. Artistic and creative brilliance flourishes in writing, poetry, music, painting, and classical arts. They develop refined communication skills, eloquence in speech and writing, becoming effective teachers and scholars. Deep interest in classical studies, scriptures, philosophy, and spiritual learning is common. The yoga brings respect, recognition, financial rewards through knowledge-based professions, and a dignified personality that attracts admiration.",
-        "rule": "Jupiter, Mercury, and Venus all strong and well-placed in Kendra, Trikona, or 2nd house, unafflicted and not debilitated."
+        "description": "Saraswati Yoga is a highly auspicious yoga for wisdom and arts. **Formation**: Mercury, Jupiter, and Venus are in Kendras, Trikonas, or the 2nd house, AND Jupiter is strong (own/exalted/friendly sign). **Effects per BPHS**: The native is highly intelligent, skilled in poetry, narrative, and mathematics; wealthy, famous, and honored; possesses a sweet voice and speech. **Correction**: Distinct from Shara Nabhasa (Arrow). This is the Vidya (Knowledge) Yoga.",
+        "rule": "Mercury, Jupiter, Venus in Kendra (1,4,7,10)/Trikona (5,9)/2nd house; Jupiter strong."
     },
     "neechabhangaraja": {
         "name": "Neecha Bhanga Raja Yoga",
@@ -315,6 +323,11 @@ ENRICHED_DATA = {
         "name": "Adhi Yoga (Chandra Adhi Yoga)",
         "description": "Adhi Yoga, specifically 'Chandra Adhi Yoga,' is a significant planetary combination from Brihat Parashara Hora Shastra, Phaladeepika, and Uttar Kalamrit, formed when natural benefic planets (Mercury, Jupiter, and/or Venus) occupy the 6th, 7th, and/or 8th houses from the Moon. The yoga's strength increases with more benefics involved and their individual strength. Effects include: **Leadership and Authority**—natives become commanders, ministers, or rulers with ability to influence others (Kalikadasa states one benefic creates a leader, two creates greater authority, three can create a king); **Prosperity and Wealth**—financial abundance, luxurious life, sudden riches, and philanthropic nature; **Victory Over Enemies and Health**—freedom from adversaries and major diseases (6th house effect); **Longevity**—long life free from debts, mishaps, and miseries; **Emotional Stability**—benefics supporting Moon provide mental strength, resilience, calm, and balanced decision-making under pressure; **Harmonious Relationships**—7th house benefics contribute to happy marriage and relationship harmony; **Fame and Respect**—social recognition and good reputation. House-specific effects: 6th house gives victory over enemies and powerful support; 7th house gives marital bliss and freedom from misfortune; 8th house gives fame, respect, and significant wealth. For effectiveness, benefics should be strong, unafflicted, and the Moon should be reasonably placed.",
         "rule": "Benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and/or 8th houses from the Moon."
+    },
+    "lagnadhi": {
+        "name": "Lagnadhi Yoga",
+        "description": "Lagnadhi Yoga ('Adhi from Lagna') is a Raja Yoga formed when benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna), without aspect or conjunction of malefics. **Effects per BPHS**: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister; learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house). **Difference from Chandradhi**: Forms from Lagna, making it more dependent on the birth time and Ascendant strength.",
+        "rule": "Benefics (Mercury, Jupiter, Venus) in 6th, 7th, 8th from Lagna."
     },
     "chandramangala": {
         "name": "Chandra Mangala Yoga",
@@ -591,6 +604,42 @@ ENRICHED_DATA = {
         "description": "Lagna Adhi Yoga (also Adhi Yoga from Lagna) is a highly auspicious Raja Yoga from BPHS formed when natural benefics (Jupiter, Venus, Mercury—not combust or afflicted) occupy the 6th, 7th, and 8th houses from the Lagna (Ascendant). Per Maharishi Parashara, this is one of the most reliable indicators of success, leadership, and eminence. **Formation**: Jupiter, Venus, and/or Mercury in 6th, 7th, 8th from Lagna. **Full Adhi**: All three houses occupied by benefics—gives full royal results. **Partial Adhi**: Two houses occupied—gives proportional results. **Effects per BPHS and Saravali**: The native becomes a king, minister, or commander; creates a leader and scholar; long-lived and victorious over enemies; high status achieved through intelligence and strategy; polite, trustworthy, and honorable character; affluent with abundant wealth and luxuries; healthy with good longevity; defeats obstacles; famous in society; vehicles and properties at disposal. **Strongest when**: All three benefics participate; benefics in own/exalted signs; no malefic aspects. **Related yoga**: Chandradhi Yoga forms similarly from Moon.",
         "rule": "Benefics (Jupiter, Venus, Mercury) in 6th, 7th, 8th from Lagna. Full/partial Adhi per number of houses occupied."
     },
+    "lagnadhi": {
+        "name": "Lagnadhi Yoga",
+        "description": "Lagnadhi Yoga ('Adhi from Lagna') is a Raja Yoga formed when benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna), without aspect or conjunction of malefics. **Effects per BPHS**: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister; learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house). **Difference from Chandradhi**: Forms from Lagna. **Note**: Distinct from Adhi Yoga (Lunar).",
+        "rule": "Benefics (Mercury, Jupiter, Venus) in 6th, 7th, 8th from Lagna."
+    },
+    "kahala_parashari": {
+        "name": "Kahala Yoga (Parashara)",
+        "description": "Kahala Yoga (Parashari type) is a Raja Yoga defined in BPHS (Ch. 36). **Formation**: Lords of the 4th and 9th houses are in mutual Kendra positions, AND the Lord of Lagna is strong. **Effects**: The native is aggressive, daring, and physically powerful; commands an army or large group; wealthy and prosperous; may have a somewhat harsh or forceful nature ('Kahala' = large drum/sound); respected by the state. **Note**: Distinct from Kahala Nabhasa Yoga.",
+        "rule": "4th Lord and 9th Lord in mutual Kendras, and Lagna Lord is strong."
+    },
+    "shakra": {
+        "name": "Shakra Yoga (Sakata)",
+        "description": "Shakra Yoga (often known as Sakata Yoga in Nabhasa context, distinct from the Lunar Sakata) is formed when all planets occupy the 1st and 7th houses. **Effects**: See Sakata Yoga (Nabhasa). The native deals with duality, relationships, and fluctuating fortunes.",
+        "rule": "All planets in 1st and 7th houses."
+    },
+    "asubha": {
+        "name": "Asubha Yoga",
+        "description": "Asubha Yoga (Inauspicious) forms when malefic planets occupy the Lagna. **Effects**: The native may be prone to sinful acts, desires others' wealth, and faces obstacles. A general indication of challenges arising from self/impulse.",
+        "rule": "Malefics in Lagna."
+    },
+    "bheri": {
+        "name": "Bheri Yoga",
+        "description": "Bheri Yoga is a positive yoga formed when (1) All planets occupy the Lagna, 2nd, 7th, and 12th houses; OR (2) Venus/Jupiter are in a Kendra, and 9th Lord is strong. **Effects**: The native is wealthy, long-lived, and family-oriented; religious and happy; earns fame and is of noble disposition.",
+        "rule": "Planets in 1/2/7/12 OR Venus/Jupiter in Kendra + Strong 9th Lord."
+    },
+     "sarada": {
+        "name": "Sarada Yoga",
+        "description": "Sarada Yoga forms when (1) 10th Lord is in 5th; (2) Mercury/Jupiter in Kendra; (3) Sun in own sign/exaltation. **Effects**: The native is extremely happy, learned, and favored by royalty; enjoys comforts, family happiness, and is virtuous.",
+        "rule": "10th Lord in 5th, Mercury/Jupiter in Kendra, Sun strong."
+    },
+    "kusuma": {
+        "name": "Kusuma Yoga",
+        "description": "Kusuma Yoga forms when Venus is in a Kendra, Moon in a Trikona, and Saturn in the 10th house. **Effects**: The native works for the king/government, is wealthy, honored, and enjoys family happiness. Like a flower (Kusuma), they are prominent in society.",
+        "rule": "Venus in Kendra, Moon in Trikona, Saturn in 10th."
+    },
+
     "siddha_yoga": {
         "name": "Siddha Yoga (Accomplishment)",
         "description": "Siddha Yoga ('Accomplishment/Perfection Yoga') is an auspicious yoga indicating natural abilities, talents, and the capacity to achieve mastery in one's field. It forms through various combinations in classical texts. **Formation options**: (1) Strong 5th Lord with 9th Lord connection; (2) Jupiter aspecting the 5th house lord; (3) Benefics in the 5th house in own or exalted signs; (4) Certain Nakshatra-Tithi combinations in Panchanga. **Effects per classical texts**: The native achieves success and accomplishment in undertakings; possesses natural talents and special abilities; gains mastery through dedicated practice; recognized for achievements and skills; good fortune in creative endeavors; intelligent and quick learner; achievements bring lasting recognition; success in fields requiring expertise and perfection. **Career**: Success in specialized fields, arts, sciences, crafts, or any domain requiring mastery. **Note**: Distinct from Siddhi Nitya Yoga (21st of 27 Nitya Yogas) which relates to Panchanga. Siddha as a concept indicates one who has achieved perfection or supernatural powers through spiritual practice.",
@@ -1279,6 +1328,14 @@ def enrich_data(yogas):
             continue
 
         key = clean_name(original_name)
+        
+        # --- FORCE FIX BAD NAMES ---
+        if original_name.strip() == "Veena":
+             key = "veena"
+
+        if original_name.strip() == "Kahala" or original_name.strip() == "Kahala Yoga":
+             key = "kahala_parashari"
+
         category = yoga.get('category', '').lower()
         rule_text = yoga.get('rule', '')
         rule_lower = rule_text.lower()
@@ -1456,6 +1513,17 @@ def enrich_data(yogas):
         if "sreemanta" in key or "srimanta" in key: key = "sreemanta"
         if "akamk" in key or ("ak" in key and "amk" in key): key = "akamk_rajayoga"
         if "atmakaraka" in key and "amatyakaraka" in key: key = "akamk_rajayoga"
+
+        # New Rectification Aliases
+        if "kahala" in key: 
+            key = "kahala_parashari" # Default to Parashari as it is the Raja Yoga
+        if "shakra" in key: key = "shakra"
+        if "asubha" in key: key = "asubha"
+        if "bheri" in key: key = "bheri"
+        if "sarada" in key: key = "sarada"
+        if "kusuma" in key: key = "kusuma"
+        if "adhana" in key: key = "adhana"
+        if "lagnadhi" in key or ("lagna" in key and "adhi" in key and "chandra" not in key): key = "lagnadhi"
         if "rajalakshana" in key or "rajalaksana" in key: key = "rajalakshana"
         if "koteswara" in key or "koteeswara" in key: key = "koteswara"
         if "vimala" in key and "viparita" not in key: key = "vimala"
@@ -1547,6 +1615,9 @@ def enrich_data(yogas):
         if "noose" in key and "pasha" not in key: key = "pasha"
         if "sword" in key and "khadga" not in key: key = "khadga"
         if "arrow" in key and "shara" not in key: key = "shara"
+        if "veena" in key: 
+            key = "veena"
+        if "vapi" in key: key = "vapi"
         
         # Specific User Request Mappings
         if "educational" in key and "teacher" in key: key = "jupiter mercury venus" # Saraswati
@@ -1679,6 +1750,29 @@ def enrich_data(yogas):
 
     # Post-Enrichment Deduplication
     unique_yogas = {}
+    
+    # --- Ensure Mandatory BPHS Yogas are Present ---
+    mandatory_keys = ["kahala_parashari", "shakra", "asubha", "bheri", "sarada", "kusuma", "adhana", "lagnadhi"]
+    current_names = {y.get('name', '') for y in yogas}
+    
+    for m_key in mandatory_keys:
+        if m_key in ENRICHED_DATA:
+            m_data = ENRICHED_DATA[m_key]
+            m_name = m_data['name']
+            
+            # Simple check: if exact name not in list, add it
+            if m_name not in current_names: 
+                print(f"Appended missing yoga: {m_name}")
+                yogas.append({
+                    "name": m_name,
+                    "category": "Classical/BPHS",
+                    "system": "Parashara",
+                    "description": m_data['description'],
+                    "rule": m_data['rule']
+                })
+                enriched_count += 1
+    
+    final_yogas = yogas
     
     # === COMPREHENSIVE ENGLISH NAME FILTERING ===
     # Remove entries with descriptive English names that are NOT authentic Vedic yoga names
