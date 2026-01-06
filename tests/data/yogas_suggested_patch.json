@@ -1,0 +1,87 @@
+{
+  "add": [
+    {
+      "name": "Subha Yoga",
+      "system": "Parashara",
+      "category": "Other",
+      "rule": "Benefics placed in both the 12th and 2nd houses (from Lagna) form Subha Yoga.",
+      "description": "BPHS (Many Other Yogas) describes Subha Yoga as occurring when benefics occupy the 12th and 2nd houses; it is paired with Asubha Yoga (malefics in those houses).",
+      "sources": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36 (Many Other Yogas)",
+          "verses": "(see BPHS ch.36 in your edition)"
+        }
+      ],
+      "notes": [
+        "Needs verse-number confirmation for your edition; add Sanskrit shloka/IAST and exact reference."
+      ]
+    },
+    {
+      "name": "Kalpadruma Yoga",
+      "system": "Parashara",
+      "category": "Raja",
+      "rule": "Kalpadruma Yoga is formed when (a) Lagna lord, (b) its dispositor, (c) dispositor of that dispositor, and (d) the Navamsa dispositor of the last are all in Kendras or Konas from Lagna, or exalted (per BPHS chapter on 'Many Other Yogas').",
+      "description": "BPHS describes Kalpadruma (often treated as synonymous or closely linked with Parijata) as a strong prosperity/royalty-giving yoga based on a dispositor chain from the Lagna lord.",
+      "sources": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36 (Many Other Yogas)",
+          "verses": "often cited as 36:33-34 in some editions"
+        }
+      ],
+      "notes": [
+        "Add exact shloka text and reconcile with any Parijata/Parijata-amsa rules in your corpus."
+      ]
+    }
+  ],
+  "merge": [
+    {
+      "target": "Paasha",
+      "merge_into_target": [
+        "Pasha"
+      ]
+    },
+    {
+      "target": "Chamara",
+      "merge_into_target": [
+        "Chamar Yoga"
+      ]
+    },
+    {
+      "target": "Srinatha",
+      "merge_into_target": [
+        "Shrinath"
+      ]
+    },
+    {
+      "target": "Tripadargala",
+      "merge_into_target": [
+        "Padargala"
+      ]
+    }
+  ],
+  "modify": [
+    {
+      "name": "Dharma-Karmadhipati",
+      "change": {
+        "rule": "Relation (conjunction/aspect/exchange) between the 9th lord (Dharma) and the 10th lord (Karma).",
+        "notes": [
+          "Previous rule was generic Kendra+Trikona Rajayoga and should be separated."
+        ]
+      }
+    }
+  ],
+  "delete_or_deprecate": [
+    {
+      "name": "Sarpa Dosha",
+      "reason": "Currently duplicates Sarpa (Nabhasa) definition; not a standard 'dosha' definition and lacks specific source."
+    },
+    {
+      "name": "Hara",
+      "reason": "Currently duplicates Hara (Trimurti) but contains unrelated explanatory text; requires re-definition with a real source."
+    }
+  ]
+}

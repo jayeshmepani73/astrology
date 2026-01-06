@@ -1,0 +1,962 @@
+{
+  "file": "yogas_merged_comprehensive.json",
+  "counts": {
+    "total_yogas": 113,
+    "by_system": {
+      "Jaimini": 12,
+      "Nadi": 1,
+      "Parashara": 100
+    }
+  },
+  "coverage_notes": {
+    "parashara_source_texts_in_file": [
+      "Brihat Parashara Hora Shastra"
+    ],
+    "jaimini_source_texts_in_file": [
+      "Jaimini Sutras"
+    ],
+    "nadi_source_texts_in_file": [
+      "Unspecified"
+    ]
+  },
+  "high_confidence_missing_from_BPHS_chapter_36_many_other_yogas": [
+    "Subha Yoga",
+    "Kalpadruma Yoga (aka Parijata Yoga)"
+  ],
+  "probable_duplicates_or_variants_to_merge": [
+    {
+      "keep": "Paasha",
+      "merge": [
+        "Pasha"
+      ],
+      "reason": "Same BPHS 'Paasa/Paasha' Sankhya Nabhasa yoga; identical rule text; unify spelling."
+    },
+    {
+      "keep": "Chamara",
+      "merge": [
+        "Chamar Yoga"
+      ],
+      "reason": "Identical rule; likely same 'Chamara Yoga'."
+    },
+    {
+      "keep": "Srinatha",
+      "merge": [
+        "Shrinath"
+      ],
+      "reason": "Spelling variant; identical rule."
+    },
+    {
+      "keep": "Tripadargala",
+      "merge": [
+        "Padargala"
+      ],
+      "reason": "Identical rule; verify whether these are distinct in your Jaimini source; currently duplicates."
+    },
+    {
+      "keep": "Hara (Trimurti)",
+      "merge": [
+        "Hara"
+      ],
+      "reason": "Duplicate + internally inconsistent; needs re-definition rather than 2 entries."
+    }
+  ],
+  "likely_incorrect_entries_needing_manual_fix": [
+    {
+      "name": "Sarpa Dosha",
+      "issue": "Defined identically to Sarpa (Nabhasa) yoga (malefics in Kendras and no benefics in Kendras). That's a Nabhasa yoga definition, not the commonly-used 'Sarpa Dosha' concept.",
+      "action": "Either delete 'Sarpa Dosha' or redefine it with an authentic source & verse."
+    },
+    {
+      "name": "Dharma-Karmadhipati",
+      "issue": "Rule is identical to generic 'Kendra/Kona Rajayoga' (any Kendra lord + any Trikona lord). Dharma‑Karmādhipati yoga is usually specific to 9th lord + 10th lord relation (conjunction/aspect/exchange).",
+      "action": "Change rule + sources; otherwise rename to 'Kendra-Kona Rajayoga'."
+    },
+    {
+      "name": "Hara / Hara (Trimurti)",
+      "issue": "Rule text contains 'Alternate name for Shiva component of Trimurti' inside the yoga definition and category differs (Lunar vs Raja). This looks like an accidental paste / conflation.",
+      "action": "Split: (a) Trimurti yogas (Brahma/Hari/Hara) with correct BPHS rule; (b) remove unrelated 'benefics from 7th lord' text if not sourced."
+    },
+    {
+      "name": "Daridro Vipareethe",
+      "issue": "Parashari-style 'Daridra Yoga' house-lord rule but labeled as system=Jaimini with 'Jaimini Sutras' source unspecified.",
+      "action": "Either move to Parashara/Parashari or provide a real Jaimini sutra reference proving the yoga name + rule."
+    }
+  ],
+  "data_quality_metrics": {
+    "entries_with_incomplete_citations": 89,
+    "entries_with_schema_inconsistency_missing_iast": 80,
+    "distinct_cancellation_rules_sets": 8,
+    "distinct_strength_conditions_sets": 7,
+    "note": "Very large repetition in cancellation_rules/strength_conditions suggests generic boilerplate rather than yoga-specific rules."
+  },
+  "per_yoga_flags": [
+    {
+      "name": "Jaimini Rajayoga",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Ardhargala",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Daridro Vipareethe",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Karakamsa-Guru Krishi Yoga",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Manipravala",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Padargala",
+      "system": "Jaimini",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Poornargala",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Senadhipa Yoga",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sreemanta",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Subhargala",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Tripadargala",
+      "system": "Jaimini",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Upapada Yoga",
+      "system": "Jaimini",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Bhrigu-Mangala",
+      "system": "Nadi",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "rule_too_short_or_missing_exceptions",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Adhana Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Adhi Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Amala",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Anapha Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Ardhachandra",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Asubha Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "rule_too_short_or_missing_exceptions"
+      ]
+    },
+    {
+      "name": "Bhadra",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Bheri Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Brahma (Trimurti)",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Budhaditya",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Chakra",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Chamar Yoga",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Chamara",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Chandra Mangala Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Chapa",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Chatra",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Chatussagara",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Daama",
+      "system": "Parashara",
+      "flags": [
+        "rule_too_short_or_missing_exceptions",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Danda",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Daridra Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Dharma-Karmadhipati",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Dhenu",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Dhurdhua Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Gada",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Gaja-Kesari",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Gandharva",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Garuda",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Gola",
+      "system": "Parashara",
+      "flags": [
+        "rule_too_short_or_missing_exceptions"
+      ]
+    },
+    {
+      "name": "Gulika Dosha",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Hala",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Hamsa",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Hara",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Hara (Trimurti)",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Hari (Trimurti)",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Harihara Brahma",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Harsha",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Kahala Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Kala Sarpa Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Kalanidhi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Kalpa-Druma Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Kamala",
+      "system": "Parashara",
+      "flags": [
+        "description_too_short"
+      ]
+    },
+    {
+      "name": "Kedara",
+      "system": "Parashara",
+      "flags": [
+        "rule_too_short_or_missing_exceptions"
+      ]
+    },
+    {
+      "name": "Kemadruma Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Kendra/Kona Rajayoga",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Khadga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Koorma",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Koota",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Kusuma Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Lagnadhi Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Lakshmi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Maala",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Mahabhagya",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Malavya",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Matsya",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Mridanga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Musala",
+      "system": "Parashara",
+      "flags": []
+    },
+    {
+      "name": "Nala",
+      "system": "Parashara",
+      "flags": []
+    },
+    {
+      "name": "Nauka",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Neechabhanga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Paasa",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Paasha",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "rule_too_short_or_missing_exceptions",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Parvata Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Pasha",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "rule_too_short_or_missing_exceptions",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Pushkala",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Rajalakshana",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Rajju",
+      "system": "Parashara",
+      "flags": []
+    },
+    {
+      "name": "Ruchaka",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Sakata",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Samudra",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sanyasa Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sara",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "description_too_short",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sarada Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Sarala",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Saraswati",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sarpa",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sarpa Dosha",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sasa",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Shakti",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Shankha Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Shrinath",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Soola",
+      "system": "Parashara",
+      "flags": [
+        "rule_too_short_or_missing_exceptions",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Srinatha",
+      "system": "Parashara",
+      "flags": [
+        "possible_duplicate_or_misdefinition (identical_rule_to_other_yoga)",
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Sringataka",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Sunapha Yoga",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Ubhayachari",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Vajra",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vallaki (Veena)",
+      "system": "Parashara",
+      "flags": []
+    },
+    {
+      "name": "Vanchana Chora Bheethi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vapi",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vasi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vasumathi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vesi",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)"
+      ]
+    },
+    {
+      "name": "Vihaga",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vimala",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Vishnu",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Yava",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Yuga",
+      "system": "Parashara",
+      "flags": [
+        "rule_too_short_or_missing_exceptions"
+      ]
+    },
+    {
+      "name": "Yupa",
+      "system": "Parashara",
+      "flags": [
+        "citation_incomplete (source_text_or_chapter_unspecified)",
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Duradhura Yoga",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    },
+    {
+      "name": "Dhana Yoga (Lunar)",
+      "system": "Parashara",
+      "flags": [
+        "missing_iast_and_sanskrit_fields (schema_inconsistent)"
+      ]
+    }
+  ]
+}
