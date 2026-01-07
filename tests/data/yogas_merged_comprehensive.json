@@ -1,86 +1,122 @@
 {
-  "meta": {
-    "scope": "Special-named yogas only (explicitly named in source texts).",
-    "systems_included": [
-      "Parashara (BPHS)",
-      "Jaimini",
-      "Nadi (Bhrigu Sutras - sage-attributed)",
-      "Garga Hora"
-    ],
-    "parashara_source_basis": [
-      {
-        "text": "Brihat Parashara Hora Shastra (BPHS)",
-        "chapters_used": [
-          "34",
-          "35",
-          "36",
-          "37",
-          "38",
-          "41",
-          "75"
-        ],
-        "primary_urls": [
-          "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-35/",
-          "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/",
-          "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-37/",
-          "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-38/",
-          "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-75/"
-        ]
-      }
-    ],
-    "jaimini_source_basis": [
-      {
-        "text": "Jaimini Sutras (online editions)",
-        "note": "Only yogas explicitly named in the editions I could verify are included here.",
-        "evidence_refs": [
-          "turn6search2",
-          "turn6search7"
-        ]
-      }
-    ],
-    "nadi_source_basis": [
-      {
-        "text": "Bhrigu Sutras (sage-attributed)",
-        "note": "Only explicitly named yoga items verified in accessible text/PDF are included.",
-        "primary_url": "https://www.scribd.com/document/762516811/Bhrigu-Sutras"
-      }
-    ],
-    "cleaned_at": "2026-01-06"
-  },
-  "yogas": [
-    {
-      "name": "Adhana Yoga",
-      "category": "Classical/BPHS",
-      "system": "Parashara",
-      "description": "Adhana Yogas relate to the time of conception or prenatal epoch. In some contexts, 'Adhana' can be misread as 'Adhana' (deficiency) in wealth context, but primarily refers to birth viability. **Correction**: If referring to 'No Wealth', correct term is 'Daridra' or 'Kemadruma'. If 'Adhi', see Adhi Yoga.",
-      "rule": "Yogas determining the viability of conception/birth.",
-      "aliases": [
-        "Adhana Yoga (Conception)"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Classical/BPHS"
-      ],
-      "sources": [
+  "metadata_version": "1.0",
+  "last_updated": "2026-01-07T11:18:56.315730",
+  "description": "Comprehensive Vedic Yoga Database with Structural Text Metadata",
+  "text_metadata": {
+    "Bhrigu Nandi Nadi": {
+      "author": "Sage Bhrigu (Trans. R.G. Rao)",
+      "structure": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "part": "1",
+          "title": "Karakatwas (Significations of Planets/Signs)"
+        },
+        {
+          "part": "2",
+          "title": "Combination of Two Planets (Two Planet Combinations)"
+        },
+        {
+          "part": "3",
+          "title": "Combination of Three Planets (Three Planet Combinations)"
+        },
+        {
+          "part": "4",
+          "title": "Combination of Four Planets (Four Planet Combinations)"
+        },
+        {
+          "part": "5",
+          "title": "Timing of Events (Transit & Gochara)"
         }
       ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      "note": "Citations like 'Part II' refer to the 'Combination of Two Planets' section."
+    },
+    "Brihat Parashara Hora Shastra": {
+      "author": "Sage Parashara",
+      "version_note": "Based on standard translations (R. Santhanam/G.C. Sharma)",
+      "key_chapters": [
+        {
+          "chapter": "3",
+          "title": "Planetary Characters"
+        },
+        {
+          "chapter": "13",
+          "title": "Effects of First House (Tanubhava Phala)"
+        },
+        {
+          "chapter": "34",
+          "title": "Yoga Karakadhyaya (Functional Nature)"
+        },
+        {
+          "chapter": "35",
+          "title": "Nabhasa Yogas"
+        },
+        {
+          "chapter": "36",
+          "title": "Many Other Yogas (Named/Special Yogas)"
+        },
+        {
+          "chapter": "37",
+          "title": "Chandra Yogas (Lunar Combinations)"
+        },
+        {
+          "chapter": "38",
+          "title": "Surya Yogas (Solar Combinations)"
+        },
+        {
+          "chapter": "41",
+          "title": "Raja Yogas"
+        },
+        {
+          "chapter": "42",
+          "title": "Rajaambandha Yogas"
+        },
+        {
+          "chapter": "75",
+          "title": "Dasha Phala (Source for Panchamahapurusha in context)"
+        }
       ]
     },
+    "Jaimini Sutras": {
+      "author": "Sage Jaimini",
+      "structure_overview": "4 Adhyayas (Chapters), each divided into 4 Padas (Quarters).",
+      "key_sections": [
+        {
+          "section": "Adhyaya 1, Pada 1",
+          "topics": "Aspects (Drishti), Argalas, Chara Karakas"
+        },
+        {
+          "section": "Adhyaya 1, Pada 2",
+          "topics": "Karakamsa Lagnas, Arudha Lagna"
+        },
+        {
+          "section": "Adhyaya 1, Pada 3",
+          "topics": "Rajayogas (AK-AmK connection), Upapada"
+        },
+        {
+          "section": "Adhyaya 1, Pada 4",
+          "topics": "Upapada Results, Children"
+        }
+      ]
+    },
+    "Phaladeepika": {
+      "author": "Mantreswara",
+      "key_chapters": [
+        {
+          "chapter": "6",
+          "title": "Yogas and their Effects (Source for Vipareeta, Garuda, Saraswati)"
+        },
+        {
+          "chapter": "7",
+          "title": "Maharaja Yogas (Neechabhanga, etc.)"
+        }
+      ]
+    },
+    "Garga Hora": {
+      "author": "Sage Garga",
+      "structure": "Collection of Sutras/Principles",
+      "reference": "75 Key Principles from Garga Hora Shastra / Garga Sutras"
+    }
+  },
+  "yogas": [
     {
       "name": "Adhi Yoga",
       "category": "Raja/Dhana",
@@ -140,9 +176,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -248,9 +283,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "13 (Effects of 1st House)"
         }
       ],
       "nadi_attribution": null,
@@ -328,9 +362,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -514,9 +547,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -618,47 +650,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "name": "Daama",
-      "category": "Nabhasa",
-      "system": "Parashara",
-      "description": "Damini Yoga ('Garland') is a Sankhya Nabhasa Yoga formed when all planets occupy only six signs. Natives are helpful, wealthy in livestock or assets, famous, and enjoy many pleasures. They are generous and well-liked.",
-      "rule": "All planets occupy only six signs.",
-      "aliases": [
-        "Daamini",
-        "Dama",
-        "Damini",
-        "Damini Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Nabhasa",
-        "Sankhya",
-        "Nabhasa (Sankhya)"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "35"
+          "text": "Jataka Parijata",
+          "chapter": "7"
         }
       ],
       "nadi_attribution": null,
@@ -707,6 +700,23 @@
         "More problematic when the Dusthana lord is a natural malefic (Mars, Saturn).",
         "Effects are stronger during the Dasha/Antardasha of the planets involved in the exchange.",
         "Worse if the Moon or Lagna is also afflicted."
+      ]
+    },
+    {
+      "name": "Damini Yoga",
+      "category": "Nabhasa (Sankhya)",
+      "system": "Parashara",
+      "description": "A Sankhya Yoga formed when all 7 planets occupy exactly 6 signs. The native is helpful, charitable, wealthy in cattle/assets, but may clash with family.",
+      "rule": "All 7 planets distributed in specifically 6 signs.",
+      "aliases": [
+        "Damini",
+        "Sankhya Damini"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "35"
+        }
       ]
     },
     {
@@ -825,9 +835,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "41"
         }
       ],
       "nadi_attribution": null,
@@ -961,9 +970,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1001,9 +1009,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1036,9 +1043,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1112,9 +1118,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "25"
         }
       ],
       "nadi_attribution": null,
@@ -1297,9 +1302,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Jataka Parijata",
+          "chapter": "7"
         }
       ],
       "nadi_attribution": null,
@@ -1333,9 +1337,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -1370,7 +1373,7 @@
         {
           "system": "Parashara",
           "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1382,39 +1385,6 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Arishta",
-      "system": "Parashara",
-      "name": "Kala Sarpa Yoga",
-      "description": "Kala Sarpa Yoga ('Serpent of Time') forms when all seven planets (Sun to Saturn) are hemmed between Rahu and Ketu in the chart. **Condition**: All planets must be within the arc from Rahu to Ketu (or Ketu to Rahu). **Effects**: Traditionally considered a functional impediment or 'Dosha', it signifies a life of struggle, ups-and-downs, and karmic restrictions until around age 40-42. However, it can also produce extreme highs and success if other Raja Yogas are present (e.g., Jawaharlal Nehru). It acts as an intensifying filter for the chart. **Note**: Distinct from 'Sarpa' Nabhasa Yoga (Malefics in Kendras).",
-      "rule": "All 7 planets situated between Rahu and Ketu axis.",
-      "aliases": [
-        "Kala-Sarpa Yoga (12 types)",
-        "Kala Sarpa Yoga (Dosha)"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Arishta"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "If any planet is outside the Rahu\u2013Ketu axis (i.e., not hemmed between the nodes), the full Kala Sarpa pattern is not formed.",
-        "Even when the axis condition holds, strong benefic Kendras/trines, strong Lagna/Moon, and supportive rajayogas can greatly reduce the dosha\u2019s impact."
-      ],
-      "strength_conditions": [
-        "More impactful when Rahu/Ketu strongly afflict Lagna, Moon, or Lagna lord, or occupy/own key angles/trines and receive malefic association.",
-        "Da\u015b\u0101 of Rahu/Ketu (and dispositors) tends to activate the signature events."
       ]
     },
     {
@@ -1436,9 +1406,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -1477,9 +1446,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1639,9 +1607,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "41"
         }
       ],
       "nadi_attribution": null,
@@ -1653,6 +1620,20 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Khadaga Yoga",
+      "category": "Named",
+      "system": "Parashara",
+      "description": "A yoga indicating wealth, wisdom, and gratitude. Formed by exchange of 2nd and 9th lords, while Lagna lord is strong in Kendra/Trikona.",
+      "rule": "Exchange of signs between 2nd Lord and 9th Lord; AND Lagna Lord in Kendra or Trikona.",
+      "aliases": [],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "36"
+        }
       ]
     },
     {
@@ -1674,9 +1655,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1703,6 +1683,12 @@
       "rule": "Exchange of signs between 3rd Lord and a Lord of Kendra/Trikona.",
       "aliases": [
         "Khala"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "36"
+        }
       ]
     },
     {
@@ -1749,6 +1735,12 @@
         "Koorma",
         "Koorma Yoga",
         "Tortoise Yoga"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "35"
+        }
       ]
     },
     {
@@ -1768,9 +1760,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1806,9 +1797,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1823,7 +1813,7 @@
       ]
     },
     {
-      "name": "Lakshmi",
+      "name": "Lakshmi Yoga",
       "category": "Raja",
       "system": "Parashara",
       "description": "Lakshmi Yoga is a highly auspicious Dhana Yoga named after Goddess Lakshmi, deity of wealth and abundance. Per BPHS: 'If 9th's Lord is in a Kendra identical with his Moolatrikona, own R\u0101\u015bi, or exaltation, while Lagna's Lord is endowed with strength.'' **Formation conditions**: (1) 9th house lord (fortune, dharma) in Kendra (1st/4th/7th/10th) in own sign, Moolatrikona, or exaltation; (2) Lagna lord must be strong (exalted, own sign, or with benefics). **Effects**: Immense wealth and financial prosperity through ethical (dharmic) means; high status, authority, leadership, and prominence in society-wide recognition; virtuous nature, ethical principles, generosity; wisdom, learning, pleasing appearance, charisma; happy family life, peace, and joy; wealth used for positive purposes including charity. When 9th lord is exalted in Kendra, effects are significantly amplified (doubled/tripled). Planets should not be afflicted by malefics or placed in dusthanas. Effects manifest strongly during Lagna lord or 9th lord Dasha periods. The yoga brings lifelong financial security and ensures enduring, righteous wealth acquisition.",
@@ -1841,9 +1831,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1903,6 +1892,12 @@
       "rule": "Exchange of signs between lords of 1, 2, 4, 5, 7, 9, 10, 11.",
       "aliases": [
         "Maha Parivartana"
+      ],
+      "sources": [
+        {
+          "text": "Phaladeepika",
+          "chapter": "6"
+        }
       ]
     },
     {
@@ -1924,9 +1919,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -1999,9 +1993,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -2034,9 +2027,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -2183,9 +2175,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "7"
         }
       ],
       "nadi_attribution": null,
@@ -2197,6 +2188,23 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Niska Yoga",
+      "category": "Nabhasa (Akriti)",
+      "system": "Parashara",
+      "description": "An Akriti Nabhasa Yoga formed when all benefic planets occupy the 2nd, 3rd, 4th, and 5th houses. (Note: Specific placement varies by text, but generally involves sequential placement in these houses). Results in wealth and happiness.",
+      "rule": "Planets occupying 2nd, 3rd, 4th, and 5th houses.",
+      "aliases": [
+        "Nisk Yoga",
+        "Nisheka (Nabhasa)"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "35"
+        }
       ]
     },
     {
@@ -2218,9 +2226,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -2331,9 +2338,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Jataka Parijata",
+          "chapter": "7 (Raja Yogas)"
         }
       ],
       "nadi_attribution": null,
@@ -2513,9 +2519,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "81"
         }
       ],
       "nadi_attribution": null,
@@ -2580,9 +2585,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Jataka Parijata",
+          "chapter": "7"
         }
       ],
       "nadi_attribution": null,
@@ -2619,9 +2623,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -2654,9 +2657,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -2799,9 +2801,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -2852,6 +2853,22 @@
       ]
     },
     {
+      "name": "Srikantha Yoga",
+      "category": "Named",
+      "system": "Parashara",
+      "description": "A yoga dedicated to Shiva, conferring virtue, scholarship, and spiritual influence.",
+      "rule": "Lagna Lord, Sun, and Moon all in Kendra/Trikona in exalted/own/friendly signs.",
+      "aliases": [
+        "Hara Yoga"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "36"
+        }
+      ]
+    },
+    {
       "name": "Srinatha",
       "category": "Raja",
       "system": "Parashara",
@@ -2868,9 +2885,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -2882,6 +2898,22 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Srinatha Yoga",
+      "category": "Named",
+      "system": "Parashara",
+      "description": "A yoga dedicated to Vishnu, conferring wealth, charm, and eloquent speech.",
+      "rule": "7th Lord in 10th; 10th Lord exalted and conjoined with 9th Lord. (Often for Sagittarius Ascendant).",
+      "aliases": [
+        "Hari Yoga"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "36"
+        }
       ]
     },
     {
@@ -3114,9 +3146,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Saravali",
+          "chapter": "30"
         }
       ],
       "nadi_attribution": null,
@@ -3201,44 +3232,9 @@
       ]
     },
     {
-      "category": "Named",
-      "system": "Parashara",
-      "name": "Vasumathi",
-      "description": "Vasumathi Yoga (also called Vasumati Yoga or Trayeeshwari Yoga) is a highly auspicious Dhana (wealth) Yoga from classical texts. It forms when benefic planets (Jupiter, Venus, Mercury, waxing Moon) occupy the Upachaya houses (3rd, 6th, 10th, 11th) from the Lagna or Moon. **Formation**: Benefics in 3rd, 6th, 10th, and/or 11th houses from Lagna; OR benefics in 3rd, 6th, 10th, 11th from Moon. Multiple benefics in these houses make the yoga stronger. **Upachaya significance**: These are houses of growth\u2014planets here improve results over time. **Effects per classical texts**: Immense wealth and financial stability; comfortable, luxurious lifestyle; long-term wealth maintenance and accumulation; excellent organizational and resource management abilities; success in budgeting, investing, and financial planning; career success with steady income flow; general sense of abundance and domestic comfort; prosperity increasing with age. **House-specific effects**: 3rd house gives courage and self-effort for wealth; 6th gives overcoming obstacles; 10th gives career success; 11th gives fulfillment of desires and gains. **Strongest when**: Multiple strong benefics in Upachayas without malefic affliction.",
-      "rule": "Benefics (Jupiter, Venus, Mercury, waxing Moon) in Upachaya houses (3rd, 6th, 10th, 11th) from Lagna or Moon.",
-      "aliases": [
-        "Vasumathi",
-        "Vasumathi Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Named",
-        "Raja/Dhana Yogas"
-      ],
-      "sources": [
-        {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "category": "Solar",
       "system": "Parashara",
-      "name": "Vesi",
+      "name": "Vesi Yoga",
       "description": "Vesi Yoga is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 2nd house from the Sun. Per Maharishi Parashara, the native is even-sighted, truthful, and long-bodied; generally happy but may not accumulate significant wealth. **Effects vary by forming planet**: **Mars**: Logical thinking, firm convictions, clarity of purpose, willpower, leadership in action; **Mercury**: Practical outlook, communicative, friendly, humorous, good business sense; **Jupiter**: Contentment, good fortune, immense knowledge, ability to accumulate money, wisdom; **Venus**: Fame, pleasant movements and appearance, artistic abilities, though potential obstacles; **Saturn**: Reserved nature, detachment, skill in business, potential for wealth but may use questionable means. **General Effects**: Success and fame, financial prosperity potential, enhanced communication skills, strong analytical abilities, leadership qualities, honesty and integrity, positive approach to life, wisdom and happiness. **Strongest when**: Benefic planet forms the yoga; planet is strong in own/exalted sign; no malefic aspects.",
       "rule": "Any planet (excluding Moon, Rahu, Ketu) in 2nd house from Sun. Effects depend on specific planet. Solar yoga from BPHS.",
       "aliases": [
@@ -3330,9 +3326,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -3344,6 +3339,22 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Virinchi Yoga",
+      "category": "Named",
+      "system": "Parashara",
+      "description": "A yoga dedicated to Brahma, conferring intelligence, Vedic knowledge, and disciples.",
+      "rule": "Jupiter, Saturn, and 5th Lord all in Kendra/Trikona in exalted/own/friendly signs.",
+      "aliases": [
+        "Brahma Yoga"
+      ],
+      "sources": [
+        {
+          "text": "BPHS",
+          "chapter": "36"
+        }
       ]
     },
     {
@@ -3365,9 +3376,8 @@
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "Unspecified"
+          "text": "BPHS",
+          "chapter": "36"
         }
       ],
       "nadi_attribution": null,
@@ -3509,9 +3519,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3542,9 +3551,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "text": "Phaladeepika",
+          "chapter": "6"
         }
       ],
       "nadi_attribution": null,
@@ -3574,9 +3582,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3588,6 +3595,70 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "category": "Raja",
+      "system": "Jaimini",
+      "description": "A powerful Jaimini Rajayoga formed by the conjunction or mutual aspect of the Atmakaraka (AK) and Amatyakaraka (AmK). Signifies high status and career success.",
+      "rule": "Conjunction or mutual aspect between Atmakaraka (Soul / 1st highest degree) and Amatyakaraka (Career / 2nd highest degree).",
+      "aliases": [
+        "Jaimini Raja Yoga 1"
+      ],
+      "sources": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ]
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "category": "Raja",
+      "system": "Jaimini",
+      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Darakaraka (DK). Signifies wealth and success through partnerships.",
+      "rule": "Conjunction or mutual aspect between Atmakaraka and Darakaraka (Lowest degree).",
+      "aliases": [
+        "Jaimini Raja Yoga 3"
+      ],
+      "sources": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ]
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-PK)",
+      "category": "Raja",
+      "system": "Jaimini",
+      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Putrakaraka (PK). Indicates intellectual leadership, creativity, and capable children.",
+      "rule": "Conjunction or mutual aspect between Atmakaraka and Putrakaraka (5th highest degree).",
+      "aliases": [
+        "Jaimini Raja Yoga 2"
+      ],
+      "sources": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ]
+    },
+    {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "category": "Raja",
+      "system": "Jaimini",
+      "description": "A Jaimini Rajayoga formed by the Amatyakaraka (AmK) and Putrakaraka (PK). Excellent for career, advising roles, and ministry.",
+      "rule": "Conjunction or mutual aspect between Amatyakaraka (2nd highest) and Putrakaraka (5th highest).",
+      "aliases": [
+        "Jaimini Raja Yoga 4"
+      ],
+      "sources": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
       ]
     },
     {
@@ -3607,9 +3678,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3631,9 +3701,8 @@
       "rule": "Lord of 8th from Karakamsa in D9.",
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "aliases": [
@@ -3658,9 +3727,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "text": "Vriddha Karika",
+          "chapter": "Jaimini Commentaries"
         }
       ],
       "nadi_attribution": null,
@@ -3692,9 +3760,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3726,9 +3793,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3761,9 +3827,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3792,9 +3857,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3827,9 +3891,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3861,9 +3924,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3894,9 +3956,8 @@
       ],
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "nadi_attribution": null,
@@ -3918,48 +3979,12 @@
       "rule": "Moon and Venus in mutual aspect or conjunction.",
       "sources": [
         {
-          "system": "Jaimini",
           "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
+          "chapter": "1"
         }
       ],
       "aliases": [
         "Chandra-Shukra Yoga"
-      ]
-    },
-    {
-      "name": "Vaitanik Yoga",
-      "category": "Raja",
-      "system": "Jaimini",
-      "description": "Vaitanik Yoga is a specialized Jaimini Raja Yoga formed when Mars, Venus, and Ketu are positioned in the 3rd house from each other and mutually aspect one another according to Jaimini's sign-based aspects. This triangular arrangement creates a powerful combination for success and fame. Mars brings courage, action, and competitive drive; Venus provides charm, artistic abilities, and social grace; Ketu adds spiritual depth, unconventional thinking, and past-life merit. **Effects**: The native achieves success through bold, innovative actions; gains fame and recognition in their field; possesses a unique blend of aggression and refinement; may excel in artistic or creative pursuits with spiritual undertones; attracts public attention and follows an unconventional path to success. This yoga is particularly powerful when the planets are well-placed by sign and aspected by benefics.",
-      "rule": "Mars, Venus, and Ketu positioned in 3rd house from each other with mutual Jaimini aspects.",
-      "aliases": [
-        "Vaitanik",
-        "Vaitaanik Yoga"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Raja",
-        "Special"
-      ],
-      "sources": [
-        {
-          "system": "Jaimini",
-          "text": "Jaimini Sutras",
-          "chapter": "Unspecified"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Effects reduced if any of the three planets (Mars, Venus, Ketu) are severely afflicted or debilitated.",
-        "Weaker if the triangular formation is broken by combustion or planetary war."
-      ],
-      "strength_conditions": [
-        "Stronger when Mars, Venus, and Ketu are in their own, exalted, or friendly signs.",
-        "Enhanced when the formation occurs in Kendras or Trikonas from the Lagna or Karakamsha.",
-        "Results manifest primarily during the Dasha periods of the involved planets."
       ]
     },
     {
@@ -3974,7 +3999,7 @@
       "sources": [
         {
           "text": "Bhrigu Nandi Nadi",
-          "chapter": "Planetary Combinations"
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -3997,8 +4022,8 @@
       ],
       "sources": [
         {
-          "text": "Bhrigu Nandi Nadi / Classical Vedic",
-          "chapter": "Unspecified"
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -4028,9 +4053,8 @@
       ],
       "sources": [
         {
-          "system": "Nadi",
-          "text": "Unspecified",
-          "chapter": null
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -4059,7 +4083,7 @@
       "sources": [
         {
           "text": "Bhrigu Nandi Nadi",
-          "chapter": "Planetary Combinations"
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -4082,6 +4106,12 @@
       },
       "aliases": [
         "Guru Gangadhara"
+      ],
+      "sources": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part III: Three Planet Combinations"
+        }
       ]
     },
     {
@@ -4097,6 +4127,12 @@
       "aliases": [
         "Prasiddhi",
         "Popularity Yoga"
+      ],
+      "sources": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
       ]
     },
     {
@@ -4111,6 +4147,12 @@
       },
       "aliases": [
         "Sanjeevani"
+      ],
+      "sources": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
       ]
     },
     {
@@ -4125,6 +4167,12 @@
       },
       "aliases": [
         "Saraswati (Nadi)"
+      ],
+      "sources": [
+        {
+          "text": "Phaladeepika",
+          "chapter": "6"
+        }
       ]
     },
     {
@@ -4139,8 +4187,8 @@
       ],
       "sources": [
         {
-          "text": "Bhrigu Nandi Nadi / Classical Vedic",
-          "chapter": "Unspecified"
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -4166,6 +4214,12 @@
       "aliases": [
         "Sivaraja",
         "Shiv Raj Yog"
+      ],
+      "sources": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
       ]
     },
     {
@@ -4178,7 +4232,7 @@
       "sources": [
         {
           "text": "Bhrigu Nandi Nadi",
-          "chapter": "Planetary Combinations"
+          "chapter": "Part II: Two Planet Combinations"
         }
       ],
       "nadi_attribution": {
@@ -4314,6 +4368,24 @@
         {
           "text": "Garga Hora Shastra (Principle 52)",
           "chapter": "Dhana Section"
+        }
+      ],
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
+      "name": "Garga Daridra Yoga",
+      "category": "Arishta",
+      "system": "Garga Hora",
+      "description": "Garga Principle 60: If Libra happens to be the 2nd house or an angle and is occupied by a malefic, the native faces sheer poverty and will not prove a good augury for his own people. (Verified Authentic Garga Hora).",
+      "rule": "Malefic planets placed in Libra in a Kendra (1, 4, 7, 10) or in the 2nd house.",
+      "aliases": [
+        "Daridrya Yoga (Garga)"
+      ],
+      "sources": [
+        {
+          "text": "Garga Hora Shastra",
+          "chapter": "Daridrya Yoga Section"
         }
       ],
       "cancellation_rules": [],
