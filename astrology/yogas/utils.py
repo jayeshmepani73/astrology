@@ -1,0 +1,493 @@
+
+from astronomy.ephemeris import normalize
+
+# -----------------------------------------------------------------------------
+# CONSTANTS & DEFINITIONS
+# -----------------------------------------------------------------------------
+
+SIGNS_EN = [
+    "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+    "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
+]
+
+# Sign Ownership
+# 0=Ar(Mar), 1=Ta(Ven), 2=Ge(Mer), 3=Cn(Mo), 4=Le(Su), 5=Vi(Mer)
+# 6=Li(Ven), 7=Sc(Mar), 8=Sg(Jup), 9=Cp(Sat), 10=Aq(Sat), 11=Pi(Jup)
+SIGN_LORDS = {
+    0: "Mars", 1: "Venus", 2: "Mercury", 3: "Moon", 4: "Sun", 5: "Mercury",
+    6: "Venus", 7: "Mars", 8: "Jupiter", 9: "Saturn", 10: "Saturn", 11: "Jupiter"
+}
+
+# Nakshatra Lords (Nadi/Vimshottari order)
+# 0: Ashwini (Ketu), 1: Bharani (Venus)...
+NAKSHATRA_LORDS = [
+    "Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"
+] * 3
+
+NATURAL_BENEFICS = ["Jupiter", "Venus", "Moon", "Mercury"] 
+NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+
+# Combustion Degrees (BPHS/Standard)
+COMBUSTION_ORBS = {
+    "Moon": 12.0,
+    "Mars": 17.0,
+    "Mercury": 14.0,
+    "Jupiter": 11.0,
+    "Venus": 10.0,
+    "Saturn": 15.0
+}
+
+# Moolatrikona Ranges (BPHS)
+# Format: Planet: (Sign Index, Start Deg, End Deg)
+# Sun: Leo 0-20
+# Moon: Taurus 4-20 (After 3 deg exaltation)
+# Mars: Aries 0-12 (Remaining is Own)
+# Mercury: Virgo 16-20 (15 is Exalt, 16-20 MT, 21-30 Own)
+# Jupiter: Sagittarius 0-10 (Rest is Own)
+# Venus: Libra 0-15 (Rest is Own) -- Some sources say 0-10, using 0-15 standard
+# Saturn: Aquarius 0-20 (Rest is Own)
+MOOLATRIKONA_RANGES = {
+    "Sun": (4, 0, 20),
+    "Moon": (1, 3, 30), # Updated to standard BPHS 3-30 deg
+    "Mars": (0, 0, 12),
+    "Mercury": (5, 16, 20),
+    "Jupiter": (8, 0, 10),
+    "Venus": (6, 0, 15),
+    "Saturn": (10, 0, 20)
+}
+
+# Exaltation Signs (Uchcha)
+EXALTATION_SIGNS = {
+    "Sun": 0,      # Aries
+    "Moon": 1,     # Taurus
+    "Mars": 9,     # Capricorn
+    "Mercury": 5,  # Virgo
+    "Jupiter": 3,  # Cancer
+    "Venus": 11,   # Pisces
+    "Saturn": 6,   # Libra
+    "Rahu": 2,     # Gemini (some say Taurus)
+    "Ketu": 8      # Sagittarius (some say Scorpio)
+}
+
+DEBILITATION_SIGNS = {
+    "Sun": 6, "Moon": 7, "Mars": 3, "Mercury": 11,
+    "Jupiter": 9, "Venus": 5, "Saturn": 0,
+    "Rahu": 7, "Ketu": 1
+}
+
+# Conjunction Orb (Strict Parashari/functional influence)
+# Report suggests 8-10 degrees. using 8.0 as effective orb.
+CONJUNCTION_ORB_STRICT = 8.0
+
+# Planetary Aspects (Graha Drishti)
+ASPECT_RULES = {
+    "Sun": [7], "Moon": [7], "Mercury": [7], "Venus": [7],
+    "Mars": [4, 7, 8],
+    "Jupiter": [5, 7, 9],
+    "Saturn": [3, 7, 10],
+    # Rahu/Ketu aspects are debated (some say no physical drishti per Parashara).
+    # 5, 7, 9 is common in practice and used here.
+    "Rahu": [5, 7, 9],
+    "Ketu": [5, 7, 9]
+}
+
+# Jaimini Rashi Drishti (Sign Aspects)
+# Chara (Movable) aspects Sthira (Fixed) except adjacent.
+# Sthira (Fixed) aspects Chara (Movable) except adjacent.
+# Dwiswabhava (Dual) aspects other Dwiswabhava.
+JAIMINI_RASHI_ASPECTS = {
+    0: [4, 7, 10],   # Aries aspects Leo, Scorpio, Aquarius
+    1: [3, 6, 9],    # Taurus aspects Cancer, Libra, Capricorn
+    2: [5, 8, 11],   # Gemini aspects Virgo, Sagittarius, Pisces
+    3: [1, 7, 10],   # Cancer aspects Scorpio, Aquarius, Taurus
+    4: [0, 6, 9],    # Leo aspects Libra, Capricorn, Aries
+    5: [2, 8, 11],   # Virgo aspects Sagittarius, Pisces, Gemini
+    6: [1, 4, 10],   # Libra aspects Aquarius, Taurus, Leo
+    7: [0, 3, 9],    # Scorpio aspects Capricorn, Aries, Cancer
+    8: [2, 5, 11],   # Sagittarius aspects Pisces, Gemini, Virgo
+    9: [1, 4, 7],    # Capricorn aspects Taurus, Leo, Scorpio
+    10: [0, 3, 6],   # Aquarius aspects Aries, Cancer, Libra
+    11: [2, 5, 8]    # Pisces aspects Gemini, Virgo, Sagittarius
+}
+
+# -----------------------------------------------------------------------------
+# HOUSE CLASSIFICATIONS (14 TYPES)
+# -----------------------------------------------------------------------------
+
+def check_kendra(house_num):
+    """Kendra (Angular): 1, 4, 7, 10. Pillars of strength."""
+    return house_num in [1, 4, 7, 10]
+
+def check_trikona(house_num):
+    """Trikona (Trinal): 1, 5, 9. Houses of Dharma/Luck."""
+    return house_num in [1, 5, 9]
+
+def check_panapara(house_num):
+    """Panapara (Succedent): 2, 5, 8, 11. Accumulation/Stability."""
+    return house_num in [2, 5, 8, 11]
+
+def check_apoklima(house_num):
+    """Apoklima (Cadent): 3, 6, 9, 12. Decline/Change."""
+    return house_num in [3, 6, 9, 12]
+
+def check_dusthana(house_num):
+    """Dusthana: 6, 8, 12. Houses of Suffering."""
+    return house_num in [6, 8, 12]
+
+def check_trik(house_num):
+    """Trik: 6, 8, 12. Same as Dusthana."""
+    return house_num in [6, 8, 12]
+
+def check_upachaya(house_num):
+    """Upachaya (Growth): 3, 6, 10, 11. Improve with time."""
+    return house_num in [3, 6, 10, 11]
+
+def check_trishadaya(house_num):
+    """Trishadaya: 3, 6, 11. Houses of Desire/Proclivity to darker nature."""
+    return house_num in [3, 6, 11]
+
+def check_maraka(house_num):
+    """Maraka (Killer): 2, 7. Houses of death infliction."""
+    return house_num in [2, 7]
+
+def check_badhaka(house_num, lagna_sign_idx):
+    """
+    Badhaka Sthana (Obstruction).
+    Depends on Lagna Rashi:
+    - Chara (Movable) Lagna -> 11th House
+    - Sthira (Fixed) Lagna -> 9th House
+    - Dwiswabhava (Dual) Lagna -> 7th House
+    """
+    if check_chara_rashi(lagna_sign_idx):
+        return house_num == 11
+    elif check_sthira_rashi(lagna_sign_idx):
+        return house_num == 9
+    elif check_dwiswabhava_rashi(lagna_sign_idx):
+        return house_num == 7
+    return False
+
+def check_chara_rashi(sign_idx):
+    """Chara (Movable) Signs: Aries, Cancer, Libra, Capricorn (0, 3, 6, 9)"""
+    return sign_idx in [0, 3, 6, 9]
+
+check_cardinal = check_chara_rashi # Alias
+check_movable = check_chara_rashi # Alias for engine
+
+def check_sthira_rashi(sign_idx):
+    """Sthira (Fixed) Signs: Taurus, Leo, Scorpio, Aquarius (1, 4, 7, 10)"""
+    return sign_idx in [1, 4, 7, 10]
+
+check_fixed = check_sthira_rashi # Alias
+
+def check_dwiswabhava_rashi(sign_idx):
+    """Dwiswabhava (Dual) Signs: Gemini, Virgo, Sagittarius, Pisces (2, 5, 8, 11)"""
+    return sign_idx in [2, 5, 8, 11]
+
+check_mutable = check_dwiswabhava_rashi # Alias
+check_dual = check_dwiswabhava_rashi # Alias for engine
+
+def check_purushartha(house_num):
+    """
+    Returns 'Dharma', 'Artha', 'Kama', or 'Moksha'.
+    """
+    if house_num in [1, 5, 9]: return "Dharma"
+    if house_num in [2, 6, 10]: return "Artha"
+    if house_num in [3, 7, 11]: return "Kama"
+    if house_num in [4, 8, 12]: return "Moksha"
+    return None
+
+# -----------------------------------------------------------------------------
+# CORE HELPERS
+# -----------------------------------------------------------------------------
+
+def get_sign(lon):
+    return int(lon / 30) % 12
+
+def get_degree_in_sign(lon):
+    return lon % 30
+
+def get_house_num_from_lagna(sign_idx, asc_sign_idx):
+    return ((sign_idx - asc_sign_idx) % 12) + 1
+
+def get_sign_lord(sign_idx):
+    return SIGN_LORDS.get(sign_idx)
+
+def get_nakshatra(lon):
+    """Returns nakshatra index (0-26) for given longitude"""
+    return int((lon % 360) / (13 + (20/60)))
+
+def get_nakshatra_lord(lon):
+    """Returns the lord of the nakshatra for a given longitude (Nadi)."""
+    idx = get_nakshatra(lon)
+    if 0 <= idx < 27:
+        return NAKSHATRA_LORDS[idx]
+    return None
+
+def get_dispositor(planet_name, planets, system="parashari"):
+    """
+    Get dispositor based on system.
+    Parashari: Sign Lord.
+    Jaimini: Sign Lord (Aquarius->Rahu/Sat, Scorpio->Ketu/Mars). simplified to Rahu/Ketu preference for now or strength check (TODO).
+             For tracing, we often check the sign lord. If node rule applies, Jaimini defines Sc=Key/Mar, Aq=Rah/Sat.
+             Current implementation: Use standard sign lord for basic tracing, or system specific.
+    Nadi: Nakshatra Lord.
+    """
+    if planet_name not in planets: return None
+    lon = planets[planet_name]
+    
+    if system == "nadi":
+        return get_nakshatra_lord(lon)
+        
+    if system == "jaimini":
+        # Jaimini Co-Lordship Logic (Simplified for tracing)
+        # Scorpio (7) -> Ketu usually preferred in some contexts, or Mars.
+        # Aquarius (10) -> Rahu usually preferred, or Saturn.
+        # For a basic deterministic chain, we might need a tie-breaker (Strength).
+        # Without strength calc, we might default to Parashari or specific Node mapping.
+        # Let's check typical usage: "Aquarius is owned by Rahu and Saturn".
+        sign = get_sign(lon)
+        if sign == 7: return "Ketu" # Testing Node preference
+        if sign == 10: return "Rahu"
+        return get_sign_lord(sign)
+
+    # Default Parashari
+    sign = get_sign(lon)
+    return get_sign_lord(sign)
+
+def get_planet_dignity(planet, lon):
+    """
+    Returns: 'Exalted', 'Moolatrikona', 'Own', 'Debilitated', 'Neutral'
+    """
+    sign = get_sign(lon)
+    deg = get_degree_in_sign(lon)
+    
+    # 1. Exaltation
+    ex_sign = EXALTATION_SIGNS.get(planet)
+    if ex_sign is not None and sign == ex_sign:
+        return "Exalted"
+        
+    # 2. Debilitation
+    deb_sign = DEBILITATION_SIGNS.get(planet)
+    if deb_sign is not None and sign == deb_sign:
+        return "Debilitated"
+        
+    # 3. Moolatrikona
+    if get_moolatrikona_status(planet, lon):
+        return "Moolatrikona"
+        
+    # 4. Own Sign
+    owned = [s for s, l in SIGN_LORDS.items() if l == planet]
+    if sign in owned:
+        return "Own"
+        
+    return "Neutral" # TODO: Add Friendly/Enemy based on compound relationships if needed
+
+def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
+    """
+    Checks if two planets are conjunct.
+    orb_deg: Manual float orb
+    strict: If True, uses CONJUNCTION_ORB_STRICT (8 deg) instead of Sign match.
+    """
+    if planet1 not in planets or planet2 not in planets: return False
+    
+    if strict and orb_deg is None:
+        orb_deg = CONJUNCTION_ORB_STRICT
+        
+    if orb_deg is None:
+        return get_sign(planets[planet1]) == get_sign(planets[planet2])
+    else:
+        diff = abs(normalize(planets[planet1] - planets[planet2]))
+        if diff > 180: diff = 360 - diff
+        return diff <= orb_deg
+
+def get_aspects_to_house(house_num, asc_sign_idx, planets):
+    target_sign = (asc_sign_idx + (house_num - 1)) % 12
+    aspecting_planets = []
+    for p, lon in planets.items():
+        if p not in ASPECT_RULES: continue
+        p_sign = get_sign(lon)
+        count = ((target_sign - p_sign) % 12) + 1
+        if count in ASPECT_RULES[p]:
+            aspecting_planets.append(p)
+    return aspecting_planets
+
+def get_aspects_to_planet(target_planet, planets):
+    if target_planet not in planets: return []
+    target_sign = get_sign(planets[target_planet])
+    aspecting = []
+    for p, lon in planets.items():
+        if p == target_planet: continue
+        if p not in ASPECT_RULES: continue
+        p_sign = get_sign(lon)
+        count = ((target_sign - p_sign) % 12) + 1
+        if count in ASPECT_RULES[p]:
+            aspecting.append(p)
+    return aspecting
+
+def get_planet_in_house(house_num, asc_sign, planets):
+    target_sign = (asc_sign + (house_num - 1)) % 12
+    found = []
+    for p, lon in planets.items():
+        if get_sign(lon) == target_sign:
+            found.append(p)
+    return found
+
+def get_moolatrikona_status(planet_name, lon):
+    """
+    Checks if a planet is in its Moolatrikona range.
+    Returns True/False.
+    """
+    if planet_name not in MOOLATRIKONA_RANGES: return False
+    
+    mt_sign, start, end = MOOLATRIKONA_RANGES[planet_name]
+    curr_sign = get_sign(lon)
+    curr_deg = get_degree_in_sign(lon)
+    
+    if curr_sign == mt_sign:
+        if start <= curr_deg <= end:
+            return True
+    return False
+
+def get_functional_nature(planet_name, asc_sign_idx):
+    """
+    Determine Functional Nature (Benefic/Malefic/Neutral).
+    Refined logic using Trishadaya/Kendra/Trikona definitions.
+    """
+    # 1. Identify Signs owned by Planet
+    owned_signs = []
+    for sign_idx, lord in SIGN_LORDS.items():
+        if lord == planet_name:
+            owned_signs.append(sign_idx)
+            
+    if not owned_signs: return "Neutral" # Nodes
+    
+    owned_houses = [get_house_num_from_lagna(s, asc_sign_idx) for s in owned_signs]
+    
+    is_trikona_lord = any(check_trikona(h) for h in owned_houses)
+    is_kendra_lord = any(check_kendra(h) for h in owned_houses)
+    is_trishadaya_lord = any(check_trishadaya(h) for h in owned_houses)
+    is_dusthana_8_12 = any(h in [8, 12] for h in owned_houses)
+    
+    # 1. Yogakaraka: Rules Kendra AND Trikona (e.g. 9 and 10)
+    if is_kendra_lord and is_trikona_lord:
+        return "Yogakaraka (Benefic)"
+        
+    # 2. Trikona Lord: Always Auspicious
+    # (Even if owning 8th, Trikona lordship dominates)
+    if is_trikona_lord:
+        return "Benefic"
+        
+    # 3. Trishadaya Lords (3, 6, 11): Functional Malefics
+    # (Unless they are also Lagna Lord, caught by Trikona check above)
+    if is_trishadaya_lord:
+        return "Malefic"
+        
+    # 4. 8th Lord: Malefic unless Trikona/Lagna lord
+    if 8 in owned_houses:
+        return "Malefic"
+        
+    # 5. Kendra Lords (Neutrality / Dosha)
+    if is_kendra_lord:
+        # Natural Benefic -> Malefic (Dosha)
+        # Natural Malefic -> Neutral
+        is_nat_benefic = planet_name in NATURAL_BENEFICS or planet_name in ["Mercury", "Moon"]
+        if is_nat_benefic:
+            return "Malefic (Kendradhipati Dosha)"
+        else:
+            return "Neutral"
+            
+    # 6. Neutral (2nd or 12th only)
+    return "Neutral"
+
+# -----------------------------------------------------------------------------
+# ADVANCED UTILS: DISPOSITOR CHAINS
+# -----------------------------------------------------------------------------
+
+def get_dispositor_chain(start_planet, planets, system="parashari"):
+    """
+    Traces the dispositor chain with System Awareness (Parashari, Jaimini, Nadi).
+    Returns dict with loop detection.
+    """
+    chain = [] # List of dicts: {"planet": p, "dignity": d}
+    visited_map = {} # planet -> index in chain
+    
+    curr = start_planet
+    
+    while True:
+        if curr not in planets: 
+            return {"type": "Broken", "chain": chain, "final_lord": None, "loop_planets": None}
+        
+        # Calculate dignity (System specific? Use generic for now)
+        curr_lon = planets[curr]
+        dignity = get_planet_dignity(curr, curr_lon)
+        
+        node = {"planet": curr, "dignity": dignity}
+        
+        # 1. Check Loop (if curr seen before)
+        if curr in visited_map:
+            # Cycle detected.
+            start_index = visited_map[curr]
+            # Content of the loop is from start_index to end.
+            loop_part_nodes = chain[start_index:]
+            loop_planets = [x["planet"] for x in loop_part_nodes]
+            
+            return {
+                "type": "Parivartana" if len(loop_planets) == 2 else "Loop",
+                "chain": chain,
+                "final_lord": None,
+                "loop_planets": loop_planets
+            }
+
+        # Add to history
+        visited_map[curr] = len(chain)
+        chain.append(node)
+              
+        # 2. Determine next dispositor
+        disp = get_dispositor(curr, planets, system=system)
+        
+        if not disp:
+             return {"type": "Broken", "chain": chain, "final_lord": None, "loop_planets": None}
+        
+        # 3. Check Final Lord (Own Sign Termination)
+        # If the dispositor is the planet itself, it terminates here as Final.
+        if disp == curr:
+            return {
+                "type": "Own" if len(chain) == 1 else "Final",
+                "chain": chain,
+                "final_lord": curr,
+                "loop_planets": None
+            }
+            
+        curr = disp
+
+        if len(chain) > 15: # Safety break
+            return {"type": "Infinite", "chain": chain, "final_lord": None, "loop_planets": None}
+
+# -----------------------------------------------------------------------------
+# MISSING HELPERS FOR FULL COVERAGE
+# -----------------------------------------------------------------------------
+
+def get_house_lord(house_num, asc_sign):
+    """
+    Returns the planet ruling the sign of a specific house.
+    """
+    target_sign = (asc_sign + house_num - 1) % 12
+    return get_sign_lord(target_sign)
+
+def get_rashi_aspects(sign_idx):
+    """
+    Returns list of signs aspected by the input sign (Jaimini Rashi Drishti).
+    """
+    return JAIMINI_RASHI_ASPECTS.get(sign_idx, [])
+
+def is_vargottama(planet_name, d1_planets, d9_planets):
+    """
+    Checks if a planet is Vargottama (Same sign in D1 and D9).
+    """
+    if planet_name not in d1_planets or planet_name not in d9_planets:
+        return False
+    
+    d1_sign = get_sign(d1_planets[planet_name])
+    d9_sign = get_sign(d9_planets[planet_name])
+    
+    return d1_sign == d9_sign

@@ -1,3 +1,9 @@
+import sys
+import os
+
+# Add debug config path
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "tests/scripts/debug")))
+
 from config import BIRTH, DIVISIONS
 from astronomy.ephemeris import get_planets, get_ascendant, to_dms, get_julian_day
 from astrology.chara_karaka import chara_karakas
@@ -12,6 +18,9 @@ from astrology.sphutas import calculate_sphutas
 import astrology.upagraha as upagraha_module
 from astrology.pranapada import compute_pranapada
 from astronomy.retro_combust import compute_retrograde_and_combust
+
+from astrology.yogas.engine import YogaVerifier
+import os
 
 def main():
     print("Calculating Planetary Positions...")
@@ -40,13 +49,31 @@ def main():
     all_bodies_d1 = {**planets, **upagrahas} # Merged upagrahas
     all_bodies_d1["Pranapada"] = pp_lon
     
+    # -------------------------------------------------------------------------
+    # Yoga Verification (D1)
+    # -------------------------------------------------------------------------
+    print("Running Yoga Verification Engine...")
+    yoga_db_path = os.path.abspath("tests/data/yogas_merged_comprehensive.json")
+    verifier = YogaVerifier(yoga_db_path)
+    # Note: verifier uses standard planets dict (needs clean names), all_bodies_d1 has upagrahas too.
+    # YogaVerifier.verify_chart expects standard planets. passing planets (original) is safer,
+    # or ensure verify_chart ignores extras.
+    # Passing 'planets' (Sun..Ketu) is verified to work.
+    d1_yogas = verifier.verify_chart(planets, asc)
+    if d1_yogas:
+        print(f"  > Detected {len(d1_yogas)} Yogas in D1.")
+
     # 1. Standard Divisional Charts
     print(f"Generating Divisional Charts ({len(DIVISIONS)})...")
     for d in DIVISIONS:
         # Pass the master list to export_chart for D1 with planetary states
         # Pass the master list to export_chart for all divisions (D1..D300)
         # This ensures Upagrahas and Pranapada appear in all divisional charts.
-        export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states)
+        
+        # Attach yogas only to D1
+        current_yogas = d1_yogas if d == 1 else None
+        
+        export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states, yogas=current_yogas)
 
     # 1.1 Recast Charts (Sun Chart, Moon Chart)
     print("Generating Recast Charts (Sun, Moon)...")

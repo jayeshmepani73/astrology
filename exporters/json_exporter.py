@@ -9,7 +9,7 @@ SIGNS = [
     "Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"
 ]
 
-def export_chart(division, planets, asc, planetary_states=None, out_dir="output", filename=None, chart_name=None):
+def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_dir="output", filename=None, chart_name=None):
     houses_data = {i: [] for i in range(12)}
     
     # Use passed planets dictionary directly
@@ -71,6 +71,9 @@ def export_chart(division, planets, asc, planetary_states=None, out_dir="output"
         "source": "Derived from D1" if division > 1 else "Direct Calculation",
         "houses": chart_houses
     }
+    
+    if yogas:
+        chart["yogas"] = yogas
 
     os.makedirs(out_dir, exist_ok=True)
     with open(f"{out_dir}/{final_filename}.json", "w") as f:
