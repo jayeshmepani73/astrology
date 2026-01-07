@@ -97,19 +97,6 @@
         }
       ]
     },
-    "Phaladeepika": {
-      "author": "Mantreswara",
-      "key_chapters": [
-        {
-          "chapter": "6",
-          "title": "Yogas and their Effects (Source for Vipareeta, Garuda, Saraswati)"
-        },
-        {
-          "chapter": "7",
-          "title": "Maharaja Yogas (Neechabhanga, etc.)"
-        }
-      ]
-    },
     "Garga Hora": {
       "author": "Sage Garga",
       "structure": "Collection of Sutras/Principles",
@@ -121,7 +108,7 @@
       "name": "Adhi Yoga",
       "category": "Raja/Dhana",
       "system": "Parashara",
-      "description": "Adhi Yoga, specifically 'Chandra Adhi Yoga,' is a significant planetary combination from Brihat Parashara Hora Shastra, Phaladeepika, and Uttar Kalamrit, formed when natural benefic planets (Mercury, Jupiter, and/or Venus) occupy the 6th, 7th, and/or 8th houses from the Moon. The yoga's strength increases with more benefics involved and their individual strength. Effects include: **Leadership and Authority**\u2014natives become commanders, ministers, or rulers with ability to influence others (Kalikadasa states one benefic creates a leader, two creates greater authority, three can create a king); **Prosperity and Wealth**\u2014financial abundance, luxurious life, sudden riches, and philanthropic nature; **Victory Over Enemies and Health**\u2014freedom from adversaries and major diseases (6th house effect); **Longevity**\u2014long life free from debts, mishaps, and miseries; **Emotional Stability**\u2014benefics supporting Moon provide mental strength, resilience, calm, and balanced decision-making under pressure; **Harmonious Relationships**\u20147th house benefics contribute to happy marriage and relationship harmony; **Fame and Respect**\u2014social recognition and good reputation. House-specific effects: 6th house gives victory over enemies and powerful support; 7th house gives marital bliss and freedom from misfortune; 8th house gives fame, respect, and significant wealth. For effectiveness, benefics should be strong, unafflicted, and the Moon should be reasonably placed.",
+      "description": "Adhi Yoga, specifically 'Chandra Adhi Yoga,' is a significant planetary combination from Brihat Parashara Hora Shastra, formed when natural benefic planets (Mercury, Jupiter, and/or Venus) occupy the 6th, 7th, and/or 8th houses from the Moon. The yoga's strength increases with more benefics involved and their individual strength. Effects include: **Leadership and Authority**\u2014natives become commanders, ministers, or rulers with ability to influence others (Kalikadasa states one benefic creates a leader, two creates greater authority, three can create a king); **Prosperity and Wealth**\u2014financial abundance, luxurious life, sudden riches, and philanthropic nature; **Victory Over Enemies and Health**\u2014freedom from adversaries and major diseases (6th house effect); **Longevity**\u2014long life free from debts, mishaps, and miseries; **Emotional Stability**\u2014benefics supporting Moon provide mental strength, resilience, calm, and balanced decision-making under pressure; **Harmonious Relationships**\u20147th house benefics contribute to happy marriage and relationship harmony; **Fame and Respect**\u2014social recognition and good reputation. House-specific effects: 6th house gives victory over enemies and powerful support; 7th house gives marital bliss and freedom from misfortune; 8th house gives fame, respect, and significant wealth. For effectiveness, benefics should be strong, unafflicted, and the Moon should be reasonably placed.",
       "rule": "Benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and/or 8th houses from the Moon.",
       "aliases": [
         "Adhi Yoga",
@@ -547,8 +534,8 @@
       ],
       "sources": [
         {
-          "text": "Phaladeepika",
-          "chapter": "6"
+          "text": "BPHS",
+          "chapter": "37 (Lunar Yogas)"
         }
       ],
       "nadi_attribution": null,
@@ -1318,41 +1305,6 @@
       ]
     },
     {
-      "category": "Viparita Raja",
-      "system": "Parashara",
-      "name": "Harsha",
-      "description": "Harsha Yoga is one of the three Viparita Raja Yogas, formed when the 6th house lord (enemies, debts, diseases) is placed in the 6th, 8th, or 12th house\u2014another dusthana. Per Phala Deepika (Ch.6, Sl.63), this placement neutralizes 6th house malefic effects. **Key Principle**: Dusthana lords in dusthanas destroy each other's negativity, converting challenges into advantages. **Formation**: 6th Lord in 6th house (own house\u2014best); 6th Lord in 8th house; 6th Lord in 12th house. **Effects according to classical texts**: Victory over enemies and protection from adversaries; good health and recovery from diseases; clearing financial troubles and debt relief; gaining wealth through unexpected means; fame, social standing, and influential friendships; ethical character and fear of sinful deeds; optimism, resilience, and willpower in crises. **Important BPHS Caveat**: Parashara presents nuanced views\u20146th lord in 6th gives mediocre wealth with kinsmen enmity; in 8th may cause sickness, base desires; in 12th may lead to spending on vices. **Best Results When**: 6th lord is inherently benefic; strong overall horoscope; benefic aspects from Jupiter/Venus. The yoga works best for transforming adversity into strength through effort.",
-      "rule": "6th Lord in 6th, 8th, or 12th house. Part of Viparita Raja Yoga trio (Harsha, Sarala, Vimala).",
-      "aliases": [
-        "Harsha",
-        "Harsha (Vipareeta 6th)",
-        "Harsha Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Viparita Raja",
-        "Vipareeta Raja"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "category": "Named",
       "system": "Parashara",
       "name": "Kahala Yoga",
@@ -1386,45 +1338,6 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
-    },
-    {
-      "category": "Named",
-      "system": "Parashara",
-      "name": "Kalanidhi",
-      "description": "Kalanidhi Yoga ('Treasure of Arts') is a highly auspicious yoga for artistic and intellectual achievements from BPHS. It forms when Jupiter occupies the 2nd or 5th house and is associated with or aspected by Mercury and Venus. **Effects**: The native becomes a treasure trove of knowledge and artistic abilities; mastery in multiple arts\u2014music, poetry, dance, painting, sculpture; scholarly achievements and intellectual recognition; eloquent speech and persuasive communication; wealth through artistic or educational pursuits; respected by scholars and artists; likely to receive awards and honors; happy family life with cultured children; long life with good health. **Career**: Success in fine arts, music, education, literature, publishing, cultural institutions. **Personality**: Refined, cultured, artistic, and knowledgeable. This yoga particularly manifests during Jupiter, Mercury, and Venus dashas.",
-      "rule": "Jupiter in 2nd or 5th house, associated with or aspected by Mercury and Venus.",
-      "aliases": [
-        "Kalanidhi",
-        "Kalanidhi Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Misc named",
-        "Named"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "name_iast": "Kal\u0101nidhi",
-      "name_sanskrit": "\u0915\u0932\u093e\u0928\u093f\u0927\u093f",
-      "classification": {
-        "group": "Misc (BPHS Ch 36)"
-      }
     },
     {
       "name": "Kalpa-Druma Yoga",
@@ -1817,7 +1730,7 @@
       "category": "Raja",
       "system": "Parashara",
       "description": "Lakshmi Yoga is a highly auspicious Dhana Yoga named after Goddess Lakshmi, deity of wealth and abundance. Per BPHS: 'If 9th's Lord is in a Kendra identical with his Moolatrikona, own R\u0101\u015bi, or exaltation, while Lagna's Lord is endowed with strength.'' **Formation conditions**: (1) 9th house lord (fortune, dharma) in Kendra (1st/4th/7th/10th) in own sign, Moolatrikona, or exaltation; (2) Lagna lord must be strong (exalted, own sign, or with benefics). **Effects**: Immense wealth and financial prosperity through ethical (dharmic) means; high status, authority, leadership, and prominence in society-wide recognition; virtuous nature, ethical principles, generosity; wisdom, learning, pleasing appearance, charisma; happy family life, peace, and joy; wealth used for positive purposes including charity. When 9th lord is exalted in Kendra, effects are significantly amplified (doubled/tripled). Planets should not be afflicted by malefics or placed in dusthanas. Effects manifest strongly during Lagna lord or 9th lord Dasha periods. The yoga brings lifelong financial security and ensures enduring, righteous wealth acquisition.",
-      "rule": "9th Lord in Kendra in own sign, Moolatrikona, or exalted; Lagna Lord is strong. (BPHS/Phaladeepika)",
+      "rule": "9th Lord in Kendra in own sign, Moolatrikona, or exalted; Lagna Lord is strong. (BPHS)",
       "aliases": [
         "Lakshmi",
         "Lakshmi Yoga"
@@ -1882,22 +1795,6 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "name": "Maha Yoga",
-      "category": "Parivartana",
-      "system": "Parashara",
-      "description": "Maha Yoga ('Great Union') is a powerful group of Parivartana Yogas formed by the mutual exchange of lords between auspicious houses (1, 2, 4, 5, 7, 9, 10, 11). There are 28 possible variations. These exchanges strengthen both houses involved, bestowing wealth, status, power, and happiness. The native is blessed with the qualities of the houses involved (e.g., 9th and 10th exchange grants Dharma-Karma Raja Yoga effects).",
-      "rule": "Exchange of signs between lords of 1, 2, 4, 5, 7, 9, 10, 11.",
-      "aliases": [
-        "Maha Parivartana"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
       ]
     },
     {
@@ -2175,8 +2072,8 @@
       ],
       "sources": [
         {
-          "text": "Phaladeepika",
-          "chapter": "7"
+          "text": "BPHS",
+          "chapter": "41 (Raja Yogas)"
         }
       ],
       "nadi_attribution": null,
@@ -2604,73 +2501,6 @@
       "classification": {
         "group": "Misc (BPHS Ch 36)"
       }
-    },
-    {
-      "category": "Viparita Raja",
-      "system": "Parashara",
-      "name": "Sarala",
-      "description": "Sarala Yoga is a significant Viparita Raja Yoga formed when the Lord of the 8th House (Ayusthana)\u2014governing longevity, sudden events, and transformation\u2014is placed in the 6th, 8th, or 12th house (Dusthana) alone. **Effects They conquer enemies and challenges, achieving success through difficult circumstances. It creates a 'reversal' of the 8th house's potentially destructive energy into resilience. **Note**: Distinct from 'Shara' (Arrow) Nabhasa Yoga. Sarala is strictly the 8th Lord Viparita Yoga.",
-      "rule": "8th Lord occupies the 6th, 8th, or 12th house (Dusthana) without malefic association.",
-      "aliases": [
-        "Sarala",
-        "Sarala Yoga (Viparita)"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Viparita Raja"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "category": "Named",
-      "system": "Parashara",
-      "name": "Saraswati",
-      "description": "Saraswati Yoga is a highly auspicious yoga for wisdom and arts. **Formation**: Mercury, Jupiter, and Venus are in Kendras, Trikonas, or the 2nd house, AND Jupiter is strong (own/exalted/friendly sign). **Effects per BPHS**: The native is highly intelligent, skilled in poetry, narrative, and mathematics; wealthy, famous, and honored; possesses a sweet voice and speech. **Correction**: Distinct from Shara Nabhasa (Arrow). This is the Vidya (Knowledge) Yoga.",
-      "rule": "Mercury, Jupiter, Venus in Kendra (1,4,7,10)/Trikona (5,9)/2nd house; Jupiter strong.",
-      "aliases": [
-        "Saraswati",
-        "Saraswati Yoga"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Misc named",
-        "Named"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
     },
     {
       "name": "Sarpa",
@@ -3307,41 +3137,6 @@
       ]
     },
     {
-      "category": "Viparita Raja",
-      "system": "Parashara",
-      "name": "Vimala",
-      "description": "Vimala Yoga is one of the three Viparita Raja Yogas, formed when the 12th house lord (losses, expenses, foreign lands, liberation) is placed in the 6th, 8th, or 12th house\u2014another dusthana. Per Phala Deepika and classical texts, dusthana lords in dusthanas neutralize negativity. **Formation**: 12th Lord in 6th house; 12th Lord in 8th house; 12th Lord in 12th house (own house\u2014best). **Effects according to classical texts**: Minimal financial losses despite potential for them; good expenditure karma\u2014money spent well and returns; protection from imprisonment, exile, or hospitalization; ability to overcome enemies through detachment; spiritual progress and liberation-oriented mindset; gains from foreign lands or distant places; success in meditation, yoga, and spiritual practices; peaceful sleep and freedom from anxiety. **Important BPHS Caveat**: The 12th lord's inherent nature affects results\u2014benefits increase when 12th lord is naturally benefic. **Best Results When**: Strong overall horoscope; benefic aspects from Jupiter/Venus; 12th lord dignified. Part of Viparita Raja Yoga trio with Harsha (6th Lord) and Sarala (8th Lord).",
-      "rule": "12th Lord in 6th, 8th, or 12th house. Part of Viparita Raja Yoga trio (Harsha, Sarala, Vimala).",
-      "aliases": [
-        "Vimala Yoga",
-        "Vimala",
-        "Vimala (Vipareeta 12th)"
-      ],
-      "systems": [
-        "Parashara"
-      ],
-      "categories": [
-        "Viparita Raja",
-        "Vipareeta Raja"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Virinchi Yoga",
       "category": "Named",
       "system": "Parashara",
@@ -3532,36 +3327,6 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "name": "Daridro Vipareethe",
-      "category": "Dosha",
-      "system": "Jaimini",
-      "description": "Daridra Yoga is an inauspicious combination leading to poverty, debt, or financial instability. The native may struggle to accumulate wealth despite hard work. Often caused by the Lords of wealth houses (2, 11) going to Dusthanas (6, 8, 12).",
-      "rule": "Lords of 2nd or 11th in 6th, 8th, or 12th houses.",
-      "aliases": [
-        "Daridro Vipareethe"
-      ],
-      "systems": [
-        "Jaimini"
-      ],
-      "categories": [
-        "Dosha"
-      ],
-      "sources": [
-        {
-          "text": "Phaladeepika",
-          "chapter": "6"
-        }
-      ],
-      "nadi_attribution": null,
-      "cancellation_rules": [
-        "If the same positions are dominated by malefics or the relevant lords are weak/afflicted, the yoga\u2019s promise becomes mixed or reverses (status without stability, wealth with disputes, etc.)."
-      ],
-      "strength_conditions": [
-        "Stronger when the relevant pada/Argala positions are occupied/aspected by strong benefics and when the concerned houses (especially 10th/11th significations) are themselves strong.",
-        "Da\u015b\u0101 timing is judged via Jaimini da\u015b\u0101s (e.g., Chara) and the periods of the influencing planets/signs."
       ]
     },
     {
@@ -4170,8 +3935,8 @@
       ],
       "sources": [
         {
-          "text": "Phaladeepika",
-          "chapter": "6"
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part III: Three Planet Combinations"
         }
       ]
     },
