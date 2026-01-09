@@ -312,6 +312,12 @@
       "system": "Parashara"
     },
     {
+      "name": "Niska Yoga",
+      "description": "An Akriti Nabhasa Yoga formed when all benefic planets occupy the 2nd, 3rd, 4th, and 5th houses. (Note: Specific placement varies by text, but generally involves sequential placement in these houses). Results in wealth and happiness.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
       "name": "Sarpa",
       "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
       "status": "Active",
@@ -334,6 +340,78 @@
       "description": "Vesi Yoga is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 2nd house from the Sun. Per Maharishi Parashara, the native is even-sighted, truthful, and long-bodied; generally happy but may not accumulate significant wealth. **Effects vary by forming planet**: **Mars**: Logical thinking, firm convictions, clarity of purpose, willpower, leadership in action; **Mercury**: Practical outlook, communicative, friendly, humorous, good business sense; **Jupiter**: Contentment, good fortune, immense knowledge, ability to accumulate money, wisdom; **Venus**: Fame, pleasant movements and appearance, artistic abilities, though potential obstacles; **Saturn**: Reserved nature, detachment, skill in business, potential for wealth but may use questionable means. **General Effects**: Success and fame, financial prosperity potential, enhanced communication skills, strong analytical abilities, leadership qualities, honesty and integrity, positive approach to life, wisdom and happiness. **Strongest when**: Benefic planet forms the yoga; planet is strong in own/exalted sign; no malefic aspects.",
       "status": "Active",
       "system": "Parashara"
+    },
+    {
+      "name": "Ardhargala",
+      "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Jaimini Rajayoga",
+      "description": "The AK-AmK Raja Yoga is the premier Raja Yoga in Jaimini astrology, formed by the connection between Atmakaraka (AK\u2014planet with highest degree, representing soul) and Amatyakaraka (AmK\u2014second highest degree, representing career/minister). Per Jaimini Sutras, this connection aligns soul purpose with professional path. **Formation**: (1) AK and AmK conjunct in same house (Rashi or Navamsha\u2014strongest); (2) AK and AmK in mutual aspect; (3) AmK in Kendra/Trikona/11th from AK. **Weakened when**: AK and AmK in 6th/8th/12th from each other indicates struggles. **Effects per Jaimini texts**: Propels native into leadership and positions of authority; natural leadership qualities and ability to inspire; elevated success, recognition, and status; close association with government, administration; sharp intellect, wisdom, effective decision-making; influential mentors and professional connections; career aligns with soul's deepest purpose; profound satisfaction from professional achievements. **Strongest during**: Mahadasha of either AK or AmK planet. **Career**: Government, administration, advisory roles, leadership positions, management, politics.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "description": "A powerful Jaimini Rajayoga formed by the conjunction or mutual aspect of the Atmakaraka (AK) and Amatyakaraka (AmK). Signifies high status and career success.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Darakaraka (DK). Signifies wealth and success through partnerships.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-PK)",
+      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Putrakaraka (PK). Indicates intellectual leadership, creativity, and capable children.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "description": "A Jaimini Rajayoga formed by the Amatyakaraka (AmK) and Putrakaraka (PK). Excellent for career, advising roles, and ministry.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Manipravala",
+      "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Padargala",
+      "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Poornargala",
+      "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Sreemanta",
+      "description": "Sreemanta Yoga (also Srimanta Yoga) signifies exceptional wealth and high status in Jaimini astrology. It is assessed through special Lagnas\u2014particularly Tara Lagna (Nakshatra Lagna) and Indu Lagna (Dhana/Wealth Lagna). **Formation via Tara Lagna**: Exalted or debilitated planet in Tara Lagna; OR Tara Lagna lord exalted/debilitated; OR waxing Moon in Tara Lagna; OR dasha lord exalted. **Formation via Indu Lagna**: Benefic or exalted planet in Indu Lagna; benefic in own sign in Indu Lagna brings great wealth during its dasha; strong 2nd and 11th houses from Indu Lagna increase wealth. **Alternative formation**: Arudha Lagna in Kendra/Kona from Lagna. **Effects per Jaimini texts**: The native becomes exceptionally wealthy; may attain high government position or administrative authority; prosperity through multiple channels; status recognized by society; success during dashas of planets connected to these special Lagnas. **Calculation**: Indu Lagna uses Kala values of 9th lords from Lagna and Moon; remainder from 12 counted from Moon gives Indu Lagna.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Tripadargala",
+      "description": "A specific Jaimini Raja Yoga where a Yogada in a Fixed sign receives benefic Argalas, giving firm and lasting success.",
+      "status": "Active",
+      "system": "Jaimini"
+    },
+    {
+      "name": "Agni Marutha Yoga",
+      "description": "Combination of Fire (Mars) and Wind (Saturn). Indicates dynamic energy, engineering abilities, and hard work. Can also lead to friction, volatility, or 'fanning the flames' of conflict.",
+      "status": "Active",
+      "system": "Nadi"
     },
     {
       "name": "Tejo Agni Yoga",
