@@ -267,5 +267,79 @@
         }
       ]
     }
+  ],
+  "yogas": [
+    {
+      "name": "Amala",
+      "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Asubha Yoga",
+      "description": "Asubha Yoga is formed when a malefic planet occupies the Ascendant, or when both the 12th and 2nd houses are occupied by malefics. It indicates a person who may be lustful, sinful, or inclined towards unethical deeds.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Damini Yoga",
+      "description": "A Sankhya Yoga formed when all 7 planets occupy exactly 6 signs. The native is helpful, charitable, wealthy in cattle/assets, but may clash with family.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Dharma-Karmadhipati",
+      "description": "A specific and powerful Raja Yoga formed by the relationship between the 9th Lord (Dharma/Luck) and 10th Lord (Karma/Action). It represents the perfect union of destiny and effort.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Dhenu",
+      "description": "Dhenu Yoga ('Cow Yoga') is a highly auspicious Dhana Yoga from BPHS, named after the sacred cow which symbolizes abundance, nourishment, and divine blessing in Hindu tradition. It forms through benefic 2nd lord associations in favorable positions. **Formation**: Benefic 2nd Lord in good houses associated with other benefics; OR Lord of Lagna in 2nd, 2nd Lord in 11th, and 11th Lord in 2nd (variation). **Effects per classical texts**: The native possesses gold, grains, and material wealth in abundance; commands a large family with many dependents; lives a luxurious and comfortable life; generous and nurturing like the cow; wealth from agriculture, land, cattle, or nourishing professions; steady accumulation of assets that support others; religious and charitable disposition; good family values and strong lineage. **Spiritual significance**: The cow represents dharmic wealth\u2014earning through righteous, nourishing means. This yoga particularly manifests through careers involving food, agriculture, real estate, banking, and hospitality.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Gaja-Kesari",
+      "description": "Gajakesari Yoga ('Elephant-Lion Yoga') is one of the most celebrated and auspicious yogas in Vedic astrology, formed when Jupiter and Moon are in mutual Kendras (1st, 4th, 7th, or 10th houses from each other), or when they conjoin. Named for the qualities of an elephant (Gaja - wisdom, memory) and lion (Kesari - courage, royalty), this yoga combines Jupiter's wisdom with Moon's mental stability. **Effects**: The native is virtuous, intelligent, and full of noble qualities; wealthy and accumulates significant resources; famous and enjoys lasting good reputation; long-lived with stable health; protection from enemies and obstacles; stable mind, emotional intelligence, and good memory; natural leadership abilities and royal bearing; blessed with education, learning, and wisdom. **Strongest formation**: Jupiter in Kendra from Moon while both are in benefic signs, not combust, and in good dignity. This yoga is commonly found but its full effects manifest only when both planets are strong.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Mridanga",
+      "description": "Mridanga Yoga raises the native to a royal status. They possess authority, are happy, and command respect. The name implies a life filled with the 'music' of celebration and fame. They are influential and enjoy the support of rulers.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Sarpa",
+      "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Ubhayachari",
+      "description": "Ubhayachari Yoga is a powerful solar (Surya) yoga from BPHS formed when planets (excluding Moon, Rahu, Ketu) occupy BOTH the 2nd AND 12th houses from the Sun simultaneously. This combines the effects of Vesi and Vosi yogas, flanking the Sun with planetary support. **Per Maharishi Parashara**: The native will be like a king or equal to a king and happy. **Formation types**: **Shubhobhayachari** (benefic Ubhayachari)\u2014benefics in both positions\u2014the native is long-lived, fearless, healthy, without enemies, wealthy, and respected; **Papobhayachari** (malefic Ubhayachari)\u2014malefics in both positions\u2014can lead to mental suffering, misery, reduced wealth, and challenges. **General Effects**: Power, position, and prosperity; courage and resourcefulness; excellent oratory and communication skills; balanced personality with support from multiple directions; strong physique and confident bearing; liked by all and enjoying kingly comforts. **Strongest when**: Benefic planets participate; planets are strong in dignity; no malefic aspects on the combination.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Vasi",
+      "description": "Vosi Yoga (also called Vashi Yoga) is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 12th house from the Sun. Per Maharishi Parashara, the native will be skillful, charitable, famous, and strong. **Effects vary by forming planet**: **Venus**: Virtuous, spontaneous, diplomatic, charming, caring, respectful, gracious personality leading to better relationships and creativity; **Jupiter**: Strong, intelligent, wise, religious, dedicated to traditions and work, learned; **Mercury**: Obedient, beautiful, melodious voice, though may become overconfident; **Mars**: Philanthropic, hardworking, daring, courageous, though prone to impulsiveness and injuries; **Saturn**: Discipline, authority, potential delays but eventual success through perseverance. **General Effects**: Personal growth and confidence; harmonious relationships; leadership qualities; financial stability; wisdom and good communication; philanthropic nature; good memory; strong physique; spiritual inclination. **Strongest when**: Benefic planet (especially Jupiter/Venus) forms the yoga; planet in good dignity.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Vesi Yoga",
+      "description": "Vesi Yoga is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 2nd house from the Sun. Per Maharishi Parashara, the native is even-sighted, truthful, and long-bodied; generally happy but may not accumulate significant wealth. **Effects vary by forming planet**: **Mars**: Logical thinking, firm convictions, clarity of purpose, willpower, leadership in action; **Mercury**: Practical outlook, communicative, friendly, humorous, good business sense; **Jupiter**: Contentment, good fortune, immense knowledge, ability to accumulate money, wisdom; **Venus**: Fame, pleasant movements and appearance, artistic abilities, though potential obstacles; **Saturn**: Reserved nature, detachment, skill in business, potential for wealth but may use questionable means. **General Effects**: Success and fame, financial prosperity potential, enhanced communication skills, strong analytical abilities, leadership qualities, honesty and integrity, positive approach to life, wisdom and happiness. **Strongest when**: Benefic planet forms the yoga; planet is strong in own/exalted sign; no malefic aspects.",
+      "status": "Active",
+      "system": "Parashara"
+    },
+    {
+      "name": "Tejo Agni Yoga",
+      "description": "Radiant Fire Yoga. Indicates intense energy, high ambition, technical brilliance, and leadership qualities. The native possesses great vitality and drive.",
+      "status": "Active",
+      "system": "Nadi"
+    }
   ]
 }
