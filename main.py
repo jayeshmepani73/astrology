@@ -54,12 +54,39 @@ def main():
     # -------------------------------------------------------------------------
     print("Running Yoga Verification Engine...")
     yoga_db_path = os.path.abspath("tests/data/yogas_merged_comprehensive.json")
+
+    # Load yoga database to get rules
+    import json
+    yoga_rules = {}
+    if os.path.exists(yoga_db_path):
+        with open(yoga_db_path, 'r') as f:
+            yoga_data = json.load(f)
+            if isinstance(yoga_data, dict) and "yogas" in yoga_data:
+                yoga_list = yoga_data["yogas"]
+            elif isinstance(yoga_data, list):
+                yoga_list = yoga_data
+            else:
+                yoga_list = []
+
+        # Create mapping from yoga name to rule
+        for yoga in yoga_list:
+            yoga_rules[yoga.get('name', '')] = yoga.get('rule', 'No specific rule defined')
+
     verifier = YogaVerifier(yoga_db_path)
     # Note: verifier uses standard planets dict (needs clean names), all_bodies_d1 has upagrahas too.
     # YogaVerifier.verify_chart expects standard planets. passing planets (original) is safer,
     # or ensure verify_chart ignores extras.
     # Passing 'planets' (Sun..Ketu) is verified to work.
     d1_yogas = verifier.verify_chart(planets, asc)
+
+    # Add rule field to each yoga
+    for yoga in d1_yogas:
+        name = yoga.get('name', '')
+        if name in yoga_rules:
+            yoga['rule'] = yoga_rules[name]
+        else:
+            yoga['rule'] = 'Rule not found in database'
+
     if d1_yogas:
         print(f"  > Detected {len(d1_yogas)} Yogas in D1.")
 

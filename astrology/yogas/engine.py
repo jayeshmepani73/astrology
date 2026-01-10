@@ -1,4 +1,3 @@
-
 import json
 import os
 from .utils import (
@@ -160,7 +159,9 @@ class YogaVerifier:
         if "mridanga" in n: return self._check_mridanga(ctx)
 
         # Batch 5: Conjunctions, Parivartana, Shakata
+        if "budhaditya" in n: return self._check_budha_aditya(ctx) # Single word variant
         if "budha" in n and "aditya" in n: return self._check_budha_aditya(ctx)
+        if "subhargala" in n: return self._check_subhargala(ctx) # Jaimini Argala
         if "chandra" in n and "mangala" in n: return self._check_chandra_mangala(ctx)
         if "guru" in n and "mangala" in n: return self._check_guru_mangala(ctx)
         if "lakshmi" in n and "narayana" in n: return self._check_lakshmi_narayana(ctx)
@@ -251,9 +252,47 @@ class YogaVerifier:
         # Batch 19: Siva & Garga Yogas
         if "siva" in n and "shiva" not in n: return self._check_siva(ctx)
         if "garga" in n:
-             if "moon" in n and "mercury" in n and "gemini" in n: return self._check_garga_moon_mercury_gemini(ctx)
-             if "sun" in n and "leo" in n: return self._check_garga_sun_leo(ctx)
-             if "saturn" in n and "libra" in n: return self._check_garga_saturn_libra(ctx)
+             # Arishta
+             if "arishta" in n:
+                 if "mars" in n and "jupiter" in n: return self._check_garga_arishta_mars_jupiter(ctx)
+                 if "rahu" in n and "moon" in n: return self._check_garga_arishta_rahu_moon(ctx)
+             
+             # Auspicious
+             if "auspicious" in n: return self._check_garga_auspicious_jupiter_lagna(ctx)
+             
+             # Chatra (Garga)
+             if "chatra" in n: return self._check_garga_chatra(ctx)
+             
+             # Dhana
+             if "dhana" in n:
+                 if "jupiter" in n and "saturn" in n and "mercury" in n: return self._check_garga_dhana_jupiter_saturn_mercury(ctx)
+                 if "saturn" in n and "mars" in n and "moon" in n: return self._check_garga_dhana_saturn_mars_moon_sun(ctx)
+                 
+             # Daridra
+             if "daridra" in n: return self._check_garga_daridra(ctx)
+
+             # Rajayogas (Various)
+             if "moon" in n and "mercury" in n and "gemini" in n: return self._check_garga_moon_mercury_gemini_9th(ctx)
+             if "sun" in n and "leo" in n: return self._check_garga_sun_9th_leo(ctx)
+             if "saturn" in n and "libra" in n: 
+                 if "6th" in n: return self._check_garga_saturn_6th_libra(ctx)
+                 return self._check_garga_libra_lagna(ctx) # Default fallthough? Better check context?
+                 # No, Garga Libra Lagna is complex. Let's be specific.
+                 
+             if "libra" in n and "lagna" in n: return self._check_garga_libra_lagna(ctx)
+             
+             if "moon" in n and "saturn" in n and "2nd" in n: return self._check_garga_moon_saturn_2nd(ctx)
+             if "rahu" in n and "moon" in n and "10th" in n: return self._check_garga_rahu_moon_10th(ctx)
+             if "saturn" in n and "moon" in n and "lagna" in n: return self._check_garga_saturn_moon_lagna(ctx)
+             if "sun" in n and "mercury" in n and "10th" in n: return self._check_garga_sun_mercury_10th(ctx)
+             if "sun" in n and "moon" in n and "mars" in n: return self._check_garga_sun_moon_mars(ctx)
+             if "venus" in n and "jupiter" in n and "moon" in n: return self._check_garga_venus_jupiter_moon_pisces(ctx)
+             
+             # Generic Rajayoga checks if specific matches failed
+             if "rajayoga" in n:
+                 if "four planets" in n: return self._check_garga_four_planets_9th(ctx)
+                 if "jupiter" in n and "lagna" in n and "venus" in n: return self._check_garga_jupiter_lagna_venus_12th(ctx)
+                 if "jupiter" in n and "8th" in n: return self._check_garga_jupiter_8th_venus_3rd(ctx)
         
         # Batch 20: Final Additions
         if "kedara" in n: return self._check_kedara(ctx)
@@ -282,6 +321,7 @@ class YogaVerifier:
 
         # Batch 25: Rare Named Yogas
         if "kurma" in n: return self._check_kurma(ctx)
+        if "guru" in n and "gangadhara" in n: return self._check_guru_gangadhara(ctx)
         if "daridra" in n and "garga" not in n: return self._check_daridra_11th_lord(ctx)
         if "sivaraja" in n: return self._check_sivaraja(ctx)
         if "gandharva" in n: return self._check_gandharva(ctx)
@@ -408,10 +448,6 @@ class YogaVerifier:
         if "sula" in name or "shoola" in name: return count == 3
         if "kedara" in name: return count == 4
         if "pasha" in name: return count == 5
-        if "damini" in name: return count == 6
-        if "vallaki" in name: return count == 7
-        return False
-
         if "damini" in name: return count == 6
         if "vallaki" in name: return count == 7
         return False
@@ -611,12 +647,20 @@ class YogaVerifier:
         return False
 
     def _check_bheri(self, ctx):
-        # Rule 1: All planets in 1, 2, 7, 12? Unlikely.
-        # Rule 2: Venus & Jupiter in Kendra + L9 Strong. (Usually Ven OR Jup, or Ven AND Jup?)
-        # Text: "Venus/Jupiter in a Kendra" (Slash implies OR? Or AND?)
-        # "associated with" or "in kendra".
-        # Let's assume (Ven in Ken OR Jup in Ken) AND L9 Strong.
-        # Strict BPHS usually requires strict conditions.
+        # Rule 1: All planets in 1, 2, 7, 12?
+        # Check if all 7 planets are in these houses
+        core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+        all_in_1_2_7_12 = True
+        for p in core_7:
+            if p not in ctx["planets"]: 
+                all_in_1_2_7_12 = False; break
+            h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
+            if h not in [1, 2, 7, 12]:
+                all_in_1_2_7_12 = False; break
+        
+        if all_in_1_2_7_12: return True
+
+        # Rule 2: Venus & Jupiter in Kendra + L9 Strong.
         # Let's ensure L9 is Strong first.
         l9 = get_house_lord(9, ctx["asc_sign"])
         if not self._is_strong(l9, ctx): return False
@@ -748,39 +792,37 @@ class YogaVerifier:
             
             if lord2 == p1:
                 # Exchange Detected: P1 and P2
-                # Categorize:
-                # Maha: 1, 2, 4, 5, 7, 9, 10, 11 (Auspicious)
-                # Khala: 3, 3? No. 3 is Dainya? 
-                # Dainya: 6, 8, 12.
-                # Khala: One good, one bad? Or 3rd?
-                # Maha: Lords of 1,2,4,5,7,9,10,11 exchanging.
-                # Khala: Lord of 3 exchanging with 1,2,4,5,7,9,10,11.
-                # Dainya: Lord of 6,8,12 exchanging with others.
                 
-                # Check nature of P1 and P2 as Lords in THIS chart
-                # We need validation logic for Maha/Khala/Dainya if name specifies.
-                # Simplification: If "parivartana" (generic), return True.
-                if "parivartana" in name.lower() or "parivartan" in name.lower():
-                     return True
-                     
-                # Specific Check
-                # Get Houses owned by P1 and P2
-                # Complex: A planet can own 2 houses. Which one is exchanging?
-                # Actually Parivartana is strictly Planet A in Sign of B, Planet B in Sign of A.
-                # The EFFECT depends on which HOUSES they own.
-                # But the YOGA itself exists regardless.
-                # So if we found an exchange, and the user asked for "Maha Yoga", "Khala Yoga", or "Dainya Yoga",
-                # we need to check the houses.
+                # Determine "Lord of House X" for P1 and P2
+                s1 = get_sign(ctx["planets"][p1])
+                s2 = get_sign(ctx["planets"][p2])
                 
-                # ... Implementing generic detection is safest first.
-                # If specific types are requested, we'd need complex house logic.
-                # Given strictness, let's return True if generic.
-                # Return False if specific type not matched?
-                # Let's start with Generic detection.
-                found_exchange = True
-                break
+                h1 = get_house_num_from_lagna(s1, ctx["asc_sign"])
+                h2 = get_house_num_from_lagna(s2, ctx["asc_sign"])
                 
-        return found_exchange
+                # Categorize houses
+                dusthanas = [6, 8, 12]
+                khala_house = [3]
+                
+                h1_is_dusthana = h1 in dusthanas
+                h2_is_dusthana = h2 in dusthanas
+                h1_is_khala = h1 in khala_house
+                h2_is_khala = h2 in khala_house
+                
+                is_dainya = h1_is_dusthana or h2_is_dusthana
+                is_khala = h1_is_khala or h2_is_khala
+                is_maha = not (is_dainya or is_khala)
+                    
+                # Return based on requested name
+                n = name.lower()
+                if "dainya" in n and is_dainya: return True
+                if "khala" in n and is_khala: return True
+                if "maha" in n and is_maha: return True
+                
+                # If just "Parivartana", return True
+                if "parivartana" in n or "parivartan" in n: return True
+                
+        return False
 
     def _check_subha(self, ctx):
         # Rule: Benefic in Lagna OR Benefics in 2nd and 12th.
@@ -1113,7 +1155,33 @@ class YogaVerifier:
         if l9 == l10: return True
         
         # OR Conjunction
-        return is_conjunct(l9, l10, ctx["planets"])
+        # OR Conjunction
+        if is_conjunct(l9, l10, ctx["planets"]): return True
+        
+        # OR Mutual Aspect (7th house mainly)
+        l9_lon = ctx["planets"].get(l9)
+        l10_lon = ctx["planets"].get(l10)
+        if l9_lon and l10_lon:
+            s9 = get_sign(l9_lon)
+            s10 = get_sign(l10_lon)
+            dist = abs(s9 - s10)
+            if dist == 6: # 7th house aspect (0-indexed: 0..6 is 7th)
+                 return True
+                 
+        # OR Exchange (Parivartana)
+        # L9 in Sign of L10 AND L10 in Sign of L9
+        if l9_lon and l10_lon:
+            s9 = get_sign(l9_lon) 
+            s10 = get_sign(l10_lon)
+            # Find lords of these signs
+            lord_s9 = SIGN_LORDS[s9] if s9 < 12 else None
+            lord_s10 = SIGN_LORDS[s10] if s10 < 12 else None
+            
+            # If L9 is in L10's sign (lord_s9 == l10) AND L10 is in L9's sign (lord_s10 == l9)
+            if lord_s9 == l10 and lord_s10 == l9:
+                return True
+
+        return False
 
     def _check_dhenu(self, ctx):
         # Benefic 2nd Lord?
@@ -1268,28 +1336,8 @@ class YogaVerifier:
         has_12 = self._check_anapha(ctx)
         return has_2 and has_12
 
-    def _check_kusuma(self, ctx):
-        # Rule: Venus in Kendra, Moon in Trikona, Saturn in 10th.
-        
-        # 1. Venus in Kendra from Lagna
-        ven_lon = ctx["planets"].get("Venus")
-        if not ven_lon: return False
-        h_ven = get_house_num_from_lagna(get_sign(ven_lon), ctx["asc_sign"])
-        if not check_kendra(h_ven): return False
-        
-        # 2. Moon in Trikona (1, 5, 9)
-        mon_lon = ctx["planets"].get("Moon")
-        if not mon_lon: return False
-        h_mon = get_house_num_from_lagna(get_sign(mon_lon), ctx["asc_sign"])
-        if not check_trikona(h_mon): return False
-        
-        # 3. Saturn in 10th
-        sat_lon = ctx["planets"].get("Saturn")
-        if not sat_lon: return False
-        h_sat = get_house_num_from_lagna(get_sign(sat_lon), ctx["asc_sign"])
-        if h_sat != 10: return False
-        
-        return True
+    # _check_kusuma was duplicate. Removed.
+
 
     def _check_pushkala(self, ctx):
         # Rule: Moon's Dispositor AND Lagna Lord in Friendly Kendras, Lagna aspected by Strong Planet.
@@ -1313,7 +1361,7 @@ class YogaVerifier:
             if get_planet_dignity(p, lon) == "Debilitated": return False
             
         # 3. Check Aspect on Lagna by Strong Planet
-        aspectors = get_aspects_to_house(1, ctx["asc_sign"], ctx["planets"])
+        aspectors = self._get_aspects_to_house(1, ctx["asc_sign"], ctx["planets"])
         
         has_strong_aspect = False
         for ap in aspectors:
@@ -2406,24 +2454,42 @@ class YogaVerifier:
         return False
 
     def _check_kurma(self, ctx):
-        # Rule: Benefics in 5, 6, 7; Malefics in 1, 3, 11.
-        # (Own/Exalter/Friendly helps, but placement is primary).
+        # Rule: Benefics occupy 5th, 6th, and 7th houses; Malefics occupy 1st, 3rd, and 11th houses.
+        # This implies a shape/formation.
+        # We check if *some* benefics are in 5/6/7 AND *some* malefics in 1/3/11.
+        # And generally no planets elsewhere? Or just these are occupied? 
+        # BPHS Nabhasa Yogas: "If benefics occupy 5, 6, 7 and malefics occupy 1, 3, 11..."
+        # Strict interpretation: All planets must be in these houses.
         
-        benefics = ctx["benefics_cache"]
-        malefics = ctx["malefics_cache"]
+        # Check Benefic Condition
+        # Are there any benefics in 5, 6, 7? Yes.
+        # Are there benefics OUTSIDE 5, 6, 7? Maybe debated.
+        # Let's check for presence: "Benefics in 5, 6, 7"
         
-        # Check Benefics in 5, 6, 7
-        # Strategy: Do we need ALL benefics there? Or just benefics occupying these?
-        # BPHS usually implies *concentration* or specific occupancy.
-        # Let's check strict: presence of benefics in these houses and NO malefics?
-        # Text: "Benefics occupy 5, 6, 7... Malefics occupy 1, 3, 11"
-        # It's a shape/placement yoga.
-        # We will check if AT LEAST one benefic is in 5, 6, 7 AND AT LEAST one malefic in 1, 3, 11?
-        # Or ALL? Kurma is powerful. Likely requires significant presence.
-        # Let's check if Benefics are *only* found in 5, 6, 7 (and maybe others) but definitely present?
-        # Strict interpretation of Akriti usually involves ALL planets (7).
-        # "Benefics occupy 5, 6, 7; Malefics occupy 1, 3, 11."
-        # This implies all 7 planets are distributed in these houses.
+        benefics_present = False
+        target_ben = [5, 6, 7]
+        for p in ctx["benefics_cache"]:
+            if p not in ctx["planets"]: continue
+            h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
+            if h in target_ben:
+                benefics_present = True
+            # Optional: Else return False (Strict)? 
+            # Most Nabhasa definitions are strict: "Planets occupy X, Y, Z" means ONLY X, Y, Z.
+            # But here it splits benefics/malefics.
+            # Let's assume strict checks for "Malefics in 1/3/11" means Malefics are NOT in others.
+            
+        if not benefics_present: return False
+        
+        # Check Malefic Condition
+        malefics_present = False
+        target_mal = [1, 3, 11]
+        for p in ctx["malefics_cache"]:
+             if p not in ctx["planets"]: continue
+             h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
+             if h in target_mal:
+                 malefics_present = True
+                 
+        return malefics_present
         
         occupied_houses = set()
         for p, lon in ctx["planets"].items():
@@ -2604,10 +2670,15 @@ class YogaVerifier:
         return is_conjunct("Mars", "Ketu", ctx["planets"])
 
     def _check_niska(self, ctx):
-        # Rule: Planets occupying 2nd, 3rd, 4th, and 5th houses (Contiguous).
-        for h in [2, 3, 4, 5]:
-            planets_in = get_planet_in_house(h, ctx["asc_sign"], ctx["planets"])
-            if not planets_in: return False
+        # Rule: ALL planets occupy ONLY the 2nd, 3rd, 4th, and 5th houses.
+        core_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+
+        for p in core_planets:
+            if p in ctx["planets"]:
+                sign = get_sign(ctx["planets"][p])
+                house = get_house_num_from_lagna(sign, ctx["asc_sign"])
+                if house not in [2, 3, 4, 5]:
+                    return False
         return True
 
     def _check_gulika_dosha(self, ctx):
@@ -2761,26 +2832,89 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
 
     def _check_dhana_lunar(self, ctx):
-        # Dhana Yoga (Lunar): 2nd Lord and 11th Lord conjunct or aspect each other.
-        # OR Moon involved with wealth houses.
-        l2 = get_house_lord(2, ctx["asc_sign"])
-        l11 = get_house_lord(11, ctx["asc_sign"])
-        if not l2 or not l11: return False
+        # Dhana Yoga (Lunar): Benefic planets in Upachaya houses (3rd, 6th, 10th, 11th) from Moon.
+        moon = ctx["planets"].get("Moon")
+        if not moon: return False
         
-        s2 = get_sign(ctx["planets"].get(l2, 0))
-        s11 = get_sign(ctx["planets"].get(l11, 0))
+        moon_sign = get_sign(moon)
+        upachaya_offsets = [3, 6, 10, 11]
         
-        # Conjunction
-        if s2 == s11: return True
-        
-        # Moon in 2nd or 11th
-        mon_h = get_house_num_from_lagna(get_sign(ctx["planets"].get("Moon", 0)), ctx["asc_sign"])
-        if mon_h in [2, 11]: return True
-        
+        benefics = ["Jupiter", "Venus", "Mercury"]
+        for b in benefics:
+            if b not in ctx["planets"]: continue
+            b_sign = get_sign(ctx["planets"][b])
+            
+            # Calculate house from Moon
+            # 1-based house = (Sign - MoonSign)%12 + 1
+            h_from_moon = ((b_sign - moon_sign) % 12) + 1
+            
+            if h_from_moon in upachaya_offsets:
+                return True
+                
         return False
+
+    # Helper for aspect calculation
+    def _get_aspects_to_house(self, house_num, asc_sign, planets):
+        # Returns list of planets aspecting a house
+        aspectors = []
+        for p, lon in planets.items():
+            if p in ["Rahu", "Ketu"]: continue # Standard aspects
+            s = get_sign(lon)
+            h_p = get_house_num_from_lagna(s, asc_sign)
+            
+            # Check Graha Drishti
+            # Jupiter: 5, 7, 9
+            # Mars: 4, 7, 8
+            # Saturn: 3, 7, 10
+            # Others: 7
+            
+            dist = (house_num - h_p) % 12
+            if dist == 0: dist = 12 # Same house is not aspect, it's conjunction
+            
+            is_aspecting = False
+            if p == "Mars":
+                if dist in [4, 7, 8]: is_aspecting = True
+            elif p == "Jupiter":
+                if dist in [5, 7, 9]: is_aspecting = True
+            elif p == "Saturn":
+                if dist in [3, 7, 10]: is_aspecting = True
+            else:
+                if dist == 7: is_aspecting = True
+                
+            if is_aspecting:
+                aspectors.append(p)
+        return aspectors
+
+    def _check_rajabhanga(self, ctx):
+        # Rule: Cancellation of Raja Yoga. 
+        # Common conditions:
+        # 1. 10th Lord Combust or Debilitated.
+        # 2. 11th Lord Debilitated or in Dusthana (6, 8, 12).
+        # We check if these negative conditions exist.
+        
+        # 1. L10 Weakness
+        l10 = get_house_lord(10, ctx["asc_sign"])
+        if l10 and l10 in ctx["planets"]:
+             dig = get_planet_dignity(l10, ctx["planets"][l10])
+             if dig == "Debilitated": return True
+             # Combust check? (Need Sun distance)
+             # Simplification: Debilitated L10 is strong bhanga.
+             
+        # 2. L11 Weakness
+        l11 = get_house_lord(11, ctx["asc_sign"])
+        if l11 and l11 in ctx["planets"]:
+             dig = get_planet_dignity(l11, ctx["planets"][l11])
+             if dig == "Debilitated": return True
+             
+             h = get_house_num_from_lagna(get_sign(ctx["planets"][l11]), ctx["asc_sign"])
+             if h in [6, 8, 12]: return True
+             
+        return False
+
 
     def _check_kendra_kona_rajayoga(self, ctx):
         # Kendra/Kona Rajayoga: Kendra Lord and Trikona Lord conjunct or mutually aspect.
+        from astrology.yogas.utils import SIGN_LORDS
         kendra_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 4, 7, 10]]
         trikona_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 5, 9]]
         
@@ -2798,6 +2932,14 @@ class YogaVerifier:
                 
                 if sk == st: return True # Conjunction
                 
+                # Aspect (7th)
+                if abs(sk - st) == 6: return True 
+                
+                # Exchange
+                lord_k = SIGN_LORDS[sk]
+                lord_t = SIGN_LORDS[st]
+                if lord_k == tl and lord_t == kl: return True
+
         return False
 
     def _check_karakamsa_guru(self, ctx):
@@ -2816,12 +2958,19 @@ class YogaVerifier:
         
         # Jupiter in Karakamsa
         jup = ctx["planets"].get("Jupiter")
-        if jup and get_sign(jup) == karakamsa_sign:
-            return True
+        if jup:
+            jup_sign = get_sign(jup)
             
-        # Jupiter aspects Karakamsa (Jup aspects 5, 7, 9)
-        jup_sign = get_sign(jup) if jup else -1
-        if jup_sign >= 0:
+            # Condition 1: In Karakamsa
+            if jup_sign == karakamsa_sign: return True
+            
+            # Condition 2: In 9th from Karakamsa (Rule: "Jupiter in 9th from Karakamsa")
+            # 9th house implies index offset 8.
+            # (jup_sign - karakamsa_sign) % 12 == 8
+            if (jup_sign - karakamsa_sign) % 12 == 8: return True
+            
+            # Condition 3: Aspects Karakamsa (Jup aspects 5, 7, 9)
+            # Aspect is FROM Jupiter TO Karakamsa.
             diff = (karakamsa_sign - jup_sign) % 12
             if diff in [4, 6, 8]: # 5th, 7th, 9th aspect
                 return True
@@ -2829,21 +2978,16 @@ class YogaVerifier:
         return False
 
     def _check_agni_marutha(self, ctx):
-        # Agni Marutha Yoga: Sun and Mars in specific configuration.
-        # Common: Sun in Lagna, Mars in 2nd? Or Sun+Mars+Ketu combo?
-        # Simplified: Sun and Mars both Strong and angular.
-        sun = ctx["planets"].get("Sun")
+        # Agni Marutha Yoga: Conjunction of Mars and Saturn.
         mars = ctx["planets"].get("Mars")
-        if not sun or not mars: return False
-        
-        hSun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
-        hMars = get_house_num_from_lagna(get_sign(mars), ctx["asc_sign"])
-        
-        # Both in Kendra
-        if check_kendra(hSun) and check_kendra(hMars):
-            return True
-            
-        return False
+        saturn = ctx["planets"].get("Saturn")
+        if not mars or not saturn: return False
+
+        # Check if Mars and Saturn are in the same sign (conjunction)
+        sMars = get_sign(mars)
+        sSaturn = get_sign(saturn)
+
+        return sMars == sSaturn
 
     def _check_brihat_dhana(self, ctx):
         # Brihat Dhana Yoga: Multiple wealth lords strong.
@@ -3092,6 +3236,107 @@ class YogaVerifier:
         
         return rahu_h == 10 and ven_h == 10
 
+    # =========================================================================
+    # MISSING GARGA YOGAS
+    # =========================================================================
+
+    def _check_garga_arishta_mars_jupiter(self, ctx):
+        # Rule: Parivartana (Exchange) between Mars and Jupiter.
+        mars = ctx["planets"].get("Mars")
+        jup = ctx["planets"].get("Jupiter")
+        if not mars or not jup: return False
+        
+        s_mars = get_sign(mars)
+        s_jup = get_sign(jup)
+        
+        # Check Mars in Jupiter's sign (Sag=8, Pis=11)
+        mars_in_jup_sign = s_mars in [8, 11]
+        
+        # Check Jupiter in Mars's sign (Aries=0, Sco=7)
+        jup_in_mars_sign = s_jup in [0, 7]
+        
+        return mars_in_jup_sign and jup_in_mars_sign
+
+    def _check_garga_arishta_rahu_moon(self, ctx):
+        # Rule: Rahu and Moon conjunction in 1st, 6th, 8th, or 9th house.
+        rahu = ctx["planets"].get("Rahu")
+        moon = ctx["planets"].get("Moon")
+        if not rahu or not moon: return False
+        
+        s_rahu = get_sign(rahu)
+        s_moon = get_sign(moon)
+        
+        if s_rahu != s_moon: return False # Conjunction required
+        
+        h = get_house_num_from_lagna(s_rahu, ctx["asc_sign"])
+        return h in [1, 6, 8, 9]
+
+    def _check_garga_chatra(self, ctx):
+        # Rule: All planets located in houses 1, 2, 7, and 12.
+        core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+        targets = [1, 2, 7, 12]
+        
+        for p in core_7:
+            if p not in ctx["planets"]: return False
+            h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
+            if h not in targets: return False
+        return True
+
+    def _check_garga_dhana_jupiter_saturn_mercury(self, ctx):
+        # Rule: Jupiter in own house (Sag/Pis) conjunct Saturn and Mercury.
+        jup = ctx["planets"].get("Jupiter")
+        sat = ctx["planets"].get("Saturn")
+        mer = ctx["planets"].get("Mercury")
+        if not (jup and sat and mer): return False
+        
+        s_jup = get_sign(jup)
+        if s_jup not in [8, 11]: return False # Own sign check
+        
+        s_sat = get_sign(sat)
+        s_mer = get_sign(mer)
+        
+        return s_jup == s_sat and s_jup == s_mer # Conjunction
+
+    def _check_garga_dhana_saturn_mars_moon_sun(self, ctx):
+        # Rule: Saturn in Aquarius; Mars in Capricorn; Moon in Aries; Sun in 2nd house.
+        # Saturn in Aquarius (10)
+        sat = ctx["planets"].get("Saturn")
+        if not sat or get_sign(sat) != 10: return False
+        
+        # Mars in Capricorn (9)
+        mars = ctx["planets"].get("Mars")
+        if not mars or get_sign(mars) != 9: return False
+        
+        # Moon in Aries (0)
+        moon = ctx["planets"].get("Moon")
+        if not moon or get_sign(moon) != 0: return False
+        
+        # Sun in 2nd house
+        sun = ctx["planets"].get("Sun")
+        if not sun: return False
+        h_sun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
+        
+        return h_sun == 2
+
+    def _check_garga_daridra(self, ctx):
+        # Rule: Malefic planets placed in Libra in a Kendra (1, 4, 7, 10) or in the 2nd house.
+        # Implies having malefics in Libra which is actively placed in Lagna, 4, 7, 10 or 2 relative to Lagna.
+        # So: Libra must be house 1/4/7/10/2 AND contain malefics?
+        # Or Just Malefics in Libra (if Libra is Kendra/2nd)?
+        
+        libra = 6
+        h_libra = get_house_num_from_lagna(libra, ctx["asc_sign"])
+        if h_libra not in [1, 4, 7, 10, 2]: return False # Libra not in target houses
+        
+        # Check if Malefics in Libra
+        has_malefic = False
+        for p in ctx["malefics_cache"]:
+            if p not in ctx["planets"]: continue
+            if get_sign(ctx["planets"][p]) == libra:
+                has_malefic = True
+                break
+        return has_malefic
+
     def _check_garga_rahu_moon_10th(self, ctx):
         """
         Rule: Rahu and Moon in 10th house with Mars, Mercury, Venus company.
@@ -3225,3 +3470,46 @@ class YogaVerifier:
         Generic Garga Hora handler - returns False for unmatched specific yogas.
         """
         return False
+
+    def _check_guru_gangadhara(self, ctx):
+        """
+        Guru Gangadhara Yoga: Connection (Conjunction/Trine) of Saturn, Moon, and Jupiter.
+        """
+        saturn = ctx["planets"].get("Saturn")
+        moon = ctx["planets"].get("Moon")
+        jupiter = ctx["planets"].get("Jupiter")
+
+        if not saturn or not moon or not jupiter:
+            return False
+
+        s_sat = get_sign(saturn)
+        s_moon = get_sign(moon)
+        s_jup = get_sign(jupiter)
+
+        # Check for conjunction (same sign)
+        if s_sat == s_moon == s_jup:
+            return True
+
+        # Check for trine (5th/9th relationship - 4 or 8 signs apart)
+        # Saturn-Moon trine
+        dist_sm = ((s_moon - s_sat) % 12) + 1
+        # Saturn-Jupiter trine
+        dist_sj = ((s_jup - s_sat) % 12) + 1
+        # Moon-Jupiter trine
+        dist_mj = ((s_jup - s_moon) % 12) + 1
+
+        # All three should be connected by trine (5th/9th) or conjunction
+        # For a complete connection, we expect at least 2 of the 3 pairs to be in trine
+        trine_count = 0
+        if dist_sm in [5, 9]: trine_count += 1
+        if dist_sj in [5, 9]: trine_count += 1
+        if dist_mj in [5, 9]: trine_count += 1
+
+        # Also check if any are conjunct
+        conjunct_count = 0
+        if s_sat == s_moon: conjunct_count += 1
+        if s_sat == s_jup: conjunct_count += 1
+        if s_moon == s_jup: conjunct_count += 1
+
+        # Either all three in conjunction, or all three connected by trines
+        return (conjunct_count >= 1) or (trine_count >= 2)
