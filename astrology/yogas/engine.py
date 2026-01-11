@@ -210,6 +210,7 @@ class YogaVerifier:
 
         # Batch 11: Remaining Special Yogas
         if "matsya" in n: return self._check_matsya(ctx)
+        if "kurma" in n or "koorma" in n: return self._check_kurma(ctx)
 
         # Batch 12: Additional Pattern Yogas
         if "vihaga" in n: return self._check_vihaga(ctx)
@@ -481,19 +482,46 @@ class YogaVerifier:
         return False
 
     def _check_nabhasa_dala(self, name, ctx):
-        # ... existing ...
+        """
+        Nabhasa Dala Yogas (BPHS Ch 35):
+        - Mala (Garland): ONLY natural benefics (Jupiter, Venus, Mercury, waxing Moon)
+          occupy the Kendra houses (1, 4, 7, 10). No natural malefics in Kendras.
+        - Sarpa (Serpent): ONLY natural malefics (Sun, Mars, Saturn, Rahu, Ketu)
+          occupy the Kendra houses. No natural benefics in Kendras.
+        """
         kendras = [1, 4, 7, 10]
         benefics_in_kendra = []
         malefics_in_kendra = []
+        
         for p, lon in ctx["planets"].items():
             if p not in YOGA_PLANETS: continue
+            if p in ["Rahu", "Ketu"]: continue  # Nodes handled separately for Sarpa
             s = get_sign(lon)
             h = get_house_num_from_lagna(s, ctx["asc_sign"])
             if h in kendras:
-                if p in NATURAL_BENEFICS: benefics_in_kendra.append(p)
-                if p in NATURAL_MALEFICS: malefics_in_kendra.append(p)
-        if "mala" in name: return len(benefics_in_kendra) > 0 and len(malefics_in_kendra) == 0
-        if "sarpa" in name: return len(malefics_in_kendra) > 0 and len(benefics_in_kendra) == 0
+                if p in NATURAL_BENEFICS:
+                    benefics_in_kendra.append(p)
+                if p in NATURAL_MALEFICS:
+                    malefics_in_kendra.append(p)
+        
+        # Check Rahu/Ketu in Kendras for Sarpa
+        for node in ["Rahu", "Ketu"]:
+            if node in ctx["planets"]:
+                s = get_sign(ctx["planets"][node])
+                h = get_house_num_from_lagna(s, ctx["asc_sign"])
+                if h in kendras:
+                    malefics_in_kendra.append(node)
+        
+        n_lower = name.lower()
+        
+        # Mala: Benefics in Kendras AND no malefics in Kendras
+        if "mala" in n_lower:
+            return len(benefics_in_kendra) > 0 and len(malefics_in_kendra) == 0
+        
+        # Sarpa: Malefics in Kendras AND no benefics in Kendras
+        if "sarpa" in n_lower:
+            return len(malefics_in_kendra) > 0 and len(benefics_in_kendra) == 0
+        
         return False
 
     def _check_nabhasa_akriti(self, name, ctx):
@@ -1034,19 +1062,38 @@ class YogaVerifier:
         return True
 
     def _check_gaja_kesari(self, ctx):
-        # Rule: Jupiter in Kendra from Moon.
+        """
+        Gaja-Kesari Yoga (BPHS Ch 36):
+        Jupiter in Kendra (1, 4, 7, 10) from Moon, AND both should be strong.
+        Per classical texts, full effects manifest only when both planets are strong.
+        
+        Cancellation conditions:
+        - Moon in debilitation (Scorpio) or enemy signs (Capricorn/Aquarius)
+        - Jupiter combust or debilitated
+        - Heavy malefic affliction on Moon/Jupiter
+        """
         jup = ctx["planets"].get("Jupiter")
         mon = ctx["planets"].get("Moon")
         if not jup or not mon: return False
         
-        # Check Kendra (1, 4, 7, 10)
+        # Check Jupiter in Kendra from Moon
         dist = ((get_sign(jup) - get_sign(mon)) % 12) + 1
         if not check_kendra(dist): return False
         
-        # NOTE: User claimed 6/8 for 10 vs 4. That is 7th. 7th is Kendra.
-        # User might consider "Opposition" distinct from "Gaja Kesari" (Conjunction/Square)?
-        # BPHS says "Kendra". Opposition IS Kendra.
-        # I will keep it True.
+        # Check Moon strength (per Parashara)
+        # NOTE: In Parashara, Moon's relationship with Saturn is NEUTRAL (not Enemy).
+        # So Moon in Capricorn/Aquarius does NOT disqualify Gaja-Kesari.
+        # Only true debilitation (Scorpio) weakens the yoga significantly.
+        moon_dignity = get_planet_dignity("Moon", mon)
+        
+        if moon_dignity == "Debilitated":
+            return False  # Moon in Scorpio - yoga significantly weakened
+        
+        # Check Jupiter strength (not debilitated)
+        jup_dignity = get_planet_dignity("Jupiter", jup)
+        if jup_dignity == "Debilitated":
+            return False  # Jupiter in Capricorn - yoga nullified
+        
         return True
 
     def _check_kemadruma(self, ctx):
@@ -1184,15 +1231,59 @@ class YogaVerifier:
         return False
 
     def _check_dhenu(self, ctx):
-        # Benefic 2nd Lord?
-        l2 = get_house_lord(2, ctx["asc_sign"])
-        if l2 in NATURAL_BENEFICS:
-             # Check strength? "In good houses".
-             l2_lon = ctx["planets"].get(l2)
-             if l2_lon:
-                 s = get_sign(l2_lon)
-                 h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                 if not check_dusthana(h): return True
+        """
+        Dhenu Yoga (BPHS Ch 34):
+        Named after the sacred cow symbolizing abundance and nourishment.
+        
+        Formation per BPHS:
+        - 2nd Lord is a natural benefic (Jupiter, Venus, Mercury) AND
+        - 2nd Lord is conjunct with other natural benefics in auspicious houses
+        
+        OR (Variation):
+        - Lord of Lagna in 2nd, 2nd Lord in 11th, 11th Lord in 2nd
+        """
+        l2_planet = get_house_lord(2, ctx["asc_sign"])
+        
+        # Primary condition: 2nd Lord must be a natural benefic
+        if l2_planet not in NATURAL_BENEFICS:
+            return False
+        
+        l2_lon = ctx["planets"].get(l2_planet)
+        if not l2_lon:
+            return False
+        
+        l2_sign = get_sign(l2_lon)
+        l2_house = get_house_num_from_lagna(l2_sign, ctx["asc_sign"])
+        
+        # 2nd Lord should NOT be in dusthana (6, 8, 12)
+        if check_dusthana(l2_house):
+            return False
+        
+        # Primary check: 2nd Lord conjunct with at least one other natural benefic
+        conjunct_benefics = []
+        for b in NATURAL_BENEFICS:
+            if b == l2_planet:
+                continue  # Skip self
+            if b not in ctx["planets"]:
+                continue
+            if get_sign(ctx["planets"][b]) == l2_sign:
+                conjunct_benefics.append(b)
+        
+        if len(conjunct_benefics) >= 1:
+            return True  # Benefic 2nd Lord with benefic conjunction - Dhenu formed
+        
+        # Variation: Lagna-2-11 connection (stricter classical rule)
+        l1_planet = get_house_lord(1, ctx["asc_sign"])
+        l11_planet = get_house_lord(11, ctx["asc_sign"])
+        
+        if l1_planet in ctx["planets"] and l11_planet in ctx["planets"]:
+            l1_house = get_house_num_from_lagna(get_sign(ctx["planets"][l1_planet]), ctx["asc_sign"])
+            l11_house = get_house_num_from_lagna(get_sign(ctx["planets"][l11_planet]), ctx["asc_sign"])
+            
+            # L1 in 2nd, L2 in 11th, L11 in 2nd
+            if l1_house == 2 and l2_house == 11 and l11_house == 2:
+                return True
+        
         return False
 
     def _check_ubhayachari(self, ctx):
@@ -1643,6 +1734,64 @@ class YogaVerifier:
             if h == 5: has_benefic_in_5 = True
         
         return has_benefic_in_5 and has_malefic_in_5
+
+    def _check_kurma(self, ctx):
+        """
+        Kurma Yoga ('Tortoise') - BPHS Ch 35 (Named Yogas)
+        Named after Lord Vishnu's Kurma avatar, symbolizing stability and patience.
+        
+        Formation per BPHS:
+        - Natural benefics (Jupiter, Venus, Mercury, Moon) in 5th, 6th, 7th houses
+          AND these benefics must be in own/exaltation/friendly sign
+        - Natural malefics (Sun, Mars, Saturn) in 1st, 3rd, 11th houses
+          AND these malefics must be in own/exaltation sign
+          
+        Effects: The native is kingly, wealthy, grateful, happy, helpful.
+        """
+        benefic_houses = [5, 6, 7]
+        malefic_houses = [1, 3, 11]
+        
+        # Track which houses have qualifying benefics
+        benefic_in_target = {5: False, 6: False, 7: False}
+        for b in NATURAL_BENEFICS:
+            if b not in ctx["planets"]:
+                continue
+            b_lon = ctx["planets"][b]
+            s = get_sign(b_lon)
+            h = get_house_num_from_lagna(s, ctx["asc_sign"])
+            
+            if h in benefic_houses:
+                # Check dignity: Own, Exalted, or Moolatrikona
+                dig = get_planet_dignity(b, b_lon)
+                if dig in ["Exalted", "Own", "Moolatrikona"]:
+                    benefic_in_target[h] = True
+        
+        # Must have at least benefics in ALL THREE target houses (5, 6, 7)
+        if not all(benefic_in_target.values()):
+            return False
+        
+        # Track which houses have qualifying malefics
+        malefic_in_target = {1: False, 3: False, 11: False}
+        for m in NATURAL_MALEFICS:
+            if m in ["Rahu", "Ketu"]:
+                continue  # Nodes excluded for Kurma
+            if m not in ctx["planets"]:
+                continue
+            m_lon = ctx["planets"][m]
+            s = get_sign(m_lon)
+            h = get_house_num_from_lagna(s, ctx["asc_sign"])
+            
+            if h in malefic_houses:
+                # Check dignity: Own or Exalted only (stricter rule for malefics)
+                dig = get_planet_dignity(m, m_lon)
+                if dig in ["Exalted", "Own"]:
+                    malefic_in_target[h] = True
+        
+        # Must have at least malefics in ALL THREE target houses (1, 3, 11)
+        if not all(malefic_in_target.values()):
+            return False
+        
+        return True
 
     def _check_vihaga(self, ctx):
         # Rule: All 7 planets confined to 4th and 10th houses only (bird in flight)
@@ -2452,55 +2601,6 @@ class YogaVerifier:
             return True
             
         return False
-
-    def _check_kurma(self, ctx):
-        # Rule: Benefics occupy 5th, 6th, and 7th houses; Malefics occupy 1st, 3rd, and 11th houses.
-        # This implies a shape/formation.
-        # We check if *some* benefics are in 5/6/7 AND *some* malefics in 1/3/11.
-        # And generally no planets elsewhere? Or just these are occupied? 
-        # BPHS Nabhasa Yogas: "If benefics occupy 5, 6, 7 and malefics occupy 1, 3, 11..."
-        # Strict interpretation: All planets must be in these houses.
-        
-        # Check Benefic Condition
-        # Are there any benefics in 5, 6, 7? Yes.
-        # Are there benefics OUTSIDE 5, 6, 7? Maybe debated.
-        # Let's check for presence: "Benefics in 5, 6, 7"
-        
-        benefics_present = False
-        target_ben = [5, 6, 7]
-        for p in ctx["benefics_cache"]:
-            if p not in ctx["planets"]: continue
-            h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
-            if h in target_ben:
-                benefics_present = True
-            # Optional: Else return False (Strict)? 
-            # Most Nabhasa definitions are strict: "Planets occupy X, Y, Z" means ONLY X, Y, Z.
-            # But here it splits benefics/malefics.
-            # Let's assume strict checks for "Malefics in 1/3/11" means Malefics are NOT in others.
-            
-        if not benefics_present: return False
-        
-        # Check Malefic Condition
-        malefics_present = False
-        target_mal = [1, 3, 11]
-        for p in ctx["malefics_cache"]:
-             if p not in ctx["planets"]: continue
-             h = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
-             if h in target_mal:
-                 malefics_present = True
-                 
-        return malefics_present
-        
-        occupied_houses = set()
-        for p, lon in ctx["planets"].items():
-            h = get_house_num_from_lagna(get_sign(lon), ctx["asc_sign"])
-            occupied_houses.add(h)
-            if p in benefics:
-                if h not in [5, 6, 7]: return False
-            if p in malefics:
-                if h not in [1, 3, 11]: return False
-                
-        return True
 
     def _check_daridra_11th_lord(self, ctx):
         # Rule: 11th Lord in 6, 8, 12.

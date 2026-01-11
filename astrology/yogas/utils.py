@@ -1,4 +1,3 @@
-
 from astronomy.ephemeris import normalize
 
 # -----------------------------------------------------------------------------
@@ -26,6 +25,97 @@ NAKSHATRA_LORDS = [
 
 NATURAL_BENEFICS = ["Jupiter", "Venus", "Moon", "Mercury"] 
 NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+
+# -----------------------------------------------------------------------------
+# PARASHARA NATURAL PLANETARY RELATIONSHIPS (BPHS)
+# -----------------------------------------------------------------------------
+# NOTE: Relationships are NOT reciprocal! A may see B as friend, but B sees A as enemy.
+# This table defines how PLANET (key) views OTHER planets (values)
+
+PARASHARA_RELATIONSHIPS = {
+    "Sun": {
+        "friends": ["Moon", "Mars", "Jupiter"],
+        "neutrals": ["Mercury"],
+        "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]
+    },
+    "Moon": {
+        "friends": ["Sun", "Mercury"],
+        "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],  # Saturn is NEUTRAL to Moon!
+        "enemies": ["Rahu", "Ketu"]
+    },
+    "Mars": {
+        "friends": ["Sun", "Moon", "Jupiter"],
+        "neutrals": ["Venus", "Saturn"],
+        "enemies": ["Mercury", "Rahu", "Ketu"]
+    },
+    "Mercury": {
+        "friends": ["Sun", "Venus"],
+        "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"],
+        "enemies": ["Moon"]
+    },
+    "Jupiter": {
+        "friends": ["Sun", "Moon", "Mars"],
+        "neutrals": ["Saturn", "Rahu", "Ketu"],
+        "enemies": ["Mercury", "Venus"]
+    },
+    "Venus": {
+        "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
+        "neutrals": ["Mars", "Jupiter"],
+        "enemies": ["Sun", "Moon"]
+    },
+    "Saturn": {
+        "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
+        "neutrals": ["Jupiter"],
+        "enemies": ["Sun", "Moon", "Mars"]  # Saturn sees Moon as enemy!
+    },
+    "Rahu": {
+        "friends": ["Jupiter", "Venus", "Saturn"],
+        "neutrals": ["Mercury"],
+        "enemies": ["Sun", "Moon", "Mars"]
+    },
+    "Ketu": {
+        "friends": ["Mars", "Venus", "Saturn"],
+        "neutrals": ["Mercury", "Jupiter"],
+        "enemies": ["Sun", "Moon"]
+    }
+}
+
+def get_planetary_relationship(planet, target_planet, system="parashara"):
+    """
+    Get how PLANET views TARGET_PLANET.
+    Returns: 'friend', 'neutral', 'enemy', or None
+    
+    Example: get_planetary_relationship("Moon", "Saturn") -> "neutral"
+             get_planetary_relationship("Saturn", "Moon") -> "enemy"
+    """
+    if system.lower() == "parashara":
+        relations = PARASHARA_RELATIONSHIPS.get(planet, {})
+        if target_planet in relations.get("friends", []):
+            return "friend"
+        if target_planet in relations.get("neutrals", []):
+            return "neutral"
+        if target_planet in relations.get("enemies", []):
+            return "enemy"
+    # TODO: Add Nadi/Jaimini relationship tables if needed
+    return None
+
+def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
+    """
+    Check if a planet is in a friendly, neutral, or enemy sign.
+    Uses the sign lord to determine relationship.
+    
+    Returns: 'friend', 'neutral', 'enemy', or 'own'
+    """
+    sign_lord = SIGN_LORDS.get(sign_idx)
+    if not sign_lord:
+        return None
+    
+    # Check if it's the planet's own sign
+    owned_signs = [s for s, l in SIGN_LORDS.items() if l == planet]
+    if sign_idx in owned_signs:
+        return "own"
+    
+    return get_planetary_relationship(planet, sign_lord, system)
 
 # Combustion Degrees (BPHS/Standard)
 COMBUSTION_ORBS = {
