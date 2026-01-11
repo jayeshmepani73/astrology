@@ -1,0 +1,423 @@
+DEEP AUDIT V3: 140 Yogas
+===================================
+
+NAME: Adhi Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Agni Marutha Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Amala
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Amsavatara Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35/36'}]
+----------------------------------------
+NAME: Anapha Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Angaraka Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Ardhachandra
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Ardhargala
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Arishta Bhanga (Benefic in Angle)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Arishta Yoga (Garga - Mars/Jupiter Exchange)
+SRC:  [{'text': 'Garga Hora Shastra (Principle 6)', 'chapter': 'Arishta Section'}]
+----------------------------------------
+NAME: Arishta Yoga (Garga - Rahu/Moon)
+SRC:  [{'text': 'Garga Hora Shastra (Principles 8-9)', 'chapter': 'Arishta Section'}]
+----------------------------------------
+NAME: Asubha Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '13 (Effects of 1st House)'}]
+----------------------------------------
+NAME: Auspicious Yoga (Garga - Jupiter Lagna)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Bhadra Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '75'}]
+----------------------------------------
+NAME: Bheri Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Bhrigu-Mangala
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Brahma (Trimurti)
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '36'}]
+----------------------------------------
+NAME: Brihat Dhana Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Budhaditya
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '38'}]
+----------------------------------------
+NAME: Chakra
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Chamara
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '34'}]
+----------------------------------------
+NAME: Chandika Yoga
+SRC:  [{'text': '300 Combinations/BPHS', 'chapter': 'Raja Yogas'}]
+----------------------------------------
+NAME: Chandra Mangala Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '37 (Lunar Yogas)'}]
+----------------------------------------
+NAME: Chapa
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Chatra
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Chatra Yoga (Garga)
+SRC:  [{'text': 'Garga Hora Shastra', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Dainya Parivartana Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '36'}]
+----------------------------------------
+NAME: Danda
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Daridra Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '41'}]
+----------------------------------------
+NAME: Devendra Yoga
+SRC:  [{'text': 'BPHS', 'chapter': 'Raja Yogas'}]
+----------------------------------------
+NAME: Dhana Yoga (Garga - Jupiter/Saturn/Mercury)
+SRC:  [{'text': 'Garga Hora Shastra (75 Key Principles)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Dhana Yoga (Garga - Saturn/Mars/Moon/Sun)
+SRC:  [{'text': 'Garga Hora Shastra (Principle 52)', 'chapter': 'Dhana Section'}]
+----------------------------------------
+NAME: Dhana Yoga (Lunar)
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37 (Lunar Yogas)'}]
+----------------------------------------
+NAME: Dharma-Karmadhipati
+SRC:  [{'text': 'BPHS', 'chapter': '41'}]
+----------------------------------------
+NAME: Dhenu
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '34'}]
+----------------------------------------
+NAME: Durudhara
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Gada
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Gaja-Kesari
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Gandharva
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Garga Daridra Yoga
+SRC:  [{'text': 'Garga Hora Shastra', 'chapter': 'Daridrya Yoga Section'}]
+----------------------------------------
+NAME: Garuda
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Gola
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Gulika Dosha
+SRC:  [{'text': 'BPHS', 'chapter': '25'}]
+----------------------------------------
+NAME: Guru Gangadhara Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part III: Three Planet Combinations'}]
+----------------------------------------
+NAME: Hala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Hamsa Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '75'}]
+----------------------------------------
+NAME: Hara Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '36'}]
+----------------------------------------
+NAME: Hari (Trimurti)
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '36'}]
+----------------------------------------
+NAME: Harihara Brahma Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36 (Verses 35-36)'}]
+----------------------------------------
+NAME: Jaimini Rajayoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Jaimini Rajayoga (AK-AmK)
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Jaimini Rajayoga (AK-DK)
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Jaimini Rajayoga (AK-PK)
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Jaimini Rajayoga (AmK-PK)
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Kahala Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '36'}]
+----------------------------------------
+NAME: Kalpa-Druma Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Kamala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Karakamsa-Guru Krishi Yoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Kedara Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Kemadruma Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Kendra/Kona Rajayoga
+SRC:  [{'text': 'BPHS', 'chapter': '41'}]
+----------------------------------------
+NAME: Khadga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Khala Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Koota
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Kurma Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Kusuma Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36 (Verses 29-30)'}]
+----------------------------------------
+NAME: Lagnadhi Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Lakshmi Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Maala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Mahabhagya
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Maheshwara Yoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Makuta Yoga
+SRC:  [{'text': 'Classic/BPHS', 'chapter': 'Raja Yogas'}]
+----------------------------------------
+NAME: Malavya Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '75'}]
+----------------------------------------
+NAME: Matsya Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Mridanga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Musala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Nala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Nauka
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Neechabhanga
+SRC:  [{'text': 'BPHS', 'chapter': '41 (Raja Yogas)'}]
+----------------------------------------
+NAME: Niska Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Padargala
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Parvata Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Pasha Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Poornargala
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Prasiddhi Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Pushkala
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Four Planets in 9th)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Jupiter Lagna, Venus 12th)
+SRC:  [{'text': 'Garga Hora Shastra (User Cited/75 Principles Extension)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Jupiter in 8th, Venus in 3rd)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Libra Lagna Specific)
+SRC:  [{'text': 'Garga Hora Shastra', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Moon & Mercury in Gemini 9th)
+SRC:  [{'text': 'Garga Hora Shastra (compilation as quoted in available texts)', 'chapter': 'Rajayoga combinations (traditional enumerated list, no verse numbering in available source)'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Moon/Saturn 2nd, Jupiter Aries)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Rahu/Moon 10th)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Saturn 6th Libra)
+SRC:  [{'text': 'Garga Hora Shastra (75 Key Principles)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Saturn/Moon Lagna, Mars 10th)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Sun in 9th Leo)
+SRC:  [{'text': 'Garga Hora Shastra (75 Key Principles)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Sun/Mercury 10th, Rahu 6th)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Sun/Moon/Mars)
+SRC:  [{'text': 'Garga Hora Shastra (quoted in extracts)', 'chapter': 'Rajayoga Section'}]
+----------------------------------------
+NAME: Rajayoga (Garga - Venus/Jupiter/Moon Pisces)
+SRC:  [{'text': 'Garga Hora Shastra (75 Key Principles)', 'chapter': 'Extracts/Principles'}]
+----------------------------------------
+NAME: Rajju
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Ruchaka Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '75'}]
+----------------------------------------
+NAME: Sakata
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Samudra
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Sanjeevani Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Sanyasa Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '81'}]
+----------------------------------------
+NAME: Sara
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Sarada Yoga
+SRC:  [{'text': 'Shuka Nadi', 'chapter': 'Classical Tradition'}]
+----------------------------------------
+NAME: Saraswati Yoga (Nadi)
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part III: Three Planet Combinations'}]
+----------------------------------------
+NAME: Sarpa
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Sasa Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '75'}]
+----------------------------------------
+NAME: Senadhipa Yoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Shakti
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Shankha Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Shoola Yoga (Arishta)
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Shoola Yoga (Nabhasa)
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Shrapit Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Sivaraja Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Sreemanta
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Srikantha Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Srinatha Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Sringataka
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Subha Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Subhargala
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Sunapha Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '37'}]
+----------------------------------------
+NAME: Tejo Agni Yoga
+SRC:  [{'text': 'Bhrigu Nandi Nadi', 'chapter': 'Part II: Two Planet Combinations'}]
+----------------------------------------
+NAME: Tripadargala
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Ubhayachari
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '38'}]
+----------------------------------------
+NAME: Upapada Yoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Vahan Yoga
+SRC:  [{'text': 'Jaimini Sutras', 'chapter': '1'}]
+----------------------------------------
+NAME: Vajra
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Vapi
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Vasi
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '38'}]
+----------------------------------------
+NAME: Veena Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Vesi Yoga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '38'}]
+----------------------------------------
+NAME: Vihaga
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Virinchi Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Vishnu
+SRC:  [{'text': 'BPHS', 'chapter': '36'}]
+----------------------------------------
+NAME: Yava
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------
+NAME: Yuga Yoga
+SRC:  [{'text': 'BPHS', 'chapter': '35'}]
+----------------------------------------
+NAME: Yupa
+SRC:  [{'system': 'Parashara', 'text': 'Brihat Parashara Hora Shastra', 'chapter': '35'}]
+----------------------------------------

@@ -1,0 +1,109 @@
+Found 27 entries matching targets.
+
+NAME: Amala
+RULE: Natural BENEFIC (Jupiter/Venus/Mercury/waxing Moon) ALONE in 10th house from Lagna OR Moon. Malefics or multiple planets in 10th negate the yoga. Grants lasting fame through ethical action.
+DESC: Amala Yoga ('Spotless/Pure') is a highly auspicious yoga from BPHS, formed when a natural BENEFIC pl...
+
+NAME: Brahma (Trimurti)
+RULE: Jupiter, Venus, Mercury in Kendras or Trikonas from each other.
+DESC: Brahma Yoga (part of Trimurti/Trinity yogas) is formed when Jupiter, Venus, and Mercury are in speci...
+
+NAME: Hala
+RULE: All 7 classical planets occupy one of three trine sets (NOT 1-5-9): either houses 2/6/10, or 3/7/11, or 4/8/12. Creates plough-like triangular distribution.
+DESC: Hala Yoga ('Plough') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL sev...
+
+NAME: Hara
+RULE: Benefic planets in 4th, 8th, and 9th houses from the 7th Lord. Alternate name for Shiva component of Trimurti.
+DESC: Hara Yoga is another name for the Shiva component of Trimurti Yogas in BPHS. Named after Lord Shiva ...
+
+NAME: Harihara Brahma
+RULE: Lords of 4th/7th/10th (Kendras) combined with lords of 5th/9th (Trikonas) through conjunction or mutual aspect. Named after the divine trinity - complete divine blessing.
+DESC: Harihara Brahma Yoga is a rare and highly auspicious yoga from BPHS, formed when the lords of the 3 ...
+
+NAME: Jaimini Rajayoga
+RULE: Connection (Conjunction/Aspect) between Atmakaraka (AK) and Amoltyakaraka (AmK), Putrakaraka (PK), or Darakaraka (DK).
+DESC: Jaimini Rajayoga (generic) encompasses various powerful combinations in the Jaimini system that crea...
+
+NAME: Jaimini Rajayoga (AK-AmK)
+RULE: Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system.
+DESC: Jaimini Rajayoga (Atmakaraka-Amatyakaraka) is formed in the Jaimini system when the Atmakaraka (AK, ...
+
+NAME: Jaimini Rajayoga (AK-DK)
+RULE: Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).
+DESC: Jaimini Rajayoga (Atmakaraka-Darakaraka) is formed in the Jaimini system when the Atmakaraka (AK, pl...
+
+NAME: Jaimini Rajayoga (AK-PK)
+RULE: Atmakaraka (highest degree) and Putrakaraka (5th highest) connected. Creativity and children central to life purpose. Jaimini system - creative fulfillment.
+DESC: Jaimini Rajayoga (Atmakaraka-Putrakaraka) is formed in the Jaimini system when the Atmakaraka (AK, p...
+
+NAME: Jaimini Rajayoga (AmK-PK)
+RULE: Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system.
+DESC: Jaimini Rajayoga (Amatyakaraka-Putrakaraka) is formed in the Jaimini system when the Amatyakaraka (A...
+
+NAME: Kahala Yoga
+RULE: 4th lord + Jupiter in mutual Kendras with strong Lagna lord, OR 4th lord (own/exalted) conjunct 10th lord. Named after war-drum - leadership and command ability.
+DESC: Kahala Yoga ('Drum/Kettledrum') is a leadership yoga from BPHS, formed when: Pattern A: (1) 4th lord...
+
+NAME: Kamala
+RULE: All 7 classical planets occupy ALL FOUR Kendra houses (1/4/7/10). Houses 2-3, 5-6, 8-9, 11-12 remain empty. Most auspicious - complete angular occupation like a lotus with four petals.
+DESC: Kamala Yoga ('Lotus') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL se...
+
+NAME: Khadaga Yoga
+RULE: 9th lord in 2nd house AND 2nd lord in 9th house (mutual exchange). Alternate spelling of Khadga. Links wealth-house with fortune-house.
+DESC: Khadaga Yoga (alternate spelling of Khadga, 'Sword') is formed when the 9th lord is in the 2nd house...
+
+NAME: Khadga
+RULE: 9th lord in 2nd house AND 2nd lord in 9th house (mutual exchange/Parivartana). Named 'Sword' - cuts through obstacles. Links wealth with fortune.
+DESC: Khadga Yoga ('Sword') is formed when the 9th lord is in the 2nd house and the 2nd lord is in the 9th...
+
+NAME: Khala Yoga
+RULE: 3rd lord afflicted: conjunct malefic, or in Dusthana (6/8/12), or malefic aspects. Named 'Treacherous' - challenges with courage, siblings, and personal efforts.
+DESC: Khala Yoga ('Treacherous/Mean') is formed when the 3rd lord is conjunct with a malefic or placed in ...
+
+NAME: Padargala
+RULE: Benefic/Exalted Malefic in 5th or 9th from Yogada. Jaimini Trikona Argala.
+DESC: Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefic...
+
+NAME: Sara
+RULE: All 7 classical planets occupy 4 consecutive houses starting from 4th house (4→5→6→7). Houses 1-2-3 and 8-12 remain empty. Associated with animals, hunting, and livelihood through creatures.
+DESC: Sara Yoga ('Arrow', also called Shara Yoga) is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter ...
+
+NAME: Sarada Yoga
+RULE: Moon in specific Drekkanas (1st Chara / 2nd Sthira / 3rd Dvisvabhava) AND aspected by Jupiter or Mercury.
+DESC: Sarada Yoga, named after Goddess Saraswati (Sharada), indicates supreme scholarship. **Formation Log...
+
+NAME: Saraswati Yoga (Nadi)
+RULE: Jupiter, Venus, and Mercury in Kendras/Trikonas/2nd house with good dignity. Named after Goddess Saraswati - grants knowledge, arts, and eloquence.
+DESC: Saraswati Yoga, named after the Goddess of Knowledge, Music, and Arts, is formed when Jupiter, Venus...
+
+NAME: Sarpa
+RULE: Natural MALEFICS (Sun/Mars/Saturn, optionally Rahu/Ketu) in 3+ Kendras (1/4/7/10) AND NO natural benefics (Jupiter/Venus/Mercury/Moon) in Kendras. Opposite of Maala - malefic dominance.
+DESC: Sarpa Yoga ('Serpent') is one of the 2 Nabhasa Dala Yogas from BPHS Chapter 35, formed when natural ...
+
+NAME: Shoola Yoga
+RULE: All 7 classical planets occupy exactly 3 distinct signs (Rashis). 9 houses remain empty. Named after Lord Shiva's trident, indicating both challenging and transformative energy.
+DESC: Shoola Yoga (also spelled Shula or Sula, meaning 'Thorn/Spike/Trident') is one of the seven Nabhasa ...
+
+NAME: Soola
+RULE: Malefics in 6th, 8th, and 12th houses. 'Thorn' - indicates adversity and resilience.
+DESC: Soola Yoga ('Thorn/Spike') in this context serves as an Arishta (Suffering) yoga, distinct from the ...
+
+NAME: Srikantha Yoga
+RULE: Lagna Lord + Sun + Moon all in Kendra/Trikona AND in good dignity (Own/Exalted/Friendly).
+DESC: Srikantha Yoga is one of the three 'Trimurti Yogas' dedicated to Shiva. **Formation Logic**: The Lag...
+
+NAME: Tripadargala
+RULE: Yogada in Fixed Sign + Benefics in 2nd, 4th, 11th from it (unobstructed). Jaimini Argala system.
+DESC: Tripadargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Yogada (Aspecting Planet) in Fi...
+
+NAME: Vallaki
+RULE: 7 Planets occupying 7 distinct signs. (Sankhya Yoga).
+DESC: Vallaki Yoga (also known as Vina Yoga) is a Nabhasa Sankhya yoga formed by the distribution of plane...
+
+NAME: Veena Yoga
+RULE: All 7 classical planets occupy exactly 7 distinct signs (Rashis).
+DESC: Veena Yoga (also called Vallaki Yoga, both meaning 'Lute/Musical Instrument') is one of the seven Na...
+
+NAME: Virinchi Yoga
+RULE: 12th lord in Kendra/Trikona with benefic conjunction/aspect AND Lagna lord strong. Named after Virinchi (Brahma) - creative manifestation power.
+DESC: Virinchi Yoga is named after Virinchi (another name for Lord Brahma, the Creator). This yoga is form...

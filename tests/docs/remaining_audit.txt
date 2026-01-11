@@ -1,0 +1,14 @@
+Total Yogas: 143
+
+=== Remaining Candidates (Description < 450 chars) ===
+4: Asubha Yoga (447 chars)
+19: Dhana Yoga (Lunar) (241 chars)
+77: Srikantha Yoga (401 chars)
+84: Vallaki (303 chars)
+94: Ardhargala (411 chars)
+103: Padargala (363 chars)
+104: Poornargala (302 chars)
+108: Tripadargala (374 chars)
+120: Sivaraja Yoga (379 chars)
+
+Total Candidates: 9

@@ -1,0 +1,18 @@
+{
+  "Veena Yoga": {
+    "rule": "All 7 classical planets occupy exactly 7 distinct signs (Rashis).",
+    "desc_snippet": "Veena Yoga (also called Vallaki Yoga, both meaning 'Lute/Musical Instrument') is..."
+  },
+  "Srikantha Yoga": {
+    "rule": "Lagna Lord + Sun + Moon all in Kendra/Trikona AND in good dignity (Own/Exalted/Friendly).",
+    "desc_snippet": "Srikantha Yoga is one of the three 'Trimurti Yogas' dedicated to Shiva. **Format..."
+  },
+  "Durudhara": {
+    "rule": "Planets (excluding Sun/Nodes) in BOTH 2nd and 12th houses from Moon.",
+    "desc_snippet": "Durudhara Yoga is one of the three major Chandra Yogas (alongside Sunapha and An..."
+  },
+  "Hara Yoga": {
+    "rule": "Benefic planets in 4th, 8th, and 9th houses from the 7th Lord.",
+    "desc_snippet": "Hara Yoga is one of the Hari-Hara-Brahma yogas, related to Lord Shiva (Hara). **..."
+  }
+}

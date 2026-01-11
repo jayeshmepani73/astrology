@@ -1,0 +1,29 @@
+Found 28 potential specificity issues:
+ - [VAGUE KEYWORD 'general'] Asubha Yoga: Malefics occupying Lagna or concentrated in Dusthanas (6/8/12). General malefic dominance.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Brahma (Trimurti): Jupiter, Venus, Mercury in specific strong angular positions from each other, well-dignified. Part of Trimurti yogas. Grants creative intelligence and wisdom.
+ - [VAGUE KEYWORD 'some'] Chakra: All 7 classical planets occupy 6 alternating houses (1/3/5/7/9/11 OR similar pattern) starting from Lagna. Creates wheel-like symmetrical distribution. Some houses have 2+ planets.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Chandra Mangala Yoga: Moon and Mars CONJUNCT or in MUTUAL ASPECT. Dynamic combination - grants wealth through aggressive/competitive means. Emotional intensity with action orientation.
+ - [VAGUE KEYWORD 'involving'] Dainya Parivartana Yoga: House exchange (Parivartana) involving at least ONE Dusthana (6th/8th/12th) lord. Named 'Wretched Exchange' - success through struggle and karmic lessons.
+ - [VAGUE KEYWORD 'associated with'] Kedara Yoga: All 7 classical planets occupy exactly 4 distinct signs (Rashis). 8 houses remain empty. Associated with agriculture, land ownership, and earthly prosperity.
+ - [VAGUE KEYWORD 'associated with'] Veena Yoga: All 7 classical planets occupy exactly 7 distinct signs (Rashis), each planet in a different house. 5 houses remain empty. Most balanced Sankhya yoga, associated with arts, music, and leadership.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Hari (Trimurti): Jupiter, Moon, Mercury in benefic positions creating preserving energy. Part of Trimurti yogas. Grants protection, sustenance, and maintenance of prosperity.
+ - [VAGUE KEYWORD 'associated with'] Koota: All 7 classical planets occupy 7 consecutive houses starting from 4th house (4→5→6→7→8→9→10). Houses 11-12-1-2-3 remain empty. Associated with forts, prisons, isolation.
+ - [VAGUE KEYWORD 'involving'] Niska Yoga: Strong 2nd lord with benefic aspects, or Jupiter-Venus involving 2nd house, or Sun in Leo in 10th/11th. Named 'Gold Coin' - wealth in precious possessions.
+ - [VAGUE KEYWORD 'some'] Samudra: All 7 classical planets occupy 6 alternating houses starting from 2nd house (2/4/6/8/10/12 - even houses). Creates ocean-like vast distribution. Some houses have 2+ planets.
+ - [VAGUE KEYWORD 'associated with'] Sara: All 7 classical planets occupy 4 consecutive houses starting from 4th house (4→5→6→7). Houses 1-2-3 and 8-12 remain empty. Associated with animals, hunting, and livelihood through creatures.
+ - [VAGUE KEYWORD 'general'] Subha Yoga: Natural benefics (Jupiter/Venus/Mercury/Moon) strong in Kendras (1/4/7/10), unafflicted. Named 'Auspicious' - general good fortune and protection.
+ - [VAGUE KEYWORD 'associated with'] Yupa: All 7 classical planets occupy 4 consecutive houses starting from Lagna (1→2→3→4). Houses 5-12 remain empty. Associated with Vedic rituals, sacrifices, spiritual knowledge.
+ - [VAGUE KEYWORD 'various'] Jaimini Rajayoga: Various Chara Karaka connections: AK-AmK, AK-DK, AK-PK, or benefics/malefics in specific positions from AK/Lagna. Jaimini system - degree-based significators.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Jaimini Rajayoga (AK-DK): Atmakaraka (highest degree) and Darakaraka (lowest degree among Sun-Saturn) connected. Marriage integral to soul purpose. Jaimini system - spouse as path to evolution.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Agni Marutha Yoga: Mars and Saturn in conjunction, mutual aspect, or exchange. Interaction of Fire (Agni) and Air (Marutha).
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Angaraka Yoga: Mars and Rahu CONJUNCT in same house. Named 'Burning Coal' - intense fiery energy. Can be destructive or transformative depending on channeling.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Bhrigu-Mangala: Venus (Bhrigu) and Mars (Mangala) in conjunction or mutual aspect. Passion and creativity.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Guru Gangadhara Yoga: Connection (Conjunction/Trine) of Saturn, Moon, and Jupiter.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Prasiddhi Yoga: Conjunction of Jupiter and Sun.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Sanjeevani Yoga: Conjunction of Jupiter and Venus.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Shrapit Yoga: Saturn and Rahu CONJUNCT in same house. Named 'Cursed' - indicates past-life karmic debts manifesting as present obstacles. Remedies recommended.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Tejo Agni Yoga: Sun and Mars in conjunction or mutual aspect. Combination of Tejas (Radiance) and Agni (Fire).
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Arishta Yoga (Garga - Mars/Jupiter Exchange): Mars in Sagittarius/Pisces AND Jupiter in Aries/Scorpio (Mutual Exchange). Strict sign exchange.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Arishta Yoga (Garga - Rahu/Moon): Rahu conjunct or afflicting Moon. Garga Hora - creates mental/emotional Arishta (adversity). Also called Grahan (eclipse) yoga. Remedies prescribed.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Dhana Yoga (Garga - Jupiter/Saturn/Mercury): Jupiter in OWN SIGN (Sagittarius/Pisces) AND conjunct Saturn AND conjunct Mercury. Strict sign/conjunction requirement.
+ - [POSSIBLY VAGUE - NO NUMBERS/HOUSES] Rajayoga (Garga - Venus/Jupiter/Moon Pisces): Venus (exalted) + Jupiter (own sign) + Moon all in Pisces. Garga Hora - triple benefic in moksha sign. Exceptional fortune, arts, spirituality, compassion.

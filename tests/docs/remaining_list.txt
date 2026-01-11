@@ -1,0 +1,18 @@
+Total Yogas: 143
+
+=== Remaining Candidates (Short Descriptions < 350 chars) ===
+4: Asubha Yoga (217 chars)
+19: Dhana Yoga (Lunar) (241 chars)
+71: Sarada Yoga (239 chars)
+76: Soola (238 chars)
+78: Srinatha (201 chars)
+84: Vallaki (303 chars)
+102: Manipravala (265 chars)
+104: Poornargala (302 chars)
+105: Senadhipa Yoga (225 chars)
+111: Agni Marutha Yoga (185 chars)
+113: Bhrigu-Mangala (263 chars)
+114: Brihat Dhana Yoga (120 chars)
+121: Tejo Agni Yoga (154 chars)
+
+Total Candidates: 13
