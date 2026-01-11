@@ -26,7 +26,7 @@ class YogaVerifier:
         if not os.path.exists(path):
             print(f"Warning: Yoga DB Path {path} does not exist.")
             return
-        with open(path, 'r') as f:
+        with open(path, 'r', encoding='utf-8') as f:
             data = json.load(f)
             if isinstance(data, dict) and "yogas" in data:
                 self.yogas = data["yogas"]

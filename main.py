@@ -59,7 +59,7 @@ def main():
     import json
     yoga_rules = {}
     if os.path.exists(yoga_db_path):
-        with open(yoga_db_path, 'r') as f:
+        with open(yoga_db_path, 'r', encoding='utf-8') as f:
             yoga_data = json.load(f)
             if isinstance(yoga_data, dict) and "yogas" in yoga_data:
                 yoga_list = yoga_data["yogas"]

@@ -271,38 +271,31 @@
   "yogas": [
     {
       "name": "Amala",
-      "description": "Amala Yoga ('Pure') is formed when a natural benefic occupies the 10th house from Lager or Moon. It makes the native virtuous, pious, kind-hearted, and honored by the state. They enjoy lasting fame and a spotless reputation.",
+      "description": "Amala Yoga ('Spotless/Pure') is a highly auspicious yoga from BPHS, formed when a natural BENEFIC planet (Jupiter, Venus, Mercury, or waxing Moon) exclusively occupies the 10th house from EITHER the Lagna (Ascendant) OR the Moon. Named 'Amala' (spotless/pure), it indicates an unblemished reputation. **Formation Logic**: A natural benefic must be ALONE in the 10th house from Lagna or Moon. Multiple planets or malefics in 10th negate the yoga. **Effects per BPHS**: The native attains lasting fame that endures 'as long as the Moon and stars exist'; honored by kings, rulers, and authority figures; enjoys abundant pleasures and comforts; charitable and generous nature; fond of and helpful to relatives; pious, religious, and virtuous in conduct; maintains spotless character and reputation. **Planet-specific effects**: Jupiter in 10th: wisdom and powerful leadership; Venus in 10th: success in media, arts, creative fields; Mercury in 10th: intellectual and communication-based career success. **Context**: One of the most important career/fame yogas - grants recognition through pure, ethical action.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Benefic planet (Jupiter, Venus, Mercury) in the 10th house from Moon or Lagna."
+      "rule": "Natural BENEFIC (Jupiter/Venus/Mercury/waxing Moon) ALONE in 10th house from Lagna OR Moon. Malefics or multiple planets in 10th negate the yoga. Grants lasting fame through ethical action."
     },
     {
       "name": "Asubha Yoga",
-      "description": "Asubha Yoga is formed when a malefic planet occupies the Ascendant, or when both the 12th and 2nd houses are occupied by malefics. It indicates a person who may be lustful, sinful, or inclined towards unethical deeds.",
+      "description": "Asubha Yoga ('Inauspicious') is a general category for malefic-dominant charts. **Formation Logic**: Malefic planets (Saturn, Mars, Rahu, Ketu, Sun) occupying the Lagna (Ascendant) OR concentrated in Dusthana houses (6th, 8th, 12th) without sufficient benefic aspect. **Effects**: Struggles and obstacles in early life; potential health issues; pessimism; delays in success; difficult environment; need for perseverance. **Context**: 'Asubha' means unpleasant/inauspicious. It highlights areas of life requiring remedial karma or endurance.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Malefic planet in the Lagna (Ascendant) OR Malefics in both 12th and 2nd houses."
-    },
-    {
-      "name": "Damini Yoga",
-      "description": "A Sankhya Yoga formed when all 7 planets occupy exactly 6 signs. The native is helpful, charitable, wealthy in cattle/assets, but may clash with family.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 planets distributed in specifically 6 signs."
+      "rule": "Malefics occupying Lagna OR concentrated in Dusthanas (6/8/12) without benefic aspect."
     },
     {
       "name": "Dhana Yoga (Lunar)",
-      "description": "Dhana Yoga from Moon is a wealth-giving Lunar Yoga from BPHS Chapter 37. It forms when benefic planets occupy the Upachaya houses (3rd, 6th, 10th, 11th) from the Moon. The native gains wealth through their own efforts and becomes prosperous.",
+      "description": "Dhana Yoga (Lunar) refers to specific wealth-generating combinations centered on the Moon (Chandra Lagna). **Formation Logic**: (1) Benefics (Jupiter, Venus, Mercury) in Upachaya houses (3, 6, 10, 11) from the Moon (also known as Vasumathi Yoga). (2) Moon in Taurus/Cancer in Kendra/Trikona aspected by Jupiter (Gauri Yoga). (3) Moon in Taurus in 2nd house with benefics. **Effects**: Independent wealth; financial reliance on one's own efforts; continuous flow of funds; prosperity rising over time. **Context**: Moon represents the mind/resources; benefics in Upachayas from Moon ensure growth of resources.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Benefic planets in Upachaya houses (3rd, 6th, 10th, 11th) from Moon."
+      "rule": "Benefics in Upachayas (3/6/10/11) from Moon. OR Moon in Taurus/Cancer aspected by Jupiter."
     },
     {
       "name": "Dharma-Karmadhipati",
-      "description": "A specific and powerful Raja Yoga formed by the relationship between the 9th Lord (Dharma/Luck) and 10th Lord (Karma/Action). It represents the perfect union of destiny and effort.",
+      "description": "Dharma-Karmadhipati Yoga is considered one of the MOST eminent Raja Yogas in BPHS, formed by the relationship between 9th lord (Dharma/Fortune) and 10th lord (Karma/Profession). The 9th is the strongest Trikona, 10th is the strongest Kendra - their union creates extraordinary results. **Formation Options**: (1) CONJUNCTION of 9th and 10th lords (best in 10th house); (2) MUTUAL ASPECT between 9th and 10th lords; (3) EXCHANGE (Parivartana) between 9th and 10th lords (strongest effect); (4) Placement in mutual Kendras or Trikonas. **Caution**: Effects reduced if 9th lord also owns 8th, or 10th lord also owns 12th. **Effects per BPHS**: Highly auspicious for success, financial prosperity, and fame; inclination towards righteous actions; clear sense of purpose and destiny; ability to fulfill duties even in challenges; recognition for work; potential for high government positions (Mudradhikari Yoga); clear life direction; professional success; capacity for positive world impact; profound wisdom; spiritual growth; harmonious relationships. **Context**: This yoga unites Bhagya (fortune/luck) with Karma (action/work) - the perfect alignment of destiny and effort.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Conjunction, mutual aspect, or exchange between the Lord of the 9th (Dharma) and Lord of the 10th (Karma)."
+      "rule": "9th lord and 10th lord connected through: Conjunction (best in 10th), mutual aspect, house exchange, or mutual Kendra/Trikona placement. Strongest Raja Yoga - unites fortune with action."
     },
     {
       "name": "Gaja-Kesari",
@@ -313,101 +306,94 @@
     },
     {
       "name": "Mridanga",
-      "description": "Mridanga Yoga raises the native to a royal status. They possess authority, are happy, and command respect. The name implies a life filled with the 'music' of celebration and fame. They are influential and enjoy the support of rulers.",
+      "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Lagna Lord strong, and other planets in own/exaltation signs in Kendras/Trikonas."
+      "rule": "Lagna Lord STRONG (own/exalted) AND other planets in Kendras/Konas or own/exalted signs. Named after royal drum - announces kingly status and recognition."
     },
     {
       "name": "Sarpa",
-      "description": "Sarpa Yoga ('Serpent') is a Dala Nabhasa Yoga formed when only malefic planets occupy the Kendras. This indicates a challenging life where the native may be miserable, destitute, or cruel. They often depend on others and face numerous hardships.",
+      "description": "Sarpa Yoga ('Serpent') is one of the 2 Nabhasa Dala Yogas from BPHS Chapter 35, formed when natural MALEFIC planets (Sun, Mars, Saturn, Rahu, Ketu) occupy three or more Kendra houses (1st, 4th, 7th, 10th) with NO natural benefics in Kendras. The serpent symbolizes crookedness, venom, and hidden danger. **Formation Logic**: Malefics (Sun, Mars, Saturn, and optionally Rahu/Ketu) must occupy 3+ Kendras AND benefics (Jupiter, Venus, Mercury, Moon) must NOT be in any Kendra. **Effects per BPHS and Saravali**: The native tends to be crooked or deceptive; exhibits cruel behavior; experiences poverty and financial struggles; lives a miserable, unhappy life; dependent on others for sustenance; may be venomous in speech or action. **Context**: One of the most challenging Nabhasa yogas. The serpent analogy indicates a life where one may harm others or be harmed, lacking the protection of benefic influences in angular houses.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Malefics (Sun, Mars, Saturn) in Kendras; no Benefics in Kendras."
+      "rule": "Natural MALEFICS (Sun/Mars/Saturn, optionally Rahu/Ketu) in 3+ Kendras (1/4/7/10) AND NO natural benefics (Jupiter/Venus/Mercury/Moon) in Kendras. Opposite of Maala - malefic dominance."
     },
     {
       "name": "Ubhayachari",
-      "description": "Ubhayachari Yoga is a powerful solar (Surya) yoga from BPHS formed when planets (excluding Moon, Rahu, Ketu) occupy BOTH the 2nd AND 12th houses from the Sun simultaneously. This combines the effects of Vesi and Vosi yogas, flanking the Sun with planetary support. **Per Maharishi Parashara**: The native will be like a king or equal to a king and happy. **Formation types**: **Shubhobhayachari** (benefic Ubhayachari)\u2014benefics in both positions\u2014the native is long-lived, fearless, healthy, without enemies, wealthy, and respected; **Papobhayachari** (malefic Ubhayachari)\u2014malefics in both positions\u2014can lead to mental suffering, misery, reduced wealth, and challenges. **General Effects**: Power, position, and prosperity; courage and resourcefulness; excellent oratory and communication skills; balanced personality with support from multiple directions; strong physique and confident bearing; liked by all and enjoying kingly comforts. **Strongest when**: Benefic planets participate; planets are strong in dignity; no malefic aspects on the combination.",
+      "description": "Ubhayachari Yoga ('Ubhaya' = both sides) is a powerful Solar yoga from BPHS, formed when planets (EXCEPT Moon, Rahu, Ketu) occupy BOTH the 2nd AND 12th houses from the Sun. This combines Vesi (visible support from 2nd) and Vasi (hidden support from 12th), fully flanking the Sun with planetary support. **Formation Logic**: At least one planet in 2nd from Sun AND at least one planet in 12th from Sun. Moon, Rahu, Ketu excluded from either position. **Effects per BPHS**: The native becomes like a KING or equal to royalty; experiences great happiness and contentment. Enhanced effects: strong physique, natural leadership qualities, wealth accumulation, comfortable life, intellectual and social balance, attractive appearance, royal disposition, ability to handle significant responsibilities, aura of authority. **Benefic vs Malefic**: Benefic planets greatly strengthen the yoga; malefic planets may introduce impulsiveness, aggression, financial challenges, or health concerns. **Context**: The most complete Solar yoga - the Sun (self/soul) is protected and enhanced on both sides, creating comprehensive support for identity and life purpose.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Planets (excluding Moon, Rahu, Ketu) in both 2nd and 12th houses from Sun. Combines Vesi and Vosi effects."
+      "rule": "Planets in BOTH 2nd AND 12th houses from Sun. Combines Vesi + Vasi effects. Moon, Rahu, Ketu excluded. Grants king-like status and comprehensive support."
     },
     {
       "name": "Vasi",
-      "description": "Vosi Yoga (also called Vashi Yoga) is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 12th house from the Sun. Per Maharishi Parashara, the native will be skillful, charitable, famous, and strong. **Effects vary by forming planet**: **Venus**: Virtuous, spontaneous, diplomatic, charming, caring, respectful, gracious personality leading to better relationships and creativity; **Jupiter**: Strong, intelligent, wise, religious, dedicated to traditions and work, learned; **Mercury**: Obedient, beautiful, melodious voice, though may become overconfident; **Mars**: Philanthropic, hardworking, daring, courageous, though prone to impulsiveness and injuries; **Saturn**: Discipline, authority, potential delays but eventual success through perseverance. **General Effects**: Personal growth and confidence; harmonious relationships; leadership qualities; financial stability; wisdom and good communication; philanthropic nature; good memory; strong physique; spiritual inclination. **Strongest when**: Benefic planet (especially Jupiter/Venus) forms the yoga; planet in good dignity.",
+      "description": "Vasi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 12th house from the Sun. The 12th from Sun represents what operates behind the Sun's conscious ego - hidden support for the native's identity. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 12th from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is skilled in various arts and crafts; charitable and generous in nature; endowed with fame and recognition; learned and educated; possesses physical and mental strength. Enhanced effects: increased leadership qualities, improved confidence, financial gains, spiritual awakening, aid in decision-making, creativity. **Benefic vs Malefic**: Benefics forming Vasi enhance positive traits; malefics may produce contrary effects or challenges. **Context**: Part of the Sun's yoga trio with Vesi and Ubhayachari - Vasi indicates hidden or subconscious support for the native's identity and self-expression.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Any planet (excluding Moon, Rahu, Ketu) in 12th house from Sun. Vashi = alternate name. Solar yoga from BPHS."
+      "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 12th house from Sun. Moon, Rahu, Ketu excluded. Grants skills, fame, learning, hidden support."
     },
     {
       "name": "Vesi Yoga",
-      "description": "Vesi Yoga is a solar (Surya) yoga from BPHS formed when any planet (excluding Moon, Rahu, Ketu) occupies the 2nd house from the Sun. Per Maharishi Parashara, the native is even-sighted, truthful, and long-bodied; generally happy but may not accumulate significant wealth. **Effects vary by forming planet**: **Mars**: Logical thinking, firm convictions, clarity of purpose, willpower, leadership in action; **Mercury**: Practical outlook, communicative, friendly, humorous, good business sense; **Jupiter**: Contentment, good fortune, immense knowledge, ability to accumulate money, wisdom; **Venus**: Fame, pleasant movements and appearance, artistic abilities, though potential obstacles; **Saturn**: Reserved nature, detachment, skill in business, potential for wealth but may use questionable means. **General Effects**: Success and fame, financial prosperity potential, enhanced communication skills, strong analytical abilities, leadership qualities, honesty and integrity, positive approach to life, wisdom and happiness. **Strongest when**: Benefic planet forms the yoga; planet is strong in own/exalted sign; no malefic aspects.",
+      "description": "Vesi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 2nd house from the Sun. The 2nd from Sun represents what follows and supports the Sun's conscious identity - visible resources for self-expression. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is even-sighted and fair (Samadrk); truthful in speech and dealings; long-bodied or tall stature; may be indolent or relaxed in disposition; generally happy and content; possesses modest wealth. Enhanced effects: sharp analytical abilities, strong perception, adaptability, success in investments and business, wisdom inclination. **Benefic vs Malefic**: Benefics forming Vesi enhance these positive effects; malefics may manifest contrary results. **Context**: Part of the Sun's yoga trio - Vesi indicates resources and support that visibly follow and enhance the native's identity.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Any planet (excluding Moon, Rahu, Ketu) in 2nd house from Sun. Effects depend on specific planet. Solar yoga from BPHS."
+      "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 2nd house from Sun. Moon, Rahu, Ketu excluded. Grants fairness, truth, happiness, analytical ability."
     },
     {
       "name": "Ardhargala",
-      "description": "Ardhargala represents a 'Half' intensity intervention. It ensures a good position and reputation, providing a stable foundation for success. The native is respected but may need to exert more effort than higher Argala types.",
+      "description": "Ardhargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Yogada (Aspecting Planet) in Dual Sign. Benefics occupy Argala signs (2nd, 4th, 11th). 'Ardha' implies partial or half - typically involving fewer Argala positions than Tripada, or specific to Dual signs. **Effects**: Moderate to high success; wealth; support from family and career. **Context**: Jaimini system - Argala support for the Yogada.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Yogada in a dual sign receiving Argala from one source."
+      "rule": "Yogada in Dual Sign + Benefics in Argala positions (2nd/4th/11th). Jaimini system."
     },
     {
       "name": "Jaimini Rajayoga",
-      "description": "The AK-AmK Raja Yoga is the premier Raja Yoga in Jaimini astrology, formed by the connection between Atmakaraka (AK\u2014planet with highest degree, representing soul) and Amatyakaraka (AmK\u2014second highest degree, representing career/minister). Per Jaimini Sutras, this connection aligns soul purpose with professional path. **Formation**: (1) AK and AmK conjunct in same house (Rashi or Navamsha\u2014strongest); (2) AK and AmK in mutual aspect; (3) AmK in Kendra/Trikona/11th from AK. **Weakened when**: AK and AmK in 6th/8th/12th from each other indicates struggles. **Effects per Jaimini texts**: Propels native into leadership and positions of authority; natural leadership qualities and ability to inspire; elevated success, recognition, and status; close association with government, administration; sharp intellect, wisdom, effective decision-making; influential mentors and professional connections; career aligns with soul's deepest purpose; profound satisfaction from professional achievements. **Strongest during**: Mahadasha of either AK or AmK planet. **Career**: Government, administration, advisory roles, leadership positions, management, politics.",
+      "description": "Jaimini Rajayoga (generic) encompasses various powerful combinations in the Jaimini system that create royal status and success. Key formations include: (1) Connection between any two Chara Karakas (AK, AmK, BK, MK, PK, GK, DK); (2) 9th lord and Atmakaraka in Lagna, 5th, or 7th with benefic aspects; (3) Benefics in 2nd, 4th, 5th from Lagna or AK while malefics in 3rd and 6th; (4) Moon and Venus conjunction or mutual aspect; (5) Moon aspected by multiple planets; (6) Strong Amatyakaraka aspecting 10th lord. **Effects per Jaimini Sutras**: Leadership qualities and authority; wealth and prosperity; public recognition and fame; charisma and influence; intellectual and spiritual growth; continuous career advancement; support from influential benefactors; emotional stability; victory over challenges. **Context**: Jaimini system emphasizes Chara (variable) Karakas determined by planetary degrees - their interactions create destiny patterns independent of fixed house lordships.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) conjunct, aspecting, or in favorable houses from each other."
+      "rule": "Connection (Conjunction/Aspect) between Atmakaraka (AK) and Amoltyakaraka (AmK), Putrakaraka (PK), or Darakaraka (DK)."
     },
     {
       "name": "Jaimini Rajayoga (AK-AmK)",
-      "description": "A powerful Jaimini Rajayoga formed by the conjunction or mutual aspect of the Atmakaraka (AK) and Amatyakaraka (AmK). Signifies high status and career success.",
+      "description": "Jaimini Rajayoga (Atmakaraka-Amatyakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Amatyakaraka (AmK, planet with second-highest degree - minister/career significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's purpose (AK) with the practical path to success (AmK). **Formation Logic**: Identify AK (highest degree planet) and AmK (second-highest degree planet). They must be conjunct, in mutual Jaimini aspect (sign-based), or in the same house/sign. **Effects per Jaimini Sutras**: Success in career and professional life; status and power achievement; the career aligns with soul purpose; mentors and advisors support life goals; leadership qualities manifest; financial stability through career; recognition for professional achievements; the 'minister' serves the 'king' (soul). **Context**: In Jaimini, AK is the king (soul) and AmK is the minister (career guidance) - their union indicates career success aligned with soul purpose.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Conjunction or mutual aspect between Atmakaraka (Soul / 1st highest degree) and Amatyakaraka (Career / 2nd highest degree)."
+      "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system."
     },
     {
       "name": "Jaimini Rajayoga (AK-DK)",
-      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Darakaraka (DK). Signifies wealth and success through partnerships.",
+      "description": "Jaimini Rajayoga (Atmakaraka-Darakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Darakaraka (DK, planet with lowest degree among Sun-Saturn - spouse significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's journey with partnership destiny. **Formation Logic**: Identify AK (highest degree) and DK (lowest degree among 7 planets). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Marriage or partnership becomes central to life purpose; spouse plays crucial role in soul evolution; success through partnerships; karmic lessons learned through marriage; partner may be of high status or bring elevation; marriage aligned with destiny; deep soul connection with spouse. **Context**: AK represents the soul, DK represents the spouse - their union indicates a karmically significant marriage where the partner is integral to the soul's journey.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Conjunction or mutual aspect between Atmakaraka and Darakaraka (Lowest degree)."
+      "rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK)."
     },
     {
       "name": "Jaimini Rajayoga (AK-PK)",
-      "description": "A Jaimini Rajayoga formed by the Atmakaraka (AK) and Putrakaraka (PK). Indicates intellectual leadership, creativity, and capable children.",
+      "description": "Jaimini Rajayoga (Atmakaraka-Putrakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Putrakaraka (PK, planet with fifth-highest degree - children/creativity significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites soul purpose with creative expression and progeny. **Formation Logic**: Identify AK (highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Children become central to soul evolution; creative expression aligned with life purpose; rise to positions of power through creative/intellectual gifts; intelligence and wisdom manifest strongly; success through progeny or creative works; children bring fortune and elevation; creative legacy. **Context**: AK is the soul, PK represents children and creativity - their union indicates destiny fulfilled through creative expression, children, or intellectual achievements.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Conjunction or mutual aspect between Atmakaraka and Putrakaraka (5th highest degree)."
+      "rule": "Atmakaraka (highest degree) and Putrakaraka (5th highest) connected. Creativity and children central to life purpose. Jaimini system - creative fulfillment."
     },
     {
       "name": "Jaimini Rajayoga (AmK-PK)",
-      "description": "A Jaimini Rajayoga formed by the Amatyakaraka (AmK) and Putrakaraka (PK). Excellent for career, advising roles, and ministry.",
+      "description": "Jaimini Rajayoga (Amatyakaraka-Putrakaraka) is formed in the Jaimini system when the Amatyakaraka (AmK, second-highest degree - career/minister significator) and Putrakaraka (PK, fifth-highest degree - children/creativity significator) are connected. This yoga links career success with creative/intellectual pursuits. **Formation Logic**: Identify AmK (2nd highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Career in creative or intellectual fields; success through children-related professions (education, pediatrics); creative works bring professional recognition; intelligence applied to career advancement; children facilitate career success; advisory roles in creative/educational fields. **Context**: AmK (minister/career) connected to PK (creativity/children) indicates professional success through creative, intellectual, or children-related pursuits.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Conjunction or mutual aspect between Amatyakaraka (2nd highest) and Putrakaraka (5th highest)."
-    },
-    {
-      "name": "Manipravala",
-      "description": "Manipravala ('Gem & Coral') is a rare Jaimini Raja Yoga described by Raghava Bhatta. It is formed when benefics and malefics take specific positions (like 2nd, 3rd, 4th from AK). It bestows royal status, diverse talents, and the ability to unite different factions.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna."
+      "rule": "Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system."
     },
     {
       "name": "Padargala",
-      "description": "Padargala or Basic Argala indicates the initial catalyst for reputation and success. It shows support from family or environment. While less intense than others, it provides the essential support structure for life achievements.",
+      "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Planets in 2nd, 4th, or 11th from a significator."
+      "rule": "Benefic/Exalted Malefic in 5th or 9th from Yogada. Jaimini Trikona Argala."
     },
     {
       "name": "Poornargala",
-      "description": "Poornargala ('Full Intervention') is a powerful Jaimini Raja Yoga. It forms when a Yogada planet receives beneficial Argala (support) from three sources (signs 2, 4, 11). It grants unobstructed success, immense wealth, and national/international distinction. The native faces no barriers to their rise.",
+      "description": "Poornargala Rajayoga ('Full Bolt/Support') is the highest form of Argala yoga in Jaimini astrology. **Formation Logic**: A Yogada planet (Aspecting Planet) placed in a Movable Sign, supported by planets in at least THREE Argala positions (2nd, 4th, 11th, 5th, or 9th from it) without obstruction (Virodha). **Effects**: Supreme Royal Status; kingly fortune; unstoppable rise; support from all quarters (financial, social, political); obstacles are removed automatically. **Context**: 'Poorna' means Full/Complete - maximum planetary support mechanism.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Yogada in a movable sign receiving Argala from 2nd, 4th, and 11th houses."
+      "rule": "Yogada in Movable Sign + Planets in 3+ Argala signs (2/4/11/5/9) without obstruction. Highest Jaimini Rajayoga."
     },
     {
       "name": "Sreemanta",
@@ -418,17 +404,17 @@
     },
     {
       "name": "Tripadargala",
-      "description": "A specific Jaimini Raja Yoga where a Yogada in a Fixed sign receives benefic Argalas, giving firm and lasting success.",
+      "description": "Tripadargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Yogada (Aspecting Planet) in Fixed Sign. Benefic planets occupy THREE Argala signs (2nd, 4th, 11th from Yogada) without obstruction (Virodha). **Effects**: High status; wealth flows from multiple sources; successful interventions; sustained prosperity. 'Tripada' means three-footed/three-pillared support.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Yogada aspected by benefic Argalas, specifically involving a Fixed Sign Yogada."
+      "rule": "Yogada in Fixed Sign + Benefics in 2nd, 4th, 11th from it (unobstructed). Jaimini Argala system."
     },
     {
       "name": "Tejo Agni Yoga",
-      "description": "Radiant Fire Yoga. Indicates intense energy, high ambition, technical brilliance, and leadership qualities. The native possesses great vitality and drive.",
+      "description": "Tejo Agni Yoga ('Radiant Fire') is a Nadi yoga formed by the combination of Sun (Tejas/Radiance) and Mars (Agni/Fire). **Formation Logic**: Sun and Mars in conjunction or mutual aspect. **Effects per Nadi Texts**: Intense heat and energy; high ambition and drive; leadership qualities; 'burning' capability; success in competitive fields; potential for aggression or temper; technical/mechanical skills; Pitta constitution dominance. **Context**: Combines the Soul's radiance (Sun) with Action's fire (Mars) - creates a powerhouse of energy.",
       "status": "Active",
       "system": "Nadi",
-      "rule": "Conjunction of Sun and Mars."
+      "rule": "Sun and Mars in Conjunction (Same Sign) or Mutual Aspect."
     }
   ]
 }
