@@ -1,0 +1,91 @@
+# Final Session Yoga Changes Report (Standardized Sanskrit)
+**Stats**: Head Count: 140, Current Count: 149
+**Added**: 35, **Removed**: 26, **Modified**: 21
+
+## Added Yogas (35)
+- **Arishta Bhanga (Kendra-Shubha)** (Garga Hora)
+- **Garga Mula Raja Yoga** (Garga Hora)
+- **Shashta-Varsha Mrityu Yoga** (Garga Hora)
+- **Shubha Yoga (Garga - Jiva Lagna)** (Garga Hora)
+- **Sthira-Rashi Raja Yoga** (Garga Hora)
+- **Surya-Vyaya Daridra Yoga (Garga)** (Garga Hora)
+- **Vimsati-Dina Mrityu Yoga** (Garga Hora)
+- **Vishesha Raja Yoga (Garga)** (Garga Hora)
+- **Jaimini Ayu Yoga** (Jaimini)
+- **Jaimini Daridra Yoga** (Jaimini)
+- **Jaimini Kemadruma Yoga** (Jaimini)
+- **Parajata Yoga** (Jaimini)
+- **Parama Raja Yoga (Jaimini)** (Jaimini)
+- **Sreemanta Yoga** (Jaimini)
+- **Vahan Yoga (Jaimini)** (Jaimini)
+- **Bhu Dhana Yoga** (Nadi)
+- **Brahmanda Buddhi Yoga** (Nadi)
+- **Chandra Mouleeswara Yoga** (Nadi)
+- **Dattatreya Yoga** (Nadi)
+- **Dharma-Karma Yoga (Saptarishi)** (Nadi)
+- **Dharma-Karmadhipati Yoga (Bhrigu)** (Nadi)
+- **Guru-Chandra Yoga** (Nadi)
+- **Kantaka Yoga (Nadi)** (Nadi)
+- **Sharada Yoga** (Nadi)
+- **Suki Nadi Yoga** (Nadi)
+- **Amitayu Yoga** (Parashara)
+- **Bhadra Dosha** (Parashara)
+- **Goluka Pravrajya Yoga** (Parashara)
+- **Hamsa Pravrajya Yoga** (Parashara)
+- **Kalanidhi Yoga** (Parashara)
+- **Muni Ayu Yoga** (Parashara)
+- **Parijata Yoga** (Parashara)
+- **Shakti Pravrajya Yoga** (Parashara)
+- **Trimurti Yoga** (Parashara)
+- **Vibhuka Pravrajya Yoga** (Parashara)
+
+## Removed Yogas (26)
+- **Arishta Bhanga (Benefic in Angle)** (Garga Hora)
+- **Auspicious Yoga (Garga - Jupiter Lagna)** (Garga Hora)
+- **Dhana Yoga (Garga - Jupiter/Saturn/Mercury)** (Garga Hora)
+- **Garga Daridra Yoga** (Garga Hora)
+- **Rajayoga (Garga - Four Planets in 9th)** (Garga Hora)
+- **Rajayoga (Garga - Rahu/Moon 10th)** (Garga Hora)
+- **Rajayoga (Garga - Saturn/Moon Lagna, Mars 10th)** (Garga Hora)
+- **Rajayoga (Garga - Sun/Mercury 10th, Rahu 6th)** (Garga Hora)
+- **Rajayoga (Garga - Sun/Moon/Mars)** (Garga Hora)
+- **Sreemanta** (Jaimini)
+- **Vahan Yoga** (Jaimini)
+- **Agni Marutha Yoga** (Nadi)
+- **Angaraka Yoga** (Nadi)
+- **Bhrigu-Mangala** (Nadi)
+- **Prasiddhi Yoga** (Nadi)
+- **Dainya Parivartana Yoga** (Parashara)
+- **Dhana Yoga (Lunar)** (Parashara)
+- **Dhenu** (Parashara)
+- **Gandharva** (Parashara)
+- **Garuda** (Parashara)
+- **Kalpa-Druma Yoga** (Parashara)
+- **Khala Yoga** (Parashara)
+- **Niska Yoga** (Parashara)
+- **Pushkala** (Parashara)
+- **Sanyasa Yoga** (Parashara)
+- **Chandika Yoga** (Parashara/Jaimini)
+
+## Modified Yogas (21)
+- **Chatra Yoga (Garga)** (Garga Hora) - Changed: rule, description
+- **Rajayoga (Garga - Jupiter Lagna, Venus 12th)** (Garga Hora) - Changed: rule, description
+- **Ardhargala** (Jaimini) - Changed: rule, description
+- **Jaimini Rajayoga** (Jaimini) - Changed: rule, description
+- **Senadhipa Yoga** (Jaimini) - Changed: rule, description
+- **Tripadargala** (Jaimini) - Changed: rule, description
+- **Brihat Dhana Yoga** (Nadi) - Changed: rule, description
+- **Sivaraja Yoga** (Nadi) - Changed: rule, description
+- **Asubha Yoga** (Parashara) - Changed: rule, description
+- **Bheri Yoga** (Parashara) - Changed: rule, description
+- **Brahma (Trimurti)** (Parashara) - Changed: rule, description
+- **Chakra** (Parashara) - Changed: description
+- **Hara Yoga** (Parashara) - Changed: rule, description
+- **Hari (Trimurti)** (Parashara) - Changed: rule, description
+- **Harihara Brahma Yoga** (Parashara) - Changed: rule
+- **Kahala Yoga** (Parashara) - Changed: rule, description
+- **Kusuma Yoga** (Parashara) - Changed: rule, description
+- **Lagnadhi Yoga** (Parashara) - Changed: rule, description
+- **Sarada Yoga** (Parashara) - Changed: rule, description
+- **Srinatha Yoga** (Parashara) - Changed: rule, description
+- **Subha Yoga** (Parashara) - Changed: rule, description
