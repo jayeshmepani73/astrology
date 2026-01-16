@@ -77,7 +77,7 @@ def main():
     # YogaVerifier.verify_chart expects standard planets. passing planets (original) is safer,
     # or ensure verify_chart ignores extras.
     # Passing 'planets' (Sun..Ketu) is verified to work.
-    d1_yogas = verifier.verify_chart(planets, asc)
+    d1_yogas = verifier.verify_chart(planets, asc, all_bodies=all_bodies_d1)
 
     # Add rule field to each yoga
     for yoga in d1_yogas:

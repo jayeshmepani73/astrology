@@ -1,4 +1,9 @@
-from astronomy.ephemeris import normalize
+# from astronomy.ephemeris import normalize
+
+def normalize(x):
+    """Normalize angle to 0-360."""
+    return x % 360
+
 
 # -----------------------------------------------------------------------------
 # CONSTANTS & DEFINITIONS
@@ -115,7 +120,10 @@ def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
     if sign_idx in owned_signs:
         return "own"
     
-    return get_planetary_relationship(planet, sign_lord, system)
+    # User Research: Relationship is Host-Centric.
+    # A sign is enemy for a planet if the sign's lord (Host) treats the planet (Guest) as enemy.
+    # e.g. Moon in Capricorn: Host Saturn treats Guest Moon as Enemy -> Enemy Sign.
+    return get_planetary_relationship(sign_lord, planet, system)
 
 # Combustion Degrees (BPHS/Standard)
 COMBUSTION_ORBS = {
@@ -413,6 +421,23 @@ def get_aspects_to_planet(target_planet, planets):
         if count in ASPECT_RULES[p]:
             aspecting.append(p)
     return aspecting
+
+def has_mutual_aspect(p1_name, p2_name, planets):
+    """
+    Checks if P1 aspects P2 AND P2 aspects P1.
+    Includes standard 7th aspect and special aspects (e.g. Mars 4/8, Sat 3/10, Jup 5/9).
+    Example: Saturn in Aries (aspects Capricorn via 10th) AND Mars in Capricorn (aspects Aries via 4th).
+    """
+    if p1_name not in planets or p2_name not in planets: return False
+    
+    # Check if P1 aspects P2
+    # means P1 should be in the list of planets aspecting P2
+    p1_aspects_p2 = p1_name in get_aspects_to_planet(p2_name, planets)
+    
+    # Check if P2 aspects P1
+    p2_aspects_p1 = p2_name in get_aspects_to_planet(p1_name, planets)
+    
+    return p1_aspects_p2 and p2_aspects_p1
 
 def get_planet_in_house(house_num, asc_sign, planets):
     target_sign = (asc_sign + (house_num - 1)) % 12
