@@ -354,13 +354,6 @@
       "rule": "Atmakaraka (highest degree) and Putrakaraka (5th highest) connected. Creativity and children central to life purpose. Jaimini system - creative fulfillment."
     },
     {
-      "name": "Maheshwara Yoga",
-      "description": "Maheshwara Yoga involves the Maheshwara (Great Lord, i.e., the 8th lord from Atmakaraka in Navamsha - called Rudra or Shiva position). This yoga relates to longevity and the nature of death. **Formation Logic (Jaimini)**: Calculate Atmakaraka, find its Navamsha position (Karakamsha), identify the 8th house from there - its lord is Maheshwara. The strength and placement of Maheshwara indicates longevity matters. **Effects**: Maheshwara's strength indicates longevity potential; its placement shows circumstances around end of life; benefic Maheshwara = peaceful transition; malefic/afflicted = challenges; Maheshwara's dasha can be critical; understanding Maheshwara helps in longevity assessment. **Context**: Maheshwara is literally 'Great Lord' (Shiva) - in Jaimini, this represents the lord who governs the transition from life, hence its importance in Ayur (longevity) matters.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "8th lord from Karakamsha (AK's Navamsha position). Jaimini Ayur yoga - relates to longevity and death circumstances. Maheshwara = Great Lord governing transition."
-    },
-    {
       "name": "Padargala",
       "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
       "status": "Active",
@@ -380,6 +373,13 @@
       "status": "Active",
       "system": "Jaimini",
       "rule": "Yogada in Movable Sign + Planets in 3+ Argala signs (2/4/11/5/9) without obstruction. Highest Jaimini Rajayoga."
+    },
+    {
+      "name": "Senadhipa Yoga",
+      "description": "Senadhipa Yoga ('Commander-in-Chief') is a specific Jaimini yoga for military/executive leadership from JUS 1.3.36. **Formation Logic**: **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun) occupy the 3rd AND/OR 6th houses **from the Arudha Lagna (AL)**. **Precise Condition**: The Sutra states 'malefics in 3rd and/or 6th from AL' - even one of these positions with malefics grants martial tendencies; both positions create the full Commander yoga. **Effects per JUS 1.3.36**: The native joins armed forces (police, army, security personnel); becomes a military commander or leader of armies; possesses courage and valor (3rd house signification); ability to defeat enemies and competitors (6th house signification); strategic mind; executive authority. **Why Arudha Lagna**: In Jaimini, the AL represents public image and status - malefics here indicate a 'warrior' public persona. **Context**: This is distinct from Parashari analysis which uses Lagna Lord.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Natural Malefics (Mars/Saturn/Rahu/Ketu/Sun) in 3rd AND/OR 6th houses from Arudha Lagna (AL). JUS 1.3.36."
     },
     {
       "name": "Tripadargala",

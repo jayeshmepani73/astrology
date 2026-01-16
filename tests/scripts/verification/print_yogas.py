@@ -102,7 +102,20 @@ def main():
     except Exception as e:
         print(f"Warning: Could not load special lagnas: {e}")
 
-    # 2. Load Divisional Charts
+    # 3. Load Arudha Padas (AL, A2-A12, UL)
+    arudhas = {}
+    try:
+        ar_path = os.path.abspath("output/Arudha.json")
+        if os.path.exists(ar_path):
+            with open(ar_path, 'r') as f:
+                data = json.load(f)
+                for k, v in data.items():
+                    arudhas[k] = parse_dms_degree(v)
+            print(f"Loaded {len(arudhas)} Arudha Padas.")
+    except Exception as e:
+        print(f"Warning: Could not load arudhas: {e}")
+
+    # 4. Load Divisional Charts
     external_charts = {}
     charts_to_load = ["D1", "D2", "D9", "D10", "D12", "D60"]
     print("Loading External Charts...")
@@ -117,7 +130,7 @@ def main():
     verifier = YogaVerifier(db_path)
     
     print("Verifying Chart...")
-    results = verifier.verify_chart(planets, asc, special_lagnas=special_lagnas, external_charts=external_charts)
+    results = verifier.verify_chart(planets, asc, special_lagnas=special_lagnas, external_charts=external_charts, arudhas=arudhas)
     
     print(f"\n[RESULT] Detected {len(results)} Yogas:")
     for y in results:

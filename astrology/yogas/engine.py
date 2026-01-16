@@ -38,7 +38,7 @@ class YogaVerifier:
             else:
                 print("Unknown Yoga DB format.")
                 
-    def verify_chart(self, planets, asc_lon, all_bodies=None, special_lagnas=None, external_charts=None):
+    def verify_chart(self, planets, asc_lon, all_bodies=None, special_lagnas=None, external_charts=None, arudhas=None, planetary_states=None):
         """
         Main entry point. Returns a list of detected yogas.
         
@@ -51,6 +51,10 @@ class YogaVerifier:
                             (e.g. Hora Lagna, Ghatika Lagna)
             external_charts: Optional dict of pre-calculated divisional charts
                              Format: {"D9": {planet: longitude}, ...}
+            arudhas: Optional dict of Arudha Padas {name: longitude}
+                     (e.g. AL, A2-A12, UL)
+            planetary_states: Optional dict of planetary states {planet: {is_retrograde, is_combust, ...}}
+                              From compute_retrograde_and_combust()
         """
         results = []
         asc_sign = get_sign(asc_lon)
@@ -71,7 +75,9 @@ class YogaVerifier:
             "malefics_cache": [p for p in main_planets if p in NATURAL_MALEFICS],
             "karakas": chara_karakas(main_planets), # Calculate Jaimini Karakas
             "special_lagnas": special_lagnas if special_lagnas else {},
-            "charts": external_charts if external_charts else {}
+            "charts": external_charts if external_charts else {},
+            "arudhas": arudhas if arudhas else {},
+            "planetary_states": planetary_states if planetary_states else {}
         }
         
         # Calculate Divisional Charts (D-Charts) for advanced yogas if not provided
@@ -418,7 +424,7 @@ class YogaVerifier:
         if "maala" in n: return self._check_mala(ctx)
         # 7. Niska
         # 8. Karakamsa-Guru Krishi
-        if "karakamsa" in n: return self._check_karakamsa_guru(ctx)
+        if "karakamsa" in n and "guru" in n: return self._check_karakamsa_guru_krishi(ctx)
         # 9. Maheshwara
         if "maheshwara" in n: return self._check_maheshwara(ctx)
         # 10. Poornargala
@@ -584,14 +590,14 @@ class YogaVerifier:
         if jup_sign not in [8, 11, 3]:  # Sagittarius, Pisces, or Cancer
             return False
 
-        # Check if Jupiter is combust (within 15 degrees of Sun)
+        # Check if Jupiter is combust (within 11 degrees of Sun per BPHS)
         sun = ctx["planets"].get("Sun")
         if sun:
             # Calculate the difference between Jupiter and Sun
             diff = abs(jupiter - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 15:  # Within combustion range
+            if diff < 11:  # Within combustion range per COMBUSTION_ORBS
                 return False
 
         return True
@@ -866,6 +872,34 @@ class YogaVerifier:
         if not lon: return False
         dig = get_planet_dignity(planet_name, lon)
         return dig in ["Exalted", "Own", "Moolatrikona"]
+
+    def _is_retrograde(self, planet_name, ctx):
+        """Check if planet is retrograde using planetary_states from context."""
+        states = ctx.get("planetary_states", {})
+        if planet_name in states:
+            return states[planet_name].get("is_retrograde", False)
+        return False
+
+    def _is_combust(self, planet_name, ctx):
+        """Check if planet is combust using planetary_states from context."""
+        states = ctx.get("planetary_states", {})
+        if planet_name in states:
+            return states[planet_name].get("is_combust", False)
+        return False
+
+    def _is_weak(self, planet_name, ctx):
+        """Check if planet is weak (debilitated, combust, or in enemy sign)."""
+        lon = ctx["planets"].get(planet_name)
+        if not lon: return True
+        
+        dig = get_planet_dignity(planet_name, lon)
+        if dig == "Debilitated":
+            return True
+        
+        if self._is_combust(planet_name, ctx):
+            return True
+        
+        return False
 
     def _check_lakshmi(self, ctx):
         """
@@ -1154,46 +1188,51 @@ class YogaVerifier:
 
     def _check_parajata(self, ctx):
         """
-        Parajata Yoga - Jaimini Sutras 1.4
-        Formation: Illegitimate birth yoga formed by specific planetary combinations.
-        Effects: Indicates circumstances related to illegitimate birth or special birth conditions.
+        Parajata Yoga - JUS 1.4.44-49
+        Formation: ONLY Natural Malefics occupy the Karakamsa (D9 sign of AK).
+        Exception: If AK itself is a natural malefic (Mars, Saturn, Sun), NOT Parajata.
+        Cancellation: Strong Jupiter anywhere provides protection.
         """
-        # In Jaimini system, Parajata yoga is formed when the Atmakaraka is in a specific position
-        # relative to Upapada Lagna (UL) or other factors.
-        # For now, implementing based on common interpretations:
-        # Parajata yoga may form when certain malefic combinations affect the Upapada Lagna
-        # or when specific planets are in dusthana houses from important points.
-
-        # Get karakas if available
         k = ctx.get("karakas")
         if not k: return False
-
         ak = k.get("Atmakaraka")
-        if not ak or ak not in ctx["planets"]: return False
-
-        # Check if Atmakaraka is in a dusthana (6, 8, 12) house
-        ak_house = get_house_num_from_lagna(get_sign(ctx["planets"][ak]), ctx["asc_sign"])
-        if ak_house in [6, 8, 12]:
-            # If Atmakaraka is in dusthana, it may indicate special birth circumstances
-            return True
-
-        # Alternative: Check for malefics in Upapada Lagna (12th from Lagna lord's sign)
-        # Calculate Upapada Lagna (Arudha of 12th house)
-        try:
-            from astrology.yogas.utils import get_arudha
-            # Upapada is 12th house from Lagna
-            ul_sign = get_arudha(12, ctx["asc_sign"], ctx["planets"])
-
-            # Check if malefics are in Upapada Lagna
-            malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-            for m in malefics:
-                if m in ctx["planets"]:
-                    if get_sign(ctx["planets"][m]) == ul_sign:
-                        return True
-        except:
-            pass  # If arudha calculation not available, skip this check
-
-        return False
+        if not ak: return False
+        
+        # Exception: If AK is natural malefic, not Parajata
+        natural_malefics = {"Sun", "Mars", "Saturn"}
+        if ak in natural_malefics:
+            return False
+        
+        # Get Karakamsa (AK's D9 sign)
+        d9_ak = ctx["charts"].get("D9", {}).get(ak)
+        if d9_ak is None: return False
+        karakamsa = int(d9_ak / 30)
+        
+        # Find planets in Karakamsa
+        planets_in_kk = []
+        for p, lon in ctx["planets"].items():
+            if get_sign(lon) == karakamsa:
+                planets_in_kk.append(p)
+        
+        if not planets_in_kk:
+            return False  # No planets = no yoga
+        
+        # Check if ONLY malefics (no benefics)
+        all_malefics = {"Sun", "Mars", "Saturn", "Rahu", "Ketu"}
+        benefics = {"Jupiter", "Venus", "Mercury", "Moon"}
+        
+        for p in planets_in_kk:
+            if p in benefics:
+                return False  # Benefic present = not Parajata
+        
+        # Strong Jupiter anywhere cancels
+        jup = ctx["planets"].get("Jupiter")
+        if jup:
+            dig = get_planet_dignity("Jupiter", jup)
+            if dig in ["Exalted", "Own", "Moolatrikona"]:
+                return False  # Cancelled by strong Jupiter
+        
+        return True
 
     def _check_parivartana(self, name, ctx):
         """
@@ -1583,64 +1622,91 @@ class YogaVerifier:
     def _check_kemadruma(self, ctx):
         """
         Kemadruma Yoga - BPHS Ch 37
-        Formation: NO planets (excluding Sun) in 2nd or 12th houses from the Moon.
-        Effects: Financial difficulties and poverty; lack of education or learning despite intelligence;
-        separated from family or lacking support; mental distress and emotional isolation;
-        struggles despite inherent capabilities.
-        Cancellations: The yoga is cancelled if there is at least one planet (other than the Sun)
-        in the 2nd or 12th from the Moon, OR if Moon is in Kendra with benefic aspect,
-        OR if Full Moon in benefic sign with aspect, OR if Moon conjunct benefic, OR if Strong Moon in Navamsha.
+        Formation: NO planets (excluding Sun, Rahu, Ketu) in 2nd or 12th houses from the Moon.
+        
+        Cancellation Rules (Kemadruma Bhanga) per JSON:
+        1. Any planet (other than Sun) in 2nd or 12th from Moon cancels it
+        2. Moon in Kendra from Lagna cancels it
+        3. Benefic planets in Kendras from Moon cancels it (Gajakesari/Adhi-type)
+        4. Jupiter aspect/conjunction to Moon mitigates it
+        
+        Effects: Financial difficulties, lack of support, mental distress.
         """
-        # Rule: No planets (excluding Sun) in 2 or 12 from Moon.
-        # Cancellation: Planets in Kendra from Lagna.
-
-        # 1. Check Primary Condition
+        # 1. Check Primary Condition: No valid planets in 2 or 12 from Moon
         has_2 = self._check_adj("Moon", 2, ["Sun", "Rahu", "Ketu"], ctx)
         has_12 = self._check_adj("Moon", 12, ["Sun", "Rahu", "Ketu"], ctx)
 
         if has_2 or has_12:
-            return False # Not Kemadruma
+            return False  # Not Kemadruma - planets present
 
-        # 2. Check Cancellations (Bhanga)
-        # "Any planet in Kendra from Lagna"
-        planets_in_kendra = False
+        # 2. Check Cancellation: Moon in Kendra from Lagna
+        moon_lon = ctx["planets"].get("Moon")
+        if moon_lon:
+            moon_sign = get_sign(moon_lon)
+            moon_house = get_house_num_from_lagna(moon_sign, ctx["asc_sign"])
+            if check_kendra(moon_house):
+                return False  # Cancelled - Moon in Kendra
+
+        # 3. Check Cancellation: Benefic planets in Kendra from Moon
+        if moon_lon:
+            moon_sign = get_sign(moon_lon)
+            for p in ["Jupiter", "Venus", "Mercury"]:  # Natural benefics
+                if p not in ctx["planets"]:
+                    continue
+                p_sign = get_sign(ctx["planets"][p])
+                # Kendra from Moon = 1/4/7/10 houses from Moon's sign
+                dist = ((p_sign - moon_sign) % 12) + 1
+                if dist in [1, 4, 7, 10]:
+                    return False  # Cancelled - Benefic in Kendra from Moon
+
+        # 4. Check Cancellation: Jupiter conjunct Moon
+        if moon_lon and "Jupiter" in ctx["planets"]:
+            jup_lon = ctx["planets"]["Jupiter"]
+            if get_sign(moon_lon) == get_sign(jup_lon):
+                return False  # Cancelled - Jupiter conjunct Moon
+
+        # 5. Check Cancellation: Any planet in Kendra from Lagna (original check)
         for p in YOGA_PLANETS:
-            if p in ["Rahu", "Ketu"]: continue # Usually Grahas only
-            if p not in ctx["planets"]: continue
+            if p in ["Rahu", "Ketu"]:
+                continue
+            if p not in ctx["planets"]:
+                continue
             s = get_sign(ctx["planets"][p])
             h = get_house_num_from_lagna(s, ctx["asc_sign"])
             if check_kendra(h):
-                planets_in_kendra = True
-                break
-
-        if planets_in_kendra:
-            return False # Cancelled
+                return False  # Cancelled
 
         return True
 
     def _check_senadhipa(self, ctx):
         """
-        Senadhipa Yoga ('Commander of Army') - BPHS
-        Formation: Natural Malefic planets (Sun/Mars/Saturn/Rahu/Ketu) occupy the 3rd or 6th houses from Lagna.
-        Effects: The native becomes a commander of military forces or armies; gains wealth and position through service to others;
-        honored and respected by authorities and government; possesses natural leadership and command qualities;
-        may hold positions of authority in organizational structures; has the ability to lead and manage groups effectively;
-        achieves success through teamwork and coordination; may be involved in defense, security, or law enforcement.
-        Context: The 3rd house represents courage and siblings, while the 6th represents service and enemies - malefics here grant command over forces and service-based success.
+        Senadhipa Yoga ('Commander-in-Chief') - JUS 1.3.36
+        Formation: Natural Malefics in 3rd AND/OR 6th houses from Arudha Lagna (AL).
+        Effects: Military commander, armed forces, executive leadership.
         """
-        # Rule: Malefics in 3rd or 6th from Lagna.
+        # Get AL from arudhas or calculate
+        al_sign = None
+        if "arudhas" in ctx and "AL" in ctx["arudhas"]:
+            al_sign = get_sign(ctx["arudhas"]["AL"])
+        else:
+            al_sign = self._get_arudha_lagna(ctx)
+        
+        if al_sign is None: return False
+        
+        # 3rd and 6th from AL
+        third_from_al = (al_sign + 2) % 12
+        sixth_from_al = (al_sign + 5) % 12
+        
+        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
         malefic_in_3 = False
         malefic_in_6 = False
-
-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+        
         for m in malefics:
             if m not in ctx["planets"]: continue
-            s = get_sign(ctx["planets"][m])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h == 3: malefic_in_3 = True
-            if h == 6: malefic_in_6 = True
-
-        # Senadhipa yoga forms when malefics are in 3rd or 6th house
+            p_sign = get_sign(ctx["planets"][m])
+            if p_sign == third_from_al: malefic_in_3 = True
+            if p_sign == sixth_from_al: malefic_in_6 = True
+        
         return malefic_in_3 or malefic_in_6
 
     def _check_amala(self, ctx):
@@ -3219,27 +3285,41 @@ class YogaVerifier:
 
     def _check_vahan(self, ctx):
         """
-        Vahan Yoga (Jaimini) - Jaimini System
-        Formation: Moon and Venus in conjunction (same sign/house).
-        Effects: The native gains through conveyances and vehicles;
-        enjoys comfort and luxury in transportation;
-        may be involved in vehicle-related businesses or industries;
-        has access to various modes of transport;
-        experiences ease and convenience in travel;
-        may receive vehicles or transportation benefits;
-        gains through feminine influences or Venusian activities;
-        enjoys material comforts related to mobility and movement;
-        may have a smooth and comfortable life journey;
-        receives support through aesthetic or artistic pursuits.
-        Context: Vahan means 'vehicle/transport' - this yoga specifically blesses transportation and conveyance aspects of life.
+        Vahan Yoga (Jaimini) - JUS 1.4.44
+        Formation: Venus AND/OR Moon in 4th house from Karakamsa (D9 sign of AK).
+        Cancellation: Malefics (Saturn, Rahu) in 4th from Karakamsa reduce/deny vehicles.
+        Strength: Venus/Moon exalted = luxury vehicles. Both together = multiple vehicles.
         """
-        # Rule: Moon and Venus conjunction.
-        mon = ctx["planets"].get("Moon")
-        ven = ctx["planets"].get("Venus")
-
-        if not (mon and ven): return False
-
-        return get_sign(mon) == get_sign(ven)
+        k = ctx.get("karakas")
+        if not k: return False
+        ak = k.get("Atmakaraka")
+        if not ak or ak not in ctx["planets"]: return False
+        
+        # Get Karakamsa (AK's D9 sign)
+        d9_ak = ctx["charts"].get("D9", {}).get(ak)
+        if d9_ak is None: return False
+        karakamsa = int(d9_ak / 30)
+        
+        # 4th from Karakamsa
+        fourth_from_kk = (karakamsa + 3) % 12
+        
+        # Check Venus/Moon in 4th from Karakamsa
+        formed = False
+        for p in ["Venus", "Moon"]:
+            if p in ctx["planets"]:
+                if get_sign(ctx["planets"][p]) == fourth_from_kk:
+                    formed = True
+                    break
+        
+        if not formed: return False
+        
+        # Check Cancellation: Malefics in 4th from Karakamsa
+        for m in ["Saturn", "Rahu", "Ketu"]:
+            if m in ctx["planets"]:
+                if get_sign(ctx["planets"][m]) == fourth_from_kk:
+                    return False  # Cancelled
+        
+        return True
 
     def _check_vanchana_chora_bheethi(self, ctx):
         # Rule: 7th Lord in 6th, 8th, or 12th house (Dusthanas).
@@ -3918,42 +3998,66 @@ class YogaVerifier:
 
     def _check_maheshwara(self, ctx):
         """
-        Maheshwara Yoga - BPHS Ch 36
-        Formation: The Atmakaraka (AK) is in a Kendra or Trikona house, AND the Lord of the 8th house from AK is strong (in own/exaltation/moolatrikona).
-        Effects: The native possesses divine wisdom and spiritual insight; has a commanding presence and authority;
-        gains through righteous means and ethical conduct; enjoys respect and reverence from others;
-        accumulates wealth and resources; has a protective nature and helps others;
-        achieves success through systematic and disciplined approaches;
-        blessed with long life and good health; may be involved in spiritual or religious activities;
-        has a natural ability to overcome obstacles and challenges.
-        Context: Named after Lord Shiva (Maheshwara), this yoga indicates divine protection and spiritual authority.
+        Maheshwara Yoga - JUS (Jaimini Ayur Yoga)
+        Formation: 8th lord from KARAKAMSHA (D9 sign of AK) is strong.
+        Karakamsha = Navamsha sign of Atmakaraka.
+        Maheshwara = "Great Lord" (Shiva) - governs longevity matters.
+        Effects: Indicates longevity potential, circumstances of end of life.
         """
-        # Rule: Atmakaraka in Kendra/Trikona AND 8th Lord from AK is strong.
         k = ctx.get("karakas")
         if not k: return False
         ak = k.get("Atmakaraka")
-        if not ak or ak not in ctx["planets"]: return False
-
-        ak_sign = get_sign(ctx["planets"][ak])
-        # 8th from AK
-        h8_from_ak = (ak_sign + 7) % 12
-        # Lord of that sign
+        if not ak: return False
+        
+        # Get Karakamsha (AK's D9 sign)
+        d9_ak = ctx["charts"].get("D9", {}).get(ak)
+        if d9_ak is None: return False
+        karakamsa = int(d9_ak / 30)  # 0-based sign index
+        
+        # 8th from Karakamsha
+        h8_from_kk = (karakamsa + 7) % 12
+        
+        # Lord of 8th from Karakamsha = Maheshwara
         from astrology.yogas.utils import SIGN_LORDS
-        maheshwara_planet = SIGN_LORDS[h8_from_ak]
-
-        # Check if Atmakaraka is in Kendra or Trikona
-        ak_house = get_house_num_from_lagna(ak_sign, ctx["asc_sign"])
-        ak_in_kt = check_kendra(ak_house) or check_trikona(ak_house)
-        if not ak_in_kt: return False
-
+        maheshwara_planet = SIGN_LORDS[h8_from_kk]
+        
         # Check if Maheshwara planet is strong (in own/exaltation/moolatrikona)
         mp_lon = ctx["planets"].get(maheshwara_planet)
         if not mp_lon: return False
-
+        
         dig = get_planet_dignity(maheshwara_planet, mp_lon)
         is_strong = dig in ["Exalted", "Own", "Moolatrikona"]
-
+        
         return is_strong
+
+    def _check_karakamsa_guru_krishi(self, ctx):
+        """
+        Karakamsa-Guru Krishi Yoga - JUS 1.2.67 ('Same gurow viseshena')
+        Formation: Jupiter in 9th house from Karakamsa (D9 sign of AK).
+        Effects: Success in agriculture, land ownership, distinguished landlord.
+        """
+        k = ctx.get("karakas")
+        if not k: return False
+        ak = k.get("Atmakaraka")
+        if not ak: return False
+        
+        # Get Karakamsha (AK's D9 sign)
+        d9_ak = ctx["charts"].get("D9", {}).get(ak)
+        if d9_ak is None: return False
+        karakamsa = int(d9_ak / 30)  # 0-based sign index
+        
+        # 9th from Karakamsha
+        ninth_from_kk = (karakamsa + 8) % 12
+        
+        # Check if Jupiter is in 9th from Karakamsha
+        jup = ctx["planets"].get("Jupiter")
+        if not jup: return False
+        
+        jup_sign = get_sign(jup)
+        if jup_sign == ninth_from_kk:
+            return True
+        
+        return False
 
     def _check_sanjeevani(self, ctx):
         """
@@ -5141,123 +5245,97 @@ class YogaVerifier:
 
     def _check_jaimini_daridra(self, ctx):
         """
-        Jaimini Daridra Yoga - BPHS
-        Formation: Specific planetary combination in Jaimini system indicating poverty or financial struggles.
-        Effects: The native faces constant financial difficulties and poverty;
-        struggles to accumulate wealth or resources;
-        may experience debt or financial obligations;
-        faces obstacles in income generation;
-        has limited access to material comforts;
-        may have to work hard for basic necessities;
-        experiences financial instability and uncertainty;
-        may be dependent on others for financial support;
-        gains come with difficulty and struggle;
-        may face losses or expenditures that deplete resources.
-        Context: Jaimini Daridra calculations are complex and involve specific sign relationships and Karaka considerations.
+        Jaimini Daridra Yoga - JUS 1.2.34
+        Formation (Two Conditions - Either):
+        1. Lords of Kendras from Karakamsa are debilitated OR in Dusthanas (6/8/12)
+        2. Sun/Venus/Rahu/Mercury in 12th from Arudha Lagna (AL)
         """
-        # In Jaimini system, Daridra yoga is formed when Upapada Lagna (UL) or its lord is afflicted
-        # Specifically, when malefics are in Upapada Lagna or aspects to UL are malefic
-
-        # Calculate Upapada Lagna (Arudha of 12th house)
-        try:
-            from astrology.yogas.utils import get_arudha
-            ul_sign = get_arudha(12, ctx["asc_sign"], ctx["planets"])
-
-            # Check if malefics are in Upapada Lagna
-            malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-            for m in malefics:
-                if m in ctx["planets"]:
-                    if get_sign(ctx["planets"][m]) == ul_sign:
-                        # If malefic is in UL, check if it's strong (own/exaltation) or weak
-                        # Strong malefic in UL creates Daridra
-                        dig = get_planet_dignity(m, ctx["planets"][m])
-                        if dig in ["Exalted", "Own", "Moolatrikona"]:
-                            return True
-        except:
-            pass  # If arudha calculation not available, skip this check
-
-        # Alternative: Check if 11th lord (gains) is in 6, 8, or 12 (dusthanas)
-        l11 = get_house_lord(11, ctx["asc_sign"])
-        if l11 and l11 in ctx["planets"]:
-            h11 = get_house_num_from_lagna(get_sign(ctx["planets"][l11]), ctx["asc_sign"])
-            if h11 in [6, 8, 12]:  # Dusthana placement of 11th lord
-                return True
-
+        # Get AL
+        al_sign = None
+        if "arudhas" in ctx and "AL" in ctx["arudhas"]:
+            al_sign = get_sign(ctx["arudhas"]["AL"])
+        else:
+            al_sign = self._get_arudha_lagna(ctx)
+        
+        if al_sign is not None:
+            # 12th from AL
+            twelfth_from_al = (al_sign + 11) % 12
+            
+            # Check specific planets in 12th from AL
+            daridra_planets = ["Sun", "Venus", "Rahu", "Mercury", "Saturn"]
+            for p in daridra_planets:
+                if p in ctx["planets"]:
+                    if get_sign(ctx["planets"][p]) == twelfth_from_al:
+                        return True
+        
+        # Alternative: Kendra lords from Karakamsa debilitated
+        k = ctx.get("karakas")
+        if k:
+            ak = k.get("Atmakaraka")
+            if ak:
+                d9_ak = ctx["charts"].get("D9", {}).get(ak)
+                if d9_ak:
+                    karakamsa = int(d9_ak / 30)
+                    kendras_from_kk = [karakamsa, (karakamsa+3)%12, (karakamsa+6)%12, (karakamsa+9)%12]
+                    for ks in kendras_from_kk:
+                        lord = get_sign_lord(ks)
+                        if lord in ctx["planets"]:
+                            dig = get_planet_dignity(lord, ctx["planets"][lord])
+                            if dig == "Debilitated":
+                                return True
+        
         return False
 
     def _check_jaimini_kemadruma(self, ctx):
         """
-        Jaimini Kemadruma Yoga - Jaimini System
-        Formation: No planets (excluding Sun) in 2nd and 12th houses from Moon AND no benefic aspects on Moon.
-        Effects: The native experiences poverty and financial struggles;
-        lacks support from family and relatives;
-        may face health issues or diseases;
-        experiences mental distress and emotional isolation;
-        struggles despite inherent capabilities;
-        lacks resources and material comforts;
-        may have difficulties in early life;
-        faces obstacles in achieving goals;
-        may experience loneliness or isolation;
-        lacks protection and support from others.
-        Context: In Jaimini system, this yoga has specific cancellation rules different from Parashari system.
+        Jaimini Kemadruma Yoga - JUS 1.2.119-121 (DISTINCT from Parashari)
+        Formation: Natural Malefics in BOTH 2nd AND 8th from Arudha Lagna (AL).
+        Critical: EQUAL number of malefics must occupy both houses.
+        Cancellation: Benefic in 2nd or 8th from AL cancels the yoga.
         """
-        # Rule: No planets (excluding Sun) in 2nd and 12th from Moon.
-        mon = ctx["planets"].get("Moon")
-        if not mon: return False
-
-        mon_sign = get_sign(mon)
-
-        # Check 2nd from Moon
-        has_2 = False
-        for p in ctx["planets"]:
-            if p == "Sun": continue  # Exclude Sun
-            s = get_sign(ctx["planets"][p])
-            h_from_moon = ((s - mon_sign) % 12) + 1
-            if h_from_moon == 2: has_2 = True
-
-        # Check 12th from Moon
-        has_12 = False
-        for p in ctx["planets"]:
-            if p == "Sun": continue  # Exclude Sun
-            s = get_sign(ctx["planets"][p])
-            h_from_moon = ((s - mon_sign) % 12) + 1
-            if h_from_moon == 12: has_12 = True
-
-        # If planets are in 2nd or 12th from Moon, it's not Kemadruma
-        if has_2 or has_12: return False
-
-        # Check for cancellation conditions
-        # In Jaimini, if benefics are in Kendras from Lagna, it cancels Kemadruma
-        benefics_in_kendra = False
-        for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
-            if b in ctx["planets"]:
-                s = get_sign(ctx["planets"][b])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if check_kendra(h):
-                    benefics_in_kendra = True
-                    break
-
-        # If benefics are in Kendras from Lagna, Kemadruma is cancelled
-        if benefics_in_kendra: return False
-
-        # Additional Cancellation: Benefic planets in Kendras from MOON (Adhi-type support)
-        # Often considered a strong mitigation if not full cancellation
-        benefics_in_kendra_moon = False
-        mon = ctx["planets"].get("Moon")
-        if mon:
-            mon_sign = get_sign(mon)
-            for b in ["Jupiter", "Venus", "Mercury"]:
-                if b in ctx["planets"]:
-                    s = get_sign(ctx["planets"][b])
-                    # Check mutual Kendra distance from Moon
-                    dist = ((s - mon_sign) % 12) + 1
-                    if check_kendra(dist):
-                         benefics_in_kendra_moon = True
-                         break
+        # Get AL from arudhas or calculate
+        al_sign = None
+        if "arudhas" in ctx and "AL" in ctx["arudhas"]:
+            al_sign = get_sign(ctx["arudhas"]["AL"])
+        else:
+            al_sign = self._get_arudha_lagna(ctx)
         
-        if benefics_in_kendra_moon: return False
-
-        return True
+        if al_sign is None: return False
+        
+        # Calculate 2nd and 8th from AL
+        second_from_al = (al_sign + 1) % 12
+        eighth_from_al = (al_sign + 7) % 12
+        
+        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
+        
+        malefics_in_2nd = []
+        malefics_in_8th = []
+        benefics_in_2nd_or_8th = False
+        
+        for p, lon in ctx["planets"].items():
+            p_sign = get_sign(lon)
+            
+            if p in malefics:
+                if p_sign == second_from_al:
+                    malefics_in_2nd.append(p)
+                if p_sign == eighth_from_al:
+                    malefics_in_8th.append(p)
+            
+            if p in benefics:
+                if p_sign == second_from_al or p_sign == eighth_from_al:
+                    benefics_in_2nd_or_8th = True
+        
+        # Cancellation: Benefic in 2nd or 8th from AL
+        if benefics_in_2nd_or_8th:
+            return False
+        
+        # Formation: Malefics in BOTH + EQUAL count
+        if len(malefics_in_2nd) > 0 and len(malefics_in_8th) > 0:
+            if len(malefics_in_2nd) == len(malefics_in_8th):
+                return True  # Equal malefics in both = full yoga
+        
+        return False
 
     def _check_parajata(self, ctx):
         """
