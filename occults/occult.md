@@ -46,9 +46,9 @@
 
 * **Bṛhat Parāśara Horā Śāstra (BPHS)** — Maharṣi **Parāśara**. The "Bible" of Vedic Astrology.
 * **Jaimini Upadeśa Sūtras** — Maharṣi **Jaimini** (Disciple of Vyasa). Foundation of the Jaimini/Chara Dasha system.
-* **Garga Horā** — Maharṣi **Garga**. A classical treatise on predictive Vedic astrology (Hora Shastra) in concise Sanskrit sutras (Rishi Vakyas). Covers Graha Yuti (planetary combinations), house placements, and yogas.
+* **Garga Horā** — Maharṣi **Garga**. A classical treatise on predictive Vedic astrology (Hora Shastra) in concise Sanskrit sutras (Rishi Vakyas). Covers Graha Yuti (planetary combinations), house placements, yogas, Arishta (misfortune) cancellation, and Rājayoga combinations.
 * **Garga Saṁhitā (Horā section)** — Maharṣi **Garga**. Often cited for predictive aphorisms.
-* **Bhṛgu Saṁhitā** — Maharṣi **Bhṛgu**. The massive database of permutations for all human horoscopes (distinct from Nadi readings).
+* **Bhṛgu Saṁhitā** — Maharṣi **Bhṛgu**. The massive database of permutations for all human horoscopes (distinct from Nadi readings). Notable recensions include the "Bhṛgu Saṁhitā Paddhati".
 * **Vasiṣṭha Saṁhitā (Horā Skandha)** — Maharṣi **Vasiṣṭha**.
 * **Vyāsa Horā** — Maharṣi **Vyāsa**.
 * **Śuka Jātaka / Śuka Horā** — Attributed to **Śukadeva** (Son of Vyasa).
@@ -112,7 +112,7 @@
 
 #### D. Electional (Muhūrta)
 
-* **Nārada Saṁhitā (Muhūrta Skandha)** — Devarṣi **Nārada**.
+* **Nārada Saṁhitā (Muhūrta Skandha)** — Devarṣi **Nārada**. Includes detailed timing for the 16 Saṁskāras (sacraments).
 * **Garga Saṁhitā (Muhūrta section)** — Maharṣi **Garga**.
 * **Vasiṣṭha Saṁhitā (Muhūrta)** — Maharṣi **Vasiṣṭha**.
 * **Bṛhaspati Saṁhitā** — **Bṛhaspati**.
@@ -156,6 +156,8 @@
 * **Mālinīvijayottara Tantra** — **Lord Śiva**.
 * **Svacchanda Tantra** — **Lord Śiva**.
 * **Netra Tantra** — **Lord Śiva** (Mrityunjaya/Amritesvara).
+* **Mṛgendra Tantra** — Major Śaiva Āgama/Tantra.
+* **Aṅgirasa Tantra** — Attributed to Maharṣi **Aṅgirasa**.
 * **Nityāṣoḍaśikārṇava** — Dialogue between **Hayagrīva** and **Agastya** (Śrī Vidyā).
 * **Guhyagarbha Tantra** — Fundamental text of Nyingma tradition (bordering Hindu/Buddhist Tantra interchange).
 * **Tripurā Rahasya** — **Dattātreya** to **Paraśurāma**.
