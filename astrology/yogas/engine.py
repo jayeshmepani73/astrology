@@ -185,8 +185,8 @@ class YogaVerifier:
         
         # Mahapurusha
         if "ruchaka" in n: return self._check_ruchaka(ctx)
-        if "bhadra" in n: return self._check_mahapurusha("Mercury", ctx)
-        if "hamsa" in n: return self._check_mahapurusha("Jupiter", ctx)
+        if "bhadra" in n: return self._check_bhadra(ctx)
+        if "hamsa" in n: return self._check_hamsa(ctx)
         if "malavya" in n: return self._check_malavya(ctx)
         if "sasa" in n or "shasha" in n: return self._check_sasa(ctx)
         
@@ -195,6 +195,9 @@ class YogaVerifier:
         if "anapha" in n: return self._check_anapha(ctx)
         if "durudhara" in n: return self._check_durudhara(ctx)
         
+        # Special catch for Shoola Arishta
+        if "shoola" in n and "arishta" in n: return self._check_shoola_arishta(ctx)
+
         # Sankhya (Nabhasa)
         for s in ["gola", "yuga", "sula", "shoola", "kedara", "pasha", "damini", "vallaki", "veena"]:
              if s in n:
@@ -559,7 +562,7 @@ class YogaVerifier:
             diff = abs(mercury - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 14:  # Within combustion range
+            if diff < COMBUSTION_ORBS["Mercury"]:  # Within combustion range
                 return False
 
         return True
@@ -597,7 +600,7 @@ class YogaVerifier:
             diff = abs(jupiter - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 11:  # Within combustion range per COMBUSTION_ORBS
+            if diff < COMBUSTION_ORBS["Jupiter"]:  # Within combustion range
                 return False
 
         return True
@@ -635,7 +638,7 @@ class YogaVerifier:
             diff = abs(venus - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 10:  # Within combustion range
+            if diff < COMBUSTION_ORBS["Venus"]:  # Within combustion range
                 return False
 
         return True
@@ -674,7 +677,7 @@ class YogaVerifier:
             diff = abs(saturn - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 15:  # Within combustion range
+            if diff < COMBUSTION_ORBS["Saturn"]:  # Within combustion range
                 return False
 
         return True
@@ -712,7 +715,7 @@ class YogaVerifier:
             diff = abs(mars - sun)
             if diff > 180:
                 diff = 360 - diff
-            if diff < 17:  # Within combustion range
+            if diff < COMBUSTION_ORBS["Mars"]:  # Within combustion range
                 return False
 
         return True
@@ -1808,12 +1811,17 @@ class YogaVerifier:
         if has_mutual_aspect(l9, l10, ctx["planets"]):
             return True
 
+        # Get longitudes first
+        l9_lon = ctx["planets"].get(l9)
+        l10_lon = ctx["planets"].get(l10)
+
         # OR Exchange (Parivartana)
         # L9 in Sign of L10 AND L10 in Sign of L9
         if l9_lon and l10_lon:
             s9 = get_sign(l9_lon)
             s10 = get_sign(l10_lon)
             # Find lords of these signs
+            from astrology.yogas.utils import SIGN_LORDS
             lord_s9 = SIGN_LORDS[s9] if s9 < 12 else None
             lord_s10 = SIGN_LORDS[s10] if s10 < 12 else None
 
@@ -2860,6 +2868,27 @@ class YogaVerifier:
     def _check_soola(self, ctx):
         # Rule: All 7 planets in only 3 signs
         return self._count_occupied_signs(ctx) == 3
+
+    def _check_shoola_arishta(self, ctx):
+        """
+        Shoola Yoga (Arishta)
+        Formation: Malefics in 6th, 8th, and 12th houses.
+        """
+        # Houses 6, 8, 12 must contain at least one Malefic
+        # Malefics: Sun, Mars, Saturn, Rahu, Ketu
+        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+        
+        for h in [6, 8, 12]:
+            house_planets = get_planet_in_house(h, ctx["asc_sign"], ctx["planets"])
+            # Check if any planet in house is a Malefic
+            has_malefic = False
+            for p in house_planets:
+                 if p in malefics:
+                     has_malefic = True
+                     break
+            if not has_malefic: return False
+            
+        return True
 
     def _count_occupied_signs(self, ctx):
         # Helper: Count how many signs are occupied by the 7 main planets
