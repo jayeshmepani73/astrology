@@ -49,19 +49,19 @@ PARASHARA_RELATIONSHIPS = {
         "enemies": ["Rahu", "Ketu"]
     },
     "Mars": {
-        "friends": ["Sun", "Moon", "Jupiter"],
+        "friends": ["Sun", "Moon", "Jupiter", "Ketu"],
         "neutrals": ["Venus", "Saturn"],
-        "enemies": ["Mercury", "Rahu", "Ketu"]
+        "enemies": ["Mercury", "Rahu"]
     },
     "Mercury": {
         "friends": ["Sun", "Venus"],
-        "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"],
-        "enemies": ["Moon"]
+        "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu"],
+        "enemies": ["Moon", "Ketu"]
     },
     "Jupiter": {
         "friends": ["Sun", "Moon", "Mars"],
-        "neutrals": ["Saturn", "Rahu", "Ketu"],
-        "enemies": ["Mercury", "Venus"]
+        "neutrals": ["Saturn"],
+        "enemies": ["Mercury", "Venus", "Rahu", "Ketu"]
     },
     "Venus": {
         "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
@@ -75,12 +75,12 @@ PARASHARA_RELATIONSHIPS = {
     },
     "Rahu": {
         "friends": ["Jupiter", "Venus", "Saturn"],
-        "neutrals": ["Mercury"],
+        "neutrals": ["Mercury", "Ketu"],
         "enemies": ["Sun", "Moon", "Mars"]
     },
     "Ketu": {
         "friends": ["Mars", "Venus", "Saturn"],
-        "neutrals": ["Mercury", "Jupiter"],
+        "neutrals": ["Mercury", "Jupiter", "Rahu"],
         "enemies": ["Sun", "Moon"]
     }
 }
@@ -101,8 +101,99 @@ def get_planetary_relationship(planet, target_planet, system="parashara"):
             return "neutral"
         if target_planet in relations.get("enemies", []):
             return "enemy"
-    # TODO: Add Nadi/Jaimini relationship tables if needed
     return None
+
+# -----------------------------------------------------------------------------
+# BPHS SPECIFIC DEFINITIONS (User Request)
+# -----------------------------------------------------------------------------
+
+ENEMY_HOUSES = [6, 8, 12]  # Dusthanas
+
+# Rahu/Ketu Dignities per BPHS
+RAHU_KETU_DIGNITIES_BPHS = {
+    "Rahu": {
+        "exaltation_sign": 1,      # Taurus
+        "moolatrikona_sign": 2,    # Gemini
+        "own_signs": [10],         # Aquarius
+        "alt_own_signs_some_sages": [5],  # Virgo
+        "debilitation_sign_inferred": 7,  # Scorpio
+    },
+    "Ketu": {
+        "exaltation_sign": 7,      # Scorpio
+        "moolatrikona_sign": 8,    # Sagittarius
+        "own_signs": [7],          # Scorpio
+        "alt_own_signs_some_sages": [11], # Pisces
+        "debilitation_sign_inferred": 1,  # Taurus
+    }
+}
+
+# Optional: BPHS "4-rashi ownership" scheme (separate statement in BPHS)
+# Often used in Dasha context.
+RAHU_KETU_4RASI_OWNERSHIP_BPHS = {
+    "Rahu": [10, 11, 0, 1],  # Aquarius, Pisces, Aries, Taurus
+    "Ketu": [7, 8, 9, 10],   # Scorpio, Sagittarius, Capricorn, Aquarius
+}
+
+def get_node_sign_quality_bphs(node, sign_idx, use_some_sages=False):
+    """
+    Strict BPHS-only sign-quality classifier for Nodes.
+    """
+    if node not in RAHU_KETU_DIGNITIES_BPHS:
+        return "Neutral/Unspecified"
+        
+    d = RAHU_KETU_DIGNITIES_BPHS[node]
+
+    if sign_idx == d["exaltation_sign"]:
+        return "Exalted"
+
+    if sign_idx == d["moolatrikona_sign"]:
+        return "Moolatrikona"
+
+    if sign_idx in d["own_signs"]:
+        return "Own"
+
+    if use_some_sages and sign_idx in d["alt_own_signs_some_sages"]:
+        return "Own (Some Sages)"
+
+    if sign_idx == d["debilitation_sign_inferred"]:
+        return "Debilitated"
+
+    return "Neutral/Unspecified"
+
+def is_enemy_sign(planet, sign_idx, text='BPHS'):
+    """
+    Check if planet is in an enemy sign using Host-Centric Asymmetric Logic.
+    """
+    # Nodes special handling if text is BPHS (using dignity table first?)
+    # Usually Enmity check applies to all. For Nodes, BPHS gives specific Dignities.
+    # But if we strictly restrict to Relation Table:
+    if internal_is_node(planet):
+       # Nodes don't own signs in standard PARASHARA_RELATIONSHIPS keys (except keys exist)
+       # But they are guests.
+       pass
+
+    host_name = SIGN_LORDS.get(sign_idx)
+    if not host_name: return False
+    
+    # Asymmetric: Check how HOST views PLANET
+    relation = get_planetary_relationship(host_name, planet, system="parashara")
+    return relation == "enemy"
+
+def is_enemy_house(house_num):
+    return house_num in ENEMY_HOUSES
+
+def check_yoga_condition(planet, sign_idx, house_num, text='BPHS'):
+    """
+    Helper to check standard negative conditions for Yogas.
+    Returns True if condition allows Yoga (NOT in enemy sign/house).
+    """
+    if is_enemy_sign(planet, sign_idx, text) or is_enemy_house(house_num):
+        return False
+    return True
+
+def internal_is_node(planet):
+    return planet in ["Rahu", "Ketu"]
+# TODO: Add Nadi/Jaimini relationship tables if needed
 
 def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
     """

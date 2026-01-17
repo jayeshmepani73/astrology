@@ -1,356 +1,659 @@
 """
-Astrological Knowledge Base - Planets (Grahas)
-Sources: BPHS, Jaimini Sutras, Garga Hora, Sage-Nadi Texts
+Astrological Knowledge Base - Planets (Grahas) & Upagrahas
+Sources:
+- BPHS (Brihat Parashara Hora Shastra) - Chapters 3 (Graha Swarupa), 25 (Upagrahas), 47 (Dashas)
+- Jaimini Sutras - Karakas, Argalas
+- Garga Hora - Planetary Effects
+- Phaladeepika - Chapter 2 (Grahas), Chapter 25 (Upagrahas)
+- Sage-Attributed Nadi Texts (Nadi Karakas)
+
+This file contains an extremely detailed knowledge base for the 9 Navagrahas and
+the 11 Primary Upagrahas (Sub-planets).
 """
 
 PLANETS = {
-    # -------------------------------------------------------------------------
-    # 1. MAIN PLANETS (Grahas)
-    # -------------------------------------------------------------------------
     "Sun": {
         "name": "Sun",
         "sanskrit_name": "Surya",
-        "synonyms": ["Aditya", "Arka", "Bhanu", "Ravi", "Dinakara", "Pusha"],
+        "synonyms": ["Aditya", "Arka", "Bhanu", "Ravi", "Dinakara", "Pusha", "Hiranyagarbha", "Savita"],
         "nature": {
-            "guna": "Sattva (Dominant) - Inspires truth",
-            "element": "Fire (Agni) - Purification/Vision",
-            "caste": "Kshatriya (Royal Warrior)",
+            "guna": "Sattva (Dominant)",
+            "element": "Fire (Agni)",
+            "caste": "Kshatriya (Warrior)",
             "gender": "Male",
-            "dosha": "Pitta (Bile/Heat)"
+            "dosha": "Pitta (Bile)",
+            "temperament": "Stable/Cruel",
+            "malefic_benefic": "Natural Malefic (Krura) - due to heat"
         },
         "karakas": [
-            "Soul (Atma/Sarvatma)", "Father (Pitri)", "King/Government", 
-            "Authority", "Health/Vitality (Ayu-Karaka for vitality)", 
-            "Right Eye", "Willpower", "Fame", "Gold", "East Direction",
-            "Temples"
+            "Soul (Atma)", "Father (Pitri)", "King/Government", "Authority",
+            "Vitality (Ayu)", "Right Eye", "Willpower", "Fame", "Gold",
+            "East Direction", "Intelligence (Prakriti)", "Bones", "Heart"
         ],
-        "description": "Honey-colored eyes, square body, clean habits, bilious, intelligent, masculine, has sparse hair, noble/regal demeanor. Represents the consistent, burning center of existence.",
+        "description": (
+            "The King of the planetary cabinet. He represents the immutable soul (Atman) and "
+            "physical vitality. A strong Sun confers leadership, purity, and strong constitution. "
+            "He has honey-colored eyes, a square body, and scanty hair. He is intelligent and "
+            "forceful. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Confidence", "Leadership", "Dignity", "Honesty", "Willpower"],
+            "weaknesses": ["Arrogance", "Egoism", "Domineering nature", "Cruelty", "Pride"],
+            "mental_tendencies": "Focus on self, desire for recognition, authoritative thinking."
+        },
+        "spiritual_significance": "Represents the Divine Self, the spark of God within. The path of Jnana Yoga.",
         "relationships": {
             "friends": ["Moon", "Mars", "Jupiter"],
-            "enemies": ["Venus", "Saturn", "Rahu", "Ketu"],
-            "neutral": ["Mercury"]
+            "neutrals": ["Mercury"],
+            "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "King-like status, supreme confidence, fame, strong father/bones.",
+            "moolatrikona": "Organizational power, strong leadership, success in government.",
+            "own_sign": "Independent, creative, respected, good vitality.",
+            "debilitated": "Lack of confidence, ego issues, trouble from authority, weak father/eyes/heart."
         },
         "favorable_placement": {
-            "houses": [10, 3, 6, 11], # Upachaya + Digbala (10th)
-            "signs": ["Aries (Exalted)", "Leo (Own)", "Sagittarius", "Scorpio"]
+            "houses": [10, 3, 6, 11], # 10th is Digbala
+            "signs": ["Aries (Exalted)", "Leo (Own)", "Scorpio", "Sagittarius"]
         },
-        "retrograde_effects": "N/A (Sun acts as the stationary reference for retrogradation, never retrograde).",
-        "combust_effects": "The source of combustion. Planets close to Sun become 'Astangata' (set), losing their external expression but internalizing their qualities."
+        "unfavorable_placement": {
+            "signs": ["Libra (Debilitated)", "Taurus (Enemy)", "Capricorn (Enemy)", "Aquarius (Enemy)"],
+            "houses": ["4th (Loss of direction)", "12th (Loss of ego/vitality)"]
+        },
+        "neutral_placement": {
+            "signs": ["Gemini (Neutral)", "Virgo (Neutral)"],
+            "houses": ["2nd (Accumulation)", "8th (Transformation)"]
+        },
+        "retrograde_effects": "N/A (Sun never retrogrades).",
+        "combust_effects": "Sun causes combustion (Asta). Planets within orb lose their external power but may internalize their significations.",
+        "avasthas": {
+            "deep_infancy": "Weak vitality, lack of purpose.",
+            "deep_old_age": "Mature wisdom but physical decay."
+        }
     },
     "Moon": {
         "name": "Moon",
         "sanskrit_name": "Chandra",
-        "synonyms": ["Soma", "Indu", "Kumuda", "Nishakara"],
+        "synonyms": ["Soma", "Indu", "Shashi", "Nishakara", "Kumudini-Pati", "Rijanikara"],
         "nature": {
-            "guna": "Sattva",
+            "guna": "Sattva (Dominant)",
             "element": "Water (Jala)",
             "caste": "Vaishya (Merchant/Social)",
             "gender": "Female",
-            "dosha": "Vata & Kapha"
+            "dosha": "Vata & Kapha",
+            "temperament": "Fickle/Changeable",
+            "malefic_benefic": "Natural Benefic (if waxing/bright), Malefic (if waning/dark)"
         },
         "karakas": [
-            "Mind (Manas)", "Mother (Matru)", "Emotions", "Water", 
-            "Public", "Nurturing", "Left Eye", "Blood/Fluids", 
-            "Northwest Direction", "Pearls"
+            "Mind (Manas)", "Mother (Matru)", "Emotions", "Queen", "Fluids",
+            "Left Eye", "General Well-being", "Face", "Sleep", "North-West Direction",
+            "Psychology", "Blood", "Breasts"
         ],
-        "description": "Round body, beautiful appearance, learned, auspicious, windy & phlegmatic, peace-loving, fickle-minded, lustful. Represents the fluctuating, reflective nature of consciousness.",
+        "description": (
+            "The Queen. Represents the Mind and emotions. She is learned, round-bodied, "
+            "beautiful, and lovely in speech. She is fickle-minded and lustful. "
+            "A strong Moon gives emotional stability and popularity. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Empathy", "Adaptability", "Creativity", "Nurturing", "Intuition"],
+            "weaknesses": ["Moodiness", "Insecurity", "Depression", "Over-sensitivity", "Irrationality"],
+            "mental_tendencies": "Constant thought flow, emotional reactions, social connection."
+        },
+        "spiritual_significance": "Divine Mother. The receptivity of the soul (Jiva). Path of Bhakti Yoga.",
         "relationships": {
             "friends": ["Sun", "Mercury"],
-            "enemies": ["Rahu", "Ketu"], # Note: Moon has no enemies per some texts but Rahu/Ketu are definitive enemies.
-            "neutral": ["Mars", "Jupiter", "Venus", "Saturn"]
+            "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],
+            "enemies": ["Rahu", "Ketu"] # No planets are enemies to Moon, but Nodes eclipse it.
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Stable mind, creative genius, wealthy, popular, high status mother.",
+            "moolatrikona": "Strong emotional intelligence, nurturing, social success.",
+            "own_sign": "Sensitive, intuitive, home-loving, protective.",
+            "debilitated": "Mental anxiety, phobias, mother's ill-health, fickleness."
         },
         "favorable_placement": {
-            "houses": [4, 1, 2, 5, 9, 11], # 4th Digbala
-            "signs": ["Taurus (Exalted)", "Cancer (Own)", "Gemini", "Leo", "Virgo"] # Friends with Sun/Mer
+            "houses": [4, 1, 2, 5, 9, 11], # 4th is Digbala
+            "signs": ["Taurus (Exalted)", "Cancer (Own)"]
         },
-        "retrograde_effects": "N/A (Moon is never retrograde).",
-        "combust_effects": "Becomes 'Amavasya' (New Moon). Deeply internalized emotions, lack of maternal nourishment, weak vitality, intuitive but possibly depressive."
+        "unfavorable_placement": {
+            "signs": ["Scorpio (Debilitated)"],
+            "houses": ["6th (Anxiety)", "8th (Fear/Psychosis)", "12th (Isolation)"]
+        },
+        "neutral_placement": {
+            "signs": ["Aries (Neutral)", "Libra (Neutral)", "Sagittarius (Neutral)", "Capricorn (Neutral)", "Aquarius (Neutral)", "Pisces (Neutral)"],
+            "houses": []
+        },
+        "retrograde_effects": "N/A (Moon never retrogrades).",
+        "combust_effects": "The Moon is 'New Moon' (Amavasya). Very weak for worldly matters, strong for occult/tantra.",
+        "avasthas": {
+            "shayana": "Sleepiness, lethargy if afflicted.",
+            "prakashana": "Generosity, fame."
+        }
     },
     "Mars": {
         "name": "Mars",
         "sanskrit_name": "Mangala",
-        "synonyms": ["Kuja", "Angaraka", "Bhauma", "Lohitanga"],
+        "synonyms": ["Kuja", "Angaraka", "Bhauma", "Lohitanga", "Dhara-suta", "Skanda"],
         "nature": {
-            "guna": "Tamas (Action-oriented)",
+            "guna": "Tamas (Dominant)",
             "element": "Fire (Agni)",
-            "caste": "Kshatriya",
+            "caste": "Kshatriya (Warrior)",
             "gender": "Male",
-            "dosha": "Pitta"
+            "dosha": "Pitta (Bile)",
+            "temperament": "Cruel/Aggressive",
+            "malefic_benefic": "Natural Malefic (Krura)"
         },
         "karakas": [
-            "Strength/Energy (Bala)", "Siblings (Younger)", "Land/Property", 
-            "Courage", "Weapons", "Enemies", "Logic/Debate", "Blood/Marrow", 
-            "South Direction", "Operations/Surgery"
+            "Courage (Parakrama)", "Younger Siblings", "Army/Commander", "Lands/Property",
+            "Strength", "Violence", "Surgery", "Blood (Marrow)", "South Direction",
+            "Logic", "Technical Skills", "Debts"
         ],
-        "description": "Cruel but protective, blood-red eyes, thin waist, bilious, liberal but fierce, fickle-minded, youthful, warrior-like.",
+        "description": (
+            "The Commander-in-Chief. He has blood-red eyes, a thin waist, and a fickle mind. "
+            "He is liberal but bilious and prone to anger. He represents physical strength "
+            "and the ability to overcome obstacles. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Bravery", "Initiative", "Willpower", "Focus", "Protectiveness"],
+            "weaknesses": ["Anger", "Impulsiveness", "Aggression", "Violence", "Recklessness"],
+            "mental_tendencies": "Logical, strategic, quick-tempered, goal-oriented."
+        },
+        "spiritual_significance": "The Spiritual Warrior. The drive to conquer internal enemies (Shadripu). Discipline.",
         "relationships": {
-            "friends": ["Sun", "Moon", "Jupiter"],
-            "enemies": ["Mercury", "Rahu", "Ketu"],
-            "neutral": ["Venus", "Saturn"]
+            "friends": ["Sun", "Moon", "Jupiter", "Ketu"],
+            "neutrals": ["Venus", "Saturn"],
+            "enemies": ["Mercury", "Rahu"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Invincible courage, high technical skill, landed property, disciplined.",
+            "moolatrikona": "Strong drive, athletic, competitive success.",
+            "own_sign": "Independent, bold, energetic.",
+            "debilitated": "Cowardice or suppressed anger, blood diseases, bad debts, reckless behavior."
         },
         "favorable_placement": {
-            "houses": [3, 6, 10, 11], # Upachaya + 10th Digbala
-            "signs": ["Capricorn (Exalted)", "Aries (Own)", "Scorpio (Own)", "Leo", "Sagittarius", "Pisces"]
+            "houses": [10, 3, 6, 11, 1], # 10th is Digbala
+            "signs": ["Capricorn (Exalted)", "Aries (Moolatrikona)", "Scorpio (Own)"]
         },
-        "retrograde_effects": "Effect (Cheshta Bala): Extremely powerful (like an elephant used as a barrier - BPHS). Nadi: Twisted logic, aggressive energy turned inward or delayed results, unresolved anger.",
-        "combust_effects": "Loss of fighting spirit or overly aggressive (irritated). Burnout, accidents, blood disorders, frustration."
+        "unfavorable_placement": {
+            "signs": ["Cancer (Debilitated)", "Gemini (Enemy)", "Virgo (Enemy)"],
+            "houses": ["7th (Kuujadosha - Relationship conflict)", "8th (Accidents)", "12th (Violence/Losses)"]
+        },
+        "neutral_placement": {
+            "signs": ["Taurus (Neutral)", "Libra (Neutral)", "Aquarius (Neutral)"],
+            "houses": ["2nd", "11th"]
+        },
+        "retrograde_effects": "Unpredictable anger, twisted logic, unconventional methods of warfare.",
+        "combust_effects": "Frustrated energy, irritation, inflammation, suppressed drive.",
+        "avasthas": {
+            "kopa": "Extreme anger.",
+            "hasya": "Mockery."
+        }
     },
     "Mercury": {
         "name": "Mercury",
         "sanskrit_name": "Budha",
-        "synonyms": ["Saumya", "Kumar", "Chandra-putra", "Vidushi"],
+        "synonyms": ["Saumya", "Rauhineya", "Tunga", "Vid", "Jna", "Kumar"],
         "nature": {
-            "guna": "Rajas (Active/Adaptable)",
+            "guna": "Rajas (Dominant)",
             "element": "Earth (Prithvi)",
-            "caste": "Vaishya (some say Shudra due to mixed nature)",
-            "gender": "Neutral (Eunuch)",
-            "dosha": "Tridosha (Mixed)"
+            "caste": "Vaishya (Merchant)",
+            "gender": "Neutral/Eunuch",
+            "dosha": "Tridosha (Vata/Pitta/Kapha)",
+            "temperament": "Mixed/Adaptable",
+            "malefic_benefic": "Natural Benefic (if alone/with benefics), Malefic (if with malefics)"
         },
         "karakas": [
-            "Intellect (Buddhi)", "Speech (Vak)", "Education (Vidya)", "Writing",
-            "Commerce", "Mathematics", "Communication", "Friends/Maternal Uncle", 
-            "Skin", "North Direction"
+            "Speech (Vak)", "Intelligence (Buddhi)", "Communication", "Writing",
+            "Mathematics", "Astrology", "Trade/Commerce", "Maternal Uncle", "Skin",
+            "North Direction", "Humor", "Friendship"
         ],
-        "description": "Beautiful, fond of fun and laughter, master of words, mixed nature (takes nature of conjoined planet), yellowish complex.",
+        "description": (
+            "The Prince. He is endowed with an attractive physique and the capacity to "
+            "use words with many meanings. He is fond of fun and is learned. He governs "
+            "intellect, speech, and communication. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Intelligence", "Wit", "Adaptability", "Eloquence", "Dexterity"],
+            "weaknesses": ["Cunning", "Deceit", "Nervousness", "Indecision", "Superficiality"],
+            "mental_tendencies": "Analytical, logical, curious, restless, communicative."
+        },
+        "spiritual_significance": "Discriminative Intellect (Viveka). The bridge between matter and spirit.",
         "relationships": {
             "friends": ["Sun", "Venus"],
-            "enemies": ["Moon"],
-            "neutral": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"]
+            "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu"],
+            "enemies": ["Moon", "Ketu"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Brilliant intellect, humor, scientific genius, business success.",
+            "moolatrikona": "Detailed analysis, critical thinking, linguistic ability.",
+            "own_sign": "Smart, communicative, adaptable.",
+            "debilitated": "Foolishness, nervous disorders, speech defects, bad decisions."
         },
         "favorable_placement": {
-            "houses": [1, 2, 4, 5, 10, 11], # 1st Digbala
-            "signs": ["Virgo (Exalted/Own)", "Gemini (Own)", "Taurus", "Libra", "Leo"]
+            "houses": [1, 10, 2, 4, 5, 9, 11], # 1st is Digbala
+            "signs": ["Virgo (Exalted/Own)", "Gemini (Own)"]
         },
-        "retrograde_effects": "Cheshta Bala Strength. Nadi: 'Wry' wit, unconventional thinking, rethinking decisions, stuttering or rapid speech, reviewing the past.",
-        "combust_effects": "Burned intellect - can lead to nervousness, indecision, or 'invisible' intelligence (genius not recognized). Skin issues."
+        "unfavorable_placement": {
+            "signs": ["Pisces (Debilitated)", "Cancer (Enemy)"],
+            "houses": ["6th (Nervous strain - sometimes good for details)", "8th (Good for research but bad for nerves)", "12th (Mental isolation)"]
+        },
+        "neutral_placement": {
+            "signs": ["Aries (Neutral)", "Scorpio (Neutral)", "Sagittarius (Neutral)", "Capricorn (Neutral)", "Aquarius (Neutral)"],
+            "houses": []
+        },
+        "retrograde_effects": "Deep thinker, unconventional logic, re-evaluates decisions, speech impediments.",
+        "combust_effects": "Budhaditya Yoga (Brilliance) if close but not too close. If deep combustion -> Nervous burnout.",
+        "avasthas": {
+            "gamana": "Always moving.",
+            "agumana": "Stationary/Fixed ideas."
+        }
     },
     "Jupiter": {
         "name": "Jupiter",
         "sanskrit_name": "Guru",
-        "synonyms": ["Brihaspati", "Jiva", "Suracharya", "Vachaspati"],
+        "synonyms": ["Brihaspati", "Vachaspati", "Jiva", "Suracharya", "Angirasa", "Ijya"],
         "nature": {
-            "guna": "Sattva",
+            "guna": "Sattva (Dominant)",
             "element": "Ether (Akasha)",
             "caste": "Brahmin (Priest)",
             "gender": "Male",
-            "dosha": "Kapha"
+            "dosha": "Kapha (Phlegm)",
+            "temperament": "Gentle/Benevolent",
+            "malefic_benefic": "Natural Benefic (Subha) - The Greatest Benefic"
         },
         "karakas": [
-            "Wisdom (Gyana)", "Wealth (Dhana)", "Children (Putra)", "Guru/Teacher", 
-            "Dharma", "Expansion", "Luck", "Fat/Liver", "Hearing", 
-            "Northeast Direction", "Husband (in female charts)"
+            "Wisdom (Jnana)", "Children (Putra)", "Guru/Teacher", "Wealth (Dhana)",
+            "Husband (Pati - in female charts)", "Religion", "Dharma", "Fat/Expansion",
+            "North-East Direction", "Optimism", "Liver", "Hearing"
         ],
-        "description": "Big body, tawny hair and eyes, phlegmatic, intelligent, learned in shastras, virtuous, broad-minded, benevolent.",
+        "description": (
+            "The Preceptor of Gods. He has a big body, tawny hair and eyes, and is intelligent. "
+            "He is the bestower of wisdom, wealth, and happiness. He governs expansion and "
+            "higher learning. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Wisdom", "Optimism", "Generosity", "Justice", "Faith"],
+            "weaknesses": ["Hypocrisy", "Over-indulgence", "Blind faith", "Laziness", "Pomposity"],
+            "mental_tendencies": "Philosophical, broad-minded, ethical, hopeful."
+        },
+        "spiritual_significance": "Divine Grace. The Guru principle. Expansion of consciousness.",
         "relationships": {
             "friends": ["Sun", "Moon", "Mars"],
-            "enemies": ["Mercury", "Venus"],
-            "neutral": ["Saturn", "Rahu", "Ketu"]
+            "neutrals": ["Saturn"],
+            "enemies": ["Mercury", "Venus", "Rahu", "Ketu"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Supreme wisdom, saintly nature, great wealth, divine protection.",
+            "moolatrikona": "Strong ethics, religious leadership, lucky children.",
+            "own_sign": "Good nature, optimistic, wealthy, learned.",
+            "debilitated": "Misguided philosophy, legal trouble, liver issues, trouble to children."
         },
         "favorable_placement": {
-            "houses": [1, 5, 9, 2, 4, 10, 11], # 1st Digbala
-            "signs": ["Cancer (Exalted)", "Sagittarius (Own)", "Pisces (Own)", "Aries", "Leo", "Scorpio"]
+            "houses": [1, 5, 9, 2, 11, 4, 10], # 1st is Digbala
+            "signs": ["Cancer (Exalted)", "Sagittarius (Moolatrikona)", "Pisces (Own)"]
         },
-        "retrograde_effects": "Strong Cheshta Bala. Nadi: Returns to clear past karma, unconventional wisdom, questioning traditional dogma, delayed progeny/wealth.",
-        "combust_effects": "Clouded judgment, spiritual crisis, issues with children, liver problems, lack of optimism."
+        "unfavorable_placement": {
+            "signs": ["Capricorn (Debilitated)", "Gemini (Enemy)", "Virgo (Enemy)", "Taurus (Enemy)", "Libra (Enemy)"],
+            "houses": ["6th (Health issues)", "8th (Humiliation/Scandal - though peaceful death)", "12th (Good for Moksha only)"]
+        },
+        "neutral_placement": {
+            "signs": ["Aquarius (Neutral)"],
+            "houses": ["3rd", "11th"]
+        },
+        "retrograde_effects": "Unconventional wisdom, questions dogma, returns to past life teachings.",
+        "combust_effects": "Frustration in finding a Guru, wisdom not recognized, cynicism.",
+        "avasthas": {
+            "netrapani": "Financial gain.",
+            "shayana": "Laziness."
+        }
     },
     "Venus": {
         "name": "Venus",
         "sanskrit_name": "Shukra",
-        "synonyms": ["Bhargava", "Kavi", "Sit", "Daityacharya"],
+        "synonyms": ["Bhargava", "Bhrigu", "Sita", "Kavi", "Daityaguru", "Kamad"],
         "nature": {
-            "guna": "Rajas",
+            "guna": "Rajas (Dominant)",
             "element": "Water (Jala)",
-            "caste": "Brahmin",
+            "caste": "Brahmin (Priest/Teacher)",
             "gender": "Female",
-            "dosha": "Kapha & Vata"
+            "dosha": "Kapha & Vata",
+            "temperament": "Easy-going/Pleasurable",
+            "malefic_benefic": "Natural Benefic (Subha)"
         },
         "karakas": [
-            "Wife (Kalatra)", "Love/Romance", "Arts/Beauty", "Vehicles (Vahana)", 
-            "Luxury", "Sexual pleasure", "Semen/Ovaries (Virya)", "Kidneys/Eyes", 
-            "Southeast Direction"
+            "Spouse (Kalatra)", "Love/Romance", "Beauty", "Arts/Music", "Vehicles",
+            "Luxury", "Semen/Potency (Virya)", "Kidneys", "South-East Direction",
+            "Flowers", "Perfumes", "Poetry"
         ],
-        "description": "Charming, beautiful eyes, curly hair, poetic, phlegmatic and windy, pleasure-seeking, master of arts.",
+        "description": (
+            "The Preceptor of Demons. He is beautiful, has long arms, broad chest, and is dark-haired. "
+            "He is the embodiment of desire (Kama) and aesthetic enjoyment. He confers "
+            "virility and artistic talent. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Diplomacy", "Refinement", "Affection", "Artistic sense", "Harmony"],
+            "weaknesses": ["Lust", "Vanity", "Laziness", "Indulgence", "Superficiality"],
+            "mental_tendencies": "Pleasure-seeking, compromise-oriented, aesthetic, social."
+        },
+        "spiritual_significance": "Divine Love (Prema). The path of Tantra and sublimation of desire.",
         "relationships": {
             "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
-            "enemies": ["Sun", "Moon"],
-            "neutral": ["Mars", "Jupiter"]
+            "neutrals": ["Mars", "Jupiter"],
+            "enemies": ["Sun", "Moon"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Supreme artistic talent, pure love, luxury, spiritual devotion (Bhakti).",
+            "moolatrikona": "Strong relationships, comfort, vehicles, diplomatic success.",
+            "own_sign": "Charming, artistic, balanced, wealthy.",
+            "debilitated": "Perversions, marital discord, kidney issues, scandal."
         },
         "favorable_placement": {
-            "houses": [1, 2, 4, 5, 7, 9, 11, 12], # 4th Digbala, 12th Bhoga
-            "signs": ["Pisces (Exalted)", "Taurus (Own)", "Libra (Own)", "Gemini", "Capricorn", "Aquarius"]
+            "houses": [4, 2, 5, 9, 11, 7, 12], # 4th is Digbala. 12th is exceptional for Venus (Bhoga).
+            "signs": ["Pisces (Exalted)", "Libra (Moolatrikona)", "Taurus (Own)"]
         },
-        "retrograde_effects": "Strong Cheshta Bala. Nadi: Unusual romantic interests, rethinking values, intense but unconventional desires, re-evaluating relationships.",
-        "combust_effects": "Frustration in love, perversions, lack of luxury, reproductive issues, kidney trouble."
+        "unfavorable_placement": {
+            "signs": ["Virgo (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)"],
+            "houses": ["6th (Reproductive health issues - though can beat enemies through diplomacy)"]
+        },
+        "neutral_placement": {
+            "signs": ["Aries (Neutral)", "Scorpio (Neutral)", "Sagittarius (Neutral)"],
+            "houses": ["3rd", "8th"]
+        },
+        "retrograde_effects": "Intense passions, unconventional relationships, artistic genius, karmic love.",
+        "combust_effects": "Frustration in love, lack of luxury, reproductive issues.",
+        "avasthas": {
+            "shayana": "Excessive indulgence.",
+            "upavesana": "Material comfort."
+        }
     },
     "Saturn": {
         "name": "Saturn",
         "sanskrit_name": "Shani",
-        "synonyms": ["Manda", "Sauri", "Pangu", "Yama"],
+        "synonyms": ["Manda", "Sauri", "Chayaputra", "Yama", "Pangu", "Asita", "Suryaputra"],
         "nature": {
-            "guna": "Tamas",
+            "guna": "Tamas (Dominant)",
             "element": "Air (Vayu)",
-            "caste": "Shudra (Laborer)",
+            "caste": "Shudra (Worker/Service)",
             "gender": "Neutral (Eunuch)",
-            "dosha": "Vata (Cold/Dry)"
+            "dosha": "Vata (Wind)",
+            "temperament": "Cruel/Sorrowful/Cold",
+            "malefic_benefic": "Natural Malefic (Krura) - The Great Malefic"
         },
         "karakas": [
-            "Longevity (Ayu)", "Death", "Sorrow", "Discipline", "Labour", 
-            "Grief", "Detachment", "Oil/Minerals", "Nerves/Bones", 
-            "West Direction", "Servants"
+            "Longevity (Ayush)", "Death (Mrityu)", "Sorrow/Grief", "Labor/Work",
+            "Discipline", "Delay", "Obstacles", "Separation", "Old Age", "West Direction",
+            "Minerals/Iron", "Nerves", "Legs/Feet"
         ],
-        "description": "Dark/Black, emaciated, tall, lame, windy constitution, cruel, large teeth, lazy, hard-hearted, dirty habits.",
+        "description": (
+            "The Son of Chaya (Shadow). He is dark, lame, deep-set eyes, and has a emaciated body. "
+            "He is cruel and has no pity. He causes grief, poverty, and death, but also "
+            "confers detachment and renunciation. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Patience", "Discipline", "Perseverance", "Realism", "Detachment"],
+            "weaknesses": ["Pessimism", "Depression", "Fear", "Rigidity", "Coldness"],
+            "mental_tendencies": "Serious, cautious, slow, melancholic, skeptical."
+        },
+        "spiritual_significance": "Renunciation (Vairagya). The Karmic Taskmaster. Forces growth through suffering.",
         "relationships": {
             "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
-            "enemies": ["Sun", "Moon", "Mars"],
-            "neutral": ["Jupiter"]
+            "neutrals": ["Jupiter"],
+            "enemies": ["Sun", "Moon", "Mars"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Leader of masses, disciplined success, long life, constructive labor.",
+            "moolatrikona": "Strong work ethic, organizational skill, duty-bound.",
+            "own_sign": "Responsible, steady, reliable.",
+            "debilitated": "Fear, humiliation, poverty, chronic disease, servitude."
         },
         "favorable_placement": {
-            "houses": [3, 6, 7, 10, 11], # Upachaya + 7th Digbala
-            "signs": ["Libra (Exalted)", "Capricorn (Own)", "Aquarius (Own)", "Taurus", "Gemini", "Virgo"]
+            "houses": [7, 3, 6, 10, 11, 8, 12], # 7th is Digbala. 3,6,11 Upachaya are best.
+            "signs": ["Libra (Exalted)", "Aquarius (Moolatrikona)", "Capricorn (Own)"]
         },
-        "retrograde_effects": "Extremely strong Cheshta Bala. Nadi: 'Vakra' (twisted) karma, heavy burdens, persistent delays, or sudden reversal of fortune. Strong status but through struggle.",
-        "combust_effects": "Loss of patience, pessimism, chronic disease, bone issues, utter dejection, oppression by authority."
+        "unfavorable_placement": {
+            "signs": ["Aries (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)", "Scorpio (Enemy)"],
+            "houses": ["1st (Pessimism/Health)", "4th (Sorrow/Heart)", "5th (Melancholy/Childlessness)"]
+        },
+        "neutral_placement": {
+            "signs": ["Sagittarius (Neutral)", "Pisces (Neutral)"],
+            "houses": ["2nd", "9th"]
+        },
+        "retrograde_effects": "Intense karma, delays are exaggerated or surprisingly removed, rigid nature.",
+        "combust_effects": "Bitter, frustrated, feels oppressed by authority, chronic health issues.",
+        "avasthas": {
+            "nidra": "Laziness/Inefficiency.",
+            "bhojana": "Hunger/Poverty."
+        }
     },
     "Rahu": {
         "name": "Rahu",
         "sanskrit_name": "Rahu",
-        "synonyms": ["Tamas", "Bhujanga", "Asura", "Swarbhanu"],
+        "synonyms": ["Tama", "Agu", "Asura", "Phani", "Svarbhanu", "Vidhuntuda"],
         "nature": {
-            "guna": "Tamas",
-            "element": "Air (Vayu) - Undefined",
-            "caste": "Outcaste (Mlechha)",
-            "gender": "Female (some say Male)",
-            "dosha": "Vata"
+            "guna": "Tamas (Dominant)",
+            "element": "Air (Vayu) - undefined/smoky",
+            "caste": "Outcaste (Mleccha)",
+            "gender": "Female (some say Neutral)",
+            "dosha": "Vata (Wind)",
+            "temperament": "Cruel/Deceptive",
+            "malefic_benefic": "Natural Malefic (Papagraha)"
         },
         "karakas": [
-            "Obsession", "Foreigners", "Poisons", "Illusion/Maya", 
-            "Innovation", "Rebellion", "Electronics", "Sudden Events", 
-            "Mass media", "Southwest Direction"
+            "Obsession", "Illusion (Maya)", "Foreigners", "Poisons", "Snakes",
+            "Technology", "Innovation", "Rebellion", "South-West Direction",
+            "Skin diseases", "Phobias", "Ambition"
         ],
-        "description": "Smoky appearance, forest-dwelling, terrible, intelligent but cunning, creates fear, heterodox.",
+        "description": (
+            "The North Node. He has a smoky appearance, is blue-bodied, and lives in forests. "
+            "He is terrible and frightful. He represents worldly desire, obsession, and mass "
+            "trends. He behaves like Saturn. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Innovation", "Ambition", "Out-of-box thinking", "Fearlessness"],
+            "weaknesses": ["Obsession", "Addiction", "Paranoia", "Deceit", "Restlessness"],
+            "mental_tendencies": "Unconventional, ambitious, cunning, dissatisfied."
+        },
+        "spiritual_significance": "The Attachment to Maya. The force that propels incarnation.",
         "relationships": {
             "friends": ["Jupiter", "Venus", "Saturn"],
-            "enemies": ["Sun", "Moon", "Mars"],
-            "neutral": ["Mercury"]
+            "neutrals": ["Mercury", "Ketu"],
+            "enemies": ["Sun", "Moon", "Mars"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Mighty ambition realized, foreign success, technical genius (Taurus).",
+            "moolatrikona": "Strong drive, unconventional success, occult power (Gemini).",
+            "own_sign": "Independent, clever, scientific (Aquarius, Virgo).",
+            "debilitated": "Madness, addiction, phobias, humiliation, loss of direction (Scorpio)."
         },
         "favorable_placement": {
-            "houses": [3, 6, 10, 11], # Upachaya best
-            "signs": ["Taurus (Exalted)", "Gemini (Moolatrikona)", "Aquarius (Own)", "Libra", "Virgo"]
+            "houses": [3, 6, 10, 11], # Upachayas are best.
+            "signs": ["Taurus (Exalted)", "Gemini (Moolatrikona)", "Aquarius (Own)", "Virgo (Own - variant)"]
         },
-        "retrograde_effects": "Naturally Retrograde. (When 'Direct' or Stationary, results are unpredictable/explosive).",
-        "combust_effects": "Technically eclipse-causing. When close to Sun, it eclipses logic (Sun) and creates intense obsession or confusion."
+        "unfavorable_placement": {
+            "signs": ["Scorpio (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)"],
+            "houses": ["8th (Spiritual or occult but danger)", "4th (Heart trouble/Unhappiness)"]
+        },
+        "neutral_placement": {
+            "signs": ["Aries (Neutral)", "Sagittarius (Neutral)", "Capricorn (Neutral)", "Pisces (Neutral)", "Libra (Neutral)"],
+            "houses": []
+        },
+        "retrograde_effects": "Always retrograde. Direct motion is rare and very karmic.",
+        "combust_effects": "N/A (Rahu eclipses the Sun).",
+        "avasthas": {}
     },
     "Ketu": {
         "name": "Ketu",
         "sanskrit_name": "Ketu",
-        "synonyms": ["Shikhi", "Dhvaja"],
+        "synonyms": ["Sikhi", "Dhvaja", "Brahma", "Mokshakaraka"],
         "nature": {
-            "guna": "Tamas (leading to Moksha)",
-            "element": "Fire (Agni) - Undefined",
-            "caste": "Outcaste",
+            "guna": "Tamas (Dominant) - Leading to transcendence",
+            "element": "Fire (Agni)",
+            "caste": "Mixed",
             "gender": "Neutral",
-            "dosha": "Pitta"
+            "dosha": "Pitta (Bile)",
+            "temperament": "Cruel/Detached",
+            "malefic_benefic": "Natural Malefic (Papagraha) - but Moksha Karaka"
         },
         "karakas": [
-            "Detachment", "Moksha", "Occult", "Asceticism", 
-            "Loss", "Mistakes", "Mathematics", "Hidden Wisdom", 
-            "Flags", "Computers (Micro)"
+            "Liberation (Moksha)", "Detachment", "Asceticism", "Occult", "Mathematics",
+            "Micro-organisms", "Injuries/Cuts", "Dogs", "Maternal Grandfather",
+            "Electronics", "Subtle world"
         ],
-        "description": "Similar to Mars, smoky/multi-colored, flag-like, headless, spiritual, intuitive, weird.",
+        "description": (
+            "The South Node. He has a serpentine body and is headless. He is smoky and "
+            "vari-colored. He represents detachment, loss, and spiritual liberation. "
+            "He behaves like Mars. (BPHS Ch. 3)"
+        ),
+        "psychological_profile": {
+            "strengths": ["Detachment", "Intuition", "Concentration", "Insight", "Non-attachment"],
+            "weaknesses": ["Apathy", "Confusion", "Self-destruction", "Isolation", "Unpredictability"],
+            "mental_tendencies": "Introverted, abstract, critical, dissatisfied with matter."
+        },
+        "spiritual_significance": "The Breaker of Forms. The force of liberation and enlightenment.",
         "relationships": {
             "friends": ["Mars", "Venus", "Saturn"],
-            "enemies": ["Sun", "Moon"],
-            "neutral": ["Mercury", "Jupiter"]
+            "neutrals": ["Mercury", "Jupiter", "Rahu"],
+            "enemies": ["Sun", "Moon"]
+        },
+        "detailed_effects_by_dignity": {
+            "exalted": "Deep spiritual insight, occult powers, liberation (Scorpio).",
+            "moolatrikona": "Strong intuition, successful renunciation (Sagittarius).",
+            "own_sign": "Detached, mystical (Scorpio, Pisces).",
+            "debilitated": "Mental confusion, phantom pains, loss without wisdom (Taurus)."
         },
         "favorable_placement": {
-            "houses": [8, 12], # Moksha houses best
-            "signs": ["Scorpio (Exalted)", "Sagittarius (Moolatrikona/Own)", "Pisces", "Virgo"]
+            "houses": [12, 8, 9, 5], # Moksha houses.
+            "signs": ["Scorpio (Exalted/Own)", "Sagittarius (Moolatrikona)", "Pisces (Own - variant)"]
         },
-        "retrograde_effects": "Naturally Retrograde.",
-        "combust_effects": "Usually invisible, but close to Sun suggests deep spiritual burning or total negation of ego."
-    },
-    
-    # -------------------------------------------------------------------------
-    # 2. UPAGRAHAS (Non-Luminous Planets) - BPHS Ch 25
-    # -------------------------------------------------------------------------
-    "Upagrahas": {
-        "Mandi": {
-            "name": "Mandi",
-            "sanskrit_name": "Mandi",
-            "nature": "Malefic (Son of Saturn)",
-            "description": "Causes poison, slow death, heavy obstacles. Considered most malefic Upagraha.",
-            "calculation": "Derived from Saturn's portion of the day/night.",
-            "effects": "Destroys the bhavas it occupies, except the 11th where it brings gains through dubious means."
+        "unfavorable_placement": {
+            "signs": ["Taurus (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)"],
+            "houses": ["2nd (Loss of wealth/speech)", "4th (Unhappiness)"]
         },
-        "Gulika": {
-            "name": "Gulika",
-            "sanskrit_name": "Gulika",
-            "nature": "Malefic (Son of Saturn)",
-            "description": "Very similar to Mandi. Causes downfall, cruelty, and misfortune.",
-            "calculation": "Derived from Saturn's portion (Yamardha).",
-            "effects": "Generally evil, causing deformity or misery. In Lagna, makes one cruel and uneducated."
+        "neutral_placement": {
+            "signs": ["Gemini (Neutral)", "Virgo (Neutral)", "Aries (Friend)", "Capricorn (Friend)", "Aquarius (Friend)", "Libra (Friend)"],
+            "houses": []
         },
-        "Dhuma": {
-            "name": "Dhuma",
-            "sanskrit_name": "Dhooma",
-            "nature": "Malefic (Mars-like, Fiery)",
-            "description": "Smoke/Fumes/Comet. Represents heat, fire hazards, and mental anguish.",
-            "calculation": "Sun Longitude + 133°20' (4 Signs 13°20')",
-            "effects": "Destroys work/karma. In Lagna: Valiant but wicked/short-tempered. Causes heat troubles."
-        },
-        "Vyatipata": {
-            "name": "Vyatipata",
-            "sanskrit_name": "Pata",
-            "nature": "Malefic (Rahu-like, Sudden)",
-            "description": "Falling/Calamity. Indicates sudden falls, insults, or reversals.",
-            "calculation": "360° - Dhuma",
-            "effects": "Destroys longevity if afflicting Moon. In Lagna: Troubled by miseries, cruel nature. Good in 3/6/11."
-        },
-        "Parivesha": {
-            "name": "Parivesha",
-            "sanskrit_name": "Paridhi",
-            "nature": "Malefic (Moon-like halo, deceptive)",
-            "description": "Halo/Circle around Sun/Moon. Associated with fear, water, and confinement.",
-            "calculation": "Vyatipata + 180° (6 Signs)",
-            "effects": "Destroys wisdom in Lagna. Causes fear or watery diseases. Good in 11th."
-        },
-        "Indrachapa": {
-            "name": "Indrachapa",
-            "sanskrit_name": "Indradhanus / Chapa",
-            "nature": "Malefic (Rainbow, piercing)",
-            "description": "Rainbow/Arrow. Sudden changes, sometimes auspicious but generally deceptive in Parashari context.",
-            "calculation": "360° - Parivesha",
-            "effects": "In Lagna: Wealthy and grateful (rare positive effect among Upagrahas). Generally creates flux."
-        },
-        "Upaketu": {
-            "name": "Upaketu",
-            "sanskrit_name": "Sikhi / Dhwaja",
-            "nature": "Malefic (Ketu-like)",
-            "description": "Comet/Banner suitable for renunciation or eccentric behavior.",
-            "calculation": "Indrachapa + 16°40'",
-            "effects": "Malefic. In Lagna: Skillful but potentially eccentric. Reversed indications."
-        },
-        
-        # Kaala Velas (Sons of other planets) - strictly BPHS mentions
-        "Kaala": {
-            "name": "Kaala",
-            "description": "Son of Sun. Malefic time force.",
-        },
-        "Mrityu": {
-            "name": "Mrityu",
-            "description": "Son of Mars. Associated with death-like suffering.",
-        },
-        "Arthaprahara": {
-            "name": "Arthaprahara",
-            "description": "Son of Mercury. Less malefic, related to loss of wealth.",
-        },
-        "Yamaghantaka": {
-            "name": "Yamaghantaka",
-            "description": "Son of Jupiter. Generally auspicious (only benefic Upagraha), gives luck/progeny.",
-        },
-        "Kodanda": {
-            "name": "Kodanda", # Sometimes linked to Mandi/Gulika, redundant in some texts
-             "description": "Often treated as Mandi or separate malefic point."
-        }
+        "retrograde_effects": "Always retrograde.",
+        "combust_effects": "N/A (Ketu eclipses the Sun).",
+        "avasthas": {}
     }
 }
+
+# -----------------------------------------------------------------------------
+# UPAGRAHAS (Sub-Planets) - Vital for Detailed Analysis
+# Sources: BPHS Ch. 25, Phaladeepika Ch. 25
+# -----------------------------------------------------------------------------
+
+UPAGRAHAS = {
+    "Mandi": {
+        "name": "Mandi",
+        "sanskrit_name": "Mandi",
+        "calculation": "Derived from Saturday (Saturn's son). Rises at a specific Ghatika during day/night.",
+        "nature": "Highly Malefic. Causes death, poison, and heavy karma.",
+        "description": "The most dreaded Upagraha. Represents the toxic aspect of Saturn.",
+        "effects": "Destroys the bhava it occupies. Good only in 11th (gains) and sometimes 6th (enemies).",
+        "remedy": "Worship of Lord Shiva (Mrityunjaya) or Snake deities.",
+        "own_sign": "Aquarius (Kumbha) - shared with Saturn (BPHS Tradition)",
+        "bphs_notes": "Counted among Kaal-velas. Strong malefic indicator."
+    },
+    "Gulika": {
+        "name": "Gulika",
+        "sanskrit_name": "Gulika",
+        "calculation": "Derived from Saturday. Often considered same as Mandi but calculated differently in South India.",
+        "nature": "Malefic. Son of Saturn.",
+        "description": "Slow moving, causing delays and obstructions.",
+        "effects": "Similar to Saturn but more instinctual. Causes lethargy and obstacles.",
+        "remedy": "Lighting sesame oil lamps on Saturdays.",
+        "own_sign": "Aquarius (Kumbha) - often treated same as Mandi",
+        "bphs_notes": "BPHS Ch. 25 associates Gulika with Aquarius in some recensions."
+    },
+    "Kaala": {
+        "name": "Kaala",
+        "sanskrit_name": "Kaala",
+        "calculation": "Derived from Sunday (Sun).",
+        "nature": "Malefic. Time/Death aspect of Sun.",
+        "description": "Represents the destructive power of Time.",
+        "effects": "Destroys vitality and brings sudden challenges.",
+        "remedy": "Surya Namaskar and Aditya Hridaya Stotram."
+    },
+    "Mrityu": {
+        "name": "Mrityu",
+        "sanskrit_name": "Mrityu",
+        "calculation": "Derived from Tuesday (Mars).",
+        "nature": "Malefic. Death aspect of Mars.",
+        "description": "Represents sudden shocks and accidents.",
+        "effects": "Danger to life, injuries, surgeries.",
+        "remedy": "Worship of Narasimha or Kartikeya.",
+        "own_sign": "Scorpio (Vrischika)",
+        "bphs_notes": "Represents the death-tone of Mars."
+    },
+    "Arthaprahara": {
+        "name": "Arthaprahara",
+        "sanskrit_name": "Arthaprahara",
+        "calculation": "Derived from Wednesday (Mercury).",
+        "nature": "Benefic. Economic aspect of Mercury.",
+        "description": "Related to wealth and managing resources.",
+        "effects": "Good for finance and commerce.",
+        "remedy": "Vishnu Sahasranama.",
+        "own_sign": "Gemini (Mithuna)",
+        "bphs_notes": "Associated with wealth obstruction or loss if afflicted."
+    },
+    "Yamaghantaka": {
+        "name": "Yamaghantaka",
+        "sanskrit_name": "Yamaghantaka",
+        "calculation": "Derived from Thursday (Jupiter).",
+        "nature": "Benefic. Son of Jupiter.",
+        "description": "Gives auspicious results similar to Jupiter but lesser intensity.",
+        "effects": "Promotes learning, progeny, and ritual success.",
+        "remedy": "Chanting Guru Mantra.",
+        "own_sign": "Sagittarius (Dhanu)",
+        "bphs_notes": "Can protect when supported, acts like a benefic sub-planet."
+    },
+    "Dhuma": {
+        "name": "Dhuma",
+        "sanskrit_name": "Dhuma",
+        "calculation": "Sun's Longitude + 133 deg 20 min.",
+        "nature": "Malefic. 'Smoke'.",
+        "description": "Causes confusion, cloudiness, and heat.",
+        "effects": "Trouble to eyes, fire hazards, mental heat.",
+        "remedy": "Cooling measures, water charity."
+    },
+    "Vyatipata": {
+        "name": "Vyatipata",
+        "sanskrit_name": "Vyatipata",
+        "calculation": "360 deg - (Dhuma's Longitude).",
+        "nature": "Highly Malefic. 'Calamity'.",
+        "description": "Indicates sudden reversals and falls.",
+        "effects": "Proneness to accidents, falls from height, sudden bad luck.",
+        "remedy": "Rudra Abhishekam."
+    },
+    "Parivesha": {
+        "name": "Parivesha",
+        "sanskrit_name": "Parivesha",
+        "calculation": "Vyatipata + 180 deg.",
+        "nature": "Malefic. 'Halo' or 'Enclosure'.",
+        "description": "Represents bondage and restriction.",
+        "effects": "Fear, imprisonment, social stigma.",
+        "remedy": "Prayers to Mother Goddess (Durga)."
+    },
+    "Indrachapa": {
+        "name": "Indrachapa",
+        "sanskrit_name": "Indrachapa",
+        "calculation": "360 deg - (Parivesha's Longitude).",
+        "nature": "Benefic. 'Rainbow'.",
+        "description": "Associated with Venus effects.",
+        "effects": "Gives luxury but temporary status.",
+        "remedy": "Vow of silence (Mauna)."
+    },
+    "Upaketu": {
+        "name": "Upaketu",
+        "sanskrit_name": "Upaketu",
+        "calculation": "Indrachapa + 16 deg 40 min.",
+        "nature": "Malefic. Associated with Ketu.",
+        "description": "Sudden endings.",
+        "effects": "Unexpected losses, mystical experiences.",
+        "remedy": "Ganesha worship."
+    }
+}
+PLANETS["Upagrahas"] = UPAGRAHAS
