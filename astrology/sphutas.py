@@ -1,4 +1,4 @@
-from astronomy.ephemeris import normalize
+from astronomy.ephemeris import normalize, to_dms
 
 def calculate_sphutas(planets, asc_lon, gulika_lon):
     """
@@ -49,3 +49,8 @@ def calculate_sphutas(planets, asc_lon, gulika_lon):
         "ChatusSphuta": chatus,
         "PanchaSphuta": pancha
     }
+
+def get_formatted_sphutas(planets, asc_lon, gulika_lon):
+    """Return Sphutas with DMS formatting."""
+    raw = calculate_sphutas(planets, asc_lon, gulika_lon)
+    return {k: to_dms(v) for k, v in raw.items()}

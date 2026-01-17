@@ -1,14 +1,10 @@
-NAKSHATRAS = [
-    "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashirsha", "Ardra",
-    "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni",
-    "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshta",
-    "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha",
-    "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"
-]
+from astrology.constants import NAKSHATRA_NAMES
 
-NAKSHATRA_LORDS = [
-    "Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"
-]
+NAKSHATRAS = NAKSHATRA_NAMES
+
+from astrology.constants import VIMSHOTTARI_ORDER
+
+NAKSHATRA_LORDS = VIMSHOTTARI_ORDER
 
 def get_nakshatra_info(longitude):
     # longitude is 0-360

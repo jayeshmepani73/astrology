@@ -48,15 +48,7 @@ def dhumadi_upagrahas(sun_long):
 
 SUN, MOON, MARS, MERCURY, JUPITER, VENUS, SATURN = range(7)
 
-MANDI_GHATI_DAY = {
-    SUN: 26, MOON: 22, MARS: 18,
-    MERCURY: 14, JUPITER: 10, VENUS: 6, SATURN: 2
-}
-
-MANDI_GHATI_NIGHT = {
-    SUN: 10, MOON: 6, MARS: 2,
-    MERCURY: 26, JUPITER: 22, VENUS: 18, SATURN: 14
-}
+from astrology.constants import MANDI_GHATI_DAY, MANDI_GHATI_NIGHT
 
 def _ascendant_at_time(dt, birth):
     from astronomy.ephemeris import SIDM_MAP

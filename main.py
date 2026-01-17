@@ -10,11 +10,11 @@ from astrology.chara_karaka import chara_karakas
 from exporters.json_exporter import export_chart, export_generic_data, export_bhava_chart
 
 # Import new modules
-from astrology.arudha import all_arudhas
+from astrology.arudha import all_arudhas, get_formatted_arudhas
 from astrology.kp import kp_sub_and_sublord
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
-from astrology.special_lagnas import hora_lagna, ghati_lagna, vighati_lagna, indu_lagna, sree_lagna
-from astrology.sphutas import calculate_sphutas
+from astrology.special_lagnas import hora_lagna, ghati_lagna, vighati_lagna, indu_lagna, sree_lagna, get_all_special_lagnas
+from astrology.sphutas import calculate_sphutas, get_formatted_sphutas
 import astrology.upagraha as upagraha_module
 from astrology.pranapada import compute_pranapada
 from astronomy.retro_combust import compute_retrograde_and_combust
@@ -112,8 +112,7 @@ def main():
     
     # 2. Arudha Lagna & Padas
     print("Calculating Arudha Padas...")
-    arudhas = all_arudhas(asc, planets)
-    export_generic_data("Arudha", {k: to_dms(v) for k,v in arudhas.items()})
+    export_generic_data("Arudha", get_formatted_arudhas(asc, planets))
     
     # 3. KP System
     print("Calculating KP Sub-Lords...")
@@ -134,24 +133,12 @@ def main():
 
     # 5. Special Lagnas
     print("Calculating Special Lagnas...")
-    sun_lon = planets["Sun"]
-    moon_lon = planets["Moon"]
-    
-    special = {
-        "Hora Lagna": to_dms(hora_lagna(BIRTH, sun_lon)),
-        "Ghati Lagna": to_dms(ghati_lagna(BIRTH, sun_lon)),
-        "Vighati Lagna": to_dms(vighati_lagna(BIRTH, sun_lon)),
-        "Pranapada Lagna": to_dms(pp_lon), # Used calculated PP
-        "Indu Lagna": to_dms(indu_lagna(asc, moon_lon)),
-        "Sree Lagna": to_dms(sree_lagna(BIRTH, moon_lon))
-    }
-    export_generic_data("Special_Lagnas", special)
+    export_generic_data("Special_Lagnas", get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon))
     
     # 6. Sphutas
     print("Calculating Sphutas...")
     gulika_lon = upagrahas.get("Gulika", 0.0)
-    sphutas = calculate_sphutas(planets, asc, gulika_lon)
-    export_generic_data("Sphutas", {k: to_dms(v) for k,v in sphutas.items()})
+    export_generic_data("Sphutas", get_formatted_sphutas(planets, asc, gulika_lon))
 
     # 7. Chara Karakas (Jaimini)
     print("Calculating Chara Karakas...")

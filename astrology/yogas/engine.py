@@ -16,8 +16,8 @@ from astrology.divisional import divisional
 from astrology.chara_karaka import chara_karakas
 from astrology.special_lagnas import indu_lagna
 
-# Strict Main Planets for most Yogas (exclude Upagrahas)
-YOGA_PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+from astrology.constants import PLANETS_LIST as YOGA_PLANETS
+from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS, NATURAL_MALEFICS_WITHOUT_NODES, KENDRA_HOUSES, TRIKONA_HOUSES, DUSTHANA_HOUSES, PANAPARA_HOUSES, UPACHAYA_HOUSES
 
 class YogaVerifier:
     def __init__(self, yoga_db_path=None):
@@ -807,7 +807,7 @@ class YogaVerifier:
         - Sarpa (Serpent): ONLY natural malefics (Sun, Mars, Saturn, Rahu, Ketu)
           occupy the Kendra houses. No natural benefics in Kendras.
         """
-        kendras = [1, 4, 7, 10]
+        kendras = KENDRA_HOUSES
         benefics_in_kendra = []
         malefics_in_kendra = []
         
@@ -1202,7 +1202,7 @@ class YogaVerifier:
         if not ak: return False
         
         # Exception: If AK is natural malefic, not Parajata
-        natural_malefics = {"Sun", "Mars", "Saturn"}
+        natural_malefics = set(NATURAL_MALEFICS_WITHOUT_NODES)
         if ak in natural_malefics:
             return False
         
@@ -1221,7 +1221,7 @@ class YogaVerifier:
             return False  # No planets = no yoga
         
         # Check if ONLY malefics (no benefics)
-        all_malefics = {"Sun", "Mars", "Saturn", "Rahu", "Ketu"}
+        all_malefics = set(NATURAL_MALEFICS)
         benefics = {"Jupiter", "Venus", "Mercury", "Moon"}
         
         for p in planets_in_kk:
@@ -1304,7 +1304,7 @@ class YogaVerifier:
                 h2 = get_house_num_from_lagna(s2, ctx["asc_sign"])
 
                 # Categorize houses
-                dusthanas = [6, 8, 12]
+                dusthanas = DUSTHANA_HOUSES
                 khala_house = [3]
 
                 h1_is_dusthana = h1 in dusthanas
@@ -1380,7 +1380,7 @@ class YogaVerifier:
         opt1 = False
         if self._is_house_safe(6, ctx) and self._is_house_safe(8, ctx):
              has_benefic_in_kendra = False
-             valid_kendras = [1, 4, 7, 10]
+             valid_kendras = KENDRA_HOUSES
              for p in NATURAL_BENEFICS:
                  if p not in ctx["planets"]: continue
                  s = get_sign(ctx["planets"][p])
@@ -1570,7 +1570,7 @@ class YogaVerifier:
         # 2. Must NOT have Malefics in those houses (Conjunction check)
         # Note: Text also says "Aspect", but Aspect is hard to check perfectly without full engine.
         # Checking Conjunction first.
-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+        malefics = NATURAL_MALEFICS
         for m in malefics:
              if m not in ctx["planets"]: continue
              s = get_sign(ctx["planets"][m])
@@ -2128,7 +2128,7 @@ class YogaVerifier:
     def _check_nala(self, ctx):
         # Rule: All 7 planets in Dual signs (2, 5, 8, 11)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        dual_signs = [2, 5, 8, 11]
+        dual_signs = DUAL_SIGNS
         
         for p in core_7:
             if p not in ctx["planets"]: return False
@@ -2140,7 +2140,7 @@ class YogaVerifier:
     def _check_kamala(self, ctx):
         # Rule: All 7 planets occupy the 4 Kendra houses (1, 4, 7, 10)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        kendra_houses = [1, 4, 7, 10]
+        kendra_houses = KENDRA_HOUSES
         
         for p in core_7:
             if p not in ctx["planets"]: return False
@@ -2166,7 +2166,7 @@ class YogaVerifier:
         """
         # Rule: Benefics in 1st and 7th houses; Malefics in 4th and 10th houses
         benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
-        malefics = ["Sun", "Mars", "Saturn"]
+        malefics = NATURAL_MALEFICS_WITHOUT_NODES
 
         # Check benefics in 1 and 7
         benefic_houses = set()
@@ -2242,7 +2242,7 @@ class YogaVerifier:
         """
         # Rule: All 7 planets in Movable signs (0, 3, 6, 9)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        movable_signs = [0, 3, 6, 9]
+        movable_signs = MOVABLE_SIGNS
 
         for p in core_7:
             if p not in ctx["planets"]: return False
@@ -2254,7 +2254,7 @@ class YogaVerifier:
     def _check_musala(self, ctx):
         # Rule: All 7 planets in Fixed signs (1, 4, 7, 10)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        fixed_signs = [1, 4, 7, 10]
+        fixed_signs = FIXED_SIGNS
         
         for p in core_7:
             if p not in ctx["planets"]: return False
@@ -2326,7 +2326,7 @@ class YogaVerifier:
         """
         # Rule: All planets in Panapharas (2,5,8,11) or Apoklimas (3,6,9,12), none in Kendras
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        panapharas = [2, 5, 8, 11]
+        panapharas = PANAPARA_HOUSES
         apoklimas = [3, 6, 9, 12]
         valid_houses = panapharas + apoklimas
 
@@ -2654,7 +2654,7 @@ class YogaVerifier:
         """
         # Rule: All planets in Trikona houses (1, 5, 9) only
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        trikona_houses = [1, 5, 9]
+        trikona_houses = TRIKONA_HOUSES
 
         for p in core_7:
             if p not in ctx["planets"]: return False
@@ -3003,7 +3003,7 @@ class YogaVerifier:
         # BPHS Dala Yogas: "If **all** benefics occupy the Kendras, the Yoga is known as Mala."
 
         benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
-        kendras = [1, 4, 7, 10]
+        kendras = KENDRA_HOUSES
 
         # Check ALL benefics are in Kendras
         for b in benefics:
@@ -3391,7 +3391,7 @@ class YogaVerifier:
                         # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
                         # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
                         # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
-                        base_fixed = [1, 4, 7, 10]
+                        base_fixed = FIXED_SIGNS
                         if s == 0: return [4, 7, 10]
                         if s == 3: return [7, 10, 1]
                         if s == 6: return [10, 1, 4]
@@ -3411,7 +3411,7 @@ class YogaVerifier:
                     elif check_dual(s + 1):
                         # Dual(2,5,8,11) aspects other Duals
                         # Gem(2) aspects Vir(5), Sag(8), Pis(11)
-                        others = [2, 5, 8, 11]
+                        others = list(DUAL_SIGNS)  # Make a copy to modify
                         others.remove(s)
                         return others
                     return []
@@ -3468,9 +3468,9 @@ class YogaVerifier:
         s1 = get_sign(ctx["planets"][p1])
         s2 = get_sign(ctx["planets"][p2])
         
-        movable = [0, 3, 6, 9] # Ar, Ca, Li, Cp
-        fixed = [1, 4, 7, 10]  # Ta, Le, Sc, Aq
-        dual = [2, 5, 8, 11]   # Ge, Vi, Sa, Pi
+        movable = MOVABLE_SIGNS # Ar, Ca, Li, Cp
+        fixed = FIXED_SIGNS  # Ta, Le, Sc, Aq
+        dual = DUAL_SIGNS   # Ge, Vi, Sa, Pi
         
         if s1 in dual and s2 in dual: return True
         
@@ -3515,7 +3515,7 @@ class YogaVerifier:
         # Let's stick to the extracted rule: "Yogada in a dual sign receiving Argala from one source."
         # We will check: Any planet in Dual Sign (Gem, Vir, Sag, Pis) having planets in 2nd, 4th, or 11th.
 
-        dual_signs = [2, 5, 8, 11]
+        dual_signs = DUAL_SIGNS
 
         for p, lon in ctx["planets"].items():
             s = get_sign(lon)
@@ -3643,8 +3643,8 @@ class YogaVerifier:
         Connection types: Conjunction or Mutual Aspect (7th house opposition for most).
         Excludes L1 connecting with L1 (Self-relationship).
         """
-        kendra_houses = [1, 4, 7, 10]
-        trikona_houses = [1, 5, 9]
+        kendra_houses = KENDRA_HOUSES
+        trikona_houses = TRIKONA_HOUSES
         
         # Get Lords
         k_lords = set()
@@ -4140,7 +4140,7 @@ class YogaVerifier:
         """
         # Rule: "Yogada in movable sign receiving Argala from 2, 4, 11". (Found).
         # Simplified: Planet in Movable sign with planets in 2, 4, 11.
-        movable = [0, 3, 6, 9]
+        movable = MOVABLE_SIGNS
         for p, lon in ctx["planets"].items():
             s = get_sign(lon)
             if s in movable:
@@ -4248,7 +4248,7 @@ class YogaVerifier:
         if not moon: return False
         
         moon_sign = get_sign(moon)
-        upachaya_offsets = [3, 6, 10, 11]
+        upachaya_offsets = [h-1 for h in UPACHAYA_HOUSES]  # Convert 1-based to 0-based offsets
         
         benefics = ["Jupiter", "Venus", "Mercury"]
         for b in benefics:
@@ -4538,7 +4538,7 @@ class YogaVerifier:
         Context: Tripadargala means 'threefold intervention' - indicating strong support from multiple directions.
         """
         # Fixed signs: Taurus(1), Leo(4), Scorpio(7), Aquarius(10)
-        fixed_signs = [1, 4, 7, 10]
+        fixed_signs = FIXED_SIGNS
 
         # Check if any planet in a fixed sign has Argala support from 2, 4, 11
         for p, lon in ctx["planets"].items():
@@ -5006,7 +5006,7 @@ class YogaVerifier:
             return False
 
         # Check for Movable Lagna (Aries=0, Cancer=3, Libra=6, Capricorn=9)
-        movable_signs = [0, 3, 6, 9]
+        movable_signs = MOVABLE_SIGNS
         if ctx["asc_sign"] not in movable_signs:
             return False
 
@@ -5078,7 +5078,7 @@ class YogaVerifier:
         Context: Indra is the deity of thunder, rain, and the heavens, symbolizing supreme sovereignty.
         """
         # Check for Fixed Lagna (Taurus=1, Leo=4, Scorpio=7, Aquarius=10)
-        fixed_signs = [1, 4, 7, 10]
+        fixed_signs = FIXED_SIGNS
         if ctx["asc_sign"] not in fixed_signs:
             return False
 
@@ -5225,7 +5225,7 @@ class YogaVerifier:
         Rule: Natural BENEFICS (Jupiter/Venus/Mercury/Moon) in 3+ Kendras (1/4/7/10)
               AND NO natural malefics (Sun/Mars/Saturn) in Kendras.
         """
-        kendras = [1, 4, 7, 10]
+        kendras = KENDRA_HOUSES
 
         # Count benefics in Kendras
         benefics_in_kendras = 0

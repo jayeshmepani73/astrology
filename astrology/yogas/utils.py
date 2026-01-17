@@ -9,90 +9,30 @@ def normalize(x):
 # CONSTANTS & DEFINITIONS
 # -----------------------------------------------------------------------------
 
-SIGNS_EN = [
-    "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
-    "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
-]
+from astrology.constants import (
+    PLANETS_LIST, ZODIAC_SIGNS, SIGN_LORDS, NAKSHATRA_LORDS,
+    NATURAL_BENEFICS, NATURAL_MALEFICS,
+    PARASHARA_RELATIONSHIPS, NODE_RELATIONSHIPS,
+    RAHU_KETU_DIGNITIES_BPHS, COMBUSTION_ORBS, MOOLATRIKONA_RANGES,
+    PLANETARY_RAYS, EXALTATION_SIGNS, DEBILITATION_SIGNS, ASPECT_RULES, JAIMINI_RASHI_ASPECTS,
+    ENEMY_HOUSES, CONJUNCTION_ORB_STRICT, RAHU_KETU_4RASI_OWNERSHIP_BPHS,
+    KENDRA_HOUSES, TRIKONA_HOUSES, PANAPARA_HOUSES, APOKLIMA_HOUSES, DUSTHANA_HOUSES,
+    UPACHAYA_HOUSES, TRISHADAYA_HOUSES, MARAKA_HOUSES,
+    MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
+)
 
-# Sign Ownership
-# 0=Ar(Mar), 1=Ta(Ven), 2=Ge(Mer), 3=Cn(Mo), 4=Le(Su), 5=Vi(Mer)
-# 6=Li(Ven), 7=Sc(Mar), 8=Sg(Jup), 9=Cp(Sat), 10=Aq(Sat), 11=Pi(Jup)
-SIGN_LORDS = {
-    0: "Mars", 1: "Venus", 2: "Mercury", 3: "Moon", 4: "Sun", 5: "Mercury",
-    6: "Venus", 7: "Mars", 8: "Jupiter", 9: "Saturn", 10: "Saturn", 11: "Jupiter"
-}
-
-# Nakshatra Lords (Nadi/Vimshottari order)
-# 0: Ashwini (Ketu), 1: Bharani (Venus)...
-NAKSHATRA_LORDS = [
-    "Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"
-] * 3
-
-NATURAL_BENEFICS = ["Jupiter", "Venus", "Moon", "Mercury"] 
-NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+# Alias for backwards compatibility if needed (SIGNS_EN was used locally)
+SIGNS_EN = ZODIAC_SIGNS
 
 # -----------------------------------------------------------------------------
-# PARASHARA NATURAL PLANETARY RELATIONSHIPS (BPHS)
+# CONSTANTS & DEFINITIONS
 # -----------------------------------------------------------------------------
-# NOTE: Relationships are NOT reciprocal! A may see B as friend, but B sees A as enemy.
-# This table defines how PLANET (key) views OTHER planets (values)
+# (Moved to astrology/constants.py)
 
-# BPHS (naisargika maitri) - 7 classical grahas only
-# Planet-Centric View: From Planet's Moolatrikona.
-PARASHARA_RELATIONSHIPS = {
-    "Sun": {
-        "friends": ['Moon', 'Mars', 'Jupiter'],
-        "neutrals": ['Mercury'],
-        "enemies": ['Venus', 'Saturn', 'Rahu', 'Ketu']
-    },
-    "Moon": {
-        "friends": ['Sun', 'Mercury'],
-        "neutrals": ['Mars', 'Jupiter', 'Venus', 'Saturn'],
-        "enemies": ['Rahu', 'Ketu']
-    },
-    "Mars": {
-        "friends": ['Sun', 'Moon', 'Jupiter', 'Ketu'],
-        "neutrals": ['Venus', 'Saturn'],
-        "enemies": ['Mercury', 'Rahu']
-    },
-    "Mercury": {
-        "friends": ['Sun', 'Venus'],
-        "neutrals": ['Mars', 'Jupiter', 'Saturn', 'Rahu', 'Ketu'],
-        "enemies": ['Moon']
-    },
-    "Jupiter": {
-        "friends": ['Sun', 'Moon', 'Mars'],
-        "neutrals": ['Saturn', 'Rahu', 'Ketu'],
-        "enemies": ['Mercury', 'Venus']
-    },
-    "Venus": {
-        "friends": ['Mercury', 'Saturn', 'Rahu', 'Ketu'],
-        "neutrals": ['Mars', 'Jupiter'],
-        "enemies": ['Sun', 'Moon']
-    },
-    "Saturn": {
-        "friends": ['Mercury', 'Venus', 'Rahu', 'Ketu'],
-        "neutrals": ['Jupiter'],
-        "enemies": ['Sun', 'Moon', 'Mars']
-    },
-}
 
-# Nodes: BPHS Ch 3 is silent.
-# Sourced from consensus of Garga Hora, Jaimini, and Nadi texts.
-NODE_RELATIONSHIPS = {
-    "Rahu":  {
-        "friends": ["Jupiter", "Venus", "Saturn"],
-        "neutrals": ["Mercury"], 
-        "enemies": ["Sun", "Moon", "Mars"],
-        "source": "Garga Hora / Jaimini / Nadi Consensus"
-    },
-    "Ketu":  {
-        "friends": ["Mars", "Venus", "Saturn"],
-        "neutrals": ["Mercury", "Jupiter"],
-        "enemies": ["Sun", "Moon"],
-        "source": "Garga Hora / Jaimini / Nadi Consensus"
-    },
-}
+# -----------------------------------------------------------------------------
+# RESTORED LOGIC FUNCTIONS
+# -----------------------------------------------------------------------------
 
 def get_planetary_relationship(planet, target_planet, system="parashara"):
     """
@@ -112,36 +52,7 @@ def get_planetary_relationship(planet, target_planet, system="parashara"):
             return "enemy"
     return None
 
-# -----------------------------------------------------------------------------
-# BPHS SPECIFIC DEFINITIONS (User Request)
-# -----------------------------------------------------------------------------
 
-ENEMY_HOUSES = [6, 8, 12]  # Dusthanas
-
-# Rahu/Ketu Dignities per BPHS
-RAHU_KETU_DIGNITIES_BPHS = {
-    "Rahu": {
-        "exaltation_sign": 1,      # Taurus
-        "moolatrikona_sign": 2,    # Gemini
-        "own_signs": [10],         # Aquarius
-        "alt_own_signs_some_sages": [5],  # Virgo
-        "debilitation_sign_inferred": 7,  # Scorpio
-    },
-    "Ketu": {
-        "exaltation_sign": 7,      # Scorpio
-        "moolatrikona_sign": 8,    # Sagittarius
-        "own_signs": [7],          # Scorpio
-        "alt_own_signs_some_sages": [11], # Pisces
-        "debilitation_sign_inferred": 1,  # Taurus
-    }
-}
-
-# Optional: BPHS "4-rashi ownership" scheme (separate statement in BPHS)
-# Often used in Dasha context.
-RAHU_KETU_4RASI_OWNERSHIP_BPHS = {
-    "Rahu": [10, 11, 0, 1],  # Aquarius, Pisces, Aries, Taurus
-    "Ketu": [7, 8, 9, 10],   # Scorpio, Sagittarius, Capricorn, Aquarius
-}
 
 def get_node_sign_quality_bphs(node, sign_idx, use_some_sages=False):
     """
@@ -207,7 +118,6 @@ def check_yoga_condition(planet, sign_idx, house_num, text='BPHS'):
 
 def internal_is_node(planet):
     return planet in ["Rahu", "Ketu"]
-# TODO: Add Nadi/Jaimini relationship tables if needed
 
 def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
     """
@@ -230,88 +140,8 @@ def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
     # e.g. Moon in Capricorn: Host Saturn treats Guest Moon as Enemy -> Enemy Sign.
     return get_planetary_relationship(sign_lord, planet, system)
 
-# Combustion Degrees (BPHS/Standard)
-COMBUSTION_ORBS = {
-    "Moon": 12.0,
-    "Mars": 17.0,
-    "Mercury": 14.0,
-    "Jupiter": 11.0,
-    "Venus": 10.0,
-    "Saturn": 15.0
-}
 
-# Moolatrikona Ranges (BPHS)
-# Format: Planet: (Sign Index, Start Deg, End Deg)
-# Sun: Leo 0-20
-# Moon: Taurus 4-20 (After 3 deg exaltation)
-# Mars: Aries 0-12 (Remaining is Own)
-# Mercury: Virgo 16-20 (15 is Exalt, 16-20 MT, 21-30 Own)
-# Jupiter: Sagittarius 0-10 (Rest is Own)
-# Venus: Libra 0-15 (Rest is Own) -- Some sources say 0-10, using 0-15 standard
-# Saturn: Aquarius 0-20 (Rest is Own)
-MOOLATRIKONA_RANGES = {
-    "Sun": (4, 0, 20),
-    "Moon": (1, 3, 30), # Updated to standard BPHS 3-30 deg
-    "Mars": (0, 0, 12),
-    "Mercury": (5, 16, 20),
-    "Jupiter": (8, 0, 10),
-    "Venus": (6, 0, 15),
-    "Saturn": (10, 0, 20)
-}
 
-# Exaltation Signs (Uchcha)
-EXALTATION_SIGNS = {
-    "Sun": 0,      # Aries
-    "Moon": 1,     # Taurus
-    "Mars": 9,     # Capricorn
-    "Mercury": 5,  # Virgo
-    "Jupiter": 3,  # Cancer
-    "Venus": 11,   # Pisces
-    "Saturn": 6,   # Libra
-    "Rahu": 2,     # Gemini (some say Taurus)
-    "Ketu": 8      # Sagittarius (some say Scorpio)
-}
-
-DEBILITATION_SIGNS = {
-    "Sun": 6, "Moon": 7, "Mars": 3, "Mercury": 11,
-    "Jupiter": 9, "Venus": 5, "Saturn": 0,
-    "Rahu": 7, "Ketu": 1
-}
-
-# Conjunction Orb (Strict Parashari/functional influence)
-# Report suggests 8-10 degrees. using 8.0 as effective orb.
-CONJUNCTION_ORB_STRICT = 8.0
-
-# Planetary Aspects (Graha Drishti)
-ASPECT_RULES = {
-    "Sun": [7], "Moon": [7], "Mercury": [7], "Venus": [7],
-    "Mars": [4, 7, 8],
-    "Jupiter": [5, 7, 9],
-    "Saturn": [3, 7, 10],
-    # Rahu/Ketu aspects are debated (some say no physical drishti per Parashara).
-    # 5, 7, 9 is common in practice and used here.
-    "Rahu": [5, 7, 9],
-    "Ketu": [5, 7, 9]
-}
-
-# Jaimini Rashi Drishti (Sign Aspects)
-# Chara (Movable) aspects Sthira (Fixed) except adjacent.
-# Sthira (Fixed) aspects Chara (Movable) except adjacent.
-# Dwiswabhava (Dual) aspects other Dwiswabhava.
-JAIMINI_RASHI_ASPECTS = {
-    0: [4, 7, 10],   # Aries aspects Leo, Scorpio, Aquarius
-    1: [3, 6, 9],    # Taurus aspects Cancer, Libra, Capricorn
-    2: [5, 8, 11],   # Gemini aspects Virgo, Sagittarius, Pisces
-    3: [1, 7, 10],   # Cancer aspects Scorpio, Aquarius, Taurus
-    4: [0, 6, 9],    # Leo aspects Libra, Capricorn, Aries
-    5: [2, 8, 11],   # Virgo aspects Sagittarius, Pisces, Gemini
-    6: [1, 4, 10],   # Libra aspects Aquarius, Taurus, Leo
-    7: [0, 3, 9],    # Scorpio aspects Capricorn, Aries, Cancer
-    8: [2, 5, 11],   # Sagittarius aspects Pisces, Gemini, Virgo
-    9: [1, 4, 7],    # Capricorn aspects Taurus, Leo, Scorpio
-    10: [0, 3, 6],   # Aquarius aspects Aries, Cancer, Libra
-    11: [2, 5, 8]    # Pisces aspects Gemini, Virgo, Sagittarius
-}
 
 # -----------------------------------------------------------------------------
 # HOUSE CLASSIFICATIONS (14 TYPES)
@@ -319,39 +149,39 @@ JAIMINI_RASHI_ASPECTS = {
 
 def check_kendra(house_num):
     """Kendra (Angular): 1, 4, 7, 10. Pillars of strength."""
-    return house_num in [1, 4, 7, 10]
+    return house_num in KENDRA_HOUSES
 
 def check_trikona(house_num):
     """Trikona (Trinal): 1, 5, 9. Houses of Dharma/Luck."""
-    return house_num in [1, 5, 9]
+    return house_num in TRIKONA_HOUSES
 
 def check_panapara(house_num):
     """Panapara (Succedent): 2, 5, 8, 11. Accumulation/Stability."""
-    return house_num in [2, 5, 8, 11]
+    return house_num in PANAPARA_HOUSES
 
 def check_apoklima(house_num):
     """Apoklima (Cadent): 3, 6, 9, 12. Decline/Change."""
-    return house_num in [3, 6, 9, 12]
+    return house_num in APOKLIMA_HOUSES
 
 def check_dusthana(house_num):
     """Dusthana: 6, 8, 12. Houses of Suffering."""
-    return house_num in [6, 8, 12]
+    return house_num in DUSTHANA_HOUSES
 
 def check_trik(house_num):
     """Trik: 6, 8, 12. Same as Dusthana."""
-    return house_num in [6, 8, 12]
+    return house_num in DUSTHANA_HOUSES
 
 def check_upachaya(house_num):
     """Upachaya (Growth): 3, 6, 10, 11. Improve with time."""
-    return house_num in [3, 6, 10, 11]
+    return house_num in UPACHAYA_HOUSES
 
 def check_trishadaya(house_num):
     """Trishadaya: 3, 6, 11. Houses of Desire/Proclivity to darker nature."""
-    return house_num in [3, 6, 11]
+    return house_num in TRISHADAYA_HOUSES
 
 def check_maraka(house_num):
     """Maraka (Killer): 2, 7. Houses of death infliction."""
-    return house_num in [2, 7]
+    return house_num in MARAKA_HOUSES
 
 def check_badhaka(house_num, lagna_sign_idx):
     """
@@ -371,20 +201,20 @@ def check_badhaka(house_num, lagna_sign_idx):
 
 def check_chara_rashi(sign_idx):
     """Chara (Movable) Signs: Aries, Cancer, Libra, Capricorn (0, 3, 6, 9)"""
-    return sign_idx in [0, 3, 6, 9]
+    return sign_idx in MOVABLE_SIGNS
 
 check_cardinal = check_chara_rashi # Alias
 check_movable = check_chara_rashi # Alias for engine
 
 def check_sthira_rashi(sign_idx):
     """Sthira (Fixed) Signs: Taurus, Leo, Scorpio, Aquarius (1, 4, 7, 10)"""
-    return sign_idx in [1, 4, 7, 10]
+    return sign_idx in FIXED_SIGNS
 
 check_fixed = check_sthira_rashi # Alias
 
 def check_dwiswabhava_rashi(sign_idx):
     """Dwiswabhava (Dual) Signs: Gemini, Virgo, Sagittarius, Pisces (2, 5, 8, 11)"""
-    return sign_idx in [2, 5, 8, 11]
+    return sign_idx in DUAL_SIGNS
 
 check_mutable = check_dwiswabhava_rashi # Alias
 check_dual = check_dwiswabhava_rashi # Alias for engine

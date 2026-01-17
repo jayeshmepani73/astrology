@@ -1,5 +1,3 @@
-# Rashi and Nakshatra constants
-SIGNS = [
-    "Aries","Taurus","Gemini","Cancer","Leo","Virgo",
-    "Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"
-]
+from astrology.constants import ZODIAC_SIGNS
+
+SIGNS = ZODIAC_SIGNS

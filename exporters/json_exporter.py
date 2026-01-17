@@ -4,10 +4,7 @@ from astrology.divisional import divisional
 from astrology.nakshatra import get_nakshatra_info
 from config import AYANAMSA, BIRTH
 
-SIGNS = [
-    "Aries","Taurus","Gemini","Cancer","Leo","Virgo",
-    "Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"
-]
+from astrology.constants import ZODIAC_SIGNS as SIGNS
 
 def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_dir="output", filename=None, chart_name=None):
     houses_data = {i: [] for i in range(12)}

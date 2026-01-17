@@ -3,35 +3,11 @@ from astrology.nakshatra import NAKSHATRAS
 from math import isclose
 
 # constants
-NAK_SPAN_DEG = 13 + 20/60.0        # 13.333333333333334 deg
-NAK_SPAN_MIN = 800.0               # 13°20' = 800 arc-minutes
-TOTAL_DASHA_YEARS = 120.0
-EPS = 1e-9
+from astrology.constants import NAK_SPAN_DEG, NAK_SPAN_MIN, TOTAL_DASHA_YEARS, KP_EPS as EPS
 
-# vimshottari order (must match your other code)
-VIMSHOTTARI_ORDER = [
-    'Ketu','Venus','Sun','Moon','Mars','Rahu','Jupiter','Saturn','Mercury'
-]
+from astrology.constants import NAKSHATRA_LORDS as NAKSHATRA_OWNERS
 
-# mapping of nakshatra -> owner (27 entries)
-NAKSHATRA_OWNERS = [
-    'Ketu','Venus','Sun','Moon','Mars','Rahu','Jupiter','Saturn','Mercury',
-    'Ketu','Venus','Sun','Moon','Mars','Rahu','Jupiter','Saturn','Mercury',
-    'Ketu','Venus','Sun','Moon','Mars','Rahu','Jupiter','Saturn','Mercury'
-]
-
-# dasha years dict
-DASHA_YEARS = {
-    'Ketu': 7,
-    'Venus': 20,
-    'Sun': 6,
-    'Moon': 10,
-    'Mars': 7,
-    'Rahu': 18,
-    'Jupiter': 16,
-    'Saturn': 19,
-    'Mercury': 17
-}
+from astrology.constants import VIMSHOTTARI_ORDER, DASHA_YEARS
 
 def kp_sub_and_sublord(lon_deg):
     """

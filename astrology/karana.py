@@ -22,25 +22,7 @@ Sources:
 from astronomy.ephemeris import normalize
 
 # Chara Karanas (repeat 8 times for positions 2-56)
-CHARA_KARANAS = [
-    "Bava",      # 1st of cycle
-    "Balava",    # 2nd of cycle
-    "Kaulava",   # 3rd of cycle
-    "Taitila",   # 4th of cycle
-    "Gara",      # 5th of cycle
-    "Vanija",    # 6th of cycle
-    "Vishti"     # 7th of cycle - BHADRA (inauspicious)
-]
-
-# Sthira Karanas (fixed positions)
-# Position 1 = Kimstughna, 57 = Shakuni, 58 = Chatushpada, 59 = Naga, 60 = Kimstughna again
-STHIRA_KARANAS = {
-    1: "Kimstughna",
-    57: "Shakuni",
-    58: "Chatushpada",
-    59: "Naga",
-    60: "Kimstughna"
-}
+from astrology.constants import CHARA_KARANAS, STHIRA_KARANAS
 
 
 def get_karana(sun_lon, moon_lon):

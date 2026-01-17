@@ -1,4 +1,5 @@
-from astronomy.ephemeris import normalize
+from astronomy.ephemeris import normalize, to_dms
+from astrology.constants import PLANETARY_RAYS, SIGN_LORDS, MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime
 import datetime
 import math
@@ -65,12 +66,12 @@ def pranapada_lagna(birth, asc_lon):
     # Dual (3,6,9,12): Add 240 degrees (8 signs)
     asc_sign = int(asc_lon / 30) + 1 # 1-based sign
     
-    if asc_sign in [1, 4, 7, 10]:
+    if asc_sign in [s+1 for s in MOVABLE_SIGNS]: # Convert 0-based to 1-based
         pass
-    elif asc_sign in [2, 5, 8, 11]:
+    elif asc_sign in [s+1 for s in FIXED_SIGNS]:
         # Reference (Taurus Fixed) requires +120 to match Gemini
         pp_deg = normalize(pp_deg + 120)
-    elif asc_sign in [3, 6, 9, 12]:
+    elif asc_sign in [s+1 for s in DUAL_SIGNS]:
         pp_deg = normalize(pp_deg + 240)
         
     return pp_deg
@@ -94,31 +95,20 @@ def indu_lagna(asc_lon, moon_lon):
     4. Indu Lagna = Moon Sign + (Remainder - 1) Signs. (Usually 0 deg of that sign? or calculated?)
     Rays: Sun 30, Moon 16, Mars 6, Merc 8, Jup 10, Ven 12, Sat 1.
     """
-    RAYS = {
-        "Sun": 30, "Moon": 16, "Mars": 6, "Mercury": 8, 
-        "Jupiter": 10, "Venus": 12, "Saturn": 1
-    }
-    
-    # Use simple int mapping for now. Need sign lords.
-    # 0=Ar (Mars), 1=Ta (Ven), 2=Ge (Mer), 3=Cn (Mo), 4=Le (Su), 5=Vi (Mer)
-    # 6=Li (Ven), 7=Sc (Mar), 8=Sg (Jup), 9=Cp (Sat), 10=Aq (Sat), 11=Pi (Jup)
-    LORDS = [
-        "Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury",
-        "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"
-    ]
+
     
     asc_sign = int(asc_lon / 30)
     mon_sign = int(moon_lon / 30)
     
     # 9th from Asc
     ninth_asc = (asc_sign + 8) % 12
-    lord_asc = LORDS[ninth_asc]
+    lord_asc = SIGN_LORDS[ninth_asc]
     
     # 9th from Moon
     ninth_mon = (mon_sign + 8) % 12
-    lord_mon = LORDS[ninth_mon]
+    lord_mon = SIGN_LORDS[ninth_mon]
     
-    total_rays = RAYS[lord_asc] + RAYS[lord_mon]
+    total_rays = PLANETARY_RAYS[lord_asc] + PLANETARY_RAYS[lord_mon]
     remainder = total_rays % 12
     if remainder == 0: remainder = 12
     
@@ -141,4 +131,17 @@ def indu_lagna(asc_lon, moon_lon):
     moon_relative_deg = moon_lon % 30
     
     return normalize((indu_sign_idx * 30) + moon_relative_deg)
+
+def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
+    """
+    Calculate all Special Lagnas and return formatted DMS dictionary.
+    """
+    return {
+        "Hora Lagna": to_dms(hora_lagna(birth, sun_lon)),
+        "Ghati Lagna": to_dms(ghati_lagna(birth, sun_lon)),
+        "Vighati Lagna": to_dms(vighati_lagna(birth, sun_lon)),
+        "Pranapada Lagna": to_dms(pp_lon),
+        "Indu Lagna": to_dms(indu_lagna(asc_lon, moon_lon)),
+        "Sree Lagna": to_dms(sree_lagna(birth, moon_lon))
+    }
 

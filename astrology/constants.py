@@ -1,0 +1,320 @@
+"""
+Centralized constants for the Astrology & Astronomy Engine.
+"""
+import swisseph as swe
+
+# ==============================================================================
+# BASIC LISTS
+# ==============================================================================
+
+ZODIAC_SIGNS = [
+    "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+    "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
+]
+
+PLANETS_LIST = [
+    "Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"
+]
+
+# Nakshatra Lords (Nadi/Vimshottari order)
+# 0: Ashwini (Ketu), 1: Bharani (Venus)...
+NAKSHATRA_LORDS = [
+    "Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"
+] * 3
+
+# Sign Ownership
+# 0=Ar(Mar), 1=Ta(Ven), 2=Ge(Mer), 3=Cn(Mo), 4=Le(Su), 5=Vi(Mer)
+# 6=Li(Ven), 7=Sc(Mar), 8=Sg(Jup), 9=Cp(Sat), 10=Aq(Sat), 11=Pi(Jup)
+SIGN_LORDS = {
+    0: "Mars", 1: "Venus", 2: "Mercury", 3: "Moon", 4: "Sun", 5: "Mercury",
+    6: "Venus", 7: "Mars", 8: "Jupiter", 9: "Saturn", 10: "Saturn", 11: "Jupiter"
+}
+
+# ==============================================================================
+# PLANETARY ATTRIBUTES
+# ==============================================================================
+
+NATURAL_BENEFICS = ["Jupiter", "Venus", "Moon", "Mercury"] 
+NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+NATURAL_MALEFICS_WITHOUT_NODES = ["Sun", "Mars", "Saturn"]
+
+# Rays (Kalas) for Indu Lagna etc.
+PLANETARY_RAYS = {
+    "Sun": 30, "Moon": 16, "Mars": 6, "Mercury": 8, 
+    "Jupiter": 10, "Venus": 12, "Saturn": 1
+}
+
+# Combustion Degrees (BPHS/Standard)
+COMBUSTION_ORBS = {
+    "Moon": 12.0,
+    "Mars": 17.0,
+    "Mercury": 14.0,   # 12 if retrograde (handled in logic)
+    "Jupiter": 11.0,
+    "Venus": 10.0,     # 8 if retrograde (handled in logic)
+    "Saturn": 15.0
+}
+
+# Retrograde-specific orbs for inner planets
+COMBUSTION_ORBS_RETRO = {
+    "Mercury": 12.0,
+    "Venus": 8.0
+}
+
+# ==============================================================================
+# DIGNITIES & RELATIONSHIPS
+# ==============================================================================
+
+# Exaltation Signs (Uchcha)
+EXALTATION_SIGNS = {
+    "Sun": 0,      # Aries
+    "Moon": 1,     # Taurus
+    "Mars": 9,     # Capricorn
+    "Mercury": 5,  # Virgo
+    "Jupiter": 3,  # Cancer
+    "Venus": 11,   # Pisces
+    "Saturn": 6,   # Libra
+    "Rahu": 2,     # Gemini
+    "Ketu": 8      # Sagittarius
+}
+
+DEBILITATION_SIGNS = {
+    "Sun": 6, "Moon": 7, "Mars": 3, "Mercury": 11,
+    "Jupiter": 9, "Venus": 5, "Saturn": 0,
+    "Rahu": 7, "Ketu": 1
+}
+
+# Moolatrikona Ranges (BPHS)
+# Format: Planet: (Sign Index, Start Deg, End Deg)
+# Sun: Leo 0-20, Moon: Taurus 3-30 (after exaltation deg)
+# Mars: Aries 0-12 (rest is Own), Mercury: Virgo 16-20 (15 is Exalt)
+# Jupiter: Sagittarius 0-10, Venus: Libra 0-15, Saturn: Aquarius 0-20
+MOOLATRIKONA_RANGES = {
+    "Sun": (4, 0, 20),
+    "Moon": (1, 3, 30),
+    "Mars": (0, 0, 12),
+    "Mercury": (5, 16, 20),
+    "Jupiter": (8, 0, 10),
+    "Venus": (6, 0, 15),
+    "Saturn": (10, 0, 20)
+}
+
+# Planetary Aspects (Graha Drishti)
+# Each planet aspects the 7th house. Mars/Jupiter/Saturn have special aspects.
+# Rahu/Ketu aspects are debated; 5,7,9 is common in practice.
+ASPECT_RULES = {
+    "Sun": [7], "Moon": [7], "Mercury": [7], "Venus": [7],
+    "Mars": [4, 7, 8],
+    "Jupiter": [5, 7, 9],
+    "Saturn": [3, 7, 10],
+    "Rahu": [5, 7, 9],
+    "Ketu": [5, 7, 9]
+}
+
+# BPHS (naisargika maitri)
+PARASHARA_RELATIONSHIPS = {
+    "Sun": {
+        "friends": ['Moon', 'Mars', 'Jupiter'],
+        "neutrals": ['Mercury'],
+        "enemies": ['Venus', 'Saturn', 'Rahu', 'Ketu']
+    },
+    "Moon": {
+        "friends": ['Sun', 'Mercury'],
+        "neutrals": ['Mars', 'Jupiter', 'Venus', 'Saturn'],
+        "enemies": ['Rahu', 'Ketu']
+    },
+    "Mars": {
+        "friends": ['Sun', 'Moon', 'Jupiter', 'Ketu'],
+        "neutrals": ['Venus', 'Saturn'],
+        "enemies": ['Mercury', 'Rahu']
+    },
+    "Mercury": {
+        "friends": ['Sun', 'Venus'],
+        "neutrals": ['Mars', 'Jupiter', 'Saturn', 'Rahu', 'Ketu'],
+        "enemies": ['Moon']
+    },
+    "Jupiter": {
+        "friends": ['Sun', 'Moon', 'Mars'],
+        "neutrals": ['Saturn', 'Rahu', 'Ketu'],
+        "enemies": ['Mercury', 'Venus']
+    },
+    "Venus": {
+        "friends": ['Mercury', 'Saturn', 'Rahu', 'Ketu'],
+        "neutrals": ['Mars', 'Jupiter'],
+        "enemies": ['Sun', 'Moon']
+    },
+    "Saturn": {
+        "friends": ['Mercury', 'Venus', 'Rahu', 'Ketu'],
+        "neutrals": ['Jupiter'],
+        "enemies": ['Sun', 'Moon', 'Mars']
+    },
+}
+
+# Nodes: Consensus of Garga Hora, Jaimini, and Nadi texts.
+NODE_RELATIONSHIPS = {
+    "Rahu":  {
+        "friends": ["Jupiter", "Venus", "Saturn"],
+        "neutrals": ["Mercury"], 
+        "enemies": ["Sun", "Moon", "Mars"],
+        "source": "Garga Hora / Jaimini / Nadi Consensus"
+    },
+    "Ketu":  {
+        "friends": ["Mars", "Venus", "Saturn"],
+        "neutrals": ["Mercury", "Jupiter"],
+        "enemies": ["Sun", "Moon"],
+        "source": "Garga Hora / Jaimini / Nadi Consensus"
+    },
+}
+
+# Jaimini Rashi Drishti (Sign Aspects)
+# Chara (Movable) signs aspect Sthira (Fixed) signs, excluding adjacent.
+# Sthira (Fixed) signs aspect Chara (Movable) signs, excluding adjacent.
+# Dwiswabhava (Dual) signs aspect other Dwiswabhava (Dual) signs.
+JAIMINI_RASHI_ASPECTS = {
+    0: [4, 7, 10],   # Aries aspects Leo, Scorpio, Aquarius
+    1: [3, 6, 9],    # Taurus aspects Cancer, Libra, Capricorn
+    2: [5, 8, 11],   # Gemini aspects Virgo, Sagittarius, Pisces
+    3: [1, 7, 10],   # Cancer aspects Scorpio, Aquarius, Taurus
+    4: [0, 6, 9],    # Leo aspects Libra, Capricorn, Aries
+    5: [2, 8, 11],   # Virgo aspects Sagittarius, Pisces, Gemini
+    6: [1, 4, 10],   # Libra aspects Aquarius, Taurus, Leo
+    7: [0, 3, 9],    # Scorpio aspects Capricorn, Aries, Cancer
+    8: [2, 5, 11],   # Sagittarius aspects Pisces, Gemini, Virgo
+    9: [1, 4, 7],    # Capricorn aspects Taurus, Leo, Scorpio
+    10: [0, 3, 6],   # Aquarius aspects Aries, Cancer, Libra
+    11: [2, 5, 8]    # Pisces aspects Gemini, Virgo, Sagittarius
+}
+
+# ==============================================================================
+# NAKSHATRA & DASHA CONSTANTS
+# ==============================================================================
+
+NAKSHATRA_NAMES = [
+    "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashirsha", "Ardra",
+    "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni", "Uttara Phalguni",
+    "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshta",
+    "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha",
+    "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"
+]
+
+VIMSHOTTARI_ORDER = [
+    'Ketu', 'Venus', 'Sun', 'Moon', 'Mars', 'Rahu', 'Jupiter', 'Saturn', 'Mercury'
+]
+
+DASHA_YEARS = {
+    'Ketu': 7,
+    'Venus': 20,
+    'Sun': 6,
+    'Moon': 10,
+    'Mars': 7,
+    'Rahu': 18,
+    'Jupiter': 16,
+    'Saturn': 19,
+    'Mercury': 17
+}
+
+# ==============================================================================
+# SIGN & HOUSE GROUPS
+# ==============================================================================
+
+MOVABLE_SIGNS = [0, 3, 6, 9]     # Chara
+FIXED_SIGNS = [1, 4, 7, 10]      # Sthira
+DUAL_SIGNS = [2, 5, 8, 11]       # Dwiswabhava
+
+KENDRA_HOUSES = [1, 4, 7, 10]
+TRIKONA_HOUSES = [1, 5, 9]
+PANAPARA_HOUSES = [2, 5, 8, 11]
+APOKLIMA_HOUSES = [3, 6, 9, 12]
+DUSTHANA_HOUSES = [6, 8, 12]
+UPACHAYA_HOUSES = [3, 6, 10, 11]
+TRISHADAYA_HOUSES = [3, 6, 11]
+MARAKA_HOUSES = [2, 7]
+
+# ==============================================================================
+# UPAGRAHA CONSTANTS
+# ==============================================================================
+
+# Mandi Rising Ghatis (Weekday Index 0=Sun ... 6=Sat)
+MANDI_GHATI_DAY = {
+    0: 26, 1: 22, 2: 18, 3: 14, 4: 10, 5: 6, 6: 2
+}
+
+MANDI_GHATI_NIGHT = {
+    0: 10, 1: 6, 2: 2, 3: 26, 4: 22, 5: 18, 6: 14
+}
+
+# BPHS Rahu/Ketu Dignities
+RAHU_KETU_DIGNITIES_BPHS = {
+    "Rahu": {
+        "exaltation_sign": 1,      # Taurus
+        "moolatrikona_sign": 2,    # Gemini
+        "own_signs": [10],         # Aquarius
+        "alt_own_signs_some_sages": [5],  # Virgo
+        "debilitation_sign_inferred": 7,  # Scorpio
+    },
+    "Ketu": {
+        "exaltation_sign": 7,      # Scorpio
+        "moolatrikona_sign": 8,    # Sagittarius
+        "own_signs": [7],          # Scorpio
+        "alt_own_signs_some_sages": [11], # Pisces
+        "debilitation_sign_inferred": 1,  # Taurus
+    }
+}
+
+# ==============================================================================
+# ASTRONOMICAL / SWISSEPH CONSTANTS
+# ==============================================================================
+
+SIDM_MAP = {
+    "LAHIRI": swe.SIDM_LAHIRI,
+    "KP": swe.SIDM_KRISHNAMURTI,
+    "RAMAN": swe.SIDM_RAMAN,
+    "FAGAN": swe.SIDM_FAGAN_BRADLEY
+}
+
+SWISSEPH_PLANET_IDS = {
+    "Sun": swe.SUN,
+    "Moon": swe.MOON,
+    "Mars": swe.MARS,
+    "Mercury": swe.MERCURY,
+    "Jupiter": swe.JUPITER,
+    "Venus": swe.VENUS,
+    "Saturn": swe.SATURN,
+    "Rahu": swe.MEAN_NODE,
+}
+
+# ==============================================================================
+# KARANA CONSTANTS
+# ==============================================================================
+
+CHARA_KARANAS = [
+    "Bava", "Balava", "Kaulava", "Taitila", "Gara", "Vanija", "Vishti"
+]
+
+STHIRA_KARANAS = {
+    1: "Kimstughna",
+    57: "Shakuni",
+    58: "Chatushpada",
+    59: "Naga",
+    60: "Kimstughna"
+}
+
+# ==============================================================================
+# KP SYSTEM CONSTANTS
+# ==============================================================================
+
+NAK_SPAN_DEG = 13 + 20/60.0        # 13.333333333333334 deg
+NAK_SPAN_MIN = 800.0               # 13°20' = 800 arc-minutes
+TOTAL_DASHA_YEARS = 120.0
+KP_EPS = 1e-9                      # Renamed from EPS to avoid conflict
+
+# ==============================================================================
+# YOGA & LOGIC RULES
+# ==============================================================================
+
+ENEMY_HOUSES = [6, 8, 12]          # Dusthanas
+CONJUNCTION_ORB_STRICT = 8.0
+
+RAHU_KETU_4RASI_OWNERSHIP_BPHS = {
+    "Rahu": [10, 11, 0, 1],
+    "Ketu": [7, 8, 9, 10]
+}

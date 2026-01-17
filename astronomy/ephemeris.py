@@ -1,25 +1,7 @@
 import swisseph as swe
 from .time_utils import to_jd_utc
 from config import AYANAMSA, AYANAMSA_DEG
-
-# Map config string to swisseph SIDM constant
-SIDM_MAP = {
-    "LAHIRI": swe.SIDM_LAHIRI,
-    "KP": swe.SIDM_KRISHNAMURTI,
-    "RAMAN": swe.SIDM_RAMAN,
-    "FAGAN": swe.SIDM_FAGAN_BRADLEY
-}
-
-PLANETS = {
-    "Sun": swe.SUN,
-    "Moon": swe.MOON,
-    "Mars": swe.MARS,
-    "Mercury": swe.MERCURY,
-    "Jupiter": swe.JUPITER,
-    "Venus": swe.VENUS,
-    "Saturn": swe.SATURN,
-    "Rahu": swe.MEAN_NODE
-}
+from astrology.constants import PLANETS_LIST, SIDM_MAP, SWISSEPH_PLANET_IDS as PLANETS
 
 def normalize(x): return x % 360
 

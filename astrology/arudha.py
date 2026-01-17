@@ -1,14 +1,6 @@
-from astronomy.ephemeris import normalize
+from astronomy.ephemeris import normalize, to_dms
 
-# Sign Rulers (Classical)
-# 0:Ar(Ma), 1:Ta(Ve), 2:Ge(Me), 3:Cn(Mo), 4:Le(Su), 5:Vi(Me)
-# 6:Li(Ve), 7:Sc(Ma), 8:Sg(Ju), 9:Cp(Sa), 10:Aq(Sa), 11:Pi(Ju)
-# Note: Aqu/Sc are sometimes assigned to Ra/Ke in Jaimini, but Parashara main uses Sa/Ma.
-# We stick to main lords for standard Arudha.
-SIGN_RULERS = {
-    0: "Mars", 1: "Venus", 2: "Mercury", 3: "Moon", 4: "Sun", 5: "Mercury",
-    6: "Venus", 7: "Mars", 8: "Jupiter", 9: "Saturn", 10: "Saturn", 11: "Jupiter"
-}
+from astrology.constants import SIGN_LORDS
 
 def sign_distance(start_sign_idx, end_sign_idx):
     """Calculate distance from start to end sign (1..12)."""
@@ -30,7 +22,8 @@ def calculate_arudha(house_num, asc_lon, planets):
     house_sign_idx = (asc_sign + (house_num - 1)) % 12
     
     # Lord of that sign
-    lord_name = SIGN_RULERS[house_sign_idx]
+    # Lord of that sign
+    lord_name = SIGN_LORDS[house_sign_idx]
     
     # Position of lord
     if lord_name not in planets:
@@ -100,3 +93,8 @@ def all_arudhas(asc_lon, planets):
     
     res["UL"] = calculate_upapada(asc_lon, planets)
     return res
+
+def get_formatted_arudhas(asc_lon, planets):
+    """Return Arudha Padas with DMS formatting."""
+    raw = all_arudhas(asc_lon, planets)
+    return {k: to_dms(v) for k, v in raw.items()}

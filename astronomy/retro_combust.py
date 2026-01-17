@@ -21,32 +21,11 @@ def minimal_angular_separation(a, b):
     d = abs(normalize(a) - normalize(b))
     return min(d, 360.0 - d)
 
-# Canonical orbs from Surya-Siddhanta (degrees)
-COMBUST_ORBS = {
-    'Moon': 12.0,
-    'Mars': 17.0,
-    'Mercury': 14.0,   # 12 if retrograde
-    'Jupiter': 11.0,
-    'Venus': 10.0,     # 8 if retrograde
-    'Saturn': 15.0
-}
+from astrology.constants import COMBUSTION_ORBS as COMBUST_ORBS, COMBUSTION_ORBS_RETRO as COMBUST_ORBS_RETRO
+from astrology.constants import SWISSEPH_PLANET_IDS
 
-# Retrograde-specific orbs for inner planets
-COMBUST_ORBS_RETRO = {
-    'Mercury': 12.0,
-    'Venus': 8.0
-}
-
-# Planet mapping (excluding Sun and nodes for combustion check)
-PLANET_IDS = {
-    'Moon': swe.MOON,
-    'Mars': swe.MARS,
-    'Mercury': swe.MERCURY,
-    'Jupiter': swe.JUPITER,
-    'Venus': swe.VENUS,
-    'Saturn': swe.SATURN,
-    'Rahu': swe.MEAN_NODE
-}
+# Planet mapping (excluding Sun for combustion check)
+PLANET_IDS = {k: v for k, v in SWISSEPH_PLANET_IDS.items() if k != 'Sun'}
 
 def compute_retrograde_and_combust(jd_ut, use_nodes='mean', station_tol=1e-6, flags=None):
     """
