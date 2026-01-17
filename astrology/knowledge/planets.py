@@ -45,7 +45,7 @@ PLANETS = {
         "relationships": {
             "friends": ["Moon", "Mars", "Jupiter"],
             "neutrals": ["Mercury"],
-            "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]
+            "enemies": ["Venus", "Saturn"]
         },
         "detailed_effects_by_dignity": {
             "exalted": "King-like status, supreme confidence, fame, strong father/bones.",
@@ -104,7 +104,7 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Mercury"],
             "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],
-            "enemies": ["Rahu", "Ketu"] # No planets are enemies to Moon, but Nodes eclipse it.
+            "enemies": []
         },
         "detailed_effects_by_dignity": {
             "exalted": "Stable mind, creative genius, wealthy, popular, high status mother.",
@@ -161,9 +161,9 @@ PLANETS = {
         },
         "spiritual_significance": "The Spiritual Warrior. The drive to conquer internal enemies (Shadripu). Discipline.",
         "relationships": {
-            "friends": ["Sun", "Moon", "Jupiter", "Ketu"],
+            "friends": ["Sun", "Moon", "Jupiter"],
             "neutrals": ["Venus", "Saturn"],
-            "enemies": ["Mercury", "Rahu"]
+            "enemies": ["Mercury"]
         },
         "detailed_effects_by_dignity": {
             "exalted": "Invincible courage, high technical skill, landed property, disciplined.",
@@ -221,8 +221,8 @@ PLANETS = {
         "spiritual_significance": "Discriminative Intellect (Viveka). The bridge between matter and spirit.",
         "relationships": {
             "friends": ["Sun", "Venus"],
-            "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu"],
-            "enemies": ["Moon", "Ketu"]
+            "neutrals": ["Mars", "Jupiter", "Saturn"],
+            "enemies": ["Moon"]
         },
         "detailed_effects_by_dignity": {
             "exalted": "Brilliant intellect, humor, scientific genius, business success.",
@@ -281,7 +281,7 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Moon", "Mars"],
             "neutrals": ["Saturn"],
-            "enemies": ["Mercury", "Venus", "Rahu", "Ketu"]
+            "enemies": ["Mercury", "Venus"]
         },
         "detailed_effects_by_dignity": {
             "exalted": "Supreme wisdom, saintly nature, great wealth, divine protection.",
@@ -338,7 +338,7 @@ PLANETS = {
         },
         "spiritual_significance": "Divine Love (Prema). The path of Tantra and sublimation of desire.",
         "relationships": {
-            "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
+            "friends": ["Mercury", "Saturn"],
             "neutrals": ["Mars", "Jupiter"],
             "enemies": ["Sun", "Moon"]
         },
@@ -397,7 +397,7 @@ PLANETS = {
         },
         "spiritual_significance": "Renunciation (Vairagya). The Karmic Taskmaster. Forces growth through suffering.",
         "relationships": {
-            "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
+            "friends": ["Mercury", "Venus"],
             "neutrals": ["Jupiter"],
             "enemies": ["Sun", "Moon", "Mars"]
         },
@@ -457,8 +457,9 @@ PLANETS = {
         "spiritual_significance": "The Attachment to Maya. The force that propels incarnation.",
         "relationships": {
             "friends": ["Jupiter", "Venus", "Saturn"],
-            "neutrals": ["Mercury", "Ketu"],
-            "enemies": ["Sun", "Moon", "Mars"]
+            "neutrals": ["Mercury"],
+            "enemies": ["Sun", "Moon", "Mars"],
+            "note": "Consensus of Garga Hora / Jaimini / Nadi (BPHS silent)"
         },
         "detailed_effects_by_dignity": {
             "exalted": "Mighty ambition realized, foreign success, technical genius (Taurus).",
@@ -471,7 +472,7 @@ PLANETS = {
             "signs": ["Taurus (Exalted)", "Gemini (Moolatrikona)", "Aquarius (Own)", "Virgo (Own - variant)"]
         },
         "unfavorable_placement": {
-            "signs": ["Scorpio (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)"],
+            "signs": ["Scorpio (Debilitated)", "Aries (Enemy)", "Leo (Enemy)", "Cancer (Enemy)"],
             "houses": ["8th (Spiritual or occult but danger)", "4th (Heart trouble/Unhappiness)"]
         },
         "neutral_placement": {
@@ -513,8 +514,9 @@ PLANETS = {
         "spiritual_significance": "The Breaker of Forms. The force of liberation and enlightenment.",
         "relationships": {
             "friends": ["Mars", "Venus", "Saturn"],
-            "neutrals": ["Mercury", "Jupiter", "Rahu"],
-            "enemies": ["Sun", "Moon"]
+            "neutrals": ["Mercury", "Jupiter"],
+            "enemies": ["Sun", "Moon"],
+            "note": "Consensus of Garga Hora / Jaimini / Nadi (BPHS silent)"
         },
         "detailed_effects_by_dignity": {
             "exalted": "Deep spiritual insight, occult powers, liberation (Scorpio).",
@@ -527,7 +529,7 @@ PLANETS = {
             "signs": ["Scorpio (Exalted/Own)", "Sagittarius (Moolatrikona)", "Pisces (Own - variant)"]
         },
         "unfavorable_placement": {
-            "signs": ["Taurus (Debilitated)", "Leo (Enemy)", "Cancer (Enemy)"],
+            "signs": ["Taurus (Debilitated)", "Cancer (Enemy)", "Leo (Enemy)"],
             "houses": ["2nd (Loss of wealth/speech)", "4th (Unhappiness)"]
         },
         "neutral_placement": {

@@ -37,52 +37,61 @@ NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
 # NOTE: Relationships are NOT reciprocal! A may see B as friend, but B sees A as enemy.
 # This table defines how PLANET (key) views OTHER planets (values)
 
+# BPHS (naisargika maitri) - 7 classical grahas only
+# Planet-Centric View: From Planet's Moolatrikona.
 PARASHARA_RELATIONSHIPS = {
     "Sun": {
-        "friends": ["Moon", "Mars", "Jupiter"],
-        "neutrals": ["Mercury"],
-        "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]
+        "friends": ['Moon', 'Mars', 'Jupiter'],
+        "neutrals": ['Mercury'],
+        "enemies": ['Venus', 'Saturn', 'Rahu', 'Ketu']
     },
     "Moon": {
-        "friends": ["Sun", "Mercury"],
-        "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],  # Saturn is NEUTRAL to Moon!
-        "enemies": ["Rahu", "Ketu"]
+        "friends": ['Sun', 'Mercury'],
+        "neutrals": ['Mars', 'Jupiter', 'Venus', 'Saturn'],
+        "enemies": ['Rahu', 'Ketu']
     },
     "Mars": {
-        "friends": ["Sun", "Moon", "Jupiter", "Ketu"],
-        "neutrals": ["Venus", "Saturn"],
-        "enemies": ["Mercury", "Rahu"]
+        "friends": ['Sun', 'Moon', 'Jupiter', 'Ketu'],
+        "neutrals": ['Venus', 'Saturn'],
+        "enemies": ['Mercury', 'Rahu']
     },
     "Mercury": {
-        "friends": ["Sun", "Venus"],
-        "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu"],
-        "enemies": ["Moon", "Ketu"]
+        "friends": ['Sun', 'Venus'],
+        "neutrals": ['Mars', 'Jupiter', 'Saturn', 'Rahu', 'Ketu'],
+        "enemies": ['Moon']
     },
     "Jupiter": {
-        "friends": ["Sun", "Moon", "Mars"],
-        "neutrals": ["Saturn"],
-        "enemies": ["Mercury", "Venus", "Rahu", "Ketu"]
+        "friends": ['Sun', 'Moon', 'Mars'],
+        "neutrals": ['Saturn', 'Rahu', 'Ketu'],
+        "enemies": ['Mercury', 'Venus']
     },
     "Venus": {
-        "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
-        "neutrals": ["Mars", "Jupiter"],
-        "enemies": ["Sun", "Moon"]
+        "friends": ['Mercury', 'Saturn', 'Rahu', 'Ketu'],
+        "neutrals": ['Mars', 'Jupiter'],
+        "enemies": ['Sun', 'Moon']
     },
     "Saturn": {
-        "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
-        "neutrals": ["Jupiter"],
-        "enemies": ["Sun", "Moon", "Mars"]  # Saturn sees Moon as enemy!
+        "friends": ['Mercury', 'Venus', 'Rahu', 'Ketu'],
+        "neutrals": ['Jupiter'],
+        "enemies": ['Sun', 'Moon', 'Mars']
     },
-    "Rahu": {
+}
+
+# Nodes: BPHS Ch 3 is silent.
+# Sourced from consensus of Garga Hora, Jaimini, and Nadi texts.
+NODE_RELATIONSHIPS = {
+    "Rahu":  {
         "friends": ["Jupiter", "Venus", "Saturn"],
-        "neutrals": ["Mercury", "Ketu"],
-        "enemies": ["Sun", "Moon", "Mars"]
+        "neutrals": ["Mercury"], 
+        "enemies": ["Sun", "Moon", "Mars"],
+        "source": "Garga Hora / Jaimini / Nadi Consensus"
     },
-    "Ketu": {
+    "Ketu":  {
         "friends": ["Mars", "Venus", "Saturn"],
-        "neutrals": ["Mercury", "Jupiter", "Rahu"],
-        "enemies": ["Sun", "Moon"]
-    }
+        "neutrals": ["Mercury", "Jupiter"],
+        "enemies": ["Sun", "Moon"],
+        "source": "Garga Hora / Jaimini / Nadi Consensus"
+    },
 }
 
 def get_planetary_relationship(planet, target_planet, system="parashara"):
@@ -167,16 +176,21 @@ def is_enemy_sign(planet, sign_idx, text='BPHS'):
     # Nodes special handling if text is BPHS (using dignity table first?)
     # Usually Enmity check applies to all. For Nodes, BPHS gives specific Dignities.
     # But if we strictly restrict to Relation Table:
+    # BPHS Logic: Planet-Centric.
+    # "Is the planet in a sign owned by an enemy of the planet?"
+    # We check: Does PLANET view HOST as an enemy?
+    
     if internal_is_node(planet):
-       # Nodes don't own signs in standard PARASHARA_RELATIONSHIPS keys (except keys exist)
-       # But they are guests.
-       pass
+       # BPHS does not define standard relationships for Nodes in Ch 3.
+       # Checking "Enemy Sign" for Node is undefined in this strict context.
+       # Use Dignity checks (Exalted/Own) via get_node_sign_quality_bphs separately.
+       return False
 
     host_name = SIGN_LORDS.get(sign_idx)
     if not host_name: return False
     
-    # Asymmetric: Check how HOST views PLANET
-    relation = get_planetary_relationship(host_name, planet, system="parashara")
+    # Check if PLANET views HOST as Enemy
+    relation = get_planetary_relationship(planet, host_name, system="parashara")
     return relation == "enemy"
 
 def is_enemy_house(house_num):

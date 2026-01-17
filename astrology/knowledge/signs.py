@@ -61,9 +61,9 @@ ZODIAC_SIGNS = {
             "exalted": "Sun (10 deg) - Supreme leadership",
             "debilitated": "Saturn (20 deg) - Frustration",
             "moolatrikona": "Mars (0-12 deg) - Warrior energy",
-            "favorable": ["Sun", "Mars", "Moon", "Jupiter", "Ketu"],
-            "neutral": ["Venus"],
-            "unfavorable": ["Saturn", "Mercury", "Rahu"]
+            "favorable": ['Sun (Friend)', 'Mars (Own)', 'Jupiter (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mercury (Neutral)', 'Venus (Neutral)'],
+            "unfavorable": ['Saturn (Enemy)', 'Rahu (Enemy)']
         }
     },
     1: {
@@ -116,9 +116,9 @@ ZODIAC_SIGNS = {
             "exalted": "Moon (3 deg), Rahu (BPHS)",
             "debilitated": "Ketu (BPHS-Inferred)",
             "moolatrikona": "Moon (4-30 deg)",
-            "favorable": ["Moon", "Rahu", "Venus", "Mercury", "Saturn"],
-            "neutral": ["Mars", "Jupiter"],
-            "unfavorable": ["Sun", "Ketu"]
+            "favorable": ['Mercury (Friend)', 'Venus (Own)', 'Saturn (Friend)', 'Rahu (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mars (Neutral)'],
+            "unfavorable": ['Sun (Enemy)', 'Jupiter (Enemy)']
         }
     },
     2: {
@@ -171,9 +171,9 @@ ZODIAC_SIGNS = {
             "exalted": "None",
             "debilitated": "None",
             "moolatrikona": "Rahu (BPHS)",
-            "favorable": ["Rahu", "Mercury", "Sun", "Venus"],
-            "neutral": ["Mars", "Jupiter", "Saturn"],
-            "unfavorable": ["Moon", "Ketu"]
+            "favorable": ['Moon (Friend)', 'Mercury (Own)', 'Venus (Friend)', 'Saturn (Friend)'],
+            "neutral": ['Sun (Neutral)', 'Rahu (Neutral)', 'Ketu (Neutral)'],
+            "unfavorable": ['Mars (Enemy)', 'Jupiter (Enemy)']
         }
     },
     3: {
@@ -226,9 +226,9 @@ ZODIAC_SIGNS = {
             "exalted": "Jupiter (5 deg)",
             "debilitated": "Mars (28 deg)",
             "moolatrikona": "None",
-            "favorable": ["Jupiter", "Moon", "Sun", "Mercury"],
-            "neutral": ["Venus", "Saturn"],
-            "unfavorable": ["Mars", "Rahu", "Ketu"]
+            "favorable": ['Sun (Friend)', 'Moon (Own)', 'Mars (Friend)', 'Jupiter (Friend)'],
+            "neutral": [],
+            "unfavorable": ['Mercury (Enemy)', 'Venus (Enemy)', 'Saturn (Enemy)', 'Rahu (Enemy)', 'Ketu (Enemy)']
         }
     },
     4: {
@@ -281,9 +281,9 @@ ZODIAC_SIGNS = {
             "exalted": "None",
             "debilitated": "None",
             "moolatrikona": "Sun (0-20 deg)",
-            "favorable": ["Sun", "Moon", "Mars", "Jupiter"],
-            "neutral": ["Mercury"],
-            "unfavorable": ["Venus", "Saturn", "Rahu", "Ketu"]
+            "favorable": ['Sun (Own)', 'Moon (Friend)', 'Mars (Friend)', 'Mercury (Friend)', 'Jupiter (Friend)'],
+            "neutral": [],
+            "unfavorable": ['Venus (Enemy)', 'Saturn (Enemy)', 'Rahu (Enemy)', 'Ketu (Enemy)']
         }
     },
     5: {
@@ -336,9 +336,9 @@ ZODIAC_SIGNS = {
             "exalted": "Mercury (15 deg)",
             "debilitated": "Venus (27 deg)",
             "moolatrikona": "Mercury (16-20 deg)",
-            "favorable": ["Mercury", "Rahu", "Sun"],
-            "neutral": ["Mars", "Jupiter", "Saturn"],
-            "unfavorable": ["Venus", "Moon", "Ketu"]
+            "favorable": ['Moon (Friend)', 'Mercury (Own)', 'Venus (Friend)', 'Saturn (Friend)'],
+            "neutral": ['Sun (Neutral)', 'Rahu (Neutral)', 'Ketu (Neutral)'],
+            "unfavorable": ['Mars (Enemy)', 'Jupiter (Enemy)']
         }
     },
     6: {
@@ -391,9 +391,9 @@ ZODIAC_SIGNS = {
             "exalted": "Saturn (20 deg)",
             "debilitated": "Sun (10 deg)",
             "moolatrikona": "Venus (0-10 deg)",
-            "favorable": ["Saturn", "Venus", "Mercury", "Rahu", "Ketu"],
-            "neutral": ["Mars", "Jupiter"],
-            "unfavorable": ["Sun", "Moon"]
+            "favorable": ['Mercury (Friend)', 'Venus (Own)', 'Saturn (Friend)', 'Rahu (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mars (Neutral)'],
+            "unfavorable": ['Sun (Enemy)', 'Jupiter (Enemy)']
         }
     },
     7: {
@@ -446,9 +446,9 @@ ZODIAC_SIGNS = {
             "exalted": "Ketu (BPHS)",
             "debilitated": "Moon (3 deg), Rahu (BPHS-Inferred)",
             "moolatrikona": "None",
-            "favorable": ["Ketu", "Mars", "Sun", "Jupiter"],
-            "neutral": ["Venus", "Saturn"],
-            "unfavorable": ["Moon", "Rahu", "Mercury"]
+            "favorable": ['Sun (Friend)', 'Mars (Own)', 'Jupiter (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mercury (Neutral)', 'Venus (Neutral)'],
+            "unfavorable": ['Saturn (Enemy)', 'Rahu (Enemy)']
         }
     },
     8: {
@@ -501,9 +501,9 @@ ZODIAC_SIGNS = {
             "exalted": "None",
             "debilitated": "None",
             "moolatrikona": "Jupiter (0-10 deg), Ketu (BPHS)",
-            "favorable": ["Ketu", "Jupiter", "Sun", "Moon", "Mars"],
-            "neutral": ["Saturn"],
-            "unfavorable": ["Mercury", "Venus", "Rahu"]
+            "favorable": ['Sun (Friend)', 'Mars (Friend)', 'Jupiter (Own)', 'Rahu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mercury (Neutral)', 'Venus (Neutral)', 'Saturn (Neutral)', 'Ketu (Neutral)'],
+            "unfavorable": []
         }
     },
     9: {
@@ -556,9 +556,9 @@ ZODIAC_SIGNS = {
             "exalted": "Mars (28 deg)",
             "debilitated": "Jupiter (5 deg)",
             "moolatrikona": "None",
-            "favorable": ["Mars", "Saturn", "Mercury", "Venus", "Rahu", "Ketu"],
-            "neutral": [],
-            "unfavorable": ["Jupiter", "Sun", "Moon"]
+            "favorable": ['Venus (Friend)', 'Saturn (Own)', 'Rahu (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mars (Neutral)', 'Mercury (Neutral)', 'Jupiter (Neutral)'],
+            "unfavorable": ['Sun (Enemy)']
         }
     },
     10: {
@@ -611,9 +611,9 @@ ZODIAC_SIGNS = {
             "exalted": "None",
             "debilitated": "None",
             "moolatrikona": "Saturn (0-20 deg)",
-            "favorable": ["Saturn", "Rahu", "Mercury", "Venus", "Ketu"],
-            "neutral": ["Jupiter"],
-            "unfavorable": ["Sun", "Moon", "Mars"]
+            "favorable": ['Venus (Friend)', 'Saturn (Own)', 'Rahu (Friend)', 'Ketu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mars (Neutral)', 'Mercury (Neutral)', 'Jupiter (Neutral)'],
+            "unfavorable": ['Sun (Enemy)']
         }
     },
     11: {
@@ -666,9 +666,9 @@ ZODIAC_SIGNS = {
             "exalted": "Venus (27 deg)",
             "debilitated": "Mercury (15 deg)",
             "moolatrikona": "None",
-            "favorable": ["Venus", "Ketu", "Jupiter", "Sun", "Moon", "Mars"],
-            "neutral": ["Saturn"],
-            "unfavorable": ["Mercury", "Rahu"]
+            "favorable": ['Sun (Friend)', 'Mars (Friend)', 'Jupiter (Own)', 'Rahu (Friend)'],
+            "neutral": ['Moon (Neutral)', 'Mercury (Neutral)', 'Venus (Neutral)', 'Saturn (Neutral)', 'Ketu (Neutral)'],
+            "unfavorable": []
         }
     }
 }

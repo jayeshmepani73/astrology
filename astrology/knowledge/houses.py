@@ -92,9 +92,9 @@ HOUSES = {
             "gemstone": "Gemstone of the Lagna Lord (Lifestone)",
             "activity": "Surya Namaskar, maintaining physical fitness, developing self-awareness."
         },
-        "favorable_planets": ["Sun (Digbala)", "Mars (Digbala)", "Jupiter (Digbala)", "Mercury (Digbala)", "Lagna Lord"],
-        "neutral_planets": ["Moon", "Venus", "Rahu", "Ketu"],
-        "unfavorable_planets": ["Saturn (Marana Karaka Sthana - kills vitality)"]
+        "favorable_planets": ['Sun (Karaka)', 'Moon', 'Mars', 'Mercury (Digbala)', 'Jupiter (Digbala)', 'Venus'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
     2: {
         "name": "Wealth / Family",
@@ -168,9 +168,9 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter), or Lord's gem",
             "activity": "Speaking truth, donating food (Annadana), maintaining oral hygiene."
         },
-        "favorable_planets": ["Jupiter (Karaka)", "Venus (Wealth)", "Mercury (Speech)", "Sun", "Moon"],
-        "neutral_planets": ["Saturn"],
-        "unfavorable_planets": ["Mars (Aggression)", "Rahu", "Ketu"]
+        "favorable_planets": ['Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "neutral_planets": ['Sun', 'Saturn'],
+        "unfavorable_planets": ['Mars', 'Rahu', 'Ketu']
     },
     3: {
         "name": "Siblings / Courage",
@@ -244,9 +244,9 @@ HOUSES = {
             "gemstone": "Red Coral (for Mars)",
             "activity": "Physical exercise, writing, helping siblings, listening to scriptures."
         },
-        "favorable_planets": ["Mars (Karaka)", "Saturn (Upachaya)", "Rahu (Upachaya)", "Sun (Upachaya)"],
-        "neutral_planets": ["Mercury", "Venus"],
-        "unfavorable_planets": ["Jupiter (Marana Karaka Sthana)", "Moon", "Ketu"]
+        "favorable_planets": ['Sun', 'Moon', 'Mars (Karaka)', 'Saturn', 'Rahu', 'Ketu'],
+        "neutral_planets": ['Mercury', 'Jupiter', 'Venus'],
+        "unfavorable_planets": []
     },
     4: {
         "name": "Mother / Happiness",
@@ -319,9 +319,9 @@ HOUSES = {
             "gemstone": "Pearl (for Moon), Diamond (for Venus)",
             "activity": "Respecting mother, donating to education, maintaining a peaceful home."
         },
-        "favorable_planets": ["Moon (Digbala)", "Venus (Digbala)", "Mercury"],
-        "neutral_planets": ["Jupiter"],
-        "unfavorable_planets": ["Mars (Kujava Dosha)", "Saturn (Restriction)", "Sun (Cruel)", "Rahu", "Ketu"]
+        "favorable_planets": ['Moon (Digbala)', 'Mercury (Karaka)', 'Jupiter', 'Venus (Digbala)'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu']
     },
     5: {
         "name": "Children / Intelligence",
@@ -396,9 +396,9 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter), Emerald (for Mercury)",
             "activity": "Chanting mantras, supporting students, worshipping family deity."
         },
-        "favorable_planets": ["Jupiter (Karaka)", "Sun", "Moon", "Mars", "Venus"],
-        "neutral_planets": ["Mercury"],
-        "unfavorable_planets": ["Saturn", "Rahu", "Ketu"]
+        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "neutral_planets": ['Mars'],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
     6: {
         "name": "Enemies / Health",
@@ -471,8 +471,8 @@ HOUSES = {
             "gemstone": "Usually avoided unless Lord is good.",
             "activity": "Charity to the sick, paying off debts promptly, serving animals."
         },
-        "favorable_planets": ["Mars (Destroys enemies)", "Saturn (Upachaya strength)", "Sun (Vitality)", "Rahu (Unbeatable)"],
-        "unfavorable_planets": ["Venus (Renal/Reproductive disease)", "Moon (Stomach/Mental anxiety)", "Jupiter (Liver/Obesity)"]
+        "favorable_planets": ['Sun', 'Mars (Karaka)', 'Saturn (Karaka)', 'Rahu', 'Ketu'],
+        "unfavorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus']
     },
     7: {
         "name": "Spouse / Partnership",
@@ -545,9 +545,9 @@ HOUSES = {
             "gemstone": "Diamond (for Venus)",
             "activity": "Honoring spouse, fidelity, donating clothes/perfumes."
         },
-        "favorable_planets": ["Venus (Karaka)", "Jupiter (Growth)", "Saturn (Digbala)", "Moon"],
-        "neutral_planets": ["Mercury"],
-        "unfavorable_planets": ["Sun (Marital ego)", "Mars (Kujava Dosha/Aggression)", "Rahu (Unconventional/Affairs)", "Ketu (Detachment)"]
+        "favorable_planets": ['Venus (Karaka)', 'Saturn (Digbala)'],
+        "neutral_planets": ['Moon', 'Mercury', 'Jupiter'],
+        "unfavorable_planets": ['Sun', 'Mars', 'Rahu', 'Ketu']
     },
     8: {
         "name": "Longevity / Transformation",
@@ -621,8 +621,8 @@ HOUSES = {
             "gemstone": "Cat's Eye (for Ketu/Suddenness)",
             "activity": "Meditation, studying astrology/occult, respecting the dead."
         },
-        "favorable_planets": ["Saturn (Longevity - Karaka)", "Mercury (Research)", "Jupiter (Peaceful death)", "Ketu (Moksha/Occult)"],
-        "unfavorable_planets": ["Mars (Accidents/Surgery)", "Moon (Mental terror/Balariashta)", "Sun (Loss of vitality)", "Rahu (Poison/Snakebite)"]
+        "favorable_planets": ['Ketu'],
+        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
     },
     9: {
         "name": "Luck / Dharma",
@@ -695,8 +695,8 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter)",
             "activity": "Respecting elders/Gurus, pilgrimages, following Dharma, charity."
         },
-        "favorable_planets": ["Jupiter (Karaka)", "Sun (Father/Dharma)", "Venus (Devotion - Bhakti)", "Mercury (Higher knowledge)"],
-        "unfavorable_planets": ["Saturn (Unless Lord - Bad luck/Atheism)", "Rahu (False Gurus/Irreligion)", "Ketu (Asceticism - good for Moksha not wealth)"]
+        "favorable_planets": ['Sun (Karaka)', 'Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
     10: {
         "name": "Career / Karma",
@@ -769,8 +769,8 @@ HOUSES = {
             "gemstone": "Blue Sapphire (for Saturn - if favorable)",
             "activity": "Working hard, fulfilling duties, respecting authority, donating to workers."
         },
-        "favorable_planets": ["Sun (Digbala - Fame)", "Mars (Digbala - Executive)", "Saturn (Worker)", "Mercury (Business)", "Jupiter (Counsel)", "Rahu (Upachaya strength)"],
-        "unfavorable_planets": ["Ketu (Joblessness/Obscurity)"]
+        "favorable_planets": ['Sun (Digbala)', 'Mars (Digbala)', 'Mercury (Karaka)', 'Jupiter (Karaka)', 'Saturn (Karaka)', 'Rahu'],
+        "unfavorable_planets": ['Ketu']
     },
     11: {
         "name": "Gains / Income",
@@ -843,8 +843,8 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter)",
             "activity": "Networking, charity to groups, treating friends well."
         },
-        "favorable_planets": ["Jupiter (Karaka)", "Sun (High gains)", "Moon (Social gains)", "Saturn (Steady gains)", "Rahu (Sudden wealth)"],
-        "unfavorable_planets": ["Ketu (Loss of friends/income - unless spiritual)"]
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter (Karaka)', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
+        "unfavorable_planets": []
     },
     12: {
         "name": "Loss / Liberation",
@@ -918,7 +918,7 @@ HOUSES = {
             "gemstone": "Cat's Eye (for Ketu - for Moksha)",
             "activity": "Charity (Dana), meditation, sleep hygiene, visiting foreign lands or ashrams."
         },
-        "favorable_planets": ["Venus (Bed pleasures/Wealth)", "Jupiter (Sadagati - Good afterlife)", "Ketu (Moksha)", "Saturn (Renunciation)"],
-        "unfavorable_planets": ["Sun (Waste of vitality/Govt fines)", "Moon (Mental instability)", "Mars (Kuujadosha/Violence)", "Rahu (Imprisonment/Addiction)"]
+        "favorable_planets": ['Venus (Karaka)', 'Ketu'],
+        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
     }
 }
