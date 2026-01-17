@@ -20,7 +20,10 @@ HOUSES = {
             "primary": ["Kendra (Angular)", "Trikona (Trine)"],
             "secondary": ["Dharma (Righteousness)", "Vartamana (Present)"],
             "purushartha": "Dharma",
-            "quality": "Changes with Sign (Chara/Sthira/Dwiswabhava)"
+            "quality": "Changes with Sign (Chara/Sthira/Dwiswabhava)",
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
         },
         "karaka": "Sun (Soul/Health), Jupiter (Wisdom/Body Growth), Mars (Strength/Head)",
         "significations": {
@@ -92,7 +95,7 @@ HOUSES = {
             "gemstone": "Gemstone of the Lagna Lord (Lifestone)",
             "activity": "Surya Namaskar, maintaining physical fitness, developing self-awareness."
         },
-        "favorable_planets": ['Sun (Karaka)', 'Moon', 'Mars', 'Mercury (Digbala)', 'Jupiter (Digbala)', 'Venus'],
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus'],
         "neutral_planets": [],
         "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
@@ -104,7 +107,10 @@ HOUSES = {
             "primary": ["Panapara (Succedent)"],
             "secondary": ["Artha (Wealth)"],
             "purushartha": "Artha",
-            "quality": "Maraka (Death Inflicting)"
+            "quality": "Maraka (Death Inflicting)",
+        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
+        "neutral_planets": ['Sun', 'Saturn'],
+        "unfavorable_planets": ['Mars', 'Rahu', 'Ketu']
         },
         "karaka": "Jupiter (Wealth), Mercury (Speech), Venus (Family/Faces)",
         "significations": {
@@ -168,7 +174,7 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter), or Lord's gem",
             "activity": "Speaking truth, donating food (Annadana), maintaining oral hygiene."
         },
-        "favorable_planets": ['Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
         "neutral_planets": ['Sun', 'Saturn'],
         "unfavorable_planets": ['Mars', 'Rahu', 'Ketu']
     },
@@ -180,7 +186,10 @@ HOUSES = {
             "primary": ["Apoklima (Cadent)", "Upachaya (Improvement)"],
             "secondary": ["Kama (Desire)"],
             "purushartha": "Kama",
-            "quality": "Changes with Planets (Growth house)"
+            "quality": "Changes with Planets (Growth house)",
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
+        "neutral_planets": ['Mercury', 'Jupiter'],
+        "unfavorable_planets": []
         },
         "karaka": "Mars (Courage/Siblings), Saturn (Longevity aspects)",
         "significations": {
@@ -244,8 +253,8 @@ HOUSES = {
             "gemstone": "Red Coral (for Mars)",
             "activity": "Physical exercise, writing, helping siblings, listening to scriptures."
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mars (Karaka)', 'Saturn', 'Rahu', 'Ketu'],
-        "neutral_planets": ['Mercury', 'Jupiter', 'Venus'],
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
+        "neutral_planets": ['Mercury', 'Jupiter'],
         "unfavorable_planets": []
     },
     4: {
@@ -256,7 +265,10 @@ HOUSES = {
             "primary": ["Kendra (Angular)"],
             "secondary": ["Moksha (Liberation)"],
             "purushartha": "Moksha",
-            "quality": "Emotional/Foundation"
+            "quality": "Emotional/Foundation",
+        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu']
         },
         "karaka": "Moon (Mother/Mind), Mercury (Education/Relatives), Venus (Vehicles/Comforts), Mars (Land)",
         "significations": {
@@ -319,7 +331,7 @@ HOUSES = {
             "gemstone": "Pearl (for Moon), Diamond (for Venus)",
             "activity": "Respecting mother, donating to education, maintaining a peaceful home."
         },
-        "favorable_planets": ['Moon (Digbala)', 'Mercury (Karaka)', 'Jupiter', 'Venus (Digbala)'],
+        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
         "neutral_planets": [],
         "unfavorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu']
     },
@@ -331,7 +343,10 @@ HOUSES = {
             "primary": ["Trikona (Trine)", "Panapara (Succedent)"],
             "secondary": ["Dharma (Righteousness)"],
             "purushartha": "Dharma",
-            "quality": "Creative/Generative"
+            "quality": "Creative/Generative",
+        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
+        "neutral_planets": ['Mars'],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
         },
         "karaka": "Jupiter (Children/Wisdom)",
         "significations": {
@@ -396,7 +411,7 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter), Emerald (for Mercury)",
             "activity": "Chanting mantras, supporting students, worshipping family deity."
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
         "neutral_planets": ['Mars'],
         "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
@@ -408,7 +423,10 @@ HOUSES = {
             "primary": ["Dusthana (Evil)", "Upachaya (Improvement)", "Apoklima (Cadent)"],
             "secondary": ["Artha (Wealth)"],
             "purushartha": "Artha",
-            "quality": "Struggle/Service"
+            "quality": "Struggle/Service",
+        "favorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus']
         },
         "karaka": "Mars (Enemies/Injuries), Saturn (Disease/Sorrow)",
         "significations": {
@@ -471,7 +489,7 @@ HOUSES = {
             "gemstone": "Usually avoided unless Lord is good.",
             "activity": "Charity to the sick, paying off debts promptly, serving animals."
         },
-        "favorable_planets": ['Sun', 'Mars (Karaka)', 'Saturn (Karaka)', 'Rahu', 'Ketu'],
+        "favorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'],
         "unfavorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus']
     },
     7: {
@@ -482,7 +500,10 @@ HOUSES = {
             "primary": ["Kendra (Angular)"],
             "secondary": ["Kama (Desire)"],
             "purushartha": "Kama",
-            "quality": "Maraka (Death Inflicting)"
+            "quality": "Maraka (Death Inflicting)",
+        "favorable_planets": ['Venus', 'Saturn'],
+        "neutral_planets": ['Moon', 'Mercury', 'Jupiter'],
+        "unfavorable_planets": ['Sun', 'Mars', 'Rahu', 'Ketu']
         },
         "karaka": "Venus (Spouse/Love), Jupiter (Husband in female chart)",
         "significations": {
@@ -545,7 +566,7 @@ HOUSES = {
             "gemstone": "Diamond (for Venus)",
             "activity": "Honoring spouse, fidelity, donating clothes/perfumes."
         },
-        "favorable_planets": ['Venus (Karaka)', 'Saturn (Digbala)'],
+        "favorable_planets": ['Venus', 'Saturn'],
         "neutral_planets": ['Moon', 'Mercury', 'Jupiter'],
         "unfavorable_planets": ['Sun', 'Mars', 'Rahu', 'Ketu']
     },
@@ -557,7 +578,10 @@ HOUSES = {
             "primary": ["Dusthana (Evil)", "Panapara (Succedent)"],
             "secondary": ["Moksha (Liberation)"],
             "purushartha": "Moksha",
-            "quality": "Hidden/Occult"
+            "quality": "Hidden/Occult",
+        "favorable_planets": ['Ketu'],
+        "neutral_planets": ['Venus'],
+        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
         },
         "karaka": "Saturn (Longevity), Mars (Sudden Events)",
         "significations": {
@@ -632,7 +656,10 @@ HOUSES = {
             "primary": ["Trikona (Trine)", "Apoklima (Cadent)"],
             "secondary": ["Dharma (Righteousness)"],
             "purushartha": "Dharma",
-            "quality": "Grace/Protecting"
+            "quality": "Grace/Protecting",
+        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
+        "neutral_planets": ['Mars'],
+        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
         },
         "karaka": "Jupiter (Guru/Fortune), Sun (Father/Dharma)",
         "significations": {
@@ -695,7 +722,7 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter)",
             "activity": "Respecting elders/Gurus, pilgrimages, following Dharma, charity."
         },
-        "favorable_planets": ['Sun (Karaka)', 'Moon', 'Mercury', 'Jupiter (Karaka)', 'Venus'],
+        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
         "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
     },
     10: {
@@ -706,7 +733,10 @@ HOUSES = {
             "primary": ["Kendra (Angular)"],
             "secondary": ["Artha (Wealth)"],
             "purushartha": "Artha",
-            "quality": "Zenith/Action"
+            "quality": "Zenith/Action",
+        "favorable_planets": ['Sun', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu'],
+        "neutral_planets": ['Moon', 'Venus'],
+        "unfavorable_planets": ['Ketu']
         },
         "karaka": "Sun (Power/Fame), Mercury (Trade), Saturn (Work/Karma), Jupiter (Growth)",
         "significations": {
@@ -769,7 +799,7 @@ HOUSES = {
             "gemstone": "Blue Sapphire (for Saturn - if favorable)",
             "activity": "Working hard, fulfilling duties, respecting authority, donating to workers."
         },
-        "favorable_planets": ['Sun (Digbala)', 'Mars (Digbala)', 'Mercury (Karaka)', 'Jupiter (Karaka)', 'Saturn (Karaka)', 'Rahu'],
+        "favorable_planets": ['Sun', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu'],
         "unfavorable_planets": ['Ketu']
     },
     11: {
@@ -780,7 +810,10 @@ HOUSES = {
             "primary": ["Panapara (Succedent)", "Upachaya (Improvement)"],
             "secondary": ["Kama (Desire)"],
             "purushartha": "Kama",
-            "quality": "Expansive"
+            "quality": "Expansive",
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
+        "neutral_planets": [],
+        "unfavorable_planets": []
         },
         "karaka": "Jupiter (Elder Sibling/Gains)",
         "significations": {
@@ -843,7 +876,7 @@ HOUSES = {
             "gemstone": "Yellow Sapphire (for Jupiter)",
             "activity": "Networking, charity to groups, treating friends well."
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter (Karaka)', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
+        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
         "unfavorable_planets": []
     },
     12: {
@@ -854,7 +887,10 @@ HOUSES = {
             "primary": ["Dusthana (Evil)", "Apoklima (Cadent)"],
             "secondary": ["Moksha (Liberation)"],
             "purushartha": "Moksha",
-            "quality": "Dissolution/Isolation"
+            "quality": "Dissolution/Isolation",
+        "favorable_planets": ['Venus', 'Saturn', 'Ketu'],
+        "neutral_planets": [],
+        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Rahu']
         },
         "karaka": "Saturn (Sorrow/Loss), Venus (Bed Pleasures), Ketu (Moksha)",
         "significations": {
@@ -918,7 +954,7 @@ HOUSES = {
             "gemstone": "Cat's Eye (for Ketu - for Moksha)",
             "activity": "Charity (Dana), meditation, sleep hygiene, visiting foreign lands or ashrams."
         },
-        "favorable_planets": ['Venus (Karaka)', 'Ketu'],
-        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
+        "favorable_planets": ['Venus', 'Saturn', 'Ketu'],
+        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Rahu']
     }
 }
