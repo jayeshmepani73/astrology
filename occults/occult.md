@@ -8,14 +8,14 @@
 
 ## Preamble: The Two Streams of Knowledge
 
-1.  **Sage-Attributed (Arsha):** Texts traditionally believed to be revealed to or authored by Vedic Ṛṣis (sages), Devarṣis (divine sages), or Avatars. These form the *Śruti* (heard/revealed) or authoritative *Smṛti* (remembered) foundation. Their authorship is often prehistoric or legendary.
-2.  **Non-Sage-Attributed (Pauruṣeya/Historical):** Texts written by historical scholars, medieval court astronomers, compilers, and commentators. These represent the scientific and systematic evolution of the knowledge, often datable (e.g., 5th Century CE onwards).
+1. **Sage-Attributed (Arsha):** Texts traditionally believed to be revealed to or authored by Vedic Ṛṣis (sages), Devarṣis (divine sages), or Avatars. These form the *Śruti* (heard/revealed) or authoritative *Smṛti* (remembered) foundation. Their authorship is often prehistoric or legendary.
+2. **Non-Sage-Attributed (Pauruṣeya/Historical):** Texts written by historical scholars, medieval court astronomers, compilers, and commentators. These represent the scientific and systematic evolution of the knowledge, often datable (e.g., 5th Century CE onwards).
 
 ---
 
 ## SECTION A: SAGE-ATTRIBUTED TEXTS (Arsha Granthas)
 
-*(Texts linked to Ṛṣis present in Vedas, Rāmāyaṇa, Mahābhārata, and Purāṇas)*
+### *Texts linked to Ṛṣis present in Vedas, Rāmāyaṇa, Mahābhārata, and Purāṇas*
 
 ### 1. Siddhānta / Gaṇita (Astronomy & Mathematical Foundations)
 
@@ -66,31 +66,39 @@
 
 #### B. Nāḍī Literature (Palm-Leaf Traditions)
 
-*Texts attributed to Sages recording the destiny of souls.*
+*Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in Itihāsa/Purāṇic lineages. recording the destiny of souls.*
 
-* **Garga Nāḍī** — Maharṣi **Garga**. A specific branch of the Leaf Tradition focused on highly specific predictions. Uses Nadiamsas and thumb impressions rather than standard natal charts.
-* **Agastya Nāḍī** — Maharṣi **Agastya**. (Dominant in Tamil tradition).
-* **Bhṛgu Nāḍī / Bhṛgu Nandi Nāḍī** — Maharṣi **Bhṛgu** (Often with **Nandi**).
-* **Saptarṣi Nāḍī** — Attributed to the **Seven Sages** (Panel discussion format).
-* **Śiva Nāḍī** — **Lord Śiva** (Dialogue with Pārvatī).
-* **Kauśika Nāḍī / Viśvāmitra Nāḍī** — Maharṣi **Kauśika (Viśvāmitra)**.
-* **Vasiṣṭha Nāḍī** — Maharṣi **Vasiṣṭha**.
-* **Atri Nāḍī** — Maharṣi **Atri**.
-* **Gautama Nāḍī** — Maharṣi **Gautama**.
-* **Kāśyapa Nāḍī** — Maharṣi **Kāśyapa**.
-* **Jamadagni Nāḍī** — Maharṣi **Jamadagni**.
-* **Bharadvāja Nāḍī** — Maharṣi **Bharadvāja**.
+**I. Confirmed Sage Nāḍī Traditions (Itihāsa Verified):**
+
+* **Agastya Nāḍī** — Maharṣi **Agastya**.
 * **Aṅgirasa Nāḍī** — Maharṣi **Aṅgirasa**.
-* **Śuka Nāḍī** — Maharṣi **Śuka**.
-* **Dhruva Nāḍī** — Attributed to **Dhruva** / Jaya Muni.
-* **Nārada Nāḍī** — Devarṣi **Nārada**.
-* **Kākabhuśuṇḍi Nāḍī** — **Kākabhuśuṇḍi** (Sage in Crow form, Rāmāyaṇa tradition).
+* **Atri Nāḍī** — Maharṣi **Atri**.
+* **Bharadvāja Nāḍī** — Maharṣi **Bharadvāja**.
+* **Bhārgava Nāḍī** — Maharṣi **Bhārgava** (Lineage of Bhṛgu/Śukra).
+* **Bhṛgu Nāḍī** — Maharṣi **Bhṛgu**.
+* **Garga Nāḍī** — Maharṣi **Garga**.
+* **Gautama Nāḍī** — Maharṣi **Gautama**.
+* **Jamadagni Nāḍī** — Maharṣi **Jamadagni**.
+* **Kākabhuśuṇḍi Nāḍī** — **Kākabhuśuṇḍi** (Sage in Crow form).
 * **Kapila Nāḍī** — Maharṣi **Kapila**.
-* **Gaṇeśa Nāḍī** — **Lord Gaṇeśa**.
-* **Pulastya Nāḍī** — Maharṣi **Pulastya**.
+* **Kāśyapa Nāḍī** — Maharṣi **Kāśyapa**.
+* **Kauśika Nāḍī** — Maharṣi **Kauśika**.
+* **Kratu Nāḍī** — Maharṣi **Kratu**.
 * **Mārkaṇḍeya Nāḍī** — Maharṣi **Mārkaṇḍeya**.
+* **Nārada Nāḍī** — Devarṣi **Nārada**.
+* **Parāśara Nāḍī** — Maharṣi **Parāśara**.
+* **Pulastya Nāḍī** — Maharṣi **Pulastya**.
+* **Saptarṣi Nāḍī** — **The Seven Sages** (Collective).
+* **Śuka Nāḍī** — Maharṣi **Śuka** (Śukadeva).
 * **Vālmīki Nāḍī** — Maharṣi **Vālmīki**.
-* **Bhogar Nāḍī** — **Bhogar** (Siddha tradition, often linked to classical antiquity).
+* **Vasiṣṭha Nāḍī** — Maharṣi **Vasiṣṭha**.
+* **Viśvāmitra Nāḍī** — Maharṣi **Viśvāmitra** (Often linked with Kauśika).
+* **Vyāsa Nāḍī** — Maharṣi **Vyāsa**.
+
+**II. Other Traditionally Cited Lineages:**
+
+* **Bhogar Nāḍī** — **Bhogar** (Siddha tradition).
+* **Dhruva Nāḍī** — **Dhruva**.
 
 #### C. Horary (Praśna)
 
@@ -198,6 +206,7 @@
 * **Matsya Purāṇa (Vastu chapters)** — **Lord Matsya**.
 * **Agni Purāṇa (Vastu chapters)** — **Lord Agni**.
 * **Garga Vāstu** — Maharṣi **Garga** (Cited as one of the 18 Vastu Upadeshakas).
+* *(Note: The Matsya Purāṇa lists 18 Vastu Upadeshakas: Bhṛgu, Atri, Vasiṣṭha, Viśvakarmā, Maya, Nārada, Nagnajit, Viśālākṣa, Purandara, Brahmā, Kumāra, Nandīśa, Śaunaka, Garga, Vāsudeva, Aniruddha, Śukra, Bṛhaspati).*
 
 ### 10. Gemology (Ratna Śāstra)
 
@@ -233,9 +242,9 @@
 
 ## SECTION B: NON-SAGE-ATTRIBUTED TEXTS (Historical/Scientific)
 
-*(Works by historical Acharyas, Astronomers, Compilers, and Medieval Scholars)*
+### Works by historical Acharyas, Astronomers, Compilers, and Medieval Scholars
 
-### 1. Siddhānta / Gaṇita (Astronomy)
+### 1. Siddhānta / Gaṇita (Astronomy) - Non-Sage
 
 * **Āryabhaṭīya** — **Āryabhaṭa I** (476 CE).
 * **Ārya Siddhānta (Maha)** — **Āryabhaṭa II**.
@@ -255,9 +264,10 @@
 * **Yantrarāja** — **Mahendra Sūri** (Text on astrolabes/instruments).
 * **Siddhānta Sarvabhauma** — **Munīśvara**.
 * **Siddhānta Tattva Viveka** — **Kamalākara Bhaṭṭa**.
+* **Tantrasaṅgraha** — **Nīlakaṇṭha Somayāji** (1501 CE). (Major Kerala School text).
 * **Karaprakāśa** — **Brahmadeva**.
 
-### 2. Astrology (Jyotiṣa)
+### 2. Astrology (Jyotiṣa) - Non-Sage
 
 #### A. Horā / Phalita (Predictive)
 
@@ -278,6 +288,9 @@
 * **Bhāvartha Ratnākara** — **Rāmānuja**.
 * **Jātaka Chandrikā** — **Venkateswara** / **Kalidasa**.
 * **Sata Yoga Manjari**.
+* **Jātaka Deśa Mārga** — **Podumanai Chomadiri** (Kerala Tradition).
+* **Phala Kautuka**.
+* **Vivāha Paṭala**.
 * **Chandra Kalā Nāḍī (Deva Keralam)** — **Achyuta** of Kerala. (Massive Nadi compilation).
 
 #### B. Praśna (Horary)
@@ -303,7 +316,26 @@
 * **Tājika Nīlakaṇṭhī** — **Nīlakaṇṭha Daivajña** (1587 CE).
 * **Tājika Sāra** — **Haribhaṭṭa**.
 
-### 3. Saṃhitā (Mundane)
+#### E. Nāḍī Literature (Deity, Temple & Planetary Traditions)
+
+*Texts named after Deities, Temples, or Planets (often later compilations or specific temple-based reading traditions).*
+
+* **Śiva Nāḍī** — Attributed to **Lord Śiva** (often Prāṇa/Svara based or dialogue format).
+* **Gaṇeśa Nāḍī** — Attributed to **Lord Gaṇeśa**.
+* **Skanda Nāḍī / Murugan Nāḍī** — Attributed to **Lord Kārtikeya**.
+* **Meenākṣī Nāḍī** — Temple tradition (Madurai Meenakshi).
+* **Nandī Nāḍī** — Attributed to **Nandī**.
+* **Brahmā Nāḍī** — Attributed to **Lord Brahmā**.
+* **Sūrya Nāḍī** — (Sun).
+* **Chandra Nāḍī** — (Moon).
+* **Kuja (Aṅgāraka) Nāḍī** — (Mars).
+* **Budha Nāḍī** — (Mercury).
+* **Guru Nāḍī** — (Jupiter).
+* **Śukra Nāḍī** — (Venus).
+* **Śani Nāḍī** — (Saturn).
+* **Jīva Nāḍī** — (Technique for 'live' real-time reading/channeling).
+
+### 3. Saṃhitā (Mundane) - Non-Sage
 
 * **Bṛhat Saṁhitā** — **Varāhamihira**. (The most famous comprehensive Samhita).
 * **Adbhuta Sāgara** — King **Ballāla Sena** (1168 CE). (Ocean of Wonders/Omens).
@@ -312,13 +344,13 @@
 * **Kṛṣi Parāśara** — Medieval compilation on agricultural astrology (attributed to Parashara but likely later).
 * **Meghamālā** — Treatises on clouds/rain.
 
-### 4. Lakṣaṇa & Samudrika
+### 4. Lakṣaṇa & Samudrika - Non-Sage
 
 * **Sāmudrika Tilaka**.
 * **Bhavishya Purāṇa (Compilation sections)**.
 * **Mānasollāsa** — King **Someśvara III** (Encyclopedic court manual).
 
-### 5. Tantra, Mantra, Yantra (Scholastic/Compilations)
+### 5. Tantra, Mantra, Yantra (Scholastic)
 
 * **Tantrāloka** — **Abhinavagupta** (10th Century). (Kashmir Shaivism encyclopedia).
 * **Tantrasāra** — **Abhinavagupta** (Summary of Tantraloka).
@@ -334,7 +366,7 @@
 * **Meru Tantra**.
 * **Yoginī Hṛdaya** — (Commentary *Dīpikā* by **Amṛtānanda**).
 
-### 6. Haṭha / Yoga / Nath (Medieval Manuals)
+### 6. Haṭha / Yoga / Nath (Medieval)
 
 * **Haṭha Yoga Pradīpikā** — **Svātmārāma** (15th Century).
 * **Haṭha Ratnāvalī** — **Śrīnivāsa Bhaṭṭa**.
@@ -344,7 +376,7 @@
 * **Amaraugha Prabodha**.
 * **Viveka Mārtaṇḍa**.
 
-### 7. Rasaśāstra (Historical Works)
+### 7. Rasaśāstra (Historical)
 
 * **Rasaratnasamuccaya** — **Vāgbhaṭa** (Alchemist, distinct from the physician).
 * **Rasa Hṛdaya Tantra** — **Govinda Bhagavatpāda**.
@@ -353,7 +385,7 @@
 * **Rasendra Sāra Saṅgraha** — **Gopālakṛṣṇa**.
 * **Āyurveda Prakāśa** — **Mādhava**.
 
-### 8. Āyurveda (Systematic Treatises)
+### 8. Āyurveda (Systematic)
 
 * **Aṣṭāṅga Hṛdayam** — **Vāgbhaṭa** (7th Century).
 * **Aṣṭāṅga Saṅgraha** — **Vāgbhaṭa**.
@@ -364,7 +396,7 @@
 * **Yoga Ratnākara**.
 * **Vaidyaka Śabda Sindhu**.
 
-### 9. Vāstuśāstra (Historical/Courtly)
+### 9. Vāstuśāstra (Historical)
 
 * **Samarāṅgaṇa Sūtradhāra** — King **Bhoja** (11th Century). (Architecture & Flying Machines).
 * **Aparājitapṛcchā** — **Bhuvanadeva** (12th Century).
@@ -374,15 +406,16 @@
 * **Manusyālayacandrikā** — **Tirumangalath Neelakanthan** (Kerala Vastu).
 * **Rājavallabha**.
 * **Prāsāda Maṇḍana** — **Sūtradhāra Maṇḍana**.
+* **Īśānaśivagurudevapaddhati** — **Īśānaśivagurudeva** (11th Century). (Oceans of Tantra & Vastu).
 
-### 10. Gemology (Ratna Śāstra)
+### 10. Gemology (Ratna Śāstra) - Non-Sage
 
 * **Ratna Parīkṣā** — **Buddhabhaṭṭa** (Classical standard).
 * **Maṇimālā** — **Śaurīndra Mohana Tagore** (19th Century compilation).
 * **Ratna Dīpikā**.
 * **Ratna Pradīpikā**.
 
-### 11. Dharma Nibandhas (Compilations on Time & Ritual)
+### 11. Dharma Nibandhas
 
 * **Nirṇaya Sindhu** — **Kamalākara Bhaṭṭa** (1612 CE). (Authoritative on festivals, Sankranti, Muhurta).
 * **Dharma Sindhu** — **Kāśīnātha Upādhyāya** (1790 CE).
