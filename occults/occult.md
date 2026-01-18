@@ -36,8 +36,6 @@
 - **Chyavana Siddhānta** — Attributed to Maharṣi **Chyavana**.
 - **Bhṛgu Siddhānta** — Attributed to Maharṣi **Bhṛgu**.
 - **Śaunaka Siddhānta** — Attributed to Maharṣi **Śaunaka**.
-- **Romaka Siddhānta** — Attributed to **Śrī Romaka** (often linked to interactions with the West, but treated as "Siddhanta" in classical lists).
-- **Pauliśa Siddhānta** — Attributed to **Pauliśa** (Saint/Sage tradition).
 - **Soma Siddhānta** — Attributed to **Soma** (Moon).
 
 ### 2. Astrology (Jyotiṣa)
@@ -61,23 +59,12 @@
 - **Lomaśa Saṁhitā** — Ṛṣi **Lomaśa** (Great longevity/Yogi).
 - **Brihaspati Horā** — **Bṛhaspati** (Guru of Devas).
 - **Shukra Horā** — **Śukrācārya** (Guru of Asuras).
-- **Satyācārya Horā (Satya Jātaka)** — **Satyācārya** (Often accorded sage status in classical commentaries like BPHS/Varahamihira).
 - **Śiva Horā** — **Lord Śiva** (Dialogue with Pārvatī).
-- **Horā Mākaranda**
-- **Jātaka Nirṇaya**
-- **Praśna Śiromaṇi**
-- **Muhūrta Tattva**
-- **Tājika Yogasudhānidhi**
-- **Nārāyaṇī (by Nārāyaṇa Paṇḍita)**
-- **Bhūpāla Kāla Nirṇaya**
 - **Aśva Śāstra (horse science with astrological timing)**
 - **Śakuna Śāstra (omen texts beyond what's listed)**
 - **Kūrma Purāṇa (occult sections)**
 - **Vāmana Purāṇa (occult sections)**
 - **Various Bengali Tantric texts (Kṛṣṇānanda Āgamavāgīśa's works)**
-- **Kashmir Śaivism texts (Paramārthasāra, etc.)**
-- **Kerala astrological manuscripts**
-- **Maithili Jyotiṣa texts**
 
 #### B. Nāḍī Literature (Palm-Leaf Traditions)
 
@@ -176,7 +163,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Mṛgendra Tantra** — Major Śaiva Āgama/Tantra.
 - **Aṅgirasa Tantra** — Attributed to Maharṣi **Aṅgirasa**.
 - **Nityāṣoḍaśikārṇava** — Dialogue between **Hayagrīva** and **Agastya** (Śrī Vidyā).
-- **Guhyagarbha Tantra** — Fundamental text of Nyingma tradition (bordering Hindu/Buddhist Tantra interchange).
 - **Tripurā Rahasya** — **Dattātreya** to **Paraśurāma**.
 - **Dattātreya Tantra** — **Lord Dattātreya** (Specific magical rituals).
 - **Kubjikā Tantra** — **Bhairava** lineage.
@@ -194,7 +180,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Bhāvanopaniṣad**
 - **Parā Trīśikā**
 - **Devī Upaniṣad**
-- **Saubhāgya Bhāskara**
 - **Bṛhannīla Tantra**
 - **Pauṣkara Saṃhitā**
 - **Sāttvata Saṃhitā**
@@ -203,7 +188,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Ahirbudhnya Saṃhitā**
 - **Lakṣmī Tantra**
 - **Padma Saṃhitā**
-- **Koushika Nāḍi (though Kaushika is mentioned)**
 - **Kuṭṭanīmata (predictive arts)**
 - **Svapna Śāstra texts (dream interpretation)**
 - **Aṅga Vidyā texts (body reading beyond Sāmudrika)**
@@ -217,30 +201,21 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 
 - **Mantra Rahasya** — Attributed to Agastya or Dattatreya.
 - **Kubjikāmatatantra** — Attributed to Bhairava (Kubjika tradition).
-- **Śrīvidyārṇava Tantra** — Attributed to Hayagrīva (Śrīvidyā).
-- **Lalitā Sahasranāma (with Tantric commentaries)** — Attributed to Vyāsa or Hayagrīva.
-- **Bṛhat Tantrasāra** — Attributed to Kṛṣṇa or Vyāsa.
+- **Lalitā Sahasranāma** — Attributed to **Hayagrīva** / **Agastya** (Brahmāṇḍa Purāṇa).
 - **Śāktāgama texts (like Vāmakeśvara Tantra, Yoginīhṛdaya)** — Often attributed to Śiva or Devī.
 - **Arundhatī Nāḍī** — Attributed to Arundhatī (wife of Vasiṣṭha).
 - **Durvāsā Nāḍī** — Attributed to Durvāsā Muni.
 - **Śakuna Śāstra of Nārada** — Omen science.
 - **Pakshi Śāstra (Bird Omens)** — Attributed to Bodhayana or Garga.
 - **Swapna Śāstra (Dream Science)** — Attributed to Agastya or Garga.
-- **Kālacakra Tantra** — Hindu/Buddhist overlap, attributed to Śiva or Buddha.
 - **Śākta Upaniṣads (e.g., Devī Upaniṣad, Tripurātāpinī Upaniṣad).**
 
 ### 6. Shaiva / Haṭha / Nāth / Siddha Literature
 
 - **Pātañjala Yoga Sūtras** — Maharṣi **Patañjali** (Incarnation of Adisesha).
 - **Śiva Saṁhitā** — **Lord Śiva** (Detailed Hatha/Kundalini/Tantra manual).
-- **Gheraṇḍa Saṁhitā** — Sage **Gheraṇḍa** (Dialogue with Chaṇḍakāpāli).
-- **Gorakṣa Śataka / Gorakṣa Paddhati** — Guru **Gorakṣanātha** (Considered Shiva-Swarupa/Siddha).
-- **Siddha Siddhānta Paddhati** — Guru **Gorakṣanātha**.
 - **Yoga Yājñavalkya** — Maharṣi **Yājñavalkya** (Dialogue with Gārgī).
 - **Śiva Sūtras** — Revealed by **Lord Śiva** to **Vasugupta**.
-- **Spanda Kārikā** — **Lord Śiva** / **Vasugupta**.
-- **Amṛtasiddhi** — Attributed to **Virūpākṣa** / Siddhas.
-- **Matsyendra Saṁhitā** — **Matsyendranātha** (First human Guru of Naths).
 - **Yoga Kuṇḍalinī Upaniṣad**
 - **Yoga Cūḍāmaṇi Upaniṣad**
 - **Yoga Tattva Upaniṣad**
@@ -248,14 +223,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 
 ### 7. Rasaśāstra (Alchemy & Mercurial Medicine)
 
-- **Rasendra Chūḍāmaṇi** — **Somadeva** (Often linked to Siddha tradition).
-- **Kakṣapuṭa Tantra** — **Nāgārjuna** (The Siddha/Alchemist, traditionally equated with the divine sage lineage).
-- **Rasaratnākara** — **Nāgārjuna**.
-- **Rasendra Maṅgala** — **Nāgārjuna**.
 - **Kāśyapa Saṁhitā (Rasa Sections)** — Maharṣi **Kāśyapa**.
-- **Siddha Bheṣaja Manimālā**
 - **Various Siddha manuscripts from Tamil tradition**
-- **Dhātuvāda** — Attributed to Bogar (Siddha tradition).
 
 ### 8. Āyurveda (Medicine & Life Science)
 
@@ -314,6 +283,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### Works by historical Acharyas, Astronomers, Compilers, and Medieval Scholars
 
 ### 1. Siddhānta / Gaṇita (Astronomy) - Non-Sage
+- **Romaka Siddhānta** — Attributed to **Śrī Romaka** (often linked to interactions with the West, but treated as "Siddhanta" in classical lists).
+- **Pauliśa Siddhānta** — Attributed to **Pauliśa** (Saint/Sage tradition).
 
 - **Āryabhaṭīya** — **Āryabhaṭa I** (476 CE).
 - **Ārya Siddhānta (Maha)** — **Āryabhaṭa II**.
@@ -347,6 +318,14 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### 2. Astrology (Jyotiṣa) - Non-Sage
 
 #### A. Horā / Phalita (Predictive)
+- **Satyācārya Horā (Satya Jātaka)** — **Satyācārya** (Often accorded sage status in classical commentaries like BPHS/Varahamihira).
+- **Horā Mākaranda**
+- **Jātaka Nirṇaya**
+- **Tājika Yogasudhānidhi**
+- **Nārāyaṇī (by Nārāyaṇa Paṇḍita)**
+- **Bhūpāla Kāla Nirṇaya**
+- **Kerala astrological manuscripts**
+- **Maithili Jyotiṣa texts**
 
 - **Bṛhat Jātaka** — **Varāhamihira**. The standard for classical predictive method.
 - **Laghu Jātaka** — **Varāhamihira**.
@@ -443,6 +422,9 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Matsya Purāṇa-based omen compilations**
 
 ### 5. Tantra, Mantra, Yantra (Scholastic)
+- **Saubhāgya Bhāskara**
+- **Śrīvidyārṇava Tantra** — Attributed to Hayagrīva (Śrīvidyā).
+- **Bṛhat Tantrasāra** — Attributed to Kṛṣṇa or Vyāsa.
 - **Mantramuktāvali** — Pearl-like mantra collection by Paramahaṃsa Pṛthuprakāśa.
 - **Mantradevaprakāśikā** — Illumination of deity mantras by Viśvadeva.
 - **Mantrakamalākara** — Lotus of mantras by Kamalākara Bhaṭṭa.
@@ -530,12 +512,19 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Temple Āgama texts** — Various Āgamas not included in the main list
 
 ### 6. Haṭha / Yoga / Nath (Medieval)
+- **Gheraṇḍa Saṁhitā** — Sage **Gheraṇḍa** (Dialogue with Chaṇḍakāpāli).
+- **Gorakṣa Śataka / Gorakṣa Paddhati** — Guru **Gorakṣanātha** (Considered Shiva-Swarupa/Siddha).
+- **Siddha Siddhānta Paddhati** — Guru **Gorakṣanātha**.
+- **Gheraṇḍa Saṁhitā** — (Late encyclopedic dialogue).
+- **Siddha Siddhānta Paddhati** — (Codification of Nath sect).
+- **Kashmir Śaivism texts (Paramārthasāra, etc.)**
+- **Spanda Kārikā** — **Lord Śiva** / **Vasugupta**.
+- **Amṛtasiddhi** — Attributed to **Virūpākṣa** / Siddhas.
+- **Matsyendra Saṁhitā** — **Matsyendranātha** (First human Guru of Naths).
 
 - **Haṭha Yoga Pradīpikā** — **Svātmārāma** (15th Century).
 - **Haṭha Ratnāvalī** — **Śrīnivāsa Bhaṭṭa**.
-- **Gheraṇḍa Saṁhitā** — (Late encyclopedic dialogue).
 - **Śiva Saṁhitā** — (Text as it exists is likely 17th Century).
-- **Siddha Siddhānta Paddhati** — (Codification of Nath sect).
 - **Amaraugha Prabodha**.
 - **Viveka Mārtaṇḍa**.
 - **Yoga Bīja**.
@@ -549,6 +538,12 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Siddha-siddhānta-saṅgraha** — by Gorakṣanātha (different recension).
 
 ### 7. Rasaśāstra (Historical)
+- **Rasendra Chūḍāmaṇi** — **Somadeva** (Often linked to Siddha tradition).
+- **Kakṣapuṭa Tantra** — **Nāgārjuna** (The Siddha/Alchemist, traditionally equated with the divine sage lineage).
+- **Rasaratnākara** — **Nāgārjuna**.
+- **Rasendra Maṅgala** — **Nāgārjuna**.
+- **Siddha Bheṣaja Manimālā**
+- **Dhātuvāda** — Attributed to Bogar (Siddha tradition).
 - **Rasopanishad** — Alchemical secrets.
 - **Rasasanketa Kalika** — Mercury purification.
 - **Rasakalpa** — Formulations of rasa.
