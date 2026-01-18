@@ -70,38 +70,36 @@
 
 _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in Itihāsa/Purāṇic lineages. recording the destiny of souls._
 
-**I. Confirmed Sage Nāḍī Traditions (Itihāsa Verified):**
+#### B. Nāḍī Literature (Palm-Leaf Traditions) - Ṛṣi-kṛta
+
+_Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in Itihāsa/Purāṇic lineages._
+
+**Verified Itihāsa-Referenced Nāḍi Lineages:**
 
 - **Agastya Nāḍī** — Maharṣi **Agastya**.
 - **Aṅgirasa Nāḍī** — Maharṣi **Aṅgirasa**.
 - **Atri Nāḍī** — Maharṣi **Atri**.
 - **Bharadvāja Nāḍī** — Maharṣi **Bharadvāja**.
-- **Bhārgava Nāḍī** — Maharṣi **Bhārgava** (Lineage of Bhṛgu/Śukra).
 - **Bhṛgu Nāḍī** — Maharṣi **Bhṛgu**.
-- **Garga Nāḍī** — Maharṣi **Garga**.
-- **Bhṛgu Nandi Nāḍī** — (Bhṛgu lineage variant).
+- **Bhārgava Nāḍī** — Maharṣi **Bhārgava**.
 - **Gautama Nāḍī** — Maharṣi **Gautama**.
 - **Jamadagni Nāḍī** — Maharṣi **Jamadagni**.
 - **Kākabhuśuṇḍi Nāḍī** — **Kākabhuśuṇḍi** (Sage in Crow form).
-- **Kapila Nāḍī** — Maharṣi **Kapila**.
-- **Kāśyapa Nāḍī** — Maharṣi **Kāśyapa**.
 - **Kauśika Nāḍī** — Maharṣi **Kauśika**.
+- **Viśvāmitra Nāḍī** — Maharṣi **Viśvāmitra**.
 - **Kratu Nāḍī** — Maharṣi **Kratu**.
-- **Mārkaṇḍeya Nāḍī** — Maharṣi **Mārkaṇḍeya**.
-- **Nārada Nāḍī** — Devarṣi **Nārada**.
-- **Parāśara Nāḍī** — Maharṣi **Parāśara**.
 - **Pulastya Nāḍī** — Maharṣi **Pulastya**.
-- **Saptarṣi Nāḍī** — **The Seven Sages** (Collective).
 - **Śuka Nāḍī** — Maharṣi **Śuka** (Śukadeva).
 - **Vālmīki Nāḍī** — Maharṣi **Vālmīki**.
 - **Vasiṣṭha Nāḍī** — Maharṣi **Vasiṣṭha**.
-- **Viśvāmitra Nāḍī** — Maharṣi **Viśvāmitra** (Often linked with Kauśika).
 - **Vyāsa Nāḍī** — Maharṣi **Vyāsa**.
-
-**II. Other Traditionally Cited Lineages:**
-
-- **Bhogar Nāḍī** — **Bhogar** (Siddha tradition).
-- **Dhruva Nāḍī** — **Dhruva**.
+- **Kāśyapa Nāḍī** — Maharṣi **Kāśyapa**.
+- **Saptarṣi Nāḍī** — **The Seven Sages** (Collective).
+- **Nārada Nāḍī** — Devarṣi **Nārada**.
+- **Mārkaṇḍeya Nāḍī** — Maharṣi **Mārkaṇḍeya**.
+- **Kapila Nāḍī** — Maharṣi **Kapila**.
+- **Garga Nāḍī** — Maharṣi **Garga**.
+- **Parāśara Nāḍī** — Maharṣi **Parāśara**.
 
 #### C. Horary (Praśna)
 
@@ -283,6 +281,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### Works by historical Acharyas, Astronomers, Compilers, and Medieval Scholars
 
 ### 1. Siddhānta / Gaṇita (Astronomy) - Non-Sage
+
 - **Romaka Siddhānta** — Attributed to **Śrī Romaka** (often linked to interactions with the West, but treated as "Siddhanta" in classical lists).
 - **Pauliśa Siddhānta** — Attributed to **Pauliśa** (Saint/Sage tradition).
 
@@ -318,6 +317,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### 2. Astrology (Jyotiṣa) - Non-Sage
 
 #### A. Horā / Phalita (Predictive)
+
 - **Satyācārya Horā (Satya Jātaka)** — **Satyācārya** (Often accorded sage status in classical commentaries like BPHS/Varahamihira).
 - **Horā Mākaranda**
 - **Jātaka Nirṇaya**
@@ -379,7 +379,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Tājika Nīlakaṇṭhī** — **Nīlakaṇṭha Daivajña** (1587 CE).
 - **Tājika Sāra** — **Haribhaṭṭa**.
 
-#### E. Nāḍī Literature (Deity, Temple & Planetary Traditions)
+#### E. Nāḍī Literature (Deity, Temple & Planetary Traditions) - Non-Sage
 
 _Texts named after Deities, Temples, or Planets (often later compilations or specific temple-based reading traditions)._
 
@@ -398,10 +398,18 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Śani Nāḍī** — (Saturn).
 - **Jīva Nāḍī** — (Technique for 'live' real-time reading/channeling).
 - **Additional regional Nādi groupings / named manuscripts** — Includes Thirumoolar/Thiruvalluvar compilations and specific Bogar/Agastya recensions.
-
+- **Bhogar Nāḍī** — **Bhogar** (Siddha tradition).
+- **Dhruva Nāḍī** — **Dhruva**.
 - **Specific Vaitheeswaran Koil Nāḍī collections** — Major South Indian Nadi repository
 - **Regional Bhrigu Samhita versions** — Various regional recensions beyond the Paddhati
 - **Tamil Nāḍī collections** — Specific South Indian Nadi traditions
+- **Chandra Kalā Nāḍī (Deva Keralam)** — **Achyuta** of Kerala. (Massive Nadi compilation).
+- **Nāḍī Darpaṇa** — Compilation by later scholars.
+- **Kerala Nāḍī texts (e.g., Eḻuttacchan Nāḍī, Kṛṣṇācārya Nāḍī).**
+- **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
+- **Krishnamurti Paddhati (KP) — K. S. Krishnamurti system**
+- **Jñāna Saṃhitā**
+- **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
 
 ### 3. Saṃhitā (Mundane) - Non-Sage
 
@@ -422,6 +430,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Matsya Purāṇa-based omen compilations**
 
 ### 5. Tantra, Mantra, Yantra (Scholastic)
+
 - **Saubhāgya Bhāskara**
 - **Śrīvidyārṇava Tantra** — Attributed to Hayagrīva (Śrīvidyā).
 - **Bṛhat Tantrasāra** — Attributed to Kṛṣṇa or Vyāsa.
@@ -438,7 +447,6 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Āgamachandrikā** — Moonlight of Agama by Rāmākṛṣṇa.
 - **Prātaḥtocarī** — Morning rituals by Rāmatocana.
 - **Śaivakalpadruma** — Shaiva ritual tree.
-
 
 - **Tantrāloka** — **Abhinavagupta** (10th Century). (Kashmir Shaivism encyclopedia).
 - **Tantrasāra** — **Abhinavagupta** (Summary of Tantraloka).
@@ -512,6 +520,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Temple Āgama texts** — Various Āgamas not included in the main list
 
 ### 6. Haṭha / Yoga / Nath (Medieval)
+
 - **Gheraṇḍa Saṁhitā** — Sage **Gheraṇḍa** (Dialogue with Chaṇḍakāpāli).
 - **Gorakṣa Śataka / Gorakṣa Paddhati** — Guru **Gorakṣanātha** (Considered Shiva-Swarupa/Siddha).
 - **Siddha Siddhānta Paddhati** — Guru **Gorakṣanātha**.
@@ -538,6 +547,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Siddha-siddhānta-saṅgraha** — by Gorakṣanātha (different recension).
 
 ### 7. Rasaśāstra (Historical)
+
 - **Rasendra Chūḍāmaṇi** — **Somadeva** (Often linked to Siddha tradition).
 - **Kakṣapuṭa Tantra** — **Nāgārjuna** (The Siddha/Alchemist, traditionally equated with the divine sage lineage).
 - **Rasaratnākara** — **Nāgārjuna**.
@@ -554,7 +564,6 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Kalyāṇakāraka** — Early alchemical medicine by Ugrāditya.
 - **Rasendracintāmaṇi** — Jewel of mercury.
 - **Rasapaddhati** — Path of rasa.
-
 
 - **Rasārṇava** — Major classical alchemical text (c. 12th century).
 - **Rasaratnasamuccaya** — **Vāgbhaṭa** (Alchemist, distinct from the physician).
@@ -591,6 +600,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Dravyaguṇa Saṅgraha** — **Cakrapāṇi Datta**.
 
 ### 9. Vāstuśāstra (Historical)
+
 - **Yukti-Kalpataru** — Wish tree of logic (Bhoja).
 - **Vasturaja-Vallabha** — Royal architecture.
 - **Rupa-Mana** — Measure of forms.
@@ -611,7 +621,6 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Prayoga-Parijata** — Wish tree of practices.
 - **Shilpa-Sangraha** — Collection of arts.
 - **Shukranitisara** — Policy and Vastu.
-
 
 - **Samarāṅgaṇa Sūtradhāra** — King **Bhoja** (11th Century). (Architecture & Flying Machines).
 - **Aparājitapṛcchā** — **Bhuvanadeva** (12th Century).

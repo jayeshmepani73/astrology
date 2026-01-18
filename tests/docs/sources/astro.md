@@ -123,7 +123,8 @@ The major sage-attributed Nāḍi traditions include: **Saptaṛṣi Nāḍi** (
     "Markandeya Nadi",
     "Kapila Nadi",
     "Garga Nadi",
-    "Parashara Nadi"
+    "Parashara Nadi",
+    "Saptarishi Nadi"
   ]
 }
 ```
