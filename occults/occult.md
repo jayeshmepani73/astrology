@@ -80,7 +80,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Aṅgirasa Nāḍī** — Maharṣi **Aṅgirasa**.
 - **Atri Nāḍī** — Maharṣi **Atri**.
 - **Bharadvāja Nāḍī** — Maharṣi **Bharadvāja**.
-- **Bhṛgu Nāḍī** — Maharṣi **Bhṛgu**.
+- **Bhṛgu Nāḍī / Bhṛgu Nandi Nāḍī** — Maharṣi **Bhṛgu**.
 - **Bhārgava Nāḍī** — Maharṣi **Bhārgava**.
 - **Gautama Nāḍī** — Maharṣi **Gautama**.
 - **Jamadagni Nāḍī** — Maharṣi **Jamadagni**.
@@ -135,10 +135,11 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Varāha Saṁhitā (Original)** — Attributed to **Lord Varāha** (Avatar of Vishnu).
 - **Bṛhaspati Saṁhitā** — **Bṛhaspati**.
 - **Mayūra Chitraka** — Traditional Sage attribution (Omens).
+- **Rāvaṇa Saṃhitā** — **Rāvaṇa**. A massive compendium of Nadi astrology, Tantra, and medicine.
 
 ### 4. Lakṣaṇa Śāstra / Samudrika / Omens
 
-- **Sāmudrika Śāstra** — Attributed to **Samudra Rāja** (Ocean King) or derived from Prajāpati.
+- **Sāmudrika Śāstra** — Attributed to **Samudra Rāja** (Ocean King), or derived from **Prajāpati**.
 - **Garga Sāmudrika** — Maharṣi **Garga**.
 - **Nārada Sāmudrika** — Devarṣi **Nārada**.
 - **Bhṛgu Sāmudrika** — Maharṣi **Bhṛgu**.
@@ -169,6 +170,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Ganapati Atharvaśīrṣa** — Ṛṣi **Gaṇaka** (Vedic Upanishad).
 - **Kālī Tantra** — **Lord Śiva** / **Devī**.
 - **Yoginī Tantra** — **Lord Śiva**.
+- **Guhyagarbha Tantra** — (Vedic/Tantric bridge text).
 - **Siddha Yāmala** — **Lord Śiva**.
 - **Vātula Tantra**
 - **Vīra Tantra**
@@ -207,6 +209,14 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Pakshi Śāstra (Bird Omens)** — Attributed to Bodhayana or Garga.
 - **Swapna Śāstra (Dream Science)** — Attributed to Agastya or Garga.
 - **Śākta Upaniṣads (e.g., Devī Upaniṣad, Tripurātāpinī Upaniṣad).**
+- **Bṛhat Indrajāla** — Traditionally attributed to **Dattātreya** or **Rāvaṇa**. The encyclopedic manual of Indian sorcery and illusion.
+- **Uddāmareśvara Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
+- **Dāmaru Tantra** — **Lord Śiva**. Focuses on magical spells and folk remedies.
+- **Uḍḍīśa Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
+- **Dattātreya Vajra Kavaca** — Protective armor text against sorcery.
+- **Brahma Saṃhitā** — **Lord Brahmā**. Key text on Vaishnava cosmology and the esoteric Kama-Gayatri.
+- **Mahācīnācāra Tantra** — Explains the heterodox "Chinese" (Tibetan) mode of worship (Vamachara).
+- **Yoni Tantra** — Esoteric text on the worship of the creative matrix.
 
 ### 6. Shaiva / Haṭha / Nāth / Siddha Literature
 
@@ -233,6 +243,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Hārīta Saṁhitā** — Maharṣi **Hārīta**.
 - **Agniveśa Tantra** — Maharṣi **Agniveśa**.
 - **Parāśara Saṁhitā (Ayurveda)** — Maharṣi **Parāśara**.
+- **Arka Prakāśa** — **Rāvaṇa**. Text on healing tinctures and extracts.
+- **Kumāra Tantra** — **Rāvaṇa**. Treatise on pediatric ailments and exorcism of childhood spirits.
 
 ### 9. Vāstuśāstra (Architecture & Geomancy)
 
@@ -284,6 +296,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 
 - **Romaka Siddhānta** — Attributed to **Śrī Romaka** (often linked to interactions with the West, but treated as "Siddhanta" in classical lists).
 - **Pauliśa Siddhānta** — Attributed to **Pauliśa** (Saint/Sage tradition).
+- **Yavana Siddhānta** — (Indo-Greek astronomical tradition).
+- **Sūrya Siddhānta (Later Redaction)** — The scientific/historical version used in practical astronomy.
 
 - **Āryabhaṭīya** — **Āryabhaṭa I** (476 CE).
 - **Ārya Siddhānta (Maha)** — **Āryabhaṭa II**.
@@ -351,7 +365,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Nāḍī Darpaṇa** — Compilation by later scholars.
 - **Kerala Nāḍī texts (e.g., Eḻuttacchan Nāḍī, Kṛṣṇācārya Nāḍī).**
 - **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
-- **Krishnamurti Paddhati (KP) — K. S. Krishnamurti system**
+- **Krishnamurti Paddhati (KP)** — **K. S. Krishnamurti** system.
+- **Lāl Kitāb (The Red Book)** — (1939–1952). Attributed to **Pt. Roop Chand Joshi** (based on ancient oral tradition). The primary text for "Upāya" (remedies) and karmic debts, blending physiognomy with astrology.
 - **Kaulajñānanirṇaya** — By Matsyendranātha, foundational text of Kaula tradition
 - **Jñāna Saṃhitā** — Important astrological text attributed to various sages
 - **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
@@ -403,11 +418,6 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Specific Vaitheeswaran Koil Nāḍī collections** — Major South Indian Nadi repository
 - **Regional Bhrigu Samhita versions** — Various regional recensions beyond the Paddhati
 - **Tamil Nāḍī collections** — Specific South Indian Nadi traditions
-- **Chandra Kalā Nāḍī (Deva Keralam)** — **Achyuta** of Kerala. (Massive Nadi compilation).
-- **Nāḍī Darpaṇa** — Compilation by later scholars.
-- **Kerala Nāḍī texts (e.g., Eḻuttacchan Nāḍī, Kṛṣṇācārya Nāḍī).**
-- **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
-- **Krishnamurti Paddhati (KP) — K. S. Krishnamurti system**
 - **Jñāna Saṃhitā**
 - **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
 
@@ -482,7 +492,8 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Bengali Tantras (e.g., Bṛhat Tantrasāra, Kālīvilāsa Tantra).**
 - **Kashmiri Śaiva manuscripts (e.g., Śiva** — stotrāvalī with occult commentaries).
 - **Marathi Śākta texts (e.g., Devī** — māhātmya with Tantric notes).
-- **Kerala Tantras (e.g., Tantra** — samuccaya, Ṣoḍaśa-nitya).
+- **Kerala Tantras (e.g., Ṣoḍaśa-nitya).**
+- **Tantra Samuccaya** — (Kerala Temple Rituals and worship procedures).
 - **Vāstu-śāstra of Kāśyapa** — later redaction.
 - **Śilpa-śāstra of Śukrācārya** — expanded versions.
 - **Prasāda-maṇḍana-vyākhyā** — commentaries.
@@ -491,6 +502,8 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Varāhī / Cāmuṇḍā / Kaṇkālamālinī / Kankalamalini Tantra** — Key Śākta/Kula works appearing in canonical lists.
 - **Mahākāla / Rudra (Yamala variants)** — Broader corpus beyond standard listings.
 - **Tirumantiram (Tirumular)** — Foundational Siddha / Tamil Shaiva text. Important in Siddha/Kundalini literature and regional predictive / spiritual practice.
+- **Kāmaratna Tantra** — **Nāgārjuna** (attributed). Focuses on alchemy, magic, and Vashikaran (attraction).
+- **Hari Bhakti Vilāsa** — **Sanātana Goswāmī**. The ritual law-book of Vaishnava Tantra and temple magic.
 
 - **Brahmayāmala** — Early Shaiva Tantra (c. 7th century CE)
 - **Siddhayogeśvarīmata** — Early Tantra focusing on Yoginīs
@@ -524,10 +537,8 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Gheraṇḍa Saṁhitā** — Sage **Gheraṇḍa** (Dialogue with Chaṇḍakāpāli).
 - **Gorakṣa Śataka / Gorakṣa Paddhati** — Guru **Gorakṣanātha** (Considered Shiva-Swarupa/Siddha).
 - **Siddha Siddhānta Paddhati** — Guru **Gorakṣanātha**.
-- **Gheraṇḍa Saṁhitā** — (Late encyclopedic dialogue).
-- **Siddha Siddhānta Paddhati** — (Codification of Nath sect).
 - **Kashmir Śaivism texts (Paramārthasāra, etc.)**
-- **Spanda Kārikā** — **Lord Śiva** / **Vasugupta**.
+- **Spanda Kārikā** — **Lord Śiva** / **Vasugupta** / **Kallaṭa**.
 - **Amṛtasiddhi** — Attributed to **Virūpākṣa** / Siddhas.
 - **Matsyendra Saṁhitā** — **Matsyendranātha** (First human Guru of Naths).
 
@@ -649,45 +660,9 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Vīramitrodaya** — **Mitramiśra**.
 - **Smṛti Tattva** — **Raghunandana**.
 
----
-
-## Appendix: Miscellaneous & Regional
+### 12. Miscellaneous Arts (Kāma-Śāstra & Statecraft)
 
 - **Arthaśāstra** — **Kauṭilya/Cāṇakya** (Statecraft, spies, poisons).
 - **Kāmasūtra** — **Vātsyāyana**.
 - **Anaṅgaraṅga** — **Kalyāṇamalla**.
 - **Rati Rahasya** — **Kokkoka**.
-- **Chandra Kalā Nāḍī** (Deva Keralam) — Massive collection of Nadi verses from Kerala/South.
-
----
-
-## SECTION C: GRIMOIRES, SORCERY & SYNCRETIC TRADITIONS
-
-### 1. The "Indrajāla" & Magical Grimoires (Abhicāra)
-
-_Texts focusing on practical magic, illusions, and the Shatkarmas (Six Acts of Magic)._
-
-- **Bṛhat Indrajāla** — Traditionally attributed to **Dattātreya** or **Rāvaṇa**. The encyclopedic manual of Indian sorcery and illusion.
-- **Dāmaru Tantra** — **Lord Śiva**. Focuses on magical spells and folk remedies.
-- **Uḍḍīśa Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
-- **Kāmaratna Tantra** — **Nāgārjuna** (attributed). Focuses on alchemy, magic, and Vashikaran (attraction).
-- **Dattātreya Vajra Kavaca** — Protective armor text against sorcery.
-
-### 2. The Rāvaṇa Literature (Asura-Vidyā)
-
-_Texts attributed to the Demon King Rāvaṇa, highly valued for potent remedies and Arka-medicine._
-
-- **Rāvaṇa Saṃhitā** — **Rāvaṇa**. A massive compendium of Nadi astrology, Tantra, and medicine.
-- **Arka Prakāśa** — **Rāvaṇa**. Text on healing tinctures and extracts.
-- **Kumāra Tantra** — **Rāvaṇa**. Treatise on pediatric ailments and exorcism of childhood spirits.
-
-### 3. Syncretic Remedial Astrology
-
-- **Lāl Kitāb (The Red Book)** — (1939–1952). Attributed to **Pt. Roop Chand Joshi** (based on ancient oral tradition). The primary text for "Upāya" (remedies) and karmic debts, blending physiognomy with astrology.
-
-### 4. Specific Sectarian Occult Classics
-
-- **Brahma Saṃhitā** — **Lord Brahmā**. Key text on Vaishnava cosmology and the esoteric Kama-Gayatri.
-- **Hari Bhakti Vilāsa** — **Sanātana Goswāmī**. The ritual law-book of Vaishnava Tantra and temple magic.
-- **Mahācīnācāra Tantra** — Explains the heterodox "Chinese" (Tibetan) mode of worship (Vamachara).
-- **Yoni Tantra** — Esoteric text on the worship of the creative matrix.
