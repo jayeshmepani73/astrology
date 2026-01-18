@@ -45,7 +45,6 @@
 - **Bṛhat Parāśara Horā Śāstra (BPHS)** — Maharṣi **Parāśara**. The "Bible" of Vedic Astrology.
 - **Jaimini Upadeśa Sūtras** — Maharṣi **Jaimini** (Disciple of Vyasa). Foundation of the Jaimini/Chara Dasha system.
 - **Garga Horā** — Maharṣi **Garga**. A classical treatise on predictive Vedic astrology (Hora Shastra) in concise Sanskrit sutras (Rishi Vakyas). Covers Graha Yuti (planetary combinations), house placements, yogas, Arishta (misfortune) cancellation, and Rājayoga combinations.
-- **Garga Saṁhitā (Horā section)** — Maharṣi **Garga**. Often cited for predictive aphorisms.
 - **Bhṛgu Saṁhitā** — Maharṣi **Bhṛgu**. The massive database of permutations for all human horoscopes (distinct from Nadi readings). Notable recensions include the "Bhṛgu Saṁhitā Paddhati".
 - **Vasiṣṭha Saṁhitā (Horā Skandha)** — Maharṣi **Vasiṣṭha**.
 - **Vyāsa Horā** — Maharṣi **Vyāsa**.
@@ -60,11 +59,10 @@
 - **Brihaspati Horā** — **Bṛhaspati** (Guru of Devas).
 - **Shukra Horā** — **Śukrācārya** (Guru of Asuras).
 - **Śiva Horā** — **Lord Śiva** (Dialogue with Pārvatī).
-- **Aśva Śāstra (horse science with astrological timing)**
+- **Aśva Śāstra** — Attributed to Maharṣi **Śālihotra** (foundational horse science).
 - **Śakuna Śāstra (omen texts beyond what's listed)**
 - **Kūrma Purāṇa (occult sections)**
 - **Vāmana Purāṇa (occult sections)**
-- **Various Bengali Tantric texts (Kṛṣṇānanda Āgamavāgīśa's works)**
 
 #### B. Nāḍī Literature (Palm-Leaf Traditions)
 
@@ -98,7 +96,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Nārada Nāḍī** — Devarṣi **Nārada**.
 - **Mārkaṇḍeya Nāḍī** — Maharṣi **Mārkaṇḍeya**.
 - **Kapila Nāḍī** — Maharṣi **Kapila**.
-- **Garga Nāḍī** — Maharṣi **Garga**.
+- **Garga Nāḍī** — Maharṣi **Garga**. "Leaf tradition" where life patterns are pre-recorded. Relies on thumb impressions or Nadiamsas.
 - **Parāśara Nāḍī** — Maharṣi **Parāśara**.
 - **Arundhatī Nāḍī** — **Arundhatī** (wife of Vasiṣṭha).
 - **Durvāsā Nāḍī** — **Durvāsā Muni**.
@@ -129,7 +127,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 
 ### 3. Saṃhitā (Mundane / Global Astrology & Omens)
 
-- **Garga Saṁhitā (Astrological)** — Maharṣi **Garga**. A scientific mix of Astronomy and Mundane Astrology (Gargiya-Jyotisha). Contains the 'Yuga Purana' and 64 'angas' (limbs) covering vastu, omens, and planetary warfare. Deals with mathematical astronomy, planetary paths, and predicts broad events like weather, wars, and earthquakes. (Distinct from the Vaishnavite devotional text).
+- **Garga Saṁhitā (Astrological)** — Maharṣi **Garga**. The "Scientific" Garga Samhita. A mix of Astronomy and Mundane Astrology (Gargiya-Jyotisha). distinct from the Vaishnavite devotional _Garga Samhita_. Deals with mathematical astronomy, planetary paths, Yuga Purana, and predicts broad events like weather, wars, and earthquakes.
 - **Nārada Saṁhitā** — Devarṣi **Nārada**.
 - **Vasiṣṭha Saṁhitā** — Maharṣi **Vasiṣṭha**.
 - **Parāśara Saṁhitā** — Maharṣi **Parāśara** (Contains mundane astrology, distinct from BPHS).
@@ -175,8 +173,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Ganapati Atharvaśīrṣa** — Ṛṣi **Gaṇaka** (Vedic Upanishad).
 - **Kālī Tantra** — **Lord Śiva** / **Devī**.
 - **Yoginī Tantra** — **Lord Śiva**.
-- **Guhyagarbha Tantra** — (Vedic/Tantric bridge text).
-- **Kaulajñānanirṇaya** — **Matsyendranātha** (Yogini Kaula foundation).
+
 - **Toḍala Tantra** — (Ten Mahavidyas).
 - **Brahmayāmala** — (Kapalika tradition, c. 7th century).
 - **Jayadratha Yāmala** — **Lord Śiva**.
@@ -218,7 +215,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Uḍḍīśa Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
 - **Dattātreya Vajra Kavaca** — Protective armor text against sorcery.
 - **Brahma Saṃhitā** — **Lord Brahmā**. Key text on Vaishnava cosmology and the esoteric Kama-Gayatri.
-- **Mahācīnācāra Tantra** — Explains the heterodox "Chinese" (Tibetan) mode of worship (Vamachara).
+- **Mahācīnācāra Tantra** — Attributed to Maharṣi **Vasiṣṭha**. Explains the heterodox "Chinese" (Tibetan) mode of worship (Vamachara).
 - **Yoni Tantra** — Esoteric text on the worship of the creative matrix.
 
 ### 6. Shaiva / Haṭha / Nāth / Siddha Literature
@@ -235,9 +232,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### 7. Rasaśāstra (Alchemy & Mercurial Medicine)
 
 - **Kāśyapa Saṁhitā (Rasa Sections)** — Maharṣi **Kāśyapa**.
-- **Kakṣapuṭa Tantra** — **Nāgārjuna** (Siddha).
-- **Rasaratnākara** — **Nāgārjuna**.
-- **Various Siddha manuscripts from Tamil tradition**
 
 ### 8. Āyurveda (Medicine & Life Science)
 
@@ -259,7 +253,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Agni Purāṇa (Vastu chapters)** — **Lord Agni**.
 - **Garga Vāstu** — Maharṣi **Garga** (Cited as one of the 18 Vastu Upadeshakas).
 - _(Note: The Matsya Purāṇa lists 18 Vastu Upadeshakas: Bhṛgu, Atri, Vasiṣṭha, Viśvakarmā, Maya, Nārada, Nagnajit, Viśālākṣa, Purandara, Brahmā, Kumāra, Nandīśa, Śaunaka, Garga, Vāsudeva, Aniruddha, Śukra, Bṛhaspati)._
-- **Bṛhat Saṃhitā's Vastu chapters (though Brihat Samhita is listed)**
 
 ### 10. Gemology (Ratna Śāstra)
 
@@ -372,7 +365,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
 - **Krishnamurti Paddhati (KP)** — **K. S. Krishnamurti** system.
 - **Lāl Kitāb (The Red Book)** — (1939–1952). Attributed to **Pt. Roop Chand Joshi** (based on ancient oral tradition). The primary text for "Upāya" (remedies) and karmic debts, blending physiognomy with astrology.
-- **Kaulajñānanirṇaya** — By Matsyendranātha, foundational text of Kaula tradition
+
 - **Jñāna Saṃhitā** — Important astrological text attributed to various sages
 - **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
 
@@ -546,6 +539,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Spanda Kārikā** — **Lord Śiva** / **Vasugupta** / **Kallaṭa**.
 - **Amṛtasiddhi** — Attributed to **Virūpākṣa** / Siddhas.
 - **Matsyendra Saṁhitā** — **Matsyendranātha** (First human Guru of Naths).
+- **Kaulajñānanirṇaya** — **Matsyendranātha** (Foundational text of Yogini Kaula).
 
 - **Haṭha Yoga Pradīpikā** — **Svātmārāma** (15th Century).
 - **Haṭha Ratnāvalī** — **Śrīnivāsa Bhaṭṭa**.
