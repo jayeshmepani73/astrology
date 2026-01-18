@@ -100,6 +100,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Kapila Nāḍī** — Maharṣi **Kapila**.
 - **Garga Nāḍī** — Maharṣi **Garga**.
 - **Parāśara Nāḍī** — Maharṣi **Parāśara**.
+- **Arundhatī Nāḍī** — **Arundhatī** (wife of Vasiṣṭha).
+- **Durvāsā Nāḍī** — **Durvāsā Muni**.
 
 #### C. Horary (Praśna)
 
@@ -146,6 +148,9 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Skanda Sāmudrika** — **Lord Skanda**.
 - **Vālmīki (Rāmāyaṇa sections)** — Contains Śakuna (Omen) Sāstra.
 - **Vedavyāsa (Mahābhārata/Purāṇa sections)** — Contains extensive Omen/Lakṣaṇa definitions.
+- **Śakuna Śāstra of Nārada** — Omen science.
+- **Pakshi Śāstra (Bird Omens)** — Attributed to Bodhayana or Garga.
+- **Swapna Śāstra (Dream Science)** — Attributed to Agastya or Garga.
 
 ### 5. Tantra, Mantra, Yantra, Śākta & Śaiva Manuals
 
@@ -164,13 +169,17 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Nityāṣoḍaśikārṇava** — Dialogue between **Hayagrīva** and **Agastya** (Śrī Vidyā).
 - **Tripurā Rahasya** — **Dattātreya** to **Paraśurāma**.
 - **Dattātreya Tantra** — **Lord Dattātreya** (Specific magical rituals).
-- **Kubjikā Tantra** — **Bhairava** lineage.
+- **Kubjikā Tantra / Kubjikāmatatantra** — **Bhairava** lineage.
 - **Gāndharva Tantra** — **Lord Śiva** (Divine).
 - **Kāmākhyā Tantra** — **Goddess Kāmākhyā**.
 - **Ganapati Atharvaśīrṣa** — Ṛṣi **Gaṇaka** (Vedic Upanishad).
 - **Kālī Tantra** — **Lord Śiva** / **Devī**.
 - **Yoginī Tantra** — **Lord Śiva**.
 - **Guhyagarbha Tantra** — (Vedic/Tantric bridge text).
+- **Kaulajñānanirṇaya** — **Matsyendranātha** (Yogini Kaula foundation).
+- **Toḍala Tantra** — (Ten Mahavidyas).
+- **Brahmayāmala** — (Kapalika tradition, c. 7th century).
+- **Jayadratha Yāmala** — **Lord Śiva**.
 - **Siddha Yāmala** — **Lord Śiva**.
 - **Vātula Tantra**
 - **Vīra Tantra**
@@ -200,14 +209,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Various Mantra Upaniṣads (Gopāla Tāpanī, etc.)**
 
 - **Mantra Rahasya** — Attributed to Agastya or Dattatreya.
-- **Kubjikāmatatantra** — Attributed to Bhairava (Kubjika tradition).
 - **Lalitā Sahasranāma** — Attributed to **Hayagrīva** / **Agastya** (Brahmāṇḍa Purāṇa).
 - **Śāktāgama texts (like Vāmakeśvara Tantra, Yoginīhṛdaya)** — Often attributed to Śiva or Devī.
-- **Arundhatī Nāḍī** — Attributed to Arundhatī (wife of Vasiṣṭha).
-- **Durvāsā Nāḍī** — Attributed to Durvāsā Muni.
-- **Śakuna Śāstra of Nārada** — Omen science.
-- **Pakshi Śāstra (Bird Omens)** — Attributed to Bodhayana or Garga.
-- **Swapna Śāstra (Dream Science)** — Attributed to Agastya or Garga.
 - **Śākta Upaniṣads (e.g., Devī Upaniṣad, Tripurātāpinī Upaniṣad).**
 - **Bṛhat Indrajāla** — Traditionally attributed to **Dattātreya** or **Rāvaṇa**. The encyclopedic manual of Indian sorcery and illusion.
 - **Uddāmareśvara Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
@@ -232,6 +235,8 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### 7. Rasaśāstra (Alchemy & Mercurial Medicine)
 
 - **Kāśyapa Saṁhitā (Rasa Sections)** — Maharṣi **Kāśyapa**.
+- **Kakṣapuṭa Tantra** — **Nāgārjuna** (Siddha).
+- **Rasaratnākara** — **Nāgārjuna**.
 - **Various Siddha manuscripts from Tamil tradition**
 
 ### 8. Āyurveda (Medicine & Life Science)
