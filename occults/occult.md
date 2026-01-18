@@ -1,7 +1,5 @@
 # Comprehensive Catalog of Ancient Indian Occult Texts (Gupta-Vidyā)
 
-**Status:** Final & Comprehensive
-**Synthesis:** Merged from 6 Research Sources (ChatGPT, Claude, Gemini, Grok, Qwen, Z)
 **Classification:** Strictly Bifurcated into **Sage-Attributed** (Arsha) and **Non-Sage-Attributed** (Historical/Classical).
 
 ---
@@ -63,10 +61,6 @@
 - **Śakuna Śāstra (omen texts beyond what's listed)**
 - **Kūrma Purāṇa (occult sections)**
 - **Vāmana Purāṇa (occult sections)**
-
-#### B. Nāḍī Literature (Palm-Leaf Traditions)
-
-_Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in Itihāsa/Purāṇic lineages. recording the destiny of souls._
 
 #### B. Nāḍī Literature (Palm-Leaf Traditions) - Ṛṣi-kṛta
 
