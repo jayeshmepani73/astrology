@@ -12,6 +12,8 @@ BIRTH = {
     "longitude": 69.666667
 }
 
+NAME = "Jayesh Mepani"
+
 import swisseph as swe
 from astronomy.time_utils import to_jd_utc
 

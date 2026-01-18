@@ -1,4 +1,4 @@
-import json, os
+import json, os, datetime
 from astronomy.ephemeris import to_dms
 from astrology.divisional import divisional
 from astrology.nakshatra import get_nakshatra_info
@@ -146,8 +146,35 @@ def export_bhava_chart(cusps, planet_mapping, planets, midpoints=None, out_dir="
     with open(f"{out_dir}/Bhava_Chalit_Chart.json", "w") as f:
         json.dump(chart, f, indent=2)
 
+
+def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
+    """Export Dasha Timeline with Date Handling."""
+    os.makedirs(out_dir, exist_ok=True)
+    
+    # helper for recursive date serialization
+    def serialize(obj):
+        if isinstance(obj, (datetime.date, datetime.datetime)):
+            return obj.isoformat()
+        if isinstance(obj, dict):
+            return {k: serialize(v) for k, v in obj.items()}
+        if isinstance(obj, list):
+            return [serialize(i) for i in obj]
+        return obj
+        
+    serialized_data = serialize(timeline)
+    
+    with open(f"{out_dir}/{filename}.json", "w") as f:
+        json.dump(serialized_data, f, indent=2)
+
 def export_generic_data(filename, data, out_dir="output"):
     """Export arbitrary dictionary data to JSON."""
     os.makedirs(out_dir, exist_ok=True)
+    
+    # Enhanced serializer for datetime
+    def default_serializer(obj):
+        if isinstance(obj, (datetime.date, datetime.datetime)):
+            return obj.isoformat()
+        return str(obj)
+        
     with open(f"{out_dir}/{filename}.json", "w") as f:
-        json.dump(data, f, indent=2, default=str)
+        json.dump(data, f, indent=2, default=default_serializer)

@@ -1,0 +1,168 @@
+{
+  "Basic_Details": {
+    "Ascendant": "Taurus",
+    "Ascendant_Lord": "Venus",
+    "Rasi": "Capricorn",
+    "Rasi_Lord": "Saturn",
+    "Nakshatra": "Uttara Ashadha",
+    "Nakshatra_Lord": "Sun",
+    "Charan": 3,
+    "Julian_Day": "2452534.25"
+  },
+  "Hindu_Calendar": {
+    "Ayana": "Dakshinayana",
+    "Ritu": "Varsha (Monsoon)",
+    "Vikram_Samvat": 2059,
+    "Gujarati_Samvat": 2058,
+    "Saka_Samvat": 1924,
+    "Kali_Samvat": 5103,
+    "Samvatsara": "Chitrabhanu",
+    "Samvatsara_North": "Manmatha",
+    "Month_Amanta": "Bhadrapada",
+    "Month_Purnimanta": "Bhadrapada",
+    "Calendar_Type": "Purnimanta / Amavasyant (Calculated)"
+  },
+  "Chart_Auxiliary": {
+    "Dasha_Balance": "Sun 1 Y 11 M 7 D",
+    "Sun_Sign": "Leo",
+    "Moon_Sign": "Capricorn"
+  },
+  "Dosha_Analysis": {
+    "Mangal_Dosha": {
+      "Has_Dosha": true,
+      "Status": "LESS_EFFECTIVE",
+      "Description": "Present (from Lagna, Moon)",
+      "Exceptions": "Mars in Leo",
+      "Remedies": {
+        "Simple": "Feed red lentils and jaggery to cows on Tuesdays. Recite Hanuman Chalisa.",
+        "Mantra": "Om Kram Krim Krom Sah Bhomayay Namah. \nRecite Batuk Bhairav Mantra: 'Om Hreen Bum Batu-Kaye Apad-Uddha-Ranaye Kuru Kuru Batu-Kaye Hreen Om Namah Shivaye'",
+        "Pooja": "Kumbh Vivah is a ritual incase of High Mangal Dosha."
+      }
+    },
+    "Pitra_Dosha": {
+      "Has_Dosha": true,
+      "Type": "Pitru-Shrap",
+      "Description": "Pitra Dosha is a Karmic Debt of the ancestors...",
+      "Effects": [
+        "Rahu in House 1"
+      ]
+    },
+    "Kaalsarp_Dosha": {
+      "Has_Dosha": false,
+      "Type": "None",
+      "Direction": "None",
+      "Description": "No Kaalsarp Dosha Detected."
+    }
+  },
+  "Panchanga": {
+    "Tithi": {
+      "index": 11,
+      "name": "Ekadashi",
+      "paksha": "Shukla",
+      "fraction_left": 0.5094102555636322
+    },
+    "Vara": {
+      "index": 1,
+      "name": "Somavara"
+    },
+    "Nakshatra": {
+      "name": "Uttara Ashadha",
+      "pada": 3,
+      "lord": "Sun"
+    },
+    "Yoga": {
+      "index": 5,
+      "name": "Shobhana"
+    },
+    "Karana": {
+      "name": "Vanija",
+      "index": 21
+    },
+    "Sunrise": "06:38:12",
+    "Sunset": "18:54:06",
+    "Ishtkaal": "42:26:59"
+  },
+  "Avkahada_Chakra": {
+    "Varna": "Vaishya",
+    "Vashya": "Jalchar",
+    "Yoni": "Mongoose",
+    "Gana": "Manushya",
+    "Nadi": "Antya",
+    "Symbol": "Tusk",
+    "Name_Alphabet": "Ja",
+    "Tatva": "Earth",
+    "Yunja": "Parbhaag",
+    "Paya": "Copper"
+  },
+  "Ghatak_Chakra": {
+    "Bad_Month": "Baisakh",
+    "Bad_Tithi": "4, 9, 14",
+    "Bad_Day": "Thursday",
+    "Bad_Nakshatra": "Rohini",
+    "Bad_Yoga": "Ganda",
+    "Bad_Karan": "Naga",
+    "Bad_Prahar": "4",
+    "Bad_Lagna": "Virgo",
+    "Bad_Rasi": "Singh",
+    "Bad_Planets": "Sun, Moon, Mars, Jupiter (Calc)"
+  },
+  "Favourable_Points": {
+    "Numerology": {
+      "Name_Number": 4,
+      "Radical_Number": 7,
+      "Radical_Ruler": "Ketu",
+      "Destiny_Number": 2,
+      "Friendly_Numbers": "4, 5, 6, 8",
+      "Evil_Numbers": "1, 2",
+      "Neutral_Numbers": "3, 7, 9"
+    },
+    "Gemstones": {
+      "Life_Stone": {
+        "Type": "Life Stone",
+        "Stone": "Diamond",
+        "Planet": "Venus",
+        "Metal": "Silver",
+        "Finger": "Middle Finger",
+        "Mantra": "Om Ven Namah"
+      },
+      "Lucky_Stone": {
+        "Type": "Lucky Stone",
+        "Stone": "Blue Sapphire",
+        "Planet": "Saturn",
+        "Metal": "Iron",
+        "Finger": "Middle Finger",
+        "Mantra": "Om Sat Namah"
+      },
+      "Benefic_Stone": {
+        "Type": "Benefic Stone",
+        "Stone": "Emerald",
+        "Planet": "Mercury",
+        "Metal": "Gold",
+        "Finger": "Little Finger",
+        "Mantra": "Om Mer Namah"
+      }
+    },
+    "Astrological_Points": {
+      "Yogakaraka": "Saturn",
+      "Lucky_Numbers": "6, 15, 24, 33",
+      "Lucky_Days": "Wednesday, Friday",
+      "Lucky_Stone": "Blue Sapphire",
+      "Lucky_Metal": "Iron",
+      "Friendly_Signs": "Capricorn, Aquarius, Taurus, Libra, Gemini, Virgo, Cancer, Leo",
+      "Good_Planets": "Mercury, Venus, Saturn"
+    }
+  },
+  "Birth_Details": {
+    "Date": "16-09-2002",
+    "Time": "23:37",
+    "Place": "Bhuj (Lat: 23.25, Lon: 69.67)",
+    "Latitude": 23.25,
+    "Longitude": 69.666667,
+    "Timezone": "Asia/Kolkata"
+  },
+  "Configuration": {
+    "Ayanamsa": "Lahiri (Chitrapaksha)",
+    "Ayanamsa_Degree": "23.894926",
+    "Calculation_Engine": "Swiss Ephemeris (pyswisseph)"
+  }
+}

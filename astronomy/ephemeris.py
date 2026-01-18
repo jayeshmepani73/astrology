@@ -59,3 +59,8 @@ def get_julian_day(birth):
     """Return Julian Day as a float (wrapper around to_jd_utc)."""
     jd, _ = to_jd_utc(birth)
     return jd
+
+def get_ayanamsa(jd):
+    """Return current Ayanamsa value for the given Julian Day."""
+    _set_ayanamsa(jd)
+    return swe.get_ayanamsa_ut(jd)

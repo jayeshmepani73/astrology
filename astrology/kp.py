@@ -109,6 +109,7 @@ def kp_sub_and_sublord(lon_deg):
         sub_sub_lord = VIMSHOTTARI_ORDER[(start_sub_idx + 8) % 9]
         minutes_into_sub_sub = minutes_into_sub - cur_ss
 
+
     return {
         "nakshatra": nak_name,
         "nakshatra_lord": star_lord,
@@ -120,3 +121,101 @@ def kp_sub_and_sublord(lon_deg):
         "sub_index": sub_index,
         "minutes_into_sub": round(minutes_into_sub, 6),
     }
+
+# -----------------------------------------------------------------------------
+# KP SIGNIFICATORS (4-FOLD)
+# -----------------------------------------------------------------------------
+
+def get_house_significators(house_num, house_mapping, planets, nakshatra_lords):
+    """
+    Determines significators for a specific house (1-12) based on the 4-fold KP rule:
+    Level A (Strongest): Planets in the Constellation (Star) of the Occupant of the House.
+    Level B (Strong): Planets Occupying the House.
+    Level C (Moderate): Planets in the Constellation (Star) of the House Owner.
+    Level D (Weak): The House Owner.
+    
+    Args:
+        house_num (int): 1-12.
+        house_mapping (dict): {PlanetName: HouseNum}.
+        planets (dict): {PlanetName: Longitude}.
+        nakshatra_lords (dict): {PlanetName: StarLordName}. Pre-calculated mapping.
+        
+    Returns:
+        dict: {'A': [], 'B': [], 'C': [], 'D': []}
+    """
+    from astrology.constants import SIGN_LORDS
+    
+    # 1. Identify Occupants (Level B candidates)
+    occupants = [p for p, h in house_mapping.items() if h == house_num]
+    
+    # 2. Identify House Owner (Level D candidate)
+    # We need Cusp Sign for this. Assuming passed or accessible?
+    # For now, if we don't have cusps passed, this is hard.
+    # Assuming 'nakshatra_lords' implies we have planet infos.
+    # But for Level D, we need the Sign on the Cusp.
+    # Let's assume the caller provides specific context, OR we calculate it if needed.
+    # Wait, 'get_house_significators' usually runs as batch.
+    
+    return {} # Placeholder until we update the signature to accept Cusps/SignLords
+
+def calculate_all_kp_significators(planets, cusps, house_mapping):
+    """
+    Comprehensive KP Significator Table.
+    
+    Args:
+        planets (dict): {Name: Lon}
+        cusps (list): List of 12 Cusp Longitudes (Placidus/KP usually, but Sripati here).
+        house_mapping (dict): {Planet: HouseNum}
+        
+    Returns:
+        dict: {HouseNum: {A:[], B:[], C:[], D:[]}}
+    """
+    from astrology.nakshatra import get_nakshatra_info
+    from astrology.constants import SIGN_LORDS
+    
+    # 1. Pre-calculate Planet Star Lords
+    planet_star_lords = {}
+    for p, lon in planets.items():
+        _, _, lord = get_nakshatra_info(lon)
+        planet_star_lords[p] = lord
+        
+    # 2. Iterate Houses
+    significators = {}
+    
+    for i in range(12):
+        h_num = i + 1
+        cusp_lon = cusps[i] # Cusp Start
+        cusp_sign = int(cusp_lon / 30)
+        
+        # Level D: House Lord
+        owner = SIGN_LORDS[cusp_sign]
+        
+        # Level B: Occupants
+        occupants = [p for p, h in house_mapping.items() if h == h_num]
+        
+        # Level A: Planets in Star of Occupants
+        # Find planets whose Star Lord is in 'occupants'
+        level_a = []
+        for p, s_lord in planet_star_lords.items():
+            if s_lord in occupants:
+                level_a.append(p)
+                
+        # Level C: Planets in Star of Owner
+        # Find planets whose Star Lord is 'owner'
+        level_c = []
+        for p, s_lord in planet_star_lords.items():
+            if s_lord == owner:
+                level_c.append(p)
+                
+        # Filter duplicates or strict hierarchy?
+        # KP usually lists all. Strength is A > B > C > D.
+        # Note: If a planet is in A, it is very strong.
+        
+        significators[h_num] = {
+            "A": sorted(list(set(level_a))),
+            "B": sorted(list(set(occupants))),
+            "C": sorted(list(set(level_c))),
+            "D": [owner]
+        }
+        
+    return significators
