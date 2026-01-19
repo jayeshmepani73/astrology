@@ -48,6 +48,8 @@ def main():
     # 0. Core Calculations
     print("[1/10] Core Ephemeris Calculations...")
     planets = get_planets(BIRTH)
+    for p, lon in planets.items():
+        print(f"  {p}: {lon:.4f}")
     asc = get_ascendant(BIRTH)
     jd = get_julian_day(BIRTH)
     birth_dt = get_birth_datetime(BIRTH)

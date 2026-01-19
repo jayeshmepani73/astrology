@@ -1,51 +1,51 @@
 {
   "Sun": {
-    "Total_Virupas": 393.38,
-    "Shadbala_In_Rupas": 6.56,
+    "Total_Virupas": 385.48,
+    "Shadbala_In_Rupas": 6.42,
     "Minimum_Requirement": 390.0,
-    "Ratio": 1.01,
+    "Ratio": 0.99,
     "Relative_Rank": 5
   },
   "Moon": {
-    "Total_Virupas": 420.01,
-    "Shadbala_In_Rupas": 7.0,
+    "Total_Virupas": 421.81,
+    "Shadbala_In_Rupas": 7.03,
     "Minimum_Requirement": 360.0,
     "Ratio": 1.17,
     "Relative_Rank": 3
   },
   "Mars": {
-    "Total_Virupas": 395.53,
-    "Shadbala_In_Rupas": 6.59,
+    "Total_Virupas": 344.41,
+    "Shadbala_In_Rupas": 5.74,
     "Minimum_Requirement": 300.0,
-    "Ratio": 1.32,
-    "Relative_Rank": 4
-  },
-  "Mercury": {
-    "Total_Virupas": 548.43,
-    "Shadbala_In_Rupas": 9.14,
-    "Minimum_Requirement": 420.0,
-    "Ratio": 1.31,
-    "Relative_Rank": 1
-  },
-  "Jupiter": {
-    "Total_Virupas": 513.29,
-    "Shadbala_In_Rupas": 8.55,
-    "Minimum_Requirement": 390.0,
-    "Ratio": 1.32,
-    "Relative_Rank": 2
-  },
-  "Venus": {
-    "Total_Virupas": 343.17,
-    "Shadbala_In_Rupas": 5.72,
-    "Minimum_Requirement": 330.0,
-    "Ratio": 1.04,
+    "Ratio": 1.15,
     "Relative_Rank": 6
   },
+  "Mercury": {
+    "Total_Virupas": 502.5,
+    "Shadbala_In_Rupas": 8.38,
+    "Minimum_Requirement": 420.0,
+    "Ratio": 1.2,
+    "Relative_Rank": 2
+  },
+  "Jupiter": {
+    "Total_Virupas": 543.93,
+    "Shadbala_In_Rupas": 9.07,
+    "Minimum_Requirement": 390.0,
+    "Ratio": 1.39,
+    "Relative_Rank": 1
+  },
+  "Venus": {
+    "Total_Virupas": 398.26,
+    "Shadbala_In_Rupas": 6.64,
+    "Minimum_Requirement": 330.0,
+    "Ratio": 1.21,
+    "Relative_Rank": 4
+  },
   "Saturn": {
-    "Total_Virupas": 242.05,
-    "Shadbala_In_Rupas": 4.03,
+    "Total_Virupas": 274.89,
+    "Shadbala_In_Rupas": 4.58,
     "Minimum_Requirement": 300.0,
-    "Ratio": 0.81,
+    "Ratio": 0.92,
     "Relative_Rank": 7
   }
 }
