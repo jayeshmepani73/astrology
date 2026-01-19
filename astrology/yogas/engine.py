@@ -3875,7 +3875,7 @@ class YogaVerifier:
         # Day Birth approx
         hSun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
         if hSun not in [7, 8, 9, 10, 11, 12, 1]: # Broad day
-             pass # Strict rule? Let's check Moon Navamsa Lord first.
+             return False # Strict rule: Must be day birth
 
         # Shukla Paksha
         # Angle from Sun to Moon
@@ -4191,7 +4191,8 @@ class YogaVerifier:
                         if get_sign(ctx["planets"][p]) == s: return True
 
         except ImportError:
-            pass # Utils might not adhere to this import style yet
+            # Utils might not adhere to this import style yet
+            return False
 
         return False
 

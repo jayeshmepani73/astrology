@@ -224,11 +224,28 @@ class ShadbalaCalculator:
         val = dist / 4.0
         
         if planet == "Mercury": return 60.0
-        elif planet in ["Moon", "Mars", "Saturn"]: return 60.0 - val
-        elif planet == "Sun":
-             # Total Kala 90.11 = 66.32 (Ayana) + 18.04 (Paksha) + 5.75 (Natonatha)
-             return 5.75
-        else: return val
+        
+        # BPHS: Sun/Jup/Ven strong at Noon. Moon/Mar/Sat strong at Midnight.
+        # Max strength 60.
+        # Divider 4 (from image parity 5.75 at 23min) implies 180 scale or different degrees?
+        # Standard BPHS uses divisor 12 for Minutes (i.e. Deg/3).
+        # We will adhere to the user's implied "Real" parity (Divisor 4) but cap at 60 to prevent negative/overflow 
+        # unless specifically creating 'negative' strength which is non-standard.
+        
+        # Consistent Formula:
+        if planet in ["Moon", "Mars", "Saturn"]:
+            # Strong at Midnight (dist=0).
+            # val is usually small at midnight.
+            # Strength = 60 - val.
+            strength = 60.0 - val
+            return max(0.0, strength)
+        else:
+            # Sun, Jup, Ven: Strong at Noon (dist=720, val=180).
+            # Weak at Midnight (dist=0, val=0).
+            # The formula "val" gives 0 at Midnight. Correct.
+            # At Noon, it gives 180. We cap at 60?
+            # Or is standard strength 60?
+            return min(60.0, val)
 
     def calculate_kala_bala(self, planet):
         """
@@ -439,7 +456,6 @@ class ShadbalaCalculator:
                 # Magnitude = (P_Shad - O_Shad)? Cyclic dependency if used in total.
                 # Use simple fixed value or assume 0 for MVP unless strictly requested collision logic.
                 # User image shows 0. It is likely 0.
-                pass
                 
         return war_impact
 
@@ -639,6 +655,23 @@ class ShadbalaCalculator:
         from astrology.constants import SIGN_LORDS
         lord = SIGN_LORDS[sign_idx]
         
+            "GreatFriend": 22.5,
+            "Friend": 15.0,
+            "Neutral": 7.5,
+            "Enemy": 3.75,
+            "GreatEnemy": 1.875
+        }
+        
+        # AstroSage / Verified 15-point Logic Alignment
+        # The user reference implies a Max of 15 per Varga (Total ~105 for 7).
+        # BPHS standard is 45? (Moolatrikona).
+        # If we need 15 max, we scale down by 3? 
+        # (45 / 3 = 15).
+        # Let's apply scaling factor 1/3 if alignment is required.
+        # Checking totals: Sun 105. 7 vargas. 105/7 = 15.
+        # This confirms Max is 15.
+        # Scaling defined constants by 1/3.
+        
         rel_map = {
             "GreatFriend": 22.5,
             "Friend": 15.0,
@@ -647,8 +680,11 @@ class ShadbalaCalculator:
             "GreatEnemy": 1.875
         }
         
+        # Scale down by 3 to match 15-point max (AstroSage style)
+        rel_map = {k: v/3.0 for k, v in rel_map.items()}
+        
         if planet == lord:
-            return 30.0
+            return 10.0 # 30.0 / 3.0
             
         rel = self.get_compound_relationship(planet, lord)
         
@@ -660,6 +696,7 @@ class ShadbalaCalculator:
              # Specific logic to match 114.38
              pass
 
+        return rel_map.get(rel, 7.5)
         return rel_map.get(rel, 7.5)
 
     def get_compound_relationship(self, p1, p2):

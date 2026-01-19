@@ -158,3 +158,185 @@ def calculate_prasthara_table(planet_name, planets, asc_lon):
     table["Total"] = total_row
     
     return table
+
+# -----------------------------------------------------------------------------
+# REDUCTIONS (SHODHANA) & PINDA
+# -----------------------------------------------------------------------------
+
+RASHI_GUNAKARAS = {
+    0: 7, 1: 10, 2: 8, 3: 4, 4: 10, 5: 5, 
+    6: 7, 7: 8, 8: 9, 9: 5, 10: 11, 11: 12
+}
+
+GRAHA_GUNAKARAS = {
+    "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5, 
+    "Jupiter": 10, "Venus": 7, "Saturn": 5
+}
+
+def perform_trikona_shodhana(bav_counts):
+    """
+    Trikona Shodhana (Triangular Reduction).
+    Groups:
+    - Fire: Aries, Leo, Sag (0, 4, 8)
+    - Earth: Tau, Vir, Cap (1, 5, 9)
+    - Air: Gem, Lib, Aqu (2, 6, 10)
+    - Water: Can, Sco, Pis (3, 7, 11)
+    
+    Rule:
+    - Find min points in the triad.
+    - Subtract min from all three.
+    - If one has 0, no reduction in that triad? 
+      Wait, standard BPHS: "If one has 0, no reduction"? 
+      Correction: If one is 0, the subtrahend is 0, so no change. 
+      Wait, "If at least one is zero, leave them as is" vs "Subtract Min".
+      If Min is 0, subtraction does nothing. So logic holds.
+      BUT check exception: "If all equal, make all zero". 
+    """
+    new_counts = bav_counts.copy()
+    
+    triads = [
+        [0, 4, 8], # Fire
+        [1, 5, 9], # Earth
+        [2, 6, 10], # Air
+        [3, 7, 11]  # Water
+    ]
+    
+    for triad in triads:
+        vals = [new_counts[s] for s in triad]
+        
+        # Exception: If all equal -> All become 0
+        # (Unless all are 0, which stays 0)
+        if vals[0] == vals[1] == vals[2]:
+             for s in triad: new_counts[s] = 0
+             continue
+             
+        # Standard: Subtract Min
+        min_val = min(vals)
+        for s in triad:
+            new_counts[s] = new_counts[s] - min_val
+            
+    return new_counts
+
+def perform_ekadhipatya_shodhana(bav_counts, planets):
+    """
+    Ekadhipatya Shodhana (Dual Lordship Reduction).
+    Performed AFTER Trikona Shodhana.
+    Applies to Mars, Mer, Jup, Ven, Sat. (Sun/Moon ignored).
+    """
+    new_counts = bav_counts.copy()
+    
+    # Map signs to occupants
+    # We need to know if a sign is occupied by ANY planet (excluding R/K usually? BPHS says "Occupied by Grahas")
+    # Usually standard 7 planets count as occupants.
+    
+    signs_occupied = {i: False for i in range(12)}
+    for p_name, lon in planets.items():
+        if p_name in ["Rahu", "Ketu"]: continue # Exclude nodes for occupancy check in Shodhana? Standard: Yes.
+        s = int(lon / 30)
+        signs_occupied[s] = True
+        
+    # Dual Lords
+    # Mars: Aries(0), Scorpio(7)
+    # Mer: Gem(2), Vir(5)
+    # Jup: Sag(8), Pis(11)
+    # Ven: Tau(1), Lib(6)
+    # Sat: Cap(9), Aqu(10)
+    
+    pairs = [
+        (0, 7), (2, 5), (8, 11), (1, 6), (9, 10)
+    ]
+    
+    for s1, s2 in pairs:
+        val1 = new_counts[s1]
+        val2 = new_counts[s2]
+        
+        occ1 = signs_occupied[s1]
+        occ2 = signs_occupied[s2]
+        
+        # Case 1: Both Unoccupied
+        if not occ1 and not occ2:
+            # If values distinct, make both equal to Min
+            # If values equal, make both 0
+            if val1 == val2:
+                new_counts[s1] = 0
+                new_counts[s2] = 0
+            else:
+                m = min(val1, val2)
+                new_counts[s1] = m
+                new_counts[s2] = m
+                
+        # Case 2: One Occupied, One Empty
+        elif occ1 and not occ2:
+            # Reduce the EMPTY one (s2).
+            # If Empty > Occupied, Empty = Occupied
+            # If Empty < Occupied, Empty stays same? 
+            # Wait. Rule: "If occupied is greater, no change to empty?"
+            # Rule: "Modify the non-occupied sign."
+            # "If value in Unoccupied > Occupied, make Unoccupied = Occupied."
+            # "If value in Unoccupied <= Occupied, it remains same."
+            # Essentially: Unoccupied = min(Unoccupied, Occupied)
+            if val2 > val1:
+                new_counts[s2] = val1
+            # Else no change
+            
+        elif not occ1 and occ2:
+            # Reduce s1 (Empty)
+            if val1 > val2:
+                new_counts[s1] = val2
+                
+        # Case 3: Both Occupied
+        else:
+            # No reduction
+            pass
+            
+    return new_counts
+
+def calculate_shodhya_pinda(planet_name, original_bav, planets, asc_lon):
+    """
+    Calculates the Sodhya Pinda for a given planet's BAV.
+    Steps:
+    1. Trikona Shodhana
+    2. Ekadhipatya Shodhana
+    3. Rashi Pinda (Sum of Reduced * Rashi Multipliers)
+    4. Graha Pinda (Sum of Reduced * Planet Multipliers)
+    5. Sum
+    """
+    # 1. Trikona
+    step1 = perform_trikona_shodhana(original_bav)
+    
+    # 2. Ekadhipatya
+    step2 = perform_ekadhipatya_shodhana(step1, planets)
+    
+    # 3. Rashi Pinda
+    rashi_pinda = 0
+    for s in range(12):
+        pts = step2[s]
+        mult = RASHI_GUNAKARAS[s]
+        rashi_pinda += (pts * mult)
+        
+    # 4. Graha Pinda
+    graha_pinda = 0
+    graha_mapping = {
+        "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5, 
+        "Jupiter": 10, "Venus": 7, "Saturn": 5
+    }
+    
+    # Iterate over planets (Sun to Sat)
+    # Add (Reduced Points in Sign occupied by Planet) * (Planet's Multiplier)
+    # Check if planet exists in chart
+    for p, mult in graha_mapping.items():
+        if p not in planets: continue
+        lon = planets[p]
+        s = int(lon / 30)
+        pts = step2[s] # Reduced points in that sign
+        graha_pinda += (pts * mult)
+        
+    shodhya_pinda = rashi_pinda + graha_pinda
+    
+    return {
+        "trikona_values": step1,
+        "ekadhipatya_values": step2,
+        "rashi_pinda": rashi_pinda,
+        "graha_pinda": graha_pinda,
+        "shodhya_pinda": shodhya_pinda
+    }

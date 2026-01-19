@@ -313,7 +313,12 @@ def get_planet_dignity(planet, lon):
     if sign in owned:
         return "Own"
         
-    return "Neutral" # TODO: Add Friendly/Enemy based on compound relationships if needed
+    # 5. Relationship (Friend/Enemy/Neutral)
+    rel = get_sign_relationship_for_planet(planet, sign)
+    if rel == "friend": return "Friend"
+    if rel == "enemy": return "Enemy"
+    
+    return "Neutral"
 
 def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
     """

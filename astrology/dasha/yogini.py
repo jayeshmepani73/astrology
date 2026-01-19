@@ -78,8 +78,9 @@ def get_yogini_balance(moon_lon, birth_date):
     # Moon in Uttara Ashadha.
     # Fraction traversed?
     # We need to compute and see if it aligns with Ulka in 2020.
-    pass
+    # We need to compute and see if it aligns with Ulka in 2020.
     
+    # Calculation Logic
     nak_num = nak_idx_int + 1
     val = nak_num + 3
     rem = val % 8

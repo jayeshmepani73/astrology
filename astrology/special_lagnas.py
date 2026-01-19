@@ -67,7 +67,8 @@ def pranapada_lagna(birth, asc_lon):
     asc_sign = int(asc_lon / 30) + 1 # 1-based sign
     
     if asc_sign in [s+1 for s in MOVABLE_SIGNS]: # Convert 0-based to 1-based
-        pass
+        # No change needed for Movable signs
+        pp_deg = pp_deg 
     elif asc_sign in [s+1 for s in FIXED_SIGNS]:
         # Reference (Taurus Fixed) requires +120 to match Gemini
         pp_deg = normalize(pp_deg + 120)
