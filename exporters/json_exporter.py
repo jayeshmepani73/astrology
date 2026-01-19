@@ -147,6 +147,74 @@ def export_bhava_chart(cusps, planet_mapping, planets, midpoints=None, out_dir="
         json.dump(chart, f, indent=2)
 
 
+def export_shadbala(shadbala_data, out_dir="output"):
+    """
+    Export Shadbala, Shodashvarga, Friendship, Prasthara, and Bhava Bala data.
+    """
+    os.makedirs(out_dir, exist_ok=True)
+    
+    # 1. Shadbala Breakdown
+    if "Breakdown" in shadbala_data:
+        with open(f"{out_dir}/Shadbala_Breakdown.json", "w") as f:
+            json.dump(shadbala_data["Breakdown"], f, indent=2)
+    
+    # 2. Shadbala Totals
+    if "Totals" in shadbala_data:
+        with open(f"{out_dir}/Shadbala_Totals.json", "w") as f:
+            json.dump(shadbala_data["Totals"], f, indent=2)
+
+    # 2a. Shadbala Analysis (Rupas, Ratio, Rank)
+    if "Analysis" in shadbala_data:
+        with open(f"{out_dir}/Shadbala_Analysis.json", "w") as f:
+            json.dump(shadbala_data["Analysis"], f, indent=2)
+            
+    # 3. Shodashvarga Table (Sign positions - converted to names)
+    if "Shodashvarga" in shadbala_data:
+        raw_table = shadbala_data["Shodashvarga"]
+        readable_table = {}
+        for varga, rows in raw_table.items():
+            readable_row = {}
+            for p, sign_idx in rows.items():
+                if 1 <= sign_idx <= 12:
+                    readable_row[p] = SIGNS[sign_idx - 1]
+                else:
+                    readable_row[p] = str(sign_idx)
+            readable_table[varga] = readable_row
+        with open(f"{out_dir}/Shodashvarga_Table.json", "w") as f:
+            json.dump(readable_table, f, indent=2)
+
+    # 4. Shodashvarga Bhav Table (House positions)
+    if "Shodashvarga_Bhav" in shadbala_data:
+        with open(f"{out_dir}/Shodashvarga_Bhav_Table.json", "w") as f:
+            json.dump(shadbala_data["Shodashvarga_Bhav"], f, indent=2)
+
+    # 5. Friendship Tables (Compound, Permanent, Temporal)
+    if "Friendship_Compound" in shadbala_data:
+        with open(f"{out_dir}/Friendship_Compound.json", "w") as f:
+            json.dump(shadbala_data["Friendship_Compound"], f, indent=2)
+    if "Friendship_Permanent" in shadbala_data:
+        with open(f"{out_dir}/Friendship_Permanent.json", "w") as f:
+            json.dump(shadbala_data["Friendship_Permanent"], f, indent=2)
+    if "Friendship_Temporal" in shadbala_data:
+        with open(f"{out_dir}/Friendship_Temporal.json", "w") as f:
+            json.dump(shadbala_data["Friendship_Temporal"], f, indent=2)
+            
+    # Legacy support for old key
+    if "Friendship" in shadbala_data and "Friendship_Compound" not in shadbala_data:
+        with open(f"{out_dir}/Friendship_Table.json", "w") as f:
+            json.dump(shadbala_data["Friendship"], f, indent=2)
+
+    # 6. Prastharashtakavarga (Full 8x12 grids)
+    if "Prastharashtakavarga" in shadbala_data:
+        with open(f"{out_dir}/Prastharashtakavarga.json", "w") as f:
+            json.dump(shadbala_data["Prastharashtakavarga"], f, indent=2)
+
+    # 7. Bhava Bala (House Strengths)
+    if "Bhava_Bala" in shadbala_data:
+        with open(f"{out_dir}/Bhava_Bala.json", "w") as f:
+            json.dump(shadbala_data["Bhava_Bala"], f, indent=2)
+
+
 def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
     """Export Dasha Timeline with Date Handling."""
     os.makedirs(out_dir, exist_ok=True)

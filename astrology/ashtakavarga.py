@@ -111,3 +111,50 @@ def get_kakshya_lord(sign_deg):
     # Standard order of Kakshya Lords (Slowest to Fastest)
     lords = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon", "Ascendant"]
     return lords[idx]
+
+
+def calculate_prasthara_table(planet_name, planets, asc_lon):
+    """
+    Generate full Prastharashtakavarga (8x12 grid) for a planet.
+    Shows which source contributes a dot in which sign.
+    
+    Returns:
+        dict: {source_planet: {sign_index (0-11): 0 or 1}}
+    """
+    if planet_name not in BAV_POINTS:
+        return {}
+    
+    sources = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Ascendant"]
+    contributions = BAV_POINTS[planet_name]
+    
+    table = {}
+    
+    for source in sources:
+        row = {i: 0 for i in range(12)}
+        
+        if source == "Ascendant":
+            source_lon = asc_lon
+        else:
+            source_lon = planets.get(source)
+        
+        if source_lon is None:
+            table[source] = row
+            continue
+            
+        source_sign = get_sign(source_lon)
+        benefic_places = contributions.get(source, [])
+        
+        for house_num in benefic_places:
+            target_sign = (source_sign + house_num - 1) % 12
+            row[target_sign] = 1
+            
+        table[source] = row
+        
+    # Add Total row
+    total_row = {i: 0 for i in range(12)}
+    for source in sources:
+        for sign_idx in range(12):
+            total_row[sign_idx] += table[source][sign_idx]
+    table["Total"] = total_row
+    
+    return table

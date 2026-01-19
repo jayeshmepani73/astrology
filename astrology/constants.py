@@ -341,6 +341,18 @@ NAISARGIKA_BALA_VALUES = {
     "Ketu": 17.142857143          # Like Mars
 }
 
+# Minimum Shadbala Requirements (BPHS Standard - in Virupas)
+# A planet meeting or exceeding these values is considered strong.
+MINIMUM_SHADBALA_REQUIREMENTS = {
+    "Sun": 390.0,
+    "Moon": 360.0,
+    "Mars": 300.0,
+    "Mercury": 420.0,
+    "Jupiter": 390.0,
+    "Venus": 330.0,
+    "Saturn": 300.0
+}
+
 # 2. Dig Bala (Directional Strength)
 # Strongest Cardinal Points (Angles)
 DIG_BALA_ANGLES = {

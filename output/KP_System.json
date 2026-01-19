@@ -104,13 +104,15 @@
   "Significators": {
     "1": {
       "A": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ],
       "B": [
         "Saturn"
       ],
       "C": [
-        "Ketu"
+        "Ketu",
+        "Rahu"
       ],
       "D": [
         "Mercury"
@@ -122,6 +124,7 @@
         "Jupiter"
       ],
       "C": [
+        "Ketu",
         "Mercury",
         "Rahu"
       ],
@@ -137,6 +140,7 @@
         "Mars"
       ],
       "C": [
+        "Ketu",
         "Mercury",
         "Rahu"
       ],
@@ -148,6 +152,7 @@
       "A": [
         "Ketu",
         "Moon",
+        "Rahu",
         "Sun"
       ],
       "B": [
@@ -164,13 +169,15 @@
     },
     "5": {
       "A": [
+        "Ketu",
         "Mars"
       ],
       "B": [
         "Venus"
       ],
       "C": [
-        "Ketu"
+        "Ketu",
+        "Rahu"
       ],
       "D": [
         "Mercury"
@@ -182,9 +189,11 @@
         "Ketu"
       ],
       "C": [
+        "Ketu",
         "Mars"
       ],
       "D": [
+        "Rahu",
         "Venus"
       ]
     },
@@ -193,11 +202,13 @@
       "B": [],
       "C": [],
       "D": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ]
     },
     "8": {
       "A": [
+        "Ketu",
         "Mercury",
         "Rahu"
       ],
@@ -205,7 +216,8 @@
         "Moon"
       ],
       "C": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ],
       "D": [
         "Saturn"
@@ -215,7 +227,8 @@
       "A": [],
       "B": [],
       "C": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ],
       "D": [
         "Saturn"
@@ -225,7 +238,8 @@
       "A": [],
       "B": [],
       "C": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ],
       "D": [
         "Saturn"
@@ -236,11 +250,13 @@
       "B": [],
       "C": [],
       "D": [
-        "Jupiter"
+        "Jupiter",
+        "Ketu"
       ]
     },
     "12": {
       "A": [
+        "Rahu",
         "Venus"
       ],
       "B": [
@@ -250,6 +266,7 @@
         "Saturn"
       ],
       "D": [
+        "Ketu",
         "Mars"
       ]
     }

@@ -207,6 +207,59 @@ def main():
     })
     
     # -------------------------------------------------------------------------
+    # NEW: Shadbala & Friendships & Extended Tables
+    # -------------------------------------------------------------------------
+    print("[8a/10] Calculating Shadbala & Shodashvarga...")
+    from astrology.shadbala import ShadbalaCalculator
+    
+    # Initialize Calculator
+    shad_calc = ShadbalaCalculator(planets, asc, jd, BIRTH)
+    
+    # 1. Full Breakdown
+    total_shadbala, breakdown = shad_calc.calculate_all()
+    
+    # 2. Shodashvarga Table (Sign positions)
+    shodashvarga_table = shad_calc.get_shodashvarga_table()
+    
+    # 3. Shodashvarga Bhav Table (House positions)
+    shodashvarga_bhav = shad_calc.get_shodashvarga_bhav_table()
+    
+    # 4. Friendship Tables
+    friendship_compound = shad_calc.get_friendship_table()
+    friendship_permanent = shad_calc.get_permanent_table()
+    friendship_temporal = shad_calc.get_temporal_table()
+    
+    # 5. Prastharashtakavarga (Full dot tables)
+    from astrology.ashtakavarga import calculate_prasthara_table
+    prasthara_tables = {}
+    for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+        prasthara_tables[p] = calculate_prasthara_table(p, planets, asc)
+    
+    # 6. Bhava Bala Breakdown
+    from astrology.bhava_chalit import calculate_bhava_bala_breakdown, calculate_bhava_midpoints
+    # Force Sign-House (Whole Sign) for Bhava Bala verification
+    verified_midpoints = calculate_bhava_midpoints(asc) 
+    bhava_bala = calculate_bhava_bala_breakdown(verified_midpoints, planets, asc, total_shadbala)
+    
+    # 7. Shadbala Analysis (Rupas, Ratio, Rank)
+    shadbala_analysis = shad_calc.get_shadbala_analysis()
+    
+    # Export
+    from exporters.json_exporter import export_shadbala
+    export_shadbala({
+        "Breakdown": breakdown,
+        "Totals": total_shadbala,
+        "Analysis": shadbala_analysis,
+        "Shodashvarga": shodashvarga_table,
+        "Shodashvarga_Bhav": shodashvarga_bhav,
+        "Friendship_Compound": friendship_compound,
+        "Friendship_Permanent": friendship_permanent,
+        "Friendship_Temporal": friendship_temporal,
+        "Prastharashtakavarga": prasthara_tables,
+        "Bhava_Bala": bhava_bala
+    })
+    
+    # -------------------------------------------------------------------------
     # 8. Lal Kitab
     # -------------------------------------------------------------------------
     print("[9/10] Calculating Lal Kitab...")

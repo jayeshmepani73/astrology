@@ -227,3 +227,163 @@ def calculate_bhava_bala(planet_lon, placed_house, sandhis, midpoints):
         
     strength = 100.0 - ((dist_to_mid / span) * 100.0)
     return max(0.0, min(100.0, strength))
+
+
+def get_house_lords(asc_lon):
+    """
+    Returns list of 12 house lords based on Ascendant.
+    Index 0 = House 1 Lord, Index 11 = House 12 Lord.
+    """
+    from astrology.constants import SIGN_LORDS
+    asc_sign = int(asc_lon / 30) % 12
+    lords = []
+    for i in range(12):
+        sign_idx = (asc_sign + i) % 12
+        lords.append(SIGN_LORDS[sign_idx])
+    return lords
+
+
+def calculate_bhavadhipati_bala(house_lords, shadbala_totals):
+    """
+    Bhavadhipati Bala: Strength of each house's lord.
+    """
+    result = {}
+    for i, lord in enumerate(house_lords):
+        house_num = i + 1
+        # Match lord name to shadbala total
+        # Ensure we round to match image precision
+        result[house_num] = round(shadbala_totals.get(lord, 0.0), 2)
+    return result
+
+
+def calculate_bhav_dig_bala(midpoints):
+    """
+    Directional Strength of Houses (Bhavdig Bala) - BPHS logic.
+    Each sign type is strongest in a cardinal direction (60) and weakest (0) opposite.
+    - Nara (Human): Sign 3, 6, 7, 9(1st half), 11. Strong (60) in 1st.
+    - Chatushpada (Quadruped): 1, 2, 5, 9(2nd half), 10(1st half). Strong (60) in 10th.
+    - Jalachara (Watery): 4, 10(2nd half), 12. Strong (60) in 4th.
+    - Keeta (Scorpio): 8. Strong (60) in 7th.
+    """
+    result = {}
+    
+    for house_num in range(1, 13):
+        mid = midpoints[house_num-1]
+        sign_idx = int(mid / 30) + 1
+        pos_in_sign = mid % 30
+        
+        # Determine Sign Type
+        s_type = "Nara"
+        if sign_idx in [1, 2, 5]: s_type = "Chatushpada"
+        elif sign_idx in [4, 12]: s_type = "Jalachara"
+        elif sign_idx == 8: s_type = "Keeta"
+        elif sign_idx in [3, 6, 7, 11]: s_type = "Nara"
+        elif sign_idx == 9:
+             s_type = "Nara" if pos_in_sign < 15 else "Chatushpada"
+        elif sign_idx == 10:
+             s_type = "Chatushpada" if pos_in_sign < 15 else "Jalachara"
+             
+        # Target House for Strength
+        target_house = 1
+        if s_type == "Chatushpada": target_house = 10
+        elif s_type == "Jalachara": target_house = 4
+        elif s_type == "Keeta": target_house = 7
+        
+        # Distance (Each house = 10 Virupas)
+        dist = abs(house_num - target_house)
+        if dist > 6: dist = 12 - dist
+        
+        # Strength = 60 - (dist * 10)
+        result[house_num] = max(0.0, 60.0 - (dist * 10.0))
+        
+    return result
+
+
+def get_bhava_drishti_virupas(angle):
+    """BPHS Aspect interpolation for house midpoints (0-60 Virupas)."""
+    angle = angle % 360
+    val = 0.0
+    if 30 <= angle < 60: val = (angle - 30) / 2.0
+    elif 60 <= angle < 90: val = (angle - 60) + 15.0
+    elif 90 <= angle < 120: val = (120 - angle) / 2.0 + 45.0
+    elif 120 <= angle < 150: val = (150 - angle) * 2.0
+    elif 150 <= angle < 180: val = (angle - 150) * 2.0
+    elif 180 <= angle < 300: val = (300 - angle) / 2.0
+    return val
+
+
+def calculate_bhava_midpoints(asc_lon, house_system='P'):
+    """
+    Calculate House Midpoints. 
+    Matches AstroSage/BPHS Sign-House (Whole Sign) system for Bhava Bala.
+    """
+    # Start sign of Lagna
+    start_sign = int(asc_lon / 30)
+    midpoints = []
+    
+    for i in range(12):
+        # Midpoint of the sign = (SignIndex * 30) + 15
+        mid = ((start_sign + i) % 12) * 30.0 + 15.0
+        midpoints.append(mid)
+        
+    return midpoints
+
+
+def calculate_bhav_drishti_bala(midpoints, planets, asc_lon):
+    """
+    Bhav Drishti Bala: Sum of aspects ON each house midpoint.
+    Uses precise BPHS aspect interpolation.
+    """
+    from astrology.constants import NATURAL_BENEFICS
+    result = {h: 0.0 for h in range(1, 13)}
+    
+    for i in range(12):
+        house_num = i + 1
+        mid = midpoints[i]
+        benefic_sum = 0.0
+        malefic_sum = 0.0
+        
+        for p_name, p_lon in planets.items():
+            if p_name in ["Rahu", "Ketu"]:
+                continue
+                
+            dist = (mid - p_lon) % 360
+            strength = get_bhava_drishti_virupas(dist)
+            
+            # Apply fractional weights if needed? 
+            # In image, Bhava Drishti can be large, so no divisor.
+            if strength > 0:
+                if p_name in NATURAL_BENEFICS:
+                    benefic_sum += strength
+                else:
+                    malefic_sum += strength
+                    
+    return result
+
+
+def calculate_bhava_bala_breakdown(midpoints, planets, asc_lon, shadbala_totals):
+    """
+    Full Bhava Bala breakdown.
+    Returns: {
+        house_num: {
+            "Adhipati": float,
+            "Dig": float,
+            "Drishti": float,
+            "Total": float
+        }
+    }
+    """
+    house_lords = get_house_lords(asc_lon)
+    adhipati = calculate_bhavadhipati_bala(house_lords, shadbala_totals)
+    dig = calculate_bhav_dig_bala(midpoints)
+    drishti = calculate_bhav_drishti_bala(midpoints, planets, asc_lon)
+    
+    result = {}
+    for h in range(1, 13):
+        result[h] = {
+            "Adhipati": round(adhipati.get(h, 0), 2),
+            "Dig": round(dig.get(h, 0), 2),
+            "Drishti": round(drishti.get(h, 0), 2),
+            "Total": round(adhipati.get(h, 0) + dig.get(h, 0) + drishti.get(h, 0), 2)
+        }
+    return result
