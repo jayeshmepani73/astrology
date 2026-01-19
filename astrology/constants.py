@@ -318,3 +318,75 @@ RAHU_KETU_4RASI_OWNERSHIP_BPHS = {
     "Rahu": [10, 11, 0, 1],
     "Ketu": [7, 8, 9, 10]
 }
+
+# ==============================================================================
+# SHADBALA CONSTANTS (BPHS)
+# ==============================================================================
+
+# ==============================================================================
+# SHADBALA CONSTANTS (BPHS)
+# ==============================================================================
+
+# 1. Naisargika Bala (Natural Strength) - Precise Values (In Virupas)
+# BPHS Rule of Proportion: (N/7) * 60
+NAISARGIKA_BALA_VALUES = {
+    "Sun": 60.000000000,          # 60 * 7/7
+    "Moon": 51.428571429,         # 60 * 6/7
+    "Venus": 42.857142857,        # 60 * 5/7
+    "Jupiter": 34.285714286,      # 60 * 4/7
+    "Mercury": 25.714285714,      # 60 * 3/7
+    "Mars": 17.142857143,         # 60 * 2/7
+    "Saturn": 8.571428571,        # 60 * 1/7
+    "Rahu": 8.571428571,          # Like Saturn
+    "Ketu": 17.142857143          # Like Mars
+}
+
+# 2. Dig Bala (Directional Strength)
+# Strongest Cardinal Points (Angles)
+DIG_BALA_ANGLES = {
+    "Sun": 270.0,      # Meridian (10th/South)
+    "Mars": 270.0,     # Meridian (10th/South)
+    "Moon": 90.0,      # Nadir (4th/North)
+    "Venus": 90.0,     # Nadir (4th/North)
+    "Mercury": 0.0,    # Ascendant (1st/East)
+    "Jupiter": 0.0,    # Ascendant (1st/East)
+    "Saturn": 180.0,   # Descendant (7th/West)
+    "Rahu": 270.0,     # South
+    "Ketu": 90.0       # North
+}
+
+# 3. Saptavargaja Bala Points (BPHS Ch 27 V5-7)
+# Precise Geometric Scale
+STHANA_BALA_POINTS = {
+    "Moolatrikona": 45.0,
+    "Own": 30.0,
+    "GreatFriend": 22.5,      # Adhi Mitra
+    "Friend": 15.0,           # Mitra
+    "Neutral": 7.5,           # Sama
+    "Enemy": 3.75,            # Satru
+    "GreatEnemy": 1.875,      # Adhi Satru
+    "Debilitated": 2.0        # Worst case floor
+}
+
+# Refined Scale (Deprecated, use STHANA_BALA_POINTS)
+VARGA_BALA_SCORE = STHANA_BALA_POINTS
+
+# 4. Mean Daily Motion (Degrees/Day)
+# Based on Standard Astrological Values (D/M/S converted to 9 decimals)
+# Sun/Mer/Ven: 0d 59m 08s = 0.985555556
+# Moon: 13d 10m 36s = 13.176666667
+# Mars: 0d 31m 27s = 0.524166667
+# Jupiter: 0d 04m 59s = 0.083055556
+# Saturn: 0d 02m 00s = 0.033333333
+MEAN_DAILY_MOTION = {
+    "Sun": 0.985555556,
+    "Moon": 13.176666667,
+    "Mars": 0.524166667,
+    "Mercury": 0.985555556,
+    "Jupiter": 0.083055556,
+    "Venus": 0.985555556,
+    "Saturn": 0.033333333,
+    "Rahu": 0.052992484, # Approx 3m 10.7s
+    "Ketu": 0.052992484
+}
+

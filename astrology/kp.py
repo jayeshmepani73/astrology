@@ -126,52 +126,67 @@ def kp_sub_and_sublord(lon_deg):
 # KP SIGNIFICATORS (4-FOLD)
 # -----------------------------------------------------------------------------
 
-def get_house_significators(house_num, house_mapping, planets, nakshatra_lords):
+def get_node_agents(planets, house_mapping, signs_occupants=None):
     """
-    Determines significators for a specific house (1-12) based on the 4-fold KP rule:
-    Level A (Strongest): Planets in the Constellation (Star) of the Occupant of the House.
-    Level B (Strong): Planets Occupying the House.
-    Level C (Moderate): Planets in the Constellation (Star) of the House Owner.
-    Level D (Weak): The House Owner.
+    Determine which planets are represented by Rahu and Ketu (Node Agents).
+    Rules:
+    1. Planets in Conjunction with Node.
+    2. Planets Aspecting Node.
+    3. Lord of the Sign occupied by Node.
     
     Args:
-        house_num (int): 1-12.
-        house_mapping (dict): {PlanetName: HouseNum}.
-        planets (dict): {PlanetName: Longitude}.
-        nakshatra_lords (dict): {PlanetName: StarLordName}. Pre-calculated mapping.
+        planets: Dict {Name: Lon}
         
     Returns:
-        dict: {'A': [], 'B': [], 'C': [], 'D': []}
+        Dict {NodeName: List of AgentPlanets}
     """
-    from astrology.constants import SIGN_LORDS
+    from astrology.yogas.utils import get_sign_lord, get_sign, get_aspects_to_planet, is_conjunct
     
-    # 1. Identify Occupants (Level B candidates)
-    occupants = [p for p, h in house_mapping.items() if h == house_num]
+    agents = {"Rahu": set(), "Ketu": set()}
+    nodes = ["Rahu", "Ketu"]
     
-    # 2. Identify House Owner (Level D candidate)
-    # We need Cusp Sign for this. Assuming passed or accessible?
-    # For now, if we don't have cusps passed, this is hard.
-    # Assuming 'nakshatra_lords' implies we have planet infos.
-    # But for Level D, we need the Sign on the Cusp.
-    # Let's assume the caller provides specific context, OR we calculate it if needed.
-    # Wait, 'get_house_significators' usually runs as batch.
-    
-    return {} # Placeholder until we update the signature to accept Cusps/SignLords
+    for node in nodes:
+        if node not in planets: continue
+        
+        node_lon = planets[node]
+        node_sign = get_sign(node_lon)
+        
+        # 3. Sign Lord (Dispositor)
+        dispositor = get_sign_lord(node_sign)
+        if dispositor:
+            agents[node].add(dispositor)
+            
+        # 1. Conjunction (in same sign)
+        # Scan all planets
+        for p, lon in planets.items():
+            if p in nodes: continue # Node to Node? Usually no.
+            if is_conjunct(node, p, planets): # Default sign-based conjunction
+                agents[node].add(p)
+                
+        # 2. Aspect
+        # Planets aspecting the Node
+        aspectors = get_aspects_to_planet(node, planets)
+        for p in aspectors:
+             agents[node].add(p)
+             
+    return {k: list(v) for k,v in agents.items()}
+
 
 def calculate_all_kp_significators(planets, cusps, house_mapping):
     """
-    Comprehensive KP Significator Table.
+    Comprehensive KP Significator Table (4-Step Theory).
     
     Args:
         planets (dict): {Name: Lon}
-        cusps (list): List of 12 Cusp Longitudes (Placidus/KP usually, but Sripati here).
-        house_mapping (dict): {Planet: HouseNum}
+        cusps (list): List of 12 Placidus Cusp Longitudes.
+        house_mapping (dict): {Planet: HouseNum} (KP Placidus Mapping)
         
     Returns:
         dict: {HouseNum: {A:[], B:[], C:[], D:[]}}
     """
     from astrology.nakshatra import get_nakshatra_info
     from astrology.constants import SIGN_LORDS
+    from astrology.yogas.utils import get_sign
     
     # 1. Pre-calculate Planet Star Lords
     planet_star_lords = {}
@@ -179,7 +194,16 @@ def calculate_all_kp_significators(planets, cusps, house_mapping):
         _, _, lord = get_nakshatra_info(lon)
         planet_star_lords[p] = lord
         
-    # 2. Iterate Houses
+    # 2. Identify Node Agents
+    node_agents = get_node_agents(planets, house_mapping)
+    # Reverse mapping: Planet -> [Nodes representing it]
+    planet_represented_by = {}
+    for node, agents in node_agents.items():
+        for agent in agents:
+            if agent not in planet_represented_by: planet_represented_by[agent] = []
+            planet_represented_by[agent].append(node)
+            
+    # 3. Iterate Houses
     significators = {}
     
     for i in range(12):
@@ -187,10 +211,11 @@ def calculate_all_kp_significators(planets, cusps, house_mapping):
         cusp_lon = cusps[i] # Cusp Start
         cusp_sign = int(cusp_lon / 30)
         
-        # Level D: House Lord
+        # Level D: House Owner (Rule: Lord of Cusp Sign)
         owner = SIGN_LORDS[cusp_sign]
         
-        # Level B: Occupants
+        # Level B: Occupants (Rule: Planets physically in the house)
+        # Note: 'house_mapping' must come from Placidus calculation logic
         occupants = [p for p, h in house_mapping.items() if h == h_num]
         
         # Level A: Planets in Star of Occupants
@@ -199,23 +224,66 @@ def calculate_all_kp_significators(planets, cusps, house_mapping):
         for p, s_lord in planet_star_lords.items():
             if s_lord in occupants:
                 level_a.append(p)
-                
+                # If 'p' is a node, it signifies A. 
+                # If 'p' is NOT a node, check if any Node represents 'p'?
+                # No, strict rule: The PLANET 'p' is the significator.
+                # Node Agency Rule: If 'p' signifies, the Node representing 'p' ALSO signifies.
+                if p in planet_represented_by:
+                    level_a.extend(planet_represented_by[p])
+
         # Level C: Planets in Star of Owner
         # Find planets whose Star Lord is 'owner'
         level_c = []
         for p, s_lord in planet_star_lords.items():
             if s_lord == owner:
                 level_c.append(p)
-                
-        # Filter duplicates or strict hierarchy?
-        # KP usually lists all. Strength is A > B > C > D.
-        # Note: If a planet is in A, it is very strong.
+                if p in planet_represented_by:
+                    level_c.extend(planet_represented_by[p])
+                    
+        # Apply Node Agency to B and D levels too
+        # Level D: Owner
+        level_d = [owner]
+        if owner in planet_represented_by:
+            level_d.extend(planet_represented_by[owner])
+            
+        # Level B: Occupants
+        # Note: Nodes are already occupants if physically there.
+        # But if a node represents an occupant... usually Agency is for Lordship.
+        # However, KP says "Node acts as agent".
+        # If Saturn is occupant, and Rahu represents Saturn, does Rahu signify house of residence?
+        # A Node in a house is ALREADY a strong significator (Level B).
+        # We don't need to add Rahu to B if Saturn is there, Rahu is B based on its OWN placement.
+        # So Agency primarily extends C/D significations (Lordship/Starship).
+        # But wait, Level A depends on Occupants. 
+        # If Rahu represents Saturn, and Saturn is an occupant... 
+        # The rule is: Planets in Star of (Node).
+        # We stuck to "Planets in Star of Occupant".
         
+        level_b_final = occupants[:] # Copy
+        
+        # Filter and Sort
         significators[h_num] = {
             "A": sorted(list(set(level_a))),
-            "B": sorted(list(set(occupants))),
+            "B": sorted(list(set(level_b_final))),
             "C": sorted(list(set(level_c))),
-            "D": [owner]
+            "D": sorted(list(set(level_d)))
         }
         
     return significators
+
+def get_house_significators(house_num, house_mapping, planets, cusps):
+    """
+    Get KP Significators for a specific house (Rule A, B, C, D).
+    
+    Args:
+        house_num (int): House Number (1-12)
+        house_mapping (dict): {Planet: HouseNum} from Placidus.
+        planets (dict): {Name: Longitude}
+        cusps (list): List of 12 Placidus Cusp Longitudes.
+        
+    Returns:
+        dict: {A:[], B:[], C:[], D:[]}
+    """
+    # Use central engine
+    full_sigs = calculate_all_kp_significators(planets, cusps, house_mapping)
+    return full_sigs.get(house_num, {'A':[], 'B':[], 'C':[], 'D':[]})

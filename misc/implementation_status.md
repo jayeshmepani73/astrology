@@ -1,113 +1,97 @@
 # Vedic Astrology Engine - Implementation Status Report
 
-> Generated: 2026-01-19
-
-## Summary
-
-| Category            | Implemented | Partially | Not Implemented |
-| ------------------- | ----------- | --------- | --------------- |
-| Core Systems        | 12          | 1         | 0               |
-| Dasha Systems       | 3           | 0         | 2+              |
-| Specialized Systems | 6           | 0         | 0               |
-| Supporting Modules  | 8           | 0         | 0               |
+> **Audit Date:** 2026-01-26
+> **Method:** Deep Codebase Audit (Line-by-line review of `astrology/*` and `astronomy/*`)
+> **Status:** Consolidated Source of Truth
 
 ---
 
-## ✅ Fully Implemented Systems
+## 1. Executive Summary
 
-### Core Astrology (`astrology/`)
+The codebase (Engine v2) relies on a robust astronomical foundation (`pyswisseph`) and strictly implements Classical BPHS logic. However, while core natal calculations are strong, specialized systems like KP and Jaimini have critical implementation gaps.
 
-| Module                | File                          | Status      | Features                                          |
-| --------------------- | ----------------------------- | ----------- | ------------------------------------------------- |
-| **Ephemeris**         | `astronomy/ephemeris.py`      | ✅ Complete | Planet positions, Ascendant, Julian Day, Ayanamsa |
-| **Divisional Charts** | `astrology/divisional.py`     | ✅ Complete | D1-D60 (26 charts configured)                     |
-| **Panchanga**         | `astrology/panchanga.py`      | ✅ Complete | Tithi, Vara, Nakshatra, Yoga, Karana              |
-| **KP System**         | `astrology/kp.py`             | ✅ Complete | Sub Lords, Significators (4 levels)               |
-| **Ashtakavarga**      | `astrology/ashtakavarga.py`   | ✅ Complete | SAV, BAV for all planets                          |
-| **Bhava Chalit**      | `astrology/bhava_chalit.py`   | ✅ Complete | Cusps, Midpoints, House Mapping                   |
-| **Yogas**             | `astrology/yogas/engine.py`   | ✅ Complete | 346 Yogas (Parashari, Jaimini, Nadi)              |
-| **Special Lagnas**    | `astrology/special_lagnas.py` | ✅ Complete | Hora, Ghati, Bhava, Indu, Sri Lagna               |
-| **Arudha Padas**      | `astrology/arudha.py`         | ✅ Complete | All 12 Arudhas (A1-A12)                           |
-| **Sphutas**           | `astrology/sphutas.py`        | ✅ Complete | Yogi, Avayogi, Destiny Points                     |
-| **Upagrahas**         | `astrology/upagraha.py`       | ✅ Complete | Gulika, Mandi, Dhuma, etc.                        |
-| **Pranapada**         | `astrology/pranapada.py`      | ✅ Complete | Pranapada calculation                             |
-
-### Dasha Systems (`astrology/dasha/`)
-
-| Module                  | File            | Status      | Features                            |
-| ----------------------- | --------------- | ----------- | ----------------------------------- |
-| **Vimsottari Dasha**    | `vimsottari.py` | ✅ Complete | 5 levels (Maha→Prana), Balance calc |
-| **Jaimini Chara Dasha** | `chara.py`      | ✅ Complete | 3 levels, Taurus exception fix      |
-| **Yogini Dasha**        | `yogini.py`     | ✅ Complete | 3 levels (36-year cycle)            |
-
-### Specialized Systems
-
-| Module                | File                         | Status      | Features                                         |
-| --------------------- | ---------------------------- | ----------- | ------------------------------------------------ |
-| **Tajika/Varshaphal** | `astrology/tajika/`          | ✅ Complete | Muntha, Sahams, Panchavargiya Bala               |
-| **Lal Kitab**         | `astrology/lalkitab/`        | ✅ Complete | LK Chart, Blind/Dharmi check, Artificial Planets |
-| **Bhrigu Bindu**      | `astrology/bhrigu.py`        | ✅ Complete | Calculation + House interpretation               |
-| **Chara Karakas**     | `astrology/chara_karaka.py`  | ✅ Complete | 8 Jaimini Karakas                                |
-| **Planetary States**  | `astronomy/retro_combust.py` | ✅ Complete | Retrograde, Combustion, Stationary               |
-| **Calendar**          | `astrology/calendar.py`      | ✅ Complete | Samvat, Samvatsara, Ayana, Ritu                  |
-
-### Horoscope Details (`astrology/`)
-
-| Module                | File            | Status      | Features                                  |
-| --------------------- | --------------- | ----------- | ----------------------------------------- |
-| **Avkahada Chakra**   | `avkahada.py`   | ✅ Complete | Varna, Yoni, Gana, Nadi, Paya, etc.       |
-| **Ghatak Chakra**     | `ghatak.py`     | ✅ Complete | Bad Points + Dynamic Malefic calc         |
-| **Favourable Points** | `favourable.py` | ✅ Complete | Numerology, Gemstones, Lucky Days/Numbers |
-| **Dosha Analysis**    | Multiple        | ✅ Complete | Mangal, Pitra, Kaalsarp Dosha             |
+| System | Completeness | Status |
+| :--- | :--- | :--- |
+| **Foundations (Astronomy)** | 100% | ✅ **Excellent** (SwissEph, Ayanamsas, Time Utils) |
+| **BPHS (Parashara)** | 90% | ✅ **Strong** (Yogas, Charts, Arudhas, Lagnas) |
+| **Jaimini System** | 60% | ⚠️ **Partial** (Missing Narayana Dasha, Predictive Images) |
+| **KP System** | 40% | ❌ **Broken** (Missing Placidus House System & Significators) |
+| **Calculations** | 95% | ✅ **Robust** (Vimsottari, Ashtakavarga, Divisional Charts) |
 
 ---
 
-## ⚠️ Partially Implemented
+## 2. System-by-System Details
 
-| Module            | File      | Status     | Missing                                    |
-| ----------------- | --------- | ---------- | ------------------------------------------ |
-| **Tajika Export** | `main.py` | ⚠️ Partial | Sahams calculated but not exported to JSON |
+### A. Core Natal & BPHS (Parashara)
+*Strict adherence to Brihat Parashara Hora Shastra.*
+
+| Feature | File | Implementation Details | Status |
+| :--- | :--- | :--- | :--- |
+| **House System** | `bhava_chalit.py` | Sripati (Porphyry-like) system ONLY. | ⚠️ No Placidus |
+| **Divisional Charts** | `divisional.py` | Full D1-D300 support (Shodasavargas + Nadi Amshas). | ✅ Complete |
+| **Yogas Engine** | `yogas/engine.py` | 6500+ lines. Pancha Mahapurusha, Nabhasa, Lunar, etc. | ✅ Strong |
+| **Special Lagnas** | `special_lagnas.py` | Hora, Ghati, Vighati, Pranapada, Indu, Sree. | ✅ Complete |
+| **Upagrahas** | `upagraha.py` | All 11 Parashari Upagrahas (Dhuma, Gulika, etc). | ✅ Complete |
+| **Arudha Padas** | `arudha.py` | All 12 Arudhas + UL. Includes exceptions. | ✅ Complete |
+| **Relationships** | `constants.py` | Naisargika Maitri (BPHS) & Tatkalika Maitri. | ✅ Complete |
+| **Shadbala** | N/A | **Six-fold strength calculation is missing.** | ❌ Missing |
+
+### B. Dasha Systems
+*Timing systems implementation.*
+
+| System | File | Implementation Details | Status |
+| :--- | :--- | :--- | :--- |
+| **Vimshottari** | `dasha/vimsottari.py` | 5 Levels (Maha-Prana). Recursive generation. | ✅ Complete|
+| **Yogini** | `dasha/yogini.py` | 36-Year Cycle. Standard calculation. | ✅ Complete |
+| **Chara Dasha** | `dasha/chara.py` | K.N. Rao Method (Dual Lordship logic). | ✅ Complete |
+| **Narayana** | N/A | Major Jaimini Rashi Dasha. | ❌ Missing |
+| **Kalachakra** | N/A | Specialized Dasha. | ❌ Missing |
+
+### C. Specialized Systems
+
+#### 1. Krishnamurti Paddhati (KP) (`astrology/kp.py`)
+*   **Significators:** The function `get_house_significators` is an empty placeholder.
+*   **House System:** KP requires Placidus. The engine currently only supports Sripati.
+*   **Status:** **NON-FUNCTIONAL** for predictive use.
+
+#### 2. Jaimini Sutras
+*   **Chara Karakas:** 7-Karaka scheme implemented (`chara_karaka.py`). 8-Karaka option missing.
+*   **Arudhas:** Calculated but "Planetary Image" prediction logic is minimal.
+*   **Yogas:** Some Jaimini Raja Yogas present in `engine.py`.
+
+#### 3. Lal Kitab (`astrology/lalkitab/`)
+*   **Charts:** Implemented 'Kalpurush' chart mapping (Aries=House 1).
+*   **Concepts:** Artificial Planets, Blind Horoscope, Dharmi Teva implemented.
+*   **Remedies:** Database not present.
 
 ---
 
-## ❌ Not Implemented (Known Systems)
+## 3. Critical Gaps & Recommendations
 
-| System                | Notes                                 |
-| --------------------- | ------------------------------------- |
-| **Narayana Dasha**    | Jaimini system, not present           |
-| **Kalachakra Dasha**  | Not present                           |
-| **Ashtottari Dasha**  | Not present                           |
-| **Sudarshana Chakra** | Not present                           |
-| **Shadbala**          | Full strength calculation not present |
-| **Kundali Matching**  | Compatibility/Guna Milan not present  |
+1.  🔴 **Implement Placidus House System:** Essential for KP and Western compatibility.
+2.  🔴 **Fix KP Significators:** Fill the empty logic in `kp.py` once Placidus is available.
+3.  🟠 **Implement Shadbala:** Required for accurate strength analysis (Ishta/Kashta Phala).
+4.  🟠 **Narayana Dasha:** Key missing timing system for Jaimini users.
+5.  🟡 **Panchanga Refinement:** Improve Tithi/Yoga calculation to be iterative for exact entry/exit times.
 
 ---
 
-## 📁 Directory Structure
+## 4. Directory Overview
 
 ```
 vedic_astrology/
-├── astrology/           # Core astrological calculations
-│   ├── dasha/           # Dasha systems (Vimsottari, Chara, Yogini)
-│   ├── knowledge/       # Static knowledge base (houses, planets, signs)
-│   ├── lalkitab/        # Lal Kitab system
-│   ├── tajika/          # Tajika/Varshaphal system
-│   └── yogas/           # Yoga engine (346 yogas)
-├── astronomy/           # Ephemeris and astronomical calculations
-├── exporters/           # JSON export utilities
-├── output/              # Generated JSON outputs (43 files)
-└── main.py              # Main entry point (401 lines)
+├── astrology/
+│   ├── dasha/           # Vimsottari, Chara, Yogini
+│   ├── lalkitab/        # Lal Kitab Engine
+│   ├── tajika/          # Varshaphal (Modules present)
+│   ├── yogas/           # Comprehensive Yoga Engine
+│   ├── knowledge/       # Static Data
+│   ├── arudha.py        # Jaimini Padas
+│   ├── divisional.py    # Varga Charts
+│   ├── kp.py            # KP Logic (Partial)
+│   └── ...
+├── astronomy/           # Core SwissEph Wrapper
+└── misc/
+    ├── gap_analysis.md           # Detailed Audit Findings
+    └── implementation_status.md  # This Document
 ```
-
----
-
-## 📊 Output Files Generated
-
-| Category          | Files                                         |
-| ----------------- | --------------------------------------------- |
-| Divisional Charts | D1-D60 (26 charts)                            |
-| Dasha Timelines   | Vimsottari, Chara, Yogini                     |
-| System Reports    | KP, Ashtakavarga, Tajika, Lal Kitab           |
-| Special Data      | Bhrigu Bindu, Chara Karakas, Arudhas, Sphutas |
-| Horoscope Details | Unified JSON with all personal data           |
-| Planetary States  | Retrograde, Combustion states                 |

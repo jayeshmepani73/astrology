@@ -103,6 +103,43 @@ def bhava_chalit_cusps(jd, lat, lon):
     
     return sandhis, mids
 
+def get_placidus_cusps(jd, lat, lon):
+    """
+    Calculate Placidus House Cusps (KP System Standard).
+    
+    Args:
+        jd (float): Julian Day (UT)
+        lat (float): Latitude
+        lon (float): Longitude
+    
+    Returns:
+        tuple: (cusps, ascmc)
+        cusps: List of 12 float longitudes (Start of House 1..12).
+               Note: swisseph returns 13 values (0 is usually 0.0, 1..12 are cusps).
+               We will return a clean list of 12 values.
+        ascmc: Array of Asc/MC/Vertex etc.
+    """
+    flags = swe.FLG_SIDEREAL
+    
+    # 'P' for Placidus
+    cusps_raw, ascmc = swe.houses(jd, lat, lon, b'P')
+    
+    # Handle different swisseph versions/outputs
+    # Standard C-swe returns 13 doubles (0.0 at index 0).
+    # Some wrappers return 12 doubles (H1 at index 0).
+    if len(cusps_raw) == 13:
+        # Index 0 is padding, 1..12 are Houses
+        cusps_clean = [normalize(c) for c in cusps_raw[1:13]]
+    elif len(cusps_raw) == 12:
+        # Index 0 is House 1
+        cusps_clean = [normalize(c) for c in cusps_raw]
+    else:
+        # Unexpected length, fallback to simple normalize of what we have (preserving structure?)
+        # Or error. Let's try to normalize whatever we got.
+        cusps_clean = [normalize(c) for c in cusps_raw]
+
+    return cusps_clean, ascmc
+
 def get_house_planet_mapping(planets, cusps_tuple):
     """
     Map planets to houses based on Chalit Sandhis.
