@@ -655,6 +655,7 @@ class ShadbalaCalculator:
         from astrology.constants import SIGN_LORDS
         lord = SIGN_LORDS[sign_idx]
         
+        rel_map = {
             "GreatFriend": 22.5,
             "Friend": 15.0,
             "Neutral": 7.5,

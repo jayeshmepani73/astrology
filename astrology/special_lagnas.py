@@ -16,12 +16,18 @@ def get_ishta_ghati(birth):
     sunrise, _ = get_sunrise_sunset(birth)
     birth_dt = get_birth_datetime(birth)
     
-    # Handle birth before sunrise (Technically Ishta is from Prev Sunrise)
-    # Ideally should fetch prev sunrise, but assuming same-day sunrise approx for now
-    delta_seconds = (birth_dt - sunrise).total_seconds()
-    if delta_seconds < 0:
-        # Before sunrise -> add 24 hours (approx)
-        delta_seconds += 86400
+    # Handle birth before sunrise (Ishta Ghati is from Previous Sunrise)
+    if birth_dt < sunrise:
+        # Fetch Previous Day's Sunrise
+        b_date = datetime.date(birth["year"], birth["month"], birth["day"])
+        prev_date = b_date - datetime.timedelta(days=1)
+        prev_birth_dict = birth.copy()
+        prev_birth_dict.update({"year": prev_date.year, "month": prev_date.month, "day": prev_date.day})
+        
+        prev_sunrise, _ = get_sunrise_sunset(prev_birth_dict)
+        delta_seconds = (birth_dt - prev_sunrise).total_seconds()
+    else:
+        delta_seconds = (birth_dt - sunrise).total_seconds()
         
     return delta_seconds / 1440.0
 

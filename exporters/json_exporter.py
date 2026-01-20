@@ -246,3 +246,21 @@ def export_generic_data(filename, data, out_dir="output"):
         
     with open(f"{out_dir}/{filename}.json", "w") as f:
         json.dump(data, f, indent=2, default=default_serializer)
+
+def export_sudarshana(sudarshana_data, out_dir="output"):
+    """Export Sudarshana Chakra data."""
+    os.makedirs(out_dir, exist_ok=True)
+    with open(f"{out_dir}/Sudarshana_Chakra.json", "w") as f:
+        json.dump(sudarshana_data, f, indent=2)
+
+def export_tripataki(tripataki_data, out_dir="output"):
+    """Export Tri-Pataki Chakra data."""
+    os.makedirs(out_dir, exist_ok=True)
+    with open(f"{out_dir}/TriPataki_Chakra.json", "w") as f:
+        json.dump(tripataki_data, f, indent=2)
+
+def export_argala(argala_data, out_dir="output"):
+    """Export Jaimini Argala report."""
+    os.makedirs(out_dir, exist_ok=True)
+    with open(f"{out_dir}/Jaimini_Argala.json", "w") as f:
+        json.dump(argala_data, f, indent=2)

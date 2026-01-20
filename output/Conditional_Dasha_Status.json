@@ -1,0 +1,18 @@
+{
+  "Shodashottari": {
+    "applicable": false,
+    "reason": "Birth is Shukla Paksha, Lagna in Sun Hora. (Mismatch)"
+  },
+  "Dwisaptati_Sama": {
+    "applicable": false,
+    "reason": "Lagna Lord/7th Lord not in mutual exchange or 1/7 axis."
+  },
+  "Dwadashottari": {
+    "applicable": false,
+    "reason": "Lagna Navamsa is Leo. (Not Venus Owned)"
+  },
+  "Shat_Trimshat_Sama": {
+    "applicable": false,
+    "reason": "Birth is Night, Lagna in Sun Hora. (Mismatch)"
+  }
+}

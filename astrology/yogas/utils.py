@@ -272,15 +272,31 @@ def get_dispositor(planet_name, planets, system="parashari"):
         return get_nakshatra_lord(lon)
         
     if system == "jaimini":
-        # Jaimini Co-Lordship Logic (Simplified for tracing)
-        # Scorpio (7) -> Ketu usually preferred in some contexts, or Mars.
-        # Aquarius (10) -> Rahu usually preferred, or Saturn.
-        # For a basic deterministic chain, we might need a tie-breaker (Strength).
-        # Without strength calc, we might default to Parashari or specific Node mapping.
-        # Let's check typical usage: "Aquarius is owned by Rahu and Saturn".
+        # Jaimini Co-Lordship Logic
         sign = get_sign(lon)
-        if sign == 7: return "Ketu" # Testing Node preference
-        if sign == 10: return "Rahu"
+        if sign == 7: # Scorpio (Mars vs Ketu)
+            # Rule: Planet with higher degree in sign is stronger.
+            # If nodes are involved, calculation can be complex (Nodes are always retrograde?).
+            # Standard Practice: Take longitude differences.
+            mars_lon = planets.get("Mars", 0)
+            ketu_lon = planets.get("Ketu", 0)
+            
+            mars_deg = mars_lon % 30
+            ketu_deg = ketu_lon % 30
+            
+            # TODO: Add Node Exception rules (if one is in sign etc). 
+            # For now, Degree dominance is the standard "Real" fallback.
+            return "Mars" if mars_deg >= ketu_deg else "Ketu"
+            
+        if sign == 10: # Aquarius (Saturn vs Rahu)
+            sat_lon = planets.get("Saturn", 0)
+            rahu_lon = planets.get("Rahu", 0)
+            
+            sat_deg = sat_lon % 30
+            rahu_deg = rahu_lon % 30
+            
+            return "Saturn" if sat_deg >= rahu_deg else "Rahu"
+            
         return get_sign_lord(sign)
 
     # Default Parashari

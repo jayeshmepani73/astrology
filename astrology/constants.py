@@ -402,3 +402,41 @@ MEAN_DAILY_MOTION = {
     "Ketu": 0.052992484
 }
 
+# ==============================================================================
+# D60 (SHASHTYAMSA) DEITIES
+# ==============================================================================
+# 60 Deities list (Standard Parashara).
+# Usage:
+# Odd Signs: Count Direct (1 to 60).
+# Even Signs: Count Reverse (60 to 1). (i.e. if part is 1, deity is #60).
+D60_DEITIES = [
+    "Ghora", "Rakshasa", "Deva", "Kubera", "Yaksha", "Kinnara", "Bhrashta", "Kulaghna", "Garala", "Agni",
+    "Maya", "Purishaka", "Apampati", "Marut", "Kaala", "Sarpa", "Amrita", "Indu", "Mridu", "Komala",
+    "Heramba", "Brahma", "Vishnu", "Maheshwara", "Deva", "Ardra", "Kalinasha", "Kshitish", "Kamalakara", "Gulika",
+    "Mrityu", "Kaala", "Daavagni", "Ghora", "Yama", "Kantaka", "Sudha", "Amrita", "Poornachandra", "Vishadagdha",
+    "Kulnash", "Vamshakshaya", "Utpata", "Kaala", "Saumya", "Komala", "Sheetala", "Karaladamshtra", "Chandramukha", "Praveena",
+    "Kaalpavaka", "Dandayudha", "Nirmala", "Saumya", "Krura", "Atisheetala", "Amrita", "Payodhi", "Bhramana", "Chandrarekha"
+]
+
+# ==============================================================================
+# TAJIKA TRI-RASHI LORDS (VARSHEWARA CANDIDATES)
+# ==============================================================================
+# Rule: Fire (1,5,9) -> Day: Sun, Night: Jupiter
+#       Earth (2,6,10) -> Day: Venus, Night: Moon
+#       Air (3,7,11) -> Day: Saturn, Night: Mercury
+#       Water (4,8,12) -> Day: Venus, Night: Mars
+
+DAY_TRI_RASHI_LORDS = {
+    0: "Sun", 4: "Sun", 8: "Sun",       # Fire (Aries, Leo, Sag)
+    1: "Venus", 5: "Venus", 9: "Venus", # Earth (Tau, Vir, Cap)
+    2: "Saturn", 6: "Saturn", 10: "Saturn", # Air (Gem, Lib, Aqu)
+    3: "Venus", 7: "Venus", 11: "Venus" # Water (Can, Sco, Pis)
+}
+
+NIGHT_TRI_RASHI_LORDS = {
+    0: "Jupiter", 4: "Jupiter", 8: "Jupiter",
+    1: "Moon", 5: "Moon", 9: "Moon",
+    2: "Mercury", 6: "Mercury", 10: "Mercury",
+    3: "Mars", 7: "Mars", 11: "Mars"
+}
+

@@ -11,7 +11,8 @@ from astrology.chara_karaka import chara_karakas
 from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
 
 from exporters.json_exporter import (
-    export_chart, export_generic_data, export_bhava_chart, export_dasha_timeline
+    export_chart, export_generic_data, export_bhava_chart, export_dasha_timeline,
+    export_sudarshana, export_tripataki, export_argala
 )
 
 # -----------------------------------------------------------------------------
@@ -36,8 +37,19 @@ from astrology.dasha.yogini import generate_yogini_sequence
 from astrology.panchanga import get_panchanga
 from astrology.ashtakavarga import calculate_sav, calculate_bav
 from astrology.tajika.engine import calculate_panchavargiya_bala, calculate_muntha, calculate_saham
+from astrology.tajika.varshphal import calculate_varshpravesh, determine_year_lord
 from astrology.lalkitab.engine import calculate_lk_chart, check_blind_horoscope, check_dharmi_teva, detect_artificial_planets
 from astrology.bhrigu import calculate_bhrigu_bindu, get_bhrigu_bindu_info
+from astrology.constants import ZODIAC_SIGNS
+# 3. Phase 7 Audit Items
+from astrology.sudarshana import get_sudarshana_chakra
+from astrology.kp_fortuna import calculate_fortuna
+from astrology.tajika.tripataki import calculate_tripataki_vedha
+from astrology.argala import calculate_argala
+from astrology.dasha.drig import calculate_drig_dasha
+from astrology.dasha.narayana import calculate_narayana_dasha
+from astrology.constants import D60_DEITIES
+
 
 
 def main():
@@ -149,11 +161,21 @@ def main():
         depth=3
     )
     export_dasha_timeline(yogini_seq, filename="Yogini_Dasha_Timeline")
+
+    # Narayana Dasha (Padakrama)
+    narayana_seq = calculate_narayana_dasha(int(asc/30), planets)
+    export_dasha_timeline(narayana_seq, filename="Jaimini_Narayana_Dasha")
+
+    # Drig Dasha (Phase 7)
+    drig_seq = calculate_drig_dasha(int(asc/30), planets)
+    export_dasha_timeline(drig_seq, filename="Jaimini_Drig_Dasha")
+
     
     # -------------------------------------------------------------------------
     # 5. KP System (Full)
     # -------------------------------------------------------------------------
     print("[6/10] Calculating KP System (Significators)...")
+    from astrology.kp import kp_sub_and_sublord
     kp_sub_lords = {k: kp_sub_and_sublord(v) for k,v in planets.items()}
     kp_sub_lords["Ascendant"] = kp_sub_and_sublord(asc)
     
@@ -164,7 +186,8 @@ def main():
     
     export_generic_data("KP_System", {
         "Sub_Lords": kp_sub_lords,
-        "Significators": kp_significators
+        "Significators": kp_significators,
+        "Fortuna": calculate_fortuna(asc, planets["Sun"], planets["Moon"]) # Phase 7
     })
     
     # Bhava Chalit Export
@@ -191,11 +214,12 @@ def main():
     # Usually Varshaphal is per year. We'll dump base elements.
     muntha_0 = calculate_muntha(int(asc/30), 0)
     
-    # Important Sahams
-    sahams_val = {}
-    is_day = True # Simplifying assumption for MVP or calc from sun_times
-    # Check day/night
+    # Tajika Elements (Years)
+    from astronomy.sun_times import get_sunrise_sunset
     sunrise, sunset = get_sunrise_sunset(BIRTH)
+    
+    # Important Sahams (Legacy loop, superseded by full module below but kept for compat)
+    sahams_val = {}
     if sunrise <= birth_dt <= sunset:
         is_day = True
     else:
@@ -206,7 +230,90 @@ def main():
         if val: sahams_val[s_name] = val
         
     export_generic_data("Tajika_Elements", {
+        "Pancha_Vergiya_Bala": pancha_bala,
+        "Muntha_Natal_Age_0": muntha_0, 
+        "Sahams": sahams_val
     })
+    
+    # Year Lord (Varsheswara) for Current Year
+    current_year = datetime.datetime.now().year
+    print(f"[8b/10] Calculating Varshphal Year Lord for {current_year}...")
+    
+    # 1. Calculate Varsha Pravesh
+    # Ensure BIRTH has planets (calculated earlier)
+    BIRTH["planets"] = planets
+    # Ensure BIRTH has date object
+    BIRTH["date"] = birth_dt
+    varsha_entry = calculate_varshpravesh(BIRTH, current_year)
+    
+    # Need Varsha Chart details (Planets at entry time)
+    # Re-calc planets for exact entry time
+    import swisseph as swe # Ensure swe avail
+    
+    # Helper to get full chart for varsha time
+    def get_varsha_chart(dt):
+        jd = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute/60.0 + dt.second/3600.0)
+        # Use existing robust function
+        from astronomy.ephemeris import get_planets
+        
+        # get_planets expects a dict with y,m,d,h,min,s
+        v_dict = {
+            "year": dt.year, "month": dt.month, "day": dt.day,
+            "hour": dt.hour, "minute": dt.minute, "second": dt.second,
+            "timezone": "UTC", "lat": BIRTH["latitude"], "lon": BIRTH["longitude"]
+        }
+        v_planets = get_planets(v_dict)
+            
+        # Refine Ascendant for Varsha Location (Same as Birth for now?)
+        # Varshphal is usually cast for Birth Place logic (though current residence is debated).
+        # We use Birth Place.
+        # Calc Ascendant
+        res_asc = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"])[0]
+        v_asc = res_asc[0]
+        
+        return {
+            "date": dt,
+            "latitude": BIRTH["latitude"],
+            "longitude": BIRTH["longitude"],
+            "timezone": BIRTH["timezone"],
+            "planets": v_planets,
+            "ascendant": v_asc
+        }
+        
+    varsha_chart = get_varsha_chart(varsha_entry["datetime"])
+    
+    # 2. Determine Year Lord
+    # Muntha Sign for current year
+    muntha_cur = calculate_muntha(int(asc/30), current_year - BIRTH["year"])
+    
+    # Natal Asc Lord
+    from astrology.yogas.utils import get_sign_lord
+    natal_asc_lord = get_sign_lord(int(asc/30))
+    
+    year_lord_data = determine_year_lord(varsha_chart, natal_asc_lord, muntha_cur)
+    
+    export_generic_data("Year_Lord", {
+        "Year": current_year,
+        "Varsha_Pravesh": varsha_entry["datetime"],
+        "Muntha": muntha_cur,
+        "Year_Lord_Data": year_lord_data
+    })
+
+    # Tri-Pataki Chakra (Phase 7)
+    # Check Vedha on Annual Lagna (approx Sun + Muntha? Standard: Use Muntha Sign or Calc Annual Asc)
+    # Ref: Annual Lagna calculated properly in Tajika, but here we use Natal Lagna/Moon as fallback for demo
+    # or better: Use Muntha Sign as reference "Lagna" for Annual purposes if Annual Asc not avail.
+    # Let's use Natal Lagna/Moon against Annual Progressed planets.
+    # Tri-Pataki Logic: Current Year Planets vs Natal Lagna.
+    # Actually logic uses: Natal Planets -> Progressed -> Checked on Annual Asc Flag.
+    # We will compute progression for Current Age (e.g. 25).
+    current_age_yr = datetime.datetime.now().year - BIRTH["year"]
+    natal_sign_map = {k: int(v/30) for k, v in planets.items()}
+    annual_asc_idx = int(asc/30) # Using Natal Asc as proxy for current check context
+    tripataki_data = calculate_tripataki_vedha(BIRTH["year"], datetime.datetime.now().year, natal_sign_map, annual_asc_idx)
+    
+    export_tripataki(tripataki_data)
+
     
     # -------------------------------------------------------------------------
     # NEW: Shadbala & Friendships & Extended Tables
@@ -294,6 +401,25 @@ def main():
     export_generic_data("Special_Lagnas", get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon))
     export_generic_data("Sphutas", get_formatted_sphutas(planets, asc, upagrahas.get("Gulika", 0.0)))
     
+    # Phase 7: Sudarshana & Argala
+    sudarshana_data = get_sudarshana_chakra(asc, planets)
+    export_sudarshana(sudarshana_data)
+    
+    # Detailed Argala (Check All Signs)
+    argala_report = {}
+    h_map = {}
+    for p, lon in planets.items():
+        s = int(lon/30)
+        if s not in h_map: h_map[s] = []
+        h_map[s].append(p)
+        
+    for i in range(12):
+        sign_name = ZODIAC_SIGNS[i]
+        argala_report[sign_name] = calculate_argala(h_map, i)
+        
+    export_argala(argala_report)
+
+    
     # -------------------------------------------------------------------------
     # 10. Enhanced Horoscope Details (Avkahada, Ghatak, Favourable)
     # -------------------------------------------------------------------------
@@ -309,7 +435,7 @@ def main():
     moon_lon = planets["Moon"]
     nak_info = get_nakshatra_info(moon_lon) # (Name, Pada, Lord)
     # Convert name to index for Avkahada
-    from astrology.constants import NAKSHATRA_NAMES, ZODIAC_SIGNS, SIGN_LORDS
+    from astrology.constants import NAKSHATRA_NAMES, SIGN_LORDS
     try:
         nak_idx = NAKSHATRA_NAMES.index(nak_info[0])
     except:
@@ -448,6 +574,92 @@ def main():
             "Calculation_Engine": "Swiss Ephemeris (pyswisseph)"
         }
     })
+
+    # --- 8. Kaala Chakra Dasha (Phase 8) ---
+    from astrology.dasha.kaalachakra import calculate_kaala_chakra_dasha
+    kcd_data = calculate_kaala_chakra_dasha(planets["Moon"])
+    export_generic_data("Kaala_Chakra_Dasha", kcd_data)
+
+    # --- 9. Bhrigu Nandi Nadi Transits (Phase 8.2) ---
+    # Calculate Current Transits (for NOW)
+    now = datetime.datetime.now()
+    t_dict = {
+        "year": now.year, "month": now.month, "day": now.day,
+        "hour": now.hour, "minute": now.minute, "second": now.second,
+        "timezone": BIRTH["timezone"], "lat": BIRTH["latitude"], "lon": BIRTH["longitude"]
+    }
+    current_transits = get_planets(t_dict)
+    
+    from astrology.nadi.bhrigu_transits import calculate_bnn_transits
+    bnn_data = calculate_bnn_transits(planets, current_transits)
+    export_generic_data("Bhrigu_Nandi_Nadi", bnn_data)
+
+    # --- 8b. Tajika Extensions (Phase 6/8) ---
+    # ... (existing varshphal code if any) ...
+    # New: Sahams and Yogas
+    from astrology.tajika.sahams import calculate_sahams
+    from astrology.tajika.yogas import calculate_tajika_yogas
+    
+    # Sahams (Need is_day_birth logic)
+    # Re-use sunrise/sunset logic from main context if available, or approx
+    # main doesn't have explicit is_day_birth variable exposed easily, let's calc:
+    # We have birth_dt. We need lat/lon.
+    # main.py defines 'lat', 'lon' early on.
+    from astronomy.sun_times import get_sunrise_sunset
+    sro, sso = get_sunrise_sunset({"year":birth_dt.year, "month":birth_dt.month, "day":birth_dt.day, "latitude":BIRTH["latitude"], "longitude":BIRTH["longitude"], "timezone":"UTC"})
+    is_day = sro <= birth_dt <= sso
+    
+    tajika_sahams = calculate_sahams(planets, asc, is_day)
+    export_generic_data("Tajika_Sahams", tajika_sahams)
+    
+    tajika_yogas_list = calculate_tajika_yogas(planets)
+    export_generic_data("Tajika_Yogas", tajika_yogas_list)
+
+    # --- 10. Conditional Dashas (Phase 8.3) & KP Updates ---
+    from astrology.dasha.conditional import check_condition_dashas
+    # Need asc_deg_in_sign for accurate Hora calculation
+    asc_deg_val = asc % 30
+    birth_ctx = {"ascendant_degree": asc_deg_val}
+    
+    cond_dasha_report = check_condition_dashas(birth_ctx, planets, int(asc/30), planets["Sun"], planets["Moon"])
+    export_generic_data("Conditional_Dasha_Status", cond_dasha_report)
+    
+    # KP Cusp Sub Lord Explicit Export
+    from astrology.kp import kp_sub_and_sublord
+    detailed_kp_cusps = []
+    # Use 'midpoints' from previous bhava calculation (Block 5) which represents House Cusps
+    for i, c_lon in enumerate(midpoints):
+        details = kp_sub_and_sublord(c_lon)
+        details["cusp_number"] = i + 1
+        detailed_kp_cusps.append(details)
+    export_generic_data("KP_Cusps_Detailed", detailed_kp_cusps)
+
+    # --- 11. Final "Deep Research" Gaps (Phase 8.4) ---
+    # Jaimini Arudhas (All 12)
+    from astrology.yogas.jaimini_extras import calculate_arudha_padas
+    arudhas = calculate_arudha_padas(int(asc/30), planets)
+    export_generic_data("Jaimini_Arudha_Padas", arudhas)
+    
+    # Jaimini Shoola Dasha
+    from astrology.dasha.shoola import calculate_shoola_dasha
+    shoola_data = calculate_shoola_dasha(int(asc/30), planets)
+    export_generic_data("Jaimini_Shoola_Dasha", shoola_data)
+
+    # --- 12. Lal Kitab 35-Year Cycle (Final Gap) ---
+    print("[12/12] Calculating Lal Kitab 35-Year Cycle...")
+    from astrology.lalkitab.dasha import calculate_lk_35_year_cycle
+    # Calculate for current age (approx)
+    # Calculate for current age (approx)
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    # Ensure birth_dt is offset-aware or convert
+    if birth_dt.tzinfo is None:
+        birth_dt = birth_dt.replace(tzinfo=datetime.timezone.utc)
+    
+    age_days = (now_utc - birth_dt).days
+    age_years = age_days / 365.25
+    lk_dasha_now = calculate_lk_35_year_cycle(age_years)
+    
+    export_generic_data("Lal_Kitab_35Y_Dasha", lk_dasha_now)
 
     print("\n[SUCCESS] All astrological systems computed and exported to 'output/' directory.")
 

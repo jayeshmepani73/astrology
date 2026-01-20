@@ -1,0 +1,128 @@
+{
+  "type": "Savya",
+  "nakshatra_pada": 3,
+  "deha_sign": "Taurus",
+  "jeeva_sign": "Gemini",
+  "dashas": [
+    {
+      "sign": "Taurus",
+      "sign_id": 1,
+      "duration": 4.652983037658942,
+      "start_age": 0.0,
+      "end_age": 4.652983037658942,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Aries",
+      "sign_id": 0,
+      "duration": 7,
+      "start_age": 4.652983037658942,
+      "end_age": 11.652983037658942,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Pisces",
+      "sign_id": 11,
+      "duration": 10,
+      "start_age": 11.652983037658942,
+      "end_age": 21.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Aquarius",
+      "sign_id": 10,
+      "duration": 4,
+      "start_age": 21.65298303765894,
+      "end_age": 25.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Capricorn",
+      "sign_id": 9,
+      "duration": 4,
+      "start_age": 25.65298303765894,
+      "end_age": 29.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Sagittarius",
+      "sign_id": 8,
+      "duration": 10,
+      "start_age": 29.65298303765894,
+      "end_age": 39.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Aries",
+      "sign_id": 0,
+      "duration": 7,
+      "start_age": 39.65298303765894,
+      "end_age": 46.65298303765894,
+      "gati": "Simhavalokana (Lion)"
+    },
+    {
+      "sign": "Taurus",
+      "sign_id": 1,
+      "duration": 16,
+      "start_age": 46.65298303765894,
+      "end_age": 62.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Gemini",
+      "sign_id": 2,
+      "duration": 9,
+      "start_age": 62.65298303765894,
+      "end_age": 71.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Taurus",
+      "sign_id": 1,
+      "duration": 16,
+      "start_age": 71.65298303765894,
+      "end_age": 87.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Aries",
+      "sign_id": 0,
+      "duration": 7,
+      "start_age": 87.65298303765894,
+      "end_age": 94.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Pisces",
+      "sign_id": 11,
+      "duration": 10,
+      "start_age": 94.65298303765894,
+      "end_age": 104.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Aquarius",
+      "sign_id": 10,
+      "duration": 4,
+      "start_age": 104.65298303765894,
+      "end_age": 108.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Capricorn",
+      "sign_id": 9,
+      "duration": 4,
+      "start_age": 108.65298303765894,
+      "end_age": 112.65298303765894,
+      "gati": "Normal"
+    },
+    {
+      "sign": "Sagittarius",
+      "sign_id": 8,
+      "duration": 10,
+      "start_age": 112.65298303765894,
+      "end_age": 122.65298303765894,
+      "gati": "Normal"
+    }
+  ]
+}

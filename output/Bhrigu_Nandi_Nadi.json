@@ -1,0 +1,272 @@
+{
+  "Sun": {
+    "transit_sign": "Capricorn",
+    "transit_type": "Fast",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Sun is with Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Sun connects to Natal Mercury (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Sun aspects Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Sun connects to Natal Rahu (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Moon": {
+    "transit_sign": "Capricorn",
+    "transit_type": "Fast",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Moon is with Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Moon connects to Natal Mercury (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Moon aspects Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Moon connects to Natal Rahu (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Mars": {
+    "transit_sign": "Capricorn",
+    "transit_type": "Fast",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Mars is with Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Mars connects to Natal Mercury (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Mars aspects Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Mars connects to Natal Rahu (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Mercury": {
+    "transit_sign": "Capricorn",
+    "transit_type": "Fast",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Mercury is with Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Mercury connects to Natal Mercury (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Mercury aspects Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Mercury connects to Natal Rahu (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Jupiter": {
+    "transit_sign": "Gemini",
+    "transit_type": "Slow",
+    "links": [
+      {
+        "type": "2nd House (Next)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Jupiter moves towards Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Jupiter connects to Natal Venus (Natal is 5th from Transit)."
+      },
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Saturn",
+        "sign": "Gemini",
+        "desc": "Transit Jupiter is with Natal Saturn."
+      },
+      {
+        "type": "12th House (Prev)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Jupiter is supported by/leaving Natal Rahu."
+      }
+    ]
+  },
+  "Venus": {
+    "transit_sign": "Capricorn",
+    "transit_type": "Fast",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Venus is with Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Venus connects to Natal Mercury (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Venus aspects Natal Jupiter."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Venus connects to Natal Rahu (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Saturn": {
+    "transit_sign": "Pisces",
+    "transit_type": "Slow",
+    "links": [
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Saturn aspects Natal Mercury."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Saturn connects to Natal Jupiter (Natal is 5th from Transit)."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Ketu",
+        "sign": "Scorpio",
+        "desc": "Transit Saturn connects to Natal Ketu (Natal is 9th from Transit)."
+      }
+    ]
+  },
+  "Rahu": {
+    "transit_sign": "Aquarius",
+    "transit_type": "Slow",
+    "links": [
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Sun",
+        "sign": "Leo",
+        "desc": "Transit Rahu aspects Natal Sun."
+      },
+      {
+        "type": "12th House (Prev)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Rahu is supported by/leaving Natal Moon."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Rahu aspects Natal Mars."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Rahu connects to Natal Venus (Natal is 9th from Transit)."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Saturn",
+        "sign": "Gemini",
+        "desc": "Transit Rahu connects to Natal Saturn (Natal is 5th from Transit)."
+      }
+    ]
+  },
+  "Ketu": {
+    "transit_sign": "Leo",
+    "transit_type": "Slow",
+    "links": [
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Sun",
+        "sign": "Leo",
+        "desc": "Transit Ketu is with Natal Sun."
+      },
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Ketu is with Natal Mars."
+      },
+      {
+        "type": "2nd House (Next)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Ketu moves towards Natal Mercury."
+      },
+      {
+        "type": "12th House (Prev)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Ketu is supported by/leaving Natal Jupiter."
+      }
+    ]
+  }
+}

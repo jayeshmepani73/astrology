@@ -1,0 +1,316 @@
+{
+  "Aries": {
+    "Argala": {
+      "2": [
+        "Rahu"
+      ],
+      "4": [
+        "Jupiter"
+      ],
+      "5": [
+        "Sun",
+        "Mars"
+      ]
+    },
+    "Virodhargala": {
+      "10": [
+        "Moon"
+      ],
+      "3": [
+        "Saturn"
+      ]
+    },
+    "Net_Argala": [
+      "Rahu",
+      "Sun",
+      "Mars"
+    ]
+  },
+  "Taurus": {
+    "Argala": {
+      "2": [
+        "Saturn"
+      ],
+      "4": [
+        "Sun",
+        "Mars"
+      ],
+      "5": [
+        "Mercury"
+      ]
+    },
+    "Virodhargala": {
+      "3": [
+        "Jupiter"
+      ],
+      "9": [
+        "Moon"
+      ]
+    },
+    "Net_Argala": [
+      "Saturn",
+      "Sun",
+      "Mars"
+    ]
+  },
+  "Gemini": {
+    "Argala": {
+      "2": [
+        "Jupiter"
+      ],
+      "4": [
+        "Mercury"
+      ],
+      "5": [
+        "Venus"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Rahu"
+      ],
+      "3": [
+        "Sun",
+        "Mars"
+      ]
+    },
+    "Net_Argala": [
+      "Mercury",
+      "Venus"
+    ]
+  },
+  "Cancer": {
+    "Argala": {
+      "2": [
+        "Sun",
+        "Mars"
+      ],
+      "4": [
+        "Venus"
+      ],
+      "11": [
+        "Rahu"
+      ],
+      "5": [
+        "Ketu"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Saturn"
+      ],
+      "3": [
+        "Mercury"
+      ]
+    },
+    "Net_Argala": [
+      "Sun",
+      "Mars",
+      "Venus",
+      "Ketu"
+    ]
+  },
+  "Leo": {
+    "Argala": {
+      "2": [
+        "Mercury"
+      ],
+      "4": [
+        "Ketu"
+      ],
+      "11": [
+        "Saturn"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Jupiter"
+      ],
+      "10": [
+        "Rahu"
+      ],
+      "3": [
+        "Venus"
+      ]
+    },
+    "Net_Argala": []
+  },
+  "Virgo": {
+    "Argala": {
+      "2": [
+        "Venus"
+      ],
+      "11": [
+        "Jupiter"
+      ],
+      "5": [
+        "Moon"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Sun",
+        "Mars"
+      ],
+      "10": [
+        "Saturn"
+      ],
+      "3": [
+        "Ketu"
+      ],
+      "9": [
+        "Rahu"
+      ]
+    },
+    "Net_Argala": []
+  },
+  "Libra": {
+    "Argala": {
+      "2": [
+        "Ketu"
+      ],
+      "4": [
+        "Moon"
+      ],
+      "11": [
+        "Sun",
+        "Mars"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Mercury"
+      ],
+      "10": [
+        "Jupiter"
+      ],
+      "9": [
+        "Saturn"
+      ]
+    },
+    "Net_Argala": [
+      "Sun",
+      "Mars"
+    ]
+  },
+  "Scorpio": {
+    "Argala": {
+      "2": [
+        "Venus"
+      ],
+      "4": [
+        "Sun",
+        "Mars"
+      ],
+      "11": [
+        "Moon"
+      ],
+      "5": [
+        "Jupiter"
+      ]
+    },
+    "Virodhargala": {
+      "3": [
+        "Mercury"
+      ]
+    },
+    "Net_Argala": [
+      "Venus",
+      "Sun",
+      "Mars",
+      "Jupiter"
+    ]
+  },
+  "Sagittarius": {
+    "Argala": {
+      "2": [
+        "Moon"
+      ],
+      "11": [
+        "Venus"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Ketu"
+      ],
+      "10": [
+        "Mercury"
+      ],
+      "9": [
+        "Sun",
+        "Mars"
+      ]
+    },
+    "Net_Argala": [
+      "Venus"
+    ]
+  },
+  "Capricorn": {
+    "Argala": {
+      "11": [
+        "Ketu"
+      ],
+      "5": [
+        "Rahu"
+      ]
+    },
+    "Virodhargala": {
+      "10": [
+        "Venus"
+      ],
+      "9": [
+        "Mercury"
+      ]
+    },
+    "Net_Argala": [
+      "Ketu"
+    ]
+  },
+  "Aquarius": {
+    "Argala": {
+      "4": [
+        "Rahu"
+      ],
+      "5": [
+        "Saturn"
+      ]
+    },
+    "Virodhargala": {
+      "12": [
+        "Moon"
+      ],
+      "10": [
+        "Ketu"
+      ],
+      "9": [
+        "Venus"
+      ]
+    },
+    "Net_Argala": []
+  },
+  "Pisces": {
+    "Argala": {
+      "4": [
+        "Saturn"
+      ],
+      "11": [
+        "Moon"
+      ],
+      "5": [
+        "Jupiter"
+      ]
+    },
+    "Virodhargala": {
+      "3": [
+        "Rahu"
+      ],
+      "9": [
+        "Ketu"
+      ]
+    },
+    "Net_Argala": [
+      "Saturn"
+    ]
+  }
+}

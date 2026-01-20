@@ -4,7 +4,12 @@ from datetime import datetime, timedelta
 import pytz
 
 # Constants
-from astrology.constants import PLANETS_LIST, SIDM_TRUE_CITRA, SIDM_LAHIRI
+import swisseph as swe
+from astrology.constants import PLANETS_LIST
+
+# Ayanamsa Defaults (using swe constants directly)
+SIDM_LAHIRI = swe.SIDM_LAHIRI
+SIDM_TRUE_CITRA = swe.SIDM_TRUE_CITRA
 
 def calculate_varshpravesh(birth_data, target_year):
     """
@@ -40,8 +45,9 @@ def calculate_varshpravesh(birth_data, target_year):
     
     # Configure Ayanamsa
     # Defaulting to Lahiri (Pro) if not specified, strictly matching project config.
-    # TODO: Pass ayanamsa from config if dynamic.
-    swe.set_sid_mode(swe.SIDM_LAHIRI) # Or fetch from constants if available
+    # Configure Ayanamsa (Project Standard: Lahiri)
+    # Ensure consistent Sidereal Mode
+    swe.set_sid_mode(SIDM_LAHIRI)
     
     def get_sun_lon(dt):
         jd = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute/60.0 + dt.second/3600.0)
@@ -139,8 +145,8 @@ def determine_year_lord(varsha_data, natal_asc_lord, muntha_sign):
     """
     from astrology.constants import SIGN_LORDS, DAY_TRI_RASHI_LORDS, NIGHT_TRI_RASHI_LORDS
     from astrology.tajika.engine import calculate_panchavargiya_bala
-    from astrology.yogas.utils import get_aspects_to_house_from_sign, get_sign_lord
-    from astronomy.sun_times import get_sunrise_sunset_time
+    from astrology.yogas.utils import get_sign_lord
+    from astronomy.sun_times import get_sunrise_sunset
     
     # 1. Identify Candidates
     candidates = {}
@@ -165,7 +171,22 @@ def determine_year_lord(varsha_data, natal_asc_lord, muntha_sign):
     # Dina-Ratri Pati & Tri-Rashi Pati
     # Need Day/Night for Varsha PRAVESH (not natal)
     # Check is_day_birth for the Varsha chart time
-    sr, ss = get_sunrise_sunset_time(varsha_data["date"], varsha_data["latitude"], varsha_data["longitude"])
+    
+    # Needs full birth dict structure for sun_times utils (lat, lon, timezone, date fields)
+    # varsha_data has 'date' (datetime), 'latitude', 'longitude'.
+    # get_sunrise_sunset expects dict with year, month etc.
+    # We construct a wrapper dict if needed or assume varsha_data is compatible.
+    # Let's assume varsha_data has required fields (including timezone).
+    
+    # Construct wrapper if date is object
+    v_dt = varsha_data["date"]
+    v_dict = {
+        "year": v_dt.year, "month": v_dt.month, "day": v_dt.day,
+        "latitude": varsha_data["latitude"], "longitude": varsha_data["longitude"],
+        "timezone": varsha_data.get("timezone", "UTC")
+    }
+    
+    sr, ss = get_sunrise_sunset(v_dict)
     is_day = sr <= varsha_data["date"] <= ss
     
     if is_day:
@@ -216,23 +237,46 @@ def determine_year_lord(varsha_data, natal_asc_lord, muntha_sign):
         if dist in [1, 3, 4, 5, 7, 9, 10, 11]:
             aspects = True
             
-        if aspects:
-            # Calculate Strength (Panchavargiya)
-            # Use engine's func. Need full Balas.
-            # Assuming 'varsha_data' has full computed balas? Or we call it.
-            # This function is usually called inside the full pipeline.
-            # We'll assume the strength is injected or we compute on fly.
-            pass # We need strength.
-            valid_candidates.append(planet)
+            # Calculate Strength (Panchavargiya Bala)
+            # We must compute it on the fly for these candidates in the Varsha Chart context.
+            # calculate_panchavargiya_bala(asc_lon, planets, is_day_birth)
+            
+            # Prepare varsha planets dict for the engine
+            v_planets_map = varsha_data["planets"]
+            v_asc = varsha_data["ascendant"]
+            
+            # We need to compute PV Bala for ALL planets to compare, or just candidates.
+            # PV Bala requires full chart context.
+            # Note: engine.calculate_panchavargiya_bala signature is (planets, asc_lon)
+            # We swap args to match engine definition based on imports
+            # Engine: def calculate_panchavargiya_bala(planets, asc_lon):
+            pv_balas = calculate_panchavargiya_bala(v_planets_map, v_asc)
+            
+            p_strength = pv_balas.get(planet, {}).get("total", 0)
+            
+            valid_candidates.append({
+                "planet": planet,
+                "strength": p_strength,
+                "role": role
+            })
             
     # 3. Selection
     # If no aspects -> Munthesh.
+    if not valid_candidates:
+        return {
+            "year_lord": munthesh,
+            "candidates": candidates,
+            "note": "No candidate aspected Lagna. Munthesh selected."
+        }
+        
     # If tie -> Strongest.
+    # Sort by strength descending
+    valid_candidates.sort(key=lambda x: x["strength"], reverse=True)
+    winner = valid_candidates[0]["planet"]
     
-    # For MVP implementation without full context of strength passed in:
-    # Return List of Candidates to be processed by Engine.
     return {
+        "year_lord": winner,
         "candidates": candidates,
-        "valid_aspectors": list(set(valid_candidates)),
-        "default_fallback": munthesh
+        "valid_candidates_details": valid_candidates,
+        "note": f"Selected {winner} based on highest Panchavargiya Bala ({valid_candidates[0]['strength']:.2f})"
     }
