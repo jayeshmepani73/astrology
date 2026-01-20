@@ -138,7 +138,7 @@ def get_sayanaadi_avastha(planet, lon, birth_data, name_first_syllable_value=1):
             "description": "..."
         }
     """
-    from astrology.nakshatra import get_nakshatra_info
+    from astrology.panchanga import get_nakshatra_info
     
     if planet not in PLANET_INDICES:
         return None # Rahu/Ketu usually excluded or special

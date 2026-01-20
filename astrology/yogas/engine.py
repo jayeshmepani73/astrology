@@ -13,8 +13,8 @@ from .utils import (
 # from astronomy.ephemeris import normalize
 
 from astrology.divisional import divisional
-from astrology.chara_karaka import chara_karakas
-from astrology.special_lagnas import indu_lagna
+from astrology.jaimini import chara_karakas
+from astrology.points import indu_lagna
 
 from astrology.constants import PLANETS_LIST as YOGA_PLANETS
 from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS, NATURAL_MALEFICS_WITHOUT_NODES, KENDRA_HOUSES, TRIKONA_HOUSES, DUSTHANA_HOUSES, PANAPARA_HOUSES, UPACHAYA_HOUSES
@@ -5022,15 +5022,18 @@ class YogaVerifier:
         Cancellation: If Jupiter is in the Lagna or strongly aspects the Moon/Lagna, the dosha is mitigated.
         Context: Vishti is the 'poisonous tail' time period, unsuitable for auspicious beginnings but good for aggressive acts.
         """
-        from astrology.karana import is_vishti_karana
+        from astrology.panchanga import is_vishti_karana
         
         sun = ctx["planets"].get("Sun")
         moon = ctx["planets"].get("Moon")
         if not sun or not moon:
             return False
         
+        sun_lon = sun["longitude"]
+        moon_lon = moon["longitude"]
+
         # Check if birth occurred during Vishti Karana
-        if is_vishti_karana(sun, moon):
+        if is_vishti_karana(sun_lon, moon_lon):
             # Check cancellation: Jupiter in Lagna or aspecting Moon/Lagna
             jup = ctx["planets"].get("Jupiter")
             if jup:

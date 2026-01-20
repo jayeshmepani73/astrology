@@ -1,298 +1,192 @@
 
 import math 
-from astrology.yogas.utils import normalize, get_sign
-from astrology.tajika.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA
-from astrology.constants import (
-    PLANETS_LIST, EXALTATION_SIGNS, DEBILITATION_SIGNS, 
-    SIGN_LORDS, PARASHARA_RELATIONSHIPS
-)
+from astrology.core import normalize, get_sign
+from astrology.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA, SIGN_LORDS, PARASHARA_RELATIONSHIPS
 
-# -----------------------------------------------------------------------------
+# ==============================================================================
 # HELPERS
-# -----------------------------------------------------------------------------
-
-def get_degree_in_sign(lon):
-    return lon % 30
-
-def get_house_distance(p1_lon, p2_lon):
-    """Returns 1-based house distance of p2 from p1."""
-    s1 = int(p1_lon / 30)
-    s2 = int(p2_lon / 30)
-    return ((s2 - s1) % 12) + 1
+# ==============================================================================
 
 def get_temporal_relationship(p1_name, p1_lon, p2_name, p2_lon):
-    """
-    Tatkalika Maitri (Temporal Friendship).
-    Friends: Placed in 2, 3, 4, 10, 11, 12 from each other.
-    Enemies: Placed in 1, 5, 6, 7, 8, 9 from each other.
-    """
-    house_dist = get_house_distance(p1_lon, p2_lon)
-    if house_dist in [2, 3, 4, 10, 11, 12]:
-        return "Friend"
-    return "Enemy"
+    s1, s2 = int(p1_lon / 30), int(p2_lon / 30)
+    dist = ((s2 - s1) % 12) + 1
+    return "Friend" if dist in [2, 3, 4, 10, 11, 12] else "Enemy"
 
 def get_natural_relationship(p1, p2):
-    """
-    Naisargika Maitri (Natural Friendship).
-    Returns: 'Friend', 'Neutral', 'Enemy'
-    Uses PARASHARA_RELATIONSHIPS from constants.
-    """
-    # Assuming PARASHARA_RELATIONSHIPS structure: {"Sun": {"Friends": [...], "Neutrals": [...]}}
-    # If not fully available, define basic here or import.
-    # Safe fallback if constants not perfect:
     rel = PARASHARA_RELATIONSHIPS.get(p1, {})
     if p2 in rel.get("Friends", []): return "Friend"
     if p2 in rel.get("Neutrals", []): return "Neutral"
     if p2 in rel.get("Enemies", []): return "Enemy"
-    return "Neutral" # Default
-
-def get_compound_relationship(p1_name, p1_lon, p2_name, p2_lon):
-    """
-    Panchadha Maitri (5-Fold Relationship).
-    Combines Natural + Temporal.
-    """
-    if p1_name == p2_name:
-        return "Own" # Self is always own
-        
-    natural = get_natural_relationship(p1_name, p2_name)
-    temporal = get_temporal_relationship(p1_name, p1_lon, p2_name, p2_lon)
-    
-    # Logic Table
-    # Natural Friend + Temp Friend = Great Friend (Adhi Mitra) -> Treat as Friend
-    # Natural Friend + Temp Enemy = Neutral (Sama)
-    # Natural Neutral + Temp Friend = Friend (Mitra)
-    # Natural Neutral + Temp Enemy = Enemy (Shatru)
-    # Natural Enemy + Temp Friend = Neutral (Sama)
-    # Natural Enemy + Temp Enemy = Great Enemy (Adhi Shatru) -> Treat as Enemy
-    
-    if natural == "Friend":
-        return "Friend" if temporal == "Friend" else "Neutral"
-    elif natural == "Neutral":
-        return "Friend" if temporal == "Friend" else "Enemy"
-    elif natural == "Enemy":
-        return "Neutral" if temporal == "Friend" else "Enemy"
-        
     return "Neutral"
 
-def get_panchavargiya_score(base_points, relationship):
-    """
-    Returns score based on relationship.
-    Own: 100% of base
-    Friend (Great/Norm): 75%
-    Neutral: 50%
-    Enemy (Great/Norm): 25% (Standard Tajika uses 1/4th? Verified: 7.5/30 = 1/4)
-    """
-    if relationship == "Own":
-        return base_points
-    elif relationship == "Friend":
-        return base_points * 0.75
-    elif relationship == "Neutral":
-        return base_points * 0.5
-    elif relationship == "Enemy":
-        return base_points * 0.25
-    return 0
+def get_compound_relationship(p1_name, p1_lon, p2_name, p2_lon):
+    if p1_name == p2_name: return "Own"
+    nat, temp = get_natural_relationship(p1_name, p2_name), get_temporal_relationship(p1_name, p1_lon, p2_name, p2_lon)
+    if nat == "Friend": return "Friend" if temp == "Friend" else "Neutral"
+    if nat == "Neutral": return "Friend" if temp == "Friend" else "Enemy"
+    return "Neutral" if temp == "Friend" else "Enemy"
 
-# -----------------------------------------------------------------------------
+def _score(base, rel):
+    return base * {"Own": 1.0, "Friend": 0.75, "Neutral": 0.5, "Enemy": 0.25}.get(rel, 0)
+
+# ==============================================================================
 # PANCHAVARGIYA BALA
-# -----------------------------------------------------------------------------
-
-def calculate_kshetra_bala(planet, lon, planets):
-    """
-    Residential Strength (Max 30).
-    Based on Lord of the Sign.
-    """
-    sign = int(lon / 30)
-    lord = SIGN_LORDS[sign]
-    
-    if lord == planet:
-        rel = "Own"
-    else:
-        lord_lon = planets.get(lord, 0) # Should exist
-        rel = get_compound_relationship(planet, lon, lord, lord_lon)
-        
-    return get_panchavargiya_score(30, rel)
-
-def calculate_uchcha_bala(planet, lon):
-    """
-    Exaltation Strength (Max 20).
-    Formula: (Distance from Debilitation / 180) * 20
-    """
-    if planet not in DEBILITATION_SIGNS:
-        return 10.0 # R/K average
-        
-    # Deep Debilitation Points (approx degrees absolute)
-    DEEP_DEBIL_ABS = {
-        "Sun": 190, "Moon": 213, "Mars": 118, "Mercury": 345,
-        "Jupiter": 275, "Venus": 177, "Saturn": 20
-    }
-    
-    debil_pt = DEEP_DEBIL_ABS.get(planet, 0)
-    
-    # Arc Calculation (Shortest arc? No, increasing towards exaltation)
-    # Actually Uchcha Bala increases as we move AWAY from Debilitation.
-    # Distance is 0 at Debil, 180 at Exalt.
-    # Distance on circle: diff = abs(lon - debil). If > 180, distance = 360 - diff.
-    # Max distance is 180.
-    
-    dist = abs(lon - debil_pt)
-    if dist > 180:
-        dist = 360 - dist
-        
-    return (dist / 180) * 20
-
-def calculate_hadda_bala(planet, lon, planets):
-    """
-    Hadda Strength (Max 15).
-    """
-    sign = int(lon / 30)
-    deg = get_degree_in_sign(lon)
-    
-    terms = HADDA_TERMS.get(sign, [])
-    lord = None
-    for limit, lrd in terms:
-        if deg < limit:
-            lord = lrd
-            break
-            
-    if not lord: return 0 
-    
-    if lord == planet:
-        rel = "Own"
-    else:
-        lord_lon = planets.get(lord, 0)
-        rel = get_compound_relationship(planet, lon, lord, lord_lon)
-        
-    return get_panchavargiya_score(15, rel)
-
-def calculate_drekkana_bala(planet, lon, planets):
-    """
-    Drekkana Strength (Max 10).
-    Lord of Drekkana (Parashara/Standard usually, but Tajika uses specific?)
-    Tajika: Aries (Mars, Sun, Venus)??
-    Wait, Search Result 4 said: "Mars, Mercury, Jupiter, Venus, Saturn, Sun, Moon, and repeat."
-    Order: Mars(1), Mer(2), Jup(3), Ven(4), Sat(5), Sun(6), Moon(7)...
-    This applies to the 36 Drekkanas in order 1..36?
-    Let's verify logic:
-    Drekkana 1 (Ari 0-10): Mars
-    Drekkana 2 (Ari 10-20): Sun (Parashara) / Mercury (Tajika)?
-    BPHS: Lords are Lords of 1, 5, 9 signs.
-    Tajika Neelakantha: "Drekkanas are ruled by Mars, Mercury, Jupiter, Venus, Saturn, Sun, Moon..." cyclic.
-    Let's implement **Tajika Cyclic Drekkana** logic.
-    """
-    total_drekkanas = 36
-    sign = int(lon / 30)
-    d_part = int(get_degree_in_sign(lon) / 10) # 0, 1, 2
-    abs_drekkana_idx = (sign * 3) + d_part # 0 to 35
-    
-    cyclic_lords = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Sun", "Moon"]
-    lord = cyclic_lords[abs_drekkana_idx % 7]
-    
-    if lord == planet:
-        rel = "Own"
-    else:
-        lord_lon = planets.get(lord, 0)
-        rel = get_compound_relationship(planet, lon, lord, lord_lon)
-        
-    return get_panchavargiya_score(10, rel)
-
-def calculate_navamsa_bala(planet, lon, planets):
-    """
-    Navamsa Strength (Max 5).
-    Standard Navamsa Lords.
-    """
-    sign = int(lon / 30)
-    deg = get_degree_in_sign(lon)
-    nav_part = int(deg / 3.333333333) # 0 to 8
-    
-    # Navamsa Lord Logic
-    # Fire (1,5,9): Start from Same
-    # Earth (2,6,10): Start from 9th
-    # Air (3,7,11): Start from 5th
-    # Water (4,8,12): Start from Same? No.
-    # Standard:
-    # Movable (1,4,7,10): Start from Sign itself
-    # Fixed (2,5,8,11): Start from 9th from Sign
-    # Dual (3,6,9,12): Start from 5th from Sign
-    
-    def get_navamsa_start_sign(s_idx):
-        if s_idx in [0, 3, 6, 9]: return s_idx # Movable (Aries, Cancer...)
-        if s_idx in [1, 4, 7, 10]: return (s_idx + 8) % 12 # Fixed (Taurus.. starts from Capricorn=9th)
-        if s_idx in [2, 5, 8, 11]: return (s_idx + 4) % 12 # Dual (Gemini.. starts from Libra=5th)
-        return 0
-        
-    start_sign = get_navamsa_start_sign(sign)
-    nav_sign_idx = (start_sign + nav_part) % 12
-    lord = SIGN_LORDS[nav_sign_idx]
-    
-    if lord == planet:
-        rel = "Own"
-    else:
-        lord_lon = planets.get(lord, 0)
-        rel = get_compound_relationship(planet, lon, lord, lord_lon)
-        
-    return get_panchavargiya_score(5, rel)
+# ==============================================================================
 
 def calculate_panchavargiya_bala(planets, asc_lon):
-    """
-    Calculates 5-Fold Strength for all planets.
-    Returns dict: {Planet: {Bala: Score, Total: Score}}
-    """
-    balas = {}
     tajika_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-    
+    out = {}
     for p in tajika_planets:
         if p not in planets: continue
         lon = planets[p]
+        deg = lon % 30
+        sign = int(lon / 30)
         
-        kshetra = calculate_kshetra_bala(p, lon, planets)
-        uchcha = calculate_uchcha_bala(p, lon)
-        hadda = calculate_hadda_bala(p, lon, planets)
-        drekkana = calculate_drekkana_bala(p, lon, planets)
-        navamsa = calculate_navamsa_bala(p, lon, planets)
+        # Kshetra
+        lrd = SIGN_LORDS[sign]
+        kshetra = _score(30, "Own" if lrd==p else get_compound_relationship(p, lon, lrd, planets.get(lrd, 0)))
         
-        total = kshetra + uchcha + hadda + drekkana + navamsa
+        # Uchcha
+        eb = {"Sun": 190, "Moon": 213, "Mars": 118, "Mercury": 345, "Jupiter": 275, "Venus": 177, "Saturn": 20}
+        dist = abs(lon - eb.get(p, 0))
+        uchcha = (min(dist, 360-dist) / 180) * 20
         
-        # Classification
-        strength_class = "Weak"
-        if total > 15: strength_class = "Extraordinary (Parakrami)" # ? Wait scale.
-        elif total > 10: strength_class = "Full (Poorna)"
-        elif total > 5: strength_class = "Medium (Madhya)"
-        else: strength_class = "Weak (Alpa)"
+        # Hadda
+        h_lrd = None
+        for lim, l in HADDA_TERMS.get(sign, []):
+            if deg < lim: h_lrd = l; break
+        hadda = _score(15, "Own" if h_lrd==p else get_compound_relationship(p, lon, h_lrd, planets.get(h_lrd, 0))) if h_lrd else 0
         
-        balas[p] = {
-            "Kshetra": round(kshetra, 2),
-            "Uchcha": round(uchcha, 2),
-            "Hadda": round(hadda, 2),
-            "Drekkana": round(drekkana, 2),
-            "Navamsa": round(navamsa, 2),
-            "Total": round(total, 2),
-            "Class": strength_class
-        }
+        # Drekkana (Tajika Cyclic)
+        d_lrd = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Sun", "Moon"][(sign*3 + int(deg/10)) % 7]
+        drekkana = _score(10, "Own" if d_lrd==p else get_compound_relationship(p, lon, d_lrd, planets.get(d_lrd, 0)))
         
-    return balas
+        # Navamsa
+        nav_part = int(deg / 3.333333333)
+        s_sign = sign if sign in [0,3,6,9] else ((sign+8)%12 if sign in [1,4,7,10] else (sign+4)%12)
+        n_lrd = SIGN_LORDS[(s_sign + nav_part) % 12]
+        navamsa = _score(5, "Own" if n_lrd==p else get_compound_relationship(p, lon, n_lrd, planets.get(n_lrd, 0)))
+        
+        tot = kshetra + uchcha + hadda + drekkana + navamsa
+        cls = "Weak" if tot <= 5 else ("Medium" if tot <= 10 else ("Full" if tot <= 15 else "Extraordinary"))
+        out[p] = {"Kshetra": round(kshetra, 2), "Uchcha": round(uchcha, 2), "Hadda": round(hadda, 2), 
+                  "Drekkana": round(drekkana, 2), "Navamsa": round(navamsa, 2), "Total": round(tot, 2), "Class": cls}
+    return out
 
-# -----------------------------------------------------------------------------
-# MUNTHA & SAHAM
-# -----------------------------------------------------------------------------
+# ==============================================================================
+# SAHAMS (20 CORE)
+# ==============================================================================
+
+def calculate_sahams(planets, asc_lon, is_day):
+    s = {}
+    def _c(a, b, rev=True):
+        pa, pb = planets.get(a, 0), planets.get(b, 0)
+        return normalize(((pb-pa if not is_day and rev else pa-pb) + asc_lon))
+
+    ll = SIGN_LORDS[int(asc_lon/30)]
+    s["Punya"] = py = _c("Moon", "Sun")
+    s["Vidya"] = _c("Sun", "Moon")
+    s["Yasha"] = normalize((planets["Jupiter"] - py + asc_lon) if is_day else (py - planets["Jupiter"] + asc_lon))
+    s["Mahatmya"] = normalize((py - planets["Mars"] + asc_lon) if is_day else (planets["Mars"] - py + asc_lon))
+    s["Asha"] = _c("Saturn", "Mars")
+    s["Samarthya"] = normalize((planets["Mars"] - planets[ll] + asc_lon) if is_day else (planets[ll] - planets["Mars"] + asc_lon))
+    s["Bhratri"], s["Matri"], s["Pitri"] = _c("Jupiter", "Saturn"), _c("Moon", "Venus"), _c("Sun", "Saturn")
+    s["Rajya"], s["Vanik"], s["Karya Siddhi"] = _c("Saturn", "Mars"), _c("Moon", "Mercury"), _c("Sun", "Saturn")
+    s["Vivaha"], s["Santap"], s["Shraddha"] = _c("Venus", "Saturn"), _c("Saturn", "Moon"), _c("Venus", "Mars")
+    s["Preeti"], s["Jadya"], s["Vyapara"], s["Shatru"] = _c("Venus", "Moon"), _c("Mars", "Saturn"), _c("Mars", "Mercury"), _c("Mars", "Saturn")
+    return s
+
+def calculate_saham(name, planets, asc_lon, is_day):
+    """Bridge for main.py."""
+    if name not in SAHAMS: return None
+    a, b, c = SAHAMS[name]["Day" if is_day else "Night"]
+    pa, pb, pc = [asc_lon if x=="Ascendant" else planets.get(x, 0) for x in [a, b, c]]
+    return normalize(pa - pb + pc)
+
+# ==============================================================================
+# YOGAS
+# ==============================================================================
+
+TA_ORBS = {"Sun": 15, "Moon": 12, "Mars": 8, "Mercury": 7, "Jupiter": 9, "Venus": 7, "Saturn": 9}
+SPEED = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
+
+def calculate_tajika_yogas(planets):
+    y = []
+    p_names = [p for p in SPEED if p in planets]
+    for i in range(len(p_names)):
+        for j in range(i+1, len(p_names)):
+            f, sl = p_names[i], p_names[j]
+            lf, lsl = planets[f], planets[sl]
+            orb = (TA_ORBS[f] + TA_ORBS[sl]) / 2.0
+            df, dsl = lf % 30, lsl % 30
+            asp = (int(lsl/30) - int(lf/30)) % 12 + 1
+            if asp in [1, 3, 4, 5, 7, 9, 10, 11]:
+                if df < dsl and (dsl - df) <= orb:
+                    y.append({"type": "Ithashala", "subtype": "Purna" if (dsl-df)<1 else "Ithashala", "planets": [f, sl], "desc": f"{f} applying to {sl}"})
+                elif df > dsl and (df - dsl) <= orb:
+                    y.append({"type": "Easarpha", "planets": [f, sl], "desc": f"{f} separating from {sl}"})
+    return y
+
+# ==============================================================================
+# TRIPATAKI & MUNTHA
+# ==============================================================================
+
+def calculate_muntha(birth_asc_sign, age):
+    return (birth_asc_sign + age) % 12
+
+def calculate_tripataki_vedha(by, cy, natal, annual_lagna):
+    age = cy - by + 1
+    prog = {"Moon": (natal.get("Moon", 0) + (age%9 or 9) - 1) % 12}
+    for p in ["Sun", "Mercury", "Jupiter", "Venus", "Saturn"]: prog[p] = (natal.get(p, 0) + (age%4 or 4) - 1) % 12
+    prog["Mars"] = (natal.get("Mars", 0) + (age%6 or 6) - 1) % 12
+    if "Rahu" in natal: 
+        prog["Rahu"] = (natal["Rahu"] - (age%6 or 6) + 1 + 12) % 12
+        prog["Ketu"] = (prog["Rahu"] + 6) % 12
+    v_pts = [0, 3, 7, 8, 11]
+    vl = [p for p, s in prog.items() if (s - annual_lagna + 12) % 12 in v_pts]
+    vm = [p for p, s in prog.items() if p != "Moon" and (s - prog["Moon"] + 12) % 12 in v_pts]
+    return {"Points": prog, "Vedha_on_Lagna": vl, "Vedha_on_Moon": vm}
 
 def calculate_muntha(birth_asc_sign_idx, age_completed):
     return (birth_asc_sign_idx + age_completed) % 12
 
-def calculate_saham(saham_name, planets, asc_lon, is_day_birth):
-    if saham_name not in SAHAMS: return None
-    formula = SAHAMS[saham_name]["Day"] if is_day_birth else SAHAMS[saham_name]["Night"]
-    a, b, c = formula
+def calculate_varshpravesh(birth_data, target_year):
+    import swisseph as swe
+    from datetime import timedelta
+    natal_sun_lon = birth_data["planets"]["Sun"]
+    birth_date = birth_data["date"]
+    approx_return = birth_date.replace(year=target_year)
+    start_window = approx_return - timedelta(days=2)
+    swe.set_sid_mode(swe.SIDM_LAHIRI)
     
-    def resolve(label):
-        if label == "Ascendant": return asc_lon
-        return planets.get(label, 0)
+    def get_sun_lon(dt):
+        jd = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute/60.0 + dt.second/3600.0)
+        return swe.calc_ut(jd, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
+        
+    low, high = start_window, start_window + timedelta(days=5)
+    for _ in range(30):
+        mid = low + (high - low) / 2
+        diff = (get_sun_lon(mid) - natal_sun_lon + 180) % 360 - 180
+        if diff < 0: low = mid
+        else: high = mid
+    return {"datetime": low, "sun_longitude": natal_sun_lon, "age_completed": target_year - birth_date.year}
 
-    pos_a = resolve(a)
-    pos_b = resolve(b)
-    pos_c = resolve(c)
-    
-    # Formula: A - B + C
-    saham = normalize(pos_a - pos_b + pos_c)
-    
-    # "Yukti" Check? (If C is between B and A? No, standard is just projection).
-    return saham
+def determine_year_lord(varsha_data, natal_asc_lord, muntha_sign):
+    from astrology.constants import DAY_TRI_RASHI_LORDS as DTRL, NIGHT_TRI_RASHI_LORDS as NTRL, SIGN_LORDS
+    from astronomy.sun_times import get_sunrise_sunset
+    v_asc_sign = int(varsha_data["ascendant"] / 30)
+    v_dt = varsha_data["date"]
+    v_dict = {"year": v_dt.year, "month": v_dt.month, "day": v_dt.day, "latitude": varsha_data["latitude"], "longitude": varsha_data["longitude"], "timezone": "UTC"}
+    sr, ss = get_sunrise_sunset(v_dict)
+    is_day = sr <= v_dt <= ss
+    cands = {"Munthesh": SIGN_LORDS[muntha_sign % 12], "Janma_Lagnesh": natal_asc_lord, "Varsha_Lagnesh": SIGN_LORDS[v_asc_sign], 
+             "Pati": SIGN_LORDS[int(varsha_data["planets"]["Sun" if is_day else "Moon"]/30)], "TriRashi": (DTRL if is_day else NTRL).get(v_asc_sign)}
+    valid = []
+    pv = calculate_panchavargiya_bala(varsha_data["planets"], varsha_data["ascendant"])
+    for role, p in cands.items():
+        if p and p in varsha_data["planets"]:
+            dist = (int(varsha_data["planets"][p]/30) - v_asc_sign) % 12 + 1
+            if dist in [1, 3, 4, 5, 7, 9, 10, 11]: valid.append({"planet": p, "strength": pv.get(p, {}).get("total", 0), "role": role})
+    if not valid: return {"year_lord": cands["Munthesh"], "candidates": cands, "note": "Munthesh by default"}
+    winner = sorted(valid, key=lambda x: x["strength"], reverse=True)[0]["planet"]
+    return {"year_lord": winner, "candidates": cands, "valid": valid}

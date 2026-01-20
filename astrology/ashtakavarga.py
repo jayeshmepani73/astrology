@@ -21,7 +21,7 @@ def get_house_from_source(target_sign, source_sign):
 # -----------------------------------------------------------------------------
 
 # Format: "SourcePlanet": [List of Houses from SourcePlanet]
-from astrology.ashtakavarga_constants import BAV_POINTS
+from astrology.constants import BAV_POINTS
 
 # -----------------------------------------------------------------------------
 # CORE FUNCTIONS

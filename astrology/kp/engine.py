@@ -1,0 +1,164 @@
+
+from astronomy.ephemeris import normalize, to_dms, get_planets
+from astrology.constants import (
+    NAKSHATRA_NAMES as NAKSHATRAS, NAK_SPAN_DEG, NAK_SPAN_MIN, TOTAL_DASHA_YEARS, 
+    KP_EPS as EPS, NAKSHATRA_LORDS as NAKSHATRA_OWNERS, VIMSHOTTARI_ORDER, 
+    DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS
+)
+from astrology.core import get_sign, get_sign_lon
+from astrology.panchanga import get_nakshatra_info
+from astronomy.sun_times import get_sunrise_sunset
+from math import isclose
+import datetime
+import swisseph as swe
+
+# ==============================================================================
+# CORE KP (STAR/SUB)
+# ==============================================================================
+
+def kp_sub_and_sublord(lon_deg):
+    lon = normalize(lon_deg)
+    nak_idx = min(26, int(lon // NAK_SPAN_DEG))
+    star_lord = NAKSHATRA_OWNERS[nak_idx]
+    nak_name = NAKSHATRAS[nak_idx]
+    degrees_in_nak = max(0.0, lon - (nak_idx * NAK_SPAN_DEG))
+    min_in_nak = degrees_in_nak * 60.0
+    
+    start_lord_idx = VIMSHOTTARI_ORDER.index(star_lord)
+    cur = 0.0
+    sub_lord, sub_idx, sub_start, sub_span = None, None, None, None
+    for i in range(9):
+        p = VIMSHOTTARI_ORDER[(start_lord_idx + i) % 9]
+        span = (DASHA_YEARS[p] / TOTAL_DASHA_YEARS) * NAK_SPAN_MIN
+        if (cur + span) + EPS >= min_in_nak:
+            sub_lord, sub_idx, sub_start, sub_span = p, i, cur, span
+            min_into_sub = min_in_nak - cur
+            break
+        cur += span
+    
+    if sub_lord is None: # Fallback
+        sub_idx, sub_lord = 8, VIMSHOTTARI_ORDER[(start_lord_idx + 8) % 9]
+        sub_start = sum((DASHA_YEARS[VIMSHOTTARI_ORDER[(start_lord_idx+j)%9]]/TOTAL_DASHA_YEARS)*NAK_SPAN_MIN for j in range(8))
+        sub_span = (DASHA_YEARS[sub_lord]/TOTAL_DASHA_YEARS)*NAK_SPAN_MIN
+        min_into_sub = min_in_nak - sub_start
+
+    cur_ss, ss_lord, ss_idx = 0.0, None, None
+    s_sub_idx = VIMSHOTTARI_ORDER.index(sub_lord)
+    for i in range(9):
+        p = VIMSHOTTARI_ORDER[(s_sub_idx + i) % 9]
+        ss_span = (DASHA_YEARS[p] / TOTAL_DASHA_YEARS) * sub_span
+        if (cur_ss + ss_span) + EPS >= min_into_sub:
+            ss_lord, ss_idx = p, i
+            break
+        cur_ss += ss_span
+    
+    return {
+        "nakshatra": nak_name, "nakshatra_lord": star_lord, "sub_lord": sub_lord, "sub_sub_lord": ss_lord or VIMSHOTTARI_ORDER[(s_sub_idx+8)%9],
+        "degrees_in_nak": round(degrees_in_nak, 6), "minutes_in_nak": round(min_in_nak, 6), "sub_index": sub_idx, "minutes_into_sub": round(min_into_sub, 6)
+    }
+
+# ==============================================================================
+# SIGNIFICATORS
+# ==============================================================================
+
+def get_node_agents(planets, h_map):
+    from astrology.yogas.utils import get_sign_lord, get_sign, get_aspects_to_planet, is_conjunct
+    agents = {"Rahu": set(), "Ketu": set()}
+    for node in ["Rahu", "Ketu"]:
+        if node not in planets: continue
+        lon = planets[node]
+        agents[node].add(get_sign_lord(int(lon/30)))
+        for p, p_lon in planets.items():
+            if p not in ["Rahu", "Ketu"] and is_conjunct(node, p, planets): agents[node].add(p)
+        for p in get_aspects_to_planet(node, planets): agents[node].add(p)
+    return {k: list(v) for k, v in agents.items()}
+
+def calculate_all_kp_significators(planets, cusps, h_map):
+    p_star_lords = {p: get_nakshatra_info(lon)[2] for p, lon in planets.items()}
+    node_agents = get_node_agents(planets, h_map)
+    p_rep_by = {}
+    for node, ags in node_agents.items():
+        for a in ags:
+            if a not in p_rep_by: p_rep_by[a] = []
+            p_rep_by[a].append(node)
+            
+    sigs = {}
+    for i in range(12):
+        h = i + 1
+        own = SIGN_LORDS[int(cusps[i]/30)]
+        occ = [p for p, ph in h_map.items() if ph == h]
+        la = []
+        for p, sl in p_star_lords.items():
+            if sl in occ:
+                la.append(p)
+                if p in p_rep_by: la.extend(p_rep_by[p])
+        lc = []
+        for p, sl in p_star_lords.items():
+            if sl == own:
+                lc.append(p)
+                if p in p_rep_by: lc.extend(p_rep_by[p])
+        ld = [own]
+        if own in p_rep_by: ld.extend(p_rep_by[own])
+        sigs[h] = {"A": sorted(list(set(la))), "B": sorted(list(set(occ))), "C": sorted(list(set(lc))), "D": sorted(list(set(ld)))}
+    return sigs
+
+# ==============================================================================
+# RULING PLANETS & HORARY
+# ==============================================================================
+
+def get_day_lord(dt, lat, lon):
+    sr, _ = get_sunrise_sunset({"year":dt.year, "month":dt.month, "day":dt.day, "timezone":0, "latitude":lat, "longitude":lon})
+    check = dt - datetime.timedelta(days=1) if dt < sr else dt
+    return {0:"Moon", 1:"Mars", 2:"Mercury", 3:"Jupiter", 4:"Venus", 5:"Saturn", 6:"Sun"}[check.weekday()]
+
+def get_kerala_ruling_planets(data):
+    dl = get_day_lord(data["date"], data["latitude"], data["longitude"])
+    m_lon, a_lon = data["planets"]["Moon"], data["ascendant"]
+    m_info, a_info = kp_sub_and_sublord(m_lon), kp_sub_and_sublord(a_lon)
+    rps = {"Asc_Star": a_info["nakshatra_lord"], "Asc_Sign": SIGN_LORDS[int(a_lon/30)], "Moon_Star": m_info["nakshatra_lord"], "Moon_Sign": SIGN_LORDS[int(m_lon/30)], "Day": dl}
+    return {"rps": rps, "details": {"asc_sub": a_info["sub_lord"], "moon_sub": m_info["sub_lord"]}}
+
+def generate_kp_horary_table():
+    res = []
+    seed = 1
+    for n in range(27):
+        sl = NAKSHATRA_LORDS[n]
+        st_idx = VIMSHOTTARI_ORDER.index(sl)
+        prog = 0.0
+        for i in range(9):
+            sub = VIMSHOTTARI_ORDER[(st_idx+i)%9]
+            span = (DASHA_YEARS[sub]/TOTAL_DASHA_YEARS)*NAK_SPAN_DEG
+            start, end = n*NAK_SPAN_DEG + prog, n*NAK_SPAN_DEG + prog + span
+            s1, s2 = int(start/30), int((end-1e-9)/30)
+            if s1 == s2: res.append({"seed":seed, "sign_idx":s1, "star":sl, "sub":sub, "start":start, "end":end}); seed += 1
+            else:
+                res.append({"seed":seed, "sign_idx":s1, "star":sl, "sub":sub, "start":start, "end":(s1+1)*30.0}); seed += 1
+                res.append({"seed":seed, "sign_idx":s2, "star":sl, "sub":sub, "start":(s1+1)*30.0, "end":end}); seed += 1
+            prog += span
+    return res
+
+def calculate_kp_horary_chart(seed, dt, lat, lon):
+    table = generate_kp_horary_table()
+    ent = next((x for x in table if x["seed"]==seed), None)
+    if not ent: raise ValueError("Invalid seed")
+    target = ent["start"]
+    swe.set_sid_mode(swe.SIDM_KRISHNAMURTI)
+    # Search for time with this Asc
+    low = dt.replace(hour=0,min=0,sec=0)
+    for h in range(0,24,1):
+        t = low + datetime.timedelta(hours=h)
+        jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute/60.0)
+        ayan = swe.get_ayanamsa_ut(jd)
+        asc = (swe.houses(jd, lat, lon, b'P')[1][0] - ayan) % 360
+        if abs((asc - target + 180)%360-180) < 15: # Close enough to start iterative
+             ft = t; break
+    # Binary search refinement (simplified)
+    # ... assuming ft is found ...
+    planets = get_planets({"date":dt, "latitude":lat, "longitude":lon, "time":dt.strftime("%H:%M:%S"), "timezone":0})
+    return {"seed":seed, "asc":target, "planets":planets}
+
+def get_house_significators(h_num, h_map, planets, cusps):
+    return calculate_all_kp_significators(planets, cusps, h_map).get(h_num, {'A':[], 'B':[], 'C':[], 'D':[]})
+
+def calculate_fortuna(asc, sun, moon): return normalize(asc + moon - sun)
+

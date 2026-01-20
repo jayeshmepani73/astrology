@@ -6,7 +6,7 @@
       "Moon",
       "Venus"
     ],
-    "desc": "Moon applying to Venus within orb."
+    "desc": "Moon applying to Venus"
   },
   {
     "type": "Ithashala",
@@ -15,7 +15,7 @@
       "Moon",
       "Jupiter"
     ],
-    "desc": "Moon applying to Jupiter within orb."
+    "desc": "Moon applying to Jupiter"
   },
   {
     "type": "Easarpha",
@@ -23,7 +23,7 @@
       "Mercury",
       "Jupiter"
     ],
-    "desc": "Mercury separating from Jupiter."
+    "desc": "Mercury separating from Jupiter"
   },
   {
     "type": "Ithashala",
@@ -32,7 +32,7 @@
       "Venus",
       "Mars"
     ],
-    "desc": "Venus applying to Mars within orb."
+    "desc": "Venus applying to Mars"
   },
   {
     "type": "Ithashala",
@@ -41,7 +41,7 @@
       "Venus",
       "Jupiter"
     ],
-    "desc": "Venus applying to Jupiter within orb."
+    "desc": "Venus applying to Jupiter"
   },
   {
     "type": "Easarpha",
@@ -49,6 +49,6 @@
       "Venus",
       "Saturn"
     ],
-    "desc": "Venus separating from Saturn."
+    "desc": "Venus separating from Saturn"
   }
 ]

@@ -1,17 +1,17 @@
 {
   "Year": 2026,
-  "Varsha_Pravesh": "2026-09-16T21:42:45.993806+05:30",
+  "Varsha_Pravesh": "2026-09-16T21:42:45.999920+05:30",
   "Muntha": 1,
   "Year_Lord_Data": {
     "year_lord": "Venus",
     "candidates": {
       "Munthesh": "Venus",
-      "Janma Lagnesh": "Venus",
-      "Varsha Lagnesh": "Sun",
-      "Dina-Ratri Pati": "Mars",
-      "Tri-Rashi Pati": "Jupiter"
+      "Janma_Lagnesh": "Venus",
+      "Varsha_Lagnesh": "Sun",
+      "Pati": "Mars",
+      "TriRashi": "Sun"
     },
-    "valid_candidates_details": [
+    "valid": [
       {
         "planet": "Venus",
         "strength": 0,
@@ -20,14 +20,13 @@
       {
         "planet": "Venus",
         "strength": 0,
-        "role": "Janma Lagnesh"
+        "role": "Janma_Lagnesh"
       },
       {
         "planet": "Mars",
         "strength": 0,
-        "role": "Dina-Ratri Pati"
+        "role": "Pati"
       }
-    ],
-    "note": "Selected Venus based on highest Panchavargiya Bala (0.00)"
+    ]
   }
 }

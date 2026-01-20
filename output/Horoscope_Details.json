@@ -32,7 +32,7 @@
       "Has_Dosha": true,
       "Status": "LESS_EFFECTIVE",
       "Description": "Present (from Lagna, Moon)",
-      "Exceptions": "Mars in Leo",
+      "Exceptions": "Leo",
       "Remedies": {
         "Simple": "Feed red lentils and jaggery to cows on Tuesdays. Recite Hanuman Chalisa.",
         "Mantra": "Om Kram Krim Krom Sah Bhomayay Namah. \nRecite Batuk Bhairav Mantra: 'Om Hreen Bum Batu-Kaye Apad-Uddha-Ranaye Kuru Kuru Batu-Kaye Hreen Om Namah Shivaye'",
@@ -42,7 +42,7 @@
     "Pitra_Dosha": {
       "Has_Dosha": true,
       "Type": "Pitru-Shrap",
-      "Description": "Pitra Dosha is a Karmic Debt of the ancestors...",
+      "Description": "Pitra Dosha is a Karmic Debt of the ancestors and manifests as obstacles in life.",
       "Effects": [
         "Rahu in House 1"
       ]
@@ -112,9 +112,9 @@
       "Radical_Number": 7,
       "Radical_Ruler": "Ketu",
       "Destiny_Number": 2,
-      "Friendly_Numbers": "4, 5, 6, 8",
-      "Evil_Numbers": "1, 2",
-      "Neutral_Numbers": "3, 7, 9"
+      "Friendly_Numbers": "1, 2, 4",
+      "Evil_Numbers": "8, 9",
+      "Neutral_Numbers": "Other remaining"
     },
     "Gemstones": {
       "Life_Stone": {
@@ -145,7 +145,7 @@
     "Astrological_Points": {
       "Yogakaraka": "Saturn",
       "Lucky_Numbers": "6, 15, 24, 33",
-      "Lucky_Days": "Wednesday, Friday",
+      "Lucky_Days": "Wed, Fri",
       "Lucky_Stone": "Blue Sapphire",
       "Lucky_Metal": "Iron",
       "Friendly_Signs": "Capricorn, Aquarius, Taurus, Libra, Gemini, Virgo, Cancer, Leo",

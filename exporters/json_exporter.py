@@ -1,7 +1,7 @@
 import json, os, datetime
 from astronomy.ephemeris import to_dms
 from astrology.divisional import divisional
-from astrology.nakshatra import get_nakshatra_info
+from astrology.panchanga import get_nakshatra_info
 from config import AYANAMSA, BIRTH
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS

@@ -12,6 +12,13 @@ ZODIAC_SIGNS = [
     "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
 ]
 
+ODD_SIGNS = [0, 2, 4, 6, 8, 10]
+EVEN_SIGNS = [1, 3, 5, 7, 9, 11]
+
+MOVABLE_SIGNS = [0, 3, 6, 9]
+FIXED_SIGNS = [1, 4, 7, 10]
+DUAL_SIGNS = [2, 5, 8, 11]
+
 PLANETS_LIST = [
     "Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"
 ]
@@ -438,5 +445,184 @@ NIGHT_TRI_RASHI_LORDS = {
     1: "Moon", 5: "Moon", 9: "Moon",
     2: "Mercury", 6: "Mercury", 10: "Mercury",
     3: "Mars", 7: "Mars", 11: "Mars"
+}
+
+
+# ==============================================================================
+# TAJIKA (VARSHAPHAL) CONSTANTS
+# ==============================================================================
+
+# HADDA (TERMS) - LIMITS (Degrees)
+HADDA_TERMS = {
+    0: [(6, "Mars"), (12, "Venus"), (20, "Mercury"), (25, "Jupiter"), (30, "Saturn")], # Aries
+    1: [(8, "Venus"), (14, "Mercury"), (22, "Jupiter"), (27, "Saturn"), (30, "Mars")], # Taurus
+    2: [(6, "Mercury"), (12, "Jupiter"), (17, "Venus"), (24, "Mars"), (30, "Saturn")], # Gemini
+    3: [(7, "Moon"), (13, "Mars"), (19, "Mercury"), (26, "Venus"), (30, "Saturn")],    # Cancer
+    4: [(6, "Jupiter"), (12, "Venus"), (18, "Saturn"), (24, "Mercury"), (30, "Mars")], # Leo
+    5: [(7, "Mercury"), (13, "Venus"), (18, "Jupiter"), (24, "Mars"), (30, "Saturn")], # Virgo
+    6: [(6, "Saturn"), (14, "Mercury"), (21, "Jupiter"), (28, "Venus"), (30, "Mars")], # Libra
+    7: [(7, "Mars"), (11, "Venus"), (19, "Mercury"), (24, "Jupiter"), (30, "Saturn")], # Scorpio
+    8: [(12, "Jupiter"), (17, "Venus"), (21, "Mercury"), (26, "Saturn"), (30, "Mars")], # Sagittarius
+    9: [(7, "Mercury"), (14, "Jupiter"), (22, "Venus"), (26, "Saturn"), (30, "Mars")], # Capricorn
+    10: [(7, "Venus"), (13, "Mercury"), (20, "Jupiter"), (25, "Saturn"), (30, "Mars")], # Aquarius
+    11: [(12, "Jupiter"), (16, "Venus"), (19, "Mercury"), (28, "Mars"), (30, "Saturn")]  # Pisces
+}
+
+# TAJIKA ASPECTS (Drishti)
+TAJIKA_ASPECTS = {
+    "Friendly": [3, 5, 9, 11], # Mitradrishti
+    "Hostile": [1, 4, 7, 10],  # Shatrudrishti
+    "Neutral": [2, 6, 8, 12]   # Samadrishti
+}
+
+# SAHAM FORMULAS
+SAHAMS = {
+    "Punya": {"Day": ("Moon", "Sun", "Ascendant"), "Night": ("Sun", "Moon", "Ascendant")}, # Fortune
+    "Vidya": {"Day": ("Sun", "Moon", "Ascendant"), "Night": ("Moon", "Sun", "Ascendant")}, # Education/Knowledge
+    "Yashas": {"Day": ("Jupiter", "Punya", "Ascendant"), "Night": ("Punya", "Jupiter", "Ascendant")}, # Fame
+    "Mitra": {"Day": ("Jupiter", "Punya", "Venus"), "Night": ("Punya", "Jupiter", "Venus")}, # Friends
+    "Mahatmya": {"Day": ("Punya", "Mars", "Ascendant"), "Night": ("Mars", "Punya", "Ascendant")}, # Greatness
+    "Asha": {"Day": ("Saturn", "Mars", "Ascendant"), "Night": ("Mars", "Saturn", "Ascendant")}, # Hopes/Desires
+    "Samartha": {"Day": ("Mars", "Ascendant", "Jupiter"), "Night": ("Ascendant", "Mars", "Jupiter")}, # Ability
+    "Bhratri": {"Day": ("Jupiter", "Saturn", "Ascendant"), "Night": ("Saturn", "Jupiter", "Ascendant")}, # Siblings
+    "Gaurava": {"Day": ("Jupiter", "Moon", "Sun"), "Night": ("Moon", "Jupiter", "Sun")}, # Respect
+    "Pitri": {"Day": ("Saturn", "Sun", "Ascendant"), "Night": ("Sun", "Saturn", "Ascendant")}, # Father
+    "Matri": {"Day": ("Moon", "Venus", "Ascendant"), "Night": ("Venus", "Moon", "Ascendant")}, # Mother
+    "Putra": {"Day": ("Jupiter", "Moon", "Ascendant"), "Night": ("Moon", "Jupiter", "Ascendant")}, # Children
+    "Jivana": {"Day": ("Saturn", "Jupiter", "Ascendant"), "Night": ("Jupiter", "Saturn", "Ascendant")}, # Life/Vocation
+    "Karma": {"Day": ("Mars", "Mercury", "Ascendant"), "Night": ("Mercury", "Mars", "Ascendant")}, # Action/Work
+    "Roga": {"Day": ("Ascendant", "Moon", "Ascendant"), "Night": ("Ascendant", "Moon", "Ascendant")}, # Disease (Inv?)
+    "Kali": {"Day": ("Jupiter", "Mars", "Ascendant"), "Night": ("Mars", "Jupiter", "Ascendant")}, # Strife
+    "Shastra": {"Day": ("Jupiter", "Saturn", "Mercury"), "Night": ("Saturn", "Jupiter", "Mercury")}, # Science
+    "Bandhu": {"Day": ("Mercury", "Moon", "Ascendant"), "Night": ("Moon", "Mercury", "Ascendant")}, # Relatives
+    "Mrityu": {"Day": ("Saturn", "Moon", "Ascendant"), "Night": ("Moon", "Saturn", "Ascendant")}, # Death
+    "Paradesha": {"Day": ("9th", "9th Lord", "Ascendant"), "Night": ("9th Lord", "9th", "Ascendant")}, # Foreign Travel
+    "Artha": {"Day": ("2nd", "2nd Lord", "Ascendant"), "Night": ("2nd Lord", "2nd", "Ascendant")}, # Finance
+    "Vanik": {"Day": ("Moon", "Mercury", "Ascendant"), "Night": ("Mercury", "Moon", "Ascendant")}, # Commerce
+}
+
+# ORBS of PLANETS for TAJIKA YOGAS (Deepatamsa)
+DEEPATAMSA = {
+    "Sun": 15, "Moon": 12, "Mars": 8, "Mercury": 7,
+    "Jupiter": 9, "Venus": 7, "Saturn": 9, "Rahu": 0, "Ketu": 0
+}
+
+# TRI-RASHI LORDS (Tajika)
+# Source: Dr. B.V. Raman / Standard Tajika Texts
+DAY_TRI_RASHI_LORDS = {
+    0: "Sun", 1: "Venus", 2: "Mercury", 3: "Venus", 
+    4: "Jupiter", 5: "Moon", 6: "Jupiter", 7: "Mars", 
+    8: "Sun", 9: "Mars", 10: "Saturn", 11: "Saturn"
+}
+
+NIGHT_TRI_RASHI_LORDS = {
+    0: "Jupiter", 1: "Moon", 2: "Venus", 3: "Mars", 
+    4: "Sun", 5: "Jupiter", 6: "Mercury", 7: "Venus", 
+    8: "Saturn", 9: "Saturn", 10: "Mars", 11: "Sun"
+}
+
+# ==============================================================================
+# LAL KITAB CONSTANTS
+
+# ==============================================================================
+
+# ARTIFICIAL PLANETS (Masnui Grah)
+ARTIFICIAL_PLANETS = {
+    ("Sun", "Venus"): "Moon",
+    ("Mercury", "Venus"): "Sun",
+    ("Sun", "Jupiter"): "Moon",
+    ("Rahu", "Ketu"): "Venus",
+    ("Sun", "Mercury"): "Mars",
+    ("Sun", "Saturn"): "Mars",
+    ("Jupiter", "Rahu"): "Mercury",
+    ("Venus", "Jupiter"): "Saturn",
+    ("Mars", "Mercury"): "Saturn",
+    ("Mars", "Saturn"): "Rahu",
+    ("Venus", "Saturn"): "Ketu",
+    ("Moon", "Saturn"): "Ketu",
+}
+
+# HOUSE SIGNIFICATORS (Kalapurusha Fixed)
+HOUSE_SIGNIFICATORS_LK = {
+    1: ["Mars", "Sun"], 2: ["Venus", "Jupiter"], 3: ["Mercury", "Mars"], 4: ["Moon"],
+    5: ["Sun", "Jupiter"], 6: ["Ketu", "Mercury"], 7: ["Venus", "Mercury"], 8: ["Mars", "Saturn"],
+    9: ["Jupiter"], 10: ["Saturn"], 11: ["Saturn", "Jupiter"], 12: ["Jupiter", "Rahu"]
+}
+
+# ==============================================================================
+# ASHTAKAVARGA CONSTANTS
+# ==============================================================================
+
+BAV_POINTS = {
+    "Sun": {
+        "Sun": [1, 2, 4, 7, 8, 9, 10, 11],
+        "Moon": [3, 6, 10, 11],
+        "Mars": [1, 2, 4, 7, 8, 9, 10, 11],
+        "Mercury": [3, 5, 6, 9, 10, 11, 12],
+        "Jupiter": [5, 6, 9, 11],
+        "Venus": [6, 7, 12],
+        "Saturn": [1, 2, 4, 7, 8, 9, 10, 11],
+        "Ascendant": [3, 4, 6, 10, 11, 12]
+    },
+    "Moon": {
+        "Sun": [3, 6, 7, 8, 10, 11],
+        "Moon": [1, 3, 6, 7, 10, 11],
+        "Mars": [2, 3, 5, 6, 9, 10, 11],
+        "Mercury": [1, 3, 4, 5, 7, 8, 10, 11],
+        "Jupiter": [1, 4, 7, 8, 10, 11, 12],
+        "Venus": [3, 4, 5, 7, 9, 10, 11],
+        "Saturn": [3, 5, 6, 11],
+        "Ascendant": [3, 6, 10, 11]
+    },
+    "Mars": {
+        "Sun": [3, 5, 6, 10, 11],
+        "Moon": [3, 6, 11],
+        "Mars": [1, 2, 4, 7, 8, 10, 11],
+        "Mercury": [3, 5, 6, 11],
+        "Jupiter": [6, 10, 11, 12],
+        "Venus": [6, 8, 11, 12],
+        "Saturn": [1, 4, 7, 8, 9, 10, 11],
+        "Ascendant": [1, 3, 6, 10, 11]
+    },
+    "Mercury": {
+        "Sun": [5, 6, 9, 11, 12],
+        "Moon": [2, 4, 6, 8, 10, 11],
+        "Mars": [1, 2, 4, 7, 8, 9, 10, 11],
+        "Mercury": [1, 3, 5, 6, 9, 10, 11, 12],
+        "Jupiter": [6, 8, 11, 12],
+        "Venus": [1, 2, 3, 4, 5, 8, 9, 11],
+        "Saturn": [1, 2, 4, 7, 8, 9, 10, 11],
+        "Ascendant": [1, 2, 4, 6, 8, 10, 11]
+    },
+    "Jupiter": {
+        "Sun": [1, 2, 3, 4, 7, 8, 9, 10, 11],
+        "Moon": [2, 5, 7, 9, 11],
+        "Mars": [1, 2, 4, 7, 8, 10, 11],
+        "Mercury": [1, 2, 4, 5, 6, 9, 10, 11],
+        "Jupiter": [1, 2, 3, 4, 7, 8, 10, 11],
+        "Venus": [2, 5, 6, 9, 10, 11],
+        "Saturn": [3, 5, 6, 12],
+        "Ascendant": [1, 2, 4, 5, 6, 7, 9, 10, 11]
+    },
+    "Venus": {
+        "Sun": [8, 11, 12],
+        "Moon": [1, 2, 3, 4, 5, 8, 9, 11, 12],
+        "Mars": [3, 5, 6, 9, 11, 12],
+        "Mercury": [3, 5, 6, 9, 10, 11],
+        "Jupiter": [5, 8, 9, 10, 11, 12],
+        "Venus": [1, 2, 3, 4, 5, 8, 9, 10, 11],
+        "Saturn": [3, 4, 5, 8, 9, 10, 11],
+        "Ascendant": [1, 2, 3, 4, 5, 8, 9, 11]
+    },
+    "Saturn": {
+        "Sun": [1, 2, 4, 7, 8, 10, 11],
+        "Moon": [3, 6, 11],
+        "Mars": [3, 5, 6, 10, 11, 12],
+        "Mercury": [6, 8, 9, 10, 11, 12],
+        "Jupiter": [5, 6, 11, 12],
+        "Venus": [6, 11, 12],
+        "Saturn": [3, 5, 6, 11],
+        "Ascendant": [1, 3, 4, 6, 10, 11]
+    }
 }
 

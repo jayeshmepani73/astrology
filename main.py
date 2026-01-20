@@ -7,7 +7,6 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "tests/s
 
 from config import BIRTH, DIVISIONS
 from astronomy.ephemeris import get_planets, get_ascendant, to_dms, get_julian_day, get_ayanamsa
-from astrology.chara_karaka import chara_karakas
 from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
 
 from exporters.json_exporter import (
@@ -20,35 +19,43 @@ from exporters.json_exporter import (
 # -----------------------------------------------------------------------------
 
 # 1. Existing
-from astrology.arudha import all_arudhas, get_formatted_arudhas
-from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators
+from astrology.jaimini import all_arudhas, get_formatted_arudhas, chara_karakas, calculate_argala
+from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators, calculate_fortuna
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
-from astrology.special_lagnas import get_all_special_lagnas
-from astrology.sphutas import get_formatted_sphutas
-import astrology.upagraha as upagraha_module
-from astrology.pranapada import compute_pranapada
+from astrology.points import (
+    get_all_special_lagnas, get_formatted_sphutas, compute_all_upagrahas, compute_pranapada,
+    calculate_bhrigu_bindu, get_bhrigu_bindu_info, get_sudarshana_chakra
+)
 from astronomy.retro_combust import compute_retrograde_and_combust
 from astrology.yogas.engine import YogaVerifier
 
 # 2. New Systems
-from astrology.dasha.vimsottari import generate_vimsottari_sequence
-from astrology.dasha.chara import get_chara_dasha_sequence
-from astrology.dasha.yogini import generate_yogini_sequence
+from astrology.dasha import (
+    generate_vimsottari_sequence,
+    get_chara_dasha_sequence,
+    generate_yogini_sequence,
+    calculate_drig_dasha,
+    calculate_narayana_dasha,
+    calculate_shoola_dasha,
+    calculate_kaala_chakra_dasha,
+    check_condition_dashas,
+    get_sthira_dasha,
+    get_dasha_balance,
+    get_duration_ymd
+)
 from astrology.panchanga import get_panchanga
 from astrology.ashtakavarga import calculate_sav, calculate_bav
-from astrology.tajika.engine import calculate_panchavargiya_bala, calculate_muntha, calculate_saham
-from astrology.tajika.varshphal import calculate_varshpravesh, determine_year_lord
-from astrology.lalkitab.engine import calculate_lk_chart, check_blind_horoscope, check_dharmi_teva, detect_artificial_planets
-from astrology.bhrigu import calculate_bhrigu_bindu, get_bhrigu_bindu_info
-from astrology.constants import ZODIAC_SIGNS
-# 3. Phase 7 Audit Items
-from astrology.sudarshana import get_sudarshana_chakra
-from astrology.kp_fortuna import calculate_fortuna
-from astrology.tajika.tripataki import calculate_tripataki_vedha
-from astrology.argala import calculate_argala
-from astrology.dasha.drig import calculate_drig_dasha
-from astrology.dasha.narayana import calculate_narayana_dasha
-from astrology.constants import D60_DEITIES
+from astrology.tajika.engine import (
+    calculate_panchavargiya_bala, calculate_muntha, calculate_saham,
+    calculate_tripataki_vedha, calculate_sahams, calculate_tajika_yogas,
+    calculate_varshpravesh, determine_year_lord
+)
+from astrology.lalkitab.engine import (
+    calculate_lk_chart, check_blind_horoscope, check_dharmi_teva, detect_artificial_planets,
+    calculate_lk_35_year_cycle
+)
+from astrology.constants import ZODIAC_SIGNS, D60_DEITIES
+
 
 
 
@@ -73,7 +80,7 @@ def main():
     
     # Upagrahas & Pranapada
     sun_lon = planets["Sun"]
-    upagrahas = upagraha_module.compute_all_upagrahas(sun_lon, BIRTH)
+    upagrahas = compute_all_upagrahas(sun_lon, BIRTH)
     pp_data = compute_pranapada(BIRTH, sun_reference='natal')
     pp_lon = pp_data['pranapada_deg']
     
@@ -424,12 +431,9 @@ def main():
     # 10. Enhanced Horoscope Details (Avkahada, Ghatak, Favourable)
     # -------------------------------------------------------------------------
     print("[11/11] Calculating Horoscope Details...")
-    from astrology.avkahada import calculate_avkahada_chakra, get_paya
-    from astrology.ghatak import get_ghatak_details
-    from astrology.favourable import get_favourable_points
-    from astrology.nakshatra import get_nakshatra_info
-    from astrology.calendar import get_ayana, get_ritu, get_samvat, get_samvatsara, get_hindu_month
-    from astrology.mangal_dosha import check_mangal_dosha
+    from astrology.horoscope import calculate_avkahada_chakra, get_paya, get_ghatak_details, get_favourable_points
+    from astrology.panchanga import get_nakshatra_info, get_ayana, get_ritu, get_samvat, get_samvatsara, get_hindu_month
+
     
     # Need Nakshatra Index/Pada
     moon_lon = planets["Moon"]
@@ -474,9 +478,10 @@ def main():
     paksha_val = panchanga_data["Tithi"]["paksha"] # "Shukla" or "Krishna"
     months = get_hindu_month(sun_lon, moon_lon, paksha=paksha_val)
     
-    from astrology.calendar import get_gujarati_samvat, get_kali_samvat, get_samvatsara_north
-    from astrology.pitra_dosha import check_pitra_dosha
-    from astrology.kaalsarp import check_kaalsarp
+    from astrology.panchanga import get_gujarati_samvat, get_kali_samvat, get_samvatsara_north
+    from astrology.doshas import check_pitra_dosha, check_kaalsarp, check_mangal_dosha
+
+
     
     guj_samvat = get_gujarati_samvat(samvats["Vikram_Samvat"], months["Amanta_Index"])
     samvatsara = get_samvatsara(samvats["Vikram_Samvat"]) # South/Std
@@ -517,7 +522,7 @@ def main():
         pass # We will rely on Vimsottari module or formatted string in v_seq metadata if added
         
     # Standard Balance Calculation
-    from astrology.dasha.vimsottari import get_dasha_balance, get_duration_ymd
+
     
     try:
         # get_dasha_balance returns dict with 'balance_years' float
@@ -576,7 +581,7 @@ def main():
     })
 
     # --- 8. Kaala Chakra Dasha (Phase 8) ---
-    from astrology.dasha.kaalachakra import calculate_kaala_chakra_dasha
+
     kcd_data = calculate_kaala_chakra_dasha(planets["Moon"])
     export_generic_data("Kaala_Chakra_Dasha", kcd_data)
 
@@ -590,15 +595,14 @@ def main():
     }
     current_transits = get_planets(t_dict)
     
-    from astrology.nadi.bhrigu_transits import calculate_bnn_transits
+    from astrology.nadi import calculate_bnn_transits
     bnn_data = calculate_bnn_transits(planets, current_transits)
     export_generic_data("Bhrigu_Nandi_Nadi", bnn_data)
 
     # --- 8b. Tajika Extensions (Phase 6/8) ---
     # ... (existing varshphal code if any) ...
     # New: Sahams and Yogas
-    from astrology.tajika.sahams import calculate_sahams
-    from astrology.tajika.yogas import calculate_tajika_yogas
+
     
     # Sahams (Need is_day_birth logic)
     # Re-use sunrise/sunset logic from main context if available, or approx
@@ -616,7 +620,7 @@ def main():
     export_generic_data("Tajika_Yogas", tajika_yogas_list)
 
     # --- 10. Conditional Dashas (Phase 8.3) & KP Updates ---
-    from astrology.dasha.conditional import check_condition_dashas
+
     # Need asc_deg_in_sign for accurate Hora calculation
     asc_deg_val = asc % 30
     birth_ctx = {"ascendant_degree": asc_deg_val}
@@ -636,18 +640,19 @@ def main():
 
     # --- 11. Final "Deep Research" Gaps (Phase 8.4) ---
     # Jaimini Arudhas (All 12)
-    from astrology.yogas.jaimini_extras import calculate_arudha_padas
-    arudhas = calculate_arudha_padas(int(asc/30), planets)
+    # Jaimini Arudhas (All 12)
+    from astrology.jaimini import get_arudha_padas_report
+    arudhas = get_arudha_padas_report(asc, planets)
     export_generic_data("Jaimini_Arudha_Padas", arudhas)
     
     # Jaimini Shoola Dasha
-    from astrology.dasha.shoola import calculate_shoola_dasha
+
     shoola_data = calculate_shoola_dasha(int(asc/30), planets)
     export_generic_data("Jaimini_Shoola_Dasha", shoola_data)
 
     # --- 12. Lal Kitab 35-Year Cycle (Final Gap) ---
     print("[12/12] Calculating Lal Kitab 35-Year Cycle...")
-    from astrology.lalkitab.dasha import calculate_lk_35_year_cycle
+
     # Calculate for current age (approx)
     # Calculate for current age (approx)
     now_utc = datetime.datetime.now(datetime.timezone.utc)

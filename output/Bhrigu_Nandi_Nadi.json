@@ -1,7 +1,7 @@
 {
   "Sun": {
     "transit_sign": "Capricorn",
-    "transit_type": "Fast",
+    "transit_type": "fast",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -13,7 +13,7 @@
         "type": "Trine (5/9)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Sun connects to Natal Mercury (Natal is 9th from Transit)."
+        "desc": "Transit Sun connects to Natal Mercury."
       },
       {
         "type": "Opposition (7)",
@@ -25,13 +25,13 @@
         "type": "Trine (5/9)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Sun connects to Natal Rahu (Natal is 5th from Transit)."
+        "desc": "Transit Sun connects to Natal Rahu."
       }
     ]
   },
   "Moon": {
     "transit_sign": "Capricorn",
-    "transit_type": "Fast",
+    "transit_type": "fast",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -43,7 +43,7 @@
         "type": "Trine (5/9)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Moon connects to Natal Mercury (Natal is 9th from Transit)."
+        "desc": "Transit Moon connects to Natal Mercury."
       },
       {
         "type": "Opposition (7)",
@@ -55,13 +55,13 @@
         "type": "Trine (5/9)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Moon connects to Natal Rahu (Natal is 5th from Transit)."
+        "desc": "Transit Moon connects to Natal Rahu."
       }
     ]
   },
   "Mars": {
     "transit_sign": "Capricorn",
-    "transit_type": "Fast",
+    "transit_type": "fast",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -73,7 +73,7 @@
         "type": "Trine (5/9)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Mars connects to Natal Mercury (Natal is 9th from Transit)."
+        "desc": "Transit Mars connects to Natal Mercury."
       },
       {
         "type": "Opposition (7)",
@@ -85,13 +85,13 @@
         "type": "Trine (5/9)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Mars connects to Natal Rahu (Natal is 5th from Transit)."
+        "desc": "Transit Mars connects to Natal Rahu."
       }
     ]
   },
   "Mercury": {
     "transit_sign": "Capricorn",
-    "transit_type": "Fast",
+    "transit_type": "fast",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -103,7 +103,7 @@
         "type": "Trine (5/9)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Mercury connects to Natal Mercury (Natal is 9th from Transit)."
+        "desc": "Transit Mercury connects to Natal Mercury."
       },
       {
         "type": "Opposition (7)",
@@ -115,25 +115,25 @@
         "type": "Trine (5/9)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Mercury connects to Natal Rahu (Natal is 5th from Transit)."
+        "desc": "Transit Mercury connects to Natal Rahu."
       }
     ]
   },
   "Jupiter": {
     "transit_sign": "Gemini",
-    "transit_type": "Slow",
+    "transit_type": "slow",
     "links": [
       {
         "type": "2nd House (Next)",
         "natal_planet": "Jupiter",
         "sign": "Cancer",
-        "desc": "Transit Jupiter moves towards Natal Jupiter."
+        "desc": "Transit Jupiter is moving towards Natal Jupiter."
       },
       {
         "type": "Trine (5/9)",
         "natal_planet": "Venus",
         "sign": "Libra",
-        "desc": "Transit Jupiter connects to Natal Venus (Natal is 5th from Transit)."
+        "desc": "Transit Jupiter connects to Natal Venus."
       },
       {
         "type": "Conjunction (1)",
@@ -151,7 +151,7 @@
   },
   "Venus": {
     "transit_sign": "Capricorn",
-    "transit_type": "Fast",
+    "transit_type": "fast",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -163,7 +163,7 @@
         "type": "Trine (5/9)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Venus connects to Natal Mercury (Natal is 9th from Transit)."
+        "desc": "Transit Venus connects to Natal Mercury."
       },
       {
         "type": "Opposition (7)",
@@ -175,13 +175,13 @@
         "type": "Trine (5/9)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Venus connects to Natal Rahu (Natal is 5th from Transit)."
+        "desc": "Transit Venus connects to Natal Rahu."
       }
     ]
   },
   "Saturn": {
     "transit_sign": "Pisces",
-    "transit_type": "Slow",
+    "transit_type": "slow",
     "links": [
       {
         "type": "Opposition (7)",
@@ -193,19 +193,19 @@
         "type": "Trine (5/9)",
         "natal_planet": "Jupiter",
         "sign": "Cancer",
-        "desc": "Transit Saturn connects to Natal Jupiter (Natal is 5th from Transit)."
+        "desc": "Transit Saturn connects to Natal Jupiter."
       },
       {
         "type": "Trine (5/9)",
         "natal_planet": "Ketu",
         "sign": "Scorpio",
-        "desc": "Transit Saturn connects to Natal Ketu (Natal is 9th from Transit)."
+        "desc": "Transit Saturn connects to Natal Ketu."
       }
     ]
   },
   "Rahu": {
     "transit_sign": "Aquarius",
-    "transit_type": "Slow",
+    "transit_type": "slow",
     "links": [
       {
         "type": "Opposition (7)",
@@ -229,19 +229,19 @@
         "type": "Trine (5/9)",
         "natal_planet": "Venus",
         "sign": "Libra",
-        "desc": "Transit Rahu connects to Natal Venus (Natal is 9th from Transit)."
+        "desc": "Transit Rahu connects to Natal Venus."
       },
       {
         "type": "Trine (5/9)",
         "natal_planet": "Saturn",
         "sign": "Gemini",
-        "desc": "Transit Rahu connects to Natal Saturn (Natal is 5th from Transit)."
+        "desc": "Transit Rahu connects to Natal Saturn."
       }
     ]
   },
   "Ketu": {
     "transit_sign": "Leo",
-    "transit_type": "Slow",
+    "transit_type": "slow",
     "links": [
       {
         "type": "Conjunction (1)",
@@ -259,7 +259,7 @@
         "type": "2nd House (Next)",
         "natal_planet": "Mercury",
         "sign": "Virgo",
-        "desc": "Transit Ketu moves towards Natal Mercury."
+        "desc": "Transit Ketu is moving towards Natal Mercury."
       },
       {
         "type": "12th House (Prev)",

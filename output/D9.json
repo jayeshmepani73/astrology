@@ -175,20 +175,20 @@
           "nakshalord": "Mercury"
         },
         {
-          "planet": "Gulika",
-          "longitude": "359\u00b0 58' 53.2\"",
-          "degree": "29\u00b0 49' 58.83\"",
-          "nakshatra": "Revati",
-          "pada": 4,
-          "nakshalord": "Mercury"
-        },
-        {
           "planet": "Kaala",
           "longitude": "38\u00b0 41' 54.81\"",
           "degree": "18\u00b0 17' 13.32\"",
           "nakshatra": "Krittika",
           "pada": 4,
           "nakshalord": "Sun"
+        },
+        {
+          "planet": "Gulika",
+          "longitude": "359\u00b0 58' 53.2\"",
+          "degree": "29\u00b0 49' 58.83\"",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Yama Ghantaka",

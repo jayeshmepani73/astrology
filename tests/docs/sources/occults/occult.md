@@ -127,7 +127,6 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Parāśara Saṁhitā** — Maharṣi **Parāśara** (Contains mundane astrology, distinct from BPHS).
 - **Kāśyapa Saṁhitā (Mundane sections)** — Maharṣi **Kāśyapa**.
 - **Varāha Saṁhitā (Original)** — Attributed to **Lord Varāha** (Avatar of Vishnu).
-- **Bṛhaspati Saṁhitā** — **Bṛhaspati**.
 - **Mayūra Chitraka** — Traditional Sage attribution (Omens).
 - **Rāvaṇa Saṃhitā** — **Rāvaṇa**. A massive compendium of Nadi astrology, Tantra, and medicine.
 
@@ -156,7 +155,43 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Mālinīvijayottara Tantra** — **Lord Śiva**.
 - **Svacchanda Tantra** — **Lord Śiva**.
 - **Netra Tantra** — **Lord Śiva** (Mrityunjaya/Amritesvara).
-- **Mṛgendra Tantra** — Major Śaiva Āgama/Tantra.
+- **Mṛgendra Tantra** — Major Śaiva Āgama/Tantra (also recognized outside the canonical 28).
+
+#### 28 Śaiva Siddhānta Āgamas (Complete Canonical Set)
+
+_The definitive list of 28 Śaiva Siddhānta Āgamas as transmitted in the Śaiva tradition:_
+
+1. **Kāmika Āgama**
+2. **Yogaja Āgama**
+3. **Chintya Āgama**
+4. **Kāraṇa Āgama**
+5. **Ajita Āgama**
+6. **Dīpta Āgama**
+7. **Sūkṣma Āgama**
+8. **Sahasra Āgama**
+9. **Aṃśumat Āgama**
+10. **Suprabheda Āgama**
+11. **Vijaya Āgama**
+12. **Niśvāsa Āgama**
+13. **Svāyambhuva Āgama**
+14. **Anala Āgama (Vāt Āgama)**
+15. **Vīra Āgama**
+16. **Raurava Āgama**
+17. **Makuṭa Āgama**
+18. **Vimala Āgama**
+19. **Candrajñāna Āgama**
+20. **Bimba (Mukhabimba) Āgama**
+21. **Prodgīta Āgama**
+22. **Lalita Āgama**
+23. **Siddha Āgama**
+24. **Santāna Āgama**
+25. **Sarvokta Āgama**
+26. **Pārameśvara Āgama**
+27. **Kiraṇa Āgama**
+28. **Vātula Āgama**
+
+_Note: Additional important Śaiva texts like Mṛgendra, Sarvajñānottara, and others are also used extensively in Siddhānta practice._
+
 - **Aṅgirasa Tantra** — Attributed to Maharṣi **Aṅgirasa**.
 - **Nityāṣoḍaśikārṇava** — Dialogue between **Hayagrīva** and **Agastya** (Śrī Vidyā).
 - **Tripurā Rahasya** — **Dattātreya** to **Paraśurāma**.
@@ -218,9 +253,31 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Śiva Saṁhitā** — **Lord Śiva** (Detailed Hatha/Kundalini/Tantra manual).
 - **Yoga Yājñavalkya** — Maharṣi **Yājñavalkya** (Dialogue with Gārgī).
 - **Śiva Sūtras** — Revealed by **Lord Śiva** to **Vasugupta**.
-- **Yoga Kuṇḍalinī Upaniṣad**
-- **Yoga Cūḍāmaṇi Upaniṣad**
-- **Yoga Tattva Upaniṣad**
+
+#### 20 Yoga Upanishads (Complete Canonical Set)
+
+_The authoritative list of 20 Yoga Upanishads as recognized in traditional classifications:_
+
+1. **Haṃsa Upaniṣad** — Meditation on the Haṃsa mantra.
+2. **Amṛtabindu Upaniṣad** — Drop of immortality, meditation practices.
+3. **Amṛta-Nāda-Bindu Upaniṣad** — Sound and immortality.
+4. **Kṣurikā Upaniṣad** — Razor-sharp discrimination.
+5. **Tejobindu Upaniṣad** — Luminous point of consciousness.
+6. **Nādabindu Upaniṣad** — Primordial sound point.
+7. **Dhyānabindu Upaniṣad** — Point of meditation.
+8. **Brahmavidyā Upaniṣad** — Knowledge of Brahman through yoga.
+9. **Yogatattva Upaniṣad** — Essence of yoga philosophy.
+10. **Triśikhibrāhmaṇa Upaniṣad** — Three-crested sage's yoga.
+11. **Yogacūḍāmaṇi Upaniṣad** — Crest-jewel of yoga.
+12. **Maṇḍalabrāhmaṇa Upaniṣad** — Circular meditation.
+13. **Advayatāraka Upaniṣad** — Non-dual liberator.
+14. **Śāṇḍilya Upaniṣad** — Sage Śāṇḍilya's yoga teachings.
+15. **Yogaśikhā Upaniṣad** — Peak of yoga.
+16. **Pāśupata-Brahma Upaniṣad** — Lord of creatures, Shaiva yoga.
+17. **Yoga-Kuṇḍalinī Upaniṣad** — Serpent power awakening.
+18. **Darśana Upaniṣad** — Vision and philosophy.
+19. **Mahāvākya Upaniṣad** — Great utterances.
+20. **Varāha Upaniṣad** — Boar incarnation's teachings.
 - **Yoga Vāsiṣṭha** — Attributed to Vasiṣṭha (philosophical/occult yoga).
 
 ### 7. Rasaśāstra (Alchemy & Mercurial Medicine)
@@ -269,9 +326,23 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 
 ### 12. Dharma & Smṛti (Legal & Omen Authorities)
 
+#### Dharmasūtras (Core Four)
+
+_The foundational Dharmasūtra texts, considered the most important and most surviving:_
+
+- **Āpastamba Dharmasūtra** — Maharṣi **Āpastamba** (Krishna Yajur Veda tradition).
+- **Baudhāyana Dharmasūtra** — Maharṣi **Baudhāyana** (Krishna Yajur Veda tradition).
+- **Gautama Dharmasūtra** — Maharṣi **Gautama** (Sama Veda tradition).
+- **Vasiṣṭha Dharmasūtra** — Maharṣi **Vasiṣṭha** (Rig Veda tradition).
+
+#### Smṛtis (Legal & Dharma Texts)
+
 - **Manu Smṛti** — **Manu**.
 - **Yājñavalkya Smṛti** — Maharṣi **Yājñavalkya**.
 - **Parāśara Smṛti** — Maharṣi **Parāśara** (Kali Yuga authority).
+- **Nārada Smṛti** — Devarṣi **Nārada** (Vyavahāra/Legal authority).
+- **Bṛhaspati Smṛti** — **Bṛhaspati** (Vyavahāra/Legal matters).
+- **Kātyāyana Smṛti** — Ṛṣi **Kātyāyana** (Legal/Vyavahāra authority).
 - **Gautama Smṛti** — Maharṣi **Gautama**.
 - **Vasiṣṭha Smṛti** — Maharṣi **Vasiṣṭha**.
 - **Śaṅkha-Likhita Smṛti** — Ṛṣis **Śaṅkha** & **Likhita**.
@@ -359,6 +430,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
 - **Krishnamurti Paddhati (KP)** — **K. S. Krishnamurti** system.
 - **Lāl Kitāb (The Red Book)** — (1939–1952). Attributed to **Pt. Roop Chand Joshi** (based on ancient oral tradition). The primary text for "Upāya" (remedies) and karmic debts, blending physiognomy with astrology.
+- **Chamatkāra Cintāmaṇi** — Classical astrology text, widely printed and available.
 
 - **Jñāna Saṃhitā** — Important astrological text attributed to various sages
 - **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
@@ -386,7 +458,17 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Tājika Nīlakaṇṭhī** — **Nīlakaṇṭha Daivajña** (1587 CE).
 - **Tājika Sāra** — **Haribhaṭṭa**.
 
-#### E. Nāḍī Literature (Deity, Temple & Planetary Traditions) - Non-Sage
+#### E. Ganita, Anka & Yantra (Classical Numerical Occultism)
+
+_While modern "Anka-Jyotisha" often borrows from Western numerology, the classical Indian tradition contains deep "Numerical Occultism" embedded in Ganita (Mathematics) and Tantra (Yantra-Shastra)._
+
+- **Gaṇita Kaumudī (Chapter: Bhadragaṇita)** — **Nārāyaṇa Paṇḍita** (1356 CE). The definitive classical treatise on **Magic Squares (Anka Yantra)**. It details the construction of "Bhadra-Ganita" (Auspicious Mathematics) used for ritual yantras and occult purposes.
+- **Kakṣapuṭa Tantra** — Attributed to **Nāgārjuna**. Contains earliest references to using **Magic Squares (Ankais)** for magical/occult outcomes (Shatkarmas).
+- **Siddhayoga** — (c. 10th Century). Prescribes specific **Anka Yantras** (numerical magic squares) for medical and magical protection (e.g., for childbirth).
+- **Śiva Svarodaya** — (Also listed under Svara). Uses **"Breath Numbers"** (counts of exhalation length) for prediction and life-span analysis, a form of intrinsic bio-numerology.
+- **Kaṭapayādi System** — The classical alphanumeric encoding system used in **Mantra-Shastra** and **Musicology** to derive numerical values from sounds/syllables, forming the basis of mathematical mysticism in India.
+
+#### F. Nāḍī Literature (Deity, Temple & Planetary Traditions) - Non-Sage
 
 _Texts named after Deities, Temples, or Planets (often later compilations or specific temple-based reading traditions)._
 
@@ -411,7 +493,6 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Regional Bhrigu Samhita versions** — Various regional recensions beyond the Paddhati
 - **Tamil Nāḍī collections** — Specific South Indian Nadi traditions
 - **Jñāna Saṃhitā**
-- **Ṛṣi Nāḍī collections** — Specific compilations from different sage lineages
 
 ### 3. Saṃhitā (Mundane) - Non-Sage
 
@@ -659,3 +740,26 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Kāmasūtra** — **Vātsyāyana**.
 - **Anaṅgaraṅga** — **Kalyāṇamalla**.
 - **Rati Rahasya** — **Kokkoka**.
+
+---
+
+## SECTION C: ŚRAMAṆIC TRADITIONS (Buddhist & Jain)
+
+### Buddhist Tantric Texts
+
+_These texts represent the Buddhist Tantric tradition, often with Hindu-Buddhist syncretic elements, but fundamentally belonging to the Vajrayāna/Tantric Buddhist corpus. They were previously listed in Section B but are now separated for clarity:_
+
+- **Hevajra Tantra** — Central Yoginī Tantra of Tibetan Buddhism.
+- **Cakrasaṁvara Tantra** — Major Anuttarayoga Tantra, focuses on the deity Cakrasaṁvara.
+- **Guhyasamāja Tantra** — "Secret Assembly" Tantra, one of the most important Anuttarayoga Tantras.
+- **Kālacakra Tantra** — "Wheel of Time" Tantra, important in Tibetan Buddhism for its cosmology and initiation rituals.
+
+_Note: These texts belong to the Buddhist (Śramaṇic) tradition rather than the Hindu (Sanātana) tradition, though there are significant cross-influences and shared terminology._
+
+### Jain Occult Texts
+
+_To be expanded if specific Jain occult/astrological texts are identified._
+
+---
+
+**END OF CATALOG**

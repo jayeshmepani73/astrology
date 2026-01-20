@@ -49,20 +49,20 @@
       "rashi": "Capricorn",
       "planetary_positions": [
         {
-          "planet": "Gulika",
-          "longitude": "359\u00b0 58' 53.2\"",
-          "degree": "27\u00b0 19' 41.34\"",
-          "nakshatra": "Revati",
-          "pada": 4,
-          "nakshalord": "Mercury"
-        },
-        {
           "planet": "Kaala",
           "longitude": "38\u00b0 41' 54.81\"",
           "degree": "22\u00b0 35' 33.17\"",
           "nakshatra": "Krittika",
           "pada": 4,
           "nakshalord": "Sun"
+        },
+        {
+          "planet": "Gulika",
+          "longitude": "359\u00b0 58' 53.2\"",
+          "degree": "27\u00b0 19' 41.34\"",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -254,7 +254,7 @@
         {
           "planet": "Pranapada",
           "longitude": "83\u00b0 47' 53.78\"",
-          "degree": "6\u00b0 57' 4.36\"",
+          "degree": "6\u00b0 57' 4.34\"",
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"

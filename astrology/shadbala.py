@@ -11,7 +11,7 @@ from astrology.constants import (
     MEAN_DAILY_MOTION,
     SWISSEPH_PLANET_IDS
 )
-from astrology.utils import normalize, get_angular_distance
+from astrology.core import normalize, get_angular_distance
 from astrology.divisional import divisional # Direct function
 
 class ShadbalaCalculator:
