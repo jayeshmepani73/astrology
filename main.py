@@ -453,9 +453,14 @@ def main():
     avkahada = calculate_avkahada_chakra(moon_lon, moon_sign_idx, nak_idx, nak_pada)
     
     # 2. Paya
-    # User screenshot explicitly says "Paya (Nakshatra Based)"
-    paya_val = get_paya(nak_idx, method="nakshatra")
-    avkahada["Paya"] = paya_val
+    # Dual Paya (Nakshatra & House based) as requested by user
+    paya_nak = get_paya(nak_idx, method="nakshatra")
+    
+    # Calculate Moon House (1-based)
+    moon_house = (moon_sign_idx - lagna_sign_idx) % 12 + 1
+    paya_house = get_paya(moon_house, method="house")
+    
+    avkahada["Paya"] = f"{paya_nak} (Nakshatra) / {paya_house} (House)"
     
     # 3. Ghatak
     ghatak = get_ghatak_details(moon_sign_idx)

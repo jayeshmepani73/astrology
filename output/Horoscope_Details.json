@@ -84,7 +84,7 @@
   },
   "Avkahada_Chakra": {
     "Varna": "Vaishya",
-    "Vashya": "Jalchar",
+    "Vashya": "Chatushpad",
     "Yoni": "Mongoose",
     "Gana": "Manushya",
     "Nadi": "Antya",
@@ -92,29 +92,31 @@
     "Name_Alphabet": "Ja",
     "Tatva": "Earth",
     "Yunja": "Parbhaag",
-    "Paya": "Copper"
+    "Paya": "Copper (Nakshatra) / Silver (House)"
   },
   "Ghatak_Chakra": {
     "Bad_Month": "Baisakh",
     "Bad_Tithi": "4, 9, 14",
-    "Bad_Day": "Thursday",
+    "Bad_Day": "Tuesday",
     "Bad_Nakshatra": "Rohini",
     "Bad_Yoga": "Ganda",
-    "Bad_Karan": "Naga",
+    "Bad_Karan": "Shakuni",
     "Bad_Prahar": "4",
-    "Bad_Lagna": "Virgo",
+    "Bad_Lagna": "Aquarius",
     "Bad_Rasi": "Singh",
     "Bad_Planets": "Sun, Moon, Mars, Jupiter (Calc)"
   },
   "Favourable_Points": {
     "Numerology": {
       "Name_Number": 4,
+      "Name_Number_Chaldean": 4,
+      "Name_Number_Pythagorean": 9,
       "Radical_Number": 7,
       "Radical_Ruler": "Ketu",
       "Destiny_Number": 2,
-      "Friendly_Numbers": "1, 2, 4",
-      "Evil_Numbers": "8, 9",
-      "Neutral_Numbers": "Other remaining"
+      "Friendly_Numbers": "5, 6, 8",
+      "Evil_Numbers": "1, 2, 9",
+      "Neutral_Numbers": "3, 4"
     },
     "Gemstones": {
       "Life_Stone": {
@@ -145,7 +147,7 @@
     "Astrological_Points": {
       "Yogakaraka": "Saturn",
       "Lucky_Numbers": "6, 15, 24, 33",
-      "Lucky_Days": "Wed, Fri",
+      "Lucky_Days": "Wed, Fri, Sat",
       "Lucky_Stone": "Blue Sapphire",
       "Lucky_Metal": "Iron",
       "Friendly_Signs": "Capricorn, Aquarius, Taurus, Libra, Gemini, Virgo, Cancer, Leo",
