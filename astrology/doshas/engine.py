@@ -1,12 +1,9 @@
 
+from astrology.constants import KAALSARP_TYPES
+
 # ==============================================================================
 # KAALSARP DOSHA
 # ==============================================================================
-
-KAALSARP_TYPES = {
-    1: "Anant", 2: "Kulik", 3: "Vasuki", 4: "Shankhpal", 5: "Padma", 6: "Mahapadma",
-    7: "Takshak", 8: "Karkotak", 9: "Shankhchud", 10: "Ghatak", 11: "Vishdhar", 12: "Sheshnag"
-}
 
 def check_kaalsarp(planets, asc_deg):
     rahu, ketu = planets["Rahu"], planets["Ketu"]

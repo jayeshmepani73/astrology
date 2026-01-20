@@ -4,43 +4,14 @@ from astronomy.ephemeris import normalize
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime
 from astrology.constants import (
     CHARA_KARANAS, STHIRA_KARANAS, NAKSHATRA_NAMES, 
-    VIMSHOTTARI_ORDER, NAK_SPAN_DEG, NAK_SPAN_MIN
+    VIMSHOTTARI_ORDER, NAK_SPAN_DEG, NAK_SPAN_MIN,
+    TITHI_NAMES, YOGA_NAMES, VARA_NAMES, RITU_NAMES, HINDU_MONTHS, SAMVATSARA_NAMES,
+    RITU_MONTH_MAPPING
 )
 
-# ==============================================================================
-# CONSTANTS
-# ==============================================================================
 
-TITHI_NAMES = [
-    "Pratipada", "Dwitiya", "Tritiya", "Chaturthi", "Panchami", "Shashti",
-    "Saptami", "Ashtami", "Navami", "Dashami", "Ekadashi", "Dwadashi",
-    "Trayodashi", "Chaturdashi", "Purnima",
-    "Pratipada", "Dwitiya", "Tritiya", "Chaturthi", "Panchami", "Shashti",
-    "Saptami", "Ashtami", "Navami", "Dashami", "Ekadashi", "Dwadashi",
-    "Trayodashi", "Chaturdashi", "Amavasya"
-]
 
-YOGA_NAMES = [
-    "Vishkumbha", "Priti", "Ayushman", "Saubhagya", "Shobhana", "Atiganda",
-    "Sukarma", "Dhriti", "Shula", "Ganda", "Vriddhi", "Dhruva",
-    "Vyaghata", "Harshana", "Vajra", "Siddhi", "Vyatipata", "Variyan",
-    "Parigha", "Shiva", "Siddha", "Sadhya", "Shubha", "Shukla",
-    "Brahma", "Indra", "Vaidhriti"
-]
 
-VARA_NAMES = ["Ravivara", "Somavara", "Mangalvara", "Budhavara", "Guruvara", "Shukravara", "Shanivara"]
-
-RITU_NAMES = ["Vasant (Spring)", "Grishma (Summer)", "Varsha (Monsoon)", "Sharad (Autumn)", "Hemant (Pre-Winter)", "Shishir (Winter)"]
-
-HINDU_MONTHS = ["Chaitra", "Vaisakha", "Jyeshtha", "Ashadha", "Shravana", "Bhadrapada", "Ashvina", "Kartika", "Margashirsha", "Pausha", "Magha", "Phalguna"]
-
-SAMVATSARA_NAMES = [
-    "Prabhava", "Vibhava", "Shukla", "Pramoda", "Prajapati", "Angirasa", "Srimukha", "Bhava", "Yuva", "Dhatri", "Ishvara", "Bahudhanya",
-    "Pramathi", "Vikrama", "Vrishaprajapati", "Chitrabhanu", "Subhanu", "Tarana", "Parthiva", "Vyaya", "Sarvajit", "Sarvadhari", "Virodhi", "Vikriti",
-    "Khara", "Nandana", "Vijaya", "Jaya", "Manmatha", "Durmukhi", "Hemalamba", "Vilambi", "Vikari", "Sharvari", "Plava", "Shubhakrit",
-    "Shobhakrit", "Krodhi", "Vishvavasu", "Parabhava", "Plavanga", "Kilaka", "Saumya", "Sadharana", "Virodhikrit", "Paridhavi", "Pramadi", "Ananda",
-    "Rakshasa", "Nala", "Pingala", "Kalayukta", "Siddharthi", "Raudra", "Durmati", "Dundubhi", "Rudhirodgari", "Raktakshi", "Krodhana", "Kshaya"
-]
 
 # ==============================================================================
 # ELEMENT CALCULATORS
@@ -81,7 +52,7 @@ def get_ayana(sun_lon):
 
 def get_ritu(sun_lon):
     s_idx = int(sun_lon / 30)
-    m = {11:0, 0:0, 1:1, 2:1, 3:2, 4:2, 5:3, 6:3, 7:4, 8:4, 9:5, 10:5}
+    m = RITU_MONTH_MAPPING
     return RITU_NAMES[m.get(s_idx, 0)]
 
 def get_samvat(year, month):
