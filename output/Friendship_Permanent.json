@@ -1,65 +1,65 @@
 {
   "Sun": {
-    "Sun": "---",
-    "Moon": "Friend",
-    "Mars": "Friend",
-    "Mercury": "Neutral",
-    "Jupiter": "Friend",
-    "Venus": "Enemy",
-    "Saturn": "Enemy"
+    "Sun": "self",
+    "Moon": "friend",
+    "Mars": "friend",
+    "Mercury": "neutral",
+    "Jupiter": "friend",
+    "Venus": "enemy",
+    "Saturn": "enemy"
   },
   "Moon": {
-    "Sun": "Friend",
-    "Moon": "---",
-    "Mars": "Neutral",
-    "Mercury": "Friend",
-    "Jupiter": "Neutral",
-    "Venus": "Neutral",
-    "Saturn": "Neutral"
+    "Sun": "friend",
+    "Moon": "self",
+    "Mars": "neutral",
+    "Mercury": "friend",
+    "Jupiter": "neutral",
+    "Venus": "neutral",
+    "Saturn": "neutral"
   },
   "Mars": {
-    "Sun": "Friend",
-    "Moon": "Friend",
-    "Mars": "---",
-    "Mercury": "Enemy",
-    "Jupiter": "Friend",
-    "Venus": "Neutral",
-    "Saturn": "Neutral"
+    "Sun": "friend",
+    "Moon": "friend",
+    "Mars": "self",
+    "Mercury": "enemy",
+    "Jupiter": "friend",
+    "Venus": "neutral",
+    "Saturn": "neutral"
   },
   "Mercury": {
-    "Sun": "Friend",
-    "Moon": "Enemy",
-    "Mars": "Neutral",
-    "Mercury": "---",
-    "Jupiter": "Neutral",
-    "Venus": "Friend",
-    "Saturn": "Neutral"
+    "Sun": "friend",
+    "Moon": "enemy",
+    "Mars": "neutral",
+    "Mercury": "self",
+    "Jupiter": "neutral",
+    "Venus": "friend",
+    "Saturn": "neutral"
   },
   "Jupiter": {
-    "Sun": "Friend",
-    "Moon": "Friend",
-    "Mars": "Friend",
-    "Mercury": "Enemy",
-    "Jupiter": "---",
-    "Venus": "Enemy",
-    "Saturn": "Neutral"
+    "Sun": "friend",
+    "Moon": "friend",
+    "Mars": "friend",
+    "Mercury": "enemy",
+    "Jupiter": "self",
+    "Venus": "enemy",
+    "Saturn": "neutral"
   },
   "Venus": {
-    "Sun": "Enemy",
-    "Moon": "Enemy",
-    "Mars": "Neutral",
-    "Mercury": "Friend",
-    "Jupiter": "Neutral",
-    "Venus": "---",
-    "Saturn": "Friend"
+    "Sun": "enemy",
+    "Moon": "enemy",
+    "Mars": "neutral",
+    "Mercury": "friend",
+    "Jupiter": "neutral",
+    "Venus": "self",
+    "Saturn": "friend"
   },
   "Saturn": {
-    "Sun": "Enemy",
-    "Moon": "Enemy",
-    "Mars": "Enemy",
-    "Mercury": "Friend",
-    "Jupiter": "Neutral",
-    "Venus": "Friend",
-    "Saturn": "---"
+    "Sun": "enemy",
+    "Moon": "enemy",
+    "Mars": "enemy",
+    "Mercury": "friend",
+    "Jupiter": "neutral",
+    "Venus": "friend",
+    "Saturn": "self"
   }
 }

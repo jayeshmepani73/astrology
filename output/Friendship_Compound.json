@@ -1,6 +1,6 @@
 {
   "Sun": {
-    "Sun": "---",
+    "Sun": "self",
     "Moon": "Neutral",
     "Mars": "Neutral",
     "Mercury": "Friend",
@@ -10,7 +10,7 @@
   },
   "Moon": {
     "Sun": "Neutral",
-    "Moon": "---",
+    "Moon": "self",
     "Mars": "Enemy",
     "Mercury": "Neutral",
     "Jupiter": "Enemy",
@@ -20,7 +20,7 @@
   "Mars": {
     "Sun": "Neutral",
     "Moon": "Neutral",
-    "Mars": "---",
+    "Mars": "self",
     "Mercury": "Neutral",
     "Jupiter": "GreatFriend",
     "Venus": "Friend",
@@ -30,7 +30,7 @@
     "Sun": "GreatFriend",
     "Moon": "GreatEnemy",
     "Mars": "Friend",
-    "Mercury": "---",
+    "Mercury": "self",
     "Jupiter": "Friend",
     "Venus": "GreatFriend",
     "Saturn": "Friend"
@@ -40,7 +40,7 @@
     "Moon": "Neutral",
     "Mars": "GreatFriend",
     "Mercury": "Neutral",
-    "Jupiter": "---",
+    "Jupiter": "self",
     "Venus": "Neutral",
     "Saturn": "Friend"
   },
@@ -50,7 +50,7 @@
     "Mars": "Friend",
     "Mercury": "GreatFriend",
     "Jupiter": "Friend",
-    "Venus": "---",
+    "Venus": "self",
     "Saturn": "Neutral"
   },
   "Saturn": {
@@ -60,6 +60,6 @@
     "Mercury": "GreatFriend",
     "Jupiter": "Friend",
     "Venus": "Neutral",
-    "Saturn": "---"
+    "Saturn": "self"
   }
 }

@@ -1,65 +1,65 @@
 {
   "Sun": {
-    "Sun": "---",
-    "Moon": "Enemy",
-    "Mars": "Enemy",
-    "Mercury": "Friend",
-    "Jupiter": "Friend",
-    "Venus": "Friend",
-    "Saturn": "Friend"
+    "Sun": "self",
+    "Moon": "enemy",
+    "Mars": "enemy",
+    "Mercury": "friend",
+    "Jupiter": "friend",
+    "Venus": "friend",
+    "Saturn": "friend"
   },
   "Moon": {
-    "Sun": "Enemy",
-    "Moon": "---",
-    "Mars": "Enemy",
-    "Mercury": "Enemy",
-    "Jupiter": "Enemy",
-    "Venus": "Friend",
-    "Saturn": "Enemy"
+    "Sun": "enemy",
+    "Moon": "self",
+    "Mars": "enemy",
+    "Mercury": "enemy",
+    "Jupiter": "enemy",
+    "Venus": "friend",
+    "Saturn": "enemy"
   },
   "Mars": {
-    "Sun": "Enemy",
-    "Moon": "Enemy",
-    "Mars": "---",
-    "Mercury": "Friend",
-    "Jupiter": "Friend",
-    "Venus": "Friend",
-    "Saturn": "Friend"
+    "Sun": "enemy",
+    "Moon": "enemy",
+    "Mars": "self",
+    "Mercury": "friend",
+    "Jupiter": "friend",
+    "Venus": "friend",
+    "Saturn": "friend"
   },
   "Mercury": {
-    "Sun": "Friend",
-    "Moon": "Enemy",
-    "Mars": "Friend",
-    "Mercury": "---",
-    "Jupiter": "Friend",
-    "Venus": "Friend",
-    "Saturn": "Friend"
+    "Sun": "friend",
+    "Moon": "enemy",
+    "Mars": "friend",
+    "Mercury": "self",
+    "Jupiter": "friend",
+    "Venus": "friend",
+    "Saturn": "friend"
   },
   "Jupiter": {
-    "Sun": "Friend",
-    "Moon": "Enemy",
-    "Mars": "Friend",
-    "Mercury": "Friend",
-    "Jupiter": "---",
-    "Venus": "Friend",
-    "Saturn": "Friend"
+    "Sun": "friend",
+    "Moon": "enemy",
+    "Mars": "friend",
+    "Mercury": "friend",
+    "Jupiter": "self",
+    "Venus": "friend",
+    "Saturn": "friend"
   },
   "Venus": {
-    "Sun": "Friend",
-    "Moon": "Friend",
-    "Mars": "Friend",
-    "Mercury": "Friend",
-    "Jupiter": "Friend",
-    "Venus": "---",
-    "Saturn": "Enemy"
+    "Sun": "friend",
+    "Moon": "friend",
+    "Mars": "friend",
+    "Mercury": "friend",
+    "Jupiter": "friend",
+    "Venus": "self",
+    "Saturn": "enemy"
   },
   "Saturn": {
-    "Sun": "Friend",
-    "Moon": "Enemy",
-    "Mars": "Friend",
-    "Mercury": "Friend",
-    "Jupiter": "Friend",
-    "Venus": "Enemy",
-    "Saturn": "---"
+    "Sun": "friend",
+    "Moon": "enemy",
+    "Mars": "friend",
+    "Mercury": "friend",
+    "Jupiter": "friend",
+    "Venus": "enemy",
+    "Saturn": "self"
   }
 }

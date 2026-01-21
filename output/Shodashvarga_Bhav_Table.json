@@ -1,194 +1,146 @@
 {
-  "Lagna": {
+  "D1": {
     "Sun": 4,
     "Moon": 9,
     "Mars": 4,
     "Mercury": 5,
     "Jupiter": 3,
     "Venus": 6,
-    "Saturn": 2,
-    "Rahu": 1,
-    "Ketu": 7,
-    "Lagna": 1
+    "Saturn": 2
   },
-  "Hora": {
+  "D2": {
     "Sun": 12,
     "Moon": 12,
     "Mars": 12,
     "Mercury": 1,
     "Jupiter": 1,
     "Venus": 1,
-    "Saturn": 1,
-    "Rahu": 1,
-    "Ketu": 1,
-    "Lagna": 1
+    "Saturn": 1
   },
-  "Drekkana": {
+  "D3": {
     "Sun": 4,
     "Moon": 1,
     "Mars": 12,
     "Mercury": 1,
     "Jupiter": 11,
     "Venus": 2,
-    "Saturn": 6,
-    "Rahu": 9,
-    "Ketu": 3,
-    "Lagna": 1
+    "Saturn": 6
   },
-  "Chaturthamsha": {
+  "D4": {
     "Sun": 4,
     "Moon": 12,
     "Mars": 1,
     "Mercury": 2,
     "Jupiter": 12,
     "Venus": 12,
-    "Saturn": 5,
-    "Rahu": 10,
-    "Ketu": 4,
-    "Lagna": 1
+    "Saturn": 5
   },
-  "Saptamamsha": {
+  "D7": {
     "Sun": 11,
     "Moon": 5,
     "Mars": 9,
     "Mercury": 4,
     "Jupiter": 1,
     "Venus": 9,
-    "Saturn": 4,
-    "Rahu": 12,
-    "Ketu": 6,
-    "Lagna": 1
+    "Saturn": 4
   },
-  "Navamsha": {
+  "D9": {
     "Sun": 5,
     "Moon": 7,
     "Mars": 2,
     "Mercury": 11,
     "Jupiter": 4,
     "Venus": 6,
-    "Saturn": 4,
-    "Rahu": 11,
-    "Ketu": 5,
-    "Lagna": 1
+    "Saturn": 4
   },
-  "Dashamamsha": {
+  "D10": {
     "Sun": 9,
     "Moon": 2,
     "Mars": 5,
     "Mercury": 3,
     "Jupiter": 12,
     "Venus": 6,
-    "Saturn": 11,
-    "Rahu": 11,
-    "Ketu": 5,
-    "Lagna": 1
+    "Saturn": 11
   },
-  "Dwadashamamsha": {
+  "D12": {
     "Sun": 6,
     "Moon": 2,
     "Mars": 2,
     "Mercury": 3,
     "Jupiter": 12,
     "Venus": 2,
-    "Saturn": 6,
-    "Rahu": 11,
-    "Ketu": 5,
-    "Lagna": 1
+    "Saturn": 6
   },
-  "Shodashamsha": {
+  "D16": {
     "Sun": 3,
     "Moon": 11,
     "Mars": 9,
     "Mercury": 2,
     "Jupiter": 4,
     "Venus": 2,
-    "Saturn": 6,
-    "Rahu": 10,
-    "Ketu": 10,
-    "Lagna": 1
+    "Saturn": 6
   },
-  "Vimshamsha": {
+  "D20": {
     "Sun": 4,
     "Moon": 4,
     "Mars": 8,
     "Mercury": 5,
     "Jupiter": 11,
     "Venus": 9,
-    "Saturn": 8,
-    "Rahu": 9,
-    "Ketu": 9,
-    "Lagna": 1
+    "Saturn": 8
   },
-  "Chaturvimshamsha": {
+  "D24": {
     "Sun": 6,
     "Moon": 10,
     "Mars": 9,
     "Mercury": 9,
     "Jupiter": 6,
     "Venus": 5,
-    "Saturn": 10,
-    "Rahu": 9,
-    "Ketu": 9,
-    "Lagna": 1
+    "Saturn": 10
   },
-  "Saptavimshamsha": {
+  "D27": {
     "Sun": 2,
     "Moon": 8,
     "Mars": 3,
     "Mercury": 8,
     "Jupiter": 11,
     "Venus": 5,
-    "Saturn": 10,
-    "Rahu": 7,
-    "Ketu": 1,
-    "Lagna": 1
+    "Saturn": 10
   },
-  "Trimshamsha": {
+  "D30": {
     "Sun": 10,
     "Moon": 9,
     "Mars": 12,
     "Mercury": 3,
     "Jupiter": 3,
     "Venus": 12,
-    "Saturn": 4,
-    "Rahu": 3,
-    "Ketu": 3,
-    "Lagna": 1
+    "Saturn": 4
   },
-  "Khavedamsha": {
+  "D40": {
     "Sun": 2,
     "Moon": 12,
     "Mars": 10,
     "Mercury": 6,
     "Jupiter": 1,
     "Venus": 3,
-    "Saturn": 5,
-    "Rahu": 6,
-    "Ketu": 6,
-    "Lagna": 1
+    "Saturn": 5
   },
-  "Akshavedamsha": {
+  "D45": {
     "Sun": 9,
     "Moon": 5,
     "Mars": 3,
     "Mercury": 9,
     "Jupiter": 8,
     "Venus": 3,
-    "Saturn": 11,
-    "Rahu": 5,
-    "Ketu": 5,
-    "Lagna": 1
+    "Saturn": 11
   },
-  "Shashtiamsha": {
+  "D60": {
     "Sun": 11,
     "Moon": 11,
     "Mars": 11,
     "Mercury": 2,
     "Jupiter": 7,
     "Venus": 1,
-    "Saturn": 9,
-    "Rahu": 1,
-    "Ketu": 1,
-    "Lagna": 1
+    "Saturn": 9
   }
 }

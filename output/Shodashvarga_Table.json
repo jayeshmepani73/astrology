@@ -1,194 +1,146 @@
 {
-  "Lagna": {
+  "D1": {
     "Sun": "Leo",
     "Moon": "Capricorn",
     "Mars": "Leo",
     "Mercury": "Virgo",
     "Jupiter": "Cancer",
     "Venus": "Libra",
-    "Saturn": "Gemini",
-    "Rahu": "Taurus",
-    "Ketu": "Scorpio",
-    "Ascendant": "Taurus"
+    "Saturn": "Gemini"
   },
-  "Hora": {
+  "D2": {
     "Sun": "Cancer",
     "Moon": "Cancer",
     "Mars": "Cancer",
     "Mercury": "Leo",
     "Jupiter": "Leo",
     "Venus": "Leo",
-    "Saturn": "Leo",
-    "Rahu": "Leo",
-    "Ketu": "Leo",
-    "Ascendant": "Leo"
+    "Saturn": "Leo"
   },
-  "Drekkana": {
+  "D3": {
     "Sun": "Aries",
     "Moon": "Capricorn",
     "Mars": "Sagittarius",
     "Mercury": "Capricorn",
     "Jupiter": "Scorpio",
     "Venus": "Aquarius",
-    "Saturn": "Gemini",
-    "Rahu": "Virgo",
-    "Ketu": "Pisces",
-    "Ascendant": "Capricorn"
+    "Saturn": "Gemini"
   },
-  "Chaturthamsha": {
+  "D4": {
     "Sun": "Taurus",
     "Moon": "Capricorn",
     "Mars": "Aquarius",
     "Mercury": "Pisces",
     "Jupiter": "Capricorn",
     "Venus": "Capricorn",
-    "Saturn": "Gemini",
-    "Rahu": "Scorpio",
-    "Ketu": "Taurus",
-    "Ascendant": "Aquarius"
+    "Saturn": "Gemini"
   },
-  "Saptamamsha": {
+  "D7": {
     "Sun": "Aquarius",
     "Moon": "Leo",
     "Mars": "Sagittarius",
     "Mercury": "Cancer",
     "Jupiter": "Aries",
     "Venus": "Sagittarius",
-    "Saturn": "Cancer",
-    "Rahu": "Pisces",
-    "Ketu": "Virgo",
-    "Ascendant": "Aries"
+    "Saturn": "Cancer"
   },
-  "Navamsha": {
+  "D9": {
     "Sun": "Sagittarius",
     "Moon": "Aquarius",
     "Mars": "Virgo",
     "Mercury": "Gemini",
     "Jupiter": "Scorpio",
     "Venus": "Capricorn",
-    "Saturn": "Scorpio",
-    "Rahu": "Gemini",
-    "Ketu": "Sagittarius",
-    "Ascendant": "Leo"
+    "Saturn": "Scorpio"
   },
-  "Dashamamsha": {
+  "D10": {
     "Sun": "Taurus",
     "Moon": "Libra",
     "Mars": "Capricorn",
     "Mercury": "Scorpio",
     "Jupiter": "Leo",
     "Venus": "Aquarius",
-    "Saturn": "Cancer",
-    "Rahu": "Cancer",
-    "Ketu": "Capricorn",
-    "Ascendant": "Virgo"
+    "Saturn": "Cancer"
   },
-  "Dwadashamamsha": {
+  "D12": {
     "Sun": "Cancer",
     "Moon": "Pisces",
     "Mars": "Pisces",
     "Mercury": "Aries",
     "Jupiter": "Capricorn",
     "Venus": "Pisces",
-    "Saturn": "Cancer",
-    "Rahu": "Sagittarius",
-    "Ketu": "Gemini",
-    "Ascendant": "Aquarius"
+    "Saturn": "Cancer"
   },
-  "Shodashamsha": {
+  "D16": {
     "Sun": "Scorpio",
     "Moon": "Cancer",
     "Mars": "Taurus",
     "Mercury": "Libra",
     "Jupiter": "Sagittarius",
     "Venus": "Libra",
-    "Saturn": "Aquarius",
-    "Rahu": "Gemini",
-    "Ketu": "Gemini",
-    "Ascendant": "Virgo"
+    "Saturn": "Aquarius"
   },
-  "Vimshamsha": {
+  "D20": {
     "Sun": "Cancer",
     "Moon": "Cancer",
     "Mars": "Scorpio",
     "Mercury": "Leo",
     "Jupiter": "Aquarius",
     "Venus": "Sagittarius",
-    "Saturn": "Scorpio",
-    "Rahu": "Sagittarius",
-    "Ketu": "Sagittarius",
-    "Ascendant": "Aries"
+    "Saturn": "Scorpio"
   },
-  "Chaturvimshamsha": {
+  "D24": {
     "Sun": "Cancer",
     "Moon": "Scorpio",
     "Mars": "Libra",
     "Mercury": "Libra",
     "Jupiter": "Cancer",
     "Venus": "Gemini",
-    "Saturn": "Scorpio",
-    "Rahu": "Libra",
-    "Ketu": "Libra",
-    "Ascendant": "Aquarius"
+    "Saturn": "Scorpio"
   },
-  "Saptavimshamsha": {
+  "D27": {
     "Sun": "Gemini",
     "Moon": "Sagittarius",
     "Mars": "Cancer",
     "Mercury": "Sagittarius",
     "Jupiter": "Pisces",
     "Venus": "Virgo",
-    "Saturn": "Aquarius",
-    "Rahu": "Scorpio",
-    "Ketu": "Taurus",
-    "Ascendant": "Taurus"
+    "Saturn": "Aquarius"
   },
-  "Trimshamsha": {
+  "D30": {
     "Sun": "Libra",
     "Moon": "Virgo",
     "Mars": "Sagittarius",
     "Mercury": "Pisces",
     "Jupiter": "Pisces",
     "Venus": "Sagittarius",
-    "Saturn": "Aries",
-    "Rahu": "Pisces",
-    "Ketu": "Pisces",
-    "Ascendant": "Capricorn"
+    "Saturn": "Aries"
   },
-  "Khavedamsha": {
+  "D40": {
     "Sun": "Cancer",
     "Moon": "Taurus",
     "Mars": "Pisces",
     "Mercury": "Scorpio",
     "Jupiter": "Gemini",
     "Venus": "Leo",
-    "Saturn": "Libra",
-    "Rahu": "Scorpio",
-    "Ketu": "Scorpio",
-    "Ascendant": "Gemini"
+    "Saturn": "Libra"
   },
-  "Akshavedamsha": {
+  "D45": {
     "Sun": "Aries",
     "Moon": "Sagittarius",
     "Mars": "Libra",
     "Mercury": "Aries",
     "Jupiter": "Pisces",
     "Venus": "Libra",
-    "Saturn": "Gemini",
-    "Rahu": "Sagittarius",
-    "Ketu": "Sagittarius",
-    "Ascendant": "Leo"
+    "Saturn": "Gemini"
   },
-  "Shashtiamsha": {
+  "D60": {
     "Sun": "Pisces",
     "Moon": "Pisces",
     "Mars": "Pisces",
     "Mercury": "Gemini",
     "Jupiter": "Scorpio",
     "Venus": "Taurus",
-    "Saturn": "Capricorn",
-    "Rahu": "Taurus",
-    "Ketu": "Taurus",
-    "Ascendant": "Taurus"
+    "Saturn": "Capricorn"
   }
 }

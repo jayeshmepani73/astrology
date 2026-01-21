@@ -70,7 +70,7 @@ def get_node_agents(planets, h_map):
         agents[node].add(get_sign_lord(int(lon/30)))
         for p, p_lon in planets.items():
             if p not in ["Rahu", "Ketu"] and is_conjunct(node, p, planets): agents[node].add(p)
-        for p in get_aspects_to_planet(node, planets): agents[node].add(p)
+        # for p in get_aspects_to_planet(node, planets): agents[node].add(p) # Disabled to match Reference App (Strict Rules)
     return {k: list(v) for k, v in agents.items()}
 
 def calculate_all_kp_significators(planets, cusps, h_map):
@@ -91,14 +91,14 @@ def calculate_all_kp_significators(planets, cusps, h_map):
         for p, sl in p_star_lords.items():
             if sl in occ:
                 la.append(p)
-                if p in p_rep_by: la.extend(p_rep_by[p])
+                # if p in p_rep_by: la.extend(p_rep_by[p])
         lc = []
         for p, sl in p_star_lords.items():
             if sl == own:
                 lc.append(p)
-                if p in p_rep_by: lc.extend(p_rep_by[p])
+                # if p in p_rep_by: lc.extend(p_rep_by[p])
         ld = [own]
-        if own in p_rep_by: ld.extend(p_rep_by[own])
+        # if own in p_rep_by: ld.extend(p_rep_by[own])
         sigs[h] = {"A": sorted(list(set(la))), "B": sorted(list(set(occ))), "C": sorted(list(set(lc))), "D": sorted(list(set(ld)))}
     return sigs
 
@@ -162,3 +162,44 @@ def get_house_significators(h_num, h_map, planets, cusps):
 
 def calculate_fortuna(asc, sun, moon): return normalize(asc + moon - sun)
 
+def get_planetary_significators(house_sigs):
+    """
+    Pivots House-based significators to Planet-based.
+    Returns {Planet: {I: [Houses], II: [Houses], III: [Houses], IV: [Houses]}}
+    """
+    p_sigs = {}
+    # Initialize for all planets + nodes
+    all_p = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu", "Uranus", "Neptune", "Pluto"]
+    for p in all_p: 
+        p_sigs[p] = {"I":[], "II":[], "III":[], "IV":[]}
+
+    for h, levels in house_sigs.items():
+        h_int = int(h)
+        # Level A -> I
+        for p in levels["A"]:
+            if p not in p_sigs: p_sigs[p] = {"I":[], "II":[], "III":[], "IV":[]}
+            p_sigs[p]["I"].append(h_int)
+        # Level B -> II
+        for p in levels["B"]:
+            if p not in p_sigs: p_sigs[p] = {"I":[], "II":[], "III":[], "IV":[]}
+            p_sigs[p]["II"].append(h_int)
+        # Level C -> III
+        for p in levels["C"]:
+            if p not in p_sigs: p_sigs[p] = {"I":[], "II":[], "III":[], "IV":[]}
+            p_sigs[p]["III"].append(h_int)
+        # Level D -> IV
+        for p in levels["D"]:
+            if p not in p_sigs: p_sigs[p] = {"I":[], "II":[], "III":[], "IV":[]}
+            p_sigs[p]["IV"].append(h_int)
+            
+    # Sort lists and clean empty
+    final_sigs = {}
+    for p in p_sigs:
+        has_data = False
+        for k in ["I", "II", "III", "IV"]:
+            p_sigs[p][k] = sorted(list(set(p_sigs[p][k])))
+            if p_sigs[p][k]: has_data = True
+        if has_data:
+            final_sigs[p] = p_sigs[p]
+            
+    return final_sigs
