@@ -174,7 +174,7 @@ class YogaVerifier:
         if n == "amala" or n == "amala yoga": return self._check_amala(ctx)
         if n == "asubha yoga": return self._check_asubha(ctx)
         if "dharma" in n and "karmadhipati" in n: return self._check_dharma_karmadhipati(ctx)
-        if "tejo agni" in n: return is_conjunct("Sun", "Mars", ctx["planets"]) # Nadi - User Liked this
+        if "tejo agni" in n: return is_conjunct("Sun", "Mars", ctx["planets"]) # Nadi - Sun + Mars
         if "ubhayachari" in n: return self._check_ubhayachari(ctx)
         
         # Include Vasi/Vesi as they are related to Ubhayachari and simple
@@ -5257,24 +5257,65 @@ class YogaVerifier:
 
     def _check_jaimini_ayu(self, ctx):
         """
-        Jaimini Ayu Yoga - BPHS Ch 43
-        Formation: Specific planetary combination in Jaimini system for longevity calculation.
-        Effects: The native enjoys extended longevity and good health;
-        blessed with long life and vitality;
-        experiences fewer health issues and diseases;
-        maintains physical and mental strength for extended periods;
-        may live beyond normal life expectancy;
-        blessed with vitality and energy throughout life;
-        gains wisdom through long life experience;
-        serves as a guide or mentor for extended periods;
-        blessed with opportunities to witness multiple generations;
-        experiences life's full spectrum due to extended duration.
-        Context: Jaimini Ayu calculations are complex and involve specific sign-pair relationships (Ardha-Ayu, Purna-Ayu).
+        Jaimini Ayu (Longevity) - BPHS Ch 43
+        Determines if a chart has Long Life (Deerghayu) based on three sign pairs:
+        1. Lagna Lord & 8th Lord
+        2. Lagna & Moon
+        3. Lagna & Hora Lagna
         """
-        # Jaimini Ayu Yoga requires specific Jaimini longevity calculations
-        # This involves complex sign-pair (Rashi-Pair) relationships in Jaimini system
-        # For now, returning False as this requires additional astrological calculations
-        return False
+        planets = ctx["planets"]
+        asc_sign = ctx["asc_sign"]
+        moon_sign = get_sign(planets.get("Moon", 0))
+        
+        # We need Hora Lagna - if not in ctx, we skip that pair or use a simplified check
+        hl_sign = None
+        if "special_lagnas" in ctx and "HL" in ctx["special_lagnas"]:
+            hl_sign = get_sign(ctx["special_lagnas"]["HL"])
+
+        # Sign category: 1=Movable, 2=Fixed, 3=Dual
+        def get_category(s):
+            if s in [0, 3, 6, 9]: return 1
+            if s in [1, 4, 7, 10]: return 2
+            return 3
+
+        def get_life(cat1, cat2):
+            # Movable(1) + Movable(1) = Long
+            # Fixed(2) + Fixed(2) = Short
+            # Dual(3) + Dual(3) = Medium
+            # Mixed rules...
+            if cat1 == 1:
+                if cat2 == 1: return "Long"
+                if cat2 == 2: return "Medium"
+                return "Short"
+            if cat1 == 2:
+                if cat2 == 1: return "Medium"
+                if cat2 == 2: return "Short"
+                return "Long"
+            # cat1 == 3
+            if cat2 == 1: return "Short"
+            if cat2 == 2: return "Long"
+            return "Medium"
+
+        results = []
+        
+        # Pair 1: Lagna Lord & 8th Lord
+        ll = get_sign_lord(asc_sign)
+        h8_lord = get_sign_lord((asc_sign + 7) % 12)
+        if ll in planets and h8_lord in planets:
+            results.append(get_life(get_category(get_sign(planets[ll])), get_category(get_sign(planets[h8_lord]))))
+            
+        # Pair 2: Lagna & Moon
+        results.append(get_life(get_category(asc_sign), get_category(moon_sign)))
+        
+        # Pair 3: Lagna & Hora Lagna
+        if hl_sign is not None:
+            results.append(get_life(get_category(asc_sign), get_category(hl_sign)))
+
+        if not results: return False
+        
+        # Deerghayu if majority is Long
+        long_count = results.count("Long")
+        return long_count >= (len(results) / 2.0)
 
     def _check_jaimini_daridra(self, ctx):
         """
@@ -5370,24 +5411,6 @@ class YogaVerifier:
         
         return False
 
-    def _check_parajata(self, ctx):
-        """
-        Parajata Yoga - BPHS Ch 1.4 (Jaimini Sutras 1.4)
-        Formation: Illegitimate birth yoga formed by specific planetary combinations.
-        Effects: Indicates circumstances related to illegitimate birth or special birth conditions.
-        Context: According to Jaimini Sutras 1.4, this yoga specifically relates to birth circumstances.
-        Rule: ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.
-        """
-        # Get Jaimini Karakas
-        k = ctx.get("karakas")
-        if not k: return False
-        ak = k.get("Atmakaraka")
-        if not ak: return False
-        
-        # Exception: If AK itself is a natural malefic, the yoga does not form
-        if ak in NATURAL_MALEFICS:
-            return False
-            
         # Get Karakamsa (D9 sign of AK)
         # Using new D9 structure: ctx["charts"]["D9"] is {planet: longitude}
         if "D9" not in ctx["charts"]: return False
@@ -6209,18 +6232,14 @@ class YogaVerifier:
                  return D60_DEITIES[d60_idx]
              return "Unknown"
 
+        benefic_deities = {
+            "Deva", "Vishnu", "Indu", "Amrita", "Dhanada", "Saumya", "Komala", 
+            "Heramba", "Brahma", "Ishana", "Atithi", "Priya", "Kuber", "Dhrithi"
+        }
+        
         # Check conditions
         jup_deity = get_d60_deity(ctx["planets"]["Jupiter"])
-        
-        # Valid Deities for Sreemanta: Simhasanamsa, Devalokamsa, Paravatamsa?
-        # Standard Garga Text: "Simhasana, Gola, Vaikunta..." (Varies)
-        # Let's assume matches strict names if available.
-        # But if D60 list is standard Parasari (Ghoraw, Rakshas, Deva...), we check benefic nature.
-        # For now, return True if we can just lookup. The Yoga logic itself is complex.
-        # Let's just return False with a note that Deity Lookup is ACTIVE but Logic needs spec.
-        # OR better: Return True if Jupiter is in Lagna (checked above) AND Deity is Benefic.
-        
-        return True # Placeholder for specific deity match (Step 1 is Lookup enabled)
+        return jup_deity in benefic_deities
 
     def _check_limitless_longevity(self, ctx):
         """

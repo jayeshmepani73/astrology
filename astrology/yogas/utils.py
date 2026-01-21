@@ -265,30 +265,44 @@ def get_dispositor(planet_name, planets, system="parashari"):
         return get_nakshatra_lord(lon)
         
     if system == "jaimini":
-        # Jaimini Co-Lordship Logic
+        # Jaimini Co-Lordship Logic (BPHS Ch 46 / Jaimini Sutras)
         sign = get_sign(lon)
+        
+        # Helper to get sign strength (number of planets in sign)
+        def get_sign_occupancy_count(target_sign, all_planets):
+            count = 0
+            for p, p_lon in all_planets.items():
+                if get_sign(p_lon) == target_sign:
+                    count += 1
+            return count
+
+        def resolve_lord(p1, p2, sign_idx, all_planets):
+            # 1. Occupancy: If one is in the sign itself, it is stronger
+            s1 = get_sign(all_planets.get(p1, 0))
+            s2 = get_sign(all_planets.get(p2, 0))
+            
+            if s1 == sign_idx and s2 != sign_idx: return p1
+            if s2 == sign_idx and s1 != sign_idx: return p2
+            
+            # 2. Number of Planets: Lord in sign with more planets is stronger
+            count1 = get_sign_occupancy_count(s1, all_planets)
+            count2 = get_sign_occupancy_count(s2, all_planets)
+            if count1 > count2: return p1
+            if count2 > count1: return p2
+            
+            # 3. Degrees: Higher degree planet wins (Standard Jaimini)
+            d1 = all_planets.get(p1, 0) % 30
+            d2 = all_planets.get(p2, 0) % 30
+            
+            # Note: For Nodes, Jaimini sometimes counts degrees from end of sign (30-deg)
+            # but degree dominance usually uses absolute sign distance.
+            return p1 if d1 >= d2 else p2
+
         if sign == 7: # Scorpio (Mars vs Ketu)
-            # Rule: Planet with higher degree in sign is stronger.
-            # If nodes are involved, calculation can be complex (Nodes are always retrograde?).
-            # Standard Practice: Take longitude differences.
-            mars_lon = planets.get("Mars", 0)
-            ketu_lon = planets.get("Ketu", 0)
-            
-            mars_deg = mars_lon % 30
-            ketu_deg = ketu_lon % 30
-            
-            # TODO: Add Node Exception rules (if one is in sign etc). 
-            # For now, Degree dominance is the standard "Real" fallback.
-            return "Mars" if mars_deg >= ketu_deg else "Ketu"
+            return resolve_lord("Mars", "Ketu", 7, planets)
             
         if sign == 10: # Aquarius (Saturn vs Rahu)
-            sat_lon = planets.get("Saturn", 0)
-            rahu_lon = planets.get("Rahu", 0)
-            
-            sat_deg = sat_lon % 30
-            rahu_deg = rahu_lon % 30
-            
-            return "Saturn" if sat_deg >= rahu_deg else "Rahu"
+            return resolve_lord("Saturn", "Rahu", 10, planets)
             
         return get_sign_lord(sign)
 

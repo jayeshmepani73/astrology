@@ -8,6 +8,7 @@ class LalKitabDebtEngine:
     """
     
     def __init__(self):
+        # Intentional pass: No per-instance state required for this engine.
         pass
 
     def get_debts(self, planets_in_houses: Dict[str, int]) -> List[Dict[str, str]]:

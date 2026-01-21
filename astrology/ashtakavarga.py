@@ -276,7 +276,8 @@ def perform_ekadhipatya_shodhana(bav_counts, planets):
                 
         # Case 3: Both Occupied
         else:
-            # No reduction
+            # Case 3 (BPHS): If both signs of a dual-lord are occupied, no reduction is performed.
+            # This 'pass' is intentional and follows standard Ashtakavarga logic.
             pass
             
     return new_counts

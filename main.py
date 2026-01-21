@@ -412,6 +412,42 @@ def main():
     export_generic_data("Special_Lagnas", get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon))
     export_generic_data("Sphutas", get_formatted_sphutas(planets, asc, upagrahas.get("Gulika", 0.0)))
     
+    # --- 10b. Dispositor Chains ---
+    print("  Calculating Dispositor Chains...")
+    from astrology.yogas.utils import get_dispositor
+    dispositor_chains = {}
+    final_dispositors = set()
+    std_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+    for p in std_planets:
+        if p in planets:
+            chain = [p]
+            visited = {p}
+            curr = p
+            for _ in range(12):
+                disp = get_dispositor(curr, planets)
+                if not disp:
+                    break
+                if disp == curr:
+                    # Planet is in its own sign - Final Dispositor
+                    final_dispositors.add(disp)
+                    break
+                if disp in visited:
+                    # Loop detected (e.g., Mercury <-> Venus)
+                    chain.append(disp)
+                    # Both are effectively final dispositors in a loop
+                    final_dispositors.add(disp)
+                    final_dispositors.add(curr)
+                    break
+                chain.append(disp)
+                visited.add(disp)
+                curr = disp
+            dispositor_chains[p] = chain
+            
+    export_generic_data("Dispositors", {
+        "chains": dispositor_chains,
+        "final_dispositors": sorted(list(final_dispositors))
+    })
+    
     # Phase 7: Sudarshana & Argala
     sudarshana_data = get_sudarshana_chakra(asc, planets)
     export_sudarshana(sudarshana_data)
