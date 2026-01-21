@@ -1,7 +1,7 @@
 
 import math 
 from astrology.core import normalize, get_sign
-from astrology.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA, SIGN_LORDS, PARASHARA_RELATIONSHIPS, TA_ORBS, SPEED
+from astrology.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA, SIGN_LORDS, PARASHARA_RELATIONSHIPS, TAJIKA_DEEPTAMSHA as TA_ORBS, TAJIKA_SPEED_ORDER as SPEED
 
 # ==============================================================================
 # HELPERS

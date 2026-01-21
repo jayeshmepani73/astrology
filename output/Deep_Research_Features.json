@@ -1,0 +1,30 @@
+{
+  "Tajika_Natal_Yogas": {
+    "Pair": "Venus (Lagnesh) - Saturn (10th Lord)",
+    "Yogas": [
+      "Easarpha"
+    ]
+  },
+  "Lal_Kitab_Debts": [
+    {
+      "debt": "Pitra Rin",
+      "description": "Ancestral Debt / Father's Debt",
+      "remedy": "Collect money from all family members (blood relatives) and donate the sum to a temple/religious place on the same day."
+    },
+    {
+      "debt": "Stri Rin",
+      "description": "Wife's Debt",
+      "remedy": "Collect money from family members and feed 100 cows at once."
+    },
+    {
+      "debt": "Putra Rin",
+      "description": "Son's Debt",
+      "remedy": "Tie a yellow thread/turban (or donate yellow cloth) in a temple."
+    },
+    {
+      "debt": "Nirdayata Rin",
+      "description": "Cruelty Debt",
+      "remedy": "Feed fish/ants or serve the physically distinct/disabled."
+    }
+  ]
+}

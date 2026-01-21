@@ -27,7 +27,11 @@ from astrology.points import (
     calculate_bhrigu_bindu, get_bhrigu_bindu_info, get_sudarshana_chakra
 )
 from astronomy.retro_combust import compute_retrograde_and_combust
+from astronomy.retro_combust import compute_retrograde_and_combust
 from astrology.yogas.engine import YogaVerifier
+from astrology.jaimini.lagnas import calculate_all_jaimini_lagnas
+from astrology.tajika.yogas import TajikaYogaEngine
+from astrology.lalkitab.debts import LalKitabDebtEngine
 
 # 2. New Systems
 from astrology.dasha import (
@@ -643,7 +647,57 @@ def main():
         detailed_kp_cusps.append(details)
     export_generic_data("KP_Cusps_Detailed", detailed_kp_cusps)
 
-    # --- 11. Final "Deep Research" Gaps (Phase 8.4) ---
+    # A. Jaimini Special Lagnas
+    
+    special_lagnas = calculate_all_jaimini_lagnas(
+        lagna_lon=asc,
+        sun_sunrise_lon=panchanga_data["sun_sunrise_lon"],
+        moon_natal_lon=planets["Moon"],
+        birth_dt=birth_dt,
+        sunrise_dt=panchanga_data["sunrise_dt"]
+    )
+    # Overwrite the old "Deep_Research_Features" slot specifically for Lagnas
+    # And actually, let's export it as "Special_Lagnas.json" to supersede point.py output
+    export_generic_data("Special_Lagnas", special_lagnas)
+    
+    # B. Tajika Yogas (Natal Analysis)
+    tajika_engine = TajikaYogaEngine()
+    # Check Lagnesh vs 10th Lord
+    lord_mapping = {0:"Mars", 1:"Venus", 2:"Mercury", 3:"Moon", 4:"Sun", 
+                   5:"Mercury", 6:"Venus", 7:"Mars", 8:"Jupiter", 9:"Saturn", 
+                   10:"Saturn", 11:"Jupiter"}
+    lagna_sign_id = int(asc / 30)
+    lagna_lord = lord_mapping[lagna_sign_id]
+    tenth_house_sign = (lagna_sign_id + 9) % 12
+    tenth_lord = lord_mapping[tenth_house_sign]
+
+    # Need house mapping for context
+    planets_houses = {p: int(l/30)+1 for p,l in planets.items()} # Simple Rasi houses for now or Bhava?
+    # Use Bhava mapping if available or simple
+    # Context requires 'houses' map
+    
+    t_ctx = {
+        "planets": planets,
+        "houses": planets_houses,
+        "retrograde_list": planetary_states.get("Retrograde", [])
+    }
+    
+    tajika_analysis = tajika_engine.calculate_all_yogas(lagna_lord, tenth_lord, t_ctx)
+    
+    # C. Lal Kitab Debts
+    # Need house mapping (1-based)
+    lk_engine = LalKitabDebtEngine()
+    lk_debts = lk_engine.get_debts(planets_houses)
+
+    # Export these
+    export_generic_data("Deep_Research_Features", {
+        "Tajika_Natal_Yogas": {
+            "Pair": f"{lagna_lord} (Lagnesh) - {tenth_lord} (10th Lord)",
+            "Yogas": tajika_analysis
+        },
+        "Lal_Kitab_Debts": lk_debts
+    })
+
     # Jaimini Arudhas (All 12)
     # Jaimini Arudhas (All 12)
     from astrology.jaimini import get_arudha_padas_report

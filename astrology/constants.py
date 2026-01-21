@@ -839,9 +839,33 @@ AP_SEQS = {1:[8,7,6,5,4,3,2,1,0], 2:[2,4,3,5,6,7,11,10,9], 3:[2,1,0,8,9,10,11,0,
 # TAJIKA ENGINE CONSTANTS
 # ==============================================================================
 
-TA_ORBS = {"Sun": 15, "Moon": 12, "Mars": 8, "Mercury": 7, "Jupiter": 9, "Venus": 7, "Saturn": 9}
 
-SPEED = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
+TAJIKA_DEEPTAMSHA = {
+    "Sun": 15.0,
+    "Moon": 12.0,
+    "Mars": 8.0,
+    "Mercury": 7.0,
+    "Jupiter": 9.0,
+    "Venus": 7.0,
+    "Saturn": 9.0,
+    "Rahu": 0.0, 
+    "Ketu": 0.0
+}
+
+# Tajika Aspects
+# 1/7: Hostile (Pratyak)
+# 4/10: Hostile (Gupta/Kendra) - Sometimes treated as secret enmity
+# 5/9: Friendly (Mitra)
+# 3/11: Friendly (Upachaya/Mitra)
+# 2/12: Neutral (Sama) - Usually no aspect, but sometimes considered weak
+# 6/8: Neutral (Sama) - Usually no aspect
+TAJIKA_ASPECTS = {
+    "Friendly": [5, 9, 3, 11],
+    "Hostile": [1, 7, 4, 10],
+    "Neutral": [2, 12, 6, 8]
+}
+
+TAJIKA_SPEED_ORDER = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
 
 # ==============================================================================
 # LAL KITAB CONSTANTS
@@ -852,3 +876,18 @@ LK_DASHA_SEQ = [
     ("Mercury", 2), ("Saturn", 6), ("Rahu", 6), ("Ketu", 3)
 ]
 
+
+# -----------------------------------------------------------------------------
+# LAL KITAB DEBT REMEDIES (Rin)
+# -----------------------------------------------------------------------------
+LAL_KITAB_DEBT_REMEDIES = {
+    "Pitra Rin": "Collect money from all family members (blood relatives) and donate the sum to a temple/religious place on the same day.",
+    "Matru Rin": "Collect silver from family members and flow it in running water.",
+    "Bhratri Rin": "Collect money from family members and donate to noble causes or charity.",
+    "Stri Rin": "Collect money from family members and feed 100 cows at once.",
+    "Putra Rin": "Tie a yellow thread/turban (or donate yellow cloth) in a temple.",
+    "Swa Rin": "Observe fasts or perform Surya Yagna/Havan.",
+    "Daiva Rin": "Throw a coconut in running water or donate to a temple.",
+    "Nirdayata Rin": "Feed fish/ants or serve the physically distinct/disabled.",
+    "Ajanma Rin": "Donate a coconut in a temple or running water on behalf of others."
+}

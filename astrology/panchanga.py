@@ -1,6 +1,6 @@
 
 import datetime
-from astronomy.ephemeris import normalize
+from astronomy.ephemeris import normalize, get_planets
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime
 from astrology.constants import (
     CHARA_KARANAS, STHIRA_KARANAS, NAKSHATRA_NAMES, 
@@ -8,10 +8,6 @@ from astrology.constants import (
     TITHI_NAMES, YOGA_NAMES, VARA_NAMES, RITU_NAMES, HINDU_MONTHS, SAMVATSARA_NAMES,
     RITU_MONTH_MAPPING
 )
-
-
-
-
 
 # ==============================================================================
 # ELEMENT CALCULATORS
@@ -92,8 +88,23 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
     sec = (dt - rel_sr).total_seconds()
     gh, pl, vp = int(sec//1440), int((sec%1440)//24), int(((sec%1440)%24)//0.4)
     
+    # Calculate Sun at Sunrise
+    # dictionary for get_planets
+    sr_dict = {
+        "year": rel_sr.year, "month": rel_sr.month, "day": rel_sr.day,
+        "hour": rel_sr.hour, "minute": rel_sr.minute, "second": rel_sr.second,
+        "timezone": birth_data["timezone"], "latitude": birth_data["latitude"], "longitude": birth_data["longitude"]
+    }
+    sr_planets = get_planets(sr_dict)
+    sun_at_sunrise = sr_planets["Sun"]
+    moon_at_sunrise = sr_planets["Moon"] # For Sree Lagna
+
     return {
         "Tithi": tithi, "Vara": vara, "Nakshatra": {"name": nak[0], "pada": nak[1], "lord": nak[2]},
         "Yoga": yoga, "Karana": {"name": karana[0], "index": karana[1]},
-        "Sunrise": rel_sr.strftime("%H:%M:%S"), "Sunset": ss.strftime("%H:%M:%S"), "Ishtkaal": f"{gh:02d}:{pl:02d}:{vp:02d}"
+        "Sunrise": rel_sr.strftime("%H:%M:%S"), "Sunset": ss.strftime("%H:%M:%S"), "Ishtkaal": f"{gh:02d}:{pl:02d}:{vp:02d}",
+        "sun_sunrise_lon": sun_at_sunrise,
+        "moon_sunrise_lon": moon_at_sunrise,
+        "sunrise_hm": (rel_sr.hour, rel_sr.minute),
+        "sunrise_dt": rel_sr # Full datetime for precision
     }

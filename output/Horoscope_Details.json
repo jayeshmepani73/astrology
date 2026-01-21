@@ -80,7 +80,14 @@
     },
     "Sunrise": "06:38:12",
     "Sunset": "18:54:06",
-    "Ishtkaal": "42:26:59"
+    "Ishtkaal": "42:26:59",
+    "sun_sunrise_lon": 149.12050554135726,
+    "moon_sunrise_lon": 266.7634825235498,
+    "sunrise_hm": [
+      6,
+      38
+    ],
+    "sunrise_dt": "2002-09-16T06:38:12.143352+05:30"
   },
   "Avkahada_Chakra": {
     "Varna": "Vaishya",
