@@ -1,7 +1,7 @@
 
 import math 
 from astrology.core import normalize, get_sign
-from astrology.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA, SIGN_LORDS, PARASHARA_RELATIONSHIPS
+from astrology.constants import HADDA_TERMS, SAHAMS, DEEPATAMSA, SIGN_LORDS, PARASHARA_RELATIONSHIPS, TA_ORBS, SPEED
 
 # ==============================================================================
 # HELPERS
@@ -107,8 +107,6 @@ def calculate_saham(name, planets, asc_lon, is_day):
 # YOGAS
 # ==============================================================================
 
-TA_ORBS = {"Sun": 15, "Moon": 12, "Mars": 8, "Mercury": 7, "Jupiter": 9, "Venus": 7, "Saturn": 9}
-SPEED = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
 
 def calculate_tajika_yogas(planets):
     y = []

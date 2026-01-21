@@ -3,41 +3,12 @@ import math
 
 from astrology.yogas.utils import get_sign, get_house_num_from_lagna, get_navamsa_sign
 from astrology.constants import (
-    PLANETS_LIST, EXALTATION_SIGNS, DEBILITATION_SIGNS, 
+    PLANETS_LIST, EXALTATION_SIGNS, DEBILITATION_SIGNS,
     ODD_SIGNS, EVEN_SIGNS, MOOLATRIKONA_SIGNS,
-    NAKSHATRAS
+    NAKSHATRAS, SAYANAADI_AVASTHAS_LIST, PLANET_INDICES, PLANET_ADD_CONSTANTS
 )
 from astronomy.sun_times import get_sunrise_sunset_time
 
-# -----------------------------------------------------------------------------
-# CONSTANTS FOR SAYANAADI
-# -----------------------------------------------------------------------------
-
-SAYANAADI_AVASTHAS_LIST = [
-    "Sayana (Lying Down)",       # 1
-    "Upavesana (Sitting)",       # 2
-    "Netrapani (Hand on Eye)",   # 3
-    "Prakasana (Shining)",       # 4
-    "Gamana (Going)",            # 5
-    "Agamana (Coming)",          # 6
-    "Sabha (Assembly)",          # 7
-    "Agama (Acquiring)",         # 8
-    "Bhojana (Eating)",          # 9
-    "Nrityalipsa (Desire to Dance)", # 10
-    "Kautuka (Eager/Curious)",   # 11
-    "Nidra (Sleeping)"           # 12 / 0
-]
-
-PLANET_INDICES = {
-    "Sun": 1, "Moon": 2, "Mars": 3, "Mercury": 4, 
-    "Jupiter": 5, "Venus": 6, "Saturn": 7, "Rahu": 8, "Ketu": 9
-}
-
-# Additive constants for Sub-state
-PLANET_ADD_CONSTANTS = {
-    "Sun": 5, "Moon": 2, "Mars": 2, "Mercury": 3,
-    "Jupiter": 5, "Venus": 3, "Saturn": 3, "Rahu": 4, "Ketu": 4
-}
 
 # -----------------------------------------------------------------------------
 # 1. BAALADI AVASTHA (Age)

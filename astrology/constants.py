@@ -757,8 +757,98 @@ PYTHAGOREAN_CHARMAP = {chr(i+65): (i%9)+1 for i in range(26)}
 # From panchanga.py
 RITU_MONTH_MAPPING = {11:0, 0:0, 1:1, 2:1, 3:2, 4:2, 5:3, 6:3, 7:4, 8:4, 9:5, 10:5}
 
+# Alias for backwards compatibility if needed (SIGNS_EN was used locally)
+SIGNS_EN = ZODIAC_SIGNS
+
 # From doshas/engine.py
 KAALSARP_TYPES = {
     1: "Anant", 2: "Kulik", 3: "Vasuki", 4: "Shankhpal", 5: "Padma", 6: "Mahapadma",
     7: "Takshak", 8: "Karkotak", 9: "Shankhchud", 10: "Ghatak", 11: "Vishdhar", 12: "Sheshnag"
 }
+
+# ==============================================================================
+# ASHTAKAVARGA CONSTANTS
+# ==============================================================================
+
+RASHI_GUNAKARAS = {
+    0: 7, 1: 10, 2: 8, 3: 4, 4: 10, 5: 5,
+    6: 7, 7: 8, 8: 9, 9: 5, 10: 11, 11: 12
+}
+
+GRAHA_GUNAKARAS = {
+    "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5,
+    "Jupiter": 10, "Venus": 7, "Saturn": 5
+}
+
+# ==============================================================================
+# AVASTHAS CONSTANTS
+# ==============================================================================
+
+SAYANAADI_AVASTHAS_LIST = [
+    "Sayana (Lying Down)",       # 1
+    "Upavesana (Sitting)",       # 2
+    "Netrapani (Hand on Eye)",   # 3
+    "Prakasana (Shining)",       # 4
+    "Gamana (Going)",            # 5
+    "Agamana (Coming)",          # 6
+    "Sabha (Assembly)",          # 7
+    "Agama (Acquiring)",         # 8
+    "Bhojana (Eating)",          # 9
+    "Nrityalipsa (Desire to Dance)", # 10
+    "Kautuka (Eager/Curious)",   # 11
+    "Nidra (Sleeping)"           # 12 / 0
+]
+
+PLANET_INDICES = {
+    "Sun": 1, "Moon": 2, "Mars": 3, "Mercury": 4,
+    "Jupiter": 5, "Venus": 6, "Saturn": 7, "Rahu": 8, "Ketu": 9
+}
+
+# Additive constants for Sub-state
+PLANET_ADD_CONSTANTS = {
+    "Sun": 5, "Moon": 2, "Mars": 2, "Mercury": 3,
+    "Jupiter": 5, "Venus": 3, "Saturn": 3, "Rahu": 4, "Ketu": 4
+}
+
+# ==============================================================================
+# DASHA ENGINE CONSTANTS
+# ==============================================================================
+
+YOGINI_ORDER = ["Mangala", "Pingala", "Dhanya", "Bhramari", "Bhadrika", "Ulka", "Siddha", "Sankata"]
+
+YOGINI_YEARS = {"Mangala": 1, "Pingala": 2, "Dhanya": 3, "Bhramari": 4, "Bhadrika": 5, "Ulka": 6, "Siddha": 7, "Sankata": 8}
+
+KALACHAKRA_DUAL_LORDS = {
+    0: ["Mars", "Venus"], 1: ["Mercury", "Saturn"], 2: ["Jupiter", "Mercury"],
+    3: ["Venus", "Mars"], 4: ["Saturn", "Jupiter"], 5: ["Mars", "Venus"],
+    6: ["Jupiter", "Mercury"], 7: ["Venus", "Mars"], 8: ["Saturn", "Jupiter"],
+    9: ["Mars", "Venus"], 10: ["Mercury", "Saturn"], 11: ["Jupiter", "Mercury"]
+}
+
+ODD_FOOTED = [0, 1, 2, 6, 7, 8]
+
+KCD_YEARS = {0:7, 1:16, 2:9, 3:21, 4:5, 5:9, 6:16, 7:7, 8:10, 9:4, 10:4, 11:10}
+
+SAVYA_NAKS = [0, 1, 2, 6, 7, 8, 12, 13, 14, 18, 19, 20, 24, 25, 26]
+
+SAVYA_SEQS = {1:[0,1,2,3,4,5,6,7,8], 2:[9,10,11,7,6,5,3,4,2], 3:[1,0,11,10,9,8,0,1,2], 4:[3,4,5,6,7,8,9,10,11]}
+
+AP_SEQS = {1:[8,7,6,5,4,3,2,1,0], 2:[2,4,3,5,6,7,11,10,9], 3:[2,1,0,8,9,10,11,0,1], 4:[11,10,9,8,7,6,5,4,3]}
+
+# ==============================================================================
+# TAJIKA ENGINE CONSTANTS
+# ==============================================================================
+
+TA_ORBS = {"Sun": 15, "Moon": 12, "Mars": 8, "Mercury": 7, "Jupiter": 9, "Venus": 7, "Saturn": 9}
+
+SPEED = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
+
+# ==============================================================================
+# LAL KITAB CONSTANTS
+# ==============================================================================
+
+LK_DASHA_SEQ = [
+    ("Jupiter", 6), ("Sun", 2), ("Moon", 1), ("Venus", 3), ("Mars", 6),
+    ("Mercury", 2), ("Saturn", 6), ("Rahu", 6), ("Ketu", 3)
+]
+

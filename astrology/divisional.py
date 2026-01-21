@@ -449,10 +449,10 @@ def d300_ardha_nadi_amsha(lon):
 
 # Map dispatch
 DISPATCH = {
-    1: d1_rasi, 2: d2_hora, 3: d3_drekkana, 4: d4_chaturthamsa, 
+    1: d1_rasi, 2: d2_hora, 3: d3_drekkana, 4: d4_chaturthamsa,
     5: d5_panchamsa, 6: d6_shasthamsa, 7: d7_saptamsa, 8: d8_ashtamsa,
-    9: d9_navamsa, 10: d10_dasamsa, 11: d11_rudramsa, 12: d12_dwadasamsa, 
-    16: d16_shodasamsa, 20: d20_vimsamsa, 24: d24_siddhamsa, 27: d27_nakshatramsa, 
+    9: d9_navamsa, 10: d10_dasamsa, 11: d11_rudramsa, 12: d12_dwadasamsa,
+    16: d16_shodasamsa, 20: d20_vimsamsa, 24: d24_siddhamsa, 27: d27_nakshatramsa,
     30: d30_trimsamsa, 40: d40_khavedamsa, 45: d45_akshavedamsa, 60: d60_shashtyamsa,
     72: d72_ashta_navamsa, 81: d81_nav_navamsa, 108: d108_ashtottaramsa,
     144: d144_dwadasha_dwadashamsa, 150: d150_nadi_amsha, 300: d300_ardha_nadi_amsha

@@ -2,19 +2,18 @@
 import datetime
 import calendar
 from astrology.constants import (
-    VIMSHOTTARI_ORDER, DASHA_YEARS, ZODIAC_SIGNS, PLANETS_LIST, 
+    VIMSHOTTARI_ORDER, DASHA_YEARS, ZODIAC_SIGNS, PLANETS_LIST,
     SIGN_LORDS, MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS,
-    EXALTATION_SIGNS, DEBILITATION_SIGNS, ODD_SIGNS, EVEN_SIGNS
+    EXALTATION_SIGNS, DEBILITATION_SIGNS, ODD_SIGNS, EVEN_SIGNS,
+    YOGINI_ORDER, YOGINI_YEARS, ODD_FOOTED,
+    KCD_YEARS, SAVYA_NAKS, SAVYA_SEQS, AP_SEQS,
+    NAK_SPAN_DEG as NAK_SPAN, TOTAL_DASHA_YEARS as TOTAL_DASHA_YEARS
 )
 from astrology.yogas.utils import get_sign, get_planet_dignity, get_functional_nature
 
 # ==============================================================================
 # COMMON HELPERS
 # ==============================================================================
-
-# Constants
-NAK_SPAN = 13.333333333333334  # 13 deg 20 min
-TOTAL_DASHA_YEARS = 120
 
 def get_duration_ymd(total_years, fraction_of_120=1.0):
     """
@@ -254,8 +253,6 @@ def generate_vimsottari_sequence(birth_data, depth=5):
 # 2. YOGINI DASHA
 # ==============================================================================
 
-YOGINI_ORDER = ["Mangala", "Pingala", "Dhanya", "Bhramari", "Bhadrika", "Ulka", "Siddha", "Sankata"]
-YOGINI_YEARS = {"Mangala": 1, "Pingala": 2, "Dhanya": 3, "Bhramari": 4, "Bhadrika": 5, "Ulka": 6, "Siddha": 7, "Sankata": 8}
 
 def get_yogini_balance(moon_lon, dob):
     span = 13.333333333333334

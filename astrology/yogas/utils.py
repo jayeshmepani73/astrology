@@ -21,13 +21,6 @@ from astrology.constants import (
     MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
 )
 
-# Alias for backwards compatibility if needed (SIGNS_EN was used locally)
-SIGNS_EN = ZODIAC_SIGNS
-
-# -----------------------------------------------------------------------------
-# CONSTANTS & DEFINITIONS
-# -----------------------------------------------------------------------------
-# (Moved to astrology/constants.py)
 
 
 # -----------------------------------------------------------------------------

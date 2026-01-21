@@ -1,6 +1,6 @@
 
 from astrology.yogas.utils import get_house_num_from_lagna, get_sign
-from astrology.constants import ARTIFICIAL_PLANETS, HOUSE_SIGNIFICATORS_LK
+from astrology.constants import ARTIFICIAL_PLANETS, HOUSE_SIGNIFICATORS_LK, LK_DASHA_SEQ
 from astronomy.ephemeris import calculate_planets, calculate_houses
 from astrology.tajika.engine import calculate_varshpravesh
 
@@ -92,10 +92,6 @@ def calculate_lk_varshphal(birth_data, target_year):
 # DASHA (35-YEAR CYCLE)
 # ==============================================================================
 
-LK_DASHA_SEQ = [
-    ("Jupiter", 6), ("Sun", 2), ("Moon", 1), ("Venus", 3), ("Mars", 6),
-    ("Mercury", 2), ("Saturn", 6), ("Rahu", 6), ("Ketu", 3)
-]
 
 def calculate_lk_35_year_cycle(current_age_years):
     cycle_num = int(current_age_years // 35) + 1

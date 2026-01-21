@@ -21,7 +21,7 @@ def get_house_from_source(target_sign, source_sign):
 # -----------------------------------------------------------------------------
 
 # Format: "SourcePlanet": [List of Houses from SourcePlanet]
-from astrology.constants import BAV_POINTS
+from astrology.constants import BAV_POINTS, RASHI_GUNAKARAS, GRAHA_GUNAKARAS
 
 # -----------------------------------------------------------------------------
 # CORE FUNCTIONS
@@ -162,16 +162,6 @@ def calculate_prasthara_table(planet_name, planets, asc_lon):
 # -----------------------------------------------------------------------------
 # REDUCTIONS (SHODHANA) & PINDA
 # -----------------------------------------------------------------------------
-
-RASHI_GUNAKARAS = {
-    0: 7, 1: 10, 2: 8, 3: 4, 4: 10, 5: 5, 
-    6: 7, 7: 8, 8: 9, 9: 5, 10: 11, 11: 12
-}
-
-GRAHA_GUNAKARAS = {
-    "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5, 
-    "Jupiter": 10, "Venus": 7, "Saturn": 5
-}
 
 def perform_trikona_shodhana(bav_counts):
     """
@@ -316,15 +306,11 @@ def calculate_shodhya_pinda(planet_name, original_bav, planets, asc_lon):
         
     # 4. Graha Pinda
     graha_pinda = 0
-    graha_mapping = {
-        "Sun": 5, "Moon": 5, "Mars": 8, "Mercury": 5, 
-        "Jupiter": 10, "Venus": 7, "Saturn": 5
-    }
-    
+
     # Iterate over planets (Sun to Sat)
     # Add (Reduced Points in Sign occupied by Planet) * (Planet's Multiplier)
     # Check if planet exists in chart
-    for p, mult in graha_mapping.items():
+    for p, mult in GRAHA_GUNAKARAS.items():
         if p not in planets: continue
         lon = planets[p]
         s = int(lon / 30)
