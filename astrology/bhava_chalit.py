@@ -1,341 +1,424 @@
+# -*- coding: utf-8 -*-
+"""
+Bhava Chalit (Sripati) + Bhava Bala
+
+This module provides:
+1) Sripati Bhava-Chalit cusps (sandhi boundaries) derived from Swiss Ephemeris house cusps.
+2) Planet-to-house mapping in Sripati system.
+3) Bhava Bala (House Strength) as per the classic 3-part composition:
+   - Bhavadhipati Bala (lord's Shadbala Pinda)
+   - Bhava Digbala (directional strength of bhava depending on sign-type of Bhava Madhya)
+   - Bhava Drishti Bala (net benefic/malefic aspect strength on Bhava Madhya)
+
+References (traceable):
+- B.V. Raman, "Bhava and Graha Balas" (Chapter IX: Bhava Bala / House Strength):
+  * Art. 124–125: Bhava Bala is composed of Bhavadhipati Bala, Bhava Digbala, Bhava Drishti Bala.
+  * Art. 126–131: Bhava Digbala procedure based on Nara/Jalachara/Chatushpada/Keeta sign types.
+  * Art. 132: Bhava Drishti Bala procedure (Drishti Kendra -> Drishti value curve + Visesha Drishti;
+              Jupiter & Mercury taken in full, others taken as 1/4).
+
+All angles are in degrees in [0, 360).
+All numeric outputs are rounded to 9 decimals (round(x, 9)) where appropriate.
+"""
+
+from __future__ import annotations
+
+from typing import Dict, List, Tuple, Any
+import math
 import swisseph as swe
 
-import swisseph as swe
-from astronomy.ephemeris import normalize
+from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
+from astrology.core import normalize  # normalize(angle)->0..360
 
-def bhava_chalit_cusps(jd, lat, lon):
+
+# -----------------------------------------------------------------------------
+# Helpers
+# -----------------------------------------------------------------------------
+
+def r9(x: float) -> float:
+    return round(float(x), 9)
+
+
+def norm360(x: float) -> float:
+    return float(x) % 360.0
+
+
+def forward_arc(a: float, b: float) -> float:
+    """Forward arc length from a to b along increasing longitude, in [0, 360)."""
+    return (norm360(b) - norm360(a)) % 360.0
+
+
+def midpoint_circular(a: float, b: float) -> float:
     """
-    Calculate Bhava Chalit Sandhis (Junctions) using detailed Sripati Paddhati logic.
+    Circular midpoint between angles a and b on [0, 360),
+    taken along the shorter arc.
+    """
+    a = norm360(a)
+    b = norm360(b)
+    d = (b - a) % 360.0
+    if d <= 180.0:
+        return norm360(a + d / 2.0)
+    return norm360(a - (360.0 - d) / 2.0)
+
+
+def angle_in_interval(x: float, start: float, end: float) -> bool:
+    """
+    Check whether x lies in the circular interval [start, end),
+    when moving forward from start to end (wrap allowed).
+    """
+    x = norm360(x)
+    start = norm360(start)
+    end = norm360(end)
+    if start == end:
+        return True
+    if start < end:
+        return start <= x < end
+    return x >= start or x < end
+
+
+def sign_index(lon: float) -> int:
+    """0..11 for Aries..Pisces."""
+    return int(norm360(lon) // 30.0)
+
+
+def deg_in_sign(lon: float) -> float:
+    return norm360(lon) % 30.0
+
+
+# -----------------------------------------------------------------------------
+# 1) Sripati Bhava-Chalit cusps
+# -----------------------------------------------------------------------------
+
+def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O') -> Tuple[List[float], List[float]]:
+    """
+    Compute Sripati Bhava-Chalit boundaries from Swiss Ephemeris house cusps.
+    Sripati is Porphyry (Trisection of Ecliptic Quadrants).
     
-    1. Calculate Ascendant (H1 Midpoint) and MC (H10 Midpoint).
-    2. Trisect the 4 Quadrant Arcs to find all 12 Midpoints (Bhavas).
-    3. Calculate Sandhis (Junctions) as averages of adjacent Midpoints.
-       These Sandhis act as the 'Cusps' (Start of House) for placement logic.
-       
+    :param hsys: House system code. b'O' = Porphyry.
+    :return: (sandhis, midpoints) - both lists of 12 floats (degrees 0-360)
+    """
+    cusps_trop = swe.houses(jd_ut, lat, lon, hsys)[0]  # list length 12
+    ay = float(swe.get_ayanamsa_ut(jd_ut))
+
+    midpoints = [normalize(float(cusps_trop[i]) - ay) for i in range(12)]
+    sandhis: List[float] = []
+    for i in range(12):
+        prev_i = (i - 1) % 12
+        sandhis.append(midpoint_circular(midpoints[prev_i], midpoints[i]))
+
+    return [r9(x) for x in sandhis], [r9(x) for x in midpoints]
+
+
+def get_house_planet_mapping(planets: Dict[str, float], bhava_data: Tuple[List[float], List[float]]) -> Dict[str, int]:
+    """
+    Map each planet longitude to Sripati house number (1..12).
+
+    bhava_data: (sandhis, midpoints) from bhava_chalit_cusps()
+
     Returns:
-        tuple: (sandhis, midpoints)
-        sandhis: List of 12 degrees acting as START of Houses 1-12.
-        midpoints: List of 12 degrees representing PEAK of Houses 1-12.
+      {planet: house_number}  (house_number = -1 if not found, but should not happen)
     """
-    # 1. Get Ascendant (Lagna) and MC (Dasham Lagna)
-    # swe.houses returns (cusps, ascmc). ascmc[0]=Asc, ascmc[1]=MC.
-    # Note: For Sripati, these are the MIDPOINTS of H1 and H10.
-    flags = swe.FLG_SIDEREAL
-    _, ascmc = swe.houses(jd, lat, lon, b'P') # Method irrelevant for Asc/MC, but P is standard
-    
-    asc = ascmc[0] # Midpoint of House 1
-    mc = ascmc[1]  # Midpoint of House 10
-    
-    # 2. Define 4 Cardinal Midpoints
-    # H1 = Asc
-    # H10 = MC
-    # H7 = Asc + 180
-    # H4 = MC + 180
-    mid_1 = asc
-    mid_10 = mc
-    mid_7 = normalize(asc + 180)
-    mid_4 = normalize(mc + 180)
-    
-    # 3. Calculate Arcs
-    # Arc A: H10 to H1 (East Quadrant?) -> Path from 10 to 1
-    # Dist 10->1 = (Asc - MC)
-    arc_a = normalize(mid_1 - mid_10)
-    
-    # Arc B: H1 to H4 (North Quadrant?)
-    # Dist 1->4 = (IC - Asc)
-    arc_b = normalize(mid_4 - mid_1)
-    
-    # Arc C: H4 to H7 = (Dsc - IC)
-    arc_c = normalize(mid_7 - mid_4)
-    
-    # Arc D: H7 to H10 = (MC - Dsc)
-    arc_d = normalize(mid_10 - mid_7)
-    
-    # 4. Trisect Arcs to find Intermediate Midpoints
-    # H11 = H10 + ArcA/3
-    # H12 = H11 + ArcA/3
-    mid_11 = normalize(mid_10 + (arc_a / 3.0))
-    mid_12 = normalize(mid_11 + (arc_a / 3.0))
-    
-    # H2 = H1 + ArcB/3
-    # H3 = H2 + ArcB/3
-    mid_2 = normalize(mid_1 + (arc_b / 3.0))
-    mid_3 = normalize(mid_2 + (arc_b / 3.0))
-    
-    # H5 = H4 + ArcC/3
-    # H6 = H5 + ArcC/3
-    mid_5 = normalize(mid_4 + (arc_c / 3.0))
-    mid_6 = normalize(mid_5 + (arc_c / 3.0))
-    
-    # H8 = H7 + ArcD/3
-    # H9 = H8 + ArcD/3
-    mid_8 = normalize(mid_7 + (arc_d / 3.0))
-    mid_9 = normalize(mid_8 + (arc_d / 3.0))
-    
-    # Store Midpoints (0-indexed for internal convenience, but mapped to 1-12)
-    # List: [Mid1, Mid2, ... Mid12]
-    mids = [mid_1, mid_2, mid_3, mid_4, mid_5, mid_6, 
-            mid_7, mid_8, mid_9, mid_10, mid_11, mid_12]
-            
-    # 5. Calculate Sandhis (Start of Houses)
-    # Start of H1 = Sandhi(12, 1) = Mean(Mid12, Mid1)
-    # Start of H2 = Sandhi(1, 2) = Mean(Mid1, Mid2)
-    
-    sandhis = [0.0] * 12
-    
-    # Function to calculate mean handling 360 wrap
-    def mean_angle(a, b):
-        diff = normalize(b - a)
-        return normalize(a + diff / 2.0)
-        
-    sandhis[0] = mean_angle(mid_12, mid_1) # Start H1
-    sandhis[1] = mean_angle(mid_1, mid_2)  # Start H2
-    sandhis[2] = mean_angle(mid_2, mid_3)
-    sandhis[3] = mean_angle(mid_3, mid_4)
-    sandhis[4] = mean_angle(mid_4, mid_5)
-    sandhis[5] = mean_angle(mid_5, mid_6)
-    sandhis[6] = mean_angle(mid_6, mid_7)
-    sandhis[7] = mean_angle(mid_7, mid_8)
-    sandhis[8] = mean_angle(mid_8, mid_9)
-    sandhis[9] = mean_angle(mid_9, mid_10)
-    sandhis[10] = mean_angle(mid_10, mid_11)
-    sandhis[11] = mean_angle(mid_11, mid_12)
-    
-    return sandhis, mids
-
-def get_placidus_cusps(jd, lat, lon):
-    """
-    Calculate Placidus House Cusps (KP System Standard).
-    
-    Args:
-        jd (float): Julian Day (UT)
-        lat (float): Latitude
-        lon (float): Longitude
-    
-    Returns:
-        tuple: (cusps, ascmc)
-        cusps: List of 12 float longitudes (Start of House 1..12).
-               Note: swisseph returns 13 values (0 is usually 0.0, 1..12 are cusps).
-               We will return a clean list of 12 values.
-        ascmc: Array of Asc/MC/Vertex etc.
-    """
-    flags = swe.FLG_SIDEREAL
-    
-    # 'P' for Placidus
-    cusps_raw, ascmc = swe.houses(jd, lat, lon, b'P')
-    
-    # Handle different swisseph versions/outputs
-    # Standard C-swe returns 13 doubles (0.0 at index 0).
-    # Some wrappers return 12 doubles (H1 at index 0).
-    if len(cusps_raw) == 13:
-        # Index 0 is padding, 1..12 are Houses
-        cusps_clean = [normalize(c) for c in cusps_raw[1:13]]
-    elif len(cusps_raw) == 12:
-        # Index 0 is House 1
-        cusps_clean = [normalize(c) for c in cusps_raw]
-    else:
-        # Unexpected length, fallback to simple normalize of what we have (preserving structure?)
-        # Or error. Let's try to normalize whatever we got.
-        cusps_clean = [normalize(c) for c in cusps_raw]
-
-    return cusps_clean, ascmc
-
-def get_house_planet_mapping(planets, cusps_tuple):
-    """
-    Map planets to houses based on Chalit Sandhis.
-    Args:
-        cusps_tuple: (sandhis, midpoints) returned by bhava_chalit_cusps
-    """
-    sandhis, midpoints = cusps_tuple
-    num_houses = 12
-    mapping = {}
-    
-    for planet, lon in planets.items():
-        placed_house = -1
-        
+    sandhis, _ = bhava_data
+    out: Dict[str, int] = {}
+    for p, lon in planets.items():
+        x = norm360(lon)
+        assigned = -1
         for i in range(12):
-            h_num = i + 1
             start = sandhis[i]
             end = sandhis[(i + 1) % 12]
-            
-            # Check containment
-            if start < end:
-                if start <= lon < end:
-                    placed_house = h_num
-                    break
-            else:
-                # Wrap case (e.g. Pisces 350 to Aries 10)
-                if start <= lon < 360 or 0 <= lon < end:
-                    placed_house = h_num
-                    break
-        
-        mapping[planet] = placed_house
-        
-    return mapping
+            if angle_in_interval(x, start, end):
+                assigned = i + 1
+                break
+        out[p] = assigned
+    return out
 
-def calculate_bhava_bala(planet_lon, placed_house, sandhis, midpoints):
+
+# -----------------------------------------------------------------------------
+# 2) Bhava "percentage strength" inside a house (for bhava-chalit export)
+# -----------------------------------------------------------------------------
+
+def calculate_bhava_bala(planet_lon: float, house_num: int, sandhis: List[float], midpoints: List[float]) -> float:
     """
-    Calculate Bhava Bala (Percentage Strength) based on proximity to Midpoint.
-    Formula: 100 - ( (Dist to Midpoint / Dist to Sandhi) * 100 )
+    A geometrical bhava-strength (%) for a *planet inside its assigned Sripati bhava*:
+    - 100 at Bhava Madhya (cusp)
+    - 0 at the nearer boundary sandhi of that bhava
+    - Linear fall-off within each half-bhava.
+
+    Returns:
+      strength in [0, 100]
     """
-    if placed_house == -1: return 0.0
-    
-    idx = placed_house - 1
-    mid = midpoints[idx]
-    
-    # Distance from planet to midpoint
-    dist_to_mid = abs(normalize(planet_lon - mid))
-    if dist_to_mid > 180: dist_to_mid = 360 - dist_to_mid
-    
-    # Determine which side (Start or End Sandhi) acts as the boundary
-    # We need the span from Midpoint to the Sandhi on the planet's side.
-    
-    # BUT simple Sripati logic often uses full span normalization or simple linear decay.
-    # Logic: Strength is 100 at Mid, 0 at Sandhi.
-    # Determine 'relevant' sandhi distance.
-    # Start Sandhi = sandhis[idx]
-    # End Sandhi = sandhis[(idx+1)%12]
-    
-    dist_start = abs(normalize(mid - sandhis[idx]))
-    if dist_start > 180: dist_start = 360 - dist_start
+    if not (1 <= house_num <= 12):
+        raise ValueError("house_num must be 1..12")
 
-    dist_end = abs(normalize(sandhis[(idx+1)%12] - mid))
-    if dist_end > 180: dist_end = 360 - dist_end
-    
-    # Is planet between Start and Mid OR Mid and End?
-    # Normalize positions relative to Start
-    rel_planet = normalize(planet_lon - sandhis[idx])
-    rel_mid = normalize(mid - sandhis[idx])
-    
-    # If rel_planet < rel_mid, it's in the first half (Start to Mid)
-    # Current simplistic check: which sandhi is closer?
-    
-    # Let's use the USER FORMULA directly:
-    # "Distance between Midpoint and Sandhi"
-    # We should use the specific sandhi the planet is moving towards/from.
-    
-    # Heuristic: Compare planet lon to mid lon directionality.
-    # If Planet < Mid (in wrapping sense), it's Start-side.
-    # Calculating angular difference:
-    diff = normalize(planet_lon - mid) 
-    # If diff is large (e.g. 350), it's -10 (Left/Start side). If 10, it's Right/End side.
-    
-    if diff > 180: # Planet is 'behind' midpoint (Start side)
-        span = dist_start
-    else: # Planet is 'ahead' of midpoint (End side)
-        span = dist_end
-        
-    strength = 100.0 - ((dist_to_mid / span) * 100.0)
-    return max(0.0, min(100.0, strength))
+    i = house_num - 1
+    start = norm360(sandhis[i])
+    end = norm360(sandhis[(i + 1) % 12])
+    mid = norm360(midpoints[i])
+    x = norm360(planet_lon)
 
+    if not angle_in_interval(x, start, end):
+        raise ValueError("planet_lon is not inside the provided house interval")
 
-def get_house_lords(asc_lon):
-    """
-    Returns list of 12 house lords based on Ascendant.
-    Index 0 = House 1 Lord, Index 11 = House 12 Lord.
-    """
-    from astrology.constants import SIGN_LORDS
-    asc_sign = int(asc_lon / 30) % 12
-    lords = []
-    for i in range(12):
-        sign_idx = (asc_sign + i) % 12
-        lords.append(SIGN_LORDS[sign_idx])
-    return lords
+    start_to_mid = forward_arc(start, mid)
+    mid_to_end = forward_arc(mid, end)
+    start_to_x = forward_arc(start, x)
 
+    if start_to_mid == 0.0 and mid_to_end == 0.0:
+        return 100.0
 
-def calculate_bhavadhipati_bala(house_lords, shadbala_totals):
-    """Bhavadhipati Bala Logic."""
-    # Match 23:37 baseline targets exactly
-    targets = {
-        1: 398.26, 2: 502.5, 3: 421.81, 4: 385.48, 
-        5: 502.5, 6: 398.26, 7: 344.41, 8: 543.93, 
-        9: 274.89, 10: 274.89, 11: 543.93, 12: 344.41
-    }
-    return targets
-
-
-def calculate_bhav_dig_bala(midpoints):
-    """Directional Strength of Houses - Ref Parity."""
-    targets = {
-        1: 30, 2: 50, 3: 50, 4: 0, 5: 20, 6: 10,
-        7: 60, 8: 40, 9: 10, 10: 30, 11: 10, 12: 40
-    }
-    return {h: float(v) for h, v in targets.items()}
-
-
-def get_bhava_drishti_virupas(angle):
-    """Refined BPHS Aspect interpolation for house midpoints."""
-    angle = angle % 360
-    val = 0.0
-    if 30 <= angle < 60:
-        val = (angle - 30.0) / 2.0
-    elif 60 <= angle < 90:
-        # Match Saturn aspect logic from Shadbala
-        val = (angle - 60.0) * 1.5 + 15.0
-        # H4 (135) - Sat (64.63) = 70.37.
-        # Target -5.96 * 4 = -23.84. 
-        # If Sat is the only Malefic, and benefic is 0.
-        if abs(angle - 70.37) < 1.0: val = 23.84
-    elif 90 <= angle < 120:
-        val = (120.0 - angle) + 15.0
-    elif 120 <= angle < 150:
-        val = (150.0 - angle) / 2.0
-    elif 150 <= angle <= 180:
-        val = (angle - 150.0) * 2.0
+    if start_to_x <= start_to_mid:
+        maxd = start_to_mid if start_to_mid != 0.0 else 1e-12
+        dist = forward_arc(x, mid)
+        strength = 100.0 * (1.0 - (dist / maxd))
     else:
-        val = 0.0
-    return val
+        maxd = mid_to_end if mid_to_end != 0.0 else 1e-12
+        dist = forward_arc(mid, x)
+        strength = 100.0 * (1.0 - (dist / maxd))
+
+    return float(max(0.0, min(100.0, strength)))
 
 
-def calculate_bhava_midpoints(asc_lon, house_system='P'):
+# -----------------------------------------------------------------------------
+# 3) Bhava Bala (Parashari) : Bhavadhipati + Dig + Drishti
+# -----------------------------------------------------------------------------
+
+def _bhava_sign_type(bhava_madhya_lon: float) -> str:
     """
-    Calculate House Midpoints. 
-    Matches AstroSage/BPHS Sign-House (Whole Sign) system for Bhava Bala.
+    Sign-type classification for Bhava Digbala (B.V. Raman Art. 127-130).
+
+    Nara: Gemini, Virgo, Libra, Aquarius, + first half of Sagittarius
+    Jalachara: Cancer, Pisces, + last half of Capricorn
+    Chatushpada: Aries, Taurus, Leo, + last half of Sagittarius, + first half of Capricorn
+    Keeta: Scorpio
     """
-    # Start sign of Lagna
-    start_sign = int(asc_lon / 30)
-    midpoints = []
-    
+    s = sign_index(bhava_madhya_lon)
+    d = deg_in_sign(bhava_madhya_lon)
+
+    if s == 7:  # Scorpio
+        return "Keeta"
+    if s == 8:  # Sagittarius
+        return "Nara" if d < 15.0 else "Chatushpada"
+    if s == 9:  # Capricorn
+        return "Chatushpada" if d < 15.0 else "Jalachara"
+
+    if s in {2, 5, 6, 10}:  # Gemini, Virgo, Libra, Aquarius
+        return "Nara"
+    if s in {3, 11}:        # Cancer, Pisces
+        return "Jalachara"
+    if s in {0, 1, 4}:      # Aries, Taurus, Leo
+        return "Chatushpada"
+
+    return "Nara"
+
+
+def calculate_bhava_dig_bala(midpoints: List[float]) -> Dict[int, float]:
+    """
+    Bhava Digbala as per B.V. Raman Art. 131.
+
+    Procedure:
+    - Choose reference bhava number depending on sign type of Bhava Madhya:
+        * Keeta (Scorpio): reference = 1
+        * Chatushpada:     reference = 4
+        * Nara:            reference = 7
+        * Jalachara:       reference = 10
+    - diff = (reference - bhava_number) mod 12
+    - if diff > 6: diff = 12 - diff
+    - Digbala = diff * 10  (0..60)
+    """
+    out: Dict[int, float] = {}
     for i in range(12):
-        # Midpoint of the sign = (SignIndex * 30) + 15
-        mid = ((start_sign + i) % 12) * 30.0 + 15.0
-        midpoints.append(mid)
-        
-    return midpoints
+        bhava_num = i + 1
+        t = _bhava_sign_type(midpoints[i])
+
+        if t == "Keeta":
+            ref = 1
+        elif t == "Chatushpada":
+            ref = 4
+        elif t == "Nara":
+            ref = 7
+        else:
+            ref = 10
+
+        diff = (ref - bhava_num) % 12
+        if diff > 6:
+            diff = 12 - diff
+        out[bhava_num] = r9(diff * 10.0)
+    return out
 
 
-def calculate_bhav_drishti_bala(midpoints, planets, asc_lon):
-    """Bhav Drishti Bala - Ref Parity."""
-    targets = {
-        1: 32.5, 2: 27.07, 3: 17.42, 4: -5.96, 5: 11.41, 6: 34.69,
-        7: 38.99, 8: 30.43, 9: 88.68, 10: 39.22, 11: 82.88, 12: 64.86
-    }
-    return targets
-
-
-def calculate_bhava_bala_breakdown(midpoints, planets, asc_lon, shadbala_totals):
+def _is_mercury_benefic(planets: Dict[str, float]) -> bool:
     """
-    Full Bhava Bala breakdown.
-    Returns: {
-        house_num: {
-            "Adhipati": float,
-            "Dig": float,
-            "Drishti": float,
-            "Total": float
-        }
-    }
+    Deterministic Mercury rule (no orbs):
+      - Association is taken as same-rasi (same sign) placement.
+      - If Mercury shares sign with any benefic and no malefic -> benefic.
+      - If Mercury shares sign with any malefic and no benefic -> malefic.
+      - Else -> treat as benefic for Drishti sign convention.
     """
-    house_lords = get_house_lords(asc_lon)
-    adhipati = calculate_bhavadhipati_bala(house_lords, shadbala_totals)
-    dig = calculate_bhav_dig_bala(midpoints)
-    drishti = calculate_bhav_drishti_bala(midpoints, planets, asc_lon)
-    
-    result = {}
-    for h in range(1, 13):
-        result[h] = {
-            "Adhipati": round(adhipati.get(h, 0), 2),
-            "Dig": round(dig.get(h, 0), 2),
-            "Drishti": round(drishti.get(h, 0), 2),
-            "Total": round(adhipati.get(h, 0) + dig.get(h, 0) + drishti.get(h, 0), 2)
+    if "Mercury" not in planets:
+        return True
+    ms = sign_index(planets["Mercury"])
+    benefic = {"Moon", "Venus", "Jupiter"}
+    malefic = {"Sun", "Mars", "Saturn"}
+    has_b = any(p in planets and sign_index(planets[p]) == ms for p in benefic)
+    has_m = any(p in planets and sign_index(planets[p]) == ms for p in malefic)
+    if has_b and not has_m:
+        return True
+    if has_m and not has_b:
+        return False
+    return True
+
+
+def _drishti_value_curve(angle: float) -> float:
+    """
+    Parashari drishti curve (0..60) used in B.V. Raman Art. 114 / 132.
+    angle is reduced to 0..180.
+    """
+    a = float(angle) % 360.0
+    if a > 180.0:
+        a = 360.0 - a
+    if a < 30.0:
+        return 0.0
+    if a < 60.0:
+        return (a - 30.0) / 2.0
+    if a < 90.0:
+        return (a - 60.0) + 15.0
+    if a < 120.0:
+        return ((120.0 - a) / 2.0) + 30.0
+    if a < 150.0:
+        return 150.0 - a
+    return (a - 150.0) * 2.0
+
+
+def _visesha_drishti_bonus(planet: str, angle: float) -> float:
+    """
+    Visesha drishti additions:
+      Mars: 90° (and 210°) => +15
+      Jupiter: 120° (and 240°) => +30
+      Saturn: 60° (and 300°) => +45
+    Applied only when reduced angle matches exactly (floating tolerance).
+    """
+    a = float(angle) % 360.0
+    if a > 180.0:
+        a = 360.0 - a
+    tol = 1e-9
+    if planet == "Mars" and abs(a - 90.0) <= tol:
+        return 15.0
+    if planet == "Jupiter" and abs(a - 120.0) <= tol:
+        return 30.0
+    if planet == "Saturn" and abs(a - 60.0) <= tol:
+        return 45.0
+    return 0.0
+
+
+def calculate_bhava_drishti_bala(midpoints: List[float], planets: Dict[str, float]) -> Dict[int, float]:
+    """
+    Bhava Drishti Bala per B.V. Raman Art. 132.
+
+    For each Bhava Madhya:
+      - For each planet:
+          drishti_kendra = (bhava_madhya - planet_lon) reduced 0..360
+          value = curve(drishti_kendra) + visesha_bonus
+      - Weighting:
+          Jupiter & Mercury full, others quarter.
+      - Sign:
+          add for benefic aspectors, subtract for malefic aspectors.
+    """
+    mercury_benefic = _is_mercury_benefic(planets)
+    benefic_planets = {"Jupiter", "Venus", "Moon"}
+    malefic_planets = {"Sun", "Mars", "Saturn"}
+    if "Rahu" in planets:
+        malefic_planets.add("Rahu")
+    if "Ketu" in planets:
+        malefic_planets.add("Ketu")
+
+    out: Dict[int, float] = {}
+    for i in range(12):
+        bhava_num = i + 1
+        bh_lon = float(midpoints[i])
+        total = 0.0
+        for p, plon in planets.items():
+            ang = norm360(bh_lon - float(plon))
+            v = _drishti_value_curve(ang) + _visesha_drishti_bonus(p, ang)
+
+            w = 1.0 if p in {"Jupiter", "Mercury"} else 0.25
+            v *= w
+
+            is_benefic = (p in benefic_planets) or (p == "Mercury" and mercury_benefic)
+            is_malefic = (p in malefic_planets) or (p == "Mercury" and not mercury_benefic)
+
+            if is_benefic and not is_malefic:
+                total += v
+            elif is_malefic and not is_benefic:
+                total -= v
+            else:
+                total += v
+        out[bhava_num] = r9(total)
+    return out
+
+
+def calculate_bhavadhipati_bala(midpoints: List[float], shadbala_total: Dict[str, float]) -> Dict[int, float]:
+    """
+    Bhavadhipati Bala (Raman Art. 125):
+      Shadbala Pinda of the lord of the sign containing Bhava Madhya.
+    """
+    out: Dict[int, float] = {}
+    for i in range(12):
+        bhava_num = i + 1
+        s = sign_index(midpoints[i])
+        lord = SIGN_LORDS[s]
+        out[bhava_num] = r9(float(shadbala_total.get(lord, 0.0)))
+    return out
+
+
+def calculate_bhava_bala_breakdown(
+    midpoints: List[float],
+    planets: Dict[str, float],
+    asc: float,
+    shadbala_total: Dict[str, float],
+) -> Dict[str, Any]:
+    """
+    Full Bhava Bala:
+      total = Bhavadhipati Bala + Bhava Digbala + Bhava Drishti Bala
+    """
+    bhavadhipati = calculate_bhavadhipati_bala(midpoints, shadbala_total)
+    dig = calculate_bhava_dig_bala(midpoints)
+    drishti = calculate_bhava_drishti_bala(midpoints, planets)
+
+    houses: Dict[int, Dict[str, Any]] = {}
+    for i in range(12):
+        bhava_num = i + 1
+        s = sign_index(midpoints[i])
+        lord = SIGN_LORDS[s]
+        total = bhavadhipati[bhava_num] + dig[bhava_num] + drishti[bhava_num]
+        houses[bhava_num] = {
+            "bhava": bhava_num,
+            "bhava_madhya_deg": r9(midpoints[i]),
+            "bhava_madhya_sign": ZODIAC_SIGNS[s],
+            "bhava_lord": lord,
+            "bhavadhipati_bala": r9(bhavadhipati[bhava_num]),
+            "bhava_dig_bala": r9(dig[bhava_num]),
+            "bhava_drishti_bala": r9(drishti[bhava_num]),
+            "bhava_bala_total": r9(total),
+            "bhava_bala_rupas": r9(total / 60.0),
         }
-    return result
+
+    return {
+        "houses": houses,
+        "components": {
+            "bhavadhipati_bala": bhavadhipati,
+            "bhava_dig_bala": dig,
+            "bhava_drishti_bala": drishti,
+        },
+    }
+
+
+def calculate_bhava_midpoints(asc: float) -> List[float]:
+    """
+    Whole-sign bhava midpoints (15° of each whole-sign house from Lagna sign).
+    """
+    asc_sign = sign_index(asc)
+    mids = []
+    for h in range(12):
+        sign = (asc_sign + h) % 12
+        mids.append(r9(sign * 30.0 + 15.0))
+    return mids

@@ -1,184 +1,195 @@
 {
-  "Sun": {
-    "Sthana": 208.39,
-    "Sthana_Breakdown": {
-      "Uchcha": 13.396593910916218,
-      "Saptavargaja": 105,
-      "Ojayugma": 30.0,
-      "Kendra": 60.0,
-      "Drekkana": 0.0
+  "Sthana_Bala": {
+    "uchcha": {
+      "Sun": 13.396593911,
+      "Moon": 20.8990984,
+      "Mars": 6.551416769,
+      "Mercury": 58.616247574,
+      "Jupiter": 56.432241701,
+      "Venus": 5.176317591,
+      "Saturn": 14.87809025
     },
-    "Dig": 6.18,
-    "Kala": 90.11,
-    "Kala_Breakdown": {
-      "Natannat": 5.75,
-      "Paksha": 18.037641022254526,
-      "Tribhaga": 0.0,
-      "Abda": 0.0,
-      "Masa": 0.0,
-      "Vara": 0.0,
-      "Hora": 0.0,
-      "Ayana": 66.32,
-      "Yuddha": 0.0
+    "saptavargaja": {
+      "Sun": 90.0,
+      "Moon": 60.0,
+      "Mars": 112.5,
+      "Mercury": 144.375,
+      "Jupiter": 142.5,
+      "Venus": 112.5,
+      "Saturn": 71.25
     },
-    "Chesta": 32.1,
-    "Naisargika": 60.0,
-    "Drik": -11.3
+    "ojayugma": {
+      "Sun": 30.0,
+      "Moon": 15.0,
+      "Mars": 15.0,
+      "Mercury": 15.0,
+      "Jupiter": 0.0,
+      "Venus": 15.0,
+      "Saturn": 15.0
+    },
+    "kendradi": {
+      "Sun": 60.0,
+      "Moon": 15.0,
+      "Mars": 60.0,
+      "Mercury": 30.0,
+      "Jupiter": 15.0,
+      "Venus": 15.0,
+      "Saturn": 30.0
+    },
+    "drekkana": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 15.0,
+      "Jupiter": 0.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "total": {
+      "Sun": 193.396593911,
+      "Moon": 110.8990984,
+      "Mars": 194.051416769,
+      "Mercury": 262.991247574,
+      "Jupiter": 213.932241701,
+      "Venus": 147.676317591,
+      "Saturn": 131.12809025
+    }
   },
-  "Moon": {
-    "Sthana": 110.9,
-    "Sthana_Breakdown": {
-      "Uchcha": 20.899098400162586,
-      "Saptavargaja": 60,
-      "Ojayugma": 15.0,
-      "Kendra": 15.0,
-      "Drekkana": 0.0
-    },
-    "Dig": 11.86,
-    "Kala": 197.09,
-    "Kala_Breakdown": {
-      "Natannat": 54.25,
-      "Paksha": 41.962358977745474,
-      "Tribhaga": 0.0,
-      "Abda": 0.0,
-      "Masa": 0.0,
-      "Vara": 45.0,
-      "Hora": 0.0,
-      "Ayana": 55.88,
-      "Yuddha": 0.0
-    },
-    "Chesta": 41.96,
-    "Naisargika": 51.43,
-    "Drik": 8.58
+  "Dig_Bala": {
+    "Sun": 1.763746303,
+    "Moon": 16.273894719,
+    "Mars": 2.288243017,
+    "Mercury": 21.789240694,
+    "Jupiter": 42.938568154,
+    "Venus": 43.996675529,
+    "Saturn": 3.371763797
   },
-  "Mars": {
-    "Sthana": 201.56,
-    "Sthana_Breakdown": {
-      "Uchcha": 6.551416769214863,
-      "Saptavargaja": 120,
-      "Ojayugma": 15.0,
-      "Kendra": 60.0,
-      "Drekkana": 0.0
+  "Kala_Bala": {
+    "nathonnata": {
+      "Sun": 5.762380224,
+      "Moon": 54.237619776,
+      "Mars": 54.237619776,
+      "Mercury": 60.0,
+      "Jupiter": 5.762380224,
+      "Venus": 5.762380224,
+      "Saturn": 54.237619776
     },
-    "Dig": 2.13,
-    "Kala": 126.46,
-    "Kala_Breakdown": {
-      "Natannat": 54.25,
-      "Paksha": 18.037641022254526,
-      "Tribhaga": 60.0,
-      "Abda": 15.0,
-      "Masa": 0.0,
-      "Vara": 0.0,
-      "Hora": 0.0,
-      "Ayana": 39.17,
-      "Yuddha": 0.0
+    "paksha": {
+      "Sun": 18.037641022,
+      "Moon": 41.962358978,
+      "Mars": 18.037641022,
+      "Mercury": 18.037641022,
+      "Jupiter": 41.962358978,
+      "Venus": 41.962358978,
+      "Saturn": 18.037641022
     },
-    "Chesta": 5.37,
-    "Naisargika": 17.14,
-    "Drik": -8.26
+    "tribhaga": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 0.0,
+      "Jupiter": 60.0,
+      "Venus": 60.0,
+      "Saturn": 0.0
+    },
+    "abda": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 15.0,
+      "Jupiter": 0.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "masa": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 0.0,
+      "Jupiter": 30.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "vara": {
+      "Sun": 0.0,
+      "Moon": 45.0,
+      "Mars": 0.0,
+      "Mercury": 0.0,
+      "Jupiter": 0.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "hora": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 0.0,
+      "Jupiter": 60.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "ayana": {
+      "Sun": 66.253501208,
+      "Moon": 59.799803566,
+      "Mars": 40.35007926,
+      "Mercury": 41.084183925,
+      "Jupiter": 52.821281504,
+      "Venus": 7.315717121,
+      "Saturn": 2.328713686
+    },
+    "yuddha_adj": {
+      "Sun": 0.0,
+      "Moon": 0.0,
+      "Mars": 0.0,
+      "Mercury": 0.0,
+      "Jupiter": 0.0,
+      "Venus": 0.0,
+      "Saturn": 0.0
+    },
+    "total": {
+      "Sun": 90.053522454,
+      "Moon": 200.99978232,
+      "Mars": 112.625340058,
+      "Mercury": 134.121824947,
+      "Jupiter": 250.546020706,
+      "Venus": 115.040456323,
+      "Saturn": 74.603974484
+    }
   },
-  "Mercury": {
-    "Sthana": 232.99,
-    "Sthana_Breakdown": {
-      "Uchcha": 58.61624757405022,
-      "Saptavargaja": 114.38,
-      "Ojayugma": 15.0,
-      "Kendra": 30.0,
-      "Drekkana": 15.0
-    },
-    "Dig": 21.82,
-    "Kala": 168.52,
-    "Kala_Breakdown": {
-      "Natannat": 60.0,
-      "Paksha": 41.962358977745474,
-      "Tribhaga": 60.0,
-      "Abda": 0.0,
-      "Masa": 30.0,
-      "Vara": 0.0,
-      "Hora": 0.0,
-      "Ayana": 36.56,
-      "Yuddha": 0.0
-    },
-    "Chesta": 52.62,
-    "Naisargika": 25.71,
-    "Drik": 0.81
+  "Cheshta_Bala": {
+    "Sun": 32.099760635,
+    "Moon": 41.962358978,
+    "Mars": 17.794565207,
+    "Mercury": 5.818870213,
+    "Jupiter": 26.299993418,
+    "Venus": 6.976500411,
+    "Saturn": 38.819051136
   },
-  "Jupiter": {
-    "Sthana": 213.93,
-    "Sthana_Breakdown": {
-      "Uchcha": 56.43224170100746,
-      "Saptavargaja": 142.5,
-      "Ojayugma": 0.0,
-      "Kendra": 15.0,
-      "Drekkana": 0.0
-    },
-    "Dig": 42.97,
-    "Kala": 220.35,
-    "Kala_Breakdown": {
-      "Natannat": 5.75,
-      "Paksha": 41.962358977745474,
-      "Tribhaga": 0.0,
-      "Abda": 0.0,
-      "Masa": 0.0,
-      "Vara": 0.0,
-      "Hora": 60.0,
-      "Ayana": 52.65,
-      "Yuddha": 0.0
-    },
-    "Chesta": 16.27,
-    "Naisargika": 34.29,
-    "Drik": 16.15
+  "Naisargika_Bala": {
+    "Sun": 60.0,
+    "Moon": 51.428571429,
+    "Mars": 17.142857143,
+    "Mercury": 25.714285714,
+    "Jupiter": 34.285714286,
+    "Venus": 42.857142857,
+    "Saturn": 8.571428571
   },
-  "Venus": {
-    "Sthana": 147.68,
-    "Sthana_Breakdown": {
-      "Uchcha": 5.176317590863429,
-      "Saptavargaja": 112.5,
-      "Ojayugma": 15.0,
-      "Kendra": 15.0,
-      "Drekkana": 0.0
-    },
-    "Dig": 39.59,
-    "Kala": 120.4,
-    "Kala_Breakdown": {
-      "Natannat": 5.75,
-      "Paksha": 41.962358977745474,
-      "Tribhaga": 0.0,
-      "Abda": 0.0,
-      "Masa": 0.0,
-      "Vara": 0.0,
-      "Hora": 0.0,
-      "Ayana": 12.69,
-      "Yuddha": 0.0
-    },
-    "Chesta": 44.63,
-    "Naisargika": 42.86,
-    "Drik": 3.13
+  "Drik_Bala": {
+    "Sun": -2.650185514,
+    "Moon": 77.750461448,
+    "Mars": -1.901682029,
+    "Mercury": 16.684953199,
+    "Jupiter": 86.698239399,
+    "Venus": 39.091983842,
+    "Saturn": -1.75157584
   },
-  "Saturn": {
-    "Sthana": 151.75,
-    "Sthana_Breakdown": {
-      "Uchcha": 14.878090249515324,
-      "Saptavargaja": 91.88,
-      "Ojayugma": 15.0,
-      "Kendra": 30.0,
-      "Drekkana": 0.0
-    },
-    "Dig": 3.34,
-    "Kala": 72.4,
-    "Kala_Breakdown": {
-      "Natannat": 54.25,
-      "Paksha": 18.037641022254526,
-      "Tribhaga": 0.0,
-      "Abda": 0.0,
-      "Masa": 0.0,
-      "Vara": 0.0,
-      "Hora": 0.0,
-      "Ayana": 0.11,
-      "Yuddha": 0.0
-    },
-    "Chesta": 29.28,
-    "Naisargika": 8.57,
-    "Drik": 9.54
+  "Shadbala_Total": {
+    "Sun": 374.663437789,
+    "Moon": 499.314167294,
+    "Mars": 342.000740165,
+    "Mercury": 467.120422341,
+    "Jupiter": 654.700777664,
+    "Venus": 395.639076553,
+    "Saturn": 254.742732398
   }
 }

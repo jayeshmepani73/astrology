@@ -183,25 +183,73 @@ def main():
 
     
     # -------------------------------------------------------------------------
-    # 5. KP System (Full)
+    # 5. KP System (Full) - Uses KP Ayanamsa
     # -------------------------------------------------------------------------
     print("[6/10] Calculating KP System (Significators)...")
-    from astrology.kp import kp_sub_and_sublord
-    kp_sub_lords = {k: kp_sub_and_sublord(v) for k,v in planets.items()}
-    kp_sub_lords["Ascendant"] = kp_sub_and_sublord(asc)
+    from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators
+    import swisseph as swe
+    from astrology.core import normalize
+    from astrology.constants import SWISSEPH_PLANET_IDS
+    from astrology.bhava_chalit import get_house_planet_mapping
+
+    # Switch to KP Ayanamsa
+    swe.set_sid_mode(swe.SIDM_KRISHNAMURTI)
+
+    # Recalculate Planets (KP Sidereal)
+    planets_kp = {}
+    flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+    for p, pid in SWISSEPH_PLANET_IDS.items():
+        planets_kp[p] = normalize(swe.calc_ut(jd, pid, flags)[0][0])
+    planets_kp["Ketu"] = normalize(planets_kp["Rahu"] + 180.0)
+
+    # Recalculate Placidus Cusps (KP Sidereal)
+    kp_cusps_trop = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b'P')[0]
+    kp_ayan = float(swe.get_ayanamsa_ut(jd))
+    kp_cusps = [normalize(c - kp_ayan) for c in kp_cusps_trop]
+    kp_asc = kp_cusps[0] # Cusp 1
+
+    # Calculate KP Data
+    kp_sub_lords = {k: kp_sub_and_sublord(v) for k,v in planets_kp.items()}
+    kp_sub_lords["Ascendant"] = kp_sub_and_sublord(kp_asc)
+
+    kp_mapping = get_house_planet_mapping(planets_kp, (kp_cusps, []))
+    kp_significators = calculate_all_kp_significators(planets_kp, kp_cusps, kp_mapping)
     
-    # KP Significators (Require Bhavas)
-    sandhis, midpoints = bhava_chalit_cusps(jd, BIRTH["latitude"], BIRTH["longitude"])
-    mapping = get_house_planet_mapping(planets, (sandhis, midpoints))
-    kp_significators = calculate_all_kp_significators(planets, sandhis, mapping)
+    # KP Extensions (Planetary Significators & Aspects)
+    from astrology.kp.engine import get_planetary_significators
+    from astrology.kp.aspects import calculate_planetary_aspects, calculate_house_aspects
+    
+    kp_planetary_sigs = get_planetary_significators(kp_significators)
+    kp_planetary_aspects = calculate_planetary_aspects(planets_kp)
+    kp_house_aspects = calculate_house_aspects(kp_cusps, planets_kp)
     
     export_generic_data("KP_System", {
         "Sub_Lords": kp_sub_lords,
         "Significators": kp_significators,
-        "Fortuna": calculate_fortuna(asc, planets["Sun"], planets["Moon"]) # Phase 7
+        "Planetary_Significators": kp_planetary_sigs,
+        "Planetary_Aspects": kp_planetary_aspects,
+        "House_Aspects": kp_house_aspects,
+        "Fortuna": calculate_fortuna(kp_asc, planets_kp["Sun"], planets_kp["Moon"])
     })
     
-    # Bhava Chalit Export
+    # Detailed Cusps
+    kp_cusps_detailed = []
+    for i, c_lon in enumerate(kp_cusps):
+        info = kp_sub_and_sublord(c_lon)
+        info["cusp_number"] = i + 1
+        kp_cusps_detailed.append(info)
+    export_generic_data("KP_Cusps_Detailed", kp_cusps_detailed)
+
+    # Restore Lahiri Ayanamsa for Sripati/Others
+    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    
+    export_generic_data("KP_Cusps_Detailed", kp_cusps_detailed)
+    
+    # Bhava Chalit Export (Sripati)
+    # Calculate Sripati for Bhava Chalit Chart (Standard Vedic)
+    # This uses the default b'O' (Porphyry) set in bhava_chalit.py
+    sandhis, midpoints = bhava_chalit_cusps(jd, BIRTH["latitude"], BIRTH["longitude"])
+    mapping = get_house_planet_mapping(planets, (sandhis, midpoints))
     export_bhava_chart(sandhis, mapping, planets, midpoints=midpoints)
     
     # -------------------------------------------------------------------------
@@ -356,10 +404,25 @@ def main():
         prasthara_tables[p] = calculate_prasthara_table(p, planets, asc)
     
     # 6. Bhava Bala Breakdown
-    from astrology.bhava_chalit import calculate_bhava_bala_breakdown, calculate_bhava_midpoints
-    # Force Sign-House (Whole Sign) for Bhava Bala verification
-    verified_midpoints = calculate_bhava_midpoints(asc) 
-    bhava_bala = calculate_bhava_bala_breakdown(verified_midpoints, planets, asc, total_shadbala)
+    from astrology.bhava_chalit import calculate_bhava_bala_breakdown
+    
+    # Use Sripati midpoints derived in Block 5 (midpoints)
+    bhava_bala = calculate_bhava_bala_breakdown(midpoints, planets, asc, total_shadbala)
+    
+    # Add Ranking for Bhava Bala
+    bb_list = []
+    for h_num, data in bhava_bala["houses"].items():
+        bb_list.append((h_num, data["bhava_bala_total"]))
+    
+    # Sort by total desc
+    bb_list.sort(key=lambda x: x[1], reverse=True)
+    
+    # Assign Ranks
+    ranks = {h: i+1 for i, (h, val) in enumerate(bb_list)}
+    
+    for h_num, data in bhava_bala["houses"].items():
+        data["relative_rank"] = ranks[h_num]
+
     
     # 7. Shadbala Analysis (Rupas, Ratio, Rank)
     shadbala_analysis = shad_calc.get_shadbala_analysis()
