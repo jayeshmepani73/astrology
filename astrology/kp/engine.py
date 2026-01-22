@@ -154,7 +154,24 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     ent = next((x for x in table if x["seed"]==seed), None)
     if not ent: raise ValueError("Invalid seed")
     target = ent["start"]
-    swe.set_sid_mode(swe.SIDM_KRISHNAMURTI)
+    # swe.set_sid_mode(swe.SIDM_KRISHNAMURTI) -> REPLACED with Balachandran 2003 Standard
+    
+    # Calculate JD for referencing (approximate is fine for setting mode, but ideally need exact JD)
+    # Since we are iterating, we'll set it once for the seed time or update in loop?
+    # Actually, Ayanamsa depends on JD.
+    # For Horary, the exact time isn't known initially, but date 'dt' is known.
+    j_start = swe.julday(dt.year, dt.month, dt.day, 12.0)
+    
+    # Calculate KP New (Balachandran) Logic shared with main.py
+    epoch_1900_jd = 2415125.0
+    T_years = (j_start - epoch_1900_jd) / 365.2422
+    base_val = 22.375
+    rate_p = 50.2388475
+    accel_a = 0.000111
+    ayan_seconds = (T_years * rate_p) + ((T_years**2) * accel_a)
+    kp_ayan_formula = base_val + (ayan_seconds / 3600.0)
+    
+    swe.set_sid_mode(swe.SIDM_USER, j_start, kp_ayan_formula)
     # Search for time with this Asc
     low = dt.replace(hour=0,min=0,sec=0)
     for h in range(0,24,1):
