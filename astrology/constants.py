@@ -876,6 +876,32 @@ LK_DASHA_SEQ = [
     ("Mercury", 2), ("Saturn", 6), ("Rahu", 6), ("Ketu", 3)
 ]
 
+# ==============================================================================
+# KP SYSTEM CONSTANTS (continued)
+# ==============================================================================
+
+KP_ASPECTS = {
+    "Conjunction": 0,
+    "Opposition": 180,
+    "Trine": 120,
+    "Square": 90,
+    "Sextile": 60,
+    "Semi Sextile": 30,
+    "Quincunx": 150,
+    "Semi Square": 45,
+    "Sesquiquadrate": 135,
+    "Quintile": 72,
+    "Biquintile": 144
+}
+
+# ==============================================================================
+# SHADBALA CONSTANTS
+# ==============================================================================
+
+SHADBALA_GRAHAS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+
+CHALDEAN_ORDER = ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars"]
+
 
 # -----------------------------------------------------------------------------
 # LAL KITAB DEBT REMEDIES (Rin)

@@ -31,13 +31,13 @@ from astrology.constants import (
     MEAN_DAILY_MOTION,
     SWISSEPH_PLANET_IDS,
     MINIMUM_SHADBALA_REQUIREMENTS,
+    SHADBALA_GRAHAS,
+    CHALDEAN_ORDER,
 )
 from astrology.core import normalize, get_angular_distance
 from astrology.divisional import divisional
 
 
-# Classical Shadbala grahas (BPHS/Saravali scope)
-SHADBALA_GRAHAS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 
 
 def r9(x: float) -> float:
@@ -60,7 +60,6 @@ def ang_sep(a: float, b: float) -> float:
     return float(get_angular_distance(normalize(a), normalize(b)))
 
 
-CHALDEAN_ORDER = ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars"]
 
 
 def weekday_lord_from_python_weekday(i: int) -> str:

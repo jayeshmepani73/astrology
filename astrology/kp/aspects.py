@@ -1,21 +1,9 @@
 from astrology.core import get_angular_distance as get_angle_diff
+from astrology.constants import KP_ASPECTS
 
 
 # Western Aspects used in KP
 # Name, Angle, Orb (Default generic orb, can be refined)
-KP_ASPECTS = {
-    "Conjunction": 0,
-    "Opposition": 180,
-    "Trine": 120,
-    "Square": 90,
-    "Sextile": 60,
-    "Semi Sextile": 30,
-    "Quincunx": 150,
-    "Semi Square": 45,
-    "Sesquiquadrate": 135,
-    "Quintile": 72,
-    "Biquintile": 144
-}
 
 # Standard Orbs (approximate, usually +/- 6 degrees for major, less for minor)
 # But we will return the actual orb (deviation) so user can filter.
