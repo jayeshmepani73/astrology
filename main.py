@@ -192,8 +192,27 @@ def main():
     from astrology.constants import SWISSEPH_PLANET_IDS
     from astrology.bhava_chalit import get_house_planet_mapping
 
-    # Switch to KP Ayanamsa
-    swe.set_sid_mode(swe.SIDM_KRISHNAMURTI)
+    # KP New Ayanamsa (Prof. K. Balachandran, 2003)
+    # This is the "Internet Standard" for KP New, offering high precision.
+    # Formula: A = B + (T*P + T²*A)/3600
+    # B (15 Apr 1900) = 22° 22' 30" = 22.375 deg
+    # P = 50.2388475 (Newcomb Rate)
+    # A = 0.000111 (Acceleration)
+    # T = Years since 1900 (Epoch 1900 Apr 15.0 approx JD 2415124.5)
+    
+    # Calculate T
+    epoch_1900_jd = 2415125.0 # April 15 1900
+    T_years = (jd - epoch_1900_jd) / 365.2422
+    
+    base_val = 22.0 + 22.0/60.0 + 30.0/3600.0 # 22.375
+    rate_p = 50.2388475
+    accel_a = 0.000111
+    
+    # Calculate Ayanamsa Correction (in seconds, then convert to deg)
+    ayan_seconds = (T_years * rate_p) + ((T_years**2) * accel_a)
+    kp_ayan_formula = base_val + (ayan_seconds / 3600.0)
+    
+    swe.set_sid_mode(swe.SIDM_USER, jd, kp_ayan_formula) 
 
     # Recalculate Planets (KP Sidereal)
     planets_kp = {}
@@ -205,6 +224,10 @@ def main():
     # Recalculate Placidus Cusps (KP Sidereal)
     kp_cusps_trop = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b'P')[0]
     kp_ayan = float(swe.get_ayanamsa_ut(jd))
+    from astronomy.ephemeris import to_dms
+    print(f"  > KP New Ayanamsa (Balachandran 2003 Formula): {to_dms(kp_ayan)} ({kp_ayan})")
+    print(f"    (Global Standard for KP New)")
+    
     kp_cusps = [normalize(c - kp_ayan) for c in kp_cusps_trop]
     kp_asc = kp_cusps[0] # Cusp 1
 
@@ -213,19 +236,28 @@ def main():
     kp_sub_lords["Ascendant"] = kp_sub_and_sublord(kp_asc)
 
     kp_mapping = get_house_planet_mapping(planets_kp, (kp_cusps, []))
-    kp_significators = calculate_all_kp_significators(planets_kp, kp_cusps, kp_mapping)
+    kp_sigs_raw = calculate_all_kp_significators(planets_kp, kp_cusps, kp_mapping)
+    
+    # Remap A/B/C/D to I/II/III/IV for House Significators
+    level_map = {'A': 'I', 'B': 'II', 'C': 'III', 'D': 'IV'}
+    kp_house_significators = {}
+    for h_num, levels in kp_sigs_raw.items():
+        kp_house_significators[h_num] = {level_map[k]: v for k, v in levels.items()}
     
     # KP Extensions (Planetary Significators & Aspects)
     from astrology.kp.engine import get_planetary_significators
     from astrology.kp.aspects import calculate_planetary_aspects, calculate_house_aspects
     
-    kp_planetary_sigs = get_planetary_significators(kp_significators)
+    # Planetary Sigs use the RAW input (logic handles A/B/C/D internally usually, or need verify)
+    # get_planetary_significators likely expects raw A/B/C/D.
+    kp_planetary_sigs = get_planetary_significators(kp_sigs_raw)
+    
     kp_planetary_aspects = calculate_planetary_aspects(planets_kp)
     kp_house_aspects = calculate_house_aspects(kp_cusps, planets_kp)
     
     export_generic_data("KP_System", {
-        "Sub_Lords": kp_sub_lords,
-        "Significators": kp_significators,
+        "Planetary_Details": kp_sub_lords,
+        "House_Significators": kp_house_significators,
         "Planetary_Significators": kp_planetary_sigs,
         "Planetary_Aspects": kp_planetary_aspects,
         "House_Aspects": kp_house_aspects,

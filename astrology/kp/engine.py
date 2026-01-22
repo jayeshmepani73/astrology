@@ -18,6 +18,10 @@ import swisseph as swe
 
 def kp_sub_and_sublord(lon_deg):
     lon = normalize(lon_deg)
+    
+    # 1. Sign Lord
+    sign_idx = int(lon / 30)
+    sign_lord = SIGN_LORDS[sign_idx]
     nak_idx = min(26, int(lon // NAK_SPAN_DEG))
     star_lord = NAKSHATRA_OWNERS[nak_idx]
     nak_name = NAKSHATRAS[nak_idx]
@@ -53,8 +57,16 @@ def kp_sub_and_sublord(lon_deg):
         cur_ss += ss_span
     
     return {
-        "nakshatra": nak_name, "nakshatra_lord": star_lord, "sub_lord": sub_lord, "sub_sub_lord": ss_lord or VIMSHOTTARI_ORDER[(s_sub_idx+8)%9],
-        "degrees_in_nak": round(degrees_in_nak, 6), "minutes_in_nak": round(min_in_nak, 6), "sub_index": sub_idx, "minutes_into_sub": round(min_into_sub, 6)
+        "sign_lord": sign_lord,
+        "star_lord": star_lord, # KP terminology synonym
+        "nakshatra": nak_name, 
+        "nakshatra_lord": star_lord, 
+        "sub_lord": sub_lord, 
+        "sub_sub_lord": ss_lord or VIMSHOTTARI_ORDER[(s_sub_idx+8)%9],
+        "degrees_in_nak": round(degrees_in_nak, 6), 
+        "minutes_in_nak": round(min_in_nak, 6), 
+        "sub_index": sub_idx, 
+        "minutes_into_sub": round(min_into_sub, 6)
     }
 
 # ==============================================================================
