@@ -7,6 +7,8 @@ from .engine import (
     calculate_drig_dasha,
     calculate_shoola_dasha,
     calculate_kaala_chakra_dasha,
+    calculate_navamsha_dasha,
+    calculate_mandooka_dasha,
     check_condition_dashas,
     get_sthira_dasha,
     get_dasha_balance,

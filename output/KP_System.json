@@ -1,4 +1,40 @@
 {
+  "Ruling_Planets": {
+    "primary_rps": {
+      "Asc_Star": "Mars",
+      "Asc_Sign": "Venus",
+      "Asc_Sub": "Rahu",
+      "Moon_Star": "Sun",
+      "Moon_Sign": "Saturn",
+      "Moon_Sub": "Mercury",
+      "Day": "Moon"
+    },
+    "node_agents": {
+      "Rahu": [
+        "In Sign of Venus",
+        "Aspected by Mars (Square)",
+        "Aspected by Mercury (Trine)"
+      ],
+      "Ketu": [
+        "In Sign of Mars",
+        "Aspected by Mars (Square)",
+        "Aspected by Mercury (Sextile)",
+        "Aspected by Rahu (Opposition)"
+      ]
+    },
+    "retrograde_status": {},
+    "ordered_candidates": [
+      "Rahu",
+      "Ketu",
+      "Mars",
+      "Venus",
+      "Rahu",
+      "Sun",
+      "Saturn",
+      "Mercury",
+      "Moon"
+    ]
+  },
   "Planetary_Details": {
     "Sun": {
       "sign_lord": "Sun",

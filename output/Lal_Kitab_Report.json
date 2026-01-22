@@ -19,5 +19,13 @@
     "is_dharmi": false,
     "reasons": []
   },
-  "Artificial_Planets": []
+  "Artificial_Planets": [],
+  "Sleeping_Condition": {
+    "Soya_Type": "None",
+    "Sleeping_Planets": [
+      "Saturn"
+    ],
+    "Sleeping_Houses": [],
+    "Description": "Sleeping Planets give no results until awakened. Sleeping Houses contain no destiny until activated."
+  }
 }

@@ -9,7 +9,8 @@ from astrology.constants import (
     KCD_YEARS, SAVYA_NAKS, SAVYA_SEQS, AP_SEQS,
     NAK_SPAN_DEG as NAK_SPAN, TOTAL_DASHA_YEARS as TOTAL_DASHA_YEARS
 )
-from astrology.yogas.utils import get_sign, get_planet_dignity, get_functional_nature
+from astrology.yogas.utils import get_sign, get_planet_dignity, get_functional_nature, get_house_num_from_lagna
+from astrology.divisional import divisional
 
 # ==============================================================================
 # COMMON HELPERS
@@ -687,3 +688,130 @@ def get_sthira_dasha(birth_data):
         res.append({"sign": ZODIAC_SIGNS[cur_s], "years": y, "start": cur_d, "end": end})
         cur_d, cur_s = end, (cur_s + 1) % 12
     return res
+
+# ==============================================================================
+# 10. NAVAMSHA DASHA (Jaimini)
+# ==============================================================================
+
+def calculate_navamsha_dasha(d1_asc_lon, planets):
+    """
+    Jaimini Navamsha Dasha.
+    Requires D9 positions. Calculates them if not provided (simplified).
+    """
+    # Calculate D9
+    d9_planets = {}
+    d9_asc_s, _ = divisional(d1_asc_lon, 9)
+    d9_asc_sign = int(d9_asc_s)
+    
+    for p, lon in planets.items():
+        s, d = divisional(lon, 9)
+        d9_planets[p] = (s * 30) + d # Store as longitude for consistency
+        
+    # Start: Odd=Lagna, Even=7th
+    is_odd = (d9_asc_sign in ODD_SIGNS) or ((d9_asc_sign % 2) == 0) # 0=Ar(Odd), 1=Ta(Even)
+    # Note: ODD_SIGNS constant [0, 2, 4...] are Odd signs (Ar, Ge...)
+    
+    start_sign = d9_asc_sign if is_odd else (d9_asc_sign + 6) % 12
+    direction = 1 if is_odd else -1
+    
+    res = []
+    current_age = 0.0
+    
+    # Cycle 12 signs
+    for i in range(12):
+        curr_s = (start_sign + (i * direction)) % 12
+        
+        # Calculate Duration
+        # Count to Lord
+        lord = SIGN_LORDS[curr_s]
+        lord_lon = d9_planets.get(lord, 0)
+        lord_s = int(lord_lon / 30)
+        
+        # Count logic
+        # Odd Sign: Direct (Sign to Lord)
+        # Even Sign: Reverse (Sign to Lord)
+        # Exception: Lord in Own or 12th -> 12 years?
+        # Research: "Lord in own Rashi or 12th from Rashi = 12 years"
+        
+        is_curr_odd = (curr_s in ODD_SIGNS) or (curr_s % 2 == 0)
+        
+        if is_curr_odd: # Direct
+            count = (lord_s - curr_s) % 12
+            if count == 0: count = 12 # Own sign -> 12
+            else: count += 1 # 1-based
+        else: # Reverse
+            count = (curr_s - lord_s) % 12
+            if count == 0: count = 12
+            else: count += 1
+            
+        years = float(count - 1)
+        
+        # Exception Check (12th from Sign)
+        if count == 12: years = 12.0
+        
+        res.append({
+            "sign": ZODIAC_SIGNS[curr_s],
+            "duration": years,
+            "start_age": current_age,
+            "end_age": current_age + years
+        })
+        current_age += years
+        
+    return res
+
+# ==============================================================================
+# 11. MANDOOKA DASHA (Frog Jump)
+# ==============================================================================
+
+def calculate_mandooka_dasha(asc_sign, planets):
+    """
+    Mandooka Dasha (Frog Jump).
+    Sequence: 1, 4, 7, 10, 2, 5, 8, 11...
+    Duration: Movable=7, Fixed=8, Dual=9.
+    
+    Condition: 4 or more planets (excluding Rahu/Ketu) must be in Kendras (1, 4, 7, 10).
+    """
+    # Check Condition
+    kendra_houses = [1, 4, 7, 10]
+    planets_in_kendra = 0
+    for p, lon in planets.items():
+        if p in ["Rahu", "Ketu"]: continue
+        h = get_house_num_from_lagna(get_sign(lon), asc_sign)
+        if h in kendra_houses:
+            planets_in_kendra += 1
+            
+    is_applicable = (planets_in_kendra >= 4)
+    
+    is_odd = (asc_sign in ODD_SIGNS) or (asc_sign % 2 == 0)
+    start = asc_sign if is_odd else (asc_sign + 6) % 12
+    
+    # Mandooka Sequence (Jump 3)
+    # Direct: s, s+3, s+6...
+    # Indirect: s, s-3, s-6...
+    step = 3 if is_odd else -3
+    
+    res = []
+    current_age = 0.0
+    
+    curr = start
+    for i in range(12):
+        # Determine Years
+        if curr in MOVABLE_SIGNS: y = 7
+        elif curr in FIXED_SIGNS: y = 8
+        else: y = 9
+        
+        res.append({
+            "sign": ZODIAC_SIGNS[curr],
+            "duration": float(y),
+            "start_age": current_age,
+            "end_age": current_age + float(y)
+        })
+        current_age += float(y)
+        
+        curr = (curr + step) % 12
+        
+    return {
+        "is_applicable": is_applicable,
+        "planets_in_kendra_count": planets_in_kendra,
+        "dashas": res
+    }

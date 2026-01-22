@@ -19,8 +19,9 @@ from exporters.json_exporter import (
 # -----------------------------------------------------------------------------
 
 # 1. Existing
-from astrology.jaimini import all_arudhas, get_formatted_arudhas, chara_karakas, calculate_argala
+from astrology.jaimini import all_arudhas, get_formatted_arudhas, chara_karakas, sthira_karakas, calculate_argala
 from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators, calculate_fortuna
+from astrology.kp.engine import calculate_kp_ruling_planets
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
 from astrology.points import (
     get_all_special_lagnas, get_formatted_sphutas, compute_all_upagrahas, compute_pranapada,
@@ -42,6 +43,8 @@ from astrology.dasha import (
     calculate_narayana_dasha,
     calculate_shoola_dasha,
     calculate_kaala_chakra_dasha,
+    calculate_navamsha_dasha,
+    calculate_mandooka_dasha,
     check_condition_dashas,
     get_sthira_dasha,
     get_dasha_balance,
@@ -56,7 +59,7 @@ from astrology.tajika.engine import (
 )
 from astrology.lalkitab.engine import (
     calculate_lk_chart, check_blind_horoscope, check_dharmi_teva, detect_artificial_planets,
-    calculate_lk_35_year_cycle
+    calculate_lk_35_year_cycle, check_sleeping_planets_and_houses
 )
 from astrology.constants import ZODIAC_SIGNS, D60_DEITIES
 
@@ -181,6 +184,14 @@ def main():
     drig_seq = calculate_drig_dasha(int(asc/30), planets)
     export_dasha_timeline(drig_seq, filename="Jaimini_Drig_Dasha")
 
+    # Navamsha Dasha (Jaimini)
+    navamsha_seq = calculate_navamsha_dasha(asc, planets)
+    export_dasha_timeline(navamsha_seq, filename="Jaimini_Navamsha_Dasha")
+
+    # Mandooka Dasha (Jaimini)
+    mandooka_seq = calculate_mandooka_dasha(int(asc/30), planets)
+    export_dasha_timeline(mandooka_seq, filename="Jaimini_Mandooka_Dasha")
+
     
     # -------------------------------------------------------------------------
     # 5. KP System (Full) - Uses KP Ayanamsa
@@ -255,7 +266,16 @@ def main():
     kp_planetary_aspects = calculate_planetary_aspects(planets_kp)
     kp_house_aspects = calculate_house_aspects(kp_cusps, planets_kp)
     
+    # KP Ruling Planets
+    retro_list = planetary_states.get("Retrograde", [])
+    kp_ruling_planets = calculate_kp_ruling_planets(
+        planets_kp, kp_asc, birth_dt, 
+        BIRTH["latitude"], BIRTH["longitude"], 
+        retrograde_planets=retro_list
+    )
+    
     export_generic_data("KP_System", {
+        "Ruling_Planets": kp_ruling_planets,
         "Planetary_Details": kp_sub_lords,
         "House_Significators": kp_house_significators,
         "Planetary_Significators": kp_planetary_sigs,
@@ -482,12 +502,14 @@ def main():
     lk_blind = check_blind_horoscope(lk_chart)
     lk_dharmi = check_dharmi_teva(lk_chart)
     lk_masnui = detect_artificial_planets(lk_chart)
+    lk_sleeping = check_sleeping_planets_and_houses(lk_chart)
     
     export_generic_data("Lal_Kitab_Report", {
         "Chart_Houses": lk_chart,
         "Blind_Horoscope": lk_blind,
         "Dharmi_Teva": lk_dharmi,
-        "Artificial_Planets": lk_masnui
+        "Artificial_Planets": lk_masnui,
+        "Sleeping_Condition": lk_sleeping
     })
     
     # -------------------------------------------------------------------------
@@ -503,6 +525,7 @@ def main():
     # Chara Karakas, Arudhas, Special Lagnas, Sphutas
     # Chara Karakas, Arudhas, Special Lagnas, Sphutas
     export_generic_data("Chara_Karakas", chara_karakas(planets))
+    export_generic_data("Jaimini_Sthira_Karakas", sthira_karakas(planets))
     export_generic_data("Arudha_Padas", get_formatted_arudhas(asc, planets))
     export_generic_data("Special_Lagnas", get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon))
     export_generic_data("Sphutas", get_formatted_sphutas(planets, asc, upagrahas.get("Gulika", 0.0)))

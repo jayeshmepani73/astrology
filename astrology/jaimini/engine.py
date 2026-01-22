@@ -1,6 +1,7 @@
 
 from astronomy.ephemeris import normalize, to_dms
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
+from astrology.yogas.utils import get_planet_dignity
 
 # ==============================================================================
 # KARAKAS
@@ -18,6 +19,32 @@ def chara_karakas(planets, scheme="7"):
     names = ["Atmakaraka", "Amatyakaraka", "Bhratrikaraka", "Matrikaraka", "Pitrikaraka", "Putrakaraka", "Gnatikaraka", "Darakaraka"] if scheme == "8" else \
             ["Atmakaraka", "Amatyakaraka", "Bhratrikaraka", "Matrikaraka", "Putrakaraka", "Gnatikaraka", "Darakaraka"]
     return {names[i]: ordered[i][0] for i in range(min(len(ordered), len(names)))}
+
+def sthira_karakas(planets):
+    """
+    Calculates Jaimini Sthira Karakas (Fixed Significators).
+    Based on strength between contenders.
+    Father: Stronger of Sun/Venus
+    Mother: Stronger of Moon/Venus
+    """
+    def _strength(p_name):
+        if p_name not in planets: return -1
+        dig = get_planet_dignity(p_name, planets[p_name])
+        score = {"Exalted": 5, "Moolatrikona": 4, "Own": 3, "Friend": 2, "Neutral": 1, "Enemy": 0, "Debilitated": -1}.get(dig, 0)
+        return score + (planets[p_name] % 30) / 30.0 # Tie-break with degree
+
+    father = "Sun" if _strength("Sun") >= _strength("Venus") else "Venus"
+    mother = "Moon" if _strength("Moon") >= _strength("Venus") else "Venus"
+    
+    return {
+        "Father (Pitri)": father,
+        "Mother (Matru)": mother,
+        "Younger_Sibling (Bhratri)": "Mars",
+        "Relatives (Gnati)": "Mercury",
+        "Children (Putra)": "Jupiter",
+        "Spouse (Dara)": "Venus",
+        "Longevity (Ayush)": "Saturn"
+    }
 
 # ==============================================================================
 # ARUDHAS

@@ -61,6 +61,79 @@ def check_dharmi_teva(lk_positions):
             reasons.append(f"{p} in 4th House")
     return {"is_dharmi": is_dharmi, "reasons": reasons}
 
+def check_sleeping_planets_and_houses(lk_positions):
+    """
+    Checks for Sleeping Planets (Soya Grah) and Sleeping Houses (Soya Bhav).
+    Based on Lal Kitab Vacancy Rules and Basic Aspects.
+    """
+    # 1. Sleeping Planets (Half-Chart Vacancy)
+    # Rule: If 1-6 Empty -> 7-12 Sleeping. If 7-12 Empty -> 1-6 Sleeping.
+    occupied_houses = set(lk_positions.values())
+    
+    first_half = {1, 2, 3, 4, 5, 6}
+    second_half = {7, 8, 9, 10, 11, 12}
+    
+    has_1_6 = bool(occupied_houses & first_half)
+    has_7_12 = bool(occupied_houses & second_half)
+    
+    sleeping_planets = []
+    soya_type = "None"
+    
+    if not has_1_6 and has_7_12:
+        soya_type = "Planets in 7-12 Sleeping (1-6 Empty)"
+        sleeping_planets = [p for p, h in lk_positions.items() if h in second_half]
+        
+    elif not has_7_12 and has_1_6:
+        soya_type = "Planets in 1-6 Sleeping (7-12 Empty)"
+        sleeping_planets = [p for p, h in lk_positions.items() if h in first_half]
+        
+    # Additional specific rules for individual planets
+    # If no planet in House 10 -> planets in House 2 sleep.
+    if 10 not in occupied_houses:
+        for p, h in lk_positions.items():
+            if h == 2 and p not in sleeping_planets:
+                sleeping_planets.append(p)
+                
+    # If no planet in House 2 -> planets in House 10 and House 9 sleep.
+    if 2 not in occupied_houses:
+        for p, h in lk_positions.items():
+            if h in [9, 10] and p not in sleeping_planets:
+                sleeping_planets.append(p)
+
+    # 2. Sleeping Houses (Soya Bhav)
+    # Rule: House is Empty AND Unaspected.
+    # LK Aspects used here:
+    # - Direct (7th): Planet in X aspects X+6.
+    # - Special: 8th aspects 2nd (Retrograde aspect).
+    # - Special: 3rd aspects 9th and 11th? (Keep simple 1/7 + 8/2 for now).
+    
+    sleeping_houses = []
+    
+    for h in range(1, 13):
+        if h in occupied_houses: continue
+        
+        is_aspected = False
+        
+        # Check 7th aspect (Opposition)
+        # Planet in (h + 6 - 1) % 12 + 1 would aspect h
+        aspecting_house = (h + 6 - 1) % 12 + 1
+        if aspecting_house in occupied_houses:
+            is_aspected = True
+            
+        # Check 8th -> 2nd
+        if h == 2:
+            if 8 in occupied_houses: is_aspected = True
+            
+        if not is_aspected:
+            sleeping_houses.append(h)
+            
+    return {
+        "Soya_Type": soya_type,
+        "Sleeping_Planets": sleeping_planets,
+        "Sleeping_Houses": sleeping_houses,
+        "Description": "Sleeping Planets give no results until awakened. Sleeping Houses contain no destiny until activated."
+    }
+
 # ==============================================================================
 # VARSHPHAL
 # ==============================================================================

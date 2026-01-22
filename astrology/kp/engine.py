@@ -119,7 +119,7 @@ def calculate_all_kp_significators(planets, cusps, h_map):
 # ==============================================================================
 
 def get_day_lord(dt, lat, lon):
-    sr, _ = get_sunrise_sunset({"year":dt.year, "month":dt.month, "day":dt.day, "timezone":0, "latitude":lat, "longitude":lon})
+    sr, _ = get_sunrise_sunset({"year":dt.year, "month":dt.month, "day":dt.day, "timezone":"UTC", "latitude":lat, "longitude":lon})
     check = dt - datetime.timedelta(days=1) if dt < sr else dt
     return {0:"Moon", 1:"Mars", 2:"Mercury", 3:"Jupiter", 4:"Venus", 5:"Saturn", 6:"Sun"}[check.weekday()]
 
@@ -129,6 +129,110 @@ def get_kerala_ruling_planets(data):
     m_info, a_info = kp_sub_and_sublord(m_lon), kp_sub_and_sublord(a_lon)
     rps = {"Asc_Star": a_info["nakshatra_lord"], "Asc_Sign": SIGN_LORDS[int(a_lon/30)], "Moon_Star": m_info["nakshatra_lord"], "Moon_Sign": SIGN_LORDS[int(m_lon/30)], "Day": dl}
     return {"rps": rps, "details": {"asc_sub": a_info["sub_lord"], "moon_sub": m_info["sub_lord"]}}
+
+def calculate_kp_ruling_planets(planets, ascendant, dt, lat, lon, retrograde_planets=None):
+    """
+    Calculates KP Ruling Planets (RPs) with Node Proxies.
+    
+    Standard KP Ruling Planets Order:
+    1. Ascendant Star Lord (ASTL)
+    2. Ascendant Sign Lord (ASL)
+    3. Moon Star Lord (MSTL)
+    4. Moon Sign Lord (MSL)
+    5. Day Lord (DL)
+    
+    Node Proxy Logic (Nodes act for planets they represent):
+    - Conjunction: Node conjoined with an RP.
+    - Aspect: Node aspected by an RP.
+    - Sign Lord: Node in the sign of an RP.
+    Nodes are considered stronger than the planets they replace/represent.
+    """
+    from astrology.yogas.utils import get_sign_lord, is_conjunct, get_sign
+    from astrology.kp.aspects import calculate_planetary_aspects
+    
+    dl = get_day_lord(dt, lat, lon)
+    m_lon = planets["Moon"]
+    m_info = kp_sub_and_sublord(m_lon)
+    a_info = kp_sub_and_sublord(ascendant)
+    
+    # 1. Identify Primary RPs
+    primary = {
+        "Asc_Star": a_info["nakshatra_lord"],
+        "Asc_Sign": a_info["sign_lord"],
+        "Asc_Sub": a_info["sub_lord"],
+        "Moon_Star": m_info["nakshatra_lord"],
+        "Moon_Sign": m_info["sign_lord"],
+        "Moon_Sub": m_info["sub_lord"],
+        "Day": dl
+    }
+    
+    # Original list for reference
+    raw_rps = [primary["Asc_Star"], primary["Asc_Sign"], primary["Asc_Sub"], primary["Moon_Star"], primary["Moon_Sign"], primary["Moon_Sub"], primary["Day"]]
+    rp_set = set(raw_rps)
+    
+    # 2. Calculate Node Proxies
+    # Nodes act as agents if they are:
+    # a) Conjoined with an RP
+    # b) Aspected by an RP
+    # c) Sitting in the sign of an RP
+    
+    node_proxies = {"Rahu": [], "Ketu": []}
+    aspects = calculate_planetary_aspects(planets)
+    
+    # We want to know if a Node REPLACES or ACCOMPANIES an RP. 
+    # Standard practice: List Nodes that represent RPs at the top or flag them.
+    # We will return the standard list + a "Node Agents" list.
+    
+    active_nodes = set()
+    
+    for node in ["Rahu", "Ketu"]:
+        if node not in planets: continue
+        node_lon = planets[node]
+        node_sign_lord = get_sign_lord(int(node_lon / 30))
+        
+        is_agent = False
+        reasons = []
+        
+        # c) Sign Lord Check: Is Node in sign of an RP?
+        if node_sign_lord in rp_set:
+            is_agent = True
+            reasons.append(f"In Sign of {node_sign_lord}")
+            
+        # a) Conjunction Check: Is Node conjoined with an RP?
+        for rp in rp_set:
+            if rp in ["Rahu", "Ketu"]: continue # RP itself shouldn't be a node usually, but possible
+            if is_conjunct(node, rp, planets, orb_deg=3.3): # Tight orb
+                is_agent = True
+                reasons.append(f"Conjunct {rp}")
+                
+        # b) Aspect Check: Is Node aspected by an RP? (Western Aspects in KP)
+        # We check if an RP casts an aspect ON the Node.
+        for asp in aspects:
+            if asp["Target"] == node and asp["Planet"] in rp_set:
+                if asp["Type"] in ["Conjunction", "Opposition", "Trine", "Square", "Sextile"]:
+                    is_agent = True
+                    reasons.append(f"Aspected by {asp['Planet']} ({asp['Type']})")
+
+        if is_agent:
+            active_nodes.add(node)
+            node_proxies[node] = reasons
+
+    # 3. Construct Final List
+    # Nodes are usually listed first or marked.
+    # We will provide the structured dictionary.
+    
+    retro_status = {}
+    if retrograde_planets:
+        all_relevant = set(raw_rps) | active_nodes
+        for p in all_relevant:
+            retro_status[p] = p in retrograde_planets
+
+    return {
+        "primary_rps": primary,
+        "node_agents": {k: v for k, v in node_proxies.items() if v}, # Only active
+        "retrograde_status": retro_status,
+        "ordered_candidates": list(active_nodes) + raw_rps
+    }
 
 def generate_kp_horary_table():
     res = []
