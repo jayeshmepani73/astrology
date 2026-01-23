@@ -112,5 +112,14 @@
       "10": 3,
       "11": 4
     }
+  },
+  "Shodhya_Pindas": {
+    "Sun": 135,
+    "Moon": 132,
+    "Mars": 60,
+    "Mercury": 109,
+    "Jupiter": 160,
+    "Venus": 105,
+    "Saturn": 105
   }
 }

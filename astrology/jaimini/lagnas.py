@@ -7,8 +7,7 @@ from astrology.constants import SIGN_LORDS, PLANETARY_RAYS
 # HELPERS
 # ==============================================================================
 
-def get_sign(lon: float) -> int:
-    return int(lon / 30.0) % 12
+from astrology.core import get_sign
 
 def normalize_sign(s: int) -> int:
     return s % 12
@@ -149,13 +148,6 @@ def calculate_sree_lagna_proportional(asc_lon: float, moon_lon: float) -> float:
     proportion = traversed / nak_span
     
     multiplier = proportion * 360.0
-    sree_lagna = (asc_lon + multiplier) % 360.0
-    return sree_lagna
-
-# ==============================================================================
-# MAIN EXPORT
-# ==============================================================================
-
     sree_lagna = (asc_lon + multiplier) % 360.0
     return sree_lagna
 

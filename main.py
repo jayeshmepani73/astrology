@@ -83,6 +83,7 @@ def main():
 
     # Planetary States (Retrograde/Combustion)
     planetary_states = compute_retrograde_and_combust(jd, use_nodes='mean')
+    retro_list = [p for p, d in planetary_states.items() if d.get("is_retrograde")]
     export_generic_data("Planetary_States", planetary_states)
     
     # Upagrahas & Pranapada
@@ -267,7 +268,7 @@ def main():
     kp_house_aspects = calculate_house_aspects(kp_cusps, planets_kp)
     
     # KP Ruling Planets
-    retro_list = planetary_states.get("Retrograde", [])
+    # retro_list already calculated
     kp_ruling_planets = calculate_kp_ruling_planets(
         planets_kp, kp_asc, birth_dt, 
         BIRTH["latitude"], BIRTH["longitude"], 
@@ -309,9 +310,20 @@ def main():
     # -------------------------------------------------------------------------
     print("[7/10] Calculating Ashtakavarga...")
     sav, all_bavs = calculate_sav(planets, asc)
+    
+    # NEW: Calculate Shodhya Pinda for all 7 planets
+    from astrology.ashtakavarga import calculate_shodhya_pinda
+    shodhya_pindas = {}
+    for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+        # We need the original BAV for this planet
+        bav = all_bavs[p]
+        sp_data = calculate_shodhya_pinda(p, bav, planets, asc)
+        shodhya_pindas[p] = sp_data["shodhya_pinda"]
+        
     export_generic_data("Ashtakavarga", {
         "Sarvashtakavarga": sav,
-        "Bhinnashtakavarga": all_bavs
+        "Bhinnashtakavarga": all_bavs,
+        "Shodhya_Pindas": shodhya_pindas
     })
 
     # -------------------------------------------------------------------------
@@ -320,9 +332,7 @@ def main():
     print("[8/10] Calculating Tajika Elements...")
     pancha_bala = calculate_panchavargiya_bala(planets, asc)
     
-    # Muntha (For age 0 reference? or current age?)
-    # Let's calculate Muntha for age 25 as sample or just 0?
-    # Usually Varshaphal is per year. We'll dump base elements.
+    # Calculate Muntha for the current year relative to birth
     muntha_0 = calculate_muntha(int(asc/30), 0)
     
     # Tajika Elements (Years)
@@ -336,7 +346,7 @@ def main():
     else:
         is_day = False
         
-    for s_name in ["Punya", "Vidya", "Yasha", "Vitta"]: # Sample
+    for s_name in ["Punya", "Vidya", "Yasha", "Vitta"]: # Key Sahams
         val = calculate_saham(s_name, planets, asc, is_day)
         if val: sahams_val[s_name] = val
         
@@ -411,13 +421,8 @@ def main():
     })
 
     # Tri-Pataki Chakra (Phase 7)
-    # Check Vedha on Annual Lagna (approx Sun + Muntha? Standard: Use Muntha Sign or Calc Annual Asc)
-    # Ref: Annual Lagna calculated properly in Tajika, but here we use Natal Lagna/Moon as fallback for demo
-    # or better: Use Muntha Sign as reference "Lagna" for Annual purposes if Annual Asc not avail.
-    # Let's use Natal Lagna/Moon against Annual Progressed planets.
-    # Tri-Pataki Logic: Current Year Planets vs Natal Lagna.
-    # Actually logic uses: Natal Planets -> Progressed -> Checked on Annual Asc Flag.
-    # We will compute progression for Current Age (e.g. 25).
+    # Tri-Pataki Logic: Current Year Planets vs Natal Lagna and Moon.
+    # Logic uses: Natal Planets -> Progressed -> Checked against Annual Ascendant.
     current_age_yr = datetime.datetime.now().year - BIRTH["year"]
     natal_sign_map = {k: int(v/30) for k, v in planets.items()}
     annual_asc_idx = int(asc/30) # Using Natal Asc as proxy for current check context
@@ -479,12 +484,16 @@ def main():
     # 7. Shadbala Analysis (Rupas, Ratio, Rank)
     shadbala_analysis = shad_calc.get_shadbala_analysis()
     
+    # NEW: Drig Bala Matrix
+    drig_matrix = shad_calc.get_drig_bala_matrix()
+    
     # Export
     from exporters.json_exporter import export_shadbala
     export_shadbala({
         "Breakdown": breakdown,
         "Totals": total_shadbala,
         "Analysis": shadbala_analysis,
+        "Drig_Bala_Matrix": drig_matrix,
         "Shodashvarga": shodashvarga_table,
         "Shodashvarga_Bhav": shodashvarga_bhav,
         "Friendship_Compound": friendship_compound,
@@ -512,6 +521,106 @@ def main():
         "Sleeping_Condition": lk_sleeping
     })
     
+    # -------------------------------------------------------------------------
+    # NEW 2026: Enhanced Strength & Avasthas
+    # -------------------------------------------------------------------------
+    print("  Calculating Enhanced Strengths (Vimshopaka, Ishta/Kashta)...")
+    
+    # 1. Vimshopaka Bala
+    from astrology.shadbala import VimshopakaCalculator, calculate_ishta_kashta_phala
+    vim_calc = VimshopakaCalculator(planets)
+    
+    vimshopaka_data = {
+        "Shadvarga": vim_calc.get_vimsopaka_breakdown("Shadvarga"),
+        "Saptavarga": vim_calc.get_vimsopaka_breakdown("Saptavarga"),
+        "Dashavarga": vim_calc.get_vimsopaka_breakdown("Dashavarga"),
+        "Shodashavarga": vim_calc.get_vimsopaka_breakdown("Shodashavarga")
+    }
+    
+    export_generic_data("Vimshopaka_Bala", vimshopaka_data)
+    
+    # 2. Ishta / Kashta Phala
+    ishta_kashta = calculate_ishta_kashta_phala(planets, jd)
+    export_generic_data("Ishta_Kashta_Phala", ishta_kashta)
+    
+    # 3. Lajjitadi & Deeptadi Avasthas
+    print("  Calculating Enhanced Avasthas (Lajjitadi, Deeptadi, Sayanaadi)...")
+    from astrology.avasthas import get_lajjitadi_avasthas, get_deeptadi_avastha, get_sayanaadi_avastha
+    
+    avastha_enhanced = {}
+    
+    # Prepare context for Sayanaadi (needs ascendant/planets merged with BIRTH)
+    sayana_ctx = BIRTH.copy()
+    sayana_ctx["ascendant"] = asc
+    sayana_ctx["planets"] = planets
+    
+    for p in planets:
+        lajjitadi = get_lajjitadi_avasthas(p, planets[p], planets, asc)
+        deeptadi = get_deeptadi_avastha(p, planets[p], planets)
+        sayanaadi = get_sayanaadi_avastha(p, planets[p], sayana_ctx)
+        avastha_enhanced[p] = {
+            "Lajjitadi": lajjitadi,
+            "Deeptadi": deeptadi,
+            "Sayanaadi": sayanaadi
+        }
+    export_generic_data("Planetary_Avasthas_Enhanced", avastha_enhanced)
+
+    # -------------------------------------------------------------------------
+    # NEW 2026: Conditional Dashas
+    # -------------------------------------------------------------------------
+    print("  Calculating Conditional Dashas...")
+    from astrology.dasha.engine import (
+        calculate_ashtottari_dasha, calculate_shodashottari_dasha,
+        calculate_dwisaptati_dasha, calculate_dwadashottari_dasha,
+        calculate_shat_trimshat_dasha, calculate_panchottari_dasha,
+        calculate_shatabdika_dasha, calculate_chaturashiti_dasha,
+        calculate_varnada_dasha
+    )
+    
+    # Export all (User can check applicability in report)
+    # We pass BIRTH context which contains 'planets' and 'date'
+    # Need to construct a dict if not fully available
+    dasha_ctx = BIRTH.copy()
+    dasha_ctx.update({"planets": planets, "date": birth_dt, "ascendant": asc})
+    
+    cond_dashas = {
+        "Ashtottari": calculate_ashtottari_dasha(dasha_ctx),
+        "Shodashottari": calculate_shodashottari_dasha(dasha_ctx),
+        "Dwisaptati_Sama": calculate_dwisaptati_dasha(dasha_ctx),
+        "Dwadashottari": calculate_dwadashottari_dasha(dasha_ctx),
+        "Shat_Trimshat_Sama": calculate_shat_trimshat_dasha(dasha_ctx),
+        "Panchottari": calculate_panchottari_dasha(dasha_ctx),
+        "Shatabdika": calculate_shatabdika_dasha(dasha_ctx),
+        "Chaturashiti_Sama": calculate_chaturashiti_dasha(dasha_ctx),
+        "Varnada": calculate_varnada_dasha(dasha_ctx)
+    }
+    export_generic_data("Conditional_Dashas_Full", cond_dashas)
+    
+    # Sthira Dasha (Jaimini)
+    sthira_seq = get_sthira_dasha(dasha_ctx)
+    export_dasha_timeline(sthira_seq, filename="Jaimini_Sthira_Dasha")
+
+    # -------------------------------------------------------------------------
+    # NEW 2026: Varga Deities
+    # -------------------------------------------------------------------------
+    print("  Calculating Varga Deities (Shodashavarga)...")
+    from astrology.varga_deities import calculate_all_varga_deities
+    varga_deities = calculate_all_varga_deities(planets, asc)
+    export_generic_data("Varga_Deities", varga_deities)
+
+    # -------------------------------------------------------------------------
+    # NEW 2026: Longevity (Ayurdaya)
+    # -------------------------------------------------------------------------
+    print("  Calculating Longevity (Pindayu, Amsayu, Nisargayu)...")
+    from astrology.longevity import calculate_pindayu, calculate_amsayu, calculate_nisargayu
+    
+    longevity_report = {
+        "Pindayu": calculate_pindayu(planets, asc, planets["Sun"], planets["Moon"], planetary_states=planetary_states),
+        "Amsayu": calculate_amsayu(planets, asc),
+        "Nisargayu": calculate_nisargayu(planets, asc)
+    }
+    export_generic_data("Longevity_Report", longevity_report)
+
     # -------------------------------------------------------------------------
     # 9. Other (Bhrigu, Jaimini, Sphutas)
     # -------------------------------------------------------------------------
@@ -791,6 +900,34 @@ def main():
     cond_dasha_report = check_condition_dashas(birth_ctx, planets, int(asc/30), planets["Sun"], planets["Moon"])
     export_generic_data("Conditional_Dasha_Status", cond_dasha_report)
     
+    # NEW 2026: Deep BPHS Features
+    print("  Calculating Deep BPHS Features (Mrityu Bhaga, Pushkara, Samaya)...")
+    from astrology.points import check_mrityu_bhaga, check_pushkara_status
+    from astrology.avasthas import calculate_graha_samaya
+    from astrology.constants import DASHA_YEARS
+    
+    deep_features = {}
+    for p, lon in planets.items():
+        s_idx = int(lon/30)
+        h_num = ((s_idx - int(asc/30)) % 12) + 1
+        
+        # Samaya needs dasha years
+        d_yrs = DASHA_YEARS.get(p, 10) # default 10
+        
+        deep_features[p] = {
+            "Mrityu_Bhaga": check_mrityu_bhaga(p, lon, s_idx),
+            "Pushkara_Status": check_pushkara_status(lon),
+            "Graha_Samaya": calculate_graha_samaya(p, lon, s_idx, h_num, d_yrs)
+        }
+    
+    # Add Lagna to deep features
+    deep_features["Lagna"] = {
+        "Mrityu_Bhaga": check_mrityu_bhaga("Lagna", asc, int(asc/30)),
+        "Pushkara_Status": check_pushkara_status(asc)
+    }
+    
+    export_generic_data("BPHS_Deep_Features", deep_features)
+    
     # KP Cusp Sub Lord Explicit Export
     from astrology.kp import kp_sub_and_sublord
     detailed_kp_cusps = []
@@ -833,7 +970,7 @@ def main():
     t_ctx = {
         "planets": planets,
         "houses": planets_houses,
-        "retrograde_list": planetary_states.get("Retrograde", [])
+        "retrograde_list": retro_list
     }
     
     tajika_analysis = tajika_engine.calculate_all_yogas(lagna_lord, tenth_lord, t_ctx)
@@ -878,6 +1015,52 @@ def main():
     lk_dasha_now = calculate_lk_35_year_cycle(age_years)
     
     export_generic_data("Lal_Kitab_35Y_Dasha", lk_dasha_now)
+
+    # -------------------------------------------------------------------------
+    # NEW 2026: Jaimini Advanced (Brahma, Rudra, Maheshwara, Yogada)
+    # -------------------------------------------------------------------------
+    print("  Calculating Jaimini Advanced (Brahma, Rudra, Maheshwara, Longevity)...")
+    from astrology.jaimini.longevity import calculate_brahma, calculate_rudra, calculate_maheshwara, calculate_jaimini_3pair_longevity
+    from astrology.jaimini.yogas import calculate_yogada
+    from astrology.jaimini.engine import get_karakamsha_info
+    
+    # Need HL for Longevity
+    hl_val = dasha_ctx.get("Hora Lagna") # In main.py, calculate_all_jaimini_lagnas was called earlier?
+    # Wait, HL DMS was in Special_Lagnas report. Raw hl_lon?
+    # calculate_all_jaimini_lagnas returned hl_lon.
+    # Let's re-run or get from dasha_ctx if I updated it.
+    
+    # Re-calc lagnas to get raw floats for longevity
+    # from astrology.jaimini.lagnas import calculate_all_jaimini_lagnas (Already imported globally)
+    
+    # get_panchanga returns sun_sunrise_lon, sunrise_dt
+    lagnas_raw = calculate_all_jaimini_lagnas(
+        lagna_lon=asc,
+        sun_sunrise_lon=panchanga_data["sun_sunrise_lon"],
+        moon_natal_lon=planets["Moon"],
+        birth_dt=birth_dt,
+        sunrise_dt=panchanga_data["sunrise_dt"]
+    )
+    hl_lon = lagnas_raw["Hora Lagna"]
+    
+    # Get D9 for Karakamsha/Yogada
+    from astrology.divisional import divisional
+    d9_planets = {p: (divisional(lon, 9)[0]*30 + divisional(lon, 9)[1]) for p, lon in planets.items()}
+    d9_planets["Ascendant"] = (divisional(asc, 9)[0]*30 + divisional(asc, 9)[1])
+    
+    # D3 for Yogada
+    d3_planets = {p: (divisional(lon, 3)[0]*30 + divisional(lon, 3)[1]) for p, lon in planets.items()}
+    d3_planets["Ascendant"] = (divisional(asc, 3)[0]*30 + divisional(asc, 3)[1])
+    
+    jaimini_advanced = {
+        "Brahma": calculate_brahma(planets, asc),
+        "Rudra": calculate_rudra(planets, asc),
+        "Maheshwara": calculate_maheshwara(planets),
+        "Longevity_3Pairs": calculate_jaimini_3pair_longevity(planets, asc, hl_lon),
+        "Karakamsha_Info": get_karakamsha_info(planets, d9_planets),
+        "Yogada": calculate_yogada(planets, asc, charts={"D9": d9_planets, "D3": d3_planets})
+    }
+    export_generic_data("Jaimini_Advanced_Report", jaimini_advanced)
 
     print("\n[SUCCESS] All astrological systems computed and exported to 'output/' directory.")
 

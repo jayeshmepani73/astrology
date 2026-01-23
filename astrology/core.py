@@ -18,3 +18,7 @@ def get_sign(lon):
 def get_sign_lon(lon):
     """Get degrees within the sign (0-30)."""
     return lon % 30
+
+def get_house_num_from_lagna(sign_idx, asc_sign_idx):
+    """Get house number (1-12) relative to ascendant sign."""
+    return ((sign_idx - asc_sign_idx) % 12) + 1

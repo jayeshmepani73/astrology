@@ -105,6 +105,8 @@ MOOLATRIKONA_RANGES = {
     "Saturn": (10, 0, 20)
 }
 
+MOOLATRIKONA_SIGNS = [4, 1, 0, 5, 8, 6, 10]
+
 # Planetary Aspects (Graha Drishti)
 # Each planet aspects the 7th house. Mars/Jupiter/Saturn have special aspects.
 # Rahu/Ketu aspects are debated; 5,7,9 is common in practice.
@@ -202,6 +204,8 @@ NAKSHATRA_NAMES = [
     "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta", "Shatabhisha",
     "Purva Bhadrapada", "Uttara Bhadrapada", "Revati"
 ]
+
+NAKSHATRAS = NAKSHATRA_NAMES
 
 VIMSHOTTARI_ORDER = [
     'Ketu', 'Venus', 'Sun', 'Moon', 'Mars', 'Rahu', 'Jupiter', 'Saturn', 'Mercury'
@@ -917,3 +921,143 @@ LAL_KITAB_DEBT_REMEDIES = {
     "Nirdayata Rin": "Feed fish/ants or serve the physically distinct/disabled.",
     "Ajanma Rin": "Donate a coconut in a temple or running water on behalf of others."
 }
+
+
+# ==============================================================================
+# VIMSHOPAKA BALA CONSTANTS (BPHS)
+# ==============================================================================
+
+# Varga Viswa (Dignity Points)
+VARGA_VISWA_POINTS = {
+    "Own": 20,
+    "GreatFriend": 18,
+    "Friend": 15,
+    "Neutral": 10,
+    "Enemy": 7,
+    "GreatEnemy": 5,
+    "Debilitated": 5  # Treated same as Great Enemy or floor
+}
+
+# Swaviswa (Weights) for different schemes
+VIMSHOPAKA_WEIGHTS = {
+    "Shadvarga": {
+        1: 6, 2: 2, 3: 4, 9: 5, 12: 2, 30: 1
+    },
+    "Saptavarga": {
+        1: 5, 2: 2, 3: 3, 7: 1, 9: 2.5, 12: 4.5, 30: 2
+    },
+    "Dashavarga": {
+        1: 3, 2: 1.5, 3: 1.5, 7: 1.5, 9: 1.5, 10: 1.5, 12: 1.5, 16: 1.5, 30: 1.5, 60: 5
+    },
+    "Shodashavarga": {
+        1: 3.5, 2: 1, 3: 1, 4: 0.5, 7: 0.5, 9: 3, 10: 0.5, 12: 0.5, 
+        16: 2, 20: 0.5, 24: 0.5, 27: 0.5, 30: 1, 40: 0.5, 45: 0.5, 60: 4
+    }
+}
+
+# ==============================================================================
+# CONDITIONAL DASHA CONSTANTS
+# ==============================================================================
+
+ASHTOTTARI_ORDER = [
+    ("Sun", 6), ("Moon", 15), ("Mars", 8), ("Mercury", 17),
+    ("Saturn", 10), ("Jupiter", 19), ("Rahu", 12), ("Venus", 21)
+] # Total 108
+
+SHODASHOTTARI_ORDER = [
+    ("Sun", 11), ("Mars", 12), ("Jupiter", 13), ("Saturn", 14), 
+    ("Ketu", 15), ("Moon", 16), ("Mercury", 17), ("Venus", 18)
+] # Total 116
+
+DWISAPTATI_ORDER = [
+    ("Sun", 9), ("Moon", 9), ("Mars", 9), ("Mercury", 9), 
+    ("Jupiter", 9), ("Venus", 9), ("Saturn", 9), ("Rahu", 9)
+] # Total 72
+
+DWADASHOTTARI_ORDER = [
+    ("Sun", 7), ("Jupiter", 9), ("Ketu", 11), ("Mercury", 13), 
+    ("Rahu", 15), ("Mars", 17), ("Saturn", 19), ("Moon", 21)
+] # Total 112
+
+SHAT_TRIMSHAT_ORDER = [
+    ("Moon", 1), ("Sun", 2), ("Jupiter", 3), ("Mars", 4), 
+    ("Mercury", 5), ("Saturn", 6), ("Venus", 7), ("Rahu", 8)
+] # Total 36
+
+PANCHOTTARI_ORDER = [
+    ("Sun", 12), ("Mercury", 13), ("Saturn", 14), ("Mars", 15),
+    ("Venus", 16), ("Moon", 17), ("Jupiter", 18)
+] # Total 105
+
+SHATABDIKA_ORDER = [
+    ("Sun", 5), ("Moon", 5), ("Venus", 10), ("Mercury", 10),
+    ("Jupiter", 20), ("Mars", 20), ("Saturn", 30)
+] # Total 100
+
+CHATURASHITI_ORDER = [
+    ("Sun", 12), ("Moon", 12), ("Mars", 12), ("Mercury", 12),
+    ("Jupiter", 12), ("Venus", 12), ("Saturn", 12)
+] # Total 84
+
+# ==============================================================================
+# VARGA DEITIES (BPHS Ch 6)
+# ==============================================================================
+
+VARGA_DEITIES = {
+    "D2": ["Deva", "Pitri"], # Odd: Deva, Pitri; Even: Pitri, Deva? (Or fixed?)
+    "D3": ["Narada", "Agastya", "Durvasa"],
+    "D4": ["Vishnu", "Chandra", "Marichi", "Tvashta", "Dhata", "Shiva", "Ravi", "Yama", "Yaksha", "Gandharva", "Kaala", "Varuna"],
+    "D7": ["Kshara", "Ksheera", "Dadhi", "Ghrita", "Ikshu", "Madhu", "Suddha Jala"],
+    "D9": ["Deva", "Manushya", "Rakshasa"],
+    "D10": ["Indra", "Agni", "Yama", "Rakshasa", "Varuna", "Vayu", "Kubera", "Isana", "Brahma", "Ananta"],
+    "D12": ["Ganesha", "Ashvini Kumar", "Yama", "Sarpa"],
+    "D16": ["Brahma", "Vishnu", "Shiva", "Surya"],
+    "D20": ["Kali", "Gauri", "Jaya", "Lakshmi"],
+    "D24": ["Skanda", "Parashudhara", "Anala", "Vishwakarma", "Bhaga", "Mitra", "Maya", "Antaka", "Vrishadhwaja", "Govinda", "Madana", "Bhima"],
+    "D27": ["Dasra", "Yama", "Vahni", "Brahma", "Chandra", "Isa", "Aditi", "Jiva", "Ahi", "Pitra", "Bhaga", "Aryama", "Savita", "Tvashta", "Vayu", "Indragni", "Mitra", "Indra", "Nirriti", "Apah", "Viswadeva", "Vishnu", "Vasu", "Varuna", "Ajaikapata", "Ahirbudhnya", "Pusha"],
+    "D30": ["Agni", "Vayu", "Indra", "Kubera", "Isana"], # Approx elements
+    "D40": ["Vishnu", "Chandra"], # Alternating?
+    "D45": ["Brahma", "Shiva", "Vishnu"],
+    "D60": D60_DEITIES
+}
+
+# ==============================================================================
+# BPHS DEEP RESEARCH CONSTANTS
+# ==============================================================================
+
+# Mrityu Bhaga (Fatal Degrees) - Ch 3 / Traditions
+# Format: {SignIndex: {PlanetName: Degree}}
+MRITYU_BHAGA_TABLE = {
+    0: {"Lagna": 1, "Sun": 20, "Moon": 26, "Mars": 19, "Mercury": 15, "Jupiter": 19, "Venus": 28, "Saturn": 10, "Rahu": 14, "Ketu": 8, "Gulika": 23},
+    1: {"Lagna": 9, "Sun": 9, "Moon": 12, "Mars": 18, "Mercury": 14, "Jupiter": 29, "Venus": 15, "Saturn": 4, "Rahu": 13, "Ketu": 18, "Gulika": 24},
+    2: {"Lagna": 21, "Sun": 12, "Moon": 13, "Mars": 25, "Mercury": 13, "Jupiter": 12, "Venus": 11, "Saturn": 7, "Rahu": 12, "Ketu": 20, "Gulika": 11},
+    3: {"Lagna": 22, "Sun": 6, "Moon": 25, "Mars": 23, "Mercury": 12, "Jupiter": 27, "Venus": 17, "Saturn": 9, "Rahu": 11, "Ketu": 12, "Gulika": 12},
+    4: {"Lagna": 25, "Sun": 8, "Moon": 24, "Mars": 29, "Mercury": 8, "Jupiter": 6, "Venus": 10, "Saturn": 12, "Rahu": 24, "Ketu": 21, "Gulika": 13},
+    5: {"Lagna": 2, "Sun": 24, "Moon": 11, "Mars": 28, "Mercury": 18, "Jupiter": 4, "Venus": 23, "Saturn": 16, "Rahu": 23, "Ketu": 22, "Gulika": 14},
+    6: {"Lagna": 4, "Sun": 16, "Moon": 26, "Mars": 14, "Mercury": 20, "Jupiter": 23, "Venus": 4, "Saturn": 3, "Rahu": 22, "Ketu": 23, "Gulika": 8},
+    7: {"Lagna": 23, "Sun": 17, "Moon": 14, "Mars": 21, "Mercury": 10, "Jupiter": 10, "Venus": 6, "Saturn": 18, "Rahu": 21, "Ketu": 24, "Gulika": 18},
+    8: {"Lagna": 18, "Sun": 22, "Moon": 13, "Mars": 2, "Mercury": 21, "Jupiter": 17, "Venus": 27, "Saturn": 28, "Rahu": 12, "Ketu": 11, "Gulika": 22},
+    9: {"Lagna": 20, "Sun": 2, "Moon": 25, "Mars": 15, "Mercury": 22, "Jupiter": 11, "Venus": 12, "Saturn": 14, "Rahu": 20, "Ketu": 12, "Gulika": 12},
+    10: {"Lagna": 24, "Sun": 3, "Moon": 5, "Mars": 11, "Mercury": 7, "Jupiter": 15, "Venus": 29, "Saturn": 13, "Rahu": 18, "Ketu": 13, "Gulika": 21},
+    11: {"Lagna": 10, "Sun": 23, "Moon": 12, "Mars": 6, "Mercury": 5, "Jupiter": 28, "Venus": 19, "Saturn": 15, "Rahu": 8, "Ketu": 14, "Gulika": 22}
+}
+
+# Pushkara Bhaga
+PUSHKARA_BHAGA_SIGNS = {
+    0: 21, 1: 14, 2: 24, 3: 7, 4: 16, 5: 19,
+    6: 20, 7: 3, 8: 14, 9: 7, 10: 24, 11: 27
+}
+
+# Pushkara Navamsa (Parts 1-9)
+PUSHKARA_NAVAMSA_PARTS = {
+    "Fire": [7, 9], # Aries, Leo, Sag
+    "Earth": [3, 5], # Tau, Vir, Cap
+    "Air": [6, 8], # Gem, Lib, Aqu
+    "Water": [1, 3] # Can, Sco, Pis
+}
+
+GRAHA_SAMAYA_NAMES = [
+    "Snana", "Vastradharana", "Pundradharana", "Japa", "Pooja", "Agnihotra", "Upasana", "Bhojana", "Bhramana",
+    "Rathasthita", "Rajyasthita", "Sabha", "Nidra", "Madhya", "Krodha", "Vyasana", "Dukha", "Peeda", "Mara",
+    "Vyadhi", "Bandhana", "Kalaha", "Parihasa", "Sukha", "Hasya", "Kirti", "Santosha"
+]

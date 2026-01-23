@@ -63,6 +63,11 @@ def vighati_lagna(birth, sun_lon):
     ishta = get_ishta_ghati(birth)
     return normalize(sun_lon + (ishta * 1800.0))
 
+def bhava_lagna(birth, sun_lon):
+    ishta = get_ishta_ghati(birth)
+    # 1 Sign per 5 Ghatis -> Ishta/5 * 30 = Ishta * 6
+    return normalize(sun_lon + (ishta * 6.0))
+
 def sree_lagna(birth, moon_lon):
     ishta = get_ishta_ghati(birth)
     return normalize(moon_lon + (ishta * 1.25))
@@ -80,6 +85,46 @@ def indu_lagna(asc_lon, moon_lon):
     indu_sign_idx = (mon_sign + remainder - 1) % 12
     moon_relative_deg = moon_lon % 30
     return normalize((indu_sign_idx * 30) + moon_relative_deg)
+
+def varnada_lagna(asc_lon, hora_lagna_lon):
+    """
+    Calculates Varnada Lagna (BPHS Ch 6).
+    Returns the longitude (start of the sign).
+    """
+    from astrology.constants import ODD_SIGNS
+    
+    asc_sign = int(asc_lon / 30)
+    hl_sign = int(hora_lagna_lon / 30)
+    
+    def get_count(sign_idx):
+        if sign_idx in ODD_SIGNS:
+            return sign_idx + 1 # Aries(0) -> 1
+        else:
+            return 12 - sign_idx # Pisces(11) -> 1
+            
+    l_count = get_count(asc_sign)
+    h_count = get_count(hl_sign)
+    
+    same_parity = (asc_sign in ODD_SIGNS) == (hl_sign in ODD_SIGNS)
+    
+    if same_parity:
+        val = l_count + h_count
+    else:
+        val = abs(l_count - h_count)
+        
+    # Handle wrap / zero
+    if val == 0: val = 12
+    while val > 12: val -= 12
+    
+    # Result Parity
+    if val % 2 != 0: # Odd
+        # Forward from Aries
+        res_sign = val - 1
+    else: # Even
+        # Reverse from Pisces
+        res_sign = 12 - val
+        
+    return float(res_sign * 30.0)
 
 # ==============================================================================
 # PRANAPADA
@@ -207,13 +252,16 @@ def get_sudarshana_chakra(asc_lon, planet_positions):
     }
 
 def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
+    hl = hora_lagna(birth, sun_lon)
     return {
-        "Hora Lagna": to_dms(hora_lagna(birth, sun_lon)),
+        "Hora Lagna": to_dms(hl),
         "Ghati Lagna": to_dms(ghati_lagna(birth, sun_lon)),
         "Vighati Lagna": to_dms(vighati_lagna(birth, sun_lon)),
+        "Bhava Lagna": to_dms(bhava_lagna(birth, sun_lon)),
         "Pranapada Lagna": to_dms(pp_lon),
         "Indu Lagna": to_dms(indu_lagna(asc_lon, moon_lon)),
-        "Sree Lagna": to_dms(sree_lagna(birth, moon_lon))
+        "Sree Lagna": to_dms(sree_lagna(birth, moon_lon)),
+        "Varnada Lagna": to_dms(varnada_lagna(asc_lon, hl))
     }
 
 def get_bhrigu_bindu_info(bindu_lon, asc_lon):
@@ -225,3 +273,52 @@ def get_bhrigu_bindu_info(bindu_lon, asc_lon):
 def get_formatted_sphutas(planets, asc_lon, gulika_lon):
     raw = calculate_sphutas(planets, asc_lon, gulika_lon)
     return {k: to_dms(v) for k, v in raw.items()}
+
+def check_mrityu_bhaga(p_name, lon, sign_idx=None):
+    """
+    Checks if body is in Mrityu Bhaga (Fatal Degree).
+    """
+    from astrology.constants import MRITYU_BHAGA_TABLE
+    if sign_idx is None: sign_idx = int(lon / 30)
+    deg_in = lon % 30
+    
+    sign_data = MRITYU_BHAGA_TABLE.get(sign_idx, {})
+    target_deg = sign_data.get(p_name)
+    
+    if target_deg is not None:
+        # Check within 1 degree
+        diff = abs(deg_in - target_deg)
+        if diff < 1.0:
+            return {"is_active": True, "target": target_deg, "diff": diff}
+            
+    return {"is_active": False}
+
+def check_pushkara_status(lon):
+    """
+    Checks Pushkara Navamsa and Pushkara Bhaga.
+    """
+    from astrology.constants import PUSHKARA_BHAGA_SIGNS, PUSHKARA_NAVAMSA_PARTS
+    sign_idx = int(lon / 30)
+    deg_in = lon % 30
+    
+    # 1. Bhaga
+    is_bhaga = False
+    target_bhaga = PUSHKARA_BHAGA_SIGNS.get(sign_idx)
+    if target_bhaga is not None:
+        if abs(deg_in - target_bhaga) < 1.0:
+            is_bhaga = True
+            
+    # 2. Navamsa
+    is_navamsa = False
+    # Identify Element
+    elements = ["Fire", "Earth", "Air", "Water"]
+    elem = elements[sign_idx % 4]
+    
+    nav_part = int(deg_in / (30/9.0)) + 1 # 1-9
+    if nav_part in PUSHKARA_NAVAMSA_PARTS[elem]:
+        is_navamsa = True
+        
+    return {
+        "Pushkara_Bhaga": is_bhaga,
+        "Pushkara_Navamsa": is_navamsa
+    }

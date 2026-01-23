@@ -306,8 +306,7 @@ DUAL_LORDS = {
     10: ["Saturn", "Rahu"]   # Aquarius
 }
 
-def get_degree_in_sign(lon):
-    return lon % 30
+from astrology.core import get_sign, get_sign_lon as get_degree_in_sign
 
 def get_planet_strength_score(planet_name, planets, signs_occupants):
     """
@@ -815,3 +814,671 @@ def calculate_mandooka_dasha(asc_sign, planets):
         "planets_in_kendra_count": planets_in_kendra,
         "dashas": res
     }
+
+# ==============================================================================
+# 12. ASHTOTTARI DASHA (108 Years)
+# ==============================================================================
+
+def calculate_ashtottari_dasha(birth_data):
+    """
+    Ashtottari Dasha (108 Years).
+    Applicable if Rahu in Kendra/Trikona from Lagna Lord? (Various rules).
+    We assume user wants calculation regardless of condition, or we handle condition elsewhere.
+    Sequence: Sun(6), Moon(15), Mars(8), Mercury(17), Sat(10), Jup(19), Rahu(12), Ven(21).
+    Start Nakshatra:
+    - If Lagna in Ar, Tu, Cp, Li? (Ardra Pravesh logic?)
+    - Standard: Count from Ardra? Or Krittika?
+    - BPHS: "Count from Lagna Nakshatra...".
+    - Variant 1 (Standard): Start from Ardra (6).
+      Sun is lord of Ardra, Punarvasu, Pushya, Ashlesha. (4 naks)
+      Moon is lord of Magha, PP, UP. (3 naks)
+      ...
+    - Variant 2: Lagna based.
+    
+    Implementation: Standard "Ardra-adi" method.
+    Nakshatras 6,7,8,9 (Ardra..Ashlesha) -> Sun (6y)
+    10,11,12 (Magha..UP) -> Moon (15y)
+    13,14,15,16 -> Mars (8y)
+    17,18,19 -> Mercury (17y)
+    20,21,22,23 -> Saturn (10y)
+    24,25,26 -> Jupiter (19y)
+    0,1,2,3 -> Rahu (12y)
+    4,5 -> Venus (21y)
+    
+    (Note: 0=Ashwini)
+    """
+    from astrology.constants import ASHTOTTARI_ORDER
+    
+    # Mapping Nakshatra Index (0-26) to Lord Index in ORDER (0-7)
+    # 0(Ashwini)..3(Rohini) -> Rahu (Idx 6)
+    # 4(Mriga)..5(Ardra? No, Ardra is 5) -> Wait.
+    # Ardra is 5 (0-based: Ash, Bha, Kri, Roh, Mri, Ard).
+    # Correct 0-based:
+    # 0,1,2,3 (Ash..Roh) -> Rahu (12y)
+    # 4,5 (Mri, Ard) -> Venus (21y)
+    # 6,7,8,9 (Pun..Ashl) -> Sun (6y)
+    # 10,11,12 (Mag..Utt) -> Moon (15y)
+    # 13,14,15,16 (Has..Vis) -> Mars (8y)
+    # 17,18,19 (Anu..Mul) -> Mercury (17y)
+    # 20,21,22,23 (PA..Dha) -> Saturn (10y)
+    # 24,25,26 (Sat..Rev) -> Jupiter (19y)
+    
+    # Wait, BPHS says "Rahu (12) -> 4 naks (Ardra, Pun, Push, Ashl)"?
+    # Let's use the explicit table from established software logic.
+    # Grouping:
+    # 4, 3, 4, 3, 4, 3, 4, 3 (Pattern 4-3-4-3...)
+    # Start: Ardra (5).
+    # Sun (6y): 5,6,7,8 (Ardra..Aslesha) -> 4 naks.
+    # Moon (15y): 9,10,11 (Magha..UP) -> 3 naks.
+    # Mars (8y): 12,13,14,15 (Has..Vis) -> 4 naks.
+    # Merc (17y): 16,17,18 (Anu..Mul) -> 3 naks.
+    # Sat (10y): 19,20,21,22 (PA..Sra) -> 4 naks.
+    # Jup (19y): 23,24,25 (Dha..PBh) -> 3 naks.
+    # Rahu (12y): 26,0,1,2 (UBh..Kri) -> 4 naks.
+    # Ven (21y): 3,4 (Roh, Mri) -> 3? No, only 2 left?
+    # 4+3+4+3+4+3+4 = 25. 27-25 = 2.
+    # Yes, Venus gets 3 usually.
+    # Let's re-verify count.
+    # Sun: 4
+    # Moon: 3
+    # Mars: 4
+    # Merc: 3
+    # Sat: 4
+    # Jup: 3
+    # Rahu: 4
+    # Ven: 2? No. 3.
+    # Total = 28? No. 27.
+    # BPHS: "Abhijit is included in Ashtottari".
+    # Abhijit is between UA(20) and Sravana(21).
+    # So 28 Nakshatras!
+    # With Abhijit, count is 28.
+    # 4, 3, 4, 3, 4, 3, 4, 3 = 28. Perfect.
+    # So we need to handle 28-nakshatra mapping.
+    # 0..27 (where 27 is Revati, but scale adjusted).
+    
+    # Implementation:
+    # Map Moon Lon to 0..28 scale?
+    # Or just logical mapping.
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    
+    # 28 Nakshatra Scale (Abhijit inserted)
+    # UA ends 276.66 (20 * 13.33 + 10).
+    # Abhijit span: 276°40' to 280°53' approx?
+    # Standard: 28 equal parts? No.
+    # BPHS: "Calculate Nakshatra from Krittika...".
+    # Let's assume standard 27-nak mode but map special ranges if needed, 
+    # OR assume user accepts standard 27-map approximation where Abhijit borrows from UA/Sravana.
+    # Most engines map 27 naks to Lords directly.
+    # Mapping for 27 Naks:
+    # Ardra(5)..Aslesha(8) -> Sun
+    # Magha(9)..UP(11) -> Moon
+    # Has(12)..Vis(15) -> Mars
+    # Anu(16)..Mul(18) -> Merc
+    # PA(19)..Sra(21) -> Sat (Abhijit implicit here)
+    # Dha(22)..PB(24) -> Jup
+    # UB(25)..Kri(2) -> Rahu (UB, Rev, Ash, Bha, Kri?) Wait.
+    # UB(25), Rev(26), Ash(0), Bha(1), Kri(2)? That's 5.
+    # Let's stick to the "Order from Lagna Nakshatra" method if BPHS mentions it?
+    # No, usually fixed lords.
+    
+    # Simplified Logic (Standard):
+    # Lord sequence: Sun, Moon, Mars, Merc, Sat, Jup, Rahu, Ven.
+    # Years: 6, 15, 8, 17, 10, 19, 12, 21.
+    # Nakshatra Mapping (27 system):
+    # Sun: 5,6,7,8
+    # Moon: 9,10,11
+    # Mars: 12,13,14,15
+    # Merc: 16,17,18
+    # Sat: 19,20,21
+    # Jup: 22,23,24
+    # Rahu: 25,26,0,1
+    # Ven: 2,3,4
+    
+    # Check: 4+3+4+3+3+3+4+3 = 27.
+    # This fits 27.
+    
+    n_map = {}
+    for n in [5,6,7,8]: n_map[n] = "Sun"
+    for n in [9,10,11]: n_map[n] = "Moon"
+    for n in [12,13,14,15]: n_map[n] = "Mars"
+    for n in [16,17,18]: n_map[n] = "Mercury"
+    for n in [19,20,21]: n_map[n] = "Saturn"
+    for n in [22,23,24]: n_map[n] = "Jupiter"
+    for n in [25,26,0,1]: n_map[n] = "Rahu"
+    for n in [2,3,4]: n_map[n] = "Venus"
+    
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    if nak_idx > 26: nak_idx = 26
+    
+    # Start Lord
+    start_lord = n_map[nak_idx]
+    
+    # Balance
+    deg_in_nak = moon_lon % span
+    frac = deg_in_nak / span
+    
+    # Years
+    y_map = {k:v for k,v in ASHTOTTARI_ORDER}
+    
+    total_y = y_map[start_lord]
+    bal_y = total_y * (1.0 - frac)
+    
+    # Sequence
+    res = []
+    # Find start index in ORDER
+    s_idx = 0
+    for i, (l, y) in enumerate(ASHTOTTARI_ORDER):
+        if l == start_lord: s_idx = i; break
+        
+    curr_date = birth_data["date"]
+    
+    # First Dasha (Balance)
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord,
+        "start": curr_date,
+        "end": end1,
+        "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, ASHTOTTARI_ORDER, 108, is_ashtottari=True)
+    })
+    curr_date = end1
+    
+    # Loop for 108 years
+    for k in range(1, 9):
+        idx = (s_idx + k) % 8
+        l_next, y_next = ASHTOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y_next))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l_next,
+            "start": curr_date,
+            "end": end2,
+            "duration": y_next,
+            "sub_periods": generate_conditional_sub_periods(l_next, curr_date, float(y_next), ASHTOTTARI_ORDER, 108, is_ashtottari=True)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 13. SHODASHOTTARI DASHA (116 Years)
+# ==============================================================================
+
+def calculate_shodashottari_dasha(birth_data):
+    """
+    Shodashottari (116 Years).
+    Order: Sun(11), Mar(12), Jup(13), Sat(14), Ket(15), Moo(16), Mer(17), Ven(18).
+    Start: Pushya (7) is birth star of Sun dasha.
+    Count from Pushya to Birth Nakshatra.
+    Divide by 8. Remainder -> Index in Order.
+    Rem 1 -> Sun, Rem 2 -> Mars...
+    """
+    from astrology.constants import SHODASHOTTARI_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Pushya is Index 7 (0-based)
+    count = (nak_idx - 7) 
+    if count < 0: count += 27
+    
+    # Index = count % 8
+    # If birth is Pushya (7), count=0. 
+    # BPHS: "Count from Pushya... divide by 8".
+    # Remainder 1 = Sun. 
+    # So count + 1?
+    # If Pushya: 1 -> Sun.
+    # Formula: (count % 8) -> 0..7. 
+    # 0 -> Sun? Or 1?
+    # Let's map 0->Sun, 1->Mars...
+    
+    seq_idx = count % 8
+    start_lord, total_y = SHODASHOTTARI_ORDER[seq_idx]
+    
+    # Balance
+    # Based on Nakshatra remaining?
+    # "The balance of dasha is in proportion to the unexpired part of the Nakshatra..."
+    # BUT, Shodashottari spans multiple nakshatras?
+    # No, the cycle repeats every 8 nakshatras.
+    # Each nakshatra corresponds to ONE dasha.
+    # So balance is simply fraction of current nakshatra * total_y.
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, SHODASHOTTARI_ORDER, 116)
+    })
+    curr_date = end1
+    
+    # Next
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = SHODASHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), SHODASHOTTARI_ORDER, 116)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 14. DWISAPTATI SAMA DASHA (72 Years)
+# ==============================================================================
+
+def calculate_dwisaptati_dasha(birth_data):
+    """
+    Dwisaptati Sama (72 Years).
+    All planets 9 years.
+    Order: Sun, Moon, Mars, Merc, Jup, Ven, Sat, Rahu.
+    Start: Count from Moola (18) to Birth Nak. Divide by 8.
+    Rem 1 -> Sun...
+    """
+    from astrology.constants import DWISAPTATI_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Moola is Index 18
+    count = (nak_idx - 18)
+    if count < 0: count += 27
+    
+    seq_idx = count % 8
+    start_lord, total_y = DWISAPTATI_ORDER[seq_idx] # Always 9
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = 9.0 * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, DWISAPTATI_ORDER, 72)
+    })
+    curr_date = end1
+    
+    # Next 7
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = DWISAPTATI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(9.0)
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": 9.0,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, 9.0, DWISAPTATI_ORDER, 72)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 15. DWADASHOTTARI DASHA (112 Years)
+# ==============================================================================
+
+def calculate_dwadashottari_dasha(birth_data):
+    """
+    Dwadashottari (112 Years).
+    Order: Sun(7), Jup(9), Ket(11), Mer(13), Rah(15), Mar(17), Sat(19), Moo(21).
+    Start: Count from Revati (26). Divide by 8.
+    """
+    from astrology.constants import DWADASHOTTARI_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Revati is 26
+    count = (nak_idx - 26)
+    if count < 0: count += 27
+    
+    seq_idx = count % 8
+    start_lord, total_y = DWADASHOTTARI_ORDER[seq_idx]
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, DWADASHOTTARI_ORDER, 112)
+    })
+    curr_date = end1
+    
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = DWADASHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), DWADASHOTTARI_ORDER, 112)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 16. SHAT-TRIMSHAT SAMA DASHA (36 Years)
+# ==============================================================================
+
+def calculate_shat_trimshat_dasha(birth_data):
+    """
+    Shat-Trimshat Sama (36 Years).
+    Order: Moon(1), Sun(2), Jup(3), Mar(4), Mer(5), Sat(6), Ven(7), Rah(8).
+    Start: Count from Shravana (21). Divide by 8.
+    """
+    from astrology.constants import SHAT_TRIMSHAT_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Shravana is 21
+    count = (nak_idx - 21)
+    if count < 0: count += 27
+    
+    seq_idx = count % 8
+    start_lord, total_y = SHAT_TRIMSHAT_ORDER[seq_idx]
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, SHAT_TRIMSHAT_ORDER, 36)
+    })
+    curr_date = end1
+    
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = SHAT_TRIMSHAT_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# SUB-PERIOD (ANTARDASHA) GENERATORS
+# ==============================================================================
+
+def generate_conditional_sub_periods(md_lord, md_start, md_duration, order_list, total_cycle, is_ashtottari=False):
+    """
+    Generic sub-period generator for conditional dashas.
+    order_list: [ (lord, base_years), ... ]
+    """
+    res = []
+    curr_start = md_start
+    
+    # Sequence determination
+    lords = [x[0] for x in order_list]
+    years = {x[0]: x[1] for x in order_list}
+    
+    try:
+        idx = lords.index(md_lord)
+    except ValueError:
+        return []
+        
+    if is_ashtottari:
+        # Start from next planet, MD lord is last
+        seq = [lords[(idx + i + 1) % len(lords)] for i in range(len(lords))]
+    else:
+        # Standard: Start from MD lord
+        seq = [lords[(idx + i) % len(lords)] for i in range(len(lords))]
+        
+    for sl in seq:
+        sl_base = years[sl]
+        # Duration proportional to (sl_base / total_cycle) * md_duration
+        val_y = (float(sl_base) / float(total_cycle)) * float(md_duration)
+        
+        y, m, d = get_duration_ymd(val_y)
+        end = add_period(curr_start, y, m, d)
+        
+        res.append({
+            "lord": sl,
+            "start": curr_start,
+            "end": end,
+            "duration": val_y
+        })
+        curr_start = end
+        
+    return res
+
+# ==============================================================================
+# 17. PANCHOTTARI DASHA (105 Years)
+# ==============================================================================
+
+def calculate_panchottari_dasha(birth_data):
+    """
+    Panchottari (105 Years).
+    Condition: Lagna in Cancer & Cancer Dwadashamsa.
+    Order: Sun(12), Mer(13), Sat(14), Mar(15), Ven(16), Moon(17), Jup(18).
+    Start: Count from Anuradha (16) to Birth Nak. Divide by 7.
+    """
+    from astrology.constants import PANCHOTTARI_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Anuradha is 16
+    count = (nak_idx - 16)
+    if count < 0: count += 27
+    
+    seq_idx = count % 7
+    start_lord, total_y = PANCHOTTARI_ORDER[seq_idx]
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, PANCHOTTARI_ORDER, 105)
+    })
+    curr_date = end1
+    
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = PANCHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), PANCHOTTARI_ORDER, 105)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 18. SHATABDIKA DASHA (100 Years)
+# ==============================================================================
+
+def calculate_shatabdika_dasha(birth_data):
+    """
+    Shatabdika (100 Years).
+    Condition: Vargottama Lagna.
+    Order: Sun(5), Moon(5), Ven(10), Mer(10), Jup(20), Mar(20), Sat(30).
+    Start: Count from Revati (26). Divide by 7.
+    """
+    from astrology.constants import SHATABDIKA_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Revati is 26
+    count = (nak_idx - 26)
+    if count < 0: count += 27
+    
+    seq_idx = count % 7
+    start_lord, total_y = SHATABDIKA_ORDER[seq_idx]
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, SHATABDIKA_ORDER, 100)
+    })
+    curr_date = end1
+    
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = SHATABDIKA_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), SHATABDIKA_ORDER, 100)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 19. CHATURASHITI SAMA DASHA (84 Years)
+# ==============================================================================
+
+def calculate_chaturashiti_dasha(birth_data):
+    """
+    Chaturashiti Sama (84 Years).
+    Condition: 10th Lord in 10th.
+    Order: Sun, Moon, Mars, Mer, Jup, Ven, Sat (12 each).
+    Start: Count from Swati (14). Divide by 7.
+    """
+    from astrology.constants import CHATURASHITI_ORDER
+    
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    
+    # Swati is 14
+    count = (nak_idx - 14)
+    if count < 0: count += 27
+    
+    seq_idx = count % 7
+    start_lord, total_y = CHATURASHITI_ORDER[seq_idx]
+    
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append({
+        "lord": start_lord, "start": curr_date, "end": end1, "duration": bal_y,
+        "sub_periods": generate_conditional_sub_periods(start_lord, curr_date, bal_y, CHATURASHITI_ORDER, 84)
+    })
+    curr_date = end1
+    
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = CHATURASHITI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append({
+            "lord": l, "start": curr_date, "end": end2, "duration": y,
+            "sub_periods": generate_conditional_sub_periods(l, curr_date, float(y), CHATURASHITI_ORDER, 84)
+        })
+        curr_date = end2
+        
+    return res
+
+# ==============================================================================
+# 20. VARNADA DASHA (BPHS Ch. 6)
+# ==============================================================================
+
+def calculate_varnada_dasha(birth_data):
+    """
+    Varnada Dasha (BPHS).
+    Based on Varnada Lagna (VL).
+    Sequence: Forward from VL.
+    Years: Aries=1, Tau=2... Pis=12.
+    """
+    from astrology.points import varnada_lagna, hora_lagna
+    from astrology.constants import ZODIAC_SIGNS
+    
+    planets = birth_data["planets"]
+    asc = birth_data["ascendant"]
+    sun = planets["Sun"]
+    
+    # Need HL
+    hl = hora_lagna(birth_data, sun)
+    vl_lon = varnada_lagna(asc, hl)
+    vl_sign = int(vl_lon / 30)
+    
+    res = []
+    curr_date = birth_data["date"]
+    
+    # Forward sequence 12 signs
+    for i in range(12):
+        s_idx = (vl_sign + i) % 12
+        # Years = Index from Aries (1-based)
+        y = s_idx + 1
+        
+        y_int, m, d = get_duration_ymd(float(y))
+        end = add_period(curr_date, y_int, m, d)
+        
+        res.append({
+            "sign": ZODIAC_SIGNS[s_idx],
+            "idx": s_idx,
+            "start": curr_date,
+            "end": end,
+            "duration": y
+        })
+        curr_date = end
+        
+    return res

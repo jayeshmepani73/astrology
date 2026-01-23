@@ -1,11 +1,4 @@
-import math
-
-# Use standard normalization from existing module logic or define local if simple
-def normalize(lon):
-    return lon % 360
-
-def get_sign(lon):
-    return int(lon / 30) % 12
+from astrology.core import normalize, get_sign
 
 def get_house_from_source(target_sign, source_sign):
     """

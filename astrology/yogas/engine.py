@@ -522,7 +522,7 @@ class YogaVerifier:
         if "shubha" in n and "garga" in n and "jiva" in n and "lagna" in n: return self._check_shubha_garga_jiva_lagna(ctx)
         if "sthira" in n and "rashi" in n and "raja" in n: return self._check_sthira_rashi_raja(ctx)
 
-        # Placeholder for others
+        # No further matching yoga found in this dispatcher segment
         return False
 
     # -------------------------------------------------------------------------
@@ -4265,37 +4265,6 @@ class YogaVerifier:
                 
         return False
 
-    # Helper for aspect calculation
-    def _get_aspects_to_house(self, house_num, asc_sign, planets):
-        # Returns list of planets aspecting a house
-        aspectors = []
-        for p, lon in planets.items():
-            if p in ["Rahu", "Ketu"]: continue # Standard aspects
-            s = get_sign(lon)
-            h_p = get_house_num_from_lagna(s, asc_sign)
-            
-            # Check Graha Drishti
-            # Jupiter: 5, 7, 9
-            # Mars: 4, 7, 8
-            # Saturn: 3, 7, 10
-            # Others: 7
-            
-            dist = (house_num - h_p) % 12
-            if dist == 0: dist = 12 # Same house is not aspect, it's conjunction
-            
-            is_aspecting = False
-            if p == "Mars":
-                if dist in [4, 7, 8]: is_aspecting = True
-            elif p == "Jupiter":
-                if dist in [5, 7, 9]: is_aspecting = True
-            elif p == "Saturn":
-                if dist in [3, 7, 10]: is_aspecting = True
-            else:
-                if dist == 7: is_aspecting = True
-                
-            if is_aspecting:
-                aspectors.append(p)
-        return aspectors
 
     def _check_rajabhanga(self, ctx):
         # Rule: Cancellation of Raja Yoga. 

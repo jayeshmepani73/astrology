@@ -1,0 +1,37 @@
+{
+  "Brahma": "Mars",
+  "Rudra": "Mercury",
+  "Maheshwara": "Jupiter",
+  "Longevity_3Pairs": {
+    "indications": {
+      "LL_8L": "Long",
+      "Moon_Saturn": "Short",
+      "Lagna_HL": "Middle"
+    },
+    "final_longevity": "Middle"
+  },
+  "Karakamsha_Info": {
+    "Atmakaraka": "Sun",
+    "Swamsha_Sign": "Sagittarius",
+    "Karakamsha_Sign": "Sagittarius",
+    "Swamsha_Sign_ID": 9
+  },
+  "Yogada": [
+    {
+      "planet": "Moon",
+      "type": "Lagna + Moon (D1)"
+    },
+    {
+      "planet": "Jupiter",
+      "type": "Lagna(D1) + Lagna (D3)"
+    },
+    {
+      "planet": "Venus",
+      "type": "Lagna(D1) + Lagna (D9)"
+    },
+    {
+      "planet": "Rahu",
+      "type": "Lagna + Moon (D1)"
+    }
+  ]
+}

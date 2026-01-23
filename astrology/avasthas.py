@@ -7,7 +7,7 @@ from astrology.constants import (
     ODD_SIGNS, EVEN_SIGNS, MOOLATRIKONA_SIGNS,
     NAKSHATRAS, SAYANAADI_AVASTHAS_LIST, PLANET_INDICES, PLANET_ADD_CONSTANTS
 )
-from astronomy.sun_times import get_sunrise_sunset_time
+from astronomy.sun_times import get_sunrise_sunset
 
 
 # -----------------------------------------------------------------------------
@@ -140,7 +140,7 @@ def get_sayanaadi_avastha(planet, lon, birth_data, name_first_syllable_value=1):
     # G: Ghatis elapsed since Sunrise
     # 1 Ghati = 24 minutes.
     # Need Ishta Kaal (Time since Sunrise).
-    sunrise, _ = get_sunrise_sunset_time(birth_data["date"], birth_data["latitude"], birth_data["longitude"])
+    sunrise, _ = get_sunrise_sunset(birth_data)
     
     # Calculate difference in minutes
     # Note: sunrise is datetime with TZ. birth_data['date'] is datetime with TZ.
@@ -256,3 +256,260 @@ def calculate_all_avasthas(birth_data):
         }
         
     return output
+
+# -----------------------------------------------------------------------------
+# 4. LAJJITADI AVASTHA (BPHS Ch. 45)
+# -----------------------------------------------------------------------------
+
+def get_lajjitadi_avasthas(planet, lon, planets, asc_lon, houses_map=None):
+    """
+    Computes Lajjitadi Avasthas (Lajjita, Garvita, Kshudhita, Trishita, Mudita, Kshobhita).
+    A planet can be in multiple states simultaneously.
+    
+    Rules (BPHS):
+    1. Lajjita (Ashamed): In 5th Bhava with Sun/Sat/Mars/Rahu/Ketu.
+    2. Garvita (Proud): In Exaltation or Moolatrikona.
+    3. Kshudhita (Starved): In Enemy sign, or with Enemy, or aspected by Enemy, or with Saturn.
+    4. Trishita (Thirsty): In Watery sign aspected by Malefic and NOT by Benefic.
+    5. Mudita (Delighted): In Friend sign, or with Friend/Jupiter, or aspected by Friend.
+    6. Kshobhita (Agitated): With Sun, or with Enemy, or aspected by Enemy.
+    """
+    from astrology.yogas.utils import (
+        get_house_num_from_lagna, get_planet_dignity, get_sign, 
+        check_conjunction, check_aspect_by_planet
+    )
+    from astrology.constants import (
+        NATURAL_MALEFICS, NATURAL_BENEFICS, 
+        SIGN_LORDS, EXALTATION_SIGNS, MOOLATRIKONA_RANGES
+    )
+    
+    states = []
+    
+    # Pre-calc
+    sign_idx = int(lon / 30)
+    house_num = get_house_num_from_lagna(sign_idx, int(asc_lon/30))
+    dignity = get_planet_dignity(planet, lon)
+    
+    # 1. Lajjita
+    # In 5th House
+    if house_num == 5:
+        # Check conjunction with Su, Sa, Ma, Ra, Ke
+        malefics = ["Sun", "Saturn", "Mars", "Rahu", "Ketu"]
+        is_lajjita = False
+        for m in malefics:
+            if m == planet: continue
+            if check_conjunction(planet, m, planets):
+                is_lajjita = True
+                break
+        if is_lajjita:
+            states.append("Lajjita (Ashamed)")
+            
+    # 2. Garvita
+    # Exaltation or Moolatrikona
+    # Dignity logic usually handles Exalt/MT/Own...
+    if dignity in ["Exalted", "Moolatrikona"]:
+        states.append("Garvita (Proud)")
+        
+    # 3. Kshudhita
+    # In Enemy sign OR with Enemy OR aspected by Enemy OR with Saturn
+    is_kshudhita = False
+    if dignity in ["Enemy", "GreatEnemy", "Debilitated"]:
+        is_kshudhita = True
+    
+    if not is_kshudhita:
+        # Check with Saturn
+        if planet != "Saturn" and check_conjunction(planet, "Saturn", planets):
+            is_kshudhita = True
+            
+    # Need relation checking for "With Enemy" / "Aspected by Enemy"
+    # Assuming standard Friend/Enemy logic from dignity module
+    # We need specific relation check. 
+    # Let's verify relation of conjoined/aspecting planets.
+    # For now, relying on dignity being the summary of relations.
+    # But rule says "Conjoined with Enemy". Dignity is about Sign Lord.
+    # We need 'is_enemy(planet, other)'
+    from astrology.shadbala import temporary_relation, permanent_relation, compound_relation
+    # Wait, simple permanent relation? Or compound? Usually compound in chart.
+    
+    # Let's iterate all planets
+    if not is_kshudhita:
+        for other, other_lon in planets.items():
+            if other == planet: continue
+            
+            # Relation (Compound)
+            rel = compound_relation(planet, other, planets)
+            is_enemy = (rel in ["Enemy", "GreatEnemy"])
+            
+            # Conjunction
+            if check_conjunction(planet, other, planets) and is_enemy:
+                is_kshudhita = True
+                break
+            # Aspect
+            if check_aspect_by_planet(other, planets, planet, planets) and is_enemy:
+                is_kshudhita = True
+                break
+                
+    if is_kshudhita:
+        states.append("Kshudhita (Starved)")
+        
+    # 4. Trishita
+    # Watery Sign (4, 8, 12 -> Cancer, Scorpio, Pisces)
+    watery_signs = [3, 7, 11]
+    if sign_idx in watery_signs:
+        # Aspected by Malefic AND Not Aspected by Benefic
+        received_malefic = False
+        received_benefic = False
+        
+        for other in planets:
+            if other == planet: continue
+            if check_aspect_by_planet(other, planets, planet, planets):
+                if other in NATURAL_MALEFICS: received_malefic = True
+                if other in NATURAL_BENEFICS: received_benefic = True
+        
+        if received_malefic and not received_benefic:
+            states.append("Trishita (Thirsty)")
+            
+    # 5. Mudita
+    # Friend Sign OR With Friend OR With Jupiter OR Aspected by Friend
+    is_mudita = False
+    if dignity in ["Friend", "GreatFriend", "Own", "Exalted", "Moolatrikona"]:
+        is_mudita = True
+        
+    if not is_mudita:
+        # With Jupiter
+        if planet != "Jupiter" and check_conjunction(planet, "Jupiter", planets):
+            is_mudita = True
+            
+    if not is_mudita:
+        for other in planets:
+            if other == planet: continue
+            rel = compound_relation(planet, other, planets)
+            is_friend = (rel in ["Friend", "GreatFriend"])
+            
+            if is_friend:
+                if check_conjunction(planet, other, planets):
+                    is_mudita = True; break
+                if check_aspect_by_planet(other, planets, planet, planets):
+                    is_mudita = True; break
+                    
+    if is_mudita:
+        states.append("Mudita (Delighted)")
+        
+    # 6. Kshobhita
+    # With Sun AND (With Enemy OR Aspected by Enemy OR With Malefic)
+    is_kshobhita = False
+    is_with_sun = planet != "Sun" and check_conjunction(planet, "Sun", planets)
+    
+    if is_with_sun:
+        # Check for Enemy or Malefic association
+        associated_badly = False
+        for other in planets:
+            if other == planet: continue
+            rel = compound_relation(planet, other, planets)
+            is_enemy = (rel in ["Enemy", "GreatEnemy"])
+            is_malefic = (other in NATURAL_MALEFICS)
+            
+            if is_enemy or is_malefic:
+                if check_conjunction(planet, other, planets):
+                    associated_badly = True; break
+                if check_aspect_by_planet(other, planets, planet, planets):
+                    associated_badly = True; break
+        
+        if associated_badly:
+            is_kshobhita = True
+            
+    if is_kshobhita:
+        states.append("Kshobhita (Agitated)")
+        
+    return states
+
+# -----------------------------------------------------------------------------
+# 5. DEEPTADI AVASTHA (BPHS Ch. 45)
+# -----------------------------------------------------------------------------
+
+def get_deeptadi_avastha(planet, lon, planets):
+    """
+    Computes Deeptadi Avasthas (9 States).
+    Deepta, Svastha, Pramudita, Shanta, Dina, Duhkhita, Vikala, Khala, Kopi.
+    """
+    from astrology.yogas.utils import get_planet_dignity, check_conjunction
+    from astrology.constants import NATURAL_MALEFICS
+    
+    # 1. Deepta (Exalted)
+    dignity = get_planet_dignity(planet, lon)
+    if dignity == "Exalted": return "Deepta (Radiant)"
+    
+    # 2. Svastha (Own Sign)
+    if dignity in ["Own", "Moolatrikona"]: return "Svastha (Content)"
+    
+    # 3. Pramudita (Great Friend)
+    if dignity == "GreatFriend": return "Pramudita (Delighted)"
+    
+    # 4. Shanta (Friend)
+    if dignity == "Friend": return "Shanta (Peaceful)"
+    
+    # 5. Dina (Neutral)
+    if dignity == "Neutral": return "Dina (Depressed)"
+    
+    # 6. Duhkhita (Enemy)
+    if dignity == "Enemy": return "Duhkhita (Miserable)"
+    
+    # 7. Khala (Great Enemy / Debilitated)
+    if dignity in ["GreatEnemy", "Debilitated"]: return "Khala (Wicked)"
+    
+    # Special Overrides:
+    
+    # 9. Kopi (Combust) - Overrides others usually? BPHS lists it as specific state.
+    # Usually listed as 'Kopa' or 'Kopi'.
+    # Check combustion
+    # We need Sun lon
+    sun_lon = planets.get("Sun", 0.0)
+    # Simple combust check
+    if planet != "Sun":
+        # Check dist
+        dist = abs(lon - sun_lon)
+        if dist > 180: dist = 360 - dist
+        # Approx standard orbs or use constant
+        from astrology.constants import COMBUSTION_ORBS
+        orb = COMBUSTION_ORBS.get(planet, 10.0)
+        if dist < orb:
+            return "Kopi (Angry/Combust)"
+            
+    # 8. Vikala (With Malefic)
+    # Check conjunction with Malefic (if not Kopi)
+    for mal in NATURAL_MALEFICS:
+        if mal == planet: continue
+        if check_conjunction(planet, mal, planets):
+            # If with Malefic -> Vikala.
+            # But what if Exalted with Malefic?
+            # BPHS order implies priority or state definition.
+            # Usually Dignity based is primary, Modifiers are overrides.
+            # Combustion (Kopi) is severe.
+            # Conjunction with Malefic (Vikala) is severe.
+            return "Vikala (Impaired)"
+            
+    # Fallback to dignity if no modifiers
+    return f"{dignity} (Generic)"
+
+def calculate_graha_samaya(planet, lon, sign_idx, house_num, dasha_years):
+    """
+    Graha Samaya (27 States) - BPHS related logic.
+    Formula: ((Sign# + House#) * 2 * DashaYears) / 27 -> Remainder
+    """
+    from astrology.constants import GRAHA_SAMAYA_NAMES
+    
+    # 1-based sign and house
+    s_idx_1 = sign_idx + 1
+    h_idx_1 = house_num
+    
+    val = (s_idx_1 + h_idx_1) * 2 * dasha_years
+    rem = int(val % 27)
+    if rem == 0: rem = 27
+    
+    name = GRAHA_SAMAYA_NAMES[rem - 1]
+    return {
+        "samaya_id": rem,
+        "name": name,
+        "calc": f"(({s_idx_1}+{h_idx_1})*2*{dasha_years}) % 27"
+    }
+

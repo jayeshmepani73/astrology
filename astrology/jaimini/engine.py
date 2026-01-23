@@ -88,7 +88,31 @@ def calculate_argala(house_planet_map, sign_idx):
         sa = (sign_idx - (a_h - 1) + 12) % 12 if rev else (sign_idx + (a_h - 1)) % 12
         sv = (sign_idx - (v_h - 1) + 12) % 12 if rev else (sign_idx + (v_h - 1)) % 12
         pa, pv = house_planet_map.get(sa, []), house_planet_map.get(sv, [])
-        if pa: res["Argala"][a_h] = pa
-        if pv: res["Virodhargala"][v_h] = pv
+        if pa: res["Argala"][a_h] = {"planets": pa, "strength": len(pa)}
+        if pv: res["Virodhargala"][v_h] = {"planets": pv, "strength": len(pv)}
         if len(pa) > len(pv): res["Net_Argala"].extend(pa)
     return res
+
+def get_karakamsha_info(planets, d9_planets):
+    """
+    Identifies Atmakaraka, its position in D9 (Swamsha), 
+    and its D1 position (Karakamsha).
+    """
+    karakas = chara_karakas(planets)
+    ak = karakas.get("Atmakaraka")
+    if not ak: return {}
+    
+    # Swamsha (AK in D9)
+    sw_lon = d9_planets.get(ak, 0.0)
+    sw_sign = int(sw_lon / 30)
+    
+    # Karakamsha (AK sign index used in D1)
+    # Wait, BPHS definition: "Sign occupied by AK in D9, placed in D1".
+    # So KL_sign = sw_sign.
+    
+    return {
+        "Atmakaraka": ak,
+        "Swamsha_Sign": ZODIAC_SIGNS[sw_sign],
+        "Karakamsha_Sign": ZODIAC_SIGNS[sw_sign], # The sign index is same
+        "Swamsha_Sign_ID": sw_sign + 1
+    }

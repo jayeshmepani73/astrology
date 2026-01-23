@@ -22,7 +22,16 @@
         "Aspected by Rahu (Opposition)"
       ]
     },
-    "retrograde_status": {},
+    "retrograde_status": {
+      "Rahu": true,
+      "Saturn": false,
+      "Moon": false,
+      "Sun": false,
+      "Ketu": true,
+      "Mercury": true,
+      "Mars": false,
+      "Venus": false
+    },
     "ordered_candidates": [
       "Rahu",
       "Ketu",

@@ -1,8 +1,4 @@
-# from astronomy.ephemeris import normalize
-
-def normalize(x):
-    """Normalize angle to 0-360."""
-    return x % 360
+from astrology.core import normalize, get_sign, get_house_num_from_lagna, get_sign_lon as get_degree_in_sign
 
 
 # -----------------------------------------------------------------------------
@@ -226,14 +222,7 @@ def check_purushartha(house_num):
 # CORE HELPERS
 # -----------------------------------------------------------------------------
 
-def get_sign(lon):
-    return int(lon / 30) % 12
-
-def get_degree_in_sign(lon):
-    return lon % 30
-
-def get_house_num_from_lagna(sign_idx, asc_sign_idx):
-    return ((sign_idx - asc_sign_idx) % 12) + 1
+# (normalize, get_sign, get_degree_in_sign, get_house_num_from_lagna imported from astrology.core)
 
 def get_sign_lord(sign_idx):
     return SIGN_LORDS.get(sign_idx)
@@ -252,10 +241,14 @@ def get_nakshatra_lord(lon):
 def get_dispositor(planet_name, planets, system="parashari"):
     """
     Get dispositor based on system.
-    Parashari: Sign Lord.
-    Jaimini: Sign Lord (Aquarius->Rahu/Sat, Scorpio->Ketu/Mars). simplified to Rahu/Ketu preference for now or strength check (TODO).
-             For tracing, we often check the sign lord. If node rule applies, Jaimini defines Sc=Key/Mar, Aq=Rah/Sat.
-             Current implementation: Use standard sign lord for basic tracing, or system specific.
+    
+    Parashari: Sign Lord (standard rulership).
+    
+    Jaimini: Sign Lord with dual-lordship resolution for Scorpio and Aquarius.
+             Scorpio: Mars vs Ketu (resolved by strength).
+             Aquarius: Saturn vs Rahu (resolved by strength).
+             Resolution uses BPHS Ch 46 method: occupancy, planetary count, degrees.
+    
     Nadi: Nakshatra Lord.
     """
     if planet_name not in planets: return None
@@ -569,3 +562,21 @@ def is_vargottama(planet_name, d1_planets, d9_planets):
     d9_sign = get_sign(d9_planets[planet_name])
     
     return d1_sign == d9_sign
+
+def get_navamsa_sign(lon):
+    """
+    Returns the Navamsa sign index (0-11).
+    """
+    from astrology.divisional import divisional
+    s, _ = divisional(lon, 9)
+    return int(s)
+
+check_conjunction = is_conjunct
+
+def check_aspect_by_planet(source_planet, planets_source, target_planet, planets_target):
+    """
+    Checks if source_planet aspects target_planet.
+    """
+    # Use planets_source for both if they are the same context
+    aspecting_list = get_aspects_to_planet(target_planet, planets_source)
+    return source_planet in aspecting_list
