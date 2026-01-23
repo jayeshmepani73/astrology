@@ -39,16 +39,12 @@ from astrology.divisional import divisional
 
 
 
-def r9(x: float) -> float:
-    return round(float(x), 9)
+# Use centralized r9 from core.py
+from astrology.core import r9
 
 
-def sign_index(lon: float) -> int:
-    return int(normalize(lon) // 30.0)
-
-
-def deg_in_sign(lon: float) -> float:
-    return float(normalize(lon) % 30.0)
+# Use centralized functions from core.py
+from astrology.core import get_sign as sign_index, get_sign_lon as deg_in_sign
 
 
 def is_odd_sign(sign0: int) -> bool:
@@ -72,48 +68,8 @@ def hora_lord(weekday_lord: str, horas_elapsed: int) -> str:
 
 
 # -------------------- Friendship helpers --------------------
-
-def permanent_relation(p1: str, p2: str) -> str:
-    rel = PARASHARA_RELATIONSHIPS.get(p1, {})
-    if p2 in rel.get("friends", []):
-        return "friend"
-    if p2 in rel.get("neutrals", []):
-        return "neutral"
-    if p2 in rel.get("enemies", []):
-        return "enemy"
-    return "neutral"
-
-
-def temporary_relation(p1: str, p2: str, planets_lon: Dict[str, float]) -> str:
-    if p1 not in planets_lon or p2 not in planets_lon:
-        return "enemy"
-    s1 = sign_index(planets_lon[p1])
-    s2 = sign_index(planets_lon[p2])
-    dist = (s1 - s2) % 12
-    return "friend" if dist in {1, 2, 3, 9, 10, 11} else "enemy"
-
-
-def compound_relation(p1: str, p2: str, planets_lon: Dict[str, float]) -> str:
-    perm = permanent_relation(p1, p2)
-    temp = temporary_relation(p1, p2, planets_lon)
-
-    if perm == "friend" and temp == "friend":
-        return "GreatFriend"
-    if perm == "enemy" and temp == "enemy":
-        return "GreatEnemy"
-    if perm == "friend" and temp == "enemy":
-        return "Neutral"
-    if perm == "neutral" and temp == "friend":
-        return "Friend"
-    if perm == "neutral" and temp == "enemy":
-        return "Enemy"
-    if perm == "enemy" and temp == "friend":
-        return "Neutral"
-    return "Neutral"
-
-
-def own_signs_of(planet: str) -> List[int]:
-    return [i for i in range(12) if SIGN_LORDS[i] == planet]
+# Imported from centralized relationships module
+from astrology.relationships import permanent_relation, temporary_relation, compound_relation, own_signs_of
 
 
 # -------------------- Timezone parsing --------------------

@@ -328,7 +328,7 @@ def get_lajjitadi_avasthas(planet, lon, planets, asc_lon, houses_map=None):
     # For now, relying on dignity being the summary of relations.
     # But rule says "Conjoined with Enemy". Dignity is about Sign Lord.
     # We need 'is_enemy(planet, other)'
-    from astrology.shadbala import temporary_relation, permanent_relation, compound_relation
+    from astrology.relationships import temporary_relation, permanent_relation, compound_relation
     # Wait, simple permanent relation? Or compound? Usually compound in chart.
     
     # Let's iterate all planets

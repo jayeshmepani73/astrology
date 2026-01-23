@@ -5,17 +5,14 @@ import pytz
 from astrology.constants import PLANETS_LIST, SIDM_MAP, SWISSEPH_PLANET_IDS as PLANETS
 
 # ==============================================================================
-# UTILITIES
+# UTILITIES (Centralized imports where possible)
 # ==============================================================================
 
-def normalize(x): 
-    return x % 360
+# Import normalize from central location for consistency
+from astrology.core import normalize
 
-def to_dms(deg):
-    d = int(deg)
-    m = int((deg - d) * 60)
-    s = round((deg - d - m/60) * 3600, 2)
-    return f"{d}° {m}' {s}\""
+# Import to_dms from central location for consistency
+from astrology.core import to_dms
 
 def to_jd_utc(birth):
     """

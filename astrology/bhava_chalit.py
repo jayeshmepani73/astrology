@@ -35,8 +35,7 @@ from astrology.core import normalize  # normalize(angle)->0..360
 # Helpers
 # -----------------------------------------------------------------------------
 
-def r9(x: float) -> float:
-    return round(float(x), 9)
+from astrology.core import r9  # Use centralized r9
 
 
 def norm360(x: float) -> float:

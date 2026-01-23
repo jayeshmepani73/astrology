@@ -1,32 +1,16 @@
 from astrology.core import get_angular_distance as get_angle_diff
 from astrology.constants import KP_ASPECTS
 
+# Import centralized aspect calculation
+from astrology.aspects import get_western_aspect_type, WESTERN_ASPECTS
 
-# Western Aspects used in KP
-# Name, Angle, Orb (Default generic orb, can be refined)
-
-# Standard Orbs (approximate, usually +/- 6 degrees for major, less for minor)
-# But we will return the actual orb (deviation) so user can filter.
-# The user image shows Orbs up to ~6 degrees.
-
+# Re-export for backward compatibility
 def get_aspect_type(diff: float, max_orb: float = 8.0):
     """
     Returns the aspect name and the orb (deviation) if within max_orb.
-    diff must be the shortest distance (0-180).
+    Wrapper around centralized get_western_aspect_type for KP compatibility.
     """
-    closest_aspect = None
-    min_dev = float('inf')
-    
-    for name, angle in KP_ASPECTS.items():
-        dev = abs(diff - angle)
-        if dev < min_dev:
-            min_dev = dev
-            closest_aspect = name
-            
-    if min_dev <= max_orb:
-        return closest_aspect, round(min_dev, 2)
-    
-    return None, None
+    return get_western_aspect_type(diff, max_orb)
 
 def calculate_planetary_aspects(planets: dict, max_orb: float = 6.0) -> list:
     """

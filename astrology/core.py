@@ -22,3 +22,14 @@ def get_sign_lon(lon):
 def get_house_num_from_lagna(sign_idx, asc_sign_idx):
     """Get house number (1-12) relative to ascendant sign."""
     return ((sign_idx - asc_sign_idx) % 12) + 1
+
+def r9(x):
+    """Round to 9 decimal places for consistent precision."""
+    return round(float(x), 9)
+
+def to_dms(deg):
+    """Convert decimal degrees to degrees-minutes-seconds string."""
+    d = int(deg)
+    m = int((deg - d) * 60)
+    s = round((deg - d - m/60) * 3600, 2)
+    return f"{d}° {m}' {s}\""
