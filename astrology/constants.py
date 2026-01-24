@@ -1061,3 +1061,56 @@ GRAHA_SAMAYA_NAMES = [
     "Rathasthita", "Rajyasthita", "Sabha", "Nidra", "Madhya", "Krodha", "Vyasana", "Dukha", "Peeda", "Mara",
     "Vyadhi", "Bandhana", "Kalaha", "Parihasa", "Sukha", "Hasya", "Kirti", "Santosha"
 ]
+
+# ==============================================================================
+# NADI SYSTEM CONSTANTS
+# ==============================================================================
+
+# Standard 150 Nadi Amsa Names (Deva Keralam / Chandra Kala Nadi)
+NADI_AMSA_NAMES = [
+    "Vasudha", "Vaishnavi", "Brahmi", "Kaalakoota", "Shaankari", 
+    "Sudhaakari", "Samaa", "Saumyaa", "Surah", "Maya", 
+    "Manohara", "Maadhavi", "Manjuswanaa", "Ghoraa", "Kumbhini", 
+    "Kutilaa", "Prabhaa", "Para", "Payaswini", "Maalaa", 
+    "Jagati", "Jarjharaa", "Dhruvaa", "Musalaa", "Mudgaraa", 
+    "Paashaa", "Champakaa", "Daamakaa", "Mahi", "Kalusha", 
+    "Kamala", "Kaantaa", "Kaalaa", "Karikaraa", "Kshamaa", 
+    "Durdharaa", "Durbhaga", "Vishwaa", "Visheernaa", "Vicata", 
+    "Avila", "Vibhramaa", "Sukhadaa", "Snigdhaa", "Sodaraa", 
+    "Surasundari", "Amritaplaavini", "Kaaraa", "Kaamadhruk", "Dundubhi", # 50 corrected
+    "Gahvaraa", "Kundini", "Raudraa", "Vishaakhyaa", "Vishanaashini", 
+    "Nirmadaa", "Sheetalaa", "Nimnaa", "Preeta", "Priyavardhini", 
+    "Maanaghnaa", "Durbhaga", "Chitra", "Chitrini", "Chiranjeevi", 
+    "Bhoopaa", "Gadaharaa", "Naalaa", "Nalini", "Nirmala", 
+    "Nadi", "Sudhaamritaamshu", "Kalushankuraa", "Trailokyamohankari", "Mahaamaari", 
+    "Susheetalaa", "Sukhadaa", "Suprabhaa", "Shobhaa", "Shobhanaa", 
+    "Shivadaa", "Shiva", "Balaa", "Jwaalaa", "Kaala", # 85 corrected
+    "Gaadhaa", "Nootanaa", "Sumanoharaa", "Somavalli", "Somali", 
+    "Mangala", "Medha", "Shudhaa", "Mokshaapavargaa", "Valayaa", # 92 corrected
+    "Navaneetha", "Nishaachari", "Nivrutti", "Nigadaa", "Sarah", 
+    "Sangeeta", "Saamadaa", "Samaa", "Vishwambharaa", "Kumari", 
+    "Kokilaa", "Kunjaraakriti", "Aindraa", "Swaahaa", "Swaraa", 
+    "Brahmi", "Preeta", "Rakshajalaaplavaa", "Vaaruni", "Madira", # 115 corrected
+    "Maitri", "Haarini", "Harini", "Marut", "Dhananjyaa", 
+    "Dhanakari", "Dhanadaa", "Kachchhapa", "Ambuja", "Maanshani", 
+    "Shoolini", "Raudri", "Shiva", "Shivakari", "Kalaa", 
+    "Kundaa", "Mukunda", "Bharata", "Hasitaa", "Kadalee", 
+    "Smara", "Kandalaa", "Kokilaa", "Paapaa", "Kaamini", 
+    "Kalashodbhavaa", "Veeraprasoo", "Sangara", "Shatayagnaa", "Shatavari", 
+    "Pravihaa", "Patalini", "Naagaa", "Pankajaa", "Parameshwari" # 146 corrected
+]
+
+# Comprehensive Nadi Systems List (from occult.md)
+SAGE_NADI_LIST = [
+    "Agastya", "Angirasa", "Atri", "Bharadvaja", "Bhrigu", "Bhargava", 
+    "Gautama", "Jamadagni", "Kakabhushundi", "Kaushika", "Visvamitra", 
+    "Kratu", "Pulastya", "Shuka", "Valmiki", "Vasistha", "Vyasa", 
+    "Kasyapa", "Saptarishi", "Narada", "Markandeya", "Kapila", 
+    "Garga", "Parasara", "Arundhati", "Durvasa"
+]
+
+NON_SAGE_NADI_LIST = [
+    "Shiva", "Ganesha", "Skanda", "Meenakshi", "Nandi", "Brahma",
+    "Surya", "Chandra", "Kuja", "Budha", "Guru", "Shukra", "Shani",
+    "Jiva", "Bhogar", "Dhruva", "Chandra_Kala"
+]

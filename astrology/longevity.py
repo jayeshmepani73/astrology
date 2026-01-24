@@ -256,18 +256,55 @@ def calculate_amsayu(planets, asc_lon):
         contributions[p] *= multiplier
         
     # 3. Harana (Reductions)
-    # Debil/Combust/Dusthana -> /2
-    for p, val in contributions.items():
-        divider = 1.0
-        if p != "Ascendant":
-            dig = get_planet_dignity(p, planets[p])
-            if dig == "Debilitated": divider = 2.0
+    # A. Debilitated / Combust / Enemy Sign
+    # BPHS Rule: Reduce by half if Debilitated or Combust or in Enemy Sign.
+    # Note: Unlike Pindayu, Amsayu reductions are often applied strictly.
+    
+    for p in contributions:
+        if p == "Ascendant": continue
+        
+        loss_factor = 1.0
+        
+        # Debilitation
+        dig = get_planet_dignity(p, planets[p])
+        if dig == "Debilitated": loss_factor *= 0.5
+        
+        # Enemy Sign
+        elif dig in ["Enemy", "GreatEnemy"]: loss_factor *= (2.0/3.0) # Standard 1/3 loss
+        
+        contributions[p] *= loss_factor
+
+    # B. Chakrapatha (Placement in 7,8,9,10,11,12)
+    # Rule: Only strongest in house suffers reduction.
+    house_occupants = {}
+    for p in contributions:
+        if p == "Ascendant": continue
+        h = get_house_num_from_lagna(int(planets[p]/30), int(asc_lon/30))
+        if h in [7, 8, 9, 10, 11, 12]:
+            if h not in house_occupants: house_occupants[h] = []
+            house_occupants[h].append(p)
             
-            # Check Dusthana (6, 8, 12)
-            h = get_house_num_from_lagna(int(planets[p]/30), int(asc_lon/30))
-            if h in [6, 8, 12]: divider = 2.0
+    for h, occupants in house_occupants.items():
+        strongest_p = None
+        max_years = -1.0
+        
+        for p in occupants:
+            if contributions[p] > max_years:
+                max_years = contributions[p]
+                strongest_p = p
+                
+        if strongest_p:
+            p = strongest_p
+            is_malefic = p in NATURAL_MALEFICS
+            loss = 0.0
+            if h == 12: loss = 1.0 if is_malefic else 0.5
+            elif h == 11: loss = 0.5 if is_malefic else 0.25
+            elif h == 10: loss = 1.0/3.0 if is_malefic else 1.0/6.0
+            elif h == 9: loss = 0.25 if is_malefic else 0.125
+            elif h == 8: loss = 0.2 if is_malefic else 0.1
+            elif h == 7: loss = 1.0/6.0 if is_malefic else 1.0/12.0
             
-        contributions[p] /= divider
+            contributions[p] *= (1.0 - loss)
         
     total_years = sum(contributions.values())
     return {
@@ -323,4 +360,44 @@ def calculate_nisargayu(planets, asc_lon):
     return {
         "Total_Years": total_years,
         "Contributions": contributions
+    }
+
+# ==============================================================================
+# 4. VARAHAMIHIRA AYURDAYA
+# ==============================================================================
+
+def calculate_varahamihira_ayurdaya(planets, asc_lon, sun_lon, moon_lon, planetary_states=None):
+    """
+    Calculates Longevity based on Varahamihira's principles (Brihat Jataka).
+    Logic:
+    1. Compare strengths of Sun and Lagna (Ascendant).
+    2. If Sun is stronger -> Use Pindayu.
+    3. If Lagna is stronger -> Use Amsayu.
+    4. Apply Haranas (Reductions) - Chakrapatha, Enemy Sign, Combustion.
+    
+    Note: Varahamihira and Parashara share the core algorithms for Pindayu/Amsayu.
+    This function acts as a selector.
+    """
+    # 1. Determine Strength (Shadbala-based ideally, here using crude dignity/placement)
+    # Sun Strength
+    sun_dignity = get_planet_dignity("Sun", sun_lon)
+    sun_strength = 10 if sun_dignity == "Exalted" else (5 if sun_dignity == "Own" else 1)
+    
+    # Lagna Strength (Lord's strength + Occupancy)
+    l1 = SIGN_LORDS[int(asc_lon/30)]
+    l1_lon = planets.get(l1, 0)
+    l1_dignity = get_planet_dignity(l1, l1_lon)
+    lagna_strength = 10 if l1_dignity == "Exalted" else (5 if l1_dignity == "Own" else 1)
+    
+    method = "Pindayu"
+    if lagna_strength > sun_strength:
+        method = "Amsayu"
+        result = calculate_amsayu(planets, asc_lon)
+    else:
+        result = calculate_pindayu(planets, asc_lon, sun_lon, moon_lon, planetary_states)
+        
+    return {
+        "Method_Selected": method,
+        "Reason": f"Sun Strength ({sun_strength}) vs Lagna Strength ({lagna_strength})",
+        "Result": result
     }

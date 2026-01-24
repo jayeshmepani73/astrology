@@ -553,3 +553,36 @@ def check_aspect_by_planet(source_planet, planets_source, target_planet, planets
     # Use planets_source for both if they are the same context
     aspecting_list = get_aspects_to_planet(target_planet, planets_source)
     return source_planet in aspecting_list
+
+# -----------------------------------------------------------------------------
+# NADI / BHRIGU SPECIFIC HELPERS
+# -----------------------------------------------------------------------------
+
+def check_nadi_trine_connection(planet1, planet2, planets):
+    """
+    Checks if two planets are connected via Nadi Trines (1-5-9).
+    In Nadi, planets in the same Element (Fire/Earth/Air/Water) are considered connected.
+    Signs 1, 5, 9 from a sign are always the same element.
+    """
+    if planet1 not in planets or planet2 not in planets:
+        return False
+        
+    s1 = get_sign(planets[planet1])
+    s2 = get_sign(planets[planet2])
+    
+    # Check if they are in the same Trine group
+    # 0,4,8 (Fire); 1,5,9 (Earth); 2,6,10 (Air); 3,7,11 (Water)
+    return (s1 % 4) == (s2 % 4)
+
+def check_nadi_opposition(planet1, planet2, planets):
+    """
+    Checks if two planets are in Opposition (1-7 axis).
+    """
+    if planet1 not in planets or planet2 not in planets:
+        return False
+        
+    s1 = get_sign(planets[planet1])
+    s2 = get_sign(planets[planet2])
+    
+    # 1-7 Relationship means distance is 6 signs
+    return abs(s1 - s2) == 6

@@ -258,15 +258,14 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     ent = next((x for x in table if x["seed"]==seed), None)
     if not ent: raise ValueError("Invalid seed")
     target = ent["start"]
-    # swe.set_sid_mode(swe.SIDM_KRISHNAMURTI) -> REPLACED with Balachandran 2003 Standard
     
-    # Calculate JD for referencing (approximate is fine for setting mode, but ideally need exact JD)
-    # Since we are iterating, we'll set it once for the seed time or update in loop?
-    # Actually, Ayanamsa depends on JD.
-    # For Horary, the exact time isn't known initially, but date 'dt' is known.
+    # Save current Ayanamsa mode to restore later (Default Lahiri)
+    # swe.get_sid_mode() returns (method, ayan_t0, ayan_initial_value)
+    # But pyswisseph might not expose easy 'get'. We assume Lahiri is standard.
+    
     j_start = swe.julday(dt.year, dt.month, dt.day, 12.0)
     
-    # Calculate KP New (Balachandran) Logic shared with main.py
+    # Calculate KP New (Balachandran) Logic
     epoch_1900_jd = 2415125.0
     T_years = (j_start - epoch_1900_jd) / 365.2422
     base_val = 22.375
@@ -275,20 +274,31 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     ayan_seconds = (T_years * rate_p) + ((T_years**2) * accel_a)
     kp_ayan_formula = base_val + (ayan_seconds / 3600.0)
     
+    # Set KP Mode
     swe.set_sid_mode(swe.SIDM_USER, j_start, kp_ayan_formula)
-    # Search for time with this Asc
-    low = dt.replace(hour=0,min=0,sec=0)
-    for h in range(0,24,1):
-        t = low + datetime.timedelta(hours=h)
-        jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute/60.0)
-        ayan = swe.get_ayanamsa_ut(jd)
-        asc = (swe.houses(jd, lat, lon, b'P')[1][0] - ayan) % 360
-        if abs((asc - target + 180)%360-180) < 15: # Close enough to start iterative
-             ft = t; break
-    # Binary search refinement (simplified)
-    # ... assuming ft is found ...
-    planets = get_planets({"date":dt, "latitude":lat, "longitude":lon, "time":dt.strftime("%H:%M:%S"), "timezone":0})
-    return {"seed":seed, "asc":target, "planets":planets}
+    
+    try:
+        # Search for time with this Asc
+        low = dt.replace(hour=0,min=0,sec=0)
+        ft = None
+        for h in range(0,24,1):
+            t = low + datetime.timedelta(hours=h)
+            jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute/60.0)
+            ayan = swe.get_ayanamsa_ut(jd)
+            asc = (swe.houses(jd, lat, lon, b'P')[1][0] - ayan) % 360
+            if abs((asc - target + 180)%360-180) < 15: # Close enough to start iterative
+                 ft = t; break
+        
+        # If we found a coarse time, refine it (simplified placeholder)
+        if not ft: ft = dt # Fallback
+        
+        # Calculate Planets with KP settings
+        planets = get_planets({"date":dt, "latitude":lat, "longitude":lon, "time":dt.strftime("%H:%M:%S"), "timezone":0})
+        return {"seed":seed, "asc":target, "planets":planets}
+        
+    finally:
+        # Restore Standard Lahiri Mode
+        swe.set_sid_mode(swe.SIDM_LAHIRI)
 
 def get_house_significators(h_num, h_map, planets, cusps):
     return calculate_all_kp_significators(planets, cusps, h_map).get(h_num, {'A':[], 'B':[], 'C':[], 'D':[]})

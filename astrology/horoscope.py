@@ -146,3 +146,67 @@ def get_favourable_points(lagna_sig, moon_sig, name_str="User", birth_date=None)
         }
     }
 
+def get_panchanga_predictions(panchanga_data):
+    """
+    Generates predictions based on Panchanga elements (Jataka Bharanam / Phaladeepika).
+    """
+    preds = {}
+    
+    # 1. Tithi
+    tithi = panchanga_data.get("Tithi", {})
+    t_name = tithi.get("name", "")
+    t_idx = tithi.get("index", 1)
+    
+    if t_name in ["Nanda", "Pratipada", "Shashti", "Ekadashi"]:
+        preds["Tithi"] = "Born in Nanda Tithi: Joyful, seeks pleasures, generally happy."
+    elif t_name in ["Bhadra", "Dwitiya", "Saptami", "Dwadashi"]:
+        preds["Tithi"] = "Born in Bhadra Tithi: Good for growth, health, and general well-being."
+    elif t_name in ["Jaya", "Tritiya", "Ashtami", "Trayodashi"]:
+        preds["Tithi"] = "Born in Jaya Tithi: Victorious, successful in undertakings, skilled."
+    elif t_name in ["Rikta", "Chaturthi", "Navami", "Chaturdashi"]:
+        preds["Tithi"] = "Born in Rikta Tithi: Strong-willed, may face struggles but capable of hard work."
+    elif t_name in ["Purna", "Panchami", "Dashami", "Purnima"]:
+        preds["Tithi"] = "Born in Purna Tithi: Complete, wealthy, fond of food and comforts."
+    elif t_name == "Amavasya":
+        preds["Tithi"] = "Born in Amavasya: Deep thinker, secretive, connection to ancestors."
+    else:
+        preds["Tithi"] = f"Born in {t_name}: Generally auspicious."
+
+    # 2. Vara (Day)
+    vara = panchanga_data.get("Vara", {}).get("name", "")
+    vara_preds = {
+        "Ravivara": "Sunday: Energetic, leadership qualities, enthusiastic, slightly hot-tempered.",
+        "Somavara": "Monday: Gentle, emotional, fond of liquids/milk, adaptable, peace-loving.",
+        "Mangalvara": "Tuesday: Courageous, adventurous, technical skills, prone to anger.",
+        "Budhavara": "Wednesday: Intelligent, communicative, business-minded, witty.",
+        "Guruvara": "Thursday: Wise, religious, respectful to elders, philosophical.",
+        "Shukravara": "Friday: Artistic, fond of luxury, pleasures, and beautiful things.",
+        "Shanivara": "Saturday: Hardworking, disciplined, serious, may face delays but perseveres."
+    }
+    preds["Vara"] = vara_preds.get(vara, "Unknown Day")
+
+    # 3. Nakshatra
+    nak = panchanga_data.get("Nakshatra", {})
+    n_name = nak.get("name", "")
+    # Simple keyword mapping (could be expanded)
+    preds["Nakshatra"] = f"Born in {n_name}: Influence of {nak.get('lord', 'Unknown')} planet. See specific Nakshatra traits."
+
+    # 4. Yoga
+    yoga = panchanga_data.get("Yoga", {}).get("name", "")
+    # Sample check for Malefic Yogas
+    if yoga in ["Vishkumbha", "Atiganda", "Shula", "Ganda", "Vyaghata", "Vajra", "Vyatipata", "Parigha", "Vaidhriti"]:
+        preds["Yoga"] = f"Born in {yoga} Yoga: May face some obstacles or health challenges; resilience required."
+    else:
+        preds["Yoga"] = f"Born in {yoga} Yoga: Generally auspicious, supportive of success and harmony."
+
+    # 5. Karana
+    karana = panchanga_data.get("Karana", {}).get("name", "")
+    if karana in ["Shakuni", "Chatushpada", "Naga", "Kimstughna"]:
+        preds["Karana"] = f"Born in {karana} (Sthira Karana): Steady, fixed in purpose, may be slow but stable."
+    elif karana == "Vishti":
+        preds["Karana"] = "Born in Vishti (Bhadra): Strong, aggressive, capable of destroying enemies, but life may have struggle."
+    else:
+        preds["Karana"] = f"Born in {karana}: Active, variable, success through effort."
+
+    return preds
+

@@ -6,6 +6,7 @@ from .utils import (
     check_kendra, check_trikona, check_dusthana, check_upachaya,
     check_movable, check_fixed, check_dual,
     get_house_lord, get_planet_dignity,
+    check_nadi_trine_connection, check_nadi_opposition,
     COMBUSTION_ORBS, NATURAL_BENEFICS, NATURAL_MALEFICS,
     normalize
 )
@@ -412,6 +413,13 @@ class YogaVerifier:
         # Batch 26: Final Cleanup (Missing 9) - ALREADY ADDED ABOVE
         # ... (These were added in dispatcher earlier, but let's ensure they are complete)
         
+        # Bhrigu Nadi Specifics
+        if "bhrigu" in n:
+            if "dharma" in n and "karma" in n: return self._check_bhrigu_dharma_karma(ctx)
+            if "jeevatma" in n: return self._check_bhrigu_jeevatma(ctx)
+            if "wealth" in n or "prosperity" in n: return self._check_bhrigu_wealth(ctx)
+            if "guru" in n and "shani" in n: return self._check_bhrigu_dharma_karma(ctx)
+        
         # Final Dispatcher Fixes (17 Missing Mappings):
         # 1. Dhana Yoga (Lunar)
         if "dhana" in n and "lunar" in n: return self._check_dhana_lunar(ctx)
@@ -449,6 +457,12 @@ class YogaVerifier:
         
         # 19. Tripadargala
         if "tripadargala" in n: return self._check_tripadargala(ctx)
+        
+        # New: Garga & Medical
+        if "shirshodaya" in n: return self._check_garga_arishta_bhanga_shirshodaya(ctx)
+        if "medical" in n:
+            if "sun" in n: return self._check_medical_sun_afflicted(ctx)
+            if "6th" in n: return self._check_medical_malefics_6th(ctx)
         
         # =====================================================================
         # GARGA HORA YOGAS (14 specific combinations)
@@ -5715,23 +5729,100 @@ class YogaVerifier:
         return sun_house == 9
 
     def _check_garga_venus_jupiter_moon_pisces_new(self, ctx):
+        # Garga: Venus, Jupiter, Moon in Pisces.
+        p_list = ["Venus", "Jupiter", "Moon"]
+        for p in p_list:
+            if p not in ctx["planets"]: return False
+            if get_sign(ctx["planets"][p]) != 11: return False # 11 = Pisces
+        return True
+
+    # -------------------------------------------------------------------------
+    # BHRIGU NADI IMPLEMENTATIONS
+    # -------------------------------------------------------------------------
+
+    def _check_bhrigu_dharma_karma(self, ctx):
         """
-        Rajayoga (Garga - Venus/Jupiter/Moon Pisces) - New implementation to avoid conflict
-        Rule: Venus in Pisces in conjunction with Jupiter and Moon.
+        Bhrigu Nadi Dharma-Karma Yoga.
+        Formation: Jupiter (Jeeva/Dharma) and Saturn (Karma) in Trines (1-5-9) or Same Sign.
         """
-        ven = ctx["planets"].get("Venus")
-        jup = ctx["planets"].get("Jupiter")
-        moon = ctx["planets"].get("Moon")
+        return check_nadi_trine_connection("Jupiter", "Saturn", ctx["planets"])
 
-        if not ven or not jup or not moon:
-            return False
+    def _check_bhrigu_jeevatma(self, ctx):
+        """
+        Bhrigu Nadi Jeevatma Yoga.
+        Formation: Jupiter (Jeeva) and Sun (Atma) in Trines (1-5-9) or Same Sign.
+        """
+        return check_nadi_trine_connection("Jupiter", "Sun", ctx["planets"])
 
-        # All three in Pisces (sign 11)
-        ven_sign = get_sign(ven)
-        jup_sign = get_sign(jup)
-        moon_sign = get_sign(moon)
+    def _check_bhrigu_wealth(self, ctx):
+        """
+        Bhrigu Nadi Prosperity/Wealth Yoga.
+        Formation: Venus (Wealth), Jupiter (Expansion), Saturn (Karma) in Trines.
+        """
+        # Check Venus-Jupiter AND Venus-Saturn (if all 3 in trines, transitive prop holds)
+        vj = check_nadi_trine_connection("Venus", "Jupiter", ctx["planets"])
+        vs = check_nadi_trine_connection("Venus", "Saturn", ctx["planets"])
+        return vj and vs
 
-        return ven_sign == 11 and jup_sign == 11 and moon_sign == 11  # Pisces is index 11
+    # -------------------------------------------------------------------------
+    # GARGA HORA & JATAKA TATTVA IMPLEMENTATIONS
+    # -------------------------------------------------------------------------
+
+    def _check_garga_arishta_bhanga_shirshodaya(self, ctx):
+        """
+        Garga Hora Arishta Bhanga (Shirshodaya).
+        Formation: ALL planets occupy Shirshodaya (Head-rising) signs.
+        Shirshodaya Signs: Gemini(2), Leo(4), Virgo(5), Libra(6), Scorpio(7), Aquarius(10).
+        Effects: Powerful cancellation of misfortune (Arishta), long life.
+        """
+        shirshodaya_signs = {2, 4, 5, 6, 7, 10}
+        core_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+        
+        for p in core_planets:
+            if p not in ctx["planets"]: return False
+            s = get_sign(ctx["planets"][p])
+            if s not in shirshodaya_signs:
+                return False
+        return True
+
+    def _check_medical_sun_afflicted(self, ctx):
+        """
+        Medical Yoga: Sun Afflicted (Eye/Heart trouble).
+        Formation: Sun in 6th/8th/12th OR conjoined with Nodes/Saturn.
+        Source: Jataka Tattva / Saravali.
+        """
+        sun = ctx["planets"].get("Sun")
+        if not sun: return False
+        
+        # 1. House Placement
+        s_sign = get_sign(sun)
+        h = get_house_num_from_lagna(s_sign, ctx["asc_sign"])
+        if h in [6, 8, 12]: return True
+        
+        # 2. Malefic Conjunction
+        if is_conjunct("Sun", "Saturn", ctx["planets"]) or \
+           is_conjunct("Sun", "Rahu", ctx["planets"]) or \
+           is_conjunct("Sun", "Ketu", ctx["planets"]):
+            return True
+            
+        return False
+
+    def _check_medical_malefics_6th(self, ctx):
+        """
+        Medical Yoga: Malefics in 6th House.
+        Formation: Saturn or Mars in 6th House.
+        Effect: Resistance to disease (if strong) or proneness to injury/surgery.
+        """
+        # Check Mars or Saturn in 6th
+        for p in ["Mars", "Saturn"]:
+            if p not in ctx["planets"]: continue
+            s = get_sign(ctx["planets"][p])
+            h = get_house_num_from_lagna(s, ctx["asc_sign"])
+            if h == 6: return True
+        return False
+
+
+
 
     def _check_shashta_varsha_mrityu(self, ctx):
         """

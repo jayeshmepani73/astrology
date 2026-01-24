@@ -24,13 +24,13 @@
     },
     "retrograde_status": {
       "Moon": false,
-      "Venus": false,
-      "Rahu": true,
-      "Saturn": false,
       "Ketu": true,
+      "Saturn": false,
       "Sun": false,
-      "Mars": false,
-      "Mercury": true
+      "Mercury": true,
+      "Rahu": true,
+      "Venus": false,
+      "Mars": false
     },
     "ordered_candidates": [
       "Rahu",

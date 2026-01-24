@@ -1,5 +1,7 @@
-from typing import Dict, Any
+from typing import Dict, Any, List
 from .core import NadiSystem
+from astronomy.ephemeris import to_dms
+from astrology.constants import ZODIAC_SIGNS
 
 class NonSageNadi(NadiSystem):
     """
@@ -30,10 +32,42 @@ class NonSageNadi(NadiSystem):
     def calculate_planetary_nadi(self, planet_name: str, birth_data: Dict[str, Any]) -> Dict[str, Any]:
         """
         Generic handler for Budha Nadi, Guru Nadi, etc.
-        Focuses on the specific planet as the pivot.
+        Focuses on the specific planet as the pivot (Ascendant).
+        Re-orients the chart houses relative to the pivot planet.
         """
+        planets = birth_data["planets"]
+        if planet_name not in planets:
+            return {"system": f"{planet_name} Nadi", "error": "Planet not found"}
+            
+        pivot_lon = planets[planet_name]
+        pivot_sign_idx = int(pivot_lon / 30)
+        
+        # Calculate House Positions relative to Pivot
+        # House 1 = Pivot Planet's Sign
+        
+        rotated_chart = []
+        for i in range(12):
+            h_num = i + 1
+            current_sign_idx = (pivot_sign_idx + i) % 12
+            
+            # Find planets in this sign
+            occupants = []
+            for p, lon in planets.items():
+                if int(lon / 30) == current_sign_idx:
+                    # Calculate position relative to pivot?
+                    # Or just list them.
+                    occupants.append(p)
+            
+            rotated_chart.append({
+                "house": h_num,
+                "sign": ZODIAC_SIGNS[current_sign_idx],
+                "occupants": occupants
+            })
+            
         return {
             "system": f"{planet_name} Nadi",
             "pivot_planet": planet_name,
-            "status": "Implemented Core Structure"
+            "pivot_longitude": to_dms(pivot_lon),
+            "rotated_chart": rotated_chart,
+            "note": f"Chart re-oriented with {planet_name} as Lagna."
         }
