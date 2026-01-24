@@ -22,7 +22,10 @@
           "degree": "27\u00b0 45' 48.88\"",
           "nakshatra": "Bharani",
           "pada": 1,
-          "nakshalord": "Venus"
+          "nakshalord": "Venus",
+          "aliases": [
+            "Manda"
+          ]
         }
       ]
     },
@@ -37,6 +40,14 @@
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
+          "synonyms": [
+            "Kuja",
+            "Angaraka",
+            "Bhauma",
+            "Lohitanga",
+            "Dhara-suta",
+            "Skanda"
+          ],
           "is_retrograde": false,
           "is_combust": true
         },
@@ -46,7 +57,11 @@
           "degree": "1\u00b0 42' 28.93\"",
           "nakshatra": "Purva Ashadha",
           "pada": 2,
-          "nakshalord": "Venus"
+          "nakshalord": "Venus",
+          "aliases": [
+            "Paridhi"
+          ],
+          "alias": "Paridhi"
         },
         {
           "planet": "Artha Prahara",
@@ -68,7 +83,12 @@
           "degree": "28\u00b0 17' 31.07\"",
           "nakshatra": "Pushya",
           "pada": 3,
-          "nakshalord": "Saturn"
+          "nakshalord": "Saturn",
+          "aliases": [
+            "Kodanda",
+            "Indradhanus"
+          ],
+          "alias": "Kodanda"
         }
       ]
     },
@@ -83,6 +103,14 @@
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
+          "synonyms": [
+            "Brihaspati",
+            "Vachaspati",
+            "Jiva",
+            "Suracharya",
+            "Angirasa",
+            "Ijya"
+          ],
           "is_retrograde": false,
           "is_combust": false
         },
@@ -93,6 +121,19 @@
           "nakshatra": "Mrigashirsha",
           "pada": 4,
           "nakshalord": "Mars",
+          "synonyms": [
+            "Manda",
+            "Sauri",
+            "Chayaputra",
+            "Yama",
+            "Pangu",
+            "Asita",
+            "Suryaputra",
+            "Senasuru",
+            "Kona",
+            "Krishna",
+            "Shanai\u015bcharam"
+          ],
           "is_retrograde": false,
           "is_combust": false
         }
@@ -108,7 +149,17 @@
           "degree": "28\u00b0 17' 31.07\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
-          "nakshalord": "Sun"
+          "nakshalord": "Sun",
+          "synonyms": [
+            "Aditya",
+            "Arka",
+            "Bhanu",
+            "Ravi",
+            "Dinakara",
+            "Pusha",
+            "Hiranyagarbha",
+            "Savita"
+          ]
         },
         {
           "planet": "Ketu",
@@ -117,6 +168,13 @@
           "nakshatra": "Jyeshta",
           "pada": 1,
           "nakshalord": "Mercury",
+          "synonyms": [
+            "Sikhi",
+            "Dhvaja",
+            "Brahma",
+            "Mokshakaraka",
+            "Shikhi"
+          ],
           "is_retrograde": true,
           "is_combust": false
         }
@@ -133,6 +191,14 @@
           "nakshatra": "Swati",
           "pada": 2,
           "nakshalord": "Rahu",
+          "synonyms": [
+            "Bhargava",
+            "Bhrigu",
+            "Sita",
+            "Kavi",
+            "Daityaguru",
+            "Kamad"
+          ],
           "is_retrograde": false,
           "is_combust": false
         }
@@ -149,6 +215,14 @@
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
+          "synonyms": [
+            "Soma",
+            "Indu",
+            "Shashi",
+            "Nishakara",
+            "Kumudini-Pati",
+            "Rijanikara"
+          ],
           "is_retrograde": false,
           "is_combust": false
         }
@@ -164,7 +238,10 @@
           "degree": "1\u00b0 42' 28.93\"",
           "nakshatra": "Ardra",
           "pada": 4,
-          "nakshalord": "Rahu"
+          "nakshalord": "Rahu",
+          "aliases": [
+            "Patha"
+          ]
         },
         {
           "planet": "Upaketu",
@@ -172,7 +249,12 @@
           "degree": "28\u00b0 17' 31.07\"",
           "nakshatra": "Ashlesha",
           "pada": 4,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "aliases": [
+            "Sikhi",
+            "Ketu",
+            "Dhwaja"
+          ]
         },
         {
           "planet": "Kaala",
@@ -180,7 +262,8 @@
           "degree": "18\u00b0 17' 13.32\"",
           "nakshatra": "Krittika",
           "pada": 4,
-          "nakshalord": "Sun"
+          "nakshalord": "Sun",
+          "aliases": []
         },
         {
           "planet": "Gulika",
@@ -188,7 +271,8 @@
           "degree": "29\u00b0 49' 58.83\"",
           "nakshatra": "Revati",
           "pada": 4,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "aliases": []
         },
         {
           "planet": "Yama Ghantaka",
@@ -210,7 +294,8 @@
           "degree": "28\u00b0 17' 31.07\"",
           "nakshatra": "Shravana",
           "pada": 1,
-          "nakshalord": "Moon"
+          "nakshalord": "Moon",
+          "aliases": []
         },
         {
           "planet": "Mrityu",
@@ -218,7 +303,8 @@
           "degree": "4\u00b0 51' 50.96\"",
           "nakshatra": "Punarvasu",
           "pada": 1,
-          "nakshalord": "Jupiter"
+          "nakshalord": "Jupiter",
+          "aliases": []
         }
       ]
     },
@@ -247,6 +333,14 @@
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
+          "synonyms": [
+            "Saumya",
+            "Rauhineya",
+            "Tunga",
+            "Vid",
+            "Jna",
+            "Kumar"
+          ],
           "is_retrograde": true,
           "is_combust": false
         },
@@ -257,6 +351,14 @@
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
+          "synonyms": [
+            "Tama",
+            "Agu",
+            "Asura",
+            "Phani",
+            "Svarbhanu",
+            "Vidhuntuda"
+          ],
           "is_retrograde": true,
           "is_combust": false
         }

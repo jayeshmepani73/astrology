@@ -23,18 +23,18 @@
       ]
     },
     "retrograde_status": {
-      "Rahu": true,
-      "Venus": false,
-      "Mars": false,
-      "Sun": false,
       "Moon": false,
-      "Mercury": true,
+      "Venus": false,
+      "Rahu": true,
+      "Saturn": false,
       "Ketu": true,
-      "Saturn": false
+      "Sun": false,
+      "Mars": false,
+      "Mercury": true
     },
     "ordered_candidates": [
-      "Ketu",
       "Rahu",
+      "Ketu",
       "Mars",
       "Venus",
       "Rahu",

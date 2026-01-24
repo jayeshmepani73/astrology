@@ -28,7 +28,12 @@
           "degree": "9\u00b0 30' 12.86\"",
           "nakshatra": "Pushya",
           "pada": 3,
-          "nakshalord": "Saturn"
+          "nakshalord": "Saturn",
+          "aliases": [
+            "Kodanda",
+            "Indradhanus"
+          ],
+          "alias": "Kodanda"
         },
         {
           "planet": "Upaketu",
@@ -36,7 +41,12 @@
           "degree": "9\u00b0 30' 12.86\"",
           "nakshatra": "Ashlesha",
           "pada": 4,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "aliases": [
+            "Sikhi",
+            "Ketu",
+            "Dhwaja"
+          ]
         },
         {
           "planet": "Gulika",
@@ -44,7 +54,8 @@
           "degree": "27\u00b0 59' 46.0\"",
           "nakshatra": "Revati",
           "pada": 4,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "aliases": []
         },
         {
           "planet": "Artha Prahara",
@@ -67,6 +78,14 @@
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
+          "synonyms": [
+            "Kuja",
+            "Angaraka",
+            "Bhauma",
+            "Lohitanga",
+            "Dhara-suta",
+            "Skanda"
+          ],
           "is_retrograde": false,
           "is_combust": true
         },
@@ -77,6 +96,14 @@
           "nakshatra": "Swati",
           "pada": 2,
           "nakshalord": "Rahu",
+          "synonyms": [
+            "Bhargava",
+            "Bhrigu",
+            "Sita",
+            "Kavi",
+            "Daityaguru",
+            "Kamad"
+          ],
           "is_retrograde": false,
           "is_combust": false
         }
@@ -93,6 +120,14 @@
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
+          "synonyms": [
+            "Tama",
+            "Agu",
+            "Asura",
+            "Phani",
+            "Svarbhanu",
+            "Vidhuntuda"
+          ],
           "is_retrograde": true,
           "is_combust": false
         },
@@ -102,7 +137,8 @@
           "degree": "9\u00b0 26' 39.87\"",
           "nakshatra": "Krittika",
           "pada": 4,
-          "nakshalord": "Sun"
+          "nakshalord": "Sun",
+          "aliases": []
         }
       ]
     },
@@ -117,6 +153,14 @@
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
+          "synonyms": [
+            "Soma",
+            "Indu",
+            "Shashi",
+            "Nishakara",
+            "Kumudini-Pati",
+            "Rijanikara"
+          ],
           "is_retrograde": false,
           "is_combust": false
         },
@@ -127,6 +171,14 @@
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
+          "synonyms": [
+            "Saumya",
+            "Rauhineya",
+            "Tunga",
+            "Vid",
+            "Jna",
+            "Kumar"
+          ],
           "is_retrograde": true,
           "is_combust": false
         }
@@ -142,7 +194,10 @@
           "degree": "20\u00b0 29' 47.14\"",
           "nakshatra": "Ardra",
           "pada": 4,
-          "nakshalord": "Rahu"
+          "nakshalord": "Rahu",
+          "aliases": [
+            "Patha"
+          ]
         }
       ]
     },
@@ -156,7 +211,8 @@
           "degree": "28\u00b0 22' 11.47\"",
           "nakshatra": "Punarvasu",
           "pada": 1,
-          "nakshalord": "Jupiter"
+          "nakshalord": "Jupiter",
+          "aliases": []
         },
         {
           "planet": "Pranapada",
@@ -178,7 +234,8 @@
           "degree": "9\u00b0 30' 12.86\"",
           "nakshatra": "Shravana",
           "pada": 1,
-          "nakshalord": "Moon"
+          "nakshalord": "Moon",
+          "aliases": []
         }
       ]
     },
@@ -198,6 +255,19 @@
           "nakshatra": "Mrigashirsha",
           "pada": 4,
           "nakshalord": "Mars",
+          "synonyms": [
+            "Manda",
+            "Sauri",
+            "Chayaputra",
+            "Yama",
+            "Pangu",
+            "Asita",
+            "Suryaputra",
+            "Senasuru",
+            "Kona",
+            "Krishna",
+            "Shanai\u015bcharam"
+          ],
           "is_retrograde": false,
           "is_combust": false
         },
@@ -208,6 +278,13 @@
           "nakshatra": "Jyeshta",
           "pada": 1,
           "nakshalord": "Mercury",
+          "synonyms": [
+            "Sikhi",
+            "Dhvaja",
+            "Brahma",
+            "Mokshakaraka",
+            "Shikhi"
+          ],
           "is_retrograde": true,
           "is_combust": false
         }
@@ -223,7 +300,17 @@
           "degree": "9\u00b0 30' 12.86\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
-          "nakshalord": "Sun"
+          "nakshalord": "Sun",
+          "synonyms": [
+            "Aditya",
+            "Arka",
+            "Bhanu",
+            "Ravi",
+            "Dinakara",
+            "Pusha",
+            "Hiranyagarbha",
+            "Savita"
+          ]
         },
         {
           "planet": "Jupiter",
@@ -232,6 +319,14 @@
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
+          "synonyms": [
+            "Brihaspati",
+            "Vachaspati",
+            "Jiva",
+            "Suracharya",
+            "Angirasa",
+            "Ijya"
+          ],
           "is_retrograde": false,
           "is_combust": false
         },
@@ -241,7 +336,10 @@
           "degree": "3\u00b0 9' 46.59\"",
           "nakshatra": "Bharani",
           "pada": 1,
-          "nakshalord": "Venus"
+          "nakshalord": "Venus",
+          "aliases": [
+            "Manda"
+          ]
         }
       ]
     },
@@ -255,7 +353,11 @@
           "degree": "20\u00b0 29' 47.14\"",
           "nakshatra": "Purva Ashadha",
           "pada": 2,
-          "nakshalord": "Venus"
+          "nakshalord": "Venus",
+          "aliases": [
+            "Paridhi"
+          ],
+          "alias": "Paridhi"
         },
         {
           "planet": "Yama Ghantaka",

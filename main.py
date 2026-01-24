@@ -1062,6 +1062,62 @@ def main():
     }
     export_generic_data("Jaimini_Advanced_Report", jaimini_advanced)
 
+    # -------------------------------------------------------------------------
+    # NEW 2026: Satyacharya & Bhrigu
+    # -------------------------------------------------------------------------
+    print("  Calculating Satyacharya & Bhrigu Systems...")
+    from astrology.satyacharya.engine import determine_satyacharya_birth_star, calculate_rashmi
+    from astrology.bhrigu.engine import get_bhrigu_permutation_keys
+    
+    # Satyacharya
+    # shad_calc is available from Block 8a
+    satya_star = determine_satyacharya_birth_star(planets, asc, shad_calc)
+    satya_rashmi = calculate_rashmi(planets, asc, planetary_states)
+    
+    # Satyacharya Longevity (Ayurdaya)
+    from astrology.satyacharya.engine import calculate_satyacharya_longevity
+    satya_ayu = calculate_satyacharya_longevity(planets, asc, planetary_states)
+    
+    # Generate Satyacharya Dasha Timeline
+    # Satyacharya uses Vimsottari sequence but starts from the "Seed Star" (satya_star['seed_longitude'])
+    # Re-use generate_vimsottari_sequence but override moon position
+    satya_dasha_input = {
+        "planets": {**planets, "Moon": satya_star["seed_longitude"]}, # Override Moon for Dasha calc
+        "date": birth_dt
+    }
+    satya_timeline = generate_vimsottari_sequence(satya_dasha_input, depth=3)
+    export_dasha_timeline(satya_timeline, filename="Satyacharya_Dasha_Timeline")
+    
+    export_generic_data("Satyacharya_Report", {
+        "Birth_Star_Determination": satya_star,
+        "Planetary_Rays": satya_rashmi,
+        "Satyacharya_Longevity_Gross": satya_ayu
+    })
+    
+    # Bhrigu
+    bhrigu_keys = get_bhrigu_permutation_keys(planets, asc)
+    
+    # Calculate Bhrigu Chakra Paddhati (BCP) - Cycle of 12 Years
+    # Moves Lagna to next house every year.
+    from astrology.bhrigu.engine import calculate_bhrigu_chakra_paddhati
+    current_age_yr_float = (datetime.datetime.now(datetime.timezone.utc) - birth_dt.replace(tzinfo=datetime.timezone.utc)).total_seconds() / (365.25 * 24 * 3600)
+    bcp_data = calculate_bhrigu_chakra_paddhati(int(asc/30), current_age_yr_float)
+    
+    export_generic_data("Bhrigu_Keys", {
+        "Permutation_Keys": bhrigu_keys,
+        "Bhrigu_Chakra_Paddhati": bcp_data
+    })
+
+    # Comprehensive Nadi Systems (Sage & Non-Sage)
+    print("  Calculating Comprehensive Nadi Systems...")
+    from astrology.nadi_systems import calculate_all_nadi_systems
+    nadi_report = calculate_all_nadi_systems({
+        "planets": planets,
+        "ascendant": asc,
+        "ayanamsa_value": 23.89 # Approx Lahiri, should use exact if available
+    })
+    export_generic_data("Nadi_Report", nadi_report)
+
     print("\n[SUCCESS] All astrological systems computed and exported to 'output/' directory.")
 
 if __name__ == "__main__":

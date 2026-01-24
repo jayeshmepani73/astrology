@@ -1,0 +1,89 @@
+{
+  "Birth_Star_Determination": {
+    "method": "Satyacharya Strength Comparison",
+    "winner": "Moon",
+    "description": "Moon (499.31) > Lagna Lord Venus (395.64)",
+    "seed_nakshatra": "Uttara Ashadha",
+    "seed_pada": 3,
+    "seed_lord": "Sun",
+    "seed_longitude": 275.69729520048776,
+    "moon_shadbala": 499.314167294,
+    "lagna_lord": "Venus",
+    "lagna_lord_shadbala": 395.640578066
+  },
+  "Planetary_Rays": {
+    "rays": {
+      "Sun": 2.232765652,
+      "Moon": 3.13486476,
+      "Mars": 0.0,
+      "Mercury": 9.769374596,
+      "Jupiter": 6.583761532,
+      "Venus": 0.690175679,
+      "Saturn": 1.239840854
+    },
+    "total_rays": 23.650783072,
+    "interpretation": "Average"
+  },
+  "Satyacharya_Longevity_Gross": {
+    "contributions": {
+      "Sun": {
+        "longitude": 149.8102,
+        "base_years": 44.9431,
+        "multiplier": 2,
+        "details": "Own Sign (x2)",
+        "final_years": 89.8861
+      },
+      "Moon": {
+        "longitude": 275.6973,
+        "base_years": 82.7092,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 82.7092
+      },
+      "Mars": {
+        "longitude": 137.6543,
+        "base_years": 41.2963,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 41.2963
+      },
+      "Mercury": {
+        "longitude": 169.1513,
+        "base_years": 50.7454,
+        "multiplier": 3,
+        "details": "Exalted (x3)",
+        "final_years": 152.2361
+      },
+      "Jupiter": {
+        "longitude": 105.7033,
+        "base_years": 31.711,
+        "multiplier": 3,
+        "details": "Exalted (x3)",
+        "final_years": 95.1329
+      },
+      "Venus": {
+        "longitude": 192.529,
+        "base_years": 57.7587,
+        "multiplier": 2,
+        "details": "Own Sign (x2)",
+        "final_years": 115.5174
+      },
+      "Saturn": {
+        "longitude": 64.6343,
+        "base_years": 19.3903,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 19.3903
+      },
+      "Ascendant": {
+        "longitude": 54.519,
+        "base_years": 16.3557,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 16.3557
+      }
+    },
+    "total_gross_years": 612.524,
+    "note": "Gross years before Harana (Reductions). Satyacharya Method (Lon/200)."
+  }
+}

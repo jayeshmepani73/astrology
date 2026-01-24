@@ -5,6 +5,7 @@ from astrology.panchanga import get_nakshatra_info
 from config import AYANAMSA, BIRTH
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS
+from astrology.knowledge.planets import PLANETS
 
 def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_dir="output", filename=None, chart_name=None):
     houses_data = {i: [] for i in range(12)}
@@ -25,6 +26,24 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
             "pada": pada,
             "nakshalord": nak_lord
         }
+        
+        # Inject Synonyms (Navagrahas) or Aliases (Upagrahas)
+        if p in PLANETS:
+            # It's a main planet
+            if "synonyms" in PLANETS[p]:
+                planet_entry["synonyms"] = PLANETS[p]["synonyms"]
+        elif p in PLANETS.get("Upagrahas", {}):
+            # It's an Upagraha
+            up_data = PLANETS["Upagrahas"][p]
+            if "aliases" in up_data:
+                planet_entry["aliases"] = up_data["aliases"]
+        
+        # Add Jataka Parijata aliases (Legacy/Specific Override if needed, 
+        # though now covered by general aliases, we keep for backward compat/emphasis)
+        if p == "Parivesha":
+            planet_entry["alias"] = "Paridhi"
+        elif p == "Indrachapa":
+            planet_entry["alias"] = "Kodanda"
         
         # Add planetary states if available (retrograde/combust)
         if planetary_states and p in planetary_states:

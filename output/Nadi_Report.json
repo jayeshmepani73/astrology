@@ -1,0 +1,64 @@
+{
+  "Sage_Attributed": {
+    "Agastya": {
+      "system": "Agastya Nadi",
+      "status": "Implemented Core Structure"
+    },
+    "Bhrigu": {
+      "system": "Bhrigu Nadi",
+      "status": "Implemented Core Structure"
+    },
+    "Saptarishi": {
+      "system": "Saptarishi Nadi",
+      "status": "Implemented Core Structure"
+    },
+    "Dhruva": {
+      "system": "Dhruva Nadi",
+      "basis": "Sayana (Tropical)",
+      "sayana_planets": {
+        "Sun": 173.70021826725133,
+        "Moon": 299.58729520048774,
+        "Mars": 161.54425030764457,
+        "Mercury": 193.04125727784935,
+        "Jupiter": 129.59327489697762,
+        "Venus": 216.41895277259027,
+        "Saturn": 88.52427074854597,
+        "Rahu": 72.65481993805624,
+        "Ketu": 252.65481993805622
+      }
+    },
+    "Shuka": {
+      "system": "Shuka Nadi",
+      "nadi_amsa": {
+        "amsa_index": 28,
+        "sign_index": 1,
+        "degree_in_sign": 24.51897935852493,
+        "sign_type": "Fixed",
+        "nadi_name": "Daamakaa"
+      }
+    }
+  },
+  "Non_Sage_Attributed": {
+    "Chandra_Kala": {
+      "system": "Chandra Kala Nadi",
+      "nadi_amsa": {
+        "amsa_index": 28,
+        "sign_index": 1,
+        "degree_in_sign": 24.51897935852493,
+        "sign_type": "Fixed",
+        "nadi_name": "Daamakaa"
+      },
+      "description": "Deva Keralam methodology using 150 Nadiamsas."
+    },
+    "Budha": {
+      "system": "Mercury Nadi",
+      "pivot_planet": "Mercury",
+      "status": "Implemented Core Structure"
+    },
+    "Guru": {
+      "system": "Jupiter Nadi",
+      "pivot_planet": "Jupiter",
+      "status": "Implemented Core Structure"
+    }
+  }
+}
