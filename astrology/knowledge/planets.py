@@ -370,7 +370,7 @@ PLANETS = {
     "Saturn": {
         "name": "Saturn",
         "sanskrit_name": "Shani",
-        "synonyms": ["Manda", "Sauri", "Chayaputra", "Yama", "Pangu", "Asita", "Suryaputra"],
+        "synonyms": ["Manda", "Sauri", "Chayaputra", "Yama", "Pangu", "Asita", "Suryaputra", "Senasuru", "Kona", "Krishna", "Shanaiścharam"],
         "nature": {
             "guna": "Tamas (Dominant)",
             "element": "Air (Vayu)",
@@ -486,7 +486,7 @@ PLANETS = {
     "Ketu": {
         "name": "Ketu",
         "sanskrit_name": "Ketu",
-        "synonyms": ["Sikhi", "Dhvaja", "Brahma", "Mokshakaraka"],
+        "synonyms": ["Sikhi", "Dhvaja", "Brahma", "Mokshakaraka", "Shikhi"],
         "nature": {
             "guna": "Tamas (Dominant) - Leading to transcendence",
             "element": "Fire (Agni)",
@@ -551,6 +551,7 @@ UPAGRAHAS = {
     "Mandi": {
         "name": "Mandi",
         "sanskrit_name": "Mandi",
+        "aliases": ["Manda"],
         "calculation": "Derived from Saturday (Saturn's son). Rises at a specific Ghatika during day/night.",
         "nature": "Highly Malefic. Causes death, poison, and heavy karma.",
         "description": "The most dreaded Upagraha. Represents the toxic aspect of Saturn.",
@@ -562,6 +563,7 @@ UPAGRAHAS = {
     "Gulika": {
         "name": "Gulika",
         "sanskrit_name": "Gulika",
+        "aliases": [],
         "calculation": "Derived from Saturday. Often considered same as Mandi but calculated differently in South India.",
         "nature": "Malefic. Son of Saturn.",
         "description": "Slow moving, causing delays and obstructions.",
@@ -573,6 +575,7 @@ UPAGRAHAS = {
     "Kaala": {
         "name": "Kaala",
         "sanskrit_name": "Kaala",
+        "aliases": [],
         "calculation": "Derived from Sunday (Sun).",
         "nature": "Malefic. Time/Death aspect of Sun.",
         "description": "Represents the destructive power of Time.",
@@ -582,6 +585,7 @@ UPAGRAHAS = {
     "Mrityu": {
         "name": "Mrityu",
         "sanskrit_name": "Mrityu",
+        "aliases": [],
         "calculation": "Derived from Tuesday (Mars).",
         "nature": "Malefic. Death aspect of Mars.",
         "description": "Represents sudden shocks and accidents.",
@@ -593,6 +597,7 @@ UPAGRAHAS = {
     "Arthaprahara": {
         "name": "Arthaprahara",
         "sanskrit_name": "Arthaprahara",
+        "aliases": ["Ardhaprahara", "Ardhapraha"],
         "calculation": "Derived from Wednesday (Mercury).",
         "nature": "Benefic. Economic aspect of Mercury.",
         "description": "Related to wealth and managing resources.",
@@ -604,6 +609,7 @@ UPAGRAHAS = {
     "Yamaghantaka": {
         "name": "Yamaghantaka",
         "sanskrit_name": "Yamaghantaka",
+        "aliases": ["Yamakantaka"],
         "calculation": "Derived from Thursday (Jupiter).",
         "nature": "Benefic. Son of Jupiter.",
         "description": "Gives auspicious results similar to Jupiter but lesser intensity.",
@@ -615,6 +621,7 @@ UPAGRAHAS = {
     "Dhuma": {
         "name": "Dhuma",
         "sanskrit_name": "Dhuma",
+        "aliases": [],
         "calculation": "Sun's Longitude + 133 deg 20 min.",
         "nature": "Malefic. 'Smoke'.",
         "description": "Causes confusion, cloudiness, and heat.",
@@ -624,6 +631,7 @@ UPAGRAHAS = {
     "Vyatipata": {
         "name": "Vyatipata",
         "sanskrit_name": "Vyatipata",
+        "aliases": ["Patha"],
         "calculation": "360 deg - (Dhuma's Longitude).",
         "nature": "Highly Malefic. 'Calamity'.",
         "description": "Indicates sudden reversals and falls.",
@@ -633,6 +641,7 @@ UPAGRAHAS = {
     "Parivesha": {
         "name": "Parivesha",
         "sanskrit_name": "Parivesha",
+        "aliases": ["Paridhi"],
         "calculation": "Vyatipata + 180 deg.",
         "nature": "Malefic. 'Halo' or 'Enclosure'.",
         "description": "Represents bondage and restriction.",
@@ -642,6 +651,7 @@ UPAGRAHAS = {
     "Indrachapa": {
         "name": "Indrachapa",
         "sanskrit_name": "Indrachapa",
+        "aliases": ["Kodanda", "Indradhanus"],
         "calculation": "360 deg - (Parivesha's Longitude).",
         "nature": "Benefic. 'Rainbow'.",
         "description": "Associated with Venus effects.",
@@ -651,6 +661,7 @@ UPAGRAHAS = {
     "Upaketu": {
         "name": "Upaketu",
         "sanskrit_name": "Upaketu",
+        "aliases": ["Sikhi", "Ketu", "Dhwaja"],
         "calculation": "Indrachapa + 16 deg 40 min.",
         "nature": "Malefic. Associated with Ketu.",
         "description": "Sudden endings.",

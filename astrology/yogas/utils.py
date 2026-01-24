@@ -303,10 +303,16 @@ def get_dispositor(planet_name, planets, system="parashari"):
     sign = get_sign(lon)
     return get_sign_lord(sign)
 
-def get_planet_dignity(planet, lon):
+def get_planet_dignity(planet, lon, is_retro=False):
     """
     Returns: 'Exalted', 'Moolatrikona', 'Own', 'Debilitated', 'Neutral'
+    
+    Phaladeepika Rule: Retrograde planets (even in debilitation/enemy signs) 
+    are treated as Exalted in strength.
     """
+    if is_retro:
+        return "Exalted"
+
     sign = get_sign(lon)
     deg = get_degree_in_sign(lon)
     
