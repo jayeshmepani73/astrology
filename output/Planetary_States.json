@@ -1,7 +1,7 @@
 {
   "Moon": {
     "lon": 275.69729520048776,
-    "speed_deg_per_day": 12.549289095296277,
+    "speed_deg_per_day": 12.549289095286987,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
@@ -30,22 +30,22 @@
     "notes": "sep=19.341\u00b0 > orb(12.0\u00b0)"
   },
   "Jupiter": {
-    "lon": 105.7032748969776,
-    "speed_deg_per_day": 0.18739248307565692,
+    "lon": 105.70327489697871,
+    "speed_deg_per_day": 0.18739247304143436,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 44.10694337027374,
+    "separation_from_sun": 44.10694337027263,
     "orb_used": 11.0,
     "notes": "sep=44.107\u00b0 > orb(11.0\u00b0)"
   },
   "Venus": {
-    "lon": 192.5289527725903,
-    "speed_deg_per_day": 0.6757575573601519,
+    "lon": 192.52895277259026,
+    "speed_deg_per_day": 0.6757575571651813,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 42.718734505338944,
+    "separation_from_sun": 42.718734505338915,
     "orb_used": 10.0,
     "notes": "sep=42.719\u00b0 > orb(10.0\u00b0)"
   },

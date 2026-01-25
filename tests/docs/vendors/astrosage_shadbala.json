@@ -1,0 +1,303 @@
+{
+    "Sun": {
+        "sthanabala": {
+            "ochcha": 13.39,
+            "saptavarga": 105,
+            "ojayugma": 30,
+            "kendra": 60,
+            "drekkana": 1,
+            "total": 208.39,
+            "required": 165
+        },
+        "digbala": {
+            "total": 6.18,
+            "required": 35
+        },
+        "kalabala": {
+            "nathonnatha": 5.75,
+            "paksha": 18.04,
+            "thribhaga": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": 66.32,
+            "yuddha": 0,
+            "total": 90.11,
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 32.1,
+            "required": 112
+        },
+        "naisargika": {
+            "total": 60,
+            "required": 0
+        },
+        "drikbala": {
+            "total": -11.3,
+            "required": 0
+        },
+        "total": 385.48,
+        "ratio": 1.28,
+        "rank": 2
+    },
+    "Moon": {
+        "sthanabala": {
+            "ochcha": 20.9,
+            "saptavarga": 60,
+            "ojayugma": 15,
+            "kendra": 15,
+            "drekkana": 1,
+            "total": 110.9,
+            "required": 133
+        },
+        "digbala": {
+            "total": 11.86,
+            "required": 50
+        },
+        "kalabala": {
+            "nathonnatha": 54.25,
+            "paksha": 41.96,
+            "thribhaga": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 45,
+            "hora": 0,
+            "ayana": 55.88,
+            "yuddha": 0,
+            "total": 197.09,
+            "required": 30
+        },
+        "chesthabala": {
+            "total": 41.96,
+            "required": 100
+        },
+        "naisargika": {
+            "total": 51.42,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 8.58,
+            "required": 0
+        },
+        "total": 421.81,
+        "ratio": 1.17,
+        "rank": 5
+    },
+    "Mars": {
+        "sthanabala": {
+            "ochcha": 6.56,
+            "saptavarga": 120,
+            "ojayugma": 15,
+            "kendra": 60,
+            "drekkana": 1,
+            "total": 201.56,
+            "required": 96
+        },
+        "digbala": {
+            "total": 2.13,
+            "required": 30
+        },
+        "kalabala": {
+            "nathonnatha": 54.25,
+            "paksha": 18.04,
+            "thribhaga": 0,
+            "abda": 15,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": 39.17,
+            "yuddha": 0,
+            "total": 126.46,
+            "required": 40
+        },
+        "chesthabala": {
+            "total": 5.37,
+            "required": 67
+        },
+        "naisargika": {
+            "total": 17.16,
+            "required": 0
+        },
+        "drikbala": {
+            "total": -8.26,
+            "required": 0
+        },
+        "total": 344.41,
+        "ratio": 1.15,
+        "rank": 6
+    },
+    "Mercury": {
+        "sthanabala": {
+            "ochcha": 58.62,
+            "saptavarga": 114.38,
+            "ojayugma": 15,
+            "kendra": 30,
+            "drekkana": 1,
+            "total": 232.99,
+            "required": 165
+        },
+        "digbala": {
+            "total": 21.82,
+            "required": 35
+        },
+        "kalabala": {
+            "nathonnatha": 60,
+            "paksha": 41.96,
+            "thribhaga": 0,
+            "abda": 0,
+            "masa": 30,
+            "vara": 0,
+            "hora": 0,
+            "ayana": 36.56,
+            "yuddha": 0,
+            "total": 168.52,
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 52.62,
+            "required": 112
+        },
+        "naisargika": {
+            "total": 25.74,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 0.81,
+            "required": 0
+        },
+        "total": 502.5,
+        "ratio": 1.2,
+        "rank": 4
+    },
+    "Jupiter": {
+        "sthanabala": {
+            "ochcha": 56.43,
+            "saptavarga": 142.5,
+            "ojayugma": 0,
+            "kendra": 15,
+            "drekkana": 1,
+            "total": 213.93,
+            "required": 165
+        },
+        "digbala": {
+            "total": 42.97,
+            "required": 35
+        },
+        "kalabala": {
+            "nathonnatha": 5.75,
+            "paksha": 41.96,
+            "thribhaga": 60,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 60,
+            "ayana": 52.65,
+            "yuddha": 0,
+            "total": 220.35,
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 16.27,
+            "required": 112
+        },
+        "naisargika": {
+            "total": 34.26,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 16.15,
+            "required": 0
+        },
+        "total": 543.93,
+        "ratio": 1.39,
+        "rank": 1
+    },
+    "Venus": {
+        "sthanabala": {
+            "ochcha": 5.18,
+            "saptavarga": 112.5,
+            "ojayugma": 15,
+            "kendra": 15,
+            "drekkana": 1,
+            "total": 147.68,
+            "required": 133
+        },
+        "digbala": {
+            "total": 39.59,
+            "required": 50
+        },
+        "kalabala": {
+            "nathonnatha": 5.75,
+            "paksha": 41.96,
+            "thribhaga": 60,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": 12.69,
+            "yuddha": 0,
+            "total": 120.4,
+            "required": 30
+        },
+        "chesthabala": {
+            "total": 44.63,
+            "required": 100
+        },
+        "naisargika": {
+            "total": 42.84,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 3.13,
+            "required": 0
+        },
+        "total": 398.26,
+        "ratio": 1.21,
+        "rank": 3
+    },
+    "Saturn": {
+        "sthanabala": {
+            "ochcha": 14.87,
+            "saptavarga": 91.88,
+            "ojayugma": 15,
+            "kendra": 30,
+            "drekkana": 1,
+            "total": 151.75,
+            "required": 96
+        },
+        "digbala": {
+            "total": 3.34,
+            "required": 30
+        },
+        "kalabala": {
+            "nathonnatha": 54.25,
+            "paksha": 18.04,
+            "thribhaga": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": 0.11,
+            "yuddha": 0,
+            "total": 72.4,
+            "required": 40
+        },
+        "chesthabala": {
+            "total": 29.28,
+            "required": 67
+        },
+        "naisargika": {
+            "total": 8.58,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 9.54,
+            "required": 0
+        },
+        "total": 274.89,
+        "ratio": 0.92,
+        "rank": 7
+    }
+}

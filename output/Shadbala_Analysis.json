@@ -1,82 +1,82 @@
 {
   "by_planet": {
     "Sun": {
-      "virupas": 374.663437789,
-      "rupas": 6.24439063,
+      "virupas": 408.476848681,
+      "rupas": 6.807947478,
       "minimum_required": 390.0,
-      "ratio_to_minimum": 0.960675482
+      "ratio_to_minimum": 1.047376535
     },
     "Moon": {
-      "virupas": 499.314167294,
-      "rupas": 8.321902788,
+      "virupas": 534.803343555,
+      "rupas": 8.913389059,
       "minimum_required": 360.0,
-      "ratio_to_minimum": 1.386983798
+      "ratio_to_minimum": 1.485564843
     },
     "Mars": {
-      "virupas": 342.000740165,
-      "rupas": 5.700012336,
+      "virupas": 318.108823734,
+      "rupas": 5.301813729,
       "minimum_required": 300.0,
-      "ratio_to_minimum": 1.140002467
+      "ratio_to_minimum": 1.060362746
     },
     "Mercury": {
-      "virupas": 467.120422341,
-      "rupas": 7.785340372,
+      "virupas": 454.335887991,
+      "rupas": 7.5722648,
       "minimum_required": 420.0,
-      "ratio_to_minimum": 1.112191482
+      "ratio_to_minimum": 1.081752114
     },
     "Jupiter": {
-      "virupas": 654.700777664,
-      "rupas": 10.911679628,
+      "virupas": 506.333857172,
+      "rupas": 8.43889762,
       "minimum_required": 390.0,
-      "ratio_to_minimum": 1.678719943
+      "ratio_to_minimum": 1.298291941
     },
     "Venus": {
-      "virupas": 395.639076553,
-      "rupas": 6.593984609,
+      "virupas": 454.666430846,
+      "rupas": 7.577773847,
       "minimum_required": 330.0,
-      "ratio_to_minimum": 1.198906293
+      "ratio_to_minimum": 1.377777063
     },
     "Saturn": {
-      "virupas": 254.742732398,
-      "rupas": 4.245712207,
+      "virupas": 262.046495663,
+      "rupas": 4.367441594,
       "minimum_required": 300.0,
-      "ratio_to_minimum": 0.849142441
+      "ratio_to_minimum": 0.873488319
     }
   },
   "ranking": [
     {
-      "planet": "Jupiter",
-      "virupas": 654.700777664,
+      "planet": "Moon",
+      "virupas": 534.803343555,
       "rank": 1
     },
     {
-      "planet": "Moon",
-      "virupas": 499.314167294,
+      "planet": "Jupiter",
+      "virupas": 506.333857172,
       "rank": 2
     },
     {
-      "planet": "Mercury",
-      "virupas": 467.120422341,
+      "planet": "Venus",
+      "virupas": 454.666430846,
       "rank": 3
     },
     {
-      "planet": "Venus",
-      "virupas": 395.639076553,
+      "planet": "Mercury",
+      "virupas": 454.335887991,
       "rank": 4
     },
     {
       "planet": "Sun",
-      "virupas": 374.663437789,
+      "virupas": 408.476848681,
       "rank": 5
     },
     {
       "planet": "Mars",
-      "virupas": 342.000740165,
+      "virupas": 318.108823734,
       "rank": 6
     },
     {
       "planet": "Saturn",
-      "virupas": 254.742732398,
+      "virupas": 262.046495663,
       "rank": 7
     }
   ]

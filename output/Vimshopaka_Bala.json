@@ -25,10 +25,10 @@
         },
         "D9": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         },
         "D12": {
           "sign_lord": "Moon",
@@ -45,16 +45,16 @@
           "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 15.0
+      "total_vimsopaka": 13.0
     },
     "Moon": {
       "vargas": {
         "D1": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 6,
-          "weighted_contribution": 2.1
+          "weighted_contribution": 3.0
         },
         "D2": {
           "sign_lord": "Moon",
@@ -65,24 +65,24 @@
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 1.4
+          "weighted_contribution": 2.0
         },
         "D9": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 1.75
+          "weighted_contribution": 2.5
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 0.7
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Mercury",
@@ -92,7 +92,7 @@
           "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 8.45
+      "total_vimsopaka": 11.0
     },
     "Mars": {
       "vargas": {
@@ -112,10 +112,10 @@
         },
         "D3": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -126,20 +126,20 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 12.8
+      "total_vimsopaka": 10.0
     },
     "Mercury": {
       "vargas": {
@@ -152,17 +152,17 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.0
+          "weighted_contribution": 2.0
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -173,20 +173,20 @@
         },
         "D12": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 18.05
+      "total_vimsopaka": 15.5
     },
     "Jupiter": {
       "vargas": {
@@ -199,31 +199,31 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D3": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         },
         "D9": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         },
         "D12": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Jupiter",
@@ -233,7 +233,7 @@
           "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 15.4
+      "total_vimsopaka": 10.5
     },
     "Venus": {
       "vargas": {
@@ -267,29 +267,29 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 13.75
+      "total_vimsopaka": 13.0
     },
     "Saturn": {
       "vargas": {
         "D1": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 6,
-          "weighted_contribution": 5.4
+          "weighted_contribution": 3.0
         },
         "D2": {
           "sign_lord": "Sun",
@@ -300,10 +300,10 @@
         },
         "D3": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         },
         "D9": {
           "sign_lord": "Mars",
@@ -314,10 +314,10 @@
         },
         "D12": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 0.5
+          "weighted_contribution": 1.0
         },
         "D30": {
           "sign_lord": "Mars",
@@ -327,7 +327,7 @@
           "weighted_contribution": 0.5
         }
       },
-      "total_vimsopaka": 13.5
+      "total_vimsopaka": 10.0
     }
   },
   "Saptavarga": {
@@ -363,10 +363,10 @@
         },
         "D9": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2.5,
-          "weighted_contribution": 2.25
+          "weighted_contribution": 1.25
         },
         "D12": {
           "sign_lord": "Moon",
@@ -383,16 +383,16 @@
           "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 13.5
+      "total_vimsopaka": 12.5
     },
     "Moon": {
       "vargas": {
         "D1": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 1.75
+          "weighted_contribution": 2.5
         },
         "D2": {
           "sign_lord": "Moon",
@@ -403,10 +403,10 @@
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 1.05
+          "weighted_contribution": 1.5
         },
         "D7": {
           "sign_lord": "Sun",
@@ -417,17 +417,17 @@
         },
         "D9": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2.5,
-          "weighted_contribution": 0.875
+          "weighted_contribution": 1.25
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 1.575
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Mercury",
@@ -437,7 +437,7 @@
           "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 8.75
+      "total_vimsopaka": 11.0
     },
     "Mars": {
       "vargas": {
@@ -457,17 +457,17 @@
         },
         "D3": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -478,20 +478,20 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 4.05
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 14.2
+      "total_vimsopaka": 10.0
     },
     "Mercury": {
       "vargas": {
@@ -504,24 +504,24 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.25
+          "weighted_contribution": 1.5
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.25
+          "weighted_contribution": 0.5
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -532,20 +532,20 @@
         },
         "D12": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 3.375
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 16.675
+      "total_vimsopaka": 13.75
     },
     "Jupiter": {
       "vargas": {
@@ -558,38 +558,38 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D3": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D7": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D9": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2.5,
-          "weighted_contribution": 2.25
+          "weighted_contribution": 1.25
         },
         "D12": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 3.375
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Jupiter",
@@ -599,7 +599,7 @@
           "weighted_contribution": 2.0
         }
       },
-      "total_vimsopaka": 15.525
+      "total_vimsopaka": 11.0
     },
     "Venus": {
       "vargas": {
@@ -626,10 +626,10 @@
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         },
         "D9": {
           "sign_lord": "Saturn",
@@ -640,29 +640,29 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 3.375
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 14.375
+      "total_vimsopaka": 12.5
     },
     "Saturn": {
       "vargas": {
         "D1": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         },
         "D2": {
           "sign_lord": "Sun",
@@ -673,17 +673,17 @@
         },
         "D3": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.25
+          "weighted_contribution": 0.5
         },
         "D9": {
           "sign_lord": "Mars",
@@ -694,10 +694,10 @@
         },
         "D12": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 2.25
         },
         "D30": {
           "sign_lord": "Mars",
@@ -707,7 +707,7 @@
           "weighted_contribution": 1.0
         }
       },
-      "total_vimsopaka": 11.825
+      "total_vimsopaka": 10.0
     }
   },
   "Dashavarga": {
@@ -743,10 +743,10 @@
         },
         "D9": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D10": {
           "sign_lord": "Venus",
@@ -778,22 +778,22 @@
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         }
       },
-      "total_vimsopaka": 14.1
+      "total_vimsopaka": 11.5
     },
     "Moon": {
       "vargas": {
         "D1": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 1.05
+          "weighted_contribution": 1.5
         },
         "D2": {
           "sign_lord": "Moon",
@@ -804,10 +804,10 @@
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.525
+          "weighted_contribution": 0.75
         },
         "D7": {
           "sign_lord": "Sun",
@@ -818,24 +818,24 @@
         },
         "D9": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.525
+          "weighted_contribution": 0.75
         },
         "D10": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.525
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Moon",
@@ -853,13 +853,13 @@
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 1.75
+          "weighted_contribution": 2.5
         }
       },
-      "total_vimsopaka": 10.0
+      "total_vimsopaka": 11.5
     },
     "Mars": {
       "vargas": {
@@ -879,17 +879,17 @@
         },
         "D3": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -900,41 +900,41 @@
         },
         "D10": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         }
       },
-      "total_vimsopaka": 15.15
+      "total_vimsopaka": 10.0
     },
     "Mercury": {
       "vargas": {
@@ -947,24 +947,24 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.75
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -975,31 +975,31 @@
         },
         "D10": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D12": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Venus",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D60": {
           "sign_lord": "Mercury",
@@ -1009,7 +1009,7 @@
           "weighted_contribution": 5.0
         }
       },
-      "total_vimsopaka": 17.075
+      "total_vimsopaka": 14.75
     },
     "Jupiter": {
       "vargas": {
@@ -1022,45 +1022,45 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D3": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D7": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D9": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D10": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D12": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Jupiter",
@@ -1078,13 +1078,13 @@
         },
         "D60": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 5,
-          "weighted_contribution": 4.5
+          "weighted_contribution": 2.5
         }
       },
-      "total_vimsopaka": 16.875
+      "total_vimsopaka": 11.5
     },
     "Venus": {
       "vargas": {
@@ -1111,10 +1111,10 @@
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D9": {
           "sign_lord": "Saturn",
@@ -1132,10 +1132,10 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Venus",
@@ -1146,10 +1146,10 @@
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.125
+          "weighted_contribution": 0.75
         },
         "D60": {
           "sign_lord": "Venus",
@@ -1159,16 +1159,16 @@
           "weighted_contribution": 5.0
         }
       },
-      "total_vimsopaka": 15.875
+      "total_vimsopaka": 14.75
     },
     "Saturn": {
       "vargas": {
         "D1": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D2": {
           "sign_lord": "Sun",
@@ -1179,17 +1179,17 @@
         },
         "D3": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 1.35
+          "weighted_contribution": 0.75
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.75
         },
         "D9": {
           "sign_lord": "Mars",
@@ -1200,17 +1200,17 @@
         },
         "D10": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.75
         },
         "D12": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.75
         },
         "D16": {
           "sign_lord": "Saturn",
@@ -1234,7 +1234,7 @@
           "weighted_contribution": 5.0
         }
       },
-      "total_vimsopaka": 13.925
+      "total_vimsopaka": 13.25
     }
   },
   "Shodashavarga": {
@@ -1277,10 +1277,10 @@
         },
         "D9": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D10": {
           "sign_lord": "Venus",
@@ -1319,10 +1319,10 @@
         },
         "D27": {
           "sign_lord": "Mercury",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D30": {
           "sign_lord": "Venus",
@@ -1347,22 +1347,22 @@
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         }
       },
-      "total_vimsopaka": 14.675
+      "total_vimsopaka": 11.75
     },
     "Moon": {
       "vargas": {
         "D1": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3.5,
-          "weighted_contribution": 1.225
+          "weighted_contribution": 1.75
         },
         "D2": {
           "sign_lord": "Moon",
@@ -1373,17 +1373,17 @@
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.35
+          "weighted_contribution": 0.5
         },
         "D4": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.175
+          "weighted_contribution": 0.25
         },
         "D7": {
           "sign_lord": "Sun",
@@ -1394,24 +1394,24 @@
         },
         "D9": {
           "sign_lord": "Saturn",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 1.05
+          "weighted_contribution": 1.5
         },
         "D10": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.175
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Moon",
@@ -1429,17 +1429,17 @@
         },
         "D24": {
           "sign_lord": "Mars",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.175
+          "weighted_contribution": 0.25
         },
         "D27": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.175
+          "weighted_contribution": 0.25
         },
         "D30": {
           "sign_lord": "Mercury",
@@ -1450,27 +1450,27 @@
         },
         "D40": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D45": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.175
+          "weighted_contribution": 0.25
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "Enemy",
-          "dignity_points": 7,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 1.4
+          "weighted_contribution": 2.0
         }
       },
-      "total_vimsopaka": 9.9
+      "total_vimsopaka": 11.75
     },
     "Mars": {
       "vargas": {
@@ -1490,24 +1490,24 @@
         },
         "D3": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D4": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -1518,24 +1518,24 @@
         },
         "D10": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.5
+          "weighted_contribution": 1.0
         },
         "D20": {
           "sign_lord": "Mars",
@@ -1546,10 +1546,10 @@
         },
         "D24": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D27": {
           "sign_lord": "Moon",
@@ -1560,34 +1560,34 @@
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D40": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D45": {
           "sign_lord": "Venus",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D60": {
           "sign_lord": "Jupiter",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         }
       },
-      "total_vimsopaka": 14.25
+      "total_vimsopaka": 10.25
     },
     "Mercury": {
       "vargas": {
@@ -1600,31 +1600,31 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D3": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         },
         "D4": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.125
+          "weighted_contribution": 0.25
         },
         "D9": {
           "sign_lord": "Mercury",
@@ -1635,66 +1635,66 @@
         },
         "D10": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D12": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Venus",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 2,
-          "weighted_contribution": 1.8
+          "weighted_contribution": 1.0
         },
         "D20": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D24": {
           "sign_lord": "Venus",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D27": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         },
         "D40": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D45": {
           "sign_lord": "Mars",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D60": {
           "sign_lord": "Mercury",
@@ -1704,7 +1704,7 @@
           "weighted_contribution": 4.0
         }
       },
-      "total_vimsopaka": 17.975
+      "total_vimsopaka": 15.25
     },
     "Jupiter": {
       "vargas": {
@@ -1717,52 +1717,52 @@
         },
         "D2": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D3": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D4": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D7": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D9": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3,
-          "weighted_contribution": 2.7
+          "weighted_contribution": 1.5
         },
         "D10": {
           "sign_lord": "Sun",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D12": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Jupiter",
@@ -1773,10 +1773,10 @@
         },
         "D20": {
           "sign_lord": "Saturn",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D24": {
           "sign_lord": "Moon",
@@ -1815,13 +1815,13 @@
         },
         "D60": {
           "sign_lord": "Mars",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 4,
-          "weighted_contribution": 3.6
+          "weighted_contribution": 2.0
         }
       },
-      "total_vimsopaka": 16.375
+      "total_vimsopaka": 12.0
     },
     "Venus": {
       "vargas": {
@@ -1855,10 +1855,10 @@
         },
         "D7": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D9": {
           "sign_lord": "Saturn",
@@ -1876,10 +1876,10 @@
         },
         "D12": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Venus",
@@ -1890,31 +1890,31 @@
         },
         "D20": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.375
+          "weighted_contribution": 0.25
         },
         "D24": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D27": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D30": {
           "sign_lord": "Jupiter",
-          "relationship": "Friend",
-          "dignity_points": 15,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.75
+          "weighted_contribution": 0.5
         },
         "D40": {
           "sign_lord": "Sun",
@@ -1938,16 +1938,16 @@
           "weighted_contribution": 4.0
         }
       },
-      "total_vimsopaka": 16.025
+      "total_vimsopaka": 15.0
     },
     "Saturn": {
       "vargas": {
         "D1": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 3.5,
-          "weighted_contribution": 3.15
+          "weighted_contribution": 1.75
         },
         "D2": {
           "sign_lord": "Sun",
@@ -1958,24 +1958,24 @@
         },
         "D3": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 1,
-          "weighted_contribution": 0.9
+          "weighted_contribution": 0.5
         },
         "D4": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D7": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.125
+          "weighted_contribution": 0.25
         },
         "D9": {
           "sign_lord": "Mars",
@@ -1986,17 +1986,17 @@
         },
         "D10": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.125
+          "weighted_contribution": 0.25
         },
         "D12": {
           "sign_lord": "Moon",
-          "relationship": "GreatEnemy",
-          "dignity_points": 5,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.125
+          "weighted_contribution": 0.25
         },
         "D16": {
           "sign_lord": "Saturn",
@@ -2042,10 +2042,10 @@
         },
         "D45": {
           "sign_lord": "Mercury",
-          "relationship": "GreatFriend",
-          "dignity_points": 18,
+          "relationship": "Neutral",
+          "dignity_points": 10,
           "weight": 0.5,
-          "weighted_contribution": 0.45
+          "weighted_contribution": 0.25
         },
         "D60": {
           "sign_lord": "Saturn",
@@ -2055,7 +2055,7 @@
           "weighted_contribution": 4.0
         }
       },
-      "total_vimsopaka": 15.075
+      "total_vimsopaka": 13.25
     }
   }
 }

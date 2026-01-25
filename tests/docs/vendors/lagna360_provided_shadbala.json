@@ -1,0 +1,324 @@
+{
+    "Su": {
+        "sthanabala": {
+            "ocha": 14,
+            "saptavarga": 74,
+            "ojayyugma": 30,
+            "kendra": 60,
+            "drekkena": 0,
+            "total": "160",
+            "required": 165
+        },
+        "digbala": {
+            "total": 1,
+            "required": 35
+        },
+        "kalabala": {
+            "divaratri": 0,
+            "paksha": 19,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": {
+                "total": 33,
+                "required": 30
+            },
+            "yudha": 0,
+            "total": "52.0",
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 0,
+            "required": 112
+        },
+        "naisargikabala": {
+            "total": 60,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 84,
+            "required": 0
+        },
+        "total": 356.5,
+        "ratio": "0.914",
+        "required": 390
+    },
+    "Mo": {
+        "sthanabala": {
+            "ocha": 20,
+            "saptavarga": 68,
+            "ojayyugma": 15,
+            "kendra": 15,
+            "drekkena": 0,
+            "total": "101",
+            "required": 133
+        },
+        "digbala": {
+            "total": 17,
+            "required": 50
+        },
+        "kalabala": {
+            "divaratri": 60,
+            "paksha": 41,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 45,
+            "hora": 0,
+            "ayana": {
+                "total": 59,
+                "required": 40
+            },
+            "yudha": 0,
+            "total": "205",
+            "required": 30
+        },
+        "chesthabala": {
+            "total": 0,
+            "required": 100
+        },
+        "naisargikabala": {
+            "total": 51,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 127,
+            "required": 0
+        },
+        "total": 501,
+        "ratio": "1.39",
+        "required": 360
+    },
+    "Me": {
+        "sthanabala": {
+            "ocha": 59,
+            "saptavarga": 78,
+            "ojayyugma": 15,
+            "kendra": 30,
+            "drekkena": 15,
+            "total": "178",
+            "required": 165
+        },
+        "digbala": {
+            "total": 22,
+            "required": 35
+        },
+        "kalabala": {
+            "divaratri": 60,
+            "paksha": 41,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": {
+                "total": 41,
+                "required": 30
+            },
+            "yudha": 0,
+            "total": "142",
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 60,
+            "required": 112
+        },
+        "naisargikabala": {
+            "total": 26,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 94,
+            "required": 0
+        },
+        "total": 521.5,
+        "ratio": "1.24",
+        "required": 420
+    },
+    "Ve": {
+        "sthanabala": {
+            "ocha": 5,
+            "saptavarga": 74,
+            "ojayyugma": 15,
+            "kendra": 15,
+            "drekkena": 0,
+            "total": "90.5",
+            "required": 133
+        },
+        "digbala": {
+            "total": 44,
+            "required": 50
+        },
+        "kalabala": {
+            "divaratri": 0,
+            "paksha": 41,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": {
+                "total": 6,
+                "required": 40
+            },
+            "yudha": 0,
+            "total": "47.0",
+            "required": 30
+        },
+        "chesthabala": {
+            "total": 45,
+            "required": 100
+        },
+        "naisargikabala": {
+            "total": 43,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 120,
+            "required": 0
+        },
+        "total": 389.5,
+        "ratio": "1.18",
+        "required": 330
+    },
+    "Ma": {
+        "sthanabala": {
+            "ocha": 6,
+            "saptavarga": 70,
+            "ojayyugma": 15,
+            "kendra": 60,
+            "drekkena": 0,
+            "total": "134",
+            "required": 96
+        },
+        "digbala": {
+            "total": 3,
+            "required": 30
+        },
+        "kalabala": {
+            "divaratri": 60,
+            "paksha": 19,
+            "thribagha": 0,
+            "abda": 15,
+            "masa": 30,
+            "vara": 0,
+            "hora": 0,
+            "ayana": {
+                "total": 40,
+                "required": 20
+            },
+            "yudha": 0,
+            "total": "164",
+            "required": 40
+        },
+        "chesthabala": {
+            "total": 45,
+            "required": 67
+        },
+        "naisargikabala": {
+            "total": 17,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 79,
+            "required": 0
+        },
+        "total": 441.5,
+        "ratio": "1.47",
+        "required": 300
+    },
+    "Ju": {
+        "sthanabala": {
+            "ocha": 57,
+            "saptavarga": 74,
+            "ojayyugma": 0,
+            "kendra": 15,
+            "drekkena": 0,
+            "total": "128",
+            "required": 165
+        },
+        "digbala": {
+            "total": 43,
+            "required": 35
+        },
+        "kalabala": {
+            "divaratri": 0,
+            "paksha": 41,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 60,
+            "ayana": {
+                "total": 53,
+                "required": 30
+            },
+            "yudha": 0,
+            "total": "154",
+            "required": 50
+        },
+        "chesthabala": {
+            "total": 15,
+            "required": 112
+        },
+        "naisargikabala": {
+            "total": 34,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 51,
+            "required": 0
+        },
+        "total": 424.5,
+        "ratio": "1.09",
+        "required": 390
+    },
+    "Sa": {
+        "sthanabala": {
+            "ocha": 14,
+            "saptavarga": 58,
+            "ojayyugma": 15,
+            "kendra": 30,
+            "drekkena": 0,
+            "total": "103",
+            "required": 96
+        },
+        "digbala": {
+            "total": 3,
+            "required": 30
+        },
+        "kalabala": {
+            "divaratri": 60,
+            "paksha": 19,
+            "thribagha": 0,
+            "abda": 0,
+            "masa": 0,
+            "vara": 0,
+            "hora": 0,
+            "ayana": {
+                "total": 1,
+                "required": 20
+            },
+            "yudha": 0,
+            "total": "80.0",
+            "required": 40
+        },
+        "chesthabala": {
+            "total": 15,
+            "required": 67
+        },
+        "naisargikabala": {
+            "total": 9,
+            "required": 0
+        },
+        "drikbala": {
+            "total": 176,
+            "required": 0
+        },
+        "total": 385.5,
+        "ratio": "1.28",
+        "required": 300
+    }
+}

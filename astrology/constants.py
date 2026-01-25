@@ -383,12 +383,12 @@ DIG_BALA_ANGLES = {
 STHANA_BALA_POINTS = {
     "Moolatrikona": 45.0,
     "Own": 30.0,
-    "GreatFriend": 22.5,      # Adhi Mitra
+    "GreatFriend": 20.0,      # Adhi Mitra (BPHS exact)
     "Friend": 15.0,           # Mitra
-    "Neutral": 7.5,           # Sama
-    "Enemy": 3.75,            # Satru
-    "GreatEnemy": 1.875,      # Adhi Satru
-    "Debilitated": 2.0        # Worst case floor
+    "Neutral": 10.0,          # Sama
+    "Enemy": 4.0,             # Satru
+    "GreatEnemy": 2.0,        # Adhi Satru
+    "Debilitated": 0.0        # BPHS Ch 27: Neecha gets 0
 }
 
 # Refined Scale (Deprecated, use STHANA_BALA_POINTS)
@@ -905,6 +905,19 @@ KP_ASPECTS = {
 SHADBALA_GRAHAS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 
 CHALDEAN_ORDER = ["Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter", "Mars"]
+
+# Planetary Discs (Bimba Mana) in Arc-minutes (for Yuddha Bala)
+# Source: Surya Siddhanta / BPHS
+BIMBA_MANA = {
+    "Jupiter": 190.4, "Saturn": 158.0, "Venus": 16.6, 
+    "Mars": 9.4, "Mercury": 6.6
+}
+
+# Deep Exaltation Degrees (Paramochcha)
+DEEP_EXALTATION_DEGREES = {
+    "Sun": 10.0, "Moon": 3.0, "Mars": 28.0, "Mercury": 15.0,
+    "Jupiter": 5.0, "Venus": 27.0, "Saturn": 20.0,
+}
 
 
 # -----------------------------------------------------------------------------

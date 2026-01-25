@@ -1,30 +1,30 @@
 {
   "Sun": {
-    "Ishta_Phala": 22.748177273,
-    "Kashta_Phala": 37.251822727
+    "Ishta_Phala": 28.351289824,
+    "Kashta_Phala": 0.0
   },
   "Moon": {
-    "Ishta_Phala": 31.430728689,
-    "Kashta_Phala": 28.569271311
+    "Ishta_Phala": 29.613771617,
+    "Kashta_Phala": 26.557259397
   },
   "Mars": {
-    "Ishta_Phala": 12.172990988,
-    "Kashta_Phala": 47.827009012
+    "Ishta_Phala": 8.872343424,
+    "Kashta_Phala": 50.642907855
   },
   "Mercury": {
-    "Ishta_Phala": 32.217558893,
-    "Kashta_Phala": 27.782441107
+    "Ishta_Phala": 53.19150752,
+    "Kashta_Phala": 4.029027634
   },
   "Jupiter": {
-    "Ishta_Phala": 41.366117559,
-    "Kashta_Phala": 18.633882441
+    "Ishta_Phala": 35.764265916,
+    "Kashta_Phala": 11.541202299
   },
   "Venus": {
-    "Ishta_Phala": 6.076409001,
-    "Kashta_Phala": 53.923590999
+    "Ishta_Phala": 16.247146906,
+    "Kashta_Phala": 22.218247905
   },
   "Saturn": {
-    "Ishta_Phala": 26.848570693,
-    "Kashta_Phala": 33.151429307
+    "Ishta_Phala": 23.257260134,
+    "Kashta_Phala": 32.663217647
   }
 }

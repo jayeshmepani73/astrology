@@ -30,26 +30,32 @@
     ]
   },
   "Moon": {
-    "transit_sign": "Pisces",
+    "transit_sign": "Aries",
     "transit_type": "fast",
     "links": [
       {
+        "type": "Trine (5/9)",
+        "natal_planet": "Sun",
+        "sign": "Leo",
+        "desc": "Transit Moon connects to Natal Sun."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Moon connects to Natal Mars."
+      },
+      {
         "type": "Opposition (7)",
-        "natal_planet": "Mercury",
-        "sign": "Virgo",
-        "desc": "Transit Moon aspects Natal Mercury."
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Moon aspects Natal Venus."
       },
       {
-        "type": "Trine (5/9)",
-        "natal_planet": "Jupiter",
-        "sign": "Cancer",
-        "desc": "Transit Moon connects to Natal Jupiter."
-      },
-      {
-        "type": "Trine (5/9)",
-        "natal_planet": "Ketu",
-        "sign": "Scorpio",
-        "desc": "Transit Moon connects to Natal Ketu."
+        "type": "2nd House (Next)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Moon is moving towards Natal Rahu."
       }
     ]
   },

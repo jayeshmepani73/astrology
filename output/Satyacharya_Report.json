@@ -2,14 +2,14 @@
   "Birth_Star_Determination": {
     "method": "Satyacharya Strength Comparison",
     "winner": "Moon",
-    "description": "Moon (499.31) > Lagna Lord Venus (395.64)",
+    "description": "Moon (534.80) > Lagna Lord Venus (454.67)",
     "seed_nakshatra": "Uttara Ashadha",
     "seed_pada": 3,
     "seed_lord": "Sun",
     "seed_longitude": 275.69729520048776,
-    "moon_shadbala": 499.314167294,
+    "moon_shadbala": 534.803343555,
     "lagna_lord": "Venus",
-    "lagna_lord_shadbala": 395.640577522
+    "lagna_lord_shadbala": 454.666430846
   },
   "Planetary_Rays": {
     "rays": {

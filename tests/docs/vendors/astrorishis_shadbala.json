@@ -1,0 +1,323 @@
+{
+  "profile": {
+    "name": "Jayesh",
+    "birth_details": {
+      "date": "September 16, 2002",
+      "time": "11:37 AM",
+      "location": "Bhuj, Gujarat, IN"
+    }
+  },
+  "total_shadbala_strength": {
+    "title": "Total Shadbala Strength",
+    "chart_title": "Strength Comparison Chart",
+    "data": [
+      { "planet": "Sun", "value": 579.7, "percentage": 100 },
+      { "planet": "Moon", "value": 419.9, "percentage": 72 },
+      { "planet": "Mars", "value": 362.4, "percentage": 63 },
+      { "planet": "Mercury", "value": 388.2, "percentage": 67 },
+      { "planet": "Jupiter", "value": 442.8, "percentage": 76 },
+      { "planet": "Venus", "value": 276.1, "percentage": 48 },
+      { "planet": "Saturn", "value": 296.8, "percentage": 51 }
+    ]
+  },
+  "strength_ratio": {
+    "title": "Strength Ratio",
+    "chart_title": "Ratio Analysis (1.0 = Required Strength)",
+    "note": "Ratio ≥ 1.0 indicates the planet has achieved required strength",
+    "data": [
+      { "planet": "Sun", "ratio": 1.4865, "status": "Strong" },
+      { "planet": "Moon", "ratio": 1.1664, "status": "Strong" },
+      { "planet": "Mars", "ratio": 1.2079, "status": "Strong" },
+      { "planet": "Mercury", "ratio": 0.9243, "status": "Needs Strengthening" },
+      { "planet": "Jupiter", "ratio": 1.1354, "status": "Strong" },
+      { "planet": "Venus", "ratio": 0.8365, "status": "Needs Strengthening" },
+      { "planet": "Saturn", "ratio": 0.9893, "status": "Needs Strengthening" }
+    ]
+  },
+  "uccha_bala": {
+    "title": "Uccha Bala",
+    "definition": "Measures planetary strength based on exaltation. Planets are strongest when in their exaltation signs (like Sun in Aries).",
+    "instruction": "Higher values = stronger influence. Maximum possible is 60 points.",
+    "data": [
+      { "planet": "Sun", "value": 13.56, "percentage": 23 },
+      { "planet": "Moon", "value": 18.79, "percentage": 32 },
+      { "planet": "Mars", "value": 6.45, "percentage": 11 },
+      { "planet": "Mercury", "value": 58.59, "percentage": 100 },
+      { "planet": "Jupiter", "value": 56.46, "percentage": 96 },
+      { "planet": "Venus", "value": 5.06, "percentage": 9 },
+      { "planet": "Saturn", "value": 14.87, "percentage": 25 },
+      { "planet": "Rahu", "value": 54.73, "percentage": 93 },
+      { "planet": "Ketu", "value": 50.40, "percentage": 86 }
+    ]
+  },
+  "saptavargaja_bala": {
+    "title": "Saptavargaja Bala",
+    "definition": "Strength from seven divisional charts (Varga). Measures how well a planet performs across different life areas.",
+    "instruction": "Higher values = more consistent planetary influence. Each planet gets points based on sign placement in different charts.",
+    "data": [
+      { "planet": "Sun", "value": 67.50, "percentage": 75 },
+      { "planet": "Moon", "value": 56.25, "percentage": 62 },
+      { "planet": "Mars", "value": 82.50, "percentage": 92 },
+      { "planet": "Mercury", "value": 90.00, "percentage": 100 },
+      { "planet": "Jupiter", "value": 90.00, "percentage": 100 },
+      { "planet": "Venus", "value": 67.50, "percentage": 75 },
+      { "planet": "Saturn", "value": 71.25, "percentage": 79 },
+      { "planet": "Rahu", "value": 56.25, "percentage": 62 },
+      { "planet": "Ketu", "value": 61.88, "percentage": 69 }
+    ]
+  },
+  "ojayugma_bala": {
+    "title": "Ojayugma Bala",
+    "definition": "Strength based on odd/even signs and masculine/feminine planets. Ancient principle of cosmic balance.",
+    "instruction": "30 points if planet is in compatible sign (odd/even), 15 for partial compatibility, 0 for incompatible.",
+    "data": [
+      { "planet": "Sun", "value": 30.00, "percentage": 100 },
+      { "planet": "Moon", "value": 0, "percentage": 0 },
+      { "planet": "Mars", "value": 15.00, "percentage": 50 },
+      { "planet": "Mercury", "value": 15.00, "percentage": 50 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 15.00, "percentage": 50 },
+      { "planet": "Saturn", "value": 15.00, "percentage": 50 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "kendra_bala": {
+    "title": "Kendra Bala",
+    "definition": "Positional strength. Planets in angular houses (1st, 4th, 7th, 10th) are more powerful and visible in life.",
+    "instruction": "60 = angular house (strong), 30 = succedent house (moderate), 0 = cadent house (weak).",
+    "data": [
+      { "planet": "Sun", "value": 60.00, "percentage": 100 },
+      { "planet": "Moon", "value": 30.00, "percentage": 50 },
+      { "planet": "Mars", "value": 60.00, "percentage": 100 },
+      { "planet": "Mercury", "value": 30.00, "percentage": 50 },
+      { "planet": "Jupiter", "value": 15.00, "percentage": 25 },
+      { "planet": "Venus", "value": 15.00, "percentage": 25 },
+      { "planet": "Saturn", "value": 30.00, "percentage": 50 },
+      { "planet": "Rahu", "value": 60.00, "percentage": 100 },
+      { "planet": "Ketu", "value": 60.00, "percentage": 100 }
+    ]
+  },
+  "drekkana_bala": {
+    "title": "Drekkna Bala",
+    "definition": "Strength from first 10-degree segment (Drekkana) of a sign. Related to the planet's pioneering energy.",
+    "instruction": "15 points if planet is in first drekkana of its sign, 0 otherwise. Shows initiative power.",
+    "data": [
+      { "planet": "Sun", "value": 0, "percentage": 0 },
+      { "planet": "Moon", "value": 15.00, "percentage": 100 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 15.00, "percentage": 100 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 0, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "total_sthana_bala": {
+    "title": "Total Sthana Bala",
+    "definition": "Total positional strength combining all positional factors. Shows how well-placed a planet is overall.",
+    "instruction": "Sum of all positional strengths. Higher values indicate better planetary placement and stronger results.",
+    "data": [
+      { "planet": "Sun", "value": 171.06, "percentage": 82 },
+      { "planet": "Moon", "value": 120.04, "percentage": 58 },
+      { "planet": "Mars", "value": 178.95, "percentage": 86 },
+      { "planet": "Mercury", "value": 208.59, "percentage": 100 },
+      { "planet": "Jupiter", "value": 161.46, "percentage": 77 },
+      { "planet": "Venus", "value": 102.56, "percentage": 49 },
+      { "planet": "Saturn", "value": 146.12, "percentage": 70 },
+      { "planet": "Rahu", "value": 170.98, "percentage": 82 },
+      { "planet": "Ketu", "value": 172.27, "percentage": 83 }
+    ]
+  },
+  "nathonatha_bala": {
+    "title": "Nathonnatha Bala",
+    "definition": "Day/night strength. Some planets are stronger during day, others during night. Based on birth time.",
+    "instruction": "Sun, Jupiter, Mars stronger in day. Moon, Venus, Saturn stronger at night. Mercury always gets 60 points.",
+    "data": [
+      { "planet": "Sun", "value": 58.08, "percentage": 97 },
+      { "planet": "Moon", "value": 1.92, "percentage": 3 },
+      { "planet": "Mars", "value": 1.92, "percentage": 3 },
+      { "planet": "Mercury", "value": 60.00, "percentage": 100 },
+      { "planet": "Jupiter", "value": 58.08, "percentage": 97 },
+      { "planet": "Venus", "value": 58.08, "percentage": 97 },
+      { "planet": "Saturn", "value": 1.92, "percentage": 3 },
+      { "planet": "Rahu", "value": 1.92, "percentage": 3 },
+      { "planet": "Ketu", "value": 1.92, "percentage": 3 }
+    ]
+  },
+  "dig_bala": {
+    "title": "Dig Bala",
+    "definition": "Directional strength. Each planet has preferred directions where it's most powerful (like Sun in 10th house/South).",
+    "instruction": "Maximum 60 points when planet is in its best direction. Shows directional harmony in your chart.",
+    "data": [
+      { "planet": "Sun", "value": 55.23, "percentage": 93 },
+      { "planet": "Moon", "value": 34.79, "percentage": 59 },
+      { "planet": "Mars", "value": 59.22, "percentage": 100 },
+      { "planet": "Mercury", "value": 31.41, "percentage": 53 },
+      { "planet": "Jupiter", "value": 10.20, "percentage": 17 },
+      { "planet": "Venus", "value": 9.06, "percentage": 15 },
+      { "planet": "Saturn", "value": 53.46, "percentage": 90 },
+      { "planet": "Rahu", "value": 41.27, "percentage": 70 },
+      { "planet": "Ketu", "value": 48.73, "percentage": 82 }
+    ]
+  },
+  "paksha_bala": {
+    "title": "Paksha Bala",
+    "definition": "Lunar phase strength. Benefic planets are stronger during bright half of moon, malefics during dark half.",
+    "instruction": "All planets typically get 30 points. Based on lunar phase at birth time.",
+    "data": [
+      { "planet": "Sun", "value": 20.40, "percentage": 52 },
+      { "planet": "Moon", "value": 39.60, "percentage": 100 },
+      { "planet": "Mars", "value": 20.40, "percentage": 52 },
+      { "planet": "Mercury", "value": 20.40, "percentage": 52 },
+      { "planet": "Jupiter", "value": 39.60, "percentage": 100 },
+      { "planet": "Venus", "value": 39.60, "percentage": 100 },
+      { "planet": "Saturn", "value": 20.40, "percentage": 52 },
+      { "planet": "Rahu", "value": 20.40, "percentage": 52 },
+      { "planet": "Ketu", "value": 20.40, "percentage": 52 }
+    ]
+  },
+  "thribhaga_bala": {
+    "title": "Thribhaga Bala",
+    "definition": "Strength based on three time periods of day. Jupiter and Mercury get strength in first period, Sun in second, others in third.",
+    "instruction": "60 points if planet's time period matches birth time, 0 otherwise. Shows temporal harmony.",
+    "data": [
+      { "planet": "Sun", "value": 60.00, "percentage": 100 },
+      { "planet": "Moon", "value": 0, "percentage": 0 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 60.00, "percentage": 100 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 0, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "abda_bala": {
+    "title": "Abda Bala",
+    "definition": "Year lord strength. The planet ruling the year of birth gets extra power. Based on weekday of birth.",
+    "instruction": "15 points if planet rules the year, 0 otherwise. Shows yearly planetary influence.",
+    "data": [
+      { "planet": "Sun", "value": 0, "percentage": 0 },
+      { "planet": "Moon", "value": 0, "percentage": 0 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 15.00, "percentage": 100 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "masa_bala": {
+    "title": "Masa Bala",
+    "definition": "Month lord strength. The planet ruling the month of birth gets additional strength.",
+    "instruction": "30 points if planet rules the birth month, 0 otherwise. Shows monthly planetary cycle influence.",
+    "data": [
+      { "planet": "Sun", "value": 0, "percentage": 0 },
+      { "planet": "Moon", "value": 30.00, "percentage": 100 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 0, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "vara_bala": {
+    "title": "Vara Bala",
+    "definition": "Day lord strength. The planet ruling the day of week when you were born gets extra power.",
+    "instruction": "45 points if planet rules birth day (Sunday=Sun, Monday=Moon, etc.), 0 otherwise.",
+    "data": [
+      { "planet": "Sun", "value": 0, "percentage": 0 },
+      { "planet": "Moon", "value": 45.00, "percentage": 100 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 0, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "hora_bala": {
+    "title": "Hora Bala",
+    "definition": "Hour lord strength. The planet ruling the hour of birth gets maximum strength. Each planet rules certain hours.",
+    "instruction": "60 points if planet rules birth hour, 0 otherwise. Shows precise timing influence.",
+    "data": [
+      { "planet": "Sun", "value": 60.00, "percentage": 100 },
+      { "planet": "Moon", "value": 0, "percentage": 0 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 0, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "ayana_bala": {
+    "title": "Ayana Bala",
+    "definition": "Seasonal strength based on Sun's movement. Planets get different strength during northern/southern movement of Sun.",
+    "instruction": "Maximum 60 points. Varies with birth date and planetary nature. Shows seasonal harmony.",
+    "data": [
+      { "planet": "Sun", "value": 67.05, "percentage": 100 },
+      { "planet": "Moon", "value": 57.53, "percentage": 86 },
+      { "planet": "Mars", "value": 39.63, "percentage": 59 },
+      { "planet": "Mercury", "value": 36.79, "percentage": 55 },
+      { "planet": "Jupiter", "value": 53.12, "percentage": 79 },
+      { "planet": "Venus", "value": 12.33, "percentage": 18 },
+      { "planet": "Saturn", "value": 0.01, "percentage": 0 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "chesta_bala": {
+    "title": "Chesta Bala",
+    "definition": "This component measures specific planetary strength in Vedic astrology calculations.",
+    "instruction": "Higher values generally indicate stronger planetary influence in this category.",
+    "data": [
+      { "planet": "Sun", "value": 33.53, "percentage": 66 },
+      { "planet": "Moon", "value": 39.60, "percentage": 78 },
+      { "planet": "Mars", "value": 50.71, "percentage": 100 },
+      { "planet": "Mercury", "value": 10.94, "percentage": 22 },
+      { "planet": "Jupiter", "value": 37.93, "percentage": 75 },
+      { "planet": "Venus", "value": 11.58, "percentage": 23 },
+      { "planet": "Saturn", "value": 24.15, "percentage": 48 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  },
+  "naisargeka_balas": {
+    "title": "Naisargeka Balas",
+    "definition": "Natural strength. Each planet has inherent power - Sun is naturally strongest, Saturn weakest. This never changes.",
+    "instruction": "Sun=60, Moon=51.43, Mars=17.14, Mercury=25.71, Jupiter=34.29, Venus=42.86, Saturn=8.57 (fixed values).",
+    "data": [
+      { "planet": "Sun", "value": 60.00, "percentage": 100 },
+      { "planet": "Moon", "value": 51.42, "percentage": 86 },
+      { "planet": "Mars", "value": 17.16, "percentage": 29 },
+      { "planet": "Mercury", "value": 25.74, "percentage": 43 },
+      { "planet": "Jupiter", "value": 34.26, "percentage": 57 },
+      { "planet": "Venus", "value": 42.84, "percentage": 71 },
+      { "planet": "Saturn", "value": 8.58, "percentage": 14 }
+    ]
+  },
+  "drik_bala": {
+    "title": "Drik Bala",
+    "definition": "Aspectual strength from planetary aspects (glances). Planets influencing each other through aspects gain or lose strength.",
+    "instruction": "Can be positive or negative. Positive = gaining strength from friendly aspects, negative = weakened by malefic aspects.",
+    "data": [
+      { "planet": "Sun", "value": 0, "percentage": 0 },
+      { "planet": "Moon", "value": 0, "percentage": 0 },
+      { "planet": "Mars", "value": 0, "percentage": 0 },
+      { "planet": "Mercury", "value": 0, "percentage": 0 },
+      { "planet": "Jupiter", "value": 0, "percentage": 0 },
+      { "planet": "Venus", "value": 0, "percentage": 0 },
+      { "planet": "Saturn", "value": 27.14, "percentage": 100 },
+      { "planet": "Rahu", "value": 0, "percentage": 0 },
+      { "planet": "Ketu", "value": 0, "percentage": 0 }
+    ]
+  }
+}

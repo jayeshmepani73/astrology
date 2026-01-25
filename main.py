@@ -28,7 +28,6 @@ from astrology.points import (
     calculate_bhrigu_bindu, get_bhrigu_bindu_info, get_sudarshana_chakra
 )
 from astronomy.retro_combust import compute_retrograde_and_combust
-from astronomy.retro_combust import compute_retrograde_and_combust
 from astrology.yogas.engine import YogaVerifier
 from astrology.jaimini.lagnas import calculate_all_jaimini_lagnas
 from astrology.tajika.yogas import TajikaYogaEngine
