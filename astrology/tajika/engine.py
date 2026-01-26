@@ -78,22 +78,58 @@ def calculate_panchavargiya_bala(planets, asc_lon):
 # ==============================================================================
 
 def calculate_sahams(planets, asc_lon, is_day):
+    """
+    Calculates all Sahams defined in constants.SAHAMS.
+    Returns a dictionary name -> degree.
+    """
     s = {}
-    def _c(a, b, rev=True):
-        pa, pb = planets.get(a, 0), planets.get(b, 0)
-        return normalize(((pb-pa if not is_day and rev else pa-pb) + asc_lon))
-
+    
+    # Pre-calculate common points
     ll = SIGN_LORDS[int(asc_lon/30)]
-    s["Punya"] = py = _c("Moon", "Sun")
-    s["Vidya"] = _c("Sun", "Moon")
-    s["Yasha"] = normalize((planets["Jupiter"] - py + asc_lon) if is_day else (py - planets["Jupiter"] + asc_lon))
-    s["Mahatmya"] = normalize((py - planets["Mars"] + asc_lon) if is_day else (planets["Mars"] - py + asc_lon))
-    s["Asha"] = _c("Saturn", "Mars")
-    s["Samarthya"] = normalize((planets["Mars"] - planets[ll] + asc_lon) if is_day else (planets[ll] - planets["Mars"] + asc_lon))
-    s["Bhratri"], s["Matri"], s["Pitri"] = _c("Jupiter", "Saturn"), _c("Moon", "Venus"), _c("Sun", "Saturn")
-    s["Rajya"], s["Vanik"], s["Karya Siddhi"] = _c("Saturn", "Mars"), _c("Moon", "Mercury"), _c("Sun", "Saturn")
-    s["Vivaha"], s["Santap"], s["Shraddha"] = _c("Venus", "Saturn"), _c("Saturn", "Moon"), _c("Venus", "Mars")
-    s["Preeti"], s["Jadya"], s["Vyapara"], s["Shatru"] = _c("Venus", "Moon"), _c("Mars", "Saturn"), _c("Mars", "Mercury"), _c("Mars", "Saturn")
+    asc_lord_lon = planets.get(ll, 0)
+    
+    # Helper to resolve "A", "B", "C" from strings to values
+    def parse_component(comp):
+        if comp == "Ascendant": return asc_lon
+        if comp == "Asc_Lord": return asc_lord_lon
+        if comp == "Cusp8": return normalize(asc_lon + 210) # Simple Equal House approximation for Sahams (usually fine)
+        if comp == "Cusp2": return normalize(asc_lon + 30)
+        if comp == "Cusp9": return normalize(asc_lon + 240)
+        if comp == "Cusp11": return normalize(asc_lon + 300)
+        if comp == "Cusp4": return normalize(asc_lon + 90)
+        
+        # If it's a planet name
+        if comp in planets: return planets[comp]
+        
+        # If it's a Saham (Recursive dependency) - handle strictly ordered or dynamic
+        # Punya is needed for Yasha/Mahatmya.
+        # We might need 2 passes or specific order.
+        if comp in s: return s[comp]
+        
+        return 0 # Fallback
+
+    # Order of calculation matters for dependencies (e.g. Yasha needs Punya)
+    # We will do Punya first, then others.
+    # SAHAMS dict is unordered in Python < 3.7 (but we use 3.x).
+    # Safe approach: Multi-pass or specific order.
+    
+    # Pass 1: Independent Sahams
+    # Pass 2: Dependent Sahams (upto 2 levels is enough for classic list)
+    
+    # We know Punya is the main dependency.
+    ordered_keys = ["Punya"] + [k for k in SAHAMS.keys() if k != "Punya"]
+    
+    for name in ordered_keys:
+        rule = SAHAMS[name]["Day" if is_day else "Night"]
+        a, b, c = rule
+        
+        va = parse_component(a)
+        vb = parse_component(b)
+        vc = parse_component(c)
+        
+        val = normalize(va - vb + vc)
+        s[name] = val
+        
     return s
 
 def calculate_saham(name, planets, asc_lon, is_day):

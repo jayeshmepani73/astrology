@@ -1,0 +1,21 @@
+{
+  "Saturn_Trine_Sun": [
+    {
+      "planet": "Saturn",
+      "aspect": "Trine/Conjunct",
+      "natal_degree": 149.81,
+      "current_degree": 29.03,
+      "date": "2028-04-05"
+    }
+  ],
+  "Jupiter_Trine_Moon": [
+    {
+      "planet": "Jupiter",
+      "aspect": "Trine/Conjunct",
+      "natal_degree": 275.7,
+      "current_degree": 155.13,
+      "date": "2027-08-19"
+    }
+  ],
+  "Saturn_Trine_Jupiter": []
+}

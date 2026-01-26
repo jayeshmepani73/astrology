@@ -279,7 +279,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     
     try:
         # Search for time with this Asc
-        low = dt.replace(hour=0,min=0,sec=0)
+        low = dt.replace(hour=0,minute=0,second=0)
         ft = None
         for h in range(0,24,1):
             t = low + datetime.timedelta(hours=h)
@@ -293,7 +293,11 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         if not ft: ft = dt # Fallback
         
         # Calculate Planets with KP settings
-        planets = get_planets({"date":dt, "latitude":lat, "longitude":lon, "time":dt.strftime("%H:%M:%S"), "timezone":0})
+        planets = get_planets({
+            "year": dt.year, "month": dt.month, "day": dt.day,
+            "hour": dt.hour, "minute": dt.minute, "second": dt.second,
+            "timezone": "UTC", "latitude": lat, "longitude": lon
+        })
         return {"seed":seed, "asc":target, "planets":planets}
         
     finally:

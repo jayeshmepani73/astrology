@@ -1127,3 +1127,5 @@ NON_SAGE_NADI_LIST = [
     "Surya", "Chandra", "Kuja", "Budha", "Guru", "Shukra", "Shani",
     "Jiva", "Bhogar", "Dhruva", "Chandra_Kala"
 ]
+
+from .sahams import SAHAMS

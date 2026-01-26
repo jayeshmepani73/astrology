@@ -92,7 +92,8 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
         chart["yogas"] = yogas
 
     os.makedirs(out_dir, exist_ok=True)
-    with open(f"{out_dir}/{final_filename}.json", "w") as f:
+    out_path = os.path.join(out_dir, f"{final_filename}.json")
+    with open(out_path, "w") as f:
         json.dump(chart, f, indent=2)
 
 from astrology.bhava_chalit import calculate_bhava_bala
@@ -250,7 +251,9 @@ def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output
         
     serialized_data = serialize(timeline)
     
-    with open(f"{out_dir}/{filename}.json", "w") as f:
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, f"{filename}.json")
+    with open(out_path, "w") as f:
         json.dump(serialized_data, f, indent=2)
 
 def export_generic_data(filename, data, out_dir="output"):
@@ -263,7 +266,8 @@ def export_generic_data(filename, data, out_dir="output"):
             return obj.isoformat()
         return str(obj)
         
-    with open(f"{out_dir}/{filename}.json", "w") as f:
+    out_path = os.path.join(out_dir, f"{filename}.json")
+    with open(out_path, "w") as f:
         json.dump(data, f, indent=2, default=default_serializer)
 
 def export_sudarshana(sudarshana_data, out_dir="output"):

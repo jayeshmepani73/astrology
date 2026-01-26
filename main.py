@@ -338,22 +338,24 @@ def main():
     from astronomy.sun_times import get_sunrise_sunset
     sunrise, sunset = get_sunrise_sunset(BIRTH)
     
-    # Important Sahams (Legacy loop, superseded by full module below but kept for compat)
-    sahams_val = {}
+    # Important Sahams (Full List)
+    # Restore is_day calculation
     if sunrise <= birth_dt <= sunset:
         is_day = True
     else:
         is_day = False
         
-    for s_name in ["Punya", "Vidya", "Yasha", "Vitta"]: # Key Sahams
-        val = calculate_saham(s_name, planets, asc, is_day)
-        if val: sahams_val[s_name] = val
+    # Re-using the updated calculate_sahams from engine
+    sahams_val = calculate_sahams(planets, asc, is_day)
         
     export_generic_data("Tajika_Elements", {
         "Pancha_Vergiya_Bala": pancha_bala,
         "Muntha_Natal_Age_0": muntha_0, 
         "Sahams": sahams_val
     })
+    
+    # Export dedicated Sahams file Detailed
+    export_generic_data("Tajika_Sahams", sahams_val)
     
     # Year Lord (Varsheswara) for Current Year
     current_year = datetime.datetime.now().year
@@ -599,6 +601,31 @@ def main():
     sthira_seq = get_sthira_dasha(dasha_ctx)
     export_dasha_timeline(sthira_seq, filename="Jaimini_Sthira_Dasha")
 
+    # NEW: Mudda Dasha (Tajika)
+    print("  Calculating Mudda Dasha for Current Year...")
+    from astrology.dasha import calculate_mudda_dasha
+    # Need Moon Longitude in Varsha Chart
+    v_moon = varsha_chart["planets"]["Moon"]
+    mudda_seq = calculate_mudda_dasha(v_moon, varsha_entry["datetime"])
+    export_dasha_timeline(mudda_seq, filename="Tajika_Mudda_Dasha")
+    
+    # NEW: Patyayini Dasha (Tajika)
+    print("  Calculating Patyayini Dasha...")
+    from astrology.tajika.patyayini import calculate_patyayini_dasha
+    # Patyayini uses Varsha Chart planets
+    patyayini_seq = calculate_patyayini_dasha(varsha_chart["planets"], varsha_chart["ascendant"])
+    export_generic_data("Tajika_Patyayini_Dasha", patyayini_seq)
+    
+    # NEW: KP Horary (Simulation)
+    # We wire up a sample 'Seed 108' to prove the engine works
+    print("  Simulating KP Horary (Seed 108)...")
+    from astrology.kp.engine import calculate_kp_horary_chart
+    try:
+        horary_chart = calculate_kp_horary_chart(108, datetime.datetime.now(), BIRTH["latitude"], BIRTH["longitude"])
+        export_generic_data("KP_Horary_Seed_108", horary_chart)
+    except Exception as e:
+        print(f"Error in KP Horary: {e}")
+
     # -------------------------------------------------------------------------
     # NEW 2026: Varga Deities
     # -------------------------------------------------------------------------
@@ -608,15 +635,26 @@ def main():
     export_generic_data("Varga_Deities", varga_deities)
 
     # -------------------------------------------------------------------------
-    # NEW 2026: Longevity (Ayurdaya)
+    # NEW 2026: Longevity (Ayurdaya) - ENHANCED
     # -------------------------------------------------------------------------
-    print("  Calculating Longevity (Pindayu, Amsayu, Nisargayu)...")
+    print("  Calculating Longevity (Pindayu, Amsayu, Nisargayu, Jaimini)...")
     from astrology.longevity import calculate_pindayu, calculate_amsayu, calculate_nisargayu
+    from astrology.jaimini.longevity import calculate_brahma, calculate_rudra, calculate_maheshwara
+    
+    # Jaimini Longevity Factors
+    brahma = calculate_brahma(planets, asc) # Auto-calculates karakas if None
+    rudra = calculate_rudra(planets, asc)
+    maheshwara = calculate_maheshwara(planets)
     
     longevity_report = {
         "Pindayu": calculate_pindayu(planets, asc, planets["Sun"], planets["Moon"], planetary_states=planetary_states),
         "Amsayu": calculate_amsayu(planets, asc),
-        "Nisargayu": calculate_nisargayu(planets, asc)
+        "Nisargayu": calculate_nisargayu(planets, asc),
+        "Jaimini_Lung_Factors": {
+            "Brahma": brahma,
+            "Rudra": rudra,
+            "Maheshwara": maheshwara
+        }
     }
     export_generic_data("Longevity_Report", longevity_report)
 
@@ -637,6 +675,12 @@ def main():
     export_generic_data("Arudha_Padas", get_formatted_arudhas(asc, planets))
     export_generic_data("Special_Lagnas", get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon))
     export_generic_data("Sphutas", get_formatted_sphutas(planets, asc, upagrahas.get("Gulika", 0.0)))
+    
+    # NEW: Nadi Timing (Transit Search)
+    print("  Calculating Nadi Transit Timings (Next 5 Years)...")
+    from astrology.nadi.timing import calculate_nadi_timings
+    nadi_timings = calculate_nadi_timings(planets, datetime.datetime.now())
+    export_generic_data("Nadi_Transit_Timing", nadi_timings)
     
     # --- 10b. Dispositor Chains ---
     print("  Calculating Dispositor Chains...")
