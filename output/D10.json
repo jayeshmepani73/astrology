@@ -179,6 +179,14 @@
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"
+        },
+        {
+          "planet": "Pranapada Lagna",
+          "longitude": "83\u00b0 47' 53.78\"",
+          "degree": "27\u00b0 58' 57.8\"",
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
         }
       ]
     },
@@ -203,6 +211,14 @@
           ],
           "is_retrograde": false,
           "is_combust": false
+        },
+        {
+          "planet": "Varnada Lagna",
+          "longitude": "300\u00b0 0' 0.0\"",
+          "degree": "0\u00b0 0' 0.0\"",
+          "nakshatra": "Dhanishta",
+          "pada": 3,
+          "nakshalord": "Mars"
         }
       ]
     },
@@ -218,13 +234,30 @@
           "pada": 4,
           "nakshalord": "Sun",
           "aliases": []
+        },
+        {
+          "planet": "Ghati Lagna",
+          "longitude": "343\u00b0 18' 26.03\"",
+          "degree": "13\u00b0 4' 20.34\"",
+          "nakshatra": "Uttara Bhadrapada",
+          "pada": 3,
+          "nakshalord": "Saturn"
         }
       ]
     },
     {
       "house": 8,
       "rashi": "Aries",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Vighati Lagna",
+          "longitude": "239\u00b0 37' 51.7\"",
+          "degree": "26\u00b0 18' 37.02\"",
+          "nakshatra": "Jyeshta",
+          "pada": 4,
+          "nakshalord": "Mercury"
+        }
+      ]
     },
     {
       "house": 9,
@@ -259,6 +292,14 @@
             "Paridhi"
           ],
           "alias": "Paridhi"
+        },
+        {
+          "planet": "Bhava Lagna",
+          "longitude": "44\u00b0 30' 34.64\"",
+          "degree": "25\u00b0 5' 46.35\"",
+          "nakshatra": "Rohini",
+          "pada": 2,
+          "nakshalord": "Moon"
         }
       ]
     },
@@ -273,6 +314,30 @@
           "nakshatra": "Pushya",
           "pada": 2,
           "nakshalord": "Saturn"
+        },
+        {
+          "planet": "Hora Lagna",
+          "longitude": "299\u00b0 12' 32.49\"",
+          "degree": "22\u00b0 5' 24.85\"",
+          "nakshatra": "Dhanishta",
+          "pada": 2,
+          "nakshalord": "Mars"
+        },
+        {
+          "planet": "Indu Lagna",
+          "longitude": "155\u00b0 41' 50.26\"",
+          "degree": "26\u00b0 58' 22.63\"",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 3,
+          "nakshalord": "Sun"
+        },
+        {
+          "planet": "Sree Lagna",
+          "longitude": "298\u00b0 20' 45.42\"",
+          "degree": "13\u00b0 27' 34.19\"",
+          "nakshatra": "Dhanishta",
+          "pada": 2,
+          "nakshalord": "Mars"
         }
       ]
     },
@@ -368,6 +433,134 @@
           "aliases": []
         }
       ]
+    }
+  ],
+  "yogas": [
+    {
+      "name": "Hara Yoga",
+      "description": "Hara Yoga (destructive power) is formed when benefic planets occupy the 4th, 8th, and 9th houses from the 7th Lord. **Formation Logic**: Locate the 7th Lord. Check positions 4, 8, and 9 from it. These must be occupied by benefics. **Effects per BPHS**: The native is energetic and strong; courageous; victorious over enemies; achieves goals; enjoys wealth and happiness. **Context**: Part of the Hari-Hara-Brahma set, focusing on destruction and transformation (Hara/Shiva).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics occupy 4th, 8th, and 9th houses from the 7th Lord."
+    },
+    {
+      "name": "Kendra/Kona Rajayoga",
+      "description": "Kendra/Kona Rajayoga is the fundamental building block of most Raja yogas in BPHS. It forms when KENDRA lords (1/4/7/10 - Vishnu Sthanas) combine with KONA lords (1/5/9 - Lakshmi Sthanas) through conjunction, mutual aspect, or exchange. The union of Vishnu (preservation/action) and Lakshmi (fortune/grace) creates royal status. **Formation Logic**: Any connection between Kendra and Kona lords: (1) Conjunction in same house; (2) Mutual aspect; (3) House exchange (Parivartana). The 1st lord can participate as both Kendra and Kona lord. **Effects per BPHS**: Creates potential for royal status (Raja Yoga); success and recognition in chosen field; authority and power; wealth accumulation; fame and reputation; respect from society; ability to influence others; protection from major obstacles. **Strength factors**: Stronger when both planets are well-dignified; strongest when occurring in Kendras or Konas themselves; results manifest primarily during related Dasha periods. **Context**: This is the theoretical foundation - most named Raja yogas are specific applications of this principle.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "KENDRA lord (1/4/7/10) combines with KONA lord (1/5/9) through conjunction, mutual aspect, or house exchange. Foundation of all Raja yogas - Vishnu-Lakshmi union."
+    },
+    {
+      "name": "Lagnadhi Yoga",
+      "description": "Lagnadhi Yoga ('Adhi from Lagna') is a Raja Yoga formed when benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna), without aspect or conjunction of malefics. **Formation Logic**: Benefics (Mercury, Jupiter, Venus) must be in the 6th, 7th, and 8th houses from the Lagna. No malefics should aspect or conjoin these benefics. **Effects per BPHS**: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister; learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house). **Difference from Chandradhi**: Forms from Lagna. **Note**: Distinct from Adhi Yoga (Lunar).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics (Mercury, Jupiter, Venus) in 6th, 7th, 8th from Lagna, without malefic aspect/conjunction."
+    },
+    {
+      "name": "Parvata Yoga",
+      "description": "Parvata Yoga ('Mountain') is an auspicious yoga from BPHS indicating eminence, stability, and elevated status like a mountain. **Formation Options**: (1) BENEFIC planets (Jupiter/Venus/Mercury) in Kendras (1/4/7/10) AND 6th & 8th houses are either EMPTY or contain ONLY benefics; OR (2) Lagna lord and 12th lord in mutual Kendras with benefic aspects. The mountain symbolizes stability, height, and permanence. **Effects per BPHS**: The native is wealthy and financially secure; eloquent and persuasive speaker; charitable and generous; learned in scriptures (Shastras); joyful and content; famous and renowned; becomes leader of community or city; attains distinguished social status and prominence; intellectual pursuits and material comforts; charismatic personality; leadership roles; financial growth; social influence; harmonious relationships; generous and popular; reaches pinnacle of chosen field; long, healthy, prosperous life. **Context**: The mountain represents someone who stands tall, stable, and visible to all - this yoga grants such elevated and unmovable status.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics in Kendras + 6th/8th houses empty or only benefics, OR Lagna lord and 12th lord in mutual Kendras with benefic aspects. Named 'Mountain' - stable eminence."
+    },
+    {
+      "name": "Sunapha Yoga",
+      "description": "Sunapha Yoga is a Lunar yoga from BPHS, formed when any planet EXCEPT Sun, Rahu, and Ketu occupies the 2nd house from the Moon. The 2nd house represents wealth, speech, and family - planets here enhance the Moon's material and communicative qualities. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Moon. Sun, Rahu, Ketu excluded. 31 possible variations exist. **Effects per BPHS and Phaladeepika**: The native is king-like with significant property and possessions; widely respected in society; renowned for intellectual capabilities; accumulates substantial wealth. **Planet-specific effects**: Mars = courage and determination; Mercury = intelligence and communication skills; Jupiter = wisdom and prosperity; Venus = creativity and charm; Saturn = discipline and hard work leading to success. **Context**: Second of the trio with Anapha and Durudhara - Sunapha emphasizes material acquisition, wealth-building, and intellectual growth from planetary support ahead of the Moon.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 2nd house from Moon. Sun, Rahu, Ketu excluded. Grants wealth, intellect, and king-like status."
+    },
+    {
+      "name": "Vapi",
+      "description": "Vapi Yoga ('Well/Tank') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets occupy either: (a) all FOUR Panaphara houses (2nd, 5th, 8th, 11th) - the succedent houses; OR (b) all FOUR Apoklima houses (3rd, 6th, 9th, 12th) - the cadent houses. Named after a well or water tank that accumulates resources. **Formation Logic**: Either all 7 planets in houses 2/5/8/11 (Panapharas), OR all 7 planets in houses 3/6/9/12 (Apoklimas). Kendras remain empty. **Effects per BPHS**: The native is capable of accumulating wealth effectively; blessed with lasting, stable wealth; enjoys happiness and prosperity; blessed with sons and progeny; free from eye afflictions and vision problems; may become a king or powerful leader. **Context**: A favorable yoga for steady accumulation - like a well that stores water. Success through gradual collection rather than sudden windfalls.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "All 7 classical planets occupy either all FOUR Panapharas (2/5/8/11) OR all FOUR Apoklimas (3/6/9/12). Kendras remain empty. Well-like accumulation pattern."
+    },
+    {
+      "name": "Parijata Yoga (Parashara)",
+      "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
+      "status": "Active",
+      "system": "Parashara/Standard",
+      "rule": "Lagna Lord in auspicious sign AND its dispositor (and dispositor's dispositor) dignified in Kendra/Trine. OR Benefics strongly influencing 11th."
+    },
+    {
+      "name": "Jaimini Rajayoga",
+      "description": "Jaimini Rajayoga encompasses multiple powerful combinations in the Jaimini system. **Supreme Raja Yoga (JUS 1.3.24-27)**: One planet simultaneously aspects **Janma Lagna (JL)**, **Hora Lagna (HL)**, and **Ghatika Lagna (GL)**. This planet is called the Yogada or Drashta. This is the HIGHEST Jaimini Raja Yoga - the native becomes a ruler or equivalent. **Secondary Raja Yogas (Chara Karaka connections)**: (1) **Atmakaraka (AK)** conjoined or in mutual Jaimini aspect with **Amatyakaraka (AmK)** - the King (soul) and Minister (career) align perfectly. (2) AK with Putrakaraka (PK) - soul purpose connects with creativity/progeny. (3) AK with Darakaraka (DK) - soul purpose aligns with partnerships. **Jaimini Aspect Rules**: Cardinal signs aspect Fixed signs (except adjacent); Fixed signs aspect Cardinal signs (except adjacent); Dual signs aspect other Dual signs. **Effects per JUS**: Leadership qualities; wealth and prosperity; public recognition; charisma; intellectual growth; career advancement; support from benefactors. **Context**: The HL represents wealth/resources, GL represents power/authority, JL represents physical self. Their triple connection = complete manifestation.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "PRIMARY: One planet aspects Janma Lagna + Hora Lagna + Ghatika Lagna (Supreme Raja Yoga). SECONDARY: AK conjoined/aspecting AmK, PK, or DK. JUS 1.3.24-27."
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "description": "Jaimini Rajayoga (Atmakaraka-Amatyakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Amatyakaraka (AmK, planet with second-highest degree - minister/career significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's purpose (AK) with the practical path to success (AmK). **Formation Logic**: Identify AK (highest degree planet) and AmK (second-highest degree planet). They must be conjunct, in mutual Jaimini aspect (sign-based), or in the same house/sign. **Effects per Jaimini Sutras**: Success in career and professional life; status and power achievement; the career aligns with soul purpose; mentors and advisors support life goals; leadership qualities manifest; financial stability through career; recognition for professional achievements; the 'minister' serves the 'king' (soul). **Context**: In Jaimini, AK is the king (soul) and AmK is the minister (career guidance) - their union indicates career success aligned with soul purpose.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system."
+    },
+    {
+      "name": "Maheshwara Yoga",
+      "description": "Maheshwara Yoga involves the Maheshwara (Great Lord, i.e., the 8th lord from Atmakaraka in Navamsha - called Rudra or Shiva position). This yoga relates to longevity and the nature of death. **Formation Logic (Jaimini)**: Calculate Atmakaraka, find its Navamsha position (Karakamsha), identify the 8th house from there - its lord is Maheshwara. The strength and placement of Maheshwara indicates longevity matters. **Effects**: Maheshwara's strength indicates longevity potential; its placement shows circumstances around end of life; benefic Maheshwara = peaceful transition; malefic/afflicted = challenges; Maheshwara's dasha can be critical; understanding Maheshwara helps in longevity assessment. **Context**: Maheshwara is literally 'Great Lord' (Shiva) - in Jaimini, this represents the lord who governs the transition from life, hence its importance in Ayur (longevity) matters.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "8th lord from Karakamsha (AK's Navamsha position). Jaimini Ayur yoga - relates to longevity and death circumstances. Maheshwara = Great Lord governing transition."
+    },
+    {
+      "name": "Padargala",
+      "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Benefic/Exalted Malefic in 5th or 9th from Yogada. Jaimini Trikona Argala."
+    },
+    {
+      "name": "Poornargala",
+      "description": "Poornargala Rajayoga ('Full Bolt/Support') is the highest form of Argala yoga in Jaimini astrology. **Formation Logic**: A Yogada planet (Aspecting Planet) placed in a Movable Sign, supported by planets in at least THREE Argala positions (2nd, 4th, 11th, 5th, or 9th from it) without obstruction (Virodha). **Effects**: Supreme Royal Status; kingly fortune; unstoppable rise; support from all quarters (financial, social, political); obstacles are removed automatically. **Context**: 'Poorna' means Full/Complete - maximum planetary support mechanism.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Yogada in Movable Sign + Planets in 3+ Argala signs (2/4/11/5/9) without obstruction. Highest Jaimini Rajayoga."
+    },
+    {
+      "name": "Sreemanta Yoga",
+      "description": "Sreemanta Yoga (Srimanta, 'The Wealthy') is a prosperity yoga from Jaimini Upadesha Sutras 1.3.15: 'Chandra Guru Shukreshu Srimantah'. **Formation Logic**: The **Moon**, **Jupiter**, OR **Venus** (any one or more of these Natural Benefics) occupies the **2nd House from the Arudha Lagna (AL)**. The 2nd from AL is also called the **Koshapada** (treasury of the image). **Singularity/Plurality**: Even ONE of these planets creates Srimanta; multiple planets amplify wealth. **Alternative per JUS**: If the Koshapada (2nd from AL or Patni Lagna) falls in signs ruled by Moon, Jupiter, or Venus, it also indicates prosperity. **Exaltation Enhancement**: If the planet is exalted (Moon in Taurus, Venus in Pisces, Jupiter in Cancer), the wealth is dynastic/institutional level. **Effects per JUS 1.3.15**: The native is exceptionally wealthy ('Srimanta'); resources flow to sustain reputation; prosperity through public-facing activities (since AL = public image); wealth sustains the native's status in society. **Context**: This is the TRUE Jaimini definition - NOT the Indu Lagna/Tara Lagna version from later commentaries like Phalaratnamala.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Moon OR Jupiter OR Venus in the 2nd house from Arudha Lagna (Koshapada). JUS 1.3.15."
+    },
+    {
+      "name": "Subhargala",
+      "description": "Subhargala (Benefic Argala) is formed in Jaimini system when benefic planets occupy or aspect the 2nd, 4th, or 11th houses from a reference point (Lagna, Moon, or any house being analyzed). Argala means 'bolt' or 'intervention' - Subhargala is benefic intervention. **Formation Logic**: Natural benefics (Jupiter, Venus, Mercury, waxing Moon) in 2nd, 4th, or 11th from reference point. Multiple benefics = stronger Argala. 3rd, 10th, and 12th houses can cause Virodha (obstruction) Argala. **Effects per Jaimini Sutras**: Positive intervention in the matters of the reference house; support and resources flow toward that area of life; 2nd position = wealth/family support; 4th position = emotional/property support; 11th position = gains/fulfillment support; benefic influences protect and enhance the house's significations. **Context**: Argala is a key Jaimini concept - Subhargala specifically refers to positive, supportive intervention from benefic planets.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Benefics in 2nd, 4th, or 11th from reference point (Lagna/Moon/house). Jaimini Argala concept - benefic 'intervention' supporting that life area. Obstructable from 3rd/10th/12th."
+    },
+    {
+      "name": "Satkalatra Yoga",
+      "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
+      "status": "Active",
+      "system": "Bhrigu Samhita",
+      "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter."
+    },
+    {
+      "name": "Guru Gangadhara Yoga",
+      "description": "Guru Gangadhara Yoga is a spiritual combination in Bhrigu Nandi Nadi formed by Saturn, Moon, and Jupiter. 'Gangadhara' refers to Lord Shiva holding the Ganges (Moon) on his head. Saturn (Karma) meets Moon (Mind/Water) and Jupiter (Guru/Wisdom). This creates a person of deep philosophical wisdom, often a psychologist, counselor, or spiritual guide. They may have 'healing hands' and a destiny linked to serving others through knowledge and emotional support.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Saturn, Moon, and Jupiter in Conjunction or Mutual Trines (1-5-9 relationship)."
+    },
+    {
+      "name": "Shrapit Yoga",
+      "description": "Shrapit Yoga ('Cursed') is formed when Saturn and Rahu are CONJUNCT in the horoscope. This is considered one of the most challenging yogas, indicating karmic debts from past lives that manifest as significant obstacles in the current life. **Formation Logic**: Saturn and Rahu in the same house/sign (conjunction). The house placement determines the life area most affected. **Effects per classical texts**: Past life karma creating present obstacles; relationship difficulties, especially delays or denials in marriage; health issues, particularly chronic conditions; financial struggles; mental tension and anxiety; obstacles in career progress; may affect family harmony; feelings of being 'cursed' or unlucky. **Remedial measures**: The texts prescribe specific remedies including worship of Lord Shiva, charity, and mantra recitation to mitigate effects. **Context**: Saturn represents karma and restrictions, Rahu represents obsession and past-life debts - their union creates a 'curse' pattern requiring karmic resolution.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Saturn and Rahu in Conjunction (occupying the same sign)."
+    },
+    {
+      "name": "Hara Yoga (Specific)",
+      "description": "Hara Yoga (Specific Variant) from BPHS Ch 36. **Formation Logic**: Benefics in 4, 9, 8 from 7th Lord. **Effects**: Happy, learned, and blessed with sons. **Context**: Protection of partnership/fortune axis.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics in 4, 9, 8 from 7th Lord."
     }
   ]
 }

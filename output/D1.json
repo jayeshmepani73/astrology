@@ -42,6 +42,14 @@
           "pada": 4,
           "nakshalord": "Sun",
           "aliases": []
+        },
+        {
+          "planet": "Bhava Lagna",
+          "longitude": "44\u00b0 30' 34.64\"",
+          "degree": "14\u00b0 30' 34.64\"",
+          "nakshatra": "Rohini",
+          "pada": 2,
+          "nakshalord": "Moon"
         }
       ]
     },
@@ -94,6 +102,14 @@
         },
         {
           "planet": "Pranapada",
+          "longitude": "83\u00b0 47' 53.78\"",
+          "degree": "23\u00b0 47' 53.78\"",
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
+        },
+        {
+          "planet": "Pranapada Lagna",
           "longitude": "83\u00b0 47' 53.78\"",
           "degree": "23\u00b0 47' 53.78\"",
           "nakshatra": "Punarvasu",
@@ -231,6 +247,14 @@
           ],
           "is_retrograde": true,
           "is_combust": false
+        },
+        {
+          "planet": "Indu Lagna",
+          "longitude": "155\u00b0 41' 50.26\"",
+          "degree": "5\u00b0 41' 50.26\"",
+          "nakshatra": "Uttara Phalguni",
+          "pada": 3,
+          "nakshalord": "Sun"
         }
       ]
     },
@@ -278,6 +302,14 @@
           ],
           "is_retrograde": true,
           "is_combust": false
+        },
+        {
+          "planet": "Vighati Lagna",
+          "longitude": "239\u00b0 37' 51.7\"",
+          "degree": "29\u00b0 37' 51.7\"",
+          "nakshatra": "Jyeshta",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -329,13 +361,38 @@
           "pada": 1,
           "nakshalord": "Moon",
           "aliases": []
+        },
+        {
+          "planet": "Hora Lagna",
+          "longitude": "299\u00b0 12' 32.49\"",
+          "degree": "29\u00b0 12' 32.49\"",
+          "nakshatra": "Dhanishta",
+          "pada": 2,
+          "nakshalord": "Mars"
+        },
+        {
+          "planet": "Sree Lagna",
+          "longitude": "298\u00b0 20' 45.42\"",
+          "degree": "28\u00b0 20' 45.42\"",
+          "nakshatra": "Dhanishta",
+          "pada": 2,
+          "nakshalord": "Mars"
         }
       ]
     },
     {
       "house": 10,
       "rashi": "Aquarius",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Varnada Lagna",
+          "longitude": "300\u00b0 0' 0.0\"",
+          "degree": "0\u00b0 0' 0.0\"",
+          "nakshatra": "Dhanishta",
+          "pada": 3,
+          "nakshalord": "Mars"
+        }
+      ]
     },
     {
       "house": 11,
@@ -349,6 +406,14 @@
           "pada": 4,
           "nakshalord": "Mercury",
           "aliases": []
+        },
+        {
+          "planet": "Ghati Lagna",
+          "longitude": "343\u00b0 18' 26.03\"",
+          "degree": "13\u00b0 18' 26.03\"",
+          "nakshatra": "Uttara Bhadrapada",
+          "pada": 3,
+          "nakshalord": "Saturn"
         }
       ]
     },
@@ -470,13 +535,6 @@
       "rule": "Benefic/Exalted Malefic in 5th or 9th from Yogada. Jaimini Trikona Argala."
     },
     {
-      "name": "Parama Raja Yoga (Jaimini)",
-      "description": "The Supreme Raja Yoga (Maharaja Yoga) is the highest Raja Yoga in Jaimini per JUS 1.3.24-27. **Formation Logic**: A SINGLE planet simultaneously aspects (via Jaimini Rashi Drishti) the **Janma Lagna (JL)**, **Hora Lagna (HL)**, AND **Ghatika Lagna (GL)**. This planet is called the **Yogada** (giver of the yoga) or **Drashta** (seer/aspector). **Jaimini Aspect Rules**: Cardinal signs (Aries/Cancer/Libra/Capricorn) aspect all Fixed signs except the adjacent one. Fixed signs (Taurus/Leo/Scorpio/Aquarius) aspect all Cardinal signs except adjacent. Dual signs (Gemini/Virgo/Sagittarius/Pisces) aspect all other Dual signs. **Significance of Three Lagnas**: JL = physical body/self manifestation; HL = wealth and resources (calculated from Sun's position); GL = power and authority (calculated from Moon's position). When one planet connects all three, the native manifests complete sovereignty. **Effects per JUS**: The native becomes a ruler or equivalent in status; commands wealth (HL), power (GL), and physical agency (JL) simultaneously; supreme recognition and authority; kings, CEOs, heads of state. **Context**: This supersedes all other Jaimini Raja Yogas in potency.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "ONE planet aspects Janma Lagna + Hora Lagna + Ghatika Lagna simultaneously via Jaimini Rashi Drishti. JUS 1.3.24-27."
-    },
-    {
       "name": "Poornargala",
       "description": "Poornargala Rajayoga ('Full Bolt/Support') is the highest form of Argala yoga in Jaimini astrology. **Formation Logic**: A Yogada planet (Aspecting Planet) placed in a Movable Sign, supported by planets in at least THREE Argala positions (2nd, 4th, 11th, 5th, or 9th from it) without obstruction (Virodha). **Effects**: Supreme Royal Status; kingly fortune; unstoppable rise; support from all quarters (financial, social, political); obstacles are removed automatically. **Context**: 'Poorna' means Full/Complete - maximum planetary support mechanism.",
       "status": "Active",
@@ -498,13 +556,6 @@
       "rule": "Yogada in Fixed Sign AND planets in 2 of 3 primary Argala positions (2 out of: 2nd, 4th, 11th from Yogada). JUS 1.1.5-10."
     },
     {
-      "name": "Vahan Yoga (Jaimini)",
-      "description": "Vahan Yoga ('Vehicle/Conveyance') in Jaimini system is from JUS 1.4.44: 'Sukra Chandrau Va' (Venus and Moon, alternatively). **Formation Logic**: **Venus** AND/OR **Moon** occupy the **4th house from the Karakamsa** (4th from the Navamsa sign of the Atmakaraka). **Singularity/Plurality**: Venus alone OR Moon alone creates Vahan Yoga; both together amplify the results. **Effects per JUS 1.4.44**: The native acquires vehicles, conveyances, and means of transport; luxury items (Venus signification); comfort and property (4th house + Moon signification); palanquins/royal conveyances in classical context = modern cars, aircraft, boats. **Strength Considerations**: Venus/Moon exalted or in own sign = high-end/luxury vehicles. Venus/Moon debilitated = vehicles with problems or losses through vehicles. **Important Distinction**: This is the Jaimini Karakamsa-based definition from the Sutras - distinct from the general Vedic '4th house + Venus' rule which is Parashari.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Venus AND/OR Moon in the 4th house from Karakamsa. JUS 1.4.44."
-    },
-    {
       "name": "Tejo Agni Yoga",
       "description": "Tejo Agni Yoga ('Radiant Fire') is a Nadi yoga formed by the combination of Sun (Tejas/Radiance) and Mars (Agni/Fire). **Formation Logic**: Sun and Mars in conjunction or mutual aspect. **Effects per Nadi Texts**: Intense heat and energy; high ambition and drive; leadership qualities; 'burning' capability; success in competitive fields; potential for aggression or temper; technical/mechanical skills; Pitta constitution dominance. **Context**: Combines the Soul's radiance (Sun) with Action's fire (Mars) - creates a powerhouse of energy.",
       "status": "Active",
@@ -517,6 +568,13 @@
       "status": "Active",
       "system": "Garga Hora",
       "rule": "(Rahu Lagna + Moon 6/9) OR (Rahu 4th + Moon in Angle)."
+    },
+    {
+      "name": "Vidya Yoga",
+      "description": "Vidya Yoga indicates deep learning and academic excellence. **Formation Logic**: Conjunction of the 2nd Lord (accumulated knowledge/speech) and the 5th Lord (intellect/creativity). **Effects**: The native is a scholar or academic; possesses great wisdom and memory; excels in studies and examinations; skilled in poetry or mathematics; respected for their learning. **Context**: Fusion of the House of Speech (2nd) and House of Mind (5th).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Conjunction of 2nd Lord and 5th Lord."
     }
   ]
 }

@@ -68,9 +68,16 @@ def bhava_lagna(birth, sun_lon):
     # 1 Sign per 5 Ghatis -> Ishta/5 * 30 = Ishta * 6
     return normalize(sun_lon + (ishta * 6.0))
 
-def sree_lagna(birth, moon_lon):
-    ishta = get_ishta_ghati(birth)
-    return normalize(moon_lon + (ishta * 1.25))
+def sree_lagna(birth, moon_lon, asc_lon=0.0):
+    # Rule: Ascendant + ((Moon passed in Nakshatra / Total Nakshatra) * 360)
+    # Nakshatra span = 13 deg 20 min = 13.3333 deg
+    nak_span = 13.3333333333
+    moon_in_nak = moon_lon % nak_span
+    progress_ratio = moon_in_nak / nak_span
+    
+    # Add to Ascendant
+    sl = asc_lon + (progress_ratio * 360.0)
+    return normalize(sl)
 
 def indu_lagna(asc_lon, moon_lon):
     asc_sign = int(asc_lon / 30)
@@ -251,18 +258,22 @@ def get_sudarshana_chakra(asc_lon, planet_positions):
         "Sun_Chart": _chart(planet_positions.get("Sun", 0.0))
     }
 
-def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
+def get_all_special_lagnas_raw(birth, sun_lon, moon_lon, asc_lon, pp_lon):
     hl = hora_lagna(birth, sun_lon)
     return {
-        "Hora Lagna": to_dms(hl),
-        "Ghati Lagna": to_dms(ghati_lagna(birth, sun_lon)),
-        "Vighati Lagna": to_dms(vighati_lagna(birth, sun_lon)),
-        "Bhava Lagna": to_dms(bhava_lagna(birth, sun_lon)),
-        "Pranapada Lagna": to_dms(pp_lon),
-        "Indu Lagna": to_dms(indu_lagna(asc_lon, moon_lon)),
-        "Sree Lagna": to_dms(sree_lagna(birth, moon_lon)),
-        "Varnada Lagna": to_dms(varnada_lagna(asc_lon, hl))
+        "Hora Lagna": hl,
+        "Ghati Lagna": ghati_lagna(birth, sun_lon),
+        "Vighati Lagna": vighati_lagna(birth, sun_lon),
+        "Bhava Lagna": bhava_lagna(birth, sun_lon),
+        "Pranapada Lagna": pp_lon,
+        "Indu Lagna": indu_lagna(asc_lon, moon_lon),
+        "Sree Lagna": sree_lagna(birth, moon_lon, asc_lon),
+        "Varnada Lagna": varnada_lagna(asc_lon, hl)
     }
+
+def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
+    raw = get_all_special_lagnas_raw(birth, sun_lon, moon_lon, asc_lon, pp_lon)
+    return {k: to_dms(v) for k, v in raw.items()}
 
 def get_bhrigu_bindu_info(bindu_lon, asc_lon):
     from astrology.core import get_sign

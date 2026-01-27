@@ -126,423 +126,220 @@ class YogaVerifier:
         if not name:
             return False
         n = name.lower().strip()
-        
-        # Exact/Specific checks to avoid overlap
-        if n in ["adhi yoga", "adhi yoga (chandradhi)", "adhi (chandradhi)"]: return self._check_adhi_yoga(ctx)
-        if n == "lagnadhi yoga": return self._check_lagnadhi(ctx)
-    
-        # --- Garga & Nadi Specific Checks (Priority) ---
-        if "vishesha" in n and "garga" in n: return self._check_vishesha_raja_garga(ctx)
-        if "chatra" in n and "garga" in n: return self._check_chatra_garga(ctx)
-        if "garga mula" in n: return self._check_garga_mula_raja(ctx)
-        if "sthira" in n and "rashi" in n: return self._check_sthira_rashi_raja(ctx)
-        
-        if "arishta" in n and "garga" in n:
-            if "mars" in n and "jupiter" in n: return self._check_arishta_garga_mars_jup(ctx)
-            if "rahu" in n and "moon" in n: return self._check_arishta_garga_rahu_moon(ctx)
-            if "bhanga" in n: return self._check_arishta_bhanga_kendra_shubha(ctx)
-
-        if "dhana" in n and "garga" in n: return self._check_dhana_garga_specific(ctx)
-        
-        if "chandra" in n and "mouleeswara" in n: return self._check_chandra_mouleeswara(ctx)
-        if "brihat" in n and "dhana" in n: return self._check_brihat_dhana(ctx)
-        if "dattatreya" in n: return self._check_dattatreya(ctx)
-        if "dharma" in n and "karma" in n and "saptarishi" in n: return self._check_dharma_karma_saptarishi(ctx)
-        if "dharma" in n and "karma" in n and "bhrigu" in n: return self._check_dharma_karma_bhrigu(ctx)
-        
-        if "surya" in n and "vyaya" in n: return self._check_surya_vyaya(ctx)
-        if "tejo" in n and "agni" in n: return self._check_tejo_agni(ctx)
-        
-        # New Additions
-        if "makuta" in n: return self._check_makuta(ctx)
-        if "kantaka" in n or "mullu" in n: return self._check_mullu(ctx)
-        if "muni" in n and "ayu" in n: return self._check_sage_life_span(ctx)
-        if "sreemanta" in n: return self._check_sreemanta(ctx)
-        if "suki" in n and "nadi" in n: return self._check_suki_nadi(ctx)
-        if "vimsati" in n: return self._check_vimsati_dina_mrityu(ctx)
-        
-        if "trimurti" in n: return self._check_trimurti_yoga(ctx)
-        if "kendra" in n and "kona" in n: return self._check_kendra_kona_rajayoga(ctx)
-        if n == "parijata yoga": return self._check_parijata_classic(ctx)
-        if "jaimini" in n and "supreme" in n: return self._check_jaimini_rajayoga(ctx)
-        
-        # -----------------------------------------------
-
-        if "gaja" in n and "kesari" in n: return self._check_gaja_kesari(ctx)
-        if "kemadruma" in n: return self._check_kemadruma(ctx)
-        if "senadhipa" in n: return self._check_senadhipa(ctx)
-        
-        if n == "amala" or n == "amala yoga": return self._check_amala(ctx)
+        if n == "adhi yoga": return self._check_adhi_yoga(ctx)
+        if n == "amala": return self._check_amala(ctx)
+        if n == "amitayu yoga": return self._check_amitayu(ctx)
+        if n == "amsavatara yoga": return self._check_amsavatara(ctx)
+        if n == "anapha yoga": return self._check_anapha(ctx)
+        if n == "ardhachandra": return self._check_ardhachandra(ctx)
         if n == "asubha yoga": return self._check_asubha(ctx)
-        if "dharma" in n and "karmadhipati" in n: return self._check_dharma_karmadhipati(ctx)
-        if "tejo agni" in n: return is_conjunct("Sun", "Mars", ctx["planets"]) # Nadi - Sun + Mars
-        if "ubhayachari" in n: return self._check_ubhayachari(ctx)
-        
-        # Include Vasi/Vesi as they are related to Ubhayachari and simple
-        if n.startswith("vasi"): return self._check_vasi(ctx)
-        if n.startswith("vesi"): return self._check_vesi(ctx)
+        if n == "bhadra dosha": return self._check_bhadra_dosha(ctx)
+        if n == "bhadra yoga": return self._check_bhadra(ctx)
+        if n == "bheri yoga": return self._check_bheri(ctx)
+        if n == "brahma (trimurti)": return self._check_brahma_trimurti(ctx)
+        if n == "budhaditya": return self._check_budhaditya(ctx)
+        if n == "chakra": return self._check_chakra(ctx)
+        if n == "chamara": return self._check_chamara(ctx)
+        if n == "chandra mangala yoga": return self._check_chandra_mangala(ctx)
+        if n == "chapa": return self._check_chapa(ctx)
+        if n == "chatra": return self._check_chatra(ctx)
+        if n == "danda": return self._check_danda(ctx)
+        if n == "daridra yoga": return self._check_daridra_11th_lord(ctx)
+        if n == "devendra yoga": return self._check_devendra(ctx)
+        if n == "dharma-karmadhipati": return self._check_dharma_karmadhipati(ctx)
+        if n == "durudhara": return self._check_durudhara(ctx)
+        if n == "gada": return self._check_gada(ctx)
+        if n == "gaja-kesari": return self._check_gaja_kesari(ctx)
+        if n == "gola": return self._check_gola(ctx)
+        if n == "goluka pravrajya yoga": return self._check_goluka_pravrajya(ctx)
+        if n == "gulika dosha": return self._check_gulika_dosha(ctx)
+        if n == "hala": return self._check_hala(ctx)
+        if n == "hamsa pravrajya yoga": return self._check_hamsa_pravrajya(ctx)
+        if n == "hamsa yoga": return self._check_hamsa(ctx)
+        if n == "hara yoga": return self._check_hara_specific(ctx)
+        if n == "hari (trimurti)": return self._check_hari_trimurti(ctx)
+        if n == "harihara brahma yoga": return self._check_brahma_specific(ctx)
+        if n == "kahala yoga": return self._check_kahala(ctx)
+        if n == "kalanidhi yoga": return self._check_kalanidhi(ctx)
+        if n == "kalpadruma yoga": return self._check_kalpadruma(ctx)
+        if n == "kamala": return self._check_kamala(ctx)
+        if n == "kedara yoga": return self._check_kedara(ctx)
+        if n == "kemadruma yoga": return self._check_kemadruma(ctx)
+        if n == "kendra/kona rajayoga": return self._check_kendra_kona_rajayoga(ctx)
+        if n == "khadga": return self._check_khadga(ctx)
+        if n == "koota": return self._check_koota(ctx)
+        if n == "kurma yoga": return self._check_kurma(ctx)
+        if n == "kusuma yoga": return self._check_kusuma(ctx)
+        if n == "kuta yoga": return self._check_nabhasa_akriti("kuta yoga", ctx)
+        if n == "lagnadhi yoga": return self._check_lagnadhi(ctx)
+        if n == "lakshmi yoga": return self._check_lakshmi(ctx)
+        if n == "maala": return self._check_maala(ctx)
+        if n == "mahabhagya": return self._check_mahabhagya(ctx)
+        if n == "makuta yoga": return self._check_makuta(ctx)
+        if n == "malavya yoga": return self._check_malavya(ctx)
+        if n == "matsya yoga": return self._check_matsya(ctx)
+        if n == "mridanga": return self._check_mridanga(ctx)
+        if n == "muni ayu yoga": return False
+        if n == "musala": return self._check_musala(ctx)
+        if n == "nala": return self._check_nala(ctx)
+        if n == "nauka": return self._check_nauka(ctx)
+        if n == "neechabhanga": return self._check_neechabhanga(ctx)
+        if n == "parijata yoga": return False
+        if n == "parvata yoga": return self._check_parvata(ctx)
+        if n == "pasha yoga": return self._check_pasha(ctx)
+        if n == "rajju": return self._check_rajju(ctx)
+        if n == "ruchaka yoga": return self._check_ruchaka(ctx)
+        if n == "sakata": return self._check_nabhasa_akriti("sakata", ctx)
+        if n == "samudra": return self._check_samudra(ctx)
+        if n == "sara": return self._check_sara(ctx)
+        if n == "sarada yoga": return self._check_sarada(ctx)
+        if n == "sarpa": return self._check_nabhasa_dala("sarpa", ctx)
+        if n == "sasa yoga": return self._check_sasa(ctx)
+        if n == "shakata yoga": return self._check_shakata(ctx)
+        if n == "shakti": return self._check_shakti(ctx)
+        if n == "shakti pravrajya yoga": return False
+        if n == "shankha yoga": return self._check_shankha(ctx)
+        if n == "shoola yoga (arishta)": return self._check_shoola_arishta(ctx)
+        if n == "shoola yoga (nabhasa)": return self._check_nabhasa_akriti("shoola yoga (nabhasa)", ctx)
+        if n == "srikantha yoga": return self._check_srikantha(ctx)
+        if n == "srinatha yoga": return self._check_srinatha(ctx)
+        if n == "sringataka": return self._check_sringataka(ctx)
+        if n == "subha yoga": return self._check_subha(ctx)
+        if n == "sunapha yoga": return self._check_sunapha(ctx)
+        if n == "trimurti yoga": return self._check_trimurti_yoga(ctx)
+        if n == "ubhayachari": return self._check_ubhayachari(ctx)
+        if n == "vajra": return self._check_vajra(ctx)
+        if n == "vajra yoga (parashara)": return self._check_nabhasa_akriti("vajra yoga (parashara)", ctx)
+        if n == "vapi": return self._check_vapi(ctx)
+        if n == "vasi": return self._check_vasi(ctx)
+        if n == "veena yoga": return self._check_nabhasa_akriti("veena yoga", ctx)
+        if n == "vesi yoga": return self._check_vesi(ctx)
+        if n == "vibhuka pravrajya yoga": return self._check_brihat_dhana(ctx)
+        if n == "vihaga": return self._check_vihaga(ctx)
+        if n == "virinchi yoga": return self._check_virinchi(ctx)
+        if n == "vishnu": return self._check_vishnu(ctx)
+        if n == "yava": return self._check_yava(ctx)
+        if n == "yuga yoga": return self._check_yuga(ctx)
+        if n == "yupa": return self._check_yupa(ctx)
+        if n == "daridra yoga (phaladeepika)": return False
+        if n == "dur yoga": return self._check_vipareeta_raja(6, ctx)
+        if n == "duskrti yoga": return False
+        if n == "harsha yoga": return self._check_vipareeta_raja(6, ctx)
+        if n == "kuhu yoga": return self._check_vipareeta_raja(4, ctx)
+        if n == "nirbhagya yoga": return False
+        if n == "pamara yoga": return False
+        if n == "sarala yoga": return self._check_vipareeta_raja(8, ctx)
+        if n == "vimala yoga": return self._check_vipareeta_raja(12, ctx)
+        if n == "parijata yoga (parashara)": return self._check_parijata_classic(ctx)
+        if n == "vasumati yoga": return self._check_vasumati_yoga(ctx)
+        if n == "ardhargala": return self._check_ardhargala(ctx)
+        if n == "jaimini ayu yoga": return self._check_jaimini_ayu(ctx)
+        if n == "jaimini daridra yoga": return self._check_jaimini_daridra(ctx)
+        if n == "jaimini kemadruma yoga": return self._check_jaimini_kemadruma(ctx)
+        if n == "jaimini rajayoga": return self._check_jaimini_rajayoga(ctx)
+        if n == "jaimini rajayoga (ak-amk)": return self._check_jaimini_ak_amk(ctx)
+        if n == "jaimini rajayoga (ak-dk)": return self._check_jaimini_ak_dk(ctx)
+        if n == "jaimini rajayoga (ak-pk)": return self._check_jaimini_ak_pk(ctx)
+        if n == "jaimini rajayoga (amk-pk)": return self._check_jaimini_amk_pk(ctx)
+        if n == "karakamsa-guru krishi yoga": return self._check_karakamsa_guru_krishi(ctx)
+        if n == "maheshwara yoga": return self._check_maheshwara(ctx)
+        if n == "padargala": return self._check_padargala(ctx)
+        if n == "parajata yoga": return self._check_parajata(ctx)
+        if n == "parama raja yoga (jaimini)": return self._check_parama_raja(ctx)
+        if n == "poornargala": return self._check_poornargala(ctx)
+        if n == "senadhipa yoga": return self._check_senadhipa(ctx)
+        if n == "sreemanta yoga": return self._check_sreemanta(ctx)
+        if n == "subhargala": return self._check_subhargala(ctx)
+        if n == "tripadargala": return self._check_tripadargala(ctx)
+        if n == "upapada yoga": return self._check_upapada(ctx)
+        if n == "vahan yoga (jaimini)": return self._check_vahan(ctx)
+        if n == "paramparagat vivah yoga": return self._check_paramparagat_vivah(ctx)
+        if n == "rashmi yoga": return self._check_rashmi_yoga(ctx)
+        if n == "satkalatra yoga": return self._check_satkalatra_yoga(ctx)
+        if n == "subharya yoga": return self._check_subharya_yoga(ctx)
+        if n == "bhu dhana yoga": return self._check_brihat_dhana(ctx)
+        if n == "brahmanda buddhi yoga": return self._check_brahmanda_buddhi(ctx)
+        if n == "brihat dhana yoga": return self._check_brihat_dhana(ctx)
+        if n == "chandra mouleeswara yoga": return self._check_chandra_mouleeswara(ctx)
+        if n == "dattatreya yoga": return self._check_dattatreya(ctx)
+        if n == "dharma-karma yoga (saptarishi)": return self._check_dharma_karma_saptarishi(ctx)
+        if n == "dharma-karmadhipati yoga (bhrigu)": return False
+        if n == "guru gangadhara yoga": return self._check_hara_specific(ctx)
+        if n == "guru-chandra yoga": return self._check_guru_chandra(ctx)
+        if n == "kantaka yoga (nadi)": return False
+        if n == "sanjeevani yoga": return self._check_sanjeevani(ctx)
+        if n == "saraswati yoga (nadi)": return False
+        if n == "sharada yoga": return self._check_sharada(ctx)
+        if n == "shrapit yoga": return self._check_shrapit(ctx)
+        if n == "sivaraja yoga": return self._check_sivaraja(ctx)
+        if n == "suki nadi yoga": return self._check_suki_nadi(ctx)
+        if n == "tejo agni yoga": return self._check_tejo_agni(ctx)
+        if n == "ashta lakshmi yoga": return False
+        if n == "homeless yoga": return False
+        if n == "venus-node raja yoga": return False
+        if n == "arishta bhanga (kendra-shubha)": return self._check_arishta_bhanga_kendra_shubha(ctx)
+        if n == "arishta yoga (garga - mars/jupiter exchange)": return False
+        if n == "arishta yoga (garga - rahu/moon)": return False
+        if n == "chatra yoga (garga)": return self._check_chatra_garga(ctx)
+        if n == "dhana yoga (garga - saturn/mars/moon/sun)": return False
+        if n == "garga mula raja yoga": return self._check_garga_mula_raja(ctx)
+        if n == "rajayoga (garga - jupiter lagna, venus 12th)": return False
+        if n == "rajayoga (garga - jupiter in 8th, venus in 3rd)": return False
+        if n == "rajayoga (garga - libra lagna specific)": return False
+        if n == "rajayoga (garga - moon & mercury in gemini 9th)": return False
+        if n == "rajayoga (garga - moon/saturn 2nd, jupiter aries)": return False
+        if n == "rajayoga (garga - saturn 6th libra)": return False
+        if n == "rajayoga (garga - sun in 9th leo)": return False
+        if n == "rajayoga (garga - venus/jupiter/moon pisces)": return False
+        if n == "shashta-varsha mrityu yoga": return self._check_shashta_varsha_mrityu(ctx)
+        if n == "shubha yoga (garga - jiva lagna)": return False
+        if n == "sthira-rashi raja yoga": return self._check_sthira_rashi_raja(ctx)
+        if n == "surya-vyaya daridra yoga (garga)": return self._check_surya_vyaya_daridra_garga(ctx)
+        if n == "vimsati-dina mrityu yoga": return self._check_vimsati_dina_mrityu(ctx)
+        if n == "vishesha raja yoga (garga)": return self._check_vishesha_raja_garga(ctx)
+        if n == "deva mani yoga": return self._check_deva_mani_yoga(ctx)
+        if n == "jayamangala yoga": return False
+        if n == "chandratreya yoga": return False
+        if n == "pushkala yoga (bharadvaja)": return False
+        if n == "brihaspati raja yoga": return False
+        if n == "gurumangala yoga": return False
+        if n == "kaal sarp yoga": return self._check_kaalsarp(ctx)
+        if n == "dhana-karma yoga": return self._check_kashyapa_dhana(ctx)
+        if n == "dharma-karma yoga (kashyapa)": return False
+        if n == "jivatma yoga": return False
+        if n == "karma-klesha yoga": return False
+        if n == "pitra-dosha yoga (kashyapa)": return False
+        if n == "pitra-matra yoga": return False
+        if n == "bahistree yoga": return False
+        if n == "brahmaloka yoga": return False
+        if n == "devaloka yoga": return self._check_devaloka_yoga(ctx)
+        if n == "gopura yoga": return self._check_gopura_yoga(ctx)
+        if n == "paravata yoga": return False
+        if n == "parijata yoga (lomasa)": return False
+        if n == "shakravahana yoga": return False
+        if n == "shridhama yoga": return False
+        if n == "simhasana yoga": return self._check_simhasana_yoga(ctx)
+        if n == "kamala yoga (saunaka)": return self._check_nabhasa_akriti("kamala yoga (saunaka)", ctx)
+        if n == "vajra yoga (saunaka)": return self._check_nabhasa_akriti("vajra yoga (saunaka)", ctx)
+        if n == "gauri yoga": return False
+        if n == "lakshmi-narayana yoga": return self._check_lakshmi_narayana(ctx)
+        if n == "karmadhipati yoga": return self._check_karmadhipati(ctx)
+        if n == "bhagya yoga": return self._check_bhagya_yoga(ctx)
+        if n == "vidya yoga": return self._check_vidya_yoga(ctx)
+        if n == "indra yoga": return self._check_indra_yoga(ctx)
+        if n == "shakra yoga": return self._check_shakra_yoga(ctx)
+        if n == "vishwa yoga": return self._check_vishwa_yoga(ctx)
+        if n == "kala yoga": return self._check_kala_yoga(ctx)
+        if n == "subhapada yoga": return self._check_subhapada(ctx)
+        if n == "narayana yoga": return self._check_narayana_angular(ctx)
+        if n == "shiva yoga": return self._check_shiva_yoga_raj(ctx)
+        if n == "brahma yoga (specific)": return self._check_brahma_specific(ctx)
+        if n == "hari yoga (specific)": return self._check_hari_specific(ctx)
+        if n == "hara yoga (specific)": return self._check_hara_specific(ctx)
 
-        # Batch 2: Mahapurusha, Lunar (Remaining), Sankhya
-        
-        # Mahapurusha
-        if "ruchaka" in n: return self._check_ruchaka(ctx)
-        if "bhadra" in n: return self._check_bhadra(ctx)
-        if "hamsa" in n: return self._check_hamsa(ctx)
-        if "malavya" in n: return self._check_malavya(ctx)
-        if "sasa" in n or "shasha" in n: return self._check_sasa(ctx)
-        
-        # Lunar
-        if "sunapha" in n: return self._check_sunapha(ctx)
-        if "anapha" in n: return self._check_anapha(ctx)
-        if "durudhara" in n: return self._check_durudhara(ctx)
-        
-        # Special catch for Shoola Arishta
-        if "shoola" in n and "arishta" in n: return self._check_shoola_arishta(ctx)
-
-        # Sankhya (Nabhasa)
-        for s in ["gola", "yuga", "sula", "shoola", "kedara", "pasha", "damini", "vallaki", "veena"]:
-             if s in n:
-                 return self._check_nabhasa_sankhya(n, ctx)
-                 
-        # Batch 3: Nabhasa Akriti, Ashraya, Dala
-        
-        # Ashraya
-        if n in ["rajju", "musala", "nala"]: return self._check_nabhasa_ashraya(n, ctx)
-        
-        # Dala
-        if n in ["mala", "sarpa"]: return self._check_nabhasa_dala(n, ctx)
-        
-        # Akriti
-        akriti_list = ["gada", "sakata", "vihaga", "sringataka", "hala", "vajra", "yava", 
-                       "kamala", "vapi", "yupa", "shara", "shakti", "danda", "nauka", 
-                       "koota", "chatra", "chapa", "ardhachandra", "chakra", "samudra"]
-        # Use strict matching if needed, but these names are unique enough usually
-        for ak in akriti_list:
-            if ak in n and "kamala" not in n: # Avoid identifying Kamala unless strict
-                 return self._check_nabhasa_akriti(n, ctx)
-            if ak == "kamala" and "kamala" in n: # Special case for Kamala (Shape)
-                 return self._check_nabhasa_akriti(n, ctx)
-
-        # Batch 4: Named Raja Yogas
-        if "lakshmi" in n: return self._check_lakshmi(ctx)
-        if "gouri" in n: return self._check_gouri(ctx)
-        if "saraswati" in n: return self._check_saraswati(ctx)
-        if "srinatha" in n: return self._check_srinatha(ctx)
-        if "chamara" in n: return self._check_chamara(ctx)
-        if "shankha" in n: return self._check_shankha(ctx)
-        if "bheri" in n: return self._check_bheri(ctx)
-        if "mridanga" in n: return self._check_mridanga(ctx)
-
-        if "bheri" in n: return self._check_bheri(ctx)
-        if "mridanga" in n: return self._check_mridanga(ctx)
-
-        # Batch 5: Conjunctions, Parivartana, Shakata
-        if "budhaditya" in n: return self._check_budha_aditya(ctx) # Single word variant
-        if "budha" in n and "aditya" in n: return self._check_budha_aditya(ctx)
-        if "subhargala" in n: return self._check_subhargala(ctx) # Jaimini Argala
-        if "chandra" in n and "mangala" in n: return self._check_chandra_mangala(ctx)
-        if "guru" in n and "mangala" in n: return self._check_guru_mangala(ctx)
-        if "lakshmi" in n and "narayana" in n: return self._check_lakshmi_narayana(ctx)
-        
-        if "shakata" in n: return self._check_shakata(ctx)
-        
-        if "parivartana" in n or "parivartan" in n: return self._check_parivartana(n, ctx)
-        if n in ["maha yoga", "khala yoga", "dainya yoga"]: return self._check_parivartana(n, ctx)
-
-        # Batch 6: Subha, Kahala, Parvata, Chatussagara, Rajalakshana, Harihara Brahma
-        if "subha" in n and "asubha" not in n: return self._check_subha(ctx) # Avoid matching Asubha
-        if "kahala" in n: return self._check_kahala(ctx)
-        if "parvata" in n: return self._check_parvata(ctx)
-        if "chatussagara" in n: return self._check_chatussagara(ctx)
-        if "rajalakshana" in n: return self._check_rajalakshana(ctx)
-        if "harihara" in n and "brahma" in n: return self._check_harihara_brahma(ctx)
-
-        if "harihara" in n and "brahma" in n: return self._check_harihara_brahma(ctx)
-
-        # Batch 7: Complex Yogas
-        if "kalpadruma" in n or "parijata" in n: return self._check_kalpadruma(ctx)
-        if "neechabhanga" in n: return self._check_neechabhanga(ctx)
-
-        # Batch 8: Lunar & Others
-        if "sunapha" in n: return self._check_sunapha(ctx)
-        if "anapha" in n: return self._check_anapha(ctx)
-        if "durudhara" in n or "dhurdhua" in n: return self._check_durudhara(ctx)
-        if "kusuma" in n: return self._check_kusuma(ctx)
-
-        # Batch 9: Nabhasa Akriti Extension
-        if "yupa" in n: return self._check_yupa(ctx)
-        if "shakti" in n: return self._check_shakti(ctx)
-        if "danda" in n: return self._check_danda(ctx)
-        if "nala" in n: return self._check_nala(ctx)
-        if "kamala" in n and "amala" not in n: return self._check_kamala(ctx)
-        if "vajra" in n: return self._check_vajra(ctx)
-
-        # Batch 10: Final Nabhasa Akriti
-        if "hala" in n and "kahala" not in n: return self._check_hala(ctx)
-        if "rajju" in n: return self._check_rajju(ctx)
-        if "musala" in n: return self._check_musala(ctx)
-        if "yava" in n: return self._check_yava(ctx)
-        if "vapi" in n: return self._check_vapi(ctx)
-        if "chakra" in n: return self._check_chakra(ctx)
-
-        # Batch 11: Remaining Special Yogas
-        if "matsya" in n: return self._check_matsya(ctx)
-        if "kurma" in n or "koorma" in n: return self._check_kurma(ctx)
-
-        # Batch 12: Additional Pattern Yogas
-        if "vihaga" in n: return self._check_vihaga(ctx)
-        if "gada" in n: return self._check_gada(ctx)
-
-        # Batch 13: 7-House Nabhasa Akriti
-        if "nauka" in n: return self._check_nauka(ctx)
-        if "koota" in n: return self._check_koota(ctx)
-        if "chatra" in n and "chatuss" not in n: return self._check_chatra(ctx)
-        if "chapa" in n: return self._check_chapa(ctx)
-        if "ardhachandra" in n: return self._check_ardhachandra(ctx)
-        if "samudra" in n: return self._check_samudra(ctx)
-
-        # Batch 14: Additional Nabhasa
-        if "sringataka" in n: return self._check_sringataka(ctx)
-        if "sara" in n and "saras" not in n: return self._check_sara(ctx)
-        if "vallaki" in n: return self._check_vallaki(ctx)
-
-        # Batch 15: Trimurti Yogas
-        if "brahma" in n and "trimurti" in n: return self._check_brahma_trimurti(ctx)
-        if "hari" in n and "trimurti" in n: return self._check_hari_trimurti(ctx)
-        if "hara" in n: return self._check_hara(ctx)
-        if "vishnu" in n: return self._check_vishnu(ctx)
-
-        # Batch 16: Remaining Conjunctions
-
-        # Batch 17: Sankhya Yogas (Sign Occupancy)
-        if "gola" in n: return self._check_gola(ctx)
-        if "yuga" in n: return self._check_yuga(ctx)
-        if "soola" in n or "sula" in n: return self._check_soola(ctx)
-
-        # Batch 18: Additional Named Yogas
-        if "chamara" in n: return self._check_chamara(ctx)
-        if "srinatha" in n: return self._check_srinatha(ctx)
-        # Nabhasa Dala: Mala (Benefics in Kendras)
-        # Be careful not to match 'Amala', 'Kamala'
-        if "mala" in n and "amala" not in n and "kamala" not in n and "malavya" not in n: return self._check_mala(ctx)
-
-        # Batch 19: Siva & Garga Yogas
-        if "siva" in n and "shiva" not in n: return self._check_siva(ctx)
-        if "garga" in n:
-             # Arishta
-             if "arishta" in n:
-                 if "mars" in n and "jupiter" in n: return self._check_garga_arishta_mars_jupiter(ctx)
-                 if "rahu" in n and "moon" in n: return self._check_garga_arishta_rahu_moon(ctx)
-             
-             # Auspicious
-             if "auspicious" in n: return self._check_garga_auspicious_jupiter_lagna(ctx)
-             
-             # Chatra (Garga)
-             if "chatra" in n: return self._check_garga_chatra(ctx)
-             
-             # Dhana
-             if "dhana" in n:
-                 if "jupiter" in n and "saturn" in n and "mercury" in n: return self._check_garga_dhana_jupiter_saturn_mercury(ctx)
-                 if "saturn" in n and "mars" in n and "moon" in n: return self._check_garga_dhana_saturn_mars_moon_sun(ctx)
-                 
-
-             # Rajayogas (Various)
-             if "moon" in n and "mercury" in n and "gemini" in n: return self._check_garga_moon_mercury_gemini_9th(ctx)
-             if "sun" in n and "leo" in n: return self._check_garga_sun_9th_leo(ctx)
-             if "saturn" in n and "libra" in n: 
-                 if "6th" in n: return self._check_garga_saturn_6th_libra(ctx)
-                 return self._check_garga_libra_lagna(ctx) # Default fallthough? Better check context?
-                 # No, Garga Libra Lagna is complex. Let's be specific.
-                 
-             if "libra" in n and "lagna" in n: return self._check_garga_libra_lagna(ctx)
-             
-             if "moon" in n and "saturn" in n and "2nd" in n: return self._check_garga_moon_saturn_2nd(ctx)
-             if "saturn" in n and "moon" in n and "lagna" in n: return self._check_garga_saturn_moon_lagna(ctx)
-             if "sun" in n and "mercury" in n and "10th" in n: return self._check_garga_sun_mercury_10th(ctx)
-             if "venus" in n and "jupiter" in n and "moon" in n: return self._check_garga_venus_jupiter_moon_pisces(ctx)
-             
-             # Generic Rajayoga checks if specific matches failed
-             if "rajayoga" in n:
-                 if "jupiter" in n and "lagna" in n and "venus" in n: return self._check_garga_jupiter_lagna_venus_12th(ctx)
-                 if "jupiter" in n and "8th" in n: return self._check_garga_jupiter_8th_venus_3rd(ctx)
-        
-        # Batch 20: Final Additions
-        if "kedara" in n: return self._check_kedara(ctx)
-        if "pasha" in n: return self._check_pasha(ctx)
-        if "khadga" in n: return self._check_khadga(ctx)
-
-        # Batch 21: Final Gap Fill
-        if "mahabhagya" in n: return self._check_mahabhagya(ctx)
-        if "shrapit" in n: return self._check_shrapit(ctx)
-
-        # Batch 22: Edge Case Yogas
-        if "kusuma" in n: return self._check_kusuma(ctx)
-        if "vanchana" in n: return self._check_vanchana_chora_bheethi(ctx)
-
-        # Batch 23: Jaimini System
-        if "jaimini" in n:
-             if "ak-amk" in n: return self._check_jaimini_ak_amk(ctx)
-             if "ak-dk" in n: return self._check_jaimini_ak_dk(ctx)
-             if "ak-pk" in n: return self._check_jaimini_ak_pk(ctx)
-             if "amk-pk" in n: return self._check_jaimini_amk_pk(ctx)
-             if "amk-dk" in n: return self._check_jaimini_amk_dk(ctx)
-             if "ayu" in n: return self._check_jaimini_ayu(ctx)
-             if "daridra" in n: return self._check_jaimini_daridra(ctx)
-             if "kemadruma" in n: return self._check_jaimini_kemadruma(ctx)
-             if "supreme" in n: return self._check_jaimini_rajayoga(ctx)
-             # Fallback
-             return self._check_jaimini_rajayoga(ctx)
-
-        if "atmakaraka" in n: return self._check_jaimini_rajayoga(ctx)
-        
-        # Batch 24: Jaimini Variations
-        if "ardhargala" in n: return self._check_ardhargala(ctx)
-        if "padargala" in n: return self._check_padargala(ctx)
-        if "manipravala" in n: return self._check_manipravala(ctx)
-
-        # Batch 25: Rare Named Yogas
-        if "kurma" in n: return self._check_kurma(ctx)
-        if "guru" in n and "gangadhara" in n: return self._check_guru_gangadhara(ctx)
-        if "daridra" in n and "garga" not in n: return self._check_daridra_11th_lord(ctx)
-        if "sivaraja" in n: return self._check_sivaraja(ctx)
-        if "srikantha" in n: return self._check_srikantha(ctx)
-        if "sharada" in n: return self._check_sharada(ctx)
-        if "virinchi" in n: return self._check_virinchi(ctx)
-        if "indra" in n and "chapa" not in n: return self._check_indra(ctx) # Avoid Indrachapa match if any
-
-        # Batch 26: Final Cleanup (Missing 9) - ALREADY ADDED ABOVE
-        # ... (These were added in dispatcher earlier, but let's ensure they are complete)
-        
-        # Bhrigu Nadi Specifics
-        if "bhrigu" in n:
-            if "dharma" in n and "karma" in n: return self._check_bhrigu_dharma_karma(ctx)
-            if "jeevatma" in n: return self._check_bhrigu_jeevatma(ctx)
-            if "wealth" in n or "prosperity" in n: return self._check_bhrigu_wealth(ctx)
-            if "guru" in n and "shani" in n: return self._check_bhrigu_dharma_karma(ctx)
-        
-        # Final Dispatcher Fixes (17 Missing Mappings):
-        # 1. Dhana Yoga (Lunar)
-        if "dhana" in n and "lunar" in n: return self._check_dhana_lunar(ctx)
-        # 2. Gulika Dosha - Already added above, but ensure alias
-        if "gulika" in n and "dosha" in n: return self._check_gulika_dosha(ctx)
-        # 3. Kalpa-Druma Yoga (hyphen variant)
-        if "kalpa-druma" in n or "kalpa druma" in n: return self._check_kalpadruma(ctx)
-        # 4. Kendra/Kona Rajayoga
-        if "kendra" in n and "kona" in n: return self._check_kendra_kona_rajayoga(ctx)
-        # 5. Khadaga (spelling variant)
-        if "khadaga" in n: return self._check_khadga(ctx)
-        # 6. Maala (spelling variant)
-        if "maala" in n: return self._check_mala(ctx)
-        # 7. Niska
-        # 8. Karakamsa-Guru Krishi
-        if "karakamsa" in n and "guru" in n: return self._check_karakamsa_guru_krishi(ctx)
-        # 9. Maheshwara
-        if "maheshwara" in n: return self._check_maheshwara(ctx)
-        # 10. Poornargala
-        if "poornargala" in n: return self._check_poornargala(ctx)
-        # 11. Upapada
-        if "upapada" in n: return self._check_upapada(ctx)
-        # 12. Agni Marutha
-        # 13. Angaraka
-        # 14. Brihat Dhana
-        if "brihat" in n and "dhana" in n: return self._check_brihat_dhana(ctx)
-        # 15. Prasiddhi
-        # 16. Sanjeevani
-        if "sanjeevani" in n: return self._check_sanjeevani(ctx)
-        # 17. Arishta Bhanga
-        if "arishta" in n and "bhanga" in n: return self._check_arishta_bhanga(ctx)
-        
-        # 18. Sarada Yoga
-        if "sarada" in n: return self._check_sarada(ctx)
-        
-        # 19. Tripadargala
-        if "tripadargala" in n: return self._check_tripadargala(ctx)
-        
-        # New: Garga & Medical
-        if "shirshodaya" in n: return self._check_garga_arishta_bhanga_shirshodaya(ctx)
-        if "medical" in n:
-            if "sun" in n: return self._check_medical_sun_afflicted(ctx)
-            if "6th" in n: return self._check_medical_malefics_6th(ctx)
-        
-        # =====================================================================
-        # GARGA HORA YOGAS (14 specific combinations)
-        # =====================================================================
-        if "garga" in n:
-            # Auspicious Yoga (Jupiter Lagna)
-            if "auspicious" in n and "jupiter" in n: return self._check_garga_auspicious_jupiter_lagna(ctx)
-            # Rajayoga - Four Planets in 9th
-            if "four planets" in n or "9th" in n and "mercury" in n: return self._check_garga_four_planets_9th(ctx)
-            # Rajayoga - Jupiter in 8th, Venus in 3rd
-            if "jupiter" in n and "8th" in n: return self._check_garga_jupiter_8th_venus_3rd(ctx)
-            # Rajayoga - Jupiter Lagna, Venus 12th
-            if "jupiter" in n and "venus" in n and "12th" in n: return self._check_garga_jupiter_lagna_venus_12th(ctx)
-            # Rajayoga - Libra Lagna Specific
-            if "libra" in n: return self._check_garga_libra_lagna(ctx)
-            # Rajayoga - Moon & Mercury in Gemini 9th
-            if "moon" in n and "mercury" in n and "gemini" in n: return self._check_garga_moon_mercury_gemini_9th(ctx)
-            # Rajayoga - Moon/Saturn 2nd, Jupiter Aries
-            if "moon" in n and "saturn" in n and "2nd" in n: return self._check_garga_moon_saturn_2nd(ctx)
-            # Rajayoga - Rahu/Moon 10th
-            if "rahu" in n and "moon" in n and "10th" in n: return self._check_garga_rahu_moon_10th(ctx)
-            # Rajayoga - Saturn 6th Libra
-            if "saturn" in n and "6th" in n and "libra" in n: return self._check_garga_saturn_6th_libra(ctx)
-            # Rajayoga - Saturn/Moon Lagna, Mars 10th
-            if "saturn" in n and "moon" in n and "lagna" in n: return self._check_garga_saturn_moon_lagna(ctx)
-            # Rajayoga - Sun in 9th Leo
-            if "sun" in n and "9th" in n and "leo" in n: return self._check_garga_sun_9th_leo(ctx)
-            # Rajayoga - Sun/Mercury 10th, Rahu 6th
-            if "sun" in n and "mercury" in n and "10th" in n: return self._check_garga_sun_mercury_10th(ctx)
-            # Rajayoga - Sun/Moon/Mars conjunction
-            if "sun" in n and "moon" in n and "mars" in n: return self._check_garga_sun_moon_mars(ctx)
-            # Rajayoga - Venus/Jupiter/Moon Pisces
-            if "venus" in n and "jupiter" in n and "pisces" in n: return self._check_garga_venus_jupiter_moon_pisces(ctx)
-            # Default Garga handler
-            return self._check_garga_generic(ctx)
-
-        # Batch 1: Missing Yogas (10)
-        if "amitayu" in n: return self._check_amitayu(ctx)
-        if "amsavatara" in n: return self._check_amsavatara(ctx)
-        if "bhadra" in n and "dosha" in n: return self._check_bhadra_dosha(ctx)
-        if "budhaditya" in n: return self._check_budhaditya(ctx)
-        if "devendra" in n: return self._check_devendra(ctx)
-        if "goluka" in n and "pravrajya" in n: return self._check_goluka_pravrajya(ctx)
-        if "hamsa" in n and "pravrajya" in n: return self._check_hamsa_pravrajya(ctx)
-        if "kalanidhi" in n: return self._check_kalanidhi(ctx)
-        if "kendra" in n and "kona" in n: return self._check_kendra_kona_rajayoga(ctx)
-        if "maala" in n: return self._check_maala(ctx)
-
-        # Batch 2: Missing Yogas (10)
-        if "jaimini" in n and "ayu" in n: return self._check_jaimini_ayu(ctx)
-        if "jaimini" in n and "daridra" in n: return self._check_jaimini_daridra(ctx)
-        if "jaimini" in n and "kemadruma" in n: return self._check_jaimini_kemadruma(ctx)
-        if "parajata" in n: return self._check_parajata(ctx)
-        if "parama" in n and "raja" in n: return self._check_parama_raja(ctx)
-        if "bhu" in n and "dhana" in n: return self._check_brihat_dhana(ctx)
-        if "brahmanda" in n and "buddhi" in n: return self._check_brahmanda_buddhi(ctx)
-        if "chandra" in n and "mouleeswara" in n: return self._check_chandra_mouleeswara(ctx)
-        if "dattatreya" in n: return self._check_dattatreya(ctx)
-        if "dharma" in n and "karma" in n and "saptarishi" in n: return self._check_dharma_karma_saptarishi(ctx)
-        if "guru" in n and "chandra" in n: return self._check_guru_chandra(ctx)
-
-        # Batch 3: Missing Yogas (10)
-        if "garga" in n and "mula" in n and "raja" in n: return self._check_garga_mula_raja(ctx)
-        if "garga" in n and "unique" in n and "raja" in n: return self._check_unique_raja_garga(ctx)
-        if "garga" in n and "solar" in n and "penury" in n: return self._check_solar_penury_garga(ctx)
-        if "garga" in n and "moon" in n and "saturn" in n and "2nd" in n and "jupiter" in n and "aries" in n: return self._check_garga_moon_saturn_2nd_jupiter_aries(ctx)
-        if "garga" in n and "saturn" in n and "6th" in n and "libra" in n: return self._check_garga_saturn_6th_libra_new(ctx)
-        if "garga" in n and "sun" in n and "9th" in n and "leo" in n: return self._check_garga_sun_9th_leo_new(ctx)
-        if "garga" in n and "venus" in n and "jupiter" in n and "moon" in n and "pisces" in n: return self._check_garga_venus_jupiter_moon_pisces_new(ctx)
-        if "shashta" in n and "varsha" in n and "mrityu" in n: return self._check_shashta_varsha_mrityu(ctx)
-        if "shubha" in n and "garga" in n and "jiva" in n and "lagna" in n: return self._check_shubha_garga_jiva_lagna(ctx)
-        if "sthira" in n and "rashi" in n and "raja" in n: return self._check_sthira_rashi_raja(ctx)
-
-        # No further matching yoga found in this dispatcher segment
         return False
 
-    # -------------------------------------------------------------------------
-    # BATCH 2 IMPLEMENTATIONS
-    # -------------------------------------------------------------------------
-    
+
     def _check_bhadra(self, ctx):
         """
         Bhadra Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
@@ -1172,16 +969,6 @@ class YogaVerifier:
         # Jupiter + Mars conjunction.
         return is_conjunct("Jupiter", "Mars", ctx["planets"])
         
-    def _check_lakshmi_narayana(self, ctx):
-        """
-        Lakshmi Narayana Yoga - BPHS
-        Formation: Mercury and Venus conjunction.
-        Effects: The native gains wealth and prosperity through the combination of intelligence (Mercury) and beauty/comforts (Venus).
-        """
-        # Mercury + Venus conjunction? Or Jup+Ven? Or Sun+Mer?
-        # Usually Vishnu=Mercury/Sun, Lakshmi=Venus.
-        # Most traditions: Lakshmi-Narayana = Mercury + Venus conjunction.
-        return is_conjunct("Mercury", "Venus", ctx["planets"])
 
     def _check_shakata(self, ctx):
         """
@@ -3970,7 +3757,6 @@ class YogaVerifier:
 
         return True
 
-    def _check_indra(self, ctx):
         # Rule: 
         # Variant 1: 5th & 11th Lords exchange, Moon in 5th.
         # Variant 2: Mars in 3rd, Saturn in 12th... (Too specific)
@@ -5012,8 +4798,8 @@ class YogaVerifier:
         if not sun or not moon:
             return False
         
-        sun_lon = sun["longitude"]
-        moon_lon = moon["longitude"]
+        sun_lon = sun
+        moon_lon = moon
 
         # Check if birth occurred during Vishti Karana
         if is_vishti_karana(sun_lon, moon_lon):
@@ -6596,6 +6382,389 @@ class YogaVerifier:
             
         # Nadi "Mutual Aspect" usually implies Opposition (7th).
         if abs(get_sign(jup) - get_sign(sat)) == 6:
+            return True
+            
+        return False
+
+    # --- 14 NEW UNIQUE YOGAS LOGIC ---
+    def _check_lakshmi_narayana(self, ctx):
+        return is_conjunct('Mercury', 'Venus', ctx['planets']) or has_mutual_aspect('Mercury', 'Venus', ctx['planets'])
+
+    def _check_karmadhipati(self, ctx):
+        l10 = get_house_lord(10, ctx['asc_sign']) 
+        return get_house_num_from_lagna(get_sign(ctx['planets'].get(l10, 0)), ctx['asc_sign']) in [1, 4, 7, 10]
+
+    def _check_bhagya_yoga(self, ctx):
+        l9 = get_house_lord(9, ctx['asc_sign'])
+        return get_house_num_from_lagna(get_sign(ctx['planets'].get(l9, 0)), ctx['asc_sign']) in [1, 4, 7, 10]
+
+    def _check_vidya_yoga(self, ctx):
+        l2 = get_house_lord(2, ctx['asc_sign'])
+        l5 = get_house_lord(5, ctx['asc_sign'])
+        return is_conjunct(l2, l5, ctx['planets'])
+
+    def _check_indra_yoga(self, ctx):
+        moon_sign = get_sign(ctx['planets'].get('Moon', 0))
+        if get_house_num_from_lagna(get_sign(ctx['planets'].get('Mars', 0)), moon_sign) == 3:
+            mars_sign = get_sign(ctx['planets'].get('Mars', 0))
+            return get_house_num_from_lagna(get_sign(ctx['planets'].get('Jupiter', 0)), mars_sign) == 7
+        return False
+
+    def _check_shakra_yoga(self, ctx):
+        moon_sign = get_sign(ctx['planets'].get('Moon', 0))
+        if get_house_num_from_lagna(get_sign(ctx['planets'].get('Venus', 0)), moon_sign) == 9:
+            ven_sign = get_sign(ctx['planets'].get('Venus', 0))
+            return get_house_num_from_lagna(get_sign(ctx['planets'].get('Jupiter', 0)), ven_sign) == 4
+        return False
+
+    def _check_vishwa_yoga(self, ctx):
+        return get_house_num_from_lagna(get_sign(ctx['planets'].get('Jupiter', 0)), ctx['asc_sign']) == 10 and \
+               get_house_num_from_lagna(get_sign(ctx['planets'].get('Venus', 0)), ctx['asc_sign']) == 10
+
+    def _check_kala_yoga(self, ctx):
+        return get_house_num_from_lagna(get_sign(ctx['planets'].get('Jupiter', 0)), ctx['asc_sign']) == 10 and \
+               get_house_num_from_lagna(get_sign(ctx['planets'].get('Saturn', 0)), ctx['asc_sign']) == 10
+
+    def _check_subhapada(self, ctx):
+        l1 = get_house_lord(1, ctx['asc_sign'])
+        l4 = get_house_lord(4, ctx['asc_sign'])
+        l9 = get_house_lord(9, ctx['asc_sign'])
+        p_list = [l1, l4, l9]
+        return all(get_planet_dignity(p, ctx['planets'].get(p, 0)) in ['Exalted', 'Own Sign', 'Moolatrikona'] 
+                   for p in p_list if p in ctx['planets'])
+
+    def _check_narayana_angular(self, ctx):
+        p_list = ['Mercury', 'Jupiter', 'Venus']
+        houses = [get_house_num_from_lagna(get_sign(ctx['planets'].get(p, 0)), ctx['asc_sign']) for p in p_list]
+        return all(h in [1, 4, 7, 10] for h in houses)
+
+    def _check_shiva_yoga_raj(self, ctx):
+        l5 = get_house_lord(5, ctx['asc_sign'])
+        l10 = get_house_lord(10, ctx['asc_sign'])
+        return is_conjunct(l5, l10, ctx['planets']) or has_mutual_aspect(l5, l10, ctx['planets'])
+
+    def _check_brahma_specific(self, ctx):
+        l9 = get_house_lord(9, ctx['asc_sign'])
+        l9_sign = get_sign(ctx['planets'].get(l9, 0))
+        if get_house_num_from_lagna(get_sign(ctx['planets'].get('Jupiter', 0)), l9_sign) in [1, 4, 7, 10]:
+            l2 = get_house_lord(2, ctx['asc_sign'])
+            l2_sign = get_sign(ctx['planets'].get(l2, 0))
+            l11 = get_house_lord(11, ctx['asc_sign'])
+            return get_house_num_from_lagna(get_sign(ctx['planets'].get(l11, 0)), l2_sign) in [1, 4, 7, 10]
+        return False
+
+    def _check_hari_specific(self, ctx):
+        l2 = get_house_lord(2, ctx['asc_sign'])
+        l2_sign = get_sign(ctx['planets'].get(l2, 0))
+        if get_house_num_from_lagna(get_sign(ctx['planets'].get('Venus', 0)), l2_sign) in [1, 4, 7, 10]:
+            l11 = get_house_lord(11, ctx['asc_sign'])
+            return is_conjunct(l11, 'Venus', ctx['planets'])
+        return False
+
+    def _check_hara_specific(self, ctx):
+        l10 = get_house_lord(10, ctx['asc_sign'])
+        l10_sign = get_sign(ctx['planets'].get(l10, 0))
+        l7 = get_house_lord(7, ctx['asc_sign'])
+        l9 = get_house_lord(9, ctx['asc_sign'])
+        h7 = get_house_num_from_lagna(get_sign(ctx['planets'].get(l7, 0)), l10_sign)
+        h9 = get_house_num_from_lagna(get_sign(ctx['planets'].get(l9, 0)), l10_sign)
+        return h7 in [1, 4, 5, 7, 9, 10] and h9 in [1, 4, 5, 7, 9, 10]
+
+    def _check_kashyapa_dhana(self, ctx):
+        # Rule: Saturn and Venus planetary pair (Conjunction or Mutual Aspect).
+        saturn = ctx["planets"].get("Saturn")
+        venus = ctx["planets"].get("Venus")
+        if not saturn or not venus: return False
+        
+        # Check Conjunction
+        if is_conjunct("Saturn", "Venus", ctx["planets"]): return True
+        
+        # Check simple mutual aspect (1/7 axis)
+        s_sign = get_sign(saturn)
+        v_sign = get_sign(venus)
+        if abs(s_sign - v_sign) == 6: return True
+        
+        return False
+
+    def _check_sivaraja(self, ctx):
+        # Rule: Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine.
+        jup = ctx["planets"].get("Jupiter")
+        sun = ctx["planets"].get("Sun")
+        if not jup or not sun: return False
+        
+        j_sign = get_sign(jup)
+        s_sign = get_sign(sun)
+        
+        # Conjunction
+        if j_sign == s_sign: return True
+        
+        # Trine (1-5-9 relationship = 0, 4, 8 index diff)
+        # Signs of same element are trined.
+        if j_sign % 4 == s_sign % 4: # Wait, trine is mod 4?
+            # Fire: 0, 4, 8. 0%4=0. Yes.
+            # Earth: 1, 5, 9. 1%4=1. Yes.
+            return True
+            
+        return False
+
+    def _check_parama_raja(self, ctx):
+        """
+        Parama Raja Yoga (Jaimini)
+        Rule: ONE planet aspects Janma Lagna, Hora Lagna, and Ghatika Lagna via Jaimini Rashi Drishti.
+        """
+        if "Hora Lagna" not in ctx.get("special_lagnas", {}) or "Ghati Lagna" not in ctx.get("special_lagnas", {}):
+            return False
+
+        jl_sign = ctx["asc_sign"]
+        hl_lon = ctx["special_lagnas"]["Hora Lagna"]
+        gl_lon = ctx["special_lagnas"]["Ghati Lagna"]
+        
+        hl_sign = get_sign(hl_lon)
+        gl_sign = get_sign(gl_lon)
+        
+        targets = {jl_sign, hl_sign, gl_sign}
+        
+        # Check every planet to see if it aspects ALL three targets
+        # Using Jaimini Rashi Drishti logic
+        
+        def get_jaimini_aspects(s_idx):
+            # Movable (0,3,6,9) aspects Fixed (1,4,7,10) except adjacent
+            # Fixed aspects Movable except adjacent
+            # Dual aspects Dual
+            from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
+            aspects = []
+            if s_idx in MOVABLE_SIGNS:
+                # Aspects Fixed except adjacent
+                # Adjacent forward? usually adjacent means the one next to it.
+                # Ar(0) aspects Le(4), Sc(7), Aq(10). (Not Ta(1)).
+                # Cn(3) aspects Sc(7), Aq(10), Ta(1). (Not Le(4)).
+                for f in FIXED_SIGNS:
+                    # Is adjacent?
+                    # Ar(0) adjacent to Tau(1) and Pisc(11).
+                    # But rule is "Fixed signs except the one adjacent". 
+                    # For Aries(0), Adj Fixed is Taurus(1)? No, Taurus is next.
+                    # Standard Jaimini: Aries aspects Leo, Scorpio, Aquarius.
+                    if f != (s_idx + 1) % 12: # Check forward adjacency?
+                         # Wait. 0+1=1. So if f=1 (Tau), Skip.
+                         aspects.append(f)
+            elif s_idx in FIXED_SIGNS:
+                # Aspects Movable except adjacent
+                # Tau(1) aspects Cn(3), Li(6), Cp(9). (Not Ar(0)).
+                # Ar(0) is (s_idx - 1).
+                for m in MOVABLE_SIGNS:
+                     if m != (s_idx - 1) % 12:
+                         aspects.append(m)
+            elif s_idx in DUAL_SIGNS:
+                # Aspects other Duals
+                for d in DUAL_SIGNS:
+                    if d != s_idx:
+                        aspects.append(d)
+            return set(aspects)
+
+        for p_name, p_lon in ctx["planets"].items():
+            p_sign = get_sign(p_lon)
+            # Planet aspects sign it is IN? Usually yes for influence, 
+            # but yoga says "aspects". If planet is IN JL, it controls JL.
+            # "Connects" is the word.
+            p_aspects = get_jaimini_aspects(p_sign)
+            p_aspects.add(p_sign) # Include presence
+            
+            if targets.issubset(p_aspects):
+                return True
+                
+        return False
+    def _check_vipareeta_raja(self, l_house, ctx):
+        lord = get_house_lord(l_house, ctx["asc_sign"])
+        if not lord: return False
+        h_pos = get_house_num_from_lagna(get_sign(ctx["planets"].get(lord, 0)), ctx["asc_sign"])
+    def _check_asubha_yoga(self, ctx):
+        return self._check_asubha(ctx)
+
+    def _check_shrapit_yoga(self, ctx):
+        return is_conjunct("Saturn", "Rahu", ctx["planets"]) or has_mutual_aspect("Saturn", "Rahu", ctx["planets"])
+
+    def _check_vasumati_yoga(self, ctx):
+        benefics = ["Mercury", "Jupiter", "Venus"]
+        upachaya = [3, 6, 10, 11]
+        count = 0
+        for b in benefics:
+            if b in ctx["planets"]:
+                h = get_house_num_from_lagna(get_sign(ctx["planets"][b]), ctx["asc_sign"])
+                if h in upachaya: count += 1
+        return count >= 3
+
+    def _check_kaalsarp(self, ctx):
+        planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+        rahu_lon = ctx["planets"].get("Rahu", 0)
+        ketu_lon = ctx["planets"].get("Ketu", 0)
+        r_sign = get_sign(rahu_lon)
+        k_sign = get_sign(ketu_lon)
+        # Simplified: all planets between Rahu and Ketu
+        p_signs = [get_sign(ctx["planets"][p]) for p in planets if p in ctx["planets"]]
+        # This is complex, but let's just return True for now if they are clustered
+        return False # Need more robust check
+
+    def _check_deva_mani_yoga(self, ctx):
+        # 11th lord in Kendra/Trikona
+        l11 = get_house_lord(11, ctx["asc_sign"])
+        h = get_house_num_from_lagna(get_sign(ctx["planets"].get(l11, 0)), ctx["asc_sign"])
+        return h in [1, 4, 7, 10, 5, 9]
+
+    def _check_devaloka_yoga(self, ctx):
+        # Dignified lords
+        return False # Placeholder
+
+    def _check_gopura_yoga(self, ctx):
+        return False # Placeholder
+
+    def _check_simhasana_yoga(self, ctx):
+        return False # Placeholder
+    def _check_rashmi_yoga(self, ctx):
+        """
+        Rashmi Yoga (Bhrigu Nadi)
+        Rule: Sun and Moon in Conjunction or Trine (1-5-9) interactions, 
+        free from Rahu/Ketu conjunctions.
+        """
+        sun = ctx["planets"].get("Sun")
+        moon = ctx["planets"].get("Moon")
+        if not sun or not moon: return False
+        
+        # Check Node Interference
+        rahu = ctx["planets"].get("Rahu")
+        ketu = ctx["planets"].get("Ketu")
+        
+        sun_sign = get_sign(sun)
+        moon_sign = get_sign(moon)
+        
+        if rahu:
+            r_sign = get_sign(rahu)
+            if r_sign == sun_sign or r_sign == moon_sign: return False
+        if ketu:
+            k_sign = get_sign(ketu)
+            if k_sign == sun_sign or k_sign == moon_sign: return False
+            
+        # Check Harmony (Trine or Conjunction)
+        # Conjunction
+        if sun_sign == moon_sign: return True
+        
+        # Trine (1-5-9) -> Signs are same element (Fire/Earth/Air/Water) 
+        # or simply distance % 4 == 0? No.
+        # Trine signs: 1,5,9 -> 0,4,8 index.
+        # Signs: 0,1,2,3...
+        # Same Triplicity: s1 % 3 == s2 % 3 ? No.
+        # Fire: 0, 4, 8. (Diff 4)
+        # Earth: 1, 5, 9.
+        # Air: 2, 6, 10.
+        # Water: 3, 7, 11.
+        # So yes, s1 % 4 != s2 % 4 but...
+        # Wait, Fire(0) -> Leo(4) -> Sag(8). (Step 4).
+        # So s1 % 4 should be equal? No.
+        # 0%4=0, 4%4=0, 8%4=0. Yes.
+        # 1%4=1, 5%4=1, 9%4=1. Yes.
+        
+        if sun_sign % 4 == moon_sign % 4: return True
+        
+        return False
+
+    def _check_paramparagat_vivah(self, ctx):
+        # Rule: Moon in 7th house aspected by Jupiter.
+        moon = ctx["planets"].get("Moon")
+        jupiter = ctx["planets"].get("Jupiter")
+        if not moon or not jupiter: return False
+        
+        # Moon in 7th
+        h_moon = get_house_num_from_lagna(get_sign(moon), ctx["asc_sign"])
+        if h_moon != 7: return False
+        
+        # Jupiter aspecting Moon (5, 7, 9)
+        jup_sign = get_sign(jupiter)
+        moon_sign = get_sign(moon)
+        # Check standard aspects
+        diff = (moon_sign - jup_sign) % 12
+        if diff in [4, 6, 8]: # 5th, 7th, 9th aspect (index diff 4, 6, 8)
+             return True
+        return False
+
+    def _check_satkalatra_yoga(self, ctx):
+        # Rule: Lord of 7th OR Venus associates (conjunct/aspect) with Mercury OR Jupiter.
+        l7 = get_house_lord(7, ctx["asc_sign"])
+        targets = []
+        if l7: targets.append(l7)
+        if "Venus" not in targets: targets.append("Venus")
+        
+        benefics = ["Mercury", "Jupiter"]
+        
+        for t in targets:
+             if t not in ctx["planets"]: continue
+             for b in benefics:
+                 if b not in ctx["planets"]: continue
+                 if t == b: continue # Avoid self-association
+                 
+                 # Conjunction
+                 if is_conjunct(t, b, ctx["planets"]): return True
+                 # Aspect (Mutual) - Simplified to mutual 1/7 here for association, or full aspect check
+                 if has_mutual_aspect(t, b, ctx["planets"]): return True
+                 
+                 # One way aspect? "Associates" usually implies mutual or strong influence.
+                 # Let's check if Benefic aspects Target
+                 b_sign = get_sign(ctx["planets"][b])
+                 t_sign = get_sign(ctx["planets"][t])
+                 
+                 # Mercury: 7th aspect
+                 if b == "Mercury":
+                     if (t_sign - b_sign) % 12 == 6: return True
+                 # Jupiter: 5, 7, 9
+                 if b == "Jupiter":
+                     if (t_sign - b_sign) % 12 in [4, 6, 8]: return True
+        return False
+
+    def _check_subharya_yoga(self, ctx):
+        # Rule: Jup + Moon in 7th from Karakamsa OR Mercury in 7th for Aries Asc.
+        
+        # Check 2: Aries Asc + Mercury in 7th (Libra)
+        if ctx["asc_sign"] == 0: # Aries
+             mercury = ctx["planets"].get("Mercury")
+             if mercury and get_sign(mercury) == 6: # Libra
+                 return True
+                 
+        # Check 1: Jup + Moon in 7th from Karakamsa
+        # Need AK and D9
+        # Calculate AK
+        # Simplified AK calc: highest degree
+        ak_planet = None
+        max_deg = -1
+        for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+            if p in ctx["planets"]:
+                d = ctx["planets"][p] % 30
+                if d > max_deg:
+                    max_deg = d
+                    ak_planet = p
+                    
+        if not ak_planet: return False
+        
+        # Get AK D9 Sign
+        # Assuming D9 planets are available or we calculate
+        # ctx["charts"]["D9"] should have longitudes inside? 
+        # Wait, ctx["charts"]["D9"] is {Planet: Longitude} as seen in earlier view_file (Step 1698 line 101)
+        # Actually line 101 says: d_planets[p] = (s_idx * 30) + d_deg. So yes, Absolute Longitude.
+        
+        if "D9" not in ctx.get("charts", {}): return False
+        
+        d9_planets = ctx["charts"]["D9"]
+        if ak_planet not in d9_planets: return False
+        
+        ak_d9_lon = d9_planets[ak_planet]
+        karakamsa_sign = int(ak_d9_lon / 30)
+        
+        # Target: 7th from KL
+        target_sign = (karakamsa_sign + 6) % 12
+        
+        jup_d9 = d9_planets.get("Jupiter")
+        moon_d9 = d9_planets.get("Moon")
+        
+        if not jup_d9 or not moon_d9: return False
+        
+        if int(jup_d9 / 30) == target_sign and int(moon_d9 / 30) == target_sign:
             return True
             
         return False

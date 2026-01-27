@@ -25,7 +25,7 @@ from astrology.kp.engine import calculate_kp_ruling_planets
 from astrology.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
 from astrology.points import (
     get_all_special_lagnas, get_formatted_sphutas, compute_all_upagrahas, compute_pranapada,
-    calculate_bhrigu_bindu, get_bhrigu_bindu_info, get_sudarshana_chakra
+    calculate_bhrigu_bindu, get_bhrigu_bindu_info, get_sudarshana_chakra, get_all_special_lagnas_raw
 )
 from astronomy.retro_combust import compute_retrograde_and_combust
 from astrology.yogas.engine import YogaVerifier
@@ -95,13 +95,16 @@ def main():
     all_bodies_d1 = {**planets, **upagrahas}
     all_bodies_d1["Pranapada"] = pp_lon
     
+    # NEW: Merge Special Lagnas (Raw Floats) for D1 Chart
+    special_lagnas_raw = get_all_special_lagnas_raw(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon)
+    all_bodies_d1.update(special_lagnas_raw)
+    
     # -------------------------------------------------------------------------
     # 1. Yogas
     # -------------------------------------------------------------------------
-    print("[2/10] Yoga Verification (Parashari)...")
+    # Load Verifier Early
+    print("[2/10] Yoga Verification (All Charts)...")
     yoga_db_path = os.path.abspath("tests/data/yogas_merged_comprehensive.json")
-    
-    # Load yoga database to get rules
     import json
     yoga_rules = {}
     if os.path.exists(yoga_db_path):
@@ -113,37 +116,64 @@ def main():
                 yoga_list = yoga_data
             else:
                 yoga_list = []
-
-        # Create mapping from yoga name to rule
         for yoga in yoga_list:
             yoga_rules[yoga.get('name', '')] = yoga.get('rule', 'No specific rule defined')
 
     verifier = YogaVerifier(yoga_db_path)
-    d1_yogas = verifier.verify_chart(planets, asc, all_bodies=all_bodies_d1)
-
-    # Add rule field to each yoga (RESTORED LOGIC)
-    for yoga in d1_yogas:
-        name = yoga.get('name', '')
-        if name in yoga_rules:
-            yoga['rule'] = yoga_rules[name]
-        else:
-            yoga['rule'] = 'Rule not found in database'
-
-    if d1_yogas:
-        print(f"  > Detected {len(d1_yogas)} Yogas.")
-        
+    
     # -------------------------------------------------------------------------
     # 2. Charts (Divisional & Recast)
     # -------------------------------------------------------------------------
     print(f"[3/10] Generating Divisional Charts ({len(DIVISIONS)})...")
+    from astrology.divisional import divisional
+    
     birth_dt = get_birth_datetime(BIRTH) # Moved up for use in new blocks
+    
+    # Pre-calculated D1 Yogas (Standard)
+    d1_yogas = verifier.verify_chart(planets, asc, all_bodies=all_bodies_d1)
+    # Attach rules
+    for yoga in d1_yogas:
+        name = yoga.get('name', '')
+        if name in yoga_rules: yoga['rule'] = yoga_rules[name]
+    
     for d in DIVISIONS:
-        current_yogas = d1_yogas if d == 1 else None
-        export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states, yogas=current_yogas)
+        # Calculate Divisional Planets (Absolute Longitude) to run Yogas
+        planets_d = {}
+        for p_name, p_lon in all_bodies_d1.items():
+            ds, ddeg = divisional(p_lon, d)
+            planets_d[p_name] = (ds * 30.0) + ddeg
+            
+        # Calculate Divisional Ascendant
+        das, dadeg = divisional(asc, d)
+        asc_d = (das * 30.0) + dadeg
         
-    # RESTORED: Chart Name and Planetary States
-    export_chart(1, all_bodies_d1, planets["Sun"], planetary_states=planetary_states, filename="Sun_Chart", chart_name="Surya Lagna (Sun Chart)")
-    export_chart(1, all_bodies_d1, planets["Moon"], planetary_states=planetary_states, filename="Moon_Chart", chart_name="Chandra Lagna (Moon Chart)")
+        # Verify Yogas for this specific divisional chart
+        # Note: Some yogas only apply to D1, but user requested appending logical ones.
+        # The engine checks generic planetary geometry.
+        chart_yogas = verifier.verify_chart(planets_d, asc_d, all_bodies=planets_d)
+        
+        # Attach rules
+        for yoga in chart_yogas:
+            name = yoga.get('name', '')
+            if name in yoga_rules: yoga['rule'] = yoga_rules[name]
+
+        # Export
+        export_chart(d, all_bodies_d1, asc, planetary_states=planetary_states, yogas=chart_yogas)
+        
+    # RESTORED: Chart Name and Planetary States (Sun/Moon Charts)
+    # Sun Chart: Lagna = Sun
+    sun_yogas = verifier.verify_chart(planets, planets["Sun"], all_bodies=all_bodies_d1)
+    for yoga in sun_yogas:
+        if yoga['name'] in yoga_rules: yoga['rule'] = yoga_rules[yoga['name']]
+        
+    export_chart(1, all_bodies_d1, planets["Sun"], planetary_states=planetary_states, yogas=sun_yogas, filename="Sun_Chart", chart_name="Surya Lagna (Sun Chart)")
+    
+    # Moon Chart: Lagna = Moon
+    moon_yogas = verifier.verify_chart(planets, planets["Moon"], all_bodies=all_bodies_d1)
+    for yoga in moon_yogas:
+        if yoga['name'] in yoga_rules: yoga['rule'] = yoga_rules[yoga['name']]
+
+    export_chart(1, all_bodies_d1, planets["Moon"], planetary_states=planetary_states, yogas=moon_yogas, filename="Moon_Chart", chart_name="Chandra Lagna (Moon Chart)")
     
     # -------------------------------------------------------------------------
     print("[4/10] Calculating Panchanga...")

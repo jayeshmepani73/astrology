@@ -108,3 +108,10 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
         "sunrise_hm": (rel_sr.hour, rel_sr.minute),
         "sunrise_dt": rel_sr # Full datetime for precision
     }
+
+def is_vishti_karana(sun_lon, moon_lon):
+    # Vishti is the 7th Karana names (Bhadra is another name for it)
+    # It occurs in half of certain tithis.
+    # Total karanas = 60.
+    _, idx = get_karana(sun_lon, moon_lon)
+    return idx == 7 or idx == 8 # In some systems 7 and 8 are both Vishti variants
