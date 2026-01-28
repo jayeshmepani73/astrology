@@ -521,13 +521,6 @@
       "rule": "Benefics in Kendras (1/4/7/10) OR Kendra lords strong and well-placed. Kendras are 'Vishnu Sthanas' - Lord Vishnu's houses of protection and preservation."
     },
     {
-      "name": "Parijata Yoga (Parashara)",
-      "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
-      "status": "Active",
-      "system": "Parashara/Standard",
-      "rule": "Lagna Lord in auspicious sign AND its dispositor (and dispositor's dispositor) dignified in Kendra/Trine. OR Benefics strongly influencing 11th."
-    },
-    {
       "name": "Ardhargala",
       "description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively.",
       "status": "Active",

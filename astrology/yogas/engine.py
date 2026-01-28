@@ -39,7 +39,7 @@ class YogaVerifier:
             else:
                 print("Unknown Yoga DB format.")
                 
-    def verify_chart(self, planets, asc_lon, all_bodies=None, special_lagnas=None, external_charts=None, arudhas=None, planetary_states=None):
+    def verify_chart(self, planets, asc_lon, all_bodies=None, special_lagnas=None, external_charts=None, arudhas=None, planetary_states=None, chart_type="D1"):
         """
         Main entry point. Returns a list of detected yogas.
         
@@ -56,6 +56,7 @@ class YogaVerifier:
                      (e.g. AL, A2-A12, UL)
             planetary_states: Optional dict of planetary states {planet: {is_retrograde, is_combust, ...}}
                               From compute_retrograde_and_combust()
+            chart_type: String identifier for the chart (e.g., "D1", "D9"). Defaults to "D1".
         """
         results = []
         asc_sign = get_sign(asc_lon)
@@ -68,6 +69,7 @@ class YogaVerifier:
         bodies_with_upagrahas = all_bodies if all_bodies else planets
         
         ctx = {
+            "chart_type": chart_type,
             "planets": main_planets, # Use filtered list primarily
             "all_bodies": bodies_with_upagrahas,   # Access to Upagrahas if needed
             "asc_lon": asc_lon,
@@ -3484,7 +3486,12 @@ class YogaVerifier:
         Parijata Yoga ('Coral Tree') - BPHS Ch 36
         Formation: Dispositor of Lagna Lord in Kendra (1/4/7/10) or Trikona (1/5/9) from Lagna.
         Distinct from Jaimini Parajata.
+        Restricted to D1 (Rashi) Chart as it relies on Lagna Lord specifically.
         """
+        # Strict Check: Only for D1
+        if ctx.get("chart_type", "D1") != "D1":
+            return False
+
         l1 = get_house_lord(1, ctx["asc_sign"])
         if not l1 or l1 not in ctx["planets"]: return False
         
