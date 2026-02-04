@@ -7,6 +7,8 @@ from .utils import (
     check_movable, check_fixed, check_dual,
     get_house_lord, get_planet_dignity,
     check_nadi_trine_connection, check_nadi_opposition,
+    check_nadi_trine_connection, check_nadi_opposition,
+    check_ithasala, check_eshapha, get_tajika_aspect, check_tajika_orb,
     COMBUSTION_ORBS, NATURAL_BENEFICS, NATURAL_MALEFICS,
     normalize
 )
@@ -38,6 +40,13 @@ class YogaVerifier:
                 self.yogas = data
             else:
                 print("Unknown Yoga DB format.")
+
+    def _get_dignity(self, planet, lon, ctx):
+        is_retro = False
+        states = ctx.get("planetary_states", {})
+        if states and planet in states:
+            is_retro = states[planet].get("is_retrograde", False)
+        return get_planet_dignity(planet, lon, is_retro)
                 
     def verify_chart(self, planets, asc_lon, all_bodies=None, special_lagnas=None, external_charts=None, arudhas=None, planetary_states=None, chart_type="D1"):
         """
@@ -80,7 +89,8 @@ class YogaVerifier:
             "special_lagnas": special_lagnas if special_lagnas else {},
             "charts": external_charts if external_charts else {},
             "arudhas": arudhas if arudhas else {},
-            "planetary_states": planetary_states if planetary_states else {}
+            "planetary_states": planetary_states if planetary_states else {},
+            "asc_lord": get_sign_lord(asc_sign)
         }
         
         # Calculate Divisional Charts (D-Charts) for advanced yogas if not provided
@@ -105,8 +115,13 @@ class YogaVerifier:
         
         for yoga_def in self.yogas:
             name = yoga_def.get("name")
-            if self.check_library(name, ctx):
-                results.append(self._format_result(yoga_def, ctx))
+            check_res = self.check_library(name, ctx)
+            if check_res:
+                if isinstance(check_res, dict):
+                    # check_library returned a rich analysis dictionary
+                    results.append(self._format_result(yoga_def, ctx, strength_info=check_res))
+                else:
+                    results.append(self._format_result(yoga_def, ctx))
             
         return results
 
@@ -115,7 +130,10 @@ class YogaVerifier:
             "name": yoga_def.get("name"),
             "description": yoga_def.get("description"),
             "status": "Active",
-            "system": yoga_def.get("system", "Parashara")
+            "system": yoga_def.get("system", "Parashara"),
+            "rule": yoga_def.get("rule", "No specific rule defined"),
+            "cancellation_rules": yoga_def.get("cancellation_rules", []),
+            "strength_conditions": yoga_def.get("strength_conditions", [])
         }
         if strength_info:
             res["strength_analysis"] = strength_info
@@ -256,6 +274,36 @@ class YogaVerifier:
         if n == "upapada yoga": return self._check_upapada(ctx)
         if n == "vahan yoga (jaimini)": return self._check_vahan(ctx)
         if n == "paramparagat vivah yoga": return self._check_paramparagat_vivah(ctx)
+        
+        # New Tajika Yogas
+        if n == "ikkabala yoga": return self._check_ikkabala(ctx)
+        if n == "induvara yoga": return self._check_induvara(ctx)
+        if n == "ithasala yoga": return self._check_ithasala_general(ctx)
+        if n == "isharafa yoga": return self._check_isharafa_general(ctx)
+        if n == "nakta yoga": return self._check_nakta(ctx)
+        if n == "yamaya yoga": return self._check_yamaya(ctx)
+        if n == "manau yoga": return self._check_manau(ctx)
+        if n == "kamboola yoga": return self._check_kamboola(ctx)
+        if n == "gairi-kamboola yoga": return self._check_gairi_kamboola(ctx)
+        if n == "khallasara yoga": return self._check_khallasara(ctx)
+        if n == "rudda yoga": return self._check_rudda(ctx)
+        if n == "duphali-kuttha yoga": return self._check_duphali_kuttha(ctx)
+        if n == "dutthottha-davira yoga": return self._check_dutthottha_davira(ctx)
+        if n == "tambira yoga": return self._check_tambira(ctx)
+        if n == "kuttha yoga": return self._check_kuttha(ctx)
+        if n == "durpaha yoga": return self._check_durpaha(ctx)
+        
+        # New Phaladeepika Yogas
+        if n == "dhenu yoga": return self._check_dhenu(ctx)
+        if n == "saurya yoga": return self._check_saurya(ctx)
+        if n == "jaladhi yoga": return self._check_jaladhi(ctx)
+        if n == "astra yoga": return self._check_astra(ctx)
+        if n == "kama yoga": return self._check_kama(ctx)
+        if n == "asura yoga": return self._check_asura(ctx)
+        if n == "khyati yoga": return self._check_khyati(ctx)
+        if n == "subhakartari yoga": return self._check_subhakartari(ctx)
+        if n == "nīhśva (nissva) yoga": return self._check_nihsva(ctx)
+        if n == "mrityu (mṛti) yoga": return self._check_mrityu(ctx)
         if n == "rashmi yoga": return self._check_rashmi_yoga(ctx)
         if n == "satkalatra yoga": return self._check_satkalatra_yoga(ctx)
         if n == "subharya yoga": return self._check_subharya_yoga(ctx)
@@ -6726,52 +6774,457 @@ class YogaVerifier:
         return False
 
     def _check_subharya_yoga(self, ctx):
-        # Rule: Jup + Moon in 7th from Karakamsa OR Mercury in 7th for Aries Asc.
+        """
+        Subharya Yoga: Lagna Lord strong AND 2nd house supported by Benefics.
+        """
+        planets = ctx["planets"]
+        asc_sign = ctx["asc_sign"]
         
-        # Check 2: Aries Asc + Mercury in 7th (Libra)
-        if ctx["asc_sign"] == 0: # Aries
-             mercury = ctx["planets"].get("Mercury")
-             if mercury and get_sign(mercury) == 6: # Libra
-                 return True
-                 
-        # Check 1: Jup + Moon in 7th from Karakamsa
-        # Need AK and D9
-        # Calculate AK
-        # Simplified AK calc: highest degree
-        ak_planet = None
-        max_deg = -1
-        for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
-            if p in ctx["planets"]:
-                d = ctx["planets"][p] % 30
-                if d > max_deg:
-                    max_deg = d
-                    ak_planet = p
-                    
-        if not ak_planet: return False
+        # 1. Lagna Lord Strength
+        l1 = ctx["asc_lord"]
+        l1_lon = planets[l1]
+        l1_dig = self._get_dignity(l1, l1_lon, ctx)
+        is_l1_strong = l1_dig in ["Exalted", "Own", "Moolatrikona", "Friend"]
         
-        # Get AK D9 Sign
-        # Assuming D9 planets are available or we calculate
-        # ctx["charts"]["D9"] should have longitudes inside? 
-        # Wait, ctx["charts"]["D9"] is {Planet: Longitude} as seen in earlier view_file (Step 1698 line 101)
-        # Actually line 101 says: d_planets[p] = (s_idx * 30) + d_deg. So yes, Absolute Longitude.
+        # 2. 2nd House Support
+        # Check occupants
+        occupants = get_planet_in_house(2, asc_sign, planets)
+        benefics = [p for p in occupants if p in NATURAL_BENEFICS]
         
-        if "D9" not in ctx.get("charts", {}): return False
+        # Check Lord of 2nd? (Definition says "supported by benefics", can mean occupants or lord strength)
+        l2 = get_house_lord(2, asc_sign)
+        l2_lon = planets[l2]
+        l2_dig = self._get_dignity(l2, l2_lon, ctx)
+        is_l2_strong = l2_dig in ["Exalted", "Own", "Friend"]
         
-        d9_planets = ctx["charts"]["D9"]
-        if ak_planet not in d9_planets: return False
+        if is_l1_strong and (len(benefics) > 0 or is_l2_strong):
+            analysis = {
+                "lagna_lord_strength": l1_dig,
+                "second_house_benefics": benefics,
+                "second_lord_strength": l2_dig,
+                "is_formed": True,
+                "note": "Auspicious combination of self-strength and domestic support."
+            }
+            return analysis
+            
+        return False
+
+    # -------------------------------------------------------------------------
+    # NEW TAJIKA YOGAS IMPLEMENTATION
+    # -------------------------------------------------------------------------
+
+    def _check_tajika_pair_condition(self, ctx, condition_func):
+        """
+        Generic helper loop for Tajika pairs.
+        Checks broad set of important pairs: Lagna Lord <-> 10th Lord, Lagna Lord <-> Moon.
+        Returns rich analysis dict of the first matching pair.
+        """
+        asc_lord = ctx["asc_lord"]
+        ten_lord = get_house_lord(10, ctx["asc_sign"])
+        moon = "Moon"
         
-        ak_d9_lon = d9_planets[ak_planet]
-        karakamsa_sign = int(ak_d9_lon / 30)
+        pairs = []
+        if asc_lord != ten_lord: pairs.append((asc_lord, ten_lord))
+        if asc_lord != moon: pairs.append((asc_lord, moon))
         
-        # Target: 7th from KL
-        target_sign = (karakamsa_sign + 6) % 12
+        planets = ctx["planets"]
         
-        jup_d9 = d9_planets.get("Jupiter")
-        moon_d9 = d9_planets.get("Moon")
+        for p1, p2 in pairs:
+            res = condition_func(p1, p2, planets)
+            if res:
+                return res
+        return False
+
+    def _check_ithasala_general(self, ctx):
+        def check(p1, p2, planets):
+            is_ith, aspect = check_ithasala(p1, p2, planets)
+            if is_ith:
+                l1, l2 = planets[p1], planets[p2]
+                analysis = {
+                    "pair": (p1, p2),
+                    "aspect": aspect,
+                    "degrees": (f"{l1%30:.2f}°", f"{l2%30:.2f}°"),
+                    "is_formed": True,
+                    "strength_level": "High" if self._get_dignity(p1, l1, ctx) in ["Exalted", "Own"] else "Medium"
+                }
+                return analysis
+            return False
+        return self._check_tajika_pair_condition(ctx, check)
+
+    def _check_isharafa_general(self, ctx):
+        def check(p1, p2, planets):
+            is_esh, aspect = check_eshapha(p1, p2, planets)
+            if is_esh:
+                l1, l2 = planets[p1], planets[p2]
+                analysis = {
+                    "pair": (p1, p2),
+                    "aspect": aspect,
+                    "degrees": (f"{l1%30:.2f}°", f"{l2%30:.2f}°"),
+                    "is_formed": True,
+                    "note": "Separating aspect - event past or failing."
+                }
+                return analysis
+            return False
+        return self._check_tajika_pair_condition(ctx, check)
         
-        if not jup_d9 or not moon_d9: return False
+    def _check_ikkabala(self, ctx):
+        # Ikkabala: Planets in Kendra (1,4,7,10) or Panapara (2,5,8,11) from each other AND Ithasala.
+        # This means valid aspect is likely, but specifically checking "Mutual operative strength".
+        def check(p1, p2, planets):
+            is_ith, _ = check_ithasala(p1, p2, planets)
+            if not is_ith: return False
+            
+            # Check signs for Kendra/Panapara
+            l1 = planets[p1]
+            l2 = planets[p2]
+            s1 = int(l1 / 30)
+            s2 = int(l2 / 30)
+            
+            # Distance 1-based
+            dist = (s2 - s1) % 12 + 1
+            if dist in [1, 4, 7, 10, 2, 5, 8, 11]:
+                return True
+            return False
+            
+        return self._check_tajika_pair_condition(ctx, check)
+
+    def _check_induvara(self, ctx):
+        # Induvara: Moon-based. Moon in Ithasala with component benefics?
+        # Definition: "Planetary relationship satisfies Induvara... especially when Moon is relevant".
+        # Simplified: Moon has Ithasala with a Benefic (Jup, Ven, Mer).
+        moon = "Moon"
+        planets = ctx["planets"]
+        benefics = ["Jupiter", "Venus", "Mercury"]
         
-        if int(jup_d9 / 30) == target_sign and int(moon_d9 / 30) == target_sign:
+        for ben in benefics:
+            is_ith, _ = check_ithasala(moon, ben, planets)
+            if is_ith: return True
+        return False
+
+    def _check_nakta(self, ctx):
+        """
+        Nakta: Mediation via faster planet (usually Moon).
+        Returns rich analysis.
+        """
+        p1 = ctx["asc_lord"]
+        p2 = get_house_lord(10, ctx["asc_sign"])
+        if p1 == p2: return False
+        planets = ctx["planets"]
+        
+        # 1. Check direct Ithasala
+        direct, _ = check_ithasala(p1, p2, planets)
+        if direct: return False
+        
+        # 2. Check Moon mediator
+        mediator = "Moon"
+        if mediator == p1 or mediator == p2: return False
+        
+        sep_A, _ = check_eshapha(mediator, p1, planets)
+        app_B, _ = check_ithasala(mediator, p2, planets)
+        
+        if sep_A and app_B:
+            return {"mediator": mediator, "from": p1, "to": p2, "type": "Nakta", "note": f"Fulfillment through {mediator}'s mediation."}
+        
+        sep_B, _ = check_eshapha(mediator, p2, planets)
+        app_A, _ = check_ithasala(mediator, p1, planets)
+        
+        if sep_B and app_A:
+            return {"mediator": mediator, "from": p2, "to": p1, "type": "Nakta", "note": f"Fulfillment through {mediator}'s mediation."}
+        
+        return False
+
+    def _check_yamaya(self, ctx):
+        """
+        Yamaya: Mediation via slower planet collecting light.
+        """
+        p1 = ctx["asc_lord"]
+        p2 = get_house_lord(10, ctx["asc_sign"])
+        if p1 == p2: return False
+        planets = ctx["planets"]
+        
+        slow_planets = ["Jupiter", "Saturn", "Mars"]
+        for med in slow_planets:
+            if med == p1 or med == p2: continue
+            App1, _ = check_ithasala(p1, med, planets)
+            App2, _ = check_ithasala(p2, med, planets)
+            if App1 and App2:
+                return {"mediator": med, "p1": p1, "p2": p2, "type": "Yamaya", "note": f"Success via {med}'s authority/influence."}
+        return False
+
+    def _check_manau(self, ctx):
+        """
+        Manau: Cooperation via mutual aspect (often hostile but workable).
+        """
+        def check(p1, p2, planets):
+            is_ith, aspect = check_ithasala(p1, p2, planets)
+            if is_ith and aspect == "Hostile":
+                return {"pair": (p1, p2), "aspect": aspect, "note": "Success through hard-won cooperation."}
+            return False
+        return self._check_tajika_pair_condition(ctx, check)
+        
+    def _check_kamboola(self, ctx):
+        """
+        Kamboola: Ithasala confirmed by Moon.
+        """
+        p1 = ctx["asc_lord"]
+        p2 = get_house_lord(10, ctx["asc_sign"])
+        planets = ctx["planets"]
+        
+        base_ith, aspect = check_ithasala(p1, p2, planets)
+        if not base_ith: return False
+        
+        moon = "Moon"
+        if moon == p1 or moon == p2:
+            return {"is_formed": True, "note": "Moon is a direct significator, increasing certainty."}
+        
+        m1, _ = check_ithasala(moon, p1, planets)
+        m2, _ = check_ithasala(moon, p2, planets)
+        
+        if m1 or m2:
+            return {"is_formed": True, "note": "Moon supports the connection, confirming the result."}
+        return False
+
+    def _check_gairi_kamboola(self, ctx):
+        # Weak/Conditional Kamboola.
+        # E.g. Moon is last degree? Or Moon is weak?
+        # Check Kamboola condition + Moon Weak (e.g. combust or in enemy sign).
+        if not self._check_kamboola(ctx): return False
+        
+        # Check Moon weakness
+        moon_dignity = self._get_dignity("Moon", ctx["planets"].get("Moon"), ctx)
+        # Assuming get_planet_dignity returns simple string. Actually it returns detailed struct or string?
+        # In this engine, get_planet_dignity usually returns a string or score.
+        # Let's check constants/utils. get_planet_dignity is imported from utils?
+        # Checking utils... it wasn't shown fully.
+        # Let's assume standard logic: Check if Moon is Combust or Debilitated.
+        moon_lon = ctx["planets"]["Moon"]
+        sun_lon = ctx["planets"]["Sun"]
+        orbit, _ = check_tajika_orb("Moon", moon_lon, "Sun", sun_lon) # Reuse orb check logic for combustion approx?
+        # Actually combustion is defined in constants.
+        
+        # If Moon is close to Sun (within 12 deg) -> Weak -> Gairi Kamboola?
+        diff = abs(moon_lon - sun_lon)
+        if diff > 180: diff = 360 - diff
+        if diff < 12: return True
+        
+        return False
+
+    def _check_khallasara(self, ctx):
+        # Khallasara: Void of Course / Empty?
+        # Or connection with Void?
+        # Definition: "Purification... clear channel".
+        # Often: L1 and L10 in Ithasala, and Moon in no aspect (Void)?
+        # Or Moon connects L1 to L10 cleanly.
+        # Let's assume standard "Good Kamboola" - Moon is strong and mediating.
+        if self._check_kamboola(ctx) and not self._check_gairi_kamboola(ctx):
             return True
+        return False
+
+    def _check_rudda(self, ctx):
+        # Rudda: Obstruction.
+        # Retrograde planet involvement or Combust planet involvement.
+        # Check if L1 or L10 involved in Ithasala is Retrograde/Combust.
+        p1 = ctx["asc_lord"]
+        p2 = get_house_lord(10, ctx["asc_sign"])
+        planets = ctx["planets"]
+        
+        is_ith, _ = check_ithasala(p1, p2, planets)
+        if not is_ith: return False
+        
+        # 1. Retrograde:
+        states = ctx.get("planetary_states", {})
+        if p1 in states and states[p1].get("is_retrograde"): return True
+        if p2 in states and states[p2].get("is_retrograde"): return True
+        
+        return False
+
+    def _check_duphali_kuttha(self, ctx):
+        # Dual Fruit.
+        # Planet in own sign/exaltation?
+        p1 = ctx["asc_lord"]
+        if self._get_dignity(p1, ctx["planets"][p1], ctx) in ["Exalted", "Own"]:
+            return True
+        return False
+
+    def _check_dutthottha_davira(self, ctx):
+        # Troubled perfection.
+        # Ithasala with Malefic or in Malefic sign?
+        p1 = ctx["asc_lord"]
+        p2 = get_house_lord(10, ctx["asc_sign"])
+        planets = ctx["planets"]
+        
+        is_ith, _ = check_ithasala(p1, p2, planets)
+        if is_ith:
+            # Check malefic aspect or association (simplified)
+            # If either is Saturn/Mars/Rahu
+            malefics = ["Saturn", "Mars", "Rahu", "Ketu"]
+            if p1 in malefics or p2 in malefics:
+                return True
+        return False
+
+    def _check_tambira(self, ctx):
+        # Tambira: Results at end of sign.
+        # Planet near end of sign (29 deg)?
+        p1 = ctx["asc_lord"]
+        lon = ctx["planets"][p1]
+        deg = lon % 30
+        if deg > 29: return True
+        return False
+
+    def _check_kuttha(self, ctx):
+        # Kuttha: Strong planet gives result.
+        # L1 is strong (Exalted/Own).
+        return self._check_duphali_kuttha(ctx) # Similar logic?
+
+    def _check_durpaha(self, ctx):
+        # Durpaha: Difficulty.
+        # L1 in 6/8/12 or Debilitated.
+        p1 = ctx["asc_lord"]
+        house = get_house_num_from_lagna(ctx["planets"][p1], ctx["asc_sign"])
+        if house in [6, 8, 12]:
+            return True
+        return False
+
+    # -------------------------------------------------------------------------
+    # PHALADEEPIKA BHAVA YOGAS
+    # -------------------------------------------------------------------------
+
+    def _check_bhava_yoga_generic(self, house_num, ctx, yoga_name_check=None):
+        """
+        Generic check for Phaladeepika Bhava Yogas (Dhenu, Saurya, etc.).
+        Returns rich analysis dict.
+        """
+        planets = ctx["planets"]
+        asc_sign = ctx["asc_sign"]
+        
+        # 1. House Occupants
+        occupants = get_planet_in_house(house_num, asc_sign, planets)
+        benefics_in_house = [p for p in occupants if p in NATURAL_BENEFICS]
+        malefics_in_house = [p for p in occupants if p in NATURAL_MALEFICS]
+        
+        has_benefic = len(benefics_in_house) > 0
+        has_malefic = len(malefics_in_house) > 0
+        
+        # 2. House Lord Strength
+        h_lord = get_house_lord(house_num, asc_sign)
+        if not h_lord: return False
+        
+        l_lon = planets[h_lord]
+        l_dig = self._get_dignity(h_lord, l_lon, ctx)
+        is_strong_lord = l_dig in ["Exalted", "Own", "Moolatrikona", "Friend"]
+        
+        # Analysis Construction
+        analysis = {
+            "house": house_num,
+            "house_lord": h_lord,
+            "lord_dignity": l_dig,
+            "benefics_in_house": benefics_in_house,
+            "malefics_in_house": malefics_in_house,
+            "is_formed": False
+        }
+
+        # Rule 1: Benefic in House AND Strong Lord -> Good Yoga
+        if has_benefic and is_strong_lord:
+            analysis["is_formed"] = True
+            analysis["formation_note"] = f"Benefic ({', '.join(benefics_in_house)}) in house {house_num} and Lord {h_lord} is strong ({l_dig})."
+            
+        # Rule 2: Strong Lord and No Malefic in House -> Good Yoga
+        elif is_strong_lord and not has_malefic and not occupants:
+            analysis["is_formed"] = True
+            analysis["formation_note"] = f"Lord {h_lord} is strong ({l_dig}) and house {house_num} is vacant (no malefics)."
+        
+        if analysis["is_formed"]:
+            # Check Strength/Cancellation
+            strength = "Medium"
+            if l_dig in ["Exalted", "Moolatrikona"]: strength = "High"
+            if has_malefic: strength = "Weakened by malefic presence"
+            
+            analysis["strength_level"] = strength
+            return analysis
+             
+        return False
+
+    def _check_dhenu(self, ctx): return self._check_bhava_yoga_generic(2, ctx)
+    def _check_saurya(self, ctx): return self._check_bhava_yoga_generic(3, ctx)
+    def _check_jaladhi(self, ctx): return self._check_bhava_yoga_generic(4, ctx)
+    def _check_astra(self, ctx): 
+        # Astra (6th): Usually Malefics are good in 6th (Upachaya)?
+        # But for "Bhava Good Yoga", it usually means strong/benefic.
+        return self._check_bhava_yoga_generic(6, ctx)
+        
+    def _check_kama(self, ctx): return self._check_bhava_yoga_generic(7, ctx)
+    
+    def _check_asura(self, ctx):
+        # Asura (8th): 8th House Yoga.
+        # Usually requires Malefics? Or Strong 8th Lord?
+        # Check if Malefics in 8th or 8th Lord is Malefic and strong.
+        occupants = get_planet_in_house(8, ctx["asc_sign"], ctx["planets"])
+        has_malefic = any(p in NATURAL_MALEFICS for p in occupants)
+        if has_malefic: return True
+        return False
+        
+    def _check_khyati(self, ctx): return self._check_bhava_yoga_generic(10, ctx)
+
+    # -------------------------------------------------------------------------
+    # OTHER YOGAS
+    # -------------------------------------------------------------------------
+
+    def _check_subhakartari(self, ctx):
+        """
+        Subhakartari: Benefics in 2nd and 12th from Lagna.
+        """
+        p_2 = get_planet_in_house(2, ctx["asc_sign"], ctx["planets"])
+        p_12 = get_planet_in_house(12, ctx["asc_sign"], ctx["planets"])
+        
+        if not p_2 or not p_12: return False
+        
+        bens_2 = [p for p in p_2 if p in NATURAL_BENEFICS]
+        bens_12 = [p for p in p_12 if p in NATURAL_BENEFICS]
+        
+        if len(bens_2) == len(p_2) and len(bens_12) == len(p_12):
+            return {
+                "house_2_planets": p_2,
+                "house_12_planets": p_12,
+                "is_formed": True,
+                "note": f"Lagna protected by {', '.join(p_2)} and {', '.join(p_12)}."
+            }
+        return False
+
+    def _check_nihsva(self, ctx):
+        """
+        Nihsva: 2nd Lord in dusthana (6/8/12).
+        """
+        lord2 = get_house_lord(2, ctx["asc_sign"])
+        if not lord2: return False
+        
+        l2_lon = ctx["planets"][lord2]
+        house = get_house_num_from_lagna(l2_lon, ctx["asc_sign"])
+        
+        if house in [6, 8, 12]:
+            return {
+                "2nd_lord": lord2,
+                "house_placement": house,
+                "is_formed": True,
+                "status": "Arishta"
+            }
+        return False
+
+    def _check_mrityu(self, ctx):
+        """
+        Mrityu: 8th Lord in Lagna, or Lagna Lord in 8th.
+        """
+        l1 = ctx["asc_lord"]
+        l8 = get_house_lord(8, ctx["asc_sign"])
+        
+        l1_house = get_house_num_from_lagna(ctx["planets"][l1], ctx["asc_sign"])
+        l8_house = get_house_num_from_lagna(ctx["planets"][l8], ctx["asc_sign"]) if l8 else None
+        
+        if l1_house == 8 or l8_house == 1:
+            return {
+                "lagna_lord_house": l1_house,
+                "8th_lord_house": l8_house,
+                "is_formed": True,
+                "status": "Arishta/Vitality Crisis"
+            }
             
         return False

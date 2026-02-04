@@ -14,7 +14,8 @@ from astrology.constants import (
     ENEMY_HOUSES, CONJUNCTION_ORB_STRICT, RAHU_KETU_4RASI_OWNERSHIP_BPHS,
     KENDRA_HOUSES, TRIKONA_HOUSES, PANAPARA_HOUSES, APOKLIMA_HOUSES, DUSTHANA_HOUSES,
     UPACHAYA_HOUSES, TRISHADAYA_HOUSES, MARAKA_HOUSES,
-    MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
+    MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS,
+    TAJIKA_DEEPTAMSHA, TAJIKA_ASPECTS, TAJIKA_SPEED_ORDER
 )
 
 
@@ -578,6 +579,167 @@ def check_nadi_opposition(planet1, planet2, planets):
     """
     Checks if two planets are in Opposition (1-7 axis).
     """
+    if planet1 not in planets or planet2 not in planets:
+        return False
+        
+    s1 = get_sign(planets[planet1])
+    s2 = get_sign(planets[planet2])
+    
+    # Opposition means 7th sign interaction
+    return (s1 - s2) % 12 == 6
+
+# -----------------------------------------------------------------------------
+# TAJIKA / VARSHAPHALA SPECIFIC HELPERS
+# -----------------------------------------------------------------------------
+
+def get_tajika_aspect(lon1, lon2):
+    """
+    Returns the Tajika aspect type ('Friendly', 'Hostile', 'Neutral') 
+    based on the geometric relationship between two longitudes.
+    """
+    s1 = int(lon1 // 30)
+    s2 = int(lon2 // 30)
+    
+    # Calculate house distance (1-based)
+    # distance = (s2 - s1) % 12 + 1
+    # Actually Tajika looks at the angular relation.
+    # Count from s1 to s2 (inclusive? usually it's mutual).
+    # Distance forward:
+    dist = (s2 - s1) % 12 + 1
+    
+    # Friendly: 5, 9, 3, 11
+    # Hostile: 1, 7, 4, 10
+    # Neutral: 2, 12, 6, 8
+    
+    if dist == 1:
+        return "Conjunction"
+    if dist in [5, 9, 3, 11]:
+        return "Friendly"
+    elif dist in [7, 4, 10]:
+        return "Hostile"
+    elif dist in [2, 12, 6, 8]:
+        return "Neutral"
+    return "Neutral"
+
+def check_tajika_orb(p1_name, p1_lon, p2_name, p2_lon):
+    """
+    Checks if two planets are within the Tajika Deeptamsha (mean orb).
+    Returns (True/False, orb_diff).
+    """
+    orb1 = TAJIKA_DEEPTAMSHA.get(p1_name, 0.0)
+    orb2 = TAJIKA_DEEPTAMSHA.get(p2_name, 0.0)
+    mean_orb = (orb1 + orb2) / 2.0
+    
+    # Calculate shortest angular distance
+    diff = abs(p1_lon - p2_lon)
+    if diff > 180:
+        diff = 360 - diff
+        
+    return diff <= mean_orb, diff
+    
+def check_tajika_orb_diff(p1_name, p2_name, deg_diff):
+    """
+    Checks if degree difference is within Tajika Deeptamsha.
+    """
+    orb1 = TAJIKA_DEEPTAMSHA.get(p1_name, 0.0)
+    orb2 = TAJIKA_DEEPTAMSHA.get(p2_name, 0.0)
+    mean_orb = (orb1 + orb2) / 2.0
+    return deg_diff <= mean_orb, mean_orb
+
+def get_faster_planet(p1, p2):
+    """
+    Returns the faster planet name based on standard speed order.
+    Mo > Me > Ve > Su > Ma > Ju > Sa
+    """
+    try:
+        idx1 = TAJIKA_SPEED_ORDER.index(p1)
+        idx2 = TAJIKA_SPEED_ORDER.index(p2)
+        return p1 if idx1 < idx2 else p2
+    except ValueError:
+        return p1 # Default if one is Node/Unknown
+
+def check_ithasala(p1, p2, planets_lon):
+    """
+    Checks for Ithasala Yoga (Application).
+    """
+    lon1 = planets_lon.get(p1)
+    lon2 = planets_lon.get(p2)
+    
+    if lon1 is None or lon2 is None:
+        return False, None
+        
+    faster = get_faster_planet(p1, p2)
+    slower = p2 if faster == p1 else p1
+    
+    f_lon = lon1 if faster == p1 else lon2
+    s_lon = lon2 if faster == p1 else lon1
+    
+    # 1. Check Aspect
+    aspect = get_tajika_aspect(f_lon, s_lon)
+    if aspect == "Neutral":
+        return False, None
+        
+    # 2. Calculate Degree Difference
+    f_deg = f_lon % 30
+    s_deg = s_lon % 30
+    
+    # Check Wrapping?
+    # Usually: abs(f_deg - s_deg).
+    # But for Ithasala: Fast < Slow.
+    # So we strictly look at f_deg < s_deg.
+    if f_deg >= s_deg:
+        return False, None
+        
+    diff = s_deg - f_deg
+    
+    # 3. Check Orb
+    in_orb, _ = check_tajika_orb_diff(faster, slower, diff)
+    
+    if in_orb:
+        return True, aspect
+        
+    return False, None
+
+def check_eshapha(p1, p2, planets_lon):
+    """
+    Checks for Isharafa/Eshapha (Separation).
+    Condition: Within Orb, but Fast > Slow.
+    """
+    lon1 = planets_lon.get(p1)
+    lon2 = planets_lon.get(p2)
+    
+    if lon1 is None or lon2 is None:
+        return False, None
+        
+    faster = get_faster_planet(p1, p2)
+    slower = p2 if faster == p1 else p1
+    
+    f_lon = lon1 if faster == p1 else lon2
+    s_lon = lon2 if faster == p1 else lon1
+    
+    # 1. Check Aspect
+    aspect = get_tajika_aspect(f_lon, s_lon)
+    if aspect == "Neutral":
+        return False, None
+        
+    # 2. Check Degree Relation
+    f_deg = f_lon % 30
+    s_deg = s_lon % 30
+    
+    # Separation: Fast > Slow
+    if f_deg <= s_deg:
+        return False, None
+        
+    diff = f_deg - s_deg
+    
+    # 3. Check Orb
+    in_orb, _ = check_tajika_orb_diff(faster, slower, diff)
+    
+    if in_orb:
+         return True, aspect
+         
+    return False, None
+
     if planet1 not in planets or planet2 not in planets:
         return False
         

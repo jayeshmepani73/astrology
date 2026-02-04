@@ -130,7 +130,7 @@ def main():
     birth_dt = get_birth_datetime(BIRTH) # Moved up for use in new blocks
     
     # Pre-calculated D1 Yogas (Standard)
-    d1_yogas = verifier.verify_chart(planets, asc, all_bodies=all_bodies_d1, chart_type="D1")
+    d1_yogas = verifier.verify_chart(planets, asc, all_bodies=all_bodies_d1, planetary_states=planetary_states, chart_type="D1")
     # Attach rules
     for yoga in d1_yogas:
         name = yoga.get('name', '')
@@ -150,7 +150,7 @@ def main():
         # Verify Yogas for this specific divisional chart
         # Note: Some yogas only apply to D1, but user requested appending logical ones.
         # The engine checks generic planetary geometry.
-        chart_yogas = verifier.verify_chart(planets_d, asc_d, all_bodies=planets_d, chart_type=f"D{d}")
+        chart_yogas = verifier.verify_chart(planets_d, asc_d, all_bodies=planets_d, planetary_states=planetary_states, chart_type=f"D{d}")
         
         # Attach rules
         for yoga in chart_yogas:
