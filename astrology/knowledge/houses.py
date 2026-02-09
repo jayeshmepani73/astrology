@@ -1,10 +1,12 @@
 """
 Astrological Knowledge Base - Houses (Bhavas)
-Sources: 
-- BPHS (Brihat Parashara Hora Shastra) - Chapters 11-23
-- Jaimini Sutras - Chapters 1-2 (Argala, Karakas)
-- Garga Hora - Bhava Effects
-- Sage-Attributed Nadi Texts (Bhrigu, Agastya, etc.)
+
+Sources (used in entity data):
+- BPHS (Brihat Parashara Hora Shastra) - Chapter 11 (House significations)
+- Jaimini Sutras - Argala, Karakas, Arudha Padas
+- Garga Hora - House effects and significations
+- Bhrigu Nadi - Karmic indicators, past-life links
+- Agastya Nadi - Spiritual insights, karmic observations
 
 This file contains an extremely detailed knowledge base for the 12 Astrological Houses,
 including significations, classical descriptions, psychological/physical attributes,
@@ -15,946 +17,2788 @@ HOUSES = {
     1: {
         "name": "Ascendant / Lagna",
         "sanskrit_name": "Tanu Bhava",
-        "aliases": ["Kalpa", "Adya", "Vartamana", "Udaya", "Deha", "Vapu", "Anga"],
+        "aliases": [
+            "Kalpa",
+            "Adya / Ādya",
+            "Vartamana / Vartamāna",
+            "Udaya",
+            "Deha",
+            "Vapu",
+            "Anga / Aṅga",
+        ],
         "classifications": {
-            "primary": ["Kendra (Angular)", "Trikona (Trine)"],
-            "secondary": ["Dharma (Righteousness)", "Vartamana (Present)"],
+            "primary": ["Kendra (Angular House)", "Trikona (Trine House)"],
+            "secondary": [
+                "Dharma Bhava (House of Righteousness)",
+                "Vartamana (House of the Present Moment)",
+            ],
             "purushartha": "Dharma",
-            "quality": "Changes with Sign (Chara/Sthira/Dwiswabhava)",
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+            "quality": "Sign-dependent (Chara/Movable, Sthira/Fixed, or Dwiswabhava/Dual based on rising sign)",
+            "cosmic_role": "Foundation of the horoscope; seat of incarnation in the material world",
         },
-        "karaka": "Sun (Soul/Health), Jupiter (Wisdom/Body Growth), Mars (Strength/Head)",
+        "planetary_relations": {
+            "favorable_planets": ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus"],
+            "neutral_planets": [],
+            "unfavorable_planets": ["Saturn", "Rahu", "Ketu"],
+            "note": "Benefics in or aspecting Lagna confer Rajayoga; malefics cause Arishta (afflictions) unless canceled",
+        },
+        "karaka": {
+            "Sun": "Soul, vitality, health, constitutional strength",
+            "Jupiter": "Wisdom, body growth, righteousness, expansion",
+            "Mars": "Physical strength, courage, head/brain vitality",
+        },
         "significations": {
             "physical": [
-                "Physical Body (Deha)", "Complexion (Varna)", "Head/Face", "Brain", 
-                "Overall Health", "Vitality (Ojas)", "Hair", "Skin Texture", 
-                "Physical Strength", "Immunity", "Appearance", "Stature"
+                "Physical Body (Deha)",
+                "Complexion (Varna)",
+                "Head/Face/Skull",
+                "Brain",
+                "Overall Health",
+                "Vitality (Ojas/Prana)",
+                "Hair",
+                "Skin Texture",
+                "Physical Strength",
+                "Immunity System",
+                "General Appearance",
+                "Stature/Built",
             ],
             "psychological": [
-                "Personality", "Ego (Ahamkara)", "Self-esteem", "Willpower", 
-                "Nature (Svabhava)", "Tendencies", "Character", "Courage", 
-                "Determination", "Mental Disposition", "Self-Identity"
+                "Personality & Temperament",
+                "Ego (Ahamkara)",
+                "Self-esteem",
+                "Willpower",
+                "Innate Nature (Svabhava)",
+                "Behavioral Tendencies",
+                "Character Formation",
+                "Courage",
+                "Determination",
+                "Mental Disposition",
+                "Self-Identity & Awareness",
+                "Confidence",
+                "Leadership Capacity",
             ],
             "material": [
-                "Fame (Yashas)", "Dignity", "Status", "Birth Circumstances", 
-                "Early Childhood", "General Happiness", "Success", "Beginnings"
+                "Fame (Yashas)",
+                "Dignity & Respect",
+                "Social Status",
+                "Birth Circumstances",
+                "Early Childhood Environment (0-12 years)",
+                "General Happiness (Sukha)",
+                "Success in Endeavors",
+                "All Beginnings & Initiations",
             ],
             "spiritual": [
-                "The Self (Atman)", "Soul's Purpose", "Incarnation Reason", 
-                "Karmic Path", "Intuition (Pratibha)"
-            ]
+                "The Self (Atman)",
+                "Soul's Purpose in Incarnation",
+                "Reason for Taking Birth",
+                "Prarabdha Karma (Ripe Karma for this lifetime)",
+                "Karmic Path & Destiny",
+                "Intuition (Pratibha)",
+                "Connection to Divine Will",
+            ],
         },
-        "bphs_description": (
-            "The 1st House, or Tanu Bhava, represents the body, appearance, intellect, "
-            "complexion, and general happiness. It is the foundation of the horoscope. "
-            "If the Lord of the Ascendant is strong and well-placed, the native enjoys "
-            "health, wealth, and happiness. If weak/afflicted, the native suffers physically "
-            "and mentally. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "The Lagna is the seat of the soul in the material world. It is the primary "
-            "factor for determining the strength of the chart (Lagna Bala). Argalas (interventions) "
-            "on the Lagna significantly alter the native's destiny. Benefics here or aspecting "
-            "confer 'Rajayoga' status."
-        ),
-        "garga_hora_insights": (
-            "Garga states: 'From the Ascendant, know the form, color, and caste.' "
-            "A strong Lagna Lord makes the native famous and long-lived. If the Lagna "
-            "is occupied by benefics, the native is handsome, learned, and wealthy."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Represents the Prarabdha Karma (ripe karma) chosen for this life.",
-            "past_life_link": "Indicates the general merit brought forward from the previous birth.",
-            "bhrigu_observation": "The 'Head' of the Kalapurusha. Afflictions here directly impact the brain/thinking."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 1st House, or Tanu Bhava, represents the body, appearance, intellect, complexion, and general happiness. It is the foundation of the horoscope. If the Lord of the Ascendant is strong and well-placed, the native enjoys health, wealth, and happiness. If weak or afflicted, the native suffers physically and mentally.",
+            },
+            "jaimini": {
+                "description": "The Lagna is the seat of the soul in the material world. It is the primary factor for determining chart strength (Lagna Bala). Argalas (interventions) on the Lagna significantly alter the native's destiny. Benefics here or aspecting confer 'Rajayoga' status and leadership capabilities."
+            },
+            "garga_hora": {
+                "description": "Garga states: 'From the Ascendant, know the form, color, and caste.' A strong Lagna Lord makes the native famous and long-lived. If the Lagna is occupied by benefics, the native is handsome, learned, and wealthy."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The 'Head' of the Kalapurusha (Cosmic Man). Afflictions here directly impact the brain, thinking capacity, and physical vitality.",
+                "karmic_insight": "Represents Prarabdha Karma—the specific portion of accumulated karma selected for experience in this lifetime. Indicates the general merit (punya) brought forward from previous births.",
+                "past_life_link": "Strength of Lagna reflects spiritual evolution and karmic readiness for current life's challenges.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Self-focused, pioneering, identity-forming",
+            "strengths": [
+                "Confidence",
+                "Natural Leadership",
+                "Vitality & Resilience",
+                "Self-awareness",
+                "Courage",
+                "Determination",
+                "Charisma",
+            ],
+            "weaknesses": [
+                "Egoism & Narcissism",
+                "Impulsiveness",
+                "Excessive Self-focus",
+                "Identity Crisis (if afflicted)",
+                "Lack of Foresight",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Head", "Brain", "Face", "Skull", "Scalp"],
-            "systems": ["Central Nervous System", "Immune System (Overall Vitality)"],
-            "potential_diseases": ["Headaches", "Brain disorders", "Mental illness", "Fainting", "General debility"]
+            "body_parts": ["Head", "Brain", "Face", "Skull", "Scalp", "Upper Face"],
+            "systems": [
+                "Central Nervous System",
+                "Immune System (Overall Vitality/Ojas)",
+            ],
+            "potential_diseases": [
+                "Headaches/Migraines",
+                "Brain Disorders",
+                "Mental Illness",
+                "Fainting Spells",
+                "General Debility/Weak Constitution",
+                "Head Injuries/Accidents",
+                "Skin Disorders",
+            ],
         },
-        "detailed_positives": [
-            "Strong physical constitution and high immunity",
-            "Charismatic and commanding personality",
-            "Clear sense of self and direction in life",
-            "Natural leadership abilities",
-            "Early success and fame",
-            "Resilience and ability to recover from setbacks"
-        ],
-        "detailed_negatives": [
-            "Narcissism and excessive ego",
-            "Weak physical constitution or chronic illness",
-            "Lack of self-confidence or identity crisis",
-            "Impulsive behavior and lack of foresight",
-            "Childhood trauma or difficult birth",
-            "Tendency towards accidents (head injuries)"
-        ],
+        "dignity_effects": {
+            "strong_lagna_lord": {
+                "general": "Health, wealth, happiness, longevity",
+                "detailed": [
+                    "Strong physical constitution and high immunity",
+                    "Charismatic and commanding personality",
+                    "Clear sense of self and direction in life",
+                    "Natural leadership abilities",
+                    "Early success and fame",
+                    "Resilience and ability to recover from setbacks",
+                ],
+            },
+            "weak_lagna_lord": {
+                "general": "Physical and mental suffering",
+                "detailed": [
+                    "Weak physical constitution or chronic illness",
+                    "Lack of self-confidence or identity crisis",
+                    "Childhood trauma or difficult birth circumstances",
+                    "Narcissism masking deep insecurity",
+                    "Impulsive behavior leading to accidents (especially head injuries)",
+                    "General debility and susceptibility to disease",
+                ],
+            },
+            "neutral_expression": "Balanced self-awareness with moderate vitality; neither exceptionally strong nor afflicted",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Strong constitution, charisma, leadership",
+                "detailed": "Benefics in Lagna or strong Lagna Lord: commanding presence, natural authority, radiant health, early recognition",
+            },
+            "unfavorable_placement": {
+                "general": "Weak constitution, identity crisis",
+                "detailed": "Malefics in Lagna or debilitated Lagna Lord: chronic health issues, low self-worth, accidents, delayed recognition",
+            },
+            "neutral_placement": {
+                "general": "Balanced self-expression",
+                "detailed": "Mixed planetary influences creating moderate vitality with periodic fluctuations in confidence/health",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized energy; self-perception differs from external appearance; introspective identity formation",
+            "combust_effects": "Hidden talents; self-expression suppressed by authority figures; delayed recognition of personal strengths",
+        },
+        "avasthas": {
+            "deepta": "Supreme fame, radiant personality, exceptional vitality",
+            "swastha": "Strong body, natural wellness, balanced constitution",
+            "mudita": "General happiness, joyful disposition, contentment",
+            "shanta": "Inner calm, peaceful presence, emotional stability",
+            "deena": "Low social status, feelings of inadequacy, poor self-image",
+            "dukhi": "Physical/mental suffering, chronic health issues",
+            "vikala": "Confusion about identity, lack of direction",
+            "khala": "Cruel tendencies, harsh self-expression when afflicted",
+            "kopi": "Quick anger, impulsive reactions, volatile temperament",
+        },
+        "yogas": {
+            "raja_yogas": "Benefics (Jupiter, Venus, Mercury, strong Moon) in Lagna or aspecting Lagna confer royal status, leadership, and prosperity",
+            "arishta_yogas": "Malefics (Saturn, Mars, Rahu) in Lagna without cancellation cause health challenges, accidents, or identity struggles",
+            "arishta_bhanga": "Cancellation of afflictions when strong benefics aspect the afflicted Lagna or its lord",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of Lagna lord or planets in Lagna bring focus on health, status rise/fall, physical changes, and identity transformations",
+            "special_note": "Lagna-activated periods often mark major life transitions, rebirths of identity, or health crises/recoveries",
+        },
         "remedial_measures": {
-            "deity": "Ganesha (Remover of Obstacles), Surya (for Vitality)",
-            "gemstone": "Gemstone of the Lagna Lord (Lifestone)",
-            "activity": "Surya Namaskar, maintaining physical fitness, developing self-awareness."
+            "deity": {
+                "primary": "Ganesha (Remover of Obstacles to Self-Realization)",
+                "secondary": "Surya (for Vitality, Health, and Radiance)",
+            },
+            "gemstone": "Lagna Lord's gemstone (Lifestone) worn after proper astrological consultation",
+            "mantra": "Lagna Lord's bija mantra; Surya mantras for general vitality",
+            "activities": [
+                "Daily Surya Namaskar (Sun Salutations)",
+                "Maintaining physical fitness and hygiene",
+                "Developing self-awareness through meditation/journaling",
+                "Wearing red/copper colors to strengthen vitality",
+            ],
+            "donations": "Copper items, wheat, jaggery on Sundays for Sun-related Lagna issues",
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The point of incarnation where soul enters matter; represents the 'cosmic egg' (Brahmanda) manifesting as individual form",
+            "kalapurusha": "The Head of the Cosmic Man—seat of consciousness directing the entire body of existence",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "The Ascendant embodies the specific karmic blueprint chosen for this lifetime's evolution",
+            "sanchita_link": "Strength reflects accumulated merit from past lives available for current expression",
+            "agami_potential": "How one handles Lagna challenges creates new karma for future births",
+        },
     },
     2: {
         "name": "Wealth / Family",
         "sanskrit_name": "Dhana Bhava",
-        "aliases": ["Artha", "Vak", "Kutumba", "Bhukthi", "Nayana", "Swa"],
+        "aliases": [
+            "Artha",
+            "Vak",
+            "Kutumba",
+            "Bhukthi",
+            "Nayana",
+            "Swa",
+            "Vitta",
+            "Dravya",
+        ],
         "classifications": {
-            "primary": ["Panapara (Succedent)"],
-            "secondary": ["Artha (Wealth)"],
+            "primary": ["Panapara (Succedent House)"],
+            "secondary": [
+                "Artha Bhava (House of Wealth/Resources)",
+                "Maraka Sthana (Death-Inflicting House)",
+            ],
             "purushartha": "Artha",
-            "quality": "Maraka (Death Inflicting)",
-        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": ['Sun', 'Saturn'],
-        "unfavorable_planets": ['Mars', 'Rahu', 'Ketu']
+            "quality": "Maraka (Death Inflicting—12th from 3rd house of longevity)",
+            "cosmic_role": "The storehouse of resources; interface between self and sustenance",
         },
-        "karaka": "Jupiter (Wealth), Mercury (Speech), Venus (Family/Faces)",
+        "planetary_relations": {
+            "favorable_planets": ["Moon", "Mercury", "Jupiter", "Venus"],
+            "neutral_planets": ["Sun", "Saturn"],
+            "unfavorable_planets": ["Mars", "Rahu", "Ketu"],
+            "note": "Benefics strengthen wealth and speech; malefics cause financial loss, family discord, or speech defects",
+        },
+        "karaka": {
+            "Jupiter": "Wealth (Dhana), accumulated resources, family expansion",
+            "Mercury": "Speech (Vak), communication, early education, memory",
+            "Venus": "Family harmony, facial beauty, food enjoyment, valuables",
+            "Moon": "Nourishment, food habits, emotional connection to family",
+        },
         "significations": {
             "physical": [
-                "Face", "Right Eye", "Teeth", "Tongue", "Mouth", "Throat", "Neck", "Speech organs"
+                "Face (Mukha)",
+                "Right Eye (Dakshina Netra)",
+                "Mouth (Vadana)",
+                "Teeth (Danta)",
+                "Tongue (Jihva)",
+                "Throat (Kantha)",
+                "Neck (Griva)",
+                "Nose (Nasika)",
+                "Cheeks",
+                "Chin",
+                "Vocal Cords",
+                "Speech Organs",
+                "Upper Palate",
             ],
             "psychological": [
-                "Speech habits", "Truthfulness", "Values", "Acquisitiveness", "Memory (retention)"
+                "Speech Habits & Voice Quality",
+                "Truthfulness (Satya)",
+                "Self-Worth & Values",
+                "Acquisitiveness",
+                "Memory & Retention",
+                "Communication Style",
+                "Verbal Expression",
+                "Taste & Preferences",
+                "Material Attachment",
+                "Financial Mindset",
             ],
             "material": [
-                "Accumulated Wealth", "Liquid Assets", "Family Lineage", "Food/Eating habits", 
-                "Jewelry", "Bank Balance", "Primary Education (Early schooling)"
+                "Accumulated Wealth (Dhana)",
+                "Liquid Assets & Cash",
+                "Bank Balance & Savings",
+                "Family Lineage (Kutumba)",
+                "Food & Eating Habits",
+                "Jewelry & Precious Metals",
+                "Gems & Valuables",
+                "Grains & Food Storage",
+                "Primary Education (Early schooling)",
+                "Movable Property",
+                "Financial Stability",
+                "Inheritance from Family",
             ],
             "spiritual": [
-                "Purity of Speech (Vak Siddhi)", "Maintenance of Dharma", "Resources for spiritual life"
-            ]
+                "Purity of Speech (Vak Shuddhi)",
+                "Vak Siddhi (Power of Speech)",
+                "Truthful Living",
+                "Resources for Spiritual Practice",
+                "Maintenance of Dharma through Wealth",
+                "Family as Spiritual Unit",
+            ],
         },
-        "bphs_description": (
-            "The 2nd House governs wealth, grains (food), family, death, enemies, metals, minerals, "
-            "and gems. It is the house of speech and learning. If the 2nd Lord is in Kendra "
-            "or Trikona, the native becomes wealthy. Malefics here destroy family happiness "
-            "and wealth. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Determines the source of wealth and the nature of one's speech. Benefics here or "
-            "aspecting give sweet speech and abundant resources. It is a Maraka sthana (killer house), "
-            "so periods of planets here can bring danger to life."
-        ),
-        "garga_hora_insights": (
-            "Garga says: 'Wealth, grains, family, death, enemies, metals, and gems are to be understood "
-            "from the Dhana Bhava.' A strong 2nd house ensures the native never lacks food."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Shows resources earned in past lives available for use now.",
-            "past_life_link": "Family connections are often karmic debts or credits from the past.",
-            "bhrigu_observation": "Affliction to 2nd house often creates eye defects or speech impediments."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 2nd House governs wealth, grains, family, death, enemies, metals, minerals, and gems. It is the house of speech and learning. If the 2nd Lord is strong in Kendra or Trikona, the native becomes wealthy. If the 2nd Lord is in 6th, 8th, or 12th, or conjunct malefics, the native suffers poverty and family troubles. Benefics here give sweet speech; malefics cause harsh or lying speech.",
+            },
+            "jaimini": {
+                "description": "The 2nd house is a Maraka Sthana (death-inflicting house) being 12th from the 3rd house of longevity. The Dhana Padam (Arudha of 2nd) shows the perception of wealth. Planets here or its lord's dasha can bring death-like experiences or actual danger to life. Benefics here give abundant resources and sweet speech."
+            },
+            "garga_hora": {
+                "description": "Garga states: 'Wealth, grains, family, death, enemies, metals, and gems are to be understood from the Dhana Bhava.' A strong 2nd house ensures the native never lacks food. Moon in 2nd makes one wealthy through gems and medicine. The house signifies all that sustains the body after birth."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The 'Face' of the Kalapurusha. Afflictions here directly impact speech organs, right eye, and facial features. Saturn in 2nd indicates karmic debts related to family neglect or speech burdens from past lives.",
+                "agastya": "Family connections are karmic bonds—debts or credits from previous incarnations. The 2-12 relationship reveals past-life wealth karma.",
+                "karmic_insight": "Shows resources earned in past lives now available. Wealth accumulated is often a continuation of previous life's efforts.",
+                "past_life_link": "Family members are souls with unfinished karmic business. Speech patterns may indicate past-life vows or curses.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Resource-focused, value-driven, security-seeking",
+            "strengths": [
+                "Eloquent Communication",
+                "Financial Wisdom",
+                "Strong Family Values",
+                "Good Memory",
+                "Truthfulness",
+                "Material Security",
+                "Appreciation for Beauty",
+            ],
+            "weaknesses": [
+                "Excessive Materialism",
+                "Hoarding Tendency",
+                "Harsh or Deceptive Speech",
+                "Greed & Acquisitiveness",
+                "Family Dependency",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Face", "Right Eye", "Mouth", "Teeth", "Throat", "Nose"],
-            "systems": ["Digestive (Ingestion)", "Vocal Chords"],
-            "potential_diseases": ["Eye infections", "Throat issues", "Dental problems", "Speech defects", "Eating disorders"]
+            "body_parts": [
+                "Face",
+                "Right Eye",
+                "Mouth",
+                "Teeth",
+                "Tongue",
+                "Throat",
+                "Neck",
+                "Nose",
+                "Cheeks",
+                "Chin",
+            ],
+            "systems": [
+                "Digestive System (Ingestion/Oral Phase)",
+                "Vocal System",
+                "Taste/Gustatory System",
+            ],
+            "potential_diseases": [
+                "Eye Infections/Vision Problems",
+                "Throat Infections/Tonsillitis",
+                "Dental Problems/Cavities",
+                "Speech Defects/Stammering",
+                "Eating Disorders",
+                "Thyroid Issues",
+                "Facial Paralysis",
+                "Mouth Ulcers",
+                "Gum Disease",
+            ],
         },
-        "detailed_positives": [
-            "Accumulation of great wealth and assets",
-            "Eloquent, truthful, and persuasive speech",
-            "Strong family bonds and support",
-            "Excellent memory and early education",
-            "Enjoyment of good food and fine dining",
-            "Beautiful facial features"
-        ],
-        "detailed_negatives": [
-            "Poverty or inability to save money",
-            "Harsh, lying, or abusive speech",
-            "Family disputes and estrangement",
-            "Bad eating habits or addictions",
-            "Eye trouble or poor vision",
-            "Dental decay"
-        ],
+        "dignity_effects": {
+            "strong_2nd_lord": {
+                "general": "Wealth, sweet speech, strong family bonds, abundant resources",
+                "detailed": [
+                    "Accumulation of great wealth and assets",
+                    "Eloquent, truthful, and persuasive speech",
+                    "Beautiful and expressive face",
+                    "Strong family support and lineage",
+                    "Excellent memory and early education",
+                    "Enjoyment of good food and fine dining",
+                    "Financial security throughout life",
+                    "Power of speech (Vak Siddhi) if very strong",
+                ],
+            },
+            "weak_2nd_lord": {
+                "general": "Poverty, speech defects, family troubles",
+                "detailed": [
+                    "Poverty or chronic inability to save money",
+                    "Harsh, lying, or abusive speech",
+                    "Family disputes, estrangement, or broken lineage",
+                    "Poor eating habits, addictions, or eating disorders",
+                    "Eye trouble, poor vision, or right eye defects",
+                    "Dental decay or loss of teeth",
+                    "Difficulty in early education",
+                    "Speech impediments like stammering",
+                ],
+            },
+            "neutral_expression": "Moderate wealth with average family relations; speech neither remarkable nor defective",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Great wealth, eloquent speech, family happiness",
+                "detailed": "Benefics in 2nd or strong 2nd Lord: accumulation of wealth, beautiful voice, family prosperity, early educational success",
+            },
+            "unfavorable_placement": {
+                "general": "Financial struggle, harsh speech, family discord",
+                "detailed": "Malefics in 2nd or weak 2nd Lord: poverty, lying or abusive speech, family separation, dental/eye problems",
+            },
+            "neutral_placement": {
+                "general": "Balanced resources and communication",
+                "detailed": "Mixed influences creating moderate wealth with periodic family tensions",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized values; accumulates wealth slowly but surely; speech may be hesitant or carefully chosen; reconsiders family traditions",
+            "combust_effects": "Hidden wealth or resources controlled by authority figures; suppressed voice or opinions dominated by others",
+        },
+        "avasthas": {
+            "deepta": "Immense wealth, famous for eloquence, radiant face",
+            "swastha": "Stable finances, healthy speech organs, contented family",
+            "mudita": "Joy from wealth and family, pleasant voice",
+            "shanta": "Peaceful family life, measured speech, financial stability",
+            "deena": "Poverty, loss of family support, weak voice",
+            "dukhi": "Financial suffering, dental/eye problems, family grief",
+            "vikala": "Confusion about values, irregular eating, unclear speech",
+            "khala": "Cruel speech, deceitful with money, family betrayal",
+            "kopi": "Angry outbursts, impulsive spending, family quarrels",
+        },
+        "yogas": {
+            "dhana_yogas": "Strong 2nd lord with benefics, or 2nd lord in own/exaltation creating Dhana Yoga for wealth",
+            "daridra_yogas": "2nd lord in 6th/8th/12th or with malefics creates Daridra Yoga for poverty",
+            "maraka_effects": "As Maraka Sthana, planets here can inflict death or death-like experiences in their dashas, especially if 2nd lord is weak",
+            "vak_siddhi": "Mercury or Jupiter strong in 2nd with benefic aspects grants Vak Siddhi (power of speech becoming truth)",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 2nd lord or planets in 2nd bring focus on finances, family matters, speech-related developments, and dietary changes",
+            "special_note": "2nd house periods can be Maraka (death-inflicting) for self or family if lord is weak or afflicted; strong lords bring wealth accumulation",
+        },
         "remedial_measures": {
-            "deity": "Lakshmi (Goddess of Wealth), Saraswati (Goddess of Speech)",
-            "gemstone": "Yellow Sapphire (for Jupiter), or Lord's gem",
-            "activity": "Speaking truth, donating food (Annadana), maintaining oral hygiene."
+            "deity": {
+                "primary": "Lakshmi (Goddess of Wealth)",
+                "secondary": "Saraswati (Goddess of Speech and Learning)",
+            },
+            "gemstone": "Yellow Sapphire (for Jupiter), Pearl (for Moon), or 2nd Lord's gemstone",
+            "mantra": "Lakshmi mantras for wealth; Saraswati mantras for speech; 2nd Lord's bija mantra",
+            "activities": [
+                "Speaking truth (Satya Vrata)",
+                "Annadana (donating food)",
+                "Maintaining oral hygiene",
+                "Regular family gatherings",
+                "Saving and investing wisely",
+            ],
+            "donations": "Food grains, yellow items on Thursday; silver items on Monday for Moon-related issues",
         },
-        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": ['Sun', 'Saturn'],
-        "unfavorable_planets": ['Mars', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The storehouse that sustains life after birth; represents Annapurna's grace in providing sustenance",
+            "kalapurusha": "The Face of the Cosmic Man—the expression of the self to the world through speech and appearance",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Family born into and initial resources are karmic allocations for this lifetime",
+            "sanchita_link": "Accumulated wealth reflects merit or demerit from past lives' charitable/selfish acts",
+            "agami_potential": "How one uses speech and wealth creates new karma—truthful speech and charitable giving create positive future karma",
+        },
     },
     3: {
         "name": "Siblings / Courage",
         "sanskrit_name": "Sahaja Bhava",
-        "aliases": ["Vikrama", "Dairya", "Bratru", "Uras", "Karna", "Dushchikya"],
+        "aliases": [
+            "Vikrama",
+            "Parakrama",
+            "Dairya",
+            "Bratru",
+            "Uras",
+            "Karna",
+            "Dushchikya",
+            "Bhratri",
+            "Shaurya",
+        ],
         "classifications": {
-            "primary": ["Apoklima (Cadent)", "Upachaya (Improvement)"],
-            "secondary": ["Kama (Desire)"],
+            "primary": ["Apoklima (Cadent House)", "Upachaya (Improvement House)"],
+            "secondary": [
+                "Kama Bhava (House of Desires)",
+                "Bhavat-Bhavam of 8th (8th from 8th—Mode of Death)",
+            ],
             "purushartha": "Kama",
-            "quality": "Changes with Planets (Growth house)",
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
-        "neutral_planets": ['Mercury', 'Jupiter'],
-        "unfavorable_planets": []
+            "quality": "Growth/Upachaya (improves with malefics; malefics strengthen courage)",
+            "cosmic_role": "The battlefield of self-effort; the execution arm of desires",
         },
-        "karaka": "Mars (Courage/Siblings), Saturn (Longevity aspects)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Sun",
+                "Moon",
+                "Mars",
+                "Venus",
+                "Saturn",
+                "Rahu",
+                "Ketu",
+            ],
+            "neutral_planets": ["Mercury", "Jupiter"],
+            "unfavorable_planets": [],
+            "note": "Malefics here strengthen courage (Upachaya principle) but may harm siblings; benefics give timidity but support siblings",
+        },
+        "karaka": {
+            "Mars": "Courage (Shaurya), valor, younger siblings, physical strength, action",
+            "Mercury": "Communication, writing, hand skills, short journeys, intellectual hobbies",
+            "Saturn": "Longevity aspects (8th from 8th), perseverance, steady effort",
+        },
         "significations": {
             "physical": [
-                "Shoulders", "Arms", "Hands", "Upper Chest", "Right Ear", "Throat (Lower)", "Lungs"
+                "Shoulders (Skandha)",
+                "Arms (Bahu)",
+                "Hands (Hasta)",
+                "Upper Chest (Vaksha)",
+                "Right Ear (Dakshina Karna)",
+                "Throat (Lower—Kantha)",
+                "Lungs (Phupphusa)",
+                "Collarbones",
+                "Elbows",
+                "Respiratory Passages",
+                "Nerves of Upper Limbs",
             ],
             "psychological": [
-                "Courage", "Valor", "Initiative", "Willpower (Parakrama)", "Mental inclination", 
-                "Hobbies", "Interests"
+                "Courage (Shaurya)",
+                "Valor (Vikrama)",
+                "Initiative & Willpower",
+                "Parakrama (Self-Effort)",
+                "Mental Firmness",
+                "Adventurousness",
+                "Risk-Taking Ability",
+                "Communication Style",
+                "Hobbies & Interests",
+                "Intellectual Curiosity",
             ],
             "material": [
-                "Younger Siblings", "Short Journeys", "Communication (Writing, Publishing)", 
-                "Neighbors", "Skills/Arts (Crafts)", "Documentation"
+                "Younger Siblings (Anuja)",
+                "Short Journeys (Alpayatra)",
+                "Communication & Correspondence",
+                "Writing & Publishing",
+                "Media & Social Networks",
+                "Neighbors (Padosi)",
+                "Skills & Crafts (Shilpa)",
+                "Documentation & Contracts",
+                "Local Travel",
+                "Servants & Assistants",
             ],
             "spiritual": [
-                "Sravana (Hearing Truth)", "Spiritual Initiation (Upadesha)", "Pilgrimages"
-            ]
+                "Shravana (Hearing Truth/Scriptures)",
+                "Spiritual Initiation (Upadesha)",
+                "Pilgrimages (Tirthayatra)",
+                "Mantras (when related to Ketu)",
+                "Right Use of Speech",
+                "Tapas through Effort",
+            ],
         },
-        "bphs_description": (
-            "Look at the 3rd House for courage, brothers, war, ears, and roots/fruits. "
-            "It signifies one's prowess and ability to act. Malefics here are generally "
-            "good for valor (Upachaya), but bad for younger siblings. Benefics make one timid "
-            "signifying lack of courage, but good for siblings. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "The 3rd house indicates the nature of death (8th from 8th). It also governs "
-            "intellectual inclinations. Malefics here give courage and power."
-        ),
-        "garga_hora_insights": (
-            "Garga emphasizes manual skills, writing ability, and the capacity to work hard. "
-            "It is the house of 'Self-Effort' (Purushartha)."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Shows the level of effort required to overcome destiny.",
-            "past_life_link": "Siblings are often rivals or helpers from previous lives.",
-            "bhrigu_observation": "Afflictions here can cause ear trouble or respiratory issues."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "From the 3rd house, understand valor, servants, brothers, sisters, initiatory instructions (Upadesha), journeys, and death of parents. Malefics here are generally good for valor (Upachaya principle) but bad for younger siblings. Benefics make one timid but are good for siblings. The 3rd house also governs ears, throat, and the power to act.",
+            },
+            "jaimini": {
+                "description": "The 3rd house is the 8th from the 8th, making it crucial for determining the mode of death and longevity. In Jaimini, Bhatru Karaka (planet with 3rd highest degree) specifically relates to 3rd house matters. The Vikramaarudha (Arudha of 3rd) shows the perception of one's courage and effort. Malefics here give courage and power."
+            },
+            "garga_hora": {
+                "description": "Garga emphasizes that the 3rd house is the house of 'Self-Effort' (Purushartha). It governs manual skills, writing ability, and the capacity to work hard. If the Sun aspects the 3rd house for Dhanu Lagna, it may affect surviving co-borns. The house of all practical abilities and worldly action."
+            },
+            "nadi_traditions": {
+                "bhrigu": "Sibling relationships are deeply karmic—souls with unfinished business appearing as brothers/sisters. Ketu in 3rd indicates past-life spiritual blockage from mantra misuse.",
+                "agastya": "The effort required in this life reflects unpaid karmic debts. Courage or cowardice stems from warrior karma of past incarnations.",
+                "karmic_insight": "Shows the level of effort required to overcome destiny. Strong 3rd means less struggle; weak 3rd means hard-won success.",
+                "past_life_link": "Siblings are often rivals or helpers from previous lives, continuing unfinished karmic relationships.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Action-oriented, initiative-driven, communication-focused",
+            "strengths": [
+                "Courageous & Fearless",
+                "Self-Motivated",
+                "Excellent Communicator",
+                "Skilled Writer",
+                "Manual Dexterity",
+                "Adventurous Spirit",
+                "Initiative & Leadership",
+            ],
+            "weaknesses": [
+                "Reckless Risk-Taking",
+                "Sibling Rivalry",
+                "Nervousness or Anxiety",
+                "Hearing Issues from Stubbornness",
+                "Scattered Interests",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Ears (Right)", "Neck", "Shoulders", "Arms", "Hands", "Upper Lungs"],
-            "systems": ["Respiratory System", "Nervous System (Motor skills)"],
-            "potential_diseases": ["Hearing loss", "Asthma", "Shoulder/Arm injuries", "Thyroid issues", "Nervous disorders"]
+            "body_parts": [
+                "Shoulders",
+                "Arms",
+                "Hands",
+                "Upper Chest",
+                "Right Ear",
+                "Lungs",
+                "Throat (Lower)",
+                "Collarbones",
+            ],
+            "systems": [
+                "Respiratory System",
+                "Nervous System (Motor Skills)",
+                "Auditory System (Right Ear)",
+            ],
+            "potential_diseases": [
+                "Hearing Loss/Ear Infections",
+                "Asthma/Bronchitis",
+                "Shoulder/Arm Injuries",
+                "Carpal Tunnel Syndrome",
+                "Thyroid Issues",
+                "Nervous Disorders",
+                "Respiratory Ailments",
+                "Joint Stiffness",
+            ],
         },
-        "detailed_positives": [
-            "Great courage and adventurous spirit",
-            "Success through self-effort and initiative",
-            "Talent in writing, communication, or arts",
-            "Good relationship with younger siblings",
-            "Manual dexterity and technical skills",
-            "Frequent beneficial short travels"
-        ],
-        "detailed_negatives": [
-            "Cowardice or lack of motivation",
-            "Conflict with siblings or neighbors",
-            "Ear infections or deafness",
-            "Respiratory problems",
-            "Trouble with documentation or contracts",
-            "Unnecessary wandering"
-        ],
+        "dignity_effects": {
+            "strong_3rd_lord": {
+                "general": "Great courage, successful efforts, harmonious siblings, excellent communication",
+                "detailed": [
+                    "Indomitable courage and adventurous spirit",
+                    "Success through self-effort and initiative",
+                    "Talent in writing, communication, or arts",
+                    "Harmonious relationship with younger siblings",
+                    "Manual dexterity and technical skills",
+                    "Frequent beneficial short travels",
+                    "Powerful voice and persuasive speech",
+                    "Athletic ability and physical strength",
+                ],
+            },
+            "weak_3rd_lord": {
+                "general": "Cowardice, sibling troubles, communication failures, health issues",
+                "detailed": [
+                    "Cowardice or lack of motivation",
+                    "Conflict with siblings or neighbors",
+                    "Ear infections or hearing impairment",
+                    "Respiratory problems and lung weakness",
+                    "Trouble with documentation or contracts",
+                    "Unnecessary wandering without purpose",
+                    "Weak arms or shoulder problems",
+                    "Failure of efforts and initiatives",
+                ],
+            },
+            "neutral_expression": "Moderate courage with average sibling relations; efforts yield proportional results",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Valor, successful communication, sibling support",
+                "detailed": "Malefics in 3rd provide courage and success through effort; strong 3rd Lord brings sibling harmony and skill mastery",
+            },
+            "unfavorable_placement": {
+                "general": "Timidity, sibling discord, respiratory issues",
+                "detailed": "Benefics in 3rd may reduce courage (making one timid); afflicted 3rd Lord causes sibling problems and ear/lung diseases",
+            },
+            "neutral_placement": {
+                "general": "Balanced effort and moderate courage",
+                "detailed": "Mixed influences creating average initiative with periodic sibling misunderstandings",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized courage; thinks before acting; delayed but well-planned initiatives; reviews past writings or communications",
+            "combust_effects": "Courage overshadowed by authority figures; suppressed voice; siblings may be dominated by father/elders",
+        },
+        "avasthas": {
+            "deepta": "Fearless warrior, famous for courage, celebrated writer",
+            "swastha": "Stable courage, healthy lungs, supportive siblings",
+            "mudita": "Joy from hobbies, pleasant short trips, happy relationships with siblings",
+            "shanta": "Calm determination, peaceful communication, measured risks",
+            "deena": "Lack of initiative, weak lungs, strained sibling relations",
+            "dukhi": "Failed efforts, loss of siblings, ear/arm problems",
+            "vikala": "Confused communication, scattered interests, nervous energy",
+            "khala": "Cruel speech, betrayal of siblings, violent tendencies",
+            "kopi": "Rash actions, explosive anger, reckless risks",
+        },
+        "yogas": {
+            "vikrama_yoga": "Strong Mars in 3rd or 3rd lord well-placed creates Vikrama Yoga for exceptional courage",
+            "sahaja_bhratri_yoga": "Benefics influencing 3rd with strong 3rd lord gives many helpful siblings",
+            "death_indicators": "As 8th from 8th, 3rd house lord's dasha can indicate mode/circumstances of death",
+            "communication_yogas": "Mercury strong in 3rd gives writing/media success; Venus adds artistic talent",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 3rd lord or planets in 3rd bring focus on courage, sibling matters, short travels, and communication projects",
+            "special_note": "As Upachaya, malefic planet periods here grow in strength; 3rd lord dasha can indicate mode of death if 8th is afflicted",
+        },
         "remedial_measures": {
-            "deity": "Kartikeya (Commander of Army), Hanuman (Strength)",
-            "gemstone": "Red Coral (for Mars)",
-            "activity": "Physical exercise, writing, helping siblings, listening to scriptures."
+            "deity": {
+                "primary": "Kartikeya/Skanda (Commander of Divine Army)",
+                "secondary": "Hanuman (Strength & Courage)",
+            },
+            "gemstone": "Red Coral (for Mars), Emerald (for Mercury—communication)",
+            "mantra": "Kartikeya mantras for courage; Hanuman Chalisa for strength; 3rd Lord's bija mantra",
+            "activities": [
+                "Physical exercise and martial arts",
+                "Writing and journaling",
+                "Helping younger siblings",
+                "Listening to scriptures (Shravana)",
+                "Short pilgrimages",
+            ],
+            "donations": "Red items on Tuesday for Mars; green items on Wednesday for Mercury-related communication issues",
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
-        "neutral_planets": ['Mercury', 'Jupiter'],
-        "unfavorable_planets": []
+        "mythological_dimension": {
+            "puranic_symbolism": "Kartikeya's battlefield—the domain of courage, action, and victory through effort",
+            "kalapurusha": "The Arms and Shoulders of the Cosmic Man—the instruments of action and execution of will",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Siblings and the effort required in life are karmic allocations reflecting past actions",
+            "sanchita_link": "Courage or cowardice reflects warrior karma; communication skills from past-life speech karma",
+            "agami_potential": "Right use of courage and truthful communication creates positive future karma; helping siblings creates merit",
+        },
     },
     4: {
         "name": "Mother / Happiness",
         "sanskrit_name": "Matru Bhava",
-        "aliases": ["Sukha", "Hibuka", "Ambu", "Vahana", "Griha", "Bandhu"],
+        "aliases": [
+            "Sukha",
+            "Hibuka",
+            "Ambu",
+            "Vahana",
+            "Griha",
+            "Bandhu",
+            "Vesma",
+            "Patala",
+            "Jalarashi",
+        ],
         "classifications": {
-            "primary": ["Kendra (Angular)"],
-            "secondary": ["Moksha (Liberation)"],
+            "primary": ["Kendra (Angular House)"],
+            "secondary": [
+                "Moksha Bhava (House of Liberation)",
+                "Bandhu Bhava (House of Relatives)",
+                "Sukha Sthana (Abode of Happiness)",
+            ],
             "purushartha": "Moksha",
-            "quality": "Emotional/Foundation",
-        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu']
+            "quality": "Emotional Foundation; stability and contentment",
+            "cosmic_role": "The heart-center; foundation of emotional security and domestic fulfillment",
         },
-        "karaka": "Moon (Mother/Mind), Mercury (Education/Relatives), Venus (Vehicles/Comforts), Mars (Land)",
+        "planetary_relations": {
+            "favorable_planets": ["Moon", "Mercury", "Jupiter", "Venus"],
+            "neutral_planets": [],
+            "unfavorable_planets": ["Sun", "Mars", "Saturn", "Rahu", "Ketu"],
+            "note": "Benefics here give comfort, happiness, and good relations with mother; malefics cause mental anguish and domestic disturbance",
+        },
+        "karaka": {
+            "Moon": "Mother (Matru), mind, emotional peace, nourishment, maternal figures",
+            "Mercury": "Education (Vidya), relatives, learning, memory, academic degrees",
+            "Venus": "Vehicles (Vahana), comforts, luxury, domestic happiness, art at home",
+            "Mars": "Land (Bhumi), property, real estate, agriculture, immovable assets",
+        },
         "significations": {
             "physical": [
-                "Chest", "Heart", "Lungs", "Breast", "Diaphragm"
+                "Chest (Vaksha)",
+                "Heart (Hridaya)",
+                "Lungs (Phupphusa)",
+                "Breasts (Stana)",
+                "Diaphragm",
+                "Upper Stomach",
+                "Ribs",
+                "Thoracic Region",
             ],
             "psychological": [
-                "Emotional Stability", "Inner Peace", "Happiness", "Comfort", "Private Life"
+                "Emotional Stability",
+                "Inner Peace (Shanti)",
+                "Happiness (Sukha)",
+                "Comfort & Contentment",
+                "Private Life",
+                "Sense of Belonging",
+                "Nurturing Capacity",
+                "Mental Peace",
             ],
             "material": [
-                "Mother", "Home/House", "Land/Real Estate", "Vehicles", "Domestic Environment", 
-                "Basic Education (Academic degree)", "Agriculture", "Crowds/Masses"
+                "Mother (Matru)",
+                "Home/House (Griha)",
+                "Land/Real Estate (Bhumi)",
+                "Vehicles/Conveyances (Vahana)",
+                "Domestic Environment",
+                "Basic Education (Vidya)",
+                "Agriculture (Krishi)",
+                "Ancestral Property",
+                "Cattle & Livestock",
+                "Treasure (Nidhana)",
+                "Wells & Tanks",
+                "Masses/Public",
             ],
             "spiritual": [
-                "Devotion (Bhakti)", "Heart Chakra", "Spiritual lineage", "End of life environment"
-            ]
+                "Devotion (Bhakti)",
+                "Heart Chakra (Anahata)",
+                "Spiritual Lineage",
+                "End of Life Environment",
+                "Moksha Path through Devotion",
+                "Temple at Home",
+            ],
         },
-        "bphs_description": (
-            "The 4th House rules mother, vehicles, house, lands, happiness, and fragrances. "
-            "It is the 'Sukha Sthana' (Abode of Happiness). Benefics here grant a large house, "
-            "good vehicles, and happiness from mother. Malefics cause distress to mother and "
-            "mental anguish. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Represents formal education (Vidya). It is crucial for academic degrees. "
-            "Also indicates the place of residence. Malefics here can block education."
-        ),
-        "garga_hora_insights": (
-            "Garga notes: 'One should seek knowledge of vehicles, relatives, mother, and happiness "
-            "from the Bandhu Bhava.' It governs the native's capacity to feel content."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Karma with the mother. The emotional foundation laid in childhood.",
-            "past_life_link": "Properties and comforts earned in past lives.",
-            "bhrigu_observation": "Afflicted 4th house is a primary cause of heart disease and unhappiness."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "Conveyances, relatives, mother, happiness, treasure, lands and buildings are to be consulted through the 4th House. It is the 'Sukha Sthana' (Abode of Happiness). Benefics here grant a large house, good vehicles, and happiness from mother. Malefics cause distress to mother and mental anguish. A strong 4th lord gives comfort; weak lord brings homelessness.",
+            },
+            "jaimini": {
+                "description": "As a Kendra (Angular) house, planets here are strong. Represents formal education (Vidya) and is crucial for academic degrees. The Matri Karaka (planet with 4th highest degree) specifically governs mother-related matters. Matri/Sukha Arudha (A4) shows how others perceive one's happiness and home."
+            },
+            "garga_hora": {
+                "description": "Garga states: 'One should seek knowledge of vehicles, relatives, mother, and happiness from the Bandhu Bhava.' It governs the native's capacity to feel content. It signifies homeland, ancestral property, wells, tanks, and cattle. Rahu in 4th can destroy relatives."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The 4th house reflects karma with the mother—emotional foundation laid in childhood. Challenging placements indicate past-life karmic entanglements with maternal figures.",
+                "agastya": "Properties and comforts are earned karma from past lives. Sun/Mars/Saturn in 4th indicates neglect of home/family in previous incarnation leading to heart issues.",
+                "karmic_insight": "Strong Moon in own sign (Cancer) in 4th creates nurturing mother karma; afflicted Moon brings emotional challenges from childhood.",
+                "past_life_link": "Mother-child bond is deeply karmic. Home and property manifest as fruits of past-life charitable acts.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Emotionally-centered, security-seeking, nurturing",
+            "strengths": [
+                "Emotional Intelligence",
+                "Nurturing Nature",
+                "Strong Family Bonds",
+                "Contentment",
+                "Academic Success",
+                "Property Accumulation",
+                "Inner Peace",
+            ],
+            "weaknesses": [
+                "Emotional Dependency",
+                "Attachment to Home",
+                "Fear of Displacement",
+                "Mother-Complex Issues",
+                "Inability to Let Go",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Chest", "Heart", "Lungs", "Breasts"],
-            "systems": ["Cardiovascular System", "Respiratory System"],
-            "potential_diseases": ["Heart disease", "Lung infections", "Breast cancer", "Emotional disorders", "Chest pain"]
+            "body_parts": [
+                "Chest",
+                "Heart",
+                "Lungs",
+                "Breasts",
+                "Diaphragm",
+                "Ribs",
+                "Upper Stomach",
+            ],
+            "systems": [
+                "Cardiovascular System",
+                "Respiratory System",
+                "Lymphatic System (Chest Region)",
+            ],
+            "potential_diseases": [
+                "Heart Disease/Cardiac Issues",
+                "Lung Infections/Pneumonia",
+                "Breast Cancer/Tumors",
+                "Emotional/Depressive Disorders",
+                "Chest Pain/Angina",
+                "Asthma (Chronic)",
+                "Tuberculosis",
+            ],
         },
-        "detailed_positives": [
-            "Emotional contentment and inner peace",
-            "Loving relationship with mother",
-            "Ownership of luxurious homes and vehicles",
-            "High academic education",
-            "Popularity with the masses",
-            "Comfortable old age"
-        ],
-        "detailed_negatives": [
-            "Mental anguish and depression",
-            "Early separation from mother or mother's illness",
-            "Homelessness or housing problems",
-            "Vehicle accidents",
-            "Heart or lung diseases",
-            "Interrupted education"
-        ],
+        "dignity_effects": {
+            "strong_4th_lord": {
+                "general": "Great happiness, loving mother, property ownership, academic success",
+                "detailed": [
+                    "Emotional contentment and inner peace",
+                    "Loving and supportive relationship with mother",
+                    "Ownership of luxurious homes and vehicles",
+                    "High academic education and degrees",
+                    "Popularity with the masses",
+                    "Comfortable and peaceful old age",
+                    "Ancestral property inheritance",
+                    "Strong heart and healthy lungs",
+                ],
+            },
+            "weak_4th_lord": {
+                "general": "Mental anguish, mother troubles, property losses, educational obstacles",
+                "detailed": [
+                    "Mental anguish, depression, and restlessness",
+                    "Early separation from mother or mother's illness/death",
+                    "Homelessness or chronic housing problems",
+                    "Vehicle accidents or lack of conveyances",
+                    "Heart or lung diseases",
+                    "Interrupted education or lack of degrees",
+                    "Loss of ancestral property",
+                    "Inability to feel settled or rooted",
+                ],
+            },
+            "neutral_expression": "Moderate happiness with average home life; some property but periodic domestic tensions",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Peace, comfort, maternal love, property accumulation",
+                "detailed": "Benefics in 4th or strong 4th Lord: emotional stability, happy home, loving mother, academic success, luxury vehicles",
+            },
+            "unfavorable_placement": {
+                "general": "Unhappiness, mother issues, property disputes",
+                "detailed": "Malefics in 4th or weak 4th Lord: mental distress, mother's suffering, homelessness, heart disease, education interruption",
+            },
+            "neutral_placement": {
+                "general": "Balanced home life with moderate comforts",
+                "detailed": "Mixed influences creating average domestic happiness with periodic disruptions",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized emotional processing; unresolved maternal issues resurface; delays in property acquisition but eventual gains",
+            "combust_effects": "Mother dominated by father; happiness overshadowed by authority figures; property issues due to government",
+        },
+        "avasthas": {
+            "deepta": "Immense happiness, famous mother, palatial home, excellent education",
+            "swastha": "Stable home, healthy heart, contented family life",
+            "mudita": "Joy from mother and home, pleasant domestic environment",
+            "shanta": "Deep inner peace, spiritual home atmosphere, meditation practice",
+            "deena": "Unhappiness, weak heart, mother's ill health",
+            "dukhi": "Mental anguish, property losses, domestic discord",
+            "vikala": "Emotional instability, housing confusion, educational gaps",
+            "khala": "Cruel to mother, property disputes, heart of stone",
+            "kopi": "Angry home environment, domestic violence, heart inflammation",
+        },
+        "yogas": {
+            "sukha_yoga": "Strong 4th lord with benefics creates Sukha Yoga for happiness and comfort",
+            "vahana_yoga": "Venus or 4th lord strong gives Vahana Yoga for vehicles and luxury",
+            "matru_dosha": "Malefics afflicting 4th and Moon indicate Matru Dosha (mother troubles)",
+            "griha_yoga": "4th lord in Kendra with benefics gives multiple properties and homes",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 4th lord or planets in 4th bring focus on mother, home, property acquisition, education, and emotional matters",
+            "special_note": "4th house periods can bring property gains or losses; significant events involving mother; educational milestones",
+        },
         "remedial_measures": {
-            "deity": "Parvati (Divine Mother), Chandra",
-            "gemstone": "Pearl (for Moon), Diamond (for Venus)",
-            "activity": "Respecting mother, donating to education, maintaining a peaceful home."
+            "deity": {
+                "primary": "Parvati/Divine Mother (Matru Shakti)",
+                "secondary": "Chandra (Moon God)",
+            },
+            "gemstone": "Pearl (for Moon), Diamond (for Venus—vehicles/comfort)",
+            "mantra": "Moon mantras (Chandra Gayatri); Durga mantras for mother protection; 4th Lord's bija mantra",
+            "activities": [
+                "Respecting and serving mother",
+                "Donating to educational institutions",
+                "Maintaining a peaceful home environment",
+                "Performing Matru Puja",
+                "Planting trees (environmental connection)",
+            ],
+            "donations": "White items on Monday for Moon; rice, milk, silver to mothers or women",
         },
-        "favorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The lap of the Divine Mother—representing nurturance, protection, and unconditional love",
+            "kalapurusha": "The Chest and Heart of the Cosmic Man—the seat of emotions, love, and the center of being",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "The mother, home, and initial emotional environment are karmic allocations for this lifetime",
+            "sanchita_link": "Property and comfort levels reflect past-life acts of charity or selfishness; heart karma from emotional actions",
+            "agami_potential": "Nurturing others, serving mother, and creating peaceful environments creates positive future karma",
+        },
     },
     5: {
         "name": "Children / Intelligence",
         "sanskrit_name": "Putra Bhava",
-        "aliases": ["Suta", "Buddhi", "Vidya", "Atma", "Pitra", "Wak"],
+        "aliases": [
+            "Suta",
+            "Buddhi",
+            "Vidya",
+            "Atma",
+            "Pitra",
+            "Mantra",
+            "Poorva Punya",
+            "Smriti",
+        ],
         "classifications": {
-            "primary": ["Trikona (Trine)", "Panapara (Succedent)"],
-            "secondary": ["Dharma (Righteousness)"],
+            "primary": ["Trikona (Trine House)", "Panapara (Succedent)"],
+            "secondary": [
+                "Dharma Bhava (House of Righteousness)",
+                "Dharma Trikona (member of 1-5-9 Trine)",
+                "Mantra Bhava (House of Mantras)",
+                "Poorva Punya Sthana (House of Past Life Merit)",
+            ],
             "purushartha": "Dharma",
-            "quality": "Creative/Generative",
-        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": ['Mars'],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+            "quality": "Creative/Generative; auspicious Trikona",
+            "cosmic_role": "The storehouse of accumulated merit; the creative expression of the soul",
         },
-        "karaka": "Jupiter (Children/Wisdom)",
+        "planetary_relations": {
+            "favorable_planets": ["Sun", "Moon", "Mercury", "Jupiter", "Venus"],
+            "neutral_planets": ["Mars"],
+            "unfavorable_planets": ["Saturn", "Rahu", "Ketu"],
+            "note": "Benefics here give intelligence and good progeny; malefics cause loss of children, mental aberration, or karmic debt",
+        },
+        "karaka": {
+            "Jupiter": "Children (Putra), wisdom (Prajna), past merit, teachers, divine grace",
+            "Sun": "Authority, fame, royalty, creative power, Atma (soul)",
+            "Mercury": "Intelligence (Buddhi), logic, quick wit, memory, analytical ability",
+        },
         "significations": {
             "physical": [
-                "Stomach", "Upper Abdomen", "Pancreas", "Liver", "Gallbladder"
+                "Stomach (Udara)",
+                "Upper Abdomen",
+                "Pancreas",
+                "Liver (Yakrit)",
+                "Gallbladder",
+                "Spleen",
+                "Upper Back (Leo correspondence)",
+                "Digestive Fire (Jatharagni)",
             ],
             "psychological": [
-                "Intelligence (Buddhi)", "Creativity", "Romance/Love", "Logic", 
-                "Judgment", "Speculative ability"
+                "Intelligence (Buddhi)",
+                "Creativity & Artistic Talent",
+                "Romance & Love Affairs",
+                "Logic & Discrimination",
+                "Judgment & Discernment",
+                "Speculative Ability",
+                "Memory (Smriti)",
+                "Joy & Entertainment",
             ],
             "material": [
-                "Children (Progeny)", "Speculation (Stocks/Gambling)", "Royalty/Authority", 
-                "Ministers", "Higher Learning (Creative)", "Entertainment"
+                "Children (Progeny/Santana)",
+                "Speculation (Stocks/Gambling)",
+                "Royalty & Authority",
+                "Ministers & Advisors",
+                "Higher Learning (Creative)",
+                "Entertainment & Sports",
+                "Love Affairs (before marriage)",
+                "Awards & Honors",
             ],
             "spiritual": [
-                "Mantra Siddhi (Power of Mantras)", "Past Life Merit (Purva Punya)", 
-                "Ishta Devata (Preferred Deity)", "Spiritual Practices"
-            ]
+                "Mantra Siddhi (Power of Mantras)",
+                "Past Life Merit (Purva Punya)",
+                "Ishta Devata (Preferred Deity)",
+                "Spiritual Practices (Sadhana)",
+                "Devotional Worship",
+                "Intuitive Wisdom",
+                "Divine Grace (Anugraha)",
+            ],
         },
-        "bphs_description": (
-            "From the 5th House, ascertain children, intelligence, fame, and future. "
-            "It is the house of Purva Punya (past life credit). Benefics here give intelligence "
-            "and good progeny. Malefics cause loss of children or mental aberration. "
-            "(BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Primary indicator of intelligence and capability to advise others (Mantri). "
-            "Putra Karaka placement here is significant for lineage. Indicates love affairs."
-        ),
-        "garga_hora_insights": (
-            "Garga calls it the 'House of Kingship' - indicating one's proximity to power "
-            "and ability to rule. It governs digestion (Jataragni) - both food and ideas."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The distinct storehouse of merit valid for this life.",
-            "past_life_link": "Children are past-life connections returning. Ancestral blessings.",
-            "bhrigu_observation": "Afflictions here deny children or cause stomach ailments."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "From the 5th House, ascertain children, intelligence, fame, and future. It is the house of Purva Punya (past life credit). Benefics here give intelligence and good progeny. Malefics cause loss of children or mental aberration. The 5th is the Mantra Bhava—house of sacred recitations. It governs rational intelligence, creativity, and the ability to discern.",
+            },
+            "jaimini": {
+                "description": "Primary indicator of intelligence and capability to advise others (Mantri). The Putra Karaka (planet with 5th highest degree) specifically governs children and creative intelligence. The Mantresha (5th lord) in Moksha Trikonas indicates spiritual discipline. Putra Karaka placement is significant for lineage and love affairs."
+            },
+            "garga_hora": {
+                "description": "Garga calls it the 'House of Kingship' (Rajya)—indicating proximity to power and ability to rule. It governs digestion (Jataragni)—both food and ideas. A strong 5th house creates advisors to kings and those who guide nations."
+            },
+            "nadi_traditions": {
+                "bhrigu": "Children are past-life connections returning. Jupiter in 5th indicates spiritual wisdom from previous births. Saturn in 5th indicates past-life neglect of a child, causing delays or difficulties in childbirth now.",
+                "agastya": "The 5th reveals karmic rewards and debts. Afflictions here manifest as blocked creativity, denied progeny, or wasted intelligence. Strong benefics indicate blessings from ancestors.",
+                "karmic_insight": "The distinct storehouse of merit valid for this life. Strong 5th means the soul has earned blessings; weak 5th indicates spiritual debts to be paid.",
+                "past_life_link": "Children are souls from past lives with unfinished karma. Ancestral blessings and curses manifest through this house.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Creative, intellectual, playful, romantic",
+            "strengths": [
+                "Brilliant Intellect",
+                "Creative Genius",
+                "Joy in Life",
+                "Good with Children",
+                "Spiritual Inclination",
+                "Mantra Power",
+                "Romantic Success",
+            ],
+            "weaknesses": [
+                "Gambling Tendencies",
+                "Romantic Obsession",
+                "Overconfidence in Speculation",
+                "Pride in Intelligence",
+                "Neglect of Practical Matters",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Stomach", "Liver", "Pancreas", "Upper Intestines"],
-            "systems": ["Digestive System"],
-            "potential_diseases": ["Indigestion", "Diabetes", "Liver issues", "Stomach ulcers", "Acid reflux"]
+            "body_parts": [
+                "Stomach",
+                "Liver",
+                "Pancreas",
+                "Gallbladder",
+                "Spleen",
+                "Upper Intestines",
+                "Upper Back",
+            ],
+            "systems": [
+                "Digestive System (Jatharagni/Digestive Fire)",
+                "Hepatic System",
+            ],
+            "potential_diseases": [
+                "Indigestion/Dyspepsia",
+                "Diabetes Mellitus",
+                "Liver Disorders/Hepatitis",
+                "Stomach Ulcers",
+                "Acid Reflux/GERD",
+                "Pancreatic Issues",
+                "Gallstones",
+            ],
         },
-        "detailed_positives": [
-            "Brilliant intellect and creativity",
-            "Good progeny and happiness from children",
-            "Success in speculation and investments",
-            "Romantic fulfillment",
-            "Mantra Siddhi and spiritual insights",
-            "Ministerial or advisory positions"
-        ],
-        "detailed_negatives": [
-            "Loss of children or fertility issues",
-            "Poor judgment and gambling losses",
-            "Stomach and liver diseases",
-            "Romantic failures",
-            "Mental confusion",
-            "Lack of recognition for talents"
-        ],
+        "dignity_effects": {
+            "strong_5th_lord": {
+                "general": "Brilliant intellect, good children, success in speculation, mantra siddhi",
+                "detailed": [
+                    "Brilliant intellect and exceptional creativity",
+                    "Good progeny and lasting happiness from children",
+                    "Success in speculation, stocks, and investments",
+                    "Romantic fulfillment and loving relationships",
+                    "Mantra Siddhi and genuine spiritual insights",
+                    "Ministerial or advisory positions of power",
+                    "Recognition and fame for talents",
+                    "Strong digestive fire and good health",
+                ],
+            },
+            "weak_5th_lord": {
+                "general": "Fertility issues, poor judgment, digestive problems, creative blocks",
+                "detailed": [
+                    "Loss of children, difficulty conceiving, or fertility issues",
+                    "Poor judgment leading to gambling losses",
+                    "Stomach, liver, and digestive diseases",
+                    "Romantic failures and heartbreak",
+                    "Mental confusion and lack of clarity",
+                    "Lack of recognition despite talent",
+                    "Blocked creativity and self-expression",
+                    "Karmic debts affecting joy in life",
+                ],
+            },
+            "neutral_expression": "Moderate intelligence; some children but with challenges; average creative output",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Wisdom, good progeny, fame, creative success",
+                "detailed": "Benefics in 5th or strong 5th Lord: brilliant children, mantra power, success in speculation, romantic happiness, ministerial positions",
+            },
+            "unfavorable_placement": {
+                "general": "Denied children, mental confusion, gambling losses",
+                "detailed": "Malefics in 5th or weak 5th Lord: fertility problems, poor digestion, failed creativity, romantic troubles, karmic debts",
+            },
+            "neutral_placement": {
+                "general": "Average intelligence with periodic creative bursts",
+                "detailed": "Mixed influences creating moderate success in 5th house matters with some challenges",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized creativity; delayed children but eventually blessed; revisiting past-life spiritual practices; inner wisdom",
+            "combust_effects": "Creative talents overshadowed by authority; children's matters affected by father; ego conflicts around intelligence",
+        },
+        "avasthas": {
+            "deepta": "Extraordinary intelligence, famous children, great mantra power",
+            "swastha": "Healthy creativity, stable progeny, good digestion",
+            "mudita": "Joy from children and romance, creative fulfillment",
+            "shanta": "Peaceful wisdom, spiritual intelligence, meditative insight",
+            "deena": "Weak intellect, child health problems, digestive weakness",
+            "dukhi": "Loss of children, failed romance, creative blocks",
+            "vikala": "Confused thinking, scattered creativity, fertility anxiety",
+            "khala": "Misuse of intelligence, gambling addiction, children trouble",
+            "kopi": "Aggressive creativity, conflicts with children, liver inflammation",
+        },
+        "yogas": {
+            "poorva_punya_yoga": "Strong 5th lord with benefics creates great past-life merit manifesting now",
+            "putra_yoga": "Jupiter and 5th lord strong gives many virtuous children",
+            "mantra_siddhi_yoga": "Mercury and Jupiter influencing 5th gives power of mantras and speech",
+            "vidya_yoga": "Strong 5th house gives exceptional learning ability and academic success",
+            "santana_dosha": "Malefics afflicting 5th, its lord, and Jupiter indicate children difficulties",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 5th lord or planets in 5th bring focus on children, creativity, romance, speculation, and spiritual practices",
+            "special_note": "5th house periods often bring childbirth, creative achievements, or spiritual initiations; connection to 9th for Dharma results",
+        },
         "remedial_measures": {
-            "deity": "Vishnu, Ishta Devata",
-            "gemstone": "Yellow Sapphire (for Jupiter), Emerald (for Mercury)",
-            "activity": "Chanting mantras, supporting students, worshipping family deity."
+            "deity": {
+                "primary": "Vishnu (Preserver), Ishta Devata (Personal Deity)",
+                "secondary": "Dattatreya (for progeny), Saraswati (for intelligence)",
+            },
+            "gemstone": "Yellow Sapphire (for Jupiter), Emerald (for Mercury—intelligence)",
+            "mantra": "Santana Gopala mantra for children; Ishta Devata mantras; Jupiter bija mantra",
+            "activities": [
+                "Chanting mantras (Japa Sadhana)",
+                "Supporting students and education",
+                "Worshipping family deity (Kula Devata)",
+                "Creative pursuits and arts",
+                "Caring for children",
+            ],
+            "donations": "Yellow items on Thursday for Jupiter; educational materials to students; food to children",
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": ['Mars'],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The throne room of the soul—where past merit is redeemed and creative power manifests",
+            "kalapurusha": "The Stomach and Upper Abdomen of the Cosmic Man—the digestive center transforming experience into wisdom",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Children, intelligence level, and creative capacity are karmic allocations based on past-life merit",
+            "sanchita_link": "Accumulated wisdom and spiritual practices from many lifetimes manifest here; children reflect past-life relationships",
+            "agami_potential": "Righteous use of intelligence, nurturing children, and spiritual practice creates future merit",
+        },
     },
     6: {
         "name": "Enemies / Health",
         "sanskrit_name": "Shatru Bhava",
-        "aliases": ["Ari", "Roga", "Rina", "Kshata", "Dwesha", "Vighna"],
+        "aliases": [
+            "Ari",
+            "Roga",
+            "Rina",
+            "Kshata",
+            "Dwesha",
+            "Vighna",
+            "Ripu",
+            "Pratigha",
+            "Vyadhi",
+        ],
         "classifications": {
-            "primary": ["Dusthana (Evil)", "Upachaya (Improvement)", "Apoklima (Cadent)"],
-            "secondary": ["Artha (Wealth)"],
+            "primary": [
+                "Dusthana (Malefic House)",
+                "Upachaya (Improvement House)",
+                "Apoklima (Cadent House)",
+            ],
+            "secondary": [
+                "Artha Bhava (Wealth through service/struggle)",
+                "Trishadaya (member of 3-6-11 desire houses)",
+            ],
             "purushartha": "Artha",
-            "quality": "Struggle/Service",
-        "favorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus']
+            "quality": "Struggle/Service; paradox of challenges leading to growth",
+            "cosmic_role": "The arena of conflict and transformation; where enemies become teachers",
         },
-        "karaka": "Mars (Enemies/Injuries), Saturn (Disease/Sorrow)",
+        "planetary_relations": {
+            "favorable_planets": ["Sun", "Mars", "Saturn", "Rahu", "Ketu"],
+            "neutral_planets": [],
+            "unfavorable_planets": ["Moon", "Mercury", "Jupiter", "Venus"],
+            "note": "Malefics here are strong (Upachaya) and destroy enemies; benefics may give poor health or debts but indicate good nature",
+        },
+        "karaka": {
+            "Mars": "Enemies (Shatru), accidents, injuries, surgery, competition",
+            "Saturn": "Disease (Roga), chronic illness, service, debts, obstacles, hard work",
+            "Mercury": "Disputes, litigation, nervous disorders",
+        },
         "significations": {
             "physical": [
-                "Small Intestine", "Navel Region", "Lower Abdomen", "Kidneys (Upper)"
+                "Small Intestine (Laghu-Antra)",
+                "Navel Region (Nabhi)",
+                "Lower Abdomen",
+                "Kidneys (Upper)",
+                "Appendix",
+                "Colon",
+                "Waist Region",
             ],
             "psychological": [
-                "Competitiveness", "Anxiety", "Fear of enemies", "Service mentality", "Discipline"
+                "Competitiveness",
+                "Anxiety & Worry",
+                "Fear of Enemies",
+                "Service Mentality",
+                "Discipline & Routine",
+                "Conflict Resolution",
+                "Overcoming Obstacles",
             ],
             "material": [
-                "Diseases (Acute)", "Enemies", "Debts (Rina)", "Litigation", "Service/Work", 
-                "Employees/Servants", "Theft", "Maternal Uncle", "Pets"
+                "Diseases (Acute/Chronic)",
+                "Enemies (Shatru)",
+                "Debts (Rina)",
+                "Litigation & Legal Issues",
+                "Service & Employment",
+                "Employees & Servants",
+                "Theft & Losses",
+                "Maternal Uncle (Matula)",
+                "Pets & Small Animals",
+                "Daily Routines",
             ],
             "spiritual": [
-                "Seva (Selfless Service)", "Overcoming vices (Shadripu)", "Karma Yoga"
-            ]
+                "Seva (Selfless Service)",
+                "Overcoming Shadripu (Six Vices)",
+                "Karma Yoga (Action without attachment)",
+                "Transformation through Struggle",
+                "Healing Others",
+            ],
         },
-        "bphs_description": (
-            "The 6th House signifies maternal uncle, enemies, wounds, debts, and diseases. "
-            "Malefics here are strong (Upachaya) and destroy enemies. Benefics may give poor "
-            "health or debts, but can indicate good nature. It represents the obstacles "
-            "one must overcome. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Look for legal battles and warfare here. It represents the 'Gyati' or kinsmen "
-            "who may become enemies. The 6th from Arudha Lagna shows the nature of enemies."
-        ),
-        "garga_hora_insights": (
-            "Garga emphasizes that the 6th is the house of 'Service'. A strong 6th house "
-            "makes one a victor. A weak 6th house makes one a victim of disease and debt."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Runanubandha (Karmic debts) to people and society.",
-            "past_life_link": "Enemies are past-life debtors returning to settle scores.",
-            "bhrigu_observation": "Afflicted 6th house is the primary source of 'Balarishta' (infant mortality) due to disease."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 6th House signifies maternal uncle, enemies, wounds, debts, and diseases. Malefics here are strong (Upachaya) and destroy enemies. Benefics may give poor health or debts, but can indicate good nature. It represents the obstacles one must overcome. BPHS describes ulcers and wounds specific to body parts by the Rasi occupying the 6th house.",
+            },
+            "jaimini": {
+                "description": "The Gnati Karaka (GK) is the planet with 6th highest longitude and represents enemies, disease, and obstacles. It governs the themes of 6th, 8th, and 12th houses. The Ari Arudha (A6) shows how enemies are perceived in the material world. Malefics in 3rd and 6th from Arudha Lagna indicate warrior nature."
+            },
+            "garga_hora": {
+                "description": "Garga emphasizes that the 6th is the house of 'Service'. A strong 6th house makes one a victor over all adversaries. A weak 6th house makes one a victim of disease, debt, and enemies. It is the arena where character is tested and forged."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The 6th represents 'Rinanubandha'—karmic debts to people and society. Enemies are past-life debtors returning to settle scores. Afflicted 6th is the source of Balarishta (childhood diseases).",
+                "agastya": "Moon in 6th indicates karma of emotional neglect—feeling what one once ignored in others. Jupiter in 6th can mean past-life disrespect to teachers, leading to difficulties finding a good Guru and liver/stomach issues.",
+                "karmic_insight": "The Shad-Ripus (six internal enemies—Kama, Krodha, Lobha, Moha, Mada, Matsarya) are linked to this house. Overcoming these is essential for spiritual progress.",
+                "past_life_link": "Prarabdha karma from previous lives manifests as current challenges. Enemies, diseases, and debts are karmic returns.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Service-oriented, competitive, analytical, health-conscious",
+            "strengths": [
+                "Resilience & Perseverance",
+                "Strong Work Ethic",
+                "Ability to Overcome Enemies",
+                "Discipline & Routine",
+                "Service to Others",
+                "Health Management",
+                "Problem Solving",
+            ],
+            "weaknesses": [
+                "Chronic Worry & Anxiety",
+                "Victim Mentality",
+                "Accumulating Enemies",
+                "Health Obsession",
+                "Debt Troubles",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Intestines", "Navel", "Appendix", "Kidneys"],
-            "systems": ["Digestive (Absorption)", "Immune Response"],
-            "potential_diseases": ["Hernia", "Appendicitis", "Constipation", "Kidney stones", "Wounds/Injuries"]
+            "body_parts": [
+                "Intestines",
+                "Navel",
+                "Appendix",
+                "Kidneys",
+                "Colon",
+                "Waist",
+                "Lower Abdomen",
+            ],
+            "systems": [
+                "Digestive System (Absorption/Elimination)",
+                "Immune System",
+                "Renal System",
+            ],
+            "potential_diseases": [
+                "Hernia",
+                "Appendicitis",
+                "Constipation/IBS",
+                "Kidney Stones/Infections",
+                "Wounds & Injuries",
+                "Ulcers",
+                "Inflammatory Diseases",
+                "Chronic Infections",
+            ],
         },
-        "detailed_positives": [
-            "Victory over enemies and competition",
-            "Freedom from debt and disease",
-            "Success in service professions (medical, legal)",
-            "Strong digestive fire",
-            "Support from maternal relatives",
-            "High discipline and work ethic"
-        ],
-        "detailed_negatives": [
-            "Chronic debts and poverty",
-            "Incurable or nagging diseases",
-            "Harassment by enemies or litigation",
-            "Accidents and injuries",
-            "Mental anguish from conflicts",
-            "Trouble from subordinates"
-        ],
+        "dignity_effects": {
+            "strong_6th_lord": {
+                "general": "Victory over enemies, freedom from disease and debt, success in service",
+                "detailed": [
+                    "Victory over enemies and competition",
+                    "Freedom from debt and chronic disease",
+                    "Success in service professions (medical, legal, military)",
+                    "Strong digestive fire and immune system",
+                    "Support from maternal relatives",
+                    "High discipline and work ethic",
+                    "Ability to serve without attachment",
+                    "Triumph in litigation and disputes",
+                ],
+            },
+            "weak_6th_lord": {
+                "general": "Chronic problems with enemies, diseases, and debts",
+                "detailed": [
+                    "Chronic debts and poverty",
+                    "Incurable or nagging diseases",
+                    "Harassment by enemies or litigation",
+                    "Accidents and injuries",
+                    "Mental anguish from conflicts",
+                    "Trouble from subordinates and servants",
+                    "Loss in court cases",
+                    "Weak immune system",
+                ],
+            },
+            "neutral_expression": "Periodic health issues and occasional conflicts; manageable debts with effort",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Conquest of enemies, victory in competition, debt-free life",
+                "detailed": "Malefics in 6th or strong 6th Lord: victory in litigation, immunity from debt, destruction of enemies, success in service professions",
+            },
+            "unfavorable_placement": {
+                "general": "Chronic suffering from enemies, diseases, and debts",
+                "detailed": "Benefics in 6th or weak 6th Lord: poor health, debt accumulation, inability to defeat enemies, digestive issues",
+            },
+            "neutral_placement": {
+                "general": "Average health with manageable conflicts",
+                "detailed": "Mixed influences creating periodic struggles balanced with recoveries",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized health awareness; chronic but hidden enemies; past debts resurface for resolution",
+            "combust_effects": "Enemy issues connected to authority figures; health problems due to overwork; service dominated by ego",
+        },
+        "avasthas": {
+            "deepta": "Complete victory over enemies, immunity from disease, famous healer or warrior",
+            "swastha": "Good health, manageable debts, balanced competition",
+            "mudita": "Joy from service, supportive work environment, healthy pets",
+            "shanta": "Peaceful resolution of conflicts, karma yoga practice",
+            "deena": "Chronic illness, overwhelming debts, persecution by enemies",
+            "dukhi": "Severe disease, litigation losses, servitude",
+            "vikala": "Confused about enemies, health anxiety, scattered work",
+            "khala": "Creating enemies, causing disease in others, exploiting servants",
+            "kopi": "Actively fighting enemies, inflammatory diseases, litigation",
+        },
+        "yogas": {
+            "viparita_raja_yoga": "6th lord in 8th or 12th can create Harsha Yoga—prosperity through overcoming hardship",
+            "roga_yoga": "Afflicted 6th, its lord, and Moon indicate chronic health issues",
+            "rina_yoga": "Weak 6th lord with malefic aspects creates persistent debt troubles",
+            "shatru_hanta_yoga": "Mars strong in 6th gives ability to completely destroy enemies",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 6th lord or planets in 6th bring focus on health, enemies, debts, litigation, and service matters",
+            "special_note": "6th house periods can bring health challenges, legal battles, or opportunities for service; malefic periods here often overcome problems",
+        },
         "remedial_measures": {
-            "deity": "Kartikeya (Conqueror), Hanuman (Strength)",
-            "gemstone": "Usually avoided unless Lord is good.",
-            "activity": "Charity to the sick, paying off debts promptly, serving animals."
+            "deity": {
+                "primary": "Kartikeya/Skanda (Conqueror of Demons)",
+                "secondary": "Hanuman (Strength to overcome obstacles)",
+            },
+            "gemstone": "Usually avoided unless 6th Lord is benefic for Lagna; Red Coral for victory (if Mars appropriate)",
+            "mantra": "Kartikeya mantras for enemy removal; Mahamrityunjaya for health; Hanuman Chalisa for strength",
+            "activities": [
+                "Charity to the sick and hospitals",
+                "Paying off debts promptly",
+                "Serving animals",
+                "Daily exercise routine",
+                "Selfless service (Seva)",
+            ],
+            "donations": "Blue/black items on Saturday for Saturn; red items on Tuesday for Mars wounds/enemies",
         },
-        "favorable_planets": ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'],
-        "unfavorable_planets": ['Moon', 'Mercury', 'Jupiter', 'Venus']
+        "mythological_dimension": {
+            "puranic_symbolism": "The battlefield of karma—where Kartikeya defeats the demons of ignorance and disease",
+            "kalapurusha": "The Intestines and Waist of the Cosmic Man—the processing center for transformation through struggle",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Enemies, diseases, and debts are karmic allocations from past-life actions returning for resolution",
+            "sanchita_link": "Accumulated karma of harm to others manifests as enemies; neglect of health becomes chronic disease",
+            "agami_potential": "Selfless service, healing others, and honest debt repayment create positive future karma",
+        },
     },
     7: {
         "name": "Spouse / Partnership",
         "sanskrit_name": "Kalatra Bhava",
-        "aliases": ["Yuvati", "Dyuna", "Kama", "Madana", "Jamitra", "Chittottha"],
+        "aliases": [
+            "Yuvati",
+            "Dyuna",
+            "Kama",
+            "Madana",
+            "Jamitra",
+            "Chittottha",
+            "Dara",
+            "Asta",
+        ],
         "classifications": {
-            "primary": ["Kendra (Angular)"],
-            "secondary": ["Kama (Desire)"],
+            "primary": ["Kendra (Angular House; Vishnu Sthana)"],
+            "secondary": [
+                "Kama Bhava (House of Desire)",
+                "Kama Trikona (member of 3-7-11 desire trine)",
+                "Maraka Sthana (Death-Inflicting House)",
+            ],
             "purushartha": "Kama",
-            "quality": "Maraka (Death Inflicting)",
-        "favorable_planets": ['Venus', 'Saturn'],
-        "neutral_planets": ['Moon', 'Mercury', 'Jupiter'],
-        "unfavorable_planets": ['Sun', 'Mars', 'Rahu', 'Ketu']
+            "quality": "Kendra (powerful angular position); also Maraka nature",
+            "cosmic_role": "The mirror of self; the arena of relationship and union with 'the other'",
         },
-        "karaka": "Venus (Spouse/Love), Jupiter (Husband in female chart)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Venus",
+                "Moon (when strong)",
+                "Jupiter (natural benefic)",
+            ],
+            "neutral_planets": ["Mercury", "Saturn (in some cases)"],
+            "unfavorable_planets": ["Sun", "Mars", "Rahu", "Ketu"],
+            "note": "Benefics here give attractive spouse and marital happiness; malefics cause discord, separation, or loss of spouse",
+        },
+        "karaka": {
+            "Venus": "Spouse (general), wife, love, marriage, romance, business partnerships",
+            "Jupiter": "Husband (in female charts), righteousness in marriage, good fortune through spouse",
+            "Mars": "Passion, sexuality (secondary karaka for physical union)",
+        },
         "significations": {
             "physical": [
-                "Lower Back", "Pelvis", "Kidneys", "Ovaries/Uterus", "Prostate", "Semen/Vagina"
+                "Lower Back (Lumbar Spine)",
+                "Pelvis & Hip Region",
+                "Kidneys (Lower)",
+                "Ovaries & Uterus (female)",
+                "Prostate & Testes (male)",
+                "Reproductive Organs",
+                "Bladder",
             ],
             "psychological": [
-                "Desire", "Passion", "Cooperation", "Diplomacy", "Other-orientedness"
+                "Desire & Passion",
+                "Cooperation & Compromise",
+                "Diplomacy & Tact",
+                "Other-Orientedness",
+                "Social Behavior",
+                "Romantic Attachment",
+                "Commitment Ability",
             ],
             "material": [
-                "Spouse (Wife/Husband)", "Business Partners", "Marriage", "Sexual Relations", 
-                "Foreign Travel (Journeys)", "Trade/Commerce", "Public/Society"
+                "Spouse (Wife/Husband)",
+                "Marriage & Legal Union",
+                "Business Partners",
+                "Sexual Relations",
+                "Foreign Travel",
+                "Trade & Commerce",
+                "Public & Society",
+                "Open Enemies",
+                "Legal Agreements & Contracts",
             ],
             "spiritual": [
-                "Divine Union", "Tantra (Sexual alchemy)", "Seeing God in others"
-            ]
+                "Divine Union (Shiva-Shakti)",
+                "Tantra (Sacred Sexuality)",
+                "Seeing God in Others",
+                "Relationship as Spiritual Practice",
+                "Balance of Masculine-Feminine",
+            ],
         },
-        "bphs_description": (
-            "From the 7th, consider the wife (spouse), travel, trade, and loss of sight. "
-            "It is a Maraka sthana. Benefics here give a beautiful and virtuous spouse. "
-            "Malefics cause marital distress, multiple marriages, or loss of spouse. "
-            "(BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "The 7th from Upapada Lagna is crucial for spouse details. It represents the "
-            "nature of worldly desires and interaction with the public."
-        ),
-        "garga_hora_insights": (
-            "Garga says: 'The 7th governs the \"Path\" (travel). It shows the sunset of life "
-            "(being 7th from rising).' Sexual morality is judged here."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "Karma with partners. The spouse is a karmic mirror.",
-            "past_life_link": "Marriage partners are often soul-mates or karmic adversaries.",
-            "bhrigu_observation": "Afflictions here (Kuujadosha, etc.) cause delay or deny marriage."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "From the 7th, consider the wife (spouse), travel, trade, and loss of sight. It is a Maraka sthana (death-inflicting house) as it is 12th from the 8th (longevity). Benefics here give a beautiful and virtuous spouse. Malefics cause marital distress, multiple marriages, or loss of spouse.",
+            },
+            "jaimini": {
+                "description": "The Darakaraka (DK) is the planet with lowest degree and specifically signifies the spouse in Jaimini. The 7th from Upapada Lagna shows spouse's nature. The Darapada (A7) indicates how marriage appears to the world. Kama Kendra (7th) represents fulfillment of desires through relationships."
+            },
+            "garga_hora": {
+                "description": "Garga says: 'The 7th governs the \"Path\" (travel) and shows the sunset of life (being opposite to rising Lagna).' Sexual morality is judged here. It represents the other half and how one completes oneself through partnership."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The spouse is a karmic mirror—showing what the soul needs to learn. Kuja Dosha (Mars affliction) delays or denies marriage, or causes widowhood. The 7th reflects accumulated Prarabdha karma related to partnership.",
+                "agastya": "Ketu in 7th or conjunct Venus indicates a past-life partner returning. Rahu in 7th brings new karmic connections requiring growth. Marriage is continuation of soul-level agreements from previous births.",
+                "karmic_insight": "Karma with partners. Marriage partners are often soul-mates or karmic adversaries. Recurring patterns in relationships indicate unresolved past-life issues.",
+                "past_life_link": "The spouse often represents a soul from previous lives with whom there is unfinished business—either blessing or debt to be resolved.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Partnership-oriented, diplomatic, romantic, socially aware",
+            "strengths": [
+                "Relationship Skills",
+                "Diplomatic Ability",
+                "Social Grace",
+                "Romantic Nature",
+                "Cooperation",
+                "Business Acumen",
+                "Charm & Attractiveness",
+            ],
+            "weaknesses": [
+                "Dependency on Others",
+                "Fear of Loneliness",
+                "Unhealthy Compromises",
+                "Jealousy & Possessiveness",
+                "Identity Loss in Relationships",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Pelvis", "Lumbar Region", "Internal Reproductive Organs", "Urinary Tract"],
-            "systems": ["Reproductive System", "Urinary System"],
-            "potential_diseases": ["Venereal diseases", "Kidney failure", "Back pain", "Infertility", "Urinary infections"]
+            "body_parts": [
+                "Pelvis",
+                "Lumbar Spine",
+                "Kidneys",
+                "Reproductive Organs",
+                "Bladder",
+                "Lower Abdomen",
+            ],
+            "systems": [
+                "Reproductive System",
+                "Urinary System",
+                "Renal System",
+            ],
+            "potential_diseases": [
+                "Venereal Diseases/STIs",
+                "Kidney Disorders/Failure",
+                "Lower Back Pain/Sciatica",
+                "Infertility",
+                "Urinary Tract Infections",
+                "Uterine/Ovarian Issues (female)",
+                "Prostate Issues (male)",
+            ],
         },
-        "detailed_positives": [
-            "Happy and prosperous marriage",
-            "Beautiful and supportive spouse",
-            "Success in business partnerships",
-            "Diplomatic skills and popularity",
-            "Profitable foreign travels",
-            "Personal charm"
-        ],
-        "detailed_negatives": [
-            "Marital discord or divorce",
-            "Loss of spouse or bachelorhood",
-            "Sexual perversions or diseases",
-            "Public disgrace",
-            "Losses in partnerships",
-            "Exile or wandering"
-        ],
+        "dignity_effects": {
+            "strong_7th_lord": {
+                "general": "Happy marriage, attractive spouse, success in partnerships and trade",
+                "detailed": [
+                    "Happy and prosperous marriage",
+                    "Beautiful and supportive spouse",
+                    "Success in business partnerships",
+                    "Diplomatic skills and popularity",
+                    "Profitable foreign travels",
+                    "Personal charm and magnetism",
+                    "Victory over open enemies",
+                    "Healthy reproductive system",
+                ],
+            },
+            "weak_7th_lord": {
+                "general": "Marital problems, loss of spouse, partnership failures",
+                "detailed": [
+                    "Marital discord or divorce",
+                    "Loss of spouse or prolonged bachelorhood",
+                    "Sexual problems or diseases",
+                    "Public disgrace or scandal",
+                    "Losses in partnerships and business",
+                    "Exile or aimless wandering",
+                    "Kidney and reproductive health issues",
+                    "Death-like experiences during Maraka periods",
+                ],
+            },
+            "neutral_expression": "Average married life with periodic adjustments; some partnerships succeed while others fail",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Blessed marriage, harmonious partnerships, social success",
+                "detailed": "Benefics in 7th or strong 7th Lord: loving spouse, fruitful partnerships, success in trade, diplomatic recognition, healthy sexuality",
+            },
+            "unfavorable_placement": {
+                "general": "Troubled relationships, marital failure, partnership losses",
+                "detailed": "Malefics in 7th or weak 7th Lord: spouse difficulties, multiple marriages, business losses, public enemies, lower back/kidney issues",
+            },
+            "neutral_placement": {
+                "general": "Marriage with both joys and challenges",
+                "detailed": "Mixed influences creating functional but imperfect partnerships requiring effort",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Delayed marriage; revisiting past relationships; internalized relationship needs; unconventional partnerships",
+            "combust_effects": "Spouse overshadowed by authority/father; ego conflicts in marriage; partnerships affected by pride",
+        },
+        "avasthas": {
+            "deepta": "Exceptional marriage, famous spouse, great success in partnerships",
+            "swastha": "Healthy, stable marriage and partnerships",
+            "mudita": "Joy from spouse and relationships, romantic fulfillment",
+            "shanta": "Peaceful, spiritualized union with spouse",
+            "deena": "Weak spouse, unhappy marriage, partnership struggles",
+            "dukhi": "Separation or loss of spouse, partnership failures",
+            "vikala": "Confused about relationships, unstable partnerships",
+            "khala": "Exploitative relationships, using partners for gain",
+            "kopi": "Conflicts with spouse, angry partnerships, legal battles with partners",
+        },
+        "yogas": {
+            "kalatra_yoga": "Strong 7th lord with Venus gives blessed marriage and attractive spouse",
+            "shubha_kartari": "Benefics surrounding 7th protect marriage from difficulties",
+            "kuja_dosha": "Mars in 1st, 4th, 7th, 8th, or 12th from Lagna/Moon/Venus creates marriage obstacles",
+            "vivaha_yoga": "7th lord and Venus strong with benefic aspects give timely, happy marriage",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 7th lord or planets in 7th bring focus on marriage, partnerships, and relationship matters; also Maraka effects possible",
+            "special_note": "7th house periods bring marriage, business partnerships, or marital challenges; careful attention to health during Maraka periods",
+        },
         "remedial_measures": {
-            "deity": "Lakshmi-Narayana, Shiva-Parvati",
-            "gemstone": "Diamond (for Venus)",
-            "activity": "Honoring spouse, fidelity, donating clothes/perfumes."
+            "deity": {
+                "primary": "Lakshmi-Narayana (Divine Couple), Shiva-Parvati",
+                "secondary": "Kamadeva (God of Love), Rati (Goddess of Passion)",
+            },
+            "gemstone": "Diamond (for Venus), Yellow Sapphire (Jupiter—for husband in female chart)",
+            "mantra": "Venus bija mantra; Kalatraveer mantras; Vivaha karyasiddhi mantras",
+            "activities": [
+                "Honoring spouse with love and respect",
+                "Practicing marital fidelity",
+                "Donating clothes and perfumes",
+                "Charitable acts for married couples",
+                "Performing Vivaha/marriage ceremonies in temples",
+            ],
+            "donations": "White items on Friday for Venus; silk garments; perfumes and flowers",
         },
-        "favorable_planets": ['Venus', 'Saturn'],
-        "neutral_planets": ['Moon', 'Mercury', 'Jupiter'],
-        "unfavorable_planets": ['Sun', 'Mars', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The court of Kamadeva—where desire meets fulfillment through sacred union; the Ardhanarishvara (half-male, half-female) principle",
+            "kalapurusha": "The Pelvis and Lower Abdomen of the Cosmic Man—the seat of reproductive power and union with 'the other'",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "The spouse and nature of marriage are karmic allocations; the partner mirrors what the soul needs for evolution",
+            "sanchita_link": "Past-life relationships return for completion; accumulated karma in partnerships manifests as marital patterns",
+            "agami_potential": "Treating spouse with love, honoring commitments, and ethical partnerships create positive future karma",
+        },
     },
     8: {
         "name": "Longevity / Transformation",
         "sanskrit_name": "Randhra Bhava",
-        "aliases": ["Ayu", "Mrityu", "Chidra", "Vinasha", "Ashta", "Parabhav"],
+        "aliases": [
+            "Ayu",
+            "Mrityu",
+            "Chidra",
+            "Vinasha",
+            "Ashta",
+            "Parabhav",
+            "Mangalya",
+            "Nidhana",
+        ],
         "classifications": {
-            "primary": ["Dusthana (Evil)", "Panapara (Succedent)"],
-            "secondary": ["Moksha (Liberation)"],
+            "primary": ["Dusthana (Malefic House)", "Panapara (Succedent House)"],
+            "secondary": [
+                "Moksha Bhava (Liberation House)",
+                "Moksha Trikona (member of 4-8-12 Moksha trine)",
+            ],
             "purushartha": "Moksha",
-            "quality": "Hidden/Occult",
-        "favorable_planets": ['Ketu'],
-        "neutral_planets": ['Venus'],
-        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
+            "quality": "Hidden/Occult; transformation and regeneration",
+            "cosmic_role": "The gateway between worlds; where death meets rebirth and karma meets liberation",
         },
-        "karaka": "Saturn (Longevity), Mars (Sudden Events)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Ketu (liberation)",
+                "Saturn (when strong—longevity)",
+            ],
+            "neutral_planets": ["Venus"],
+            "unfavorable_planets": [
+                "Sun",
+                "Moon",
+                "Mars",
+                "Mercury",
+                "Jupiter",
+                "Rahu",
+            ],
+            "note": "Malefics here shorten life unless well aspected; benefics can give peaceful death; Ketu here gives occult knowledge",
+        },
+        "karaka": {
+            "Saturn": "Longevity (Ayu), chronic illness, death, karma",
+            "Mars": "Sudden events, accidents, surgery, transformation through crisis",
+            "Ketu": "Occult knowledge, liberation, past-life karma discharge",
+        },
         "significations": {
             "physical": [
-                "External Genitals", "Anus", "Rectum", "Excretory System", "Chronic ailments"
+                "External Genitals",
+                "Anus & Rectum",
+                "Excretory Organs",
+                "Pelvic Bones",
+                "Chronic Ailments",
+                "Hidden/Internal Organs",
             ],
             "psychological": [
-                "Fear", "Anxiety", "Secrets", "Introspection", "Research", "Intensity"
+                "Fear & Anxiety",
+                "Secrets & Hidden Matters",
+                "Deep Introspection",
+                "Research & Investigation",
+                "Intensity & Obsession",
+                "Psychological Depth",
+                "Transformation of Mind",
             ],
             "material": [
-                "Longevity", "Death (Mode of)", "Inheritance", "Wills/Legacies", "Insurance", 
-                "Sudden Events", "Accidents", "Bankruptcy", "Scandals", "Underground resources"
+                "Longevity (Ayu)",
+                "Mode of Death",
+                "Inheritance & Legacies",
+                "Wills & Insurance",
+                "Sudden Events & Accidents",
+                "Bankruptcy & Sudden Losses",
+                "Scandals & Secrets",
+                "Underground Resources",
+                "Spouse's Wealth (2nd from 7th)",
+                "Taxes & Debts to Society",
             ],
             "spiritual": [
-                "Occult Knowledge", "Tantra", "Astrology", "Kundalini Awakening", 
-                "Samadhi (Deep trace)", "Transformation of Consciousness"
-            ]
+                "Occult Knowledge (Gupta Vidya)",
+                "Tantra & Mantra",
+                "Astrology & Divination",
+                "Kundalini Awakening",
+                "Samadhi (Deep Trance)",
+                "Transformation of Consciousness",
+                "Moksha (Liberation)",
+            ],
         },
-        "bphs_description": (
-            "The 8th House signifies longevity, battle, enemies, forts, dead wealth (inheritance), "
-            "and things that have happened and will happen (past/future knowledge). It is the house "
-            "of mystery. Malefics here shorten life unless well aspected. Benefics gives a peaceful "
-            "death. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Crucial for Ayurdaya (Longevity) calculation (Kakshya). It represents the break "
-            "in the physical cycle. Also governs sudden financial gains (lotteries)."
-        ),
-        "garga_hora_insights": (
-            "Garga calls it the 'House of Holes' (Chidra). It represents vulnerability and vital "
-            "points (Marma). Planets here lose their strength to protect the native, except Saturn."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The house of Sanchita Karma (accumulated karma) discharge.",
-            "past_life_link": "Shows the cause of death in past life and unfinished business.",
-            "bhrigu_observation": "Major source of chronic, undiagnosable diseases."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 8th House signifies longevity, battle, enemies, forts, dead wealth (inheritance), and knowledge of past and future. It is the house of mystery. Malefics here shorten life unless well aspected. Benefics give a peaceful death. It governs chronic and hidden diseases.",
+            },
+            "jaimini": {
+                "description": "Crucial for Ayurdaya (longevity) calculation through Kakshya methods. It represents the break in the physical cycle. The 8th from Arudha Lagna shows sudden events. Also governs sudden financial gains like lotteries and inheritances."
+            },
+            "garga_hora": {
+                "description": "Garga calls it the 'House of Holes' (Chidra Bhava). It represents vulnerability and vital points (Marma). Planets here lose their strength to protect the native, except Saturn who gains strength as the karaka for longevity."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The house of Sanchita Karma (accumulated karma) discharge. Major source of chronic, undiagnosable diseases. Shows transformation necessary for spiritual progress.",
+                "agastya": "Rahu and Ketu here reveal past-life karma strongly. Ketu in 8th indicates mastery of occult from past lives; Rahu indicates new karmic lessons through transformation.",
+                "karmic_insight": "Shows the cause of death in past life and unfinished karmic business. The 8th absorbs and transforms all karma pending discharge.",
+                "past_life_link": "Mode of death, chronic illnesses, and sudden events are linked to past-life actions. Inheritance comes from karmic connections.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Deep, secretive, transformative, intense, occult-minded",
+            "strengths": [
+                "Psychological Depth",
+                "Transformative Power",
+                "Occult Abilities",
+                "Research Skills",
+                "Resilience in Crisis",
+                "Intuitive Insight",
+                "Ability to Regenerate",
+            ],
+            "weaknesses": [
+                "Chronic Fear & Anxiety",
+                "Secretiveness",
+                "Obsessive Tendencies",
+                "Trust Issues",
+                "Morbid Preoccupations",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Genitals", "Anus", "Colon", "Pelvic bones"],
-            "systems": ["Excretory System", "Reproductive (External)"],
-            "potential_diseases": ["Piles", "Fistula", "Venereal diseases", "Chronic structural pain", "Incurable diseases"]
+            "body_parts": [
+                "Genitals (External)",
+                "Anus",
+                "Rectum",
+                "Colon",
+                "Pelvic Bones",
+                "Excretory Organs",
+            ],
+            "systems": [
+                "Excretory System",
+                "Reproductive System (External)",
+                "Lymphatic System",
+            ],
+            "potential_diseases": [
+                "Piles/Hemorrhoids",
+                "Fistula",
+                "Venereal Diseases",
+                "Chronic Structural Pain",
+                "Incurable/Mysterious Diseases",
+                "Tumors & Cancer",
+                "Sexual Disorders",
+            ],
         },
-        "detailed_positives": [
-            "Long life and vitality (if Saturn/Lord strong)",
-            "Inheritance and unearned wealth",
-            "Deep intuitive and occult powers",
-            "Success in research and investigation",
-            "Sexual magnetism",
-            "Knowledge of past and future"
-        ],
-        "detailed_negatives": [
-            "Short life or unnatural death",
-            "Chronic/Long-term illnesses",
-            "Sudden bankruptcy or loss of money",
-            "Scandals and humiliation",
-            "Accidents and surgeries",
-            "Sexual dysfunction"
-        ],
+        "dignity_effects": {
+            "strong_8th_lord": {
+                "general": "Long life, inheritance, occult powers, success in research",
+                "detailed": [
+                    "Long life and vitality (if Saturn/8th Lord strong)",
+                    "Inheritance and unearned wealth",
+                    "Deep intuitive and occult powers",
+                    "Success in research and investigation",
+                    "Sexual magnetism and tantric abilities",
+                    "Knowledge of past and future (divination)",
+                    "Resilience in transformative crises",
+                    "Spiritual liberation potential",
+                ],
+            },
+            "weak_8th_lord": {
+                "general": "Short life, chronic illness, sudden losses, scandals",
+                "detailed": [
+                    "Short life or unnatural/untimely death",
+                    "Chronic and long-term illnesses",
+                    "Sudden bankruptcy or loss of wealth",
+                    "Scandals and public humiliation",
+                    "Accidents and multiple surgeries",
+                    "Sexual dysfunction or diseases",
+                    "Psychological trauma and fear",
+                    "Blocked spiritual progress",
+                ],
+            },
+            "neutral_expression": "Average lifespan with periodic transformative crises; some inheritance but with complications",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Long life, inheritance, occult success",
+                "detailed": "Strong 8th Lord or Ketu well-placed: longevity, wealth from others, psychic powers, spiritual breakthroughs, success in occult sciences",
+            },
+            "unfavorable_placement": {
+                "general": "Health crises, sudden losses, karmic suffering",
+                "detailed": "Afflicted 8th Lord or malefics in 8th: chronic illness, sudden accidents, inheritance disputes, sexual problems, untimely death risk",
+            },
+            "neutral_placement": {
+                "general": "Life with some mysteries and transformations",
+                "detailed": "Mixed influences creating periodic crises balanced with recovery and regeneration",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized transformation; revisiting past-life karma; delayed but deep occult understanding; hidden chronic conditions",
+            "combust_effects": "Ego struggles around death and transformation; authority issues affecting inheritance; hidden conflicts",
+        },
+        "avasthas": {
+            "deepta": "Great longevity, profound occult powers, famous for transformation work",
+            "swastha": "Healthy vitality, manageable transformations, stable inheritance",
+            "mudita": "Joy from occult studies, positive sudden events",
+            "shanta": "Peaceful acceptance of mortality, spiritual liberation",
+            "deena": "Chronic illness, fear of death, blocked transformation",
+            "dukhi": "Suffering from hidden causes, loss of inheritance",
+            "vikala": "Confusion about mortality, scattered occult interests",
+            "khala": "Misuse of occult powers, causing harm through secrets",
+            "kopi": "Violent transformations, accidents, surgical crises",
+        },
+        "yogas": {
+            "viparita_raja_yoga": "8th lord in 6th or 12th creates Sarala Yoga—prosperity through transformation and overcoming hidden obstacles",
+            "ayu_yoga": "Strong Saturn and 8th lord with benefic aspects give long and healthy life",
+            "tantric_yoga": "Ketu in 8th with spiritual influences gives occult mastery and Kundalini awakening",
+            "mrityu_yoga": "Severely afflicted 8th, its lord, and Saturn indicate life-threatening conditions",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 8th lord or planets in 8th bring focus on transformation, sudden events, inheritance, health crises, and occult matters",
+            "special_note": "8th house periods bring major life transformations, potential health issues, inheritance matters, or spiritual breakthroughs; often marks endings and new beginnings",
+        },
         "remedial_measures": {
-            "deity": "Maha Mrityunjaya (Shiva), Bhairava",
-            "gemstone": "Cat's Eye (for Ketu/Suddenness)",
-            "activity": "Meditation, studying astrology/occult, respecting the dead."
+            "deity": {
+                "primary": "Maha Mrityunjaya (Shiva as Conqueror of Death)",
+                "secondary": "Bhairava (Fierce aspect of Shiva), Kali Ma (Transformation Goddess)",
+            },
+            "gemstone": "Cat's Eye/Lehsunia (for Ketu), Blue Sapphire (for Saturn—longevity) with caution",
+            "mantra": "Maha Mrityunjaya mantra; Kali beej mantra; Saturn/Shani mantras for longevity",
+            "activities": [
+                "Regular meditation on impermanence",
+                "Studying astrology and occult sciences",
+                "Respecting and serving the dead (Pitru seva)",
+                "Practicing Tantra under proper guidance",
+                "Regular health checkups",
+            ],
+            "donations": "Black items on Saturday for Saturn; food and clothes to the needy on Tuesdays",
         },
-        "favorable_planets": ['Ketu'],
-        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The cremation ground of Shiva—where ego dies and consciousness is reborn; the domain of Bhairava and Kali",
+            "kalapurusha": "The External Genitals and Excretory Organs of the Cosmic Man—the organs of elimination and transformation",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Longevity, mode of death, and transformative events are karmic allocations from accumulated past actions",
+            "sanchita_link": "The 8th is the discharge point for Sanchita (stored) karma; chronic conditions result from past-life patterns",
+            "agami_potential": "Accepting transformation, practicing occult ethically, and respecting mortality creates positive future karma",
+        },
     },
     9: {
         "name": "Luck / Dharma",
         "sanskrit_name": "Dharma Bhava",
-        "aliases": ["Bhagya", "Pitri", "Guru", "Tapa", "Puja", "Daiva"],
+        "aliases": [
+            "Bhagya",
+            "Pitri",
+            "Guru",
+            "Tapa",
+            "Puja",
+            "Daiva",
+            "Shubha",
+            "Acharya",
+        ],
         "classifications": {
-            "primary": ["Trikona (Trine)", "Apoklima (Cadent)"],
-            "secondary": ["Dharma (Righteousness)"],
+            "primary": ["Trikona (Trine House)", "Apoklima (Cadent House)"],
+            "secondary": [
+                "Dharma Bhava (House of Righteousness)",
+                "Dharma Trikona (member of 1-5-9 trine)",
+            ],
             "purushartha": "Dharma",
-            "quality": "Grace/Protecting",
-        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "neutral_planets": ['Mars'],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+            "quality": "Grace/Protection; the strongest Trikona",
+            "cosmic_role": "The gateway to divine grace; where karma becomes destiny and merit manifests as fortune",
         },
-        "karaka": "Jupiter (Guru/Fortune), Sun (Father/Dharma)",
+        "planetary_relations": {
+            "favorable_planets": ["Sun", "Moon", "Mercury", "Jupiter", "Venus"],
+            "neutral_planets": ["Mars"],
+            "unfavorable_planets": ["Saturn", "Rahu", "Ketu"],
+            "note": "Benefics here make native fortunate and religious; malefics can afflict luck, father, or spiritual path",
+        },
+        "karaka": {
+            "Jupiter": "Guru, fortune (Bhagya), wisdom, higher learning, divine grace",
+            "Sun": "Father (Pitri), dharma, righteousness, authority, soul nature",
+        },
         "significations": {
             "physical": [
-                "Thighs", "Hips", "Femoral Arteries", "Bone Marrow"
+                "Thighs (Uru)",
+                "Hips",
+                "Femoral Arteries",
+                "Bone Marrow",
+                "Sciatic Nerve",
             ],
             "psychological": [
-                "Faith", "Optimism", "Morality", "Wisdom", "Philosophy", "Broad-mindedness"
+                "Faith & Optimism",
+                "Morality & Ethics",
+                "Wisdom & Philosophy",
+                "Broad-mindedness",
+                "Religious Inclination",
+                "Spiritual Aspiration",
             ],
             "material": [
-                "Luck/Fortune", "Father", "Guru/Teacher", "Long Journeys", "Higher Education", 
-                "Religion", "Temples", "Law/Justice", "Charity"
+                "Luck & Fortune (Bhagya)",
+                "Father (Pitri)",
+                "Guru & Teachers",
+                "Long Distance Journeys",
+                "Higher Education",
+                "Religion & Temples",
+                "Law & Justice",
+                "Charity & Donations",
+                "Publishing & Preaching",
             ],
             "spiritual": [
-                "Dharma (Right Path)", "Divine Grace", "Spiritual Merit", "Meditation (Tapas)", 
-                "Initiation"
-            ]
+                "Dharma (Righteous Path)",
+                "Divine Grace (Ishwara Kripa)",
+                "Past Life Merit (Purva Punya)",
+                "Tapas (Austerity/Meditation)",
+                "Diksha (Spiritual Initiation)",
+                "Pilgrimage (Tirtha Yatra)",
+            ],
         },
-        "bphs_description": (
-            "The 9th House signifies fortune, religion, preceptor (Guru), father, and Auspiciousness. "
-            "It is the strongest Trikona. Benefics here make the native fortunate, religious, and "
-            "respected by kings. It destroys penury. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Shows the nature of ones Mantra and deity worship. It is the house of 'Protection'. "
-            "Planets here essentially support the Lagna."
-        ),
-        "garga_hora_insights": (
-            "Garga states: 'Without the 9th house, effort (3rd) is fruitless.' It represents "
-            "divine support. A weak 9th house makes life a struggle regardless of talent."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The absolute measure of Punya (merit) from past lives.",
-            "past_life_link": "Father and Guru are karmic guides appearing again.",
-            "bhrigu_observation": "Afflictions here curse the native with bad luck (Daiva Dosha)."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 9th House signifies fortune, religion, preceptor (Guru), father, and auspiciousness. It is the strongest Trikona. Lord Vishnu resides here, fixing one's dharma. Benefics here make the native fortunate, religious, and respected by kings. It destroys penury.",
+            },
+            "jaimini": {
+                "description": "Shows the nature of one's mantra and deity worship. Pitri Karaka (planet with 4th highest degree) governs father and guru. The 9th from Arudha Lagna shows one's fortune as perceived by the world. Planets here essentially support the Lagna."
+            },
+            "garga_hora": {
+                "description": "Garga states: 'Without the 9th house, effort (3rd) is fruitless.' It represents divine support and protection. A weak 9th house makes life a struggle regardless of talent. The 9th is the bridge between human effort and divine will."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The absolute measure of Punya (merit) from past lives. Afflictions here curse the native with bad luck (Daiva Dosha). The 9th shows what spiritual debts remain from previous births.",
+                "agastya": "Father and Guru are karmic guides appearing again from past lives to assist the soul's evolution. The quality of 9th house determines the caliber of spiritual guidance one receives.",
+                "karmic_insight": "The 9th represents accumulated spiritual merit available for use. A strong 9th indicates the soul has earned divine support; a weak 9th suggests spiritual debts.",
+                "past_life_link": "Father, Guru, and religious opportunities are karmic rewards from previous righteous actions.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Philosophical, optimistic, religious, truth-seeking, ethical",
+            "strengths": [
+                "Wisdom & Insight",
+                "Faith & Optimism",
+                "Moral Strength",
+                "Ability to Inspire",
+                "Philosophical Depth",
+                "Generosity",
+                "Respect for Tradition",
+            ],
+            "weaknesses": [
+                "Religious Dogmatism",
+                "Over-idealism",
+                "Disconnection from Reality",
+                "Arrogance about Beliefs",
+                "Impractical Idealism",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Thighs", "Hips", "Femur"],
-            "systems": ["Arterial Circulation (Lower body)"],
-            "potential_diseases": ["Sciatica", "Hip fractures", "Paralysis of legs", "Tumors in thighs"]
+            "body_parts": [
+                "Thighs",
+                "Hips",
+                "Femur",
+                "Sciatic Nerve",
+                "Arterial System (lower)",
+            ],
+            "systems": [
+                "Arterial Circulation (Lower body)",
+                "Skeletal System (Femur/Hips)",
+            ],
+            "potential_diseases": [
+                "Sciatica",
+                "Hip Fractures",
+                "Paralysis of Legs",
+                "Tumors in Thighs",
+                "Arterial Blockages",
+                "Bone Marrow Disorders",
+            ],
         },
-        "detailed_positives": [
-            "Divine grace and extreme good luck",
-            "Wisdom and philosophical depth",
-            "Guidance from a true Guru",
-            "Supportive and successful relative (Father)",
-            "Long distance travel and pilgrimages",
-            "Charitable and righteous nature"
-        ],
-        "detailed_negatives": [
-            "Bad luck and misfortune",
-            "Loss of father or Guru",
-            "Irreligious or dogmatic nature",
-            "Legal troubles",
-            "Hip/Thigh injuries",
-            "Struggle without reward"
-        ],
+        "dignity_effects": {
+            "strong_9th_lord": {
+                "general": "Divine grace, good fortune, wise guidance from father and guru",
+                "detailed": [
+                    "Divine grace and extreme good luck",
+                    "Wisdom and philosophical depth",
+                    "Guidance from a true Guru",
+                    "Supportive and successful father",
+                    "Long distance travel and pilgrimages",
+                    "Charitable and righteous nature",
+                    "Success in higher education and law",
+                    "Recognition from authority",
+                ],
+            },
+            "weak_9th_lord": {
+                "general": "Misfortune, lack of guidance, spiritual struggles",
+                "detailed": [
+                    "Bad luck and persistent misfortune",
+                    "Loss of father or Guru",
+                    "Irreligious or dogmatic nature",
+                    "Legal troubles and injustice",
+                    "Hip and thigh injuries",
+                    "Struggle without reward",
+                    "Blocked higher education",
+                    "Spiritual confusion",
+                ],
+            },
+            "neutral_expression": "Average fortune with periodic blessings; some guidance but incomplete",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Blessed life, wise guidance, spiritual success",
+                "detailed": "Strong 9th Lord or Jupiter well-placed: divine protection, fortunate life, respected father, true Guru, successful pilgrimages, higher learning",
+            },
+            "unfavorable_placement": {
+                "general": "Struggle for fortune, father problems, spiritual darkness",
+                "detailed": "Afflicted 9th Lord or malefics in 9th: bad luck, loss of father, false gurus, legal problems, failed higher education, hip issues",
+            },
+            "neutral_placement": {
+                "general": "Life with average luck and periodic blessings",
+                "detailed": "Mixed influences creating some fortune balanced with struggles",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized spirituality; father from past life; delayed but profound Guru connection; revisiting religious beliefs",
+            "combust_effects": "Father overshadowed by ego; dharma struggles; authority conflicts affect fortune",
+        },
+        "avasthas": {
+            "deepta": "Exceptional fortune, famous Guru, celebrated father, great religious influence",
+            "swastha": "Good luck, supportive father and teachers, steady spiritual path",
+            "mudita": "Joy from pilgrimage, dharma fulfillment, blessings from elders",
+            "shanta": "Peaceful spiritual life, detached wisdom, tranquil fortune",
+            "deena": "Poor luck, weak father, lacking Guru guidance",
+            "dukhi": "Misfortune, loss of father or teacher",
+            "vikala": "Confusion about dharma, scattered spiritual path",
+            "khala": "Misusing religious position, false preaching",
+            "kopi": "Conflict with father or Guru, religious disputes",
+        },
+        "yogas": {
+            "dharma_karmadhipati_yoga": "9th and 10th lords together create powerful Raja Yoga for success and dharma",
+            "guru_yoga": "Jupiter strong in 9th gives exceptional fortune and spiritual blessing",
+            "bhagya_yoga": "Strong 9th lord with benefic aspects gives lifelong good luck",
+            "pitru_dosha": "Afflicted 9th/Sun/Pitru Karaka creates father problems and ancestral karma issues",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 9th lord or planets in 9th bring focus on fortune, father, Guru, higher education, pilgrimage, and dharmic matters",
+            "special_note": "9th house periods bring increased luck, spiritual opportunities, long journeys, and connection with teachers; generally protective and fortunate periods",
+        },
         "remedial_measures": {
-            "deity": "Vishnu, Guru, Ishta Devata",
-            "gemstone": "Yellow Sapphire (for Jupiter)",
-            "activity": "Respecting elders/Gurus, pilgrimages, following Dharma, charity."
+            "deity": {
+                "primary": "Vishnu (Preserver), Guru/Jupiter (Brihaspati)",
+                "secondary": "Dakshinamurthy (Silent Teacher), Ishta Devata",
+            },
+            "gemstone": "Yellow Sapphire/Pukhraj (for Jupiter)",
+            "mantra": "Guru beej mantra; Vishnu Sahasranama; Guru Gayatri",
+            "activities": [
+                "Respecting elders and Gurus",
+                "Undertaking pilgrimages",
+                "Following one's Dharma sincerely",
+                "Charitable donations",
+                "Studying scriptures",
+            ],
+            "donations": "Yellow items on Thursday for Jupiter; service to Brahmins and teachers",
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mercury', 'Jupiter', 'Venus'],
-        "unfavorable_planets": ['Saturn', 'Rahu', 'Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The abode of Vishnu—the Preserver and Protector of Dharma; the realm of Brihaspati (Jupiter), teacher of the gods",
+            "kalapurusha": "The Thighs of the Cosmic Man—the pillars that support forward movement and righteous action",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Fortune, father, and Guru are karmic allocations based on accumulated merit from past righteous actions",
+            "sanchita_link": "Past-life pious acts become current-life luck; spiritual service becomes divine protection",
+            "agami_potential": "Righteous conduct, honoring teachers, and charitable acts create positive future karma and enhanced fortune",
+        },
     },
     10: {
         "name": "Career / Karma",
         "sanskrit_name": "Karma Bhava",
-        "aliases": ["Rajya", "Mana", "Vyapara", "Agnya", "Meshurana", "Kirtana"],
+        "aliases": [
+            "Rajya",
+            "Mana",
+            "Vyapara",
+            "Agnya",
+            "Meshurana",
+            "Kirtana",
+            "Swarga",
+            "Dasama",
+        ],
         "classifications": {
-            "primary": ["Kendra (Angular)"],
-            "secondary": ["Artha (Wealth)"],
+            "primary": ["Kendra (Angular House; Vishnu Sthana)"],
+            "secondary": [
+                "Artha Bhava (Wealth House)",
+                "Artha Trikona (member of 2-6-10 wealth trine)",
+            ],
             "purushartha": "Artha",
-            "quality": "Zenith/Action",
-        "favorable_planets": ['Sun', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu'],
-        "neutral_planets": ['Moon', 'Venus'],
-        "unfavorable_planets": ['Ketu']
+            "quality": "Zenith/Action; the highest point of the chart (Midheaven)",
+            "cosmic_role": "The stage of public action; where individual karma manifests as worldly accomplishment",
         },
-        "karaka": "Sun (Power/Fame), Mercury (Trade), Saturn (Work/Karma), Jupiter (Growth)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Sun",
+                "Mars",
+                "Mercury",
+                "Jupiter",
+                "Saturn",
+                "Rahu",
+            ],
+            "neutral_planets": ["Moon", "Venus"],
+            "unfavorable_planets": ["Ketu"],
+            "note": "Planets here are strong at the zenith; benefics give success effortlessly, malefics give success through hard work",
+        },
+        "karaka": {
+            "Sun": "Power, fame, authority, government, leadership",
+            "Saturn": "Karma, work, profession, discipline, structure",
+            "Mercury": "Trade, commerce, business communication",
+            "Jupiter": "Growth, expansion, ethics in profession",
+        },
         "significations": {
             "physical": [
-                "Knees", "Spine (Middle)", "Joints", "Bones"
+                "Knees (Janu)",
+                "Middle Spine",
+                "Joints (major)",
+                "Bones (weight-bearing)",
             ],
             "psychological": [
-                "Ambition", "Status consciousness", "Responsibility", "Authority", "Public duty"
+                "Ambition & Drive",
+                "Status Consciousness",
+                "Responsibility & Duty",
+                "Authority Orientation",
+                "Public Image Awareness",
+                "Leadership Qualities",
             ],
             "material": [
-                "Profession/Job", "Fame", "Status", "Government/State", "Father (South India)", 
-                "Honor", "Promotion", "Commerce", "Administration"
+                "Profession & Career",
+                "Fame & Reputation",
+                "Status & Honor",
+                "Government & Authority",
+                "Father (South Indian tradition)",
+                "Promotion & Recognition",
+                "Commerce & Trade",
+                "Administration & Management",
+                "Kingdom/Organization",
             ],
             "spiritual": [
-                "Karma Yoga (Action)", "Dharma in Society", "Purpose of Life (External)"
-            ]
+                "Karma Yoga (Selfless Action)",
+                "Dharma in Society",
+                "Life Purpose (External/Social)",
+                "Service through Profession",
+            ],
         },
-        "bphs_description": (
-            "The 10th House rules kingship, place, profession, honor, father (according to some), "
-            "and sky. It is the highest point of the zodiac (Zenith). Planets here are strong "
-            "and give specific effects related to activity. Benefics give success effortlessly; "
-            "Malefics give success through hard work. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Determines the source of livelihood (Vritti). The planet influencing the 10th "
-            "from Lagna, Moon, or Sun indicates the profession."
-        ),
-        "garga_hora_insights": (
-            "Garga calls it the 'Agnya' (Command) sthana. A strong 10th house gives the power "
-            "to command others. It signifies the lasting mark one leaves on the world."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The Kriyaman Karma (action being done now).",
-            "past_life_link": "Unfinished tasks from the past taken up again.",
-            "bhrigu_observation": "Afflicted 10th house creates instability in career and knee trouble."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 10th House rules kingship, place, profession, honor, father (according to some), and sky. It is the highest point of the zodiac (Zenith/Midheaven). Planets here are strong and give specific effects related to activity. Benefics give success effortlessly; malefics give success through hard work.",
+            },
+            "jaimini": {
+                "description": "Determines the source of livelihood (Vritti). The planet influencing the 10th from Lagna, Moon, or Sun indicates the profession. The 10th from Karakamsa is crucial for determining professional inclinations. Specific planetary placements from Karakamsa indicate types of professions."
+            },
+            "garga_hora": {
+                "description": "Garga calls it the 'Agnya' (Command) sthana. A strong 10th house gives the power to command others. It signifies the lasting mark one leaves on the world and the authority one wields in society."
+            },
+            "nadi_traditions": {
+                "bhrigu": "Saturn as karaka for profession delivers results of past deeds. The 10th represents Kriyamana Karma (actions being performed now). Afflictions create career instability.",
+                "agastya": "Ketu in 10th indicates past-life abandonment of duties, manifesting as career confusion. Rahu in 10th shows unfulfilled past-life ambitions returning as intense drive.",
+                "karmic_insight": "Unfinished professional tasks from past lives are taken up again. The profession chosen often relates to past-life skills and debts.",
+                "past_life_link": "Curses from past-life employers or authority figures can manifest as career blocks or job losses.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Achievement-oriented, status-conscious, responsible, ambitious, duty-bound",
+            "strengths": [
+                "Leadership Ability",
+                "Professional Competence",
+                "Responsibility & Reliability",
+                "Ambition & Drive",
+                "Public Speaking",
+                "Authority Management",
+                "Goal Achievement",
+            ],
+            "weaknesses": [
+                "Workaholism",
+                "Status Obsession",
+                "Neglecting Personal Life",
+                "Authoritarian Tendencies",
+                "Career-Identity Fusion",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Knees", "Patella", "Joints"],
-            "systems": ["Skeletal System (Structure)"],
-            "potential_diseases": ["Arthritis", "Knee injuries", "Joint pain", "Spinal issues", "Leprosy (rare)"]
+            "body_parts": [
+                "Knees",
+                "Patella",
+                "Major Joints",
+                "Middle Spine",
+                "Weight-bearing Bones",
+            ],
+            "systems": [
+                "Skeletal System (Structure)",
+                "Joint System",
+            ],
+            "potential_diseases": [
+                "Arthritis",
+                "Knee Injuries/Surgery",
+                "Joint Pain/Stiffness",
+                "Spinal Issues (middle)",
+                "Bone Disorders",
+                "Patella Problems",
+            ],
         },
-        "detailed_positives": [
-            "High status and professional success",
-            "Fame and public recognition",
-            "Government favor and authority",
-            "Leadership positions",
-            "Success in trade and commerce",
-            "Dutiful and respected life"
-        ],
-        "detailed_negatives": [
-            "Loss of honor or disgrace",
-            "Unemployment or career instability",
-            "Trouble from government",
-            "Knee problems",
-            "Lack of purpose",
-            "Scandals in public life"
-        ],
+        "dignity_effects": {
+            "strong_10th_lord": {
+                "general": "High status, professional success, fame, government favor",
+                "detailed": [
+                    "High status and professional success",
+                    "Fame and public recognition",
+                    "Government favor and authority",
+                    "Leadership positions",
+                    "Success in trade and commerce",
+                    "Dutiful and respected life",
+                    "Power to command",
+                    "Strong knees and joints",
+                ],
+            },
+            "weak_10th_lord": {
+                "general": "Career struggles, loss of honor, professional instability",
+                "detailed": [
+                    "Loss of honor or disgrace",
+                    "Unemployment or career instability",
+                    "Trouble from government or authority",
+                    "Knee and joint problems",
+                    "Lack of purpose or direction",
+                    "Scandals in public life",
+                    "Failure to achieve recognition",
+                    "Work without reward",
+                ],
+            },
+            "neutral_expression": "Average career with periodic successes and challenges; some recognition but incomplete",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Professional success, fame, authority, respected position",
+                "detailed": "Strong 10th Lord or Sun/Saturn well-placed: career achievement, government position, leadership, public honor, lasting legacy",
+            },
+            "unfavorable_placement": {
+                "general": "Career failure, disgrace, professional instability",
+                "detailed": "Afflicted 10th Lord or malefics in 10th: job loss, public shame, government troubles, lack of recognition, knee problems",
+            },
+            "neutral_placement": {
+                "general": "Career with mixed results",
+                "detailed": "Mixed influences creating some achievement balanced with struggles",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Unconventional career path; revisiting past profession; internalized ambition; delayed recognition",
+            "combust_effects": "Career overshadowed by ego or authority figures; profession connected to father; power struggles",
+        },
+        "avasthas": {
+            "deepta": "Exceptional fame, powerful position, lasting legacy",
+            "swastha": "Steady career, good reputation, stable authority",
+            "mudita": "Joy from work, professional satisfaction, honored position",
+            "shanta": "Peaceful career, karma yoga practice, detached action",
+            "deena": "Career struggles, weak authority, lacking recognition",
+            "dukhi": "Professional failure, loss of position",
+            "vikala": "Career confusion, scattered professional path",
+            "khala": "Misusing power, corrupt authority",
+            "kopi": "Conflicts with superiors, professional battles",
+        },
+        "yogas": {
+            "raja_yoga": "10th lord with 9th lord or benefics creates powerful success and authority",
+            "dharma_karmadhipati_yoga": "9th and 10th lords in mutual conjunction/aspect gives great success in righteous endeavors",
+            "parvata_yoga": "Benefics in Kendras with 10th lord strong creates mountain-like stability and fame",
+            "amala_yoga": "Benefic in 10th from Lagna or Moon gives spotless fame and reputation",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 10th lord or planets in 10th bring focus on career, profession, fame, authority, and public life",
+            "special_note": "10th house periods bring career peaks or challenges, promotions or demotions, public recognition or scrutiny; Saturn periods here often indicate hard work bearing fruit",
+        },
         "remedial_measures": {
-            "deity": "Matsya Avatar (Vishnu), Saturn (for work)",
-            "gemstone": "Blue Sapphire (for Saturn - if favorable)",
-            "activity": "Working hard, fulfilling duties, respecting authority, donating to workers."
+            "deity": {
+                "primary": "Matsya Avatar (Vishnu), Saturn/Shani",
+                "secondary": "Sun/Surya (for authority), Hanuman (for success through effort)",
+            },
+            "gemstone": "Blue Sapphire/Neelam (for Saturn—if favorable), Ruby (for Sun—authority)",
+            "mantra": "Saturn beej mantra; Gayatri mantra (for Sun); Vishnu Sahasranama",
+            "activities": [
+                "Working hard and diligently",
+                "Fulfilling professional duties",
+                "Respecting authority and elders",
+                "Karma Yoga practice",
+                "Charitable service to workers",
+            ],
+            "donations": "Black/blue items on Saturday for Saturn; wheat and copper on Sunday for Sun",
         },
-        "favorable_planets": ['Sun', 'Mars', 'Mercury', 'Jupiter', 'Saturn', 'Rahu'],
-        "unfavorable_planets": ['Ketu']
+        "mythological_dimension": {
+            "puranic_symbolism": "The throne of the king—where Vishnu in Matsya form preserves cosmic order through righteous action",
+            "kalapurusha": "The Knees of the Cosmic Man—the joints that bend in service yet support the entire structure",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Profession and public position are karmic allocations based on past actions; career reflects accumulated karma",
+            "sanchita_link": "Kriyamana Karma (actions now being performed) is primarily represented here; current actions create future destiny",
+            "agami_potential": "Ethical professional conduct, karma yoga practice, and service through work create positive future karma",
+        },
     },
     11: {
         "name": "Gains / Income",
         "sanskrit_name": "Labha Bhava",
-        "aliases": ["Aya", "Agamana", "Siddhi", "Vibhava", "Prapti"],
+        "aliases": [
+            "Aya",
+            "Agamana",
+            "Siddhi",
+            "Vibhava",
+            "Prapti",
+            "Agraja",
+            "Ekadasha",
+        ],
         "classifications": {
-            "primary": ["Panapara (Succedent)", "Upachaya (Improvement)"],
-            "secondary": ["Kama (Desire)"],
+            "primary": ["Panapara (Succedent House)", "Upachaya (Growth House)"],
+            "secondary": [
+                "Kama Bhava (Desire House)",
+                "Kama Trikona (member of 3-7-11 desire trine)",
+            ],
             "purushartha": "Kama",
-            "quality": "Expansive",
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
-        "neutral_planets": [],
-        "unfavorable_planets": []
+            "quality": "Expansive/Fulfilling; highest Upachaya where all planets give good results",
+            "cosmic_role": "The treasury of fulfilled desires; where karma bears fruit and efforts yield rewards",
         },
-        "karaka": "Jupiter (Elder Sibling/Gains)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Sun",
+                "Moon",
+                "Mars",
+                "Mercury",
+                "Jupiter",
+                "Venus",
+                "Saturn",
+                "Rahu",
+                "Ketu",
+            ],
+            "neutral_planets": [],
+            "unfavorable_planets": [],
+            "note": "All planets are generally auspicious here as it is the highest Upachaya; even malefics give wealth and gains",
+        },
+        "karaka": {
+            "Jupiter": "Elder siblings (Agraja), gains, abundance, expansion",
+            "Saturn": "Persistent gains through effort, long-term rewards",
+        },
         "significations": {
             "physical": [
-                "Calves", "Shins", "Ankles", "Left Ear"
+                "Calves (Jangha)",
+                "Shins",
+                "Ankles",
+                "Left Ear",
             ],
             "psychological": [
-                "Hope", "Aspirations", "Goal-orientation", "Social nature", "Greed (sometimes)"
+                "Hope & Aspirations",
+                "Goal-orientation",
+                "Social Nature",
+                "Optimism",
+                "Ambition for Material Success",
+                "Greed (when afflicted)",
             ],
             "material": [
-                "Income/Gains", "Profits", "Elder Siblings", "Friends", "Social Network", 
-                "Awards", "Fulfillment of Desires", "Easy Money"
+                "Income & Gains (Labha)",
+                "Profits & Rewards",
+                "Elder Siblings",
+                "Friends & Social Network",
+                "Awards & Honors",
+                "Fulfillment of Desires",
+                "Easy Money & Windfalls",
+                "Patronage & Support",
             ],
             "spiritual": [
-                "Community Service", "Universal Brotherhood", "Siddhi (Spiritual Powers - occasional)"
-            ]
+                "Community Service",
+                "Universal Brotherhood",
+                "Siddhi (Spiritual Powers—occasional)",
+                "Collective Consciousness",
+            ],
         },
-        "bphs_description": (
-            "The 11th House signifies all kinds of gains, earnings, bad desires (sometimes), "
-            "and elder brother. It represents the realization of hopes. Planets here are "
-            "generally auspicious as it is the highest Upachaya. Even Malefics here give wealth. "
-            "(BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "The 11th is the house of 'Hara' (destruction) of the 12th (Loss), hence it is gain. "
-            "Argala from 11th obstructs the 12th. It shows the source of gains."
-        ),
-        "garga_hora_insights": (
-            "Garga says: 'The Labha Bhava is the house of fulfillment.' Whatever is promised "
-            "by the chart comes to fruition here. Afflictions here block the final receipt of karma."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The fruits of labor (Karma Phala). The reward system.",
-            "past_life_link": "Friends and elder siblings are karmic allies.",
-            "bhrigu_observation": "Afflictions here can cause ear trouble or trouble to elder siblings."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 11th House signifies all kinds of gains, earnings, elder brother, and realization of hopes. Planets here are generally auspicious as it is the highest Upachaya. Even malefics here give wealth. The 11th lord in Kendra or Trikona promises many gains.",
+            },
+            "jaimini": {
+                "description": "The 11th is the house of 'Hara' (destruction) of the 12th (Loss), hence it is gain. Argala from 11th obstructs the 12th. It shows the source of gains. The Upapada's 11th indicates gains through spouse's connections."
+            },
+            "garga_hora": {
+                "description": "Garga says: 'The Labha Bhava is the house of fulfillment.' Whatever is promised by the chart comes to fruition here. Afflictions here block the final receipt of karma's rewards."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The fruits of labor (Karma Phala) manifest here. The 11th represents desire fulfillment; malefics here still offer support. Friends and elder siblings are karmic allies.",
+                "agastya": "The 11th shows desires from past lives continuing to influence. It reveals which desires are divinely supported and which require karmic resolution.",
+                "karmic_insight": "What an individual receives as reward comes through this house. Past-life pious actions manifest as helpful friends and gains here.",
+                "past_life_link": "Friends and elder siblings are often souls from past lives returning to provide support or complete karma.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Aspirational, social, goal-oriented, network-focused, hopeful",
+            "strengths": [
+                "Social Intelligence",
+                "Goal Achievement",
+                "Networking Ability",
+                "Optimism & Hope",
+                "Ability to Attract Support",
+                "Financial Acumen",
+                "Collaborative Skills",
+            ],
+            "weaknesses": [
+                "Excessive Materialism",
+                "Greed & Dissatisfaction",
+                "Over-reliance on Others",
+                "Superficial Friendships",
+                "Unfulfilled Cravings",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Calves", "Shins", "Left Ear", "Ankles"],
-            "systems": ["Circulatory (Peripheral)", "Locomotive (Lower legs)"],
-            "potential_diseases": ["Varicose veins", "Leg pains", "Ear infections", "Circulatory issues"]
+            "body_parts": ["Calves", "Shins", "Left Ear", "Ankles", "Lower Legs"],
+            "systems": [
+                "Circulatory System (Peripheral)",
+                "Locomotive System (Lower legs)",
+            ],
+            "potential_diseases": [
+                "Varicose Veins",
+                "Leg Pains/Cramps",
+                "Ear Infections/Hearing Issues",
+                "Circulatory Problems",
+                "Ankle Injuries",
+            ],
         },
-        "detailed_positives": [
-            "Great Wealth and multiple income sources",
-            "Fulfillment of all desires",
-            "Helpful and influential friends",
-            "Support from elder siblings",
-            "Awards and honors",
-            "Success in all undertakings"
-        ],
-        "detailed_negatives": [
-            "Fluctuating or blocked income",
-            "Treacherous friends",
-            "Trouble to/from elder siblings",
-            "Ear ailments",
-            "Greed and materialism",
-            "Unsatisfied cravings"
-        ],
+        "dignity_effects": {
+            "strong_11th_lord": {
+                "general": "Great wealth, fulfilled desires, helpful friends, supportive siblings",
+                "detailed": [
+                    "Great wealth and multiple income sources",
+                    "Fulfillment of all desires",
+                    "Helpful and influential friends",
+                    "Support from elder siblings",
+                    "Awards and honors",
+                    "Success in all undertakings",
+                    "Strong social network",
+                    "Healthy calves and circulation",
+                ],
+            },
+            "weak_11th_lord": {
+                "general": "Blocked income, treacherous friends, sibling troubles",
+                "detailed": [
+                    "Fluctuating or blocked income",
+                    "Treacherous or unreliable friends",
+                    "Trouble to or from elder siblings",
+                    "Ear ailments and hearing issues",
+                    "Greed and materialism without satisfaction",
+                    "Unsatisfied cravings and unfulfilled desires",
+                    "Failed collaborations",
+                    "Circulatory problems in legs",
+                ],
+            },
+            "neutral_expression": "Average gains with periodic windfall; some supportive friends but mixed network",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Abundant gains, fulfilled aspirations, strong network",
+                "detailed": "Strong 11th Lord or Jupiter well-placed: wealth from multiple sources, desire fulfillment, influential friends, supportive elder siblings, awards and recognition",
+            },
+            "unfavorable_placement": {
+                "general": "Blocked gains, broken friendships, unfulfilled desires",
+                "detailed": "Afflicted 11th Lord: income problems, false friends, sibling conflicts, unsatisfied cravings, ear troubles",
+            },
+            "neutral_placement": {
+                "general": "Moderate gains with some friendships",
+                "detailed": "Mixed influences creating periodic gains balanced with disappointments",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Gains from past efforts; revisiting old friendships; delayed but eventual fulfillment; internalized aspirations",
+            "combust_effects": "Ego affecting friendships; gains connected to authority; desires overshadowed by self-interest",
+        },
+        "avasthas": {
+            "deepta": "Exceptional gains, famous friends, all desires fulfilled",
+            "swastha": "Steady income, loyal friends, supportive siblings",
+            "mudita": "Joy from gains, happy social life, satisfied desires",
+            "shanta": "Peaceful contentment, detached from material desires",
+            "deena": "Poor gains, weak friendships, unsuccessful aspirations",
+            "dukhi": "Loss of income, betrayal by friends",
+            "vikala": "Scattered aspirations, unreliable network",
+            "khala": "Greed, exploiting friendships for gain",
+            "kopi": "Conflicts with friends or siblings, competitive gains",
+        },
+        "yogas": {
+            "dhana_yoga": "11th lord with 2nd and 9th lords creates exceptional wealth",
+            "labha_yoga": "11th lord in own house or exalted gives continuous gains",
+            "siddhi_yoga": "Benefics in 11th give spiritual powers alongside material gains",
+            "mitra_yoga": "Strong 11th with benefic influences gives loyal and helpful friends",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 11th lord or planets in 11th bring focus on gains, income, friendships, elder siblings, and desire fulfillment",
+            "special_note": "11th house periods are generally favorable for material gains, networking, and achievement of goals; even malefic periods here tend to bring some financial benefit",
+        },
         "remedial_measures": {
-            "deity": "Kubera (Lord of Wealth), Maha Lakshmi",
-            "gemstone": "Yellow Sapphire (for Jupiter)",
-            "activity": "Networking, charity to groups, treating friends well."
+            "deity": {
+                "primary": "Kubera (Lord of Wealth), Maha Lakshmi",
+                "secondary": "Jupiter/Brihaspati, Vishnu (for sustenance)",
+            },
+            "gemstone": "Yellow Sapphire/Pukhraj (for Jupiter)",
+            "mantra": "Kubera mantra; Lakshmi mantra; Jupiter beej mantra",
+            "activities": [
+                "Expanding social network positively",
+                "Charity to community groups",
+                "Treating friends with loyalty",
+                "Caring for elder siblings",
+                "Humanitarian activities",
+            ],
+            "donations": "Yellow items on Thursday for Jupiter; donations to community organizations",
         },
-        "favorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'],
-        "unfavorable_planets": []
+        "mythological_dimension": {
+            "puranic_symbolism": "The treasury of Kubera—where all desires find fulfillment and efforts yield rewards",
+            "kalapurusha": "The Calves of the Cosmic Man—the support system that enables forward movement toward goals",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Gains, friendships, and elder siblings are karmic allocations based on past merit; what flows to us reflects accumulated good karma",
+            "sanchita_link": "The fruits of past labor (Karma Phala) manifest through this house; past-life generosity returns as current-life gains",
+            "agami_potential": "Generous sharing, loyal friendships, and supporting others' aspirations create positive future karma of abundance",
+        },
     },
     12: {
         "name": "Loss / Liberation",
         "sanskrit_name": "Vyaya Bhava",
-        "aliases": ["Moksha", "Rina", "Antya", "Prantya", "Sayana", "Bandha"],
+        "aliases": [
+            "Moksha",
+            "Rina",
+            "Antya",
+            "Prantya",
+            "Sayana",
+            "Bandha",
+            "Dvadasha",
+            "Sayana Sukha",
+        ],
         "classifications": {
-            "primary": ["Dusthana (Evil)", "Apoklima (Cadent)"],
-            "secondary": ["Moksha (Liberation)"],
+            "primary": ["Dusthana (Malefic House)", "Apoklima (Cadent House)"],
+            "secondary": [
+                "Moksha Bhava (Liberation House)",
+                "Moksha Trikona (member of 4-8-12 Moksha trine)",
+            ],
             "purushartha": "Moksha",
-            "quality": "Dissolution/Isolation",
-        "favorable_planets": ['Venus', 'Saturn', 'Ketu'],
-        "neutral_planets": [],
-        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Rahu']
+            "quality": "Dissolution/Isolation; the final frontier before rebirth",
+            "cosmic_role": "The gateway to the infinite; where ego dissolves and soul prepares for liberation or next incarnation",
         },
-        "karaka": "Saturn (Sorrow/Loss), Venus (Bed Pleasures), Ketu (Moksha)",
+        "planetary_relations": {
+            "favorable_planets": [
+                "Venus",
+                "Saturn (renunciation)",
+                "Ketu (liberation)",
+            ],
+            "neutral_planets": [],
+            "unfavorable_planets": [
+                "Sun",
+                "Moon",
+                "Mars",
+                "Mercury",
+                "Jupiter",
+                "Rahu",
+            ],
+            "note": "Benefics here give good sleep and bed pleasures; malefics indicate imprisonment, heavy expenses, or spiritual struggles",
+        },
+        "karaka": {
+            "Saturn": "Sorrow, loss, renunciation, isolation, detachment",
+            "Venus": "Bed pleasures (Shayana Sukha), comfort in seclusion, foreign enjoyments",
+            "Ketu": "Moksha (liberation), spiritual enlightenment, past-life connections",
+        },
         "significations": {
             "physical": [
-                "Feet", "Left Eye", "Sleep", "Sexual Energy (Expenditure)"
+                "Feet (Pada)",
+                "Left Eye",
+                "Sleep & Dream State",
+                "Sexual Energy (Expenditure)",
             ],
             "psychological": [
-                "Detachment", "Escapism", "Dreams", "Subconscious", "Solitude", "Fantasy"
+                "Detachment & Renunciation",
+                "Escapism & Fantasy",
+                "Dreams & Subconscious",
+                "Solitude & Isolation",
+                "Spiritual Yearning",
+                "Hidden Mind",
             ],
             "material": [
-                "Expenses", "Losses", "Hospitals", "Prisons", "Foreign Lands", 
-                "Bed Pleasures", "Charity (Giving away)", "Secret Enemies", "Exile"
+                "Expenses & Losses",
+                "Hospitals & Asylums",
+                "Prisons & Confinement",
+                "Foreign Lands & Settlement Abroad",
+                "Bed Pleasures (Shayana Sukha)",
+                "Charity (Dana)",
+                "Secret Enemies",
+                "Exile & Isolation",
             ],
             "spiritual": [
-                "Moksha (Liberation)", "Meditation", "Ashrams", "Enlightenment", 
-                "Astral Travel", "Charity (Dana)"
-            ]
+                "Moksha (Final Liberation)",
+                "Meditation & Contemplation",
+                "Ashrams & Monasteries",
+                "Enlightenment",
+                "Astral Travel & Dreams",
+                "Ishta Devata (Chosen Deity)",
+            ],
         },
-        "bphs_description": (
-            "The 12th House signifies expenses, history of enemies, one's own death (nature of), "
-            "sleep, and bedding. It is the house of 'Vyaya' (Decay/Loss). Benefics here give "
-            "good sleep and bed pleasures (Shayana Sukha). Malefics indicate hellish mind, "
-            "imprisonment, or heavy expenses. (BPHS Ch. 11)"
-        ),
-        "jaimini_perspective": (
-            "Crucial for Ishta Devata (12th from Karakamsha). It shows the path of the soul "
-            "after death. Also signifies 'Pada' (Feet/Abode)."
-        ),
-        "garga_hora_insights": (
-            "Garga calls it the 'House of Final Exit'. It indicates how one leaves the world "
-            "and what one leaves behind. It governs 'Sayana' - Sexual enjoyment and Sleep."
-        ),
-        "nadi_attributes": {
-            "karmic_indicator": "The house of Karmic Dissolution. Paying off final debts.",
-            "past_life_link": "Indicates the nature of the previous death or the state 'between' lives.",
-            "bhrigu_observation": "Afflicted 12th house causes insomnia and foot defects."
+        "classical_perspectives": {
+            "bphs": {
+                "citation": "Brihat Parashara Hora Shastra, Chapter 11",
+                "description": "The 12th House signifies expenses, history of enemies, one's own death (nature of), sleep, and bedding. It is the house of 'Vyaya' (Decay/Loss). Benefics here give good sleep and bed pleasures (Shayana Sukha). Malefics indicate hellish mind, imprisonment, or heavy expenses.",
+            },
+            "jaimini": {
+                "description": "Crucial for determining Ishta Devata (12th from Karakamsa). It shows the path of the soul after death. The Upapada Lagna is calculated from the 12th lord and indicates marriage patterns. Also signifies 'Pada' (Feet/Abode)."
+            },
+            "garga_hora": {
+                "description": "Garga calls it the 'House of Final Exit'. It indicates how one leaves the world and what one leaves behind. It governs 'Sayana'—sexual enjoyment and sleep. The soul's final journey begins here."
+            },
+            "nadi_traditions": {
+                "bhrigu": "The house of karmic dissolution. Afflictions here cause insomnia and foot defects. The 12th reveals secrets about losses, foreign connections, spirituality, and hidden enemies.",
+                "agastya": "Jupiter in 12th indicates a soul's path towards silent wisdom and spiritual surrender, often as rectification for past misused knowledge. Past-life karmic debts are paid through this house.",
+                "karmic_insight": "The 12th is the final arena of karmic settlement. Unresolved patterns from past lives manifest here as losses or spiritual yearning.",
+                "past_life_link": "Indicates the nature of the previous death or the state 'between' lives. Foreign connections often have past-life origins.",
+            },
+        },
+        "psychological_profile": {
+            "orientation": "Introspective, escapist, spiritual, isolated, transcendent",
+            "strengths": [
+                "Spiritual Depth",
+                "Compassion & Charity",
+                "Ability to Let Go",
+                "Imaginative & Dreamy",
+                "Comfortable with Solitude",
+                "Meditative Mind",
+                "Surrender to Higher Will",
+            ],
+            "weaknesses": [
+                "Escapism & Avoidance",
+                "Self-undoing Tendencies",
+                "Addiction Proneness",
+                "Hidden Enemies Creation",
+                "Disconnection from Reality",
+                "Excessive Loss or Expenditure",
+            ],
         },
         "physiodynamics": {
-            "body_parts": ["Feet", "Toes", "Left Eye"],
-            "systems": ["Lymphatic System", "Sleep Cycle"],
-            "potential_diseases": ["Insomnia", "Foot injuries", "Eye defects", "Psychological disorders", "Addictions"]
+            "body_parts": ["Feet", "Toes", "Left Eye", "Lymphatic Vessels"],
+            "systems": [
+                "Lymphatic System",
+                "Sleep/Dream Cycle",
+            ],
+            "potential_diseases": [
+                "Insomnia/Sleep Disorders",
+                "Foot Injuries/Diseases",
+                "Left Eye Defects",
+                "Psychological Disorders",
+                "Addictions",
+                "Institutionalization",
+            ],
         },
-        "detailed_positives": [
-            "Spiritual liberation and enlightenment",
-            "Foreign residency or travel",
-            "Sexual fulfillment (Bed pleasures)",
-            "Charitable nature",
-            "Good sleep and dreams",
-            "Success in foreign lands"
-        ],
-        "detailed_negatives": [
-            "Imprisonment or confinement",
-            "Heavy financial losses",
-            "Insomnia and nightmares",
-            "Addictions and vices",
-            "Secret enemies and plots",
-            "Left eye blindness or foot amputation"
-        ],
+        "dignity_effects": {
+            "strong_12th_lord": {
+                "general": "Spiritual liberation, foreign success, bed pleasures, charitable nature",
+                "detailed": [
+                    "Spiritual liberation and enlightenment",
+                    "Foreign residency or successful travel abroad",
+                    "Sexual fulfillment (bed pleasures)",
+                    "Charitable and generous nature",
+                    "Good sleep and meaningful dreams",
+                    "Success in foreign lands",
+                    "Peaceful end of life",
+                    "Strong intuition and meditation ability",
+                ],
+            },
+            "weak_12th_lord": {
+                "general": "Imprisonment, heavy losses, insomnia, addiction",
+                "detailed": [
+                    "Imprisonment or institutional confinement",
+                    "Heavy financial losses and expenses",
+                    "Insomnia and nightmares",
+                    "Addictions and self-destructive vices",
+                    "Secret enemies and hidden plots",
+                    "Left eye or foot problems",
+                    "Exile or forced separation",
+                    "Blocked spiritual progress",
+                ],
+            },
+            "neutral_expression": "Average expenses with some foreign connections; periodic need for solitude; mixed sleep patterns",
+        },
+        "placement_effects": {
+            "favorable_placement": {
+                "general": "Moksha potential, foreign success, bed comfort",
+                "detailed": "Strong 12th Lord or Ketu well-placed: spiritual liberation, foreign settlement, bed pleasures, charity brings blessings, peaceful sleep",
+            },
+            "unfavorable_placement": {
+                "general": "Losses, confinement, hidden enemies, spiritual obstacles",
+                "detailed": "Afflicted 12th Lord or malefics in 12th: heavy expenses, imprisonment, secret enemies, insomnia, addiction, separation from birthplace",
+            },
+            "neutral_placement": {
+                "general": "Life with some losses and some spiritual opportunities",
+                "detailed": "Mixed influences creating periodic expenses balanced with occasional spiritual insights",
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Past-life karma strongly active; revisiting old debts; internalized spiritual seeking; delayed but profound liberation",
+            "combust_effects": "Ego affecting spiritual growth; expenses connected to authority; hidden conflicts with self",
+        },
+        "avasthas": {
+            "deepta": "Great spiritual attainment, famous for renunciation, liberation in this lifetime",
+            "swastha": "Good sleep, comfortable isolation, balanced expenses",
+            "mudita": "Joy from meditation, pleasant dreams, happy foreign experiences",
+            "shanta": "Peaceful detachment, spiritual contentment, graceful surrender",
+            "deena": "Heavy losses, disturbed sleep, struggling spiritually",
+            "dukhi": "Imprisonment or confinement, deep sorrow",
+            "vikala": "Confusion about spiritual path, scattered losses",
+            "khala": "Creating secret enemies, manipulating from shadows",
+            "kopi": "Conflicts in foreign lands, institutional troubles",
+        },
+        "yogas": {
+            "viparita_raja_yoga": "12th lord in 6th or 8th creates Vimala Yoga—success through renunciation, liberation from debts and enemies",
+            "moksha_yoga": "Ketu in 12th with spiritual influences gives final liberation potential",
+            "tapasvi_yoga": "Saturn, Venus, and Ketu conjunction related to 12th gives spiritual discipline and renunciation",
+            "foreign_settlement_yoga": "12th lord connected with 9th indicates permanent foreign settlement",
+        },
+        "dasha_effects": {
+            "vimshottari": "Periods of 12th lord or planets in 12th bring focus on expenses, foreign matters, isolation, spiritual pursuits, and subconscious patterns",
+            "special_note": "12th house periods often bring endings, separations, foreign opportunities, and spiritual awakenings; can indicate hospitalization or retreat but also profound meditation experiences",
+        },
         "remedial_measures": {
-            "deity": "Vishnu (Anantasayana), Shiva",
-            "gemstone": "Cat's Eye (for Ketu - for Moksha)",
-            "activity": "Charity (Dana), meditation, sleep hygiene, visiting foreign lands or ashrams."
+            "deity": {
+                "primary": "Vishnu (Anantasayana—reclining on cosmic serpent), Shiva (Renunciation)",
+                "secondary": "Ketu (Moksha karaka), Ishta Devata as revealed by chart",
+            },
+            "gemstone": "Cat's Eye/Lehsunia (for Ketu—liberation), Hessonite/Gomed with caution",
+            "mantra": "Vishnu mantras; Ketu beej mantra; Shiva panchakshari for renunciation",
+            "activities": [
+                "Regular charity (Dana) without expectation",
+                "Meditation and contemplation practices",
+                "Maintaining sleep hygiene",
+                "Visiting foreign lands or ashrams",
+                "Serving the confined or hospitalized",
+            ],
+            "donations": "Multicolored blankets for Ketu; donations to monasteries and hospitals",
         },
-        "favorable_planets": ['Venus', 'Saturn', 'Ketu'],
-        "unfavorable_planets": ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Rahu']
-    }
+        "mythological_dimension": {
+            "puranic_symbolism": "Vishnu reclining on Ananta (the cosmic serpent) in the ocean of milk—where creation rests before dissolution and rebirth",
+            "kalapurusha": "The Feet of the Cosmic Man—the foundation that touches the earth and carries the body's karma forward",
+        },
+        "karmic_framework": {
+            "prarabdha_karma": "Losses, foreign connections, and spiritual opportunities are karmic allocations for final soul evolution",
+            "sanchita_link": "The accumulated karma of many lifetimes dissolves here; the 12th is the final arena of karmic settlement before rebirth",
+            "agami_potential": "Charitable giving, spiritual practice, and graceful surrender create positive karma for liberation or fortunate rebirth",
+        },
+    },
 }

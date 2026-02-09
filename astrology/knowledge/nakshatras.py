@@ -17,9 +17,15 @@ NAKSHATRAS = {
         "sanskrit_name": "Aśvinī",
         "span": "00°00' - 13°20' Aries",
         "lord": "Ketu",
-        "deity": "Ashwini Kumaras (The Celestial Physicians)",
+        "deity": {
+            "name": "Ashwini Kumaras",
+            "description": "The Celestial Physicians; divine twin healers who bring the light of dawn and restore vitality to the gods"
+        },
         "symbol": "Horse's Head",
-        "shakti": "Shidravyapani Shakti (Power to quickly reach/heal things)",
+        "shakti": {
+            "name": "Shidravyapani Shakti",
+            "meaning": "Power to quickly reach/heal things; grants ability to hear on outer and inner levels, access secret knowledge and miraculous powers while avoiding sensory afflictions"
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Horse (Male)",
@@ -32,32 +38,106 @@ NAKSHATRAS = {
             "nadi": "Adi (First)",
             "dosha": "Vata"
         },
-        "description": (
-            "Ashwini is the first Nakshatra, marks the beginning of the zodiac. "
-            "It represents speed, vitality, and healing. The Ashwini Kumaras are "
-            "twins who bring the light of dawn and heal the gods. This Nakshatra "
-            "governs beginnings and the impulse to travel and discover."
-        ),
+        "descriptions": {
+            "essence": "First Nakshatra of the zodiac; represents speed, vitality, healing, and the impulse to travel and discover. Governs beginnings and fresh starts.",
+            "shakti_focus": "Grants power of hearing on outer and inner levels, relates to secret knowledge and miraculous powers, avoiding sensory afflictions.",
+            "cosmic_role": "Marks the beginning of the zodiac cycle. The Ashwini Kumaras as twins bring dawn's light and heal the celestial beings."
+        },
         "attributes": {
             "physical": [
-                "Bright eyes", "Broad forehead", "Athletic build", "Fast walking pace",
+                "Bright eyes",
+                "Broad forehead",
+                "Athletic build",
+                "Fast walking pace",
                 "Youthful appearance even in old age"
             ],
             "psychological": {
-                "strengths": ["Quick thinking", "Self-starter", "Heroic", "Compassionate healer", "Independent"],
-                "weaknesses": ["Impulsiveness", "Stubbornness", "Lack of endurance", "Impatience"],
+                "strengths": [
+                    "Active", "Intelligent", "Ambitious", "Serve others", "Polite", "Charming",
+                    "Well mannered", "Courage", "Smartness", "Good memory", "Interest in learning",
+                    "Calm", "Quick thinking", "Self-starter", "Heroic", "Compassionate healer", "Independent"
+                ],
+                "weaknesses": [
+                    "Arrogance", "Aggressiveness", "Impulsive", "Stubborn", "Troubles in married life",
+                    "Lack of conjugal bliss", "Not planners", "Lack of endurance", "Impatience"
+                ],
                 "mental_style": "Instinctual, pioneer-like, fast-processing"
             },
             "karmic_patterns": {
-                "lesson": "To balance speed with patience and finish what is started.",
-                "nadi_insight": "Past life connection to medicine, transport, or warfare. Often suggests a 'fresh start' karma."
+                "primary_lesson": "Balance speed with patience; develop capacity to finish what is started.",
+                "nadi_insight": "Past life connection to medicine, transport, or warfare. Often indicates 'fresh start' karma requiring completion of initiated tasks.",
+                "heroic_tendency": "Naturally heroic but prone to impulsiveness; healing abilities rooted in past-life service"
             }
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Extreme drive, leadership, pioneering spirit.",
-            "2": "Taurus Navamsa (Venus) - Aesthetic sense, practical healing, love for luxury.",
-            "3": "Gemini Navamsa (Mercury) - Intelligent, communicative, skilled in crafts/writing.",
-            "4": "Cancer Navamsa (Moon) - Empathetic healer, intuitive, deep connection to home/comfort."
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Extreme drive, leadership, pioneering spirit, raw initiative"
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Aesthetic sense, practical healing abilities, love for luxury and comfort"
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intelligent, communicative, skilled in crafts, writing, and manual dexterity"
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Empathetic healer, highly intuitive, deep connection to home and emotional comfort"
+            }
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Pioneering spirit, dynamic energy, swift action",
+                "detailed": "Fond of ornaments, lovely appearance, attractive, efficient, scrupulous, prosperous, obedient, truthful, obtain comforts"
+            },
+            "unfavorable_placement": {
+                "general": "Lack of endurance, stubbornness",
+                "detailed": "Troubles in married life, impulsive behaviors, difficulty sustaining efforts"
+            },
+            "neutral_placement": {
+                "general": "Balanced vitality, moderate expression of Ashwini qualities"
+            }
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "N/A (Ketu is always retrograde)",
+            "combust_effects": "N/A (Ketu not subject to combustion)"
+        },
+        "avasthas": {
+            "deepta": "Supreme healing powers, radiant vitality",
+            "swastha": "Strong intuition, natural wellness",
+            "mudita": "Social success, joyful disposition",
+            "shanta": "Inner calm, peaceful presence",
+            "deena": "Insecurity, feeling unsupported",
+            "dukhi": "Emotional suffering, vulnerability",
+            "vikala": "Confusion, lack of direction",
+            "khala": "Manipulative tendencies when imbalanced",
+            "kopi": "Impulsiveness, reactive behavior"
+        },
+        "yogas": {
+            "raja_yogas": "Forms royal status when benefics occupy or aspect Ashwini",
+            "arishta_yogas": "Health challenges when afflicted by malefics",
+            "arishta_bhanga": "Cancellation of afflictions when benefics aspect the Nakshatra"
+        },
+        "dasha_effects": {
+            "vimshottari": "Quick results, sudden healing events, rapid life changes, travel opportunities"
+        },
+        "remedies": {
+            "mantra": "Om Ashwini Kumaraya Namah / Ashwini Kumaras specific mantras",
+            "deity_worship": "Ashwini Kumaras",
+            "fasting": "Observe fasts on Ashwini days (when Moon transits this Nakshatra)",
+            "donation": "Medicines, horses/equine imagery, copper items",
+            "gemstone": "Cat's Eye (for Ketu) with proper astrological guidance"
+        },
+        "mythology": {
+            "puranic_story": "The Ashwini Kumaras are divine twin physicians born to Surya (Sun) and Sanjna. They travel in a golden chariot bringing dawn's light, healing gods and mortals with miraculous herbs and surgical skill. Represent the transition from darkness to light.",
+            "symbolic_meaning": "Horse's head symbolizes speed, vitality, and the primal life force that initiates all beginnings"
+        },
+        "karmic_themes": {
+            "past_life": "Medicine, transport, cavalry/warfare, healing arts",
+            "present_lesson": "Master the balance between initiation and completion; transform impulsivity into sustained action",
+            "destiny_pattern": "Life marked by sudden beginnings, healing crises, and opportunities for renewal"
         }
     },
     2: {
