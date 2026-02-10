@@ -45,41 +45,41 @@ PLANETS = {
             "dosha": "Pitta (Bile; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Moola (Vegetable; BPHS Ch. 3)",
             "sapta_dhatu": "Bones (Asthi; BPHS Ch. 3)",
-            "abode": "Temple / Fire Places / Palaces (Devasthana; BPHS Ch. 3) | Fire Places/Palaces",
+            "abode": "Temple / Fire Places / Palaces (Devasthana; BPHS Ch. 3)",
             "sensory_organ": "Sight (Chakshu; BPHS Ch. 3)",
             "adhidevata": "Agni (Fire God; BPHS Ch. 3)",
             "pratyadhidevata": "Bhagwan Shiva (Supreme Soul; BPHS Ch. 3)",
-            "deity_association": "Vishnu / Shiva | Vishnu/Shiva",
+            "deity_association": "Vishnu / Shiva",
             "moolatrikona_range": "Leo, 0° - 20° (BPHS Ch. 3)",
-            "temperament": "Stable / Cruel (Sthira / Krura) | Stable/Cruel",
+            "temperament": "Stable / Cruel (Sthira / Krura)",
+            "cabinet_role": "King (Raja; BPHS Ch. 3)",
             "direction": "East (Purva)",
             "color": "Blood-red (Rakta-varna)",
-            "metal": "Gold / Copper (Suvarna / Tamra) | Gold/Copper",
+            "metal": "Gold / Copper (Suvarna / Tamra)",
             "gemstone": "Ruby (Manikya)",
             "taste": "Pungent (Katuka; BPHS Ch. 3)",
             "season": "Summer (Grishma)",
             "time": "Day (Diva-bala)",
-            "age": "50 Years / Old (Vaya)",
+            "age": "50 Years (Old; BPHS Ch. 3)",
             "height": "Short (Hrasva)",
-            "body_constitution": "Bilious / Square Shape",
+            "body_constitution": "Bilious / Square Shape (Pitta)",
             "varna": "Red (Rakta)",
             "gotra": "Kashyapa",
-            "tree": "Arka (Calotropis Gigantea) | Arka Plant",
+            "tree": "Arka (Calotropis Gigantea)",
             "cloth": "Coarse Red Cloth",
             "flower": "Red Lotus / Hibiscus",
             "food": "Wheat / Jaggery",
             "motion": "Upward",
             "gaze": "Upward",
-            "quality": "Royal",
+            "quality": "Sattvic / Royal (Rajsic behavior)",
             "shape": "Square",
             "bird": "Goose / Eagle / Swan",
             "animal": "Lion / Deer / Boar",
             "yantra": "Surya Yantra",
             "symbol": "Circle with Dot",
-            "profession": "King / Government / Physician | King/Government",
+            "profession": "King / Government / Physician",
             "mantra": "Om Hram Hrim Hraum Sah Suryaya Namah",
-            "vaya": "Old",
-            "residence": "Temple",
+            "residence": "Temple / Palaces",
         },
         "karakas": [
             "Soul (Atma; BPHS Ch. 3)",
@@ -101,12 +101,12 @@ PLANETS = {
             "Copper",
             "Paternal Lineage",
             "Karmic Authority",
-            "Vitality",
-            "Bones/Heart",
+            "Vitality (Prana)",
+            "Bones (Asthi)",
             "Summer Crops",
             "Cattle",
             "Wood",
-            "Bile Disorders",
+            "Bile Disorders (Pitta)",
             "Fever",
             "Wheat Products",
             "Red Fruits",
@@ -117,91 +117,65 @@ PLANETS = {
             "Soul Evolution",
             "Politics",
             "Honor",
-            "Power (Shakti)",
-            "Government (Rajya)",
-            "Eyes (Netra)",
-            "Determination (Sankalpa)",
-            "East Direction",
+            "Public Presence",
+            "Direction (East)",
             "Temple Worship",
             "Forest/Fire",
             "Eyesight",
-            "Digestion",
+            "Digestion (Jatharagni)",
             "Confidence",
+            "Administration (Governance)",
+            "Self-Respect (Swabhimaan)",
+            "The Self (Ahamkara)",
+            "Prakash (Light)",
+            "Shiksha (Education - Administrative level)",
+            "Utsaha (Enthusiasm)",
+            "Tejas (Spiritual Radiance)",
+            "Agamya Karma (Future Karma seeds - BNN)",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "The Sun is the soul of all. He is "
-            "honey-colored, square in body, and has little "
-            "hair. He is the king of the planetary cabinet.",
-            "Agastya Nadi": "Source of 'Aditya Hridayam' energy, granting victory over "
-            "internal and external enemies. Represents the 'inner victor'.",
-            "Bhrigu Nandi Nadi": "Signifies the 'Jiva's Ego' (Ahamkara) tailored for this "
-            "birth. Placement with Jupiter signifies a very noble "
-            "birth and high spiritual lineage. A weak Sun indicates a "
-            "lack of 'Divine Will' integration.",
-            "Garga Hora": "Placement in 9th house bestows 'Pitri Dhana' (Father's wealth). "
-            "In 10th, gives supreme directional strength (Digbala). In 8th "
-            "with Saturn, indicates chronic lung/bone ailments. | Placement "
-            "in 9th house bestows 'Pitri Dhana' (Father's wealth). In 8th "
-            "with Saturn, it indicates chronic lung/bone ailments.",
-            "Kasyapa Hora": "The 'Hora Lord' Sun signifies a father involved in 'Raja "
-            "Karya' (Government/Management) or extensive travel.",
-            "Ravana Samhita": "Sun in Ardra aspected by Mars creates a 'Ruthless Warrior'. "
-            "In Ashwini aspected by Jupiter, creates a 'Divine King'. "
-            "Placement in Rohini/Pushya Padas relates to wealth "
-            "patterns. | Sun in Ardra Nakshatra aspected by Mars creates "
-            "a 'Ruthless Warrior' persona. In Ashwini aspected by "
-            "Jupiter, it creates a 'Divine King'.",
-            "Vasistha Samhita": "The 'Eye of the World' (Jagat Chakshu). Its transit "
-            "across natal positions triggers the 'ripening' of "
-            "soul-level karma.",
-            "Narada Purana": "Dispeller of darkness (Tamoghna). Worship of Sun cures "
-            "leprosy and grants 'Tejas' (Spiritual radiance).",
-            "Saptarshi Nadi": "Sun in 2nd house indicates the father may have married "
-            "twice. As a natural malefic, it limits parental support if "
-            "afflicted by Saturn/Nodes.",
-            "Atri Nadi": "Restorer of brilliance. Readings reveal the 'Dharma Path' and "
-            "the soul's karmic mission across multiple births. | Restorer of "
-            "the Sun/Moon's brilliance. Readings reveal the 'Dharma Path' and "
-            "the soul's karmic mission across multiple births.",
-            "Gautama Nadi": "Focuses on individual Karma as a duty to society. A strong "
-            "Sun signifies leadership and selfless Vedic service. | "
-            "Focuses on individual Karma as a duty to society. A strong "
-            "Sun signifies a soul born for leadership and selfless Vedic "
-            "service.",
-            "Jamadagni Nadi": "Emphasis on rigorous penance and strict duty. Sun "
-            "represents the 'King's Dharma' (Rajya Karma). Offers "
-            "remedies for paternal karmic debts. | Emphasis on rigorous "
-            "penance and strict duty. Sun represents the 'King's Dharma' "
-            "(Rajya Karma). Offers precise remedies for paternal karmic "
-            "debts.",
-            "Kaka Bhusundi Nadi": "Witness of the Ramayana across cosmic cycles. Sun "
-            "signifies the eternal soul witnessing multiple "
-            "incarnations. | Witness of the Ramayana across cosmic "
-            "cycles. Sun signifies the eternal soul witnessing "
-            "multiple incarnations across time scales.",
-            "Lomasa Samhita": "Preeminent significator of the 10th house. Placement in "
-            "Libra (Fall) causes 'Tyaga' (Abandonment) of legacy; in own "
-            "sign/exalted, one becomes a leader of men. | Preeminent "
-            "significator of the 10th house. Placement in Libra (Fall) "
-            "causes 'Tyaga' (Abandonment) of legacy; in Capricorn, it "
-            "produces a wealthy but miserly nature.",
-            "Vyasa Hora": "The Sun's rays act as 'Kala-Agni' (Time-Fire) that dissolves "
-            "lower attachments. Strong Sun in 12th creates 'Vairagya' "
-            "(Renunciation) after success.",
-            "Chyavana Hora": "Prime indicator of 'Asthi Saara' (Bone strength) and "
-            "'Prana-Shakti' (Vital vigor). Affliction causes vitality "
-            "loss. | Prime indicator of 'Asthi Saara' (Bone strength) and "
-            "'Prana-Shakti' (Vital vigor). Affliction causes systemic "
-            "depletion and vitality loss.",
-            "Bhrigu Nadi": "Signifies the 'Jiva's Ego' (Ahamkara) tailored for this birth. "
-            "A weak Sun indicates a lack of 'Divine Will' integration.",
+            "BPHS (Maharishi Parashara)": "The Sun is the soul of all (Sarvatma). He is honey-colored (Madhu-Pingala), "
+            "square in body (Chaturasra), and has little hair. He is the king of the planetary cabinet, "
+            "possessing powerful intelligence (Sthira-buddhi).",
+            "Agastya Nadi": "Source of 'Aditya Hridayam' energy, granting victory over internal and external enemies. "
+            "Represents the 'inner victor'. If afflicted by Saturn, indicates a 'broken legacy' that needs "
+            "spiritual healing through Surya-Upasana (Sun-worship).",
+            "Bhrigu Nandi Nadi": "Signifies the 'Jiva's Ego' (Ahamkara) tailored for this birth. Placement with "
+            "Jupiter (Guru) signifies a very noble birth, high spiritual lineage, and success in "
+            "administrative or spiritual leadership. If conjoined with Rahu, indicates internal identity "
+            "crisis and foreign-influenced career.",
+            "Garga Hora": "Placement in 9th house bestows 'Pitri Dhana' (Father's wealth) and religious authority. "
+            "In 10th, gives supreme directional strength (Digbala). In 8th with Saturn, indicates "
+            "chronic bone ailments and eyes/teeth issues. A strong Sun in Kendra wards off thousands "
+            "of planetary afflictions.",
+            "Kasyapa Hora": "The 'Hora Lord' Sun signifies a father involved in 'Raja Karya' (Government/Management) "
+            "or active travel. It governs the light of intellect and the visibility of the native's "
+            "achievements to the world.",
+            "Ravana Samhita": "Sun in Ardra Nakshatra aspected by Mars creates a 'Ruthless Warrior' persona, "
+            "capable of deep transformation through crisis. In Ashwini aspected by Jupiter, it "
+            "creates a 'Divine King' (Dharmic Leader). Effects vary significantly per Pada placement.",
+            "Vasistha Samhita": "The 'Eye of the World' (Jagat Chakshu). Its transit across natal positions "
+            "triggers the 'ripening' of soul-level karma (Karma-Vipaka). It acts as the cosmic "
+            "clock of destiny.",
+            "Narada Purana": "Dispeller of darkness (Tamoghna). Worship of Sun (Surya-Siddhanta) cures leprosy, "
+            "eye diseases, and grants 'Tejas' (Spiritual radiance) and longevity through the "
+            "blessings of the 12 Adityas.",
+            "Saptarshi Nadi": "Sun in 2nd house indicates the father may have married twice or had two distinct "
+            "career phases. As a natural malefic (Krura), it limits parental support if severely afflicted "
+            "by Saturn or the Nodes.",
+            "Atri Nadi": "Restorer of brilliance. Readings reveal the 'Dharma Path' (Righteous way) and the soul's "
+            "karmic mission (Laksya) across multiple births. It represents the immutable "
+            "thread of consciousness.",
+            "Lomasa Samhita": "Preeminent significator of the 10th house. Placement in Libra (Fall) causes "
+            "'Tyaga' (Abandonment) of legacy or status; in own sign/exalted, one becomes a leader "
+            "of men, widely respected and famous.",
+            "Vyasa Hora": "The Sun's rays act as 'Kala-Agni' (Time-Fire) that dissolves lower attachments. A "
+            "strong Sun in the 12th house (Moksha-sthana) creates 'Vairagya' (Renunciation) after "
+            "achieving worldly success.",
         },
         "description": "The King of the planetary cabinet. He represents the immutable soul (Atman) and "
-        "physical vitality. He is honey-eyed, square-bodied, and has scanty hair. He is highly "
-        "intelligent, forceful, and majestic. | The King of the planetary cabinet. He represents "
-        "the immutable soul (Atman) and physical vitality. A strong Sun confers leadership, "
-        "purity, and strong constitution. He has honey-colored eyes, a square body, and scanty "
-        "hair. He is intelligent and forceful.",
+        "physical vitality. A strong Sun confers leadership, purity, and strong constitution. "
+        "He has honey-colored eyes, a square body, and scanty hair. He is intelligent and forceful.",
         "psychological_profile": {
             "strengths": [
                 "Confidence",
@@ -240,13 +214,7 @@ PLANETS = {
                 "Over-Confidence",
                 "Self-Centeredness",
             ],
-            "mental_tendencies": "Focus on self/legacy, desire for recognition, "
-            "authoritative thinking, logical, philosophical, "
-            "strategic, inspirational, self-reflective, "
-            "goal-oriented, visionary. | Focus on self, desire "
-            "for recognition, authoritative thinking, logical, "
-            "philosophical, strategic, inspirational, "
-            "self-reflective, goal-oriented, visionary.",
+            "mental_tendencies": "Focus on self/legacy, desire for recognition, authoritative thinking, logical, philosophical, strategic, inspirational, self-reflective, goal-oriented, visionary.",
         },
         "house_effects": {
             "1st": "Strong constitution, leadership, arrogance, sparse hair, courageous. "
@@ -362,22 +330,13 @@ PLANETS = {
             "vimshottari": "6 Years: Authority rise, paternal events, health focus, fame",
             "antardasha": "With friends: Success",
         },
-        "spiritual_significance": "Represents the Divine Self (Atman), the spark of God within. The path of "
-        "Jnana Yoga. | Represents the Divine Self, the spark of God within. The path "
-        "of Jnana Yoga.",
+        "spiritual_significance": "Represents the Divine Self (Atman), the spark of God within. The path of Jnana Yoga.",
         "detailed_effects_by_dignity": {
-            "exalted": "Aries 10°: Supreme leadership, health, and fame. "
-            "King-like status. | King-like status, supreme "
-            "confidence, fame, strong father/bones.",
-            "moolatrikona": "Leo 0-20°: Administrative mastery, authority, "
-            "organizational success. | Organizational power, "
-            "strong leadership, success in government.",
-            "own_sign": "Leo 20-30°: Creative power, generosity, strong father. "
-            "| Independent, creative, respected, good vitality.",
-            "debilitated": "Libra 10°: Weak vitality, lack of recognition, eye "
-            "and bone issues. | Lack of confidence, ego issues, "
-            "trouble from authority, weak father/eyes/heart.",
-            "friendly_sign": "Enhanced vitality, good leadership, paternal " "support.",
+            "exalted": "Aries 10°: Supreme leadership, health, and fame. King-like status, supreme confidence, strong father and healthy bones.",
+            "moolatrikona": "Leo 0-20°: Administrative mastery, authority, organizational success, and strong leadership in government.",
+            "own_sign": "Leo 20-30°: Independent, creative power, generosity, strong father, and good vitality.",
+            "debilitated": "Libra 10°: Weak vitality, lack of recognition, ego issues, trouble from authority, and weak father/eyes/heart.",
+            "friendly_sign": "Enhanced vitality, good leadership, paternal support.",
             "enemy_sign": "Ego conflicts, authority troubles, paternal loss.",
             "neutral_sign": "Balanced vitality.",
         },
@@ -387,35 +346,69 @@ PLANETS = {
             "enemies": ["Venus", "Saturn", "Rahu", "Ketu"],
         },
         "avasthas": {
-            "balya": "Weak vitality",
-            "kumara": "Energetic leadership",
-            "yuva": "Peak authority",
-            "vriddha": "Mature wisdom/decay | Mature wisdom but physical decay",
-            "mrita": "Loss of vitality",
-            "deepta": "Supreme fame",
-            "swastha": "Strong body",
-            "mudita": "Paternal happiness",
-            "shanta": "Spiritual calm",
-            "deena": "Low status",
-            "dukhi": "Health suffering",
-            "vikala": "Mental confusion",
-            "khala": "Cruel actions",
-            "kopi": "Anger issues",
+            "baladi": {
+                "balya": "Infant (0°-6° in Odd): 1/4 effect; healthy start.",
+                "kumara": "Adolescent (6°-12°): 1/2 effect; growth and education.",
+                "yuva": "Young (12°-18°): Full effect; peak power and authority.",
+                "vriddha": "Old (18°-24°): Minimal result; wisdom but lack of energy.",
+                "mrita": "Dead (24°-30°): Nil result; loss and struggle.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake (Own/Exaltation): Full results; peak consciousness.",
+                "swapna": "Dreaming (Friendly/Neutral): 1/2 results; intuitive but unstable.",
+                "sushupti": "Sleeping (Enemy/Debilitation): Nil results; ignorance and inertia.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme fame, wealth, and power.",
+                "swastha": "Own Sign: Contentment, health, and status.",
+                "mudita": "Friendly Sign: Happiness, success, and ornaments.",
+                "shanta": "Benefic Vargs: Peace, spiritual progress, and calm.",
+                "shakta": "Good strength: Capacity to achieve goals.",
+                "peedya": "Last degrees of sign: Suffering, obstacles, and pain.",
+                "deena": "Debilitated: Poverty, fear, and low status.",
+                "vikala": "With malefics: Mental confusion and instability.",
+                "khala": "Defeated in war: Cruelty and loss.",
+                "kopi": "Combust: Anger and internal struggle (not for Sun).",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/Saturn/Mars in 5th: Grief for children, wandering.",
+                "garvita": "In Exaltation/Moolatrikona: Proud, high status, wealth.",
+                "kshudhita": "In Enemy sign / with Enemy: Hunger, grief, family discord.",
+                "trushita": "In Watery sign aspected by Enemy: Disease, greed, mental agony.",
+                "mudita": "In Friend's sign / with Jupiter/Friends: Delighted, wealthy, noble.",
+                "kshobhita": "With Sun or aspected by Malefics: Penury, loss of prestige.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Lying down: Contentment or laziness depending on dignity.",
+                "upavesana": "Sitting: Courageous, proud, and respected.",
+                "netrapani": "Eyes on hands: Wandering and lack of steady wealth.",
+                "prakasana": "Radiating: Noble, famous, and wealthy.",
+                "gamana": "Walking: Constant effort, lazy at home, eye trouble.",
+                "agamana": "Coming: Sensual, many travels, domestic friction.",
+                "sabha": "In assembly: Skilled, eloquent, and happy.",
+                "agama": "Arriving: Cruel, greedy, and secretive.",
+                "bhojana": "Eating: Wealthy, happy, and royal favor.",
+                "nrityalipsa": "Desire to dance: Learned in fine arts and music.",
+                "kautuka": "Curiosity: High learning, joyful, and successful.",
+                "nidra": "Sleep: Bad health, poor, and slow progress.",
+                "citation": "BPHS Ch. 45",
+            },
         },
         "remedies": {
-            "mantra": "Om Hram Hrim Hraum Sah Suryaya Namah / Gayatri Mantra | Gayatri/Aditya "
-            "Hridaya",
+            "mantra": "Om Hram Hrim Hraum Sah Suryaya Namah / Gayatri Mantra / Aditya Hridaya",
             "stotra": "Aditya Hridayam / Surya Ashtakam",
             "gemstone": "Ruby (Manikya)",
-            "deity": "Mahavishnu / Lord Shiva / Agni | Surya/Vishnu",
-            "donation": "Wheat, Copper, Jaggery, Red Cloth (on Sundays) | Wheat/Copper",
+            "deity": "Mahavishnu / Lord Shiva / Agni / Surya / Vishnu",
+            "donation": "Wheat, Copper, Jaggery, Red Cloth (on Sundays)",
             "ritual": "Arghya at sunrise",
             "fast": "Sundays",
         },
-        "myths_puranic_stories": "Son of Aditi and Kashyapa, chariot with 7 horses, father of Yama, Shani, and "
-        "Karna. | Son of Aditi and Kashyapa, chariot with 7 horses, father of Karna",
-        "karmic_patterns": "Dharma of leadership and paternal karma. Soul's evolution through light and truth. "
-        "| Strong: Past leadership; Weak: Ego lessons",
+        "myths_puranic_stories": "Son of Aditi and Kashyapa, chariot with 7 horses, father of Yama, Shani, and Karna.",
+        "karmic_patterns": "Dharma of leadership and paternal karma. Soul's evolution through light and truth. Strong: Past leadership; Weak: Ego lessons.",
         "nadi_insights": "In 1st: Self-made; With Rahu: Eclipse karma; With Ketu: Spiritualized ego.",
     },
     "Moon": {
@@ -455,18 +448,17 @@ PLANETS = {
             "dosha": "Vata & Kapha (Wind & Phlegm; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Dhatu (Metal/Mineral; BPHS Ch. 3)",
             "sapta_dhatu": "Blood (Rakta; BPHS Ch. 3)",
-            "abode": "Watery Places / Bathing Ghats (Jalasthana; BPHS Ch. 3) | Water Bodies / "
-            "Bathing Ghats",
+            "abode": "Watery Places / Bathing Ghats (Jalasthana; BPHS Ch. 3)",
             "sensory_organ": "Taste (Rasana; BPHS Ch. 3)",
             "adhidevata": "Varuna (Water God; BPHS Ch. 3)",
             "pratyadhidevata": "Maa Gauri / Parvati (BPHS Ch. 3)",
             "deity_association": "Varuna / Gauri / Parvati",
             "moolatrikona_range": "Taurus, 4° - 30° (BPHS Ch. 3)",
             "temperament": "Changeable/Fickle (Chara; Garga Hora)",
+            "cabinet_role": "Queen (Rajni; BPHS Ch. 3)",
             "direction": "North-West (Vayavya; BPHS Ch. 3)",
             "color": "White (Shweta; BPHS Ch. 3)",
-            "metal": "Bell Metal / Bronze (Kamsya; BPHS Ch. 3) | Bell Metal/Bronze (Kamsya; BPHS Ch. "
-            "3)",
+            "metal": "Bell Metal / Bronze (Kamsya; BPHS Ch. 3)",
             "gemstone": "Pearl (Mukta; BPHS Ch. 3)",
             "taste": "Saline (Lavana; BPHS Ch. 3)",
             "season": "Varsha (Rainy; BPHS Ch. 3)",
@@ -490,7 +482,6 @@ PLANETS = {
             "profession": "Agriculture / Dairy / Sailing / Psychology / Public Service",
             "body_constitution": "Blood (Rakta; BPHS Ch. 3)",
             "mantra": "Om Shram Shreem Shraum Sah Chandraya Namah",
-            "vaya": "Old",
             "residence": "Watery Places (Jalasthana; BPHS Ch. 3)",
         },
         "karakas": [
@@ -502,99 +493,74 @@ PLANETS = {
             "Public (Janata)",
             "Travel (Yatra)",
             "Milk/Liquids",
-            "Pearls",
-            "Sleep",
-            "North-West Direction",
-            "Beauty/Face",
+            "Pearls (Mukta)",
+            "Sleep (Nidra)",
+            "North-West Direction (Vayavya)",
+            "Beauty/Face (Mukha-Lavanya)",
             "Blood (Rakta)",
-            "Salt",
+            "Salt (Lavana)",
             "Psychology",
-            "Flowers",
-            "Clothes",
-            "Agriculture",
+            "Flowers (Pushpa)",
+            "Clothes (Vastra - New)",
+            "Agriculture (Krishi)",
             "Infancy (Balarishta)",
             "Nourishment (Poshana)",
-            "Changeability",
-            "Females generally",
-            "Mental Peace",
+            "Changeability / Fickleness (Chanchalata)",
+            "Females in general (Stri)",
+            "Mental Peace (Shanti)",
+            "Eyes (Left Eye - Vama-Netra)",
+            "Silver (Rajata)",
+            "Reflection",
+            "Left Side of the Body",
+            "Lungs/Chest (Uraska)",
+            "Intuition (Pratibha)",
+            "Bhakti (Devotion)",
+            "Mana-Shakti (Mental Power)",
+            "Varuna-Tattva (Watery principle)",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "The Moon is the Queen. She is watery, learned, "
-            "and has a round body and auspicious "
-            "appearance. She has a beautiful speech and is "
-            "fickle-minded.",
-            "Agastya Nadi": "When Chandra meets Shani, the mind carries weight. "
-            "Connection with Ketu creates a 'silent sage' - emotional "
-            "inside but detached outside. | When Chandra meets Shani, the "
-            "mind carries weight. The smile becomes weak, and the heart "
-            "forgets how to feel freely. Connection with Ketu creates a "
-            "'silent sage' - emotional inside but detached outside.",
-            "Bhrigu Nandi Nadi": "Signifies the Mother, Mind, and Art. Affliction by "
-            "Saturn indicates 'Matru Dosha'. In conjunction with "
-            "Venus, indicates a highly artistic nature.",
-            "Garga Hora": "The Moon's Hora is auspicious for consolidation. Waxing Moon "
-            "in Kendras bestows king-like status. Rahu in Lagna with Moon "
-            "in 6/9 creates 'Balarishta'. | The Moon's Hora is auspicious "
-            "for all consolidation works, meetings, and entering a new "
-            "home. If Rahu is in Lagna with Moon in 6/9, it creates "
-            "critical 'Balarishta' (early danger).",
-            "Kasyapa Hora": "The 'Hora Lord' Moon indicates a mother figure playing a "
-            "central role. It governs the tides of fortune. | The 'Hora "
-            "Lord' Moon indicates a mother or female figure playing a "
-            "central role. It governs the tides of fortune and the "
-            "fluctuation of the mind.",
-            "Ravana Samhita": "Moon in Rohini 3rd Pada confers a happy life. Moon in "
-            "Ardra makes one sensitive but prone to distress. | Natives "
-            "with Moon in Ardra are sensitive, sincere, but prone to "
-            "mental distress. Marriage may be delayed or require living "
-            "away from family.",
-            "Narada Purana": "Chandrama Manso Jatah - Born from the Cosmic Mind. Worship "
-            "cures mental illness and fluid disorders. | Chandrama Manso "
-            "Jatah - The Moon was born from the Cosmic Mind. Worship of "
-            "Chandra cures mental illness and balances fluid disorders. "
-            "Its 'horn orientation' predicts famine or abundance for the "
-            "world.",
-            "Vasistha Samhita": "The Moon is the Queen who nurtures the seeds of karma "
-            "sown by the Sun. Phases govern the psyche. | The Moon is "
-            "the Queen who nurtures the seeds of karma sown by the "
-            "Sun/Soul. Its strength determines the capacity to enjoy "
-            "life (Bhoga).",
-            "Suka Nadi": "Strong Moon signifies a 'Jeeva' who achieves wealth through "
-            "creative commerce. In 1st house, indicates an intelligent "
-            "'Magician Mind'. | The predictions focus on 'Maan' (Mind) and "
-            "mental efforts influencing outcomes. A strong Moon signifies a "
-            "'Jeeva' who achieves wealth through creative commerce.",
-            "Saptarshi Nadi": "Waxing/Waning phases determine extroversion/introspection. "
-            "In Taurus, grants 'sensuous principles'; in Capricorn, "
-            "artistic talent with mental shifts. | Waxing/Waning phases "
-            "determine extroversion/introspection. In Taurus, it grants "
-            "'sensuous principles'; in Capricorn, it gives artistic "
-            "talent with frequent mental shifts.",
-            "Bharadvaja Nadi": "Moon signifies 'Amrita' (Nourishing fluid). Key for "
-            "understanding maternal lineage karma. | Moon signifies "
-            "'Amrita' (Nourishing fluid). Relates to childhood health "
-            "(Balarishta) and mother's longevity. Key for "
-            "understanding maternal lineage karma.",
-            "Visvamitra Nadi": "Represents the reflecting surface of the soul. Affliction "
-            "causes emotional projection. | Represents the reflecting "
-            "surface of the soul. Affliction causes emotional "
-            "projection and spiritual confusion. Remedies focus on "
-            "deep emotional purification.",
-            "Angirasa Nadi": "Moon is 'Soma'—the producer of seeds. Connection with "
-            "Saturn dims inherent cheerfulness. | Moon is 'Soma'—the "
-            "producer of seeds. Connection with Saturn dims the inherent "
-            "cheerfulness, leading to internalized emotional weight.",
-            "Bhrigu Nadi": "Signifies the Mother and the Mind. Affliction by Saturn "
-            "indicates 'Matru Dosha' or a mother's curse. Combinations "
-            "with Rahu/Ketu can incite elopement or unconventional "
-            "relationships.",
+            "BPHS (Maharishi Parashara)": "The Moon is the Queen (Rajni). She is watery, learned, and has a round body "
+            "and auspicious appearance (Shubha-drish). She has beautiful speech and is "
+            "fickle-minded (Chanchala).",
+            "Agastya Nadi": "When Chandra meets Shani (Saturn), the mind carries the weight of past-life sorrow. "
+            "Connection with Ketu creates a 'silent sage' - deeply emotional inside but detached outside. "
+            "The Moon's phases (Tithis) reveal the rhythmic flow of the native's prosperity.",
+            "Bhrigu Nandi Nadi": "Signifies the Mother, Mind, and Artistic talents. Affliction by Saturn "
+            "indicates 'Matru Dosha' or a mother's struggle. In conjunction with Venus, indicates "
+            "a highly refined artistic nature and success in creative commerce. Signifies travel "
+            "to foreign lands (abroad journeys).",
+            "Garga Hora": "The Moon's Hora is auspicious for all consolidation works, meetings, and entering a new "
+            "home. If Rahu is in Lagna with Moon in 6th/8th/9th from it, it creates critical "
+            "'Balarishta' (danger to child) unless aspected by Jupiter.",
+            "Kasyapa Hora": "The 'Hora Lord' Moon indicates a mother or female figure playing a central role in "
+            "the native's destiny. It governs the 'Manas' and the ability to find emotional "
+            "fulfillment in material gains.",
+            "Ravana Samhita": "Moon in Rohini (3rd Pada) confers the highest happiness and magnetic presence. "
+            "Natives with Moon in Ardra are sensitive and sincere but prone to intense mental "
+            "distress and isolation. Marriage often involves living away from the native's birthplace.",
+            "Narada Purana": "Chandrama Manso Jatah - The Moon was born from the Cosmic Mind (Purusha Sukta). "
+            "Worship of Chandra (Chandra-Kavacham) cures mental illness, balances fluid disorders, "
+            "and grants cooling peace (Shanti).",
+            "Vasistha Samhita": "The Moon is the Queen who nurtures the seeds of karma sown by the Sun (Soul). "
+            "Its strength (Paksha-Bala) determines the capacity to enjoy the fruits of life (Bhoga).",
+            "Suka Nadi": "Strong Moon signifies a 'Jeeva' who achieves wealth through creative commerce and "
+            "public service. In the 1st house, indicates an intelligent 'Magician Mind' capable "
+            "of perceiving others' thoughts.",
+            "Saptarshi Nadi": "Waxing (Shukla) and Waning (Krishna) phases determine the native's extroversion "
+            "and introspection. In Taurus (Exalted), it grants 'sensuous principles' and stability; "
+            "in Capricorn, it gives artistic talent with frequent mental shifts.",
+            "Visvamitra Nadi": "Represents the reflecting surface of the soul. Affliction causes emotional "
+            "projection and spiritual confusion. Remedies focus on deep emotional purification "
+            "through pilgrimages to watery shrines.",
+            "Angirasa Nadi": "Moon is 'Soma'—the producer of life-seeds. Connection with Saturn dims the "
+            "inherent cheerfulness, leading to 'Punarphoo Yoga'—a pattern of re-doing and "
+            "emotional delays.",
         },
-        "description": "The Queen of the planetary cabinet. Chandra represents the Mind, emotions, and the "
-        "Mother. Physically, it governs fluids, blood, and the left eye. It is mutable and "
-        "reflects the light of the Sun. | The Queen of the planetary cabinet. Chandra "
-        "represents the Mind (Manas), emotions, and the Mother. He is watery, learned, and has "
-        "a round body and auspicious appearance. He rules over the public, tides, and "
-        "psychological well-being. He is mutable and reflects the light of the Sun.",
+        "description": "The Queen of the planetary cabinet. Chandra represents the Mind (Manas), "
+        "emotions, and the Mother. Physically, it governs fluids, blood, and the left eye. "
+        "He is watery, learned, and has a round body and auspicious appearance. He rules "
+        "over the public, tides, and psychological well-being. He is mutable and reflects "
+        "the light of the Sun.",
         "psychological_profile": {
             "strengths": [
                 "Empathy",
@@ -619,11 +585,7 @@ PLANETS = {
                 "Restlessness",
                 "Irrationality",
             ],
-            "mental_tendencies": "Focus on feelings, desire for connection, "
-            "imaginative, sensitive to environment, maternal. | "
-            "Focus on feelings, desire for connection, intuitive "
-            "thinking, imaginative, sensitive to environment, "
-            "maternal, variable.",
+            "mental_tendencies": "Focus on feelings, desire for connection, intuitive thinking, imaginative, sensitive to environment, maternal, variable.",
         },
         "house_effects": {
             "1st": "Handsome, emotional, popular, sensitive. Waxing: High status. Waning: "
@@ -716,34 +678,14 @@ PLANETS = {
             "gain/loss, public fluctuation.",
             "antardasha": "With Venus/Jupiter: Good; With Rahu/Ketu: Mental anxiety.",
         },
-        "spiritual_significance": "Represents the Manas (Mind) which must be stilled to reflect the Atman. The "
-        "path of Bhakti Yoga. | Represents the Manas (Mind) which must be stilled to "
-        "reflect the Atman (Soul). The path of Bhakti Yoga.",
+        "spiritual_significance": "Represents the Manas (Mind) which must be stilled to reflect the Atman (Soul). The path of Bhakti Yoga.",
         "detailed_effects_by_dignity": {
-            "exalted": "Taurus 3°: Supreme emotional stability, wealth, and "
-            "maternal happiness. | In Taurus (3° Deep Exaltation): "
-            "Stable emotions, fixed determination, immense "
-            "creativity, wealth (resources), strong mother support, "
-            "artistic voice.",
-            "moolatrikona": "Taurus 4-30°: Productive mind, material growth, "
-            "practical creativity. | In Taurus (4°-30°): Highly "
-            "beneficial, productive mind, practical creativity, "
-            "emotional security, material comfort.",
-            "own_sign": "Cancer: Deeply nurturing, intuitive, attached to home, "
-            "emotional depth. | In Cancer: Deeply nurturing, "
-            "intuitive, attached to home/family, protective, "
-            "emotional depth.",
-            "debilitated": "Scorpio 3°: Emotional turbulence, paranoia, "
-            "secretive, mother's health issues. | In Scorpio (3° "
-            "Deep Debilitation): Intense emotional turbulence, "
-            "paranoia, secretiveness, psychic vulnerability, "
-            "mother's health issues, vindictive.",
-            "friendly_sign": "Balanced emotions, good social connection. | "
-            "Balanced emotions, good social connection, "
-            "support from friends.",
-            "enemy_sign": "Anxiety, feeling of isolation, lack of nourishment. "
-            "| Anxiety, feeling of isolation, lack of emotional "
-            "nourishment.",
+            "exalted": "Taurus 3°: Stable emotions, fixed determination, immense creativity, wealth (resources), strong mother support, and artistic voice.",
+            "moolatrikona": "Taurus 4-30°: Productive mind, practical creativity, emotional security, and material comfort.",
+            "own_sign": "Cancer: Deeply nurturing, intuitive, attached to home/family, protective, and emotional depth.",
+            "debilitated": "Scorpio 3°: Intense emotional turbulence, paranoia, secretiveness, psychic vulnerability, mother's health issues, and vindictiveness.",
+            "friendly_sign": "Balanced emotions, good social connection, and support from friends.",
+            "enemy_sign": "Anxiety, feeling of isolation, and lack of emotional nourishment.",
             "neutral_sign": "Moderate emotional stability.",
         },
         "relationships": {
@@ -754,27 +696,67 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Shram Shreem Shraum Sah Chandraya Namah / Om Som Somaya Namah",
             "stotra": "Chandra Kavacham / Annapurna Stotram",
-            "gemstone": "Pearl (Mukta) / Moonstone | Pearl / Moonstone",
-            "deity": "Maa Gauri / Lord Shiva / Krishna / Varuna | Gauri / Shiva / Krishna",
-            "donation": "Rice, Milk, Silver, White Cloth (on Mondays) | Rice, Milk, White Cloth, "
-            "Silver",
+            "gemstone": "Pearl / Moonstone",
+            "deity": "Maa Gauri / Lord Shiva / Krishna / Varuna",
+            "donation": "Rice, Milk, Silver, White Cloth (on Mondays)",
             "ritual": "Offering milk to Shiva Lingam; Arghya on Purnima",
             "fast": "Mondays",
         },
-        "myths_puranic_stories": "The Churning of the Ocean, the curse of Daksha (Waning), the affair with "
-        "Tara (Birth of Mercury). | The Churning of the Ocean (Samudra Manthan), The "
-        "curse of Daksha (Waning), The affair with Tara (Birth of Mercury).",
-        "karmic_patterns": "Maternal karma and emotional heritage. Past nurturing vs neglect. | Strong: Past "
-        "nurturing karma; Weak: Past neglect of mother.",
-        "nadi_insights": "With Jupiter: Teacher/Preacher; With Saturn: Re-do, delay; With Rahu: Psychological "
-        "deep-dives. | With Jupiter: Gajakesari (Teacher/Preacher); With Saturn: Punarphoo "
-        "(Re-do, delay).",
+        "myths_puranic_stories": "The Churning of the Ocean (Samudra Manthan), The curse of Daksha (Waning), The affair with Tara (Birth of Mercury).",
+        "karmic_patterns": "Maternal karma and emotional heritage. Strong: Past nurturing karma; Weak: Past neglect of mother.",
+        "nadi_insights": "With Jupiter: Gajakesari (Teacher/Preacher); With Saturn: Punarphoo (Re-do, delay); With Rahu: Psychological deep-dives.",
         "avasthas": {
-            "balya": "Growth potential",
-            "kumara": "Active emotions",
-            "yuva": "Full emotional maturity",
-            "vriddha": "Wisdom but physical weakness",
-            "mrita": "Defunct feelings",
+            "baladi": {
+                "balya": "Infant (0°-6° in Even): Full effect (for Moon, Paksha Bala matters most); 1/4 in Odd.",
+                "kumara": "Adolescent (6°-12°): 1/2 effect; emotional growth.",
+                "yuva": "Young (12°-18°): Full result; mental peak.",
+                "vriddha": "Old (18°-24°): Minimal; emotional fatigue.",
+                "mrita": "Dead (24°-30°): Nil result; mental struggle.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Deeply conscious and reactive environment.",
+                "swapna": "Dreaming: Imaginative, potentially unstable.",
+                "sushupti": "Sleeping: Emotional inertia.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme happiness, wealth, and popularity.",
+                "swastha": "Own sign: Domestic peace and health.",
+                "mudita": "Friendly sign: Social success and maternal joy.",
+                "shanta": "Benefic Vargs: Peaceful mind, devotion.",
+                "shakta": "Good Paksha Bala: Capability to manifest desires.",
+                "peedya": "End of sign: Mental anxiety, mother's health issues.",
+                "deena": "Debilitated: Paranoia, low confidence, poverty.",
+                "vikala": "With malefics: High anxiety, fickle mind.",
+                "khala": "Defeated: Cruel emotions, loss.",
+                "kopi": "Combust: Deep psychological wounds, suppressed mind.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/Saturn/Mars in 5th: Loss of child, mental distress.",
+                "garvita": "In Exaltation/Moolatrikona: Proud, wealthy, magnetic.",
+                "kshudhita": "In Enemy sign: Poverty, hunger for affection.",
+                "trushita": "In Watery sign with enemy: Blood disorders, greed.",
+                "mudita": "In Friend's sign: Contented, noble, and happy.",
+                "kshobhita": "With Sun/Malefics: Constant mental agitation.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Noble, strong, and honored (especially if waxing).",
+                "upavesana": "Disease, delay, and lack of happiness (if waning).",
+                "netrapani": "Financial success through public dealing.",
+                "prakasana": "Famous, wealthy, and charitable.",
+                "gamana": "Traveling, adventurous, but mentally restless.",
+                "agamana": "Wealth from foreign lands, domestic joy.",
+                "sabha": "Skilled counselor, orator, and wealthy.",
+                "agama": "Loss of reputation, illnesses, and strife.",
+                "bhojana": "High status, delicious food, and comfort.",
+                "nrityalipsa": "Artistic, poet, and dancer.",
+                "kautuka": "Success in arts and high government.",
+                "nidra": "Laziness, many expenses, and mental dullness.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Mars": {
@@ -810,12 +792,12 @@ PLANETS = {
             "dhatu_moola_jeeva": "Dhatu (Metal/Mineral; BPHS Ch. 3)",
             "sapta_dhatu": "Marrow (Majja; BPHS Ch. 3)",
             "abode": "Kitchen / Battlefields / Slaughterhouses / Fire Places (BPHS Ch. 3)",
-            "sensory_organ": "Eyes (Sight; BPHS Ch. 3) | Eyes (Sight)",
+            "sensory_organ": "Eyes (Sight; BPHS Ch. 3)",
             "adhidevata": "Kartikeya / Subrahmanya (BPHS Ch. 3)",
             "pratyadhidevata": "Narasimha / Prithvi (Earth)",
             "deity_association": "Subrahmanya / Kartikeya / Narasimha",
             "moolatrikona_range": "Aries, 0° - 12° (BPHS Ch. 3)",
-            "temperament": "Violent/Aggressive (Ugra; Garga Hora)",
+            "cabinet_role": "Commander-in-Chief (Senani; BPHS Ch. 3)",
             "direction": "South (Dakshina; BPHS Ch. 3)",
             "color": "Blood Red (Rakta; BPHS Ch. 3)",
             "metal": "Copper (Tamra; BPHS Ch. 3)",
@@ -831,8 +813,8 @@ PLANETS = {
             "cloth": "Burnt/Singed (Dagdha; BPHS Ch. 3)",
             "flower": "Red Hibiscus / Oleander",
             "food": "Red Gram (Adhaka) / Dals",
-            "motion": "Fast / Retrograde | Fast (sometimes retrograde)",
-            "gaze": "Level | Upward",
+            "motion": "Fast / Retrograde",
+            "gaze": "Level / Upward",
             "quality": "Hot/Dry",
             "shape": "Square",
             "bird": "Hawk / Rooster / Vulture",
@@ -842,7 +824,6 @@ PLANETS = {
             "profession": "Soldier / Police / Surgeon / Landlord / Engineer",
             "body_constitution": "Marrow (Majja; BPHS Ch. 3)",
             "mantra": "Om Kram Kreem Kraum Sah Bhaumaya Namah",
-            "vaya": "Young",
             "residence": "Fire Places (Agni Sthana; BPHS Ch. 3)",
         },
         "karakas": [
@@ -852,81 +833,74 @@ PLANETS = {
             "Enemies (Shatru)",
             "Wounds (Vrana)",
             "Army (Sainya)",
-            "Aggression",
-            "Logic (Tarka)",
-            "Surgery",
-            "Machines/Technology",
-            "Fire/Electricity",
-            "South Direction",
-            "Blood (Rakta)",
+            "Aggression (Krodha)",
+            "Logic (Tarka / Nyaya)",
+            "Surgery (Shastra-Karma)",
+            "Machines/Technology (Yantra)",
+            "Fire/Electricity (Agni / Vidyut)",
+            "South Direction (Dakshina)",
+            "Blood (Rakta - Red Cells)",
             "Debts (Rina)",
-            "Assets (Fixed)",
+            "Assets (Fixed - Sthira-Asti)",
             "Husband (in female chart - Nadi)",
-            "Energy",
-            "Valor",
-            "Thieves",
-            "Adventures",
+            "Energy (Shakti)",
+            "Valor (Vikrama)",
+            "Thieves (Chora)",
+            "Adventures (Sahasa)",
+            "Police / Defense Force",
+            "Sportsman / Athlete",
+            "Courage (Dhairya)",
+            "Adamancy",
+            "Sharp Weapons (Shastra)",
+            "Gun / Explosives",
+            "Younger Brother (Anuja)",
+            "Marrow (Majja)",
+            "Body (Deha-Karaka - Nadi)",
+            "Fire-walker",
+            "Executioner",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Mars represents the Commander-in-Chief. He is "
-            "youthful, has blood-red eyes, and is liberal "
-            "but fierce.",
-            "Angirasa Nadi": "Represents 'Tejas' (Inner Heat). Afflicted Mars leads to "
-            "'Rakta Dosha' (Blood disorders). Conjunction with Sun "
-            "amplifies willpower but creates ego clashes.",
-            "Bhrigu Nandi Nadi": "Primarily signifies the 'Husband' in a female chart. "
-            "Connection with nodes (Rahu/Ketu) indicates marital "
-            "obstacles. Also the karaka for younger brothers.",
-            "Kartikeya Nadi": "Mars is the 'Commander' and 'Adhidevata' is Skanda "
-            "(Kartikeya). In 6th house, gives 'Shatru Jaya' (Victory "
-            "over enemies). | Mars is the 'Commander' and 'Adhidevata' "
-            "is Skanda (Kartikeya). It gives the power to vanquish "
-            "evil. In 6th house, gives 'Shatru Jaya' (Victory over "
-            "enemies).",
-            "Garga Hora": "Placement in 7th/8th creates 'Mangal Dosha' unless cancelled. "
-            "Ruler of metals and weapons. If in 1st house, makes one cruel "
-            "but strong. | Placement in 7th/8th creates 'Mangal Dosha' "
-            "(Marital discord) unless cancelled. Ruler of metals and "
-            "weapons. If in 1st house, makes one cruel but strong.",
-            "Bharadvaja Nadi": "Associated with engineering, mechanics, and 'Yantra "
-            "Vidya'. Indicates technical skills.",
-            "Ravana Samhita": "Mars in Bharani makes the native 'cruel but successful in "
-            "war'. Specific Pada placement is key. | Mars in Bharani "
-            "Nakshatra makes the native 'cruel but successful in war'. "
-            "Nuanced effects depend on the specific Pada placement.",
-            "Narada Purana": "Son of Earth (Bhumi-putra). Worship removes debts "
-            "(Rina-mochana), cures blood diseases, and grants progeny. | "
-            "Son of Earth (Bhumi-putra). Worship of Mars removes debts "
-            "(Rina-mochana), cures blood diseases, and grants progeny to "
-            "women.",
-            "Vasistha Samhita": "Mars is the 'General' who executes the orders of the "
-            "King (Sun). It represents the 'Shakti' to act.",
-            "Saptarshi Nadi": "In 1st house, gives strong physique. In 5th, indicates "
-            "father's adversity but significant fame. In 8th, can limit "
-            "offspring longevity. | In 1st house, gives a fair/reddish "
-            "tint and strong physique. In 5th, indicates father's "
-            "adversity but significant fame. In 8th, can limit "
-            "offspring longevity.",
-            "Suka Nadi": "Placement in 12th points to adoption of a younger brother and "
-            "treachery toward a teacher. Signifies 'Veera Maranam' (Death in "
-            "battle). | Placement in 12th house points to adoption of a "
-            "younger brother and treachery toward a teacher. If aspected by "
-            "benefics, signifies a peaceful death or 'Veera Maranam' (Death "
-            "in battle).",
-            "Chyavana Hora": "Rules 'Majja' (Bone Marrow). Weak Mars results in systemic "
-            "fatigue. Strong Mars bestows 'Kirti' (Fame) through combat "
-            "or strategy. | Mars rules 'Majja' (Bone Marrow). Weak Mars "
-            "results in systemic fatigue. Strong Mars bestows 'Kirti' "
-            "(Fame) through combat, sports, or strategic action.",
-            "Lomasa Samhita": "Primary significator of younger brothers. Conjunction with "
-            "Sun creates 'Krodha' (Anger) but high leadership drive. In "
-            "4th with Rahu, causes property disputes.",
+            "BPHS (Maharishi Parashara)": "Mars is the Commander-in-Chief (Senani). He is youthful, has blood-red eyes "
+            "(Rakta-lochan), and is liberal but fierce (Krura). He is fickle-minded but has "
+            "a lean waist and a strong physique.",
+            "Angirasa Nadi": "Represents 'Tejas' (Inner Heat/Splendor). Afflicted Mars leads to 'Rakta Dosha' "
+            "(Blood/Cellular disorders). Conjunction with Sun amplifies willpower but creates "
+            "volatile ego clashes. It signifies the fire of transformation.",
+            "Bhrigu Nandi Nadi": "Primarily signifies the 'Husband' (Pati) in a female chart and the 'Younger Brother' "
+            "(Anuja) in a male chart. Connection with Nodes (Rahu/Ketu) indicates 'Mangal Dosha' "
+            "and obstructions in land-related gains. Signifies technical engineering skills.",
+            "Kartikeya Nadi": "Mars is the 'Commander' and its 'Adhidevata' is Skanda (Kartikeya), the vanquisher "
+            "of demons. In the 6th house, it gives 'Shatru Jaya' (Absolute victory over enemies) "
+            "through divine intervention.",
+            "Garga Hora": "Placement in the 7th or 8th house creates 'Mangal Dosha' affecting marital longevity "
+            "unless cancelled by Jupiter or Saturn. Ruler of all metals and weapons. If in the "
+            "1st house, makes the native brave but naturally aggressive.",
+            "Bharadvaja Nadi": "Associated with engineering, mechanics, and 'Yantra Vidya' (Machine knowledge). "
+            "Indicates a native who solves problems through physical action and logical "
+            "deconstruction.",
+            "Ravana Samhita": "Mars in Bharani Nakshatra makes the native 'cruel but successful in war/competition'. "
+            "Placement in specific Padas of Dhanishta grants immense wealth through administrative "
+            "power.",
+            "Narada Purana": "Son of Earth (Bhumiputra). Worship of Mars (Angaraka-Stotram) removes debts "
+            "(Rina-mochana), cures blood-related diseases, and grants the power of progeny "
+            "to women.",
+            "Vasistha Samhita": "Mars is the 'General' who executes the orders of the King (Sun). It represents "
+            "the 'Shakti' (Active Power) to protect Dharma and destroy Adharma.",
+            "Saptarshi Nadi": "In the 1st house, gives a reddish complexion and strong bones. In the 5th, indicates "
+            "adversity to father's lineage but brings significant fame to the native. In the 8th, "
+            "signifies sudden accidents or surgeries.",
+            "Suka Nadi": "Placement in the 12th house often points to the adoption of or specialized service to "
+            "younger brothers. If afflicted, signifies 'Veera Maranam' (A hero's death) or "
+            "sacrifice for a cause.",
+            "Chyavana Hora": "Mars rules 'Majja' (Bone Marrow). A weak Mars results in systemic fatigue and "
+            "immune deficiency. A strong Mars bestows 'Kirti' (Fame) through combat, sports, "
+            "or high-stakes strategic action.",
+            "Lomasa Samhita": "Primary significator for younger brothers. Conjunction with Sun creates 'Krodha' "
+            "(Uncontrollable Anger) but supreme leadership drive. In the 4th house with Rahu, "
+            "it triggers property litigation and family separation.",
             "Kaka Bhusundi Nadi": "Mars is the 'Kala-Sakti' (Active Power). Reveals "
             "cycles of victory and karmic defeat from past-life "
             "warrior incarnations.",
-            "Bhrigu Nadi": "Primarily signifies the 'Husband' in a female chart. "
-            "Connection with nodes (Rahu/Ketu) indicates marital "
-            "obstacles. Also the karaka for younger brothers.",
         },
         "description": "Mars represents the Commander-in-Chief. It rules energy, action, surgery, and war. It "
         "signifies courage, younger siblings, and landed property. It is the planet of drive "
@@ -1059,27 +1033,12 @@ PLANETS = {
             "sibling events, technical career rise.",
             "antardasha": "With Rahu: Danger/Accidents; With Jupiter: Success/Leadership.",
         },
-        "spiritual_significance": "Represents the spiritual warrior who fights inner enemies (Kama, Krodha). "
-        "The path of Karma Yoga. | Represents the spiritual warrior who fights inner "
-        "enemies (Kama, Krodha). The path of Karma Yoga (Action causing liberation).",
+        "spiritual_significance": "Represents the spiritual warrior who fights inner enemies (Kama, Krodha). The path of Karma Yoga (Action causing liberation).",
         "detailed_effects_by_dignity": {
-            "exalted": "Capricorn 28°: Disciplined energy, invincible, "
-            "industrial success. | In Capricorn (28° Deep "
-            "Exaltation): Disciplined energy, strategic action, high "
-            "executive power, invincible, industrial success, strong "
-            "bones/marrow.",
-            "moolatrikona": "Aries 0-12°: Pioneer spirit, raw courage, natural "
-            "leadership. | In Aries (0-12°): Pioneer spirit, "
-            "raw courage, competitive, athletic, natural "
-            "leadership.",
-            "own_sign": "Aries/Scorpio: Strong drive, resilient, "
-            "transformative. | In Aries/Scorpio: Strong drive, "
-            "resilient, transformative (Scorpio), energetic "
-            "(Aries).",
-            "debilitated": "Cancer 28°: Passive-aggressive, lack of vitality, "
-            "blood issues. | In Cancer (28° Deep Debilitation): "
-            "Passive-aggressive, emotional frustration, lack of "
-            "vitality, blood issues, domestic violence involved.",
+            "exalted": "Capricorn 28°: Disciplined energy, strategic action, high executive power, invincible, industrial success, and strong bones/marrow.",
+            "moolatrikona": "Aries 0-12°: Pioneer spirit, raw courage, competitive, athletic, and natural leadership.",
+            "own_sign": "Aries/Scorpio: Strong drive, resilient, transformative (Scorpio), and energetic (Aries).",
+            "debilitated": "Cancer 28°: Passive-aggressive, emotional frustration, lack of vitality, and blood issues.",
             "friendly_sign": "Productive energy, successfully completes tasks.",
             "enemy_sign": "Frustrated energy, constant obstacles, accidents.",
             "neutral_sign": "Average energy, sporadic action.",
@@ -1091,7 +1050,7 @@ PLANETS = {
         },
         "remedies": {
             "mantra": "Om Kram Kreem Kraum Sah Bhaumaya Namah / Om Ang Angarakaya Namah",
-            "gemstone": "Red Coral (Moonga / Pravala) | Red Coral (Moonga)",
+            "gemstone": "Red Coral (Moonga / Pravala)",
             "deity": "Kartikeya / Hanuman / Narasimha",
             "fast": "Tuesday",
             "donation": "Red Masoor Dal, Copper, Jaggery, Red Cloth",
@@ -1100,15 +1059,59 @@ PLANETS = {
         "myths_puranic_stories": "Born from Shiva's sweat/blood (Bhumiputra), Raised by Earth Devi, War with "
         "Tarakasura (as Kartikeya).",
         "karmic_patterns": "Strong: Past protection of dharma; Weak: Past violence/aggression.",
-        "nadi_insights": "With Venus: Passionate/Artistic; With Rahu: Unconventional drive/Explosive; With "
-        "Ketu: Sudden breaks. | With Venus: Passionate/Artistic; With Rahu: Unconventional "
-        "drive/Explosive.",
+        "nadi_insights": "With Venus: Passionate/Artistic; With Rahu: Unconventional drive/Explosive; With Ketu: Sudden breaks.",
         "avasthas": {
-            "balya": "Developing strength",
-            "kumara": "Peak physical prowess",
-            "yuva": "Authoritative action",
-            "vriddha": "Strategic but less physical",
-            "mrita": "Lack of drive",
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing strength, impulsive vitality.",
+                "kumara": "Adolescent (6°-12°): Peak physical prowess, athletic growth.",
+                "yuva": "Young (12°-18°): Full effect; authoritative action and command.",
+                "vriddha": "Old (18°-24°): Strategic logic but less physical energy.",
+                "mrita": "Dead (24°-30°): Lack of drive, injuries, and defeat.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Ready for battle, prompt action, high metabolism.",
+                "swapna": "Dreaming: Strategic but hesitant, hidden anger.",
+                "sushupti": "Sleeping: Ineffective strength, defeat by enemies.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Invincible warrior, strategic genius, status.",
+                "swastha": "Own Sign: Property gains, courage, family protection.",
+                "mudita": "Friendly Sign: Success in competition, brotherhood.",
+                "shanta": "Benefic Vargs: Controlled energy, righteous strength.",
+                "shakta": "Good Strength: Capacity to overcome debts and enemies.",
+                "peedya": "End of sign: Surgical pain, wounds, sudden falls.",
+                "deena": "Debilitated: Cowardice, blood issues, siblings' loss.",
+                "vikala": "With malefics: Violence, accidents, legal trouble.",
+                "khala": "Defeated: Cruelty, loss of land, mechanical failure.",
+                "kopi": "Combust: Internalized rage, chronic heat diseases.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/Saturn in 5th: Child-related grief, failure in logic.",
+                "garvita": "In Exaltation/Moolatrikona: Proud, authoritative, heroic.",
+                "kshudhita": "In Enemy sign: Physical weakness, financial struggle.",
+                "trushita": "In Watery sign with enemy: Blood disorders, impulsive greed.",
+                "mudita": "In Friend's sign: Success with relatives and brothers.",
+                "kshobhita": "With Sun/Malefics: Constant conflict and litigation.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Wounds, skin issues, but courageous in defense.",
+                "upavesana": "Royal favor, high status, but arrogant.",
+                "netrapani": "Success in high government and royal assembly.",
+                "prakasana": "Famous, wealthy, and strong in and out of home.",
+                "gamana": "Traveling, many wounds, but success in foreign wars.",
+                "agamana": "Wealth from land, good progeny, respected.",
+                "sabha": "Skilled in arts, eloquent, and respected by the king.",
+                "agama": "Loss of wealth, family friction, and diseases.",
+                "bhojana": "High status, fond of luxuries, but greedy.",
+                "nrityalipsa": "Learned in music, arts, and happy.",
+                "kautuka": "Success in leadership and many vehicles.",
+                "nidra": "Poverty, sickness, and loss of courage.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Mercury": {
@@ -1139,18 +1142,17 @@ PLANETS = {
             "dosha": "Tridosha (Wind, Bile, Phlegm; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Jiva (Living; BPHS Ch. 3)",
             "sapta_dhatu": "Skin (Tvaka; BPHS Ch. 3)",
-            "abode": "Sports grounds / Recreation places / Market (Kreeda sthana; BPHS Ch. 3) | "
-            "School / Market / Recreation places",
-            "sensory_organ": "Smell (Gandha; BPHS Ch. 3) | Smell (Gandha)",
+            "abode": "Sports grounds / Recreation places / Market (Kreeda sthana; BPHS Ch. 3)",
+            "sensory_organ": "Smell (Gandha; BPHS Ch. 3)",
             "adhidevata": "Bhagwan Vishnu (Preserver; BPHS Ch. 3)",
             "pratyadhidevata": "Purusha (Celestial Being; BPHS Ch. 3)",
             "deity_association": "Vishnu",
             "moolatrikona_range": "Virgo, 16° - 20° (BPHS Ch. 3)",
             "temperament": "Mixed/Adaptable",
+            "cabinet_role": "Prince-Apparent (Kumara; BPHS Ch. 3)",
             "direction": "North (Uttara; BPHS Ch. 3)",
             "color": "Green (Durva Grass; BPHS Ch. 3)",
-            "metal": "Lead / Bronze / Mixed Alloys (Sisa; BPHS Ch. 3) | Lead/Mixed Alloys (Sisa; "
-            "BPHS Ch. 3)",
+            "metal": "Lead / Bronze / Mixed Alloys (Sisa; BPHS Ch. 3)",
             "gemstone": "Emerald (Markata; BPHS Ch. 3)",
             "taste": "Mixed (Shadrasa; BPHS Ch. 3)",
             "season": "Sharad (Autumn; BPHS Ch. 3)",
@@ -1177,85 +1179,91 @@ PLANETS = {
             "residence": "Sports grounds (Kreeda sthana; BPHS Ch. 3)",
         },
         "karakas": [
-            "Speech (Vani; BPHS Ch. 3)",
+            "Speech (Vak; BPHS Ch. 3)",
             "Intelligence (Buddhi; BPHS Ch. 3)",
+            "Trade/Commerce (Vanijya)",
             "Education (Vidya)",
             "Maternal Uncle (Matula; BPHS Ch. 3)",
-            "Trade / Commerce (Vanijya)",
-            "Mathematics (Ganita)",
-            "Astrology (Jyotisha)",
-            "Writing / Script (Lipi)",
-            "Humor (Hasya)",
-            "Skin (Tvaka)",
-            "Friends (Mitra)",
-            "Diplomacy",
-            "Nervous System",
-            "Logic and Analysis",
-            "Short Travels",
-            "Playgrounds",
-            "Birds",
-            "Sculpture",
-            "Intelligence (Buddhi)",
-            "Writing/Script (Lipi)",
-            "Trade/Commerce (Vanijya)",
             "Communication",
+            "Writing / Literature (Lekhana)",
+            "Logic (Tarka)",
+            "Mathematics (Ganita)",
+            "North Direction (Uttara)",
+            "Skin (Tvaka)",
+            "Youthfulness (Kumara)",
+            "Mixed Taste (Shad-rasa)",
+            "Humor / Wit",
+            "Friends (Mitra)",
+            "Astrology (Jyotisha)",
+            "Grammar (Vyakarana)",
+            "Publishing / Printing",
+            "Nervous System",
+            "Business Strategy",
+            "Diplomacy / Negotiation",
+            "Gardens (Upavana)",
+            "Dual nature (Dwi-swabhava)",
+            "Magic / Illusions",
+            "Interpreters / Translators",
+            "Accountants / Clerks",
+            "Poetry (Kavita)",
+            "Uncle (Maternal - Matula)",
+            "Prithvi Tattva (Earthly principle)",
+            "Intellect (Pragya)",
+            "Communication (Samsarga)",
+            "Green items / Emeralds",
+            "Childhood (Balyata)",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Mercury is endowed with an attractive "
-            "physique and the capacity to use words with "
-            "personal meanings. He has a mix of all "
-            "three humors.",
-            "Bhrigu Nandi Nadi": "Primary Karaka for Education and Intelligence. "
-            "Signifies potential for becoming a landlord. With "
-            "Rahu, success in IT/foreign languages.",
-            "Agastya Nadi": "Connection with Ketu creates 'Mouna' (Silence) or broken "
-            "nerves. Moon-Mercury indicates a restless but brilliant "
-            "mind. | Conjunction with Ketu leads to 'broken "
-            "communication' or 'inner silence' (Mouna).",
-            "Garga Hora": "Placement in 4th house gives good relatives and vehicles. "
-            "In Lagna, grants long life and deep learning. Ruler of "
-            "Greenery. | Placement in 4th house gives good relatives and "
-            "vehicles. In Lagna, makes one learned and long-lived.",
-            "Suka Nadi": "Budha in 1st house indicates an intelligent 'Magician Mind' "
-            "knowing multiple languages. In 6th, can cause laziness and "
-            "nervous ailments. | In 1st house, indicates an intelligent "
-            "'Magician Mind' knowing two languages. If in 6th, can cause "
-            "incurable ailments and a tendency for laziness.",
-            "Saptarshi Nadi": "Neutral gender. In 5th, may restrict male offspring. In "
-            "2nd, wealth from communication and accountancy. | In "
-            "5th house, Mercury's neutral gender nature may lead to "
-            "'Kanya' (Female) offspring only or child loss. In 2nd, "
-            "indicates 'Dhana' through accounting skills.",
-            "Atri Hora": "Budha is the 'Pratibha' (Intellectual Spark). In 10th house, "
-            "makes one a 'Kavi' (Poet) and 'Mantri' (Advisor). | Budha is "
-            "the 'Pratibha' (Intellectual Spark). In 10th house, makes "
-            "one a 'Kavi' (Poet) and 'Mantri' (Advisor) to those in "
-            "power.",
-            "Chyavana Hora": "Ruler of the nerves and skin ('Twak'). Affliction causes "
-            "systemic itching and nervous breakdowns. Signifies "
-            "'Vak-Chapalata' (Fickle speech).",
-            "Lomasa Samhita": "The 'Prince'. Conjunct Moon, creates 'Pishacha Yoga' "
-            "(Delusional mind) unless Jupiter aspects. Bestower of "
-            "'Nipuna Yoga'. | The 'Prince'. Conjunct Moon, creates "
-            "'Pishacha Yoga' (Delusional mind) unless Jupiter "
-            "aspects. Giver of 'Nipuna Yoga' (Extraordinary skill).",
-            "Vyasa Hora": "Budha represents 'Viveka' (Discrimination). A strong "
-            "Mercury allows the soul to navigate the world without "
-            "getting lost in its complexity.",
-            "Ravana Samhita": "In Rohini 1st Pada, it creates a learned writer and "
-            "philanthropist. | In Rohini Nakshatra (1st Pada), it "
-            "creates a learned writer and philanthropist.",
-            "Bhrigu Nadi": "Primary Karaka for Education and Intelligence. Signifies "
-            "potential for becoming a landlord. With Rahu, indicates "
-            "IT/foreign language skills.",
-            "Narada Purana": "Worship removes debts regarding money or karma, and "
-            "grants wisdom (Buddhi).",
+            "BPHS (Maharishi Parashara)": "Mercury is the Prince (Kumara). He is endowed with an "
+            "attractive physique and the capacity to mock others "
+            "(Parahasa-priya). He has a mix of all three humors "
+            "(Tridosha: Vata, Pitta, Kapha).",
+            "Agastya Nadi": "Mercury with Saturn creates a 'matured intellectual' who speaks less "
+            "but with deep meaning. Affliction by Rahu leads to 'intellectual "
+            "arrogance' or nervous disorders. It represents the link "
+            "between the soul's intent and worldly expression.",
+            "Bhrigu Nandi Nadi": "Signifies Education, Intelligence, and Business. 'Budha-Guru' "
+            "conjunction indicates a high level of wisdom and teaching "
+            "ability. 'Budha-Venus' indicates success in artistic "
+            "commerce and luxury trade. Signifies the 'Younger "
+            "Sibling' (specific to education/youth).",
+            "Garga Hora": "Placement in the 4th house makes the native a 'Vidya-adhikari' "
+            "(Authority in learning). In the 8th, can give secret wealth but "
+            "nervous sensitivity. Strong Mercury in Kendra grants an "
+            "agile and adaptable mind.",
+            "Kasyapa Hora": "The 'Hora Lord' Mercury signifies a life driven by 'Buddhi' "
+            "(Intellect) and 'Vyapara' (Trade). It governs the ability "
+            "to adapt to changing circumstances (Sama-chitta).",
+            "Ravana Samhita": "Mercury in Ashlesha Nakshatra confers 'sharp strategy and "
+            "deceptive wit'. Placement in Jyeshtha grants 'administrative "
+            "mastery and elder-like wisdom'. Nuanced effects depend on "
+            "conjunctions with the Sun (Budhaditya Yoga).",
+            "Narada Purana": "Son of Moon and Tara. Worship of Mercury (Budha-Stotram) "
+            "improves memory, speech clarity, and business success. He "
+            "is the 'Dispeller of confusion'.",
+            "Vasistha Samhita": "Mercury is the 'Prince' who learns from the King (Sun) "
+            "and Queen (Moon). He signifies the 'Vijnana' (Applied "
+            "Knowledge) that manages the kingdom's resources.",
+            "Saptarshi Nadi": "In the 2nd house, gives a witty and persuasive speech. In "
+            "the 10th, indicates a career in audit, accounting, or "
+            "diplomatic correspondence. Affliction causes 'Vak-Dosha' "
+            "(Speech defects).",
+            "Suka Nadi": "Predicts success in 'Jyotisha' (Astrology) and 'Ganita' "
+            "(Mathematics) if strong. In the 12th house, indicates "
+            "expenditure on books, education, and foreign languages.",
+            "Vishnu Purana": "Mercury represents the 'Buddhi' (Intellect) that protects the "
+            "soul from lower instincts. His green color represents "
+            "growth, balance, and the Earth element.",
+            "Angirasa Nadi": "Ruler of 'Samskara' (Education/Refinement). Its connection "
+            "with Jupiter creates 'Mahabhagya' or great fortune in "
+            "academic and spiritual councils.",
+            "Atri Nadi": "Reveals if the native can 'translate' past-life intuition into "
+            "this-life success. Remedies involve serving students and "
+            "donating green items.",
         },
         "description": "The Prince of the planetary cabinet. Mercury represents intellect, speech, and "
-        "adaptability. He is green in complexion, witty, and fond of fun. He rules over "
-        "communication and the analytical mind. | The Prince of the planetary cabinet. He "
-        "represents intellect, speech, and adaptability. He is green in complexion, knows "
-        "word-play, and is fond of fun and frolic.",
+        "adaptability. He is green in complexion, witty, knows word-play, and is fond of fun "
+        "and frolic. He rules over communication and the analytical mind.",
         "psychological_profile": {
             "strengths": [
                 "Intelligence",
@@ -1398,21 +1406,10 @@ PLANETS = {
         "spiritual_significance": "Gateway to higher knowledge (Jnana). Represents the discrimination "
         "(Viveka) between Real and Unreal.",
         "detailed_effects_by_dignity": {
-            "exalted": "Virgo 15°: Peak analytical ability, master of all "
-            "sciences, flawless speech. | In Virgo (0-15°): "
-            "Supreme intellect, master of details, analytical "
-            "genius, discrimination.",
-            "moolatrikona": "Virgo 16-20°: Commercial mastery, highly "
-            "efficient, practical success. | In Virgo "
-            "(16-20°): Highly organized, practical, "
-            "efficient, good in business.",
-            "own_sign": "Gemini/Virgo: Versatility (Gemini) / Analysis "
-            "(Virgo). | In Gemini/Virgo: Communicative, "
-            "versatile (Gemini) / Analytical, critical (Virgo).",
-            "debilitated": "Pisces 15°: Confused thinking, irrational, "
-            "dreamy, poor decision making. | In Pisces (15°): "
-            "Confused thinking, irrational, dreamy, poor "
-            "decision making (unless cancelled).",
+            "exalted": "Virgo 15°: Peak analytical ability, master of all sciences, flawless speech, and discrimination.",
+            "moolatrikona": "Virgo 16-20°: Commercial mastery, highly efficient, and practical business success.",
+            "own_sign": "Gemini/Virgo: Versatility (Gemini), communicative, and analytical analysis (Virgo).",
+            "debilitated": "Pisces 15°: Confused thinking, irrational, dreamy, and poor decision making (unless cancelled).",
             "friendly_sign": "Good learner, adaptable.",
             "enemy_sign": "Nervous, prone to mistakes.",
         },
@@ -1424,27 +1421,67 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Bram Breem Braum Sah Budhaya Namah / Om Bum Budhaya Namah",
             "stotra": "Budha Kavacham / Vishnu Sahasranama",
-            "gemstone": "Emerald (Panna / Markata) | Emerald (Panna)",
+            "gemstone": "Emerald (Panna / Markata)",
             "deity": "Lord Vishnu / Bhagwan Budha / Maa Saraswati",
-            "donation": "Green Gram (Mung), Green Cloth, Books (on Wednesdays) | Green Gram "
-            "(Mung Dal), Green Cloth",
+            "donation": "Green Gram (Mung), Green Cloth, Books (on Wednesdays)",
             "ritual": "Vishnu Sahasranama; Tulsi Arpan to Vishnu; Support students",
             "fast": "Wednesdays",
         },
-        "myths_puranic_stories": "Son of Moon and Tara (Jupiter's wife). Adopted by Jupiter. Represents the "
-        "intellect born of Mind and directed by Wisdom. | Son of Moon and Tara "
-        "(Jupiter's wife). Adopted by Jupiter. Represents the intellect born of "
-        "Mind (Moon) and Wisdom (Jupiter context).",
-        "karmic_patterns": "Karma of speech and education. Use of wit to navigate complex world. | "
-        "Speech/Education karma.",
-        "nadi_insights": "With Rahu: Foreign languages/Computers; With Ketu: Mathematical intuition. | With "
-        "Rahu: Foreign languages/Computers.",
+        "myths_puranic_stories": "Son of Moon (Mind) and Tara (Jupiter's wife/Intuition). Adopted by Jupiter (Wisdom). Represents the intellect born of Mind and refined by Wisdom.",
+        "karmic_patterns": "Karma of speech and education. Use of wit to navigate complex world.",
+        "nadi_insights": "With Rahu: Foreign languages/Computers; With Ketu: Mathematical intuition.",
         "avasthas": {
-            "balya": "Learning phase",
-            "kumara": "Quick grasp",
-            "yuva": "Peak intellect",
-            "vriddha": "Wisdom",
-            "mrita": "Dullness",
+            "baladi": {
+                "balya": "Infant (0°-6°): Learning phase, quick grasp of languages.",
+                "kumara": "Adolescent (6°-12°): Academic growth, witty communication.",
+                "yuva": "Young (12°-18°): Peak intellect and commercial success.",
+                "vriddha": "Old (18°-24°): Wisdom in strategy, slower but deep.",
+                "mrita": "Dead (24°-30°): Mental dullness, nervous disorders.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: High curiosity, rapid calculation, active trade.",
+                "swapna": "Dreaming: Poetic, imaginative, but prone to mistakes.",
+                "sushupti": "Sleeping: Intellectual blocks, inability to communicate.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme orator, mathematician, writer.",
+                "swastha": "Own Sign: Business success, happy friends, logic.",
+                "mudita": "Friendly Sign: Pleasant speech, diplomatic gains.",
+                "shanta": "Benefic Vargs: Pure logic, truthful learning.",
+                "shakta": "Good Strength: Capacity to influence through word.",
+                "peedya": "End of sign: Nervous anxiety, skin issues, losses.",
+                "deena": "Debilitated: Speech defects, flawed logic, poverty.",
+                "vikala": "With malefics: Cunning, mental instability, fraud.",
+                "khala": "Defeated: Abusive speech, business failure.",
+                "kopi": "Combust: Hidden intellect, nervous burnout.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/malefics in 5th: Loss of memory, child friction.",
+                "garvita": "In Exaltation: Proud of learning, wealth, status.",
+                "kshudhita": "In Enemy sign: Financial struggle, lack of education.",
+                "trushita": "In Watery sign with enemy: Respiratory/skin issues, greed.",
+                "mudita": "In Friend's sign: Social success, happy relatives.",
+                "kshobhita": "With Malefics: Intellectual restlessness and debate.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Learned, brave, and fond of religious books.",
+                "upavesana": "In Friendly sign: High wealth, but fickle.",
+                "netrapani": "Lack of steady wealth, wandering mind.",
+                "prakasana": "Famous writer, advisor, and wealthy.",
+                "gamana": "Business travels, artistic gain, but many relatives.",
+                "agamana": "Wealth from trade, happy children.",
+                "sabha": "Skilled counselor, diplomat, and wealthy.",
+                "agama": "Loss of reputation through speech, sickness.",
+                "bhojana": "High status, fond of varied knowledge and food.",
+                "nrityalipsa": "Learned in dance, arts, and happy.",
+                "kautuka": "Success in education and high trade.",
+                "nidra": "Mental dullness, poverty, and isolation.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Jupiter": {
@@ -1476,12 +1513,12 @@ PLANETS = {
             "dosha": "Kapha (Phlegm; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Jiva (Living Being; BPHS Ch. 3)",
             "sapta_dhatu": "Fat (Vasa; BPHS Ch. 3)",
-            "abode": "Treasure House / Treasury / Temples / Universities (Kosha; BPHS Ch. 3) | "
-            "Temples / Universities / Treasuries",
-            "sensory_organ": "Hearing (Shravana; BPHS Ch. 3) | Hearing (Shravana)",
+            "cabinet_role": "Minister (Mantri; BPHS Ch. 3)",
+            "abode": "Treasure House / Treasury / Temples / Universities (Kosha; BPHS Ch. 3)",
+            "sensory_organ": "Hearing (Shravana; BPHS Ch. 3)",
             "adhidevata": "Indra (King of Gods; BPHS Ch. 3)",
             "pratyadhidevata": "Brahma (Creator; BPHS Ch. 3)",
-            "deity_association": "Indra / Brahma / Wamandev",
+            "deity_association": "Indra / Brahma / Vamanadeva",
             "moolatrikona_range": "Sagittarius, 0° - 10° (BPHS Ch. 3)",
             "temperament": "Gentle/Wise (Saumya; Garga Hora)",
             "direction": "North-East (Ishana; BPHS Ch. 3)",
@@ -1515,92 +1552,108 @@ PLANETS = {
         "karakas": [
             "Children (Putra; BPHS Ch. 3)",
             "Wealth (Dhana; BPHS Ch. 3)",
-            "Wisdom (Jnana; BPHS Ch. 3)",
-            "Religion (Dharma)",
+            "Wisdom (Jnana)",
             "Education (Vidya)",
-            "Preceptor (Guru)",
-            "Fat/Growth (Sthula)",
-            "Happiness (Sukha)",
-            "Hearing (Karna)",
-            "Liver",
-            "Husband (in female chart - Nadi)",
-            "Elder Brother (Jyeshtha)",
-            "Optimism",
-            "Luck (Bhagya)",
-            "Holy Places",
-            "Law/Justice",
-            "Charity",
-            "Gold",
-            "Divine Grace",
-            "Knowledge (Vidya)",
-            "Husband (Pati - Nadi)",
-            "Elder Brother (Jyeshtha Bhrata)",
+            "Teacher (Guru)",
+            "Elders (Vriddha)",
+            "Religion (Dharma)",
+            "Expansion",
+            "Justice (Nyaya)",
+            "Charity (Dana)",
+            "Optimism (Asha)",
+            "Fat (Vasa)",
+            "Liver / Pancreas",
+            "Gold (Suvarna)",
+            "North-East Direction (Ishana)",
+            "Scriptures (Shastra)",
+            "Blessings (Ashirvada)",
+            "Grace (Kripa)",
+            "Husband (Pati - in Nadi/Standard)",
+            "Ministries / Advisors",
+            "Banks / Treasuries",
+            "Long distance travel (Pilgrimage)",
+            "Moksha (Salvation - as Jiva)",
+            "Hearing (Shravana)",
+            "Honey / Sweets",
+            "Yellow items / Sapphires",
+            "Brahmins / Priests",
+            "Akasha Tattva (Etheric principle)",
+            "Jiva (The Living Soul)",
+            "Benevolence (Dayalu)",
+            "Abundance (Vriddhi)",
+            "Traditional Knowledge (Agama)",
+            "Faith (Shraddha)",
+            "Divine Grace (Kripa)",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Jupiter has a big body, tawny hair and "
-            "eyes, is phlegmatic, intelligent, and "
-            "learned in all Shastras.",
-            "Bhrigu Nandi Nadi": "The 'Jiva Karaka' (Significator of Life Force). Its "
-            "placement defines the 'Prarabdha' and purpose of the "
-            "soul. If strong, it protects from 1000 evils.",
-            "Angirasa Nadi": "Represents 'Brahma Jnana' (Divine Knowledge). Affliction "
-            "causes 'Guru Dosha' or disrespect to elders and loss of "
-            "progeny. | Represents 'Brahma Jnana' (Divine Knowledge). "
-            "Affliction causes 'Guru Dosha' or disrespect to elders.",
-            "Garga Hora": "Grants 'Hamsa Yoga' in Kendra. In 2nd house, gives immense "
-            "wealth and eloquent speech. Success in divine knowledge.",
-            "Kasyapa Hora": "Ruler of 'Akasha' (Space). Provides the ability to "
-            "transcend material limitations.",
-            "Bhrigu Sutras": "In 1st house, 'learned, long-lived, and happy'. In 4th, "
-            "'high status and domestic peace'. In 10th, 'famous "
-            "advisor'. In 6th, 'vanquishes enemies but inactive'. | "
-            "In 1st house, 'learned, long-lived, and happy'. In 6th, "
-            "'vanquishes enemies but inactive'.",
-            "Agastya Nadi": "Conjunction with Rahu creates 'Guru-Chandal Yoga' "
-            "(Corrupted wisdom). Rectification requires service to the "
-            "Guru. | Conjunction with Rahu creates 'Guru-Chandal Yoga' "
-            "(Corrupted wisdom) unless modified by aspect.",
-            "Narada Purana": "The Preceptor of the Devas. Worship gives 'Vak Siddhi' "
-            "and protects from all planetary afflictions.",
-            "Suka Nadi": "In 1st house, indicates a 'Shastra-Jnani' (Scripture "
-            "Expert). In 2nd, 'Adi-Yoga' leads to increasing wealth and "
-            "fame. | In 1st house, indicates a 'Shastra-Jnani' (Scripture "
-            "Expert) and charitable nature. In 2nd, 'Adi-Yoga' leads to "
-            "increasing wealth and fame.",
-            "Saptarshi Nadi": "Signifies the 'Jeeva' or Life itself. Conjunction with "
-            "Rahu leads to 'Adharma' unless stabilized by "
-            "Mars/Saturn. | Signifies the 'Jeeva' or Life itself. "
-            "Conjunction with Rahu leads to 'Adharma' "
-            "(Unrighteousness) unless stabilized by a Mars/Saturn "
-            "aspect.",
-            "Brihaspati Hora": "The most auspicious planetary hour. Ideal for "
-            "spiritual starts, marriage negotiations, and financial "
-            "dealings. | The most auspicious planetary hour. Ideal "
-            "for joining a new job, marriage negotiations, "
-            "pilgrimages, and financial dealings.",
-            "Lomasa Samhita": "Primary significator for 'Putra' and 'Dhana'. In 5th, "
-            "'Karako Bhava Nashaya' may restrict progeny counts to "
-            "promote spiritual growth. | Primary significator for "
-            "'Putra' (Children) and 'Dhana' (Wealth). In 5th, the "
-            "'Karako Bhava Nashaya' rule applies—it may restrict "
-            "progeny counts to promote spiritual growth.",
-            "Vyasa Hora": "Represents 'Akasha-Tattva' (Ether). Its dasha brings "
-            "spiritual expansion and 'Daiva Anugraha' (Divine "
-            "Grace/Luck). | Represents 'Akasha-Tattva' (Ether). Its "
-            "dasha brings spiritual expansion and 'Daiva Anugraha' "
-            "(Divine Grace/Luck) to the native.",
-            "Vasistha Samhita": "Provides the space for all other planets to manifest "
-            "their results.",
-            "Bhrigu Nadi": "The 'Jiva Karaka' (Significator of Life Force). Its "
-            "placement defines the 'Prarabdha' of the soul. No chart is "
-            "condemned if Jupiter is strong.",
-            "Ravana Samhita": "Remedies involving Jupiter help in removing debt and "
-            "attaining moksha.",
+            "BPHS (Maharishi Parashara)": "Jupiter is the Minister (Mantri). He has a big body, is tawny-haired (Pingala-murdha-ja) and tawny-eyed. He is learned in all Shastras, possesses a virtuous soul, and is exceptionally intelligent (Buddhi-sagar).",
+            "Agastya Nadi": "The 'Guru' is the filter of all karma. A strong Jupiter aspecting Lagna nullifies a million doshas (Sarva-dosha-hara). His connection with Saturn creates a 'Dharmic Worker'—one who serves the truth through disciplined labor.",
+            "Bhrigu Nandi Nadi": "Primary Karaka for 'Self' (Jiva) in a male chart and 'Husband' (Pati) in a female chart. Its conjunction with Ketu indicates a birth from a highly spiritual lineage. Signifies expansion, legal success, and divine protection.",
+            "Garga Hora": "Placement in the 5th house ensures 'Putra-Bhagya' (Luck through children) and ministerial status. In the 9th, makes one a Jagadguru (Universal Teacher). Giver of Hamsa Yoga, bestowing a majestic gait and noble character.",
+            "Kasyapa Hora": "The 'Hora Lord' Jupiter signifies a life of 'Agama' (Sacred tradition) and 'Vibhu' (Expansion). It governs the expansion of consciousness and resources.",
+            "Ravana Samhita": "Jupiter in Pushya Nakshatra (especially 4th Pada) makes the native a 'supreme counselor or king-like advisor'. In Punarvasu, Signifies 're-attainment' of lost glory.",
+            "Narada Purana": "Preceptor of the Gods (Brihaspati). Worship of Jupiter (Guru-Kavacham) ensures wisdom, financial stability, and the birth of virtuous children. He is the 'Giver of Grace'.",
+            "Vasistha Samhita": "Jupiter is the 'Guru' who advises the King (Sun) to follow Dharma. He represents the 'Akasha' (Ether) that contains all other elements and allows growth.",
+            "Saptarshi Nadi": "In the 1st house, gives a magnetic and golden-tinted aura. In the 12th, ensures 'Sayana Sukha' is replaced by 'Spiritual Sukha' and foreign pilgrimages.",
+            "Suka Nadi": "Predicts a life of 'Bhakti' and 'Jnana' if conjoined with the Moon (Gajakesari Yoga). Indicates being an advisor to powerful leaders or heads of states.",
+            "Visvamitra Nadi": "Jupiter represents 'Kripa' (Divine Grace). Its placement reveals where the native's past-life merits (Punya) will manifest as effortless success in this life.",
+            "Angirasa Nadi": "Jupiter is the 'Angirasa'—the lord of sacred prayers. Connection with Mercury creates 'Saraswati Yoga'—the union of intelligence and wisdom.",
+            "Atri Nadi": "Reveals the 'Guru-Rina' (Debt to teachers). Remedies involve serving one's elders, supporting temples, and donating yellow food items.",
         },
-        "description": "The Great Benefic. Jupiter represents the Teacher, Wisdom, and Expansion. He is the "
-        "Guru of the Gods, learned in all sciences. He rules religion, philosophy, progeny, "
-        "and wealth. | Jupiter represents the Teacher, Wisdom, and Expansion. It rules "
-        "religion, philosophy, progeny, and wealth. It is the great benefic.",
+        "avasthas": {
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing wisdom, protected growth.",
+                "kumara": "Adolescent (6°-12°): Peak learning and academic expansion.",
+                "yuva": "Young (12°-18°): Full ministerial status and spiritual peak.",
+                "vriddha": "Old (18°-24°): Mature counseling, detachment from material.",
+                "mrita": "Dead (24°-30°): Loss of hope, lack of grace or progeny.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Absolute wisdom, divine protection, high ethics.",
+                "swapna": "Dreaming: Optimistic but fluctuating values.",
+                "sushupti": "Sleeping: Dogmatic beliefs, lack of genuine insight.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme honor, wealth, and spiritual mastery.",
+                "swastha": "Own Sign: Contented, following Dharma, healthy.",
+                "mudita": "Friendly Sign: Joyful expansion and noble gains.",
+                "shanta": "Benefic Vargs: Peaceful growth in knowledge.",
+                "shakta": "Good Strength: Capacity to manifest divine grace.",
+                "peedya": "End of sign: Struggle for justice, children's health issues.",
+                "deena": "Debilitated: Hypocrisy, loss of character, poverty.",
+                "vikala": "With malefics: Misguided optimism, health trials.",
+                "khala": "Defeated: Loss of status, family friction.",
+                "kopi": "Combust: Frustration with teachers, hidden grace.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/malefics in 5th: Obstacles to children, confusion.",
+                "garvita": "In Exaltation/Moolatrikona: Proud of wisdom and lineage.",
+                "kshudhita": "In Enemy sign: Financial struggle, feeling unblessed.",
+                "trushita": "In Watery sign with malefic: Health issues (liver), greed.",
+                "mudita": "In Friend's sign: Supreme happiness, Gajakesari results.",
+                "kshobhita": "With Malefics: Social and family disputes.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Virtuous mind, wealthy, but potentially fearful.",
+                "upavesana": "Royal favor, high ministerial status.",
+                "netrapani": "Success in education, investigation, and wealth.",
+                "prakasana": "Famous judge, teacher, and noble leader.",
+                "gamana": "Pilgrimages, foreign spiritual travel, children's gains.",
+                "agamana": "Stability in family, recovery of prestige.",
+                "sabha": "Honored advisor to the king/state.",
+                "agama": "Loss of reputation, family friction, sickness.",
+                "bhojana": "High status, gains from students/temples, comfort.",
+                "nrityalipsa": "Learned in arts, ritual worship, and happy.",
+                "kautuka": "Success in scriptures, logic, and high trade.",
+                "nidra": "Mental dullness, poverty, and loss of children.",
+                "citation": "BPHS Ch. 45",
+            },
+        },
+        "description": "The Great Benefic (Param Shubha). Jupiter represents the Teacher (Guru), Wisdom (Jnana), and Expansion (Vriddhi). He is the Guru of the Gods, learned in all sciences and Shastras. He rules religion, philosophy, progeny, and global wealth.",
         "psychological_profile": {
             "strengths": [
                 "Wisdom",
@@ -1623,8 +1676,7 @@ PLANETS = {
                 "Self-righteousness",
                 "Hypocrisy",
             ],
-            "mental_tendencies": "Philosophical, Hopeful, Moralistic, "
-            "Broad-minded, Spiritual, Charitable.",
+            "mental_tendencies": "Philosophical, Hopeful, Moralistic, Broad-minded, Spiritual, Charitable.",
         },
         "house_effects": {
             "1st": "Magnetic personality, long life, highly respected, wise, virtuous, "
@@ -1741,27 +1793,12 @@ PLANETS = {
             "vimshottari": "16 Years: Period of expansion, wealth, children, pilgrimage, "
             "and learning."
         },
-        "spiritual_significance": "The Guru who guides the soul towards liberation (Moksha). Represents "
-        "Divine Grace.",
+        "spiritual_significance": "The Guru who guides the soul towards liberation (Moksha). Represents Divine Grace (Kripa) and the expansion of inner consciousness.",
         "detailed_effects_by_dignity": {
-            "exalted": "Cancer 5°: Supreme wisdom, emotional depth, "
-            "spiritual leadership, vast wealth. | In Cancer (5°): "
-            "Supreme wisdom, emotional depth, protective nature, "
-            "spiritual leader, wealthy, 'Hamsa Yoga' (if Kendra).",
-            "moolatrikona": "Sagittarius 0-10°: Righteous, ethical, "
-            "scholarly, follows Dharma. | In Sagittarius "
-            "(0-10°): Righteous, ethical, scholarly, follows "
-            "Dharma, adventurous.",
-            "own_sign": "Sagittarius (10-30°) / Pisces: Expansive (Sag) / "
-            "Spiritual, intuitive, compassionate (Pisces). | In "
-            "Sagittarius (10-30°) / Pisces: Wise, expansive "
-            "(Sag) / Spiritual, intuitive, compassionate "
-            "(Pisces).",
-            "debilitated": "Capricorn 5°: Materialistic religion, pragmatic "
-            "but low ethics, liver issues. | In Capricorn "
-            "(5°): Materialistic religion, pragmatic but "
-            "potentially unethical, liver issues, rigid "
-            "beliefs, lack of optimization.",
+            "exalted": "Cancer 5°: Supreme wisdom, emotional depth, spiritual leadership, vast wealth, and 'Hamsa Yoga' (if in Kendra).",
+            "moolatrikona": "Sagittarius 0-10°: Righteous, ethical, scholarly, follows Dharma, and adventurous.",
+            "own_sign": "Sagittarius (10-30°) / Pisces: Wise, expansive (Sagittarius), spiritual, intuitive, and compassionate (Pisces).",
+            "debilitated": "Capricorn 5°: Materialistic religion, pragmatic but potentially unethical, liver issues, and rigid beliefs.",
             "friendly_sign": "Respectful, supported by friends.",
             "enemy_sign": "Dogmatic, conflict with teachers.",
             "neutral_sign": "Mixed results, average wealth.",
@@ -1774,7 +1811,7 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Gram Greem Graum Sah Gurave Namah / Om Grum Gurave Namah",
             "stotra": "Guru Stotram / Dakshinamurthy Stotram",
-            "gemstone": "Yellow Sapphire (Pukhraj / Pushparaga) | Yellow Sapphire (Pukhraj)",
+            "gemstone": "Yellow Sapphire (Pukhraj / Pushparaga)",
             "deity": "Dakshinamurthy / Vishnu / Brihaspati / Brahma",
             "fast": "Thursday",
             "donation": "Saffron, Turmeric, Chana Dal, Gold, Yellow Cloth",
@@ -1785,29 +1822,75 @@ PLANETS = {
         "karmic_patterns": "Past life teaching/religious karma. Debt to gurus and children.",
         "nadi_insights": "With Ketu: Moksha marga (Path of Liberation); With Mars: Brigham (Leader).",
         "avasthas": {
-            "balya": "Learning wisdom",
-            "kumara": "Active teaching",
-            "yuva": "Supreme authority",
-            "vriddha": "Retired sage",
-            "mrita": "Loss of hope",
+            "baladi": {
+                "balya": "Infant (0°-6°): 1/4 effect; developing wisdom.",
+                "kumara": "Adolescent (6°-12°): 1/2 effect; focus on education.",
+                "yuva": "Young (12°-18°): Full effect; peak grace and wealth.",
+                "vriddha": "Old (18°-24°): Wisdom remains but energy wanes.",
+                "mrita": "Dead (24°-30°): Loss of expansion; metabolic issues.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: High awareness, righteous guidance.",
+                "swapna": "Dreaming: Spiritual intuition, fluctuating luck.",
+                "sushupti": "Sleeping: Dogmatism, lack of growth.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme wisdom, vast wealth, divine favor.",
+                "swastha": "Own Sign: Contentment, ethics, financial stability.",
+                "mudita": "Friendly Sign: Social gain, happy family life.",
+                "shanta": "Benefic Vargs: Inner peace, spiritual progress.",
+                "shakta": "Good Strength: Capacity to bestow blessings.",
+                "peedya": "End of sign: Liver troubles, legal friction.",
+                "deena": "Debilitated: Misfortune, false gurus, poverty.",
+                "vikala": "With malefics: Confusion, loss of progeny.",
+                "khala": "Defeated: Loss of honor and wealth.",
+                "kopi": "Combust: Suppressed wisdom, frustration with gurus.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With malefics in 5th: Grief for children, loss of faith.",
+                "garvita": "In Exaltation/Moolatrikona: Proud of knowledge/status.",
+                "kshudhita": "In Enemy sign: Financial lack, hunger for growth.",
+                "trushita": "In Watery sign with enemy: Blood issues, greed.",
+                "mudita": "In Friend's sign: Noble friends and general joy.",
+                "kshobhita": "With Malefics: Religious conflict and debate.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Scholarly and wealthy; respected advisor.",
+                "upavesana": "Skill in debate and success in government.",
+                "netrapani": "Lack of focus; potential for loss of legacy.",
+                "prakasana": "Famous, wealthy, and highly virtuous.",
+                "gamana": "Traveling for pilgrimage and teaching.",
+                "agamana": "Steady wealth and domestic happiness.",
+                "sabha": "Eloquent oratory; leader in assemblies.",
+                "agama": "Loss of reputation; conflict with students.",
+                "bhojana": "High status, fine foods, and luxury.",
+                "nrityalipsa": "Interest in fine arts and refined knowledge.",
+                "kautuka": "Prosperous, joyful, and highly learned.",
+                "nidra": "Poverty, sickness, and mental dullness.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Venus": {
         "name": "Venus",
-        "sanskrit_name": "Śukra",
+        "sanskrit_name": "Shukra",
         "synonyms": [
             "Bhargava",
             "Bhrigusuta",
             "Kavi",
-            "Sit",
+            "Sita",
             "Asuracharya",
             "Kama",
             "Kalatra",
             "Usanas",
             "Daityaguru",
             "Kavya",
-            "Sveta",
-            "Puspavan",
+            "Shveta",
+            "Pushpavan",
             "Surashatruguru",
             "Ditisutaguru",
         ],
@@ -1820,17 +1903,16 @@ PLANETS = {
             "dosha": "Kapha & Vata (Phlegm & Wind; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Moola (Vegetable/Roots; BPHS Ch. 3)",
             "sapta_dhatu": "Semen/Reproductive Fluids (Shukra/Virya; BPHS Ch. 3)",
-            "abode": "Bedrooms / Cinema / Art Gallery (Shayanagara; BPHS Ch. 3) | Cinema / Art "
-            "Gallery / Bedroom",
-            "sensory_organ": "Taste (Rasa; BPHS Ch. 3) | Taste (Rasa)",
+            "cabinet_role": "Minister (Mantri; BPHS Ch. 3)",
+            "abode": "Bedrooms / Cinema / Art Gallery (Shayanagara; BPHS Ch. 3)",
+            "sensory_organ": "Taste (Rasa; BPHS Ch. 3)",
             "adhidevata": "Indra (King of Gods; BPHS Ch. 3)",
             "pratyadhidevata": "Indrani / Sachi / Lakshmi (BPHS Ch. 3)",
             "deity_association": "Lakshmi / Indrani / Sachi",
             "moolatrikona_range": "Libra, 0° - 15° (BPHS Ch. 3)",
             "temperament": "Easy-going (Sukha; Garga Hora)",
             "direction": "South-East (Agneya; BPHS Ch. 3)",
-            "color": "Variegated / White (Chitra; BPHS Ch. 3) | Variegated/White (Chitra; BPHS Ch. "
-            "3)",
+            "color": "Variegated / White (Chitra; BPHS Ch. 3)",
             "metal": "Silver (Rajata; BPHS Ch. 3)",
             "gemstone": "Diamond (Vajra; BPHS Ch. 3)",
             "taste": "Sour (Amla; BPHS Ch. 3)",
@@ -1851,105 +1933,108 @@ PLANETS = {
             "bird": "Dove / Parrot",
             "animal": "Horse / Cow / Peacock",
             "yantra": "Shukra Yantra",
-            "symbol": "Hand Mirror / Pentagram | Flower / Star",
+            "symbol": "Hand Mirror / Pentagram",
             "profession": "Artist / Musician / Actor / Jeweler / Diplomat",
             "body_constitution": "Semen/Reproductive Fluids (Virya; BPHS Ch. 3)",
             "mantra": "Om Dram Dreem Draum Sah Shukraya Namah",
             "residence": "Bedrooms (Shayanagara; BPHS Ch. 3)",
         },
         "karakas": [
-            "Spouse (Kalatra; BPHS Ch. 3)",
+            "Wife (Kalatra; BPHS Ch. 3)",
             "Marriage (Vivaha)",
             "Vehicle (Vahana)",
             "Pleasure (Kama)",
-            "Luxury",
-            "Arts/Music (Kala)",
+            "Luxury (Bhoga)",
+            "Fine Arts (Kala)",
             "Semen (Virya)",
             "Eyes (Netra)",
-            "Bedroom",
-            "Flowers",
-            "Fragrance",
-            "South-East Direction",
-            "Poetry",
-            "Beauty",
-            "Wealth (Liquid assets)",
-            "Cows",
-            "Ornaments",
-            "Sexual Pleasure",
-            "Kidney",
-            "Dance",
-            "Cinema",
-            "Musical instruments",
-            "Painting",
-            "Attraction",
+            "Bedroom (Shayanagara)",
+            "Flowers (Pushpa)",
+            "Fragrance (Gandha)",
+            "South-East Direction (Agneya)",
+            "Poetry (Kavya)",
+            "Beauty (Soundarya)",
+            "Wealth (Dhana - as liquid assets)",
+            "Cows (Go)",
+            "Ornaments (Abharana)",
+            "Garments (Vastra)",
+            "Kidneys / Reproductive organs",
+            "Dance (Nritya)",
+            "Music (Gita)",
+            "Attraction (Akarshana)",
             "Hidden desires",
-            "Pearls",
-            "Silver",
-            "Singing",
+            "Silver (Rajata)",
+            "Diamond (Vajra)",
+            "Shakti (Creative feminine power)",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Venus is charming, has a splendorous "
-            "physique, fine eyes, is poetic, phlegmatic, "
-            "and has curly hair.",
-            "Shukra Hora": "Focuses on 'Sanjivani Vidya' (Restorative knowledge). Rules "
-            "rejuvenation and 'Vaisya' karma (Gold/Silver trade). | "
-            "Focuses on 'Sanjivani Vidya' (Restorative knowledge). Rules "
-            "rejuvenation, alternative medicine, and 'Vaisya' karma "
-            "(Gold/Silver trade). Favorable for artistic start-ups and "
-            "luxury ventures.",
-            "Bhrigu Nandi Nadi": "Signifies 'Wife' in a male chart. 'Shukra-Rahu' "
-            "conjunction indicates 'inter-caste' or unconventional "
-            "marriage. 'Shukra-Mangal' indicates intense passion.",
-            "Garga Hora": "Giver of 'Malavya Yoga'. In 6th house, makes one 'enemy-less "
-            "but sickly'. In 12th, 'wealthy but indulgent'. In Lagna, "
-            "beautiful and long-lived.",
-            "Agastya Nadi": "Represents 'Maya' (Illusion) and material attachment. "
-            "Strong Venus is crucial for successful 'Grihasta Dharma'. "
-            "Possessor of 'Sanjivani Vidya'. | Represents 'Maya' "
-            "(Illusion) and material attachment. Strong Venus is crucial "
-            "for successful 'Grihasta Dharma' (Householder life).",
-            "Bhrigu Sutras": "In 1st house, 'expert in mathematics, long-lived, loved by "
-            "women'. In 7th, 'fond of quarrel' (Karako Bhava Nashaya). "
-            "In 4th, possesses vehicles. | In 1st house, 'expert in "
-            "mathematics, long-lived, loved by women'. In 7th, 'fond of "
-            "quarrel' (Karako Bhava Nashaya). In 4th, possesses "
-            "vehicles and happiness.",
-            "Kasyapa Hora": "Ruler of 'Ojas' (Vital fluid). Loss of Venus energy leads "
-            "to depleted immunity. Signifies 'Mantra Shakti'. | Ruler of "
-            "'Ojas' (Vital fluid). Loss of Venus energy leads to "
-            "depleted immunity. Signifies 'Mantra Shakti' (Power of "
-            "spells/charms).",
-            "Narada Purana": "Guru of the Asuras. Bestows poetic ability (Kavitva) and "
-            "political wisdom (Niti). Worship brings lasting wealth and "
-            "grace (Shri).",
-            "Suka Nadi": "In 5th house, predicts the native will marry a classmate or "
-            "professor. In 2nd, signifies being born with a 'Silver Spoon'. "
-            "| In 5th house, predicts the native will marry a classmate or "
-            "have an affair with a professor. In 2nd, signifies being born "
-            "with a 'Silver Spoon'.",
-            "Saptarshi Nadi": "Venus represents 'Bhoga' (Enjoyment). Strong in 4th gives "
-            "'Vahana' and popularity. Conjunction with nodes indicates "
-            "past-life partner interference. | Venus represents "
-            "'Bhoga' (Enjoyment). Strong in 4th gives 'Vahana' "
-            "(Vehicles) and public popularity. Conjunction with nodes "
-            "indicates past-life partner interference.",
-            "Lomasa Samhita": "In Libra Lagna, Venus bestows 'Hridaya Shuddhi'. In 12th, "
-            "'Shayana Sukha' are high, but expenditure is 'Adharmic' "
-            "if afflicted. | In Libra Lagna, Venus bestows 'Hridaya "
-            "Shuddhi' (Purity of heart). In 12th, 'Shayana Sukha' (Bed "
-            "pleasures) are high, but expenditure is 'Adharmic' if "
-            "afflicted.",
-            "Atri Nadi": "Reveals the past-life 'Rina' (Debt) toward the feminine "
-            "divine. Remedies involve serving girls and 'Lakshmi Aradhana'. "
-            "| Reveals the past-life 'Rina' (Debt) toward the feminine "
-            "divine. Remedies involve serving girls, donating white items, "
-            "and 'Lakshmi Aradhana'.",
+            "BPHS (Maharishi Parashara)": "Venus is charming, has a splendorous physique, fine eyes, is poetic, phlegmatic, and has curly hair.",
+            "Shukra Hora": "Focuses on 'Sanjivani Vidya' (Restorative knowledge). Rules rejuvenation, alternative medicine, and 'Vaisya' karma (Gold/Silver trade). Favorable for artistic start-ups and luxury ventures.",
+            "Bhrigu Nandi Nadi": "Signifies 'Wife' in a male chart. 'Shukra-Rahu' conjunction indicates 'inter-caste' or unconventional marriage. 'Shukra-Mangal' indicates intense passion.",
+            "Garga Hora": "Giver of 'Malavya Yoga'. In 6th house, makes one 'enemy-less but sickly'. In 12th, 'wealthy but indulgent'. In Lagna, beautiful and long-lived.",
+            "Agastya Nadi": "Represents 'Maya' (Illusion) and material attachment. Strong Venus is crucial for successful 'Grihasta Dharma' (Householder life). Possessor of 'Sanjivani Vidya'.",
+            "Bhrigu Sutras": "In 1st house, 'expert in mathematics, long-lived, loved by women'. In 7th, 'fond of quarrel' (Karako Bhava Nashaya). In 4th, possesses vehicles and happiness.",
+            "Kasyapa Hora": "Ruler of 'Ojas' (Vital fluid). Loss of Venus energy leads to depleted immunity. Signifies 'Mantra Shakti' (Power of spells/charms).",
+            "Narada Purana": "Guru of the Asuras. Bestows poetic ability (Kavitva) and political wisdom (Niti). Worship brings lasting wealth and grace (Shri).",
+            "Suka Nadi": "In 5th house, predicts the native will marry a classmate or have an affair with a professor. In 2nd, signifies being born with a 'Silver Spoon'.",
+            "Saptarshi Nadi": "Venus represents 'Bhoga' (Enjoyment). Strong in 4th gives 'Vahana' (Vehicles) and public popularity. Conjunction with nodes indicates past-life partner interference.",
+            "Lomasa Samhita": "In Libra Lagna, Venus bestows 'Hridaya Shuddhi' (Purity of heart). In 12th, 'Shayana Sukha' (Bed pleasures) are high, but expenditure is 'Adharmic' if afflicted.",
+            "Atri Nadi": "Reveals the past-life 'Rina' (Debt) toward the feminine divine. Remedies involve serving girls, donating white items, and 'Lakshmi Aradhana'.",
         },
-        "description": "The planet of love, beauty, and refinement. Venus represents the Lover, the Artist, "
-        "and the Guru of Asuras. It rules love, marriage, and material comforts. It is the "
-        "planet of passion and diplomacy. | Venus represents the Lover, the Artist, and the "
-        "Guru of Asuras. It rules love, beauty, marriage, and material comforts. It is the "
-        "planet of passion, diplomacy, and refinement.",
+        "avasthas": {
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing charm; artistic seeds.",
+                "kumara": "Adolescent (6°-12°): Peak romantic and creative expression.",
+                "yuva": "Young (12°-18°): Supreme luxury, marriage, and artistic fame.",
+                "vriddha": "Old (18°-24°): Mature aesthetics; detachment from physical.",
+                "mrita": "Dead (24°-30°): Loss of charm; reproductive issues; lack of joy.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Absolute artistic mastery and luck.",
+                "swapna": "Dreaming: Productive creativity; fluctuating relationships.",
+                "sushupti": "Sleeping: Lack of taste; relationship friction.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme luxury, fame, and divine beauty.",
+                "swastha": "Own Sign: Marital bliss and aesthetic comfort.",
+                "mudita": "Friendly Sign: Success through social circles and arts.",
+                "shanta": "Benefic Vargs: Peaceful creative growth.",
+                "shakta": "Good Strength: Capacity to manifest desires.",
+                "peedya": "End of sign: Friction in love, vehicle issues.",
+                "deena": "Debilitated: Addiction, loss of character, poverty.",
+                "vikala": "With malefics: Scandals, reproductive trials.",
+                "khala": "Defeated: Total loss of wealth/status.",
+                "kopi": "Combust: Burnt-out desire; suppressed artistic urge.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With malefics in 5th: Obstacles to love/progeny; blocks.",
+                "garvita": "In Exaltation: Pride in beauty and status.",
+                "kshudhita": "In Enemy sign: Lack of sensual fulfillment, poverty.",
+                "trushita": "In Watery sign with malefic: Reproductive/urinary issues.",
+                "mudita": "In Friend's sign: High status, fame, luxury.",
+                "kshobhita": "With Malefics: Marital separation and social disgrace.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Prosperous but potentially fearful mind.",
+                "upavesana": "Wealth and respected artistic status.",
+                "netrapani": "Victory over rivals; wise advisor status.",
+                "prakasana": "Famous artist / jewelry expert / diplomat.",
+                "gamana": "Travel for pleasure, beauty, and arts.",
+                "agamana": "Success in regaining lost wealth or love.",
+                "sabha": "Honored as advisor or diplomat at court.",
+                "agama": "Stability in family life and joy.",
+                "bhojana": "Gains from relatives and fine foods.",
+                "nrityalipsa": "Interest in fine arts, music, and dance.",
+                "kautuka": "Success in love, arts, and vehicles.",
+                "nidra": "Loss of wealth and marital peace.",
+                "citation": "BPHS Ch. 45",
+            },
+        },
+        "description": "The Planet of love, beauty, and refinement. Venus represents the Lover, the Artist, and the Guru of Asuras (Shukracharya). It rules love, marriage, material comforts, and the aesthetic sense.",
         "psychological_profile": {
             "strengths": [
                 "Love",
@@ -1973,86 +2058,53 @@ PLANETS = {
                 "Greed",
                 "Addiction",
             ],
-            "mental_tendencies": "Artistic, Romantic, Pleasure-seeking, Social, "
-            "compromising, poetic, peace-loving.",
+            "mental_tendencies": "Artistic, Romantic, Pleasure-seeking, Social, compromising, poetic, peace-loving.",
         },
         "house_effects": {
-            "1st": "Handsome/Beautiful exterior, magnetic charm, interest in arts, magnetic "
-            "personality.",
+            "1st": "Handsome/Beautiful exterior, magnetic charm, interest in arts, magnetic personality.",
             "2nd": "Wealth from women/arts, poetic speech, sweet voice, fond of luxury.",
-            "3rd": "Artistic siblings, success in music/dance, pleasant voice, frequent "
-            "travel.",
-            "4th": "Supreme domestic happiness, inheritance, high-end vehicles, comfortable "
-            "home.",
-            "5th": "Sharp creative intelligence, virtuous daughters, success in speculation, "
-            "master of mantras.",
-            "6th": "Vanquishes enemies through diplomacy, maternal aunt's prosperity, "
-            "marital friction potentially.",
-            "7th": "Handsome spouse, gain through marriage, diplomatic success, high public "
-            "status.",
-            "8th": "Long life, secret wealth from women, deep researcher, peaceful passing, "
-            "occult interest.",
-            "9th": "Artistic dharma, teacher of fine arts, wealthy father, pilgrimages to "
-            "beautiful places.",
+            "3rd": "Artistic siblings, success in music/dance, pleasant voice, frequent travel.",
+            "4th": "Supreme domestic happiness, inheritance, high-end vehicles, comfortable home.",
+            "5th": "Sharp creative intelligence, virtuous daughters, success in speculation, master of mantras.",
+            "6th": "Vanquishes enemies through diplomacy, maternal aunt's prosperity, marital friction potentially.",
+            "7th": "Handsome spouse, gain through marriage, diplomatic success, high public status.",
+            "8th": "Long life, secret wealth from women, deep researcher, peaceful passing, occult interest.",
+            "9th": "Artistic dharma, teacher of fine arts, wealthy father, pilgrimages to beautiful places.",
             "10th": "Supreme success in cinema/arts/luxury, government recognition, famous.",
-            "11th": "Huge gains from women/arts, fulfill ambitions, noble friends, luxury "
-            "acquisitions.",
-            "12th": "Expenses on luxury/travel, supreme spiritual journey through bhakti, "
-            "foreign pleasures.",
+            "11th": "Huge gains from women/arts, fulfill ambitions, noble friends, luxury acquisitions.",
+            "12th": "Expenses on luxury/travel, supreme spiritual journey through bhakti, foreign pleasures.",
         },
         "sign_effects": {
-            "Aries": "Passionate communicator, competitive beauty, interest in visual arts, "
-            "independent in love.",
-            "Taurus": "Own sign. Stable wealth, artistic loyalty, deep sensual pleasure, "
-            "loyal.",
+            "Aries": "Passionate communicator, competitive beauty, interest in visual arts, independent in love.",
+            "Taurus": "Own sign. Stable wealth, artistic loyalty, deep sensual pleasure, loyal.",
             "Gemini": "Witty lover, versatile artist, success in trade, intellectual romance.",
-            "Cancer": "Nurturing love, emotional artist, deep attachment to home, "
-            "compassionate partner.",
+            "Cancer": "Nurturing love, emotional artist, deep attachment to home, compassionate partner.",
             "Leo": "Regal beauty, magnetic artist, ambitious status, generous lover.",
-            "Virgo": "Debilitated. Critical in love, analytical artist, reproductive health "
-            "struggles, calculating.",
-            "Libra": "Moolatrikona/Own sign. Balanced diplomat, social grace, aesthetic "
-            "master, fair trader.",
-            "Scorpio": "Intense passion, secret researcher, transformative power, deep "
-            "addiction potentially.",
-            "Sagittarius": "Philosophical lover, adventurous artist, truth-seeking beauty, "
-            "scholar.",
-            "Capricorn": "Pragmatic artist, disciplined materialist, industrial beauty, "
-            "long-lasting status.",
+            "Virgo": "Debilitated. Critical in love, analytical artist, reproductive health struggles, calculating.",
+            "Libra": "Moolatrikona/Own sign. Balanced diplomat, social grace, aesthetic master, fair trader.",
+            "Scorpio": "Intense passion, secret researcher, transformative power, deep addiction potentially.",
+            "Sagittarius": "Philosophical lover, adventurous artist, truth-seeking beauty, scholar.",
+            "Capricorn": "Pragmatic artist, disciplined materialist, industrial beauty, long-lasting status.",
             "Aquarius": "Scientific artist, humanitarian rebel, innovative communication.",
-            "Pisces": "Exalted. Universal love, creative genius, spiritual devotion, selfless "
-            "service, intuitive art.",
+            "Pisces": "Exalted. Universal love, creative genius, spiritual devotion, selfless service, intuitive art.",
         },
         "nakshatra_nuances": {
-            "Bharani": "Extreme creativity, focus on birth/death, intense artistic "
-            "expression.",
-            "Purva Phalguni": "Regal luxury, relaxation, success in high "
-            "administration/arts.",
+            "Bharani": "Extreme creativity, focus on birth/death, intense artistic expression.",
+            "Purva Phalguni": "Regal luxury, relaxation, success in high administration/arts.",
             "Purvashadha": "Invincible beauty, success in foreign lands, deep devotion.",
-            "Revati": "Compassionate artist, final journey counselor, spiritual "
-            "communicator.",
-            "Rohini": "Massive wealth through arts, attractive personality, extension of "
-            "beauty.",
-            "Chitra": "Brilliant architecture through labor, sharp craftsmanship, "
-            "structured brilliance.",
+            "Revati": "Compassionate artist, final journey counselor, spiritual communicator.",
+            "Rohini": "Massive wealth through arts, attractive personality, extension of beauty.",
+            "Chitra": "Brilliant architecture through labor, sharp craftsmanship, structured brilliance.",
         },
         "conjunctions": {
-            "With Sun": "High status in arts, burnt desires potentially, royal patronage, "
-            "creative ego.",
-            "With Moon": "Supreme artistic vision, emotional beauty, success in liquid "
-            "trades/cinema.",
-            "With Mars": "Shukra-Mangala. Intense passion, volatile relationships, creative "
-            "fire, technical skill.",
-            "With Mercury": "Lakshmi-Narayana Yoga. Scientific beauty, mathematical commerce, "
-            "master diplomat.",
-            "With Jupiter": "Knowledge & Wealth. Success in law/teaching, large wealth, "
-            "virtuous partner.",
-            "With Saturn": "Cold/Mature romance, artistic discipline, gain from old women, "
-            "structured pleasure.",
-            "With Rahu": "Unconventional love, inter-caste marriage, success in "
-            "cinema/fashion/AI art.",
-            "With Ketu": "Detached beauty, spiritual renunciation, introverted artist, search "
-            "for moksha.",
+            "With Sun": "High status in arts, burnt desires potentially, royal patronage, creative ego.",
+            "With Moon": "Supreme artistic vision, emotional beauty, success in liquid trades/cinema.",
+            "With Mars": "Shukra-Mangala. Intense passion, volatile relationships, creative fire, technical skill.",
+            "With Mercury": "Lakshmi-Narayana Yoga. Scientific beauty, mathematical commerce, master diplomat.",
+            "With Jupiter": "Knowledge & Wealth. Success in law/teaching, large wealth, virtuous partner.",
+            "With Saturn": "Cold/Mature romance, artistic discipline, gain from old women, structured pleasure.",
+            "With Rahu": "Unconventional love, inter-caste marriage, success in cinema/fashion/AI art.",
+            "With Ketu": "Detached beauty, spiritual renunciation, introverted artist, search for moksha.",
         },
         "favorable_placement": {
             "houses": [1, 2, 3, 4, 5, 7, 9, 10, 11, 12],
@@ -2065,65 +2117,37 @@ PLANETS = {
                 "Aquarius",
                 "Capricorn",
             ],
-            "detailed_effects": "Artistic success, happy marriage, vehicles, luxury, "
-            "fame. | Marital bliss, wealth, vehicles, artistic "
-            "fame, happiness.",
+            "detailed_effects": "Artistic success, happy marriage, vehicles, luxury, fame.",
         },
         "unfavorable_placement": {
             "signs": ["Virgo", "Scorpio", "Leo", "Cancer"],
             "houses": [6, 8],
-            "detailed_effects": "Venereal diseases, marital strife, financial "
-            "scandal, eye issues. | Scandals, diabetes, urine "
-            "trouble, marital discord, addiction.",
+            "detailed_effects": "Scandals, diabetes, urine trouble, marital discord, addiction.",
         },
         "neutral_placement": {
             "signs": ["Aries", "Sagittarius", "Scorpio"],
             "houses": [3, 10, 11],
-            "detailed_effects": "Moderate results. | Mixed results, professional success "
-            "in arts, gain from women.",
+            "detailed_effects": "Mixed results, professional success in arts, gain from women.",
         },
-        "retrograde_effects": "Unconventional artistic taste, rethinking relationships, deep hidden desires, "
-        "unique beauty. | Revisiting past relationships, unconventional love, intense "
-        "artistic drive, rethinking values, delays in marriage.",
-        "combust_effects": "Frustrated passion, issues with the spouse, creativity that is hard to manifest "
-        "externally, reproductive issues. | Frustrated love, hidden desires, burnout in "
-        "relationships, ego issues in marriage, kidney issues.",
+        "retrograde_effects": "Revisiting past relationships, unconventional love, intense artistic drive, rethinking values, delays in marriage.",
+        "combust_effects": "Frustrated love, hidden desires, burnout in relationships, ego issues in marriage, kidney issues.",
         "yogas": {
             "raja_yogas": "Malavya Yoga (Panchamahapurusha), Lakshmi Yoga (with wealthy planets)",
-            "dhana_yogas": "With Mercury (Lakshmi Yoga) | With Mercury (Lakshmi-Narayana Yoga), "
-            "Vasumati Yoga",
-            "special_yogas": "Saraswati Yoga (with Jupiter/Mercury) | Bheri Yoga, Amala Yoga (in "
-            "10th)",
+            "dhana_yogas": "Lakshmi-Narayana Yoga, Vasumati Yoga",
+            "special_yogas": "Saraswati Yoga (with Jupiter/Mercury), Bheri Yoga, Amala Yoga (in 10th)",
             "neecha_bhanga": "In Kendra from Lagna/Moon",
         },
         "dasha_effects": {
-            "vimshottari": "20 Years: Period of artistic rise, marriage, luxury, comfort, "
-            "and social success. | 20 Years: Period of luxury, marriage, "
-            "vehicles, romance, and artistic pursuits. Can be indulgent."
+            "vimshottari": "20 Years: Period of luxury, marriage, vehicles, romance, and artistic pursuits. Can be indulgent."
         },
-        "spiritual_significance": "Represents Bhakti Yoga (Path of Devotion). Transmutes lust (Kama) into "
-        "Divine Love (Prema). Signifies Tantra and Sanjivani Vidya.",
+        "spiritual_significance": "Represents Bhakti Yoga (Path of Devotion). Transmutes lust (Kama) into Divine Love (Prema). Signifies Tantra and Sanjivani Vidya.",
         "detailed_effects_by_dignity": {
-            "exalted": "Pisces 27°: Universal love, creative genius, spiritual "
-            "devotion, intuitive art. | In Pisces (27°): Universal "
-            "love, creative genius, spiritual devotion, selfless "
-            "service, high luxury, intuitive art.",
-            "moolatrikona": "Libra 0-15°: Balanced relationships, sense of "
-            "justice, aesthetic mastery, fair trade. | In "
-            "Libra (0-15°): Balanced relationships, strong "
-            "sense of justice, aesthetic mastery, social "
-            "grace, fair trade.",
-            "own_sign": "Taurus/Libra: Sensual, loyal, artistic, wealthy, "
-            "social grace. | In Taurus/Libra: Sensual, loyal, "
-            "artistic, wealthy, fixed assets (Taurus) / trade "
-            "(Libra).",
-            "debilitated": "Virgo 27°: Critical in love, calculating, "
-            "reproductive health issues, scandal. | In Virgo "
-            "(27°): Critical in love, calculating in "
-            "relationships, reproductive health issues, "
-            "scandal, intestinal weakness.",
+            "exalted": "Pisces 27°: Universal love, creative genius, spiritual devotion, selfless service, high luxury, intuitive art.",
+            "moolatrikona": "Libra 0-15°: Balanced relationships, strong sense of justice, aesthetic mastery, social grace, fair trader.",
+            "own_sign": "Taurus/Libra: Sensual, loyal, artistic, wealthy, fixed assets (Taurus) / trade (Libra).",
+            "debilitated": "Virgo 27°: Critical in love, calculating in relationships, reproductive health issues, scandal, intestinal weakness.",
             "friendly_sign": "Comfortable, enjoys pleasures, good social life.",
-            "enemy_sign": "Dissatisfied, forced aesthetic, relationship " "friction.",
+            "enemy_sign": "Dissatisfied, forced aesthetic, relationship friction.",
         },
         "relationships": {
             "friends": ["Mercury", "Saturn", "Rahu (Nadi friend)"],
@@ -2133,28 +2157,15 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Dram Dreem Draum Sah Shukraya Namah / Om Shum Shukraya Namah",
             "stotra": "Shukra Kavacham / Sri Suktam",
-            "gemstone": "Diamond (Heera / Vajra) | Diamond (Heera)",
+            "gemstone": "Diamond (Heera / Vajra)",
             "deity": "Lakshmi / Parvati / Durga / Shukracharya",
             "fast": "Friday",
             "donation": "Rice, Ghee, White Cloth, Curd, Silver, Sandalwood",
             "ritual": "Sri Suktam chanting; Serving young girls; Feeding cows",
         },
-        "myths_puranic_stories": "Guru of Demons (Shukracharya). Possessor of Sanjivani Vidya. Swallowed by "
-        "Shiva. Blinded in one eye by Vamana. | Guru of Demons (Shukracharya). "
-        "Possessor of Sanjivani Vidya (Resurrection). Swallowed by Shiva. Blinded in "
-        "one eye by Vamana.",
-        "karmic_patterns": "Past life relationship karma, devotion vs indulgence. Debt toward the feminine "
-        "divine.",
-        "nadi_insights": "With Saturn: Cold marriage; With Ketu: Spiritual love/Renunciation; With Mars: "
-        "Passionate but conflict-prone. | With Saturn: Cold marriage; With Ketu: Spiritual "
-        "love/Renunciation of pleasure; With Mars: Passion ate but conflict-prone.",
-        "avasthas": {
-            "balya": "Developing taste",
-            "kumara": "Active romance",
-            "yuva": "Peak pleasure",
-            "vriddha": "Mature love",
-            "mrita": "Loss of libido",
-        },
+        "myths_puranic_stories": "Guru of Demons (Shukracharya). Possessor of Sanjivani Vidya (Resurrection). Swallowed by Shiva. Blinded in one eye by Vamana.",
+        "karmic_patterns": "Past life relationship karma, devotion vs indulgence. Debt toward the feminine divine.",
+        "nadi_insights": "With Saturn: Cold marriage; With Ketu: Spiritual love/Renunciation of pleasure; With Mars: Passionate but conflict-prone.",
     },
     "Saturn": {
         "name": "Saturn",
@@ -2182,20 +2193,18 @@ PLANETS = {
         "nature": {
             "guna": "Tamas (Inertia/Darkness; BPHS Ch. 3)",
             "element": "Air (Vayu Tattva; BPHS Ch. 3)",
-            "malefic_benefic": "Natural Malefic (Papa Graha / Krura) | Natural Malefic (Papa "
-            "Graha)",
+            "malefic_benefic": "Natural Malefic (Papa Graha / Krura)",
             "caste": "Shudra (Service/Labor; BPHS Ch. 3)",
             "gender": "Neuter (Napumsaka; BPHS Ch. 3)",
             "dosha": "Vata (Wind; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Dhatu (Mineral/Metal; BPHS Ch. 3)",
             "sapta_dhatu": "Muscles/Nerves/Tendons (Snayu; BPHS Ch. 3)",
-            "abode": "Filthy ground / Rubbish heaps / Slums / Prisons (Uchhishta; BPHS Ch. 3) | "
-            "Slums / Mines / Prisons",
-            "sensory_organ": "Touch (Sparsha; BPHS Ch. 3) | Touch (Sparsha)",
+            "cabinet_role": "Servant (Preshya; BPHS Ch. 3)",
+            "abode": "Filthy ground / Rubbish heaps / Slums / Prisons (Uchhishta; BPHS Ch. 3)",
+            "sensory_organ": "Touch (Sparsha; BPHS Ch. 3)",
             "adhidevata": "Yama (God of Death/Dharma; BPHS Ch. 3)",
             "pratyadhidevata": "Prajapati / Brahma (BPHS Ch. 3)",
-            "deity_association": "Yama / Shiva / Hanuman / Kurma Avatar | Yama / Brahma / "
-            "Prajapati / Hanuman",
+            "deity_association": "Yama / Shiva / Hanuman / Kurma Avatar",
             "moolatrikona_range": "Aquarius, 0° - 20° (BPHS Ch. 3)",
             "temperament": "Cruel/Sorrowful (Krura; Garga Hora)",
             "direction": "West (Paschima; BPHS Ch. 3)",
@@ -2206,7 +2215,7 @@ PLANETS = {
             "season": "Shishira (Late Winter; BPHS Ch. 3)",
             "time": "Night (Ratri; BPHS Ch. 3)",
             "age": "100 Years (Very Old; BPHS Ch. 3)",
-            "height": "Tall / Emaciated (Dirgha; BPHS Ch. 3) | Tall (Dirgha; BPHS Ch. 3)",
+            "height": "Tall / Emaciated (Dirgha; BPHS Ch. 3)",
             "varna": "Black (Krishna; BPHS Ch. 3)",
             "gotra": "Kashyapa",
             "tree": "Shami (Prosopis Cineraria)",
@@ -2216,11 +2225,11 @@ PLANETS = {
             "motion": "Slow (Manda)",
             "gaze": "Downward",
             "quality": "Contracting / Restrictive",
-            "shape": "Thin / Long | Long/Thin",
+            "shape": "Thin / Long",
             "bird": "Crow / Vulture / Raven",
             "animal": "Buffalo / Donkey / Crow / Dog",
             "yantra": "Shani Yantra",
-            "symbol": "Scythe / Bow / Donkey | Sickle / Crow",
+            "symbol": "Scythe / Bow / Donkey",
             "profession": "Laborer / Servant / Miner / Monk / Judge",
             "body_constitution": "Muscles/Nerves (Snayu; BPHS Ch. 3)",
             "mantra": "Om Pram Preem Praum Sah Shanaye Namah",
@@ -2241,7 +2250,7 @@ PLANETS = {
             "Chronic diseases",
             "Tradition",
             "Fear",
-            "West Direction",
+            "West Direction (Paschima)",
             "Iron / Steel",
             "Servitude",
             "Oil / Coal",
@@ -2250,7 +2259,6 @@ PLANETS = {
             "Hardship",
             "Livelihood (Karma)",
             "Bones / Teeth / Nerves",
-            "Oils",
             "Labor",
             "Renunciation",
             "Old Age",
@@ -2259,64 +2267,74 @@ PLANETS = {
             "Debt",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Saturn has an emaciated and long physique, "
-            "tawny eyes, is windy in temperament, has big "
-            "teeth, is indolent, lame, and has coarse "
-            "hair.",
-            "Agastya Nadi": "Represents 'Vairagya' (Detachment). Strong Saturn is "
-            "needed for Moksha. Affliction causes chronic diseases. "
-            "With Moon, it causes 'Punarphoo'. | Represents 'Vairagya' "
-            "(Detachment). Strong Saturn is needed for Moksha. "
-            "Affliction causes chronic diseases. With Moon, it causes "
-            "'Punarphoo' (Grief/Delay).",
-            "Bhrigu Nandi Nadi": "Signifies 'Career/Profession' (Karma). A 'Karmic "
-            "Judge'. Transit in 8th from natal Moon is 'Ashtama "
-            "Shani'. Conjunction with Moon causes delays.",
-            "Garga Hora": "Giver of 'Sasa Yoga'. In 9th house, makes one a 'Yogi' or "
-            "ascetic. In 10th, gives 'Raja Yoga' but with hard work.",
-            "Bhrigu Sutras": "In 1st house, 'sickly in childhood, lazy'. In 12th, "
-            "'squint eye, spendthrift, sinful'.",
-            "Sani Speaking (Nadi Text)": "Saturn reveals the 'Secret of Time' (Kala). "
-            "It slows things down to ensure maturity.",
-            "Narada Purana": "Son of Sun and Chhaya. Worship propitiates ancestors and "
-            "removes 'Pitri Dosha'. Worship on Saturday with sesame "
-            "oil lamp.",
-            "Kashyapa Nadi": "Causative of excreta discharge (Anus). Support from "
-            "enemies if in 11th from planets. Saturn-Moon signifies "
-            "work-driven travel. | Causative of excreta discharge "
-            "(Anus/Elimination). Support from enemies if in 11th from "
-            "planets. Saturn-Moon conjunction signifies work-driven "
-            "constant travel.",
-            "Lomasa Samhita": "Rules over the 'Old' and 'Forgotten'. If aspecting "
-            "Lagna, native associates with older women. Longitude of "
-            "Saturn determines conception timing. | Sometimes cited "
-            "as 'Pitri Karaka' (contrary to Parashara). If aspecting "
-            "Lagna, native associates with older/immoral women. "
-            "Longitude of Saturn determine conception timing.",
-            "Saptarshi Nadi": "The 'Stay' of 30 years in a cycle. Signifies 'Karma' "
-            "that cannot be avoided. Saturn in 10th with Sun "
-            "indicates 'Dispute with Father'. | The 'Stay' of 30 "
-            "years in a sign cycle. Signifies 'Karma' that cannot be "
-            "avoided or bargained. Saturn in 10th with Sun indicates "
-            "'Dispute with Father'.",
-            "Narada Nadi": "Saturn is the planet of 'Vritti' (Profession). Its 7th "
-            "aspect is cold and restrictive, focusing the soul on duty. "
-            "| Saturn is the planet of 'Vritti' (Profession). Its 7th "
-            "aspect is cold and restrictive, focusing the soul on duty "
-            "over material desire.",
-            "Bharadvaja Nadi": "Rules 'Snayu' (Tendons/Nerves). Affliction causes "
-            "paralysis or chronic pain. Signifies 'Nishkama Karma'. "
-            "| Rules 'Snayu' (Tendons/Nerves). Affliction causes "
-            "paralysis or chronic pain. Signifies 'Nishkama Karma' "
-            "(Action without expectation).",
-            "Bhrigu Nadi": "Signifies 'Career/Profession' (Karma). A 'Karmic Judge'. "
-            "Transit in 8th from natal Moon/Ascendant is 'Ashtama Shani' "
-            "(Great suffering).",
+            "BPHS (Maharishi Parashara)": "Saturn has an emaciated and long physique, tawny eyes, is windy in temperament, has big teeth, is indolent, lame, and has coarse hair.",
+            "Agastya Nadi": "Represents 'Vairagya' (Detachment). Strong Saturn is needed for Moksha. Affliction causes chronic diseases. With Moon, it causes 'Punarphoo' (Grief/Delay).",
+            "Bhrigu Nandi Nadi": "Signifies 'Career/Profession' (Karma). A 'Karmic Judge'. Transit in 8th from natal Moon is 'Ashtama Shani'. Conjunction with Moon causes delays.",
+            "Garga Hora": "Giver of 'Sasa Yoga'. In 9th house, makes one a 'Yogi' or ascetic. In 10th, gives 'Raja Yoga' but with hard work.",
+            "Bhrigu Sutras": "In 1st house, 'sickly in childhood, lazy'. In 12th, 'squint eye, spendthrift, sinful'.",
+            "Sani Speaking (Nadi Text)": "Saturn reveals the 'Secret of Time' (Kala). It slows things down to ensure maturity.",
+            "Narada Purana": "Son of Sun and Chhaya. Worship propitiates ancestors and removes 'Pitri Dosha'. Worship on Saturday with sesame oil lamp.",
+            "Kashyapa Nadi": "Causative of excreta discharge (Anus/Elimination). Support from enemies if in 11th from planets. Saturn-Moon conjunction signifies work-driven constant travel.",
+            "Lomasa Samhita": "Rules over the 'Old' and 'Forgotten'. Sometimes cited as 'Pitri Karaka'. If aspecting Lagna, native associates with older/immoral women. Longitude of Saturn determine conception timing.",
+            "Saptarshi Nadi": "The 'Stay' of 30 years in a sign cycle. Signifies 'Karma' that cannot be avoided or bargained. Saturn in 10th with Sun indicates 'Dispute with Father'.",
+            "Narada Nadi": "Saturn is the planet of 'Vritti' (Profession). Its 7th aspect is cold and restrictive, focusing the soul on duty over material desire.",
+            "Bharadvaja Nadi": "Rules 'Snayu' (Tendons/Nerves). Affliction causes paralysis or chronic pain. Signifies 'Nishkama Karma' (Action without expectation).",
+            "Bhrigu Nadi": "Signifies 'Career/Profession' (Karma). A 'Karmic Judge'. Transit in 8th from natal Moon/Ascendant is 'Ashtama Shani' (Great suffering).",
         },
-        "description": "The Lord of Karma and Time. Saturn represents the Judge, the Servant, and the "
-        "Ascetic. It rules discipline, structure, and endurance. It teaches lessons through "
-        "hardship. | Saturn represents the Judge, the Servant, and the Ascetic. It rules "
-        "time, karma, limits, structure, and endurance. It teaches lessons through hardship.",
+        "avasthas": {
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing cold focus; early discipline.",
+                "kumara": "Adolescent (6°-12°): Technical school years; structural learning.",
+                "yuva": "Young (12°-18°): Full authority in labor; invincible endurance.",
+                "vriddha": "Old (18°-24°): Mature wisdom; high detachment.",
+                "mrita": "Dead (24°-30°): Total deprivation; intense bone/nerve pain.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Supreme perseverance and structural success.",
+                "swapna": "Dreaming: Fluctuating efforts; delays in results.",
+                "sushupti": "Sleeping: Laziness; heavy depression; lack of purpose.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme judge; mass leader; industrialist.",
+                "swastha": "Own Sign: Contented worker; disciplined life.",
+                "mudita": "Friendly Sign: Success through elderly friends/tech.",
+                "shanta": "Benefic Vargs: Peaceful detachment from desire.",
+                "shakta": "Good Strength: Capacity to endure any hardship.",
+                "peedya": "End of sign: Chronic health issues; structural collapse.",
+                "deena": "Debilitated: Poverty; loss of moral character; slavery.",
+                "vikala": "With malefics: Cruelty; hidden crimes; bone diseases.",
+                "khala": "Defeated: Total loss of status; public disgrace.",
+                "kopi": "Combust: Bitter resentment; ego burial; hidden suffering.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Sun in 10th: Low status; conflict with authority.",
+                "garvita": "In Exaltation: Pride in achievements and longevity.",
+                "kshudhita": "In Enemy sign: Financial struggle; lack of basics.",
+                "trushita": "In Watery sign with malefic: Urinary/nerve issues.",
+                "mudita": "In Friend's sign: Social respect; professional ease.",
+                "kshobhita": "With Malefics: Mental storms and intense sorrow.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Thirsty, sickly, potentially lazy but potentially wealthy.",
+                "upavesana": "Wealthy, happy, but potentially proud and abusive.",
+                "netrapani": "Wealth from agriculture/labor; happy children.",
+                "prakasana": "Learned in ancient lore; wealthy; virtuous.",
+                "gamana": "Success in foreign lands; wealthy; but potentially sickly.",
+                "agamana": "Stability in family; wealth from old assets.",
+                "sabha": "Honored by the state; judge status; high fame.",
+                "agama": "Loss of wealth; family friction; mental dullness.",
+                "bhojana": "High comfort; gains from servants/animals.",
+                "nrityalipsa": "Interest in rituals; wealthy; but potentially cruel.",
+                "kautuka": "Success in high industry; massive property; happy.",
+                "nidra": "Total poverty; chronic sickness; loss of reputation.",
+                "citation": "BPHS Ch. 45",
+            },
+        },
+        "description": "The Lord of Karma and Time. Saturn represents the Judge, the Servant, and the Ascetic. It rules time, karma, limits, structure, and endurance. It teaches lessons through hardship.",
         "psychological_profile": {
             "strengths": [
                 "Discipline",
@@ -2341,150 +2359,87 @@ PLANETS = {
                 "Cynicism",
                 "Anxiety",
             ],
-            "mental_tendencies": "Serious, Pragmatic, Skeptical, Cautious, "
-            "Melancholic, Conservative.",
+            "mental_tendencies": "Serious, Pragmatic, Skeptical, Cautious, Melancholic, Conservative.",
         },
         "house_effects": {
-            "1st": "Serious disposition, lean body, struggle in early life, gains through "
-            "persistence, matured outlook.",
-            "2nd": "Family responsibilities, delayed wealth, serious speech, cautious in "
-            "spending.",
-            "3rd": "Brave in hardship, serious younger siblings, success in technical "
-            "labor.",
-            "4th": "Heavy domestic responsibility, old/traditional home, deep emotional "
-            "discipline.",
-            "5th": "Delayed progeny, serious mental outlook, interest in ancient "
-            "scriptures.",
-            "6th": "Vanquishes enemies through endurance, success in labor, bone/nerve "
-            "issues.",
-            "7th": "Older/Mature spouse, delayed marriage, serious partnerships, "
-            "long-lasting bonds.",
-            "8th": "Long life, gains from inheritance, interest in deep occult, chronic "
-            "health focus.",
-            "9th": "Traditional religious beliefs, long journeys for duty, serious father "
-            "figures.",
-            "10th": "Highest success through hard work, slow but steady rise, industry "
-            "leader.",
+            "1st": "Serious disposition, lean body, struggle in early life, gains through persistence, matured outlook.",
+            "2nd": "Family responsibilities, delayed wealth, serious speech, cautious in spending.",
+            "3rd": "Brave in hardship, serious younger siblings, success in technical labor.",
+            "4th": "Heavy domestic responsibility, old/traditional home, deep emotional discipline.",
+            "5th": "Delayed progeny, serious mental outlook, interest in ancient scriptures.",
+            "6th": "Vanquishes enemies through endurance, success in labor, bone/nerve issues.",
+            "7th": "Older/Mature spouse, delayed marriage, serious partnerships, long-lasting bonds.",
+            "8th": "Long life, gains from inheritance, interest in deep occult, chronic health focus.",
+            "9th": "Traditional religious beliefs, long journeys for duty, serious father figures.",
+            "10th": "Highest success through hard work, slow but steady rise, industry leader.",
             "11th": "Few but influential elder friends, long-term gains, mass leadership.",
-            "12th": "Solitude-oriented, expenses on old age/charity, foreign travel for "
-            "duty.",
+            "12th": "Solitude-oriented, expenses on old age/charity, foreign travel for duty.",
         },
         "sign_effects": {
-            "Aries": "Debilitated. Frustrated ambition, impulsive mistakes, bone/teeth "
-            "struggles, fear of failure.",
-            "Taurus": "Productive materialist, artistic discipline, success in conservative "
-            "finance.",
-            "Gemini": "Intellectual structure, scientific communicator, success in "
-            "trade/logic.",
+            "Aries": "Debilitated. Frustrated ambition, impulsive mistakes, bone/teeth struggles, fear of failure.",
+            "Taurus": "Productive materialist, artistic discipline, success in conservative finance.",
+            "Gemini": "Intellectual structure, scientific communicator, success in trade/logic.",
             "Cancer": "Emotional discipline, sensitive but cold at home, heavy family duty.",
             "Leo": "Conflict with authority, regal discipline, struggle for recognition.",
             "Virgo": "Analytical perfectionist, dedicated server, success in medicine.",
-            "Libra": "Exalted. Balanced judge, social structure, success in law/justice, "
-            "disciplined fame.",
-            "Scorpio": "Intense researcher, secret discipline, transformative power through "
-            "hardship.",
-            "Sagittarius": "Moralistic ascetic, structured exploration, success in "
-            "law/philosophy.",
-            "Capricorn": "Own sign. Ambitious organizer, supreme industrialist, "
-            "career-driven.",
-            "Aquarius": "Moolatrikona/Own sign. Humanitarian reformer, scientific eccentric, "
-            "social structure.",
+            "Libra": "Exalted. Balanced judge, social structure, success in law/justice, disciplined fame.",
+            "Scorpio": "Intense researcher, secret discipline, transformative power through hardship.",
+            "Sagittarius": "Moralistic ascetic, structured exploration, success in law/philosophy.",
+            "Capricorn": "Own sign. Ambitious organizer, supreme industrialist, career-driven.",
+            "Aquarius": "Moolatrikona/Own sign. Humanitarian reformer, scientific eccentric, social structure.",
             "Pisces": "Spiritual ascetic, universal structures, compassionate discipline.",
         },
         "nakshatra_nuances": {
-            "Pushya": "Nurturing dharma, ritualistic purity, success in high "
-            "spiritual/governance roles.",
-            "Anuradha": "Devoted worker, success in foreign lands, deep commitment to "
-            "goals.",
-            "Uttara Bhadrapada": "Spiritual intensity, foundations of truth, connection "
-            "to the cosmic sea.",
-            "Rohini": "Massive status but with heavy responsibility, magnetic but "
-            "restrictive.",
-            "Chitra": "Brilliant architecture through labor, sharp craftsmanship, "
-            "structured brilliance.",
+            "Pushya": "Nurturing dharma, ritualistic purity, success in high spiritual/governance roles.",
+            "Anuradha": "Devoted worker, success in foreign lands, deep commitment to goals.",
+            "Uttara Bhadrapada": "Spiritual intensity, foundations of truth, connection to the cosmic sea.",
+            "Rohini": "Massive status but with heavy responsibility, magnetic but restrictive.",
+            "Chitra": "Brilliant architecture through labor, sharp craftsmanship, structured brilliance.",
         },
         "conjunctions": {
-            "With Sun": "Struggle with father/authority, late success, heavy professional "
-            "duty.",
-            "With Moon": "Punarphoo. Emotional depth through grief, disciplined mind, delay "
-            "in marriage.",
-            "With Mars": "Technical expert, accident-prone, massive energy but restrictive "
-            "output.",
+            "With Sun": "Struggle with father/authority, late success, heavy professional duty.",
+            "With Moon": "Punarphoo. Emotional depth through grief, disciplined mind, delay in marriage.",
+            "With Mars": "Technical expert, accident-prone, massive energy but restrictive output.",
             "With Mercury": "Logical genius, scientific advisor, success in trade/law.",
-            "With Jupiter": "Brahma Yoga. Balanced materialism/spirituality, high social "
-            "status eventually.",
+            "With Jupiter": "Brahma Yoga. Balanced materialism/spirituality, high social status eventually.",
             "With Venus": "Cold/Mature romance, artistic discipline, gain from antiques.",
-            "With Rahu": "Shapit Yoga (Curse). Ancestral karma, technical revolutionary, "
-            "mass influence.",
+            "With Rahu": "Shapit Yoga (Curse). Ancestral karma, technical revolutionary, mass influence.",
             "With Ketu": "Ultimate ascetic, deep renunciation, search for absolute truth.",
         },
         "favorable_placement": {
             "houses": [3, 6, 10, 11, 7],
             "signs": ["Libra", "Capricorn", "Aquarius", "Taurus", "Gemini", "Virgo"],
-            "detailed_effects": "Long life, slow but steady success, high political "
-            "status, discipline, property gains. | Mass "
-            "leadership, high position through hard work, "
-            "longevity, wealth from labor/mining.",
+            "detailed_effects": "Mass leadership, high position through hard work, longevity, wealth from labor/mining.",
         },
         "unfavorable_placement": {
             "signs": ["Aries", "Leo", "Cancer", "Scorpio"],
             "houses": [1, 4, 5, 7, 8, 12, 2],
-            "detailed_effects": "Poverty, sickness, delay in marriage, sorrow, "
-            "accidents, loss of status. | Poverty, chronic "
-            "illness, delay in everything, sorrow.",
+            "detailed_effects": "Poverty, chronic illness, delay in everything, sorrow.",
         },
         "neutral_placement": {
             "signs": ["Sagittarius", "Pisces"],
             "houses": [2, 9, 5],
-            "detailed_effects": "Mixed results, spiritual detachment. | Hard work in "
-            "dharma/education.",
+            "detailed_effects": "Mixed results, spiritual detachment, hard work in dharma/education.",
         },
-        "retrograde_effects": "More powerful but more unpredictable. Deeply internalized karma. Reversing "
-        "long-standing problems or intensifying them. | Karma returning, heavy "
-        "responsibilities, re-doing tasks, strong focus on past, delay becomes denial "
-        "or rapid fruition depending on karma.",
-        "combust_effects": "Frustrated efforts, hidden delays, feeling restricted without external cause, "
-        "issues with father. | Bitter, resentful, judged unfairly, feeling crushed by "
-        "authority, hidden suffering.",
+        "retrograde_effects": "Karma returning, heavy responsibilities, re-doing tasks, strong focus on past, delay becomes denial or rapid fruition depending on karma.",
+        "combust_effects": "Bitter, resentful, judged unfairly, feeling crushed by authority, hidden suffering.",
         "yogas": {
-            "raja_yogas": "Shasha Yoga (Panchamahapurusha) | Sasa Yoga (Panchamahapurusha)",
-            "arishta_yogas": "Sade Sati (7.5 years of transit), Ashtama Shani (transit in 8th), "
-            "Dhaiya (2.5 years) | Sade Sati (Transit over Moon), Dhaiya (Transit "
-            "4th/8th from Moon)",
+            "raja_yogas": "Sasa Yoga (Panchamahapurusha)",
+            "arishta_yogas": "Sade Sati (Transit over Moon), Dhaiya (Transit 4th/8th from Moon), Ashtama Shani (transit in 8th)",
             "special_yogas": "Vairagya Yoga (with multiple planets)",
-            "neecha_bhanga": "Exalted in Navamsha or Kendra from Moon | In Kendra from Lagna/Moon",
+            "neecha_bhanga": "In Kendra from Lagna/Moon",
             "dhana_yogas": "With Venus/Mercury",
         },
         "dasha_effects": {
-            "vimshottari": "19 Years: Period of hard work, discipline, loss or gain of "
-            "status, health issues vs structural rise. | 19 Years: Period of "
-            "hard work, discipline, facing reality, loss of illusion, career "
-            "peak or fall.",
-            "antardasha": "With Rahu: High stress (Shani-Rahu Sandhi); With Jupiter: "
-            "Stabilization.",
+            "vimshottari": "19 Years: Period of hard work, discipline, facing reality, loss of illusion, career peak or fall.",
+            "antardasha": "With Rahu: High stress (Shani-Rahu Sandhi); With Jupiter: Stabilization.",
         },
-        "spiritual_significance": "The Lord of Karma. Enforces the laws of cause and effect. Leads to "
-        "Vairagya (Dispassion) and Moksha.",
+        "spiritual_significance": "The Lord of Karma. Enforces the laws of cause and effect. Leads to Vairagya (Dispassion) and Moksha.",
         "detailed_effects_by_dignity": {
-            "exalted": "Libra 20°: Balanced justice, structured success, mass "
-            "leadership, disciplined fame. | In Libra (20°): "
-            "Balanced justice, structured success, mass "
-            "leadership, disciplined fame, longevity, 'Sasa Yoga' "
-            "(if Kendra).",
-            "moolatrikona": "Aquarius 0-20°: Scientific mind, humanitarian "
-            "service, networking, detachment. | In Aquarius "
-            "(0-20°): Scientific mind, humanitarian service, "
-            "networking, detachment, philosophical.",
-            "own_sign": "Capricorn / Aquarius (20-30°): Hardworking, "
-            "ambitious, organized, practical. | In Capricorn / "
-            "Aquarius (20-30°): Hardworking, ambitious, "
-            "organized, practical (Cap) / Innovative, social "
-            "reformer (Aq).",
-            "debilitated": "Aries 20°: Frustration, anger issues, impulsive "
-            "mistakes, bone problems. | In Aries (20°): "
-            "Frustration, anger issues, impulsive mistakes, "
-            "bone/teeth problems, struggling with authority, "
-            "fear.",
+            "exalted": "Libra 20°: Balanced justice, structured success, mass leadership, disciplined fame, longevity, 'Sasa Yoga' (if Kendra).",
+            "moolatrikona": "Aquarius 0-20°: Scientific mind, humanitarian service, networking, detachment, philosophical.",
+            "own_sign": "Capricorn / Aquarius (20-30°): Hardworking, ambitious, organized, practical (Cap) / Innovative, social reformer (Aq).",
+            "debilitated": "Aries 20°: Frustration, anger issues, impulsive mistakes, bone/teeth problems, struggling with authority, fear.",
             "friendly_sign": "Stable, productive work.",
             "enemy_sign": "Struggle, friction.",
         },
@@ -2496,22 +2451,67 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Sham Shanishcharaya Namah / Om Pram Preem Praum Sah Shanaye Namah",
             "stotra": "Shani Stotram (by Dasharatha) / Hanuman Chalisa",
-            "gemstone": "Blue Sapphire (Neelam / Nilam) | Blue Sapphire (Neelam)",
+            "gemstone": "Blue Sapphire (Neelam / Nilam)",
             "deity": "Hanuman / Shani Dev / Kali / Yama / Mahakala",
             "fast": "Saturday",
             "donation": "Sesame oil, Black Cloth, Iron, Black Urad, Shoes",
             "ritual": "Lighting sesame oil lamp under Peepal tree; Serving elderly",
         },
-        "myths_puranic_stories": "Son of Sun and Chhaya. Cursed by wife to have a gaze of destruction. Slow "
-        "mover due to Ravana/Hanuman incident.",
+        "myths_puranic_stories": "Son of Sun and Chhaya. Cursed by wife to have a gaze of destruction. Slow mover due to Ravana/Hanuman incident.",
         "karmic_patterns": "Heavy karmic debt, settling of accounts. Evolution through endurance.",
         "nadi_insights": "With Rahu: Curse of ancestors (Pitra Dosha); With Mars: Accident/Technical skill.",
         "avasthas": {
-            "balya": "Learning discipline",
-            "kumara": "Active work",
-            "yuva": "Peak authority",
-            "vriddha": "Retired",
-            "mrita": "Inertia",
+            "baladi": {
+                "balya": "Infant (0°-6°): 1/4 effect; early life struggle.",
+                "kumara": "Adolescent (6°-12°): 1/2 effect; rigorous training and work.",
+                "yuva": "Young (12°-18°): Full effect; peak structural power and karma.",
+                "vriddha": "Old (18°-24°): Maximum wisdom; profound endurance.",
+                "mrita": "Dead (24°-30°): Total exhaustion; metabolic failure; paralysis.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: High karmic awareness; relentless labor.",
+                "swapna": "Dreaming: Melancholy thoughts; periodic progress.",
+                "sushupti": "Sleeping: Total ignorance; long delays; deep sorrow.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme justice, structural stability, high power.",
+                "swastha": "Own Sign: Contentment through duty, persistence.",
+                "mudita": "Friendly Sign: Gain through heavy work and elders.",
+                "shanta": "Benefic Vargs: Inner silence, profound discipline.",
+                "shakta": "Good Strength: Capacity to endure any trial.",
+                "peedya": "End of sign: Chronic pain, isolation, failure.",
+                "deena": "Debilitated: Misery, lack of shelter, servant status.",
+                "vikala": "With malefics: Hardship, accidents, deep trauma.",
+                "khala": "Defeated: Total loss of support and family.",
+                "kopi": "Combust: Frustration with time; broken structures.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Nodes/Mars in 5th: Grief for progeny, mental burden.",
+                "garvita": "In Exaltation/Moolatrikona: Proud of discipline and status.",
+                "kshudhita": "In Enemy sign: Extreme poverty, physical hunger.",
+                "trushita": "In Watery sign with enemy: Chronic thirst, bone issues.",
+                "mudita": "In Friend's sign: Support from workers and laborers.",
+                "kshobhita": "With Malefics: Social disgrace and constant friction.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Quiet rest; peaceful but potentially lonely.",
+                "upavesana": "Respected for labor; success in industrial status.",
+                "netrapani": "Financial ups and downs; visual impairment risk.",
+                "prakasana": "Famous for technical skill or justice; wealthy.",
+                "gamana": "Traveling for work; labor-intensive journey.",
+                "agamana": "Steady accumulation of assets through old age.",
+                "sabha": "Skilled in organizing assemblies; wise elder.",
+                "agama": "Loss of reputation; conflict with authority.",
+                "bhojana": "Gains from land and minerals; simple but steady.",
+                "nrityalipsa": "Interest in traditional arts and slow music.",
+                "kautuka": "Success in building lasting structures.",
+                "nidra": "Poverty, chronic sickness, and mental fatigue.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Rahu": {
@@ -2538,16 +2538,16 @@ PLANETS = {
         ],
         "nature": {
             "guna": "Tamas (Inertia, Illusion, Obsession; BPHS Ch. 3)",
-            "element": "Shadowy / Airy (Chhaya; BPHS Ch. 3) | None (Shadowy/Airy; BPHS Ch. 3)",
-            "malefic_benefic": "Natural Malefic (Papa Graha / Chhaya) | Natural Malefic (Papa Graha)",
+            "element": "Shadowy / Airy (Chhaya; BPHS Ch. 3)",
+            "malefic_benefic": "Natural Malefic (Papa Graha / Chhaya)",
             "caste": "Outcaste (Mleccha; BPHS Ch. 3)",
             "gender": "Female (Stri; BPHS Ch. 3)",
             "dosha": "Vata (Wind; BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Dhatu (Mineral; BPHS Ch. 3)",
             "sapta_dhatu": "Skin / Impurities (BPHS Ch. 3)",
-            "abode": "Forests / Foreign Lands / Dark Corners / Cemeteries (BPHS Ch. 3) | Forests / "
-            "Foreign Lands / Cemeteries",
-            "sensory_organ": "Touch / Skin (Sparsha; BPHS Ch. 3) | Skin (Touch - Vata)",
+            "cabinet_role": "Army (Sena; BPHS Ch. 3)",
+            "abode": "Forests / Foreign Lands / Dark Corners / Cemeteries (BPHS Ch. 3)",
+            "sensory_organ": "Touch / Skin (Sparsha; BPHS Ch. 3)",
             "adhidevata": "Pitru (Ancestors) / Karala (BPHS Ch. 3)",
             "pratyadhidevata": "Goddess Durga (Navagraha Suktam)",
             "deity_association": "Durga / Manasa Devi / Kali",
@@ -2561,8 +2561,8 @@ PLANETS = {
             "season": "None (Shadow; BPHS Ch. 3)",
             "time": "Night (Ratri; BPHS Ch. 3)",
             "age": "100 Years (Old; BPHS Ch. 3)",
-            "height": "Tall / Obscure (Dirgha; BPHS Ch. 3) | Tall (Dirgha; BPHS Ch. 3)",
-            "varna": "Black / Smoky | Black (Krishna; BPHS Ch. 3)",
+            "height": "Tall / Obscure (Dirgha; BPHS Ch. 3)",
+            "varna": "Black / Smoky (Krishna; BPHS Ch. 3)",
             "gotra": "Paithinasa",
             "tree": "Sandalwood / Durva (Cynodon Dactylon)",
             "cloth": "Rags (Jirna; BPHS Ch. 3)",
@@ -2571,11 +2571,11 @@ PLANETS = {
             "motion": "Retrograde (Always)",
             "gaze": "Downward",
             "quality": "Obscuring / Amplifying",
-            "shape": "Vaguely Serpent-like | Thick/Long",
+            "shape": "Vaguely Serpent-like",
             "bird": "Owl / Vulture",
             "animal": "Serpent / Wolf / Cat",
             "yantra": "Rahu Yantra",
-            "symbol": "Serpent / Umbrella | Severed Head / Serpent",
+            "symbol": "Serpent / Umbrella / Severed Head",
             "profession": "Spy / Engineer / Foreign Trade / Politician",
             "body_constitution": "Vata (BPHS Ch. 3)",
             "mantra": "Om Bhram Bhreem Bhraum Sah Rahave Namah",
@@ -2604,59 +2604,19 @@ PLANETS = {
             "Psychological depth",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Rahu has a smoky appearance with a blue mix "
-            "physique, resides in forests, is horrible, "
-            "windy in temperament, and intelligent.",
-            "Agastya Nadi": "Represents 'Kalatra Dosha' (Marital curse) if in 7th/8th. "
-            "Signifies 'Foreign Travel'. Causes 'Sarpa Dosha' if "
-            "conjoined with Moon/Sun. | Represents 'Kalatra Dosha' "
-            "(Marital curse) if in 7th/8th. Signifies 'Foreign Travel' or "
-            "residence. Causes 'Sarpa Dosha' if conjoined with Moon/Sun.",
-            "Garga Hora": "Acts like Saturn (Sanivad Rahu). In 3rd/6th/11th, brings "
-            "immense victory and material gain. In Lagna, makes one sickly "
-            "but courageous.",
-            "Kasyapa Hora": "The 'Dragon Head' causes eclipses. Indicates 'Pitra Dosha' "
-            "when with Sun. Gives technical skills (Yantra Vidya). | The "
-            "'Dragon Head' causes eclipses. Indicates 'Pitra Dosha' "
-            "(Ancestral curse) when with Sun. Gives technical skills "
-            "(Yantra Vidya).",
-            "Bhrigu Nandi Nadi": "The 'Mouth of the Serpent'. It consumes the "
-            "significations of the planet it conjoins. Jupiter-Rahu "
-            "= 'Guru Chandal'. | The 'Mouth of the Serpent'. It "
-            "consumes the significations of the planet it conjoins. "
-            "Jupiter-Rahu = 'Guru Chandal' (Unconventional wisdom).",
-            "Narada Purana": "Symbolizes 'Adharma' and 'Moha' (Delusion). Worship of "
-            "Durga pacifies Rahu. Gives sudden windfall (Akasmika "
-            "Dhana).",
-            "Kaka Bhusundi Nadi": "Rahu signifies 'Moha' (Obsession) across lifetimes. It "
-            "is the unfulfilled 'Vasana' forcing reincarnation. | "
-            "Rahu signifies 'Moha' (Obsession) across lifetimes. It "
-            "is the unfulfilled 'Vasana' (Impulse) forcing "
-            "reincarnation. Strong in 3rd gives 'Yuddha Jaya' "
-            "(Victory in war).",
-            "Saptarshi Nadi": "If in houses 1-6, creates 'Vakra' (Crooked) results and "
-            "delays. Conjoined with Moon, creates 'Maya' regarding "
-            "family roots. | If in houses 1-6, creates 'Vakra' "
-            "(Crooked) results and delays. Conjoined with Moon, creates "
-            "'Maya' (Illusion) regarding one's family roots.",
-            "Durvasa Nadi": "Rahu's anger is like a curse returning from past lives. "
-            "Affliction in 4th indicates 'Grisha Dosha' (Dispute with "
-            "ancestors). | Rahu's anger is like a curse returning from "
-            "past lives. Affliction in 4th indicates 'Grisha Dosha' "
-            "(Dispute with ancestors/property). Gives sudden 'Kopa' "
-            "(Rage).",
-            "Lomasa Samhita": "Rahu is 'Sani-vad'. In 10th house, gives high-ranking "
-            "'Foreign Career' success but 'Kula-Nashaya'. | Rahu is "
-            "'Sani-vad' (Acts like Saturn). In 10th house, gives "
-            "high-ranking 'Foreign Career' success but 'Kula-Nashaya' "
-            "(Destruction of heritage).",
-            "Arundhati Nadi": "Rahu represents 'Unwavering Devotion' gone wrong if "
-            "afflicted—obsession with a partner. If well-placed, gives "
-            "'Atma-Stithi' (Self-stability) amidst chaos.",
+            "BPHS (Maharishi Parashara)": "Rahu has a smoky appearance with a blue mix physique, resides in forests, is horrible, windy in temperament, and intelligent.",
+            "Agastya Nadi": "Represents 'Kalatra Dosha' (Marital curse) if in 7th/8th. Signifies 'Foreign Travel' or residence. Causes 'Sarpa Dosha' if conjoined with Moon/Sun.",
+            "Garga Hora": "Acts like Saturn (Sanivad Rahu). In 3rd/6th/11th, brings immense victory and material gain. In Lagna, makes one sickly but courageous.",
+            "Kasyapa Hora": "The 'Dragon Head' causes eclipses. Indicates 'Pitra Dosha' (Ancestral curse) when with Sun. Gives technical skills (Yantra Vidya).",
+            "Bhrigu Nandi Nadi": "The 'Mouth of the Serpent'. It consumes the significations of the planet it conjoins. Jupiter-Rahu = 'Guru Chandal' (Unconventional wisdom).",
+            "Narada Purana": "Symbolizes 'Adharma' and 'Moha' (Delusion). Worship of Durga pacifies Rahu. Gives sudden windfall (Akasmika Dhana).",
+            "Kaka Bhusundi Nadi": "Rahu signifies 'Moha' (Obsession) across lifetimes. It is the unfulfilled 'Vasana' (Impulse) forcing reincarnation. Strong in 3rd gives 'Yuddha Jaya' (Victory in war).",
+            "Saptarshi Nadi": "If in houses 1-6, creates 'Vakra' (Crooked) results and delays. Conjoined with Moon, creates 'Maya' (Illusion) regarding one's family roots.",
+            "Durvasa Nadi": "Rahu's anger is like a curse returning from past lives. Affliction in 4th indicates 'Grisha Dosha' (Dispute with ancestors/property). Gives sudden 'Kopa' (Rage).",
+            "Lomasa Samhita": "Rahu is 'Sani-vad' (Acts like Saturn). In 10th house, gives high-ranking 'Foreign Career' success but 'Kula-Nashaya' (Destruction of heritage).",
+            "Arundhati Nadi": "Rahu represents 'Unwavering Devotion' gone wrong if afflicted—obsession with a partner. If well-placed, gives 'Atma-Stithi' (Self-stability) amidst chaos.",
         },
-        "description": "Rahu is the North Node, the head of the demon Svarbhanu. He represents material "
-        "desire, obsession, and the unconventional. He is the master of illusion and foreign "
-        "lands.",
+        "description": "Rahu is the North Node, the head of the demon Svarbhanu. He represents material desire, obsession, and the unconventional. He is the master of illusion and foreign lands.",
         "psychological_profile": {
             "strengths": [
                 "Innovation",
@@ -2782,26 +2742,12 @@ PLANETS = {
             "vimshottari": "18 Years: Period of high ambition, foreign travel, sudden rise "
             "and fall, confusion or clarity depending on placement."
         },
-        "spiritual_significance": "Represents the veil of Maya that must be pierced. Can lead to extreme Bhoga "
-        "causing eventual exhaustion and Renunciation. | Represents the veil of Maya "
-        "that must be pierced. Can lead to extreme Bhoga (Enjoyment) causing "
-        "eventual exhaustion and Renunciation.",
+        "spiritual_significance": "Represents the veil of Maya that must be pierced. Can lead to extreme Bhoga (Enjoyment) causing eventual exhaustion and Renunciation.",
         "detailed_effects_by_dignity": {
-            "exalted": "Taurus/Gemini: World-class fame, sudden wealth, "
-            "technical mastery, strategic success. | In Taurus "
-            "(20°): Material abundance, worldly success, political "
-            "power, sudden gains, foreign residency.",
-            "moolatrikona": "Gemini (0-30°): Intellectual brilliance, strategic "
-            "mastery, communication skills. | In Gemini "
-            "(0-30°): Intellectual brilliance, strategic "
-            "mastery, communication skills, master of illusion.",
-            "own_sign": "Aquarius: Innovative, networked, scientific "
-            "breakthroughs. | In Aquarius: Innovative, networked, "
-            "humanitarian but eccentric, scientific breakthroughs.",
-            "debilitated": "Scorpio (20°): Deep psychological turmoil, "
-            "addiction, secretive hostility. | In Scorpio (20°): "
-            "Deep psychological turmoil, addiction, secretive "
-            "hostility, venomous speech, danger from poison.",
+            "exalted": "Taurus (20°) / Gemini: Material abundance, worldly success, political power, sudden wealth, foreign residency.",
+            "moolatrikona": "Gemini (0-30°): Intellectual brilliance, strategic mastery, communication skills, master of illusion.",
+            "own_sign": "Aquarius: Innovative, networked, humanitarian but eccentric, scientific breakthroughs.",
+            "debilitated": "Scorpio (20°): Deep psychological turmoil, addiction, secretive hostility, venomous speech, danger from poison.",
             "friendly_sign": "Success in foreign lands, technical gain.",
             "enemy_sign": "Phobias, fraud, loss through gambling.",
         },
@@ -2824,11 +2770,57 @@ PLANETS = {
         "karmic_patterns": "Unfinished desires from past lives (Kama Vasana). Future goals and direction.",
         "nadi_insights": "With Jupiter: Corrupts wisdom (Chandal); With Mars: Violence/Tech (Angarak).",
         "avasthas": {
-            "balya": "Early obsession",
-            "kumara": "Active pursuit",
-            "yuva": "Peak ambition",
-            "vriddha": "Wisdom through error",
-            "mrita": "Detachment",
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing obsession; early tech sparks.",
+                "kumara": "Adolescent (6°-12°): Rebellious school years; unconventional learning.",
+                "yuva": "Young (12°-18°): Supreme power in foreign lands; massive ambition.",
+                "vriddha": "Old (18°-24°): Declining material hunger; strange wisdom.",
+                "mrita": "Dead (24°-30°): Intense confusion; chronic phobias; loss of self.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Absolute clarity in manipulation and material gains.",
+                "swapna": "Dreaming: Delusional ambition; surface-level success.",
+                "sushupti": "Sleeping: Paranoid; total lack of direction; mental misery.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme politician; billionaire; global influence.",
+                "swastha": "Own Sign: Stable innovation and networking success.",
+                "mudita": "Friendly Sign: Success through foreign friends/networks.",
+                "shanta": "Benefic Vargs: Controlled desire; calm ambition.",
+                "shakta": "Good Strength: Capacity to break any barrier.",
+                "peedya": "End of sign: Abrupt collapse; fear; scandals.",
+                "deena": "Debilitated: Extreme fear; poverty; loss of character.",
+                "vikala": "With malefics: Cruelty; criminal mind; psychological storms.",
+                "khala": "Defeated: Total exposure of fraud; public disgrace.",
+                "kopi": "Combust: Intense ego eclipse; hidden manipulation.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Sun/Mars: Frustrated ambition; lack of recognition.",
+                "garvita": "In Taurus/Gemini: Pride in intelligence and material wealth.",
+                "kshudhita": "In Enemy sign: Constant hunger for more; unfulfilled.",
+                "trushita": "In Watery sign: Intense addiction; emotional void.",
+                "mudita": "In Friend's sign: Social success; ease in foreign lands.",
+                "kshobhita": "With Malefics: Mental breakdown; intense confusion.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Thirsty, sickly, potentially lazy but potentially wealthy.",
+                "upavesana": "Wealthy, happy, but potentially proud and manipulative.",
+                "netrapani": "Success in hidden things; forensic/tech wealth.",
+                "prakasana": "Famous leader; unique vision; break-out success.",
+                "gamana": "Foreign travel; foreign wealth; but potentially sickly.",
+                "agamana": "Stability in foreign lands; gains from technology.",
+                "sabha": "Honored by the state; networking success; fame.",
+                "agama": "Loss of wealth through fraud; family friction.",
+                "bhojana": "High comfort; gains from unconventional means.",
+                "nrityalipsa": "Interest in bizarre things; wealthy; innovative.",
+                "kautuka": "Success in high tech/speculation; property gains.",
+                "nidra": "Mental confusion; poverty; intense fear.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Ketu": {
@@ -2852,38 +2844,33 @@ PLANETS = {
         ],
         "nature": {
             "guna": "Tamas (Inertia, but Spiritualizing; BPHS Ch. 3)",
-            "element": "Fire / Shadowy (Agni Tattva - like Mars; BPHS Ch. 3) | Fire (Agni Tattva - "
-            "like Mars; BPHS Ch. 3)",
-            "caste": "Outcaste / Mixed (Mleccha; BPHS Ch. 3) | Outcaste (Mleccha; BPHS Ch. 3)",
-            "gender": "Neuter / Eunuch (Napumsaka; BPHS Ch. 3) | Neuter (Napumsaka; BPHS Ch. 3)",
-            "dosha": "Vata / Pitta (BPHS Ch. 3) | Pitta (Bile; BPHS Ch. 3)",
+            "element": "Fire / Shadowy (Agni Tattva - like Mars; BPHS Ch. 3)",
+            "malefic_benefic": "Natural Malefic / Moksha Karaka",
+            "caste": "Outcaste / Mixed (Mleccha; BPHS Ch. 3)",
+            "gender": "Neuter / Eunuch (Napumsaka; BPHS Ch. 3)",
+            "dosha": "Vata / Pitta (BPHS Ch. 3)",
             "dhatu_moola_jeeva": "Jeeva (Living Being; BPHS Ch. 3)",
             "sapta_dhatu": "Skin / Impurities (BPHS Ch. 3)",
+            "cabinet_role": "Army (Sena; BPHS Ch. 3)",
             "abode": "Hermitages / Tunnels / Backdoors / Forests / Ant-hills (BPHS Ch. 3)",
-            "sensory_organ": "Touch / Skin (Sparsha; BPHS Ch. 3) | None (Beyond Senses)",
+            "sensory_organ": "Touch / Skin (Sparsha; BPHS Ch. 3)",
             "adhidevata": "Chitragupta (Divine Accountant; BPHS Ch. 3)",
             "pratyadhidevata": "Lord Brahma / Lord Ganesha (Navagraha Suktam)",
             "deity_association": "Ganesha / Matsya Avatar",
             "moolatrikona_range": "Sagittarius (Varies by School)",
             "temperament": "Explosive/Sudden (Sphotaka; Garga Hora)",
-            "malefic_benefic": "Natural Malefic / Moksha Karaka | Natural Malefic (Papa Graha) / "
-            "Moksha Karaka",
-            "direction": "None (Shadow; BPHS Ch. 3) | South-West (Nairitya; BPHS Ch. 3)",
-            "color": "Smoky/Multi-colored (Chitra / Vichitra; BPHS Ch. 3) | Smoky/Multi-colored "
-            "(Chitra; BPHS Ch. 3)",
-            "metal": "Iron/Steel / Bell Metal (Loha / Kamsa; BPHS Ch. 3) | Iron/Steel (Loha; BPHS "
-            "Ch. 3)",
-            "gemstone": "Cat's Eye (Vaidurya / Lehsunia; BPHS Ch. 3) | Cat's Eye (Vaidurya; BPHS Ch. "
-            "3)",
-            "taste": "Strange/Undefinable / Bitter (Vichitra; Garga Hora) | Strange/Undefinable "
-            "(Vichitra; Garga Hora)",
+            "direction": "South-West (Nairitya; BPHS Ch. 3)",
+            "color": "Smoky/Multi-colored (Chitra / Vichitra; BPHS Ch. 3)",
+            "metal": "Iron/Steel / Bell Metal (Loha / Kamsa; BPHS Ch. 3)",
+            "gemstone": "Cat's Eye (Vaidurya / Lehsunia; BPHS Ch. 3)",
+            "taste": "Strange/Undefinable / Bitter (Vichitra; Garga Hora)",
             "season": "None",
             "time": "Night",
             "age": "Very Old",
             "height": "Tall / Average (BPHS Ch. 3)",
-            "varna": "Mixed / Smoky | Mixed (Mishra; BPHS Ch. 3)",
+            "varna": "Mixed / Smoky (Mishra; BPHS Ch. 3)",
             "gotra": "Jaimini",
-            "tree": "Ashwagandha / Kusha Grass | Kusha Grass (Desmostachya Bipinnata)",
+            "tree": "Ashwagandha / Kusha Grass (Desmostachya Bipinnata)",
             "cloth": "Rags",
             "flower": "Multi-colored / Variegated",
             "food": "Horse Gram (Kulthi; BPHS Ch. 3)",
@@ -2894,79 +2881,63 @@ PLANETS = {
             "bird": "Vulture / Falcon",
             "animal": "Dog / Serpent-tail / Rooster",
             "yantra": "Ketu Yantra",
-            "symbol": "Flag / Tail | Flag / Torso",
+            "symbol": "Flag / Tail / Torso",
             "profession": "Astrologer / Monk / Hacker / Doctor (Surgeon) / Research",
             "body_constitution": "Pitta",
             "mantra": "Om Stram Streem Straum Sah Ketave Namah",
             "residence": "Ant Hills (Valmika; BPHS Ch. 3)",
         },
         "karakas": [
-            "Liberation (Moksha; BPHS Ch. 3)",
+            "Maternal Grandfather (Matama; BPHS Ch. 3)",
+            "Moksha (Liberation)",
             "Detachment (Vairagya)",
-            "Occult/Mysticism",
-            "Asceticism",
-            "Sudden Events",
-            "Ghosts",
-            "Maternal Grandfather",
-            "Wounds/Cuts",
-            "Coding/Mathematics",
-            "Mistakes",
-            "Flag",
-            "Micro-organisms",
-            "Subtle Body",
-            "Kundalini",
-            "Bankruptcy",
-            "Intuition (Pratibha)",
-            "Penance (Tapas)",
-            "Hacking",
-            "Smallpox",
-            "Liberation (Moksha)",
+            "Spirituality",
+            "Hidden things / Secrets",
+            "Sorrow / Grief",
+            "Injuries / Wounds",
+            "Dogs",
+            "Flag / Victory (Dhwaja)",
+            "Intelligence (Deep/Internalized)",
+            "Outcasts / Low caste",
+            "Insects / Worms",
+            "Smallpox / Boils",
+            "Silence / Meditation",
+            "Salvation",
+            "Sudden loss / Gain",
+            "Knowledge of past lives",
+            "Mathematics / Statistics",
+            "Criminology",
+            "Executioners",
+            "Vultures",
+            "Medicine / Surgery",
+            "Poisonous snakes (Tail)",
+            "Smoke / Fire",
+            "South-West Direction (Nadi)",
+            "Maternal Ancestors",
+            "Non-attachment",
+            "Spiritual teachers (Masters)",
+            "Tantra / Occult",
+            "Mistakes / Blunders",
+            "Deformity",
+            "Asylum / Hermitage",
         ],
         "sage_perspectives": {
-            "BPHS (Maharishi Parashara)": "Ketu has a smoky appearance, a blue mix "
-            "physique, resides in forests, is horrible, "
-            "windy in temperament, and intelligent. He is "
-            "like Mars (Kujavat Ketu).",
-            "Agastya Nadi": "Represents 'Mukti' (Liberation). In 12th house, promises "
-            "'Moksha'. Indicates 'Divine Discontent' with the material "
-            "world. | Represents 'Mukti' (Liberation). In 12th house, "
-            "promises 'Moksha' (End of rebirth cycle). Indicates 'Divine "
-            "Discontent'.",
-            "Garga Hora": "Acts like Mars (Kujavat Ketu). Causes sudden accidents or "
-            "surgery if afflicted. In Lagna, makes one ungrateful but "
-            "spiritually inclined.",
-            "Kasyapa Hora": "The 'Dragon Tail'. Indicates spiritual initiation ('Diksha') "
-            "or separation from family. Signifies 'Gupta Vidya' (Secret "
-            "Knowledge).",
-            "Bhrigu Nandi Nadi": "The 'Blockage' or 'Break'. It obstructs the material "
-            "results of the house it occupies to force spiritual "
-            "growth. Ketu with Moon = psychic intuition.",
-            "Narada Purana": "Symbolizes 'Jnana' born of detachment. Lord Ganesha's "
-            "worship removes Ketu's karmic obstacles. Bestows "
-            "'Kaivalya'. | Symbolizes 'Jnana' (Wisdom) born of "
-            "detachment. Ganesha worship removes Ketu's obstacles. "
-            "Bestows 'Kaivalya' (Isolation/Solitude).",
-            "Kapila Nadi": "Ketu is 'Karmic Negation'. Negates planetary combustion under "
-            "specific conditions. Signifies 'Jataragni' (Inner Fire). | "
-            "Ketu is 'Karmic Negation'. Negates planetary combustion (like "
-            "Venus) under specific conditions. Signifies 'Jataragni' "
-            "(Digestive/Inner Fire).",
-            "Saptarshi Nadi": "In 12th house, 'Moksha-Marga' is fixed. If conjunct Sun in "
-            "6th, indicates a 'short-tempered younger brother'. Key to "
-            "'Arudha' detachment.",
-            "Lomasa Samhita": "Ketu is 'Kuja-vad'. In 8th house, gives 'Tantra/Mantra' "
-            "mastery from past-life practice. Conjunct Moon, causes "
-            "'Matru Dosha'. | Ketu is 'Kuja-vad' (Acts like Mars). In "
-            "8th house, gives 'Tantra/Mantra' mastery from past-life "
-            "practice. Conjunct Moon, causes 'Matru Dosha'.",
-            "Vyasa Nadi": "The 'Dhvaja' (Flag/Banner) of the soul. Its dasha raises "
-            "status spiritually while causing material 'Tyaga' (Sacrifice). "
-            "Significator of hidden treasures.",
+            "BPHS (Maharishi Parashara)": "Ketu has a smoky appearance (Dhumra-varna), is blue-bodied, lives in forests, and is horrible. He is windy in temperament (Vata-prakriti) and is intelligent (Dhiman).",
+            "Agastya Nadi": "Ketu is the 'Moksha-Karaka'. It represents the 'wisdom' harvested from the past life. When conjoined with Moon, it causes 'Matri-Dosha' but gives supreme intuition. It is the planet of 'Siddha-Yoga'.",
+            "Bhrigu Nandi Nadi": "Primary Karaka for 'Maternal Grandfather', 'Liberation', and 'Hidden obstacles'. It acts as a 'blockade' or a 'release' depending on its association. Signifies rags, threads, and needle-work.",
+            "Garga Hora": "Ketu in the 12th house is the giver of 'Moksha' (Final Liberation). in the 4th, it signifies a traditional or spiritual mother. Ruler of all things that are 'headless' or 'infinite'.",
+            "Kasyapa Hora": "The 'Tail' Ketu signifies a life of 'Virakti' (Detachment) transforming into 'Jnana' (Knowledge). It governs the internalization of experience.",
+            "Ravana Samhita": "Ketu in Ashwini Nakshatra grants 'unrivaled healing powers and speed of action'. In Mula, it triggers 'a complete destruction of roots to allow spiritual rebirth'.",
+            "Narada Purana": "The Tail of the Demon Svarbhanu. Worship (Ketu-Stotram) removes fear of snakes, helps in curing skin diseases and boils, and grants spiritual progress.",
+            "Vasistha Samhita": "Ketu is the 'Enlightener'. While Rahu obsesses, Ketu liberates by removing the head (ego). It represents the infinite potential of the Void.",
+            "Saptarshi Nadi": "In the 5th house, indicates a native with 'hidden intelligence' but potential obstacles to progeny. Conjunction with Mars results in 'Kula-Shrestha' yoga but with blood-related health issues.",
+            "Suka Nadi": "Predicts success in 'Tantra-Vidya' (Occultism). If strong in the 12th house, provides 'Kaivalya' (Ultimate solitude).",
+            "Varaha Samhita": "Mars-like in its results but with more depth and introversion. Ruler of all things that 'sting' or 'cut' suddenly.",
+            "Bharadvaja Nadi": "Associated with renunciation, surgery, and 'Vrana' (Wounds). Indicates a native who thrives in silence and solitude.",
+            "Angirasa Nadi": "Ketu is the 'Jnani'—the knower. Its connection with the Moon creates 'Sanyasa Yoga'—a mind that finds peace only in the Absolute.",
+            "Atri Nadi": "Reveals 'Maternal Ancestral Curse' or 'Brahmin Curse'. Remedies involve feeding stray dogs, visiting spiritual shrines, and donating multi-colored items.",
         },
-        "description": "Ketu is the South Node, the headless body. He represents detachment, spiritual "
-        "liberation, and non-attachment. He governs sudden breaks, enlightenment, and deep "
-        "intuition. | Ketu is the South Node, the headless body. He represents detachment, "
-        "spiritual liberation, and non-attachment. He governs sudden breaks and enlightenment.",
+        "description": "Ketu is the South Node, the headless body. He represents detachment, spiritual liberation, and non-attachment. He governs sudden breaks, enlightenment, and deep intuition.",
         "psychological_profile": {
             "strengths": [
                 "Detachment",
@@ -3074,16 +3045,12 @@ PLANETS = {
                 "Leo",
                 "Capricorn",
             ],
-            "detailed_effects": "Spiritual height, sudden wealth, victory over "
-            "obstacles, intuition. | Spiritual enlightenment, "
-            "victory over enemies, sudden wealth, occult mastery.",
+            "detailed_effects": "Spiritual height, sudden wealth, victory over obstacles, intuition, and occult mastery.",
         },
         "unfavorable_placement": {
             "signs": ["Gemini", "Taurus"],
             "houses": [1, 2, 4, 5, 7, 8, 9],
-            "detailed_effects": "Confusion, separation, mysterious health issues, "
-            "financial loss. | Marital separation, mental "
-            "instability, poverty, loss of reputation.",
+            "detailed_effects": "Confusion, separation, mysterious health issues, financial loss, marital separation, mental instability.",
         },
         "neutral_placement": {
             "signs": [
@@ -3096,46 +3063,26 @@ PLANETS = {
                 "Virgo",
             ],
             "houses": [3, 10],
-            "detailed_effects": "Mixed results. | Mixed results, career breaks.",
+            "detailed_effects": "Mixed results, career breaks, spiritual pressure.",
         },
-        "retrograde_effects": "Always retrograde. Intensifies the karmic release and spiritual pressure. | "
-        "Always retrograde. Past life skills (Samskaras) surface easily.",
-        "combust_effects": "Causes Eclipse (Grahan). Dissolves the external manifestation of the planet it "
-        "conjoins. | Causes Eclipse. The Sun signifies the Soul/Ego; Ketu dissolves the "
-        "Ego.",
+        "retrograde_effects": "Always retrograde. Intensifies karmic release and spiritual pressure. Past life skills (Samskaras) surface easily.",
+        "combust_effects": "Causes Eclipse (Grahan). Dissolves the external manifestation of the planet it conjoins; Ketu dissolves the Ego.",
         "yogas": {
-            "raja_yogas": "Ganesha Yoga (With Jupiter), Moksha Yoga | With Mars (Pishacha Yoga - "
-            "negative but powerful), Ganesha Yoga (with Jupiter)",
-            "dhana_yogas": "With Rahu's dispositor in specific houses | Sudden wealth in 2nd/11th if "
-            "dispositor strong",
-            "arishta_yogas": "With Mars (Pishacha), With Moon (Psychic trouble) | Kalasarpa Yoga, "
-            "Angarak Yoga (with Mars)",
-            "neecha_bhanga": "If dispositor is strong",
+            "raja_yogas": "Ganesha Yoga (with Jupiter), Moksha Yoga, and Pishacha Yoga (with Mars - negative but powerful).",
+            "dhana_yogas": "Sudden wealth in 2nd/11th if Rahu's dispositor is strong in specific houses.",
+            "arishta_yogas": "Kalasarpa Yoga, Angarak Yoga (with Mars), Pishacha Yoga (with Mars), and Psychic trouble (with Moon).",
+            "neecha_bhanga": "If dispositor is strong.",
         },
         "dasha_effects": {
-            "vimshottari": "7 Years: Period of sudden changes, spiritual focus, detachment, "
-            "surgery vs enlightenment. | 7 Years: Period of detachment, "
-            "spiritual awakening, sudden events, surgery, or loss of material "
-            "things."
+            "vimshottari": "7 Years: Period of sudden changes, spiritual focus, detachment, surgery, awakening, or loss of material things."
         },
         "spiritual_significance": "The Karaka of Moksha. He cuts the cords of attachment (Maya) to liberate "
         "the soul. He is the 'Ender' of karma.",
         "detailed_effects_by_dignity": {
-            "exalted": "Scorpio/Sagittarius: Peak intuition, occult mastery, "
-            "success in renunciation. | In Scorpio (20°): Deep "
-            "occult power, Kundalini awakening, spiritual mastery, "
-            "sudden gains, high intuition.",
-            "moolatrikona": "Sagittarius (0-30°): Truth-seeking, philosophical "
-            "height, spiritual voyages. | In Sagittarius "
-            "(0-30°): Spiritual wisdom, philosophical depth, "
-            "successful renunciation, truth-seeking.",
-            "own_sign": "Pisces: Universal dissolution, compassionate "
-            "detachment, moksha. | In Pisces: Moksha-oriented, "
-            "highly intuitive, compassionate detachment.",
-            "debilitated": "Taurus/Gemini: Confusion, material distress, "
-            "instability of mind and family. | In Taurus (20°): "
-            "Material attachment causing pain, chaotic family "
-            "life, speech issues, hoarding, confused values.",
+            "exalted": "Scorpio (20°) / Sagittarius: Peak intuition, occult mastery, Kundalini awakening, spiritual mastery, sudden gains.",
+            "moolatrikona": "Sagittarius (0-30°): Truth-seeking, philosophical height, spiritual voyages, successful renunciation.",
+            "own_sign": "Pisces: Universal dissolution, compassionate detachment, moksha-oriented, highly intuitive.",
+            "debilitated": "Taurus (20°) / Gemini: Material distress, instability of family life, speech issues, hoarding, confused values.",
             "friendly_sign": "Good for research and math.",
             "enemy_sign": "Frustration, accidents.",
         },
@@ -3147,7 +3094,7 @@ PLANETS = {
         "remedies": {
             "mantra": "Om Kem Ketave Namah / Om Stram Streem Straum Sah Ketave Namah",
             "stotra": "Ketu Kavacham / Ganesha Atharvashirsha",
-            "gemstone": "Cat's Eye (Vaidurya / Lehsunia) | Cat's Eye (Lehsunia)",
+            "gemstone": "Cat's Eye (Vaidurya / Lehsunia)",
             "deity": "Ganesha / Matsya Avatar / Lord Brahma",
             "fast": "Tuesday / Saturday",
             "donation": "Black Sesame, Blanket, Iron, Musoor Dal, Horse Gram, Multi-colored cloth",
@@ -3158,11 +3105,57 @@ PLANETS = {
         "karmic_patterns": "Moksha karma. Ending of cycles. Past life accomplishments (Samskaras).",
         "nadi_insights": "With Venus: Renunciation of marriage/Spiritual love; With Jupiter: Mukti.",
         "avasthas": {
-            "balya": "Early confusion",
-            "kumara": "Learning occult",
-            "yuva": "Mastery",
-            "vriddha": "Wisdom",
-            "mrita": "Liberation",
+            "baladi": {
+                "balya": "Infant (0°-6°): Developing detachment; early psychic sparks.",
+                "kumara": "Adolescent (6°-12°): Lonely school years; mystical learning.",
+                "yuva": "Young (12°-18°): Supreme power in renunciation; invincible focus.",
+                "vriddha": "Old (18°-24°): High spiritual wisdom; total detachment.",
+                "mrita": "Dead (24°-30°): Total confusion; psychic attacks; loss of perception.",
+                "citation": "BPHS Ch. 45",
+            },
+            "jagratadi": {
+                "jagrat": "Awake: Absolute clarity in spiritual path and detachment.",
+                "swapna": "Dreaming: Fluctuating intuition; surface-level mysticism.",
+                "sushupti": "Sleeping: Paranoid; total lack of soul direction; mental pain.",
+                "citation": "BPHS Ch. 45",
+            },
+            "deeptadi": {
+                "deepta": "Exalted: Supreme monk; spiritual warrior; occult master.",
+                "swastha": "Own Sign: Contented hermit and spiritual ease.",
+                "mudita": "Friendly Sign: Success through spiritual friends/shrines.",
+                "shanta": "Benefic Vargs: Peaceful silence; meditative depth.",
+                "shakta": "Good Strength: Capacity to dissolve any ego barrier.",
+                "peedya": "End of sign: Abrupt spiritual crisis; psychic wounds.",
+                "deena": "Debilitated: Misery; loss of spiritual path; erratic behavior.",
+                "vikala": "With malefics: Cruelty (accidental); hidden wounds; psychic storms.",
+                "khala": "Defeated: Total exposure of false mysticism; public disgrace.",
+                "kopi": "Combust: Ego dissolution and deep sacrifice.",
+                "citation": "BPHS Ch. 45",
+            },
+            "lajjitadi": {
+                "lajjita": "With Sun/Mars: Frustrated renunciation; lack of peace.",
+                "garvita": "In Scorpio/Sagittarius: Pride in spiritual achievement/lineage.",
+                "kshudhita": "In Enemy sign: Constant search for peace; unfulfilled.",
+                "trushita": "In Watery sign: Intense longing for dissolution; emotional void.",
+                "mudita": "In Friend's sign: Spiritual ease; success in foreign shrines.",
+                "kshobhita": "With Malefics: Psychological breakdown; intense detachment issues.",
+                "citation": "BPHS Ch. 45",
+            },
+            "sayanadi": {
+                "sayana": "Thirsty, sickly, potentially lazy but potentially wealthy.",
+                "upavesana": "Wealthy, happy, but potentially proud and mystical.",
+                "netrapani": "Success in hidden secrets; occult wealth.",
+                "prakasana": "Famous spiritual leader; unique insight; break-through.",
+                "gamana": "Pilgrimages; foreign spiritual wealth; but potentially sickly.",
+                "agamana": "Stability in spiritual life; gains from meditation.",
+                "sabha": "Honored by spiritual councils; high intuition; fame.",
+                "agama": "Loss of spiritual path; family friction; mental dullness.",
+                "bhojana": "High comfort; gains from temples/charity.",
+                "nrityalipsa": "Interest in rituals; wealthy; compassionate.",
+                "kautuka": "Success in high meditation; property gains; happy.",
+                "nidra": "Mental confusion; poverty; intense psychic fear.",
+                "citation": "BPHS Ch. 45",
+            },
         },
     },
     "Upagrahas": {

@@ -85,6 +85,8 @@ HOUSES = {
                 "Self-Identity & Awareness",
                 "Confidence",
                 "Leadership Capacity",
+                "Innate Temperament (Guna)",
+                "Physical Stamina",
             ],
             "material": [
                 "Fame (Yashas)",
@@ -112,10 +114,16 @@ HOUSES = {
                 "description": "The 1st House, or Tanu Bhava, represents the body, appearance, intellect, complexion, and general happiness. It is the foundation of the horoscope. If the Lord of the Ascendant is strong and well-placed, the native enjoys health, wealth, and happiness. If weak or afflicted, the native suffers physically and mentally.",
             },
             "jaimini": {
-                "description": "The Lagna is the seat of the soul in the material world. It is the primary factor for determining chart strength (Lagna Bala). Argalas (interventions) on the Lagna significantly alter the native's destiny. Benefics here or aspecting confer 'Rajayoga' status and leadership capabilities."
+                "description": "The Lagna is the seat of the soul in the material world. It is the primary factor for determining chart strength (Lagna Bala). Argalas (interventions) on the Lagna significantly alter the native's destiny. Benefics here or aspecting confer 'Rajayoga' status and leadership capabilities. It is the 'Svamsa' (Soul-sign) when viewed in Navamsha."
             },
             "garga_hora": {
-                "description": "Garga states: 'From the Ascendant, know the form, color, and caste.' A strong Lagna Lord makes the native famous and long-lived. If the Lagna is occupied by benefics, the native is handsome, learned, and wealthy."
+                "description": "Garga states: 'From the Ascendant, know the form, color, and caste.' A strong Lagna Lord makes the native famous and long-lived. If the Lagna is occupied by benefics, the native is handsome, learned, and wealthy. It represents the 'Janma' (Birth) quality."
+            },
+            "shaunaka_hora": {
+                "description": "The Ascendant is the 'Pumsa' (Male/Primary) energy of the chart. It governs the 'Vaktavya' (Manifested speech and personality). If Mars aspects the Lagna, the native is a protector or warrior; if Mercury, a scholar."
+            },
+            "atri_hora": {
+                "description": "The Lagna represents the 'Ichha-Shakti' (Will-power) of the individual. It is the 'Bindu' (Point) of manifestation of the divine spark into the physical vessel."
             },
             "lomasa_samhita": {
                 "description": "Dialogue with Sujanma reveals: Ascendant Lord in 10th or 4th ensures parental happiness and handsome features. A Libra Lagna with an afflicted Sun leads to early abandonment by parents."
@@ -359,14 +367,24 @@ HOUSES = {
             "lomasa_samhita": {
                 "description": "If the 2nd Lord is in the Ascendant, the native is ruthless and sensual but supports their entire family. Unhappiness from the eldest son may occur if the 2nd house is afflicted by Rahu/Mars."
             },
+            "vyasa_hora": {
+                "description": "The 2nd house governs the 'Vak-Devata' (Deity of Speech). It represents the 'sustenance energy' available to the physical body and the accuracy of one's memory and vocal vibration."
+            },
             "chyavana_hora": {
                 "description": "Governs 'Vak' (Speech) and 'Nayana' (Eyes). A strong 2nd Lord makes one a great orator (Vak-Siddhi) and grants 'Nayaka' (Leadership) qualities through persuasive communication."
+            },
+            "shaunaka_hora": {
+                "description": "The 2nd house is the 'Articulate' portal. It shows whether one's heritage (Kula) supports or hinders their path. If afflicted, the native may be a 'Vak-Chapala' (Fickle speaker)."
+            },
+            "atri_hora": {
+                "description": "Represents the 'Sthiti' (Sustainability). It is the house that maintains the life force (Prana) through the intake of food (Anna)."
             },
             "nadi_traditions": {
                 "bhrigu": "The 'Face' of the Kalapurusha. Afflictions here directly impact speech organs, right eye, and facial features. Saturn in 2nd indicates karmic debts related to family neglect.",
                 "agastya": "Family connections are karmic bonds—debts or credits from previous incarnations. The 2-12 relationship reveals past-life wealth karma.",
                 "suka_nadi": "Jupiter in the 2nd creates 'Adi-Yoga', leading to cumulative wealth. Venus here signifies birth with a 'Silver Spoon'; Moon represents wealth through maritime trade or liquids.",
                 "saptarshi_nadi": "Sun in 2nd indicates the father may have had two marriages. The 2nd house strength determines the 'food quality' and ancestral heritage available to the Jeeva.",
+                "kasyapa_hora": "The value of oral tradition and family legacy is judged here. Strength of 2nd Lord determines the ability to retain and pass on sacred knowledge.",
                 "karmic_insight": "Shows resources earned in past lives now available for use. Wealth accumulation is seen as a continuation of previous life's merit (Punya).",
                 "past_life_link": "Family members are souls with unfinished karmic business. Patterns of speech may indicate past-life vows (Mouna) or curses (Shapa).",
             },
@@ -616,14 +634,21 @@ HOUSES = {
             "garga_hora": {
                 "description": "Garga emphasizes that the 3rd house is the house of 'Self-Effort' (Purushartha). It governs manual skills, writing ability, and the capacity to work hard. If the Sun aspects the 3rd house for Dhanu Lagna, it may affect surviving co-borns. The house of all practical abilities and worldly action."
             },
+            "vyasa_hora": {
+                "description": "Represents the 'Kriya-Shakti' (Power of Action). The 3rd house indicates the vibration of one's communication and the dexterity of hands in performing sacred or worldly tasks."
+            },
             "atri_hora": {
                 "description": "Governs the 'Pratibha' (Intellectual Spark) and short journeys. The quality of effort (Purushartha) is determined by the relationship between the 1st and 3rd lords."
+            },
+            "shaunaka_hora": {
+                "description": "The 3rd house is the 'Vikrama-Sthana' (House of Valor). It indicates the strength of the arms and the ability to protect others. A strong Mars here makes one a 'Senani' (Commander)."
             },
             "nadi_traditions": {
                 "bhrigu": "Sibling relationships are deeply karmic—souls with unfinished business appearing as brothers/sisters. Ketu in 3rd indicates past-life spiritual blockage from mantra misuse.",
                 "agastya": "The effort required in this life reflects unpaid karmic debts. Courage or cowardice stems from warrior karma of past incarnations.",
                 "suka_nadi": "Jupiter conjunct Mandi in the 3rd, especially if aspected by an afflicted Venus, indicates complicated or illicit relationships among siblings or domestic associates.",
                 "bharadvaja_nadi": "Rules engineering, mechanics, and 'Yantra Vidya' (Technical sciences). The 3rd house strength determines one's mastery over tools and technical documentation.",
+                "kasyapa_hora": "The house of 'Upadesha' (Instructions). The preceptor's early influence on the child's mind is judged here.",
                 "karmic_insight": "Shows the level of effort required to overcome destiny. Strong 3rd signifies the capacity to change one's fate; weak 3rd means predetermined outcomes.",
                 "past_life_link": "Siblings are often rivals or helpers from previous lives, continuing unfinished karmic cycles through communication and shared early environments.",
             },
@@ -863,6 +888,15 @@ HOUSES = {
             "lomasa_samhita": {
                 "description": "Ascendant Lord in the 4th or 10th ensures parental happiness and a sensual, handsome nature. It is the seat of 'Hridaya' (Heart) and 'Sthira Dhana' (Fixed Assets)."
             },
+            "vyasa_hora": {
+                "description": "The 4th house is the 'Nidhana-Sthana' (Abode of Hidden Treasure). It represents the 'Bhakti' (Devotion) and the internal peace of the Jiva."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Sukha' (Happiness) and the 'Matru-Punya' (Merit from mother). It is the house of primary education and domestic stability."
+            },
+            "shaunaka_hora": {
+                "description": "The 4th house is the 'Bandhu-Sthana' (House of Relatives). It shows the support system of the native and the capacity to possess land and vehicles."
+            },
             "nadi_traditions": {
                 "bhrigu": "The 4th house reflects karma with the mother—emotional foundation laid in childhood. Challenging placements indicate past-life karmic entanglements with maternal figures.",
                 "agastya": "Properties and comforts are earned karma from past lives. Sun/Mars/Saturn in 4th indicates neglect of home/family in previous incarnation leading to heart issues.",
@@ -1101,10 +1135,20 @@ HOUSES = {
             "lomasa_samhita": {
                 "description": "Dialogue with Sujanma: Ascendant Lord in the 5th house indicates respect from society and an angry temperament. May cause the loss of the first-born child but grants access to royal power and ministers."
             },
+            "vyasa_hora": {
+                "description": "Represents the 'Buddhi-Yoga'. The 5th house is where the soul's previous spiritual discipline (Sadhana) matures into intuitive wisdom and spontaneous creative brilliance."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Dhi' (Intellectual faculty) and 'Santana-Punya' (Merit regarding children). It is the house that reveals the results of one's past-life prayers."
+            },
+            "shaunaka_hora": {
+                "description": "The 5th house is the 'Mantra-Sthana' (House of Sacred Sounds). It indicates the capacity for devotion (Bhakti) and the ability to consult or advise others."
+            },
             "nadi_traditions": {
                 "bhrigu": "Children are past-life connections returning. Jupiter in 5th indicates spiritual wisdom from previous births. Saturn in 5th indicates past-life neglect of a child, causing delays or difficulties in childbirth now.",
                 "agastya": "The 5th reveals karmic rewards and debts. Afflictions here manifest as blocked creativity, denied progeny, or wasted intelligence. Strong benefics indicate blessings from ancestors.",
                 "suka_nadi": "Venus in 5th implies a love marriage with a school-mate or associate. Mercury in 5th, being a neutral eunuch planet, may limit the number of children or cause early progeny death.",
+                "kasyapa_hora": "The house of 'Yantra' and 'Mantra'. A strong 5th Lord with Mercury grants mastery over complex symbols and mathematical formulas.",
                 "karmic_insight": "The distinct storehouse of merit valid for this life. Strong 5th means the soul has earned blessings; weak 5th indicates spiritual debts to be paid through child-related service.",
                 "past_life_link": "Children are souls from past lives with unfinished karma. Ancestral blessings and curses manifest through the health and intelligence of the offspring.",
             },
@@ -1336,13 +1380,23 @@ HOUSES = {
             "garga_hora": {
                 "description": "Garga emphasizes that the 6th is the house of 'Service'. A strong 6th house makes one a victor over all adversaries. A weak 6th house makes one a victim of disease, debt, and enemies. It is the arena where character is tested and forged."
             },
-            "atri_nadi": {
+            "vyasa_hora": {
+                "description": "Represents the 'Rina-Chakra' (Wheel of Debt). The 6th house is the alchemical laboratory where the soul transmutes suffering into service and ego into discipline."
+            },
+            "lomasa_samhita": {
+                "description": "Dialogue with Sujanma: The 6th house is the 'Shatru-Bhava'. If the lord of the 1st is in the 6th, the native will be plagued by enemies and debts unless fortified by benefics."
+            },
+            "atri_hora": {
                 "description": "Reveals past-life 'Rina' (Debts) that manifest as current diseases. Remedial acts like donating 6th-related grain or serving the sick are outlined."
+            },
+            "shaunaka_hora": {
+                "description": "The 6th house is the 'Yuddha-Sthana' (House of Battle). It indicates the strength of the digestive fire (Agni) and the power to overcome the six internal enemies (Shadripu)."
             },
             "nadi_traditions": {
                 "bhrigu": "The 6th represents 'Rinanubandha'—karmic debts to people and society. Enemies are past-life debtors returning to settle scores. Afflicted 6th is the source of Balarishta (childhood diseases).",
                 "agastya": "Moon in 6th indicates karma of emotional neglect—feeling what one once ignored in others. Jupiter in 6th can mean past-life disrespect to teachers, leading to liver/stomach issues.",
                 "suka_nadi": "Mercury in 6th causes persistent 'lower abdomen' pain and chronic ailments like piles. Jupiter here indicates 'Sastra-Chikitsa' (Surgery) for childbirth (Cesarean birth).",
+                "kasyapa_hora": "The timing of victory over adversaries or the worsening of health is judged by the relationship between the 6th and 1st lords.",
                 "karmic_insight": "The Shad-Ripus (six internal enemies) are linked to this house. Overcoming these is essential for spiritual 'Jaya' (Victory).",
                 "past_life_link": "Prarabdha karma from previous lives manifests as current daily struggles. Enemies, diseases, and debts are karmic returns appearing as obstacles.",
             },
@@ -1576,6 +1630,18 @@ HOUSES = {
             },
             "garga_hora": {
                 "description": "Garga says: 'The 7th governs the \"Path\" (travel) and shows the sunset of life (being opposite to rising Lagna).' Sexual morality is judged here. It represents the other half and how one completes oneself through partnership."
+            },
+            "lomasa_samhita": {
+                "description": "Dialogue with Sujanma: The 7th house is the 'Yuvati-Bhava'. If the 7th lord is in the 1st, the native's character is deeply influenced by the spouse, and they may be overly sensual."
+            },
+            "vyasa_hora": {
+                "description": "Represents the 'Apara-Kala' (Sunset Time) of the soul. The 7th house is the 'Darpana' (Mirror) for the self, showing one's public face and interaction with 'the other'."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Kamagni' (Fire of Desire) and travel. It is the house that balances the individual's Dharma through partnership and trade."
+            },
+            "shaunaka_hora": {
+                "description": "The 7th house is the 'Darapada' (Spouse's place). It indicates the strength of the reproductive system and the legal validity of one's unions."
             },
             "visvamitra_nadi": {
                 "description": "Reveals the link between the 7th house and potential material loss or gain through long travel. It is the 'Mirror House' that reflects the soul's public identity."
@@ -1824,11 +1890,21 @@ HOUSES = {
             "lomasa_samhita": {
                 "description": "The timing of 'exit' (death) and 'Nisheka' (conception) are derived from the longitude of Saturn and Gulika relative to the 8th house. Governs 'Gupta Vidya' (Hidden sciences)."
             },
+            "vyasa_hora": {
+                "description": "The 8th house is the 'Garbha' (Womb) of the next life. It contains the seed of the future body, revealed through the soul's mastery over fear and secrets during the current life."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Gupta' (Hidden) and 'Mrityu' (Death). It is the house that determines the length of the life-breath (Prana) and the nature of one's departure."
+            },
+            "shaunaka_hora": {
+                "description": "The 8th house is the 'Randhra-Sthana' (Aperture). It shows the vulnerability of the physical body and the hidden strengths of the soul in crisis."
+            },
             "nadi_traditions": {
                 "bhrigu": "The house of Sanchita Karma (accumulated karma) discharge. Major source of chronic, undiagnosable diseases. Shows transformation necessary for spiritual progress.",
                 "agastya": "Rahu and Ketu here reveal past-life karma strongly. Ketu in 8th indicates mastery of occult from past lives; Rahu indicates new karmic lessons through life-threatening events.",
                 "suka_nadi": "Mars in the 8th house indicates short lifespan for children and a propensity for parental property disputes or loss thereof.",
                 "kapila_nadi": "A giver of Tantric and Mantra skills if Ketu resides here. Signifies the 'Transformation of Jataragni'—the inner alchemical fire.",
+                "kasyapa_hora": "Longevity checks are primary. Interaction of 8th Lord with 1st and 10th lords determines the 'Ayu-Khanda' (Life Block).",
                 "karmic_insight": "Shows the cause of death in past life and unfinished karmic business. The 8th house absorbs and transforms all 'Kuta' (Hidden) karma pending discharge.",
                 "past_life_link": "Mode of death and sudden events are direct returns of past-life 'Akaala' (Untimely) actions or spiritual neglect.",
             },
@@ -2051,13 +2127,23 @@ HOUSES = {
             "garga_hora": {
                 "description": "Garga states: 'Without the 9th house, effort (3rd) is fruitless.' It represents divine support and protection. Sun in 9th gives 'Pitri Dhana' (Father's wealth) and royal favors. The 9th is the bridge between human effort and divine will."
             },
+            "lomasa_samhita": {
+                "description": "The house of Father and Guru. If the 9th Lord is strong, 'Daiva-Bala' (Divine strength) protects the native from all calamities associated with the 8th house."
+            },
             "vyasa_hora": {
                 "description": "Signifies the 'Bhagya' (Luck) that is the fruit of intense 'Tapassya' (Penance) in past lives. Governs long pilgrimages and the maturation of spiritual wisdom."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Dharma-Patha' (Path of Righteousness) and 'Guru-Kripa' (Grace of the Preceptor). It is the house that reveals the soul's alignment with cosmic law."
+            },
+            "shaunaka_hora": {
+                "description": "The 9th house is the 'Bhagya-Sthana' (House of Fortune). It indicates the protective grace of ancestors (Pitris) and the merit of past-life sacrifices."
             },
             "nadi_traditions": {
                 "bhrigu": "The absolute measure of Punya (merit) from past lives. Afflictions here curse the native with bad luck (Daiva Dosha). The 9th shows what spiritual debts remain from previous births.",
                 "agastya": "Father and Guru are karmic guides appearing again from past lives to assist the soul's evolution. The quality of 9th house determines the caliber of spiritual guidance received.",
-                "lomasa_samhita": "The house of Father and Guru. If the 9th Lord is strong, 'Daiva-Bala' (Divine strength) protects the native from all calamities associated with the 8th house.",
+                "saptarshi_nadi": "High-level spiritual dharma manifest through the 9th. It indicates the possibility of 'Diksha' (Initiation) from a genuine lineage.",
+                "kasyapa_hora": "Fortune timing is judged here. Blessing of 'Kuladevata' (Family Deity) is essential for 9th house results to manifest fully.",
                 "karmic_insight": "The 9th represents accumulated spiritual merit available for use. A strong 9th indicates the soul has earned divine support; a weak 9th suggests spiritual debts needing resolution.",
                 "past_life_link": "Father, Guru, and religious opportunities are karmic rewards from previous righteous actions performed across multiple incarnations.",
             },
@@ -2285,10 +2371,20 @@ HOUSES = {
             "lomasa_samhita": {
                 "description": "The preeminent house for the Sun. Ascendant Lord in the 10th ensures massive professional success and an exceptionally handsome appearance."
             },
+            "vyasa_hora": {
+                "description": "Representing 'Karmasu' (Activity). It is the soul's manifestation through visible labor. Strength here indicates the capacity to sustain 'Marga' (Path) in the physical world."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Karma-Siddhi' (Success in actions) and 'Rajya-Kripa' (Royal or governmental favor). It is the house that determines the visibility of one's efforts."
+            },
+            "shaunaka_hora": {
+                "description": "The 10th house is the 'Karma-Sthana' (House of Action). It indicates the endurance of the knees and the ability to maintain one's status in the world."
+            },
             "nadi_traditions": {
                 "bhrigu": "Saturn as karaka for profession delivers results of past deeds. The 10th represents Kriyamana Karma (actions being performed now). Afflictions create career instability.",
                 "agastya": "Ketu in 10th indicates past-life abandonment of duties, manifesting as career confusion. Rahu in 10th shows unfulfilled past-life ambitions returning as intense drive.",
                 "narada_nadi": "Saturn is the primary Karaka here. The 10th House indicates the 'Vritti' (Profession) and the soul's contribution to the 'Kala-Chakra' (Wheel of Time).",
+                "kasyapa_hora": "The rise and fall in status is seen through the 10th Lord's placement in the 'Dasamsa' (D10) chart as narrated to Sujanma.",
                 "karmic_insight": "Unfinished professional tasks from past lives are taken up again. The profession chosen often relates to past-life skills and debts.",
                 "past_life_link": "Curses from past-life employers or authority figures can manifest as career blocks or job losses. Recognition in this life is the fruit of past-life selfless service.",
             },
@@ -2512,6 +2608,18 @@ HOUSES = {
             },
             "garga_hora": {
                 "description": "Garga says: 'The Labha Bhava is the house of fulfillment.' Jupiter in 11th with Saturn/Mercury gives long life and immense wealth. Whatever is promised by the chart comes to fruition here."
+            },
+            "lomasa_samhita": {
+                "description": "Dialogue with Sujanma: The 11th house is the 'Labha-Bhava'. Any planet here, whether benefic or malefic, tends to provide gains and fulfillment of desires. It is the house of 'Siddhi'."
+            },
+            "vyasa_hora": {
+                "description": "The 11th represents the 'Labha-Vidya' (Science of Gains). It is the house where 'Prana' expands into social influence and collective prosperity."
+            },
+            "atri_hora": {
+                "description": "Reveals windfall gains (Akasmat Labha) as rewards for past-life charitable and religious acts performed in secret. It governs the 'Labha-Sukha'."
+            },
+            "shaunaka_hora": {
+                "description": "The 11th house is the 'Aya-Sthana' (House of Income). It indicates the endurance of the calves and the ability to attract wealth from various sources."
             },
             "kasyapa_hora": {
                 "description": "Causative of supportive factors from unexpected sources or even former enemies if the 11th Lord is favorably aspected by its dispositor."
@@ -2743,6 +2851,18 @@ HOUSES = {
             },
             "agastya_nadi": {
                 "description": "Represents 'Moksha' (Liberation) and the state of 'Sayana Sukha'. A strong 12th Lord is essential for spiritual renunciation and the ending of the rebirth cycle."
+            },
+            "lomasa_samhita": {
+                "description": "Dialogue with Sujanma: The 12th house is the 'Vyaya-Bhava'. If the 12th lord is in the 12th, the native will be religious, a spent-thrift, and will enjoy bed-pleasures. It is the house that determines the soul's next destination."
+            },
+            "vyasa_hora": {
+                "description": "The 12th house is the 'Moksha-Dwara' (Gate of Liberation). It represents the dissolution of all material bonds and the soul's preparation for its ultimate merge with the divine."
+            },
+            "atri_hora": {
+                "description": "Governs the 'Dana' (Charity) and 'Vyaya' (Expenditure). It is the house that shows whether one's resources are used for the betterment of others or wasted in frivolous pursuits."
+            },
+            "shaunaka_hora": {
+                "description": "The 12th house is the 'Antya-Sthana' (The End). It indicates the strength of the feet and the capacity for isolation and detachment from the worldly maya."
             },
             "nadi_traditions": {
                 "bhrigu": "The house of karmic dissolution. Afflictions here cause insomnia and foot defects. The 12th reveals secrets about losses, foreign connections, spirituality, and hidden enemies.",
