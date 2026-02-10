@@ -34,14 +34,14 @@ ZODIAC_SIGNS = {
         },
         "symbol": "Ram (Meṣa)",
         "nature": [
-            "Prishthodaya (Rising with back; BPHS Ch. 4)",
-            "Violent (Ugra; Garga Hora)",
-            "Quadruped (Chatushpada; BPHS Ch. 4)",
+            "Prishthodaya (Rising with Back; BPHS Ch. 4)",
+            "Fiery (Agni; BPHS Ch. 4)",
+            "Biped/Quadruped (First half human, rest horse; BPHS Ch. 4)",
             "Kshatriya (Warrior; BPHS Ch. 4)",
-            "Rajasic (Rajo Guna; BPHS Ch. 4)",
+            "Sattvic (Higher Mind; BPHS Ch. 4)",
             "Pitta (Bile; Kashyapa Hora)",
             "Eastern Direction",
-            "Blood Red Color",
+            "Tawny/Golden Color",
             "Strong at Night",
         ],
         "descriptive_traditions": {
@@ -160,6 +160,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Saturn (Enemy)", "Rahu (Enemy)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Mars",
+                "description": "A man with a white cloth around his waist, dark complexion, fearful red eyes, a lifted axe, pretending to protect.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Sun",
+                "description": "A woman with red cloth, fond of ornaments and food, pot-belly, horse-face, thirsty, and single-footed.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Jupiter",
+                "description": "A man who is cruel, skilled in arts, yellowish, fond of work, unprincipled, with a lifted stick, angry, and covered with purple clothes.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "East",
             "color": "Blood Red",
@@ -167,6 +187,7 @@ ZODIAC_SIGNS = {
             "guna": "Rajas (Activity)",
             "varna": "Kshatriya (Warrior)",
             "rising_type": "Prishthodaya (Rises with back)",
+            "udaya_kala": "278 Vighatikas (Standard Relative)",
         },
     },
     1: {
@@ -317,6 +338,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Sun (Enemy)", "Moon (Exalted but can be excessive)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Venus",
+                "description": "A woman with torn ringlets, a pot-belly, burnt cloth, thirsty, and fond of food and ornaments.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Mercury",
+                "description": "A man knowledgeable about lands, grains, houses, cows, arts, plowing, and carts. Hungry, sheep-faced, dirty clothes.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Saturn",
+                "description": "A man with a body like an elephant, white teeth, legs like a Sarabha, and a tawny complexion.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "South",
             "color": "White",
@@ -324,6 +365,7 @@ ZODIAC_SIGNS = {
             "guna": "Rajas (Activity)",
             "varna": "Vaishya (Merchant)",
             "rising_type": "Prishthodaya (Rises with back)",
+            "udaya_kala": "299 Vighatikas (Standard Relative)",
         },
     },
     2: {
@@ -464,6 +506,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Moon (Enemy)", "Sun (Neutral-Enemy)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Mercury",
+                "description": "A female fond of needlework, beautiful, attentive to ornamentation, childless, with lifted hands, and in menses.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Venus",
+                "description": "A man residing in a flower garden, wearing mail armor, holding a bow, fond of fighting, carrying arrows, face like a Garuda.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Saturn",
+                "description": "A man adorned with many jewels, wearing a quiver and armor, carrying a bow, skilled in arts and writing.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "West",
             "color": "Green",
@@ -471,6 +533,7 @@ ZODIAC_SIGNS = {
             "guna": "Sattva (Purity)",
             "varna": "Shudra (Service)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "323 Vighatikas (Standard Relative)",
         },
     },
     3: {
@@ -489,13 +552,13 @@ ZODIAC_SIGNS = {
         "symbol": "Crab (Karkataka)",
         "nature": [
             "Prishthodaya (Rising with Back; BPHS Ch. 4)",
-            "Soumya (Gentle; Garga Hora)",
-            "Centipede/Many-footed (Bahupada; BPHS Ch. 4)",
+            "Watery (Jala; BPHS Ch. 4)",
+            "Centiped (Bahupada; BPHS Ch. 4)",
             "Brahmin (Priest; BPHS Ch. 4)",
-            "Sattvic (Sattva Guna; BPHS Ch. 4)",
+            "Sattvic (Peaceful; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
             "Northern Direction",
-            "Pale Red/White Color",
+            "Pink/Pale Red Color",
             "Strong at Night",
         ],
         "descriptive_traditions": {
@@ -611,6 +674,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Saturn (Enemy)", "Mercury (Enemy)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Moon",
+                "description": "A creature like a crab, residing in watery places, having a round body, and crying.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Mars",
+                "description": "A woman crying under the branch of a Palasa tree.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Jupiter",
+                "description": "A man covered with dense hair, holding a large bow, with long beard and curly hair, holding a stick, fruit, and flesh.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "North",
             "color": "Pale Red/White",
@@ -618,6 +701,7 @@ ZODIAC_SIGNS = {
             "guna": "Sattva (Purity)",
             "varna": "Brahmin (Priest)",
             "rising_type": "Prishthodaya (Rises with back)",
+            "udaya_kala": "323 Vighatikas (Standard Relative)",
         },
     },
     4: {
@@ -636,14 +720,14 @@ ZODIAC_SIGNS = {
         "symbol": "Lion (Simha)",
         "nature": [
             "Shirshodaya (Rising with Head; BPHS Ch. 4)",
-            "Krura (Cruel/Fierce; Garga Hora)",
+            "Fiery (Agni; BPHS Ch. 4)",
             "Quadruped (Chatushpada; BPHS Ch. 4)",
             "Kshatriya (Warrior; BPHS Ch. 4)",
-            "Sattvic (Sattva Guna; BPHS Ch. 4)",
+            "Sattvic (Purity; BPHS Ch. 4)",
             "Pitta (Bile; Kashyapa Hora)",
             "Eastern Direction",
-            "Tawny/Yellow Color",
-            "Strong by Day",
+            "Yellowish-White Color",
+            "Strong during Day",
         ],
         "descriptive_traditions": {
             "general": "The sign of the king (Atma-Sthana). Represents authority, power, creativity, and self-expression.",
@@ -763,6 +847,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Sun",
+                "description": "A lion, unapproachable, holding a bow, bent nose, covered with deerskin and flannel, floral garland.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Jupiter",
+                "description": "A man with the shape of a horse, wearing a white garland, covered with deerskin and flannel, unapproachable like a lion, holding a bow.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Mars",
+                "description": "A man with a monkey-like appearance, long beard, curved ringlets, holding a stick, fruit, and flesh.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "East",
             "color": "Tawny/Yellow",
@@ -770,6 +874,7 @@ ZODIAC_SIGNS = {
             "guna": "Sattva (Purity)",
             "varna": "Kshatriya (Warrior)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "299 Vighatikas (Standard Relative)",
         },
     },
     5: {
@@ -788,14 +893,14 @@ ZODIAC_SIGNS = {
         "symbol": "Virgin holding Fire and Grain (Kanya)",
         "nature": [
             "Shirshodaya (Rising with Head; BPHS Ch. 4)",
-            "Mishra (Mixed; Garga Hora)",
+            "Earthy (Prithvi; BPHS Ch. 4)",
             "Biped (Dvipada; BPHS Ch. 4)",
             "Vaishya (Merchant; BPHS Ch. 4)",
-            "Tamasic (Tamo Guna; BPHS Ch. 4)",
-            "Vata (Windy; Kashyapa Hora)",
+            "Tamasic (Dark; BPHS Ch. 4)",
+            "Vata (Wind; Kashyapa Hora)",
             "Southern Direction",
             "Variegated Color",
-            "Strong by Day",
+            "Strong during Day",
         ],
         "descriptive_traditions": {
             "general": "The sign of the analyst (Kati). Represents service, discrimination, healing, and methodical work.",
@@ -917,6 +1022,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Moon (Enemy)", "Sun (Neutral-Enemy)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Mercury",
+                "description": "A virgin girl carrying a pot filled with flowers, dressed in dirty garments, fond of clothes and wealth, proceeding to her preceptor.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Saturn",
+                "description": "A man holding a pen and books, engaged in writing, and acting as a poet.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Venus",
+                "description": "A man with an ascetic's appearance, in a locality covered with sandalwood trees, and immersed in deep meditation.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "South",
             "color": "Variegated/Mixed",
@@ -924,6 +1049,7 @@ ZODIAC_SIGNS = {
             "guna": "Tamas (Inertia/Analysis)",
             "varna": "Vaishya (Merchant)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "278 Vighatikas (Standard Relative)",
         },
     },
     6: {
@@ -942,14 +1068,14 @@ ZODIAC_SIGNS = {
         "symbol": "Scales (Tula)",
         "nature": [
             "Shirshodaya (Rising with Head; BPHS Ch. 4)",
-            "Mishra (Mixed; Garga Hora)",
+            "Airy (Vayu; BPHS Ch. 4)",
             "Biped (Dvipada; BPHS Ch. 4)",
             "Shudra (Service; BPHS Ch. 4)",
-            "Rajasic (Rajo Guna; BPHS Ch. 4)",
+            "Rajasic (Activity; BPHS Ch. 4)",
             "Tridosha (Mixed; Kashyapa Hora)",
             "Western Direction",
-            "Black/Dark Color",
-            "Strong by Day",
+            "Black/Blue Color",
+            "Strong during Day",
         ],
         "descriptive_traditions": {
             "general": "The sign of the balancer (Vanika). Represents harmony, justice, trade, and partnerships.",
@@ -1069,6 +1195,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Venus",
+                "description": "A man holding a balance and goods, transacting business in a market, resembling a Vaisya.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Saturn",
+                "description": "A man with the face of a vulture, holding a pot, falling down, suffering from hunger and thirst, thinking of wife and children.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Mercury",
+                "description": "A man with the face of a horse, adorned with gems, scaring animals in the woods, carrying a golden quiver and mail coat.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "West",
             "color": "Black/Dark",
@@ -1076,6 +1222,7 @@ ZODIAC_SIGNS = {
             "guna": "Rajas (Activity)",
             "varna": "Shudra (Service)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "278 Vighatikas (Standard Relative)",
         },
     },
     7: {
@@ -1098,14 +1245,14 @@ ZODIAC_SIGNS = {
         "symbol": "Scorpion (Vrischika)",
         "nature": [
             "Shirshodaya (Rising with Head; BPHS Ch. 4)",
-            "Ugra (Fierce; Garga Hora)",
-            "Centipede/Many-footed (Bahupada; BPHS Ch. 4)",
-            "Brahmin (Priest [Secret Knowledge]; BPHS Ch. 4)",
-            "Tamasic (Tamo Guna; BPHS Ch. 4)",
+            "Watery (Jala; BPHS Ch. 4)",
+            "Centiped (Bahupada; BPHS Ch. 4)",
+            "Brahmin (Priest; BPHS Ch. 4)",
+            "Tamasic (Hidden; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
             "Northern Direction",
-            "Tawny/Golden Color",
-            "Strong by Day",
+            "Golden Color",
+            "Strong during Day",
         ],
         "descriptive_traditions": {
             "general": "The sign of the transformer (Randhra). Represents secrets, death/rebirth, occult, and deep transformation.",
@@ -1225,6 +1372,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Mars",
+                "description": "A beautiful woman, naked and without ornaments, coming from the sea, with a snake coiled around her legs.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Jupiter",
+                "description": "A woman with a body like a turtle or pot, desiring comfort for her husband, with a serpent coiled around her body.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Moon",
+                "description": "A lion with a broad and flat face like a turtle, scaring animals in the woods, ruling a sandalwood country.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "North",
             "color": "Tawny/Golden",
@@ -1232,6 +1399,7 @@ ZODIAC_SIGNS = {
             "guna": "Tamas (Inertia/Hidden)",
             "varna": "Brahmin (Secret Knowledge)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "299 Vighatikas (Standard Relative)",
         },
     },
     8: {
@@ -1377,6 +1545,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Jupiter",
+                "description": "A man with the shape of a horse, carrying a bow, adorned with precious stones, protecting animals in the forest.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Mars",
+                "description": "A beautiful woman, bright as gold, picking up gems from the sea.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Sun",
+                "description": "A man with the face of a vulture, covered with deer skin, and holding a big bow.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "East",
             "color": "Tawny/Yellow",
@@ -1384,6 +1572,7 @@ ZODIAC_SIGNS = {
             "guna": "Sattva (Purity)",
             "varna": "Kshatriya (Warrior)",
             "rising_type": "Prishthodaya (Rises with back)",
+            "udaya_kala": "323 Vighatikas (Standard Relative)",
         },
     },
     9: {
@@ -1402,11 +1591,11 @@ ZODIAC_SIGNS = {
         "symbol": "Sea-Goat/Crocodile (Makara)",
         "nature": [
             "Prishthodaya (Rising with Back; BPHS Ch. 4)",
-            "Krura (Cruel/Hard; Garga Hora)",
-            "Quadruped (First half), Watery (Second half; BPHS Ch. 4)",
-            "Vaishya (Merchant; BPHS Ch. 4)",
-            "Tamasic (Tamo Guna; BPHS Ch. 4)",
-            "Vata (Windy; Kashyapa Hora)",
+            "Earthy (Prithvi; BPHS Ch. 4)",
+            "Quadruped/Watery (Deer face, Croc body; BPHS Ch. 4)",
+            "Vaishya (Business; BPHS Ch. 4)",
+            "Tamasic (Structure; BPHS Ch. 4)",
+            "Vata (Wind; Kashyapa Hora)",
             "Southern Direction",
             "Variegated Color",
             "Strong at Night",
@@ -1512,7 +1701,7 @@ ZODIAC_SIGNS = {
             },
             "moolatrikona": {
                 "planet": "Saturn (Own sign)",
-                "range": "N/A (Aquarius holds Moolatrikona for Saturn)",
+                "range": "None (Aquarius holds Moolatrikona for Saturn)",
                 "effect": "Strong discipline, karmic endurance",
             },
             "planetary_relations": {
@@ -1530,6 +1719,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Saturn",
+                "description": "A man covered with hairs, strong like a sea monster, with a body like a hog, wearing a nose string and fetters.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Venus",
+                "description": "An old woman, with a slender body, wearing dirty clothes, wandering.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Mercury",
+                "description": "A man with a body covered with dense hair, wearing armor, and holding various weapons.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "South",
             "color": "Variegated/Mixed",
@@ -1537,6 +1746,7 @@ ZODIAC_SIGNS = {
             "guna": "Tamas (Inertia)",
             "varna": "Vaishya (Merchant)",
             "rising_type": "Prishthodaya (Rises with back)",
+            "udaya_kala": "323 Vighatikas (Standard Relative)",
         },
     },
     10: {
@@ -1682,6 +1892,26 @@ ZODIAC_SIGNS = {
                 "unfavorable": ["Sun (Enemy)", "Moon (Enemy)"],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Saturn",
+                "description": "A man with long hair, wearing a crown, and wandering with pots filled with iron, skin, leaves, gum, and fruit.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Mercury",
+                "description": "A man resembling a Garbha, with a face like that of a horse, and with his thoughts directed to the protection of cows.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Venus",
+                "description": "A man, naked and without ornaments, resembling a vulture, and with his thoughts directed towards his children.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "West",
             "color": "Deep Brown",
@@ -1689,6 +1919,7 @@ ZODIAC_SIGNS = {
             "guna": "Tamas (Inertia)",
             "varna": "Shudra (Service)",
             "rising_type": "Shirshodaya (Rises with head)",
+            "udaya_kala": "299 Vighatikas (Standard Relative)",
         },
     },
     11: {
@@ -1710,15 +1941,15 @@ ZODIAC_SIGNS = {
         },
         "symbol": "Two Fish (Meena)",
         "nature": [
-            "Ubhayodaya (Rising Both Ways; BPHS Ch. 4)",
-            "Soumya (Gentle; Garga Hora)",
-            "Watery/Footless (Jalachara; BPHS Ch. 4)",
+            "Ubhayodaya (Rising with Both; BPHS Ch. 4)",
+            "Watery (Jala; BPHS Ch. 4)",
+            "Apada/Footless (Fish; BPHS Ch. 4)",
             "Brahmin (Priest; BPHS Ch. 4)",
-            "Sattvic (Sattva Guna; BPHS Ch. 4)",
+            "Sattvic (Pure; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
             "Northern Direction",
-            "Crystal Clear/Golden Color",
-            "Strong by Day and Night",
+            "Clear/Sea Color",
+            "Strong at Day & Night",
         ],
         "descriptive_traditions": {
             "general": "The sign of the mystic (Antya). Represents dissolution, compassion, spirituality, and the end of the cycles.",
@@ -1839,6 +2070,26 @@ ZODIAC_SIGNS = {
                 ],
             },
         },
+        "drekkanas": {
+            "first": {
+                "range": "0°-10°",
+                "ruler": "Jupiter",
+                "description": "A man with vessels for sacrificial rites, pearls, gems, and conch shells, sailing in a boat to decorate his wife.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "second": {
+                "range": "10°-20°",
+                "ruler": "Moon",
+                "description": "A man in a boat decked with long flags, searching for the coast of the ocean.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+            "third": {
+                "range": "20°-30°",
+                "ruler": "Mars",
+                "description": "A man with the face of a hog, naked, without ornaments, with a cruel face, and bandages around his body.",
+                "citation": "Brihat Jataka Ch. 27",
+            },
+        },
         "symbolic_associations": {
             "direction": "North",
             "color": "Crystal/Golden",
@@ -1846,6 +2097,7 @@ ZODIAC_SIGNS = {
             "guna": "Sattva (Purity)",
             "varna": "Brahmin (Priest)",
             "rising_type": "Ubhayodaya (Rises both ways)",
+            "udaya_kala": "278 Vighatikas (Standard Relative)",
         },
     },
 }

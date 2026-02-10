@@ -36,6 +36,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Marichi",
             "yoni": "Horse (Male)",
             "animal": "Male Horse",
             "bird": "Wild Eagle / Hawk",
@@ -190,6 +191,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Vasistha",
             "yoni": "Elephant (Male)",
             "animal": "Male Elephant",
             "bird": "Crow",
@@ -334,6 +336,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Angiras",
             "yoni": "Sheep (Female)",
             "animal": "Female Sheep",
             "bird": "Peacock",
@@ -475,6 +478,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Atri",
             "yoni": "Serpent (Male)",
             "animal": "Cobra",
             "bird": "Owl",
@@ -616,6 +620,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Pulastya",
             "yoni": "Serpent (Female)",
             "animal": "Female Serpent",
             "bird": "Hen",
@@ -756,6 +761,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Pulaha",
             "yoni": "Dog (Female)",
             "animal": "Female Dog",
             "bird": "Andril",
@@ -895,6 +901,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Kratu",
             "yoni": "Cat (Female)",
             "animal": "Female Cat",
             "bird": "Swan",
@@ -1034,6 +1041,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Marichi",
             "yoni": "Goat (Male)",
             "animal": "Male Goat",
             "bird": "Sea Crow",
@@ -1173,6 +1181,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Vasistha",
             "yoni": "Cat (Male)",
             "animal": "Male Cat",
             "bird": "Small Owl / Wagtail",
@@ -1312,6 +1321,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Angiras",
             "yoni": "Rat (Male)",
             "animal": "Male Rat",
             "bird": "Male Eagle",
@@ -1450,6 +1460,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Atri",
             "yoni": "Rat (Female)",
             "animal": "Female Rat",
             "bird": "Female Peacock",
@@ -1589,6 +1600,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Pulastya",
             "yoni": "Cow (Male)",
             "animal": "Male Cow / Bull",
             "bird": "Dragonfly / Beetle",
@@ -1727,6 +1739,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Pulaha",
             "yoni": "Buffalo (Female)",
             "animal": "Female Buffalo",
             "bird": "Vulture / Crow",
@@ -1866,6 +1879,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Kratu",
             "yoni": "Tiger (Female)",
             "animal": "Female Tiger",
             "bird": "Woodpecker",
@@ -2005,6 +2019,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Marichi",
             "yoni": "Buffalo (Male)",
             "animal": "Male Buffalo",
             "bird": "Bee-eater",
@@ -2143,6 +2158,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Vasistha",
             "yoni": "Tiger (Male)",
             "animal": "Male Tiger",
             "bird": "Red Tail Sparrow / Eagle",
@@ -2282,6 +2298,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Angiras",
             "yoni": "Deer (Female)",
             "animal": "Female Deer",
             "bird": "Nightingale",
@@ -2423,6 +2440,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Atri",
             "yoni": "Deer (Male)",
             "animal": "Male Deer / Hare",
             "bird": "Brahminy Duck / Crane",
@@ -2561,6 +2579,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Pulastya",
             "yoni": "Dog (Male)",
             "animal": "Male Dog",
             "bird": "Red Vulture",
@@ -2700,6 +2719,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Pulaha",
             "yoni": "Monkey (Male)",
             "animal": "Male Monkey",
             "bird": "Francolin / Partridge",
@@ -2838,6 +2858,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Kratu",
             "yoni": "Mongoose (Male)",
             "animal": "Male Mongoose",
             "bird": "Stork / Cock",
@@ -2977,6 +2998,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Marichi",
             "yoni": "Monkey (Female)",
             "animal": "Female Monkey",
             "bird": "Francolin / Lapwing",
@@ -3116,6 +3138,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
+            "gotra": "Vasistha",
             "yoni": "Lion (Female)",
             "animal": "Female Lion",
             "bird": "Golden Bee / Peacock",
@@ -3253,6 +3276,7 @@ NAKSHATRAS = {
         "meaning": "Power of healing and medicine; signifies the ability to cure the impossible, overcome weakness, and rectify karmic errors.",
         "nature": {
             "gana": "Rakshasa (Demonic)",
+            "gotra": "Angiras",
             "yoni": "Horse (Female)",
             "animal": "Female Horse",
             "bird": "Raven / Heron",
@@ -3391,6 +3415,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Atri",
             "yoni": "Lion (Male)",
             "animal": "Male Lion",
             "bird": "Avocet / Peacock",
@@ -3530,6 +3555,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Manushya (Human)",
+            "gotra": "Pulastya",
             "yoni": "Cow (Female)",
             "animal": "Female Cow",
             "bird": "Kotan / Owl",
@@ -3668,6 +3694,7 @@ NAKSHATRAS = {
         },
         "nature": {
             "gana": "Deva (Divine)",
+            "gotra": "Pulaha",
             "yoni": "Elephant (Female)",
             "animal": "Female Elephant",
             "bird": "Kestrel / Peacock",

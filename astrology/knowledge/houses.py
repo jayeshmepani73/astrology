@@ -38,7 +38,8 @@ HOUSES = {
             "primary": ["Kendra (Angular House)", "Trikona (Trine House)"],
             "secondary": [
                 "Dharma Bhava (House of Righteousness)",
-                "Vartamana (House of the Present Moment)",
+                "Dharma Trikona (member of 1-5-9 Trine)",
+                "Lagna / Tanu Sthana (House of Body)",
             ],
             "purushartha": "Dharma",
             "quality": "Sign-dependent (Chara/Movable, Sthira/Fixed, or Dwiswabhava/Dual based on rising sign)",
@@ -268,10 +269,14 @@ HOUSES = {
             "Dravya",
         ],
         "classifications": {
-            "primary": ["Panapara (Succedent House)"],
+            "primary": [
+                "Maraka Sthana (Death-Inflicting)",
+                "Panapara (Succedent House)",
+            ],
             "secondary": [
-                "Artha Bhava (House of Wealth/Resources)",
-                "Maraka Sthana (Death-Inflicting House)",
+                "Artha Bhava (Wealth House)",
+                "Artha Trikona (member of 2-6-10 Wealth Trine)",
+                "Dhana Bhava (House of Accumulation)",
             ],
             "purushartha": "Artha",
             "quality": "Maraka (Death Inflicting—12th from 3rd house of longevity)",
@@ -524,10 +529,11 @@ HOUSES = {
             "Shaurya",
         ],
         "classifications": {
-            "primary": ["Apoklima (Cadent House)", "Upachaya (Improvement House)"],
+            "primary": ["Upachaya (Improvement House)", "Apoklima (Cadent House)"],
             "secondary": [
-                "Kama Bhava (House of Desires)",
-                "Bhavat-Bhavam of 8th (8th from 8th—Mode of Death)",
+                "Kama Bhava (Desire House)",
+                "Kama Trikona (member of 3-7-11 Desire Trine)",
+                "Sahaja Bhava (House of Siblings)",
             ],
             "purushartha": "Kama",
             "quality": "Growth/Upachaya (improves with malefics; malefics strengthen courage)",
@@ -1494,11 +1500,14 @@ HOUSES = {
             "Asta",
         ],
         "classifications": {
-            "primary": ["Kendra (Angular House; Vishnu Sthana)"],
+            "primary": [
+                "Kendra (Angular House; Vishnu Sthana)",
+                "Maraka Sthana (Death-Inflicting)",
+            ],
             "secondary": [
                 "Kama Bhava (House of Desire)",
                 "Kama Trikona (member of 3-7-11 desire trine)",
-                "Maraka Sthana (Death-Inflicting House)",
+                "Potential Badhaka Sthana (for Dual signs: Gemini, Virgo, Sagittarius, Pisces)",
             ],
             "purushartha": "Kama",
             "quality": "Kendra (powerful angular position); also Maraka nature",
@@ -1979,6 +1988,7 @@ HOUSES = {
             "secondary": [
                 "Dharma Bhava (House of Righteousness)",
                 "Dharma Trikona (member of 1-5-9 trine)",
+                "Potential Badhaka Sthana (for Fixed signs: Taurus, Leo, Scorpio, Aquarius)",
             ],
             "purushartha": "Dharma",
             "quality": "Grace/Protection; the strongest Trikona",
@@ -2430,10 +2440,11 @@ HOUSES = {
             "Ekadasha",
         ],
         "classifications": {
-            "primary": ["Panapara (Succedent House)", "Upachaya (Growth House)"],
+            "primary": ["Upachaya (Improvement House)", "Panapara (Succedent House)"],
             "secondary": [
                 "Kama Bhava (Desire House)",
                 "Kama Trikona (member of 3-7-11 desire trine)",
+                "Potential Badhaka Sthana (for Moveable signs: Aries, Cancer, Libra, Capricorn)",
             ],
             "purushartha": "Kama",
             "quality": "Expansive/Fulfilling; highest Upachaya where all planets give good results",
