@@ -10,9 +10,18 @@ Sources (used in entity data):
 - Ravana Samhita - Nakshatra-specific effects
 - Vasistha Samhita - Karmic ripening, soul-karma dynamics
 - Narada Purana - Deity associations, remedial worship
+- Saptarshi Nadi - Karmic patterns and parental karma
+- Atri Nadi - Soul's karmic mission and Dharma path
+- Gautama Nadi - Duty to society and leadership
+- Jamadagni Nadi - Rigorous penance and strict duty
+- Kaka Bhusundi Nadi - Eternal soul witnessing
+- Lomasa Samhita - House significations and karmic results
+- Vyasa Hora - Dissolution of attachments (Vairagya)
+- Chyavana Hora - Bone strength and vital vigor
 - Angirasa Nadi - Tejas (inner heat), blood-related effects
 - Kartikeya Nadi - Commander aspects, victory significations
 - Bharadvaja Nadi - Technical skills, Yantra Vidya
+- Visvamitra Nadi - Karmic foundations and early life
 
 This file contains an extremely detailed knowledge base for the 9 Grahas and 11 Upagrahas.
 """
@@ -848,7 +857,6 @@ PLANETS = {
             "Narada Purana": "Worship removes debts regarding money or karma, and grants wisdom (Buddhi).",
             "Agastya Nadi": "Conjunction with Ketu leads to 'broken communication' or 'inner silence' (Mouna).",
             "Garga Hora": "Placement in 4th house gives good relatives and vehicles. In Lagna, makes one learned and long-lived.",
-            "Sarvartha Chintamani": "If aspected by benefics, gives sweet speech.",
             "Suka Nadi": "In 1st house, indicates an intelligent 'Magician Mind' knowing two languages. If in 6th, can cause incurable ailments and a tendency for laziness.",
             "Saptarshi Nadi": "In 5th house, Mercury's neutral gender nature may lead to 'Kanya' (Female) offspring only or child loss. In 2nd, indicates 'Dhana' through accounting skills.",
             "Atri Hora": "Budha is the 'Pratibha' (Intellectual Spark). In 10th house, makes one a 'Kavi' (Poet) and 'Mantri' (Advisor) to those in power.",
@@ -1935,7 +1943,6 @@ PLANETS = {
             "description": "Son of Saturn. Causes death, poison, and delay.",
             "sage_perspectives": {
                 "Garga Hora": "Even more malefic than Saturn. In 1st house, shortens life. In 11th, gives material gain but unhappiness.",
-                "Phaladeepika": "Crucial for determining 'Trisphuta' (Death timing point).",
                 "Kasyapa Nadi": "Indicates 'Preta Dosha' (Spirit affliction) if conjoined with weak Moon.",
             },
             "effects": "Destroys Bhava Occupied. Good in 11th/6th (Labha/Shatru).",

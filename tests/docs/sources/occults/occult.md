@@ -11,6 +11,15 @@
 
 ---
 
+### Critical Scholarly Context
+*While the "Sage-Attributed" classification reflects the traditional view (parampara), historical-critical scholarship often views these texts as:*
+*   **Pseudepigraphic:** Composed by later authors (medieval or early modern) and attributed to ancient sages to gain authority.
+*   **Composite Layers:** Collections of verses from different centuries (e.g., *Sūrya Siddhānta*, *BPHS*) rather than single-author revelations.
+*   **Modern Reconstructions:** Some "ancient" texts in circulation (e.g., *Rāvaṇa Saṁhitā*, commercial *Nāḍī*) are widely considered by scholars to be modern compilations or fabrications.
+*   *Scholarly/Critical notes have been added below to texts with significant authorship controversies.*
+
+---
+
 ## SECTION A: SAGE-ATTRIBUTED TEXTS (Arsha Granthas)
 
 ### _Texts linked to Ṛṣis present in Vedas, Rāmāyaṇa, Mahābhārata, and Purāṇas_
@@ -19,6 +28,7 @@
 
 - **Vedāṅga Jyotiṣa** — Attributed to Ṛṣi **Lagadha** (Recensions: Ṛig & Yajur). The foundational time-keeping text of the Vedas.
 - **Sūrya Siddhānta** — Traditionally revealed by **Lord Sūrya** (Sun) to **Maya Asura** (Mayasura). The bedrock of Indian astronomy.
+  - *Scholarly Note: The extant text is a c. 10th-century redaction (revised solar constants). The original "Romaka/Paulisa" era text is lost. Contains identifiable Greek/Hellenistic mathematical influences (e.g., sine tables).*
 - **Paitāmaha Siddhānta** — Attributed to **Lord Brahmā** (Pitāmaha).
 - **Vasiṣṭha Siddhānta** — Attributed to Maharṣi **Vasiṣṭha**.
 - **Parāśara Siddhānta** — Attributed to Maharṣi **Parāśara** (Distinct from his Hora Shastra).
@@ -41,9 +51,11 @@
 #### A. Horā / Phalita (Predictive Astrology)
 
 - **Bṛhat Parāśara Horā Śāstra (BPHS)** — Maharṣi **Parāśara**. The "Bible" of Vedic Astrology.
+  - *Scholarly Note: A composite text likely compiled c. 600-750 CE (post-Varāhamihira). Was "lost" for centuries and reconstructed from diverse manuscripts in the 19th/20th century, leading to significant variations in modern editions.*
 - **Jaimini Upadeśa Sūtras** — Maharṣi **Jaimini** (Disciple of Vyasa). Foundation of the Jaimini/Chara Dasha system.
 - **Garga Horā** — Maharṣi **Garga**. A classical treatise on predictive Vedic astrology (Hora Shastra) in concise Sanskrit sutras (Rishi Vakyas). Covers Graha Yuti (planetary combinations), house placements, yogas, Arishta (misfortune) cancellation, and Rājayoga combinations.
 - **Bhṛgu Saṁhitā** — Maharṣi **Bhṛgu**. The massive database of permutations for all human horoscopes (distinct from Nadi readings). Notable recensions include the "Bhṛgu Saṁhitā Paddhati".
+  - *Critical Note: Commercial versions often use "loose-leaf" systems susceptible to interpolation. Scholars view the "complete" Samhita as a fluid tradition of constantly updated horoscopes rather than a fixed ancient text.*
 - **Vasiṣṭha Saṁhitā (Horā Skandha)** — Maharṣi **Vasiṣṭha**.
 - **Vyāsa Horā** — Maharṣi **Vyāsa**.
 - **Śuka Jātaka / Śuka Horā** — Attributed to **Śukadeva** (Son of Vyasa).
@@ -65,6 +77,7 @@
 #### B. Nāḍī Literature (Palm-Leaf Traditions) - Ṛṣi-kṛta
 
 _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in Itihāsa/Purāṇic lineages._
+> *Critical Note: The commercial "Nādi" industry (tourist centers) is widely accused of using cold-reading techniques and pre-written templates. Authentic palm-leaf manuscripts exist in libraries (e.g., Saraswati Mahal) but rarely contain the specific biographical data (names/dates) promised by commercial readers.*
 
 **Verified Itihāsa-Referenced Nāḍi Lineages:**
 
@@ -122,6 +135,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 ### 3. Saṃhitā (Mundane / Global Astrology & Omens)
 
 - **Garga Saṁhitā (Astrological)** — Maharṣi **Garga**. The "Scientific" Garga Samhita. A mix of Astronomy and Mundane Astrology (Gargiya-Jyotisha). distinct from the Vaishnavite devotional _Garga Samhita_. Deals with mathematical astronomy, planetary paths, Yuga Purana, and predicts broad events like weather, wars, and earthquakes.
+  - *Scholarly Note: Contains the "Yuga Purana" section with vaticinium ex eventu (prophecies after the fact) regarding Indo-Greek (Yavana) and Saka invasions, dating those sections to c. 1st Century CE.*
 - **Nārada Saṁhitā** — Devarṣi **Nārada**.
 - **Vasiṣṭha Saṁhitā** — Maharṣi **Vasiṣṭha**.
 - **Parāśara Saṁhitā** — Maharṣi **Parāśara** (Contains mundane astrology, distinct from BPHS).
@@ -129,6 +143,7 @@ _Texts traditionally attributed to Vedic Sages (Ṛṣi-kṛta) and verified in 
 - **Varāha Saṁhitā (Original)** — Attributed to **Lord Varāha** (Avatar of Vishnu).
 - **Mayūra Chitraka** — Traditional Sage attribution (Omens).
 - **Rāvaṇa Saṃhitā** — **Rāvaṇa**. A massive compendium of Nadi astrology, Tantra, and medicine.
+  - *Critical Note: Widely regarded as a modern pastiche. Famous printed editions (e.g., by S. Jha) contain verbatim plagiarized chapters from the 17th-century 'Prashna Marga'. No ancient manuscript of a unified "Ravana Samhita" exists.*
 
 ### 4. Lakṣaṇa Śāstra / Samudrika / Omens
 
@@ -196,6 +211,7 @@ _Note: Additional important Śaiva texts like Mṛgendra, Sarvajñānottara, and
 - **Nityāṣoḍaśikārṇava** — Dialogue between **Hayagrīva** and **Agastya** (Śrī Vidyā).
 - **Tripurā Rahasya** — **Dattātreya** to **Paraśurāma**.
 - **Dattātreya Tantra** — **Lord Dattātreya** (Specific magical rituals).
+  - *Critical Note: A later grimoire focused on 'Shatkarma' (sorcery), distinct from the philosophical Dattatreya of the Avadhuta Gita. Scholars view it as a medieval fabrication.*
 - **Kubjikā Tantra / Kubjikāmatatantra** — **Bhairava** lineage.
 - **Gāndharva Tantra** — **Lord Śiva** (Divine).
 - **Kāmākhyā Tantra** — **Goddess Kāmākhyā**.
@@ -239,6 +255,7 @@ _Note: Additional important Śaiva texts like Mṛgendra, Sarvajñānottara, and
 - **Śāktāgama texts (like Vāmakeśvara Tantra, Yoginīhṛdaya)** — Often attributed to Śiva or Devī.
 - **Śākta Upaniṣads (e.g., Devī Upaniṣad, Tripurātāpinī Upaniṣad).**
 - **Bṛhat Indrajāla** — Traditionally attributed to **Dattātreya** or **Rāvaṇa**. The encyclopedic manual of Indian sorcery and illusion.
+  - *Critical Note: Modern commercial versions are often collections of parlor tricks and folk magic, unrelated to the philosophical 'Indra Jala' (cosmic web) concept.*
 - **Uddāmareśvara Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
 - **Dāmaru Tantra** — **Lord Śiva**. Focuses on magical spells and folk remedies.
 - **Uḍḍīśa Tantra** — **Rāvaṇa** (attributed). Deals with Yakshini Sadhana and specific magical rites.
@@ -250,6 +267,7 @@ _Note: Additional important Śaiva texts like Mṛgendra, Sarvajñānottara, and
 ### 6. Shaiva / Haṭha / Nāth / Siddha Literature
 
 - **Pātañjala Yoga Sūtras** — Maharṣi **Patañjali** (Incarnation of Adisesha).
+  - *Scholarly Note: Modern scholarship distinguishes the author (c. 200 BCE–400 CE) from Patañjali the Grammarian (2nd C. BCE). The text may show evidence of multiple authorship layers.*
 - **Śiva Saṁhitā** — **Lord Śiva** (Detailed Hatha/Kundalini/Tantra manual).
 - **Yoga Yājñavalkya** — Maharṣi **Yājñavalkya** (Dialogue with Gārgī).
 - **Śiva Sūtras** — Revealed by **Lord Śiva** to **Vasugupta**.
@@ -294,7 +312,9 @@ _The authoritative list of 20 Yoga Upanishads as recognized in traditional class
 - **Agniveśa Tantra** — Maharṣi **Agniveśa**.
 - **Parāśara Saṁhitā (Ayurveda)** — Maharṣi **Parāśara**.
 - **Arka Prakāśa** — **Rāvaṇa**. Text on healing tinctures and extracts.
+  - *Scholarly Note: Contains descriptions of mineral acids and distillation processes relevant to the post-12th century Iatro-chemical period, making the 'Ravana' attribution anachronistic.*
 - **Kumāra Tantra** — **Rāvaṇa**. Treatise on pediatric ailments and exorcism of childhood spirits.
+  - *Critical Note: Regarded as a medieval compilation of folk pediatrics attributed to Ravana for authoritative weight.*
 
 ### 9. Vāstuśāstra (Architecture & Geomancy)
 
@@ -412,6 +432,7 @@ _The foundational Dharmasūtra texts, considered the most important and most sur
 - **Sarvārtha Cintāmaṇi** — **Veṅkaṭeśa Daivajña**.
 - **Horā Sāra** — **Pṛthuyaśas** (Son of Varāhamihira).
 - **Uttarā Kālāmṛta** — **Kālidāsa** (Medieval astrolger).
+  - *Scholarly Note: Attributed to 'Kālidāsa', but internal evidence suggests a post-16th-century astrologer, not the classical poet of the Gupta era.*
 - **Jātaka Tattva** — **Mahādeva**. (Sutra style).
 - **Jātaka Bharaṇam** — **Dhuṇḍirāja**.
 - **Jātaka Ālaṅkāra** — **Gaṇeśa Daivajña**.
@@ -430,6 +451,7 @@ _The foundational Dharmasūtra texts, considered the most important and most sur
 - **Tamil Jātaka texts (e.g., Jothida Mani Malai).**
 - **Krishnamurti Paddhati (KP)** — **K. S. Krishnamurti** system.
 - **Lāl Kitāb (The Red Book)** — (1939–1952). Attributed to **Pt. Roop Chand Joshi** (based on ancient oral tradition). The primary text for "Upāya" (remedies) and karmic debts, blending physiognomy with astrology.
+  - *Critical Note: Often mythologized as "Ravana's lost book" or "Arun Samhita" to gain antiquity. Philological evidence (Urdu/Persian vocabulary) confirms 20th-century Punjab authorship.*
 - **Chamatkāra Cintāmaṇi** — Classical astrology text, widely printed and available.
 
 - **Jñāna Saṃhitā** — Important astrological text attributed to various sages
@@ -439,6 +461,7 @@ _The foundational Dharmasūtra texts, considered the most important and most sur
 
 - **Praśna Mārga** — **Panakkat Namboodiri** (Harihara - 1649 CE). The definitive Kerala Prasna text.
 - **Praśna Tantra** — **Nīlakaṇṭha Daivajña**.
+  - *Scholarly Note: Authorship debated; likely a hybrid text based on an earlier work by Samarasiṃha.*
 - **Ṣaṭpañcāśikā** — **Pṛthuyaśas**.
 - **Daivajña Vallabha** — **Varāhamihira** (Attributed).
 - **Praśna Jñāna** — **Bhaṭṭotpala**.
@@ -539,6 +562,7 @@ _Texts named after Deities, Temples, or Planets (often later compilations or spe
 - **Prapañcasāra Tantra** — Attributed to **Ādi Śaṅkarācārya**.
 - **Saundarya Laharī** — Attributed to **Ādi Śaṅkarācārya**.
 - **Mahānirvāṇa Tantra** — (Likely **Hariharananda Bharati**, 18th Century; presented as an ancient text).
+  - *Scholarly Note: Considered a colonial-era fabrication (c. 1775) aimed at creating a "Unitarian" or "Reformist" Tantra acceptable to British/Brahmo sensibilities.*
 - **Tantrarāja Tantra** — (Commentaries by **Bhāskararāya**).
 - **Śaktānanda Taraṅgiṇī** — **Brahmānanda Giri**.
 - **Prāṇatoṣiṇī** — **Rāmatoṣaṇa Vidyālaṅkāra** (1820 CE).

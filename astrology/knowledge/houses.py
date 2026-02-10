@@ -6,12 +6,15 @@ Sources (used in entity data):
 - Jaimini Sutras - Argala, Karakas, Arudha Padas
 - Garga Hora - House effects and significations
 - Lomasa Samhita - Life events and dialogue with Sujanma
+- Vyasa Hora - Rising time of the soul (Udaya-Kala)
 - Suka Nadi - Deep psychological and life event patterns
+- Bharadvaja Nadi - Thumb impressions and life chapters
+- Bhrigu Nadi - Karmic indicators, past-life links
+- Kasyapa Hora - Hora Lordship and prediction timing
 - Visvamitra Nadi - Karmic foundations and early life
 - Atri Hora/Nadi - Intellectual sparks and daily debts
-- Bharadvaja Nadi - Technical and manual skills
-- Bhrigu Nadi - Karmic indicators, past-life links
 - Agastya Nadi - Spiritual insights, karmic observations
+- Saptarshi Nadi - Karmic patterns and parental karma
 
 This file contains an extremely detailed knowledge base for the 12 Astrological Houses,
 including significations, classical descriptions, psychological/physical attributes,

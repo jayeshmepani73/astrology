@@ -7,10 +7,13 @@ Sources (used in entity data):
 - Garga Hora - Rashi attributes and effects
 - Lomasa Samhita - Primal drive and karmic maturation
 - Vyasa Hora - Soul's seat and philosophical depth
+- Kasyapa Hora - Sign rulerships and government associations
 - Suka Nadi - Intellectual and spiritual skillsets
 - Bhrigu Nandi Nadi - Material wealth and physical attributes
-- Saptarshi Nadi - Righteous paths and character traits
 - Agastya Nadi - Temple correlations, karmic insights
+
+
+- Saptarshi Nadi - Righteous paths and character traits
 
 This file contains an extremely detailed knowledge base for the 12 Zodiac Signs.
 """
@@ -37,7 +40,6 @@ ZODIAC_SIGNS = {
             "Kshatriya (Warrior; BPHS Ch. 4)",
             "Rajasic (Rajo Guna; BPHS Ch. 4)",
             "Pitta (Bile; Kashyapa Hora)",
-            "Dry (Ruksha; Saravali)",
             "Eastern Direction",
             "Blood Red Color",
             "Strong at Night",
@@ -59,7 +61,6 @@ ZODIAC_SIGNS = {
                 "suka_nadi": "Mercury in Aries grants rapid writing skill and bilingualism. Jupiter here makes one kind, charitable, and music-fond.",
                 "general": "Mesha natives often have a scar on the head or forehead. Destiny involves learning patience through action.",
             },
-            "yavana_jataka": "Resembles a Ram. Its places are mines for jewels, lands of gold, and hills where goats roam.",
         },
         "attributes": {
             "physical": {
@@ -198,7 +199,6 @@ ZODIAC_SIGNS = {
             "Vaishya (Merchant; BPHS Ch. 4)",
             "Rajasic (Rajo Guna; BPHS Ch. 4)",
             "Vata (Windy; Kashyapa Hora)",
-            "Cool (Sheetala; Saravali)",
             "Southern Direction",
             "White Color",
             "Strong at Night",
@@ -219,7 +219,6 @@ ZODIAC_SIGNS = {
                 "bhrigu_nandi_nadi": "Lakshmi's domain. Giver of fixed assets, jewelry, and beauty. Signifies the 'Face' and sensory pleasures.",
                 "general": "Vrishabha natives often have a melodious voice or interest in music. Destiny involves learning detachment from possessions.",
             },
-            "yavana_jataka": "Resembles a Bull. Its places are fields, agricultural lands, gardens, and houses of beautiful women.",
         },
         "attributes": {
             "physical": {
@@ -348,7 +347,6 @@ ZODIAC_SIGNS = {
             "Shudra (Service; BPHS Ch. 4)",
             "Sattvic (Sattva Guna; BPHS Ch. 4)",
             "Tridosha (Mixed; Kashyapa Hora)",
-            "Warm (Ushna; Saravali)",
             "Western Direction",
             "Green Color",
             "Strong at Night",
@@ -368,7 +366,6 @@ ZODIAC_SIGNS = {
                 "bharadvaja_nadi": "Governs 'Dwiguna' (Double) results. Success comes through two separate paths or a combination of distinct skills.",
                 "general": "Mithuna natives often have dual professions or interests. Destiny involves learning focus through diversity.",
             },
-            "yavana_jataka": "Resembles a man and woman holding a mace and harp. Its places are gaming houses, bedrooms, and places of amusement.",
         },
         "attributes": {
             "physical": {
@@ -497,7 +494,6 @@ ZODIAC_SIGNS = {
             "Brahmin (Priest; BPHS Ch. 4)",
             "Sattvic (Sattva Guna; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
-            "Wet (Ardra; Saravali)",
             "Northern Direction",
             "Pale Red/White Color",
             "Strong at Night",
@@ -517,7 +513,6 @@ ZODIAC_SIGNS = {
                 "visvamitra_nadi": "Janma Lagna for the first 30 years. Rules emotional foundations, the 'Womb' experience, and early security.",
                 "general": "Karka natives often have strong attachment to mother and home. Destiny involves learning emotional balance.",
             },
-            "yavana_jataka": "Resembles a Crab. Its places are water bodies, river banks, scenic places, and holes in walls.",
         },
         "attributes": {
             "physical": {
@@ -646,7 +641,6 @@ ZODIAC_SIGNS = {
             "Kshatriya (Warrior; BPHS Ch. 4)",
             "Sattvic (Sattva Guna; BPHS Ch. 4)",
             "Pitta (Bile; Kashyapa Hora)",
-            "Dry (Ruksha; Saravali)",
             "Eastern Direction",
             "Tawny/Yellow Color",
             "Strong by Day",
@@ -667,7 +661,6 @@ ZODIAC_SIGNS = {
                 "lomasa_samhita": "Signifies the solar plexus and the seat of power. Represents the father's legacy (Pitri-Karma).",
                 "general": "Simha natives often have a commanding presence. Destiny involves learning humility through power.",
             },
-            "yavana_jataka": "Resembles a Lion. Its places are forests, caves, mountains, and forts where wild animals roam.",
         },
         "attributes": {
             "physical": {
@@ -800,7 +793,6 @@ ZODIAC_SIGNS = {
             "Vaishya (Merchant; BPHS Ch. 4)",
             "Tamasic (Tamo Guna; BPHS Ch. 4)",
             "Vata (Windy; Kashyapa Hora)",
-            "Cool (Sheetala; Saravali)",
             "Southern Direction",
             "Variegated Color",
             "Strong by Day",
@@ -821,7 +813,6 @@ ZODIAC_SIGNS = {
                 "suka_nadi": "Native is skillful in crafts and calculations. If Venus is here (Debilitated), marital bliss may be delayed due to critical nature.",
                 "general": "Kanya natives often have an analytical mind. Destiny involves learning acceptance through discrimination.",
             },
-            "yavana_jataka": "Resembles a maiden holding fire and corn. Its places are artisan workshops, green pastures, and places of learning.",
         },
         "attributes": {
             "physical": {
@@ -956,7 +947,6 @@ ZODIAC_SIGNS = {
             "Shudra (Service; BPHS Ch. 4)",
             "Rajasic (Rajo Guna; BPHS Ch. 4)",
             "Tridosha (Mixed; Kashyapa Hora)",
-            "Warm (Ushna; Saravali)",
             "Western Direction",
             "Black/Dark Color",
             "Strong by Day",
@@ -977,7 +967,6 @@ ZODIAC_SIGNS = {
                 "shukra_hora": "Rules beauty, trade, and restorative knowledge (Sanjivani). Venus here indicates a soul that harmonizes intense conflicts.",
                 "general": "Tula natives often have strong relationship focus. Destiny involves learning to balance self with others.",
             },
-            "yavana_jataka": "Resembles a man holding scales in a marketplace. Its places are markets, cities, merchant quarters, and courts.",
         },
         "attributes": {
             "physical": {
@@ -1114,7 +1103,6 @@ ZODIAC_SIGNS = {
             "Brahmin (Priest [Secret Knowledge]; BPHS Ch. 4)",
             "Tamasic (Tamo Guna; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
-            "Wet (Ardra; Saravali)",
             "Northern Direction",
             "Tawny/Golden Color",
             "Strong by Day",
@@ -1134,7 +1122,6 @@ ZODIAC_SIGNS = {
                 "kaka_bhusundi_nadi": "Signifies the transition of the soul through the 'Valley of Death'. Native excels in research and occult sciences.",
                 "general": "Vrishchika natives often go through profound transformations. Destiny involves deep healing through crisis.",
             },
-            "yavana_jataka": "Resembles a scorpion. Its places are holes, heavy stones, poisonous/hidden places, ant hills, and underground.",
         },
         "attributes": {
             "physical": {
@@ -1268,7 +1255,6 @@ ZODIAC_SIGNS = {
             "Kshatriya (Warrior; BPHS Ch. 4)",
             "Sattvic (Sattva Guna; BPHS Ch. 4)",
             "Pitta (Bile; Kashyapa Hora)",
-            "Dry (Ruksha; Saravali)",
             "Eastern Direction",
             "Tawny Color",
             "Strong at Night",
@@ -1289,7 +1275,6 @@ ZODIAC_SIGNS = {
                 "lomasa_samhita": "Signifies the thighs and the capacity for long-distance spiritual travel. Represents the transformation of animal instincts into human wisdom.",
                 "general": "Dhanu natives often have a strong sense of purpose. Destiny involves spreading wisdom and truth.",
             },
-            "yavana_jataka": "Resembles a Centaur with a bow. Its places are battlefields, stables, king's residence, and open grounds.",
         },
         "attributes": {
             "physical": {
@@ -1422,7 +1407,6 @@ ZODIAC_SIGNS = {
             "Vaishya (Merchant; BPHS Ch. 4)",
             "Tamasic (Tamo Guna; BPHS Ch. 4)",
             "Vata (Windy; Kashyapa Hora)",
-            "Cool (Sheetala; Saravali)",
             "Southern Direction",
             "Variegated Color",
             "Strong at Night",
@@ -1443,7 +1427,6 @@ ZODIAC_SIGNS = {
                 "nandi_nadi": "Signifies the 'Crocodile'—patiently waiting for the right moment to act. Success is certain but often delayed.",
                 "general": "Makara natives often have a slow but steady rise. Destiny involves karmic lessons about worldly achievement.",
             },
-            "yavana_jataka": "First half resembles a deer, second half a crocodile. Its places are rivers, forests, marshes, and inaccessible places.",
         },
         "attributes": {
             "physical": {
@@ -1581,7 +1564,6 @@ ZODIAC_SIGNS = {
             "Shudra (Service; BPHS Ch. 4)",
             "Tamasic (Tamo Guna; BPHS Ch. 4)",
             "Tridosha (Mixed; Kashyapa Hora)",
-            "Warm (Ushna; Saravali)",
             "Western Direction",
             "Deep Brown Color",
             "Strong by Day",
@@ -1601,7 +1583,6 @@ ZODIAC_SIGNS = {
                 "narada_nadi": "The pot of wisdom (Kumbha). Native seeks to distribute knowledge to the masses. Signifies social reform.",
                 "general": "Kumbha natives often have unconventional views. Destiny involves collective service and humanitarian ideals.",
             },
-            "yavana_jataka": "Resembles a man holding a pot on his shoulder. Its places are water banks, gambling houses, and retreats.",
         },
         "attributes": {
             "physical": {
@@ -1735,7 +1716,6 @@ ZODIAC_SIGNS = {
             "Brahmin (Priest; BPHS Ch. 4)",
             "Sattvic (Sattva Guna; BPHS Ch. 4)",
             "Kapha (Phlegm; Kashyapa Hora)",
-            "Wet (Ardra; Saravali)",
             "Northern Direction",
             "Crystal Clear/Golden Color",
             "Strong by Day and Night",
@@ -1756,7 +1736,6 @@ ZODIAC_SIGNS = {
                 "lomasa_samhita": "Represents 'Tyaga' (Renunciation) and divine surrender. Signifies the culmination of the Soul's journey.",
                 "general": "Meena natives often have strong intuition and spiritual inclination. Destiny involves universal love.",
             },
-            "yavana_jataka": "Resembles two fish swimming in opposite directions. Its places are oceans, rivers, holy pilgrimages, and isolated places.",
         },
         "attributes": {
             "physical": {

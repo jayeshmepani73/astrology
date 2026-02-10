@@ -1,10 +1,18 @@
 """
 Astrological Knowledge Base - Nakshatras (Lunar Mansions)
-Sources:
-- BPHS (Brihat Parashara Hora Shastra)
-- Taittiriya Brahmana (Deities & Symbols)
-- Sage-Attributed Nadi Texts (Karmic & Physical attributes)
-- Phaladeepika (Nakshatra Effects)
+
+Sources (used in entity data):
+- BPHS (Brihat Parashara Hora Shastra) - Nakshatra Swarupa & Effects
+- Taittiriya Brahmana - Vedic Deities & Symbols
+
+- Garga Hora - Ganda Moola & Predictive Principles
+
+
+- Agastya Nadi - Karmic Attributes, Soul-level Insights
+- Bhrigu Nandi Nadi - Karaka Significations, Karmic Patterns
+- Ravana Samhita - Nakshatra-specific Effects
+- Vasistha Samhita - Karmic Ripening
+
 
 This file contains an extremely detailed knowledge base for the 27 Nakshatras,
 including their deities, planetary rulers, symbols, classifications,
@@ -88,6 +96,11 @@ NAKSHATRAS = {
                 "primary_lesson": "Balance speed with patience; develop capacity to finish what is started.",
                 "nadi_insight": "Past life connection to medicine, transport, or warfare. Often indicates 'fresh start' karma requiring completion of initiated tasks.",
                 "heroic_tendency": "Naturally heroic but prone to impulsiveness; healing abilities rooted in past-life service",
+            },
+            "classical_references": {
+                "bphs": "Describes the nakshatra as ruled by the Ashwini Kumaras, bestowing beauty, intelligence, and skill in medicine. It is associated with the head of supreme Kalapurusha.",
+                "nadi": "Classified as 'Madhya Nadi' (Middle) with a mix of Vata and Kapha nature. Indicates a constitution that is generally strong but prone to head-related ailments if afflicted.",
+                "other_texts": "Yavanajataka describes them as having 'eyes like a lotus', indicating beauty and grace.",
             },
         },
         "pada_effects": {
@@ -228,6 +241,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to law enforcement, executioners, or midwives. Karma involving 'life and death' decisions.",
                 "heroic_tendency": "Can endure immense pain for a cause; heroic capacity for self-sacrifice.",
             },
+            "classical_references": {
+                "bphs": "Associated with Yama, the lord of Dharma. Represents the struggle between material desires (Venus) and strict duty (Yama).",
+                "brihat_jataka": "States the native is truthful, free from diseases, clever, and happy.",
+                "nadi": "Related to 'Madhya Nadi' with Pitta dosha. Indicates intense heat in the body and a transformative, often difficult life path.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -366,6 +384,12 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to warriors, cooks, gold-smiths, or critics. Karma of 'cutting' or 'separation'.",
                 "heroic_tendency": "Fights for truth; willing to burn bridges to uphold principles.",
             },
+            "classical_references": {
+                "bphs": "Describes two distinct portions: Aries (devastatingly brilliant/incendiary) and Taurus (brilliant but steady). Ruled by Agni, the purifier.",
+                "brihat_jataka": "States the native is a 'voracious eater', 'enamoured by others' wives', and possesses great 'Tejas' (lustre/power).",
+                "nadi": "Lists specific professions by Pada: 1 (Medical/Strategy), 2 (Govt/Admin), 3 (Tech/Research), 4 (Teaching/Counseling).",
+                "yavanajataka": "Describes them as 'having no stable wealth', indicating the consuming nature of Agni.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -437,13 +461,12 @@ NAKSHATRAS = {
         },
     },
     4: {
-        "name": "Rohini",
-        "sanskrit_name": "Rohiṇī",
+        "sanskrit_name": "Rohiṇī (The Reddish One / The Growing One)",
         "span": "10°00' - 23°20' Taurus",
         "lord": "Moon",
         "deity": {
-            "name": "Prajapati / Brahma",
-            "description": "The Creator; Lord of Progeny and Universal Growth. Represents the creative force that brings ideas into form.",
+            "name": "Prajapati (Brahma)",
+            "description": "Lord of Creation. Represents the primal creative desire (Kama) that causes the universe to manifest and multiply.",
         },
         "symbol": "Ox-Cart / Chariot / Temple / Banyan Tree",
         "shakti": {
@@ -501,6 +524,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To transcend material attachment and find the inner essence of beauty.",
                 "nadi_insight": "Past life connection to royalty, farming, arts, or beauty. Karma of 'desire' and 'fulfillment'.",
                 "heroic_tendency": "Can build empires or vast creative bodies of work.",
+            },
+            "classical_references": {
+                "bphs": " ruled by Prajapati (Brahma), the Creator. Represents the productive and fertile soil of the universe. Auspicious for all growth-oriented activities.",
+                "nadi": "Related to 'Antya Nadi' with Kapha dosha. Indicates a constitution that holds onto substance (water/earth) and emotions.",
+                "yavanajataka": "Describes them as having a 'steady mind' and being 'rich in cattle/wealth'.",
             },
         },
         "pada_effects": {
@@ -563,8 +591,8 @@ NAKSHATRAS = {
             "gemstone": "Pearl (for Moon) or Diamond (for Venus lord of sign).",
         },
         "mythology": {
-            "puranic_story": "Rohini was the favorite of the 27 daughters of Daksha given to Chandra. Chandra's refusal to visit the others led to a curse of waning. Rohini represents the peak of desire.",
-            "symbolic_meaning": "The Chariot symbolizes the vehicle of civilization and commerce. The Banyan tree symbolizes endless expansion.",
+            "puranic_story": "Prajapati (Brahma) desired his own daughter (Rohini/Dawn), causing Shiva to shoot an arrow at him (represented by Ardra). This highlights the irresistible allure of creativity. Later, the Moon (Soma) favored Rohini over his 26 other wives, causing Daksha to curse him with waning.",
+            "symbolic_meaning": "The Chariot represents civilization and agriculture. As 'The Reddish One', she brings the warmth of passion and the fertility of the earth.",
         },
         "karmic_themes": {
             "past_life": "Artist, farmer, merchant, or royal consort.",
@@ -636,6 +664,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To find inner stability and realize that the 'golden deer' is an illusion.",
                 "nadi_insight": "Past life connection to hunters, foresters, or travelers. Karma of 'seeking' without finding.",
                 "heroic_tendency": "Can traverse vast intellectual or physical landscapes to find the truth.",
+            },
+            "classical_references": {
+                "bphs": "Notes it as the 'Star of Searching'. Auspicious for travel, marriage, and receiving sacred threads.",
+                "nadi": "Related to 'Madhya Nadi' (Middle). Bhrigu Nadi connects it to career experimentation and wandering before finding one's path.",
+                "other_texts": "Associated with the stag form of Brahma and the hunter form of Shiva (Rudra), symbolizing the chase of desire.",
             },
         },
         "pada_effects": {
@@ -771,6 +804,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to hunters, executioners, or researchers. Karma of 'causing or relieving pain'.",
                 "heroic_tendency": "Can endure fundamental destruction of their reality and rebuild it stronger.",
             },
+            "classical_references": {
+                "bphs": "Used as a pivot for Ardra-Pravesh (Sun's entry into Ardra) for rain prediction. Ruled by Rahu/Rudra.",
+                "nadi": "Classified as 'Adi Nadi' (First) with Vata dosha. Indicates a nervous, intense constitution prone to storms of the mind.",
+                "mythology": "Rudra is the 'Howler' who cries for cosmic evolution. The teardrop symbol represents the cleansing of past karma.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -904,6 +942,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To provide shelter to others without attachment.",
                 "nadi_insight": "Past life connection to innkeepers, mothers, or archers. Karma of 'returning' and 'recycling'.",
                 "heroic_tendency": "Can recover from any fall; the 'comeback kid' of the zodiac.",
+            },
+            "classical_references": {
+                "bphs": "Auspicious for taking medicines, travel, making ornaments, and commencing fasts. Ruled by Jupiter (Wisdom).",
+                "nadi": "Associated with 'Adi Nadi'. Often indicates returning to the same soul group or family lineage (Punar-Vasu).",
+                "other_texts": "Lord Rama was born here. Symbolizes the safe return of the warrior.",
             },
         },
         "pada_effects": {
@@ -1039,6 +1082,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to priests, teachers, or temple guardians. Karma of 'spiritual service'.",
                 "heroic_tendency": "Can build lasting institutions or systems that support society for generations.",
             },
+            "classical_references": {
+                "bphs": "Highly praised as auspicious for all activities except marriage. Associated with 'Brahmavarchasa' (Divine Luster).",
+                "nadi": "Known as 'Brahma-Nadi' or the lifeline of Dharma. Indicates protection from higher powers but strict adherence to law.",
+                "other_texts": "The cow's udder symbolism links it to Kamadhenu (wish-fulfilling cow).",
+            },
         },
         "pada_effects": {
             "1": {
@@ -1173,6 +1221,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to tantrics, spies, magicians, or chemists. Karma of 'misuse of power' or 'secret knowledge'.",
                 "heroic_tendency": "Can face the darkest parts of the human psyche and emerge with the elixir of life.",
             },
+            "classical_references": {
+                "bphs": "Notes that birth in the 2nd, 3rd, or 4th padas can cause issues for the mother-in-law. Requires specific shanti (pacification) rituals.",
+                "nadi": "Related to 'Antya Nadi'. Karmic activation ages are 17, 30, and 41. Indicates intense transformation through Kundalini.",
+                "other_texts": "Sarpa Dosha (Serpent Curse) is often associated here, requiring worship of Nagas.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -1302,9 +1355,14 @@ NAKSHATRAS = {
                 "mental_style": "Authoritative, historical, hierarchical",
             },
             "karmic_patterns": {
-                "primary_lesson": "To lead with humility and clear ancestral debts (Pitra Dosha).",
-                "nadi_insight": "Past life connection to royalty, administrators, or clan leaders. Strong genetic karma.",
-                "heroic_tendency": "Can shoulder the burden of an entire lineage or nation.",
+                "primary_lesson": "To balance worldly power with the capacity for 'Tyaga' (Renunciation).",
+                "nadi_insight": "Past life connection to royalty, lineage holders, or secret societies. Karma of 'legacy' and 'occult power'.",
+                "heroic_tendency": "Can bear the weight of tradition while spiritually liberating the ancestors.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Ketu and the Pitris (Ancestors). Auspicious for genealogy, coronations, and war.",
+                "nadi": "Associated with 'Antya Nadi' and 'Tyage Kshepani Shakti' (Power to leave the body). Indicates strong genetic karma and leadership.",
+                "garga_hora": "Describes the native as enjoying pleasures, respecting elders, and having a formidable, lion-like presence.",
             },
         },
         "pada_effects": {
@@ -1440,6 +1498,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to artists, matchmakers, or diplomats. Karma of 'social obligation'.",
                 "heroic_tendency": "Can bring harmony to discordant situations and unite opposing factions.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Venus and Bhaga (God of Fortune). Auspicious for marriage, romance, and construction.",
+                "nadi": "Associated with 'Madhya Nadi' and 'Prajanana Shakti' (Power of Procreation). Indicates artistic children and a life of comfort.",
+                "other_texts": "Symbolized by the swinging hammock, representing the enjoyment of the fruits of past karma (Purva Punya).",
+            },
         },
         "pada_effects": {
             "1": {
@@ -1572,6 +1635,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To help others without looking for recognition.",
                 "nadi_insight": "Past life connection to philanthropists, social workers, or benevolent rulers. Karma of 'support'.",
                 "heroic_tendency": "Can become a pillar of the community, supporting many souls.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Sun and Aryaman (God of Patronage). Auspicious for marriage, vows, and coronation.",
+                "nadi": "Associated with 'Adi Nadi' and 'Chayani Shakti' (Power of Choice). Indicates prosperity through partnerships and contracts.",
+                "garga_hora": "Describes the native as truthful, clean, wealthy, and enjoying the company of the opposite sex.",
             },
         },
         "pada_effects": {
@@ -1707,6 +1775,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to artisans, palmists, magicians, or thieves. Karma of 'manipulation' or 'creation'.",
                 "heroic_tendency": "Can solve any practical problem and manifest solutions out of thin air.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Moon and Savitar (Sun God of Inspiration). Hand symbolism indicates skill in craftsmanship and healing.",
+                "nadi": "Associated with 'Adi Nadi' and 'Hasta Sthapaniya Agama Shakti'. Indicates ability to place objects in hand (manifestation).",
+                "other_texts": "Closely linked to palmistry (Hasta Samudrika Shastra). Duality of healing hands vs thieving hands.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -1789,7 +1862,7 @@ NAKSHATRAS = {
         "symbol": "Bright Jewel / Pearl",
         "shakti": {
             "name": "Punya Chayani Shakti",
-            "meaning": "Power to pile up merit; signifies the ability to accumulate good karma and beauty through righteous action and creativity.",
+            "meaning": "Power to accumulate merit; signifies the ability to create beauty and structure through righteous action and hard work (like an oyster creating a pearl).",
         },
         "nature": {
             "gana": "Rakshasa (Demonic/Fierce)",
@@ -1804,7 +1877,7 @@ NAKSHATRAS = {
             "dosha": "Pitta",
         },
         "descriptions": {
-            "essence": "The Star of Opportunity and Brilliance. Represents the ability to create maya (illusion) and structure. It is the architect's star, turning void into form.",
+            "essence": "The Star of the Jewel. 'Chitra' means 'The Bright One'. It represents the artist who faces the pressure of the world to become a diamond. The 'Oyster and Pearl' metaphor is key—irritation transformed into beauty.",
             "shakti_focus": "The energy to design, build, and perfect. It seeks to bring heaven onto earth through beauty and structure.",
             "cosmic_role": "The cosmic builder. Tvastar designs the universe's mechanics and forms, ensuring functional beauty.",
         },
@@ -1840,6 +1913,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To look beyond the surface glitter and find the spiritual essence within the form.",
                 "nadi_insight": "Past life connection to architects, jewelers, or magicians. Karma of 'creating illusions'.",
                 "heroic_tendency": "Can build systems or works of art that outlast their own lifetime.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Mars and Tvashtar (Celestial Architect). Symbolized by a bright jewel or pearl.",
+                "nadi": "Associated with 'Madhya Nadi' and 'Punya Chayani Shakti' (accumulating merit). Indicates architectural or design karma.",
+                "garga_hora": "States the native is intelligent, wealthy, and skilled in many arts and scriptures.",
             },
         },
         "pada_effects": {
@@ -1973,6 +2051,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To find stability amidst change and use freedom for spiritual growth.",
                 "nadi_insight": "Past life connection to traders, nomads, or hermits. Karma of 'movement' and 'exchange'.",
                 "heroic_tendency": "Can survive any storm by bending like the grass, eventually outlasting the mighty oak.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Swati (Wind). Symbolized by a young sprout. Auspicious for movement and trade.",
+                "nadi": "Associated with 'Antya Nadi' (Standard) and 'Pradhvamsana Shakti' (scattering). Indicates independence and business acumen.",
+                "garga_hora": "Describes the native as self-controlled, wealthy, and skilled in buying and selling.",
             },
         },
         "pada_effects": {
@@ -2108,6 +2191,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to conquerors, generals, or cult leaders. Karma of 'ambition'.",
                 "heroic_tendency": "Can achieve the impossible through sheer willpower and persistence.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Jupiter and Indragni (Dual Divinity of Power & Fire). Symbolized by a Triumphal Arch.",
+                "nadi": "Associated with 'Antya Nadi' and 'Vyapana Shakti' (Power to permeate/achieve). Indicates intense focus and branching paths.",
+                "other_texts": "Often linked to 'Obsessive' nature and the 'fork in the road' life choices.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -2241,6 +2329,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To transform personal desire into universal devotion and service.",
                 "nadi_insight": "Past life connection to devotees, group leaders, or travelers. Karma of 'allegiance'.",
                 "heroic_tendency": "Can blossom like a lotus in the mud, finding purity in the darkest of places.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Saturn and Mitra (God of Friendship). Auspicious for travel and residing in foreign lands.",
+                "nadi": "Associated with 'Madhya Nadi' and 'Radhana Shakti' (Power of worship). Indicates devotion and rising from humble beginnings.",
+                "garga_hora": "Described as enjoying travel, having friends in high places, and being devoted to duty.",
             },
         },
         "pada_effects": {
@@ -2378,6 +2471,10 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to kings, administrators, police, or elder siblings. Karma of 'responsibility'.",
                 "heroic_tendency": "Can face the dragon (Vritra) and release the blocked energy/resources for the community.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Mercury and Indra (King of Gods). Symbolized by an amulet/umbrella. Represents seniority.",
+                "nadi": "Associated with 'Adi Nadi' and 'Arohana Shakti' (Power to rise). Indicates leadership, protection, and struggles with jealousy.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -2454,8 +2551,8 @@ NAKSHATRAS = {
         "span": "0°00' - 13°20' Sagittarius",
         "lord": "Ketu",
         "deity": {
-            "name": "Nirrti",
-            "description": "Goddess of Destruction, Calamity, and Dissolution. She is the darker aspect of the Divine Mother (like Kali/Dhumavati) who removes the false to reveal the true.",
+            "name": "Nirriti",
+            "description": "Goddess of Destruction, Calamity, and Dissolution. She is the darker aspect of the Divine Mother (Alakshmi) who removes the false to reveal the true.",
         },
         "symbol": "Bunch of Roots Tied Together / Elephant Goad",
         "shakti": {
@@ -2511,6 +2608,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To use the power of destruction to eliminate the ego, not external relationships.",
                 "nadi_insight": "Past life connection to butchers, occultists, researchers, or ascetics. Gandanta karma.",
                 "heroic_tendency": "Can face the void and return with the ultimate truth (Brahma Vidya).",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Ketu and Nirriti (Goddess of Calamity). Symbolized by a bunch of roots. Auspicious for construction of water tanks and laying foundations.",
+                "nadi": "Associated with 'Adi Nadi' and 'Barhana Shakti' (Power to destroy/ruin). Indicates breaking of karmic bonds and deep research.",
+                "garga_hora": "Warns of danger to parents/in-laws if born in Gandanta points of Moola. Describes native as wise but capable of great destruction.",
             },
         },
         "pada_effects": {
@@ -2646,6 +2748,10 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to sailors, healers, or high priests. Karma of 'purification'.",
                 "heroic_tendency": "Can persist against all odds, like water wearing down a rock, until victory is achieved.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Venus and Apah (Water Goddess). Symbolized by a winnowing basket (separating grain from chaff).",
+                "nadi": "Associated with 'Madhya Nadi' and 'Varchograhana Shakti' (Power to invigorate). Indicates purification and restoration of energy.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -2779,6 +2885,11 @@ NAKSHATRAS = {
                 "primary_lesson": "To lead by example and integrate individual will with divine will.",
                 "nadi_insight": "Past life connection to judges, excessive bureaucrats, or spiritual leaders. Karma of 'duty'.",
                 "heroic_tendency": "Can bear the weight of the world on their shoulders without complaining.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Sun and the Vishwadevas (Universal Gods). Symbolized by an elephant tusk (victory).",
+                "nadi": "Associated with 'Antya Nadi' and 'Apradhrisya Shakti' (Power to be unchallengeable). Indicates permanent victory/achievement.",
+                "other_texts": "Often called the 'Universal Star'. Represents the height of power and the responsibility that comes with it.",
             },
         },
         "pada_effects": {
@@ -2914,6 +3025,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to scribes, monks, listeners, or spies. Karma of 'hearing'.",
                 "heroic_tendency": "Can master any subject through pure dedication and listening.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Moon and Vishnu (The Preserver). Symbolized by an ear or three footprints (Vamana Avatar).",
+                "nadi": "Associated with 'Antya Nadi' and 'Samhanana Shakti' (Power to connect). Indicates linking people/ideas and oral traditions.",
+                "other_texts": "Often associated with walking (Vamana's steps) or a limp. Represents the hearing of the Vedas (Sruti).",
+            },
         },
         "pada_effects": {
             "1": {
@@ -3048,6 +3164,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to musicians, royalty, or wealthy merchants. Karma of 'abundance' vs 'void'.",
                 "heroic_tendency": "Can march to the beat of their own drum and lead others to prosperity.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Mars and the 8 Vasus (Gods of Abundance). Symbolized by a drum/flute. Auspicious for moveable works.",
+                "nadi": "Associated with 'Madhya Nadi' and 'Khyapayitri Shakti' (Power to give fame). Indicates rhythm, timing, and wealth accumulation.",
+                "garga_hora": "States the native will be wealthy, fond of music and gold, but may have dental issues or marital discord.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -3179,6 +3300,10 @@ NAKSHATRAS = {
                 "primary_lesson": "To use the power of secrecy for healing rather than hiding from the truth.",
                 "nadi_insight": "Past life connection to healers, astrologers, spies, or hermits. Karma of 'solitude'.",
                 "heroic_tendency": "Can cure society's ills by exposing the hidden rot and applying the remedy.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Rahu and Varuna (God of Cosmic Waters). Symbolized by 100 stars or a circle. Represents healing.",
+                "nadi": "Associated with 'Adi Nadi' and 'Bheshaja Shakti' (Power of healing). Indicates secrecy, solitude, and miraculous cures.",
             },
         },
         "pada_effects": {
@@ -3314,6 +3439,11 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to ascetics, revolutionaries, or executioners. Karma of 'radical change'.",
                 "heroic_tendency": "Can walk through fire to achieve a spiritual or social goal.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Jupiter and Aja Ekapada (One-footed Goat). Symbolized by a sword or two-faced man.",
+                "nadi": "Associated with 'Adi Nadi' and 'Yajamana Udyamana Shakti' (Power to raise consciousness). Indicates intense spiritual fire and penance.",
+                "other_texts": "Often linked to 'Janus' (looking both ways) and the fire that purifies before the final dissolution.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -3448,6 +3578,10 @@ NAKSHATRAS = {
                 "nadi_insight": "Past life connection to monks, yogis, or guardians of sacred sites. Karma of 'inner stability'.",
                 "heroic_tendency": "Can provide a safe harbor for others during the fiercest storms.",
             },
+            "classical_references": {
+                "bphs": "Ruled by Saturn and Ahir Budhnya (Serpent of the Deep). Symbolized by the back legs of a funeral cot.",
+                "nadi": "Associated with 'Madhya Nadi' and 'Varshodyamana Shakti' (Power to bring rain). Indicates stability and nourishment from the depths.",
+            },
         },
         "pada_effects": {
             "1": {
@@ -3581,6 +3715,10 @@ NAKSHATRAS = {
                 "primary_lesson": "To surrender the ego completely and trust in divine guidance.",
                 "nadi_insight": "Past life connection to caregivers, foster parents, or travelers. Karma of 'final completion'.",
                 "heroic_tendency": "Can love unconditionally and guide others without clear maps, trusting purely in intuition.",
+            },
+            "classical_references": {
+                "bphs": "Ruled by Mercury and Pushan (The Nourisher). Symbolized by a fish or drum. Represents the final journey.",
+                "nadi": "Associated with 'Antya Nadi' and 'Kshiradyapani Shakti' (Power to nourish with milk). Indicates protection and spiritual sustenance.",
             },
         },
         "pada_effects": {
