@@ -1,13 +1,13 @@
 """
 Astrological Knowledge Base - Nakshatras (Lunar Mansions)
-Sources: 
+Sources:
 - BPHS (Brihat Parashara Hora Shastra)
 - Taittiriya Brahmana (Deities & Symbols)
 - Sage-Attributed Nadi Texts (Karmic & Physical attributes)
 - Phaladeepika (Nakshatra Effects)
 
-This file contains an extremely detailed knowledge base for the 27 Nakshatras, 
-including their deities, planetary rulers, symbols, classifications, 
+This file contains an extremely detailed knowledge base for the 27 Nakshatras,
+including their deities, planetary rulers, symbols, classifications,
 and deep psychological/karmic patterns.
 """
 
@@ -19,12 +19,12 @@ NAKSHATRAS = {
         "lord": "Ketu",
         "deity": {
             "name": "Ashwini Kumaras",
-            "description": "The Celestial Physicians; divine twin healers who bring the light of dawn and restore vitality to the gods"
+            "description": "The Celestial Physicians; divine twin healers who bring the light of dawn and restore vitality to the gods",
         },
         "symbol": "Horse's Head",
         "shakti": {
             "name": "Shidravyapani Shakti",
-            "meaning": "Power to quickly reach/heal things; grants ability to hear on outer and inner levels, access secret knowledge and miraculous powers while avoiding sensory afflictions"
+            "meaning": "Power to quickly reach/heal things; grants ability to hear on outer and inner levels, access secret knowledge and miraculous powers while avoiding sensory afflictions",
         },
         "nature": {
             "gana": "Deva (Divine)",
@@ -36,12 +36,12 @@ NAKSHATRAS = {
             "purushartha": "Dharma",
             "caste": "Vaishya",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
         "descriptions": {
             "essence": "First Nakshatra of the zodiac; represents speed, vitality, healing, and the impulse to travel and discover. Governs beginnings and fresh starts.",
             "shakti_focus": "Grants power of hearing on outer and inner levels, relates to secret knowledge and miraculous powers, avoiding sensory afflictions.",
-            "cosmic_role": "Marks the beginning of the zodiac cycle. The Ashwini Kumaras as twins bring dawn's light and heal the celestial beings."
+            "cosmic_role": "Marks the beginning of the zodiac cycle. The Ashwini Kumaras as twins bring dawn's light and heal the celestial beings.",
         },
         "attributes": {
             "physical": [
@@ -49,60 +49,81 @@ NAKSHATRAS = {
                 "Broad forehead",
                 "Athletic build",
                 "Fast walking pace",
-                "Youthful appearance even in old age"
+                "Youthful appearance even in old age",
             ],
             "psychological": {
                 "strengths": [
-                    "Active", "Intelligent", "Ambitious", "Serve others", "Polite", "Charming",
-                    "Well mannered", "Courage", "Smartness", "Good memory", "Interest in learning",
-                    "Calm", "Quick thinking", "Self-starter", "Heroic", "Compassionate healer", "Independent"
+                    "Active",
+                    "Intelligent",
+                    "Ambitious",
+                    "Serve others",
+                    "Polite",
+                    "Charming",
+                    "Well mannered",
+                    "Courage",
+                    "Smartness",
+                    "Good memory",
+                    "Interest in learning",
+                    "Calm",
+                    "Quick thinking",
+                    "Self-starter",
+                    "Heroic",
+                    "Compassionate healer",
+                    "Independent",
                 ],
                 "weaknesses": [
-                    "Arrogance", "Aggressiveness", "Impulsive", "Stubborn", "Troubles in married life",
-                    "Lack of conjugal bliss", "Not planners", "Lack of endurance", "Impatience"
+                    "Arrogance",
+                    "Aggressiveness",
+                    "Impulsive",
+                    "Stubborn",
+                    "Troubles in married life",
+                    "Lack of conjugal bliss",
+                    "Not planners",
+                    "Lack of endurance",
+                    "Impatience",
                 ],
-                "mental_style": "Instinctual, pioneer-like, fast-processing"
+                "mental_style": "Instinctual, pioneer-like, fast-processing",
             },
             "karmic_patterns": {
                 "primary_lesson": "Balance speed with patience; develop capacity to finish what is started.",
                 "nadi_insight": "Past life connection to medicine, transport, or warfare. Often indicates 'fresh start' karma requiring completion of initiated tasks.",
-                "heroic_tendency": "Naturally heroic but prone to impulsiveness; healing abilities rooted in past-life service"
-            }
+                "heroic_tendency": "Naturally heroic but prone to impulsiveness; healing abilities rooted in past-life service",
+            },
         },
         "pada_effects": {
             "1": {
                 "navamsa": "Aries (Mars)",
-                "qualities": "Extreme drive, leadership, pioneering spirit, raw initiative"
+                "qualities": "Extreme drive, leadership, pioneering spirit, raw initiative",
             },
             "2": {
                 "navamsa": "Taurus (Venus)",
-                "qualities": "Aesthetic sense, practical healing abilities, love for luxury and comfort"
+                "qualities": "Aesthetic sense, practical healing abilities, love for luxury and comfort",
             },
             "3": {
                 "navamsa": "Gemini (Mercury)",
-                "qualities": "Intelligent, communicative, skilled in crafts, writing, and manual dexterity"
+                "qualities": "Intelligent, communicative, skilled in crafts, writing, and manual dexterity",
             },
             "4": {
                 "navamsa": "Cancer (Moon)",
-                "qualities": "Empathetic healer, highly intuitive, deep connection to home and emotional comfort"
-            }
+                "qualities": "Empathetic healer, highly intuitive, deep connection to home and emotional comfort",
+            },
         },
         "dignity_effects": {
             "favorable_placement": {
                 "general": "Pioneering spirit, dynamic energy, swift action",
-                "detailed": "Fond of ornaments, lovely appearance, attractive, efficient, scrupulous, prosperous, obedient, truthful, obtain comforts"
+                "detailed": "Fond of ornaments, lovely appearance, attractive, efficient, scrupulous, prosperous, obedient, truthful, obtain comforts",
             },
             "unfavorable_placement": {
                 "general": "Lack of endurance, stubbornness",
-                "detailed": "Troubles in married life, impulsive behaviors, difficulty sustaining efforts"
+                "detailed": "Troubles in married life, impulsive behaviors, difficulty sustaining efforts",
             },
             "neutral_placement": {
                 "general": "Balanced vitality, moderate expression of Ashwini qualities"
-            }
+            },
         },
         "planetary_conditions": {
             "retrograde_effects": "N/A (Ketu is always retrograde)",
-            "combust_effects": "N/A (Ketu not subject to combustion)"
+            "combust_effects": "N/A (Ketu not subject to combustion)",
         },
         "avasthas": {
             "deepta": "Supreme healing powers, radiant vitality",
@@ -113,12 +134,12 @@ NAKSHATRAS = {
             "dukhi": "Emotional suffering, vulnerability",
             "vikala": "Confusion, lack of direction",
             "khala": "Manipulative tendencies when imbalanced",
-            "kopi": "Impulsiveness, reactive behavior"
+            "kopi": "Impulsiveness, reactive behavior",
         },
         "yogas": {
             "raja_yogas": "Forms royal status when benefics occupy or aspect Ashwini",
             "arishta_yogas": "Health challenges when afflicted by malefics",
-            "arishta_bhanga": "Cancellation of afflictions when benefics aspect the Nakshatra"
+            "arishta_bhanga": "Cancellation of afflictions when benefics aspect the Nakshatra",
         },
         "dasha_effects": {
             "vimshottari": "Quick results, sudden healing events, rapid life changes, travel opportunities"
@@ -128,262 +149,712 @@ NAKSHATRAS = {
             "deity_worship": "Ashwini Kumaras",
             "fasting": "Observe fasts on Ashwini days (when Moon transits this Nakshatra)",
             "donation": "Medicines, horses/equine imagery, copper items",
-            "gemstone": "Cat's Eye (for Ketu) with proper astrological guidance"
+            "gemstone": "Cat's Eye (for Ketu) with proper astrological guidance",
         },
         "mythology": {
             "puranic_story": "The Ashwini Kumaras are divine twin physicians born to Surya (Sun) and Sanjna. They travel in a golden chariot bringing dawn's light, healing gods and mortals with miraculous herbs and surgical skill. Represent the transition from darkness to light.",
-            "symbolic_meaning": "Horse's head symbolizes speed, vitality, and the primal life force that initiates all beginnings"
+            "symbolic_meaning": "Horse's head symbolizes speed, vitality, and the primal life force that initiates all beginnings",
         },
         "karmic_themes": {
             "past_life": "Medicine, transport, cavalry/warfare, healing arts",
             "present_lesson": "Master the balance between initiation and completion; transform impulsivity into sustained action",
-            "destiny_pattern": "Life marked by sudden beginnings, healing crises, and opportunities for renewal"
-        }
+            "destiny_pattern": "Life marked by sudden beginnings, healing crises, and opportunities for renewal",
+        },
     },
     2: {
         "name": "Bharani",
         "sanskrit_name": "Bharaṇī",
         "span": "13°20' - 26°40' Aries",
         "lord": "Venus",
-        "deity": "Yama (The God of Death & Dharma)",
+        "deity": {
+            "name": "Yama",
+            "description": "God of Death and Dharma; the cosmic disciplinarian who guides souls to the astral plane and upholds the laws of karma.",
+        },
         "symbol": "Yoni (Female Reproductive Organ) / Clay Pot",
-        "shakti": "Apabharani Shakti (Power to take things away/cleanse)",
+        "shakti": {
+            "name": "Apabharani Shakti",
+            "meaning": "Power to take things away and move on; signifies the removal of impurities and the soul's transportation to the ancestral realm.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Elephant (Male)",
             "animal": "Male Elephant",
-            "bird": "Crow / Peacock",
-            "tree": "Indian Gooseberry (Amla)",
+            "bird": "Crow",
+            "tree": "Amla (Indian Gooseberry)",
             "guna": "Rajas",
             "purushartha": "Artha",
             "caste": "Mleccha (Outcaste)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Bharani is the Nakshatra of restraint, transition, and birth. Yama, the god "
-            "of death, is the guardian of Dharma (law). It represents the 'weight' of "
-            "carrying others or a heavy destiny. It is a sign of extreme transformation "
-            "through struggle."
-        ),
+        "descriptions": {
+            "essence": "The Star of Restraint. Represents the struggle of birth/death, extreme transformation, and the bearing of heavy burdens.",
+            "shakti_focus": "Grants the power to endure profound changes, remove what is expired, and carry the soul through transitions.",
+            "cosmic_role": "The gateway between the material world and the ancestral realm (Pitriloka). Governs the laws of mortality and judgment.",
+        },
         "attributes": {
             "physical": [
-                "Broad forehead", "Large eyes", "Attractive facial features",
-                "Sturdy physical frame", "Strong teeth"
+                "Expressive eyes",
+                "Medium build",
+                "Wide forehead",
+                "Strong teeth",
+                "Ruddy complexion",
             ],
             "psychological": {
-                "strengths": ["Disciplined", "Honest", "Ardent", "Resilient", "Passionate"],
-                "weaknesses": ["Judgemental", "Cruel if provoked", "Extreme behavior", "Sorrowful"],
-                "mental_style": "Focused on truth and law, intense, secretive"
+                "strengths": [
+                    "Dutiful",
+                    "Truthful",
+                    "Resilient",
+                    "Pioneering",
+                    "Strong willpower",
+                    "Moral courage",
+                    "Loyal",
+                    "Creative",
+                    "Sexual endurance",
+                ],
+                "weaknesses": [
+                    "Judgmental",
+                    "Extremist",
+                    "Stubborn",
+                    "Morbid",
+                    "Overburdened",
+                    "Unforgiving",
+                    "Controlling",
+                ],
+                "mental_style": "Intense, focused on justice/dharma, often oscillating between opposites",
             },
             "karmic_patterns": {
-                "lesson": "To handle power with compassion and endure transitions through faith.",
-                "nadi_insight": "Past life connection to law, surgery, or heavy manual labor. Strongly linked to reproductive karma."
-            }
+                "primary_lesson": "To bear the burdens of life with grace and understand the necessity of endings.",
+                "nadi_insight": "Past life connection to law enforcement, executioners, or midwives. Karma involving 'life and death' decisions.",
+                "heroic_tendency": "Can endure immense pain for a cause; heroic capacity for self-sacrifice.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Creative, authoritative, strong ego.",
-            "2": "Virgo Navamsa (Mercury) - Critical, analytical, hardworking.",
-            "3": "Libra Navamsa (Venus) - Refined, diplomatic, sexual magnetism.",
-            "4": "Scorpio Navamsa (Mars) - Intense, transformative, occult interests."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Creative, authoritative, self-centered, strong artistic drive.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Service-oriented, critical, analytical, hardworking, selfless.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Sexual, relationship-focused, diplomatic, balanced but intense.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Transformative, secretive, occult interests, intense energy.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Success through struggle, strong sense of duty, artistic talent.",
+                "detailed": "Capable of managing large projects, respected for integrity, deep understanding of life's cycles.",
+            },
+            "unfavorable_placement": {
+                "general": "Feeling trapped, heavy responsibilities, reproductive issues.",
+                "detailed": "Tendency to be harsh or cruel, struggles with authority (Yama), involvement in illicit affairs.",
+            },
+            "neutral_placement": {
+                "general": "Hardworking but prone to periods of intense stress."
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Intense internal struggle with morality; revisiting past burdens.",
+            "combust_effects": "Issues with reproductive health; suppression of creative or sexual energy.",
+        },
+        "avasthas": {
+            "deepta": "Radiant sense of justice, transformative power.",
+            "swastha": "Healthy discipline, creative flow.",
+            "mudita": "Joy in carrying out duties.",
+            "shanta": "Peace with the cycle of life.",
+            "deena": "Overwhelmed by responsibilities.",
+            "dukhi": "Suffering from loss or separation.",
+            "vikala": "Fear of death or endings.",
+            "khala": "Abuse of power or harsh judgment.",
+            "kopi": "Rage against injustice.",
+        },
+        "yogas": {
+            "raja_yogas": "Success in fields related to law, medicine (surgery), or arts.",
+            "arishta_yogas": "Risk of accidents or surgeries involving the lower abdomen.",
+            "arishta_bhanga": "Aspects from Jupiter soften the harshness of Yama.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of transformation, sudden changes, potential for fame or infamy, artistic blooms."
+        },
+        "remedies": {
+            "mantra": "Om Yamaya Namah / Om Hrim Bharani Namah",
+            "deity_worship": "Yama or Kali",
+            "fasting": "Tuesdays or Fridays",
+            "donation": "Food to the poor, clothes (especially red/black), supporting orphanages.",
+            "gemstone": "Diamond (for Venus) - use caution.",
+        },
+        "mythology": {
+            "puranic_story": "Yama is the first mortal to have died and become a god. He paved the way for others to the afterlife. He is the son of Surya and the brother of Shani (Saturn).",
+            "symbolic_meaning": "The 'Bearer' implies a womb that holds life for months, just as the soul is held in the astral plane before rebirth.",
+        },
+        "karmic_themes": {
+            "past_life": "Judge, jailer, funeral director, or midwife.",
+            "present_lesson": "Transformation of desire into discipline.",
+            "destiny_pattern": "Life filled with defining 'crossroads' moments requiring strict moral choice.",
+        },
     },
     3: {
         "name": "Krittika",
         "sanskrit_name": "Kṛttikā",
         "span": "26°40' Aries - 10°00' Taurus",
         "lord": "Sun",
-        "deity": "Agni (The God of Fire)",
-        "symbol": "Knife / Razor / Axe",
-        "shakti": "Dahana Shakti (Power to burn or cut through things)",
+        "deity": {
+            "name": "Agni",
+            "description": "God of Fire; the divine purifier, consumer of sacrifices, and messenger between humans and gods.",
+        },
+        "symbol": "Razor / Axe / Flame",
+        "shakti": {
+            "name": "Dahana Shakti",
+            "meaning": "Power to burn and purify; signifies the severing of ties and the burning away of negativity.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
-            "yoni": "Goat (Female)",
-            "animal": "Female Goat",
+            "gana": "Rakshasa (Demonic/Fierce)",
+            "yoni": "Sheep (Female)",
+            "animal": "Female Sheep",
             "bird": "Peacock",
-            "tree": "Fig (Udumbara)",
+            "tree": "Udumbara (Cluster Fig)",
             "guna": "Rajas",
             "purushartha": "Kama",
-            "caste": "Brahmin",
+            "caste": "Brahmin (Priestly)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Krittika is the 'Star of Fire'. It represents the power of purification and "
-            "cutting through illusion. Agni is the source of digestion and transformation. "
-            "It is a sharp, critical Nakshatra that demands perfection."
-        ),
+        "descriptions": {
+            "essence": "The Star of Fire. Represents physical and creative fire, critical acumen, and the urge to purify.",
+            "shakti_focus": "The energy to cut the cord of attachment and burn impurities to reveal the truth.",
+            "cosmic_role": "The foster mothers of Kartikeya. Represents the digestive fire (Jatharagni) and the spark of consciousness.",
+        },
         "attributes": {
             "physical": [
-                "Strong digestive fire", "Middle stature", "Prominent nose",
-                "Bright, penetrating eyes", "Sharp features"
+                "Sharp features",
+                "Prominent nose",
+                "Bright, piercing eyes",
+                "Medium height",
+                "Strong appetite/digestion",
             ],
             "psychological": {
-                "strengths": ["Honest", "Decisive", "Strong willpower", "Intense focus", "Leadership"],
-                "weaknesses": ["Hot temper", "Abrasive speech", "Critical of others", "Impulsiveness"],
-                "mental_style": "Analytical, discriminatory, truth-seeking"
+                "strengths": [
+                    "Determined",
+                    "Straightforward",
+                    "Ambitious",
+                    "Protective",
+                    "Sharp intellect",
+                    "Independent",
+                    "Honest",
+                    "Disciplined",
+                    "Radiant",
+                ],
+                "weaknesses": [
+                    "Aggressive",
+                    "Critical",
+                    "Stubborn",
+                    "Socially abrasive",
+                    "Impulsive",
+                    "Intolerant",
+                ],
+                "mental_style": "Analytical, penetrating, critical, truth-seeking",
             },
             "karmic_patterns": {
-                "lesson": "To use the 'fire' of the mind for transformation rather than destruction.",
-                "nadi_insight": "Past life connection to warriors, cooks, or critics. Often indicates purification-related tasks."
-            }
+                "primary_lesson": "To use the fire of criticism for constructive purification rather than destruction.",
+                "nadi_insight": "Past life connection to warriors, cooks, gold-smiths, or critics. Karma of 'cutting' or 'separation'.",
+                "heroic_tendency": "Fights for truth; willing to burn bridges to uphold principles.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Philosophical, righteous warrior spirit.",
-            "2": "Capricorn Navamsa (Saturn) - Materialistic, disciplined, methodical.",
-            "3": "Aquarius Navamsa (Saturn) - Scientific, unconventional, humanitarian.",
-            "4": "Pisces Navamsa (Jupiter) - Empathetic, sensitive, imaginative."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Exploratory, philosophical, righteous, military strategy.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Materially focused, organized, slow but steady, enduring.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Humanitarian, visionary, rebellious, scientific.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Creative, sensitive, spiritual, softening the fiery nature.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Radiant personality, leadership, fame, sharp intelligence.",
+                "detailed": "Protector of others, excellent digestion/health, highly skilled in tools/weapons.",
+            },
+            "unfavorable_placement": {
+                "general": "Destructive anger, burned bridges, digestive issues.",
+                "detailed": "Overly critical nature leads to isolation; prone to accidents with fire or sharp objects.",
+            },
+            "neutral_placement": {"general": "Capable worker with a sharp tongue."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized anger; self-criticism; digestive suppression.",
+            "combust_effects": "N/A (Sun is Lord, planets combust here lose their water/independence).",
+        },
+        "avasthas": {
+            "deepta": "Commanding presence, enlightened intellect.",
+            "swastha": "Healthy digestion, clear vision.",
+            "mudita": "Joy in leadership or cooking/creation.",
+            "shanta": "Calm intensity.",
+            "deena": "Feeling powerless or burned out.",
+            "dukhi": "Suffering from criticism or heat.",
+            "vikala": "Erratic temper.",
+            "khala": "Bullying or caustic speech.",
+            "kopi": "Violent outbursts.",
+        },
+        "yogas": {
+            "raja_yogas": "Planets here often give administrative or military authority.",
+            "arishta_yogas": "Risk of high fevers or burns.",
+            "arishta_bhanga": "Aspects from Jupiter cool the negativity.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Rise in status, conflicts with authority, purification of life, surgery."
+        },
+        "remedies": {
+            "mantra": "Om Agnaye Namah / Om Kram Krittika Namah",
+            "deity_worship": "Agni or Kartikeya (Murugan)",
+            "fasting": "Sundays",
+            "donation": "Sweet food (Kheer) to Brahmins, lamps/lights, gold/copper.",
+            "gemstone": "Ruby (for Sun) - with care.",
+        },
+        "mythology": {
+            "puranic_story": "The Krittikas (Pleiades) are the six celestial nymphs who nursed the war god Kartikeya. They represent the nurturing aspect of fire (cooking/heat). Agni is the mouth of the Gods.",
+            "symbolic_meaning": "The razor cuts away the unnecessary layers to reach the core truth.",
+        },
+        "karmic_themes": {
+            "past_life": "Military commander, chef, critic, or priest.",
+            "present_lesson": "Purification of the ego.",
+            "destiny_pattern": "Life involving adoption, foster-care dynamics, or rising through sheer willpower.",
+        },
     },
     4: {
         "name": "Rohini",
         "sanskrit_name": "Rohiṇī",
         "span": "10°00' - 23°20' Taurus",
         "lord": "Moon",
-        "deity": "Brahma / Prajapati (The Creator)",
-        "symbol": "Ox-Cart / Chariot",
-        "shakti": "Rohana Shakti (Power to grow/rise/ascend)",
+        "deity": {
+            "name": "Prajapati / Brahma",
+            "description": "The Creator; Lord of Progeny and Universal Growth. Represents the creative force that brings ideas into form.",
+        },
+        "symbol": "Ox-Cart / Chariot / Temple / Banyan Tree",
+        "shakti": {
+            "name": "Rohana Shakti",
+            "meaning": "Power to make things grow and create; signifies fertility, development, and rising to prominence.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Serpent (Male)",
-            "animal": "Male Serpent",
+            "animal": "Cobra",
             "bird": "Owl",
-            "tree": "Banyan (Bargad)",
+            "tree": "Jamun (Java Plum)",
             "guna": "Rajas",
             "purushartha": "Moksha",
-            "caste": "Sudra",
+            "caste": "Shudra (Service/Artisan)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Rohini is the 'Growing Star'. It is the favorite Nakshatra of the Moon. "
-            "It represents beauty, creativity, fertility, and growth. Brahma is the "
-            "Creator God, reflecting the ability to manifest material desires into reality."
-        ),
+        "descriptions": {
+            "essence": "The Star of Ascent. Represents growth, fertility, material abundance, and magnetic charm.",
+            "shakti_focus": "The impulse to manifest desire into reality, whether biological offspring or creative works.",
+            "cosmic_role": "The favorite abode of the Moon. Represents the productive and fertile soil of the universe.",
+        },
         "attributes": {
             "physical": [
-                "Extremely attractive face", "Soft skin", "Beautiful eyes",
-                "Slightly well-built or plump body", "Graceful movement"
+                "Attractive/Magnetic face",
+                "Large, emotive eyes",
+                "Soft skin",
+                "Often possesses a sweet voice",
+                "Stable build",
             ],
             "psychological": {
-                "strengths": ["Nurturing", "Artistic", "Steady", "Fulfilling", "Charismatic"],
-                "weaknesses": ["Possessiveness", "Stubbornness", "Critical and nagging", "Vain"],
-                "mental_style": "Creative, focused on growth and stability"
+                "strengths": [
+                    "Charming",
+                    "Creative",
+                    "Nurturing",
+                    "Steady",
+                    "Cultural",
+                    "Romantic",
+                    "Productive",
+                    "Gentle",
+                    "Artistic",
+                ],
+                "weaknesses": [
+                    "Possessive",
+                    "Jealous",
+                    "Materialistic",
+                    "Stubborn",
+                    "Over-indulgent",
+                    "Sedentary",
+                ],
+                "mental_style": "Focused on growth, stability, and sensory enjoyment",
             },
             "karmic_patterns": {
-                "lesson": "To find inner fulfillment rather than relying on external material beauty.",
-                "nadi_insight": "Past life connection to royalty, farming, or the arts. Soul seeking material comfort."
-            }
+                "primary_lesson": "To transcend material attachment and find the inner essence of beauty.",
+                "nadi_insight": "Past life connection to royalty, farming, arts, or beauty. Karma of 'desire' and 'fulfillment'.",
+                "heroic_tendency": "Can build empires or vast creative bodies of work.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Passionate, luxury-seeking, strong desire.",
-            "2": "Taurus Navamsa (Venus) - Artistic genius, heavy accumulation, balanced.",
-            "3": "Gemini Navamsa (Mercury) - Skilled in trade, communication, humor.",
-            "4": "Cancer Navamsa (Moon) - Highly maternal/nurturing, deeply emotional."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Passionate, impulsive in love, enterprising, restless.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Vargottama. Extremely stable, wealthy, artistic, hedonistic.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual, communicative, skilled in trade/arts, flexible.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Deeply emotional, maternal, intuitive, seeking security.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Great beauty, wealth, popularity, artistic success.",
+                "detailed": "Blessed with vehicles, comforts, good children, and a loving nature.",
+            },
+            "unfavorable_placement": {
+                "general": "Jealousy, possessiveness, reproductive issues.",
+                "detailed": "Over-attachment to material forms; suffering through envy or obsession.",
+            },
+            "neutral_placement": {"general": "Comfort-loving and steady."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past desires; delayed growth; unconventional creativity.",
+            "combust_effects": "Loss of emotional nourishment; drying up of creativity.",
+        },
+        "avasthas": {
+            "deepta": "Overflowing abundance and creativity.",
+            "swastha": "Healthy growth, emotional stability.",
+            "mudita": "Joy in arts and romance.",
+            "shanta": "Peaceful enjoyment.",
+            "deena": "Feeling barren or unloved.",
+            "dukhi": "Sorrow from attachment.",
+            "vikala": "Confused desires.",
+            "khala": "Manipulative charm.",
+            "kopi": "Jealous rage.",
+        },
+        "yogas": {
+            "raja_yogas": "Moon exalted here in Taurus (Pada 2) creates powerful wealth yogas.",
+            "arishta_yogas": "Afflictions here affect the mind and emotions deeply.",
+            "arishta_bhanga": "Benefic aspects protect the growth/fertility.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Accumulation of wealth, marriage, childbirth, creative success."
+        },
+        "remedies": {
+            "mantra": "Om Prajapataye Namah / Om Rim Rohini Namah",
+            "deity_worship": "Brahma or Krishna",
+            "fasting": "Mondays",
+            "donation": "Milk, rice, white clothes, pearls, oils.",
+            "gemstone": "Pearl (for Moon) or Diamond (for Venus lord of sign).",
+        },
+        "mythology": {
+            "puranic_story": "Rohini was the favorite of the 27 daughters of Daksha given to Chandra. Chandra's refusal to visit the others led to a curse of waning. Rohini represents the peak of desire.",
+            "symbolic_meaning": "The Chariot symbolizes the vehicle of civilization and commerce. The Banyan tree symbolizes endless expansion.",
+        },
+        "karmic_themes": {
+            "past_life": "Artist, farmer, merchant, or royal consort.",
+            "present_lesson": "Managing desire and attachment.",
+            "destiny_pattern": "Life marked by steady ascent to a position of comfort and influence.",
+        },
     },
     5: {
         "name": "Mrigashira",
-        "sanskrit_name": "Mṛgaśīrṣā",
-        "span": "23°20' Taurus - 06°40' Gemini",
+        "sanskrit_name": "Mṛgaśirā",
+        "span": "23°20' Taurus - 6°40' Gemini",
         "lord": "Mars",
-        "deity": "Soma (The Moon God)",
+        "deity": {
+            "name": "Soma",
+            "description": "The Moon God; Lord of the Mind and Plants. Represents the immortal nectar (Amrita), nourishment, and the waxing/waning nature of consciousness.",
+        },
         "symbol": "Deer's Head",
-        "shakti": "Prinana Shakti (Power to fulfill/satisfy)",
+        "shakti": {
+            "name": "Prinana Shakti",
+            "meaning": "Power to give fulfillment and satisfaction; signifies the joy of the hunt and the attainment of desires.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Serpent (Female)",
             "animal": "Female Serpent",
             "bird": "Hen",
-            "tree": "Khadira",
-            "guna": "Tamas",
+            "tree": "Khair (Acacia)",
+            "guna": "Rajas",
             "purushartha": "Moksha",
-            "caste": "Sudra",
+            "caste": "Farmer / Servant",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Mrigashira is the 'Searching Star'. It represents the search for Soma (divine nectar). "
-            "Like a deer, the native is curious, restless, and gently seeking truth. It "
-            "bridges the gap between material Taurus and intellectual Gemini."
-        ),
+        "descriptions": {
+            "essence": "The Star of Searching. Represents the restless quest for knowledge, beauty, and the ultimate truth.",
+            "shakti_focus": "The energy to track and seek, often leading to multiple paths or experiences before finding satisfaction.",
+            "cosmic_role": "The 'Searching Star' that wanders like a deer. It filters the experiences of life through the mind (Soma).",
+        },
         "attributes": {
             "physical": [
-                "Deer-like features", "Bright, restless eyes", "Thin legs",
-                "Pleasant demeanor", "Agile movements"
+                "Soft, gentle appearance",
+                "Wandering eyes",
+                "Thin or slender build",
+                "Youthful demeanor",
+                "Charming smile",
             ],
             "psychological": {
-                "strengths": ["Curious", "Learned", "Charming", "Analytical", "Adaptable"],
-                "weaknesses": ["Restless", "Indecisive", "Suspicious", "Lacks focus"],
-                "mental_style": "Wandering intellect, investigative, multi-faceted"
+                "strengths": [
+                    "Curious",
+                    "Gentle",
+                    "Charming",
+                    "Enthusiastic",
+                    "Sensual",
+                    "Artistic",
+                    "Witty",
+                    "Perceptive",
+                ],
+                "weaknesses": [
+                    "Fickle",
+                    "Restless",
+                    "Indecisive",
+                    "Over-indulgent",
+                    "Suspicious",
+                    "Fragile ego",
+                ],
+                "mental_style": "Inquisitive, constantly scanning for new information or experiences",
             },
             "karmic_patterns": {
-                "lesson": "To find peace in the present rather than constantly searching.",
-                "nadi_insight": "Past life connection to nomads, researchers, or messengers."
-            }
+                "primary_lesson": "To find inner stability and realize that the 'golden deer' is an illusion.",
+                "nadi_insight": "Past life connection to hunters, foresters, or travelers. Karma of 'seeking' without finding.",
+                "heroic_tendency": "Can traverse vast intellectual or physical landscapes to find the truth.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Creative, expressive, proud.",
-            "2": "Virgo Navamsa (Mercury) - Critical analyst, skilled speaker.",
-            "3": "Libra Navamsa (Venus) - Social, aesthetic, relationship-focused.",
-            "4": "Scorpio Navamsa (Mars) - Secretive, intense, investigative."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Fixed, creative, expressive, proud, artistic.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Discriminative, satirical, analytical, communicative.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Social, balanced, relationship-oriented, wealthy.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense, argumentative, secretive, spiritual seeker.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High intelligence, charming speech, success in media/arts.",
+                "detailed": "Loved by family, possessor of fine clothes/gems, skilled in debate and research.",
+            },
+            "unfavorable_placement": {
+                "general": "Mental instability, suspicion, marital discord.",
+                "detailed": "Constantly dissatisfied, jumping from one thing to another, prone to nervous exhaustion.",
+            },
+            "neutral_placement": {"general": "Active mind and varied interests."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Deep introspection; retracing steps in relationships; revisiting old hobbies.",
+            "combust_effects": "Burnout from over-stimulation; loss of mental peace.",
+        },
+        "avasthas": {
+            "deepta": "Radiant curiosity and joy.",
+            "swastha": "Clear mental focus.",
+            "mudita": "Delight in learning and travel.",
+            "shanta": "Peaceful exploration.",
+            "deena": "Feeling lost or aimless.",
+            "dukhi": "Sorrow from unfulfilled desires.",
+            "vikala": "Scattered energy (ADHD-like).",
+            "khala": "Deceptive charm.",
+            "kopi": "Irritability from boredom.",
+        },
+        "yogas": {
+            "raja_yogas": "Mars and Moon influences create strong Dhana Yogas (wealth).",
+            "arishta_yogas": "Afflictions here cause mental anxiety or paranoid tendencies.",
+            "arishta_bhanga": "Mercury or Venus aspects stabilize the wandering mind.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Travel, new educational pursuits, romance, and mental expansion."
+        },
+        "remedies": {
+            "mantra": "Om Somaya Namah / Om Im Mrigashiraya Namah",
+            "deity_worship": "Soma (Chandradev) or Parvati",
+            "fasting": "Tuesdays",
+            "donation": "Sweet items, curd, silver, red lentils (Masoor).",
+            "gemstone": "Red Coral (for Mars) - usually safe.",
+        },
+        "mythology": {
+            "puranic_story": "Brahma chased his daughter (manifested as a doe) in the form of a stag. Shiva (Ardra) shot an arrow to stop this incestuous act. The deer's head represents the chase of desire.",
+            "symbolic_meaning": "The Deer symbolizes the restless mind chasing objects of senses.",
+        },
+        "karmic_themes": {
+            "past_life": "Forest dweller, scout, poet, or weaver.",
+            "present_lesson": "Focus and commitment.",
+            "destiny_pattern": "Life is a journey of constant discovery, often leading away from home.",
+        },
     },
     6: {
         "name": "Ardra",
         "sanskrit_name": "Ārdrā",
-        "span": "06°40' - 20°00' Gemini",
+        "span": "6°40' - 20°00' Gemini",
         "lord": "Rahu",
-        "deity": "Rudra (The God of Storms and Destruction)",
+        "deity": {
+            "name": "Rudra",
+            "description": "The Roaring Storm God; the fierce form of Shiva. Lord of destruction, tears, and subsequent renewal.",
+        },
         "symbol": "Teardrop / Diamond / Human Head",
-        "shakti": "Yatna Shakti (Power of effort and endeavor)",
+        "shakti": {
+            "name": "Yatna Shakti",
+            "meaning": "Power to make an effort; signifies achievement through struggle, suffering, and the washing away of past karma.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Dog (Female)",
             "animal": "Female Dog",
-            "bird": "Andril (Black Bird)",
-            "tree": "Agarwood / Black Ebony",
+            "bird": "Andril",
+            "tree": "Long Pepper (Pippali)",
             "guna": "Tamas",
-            "purushartha": "Dharma",
-            "caste": "Baron / Butcher (Mleccha)",
+            "purushartha": "Kama",
+            "caste": "Butcher / Hunter",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Ardra is the 'Star of Sorrow' or 'The Moist One'. It represents the tearing "
-            "down of the old to make way for the new. Rudra is the destroyer of ego. "
-            "It signifies transformation through intense effort and emotional release."
-        ),
+        "descriptions": {
+            "essence": "The Star of Sorrow. Represents the storm that clears the air, emotional intensity, and intellectual sharpness.",
+            "shakti_focus": "The energy to destroy the old structure to make way for the new, often through tears or intense effort.",
+            "cosmic_role": "The universal cleanser. It represents the crying child (Rudra) demanding growth and evolution.",
+        },
         "attributes": {
             "physical": [
-                "Intense eyes", "Firm gait", "Prominent veins",
-                "Often a distinct forehead", "Heightened sensitivity to climate"
+                "Strong structure",
+                "Red or piercing eyes",
+                "Prominent veins",
+                "Distinctive face",
+                "Curley hair (often)",
             ],
             "psychological": {
-                "strengths": ["Intelligent", "Communicative", "Analytical", "Hardworking", "Transformative"],
-                "weaknesses": ["Abrasive", "Critical", "Arrogant", "Melancholic", "Aggressive"],
-                "mental_style": "Scientific, deconstructive, storm-like intensity"
+                "strengths": [
+                    "Sharp intellect",
+                    "Investigative",
+                    "Transformative",
+                    "Resilient",
+                    "Deeply emotional (hidden)",
+                    "Scientific",
+                    "Hardworking",
+                ],
+                "weaknesses": [
+                    "Cruel",
+                    "Ungrateful",
+                    "Critical",
+                    "Arrogant",
+                    "Destructive impulses",
+                    "Socially awkward",
+                ],
+                "mental_style": "Analytical, probing, often disruptive or unconventional",
             },
             "karmic_patterns": {
-                "lesson": "To transform sorrow into wisdom and empathy.",
-                "nadi_insight": "Past life connection to hunters, scientists, or destroyers of systems. Deep karmic cleansing."
-            }
+                "primary_lesson": "To understand the cause of sorrow and use pain as a tool for transformation.",
+                "nadi_insight": "Past life connection to hunters, executioners, or researchers. Karma of 'causing or relieving pain'.",
+                "heroic_tendency": "Can endure fundamental destruction of their reality and rebuild it stronger.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Intellectual, searching for higher truth.",
-            "2": "Capricorn Navamsa (Saturn) - Materially successful but emotionally cold.",
-            "3": "Aquarius Navamsa (Saturn) - Scientific genius, eccentric, social reform.",
-            "4": "Pisces Navamsa (Jupiter) - Empathetic, poetic, sensitive to others' pain."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Exploratory, philosophical, righteous but fierce, generous.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Materially focused, disciplined, harsh speech, persistent.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Scientific, research-oriented, humanitarian but distant.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Emotional, sensitive, seeking liberation, compassionate.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Brilliant intellect, scientific breakthroughs, mastery over enemies.",
+                "detailed": "Capable of profound research, uncovers secrets, gains through unusual means or foreigners.",
+            },
+            "unfavorable_placement": {
+                "general": "Destruction of family, cruelty, mental instability.",
+                "detailed": "Prone to creating storms in others' lives, lies, ungratefulness, and self-destructive habits.",
+            },
+            "neutral_placement": {"general": "Sharp tongue and active mind."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Internalized storms; self-sabotage; deep revisiting of past trauma.",
+            "combust_effects": "N/A (Rahu is a node, but solar eclipses here are very intense).",
+        },
+        "avasthas": {
+            "deepta": "Powerful transformative capability.",
+            "swastha": "Clear, sharp thinking.",
+            "mudita": "Joy in solving complex problems.",
+            "shanta": "The calm after the storm.",
+            "deena": "Feeling victimized by fate.",
+            "dukhi": "Deep emotional sorrow.",
+            "vikala": "Mental chaos.",
+            "khala": "Causing pain to others.",
+            "kopi": "Violent anger.",
+        },
+        "yogas": {
+            "raja_yogas": "Rahu in Gemini is often considered exalted/moolatrikona, giving sudden rise to power.",
+            "arishta_yogas": "Major accidents, especially involving storms, electricity, or heights.",
+            "arishta_bhanga": "Jupiter's aspect calms the storm.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Sudden changes, upheaval, foreign travel, unlearning old habits."
+        },
+        "remedies": {
+            "mantra": "Om Rudraya Namah / Om Aeem Ardra Namah",
+            "deity_worship": "Lord Shiva (Rudra form)",
+            "fasting": "Mondays (for Shiva) or Saturdays (for Rahu)",
+            "donation": "Mustard oil, black sesame, blankets, helping those in sorrow.",
+            "gemstone": "Gomed (Hessonite) - strictly with advice.",
+        },
+        "mythology": {
+            "puranic_story": "Rudra was born from the forehead of Brahma, crying because he had no name. Brahma named him Rudra (the Howler). Rudra shot the arrow at Prajapati (Orion) to punish incest.",
+            "symbolic_meaning": "The Teardrop symbolizes the sorrow that leads to clarity, like rain clearing the dust from the atmosphere.",
+        },
+        "karmic_themes": {
+            "past_life": "Vivisector, chemist, hunter, or butcher.",
+            "present_lesson": "Compassion through suffering.",
+            "destiny_pattern": "Life is a series of storms that wash away the ego.",
+        },
     },
     7: {
         "name": "Punarvasu",
         "sanskrit_name": "Punarvasu",
-        "span": "20°00' Gemini - 03°20' Cancer",
+        "span": "20°00' Gemini - 3°20' Cancer",
         "lord": "Jupiter",
-        "deity": "Aditi (The Mother of Gods / Infinity)",
-        "symbol": "Bow and Quiver",
-        "shakti": "Vasutva Shakti (Power to gain wealth and substance)",
+        "deity": {
+            "name": "Aditi",
+            "description": "The Mother of the Gods; Goddess of Infinite Space and Boundless Sky. Represents protection, freedom, and the returning of the light.",
+        },
+        "symbol": "Bow and Quiver of Arrows",
+        "shakti": {
+            "name": "Vasutva Prapana Shakti",
+            "meaning": "Power to gain substance or wealth; signifies the ability to retrieve what is lost and the renewal of resources.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Cat (Female)",
@@ -392,994 +863,2793 @@ NAKSHATRAS = {
             "tree": "Bamboo",
             "guna": "Sattva",
             "purushartha": "Artha",
-            "caste": "Vaishya",
+            "caste": "Vaishya (Merchant)",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Punarvasu is the 'Star of Renewal' or 'Return of Light'. Aditi represents "
-            "infinite potential. It signifies the return to center after a journey, "
-            "safety, and the replenishment of lost resources. It is the star of the "
-            "spiritual home-coming."
-        ),
+        "descriptions": {
+            "essence": "The Star of Renewal. Represents the return of the light, second chances, and the safety of the home.",
+            "shakti_focus": "The energy to replenish supplies, return safely from travel, and nurture growth.",
+            "cosmic_role": "The universal mother. It is the first ray of hope after the storm of Ardra.",
+        },
         "attributes": {
             "physical": [
-                "Long limbs", "Handsome appearance", "Kind eyes",
-                "Fair complexion", "Pleasant voice"
+                "Good height",
+                "Round face",
+                "Kind eyes",
+                "Long thighs",
+                "Curly hair (sometimes)",
             ],
             "psychological": {
-                "strengths": ["Benevolent", "Optimistic", "Forgiving", "Stable", "Simple-minded"],
-                "weaknesses": ["Lack of focus", "Slow to act", "Overly simplistic", "Passive"],
-                "mental_style": "Philosophical, renewing, circular thinking"
+                "strengths": [
+                    "Nurturing",
+                    "Generous",
+                    "Forgiving",
+                    "Simple",
+                    "Devout",
+                    "Content",
+                    "Adaptable",
+                    "Protective",
+                ],
+                "weaknesses": [
+                    "Lack of drive",
+                    "Over-simplistic",
+                    "Complacent",
+                    "Indecisive",
+                    "Bored easily",
+                ],
+                "mental_style": "Philosophical, optimistic, looking for the good in everything",
             },
             "karmic_patterns": {
-                "lesson": "To stay home and find peace from within, avoiding constant wandering.",
-                "nadi_insight": "Past life connection to teachers, healers, or those who protect children."
-            }
+                "primary_lesson": "To provide shelter to others without attachment.",
+                "nadi_insight": "Past life connection to innkeepers, mothers, or archers. Karma of 'returning' and 'recycling'.",
+                "heroic_tendency": "Can recover from any fall; the 'comeback kid' of the zodiac.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Initiative, protective, assertive.",
-            "2": "Taurus Navamsa (Venus) - Calm, wealthy, artistic.",
-            "3": "Gemini Navamsa (Mercury) - Intelligent, communicative, versatile.",
-            "4": "Cancer Navamsa (Moon) - Highly motherly, intuitive, safe-haven."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Pioneering, active, adventurous, mobile.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Materialistic, stable, artistic, wealthy, comfortable.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual, communicative, flexible, curious.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Vargottama (if in Cancer). Extremely nurturing, emotional, home-loving.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Wealth, good children, charitable nature, peace of mind.",
+                "detailed": "Honored by society, successful in trade or teaching, enjoys a happy domestic life.",
+            },
+            "unfavorable_placement": {
+                "general": "Laziness, lack of focus, issues with children.",
+                "detailed": "May struggle to launch, relying too much on others' support, or facing repeated failures before success.",
+            },
+            "neutral_placement": {"general": "Content and comfortable life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Repeating lessons multiple times; delays in returning home.",
+            "combust_effects": "Self-doubt regarding one's wisdom; friction with teachers.",
+        },
+        "avasthas": {
+            "deepta": "Boundless generosity and wisdom.",
+            "swastha": "Healthy optimism.",
+            "mudita": "Joy in family and children.",
+            "shanta": "Deep inner peace.",
+            "deena": "Feeling unsupported.",
+            "dukhi": "Sorrow from separation.",
+            "vikala": "Indecision.",
+            "khala": "Misguided generosity.",
+            "kopi": "Righteous indignation.",
+        },
+        "yogas": {
+            "raja_yogas": "Jupiter here creates Hamsa Yoga (if in angles). Incredible for teaching and wisdom.",
+            "arishta_yogas": "Rarely causes harm; Aditi is the protector.",
+            "arishta_bhanga": "This Nakshatra itself acts as a remedy for many afflictions.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Restoration of wealth, return to home, spiritual growth, birth of children."
+        },
+        "remedies": {
+            "mantra": "Om Aditaye Namah / Om Purnam Punarvasu Namah",
+            "deity_worship": "Aditi or Lord Rama",
+            "fasting": "Thursdays",
+            "donation": "Yellow food, turmeric, books, supporting mothers.",
+            "gemstone": "Yellow Sapphire (for Jupiter).",
+        },
+        "mythology": {
+            "puranic_story": "Aditi is the mother of the 12 Adityas (Solar deities). She prayed to Vishnu to be born as her son (Vamana) to restore the kingdom of Indra. Lord Rama was born here.",
+            "symbolic_meaning": "The Quiver is never empty; arrows return to the quiver. 'Punar' means 'again', 'Vasu' means 'light/substance'.",
+        },
+        "karmic_themes": {
+            "past_life": "Parent, hotelier, archer, or environmentalist.",
+            "present_lesson": "Simple living, high thinking.",
+            "destiny_pattern": "Safety and protection are guaranteed, but success comes through repetition.",
+        },
     },
     8: {
         "name": "Pushya",
         "sanskrit_name": "Puṣya",
-        "span": "03°20' - 16°40' Cancer",
+        "span": "3°20' - 16°40' Cancer",
         "lord": "Saturn",
-        "deity": "Brihaspati (The Guru of the Gods)",
-        "symbol": "Cow's Udder / Lotus / Flower / Circle",
-        "shakti": "Brahmavarchasa Shakti (Power of spiritual aura/light)",
+        "deity": {
+            "name": "Brihaspati",
+            "description": "The Guru of the Gods; Lord of Wisdom and Expansion. Represents divine counsel, prayer, and the power of ritual.",
+        },
+        "symbol": "Cow's Udder / Lotus / Flower",
+        "shakti": {
+            "name": "Brahmavarchasa Shakti",
+            "meaning": "Power to create spiritual energy/light; signifies the ability to illuminate the mind and spirit caused by the practice of devotion.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Goat (Male)",
             "animal": "Male Goat",
-            "bird": "Sea Crow / Crow",
+            "bird": "Sea Crow",
             "tree": "Peepal (Sacred Fig)",
-            "guna": "Tamas",
+            "guna": "Rajas",
             "purushartha": "Dharma",
-            "caste": "Kshatriya",
+            "caste": "Kshatriya (Warrior/Protector)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Pushya is the 'Star of Nourishment'. It is considered the most auspicious "
-            "Nakshatra for worldly tasks (except marriage). Brihaspati represents wisdom, "
-            "religion, and prosperity. It is like the protective and nourishing milk of a cow."
-        ),
+        "descriptions": {
+            "essence": "The Star of Nourishment. Represents the most auspicious time for all beginnings (except marriage). It is the star of spiritual and material abundance.",
+            "shakti_focus": "The energy to nourish the community through wisdom, food, and spiritual guidance.",
+            "cosmic_role": "The priest of the zodiac. It brings the benevolence of Jupiter (Brihaspati) into the structure of Saturn (Lord).",
+        },
         "attributes": {
             "physical": [
-                "Plump or healthy body", "Broad chest", "Round face",
-                "Calm and stable expression", "Thick hair"
+                "Plump or round body",
+                "Broad chest",
+                "Clear complexion",
+                "Calm, steady gaze",
+                "Prominent cheekbones",
             ],
             "psychological": {
-                "strengths": ["Nurturing", "Disciplined", "Devotional", "Wise", "Loyal"],
-                "weaknesses": ["Stubbornness", "Traditionalist to a fault", "Lack of creativity", "Over-protective"],
-                "mental_style": "Structured, protective, spiritual"
+                "strengths": [
+                    "Wise",
+                    "Nurturing",
+                    "Generous",
+                    "Religious",
+                    "Philosophical",
+                    "Patient",
+                    "Systematic",
+                    "Protective",
+                ],
+                "weaknesses": [
+                    "Stubborn",
+                    "Dogmatic",
+                    "Over-protective",
+                    "Rigid views",
+                    "Arrogant spiritually",
+                ],
+                "mental_style": "Traditional, scholarly, methodical, devout",
             },
             "karmic_patterns": {
-                "lesson": "To balance material success with intense spiritual practice.",
-                "nadi_insight": "Past life connection to priests, advisors, or nurturers. Very holy vibration."
-            }
+                "primary_lesson": "To share wisdom and resources without ego or expectation of return.",
+                "nadi_insight": "Past life connection to priests, teachers, or temple guardians. Karma of 'spiritual service'.",
+                "heroic_tendency": "Can build lasting institutions or systems that support society for generations.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Royal authority, proud, leader.",
-            "2": "Virgo Navamsa (Mercury) - Service-oriented, critical advisor.",
-            "3": "Libra Navamsa (Venus) - Harmonious, refined, social success.",
-            "4": "Scorpio Navamsa (Mars) - Occult researcher, intense, hidden strengths."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Royal, proud, ambitious, seeks leadership roles.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Analytical, practical, service-oriented, perfectionist.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Balanced, seeking harmony, socially active, luxurious.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense, researching occult, transformative, secretive.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High status, respect in society, wealth through ethical means.",
+                "detailed": "Natural counselors, teachers, or judges. Protected by divine grace in times of trouble.",
+            },
+            "unfavorable_placement": {
+                "general": "Narrow-mindedness, religious hypocrisy, isolation.",
+                "detailed": "May suffer from rigidity of thought, inability to adapt, or feeling burdened by responsibilities.",
+            },
+            "neutral_placement": {"general": "Stable and respected life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Re-evaluating beliefs; returning to traditional roots; delayed recognition.",
+            "combust_effects": "Hidden wisdom; feeling unheard by authority figures.",
+        },
+        "avasthas": {
+            "deepta": "Divine grace and protection.",
+            "swastha": "Contentment in duty.",
+            "mudita": "Joy in teaching or feeding others.",
+            "shanta": "Deep meditative peace.",
+            "deena": "Feeling spiritually bankrupt.",
+            "dukhi": "Sorrow from dogmatic restriction.",
+            "vikala": "Confusion in values.",
+            "khala": "Hypocritical behavior.",
+            "kopi": "Anger at injustice.",
+        },
+        "yogas": {
+            "raja_yogas": "Jupiter exalted here (Cancer). Pushya is considered a Raja Yoga in itself for auspiciousness.",
+            "arishta_yogas": "Afflictions can cause issues with the throat or chest/lungs.",
+            "arishta_bhanga": "Jupiter's aspect restores the sanctity and protection.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of learning, growth, family expansion, and spiritual initiation."
+        },
+        "remedies": {
+            "mantra": "Om Brihaspataye Namah / Om Kam Pushya Namah",
+            "deity_worship": "Brihaspati or Lord Vishnu",
+            "fasting": "Thursdays",
+            "donation": "Yellow pulses (Chana Dal), gold, saffron, books to students.",
+            "gemstone": "Blue Sapphire (for Saturn) or Yellow Sapphire (for Jupiter - Exalted).",
+        },
+        "mythology": {
+            "puranic_story": "Brihaspati is the Guru of the Devas. Tara, his wife, was abducted by Soma (Moon), leading to a war. Pushya represents the restoration of Dharma and the wisdom that holds the cosmos together.",
+            "symbolic_meaning": "The Udder feeds the calf unconditionally. It represents the flow of divine nourishment.",
+        },
+        "karmic_themes": {
+            "past_life": "Priest, minister, advisor, or philanthropist.",
+            "present_lesson": "To practice what you preach.",
+            "destiny_pattern": "Life is a slow, steady climb to a position of respect and authority.",
+        },
     },
     9: {
         "name": "Ashlesha",
         "sanskrit_name": "Āśleṣā",
         "span": "16°40' - 30°00' Cancer",
         "lord": "Mercury",
-        "deity": "The Sarpas (Serpents / Nagas)",
+        "deity": {
+            "name": "The Sarpas (Nagas)",
+            "description": "Divine Serpents; Guardians of the Underworld and hidden treasures. Represents Kundalini energy, wisdom, poison, and healing.",
+        },
         "symbol": "Coiled Serpent",
-        "shakti": "Visaslesana Shakti (Power to poison or paralyze)",
+        "shakti": {
+            "name": "Visaslesana Shakti",
+            "meaning": "Power to inflict poison and destroy the victim; signifies the power of entanglement, addiction, but also profound healing potential through venom (medicine).",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Cat (Male)",
             "animal": "Male Cat",
-            "bird": "Wagtail",
+            "bird": "Small Owl / Wagtail",
             "tree": "Nagkesar / Punnaga",
             "guna": "Sattva",
             "purushartha": "Dharma",
-            "caste": "Mleccha",
+            "caste": "Mleccha (Outcaste)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Ashlesha is the 'Star of Entwinement'. It represents the Kundalini energy "
-            "and the power of secrecy, wisdom, and manipulation. The serpents guard "
-            "hidden treasures. It is the peak of emotional complexity/intensity."
-        ),
+        "descriptions": {
+            "essence": "The Star of Entwinement. Represents the Kundalini, deep psychological complexes, secrecy, and the mystical side of life.",
+            "shakti_focus": "The energy to bind, hypnotize, or paralyze, which can be used for manipulation or for binding one to the truth (Yoga).",
+            "cosmic_role": "The guardian of the threshold. It marks the transition from material consciousness to spiritual awakening (Gandanta).",
+        },
         "attributes": {
             "physical": [
-                "Intense, hypnotic eyes", "Supple body", "Often looks suspicious",
-                "Deep or low voice", "Quiet walk"
+                "Piercing, hypnotic eyes",
+                "Square face",
+                "Sinewy body",
+                "Secretive demeanor",
+                "Often has a distinct walk",
             ],
             "psychological": {
-                "strengths": ["Intuitive", "Skilled in secrets", "Strategic", "Protective", "Loyal to inner circle"],
-                "weaknesses": ["Manipulative", "Suspicious", "Cold-hearted", "Jealous", "Deceptive"],
-                "mental_style": "Penetrating, hypnotic, strategic"
+                "strengths": [
+                    "Intuitive",
+                    "Psychological insight",
+                    "Strategic",
+                    "Protective",
+                    "Mystical",
+                    "Calculated",
+                    "Resilient",
+                ],
+                "weaknesses": [
+                    "Manipulative",
+                    "Suspicious",
+                    "Deceptive",
+                    "Possessive",
+                    "Vindictive",
+                    "Paranoid",
+                ],
+                "mental_style": "Probing, suspicious, deep, complex",
             },
             "karmic_patterns": {
-                "lesson": "To use wisdom for healing rather than for manipulation and control.",
-                "nadi_insight": "Past life connection to occultists, spies, or guardians of ancient knowledge. Gandanta point (karmic knot)."
-            }
+                "primary_lesson": "To transcend the lower instincts of manipulation and awaken the higher wisdom of the serpent (Kundalini).",
+                "nadi_insight": "Past life connection to tantrics, spies, magicians, or chemists. Karma of 'misuse of power' or 'secret knowledge'.",
+                "heroic_tendency": "Can face the darkest parts of the human psyche and emerge with the elixir of life.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Philosophical, wise but intense.",
-            "2": "Capricorn Navamsa (Saturn) - Ambitious, strategic, material success.",
-            "3": "Aquarius Navamsa (Saturn) - Eccentric, unconventional researcher.",
-            "4": "Pisces Navamsa (Jupiter) - Deeply mystical, secret healer, spiritual dissolution."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Philosophical but intense, religious fanaticism possible, seeking truth.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Ambitious, cold, calculating, material success through strategy.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Scientific, research-oriented, humanitarian but detached.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Gandanta point. Extremely spiritual or extremely deluded. Deep emotional transformation.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Profound psychological insight, success in astrology/medicine, wealth.",
+                "detailed": "Able to heal 'incurable' diseases, master of strategy, gains through secrecy or chemicals.",
+            },
+            "unfavorable_placement": {
+                "general": "Mental torture, addiction, betrayal by friends.",
+                "detailed": "Prone to poisoning (physical or mental), deceitful nature, fear of snakes or dark places.",
+            },
+            "neutral_placement": {"general": "Intense internal life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past betrayals; internalizing toxicity; deep psychological healing.",
+            "combust_effects": "Nervous system issues; burning mental energy; feeling exposed.",
+        },
+        "avasthas": {
+            "deepta": "Awakened Kundalini.",
+            "swastha": "Psychological clarity.",
+            "mudita": "Joy in research and discovery.",
+            "shanta": "Hypnotic calm.",
+            "deena": "Paralyzed by fear.",
+            "dukhi": "Mental anguish.",
+            "vikala": "Nervous breakdown.",
+            "khala": "Poisonous speech.",
+            "kopi": "Vindictive rage.",
+        },
+        "yogas": {
+            "raja_yogas": "Mercury own sign does not fully cancel the Rakshasa nature, but gives sharp intellect.",
+            "arishta_yogas": "Sarpa Dosha (Serpent Curse) often linked here.",
+            "arishta_bhanga": "Worship of Nagas or Shiva pacifies the negative effects.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Deep psychological transformation, issues with lawsuits/enemies, awakening of intuition."
+        },
+        "remedies": {
+            "mantra": "Om Namo Stvanantaya Sahasramanrtaye / Om Rohini Ashlesha Namah",
+            "deity_worship": "Nagas (Serpent Deities) or Lord Shiva",
+            "fasting": "Wednesdays",
+            "donation": "Milk to snakes (symbolic), silver, camphor.",
+            "gemstone": "Emerald (for Mercury) - with extreme caution.",
+        },
+        "mythology": {
+            "puranic_story": "The Nagas are the children of Kadru. They inhabit the Patalaloka (underworld) and guard the gems. Vasuki and Shesha are the primal serpents sustaining the universe.",
+            "symbolic_meaning": "The Coiled Serpent represents the potential energy that can either bite (kill) or rise (enlighten).",
+        },
+        "karmic_themes": {
+            "past_life": "Chemist, spy, tantric, or healer.",
+            "present_lesson": "Truthfulness and overcoming insecurity.",
+            "destiny_pattern": "Life involves dealing with poisons (literal or metaphorical) and transforming them into medicine.",
+        },
     },
     10: {
         "name": "Magha",
         "sanskrit_name": "Maghā",
         "span": "0°00' - 13°20' Leo",
         "lord": "Ketu",
-        "deity": "The Pitras (The Ancestors)",
-        "symbol": "Royal Throne",
-        "shakti": "Tyage Shepany Shakti (Power to leave the body/ego)",
+        "deity": {
+            "name": "The Pitris",
+            "description": "The Ancestors/Forefathers. Represents the lineage, genetic memory, and the protection of the departed souls.",
+        },
+        "symbol": "Royal Throne / Palanquin",
+        "shakti": {
+            "name": "Tyage Kshepani Shakti",
+            "meaning": "Power to leave the body; signifies the ability to sacrifice the ego or physical form for spiritual elevation.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Rat (Male)",
             "animal": "Male Rat",
-            "bird": "Eagle",
+            "bird": "Male Eagle",
             "tree": "Banyan",
             "guna": "Tamas",
             "purushartha": "Artha",
-            "caste": "Sudra",
+            "caste": "Shudra (Service)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Magha is the 'Star of Might'. It is linked to lineage and the throne. "
-            "Pitras are the ancestors who guide and protect. It represents glory, "
-            "heritage, and the realization of one's place in the cosmic hierarchy."
-        ),
+        "descriptions": {
+            "essence": "The Star of Power. Represents authority, high status, and connection to one's roots. It is the nakshatra of kings and leaders.",
+            "shakti_focus": "The energy to command and to honor the tradition. It connects the living with the dead.",
+            "cosmic_role": "The throne room of the zodiac. It represents the achievement of worldly power and the duty to lineage.",
+        },
         "attributes": {
             "physical": [
-                "Regal bearing", "Strong back", "Majestic eyes",
-                "Often has a hairy chest/body", "Commanding presence"
+                "Regal appearance",
+                "Prominent nose",
+                "Lion-like features",
+                "Strong back",
+                "Commanding voice",
             ],
             "psychological": {
-                "strengths": ["Leadership", "Traditionalist", "Loyal to family", "Ambitious", "Generous"],
-                "weaknesses": ["Arrogance", "Need for approval", "Excessive pride", "Strict and unforgiving"],
-                "mental_style": "Authoritative, traditional, lineage-focused"
+                "strengths": [
+                    "Leader",
+                    "Loyal",
+                    "Respectful of tradition",
+                    "Ambitious",
+                    "Generous",
+                    "Dignified",
+                    "Protective",
+                ],
+                "weaknesses": [
+                    "Arrogant",
+                    "Requires constant validation",
+                    "Elitist",
+                    "Race/Caste pride",
+                    "Inflexible",
+                ],
+                "mental_style": "Authoritative, historical, hierarchical",
             },
             "karmic_patterns": {
-                "lesson": "To honor ancestors but create an independent path without arrogance.",
-                "nadi_insight": "Past life connection to royalty, administrators, or family heads. Heavy ancestral karma (Pitra Dosha/Blessings)."
-            }
+                "primary_lesson": "To lead with humility and clear ancestral debts (Pitra Dosha).",
+                "nadi_insight": "Past life connection to royalty, administrators, or clan leaders. Strong genetic karma.",
+                "heroic_tendency": "Can shoulder the burden of an entire lineage or nation.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Warrior leader, assertive, egoic drive.",
-            "2": "Taurus Navamsa (Venus) - Wealthy, stable, lover of material glory.",
-            "3": "Gemini Navamsa (Mercury) - Intelligent, strategic speaker, diplomatic.",
-            "4": "Cancer Navamsa (Moon) - Devotional, protective of family/tradition."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Aggressive, commanding, warrior-like, eager for power.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Materialistic, seeking luxury, stable leadership, collecting antiques.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual pride, historian, speaker, diplomatic.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Deeply connected to ancestors, emotional pride, protective of family.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High government position, CEO, respect from elders, inheritance.",
+                "detailed": "Receives blessings from ancestors, carries forward family legacy successfully, attains fame.",
+            },
+            "unfavorable_placement": {
+                "general": "Fall from grace, issues with father/authority, ancestral curses.",
+                "detailed": "Arrogance leads to downfall, feeling cut off from roots, genetic disorders.",
+            },
+            "neutral_placement": {"general": "Respected and authoritative."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting family history; issues with authority figures; delayed inheritance.",
+            "combust_effects": "Loss of ego boundaries; feeling invisible despite power; spiritual burning.",
+        },
+        "avasthas": {
+            "deepta": "Supreme authority.",
+            "swastha": "Stable leadership.",
+            "mudita": "Joy in heritage.",
+            "shanta": "Peaceful rule.",
+            "deena": "Loss of status.",
+            "dukhi": "Sorrow from family disgrace.",
+            "vikala": "Anxious about reputation.",
+            "khala": "Abuse of power.",
+            "kopi": "Tyrannical rage.",
+        },
+        "yogas": {
+            "raja_yogas": "Sun or Mars here creates powerful leadership Yogas. Ketu is strong here.",
+            "arishta_yogas": "Gandanta at the beginning (0 degrees Leo) can be dangerous for father or child.",
+            "arishta_bhanga": "Service to elders and ancestors mitigates negative effects.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Rise to power, promotion, birth of son, death of elder, spiritual initiation."
+        },
+        "remedies": {
+            "mantra": "Om Pitribhyo Namah / Om Gham Magha Namah",
+            "deity_worship": "Pitris (Ancestors) or Ganesha (for Ketu)",
+            "fasting": "Tuesdays or Amavasya (New Mooondays)",
+            "donation": "Food to ancestors (Shraddha), black sesame, blankets to elders.",
+            "gemstone": "Cat's Eye (for Ketu).",
+        },
+        "mythology": {
+            "puranic_story": "The Pitras are the progenitors of the human race. They reside in Pitriloka. Worship of them is essential for the prosperity of the lineage.",
+            "symbolic_meaning": "The Throne represents the seat of power that is inherited, not just earned. It implies responsibility to those who came before.",
+        },
+        "karmic_themes": {
+            "past_life": "King, magistrate, clan head, or historian.",
+            "present_lesson": "Service to the lineage.",
+            "destiny_pattern": "Life is centered around establishing or maintaining a legacy.",
+        },
     },
     11: {
         "name": "Purva Phalguni",
         "sanskrit_name": "Pūrva Phālgunī",
         "span": "13°20' - 26°40' Leo",
         "lord": "Venus",
-        "deity": "Aryaman (God of Contracts and Unions)",
-        "symbol": "Front Legs of a Bed / Hammock",
-        "shakti": "Prajanana Shakti (Power to create/procreate)",
+        "deity": {
+            "name": "Aryaman",
+            "description": "One of the Adityas; God of Contracts, Unions, and Hospitality. Represents the power of relationships, social grace, and the maintenance of family/social order.",
+        },
+        "symbol": "Front Legs of a Bed / Hammock / Fireplace",
+        "shakti": {
+            "name": "Prajanana Shakti",
+            "meaning": "Power of procreation/union; signifies the ability to create new life or ideas through the union of polarities (masculine/feminine).",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Rat (Female)",
             "animal": "Female Rat",
             "bird": "Female Peacock",
-            "tree": "Palasa / Indian Fig",
+            "tree": "Palasa / Flame of the Forest",
             "guna": "Rajas",
-            "purushartha": "Kama",
-            "caste": "Brahmin",
+            "purushartha": "Kama (Desire)",
+            "caste": "Brahmin (Priestly/Learned)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Purva Phalguni is the 'Star of Creative Joy'. It represents rest, "
-            "pleasure, and love. Aryaman governs social contracts and marriage. "
-            "It is the Nakshatra of relaxation and enjoying the fruits of labor."
-        ),
+        "descriptions": {
+            "essence": "The Star of Creative Joy and Procreation. It governs relaxation, pleasure, and the fruits of past labor (Purva Punya). It is the socialite of the zodiac.",
+            "shakti_focus": "The energy to bind people together in marriage, friendship, or creative collaboration.",
+            "cosmic_role": "The upholder of social contracts. Aryaman ensures that promises are kept and alliances are honored.",
+        },
         "attributes": {
             "physical": [
-                "Attractive and youthful", "Graceful movements", "Health conscious",
-                "Sparkling eyes", "Often has dimples"
+                "Attractive and youthful appearance",
+                "Often has a relaxed gait",
+                "Expressive eyes",
+                "Soft or curly hair",
+                "Tendency towards weight gain (comfort loving)",
             ],
             "psychological": {
-                "strengths": ["Charming", "Romantic", "Creative", "Loyal", "Polite"],
-                "weaknesses": ["Lazy", "Vain", "Materialistic", "Addictive personality", "Overly social"],
-                "mental_style": "Creative, enjoyment-oriented, diplomatic"
+                "strengths": [
+                    "Charismatic",
+                    "Social",
+                    "Creative",
+                    "Loyal friend",
+                    "Diplomatic",
+                    "Cultural",
+                    "Affectionate",
+                ],
+                "weaknesses": [
+                    "Lazy",
+                    "Vain",
+                    "Indulgent",
+                    "Need for approval",
+                    "Procrastination",
+                    "Entitled",
+                ],
+                "mental_style": "Artistic, relationship-oriented, relaxed",
             },
             "karmic_patterns": {
-                "lesson": "To find balance between pleasure and duty (Dharma).",
-                "nadi_insight": "Past life connection to artists, entertainers, or decorators. Karma of comfort."
-            }
+                "primary_lesson": "To balance the enjoyment of life with the duties of relationships.",
+                "nadi_insight": "Past life connection to artists, matchmakers, or diplomats. Karma of 'social obligation'.",
+                "heroic_tendency": "Can bring harmony to discordant situations and unite opposing factions.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Artistic ego, charismatic, center of attention.",
-            "2": "Virgo Navamsa (Mercury) - Technical artist, skilled in detail, hardworking.",
-            "3": "Libra Navamsa (Venus) - Supreme charm, harmonious relationships, refined.",
-            "4": "Scorpio Navamsa (Mars) - Passionate, intense, creative transformation."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Regal creativity, dramatic, center of attention, proud.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Hardworking artist, detail-oriented, mixing pleasure with business.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Pushkara Navamsa. Supreme refinement, love, luxury, social success.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense passions, deep emotional bonds, transformative creativity.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Fame, marital bliss, success in arts/entertainment, good children.",
+                "detailed": "Natural ability to attract resources without hard labor, popular in social circles, enjoys a life of comfort.",
+            },
+            "unfavorable_placement": {
+                "general": "Scandal, laziness leading to poverty, marital discord.",
+                "detailed": "Over-indulgence in sensory pleasures, vanity causes loss of respect, dependent on others.",
+            },
+            "neutral_placement": {"general": "Sociable and comfortable lifestyle."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past relationships; creative blocks; re-evaluating what brings joy.",
+            "combust_effects": "Feeling unappreciated in love; hidden artistic talents; burning desire for recognition.",
+        },
+        "avasthas": {
+            "deepta": "Radiant charm.",
+            "swastha": "Contented creativity.",
+            "mudita": "Joy in friendship.",
+            "shanta": "Peaceful relaxation.",
+            "deena": "Feeling unloved.",
+            "dukhi": "Sorrow from breakup.",
+            "vikala": "Creative stagnation.",
+            "khala": "Manipulative charm.",
+            "kopi": "Jealousy in love.",
+        },
+        "yogas": {
+            "raja_yogas": "Venus and Sun/Mars combinations here can create immense wealth and fame.",
+            "arishta_yogas": "Afflictions can lead to reproductive issues or scandals.",
+            "arishta_bhanga": "Charity and upholding vows mitigates negativity.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Marriage, birth of children, buying luxury items, holidays, artistic success."
+        },
+        "remedies": {
+            "mantra": "Om Aryamne Namah / Om Cham Purva Phalguni Namah",
+            "deity_worship": "Aryaman or Lakshmi/Shiva-Parvati",
+            "fasting": "Fridays",
+            "donation": "Sweets, perfumes, silk clothes, supporting weddings of poor girls.",
+            "gemstone": "Diamond (for Venus) - energetic caution.",
+        },
+        "mythology": {
+            "puranic_story": "Aryaman is the chief of the Pitris (in some texts) and the maintainer of tradition. He is invoked in wedding rituals to bless the couple with lasting union. He is the friend of the Sun/Indra.",
+            "symbolic_meaning": "The Swinging Hammock represents the state of rest after work (Magha/Throne). It is the enjoyment of the position achieved.",
+        },
+        "karmic_themes": {
+            "past_life": "Artist, entertainer, courtier, or lover.",
+            "present_lesson": "To realize that true joy comes from inner creativity, not just external validation.",
+            "destiny_pattern": "Life focuses on relationships, creativity, and the pursuit of happiness.",
+        },
     },
     12: {
         "name": "Uttara Phalguni",
         "sanskrit_name": "Uttara Phālgunī",
         "span": "26°40' Leo - 10°00' Virgo",
         "lord": "Sun",
-        "deity": "Bhaga (The God of Luck and Marital Bliss)",
-        "symbol": "Four Legs of a Bed / Hammock",
-        "shakti": "Chayani Shakti (Power to accumulate/prosper)",
+        "deity": {
+            "name": "Bhaga",
+            "description": "One of the Adityas; God of Prosperity, Luck, and Marital Bliss. Represents the fair distribution of resources and the happiness that comes from right action.",
+        },
+        "symbol": "Back Legs of a Bed / Hammock",
+        "shakti": {
+            "name": "Chayani Shakti",
+            "meaning": "Power of accumulation and prosperity; signifies the ability to gain wealth and comfort through partnership and marriage.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Cow (Male)",
-            "animal": "Male Cow",
-            "bird": "Dragonfly",
-            "tree": "Pilkhan",
+            "animal": "Male Cow / Bull",
+            "bird": "Dragonfly / Beetle",
+            "tree": "Pilkhan / Indian Laurel",
             "guna": "Rajas",
-            "purushartha": "Moksha",
-            "caste": "Kshatriya",
+            "purushartha": "Moksha (Liberation)",
+            "caste": "Kshatriya (Warrior)",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Uttara Phalguni is the 'Star of Patronage'. Bhaga provides resources and "
-            "happiness. Unlike its predecessor, this star focuses on the 'work' "
-            "required to maintain relationships and society. It represents loyalty "
-            "and duty within unions."
-        ),
+        "descriptions": {
+            "essence": "The Star of Patronage. It governs kindness, charity, and the support of others. Bhaga ensures that everyone gets their fair share of happiness.",
+            "shakti_focus": "The energy to sustain relationships and provide for the community/family.",
+            "cosmic_role": "The benevolent ruler. It represents the Sun's capacity to give life and sustenance impartially.",
+        },
         "attributes": {
             "physical": [
-                "Broad shoulders", "Stable gait", "Serious countenance",
-                "Bright forehead", "Robust health"
+                "Tall and large-framed",
+                "Prominent nose",
+                "Bright, cheerful face",
+                "Walks with dignity",
+                "Often has a mole on the right side",
             ],
             "psychological": {
-                "strengths": ["Generous", "Helpful", "Truthful", "Disciplined", "Balanced"],
-                "weaknesses": ["Dogmatic", "Self-centered", "Critical", "Arrogant when successful"],
-                "mental_style": "Strategic, patronage-oriented, responsible"
+                "strengths": [
+                    "Generous",
+                    "Helpful",
+                    "Friendly",
+                    "Prince-like noble nature",
+                    "Responsible",
+                    "Stable",
+                    "Optimistic",
+                ],
+                "weaknesses": [
+                    "Arrogant",
+                    "Restless",
+                    "Lack of patience",
+                    "Self-righteous",
+                    "Interfering",
+                ],
+                "mental_style": "Magnanimous, practical, service-oriented",
             },
             "karmic_patterns": {
-                "lesson": "To lead with service and maintain stability through selfless giving.",
-                "nadi_insight": "Past life connection to leaders, healers, or protectors of dharma."
-            }
+                "primary_lesson": "To help others without looking for recognition.",
+                "nadi_insight": "Past life connection to philanthropists, social workers, or benevolent rulers. Karma of 'support'.",
+                "heroic_tendency": "Can become a pillar of the community, supporting many souls.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Ethical leader, noble, searching for truth.",
-            "2": "Capricorn Navamsa (Saturn) - Materially ambitious, patient, disciplined.",
-            "3": "Aquarius Navamsa (Saturn) - Intellectual reformer, unique service spirit.",
-            "4": "Pisces Navamsa (Jupiter) - Empathetic, spiritual advisor, kind."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Ethical, law-abiding, philosophical, great advisor.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Organizational skill, ambitious, focused on material structures.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Humanitarian, serving the masses, group-oriented.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Spiritual service, compassionate, letting go of ego, healing.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Happiness from children, successful marriage, reputation for kindness.",
+                "detailed": "Gains through partnerships, protected by divine luck (Bhaga), respected for integrity.",
+            },
+            "unfavorable_placement": {
+                "general": "Loneliness, ungrateful children/partners, loss of wealth.",
+                "detailed": "Giving too much to the wrong people, feeling used, struggles with self-worth.",
+            },
+            "neutral_placement": {"general": "Helpful and well-liked citizen."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Rethinking commitments; delays in marriage/contracts; internalizing generosity.",
+            "combust_effects": "Ego burns through relationships; feeling unseen in partnerships; deep identity crisis.",
+        },
+        "avasthas": {
+            "deepta": "Radiant benevolence.",
+            "swastha": "Healthy generosity.",
+            "mudita": "Joy in giving.",
+            "shanta": "Peaceful service.",
+            "deena": "Feeling poor in spirit.",
+            "dukhi": "Sorrow from ingratitude.",
+            "vikala": "Confused generosity.",
+            "khala": "Conditional giving.",
+            "kopi": "Anger at lack of appreciation.",
+        },
+        "yogas": {
+            "raja_yogas": "Sun and Mercury (Budhaditya) here is excellent for management and administration.",
+            "arishta_yogas": "Generally free from heavy afflictions due to Sun's light.",
+            "arishta_bhanga": "Acts of charity instantly uplifting.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Marriage, public recognition, gaining a patron or mentor, financial stability."
+        },
+        "remedies": {
+            "mantra": "Om Bhagaya Namah / Om Jham Uttara Phalguni Namah",
+            "deity_worship": "Bhaga (Aditya) or Shiva",
+            "fasting": "Sundays",
+            "donation": "Sweets, ghee, donating to blind or poor people.",
+            "gemstone": "Ruby (for Sun).",
+        },
+        "mythology": {
+            "puranic_story": "Bhaga represents the share of fortune. In the Daksha Yagna, Bhaga's eyes were torn out by Virabhadra (Shiva's avatar) for eating the sacrificial offering. This signifies that true vision is internal/spiritual.",
+            "symbolic_meaning": "The Back Legs of the Bed represent the support system that allows for rest. It is the structure that holds up the relationship/society.",
+        },
+        "karmic_themes": {
+            "past_life": "Social worker, patron, wealthy merchant, or noble.",
+            "present_lesson": "To be a source of strength for others.",
+            "destiny_pattern": "Life is a journey from enjoying luck to creating luck for others.",
+        },
     },
     13: {
         "name": "Hasta",
         "sanskrit_name": "Hasta",
         "span": "10°00' - 23°20' Virgo",
         "lord": "Moon",
-        "deity": "Savitar (The God of Productivity / Sunrise)",
-        "symbol": "The Hand / Fist",
-        "shakti": "Hasta Sthapaniya Shakti (Power to grasp and place things)",
+        "deity": {
+            "name": "Savitar",
+            "description": "The Sun God of Inspiration and Awakening. Represents the golden hands of the creator, giving life, wit, and dexterity.",
+        },
+        "symbol": "The Hand / Fist / Potter's Wheel",
+        "shakti": {
+            "name": "Hasta Sthapaniya Agama Shakti",
+            "meaning": "Power to put one's objects in one's hand; signifies the ability to manifest what one seeks through skill and effort.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Buffalo (Female)",
             "animal": "Female Buffalo",
-            "bird": "Crow",
-            "tree": "Mango",
+            "bird": "Vulture / Crow",
+            "tree": "Hog Plum / Jasmine",
             "guna": "Rajas",
-            "purushartha": "Moksha",
-            "caste": "Vaishya",
+            "purushartha": "Moksha (Liberation)",
+            "caste": "Vaishya (Merchant)",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Hasta is the 'Star of the Hand'. Savitar is the Sun god who gives life and "
-            "creativity. It represents manual dexterity, skill, manipulation, and the "
-            "ability to manifest ideas through action. It is a star of great "
-            "resourcefulness and wit."
-        ),
+        "descriptions": {
+            "essence": "The Star of the Hand. Represents manual skill, craftsmanship, humor, and healing. Savitar inspires the mind and guides the hands.",
+            "shakti_focus": "The energy to grasp opportunities and mold destiny with one's own hands.",
+            "cosmic_role": "The jester and the craftsman. It brings the Moon's adaptability into Mercury's (Virgo) analytical details.",
+        },
         "attributes": {
             "physical": [
-                "Very flexible hands", "Active body", "Pleasant face",
-                "Quick fingers", "Often looks busy"
+                "Active, expressive hands",
+                "Short or stout stature",
+                "Rolling or quick gait",
+                "Sharp/unusual facial features",
+                "Often smiling or laughing",
             ],
             "psychological": {
-                "strengths": ["Skillful", "Intelligent", "Eloquent", "Adaptable", "Cheerful"],
-                "weaknesses": ["Theft-minded if afflicted", "Manipulative", "Nervous tension", "Indecisive"],
-                "mental_style": "Practical, multi-tasking, craft-oriented"
+                "strengths": [
+                    "Skillful",
+                    "Witty",
+                    "Funny",
+                    "Intelligent",
+                    "Adaptable",
+                    "Punctual",
+                    "Detail-oriented",
+                ],
+                "weaknesses": [
+                    "Cunning",
+                    "Manipulative",
+                    "Nervous",
+                    "Changeable",
+                    "Thieving mentality (if afflicted)",
+                    "Critical",
+                ],
+                "mental_style": "Analytical, practical, humorous, inventive",
             },
             "karmic_patterns": {
-                "lesson": "To use skills for the benefit of all rather than for personal gain.",
-                "nadi_insight": "Past life connection to craftsmen, traders, or healers. Skill-based karma."
-            }
+                "primary_lesson": "To align personal will/skill with divine will (Gayatri).",
+                "nadi_insight": "Past life connection to artisans, palmists, magicians, or thieves. Karma of 'manipulation' or 'creation'.",
+                "heroic_tendency": "Can solve any practical problem and manifest solutions out of thin air.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Engineering skill, logical, competitive.",
-            "2": "Taurus Navamsa (Venus) - Artistic dexterity, stable and wealthy.",
-            "3": "Gemini Navamsa (Mercury) - Master communicator, writer, clever trader.",
-            "4": "Cancer Navamsa (Moon) - Intuitive craftsman, nurturing presence."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Aggressive craftsmanship, military skill, surgical precision.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Artistic, stable, practical, sensual, good with money.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual, writer, comedian, incredible dexterity.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Emotional artisan, healing hands, home-oriented, moody.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Success in business, skilled professions, good digestion, humor.",
+                "detailed": "Excel in astrology, palmistry, surgery, or engineering. Master of details and systems.",
+            },
+            "unfavorable_placement": {
+                "general": "Nervous disorders, deceitful nature, poverty through bad habits.",
+                "detailed": "Tendency to pilfer or cheat, overly critical, fluctuating mind, digestive issues.",
+            },
+            "neutral_placement": {"general": "Busy and active life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Re-doing work; refining skills; obsession with details; delayed manifestation.",
+            "combust_effects": "Skills go unnoticed; burning nervous energy; feeling incompetent despite talent.",
+        },
+        "avasthas": {
+            "deepta": "Divine craftsmanship.",
+            "swastha": "Healthy humor.",
+            "mudita": "Joy in making things.",
+            "shanta": "Peaceful work.",
+            "deena": "Feeling unskilled.",
+            "dukhi": "Sorrow from criticism.",
+            "vikala": "Nervous twitching.",
+            "khala": "Trickster energy.",
+            "kopi": "Anger at imperfection.",
+        },
+        "yogas": {
+            "raja_yogas": "Moon and Mercury here create incredible intellectual and business acumen.",
+            "arishta_yogas": "Moon is weak if too close to Sun (Amavasya), causing emotional instability.",
+            "arishta_bhanga": "Worship of Savitar (Sun) strengthens the will.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Learning new skills, starting a business, travel, intellectual growth."
+        },
+        "remedies": {
+            "mantra": "Om Savitre Namah / Om Nyam Hasta Namah / Gayatri Mantra",
+            "deity_worship": "Savitar (Sun) or Vishnu",
+            "fasting": "Mondays",
+            "donation": "Green items, camphor, curd/yoghurt, silver.",
+            "gemstone": "Pearl (for Moon) or Emerald (for Mercury).",
+        },
+        "mythology": {
+            "puranic_story": "Savitar is the aspect of the Sun before sunrise, the awakener. He lost his hands at Daksha's sacrifice and was given golden hands by the gods. Limitless ability to create.",
+            "symbolic_meaning": "The Hand is the tool of the mind. It distinguishes humans from animals (dexterity). It represents agency.",
+        },
+        "karmic_themes": {
+            "past_life": "Artisan, palmist, astrologer, or thief.",
+            "present_lesson": "Truthfulness in business/action.",
+            "destiny_pattern": "Life is defined by what you 'make' of it—literally.",
+        },
     },
     14: {
         "name": "Chitra",
         "sanskrit_name": "Citrā",
         "span": "23°20' Virgo - 06°40' Libra",
         "lord": "Mars",
-        "deity": "Tvastar (The Celestial Architect / Vishwakarma)",
+        "deity": {
+            "name": "Tvastar (Vishwakarma)",
+            "description": "The Celestial Architect and Divine Craftsman. He fashions the bodies of humans and animals and creates the weapons of the gods (like Indra's Vajra).",
+        },
         "symbol": "Bright Jewel / Pearl",
-        "shakti": "Punya Chayani Shakti (Power to pile up merit/form)",
+        "shakti": {
+            "name": "Punya Chayani Shakti",
+            "meaning": "Power to pile up merit; signifies the ability to accumulate good karma and beauty through righteous action and creativity.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Tiger (Female)",
             "animal": "Female Tiger",
             "bird": "Woodpecker",
-            "tree": "Temple Plant (Sacred Garlic Pear)",
+            "tree": "Bilva / Sacred Garlic Pear",
             "guna": "Tamas",
-            "purushartha": "Kama",
-            "caste": "Sudra",
+            "purushartha": "Kama (Desire)",
+            "caste": "Shudra (Service/Artisan)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Chitra is the 'Star of Opportunity' or 'The Brilliant One'. Tvastar is the "
-            "architect of the Universe. It represents artistic brilliance, form, "
-            "glitter, and the creation of beautiful illusions. It is a star of solo "
-            "pursuit and individual ego."
-        ),
+        "descriptions": {
+            "essence": "The Star of Opportunity and Brilliance. Represents the ability to create maya (illusion) and structure. It is the architect's star, turning void into form.",
+            "shakti_focus": "The energy to design, build, and perfect. It seeks to bring heaven onto earth through beauty and structure.",
+            "cosmic_role": "The cosmic builder. Tvastar designs the universe's mechanics and forms, ensuring functional beauty.",
+        },
         "attributes": {
             "physical": [
-                "Sparkling eyes", "Often thin or slim", "Elegant features",
-                "Bright and colorful clothing style", "Magnetic aura"
+                "Bright, sparkling eyes",
+                "Well-proportioned body",
+                "Charismatic aura",
+                "Often likes colorful clothing",
+                "Distinctive voice",
             ],
             "psychological": {
-                "strengths": ["Creative", "Artistic", "Courageous", "Independent", "Stylish"],
-                "weaknesses": ["Egoistic", "Easily bored", "Quick to anger", "Surface-level obsession"],
-                "mental_style": "Visually-oriented, architectural, solo-thinking"
+                "strengths": [
+                    "Artistic",
+                    "Creative",
+                    "Dynamic",
+                    "Independent",
+                    "Courageous",
+                    "Aesthetic sense",
+                    "Good planner",
+                ],
+                "weaknesses": [
+                    "Egoistic",
+                    "Arrogant",
+                    "Selfish",
+                    "Critical",
+                    "Easily bored",
+                    "Unethical if afflicted",
+                ],
+                "mental_style": "Visual, architectural, strategic, ego-driven",
             },
             "karmic_patterns": {
-                "lesson": "To look beyond the surface beauty and build structures of lasting value.",
-                "nadi_insight": "Past life connection to architects, jewelers, or artists. Personal merit focus."
-            }
+                "primary_lesson": "To look beyond the surface glitter and find the spiritual essence within the form.",
+                "nadi_insight": "Past life connection to architects, jewelers, or magicians. Karma of 'creating illusions'.",
+                "heroic_tendency": "Can build systems or works of art that outlast their own lifetime.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Powerful charisma, artistic leader, authoritative.",
-            "2": "Virgo Navamsa (Mercury) - Incredible detail-orientation, technical artist.",
-            "3": "Libra Navamsa (Venus) - Supreme diplomat, master of relationships, social grace.",
-            "4": "Scorpio Navamsa (Mars) - Intense researcher, occult designer, passionate."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Vargottama (if in Virgo). Royal, authoritarian, grand designs, egoistic.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Pushkara Navamsa. Meticulous, analytical, technical perfectionist, skilled artisan.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Socially brilliant, relationship-oriented, harmonizing form and beauty.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense, transformative, researching the occult architecture of reality.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Success in architecture, design, media, or fashion. Wealth through creativity.",
+                "detailed": "Able to spot diamonds in the rough. Natural charisma attracts opportunities. Master of disguise or presentation.",
+            },
+            "unfavorable_placement": {
+                "general": "Vanity, superficial relationships, debt from luxury spending.",
+                "detailed": "Obsessed with appearance over substance. Prone to accidents or heat-related issues. Conflict with children.",
+            },
+            "neutral_placement": {"general": "Productive and visually oriented life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Re-designing life structures; returning to unfinished artistic projects; introverted creativity.",
+            "combust_effects": "Creative ego burned; feeling invisible despite talent; anger issues.",
+        },
+        "avasthas": {
+            "deepta": "Divine architecture.",
+            "swastha": "Professional success.",
+            "mudita": "Joy in creation.",
+            "shanta": "Meditative design.",
+            "deena": "Feeling aesthetically deprived.",
+            "dukhi": "Sorrow from flawed creation.",
+            "vikala": "Creative block.",
+            "khala": "Deceptive appearances.",
+            "kopi": "Rage at ugliness.",
+        },
+        "yogas": {
+            "raja_yogas": "Mars and Mercury combinations here create skilled engineers or architects.",
+            "arishta_yogas": "Afflictions can lead to ulcers or urinary issues.",
+            "arishta_bhanga": "Worship of Vishwakarma or Kartikeya.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of sudden opportunities, buying jewelry/vehicles, creative recognition, ambition."
+        },
+        "remedies": {
+            "mantra": "Om Tvashtre Namah / Om Tam Thamt Chitra Namah",
+            "deity_worship": "Vishwakarma or Kartikeya",
+            "fasting": "Tuesdays",
+            "donation": "Coral, red clothes, sweets, sandalwood.",
+            "gemstone": "Red Coral (for Mars) or Pearl (for symbol).",
+        },
+        "mythology": {
+            "puranic_story": "Tvastar is the divine carpenter/architect. He created the Vajra from Dadhichi's bones. He also created Maya (illusion) to test the gods. His daughter Sanjna married the Sun but couldn't bear his heat, so Tvastar trimmed the Sun's glory.",
+            "symbolic_meaning": "The Jewel represents the Spirit hidden within matter. It shines only when cut and polished (life's trials).",
+        },
+        "karmic_themes": {
+            "past_life": "Architect, builder, jeweler, or writer.",
+            "present_lesson": "To create for the divine rather than the ego.",
+            "destiny_pattern": "Life is a quest for perfection in form.",
+        },
     },
     15: {
         "name": "Swati",
         "sanskrit_name": "Svātī",
         "span": "06°40' - 20°00' Libra",
         "lord": "Rahu",
-        "deity": "Vayu (The God of Wind / Life-Breath)",
-        "symbol": "Young Shoot / Blade of Grass in Wind",
-        "shakti": "Pradhvamsana Shakti (Power to scatter things)",
+        "deity": {
+            "name": "Vayu",
+            "description": "The God of Wind and Prana (Life Force). Represents movement, freedom, strength, and the power to scatter or purify.",
+        },
+        "symbol": "Young Sprout / Coral",
+        "shakti": {
+            "name": "Pradhvamsana Shakti",
+            "meaning": "Power to scatter like the wind; signifies the ability to disperse negativity, change direction, and spread seeds/knowledge.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Buffalo (Male)",
             "animal": "Male Buffalo",
-            "bird": "Bee-eater / Honey Bee / Pigeon",
-            "tree": "Queen's Flower / Arjuna Tree",
+            "bird": "Bee-eater",
+            "tree": "Arjuna / Jarul",
             "guna": "Tamas",
-            "purushartha": "Artha",
-            "caste": "Butcher / Merchant (Vaishya)",
+            "purushartha": "Artha (Wealth)",
+            "caste": "Shudra (Butcher/Merchant - unusual classification)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Swati is the 'Independent Star' or 'The Self-Sustaining One'. Vayu represents "
-            "movement, freedom, and the breath of life. It signifies adaptability, "
-            "intelligence, and the ability to travel across boundaries. Like a young "
-            "shoot, it is flexible but resilient."
-        ),
+        "descriptions": {
+            "essence": "The Star of Self-Going or Independence. It represents flexibility, adaptability, and the power of the wind. It is the nakshatra of business, travel, and transformation.",
+            "shakti_focus": "The energy to move freely, adapt to any situation, and communicate effectively.",
+            "cosmic_role": "The breath of the cosmos (Prana). Vayu sustains life and facilitates change.",
+        },
         "attributes": {
             "physical": [
-                "Broad shoulders", "Deep voice", "Nimble body",
-                "Often has a smile on the face", "Good at breathing exercises"
+                "Tall and slender",
+                "Prominent knees or calves",
+                "Airy, swift movements",
+                "Friendly smile",
+                "High forehead",
             ],
             "psychological": {
-                "strengths": ["Adaptable", "Diplomatic", "Independent", "Intelligent", "Fair-minded"],
-                "weaknesses": ["Restless", "Indecisive", "Easily influenced", "Lacks emotional depth"],
-                "mental_style": "Scattered but brilliant, diplomatic, flexible"
+                "strengths": [
+                    "Independent",
+                    "Flexible",
+                    "Diplomatic",
+                    "Clever in business",
+                    "Spiritual seeker",
+                    "Travel-loving",
+                    "Compassionate",
+                ],
+                "weaknesses": [
+                    "Restless",
+                    "Indecisive",
+                    "Procrastinating",
+                    "Financially unstable initially",
+                    "Fragile ego",
+                ],
+                "mental_style": "Intellectual, wavering, strategic, harmonizing",
             },
             "karmic_patterns": {
-                "lesson": "To find a solid anchor within the mind while enjoying worldly freedom.",
-                "nadi_insight": "Past life connection to traders, musicians, or travelers. Karma of movement."
-            }
+                "primary_lesson": "To find stability amidst change and use freedom for spiritual growth.",
+                "nadi_insight": "Past life connection to traders, nomads, or hermits. Karma of 'movement' and 'exchange'.",
+                "heroic_tendency": "Can survive any storm by bending like the grass, eventually outlasting the mighty oak.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Truth-seeking, expansive, philosophical.",
-            "2": "Capricorn Navamsa (Saturn) - Practical, business-minded, grounded.",
-            "3": "Aquarius Navamsa (Saturn) - Innovator, social networker, unique intellect.",
-            "4": "Pisces Navamsa (Jupiter) - Compassionate, spiritual traveler, artistic."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Philosophical traveler, eager learner, generous, adventurous.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Materially focused, stable business, disciplined, grounded.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Intellectual, humanitarian, scientific, networked.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Pushkara Navamsa. Emotional flexibility, spiritual longing, artistic.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Success in trade/commerce, fame through communication, spiritual liberation.",
+                "detailed": "Natural negotiators, gain wealth through buying/selling or travel. Saraswati's grace for learning.",
+            },
+            "unfavorable_placement": {
+                "general": "Always waiting for the 'right time', scattered energy, debt.",
+                "detailed": "Inability to commit, nervous exhaustion, feeling blown about by life's circumstances.",
+            },
+            "neutral_placement": {"general": "Active, mobile life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting old business ideas; erratic travel; internal restlessness; delayed independence.",
+            "combust_effects": "Identity dispersed; feeling unheard; nervous burnout.",
+        },
+        "avasthas": {
+            "deepta": "Freedom attained.",
+            "swastha": "Balanced breath.",
+            "mudita": "Joy in travel.",
+            "shanta": "Calm breeze.",
+            "deena": "Gasping for air.",
+            "dukhi": "Stormy emotions.",
+            "vikala": "Anxious trembling.",
+            "khala": "Unreliable words.",
+            "kopi": "Destructive wind.",
+        },
+        "yogas": {
+            "raja_yogas": "Saturn exalted here (Libra) is very powerful for mass leadership (Sasa Yoga).",
+            "arishta_yogas": "Afflictions can cause wind-related diseases (Vata) like arthritis.",
+            "arishta_bhanga": "Pranayama (breath control) and worship of Hanuman.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of travel, business expansion, mental restlessness, awakening of independence."
+        },
+        "remedies": {
+            "mantra": "Om Vayave Namah / Om Lam Swati Namah",
+            "deity_worship": "Vayu or Hanuman (Son of Wind)",
+            "fasting": "Saturdays (for Rahu/Saturn)",
+            "donation": "Sweets, black sesame, musical instruments, supporting breathing institutes.",
+            "gemstone": "Gomed (Hessonite) - usually not recommended unless expert advice.",
+        },
+        "mythology": {
+            "puranic_story": "Vayu is the strongest god. He blew the top off Mount Meru (which became Sri Lanka). He is the father of Hanuman and Bhima. Swati is also associated with Saraswati (Goddess of Learning).",
+            "symbolic_meaning": "The Sprout signifies new growth that needs protection but has immense potential. 'Sva-Ati' means 'Self-Going' or 'Good Goer'.",
+        },
+        "karmic_themes": {
+            "past_life": "Merchant, traveler, messenger, or yogi.",
+            "present_lesson": "To balance material ambition with spiritual detachment.",
+            "destiny_pattern": "Life is a series of movements towards greater freedom.",
+        },
     },
     16: {
         "name": "Vishakha",
         "sanskrit_name": "Viśākhā",
         "span": "20°00' Libra - 03°20' Scorpio",
         "lord": "Jupiter",
-        "deity": "Indra & Agni (The God of Power & Fire)",
+        "deity": {
+            "name": "Indragni (Indra & Agni)",
+            "description": "A dual deity combining the King of Gods (Indra - Power/rain) and the God of Fire (Agni - Transformation/heat). Represents the burning ambition to achieve.",
+        },
         "symbol": "Triumphal Arch / Potter's Wheel",
-        "shakti": "Vyapana Shakti (Power to achieve many things)",
+        "shakti": {
+            "name": "Vyapana Shakti",
+            "meaning": "Power to penetrate and pervade; signifies the ability to permeate everything and achieve goals through intense focus and effort.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Tiger (Male)",
             "animal": "Male Tiger",
-            "bird": "Eagle",
-            "tree": "Vibhitaki / Elephant Apple",
+            "bird": "Red Tail Sparrow / Eagle",
+            "tree": "Wood Apple / Vikankata",
             "guna": "Sattva",
             "purushartha": "Dharma",
-            "caste": "Mleccha",
+            "caste": "Mleccha (Outcaste/Foreigner)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Vishakha is the 'Star of Purpose' or 'The Forked Branch'. It represents "
-            "intense focus on a single goal. The combination of Indra (Power) and Agni "
-            "(Transformation) creates a massive drive for achievement. It is a star "
-            "of competition and victory."
-        ),
+        "descriptions": {
+            "essence": "The Star of Purpose and Determination. It represents the fork in the road where one must choose. It is the nakshatra of obsession, goal-orientation, and ultimate victory.",
+            "shakti_focus": "The energy to conquer, transform, and achieve specific objectives at any cost.",
+            "cosmic_role": "The ambitious warrior-king. Indragni fuels the desire for sovereignty and spiritual/material conquest.",
+        },
         "attributes": {
             "physical": [
-                "Powerful physique", "Intense stare", "Strong legs",
-                "Broad forehead", "Loud, commanding voice"
+                "Intense or piercing gaze",
+                "Often has a distinct walk",
+                "Broad face",
+                "Strong appetite",
+                "Dynamic energy",
             ],
             "psychological": {
-                "strengths": ["Determined", "Competitive", "Ambitious", "Single-minded", "Resilient"],
-                "weaknesses": ["Jealousy", "Vindictiveness", "Greed", "Restless obsession"],
-                "mental_style": "Narrowly focused, strategic, competitive"
+                "strengths": [
+                    "Determined",
+                    "Focused",
+                    "Ambitious",
+                    "Competitive",
+                    "Resilient",
+                    "Influential",
+                    "Goal-oriented",
+                ],
+                "weaknesses": [
+                    "Jealous",
+                    "Possessive",
+                    "Obsessive",
+                    "Aggressive",
+                    "Dictatorial",
+                    "Frustrated by others' success",
+                ],
+                "mental_style": "One-pointed, strategic, intense, dual-natured (Libra/Scorpio)",
             },
             "karmic_patterns": {
-                "lesson": "To avoid over-fixation on goals and maintain ethical conduct.",
-                "nadi_insight": "Past life connection to conquerors, monks of high order, or intense seekers. Power karma."
-            }
+                "primary_lesson": "To broaden the focus from personal victory to universal welfare.",
+                "nadi_insight": "Past life connection to conquerors, generals, or cult leaders. Karma of 'ambition'.",
+                "heroic_tendency": "Can achieve the impossible through sheer willpower and persistence.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Warrior determination, extreme ambition, energetic.",
-            "2": "Taurus Navamsa (Venus) - Stable seeker, artistic focus, materially wealthy.",
-            "3": "Gemini Navamsa (Mercury) - Strategic thinker, clever debater, communicative.",
-            "4": "Cancer Navamsa (Moon) - Emotionally drive for success, dedicated to family heritage."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Intense energy, military focus, impulsive ambition, socially active.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Material ambition, artistic determination, steadfast, sensory.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual strategist, communicative, jack of all trades.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Pushkara Navamsa. Emotional intensity, spiritual transformation, unstable mind.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High executive position, victory over enemies, realization of goals.",
+                "detailed": "The person becomes a 'tour de force'. Unstoppable in their chosen field. Gains through partnerships (Libra) or research (Scorpio).",
+            },
+            "unfavorable_placement": {
+                "general": "Burning jealousy, destructive ambition, isolation.",
+                "detailed": "Never satisfied with achievements. Alienates friends through competitiveness. Prone to addiction or obsession.",
+            },
+            "neutral_placement": {"general": "Busy and goal-driven life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Re-evaluating life goals; internalizing ambition; delayed victory leading to frustration.",
+            "combust_effects": "Ambitions burned up; feeling powerless; intense internal rage.",
+        },
+        "avasthas": {
+            "deepta": "Victorious king.",
+            "swastha": "Focused achiever.",
+            "mudita": "Joy in conquest.",
+            "shanta": "Satisfied ambition.",
+            "deena": "Frustrated power.",
+            "dukhi": "Sorrow from jealousy.",
+            "vikala": "Scattered focus.",
+            "khala": "Ruthless methods.",
+            "kopi": "Burning rage.",
+        },
+        "yogas": {
+            "raja_yogas": "Moon exalted in the 4th pada (but debilitated in Scorpio rasi - complicated). Saturn exalted in Libra part.",
+            "arishta_yogas": "Afflictions can lead to obsessive-compulsive behaviors.",
+            "arishta_bhanga": "Focusing on a spiritual goal (Dharma) sublimes the fire.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of intense activity, achieving long-held goals, possible marriage (if in Libra), transformation."
+        },
+        "remedies": {
+            "mantra": "Om Indragnibhyam Namah / Om Yam Ram Vishakha Namah",
+            "deity_worship": "Indra, Agni, or Lord Narasimha (fierce form of Vishnu)",
+            "fasting": "Thursdays (for Jupiter)",
+            "donation": "Red/Yellow items, copper, helping competitors/enemies (to reduce jealousy).",
+            "gemstone": "Yellow Sapphire (Jupiter).",
+        },
+        "mythology": {
+            "puranic_story": "Indra and Agni are often paired. Indra is the rain that brings life; Agni is the fire that accepts sacrifice. Vishakha is associated with the 'poison jar' and the 'nectar jar', signifying the choice between indulgence and immortality.",
+            "symbolic_meaning": "The Triumphal Arch signifies the gateway to success, but one must pass through it alone. The Potter's Wheel implies the patience to shape one's destiny.",
+        },
+        "karmic_themes": {
+            "past_life": "General, politician, revolutionary, or ambitious merchant.",
+            "present_lesson": "To learn that true victory is victory over the self.",
+            "destiny_pattern": "Life is a series of intense pursuits, with satisfaction often remaining elusive until spiritual turn.",
+        },
     },
     17: {
         "name": "Anuradha",
         "sanskrit_name": "Anurādhā",
         "span": "03°20' - 16°40' Scorpio",
         "lord": "Saturn",
-        "deity": "Mitra (The God of Friendship / Partnerships)",
-        "symbol": "Triumphal Arch / Lotus",
-        "shakti": "Aradhana Shakti (Power of worship/devotion)",
+        "deity": {
+            "name": "Mitra",
+            "description": "One of the Adityas; God of Friendship, Partnership, and Contracts. He promotes harmony, cooperation, and the sacredness of the bond between people and the Divine.",
+        },
+        "symbol": "Triumphal Arch / Lotus / Staff",
+        "shakti": {
+            "name": "Radhana Shakti",
+            "meaning": "Power of worship and devotion; signifies the ability to achieve goals through dedication, alliance, and honoring the divine will.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Deer (Female)",
             "animal": "Female Deer",
-            "bird": "Crow",
-            "tree": "Bakul / Indian Medlar",
+            "bird": "Nightingale",
+            "tree": "Bakul / Bullet Wood",
             "guna": "Tamas",
-            "purushartha": "Artha",
-            "caste": "Sudra",
+            "purushartha": "Dharma",
+            "caste": "Shudra (Service)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Anuradha is the 'Star of Success' or 'The One who follows Radha'. Mitra "
-            "represents friendship, alliance, and universal love. It signifies "
-            "achieving goals through cooperation and devotion. It is a star of "
-            "balancing material Scorpio energy with spiritual friendship."
-        ),
+        "descriptions": {
+            "essence": "The Star of Success and Devotion. 'Anuradha' means 'Following Radha' (Devotion). It represents the power of friendship to overcome the hardest challenges (Scorpio).",
+            "shakti_focus": "The energy to balance the intense emotions of Scorpio with the logic of Saturn and the love of Mitra.",
+            "cosmic_role": "The bridge builder. Mitra ensures that despite differences, cooperation is possible.",
+        },
         "attributes": {
             "physical": [
-                "Slender body", "Gentle eyes", "Soft features",
-                "Likely to look younger than age", "Often has a smile"
+                "Attractive and youthful face",
+                "Bright, kind eyes",
+                "Prominent chest/bust",
+                "Tendency to keep hair long or distinct",
+                "Walks with a sense of purpose",
             ],
             "psychological": {
-                "strengths": ["Loyal", "Devotional", "Sociable", "Disciplined", "Balanced"],
-                "weaknesses": ["Suppressed emotions", "Overly social", "Melancholic", "Frustrated by delays"],
-                "mental_style": "Relationship-focused, collaborative, spiritual"
+                "strengths": [
+                    "Loyal friend",
+                    "Devotional",
+                    "Explorative",
+                    "Leader in groups",
+                    "Sensitive",
+                    "Persistent",
+                    "Intuitive",
+                ],
+                "weaknesses": [
+                    "Jealousy (Scorpio trait)",
+                    "Melancholic",
+                    "Rigid",
+                    "Secretive",
+                    "Demanding in love",
+                    "Frustrated by restrictions",
+                ],
+                "mental_style": "Emotional yet disciplined, scientifically inclined, cooperative",
             },
             "karmic_patterns": {
-                "lesson": "To transform personal intensity into universal love and service.",
-                "nadi_insight": "Past life connection to musicians, group leaders, or devotees. Group karma."
-            }
+                "primary_lesson": "To transform personal desire into universal devotion and service.",
+                "nadi_insight": "Past life connection to devotees, group leaders, or travelers. Karma of 'allegiance'.",
+                "heroic_tendency": "Can blossom like a lotus in the mud, finding purity in the darkest of places.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Creative friend, royal authority in groups.",
-            "2": "Virgo Navamsa (Mercury) - Strategic partner, detailed communicator.",
-            "3": "Libra Navamsa (Venus) - Supreme diplomat, master of relationships.",
-            "4": "Scorpio Navamsa (Mars) - Intense devotee, secretive researcher, transformative."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Proud, artistic, spiritually ambitious, seeks recognition in groups.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Analytical, numerological, critical, hardworking, practical devotion.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Social butterfly, musical, diplomatic, harmonizing discord.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Pushkara Navamsa. Intense transformation, occult research, deep esoteric wisdom.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "International travel, successful organization building, loyal network.",
+                "detailed": "Success away from birthplace. Ability to unite diverse groups. Deep astrological or scientific knowledge.",
+            },
+            "unfavorable_placement": {
+                "general": "Dietary issues, friction with father/authority, loneliness.",
+                "detailed": "Feeling isolated despite being in a group. Betrayal by friends. Struggles with low energy or depression.",
+            },
+            "neutral_placement": {
+                "general": "Socially active and travel-oriented life."
+            },
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting old friendships; unresolved group karma; internalizing devotion; delayed success.",
+            "combust_effects": "Friendships burned; feeling unacknowledged in groups; suppressed emotional needs.",
+        },
+        "avasthas": {
+            "deepta": "Divine friendship.",
+            "swastha": "Balanced devotion.",
+            "mudita": "Joy in travel.",
+            "shanta": "Peaceful heart.",
+            "deena": "Feeling friendless.",
+            "dukhi": "Sorrow from separation.",
+            "vikala": "Anxious waiting.",
+            "khala": "False loyalty.",
+            "kopi": "Resentment.",
+        },
+        "yogas": {
+            "raja_yogas": "Mars and Saturn exchange/conjunction here can be difficult but powerful for discipline.",
+            "arishta_yogas": "Moon debilitated in Scorpio (often in late Vishakha or early Anuradha) needs cancellation.",
+            "arishta_bhanga": "Worship of Krishna/Radha or Shiva transforms the emotional burden.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of travel, foreign residence, meeting important friends, spiritual initiation."
+        },
+        "remedies": {
+            "mantra": "Om Mitraya Namah / Om Yam Ram Anuradha Namah",
+            "deity_worship": "Mitra (Sun form) or Krishna/Radha",
+            "fasting": "Saturdays (Saturn) or Sundays (Mitra/Sun)",
+            "donation": "Lotus flowers, sweet food, helping travelers/strangers.",
+            "gemstone": "Blue Sapphire (Saturn) - with caution.",
+        },
+        "mythology": {
+            "puranic_story": "Mitra is the friend of Varuna. While Varuna binds, Mitra unbinds and connects. Mitra is the light of the day that calls men to activity and cooperation. Anuradha is the devotee who follows the divine light.",
+            "symbolic_meaning": "The Lotus grows in mud but remains unstained. This represents the Anuradha soul growing in the murky waters of Scorpio but reaching for the light.",
+        },
+        "karmic_themes": {
+            "past_life": "Devotee, traveler, diplomat, or merchant.",
+            "present_lesson": "To bridge the gap between people and the divine.",
+            "destiny_pattern": "Life involves extensive travel and finding 'home' in foreign lands or spiritual communities.",
+        },
     },
     18: {
         "name": "Jyeshtha",
         "sanskrit_name": "Jyeṣṭhā",
         "span": "16°40' - 30°00' Scorpio",
         "lord": "Mercury",
-        "deity": "Indra (The King of the Gods)",
-        "symbol": "Circular Amulet / Umbrella / Earrings",
-        "shakti": "Arohana Shakti (Power to rise/conquer)",
-        "nature": {
-            "gana": "Rakshasa (Demonic)",
-            "yoni": "Deer (Male)",
-            "animal": "Male Deer",
-            "bird": "Eagle",
-            "tree": "Shalmali / Silk Cotton",
-            "guna": "Sattva",
-            "purushartha": "Artha",
-            "caste": "Sudra",
-            "nadi": "Adi (First)",
-            "dosha": "Vata"
+        "deity": {
+            "name": "Indra",
+            "description": "The King of the Gods (Devas); God of Thunder, Rain, and War. Represents sovereignty, seniority, protection against dark forces, and the power of the senses (Indriyas).",
         },
-        "description": (
-            "Jyeshtha is the 'Elder Star'. It represents the peak of power and the "
-            "responsibility that comes with it. Indra is the protector of the "
-            "kingdom. It signifies maturity, seniority, and the battle between "
-            "spiritual wisdom and material power."
-        ),
+        "symbol": "Circular Amulet / Earring / Umbrella",
+        "shakti": {
+            "name": "Arohana Shakti",
+            "meaning": "Power to rise above and conquer; signifies the ability to gain seniority, defeat enemies, and attain a high status.",
+        },
+        "nature": {
+            "gana": "Rakshasa (Demonic/Fierce)",
+            "yoni": "Deer (Male)",
+            "animal": "Male Deer / Hare",
+            "bird": "Brahminy Duck / Crane",
+            "tree": "Semal / Silk Cotton Tree",
+            "guna": "Sattva",
+            "purushartha": "Artha (Wealth/Power)",
+            "caste": "Shudra (Service/Servant of God)",
+            "nadi": "Adi (First)",
+            "dosha": "Vata",
+        },
+        "descriptions": {
+            "essence": "The Star of Seniority. 'Jyeshtha' means 'The Eldest' or 'The Best'. It represents authority, protection, and the struggle to maintain power. It marks the end of the water sign Scorpio (Gandanta).",
+            "shakti_focus": "The energy to protect the weak, maintain order, and assert authority.",
+            "cosmic_role": "The cosmic guardian. Indra battles the demons (Vritra) to release the waters (life) for the world.",
+        },
         "attributes": {
             "physical": [
-                "Mature appearance", "Often has early graying", "Powerful presence",
-                "Intense gaze", "Sturdy frame"
+                "Strong upper body",
+                "Penetrating, sometimes aggressive gaze",
+                "Prominent teeth or jaw",
+                "Often appears older or more mature",
+                "Physical stamina",
             ],
             "psychological": {
-                "strengths": ["Protective", "Wise", "Strategic", "Responsible", "Dignified"],
-                "weaknesses": ["Arrogance", "Secretive", "Vindictive", "Loneliness", "Ego pride"],
-                "mental_style": "Senior-level thinking, strategic, defensive"
+                "strengths": [
+                    "Protective",
+                    "Responsible",
+                    "Leader",
+                    "Courageous",
+                    "Strategic",
+                    "Wise",
+                    "Generous to dependants",
+                ],
+                "weaknesses": [
+                    "Arrogant",
+                    "Prideful",
+                    "Vindictive",
+                    "Hypocritical",
+                    "Insecure about status",
+                    "Scandal-prone",
+                ],
+                "mental_style": "Analytical (Mercury), suspicious, controlling, strategic",
             },
             "karmic_patterns": {
-                "lesson": "To use power to protect the weak and surrender the ego to the divine.",
-                "nadi_insight": "Past life connection to senior administrators, protective figures, or occultists. Gandanta karma (knot of transition)."
-            }
+                "primary_lesson": "To overcome pride and use power for the benefit of all, not just the self.",
+                "nadi_insight": "Past life connection to kings, administrators, police, or elder siblings. Karma of 'responsibility'.",
+                "heroic_tendency": "Can face the dragon (Vritra) and release the blocked energy/resources for the community.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Wise leader, ethical administrator.",
-            "2": "Capricorn Navamsa (Saturn) - Practical power, disciplined materialist.",
-            "3": "Aquarius Navamsa (Saturn) - Humanitarian researcher, unconventional authority.",
-            "4": "Pisces Navamsa (Jupiter) - Deeply mystical, secret guardian, spiritual surrender."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Righteous leader, philosophical, generous, highly ambitious.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Disciplined, cold, calculating, materialistic success, responsible.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Humanitarian but detached, scientific, working for social causes.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Gandanta Point. Spiritual drowning or salvation. Loss of material power for spiritual gain.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High status, government positions, respect bordering on fear, wealth.",
+                "detailed": "Natural authority figure. Protector of family/community. Success in police, military, or administration.",
+            },
+            "unfavorable_placement": {
+                "general": "Grandiosity, scandal, poverty through arrogance, isolation.",
+                "detailed": "Battle with addiction or enemies. Feeling persecuted. Loss of position due to ego (Indra's curse).",
+            },
+            "neutral_placement": {"general": "Life of responsibility and burden."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting power struggles; internalizing authority; conflict with elders/superiors.",
+            "combust_effects": "Ego burned; loss of reputation; feeling powerless; intense internal rebellion.",
+        },
+        "avasthas": {
+            "deepta": "Sovereign power.",
+            "swastha": "Secure authority.",
+            "mudita": "Joy in responsibility.",
+            "shanta": "Peaceful rule.",
+            "deena": "Fallen king.",
+            "dukhi": "Sorrow from shame.",
+            "vikala": "Paranoid suspicion.",
+            "khala": "Abuse of power.",
+            "kopi": "Thunderous rage.",
+        },
+        "yogas": {
+            "raja_yogas": "Mercury and Mars combinations create a sharp, strategic mind (commander general).",
+            "arishta_yogas": "Gandanta placement (last degrees) is critical for health and family.",
+            "arishta_bhanga": "Worship of Vishnu/Indra or charity to elders.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of gaining authority, battling enemies, potential scandals, high stress but high reward."
+        },
+        "remedies": {
+            "mantra": "Om Indraya Namah / Om Dham Jyeshtha Namah",
+            "deity_worship": "Indra or Lord Vishnu (Upendra)",
+            "fasting": "Wednesdays (Mercury) or Tuesdays (Mars energy)",
+            "donation": "Umbrellas, ear ornaments, protecting the vulnerable, lead/coal.",
+            "gemstone": "Emerald (Mercury) or Blue Sapphire (Saturn) - caution.",
+        },
+        "mythology": {
+            "puranic_story": "Indra, though King of Gods, was often insecure about his throne. He had 1000 eyes (from a curse turned blessing) to watch everywhere. He slew Vritra (the dragon withholding water) with his thunderbolt (Vajra).",
+            "symbolic_meaning": "The Earring signifies lineage and status. The Umbrella signifies protection. Jyeshtha is the energy that wants to be the 'Big Brother'.",
+        },
+        "karmic_themes": {
+            "past_life": "Ruler, elder sibling, protector, or official.",
+            "present_lesson": "To balance the ego with humility.",
+            "destiny_pattern": "Life is a constant battle to maintain position and protect what has been achieved.",
+        },
     },
     19: {
-        "name": "Moola",
+        "name": "Mula",
         "sanskrit_name": "Mūla",
         "span": "0°00' - 13°20' Sagittarius",
         "lord": "Ketu",
-        "deity": "Nirrti (Goddess of Dissolution and Destruction)",
+        "deity": {
+            "name": "Nirrti",
+            "description": "Goddess of Destruction, Calamity, and Dissolution. She is the darker aspect of the Divine Mother (like Kali/Dhumavati) who removes the false to reveal the true.",
+        },
         "symbol": "Bunch of Roots Tied Together / Elephant Goad",
-        "shakti": "Barhana Shakti (Power to ruin/destroy/uproot)",
+        "shakti": {
+            "name": "Barhana Shakti",
+            "meaning": "Power to ruin, destroy, and break apart; signifies the ability to uproot things to their foundation, causing pain but necessary transformation.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Dog (Male)",
             "animal": "Male Dog",
             "bird": "Red Vulture",
-            "tree": "Sal (Shala)",
+            "tree": "Sal / Sarja",
             "guna": "Tamas",
             "purushartha": "Kama",
             "caste": "Butcher (Mleccha)",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Moola is the 'Root Star'. Nirrti is the goddess appearing as a form of "
-            "Kali or Alakshmi, representing the destructive aspect of nature that "
-            "precedes rebirth. It signifies uprooting systems to find the core "
-            "truth. It is a star of radical transformation and investigative depth."
-        ),
+        "descriptions": {
+            "essence": "The Root Star. 'Mula' means 'The Root'. It represents the foundation, the core, and the origin. It is the star of destruction (of illusion) and deep research.",
+            "shakti_focus": "The energy to get to the bottom of things, even if it means destroying the surface.",
+            "cosmic_role": "The cosmic recycler. Nirrti breaks down forms so that new creation can occur (Galactic Center).",
+        },
         "attributes": {
             "physical": [
-                "Intense energy", "Strong limbs", "Penetrating gaze",
-                "Often has a 'root-like' sturdy appearance", "Powerful voice"
+                "Intense, piercing eyes",
+                "Prominent nose/features",
+                "Sturdy or 'rooted' build",
+                "Often has a gap between teeth",
+                "Strong constitution",
             ],
             "psychological": {
-                "strengths": ["Investigative", "Determined", "Bold", "Non-traditional", "Deeply spiritual"],
-                "weaknesses": ["Destructive", "Arrogant", "Unpredictable", "Angry", "Resentful"],
-                "mental_style": "Deconstructive, root-seeking, radical"
+                "strengths": [
+                    "Investigative",
+                    "Truth-seeker",
+                    "Unconventional",
+                    "Fearless",
+                    "Deeply spiritual (if evolved)",
+                    "Scientific",
+                    "Resilient",
+                ],
+                "weaknesses": [
+                    "Destructive",
+                    "Arrogant",
+                    "Vindictive",
+                    "Cruel speech",
+                    "Self-sabotaging",
+                    "Trapped in negativity",
+                ],
+                "mental_style": "Radical, probing, nihilistic or transcendent, research-oriented",
             },
             "karmic_patterns": {
-                "lesson": "To uproot the ego to find the Divine Root and avoid unnecessary destruction.",
-                "nadi_insight": "Past life connection to revolutionaries, researchers, or those who faced sudden dissolution. Gandanta point (extreme knot)."
-            }
+                "primary_lesson": "To use the power of destruction to eliminate the ego, not external relationships.",
+                "nadi_insight": "Past life connection to butchers, occultists, researchers, or ascetics. Gandanta karma.",
+                "heroic_tendency": "Can face the void and return with the ultimate truth (Brahma Vidya).",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Extreme explorer, bold researcher, powerful drive.",
-            "2": "Taurus Navamsa (Venus) - Stable seeker, wealthy in hidden knowledge.",
-            "3": "Gemini Navamsa (Mercury) - Intelligent debater, skilled communicator of radical ideas.",
-            "4": "Cancer Navamsa (Moon) - Emotionally intense, protective of core values."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Explosive energy, scientific research, cutting through illusion, arrogant.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Material stability vs destruction, occult arts, fixed views.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual analysis, communication of radical ideas, writing.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Emotional turbulence, deep psychological healing, uprooting emotional trauma.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Profound medical or scientific discoveries, spiritual enlightenment, wealth from roots/herbs.",
+                "detailed": "Success in research, microbiology, mining, or psychology. Ability to heal 'incurable' problems.",
+            },
+            "unfavorable_placement": {
+                "general": "Calamity in early life, loss of family, chronic pain, destructive anger.",
+                "detailed": "Feeling 'uprooted' from family/home. Betrayal. Issues with hips/thighs. Self-destructive habits.",
+            },
+            "neutral_placement": {"general": "Intense and transformative life path."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting core wounds; internalizing the destruction process; delayed spiritual breakthrough.",
+            "combust_effects": "Root confidence burned; feeling annihilated; intense spiritual fire.",
+        },
+        "avasthas": {
+            "deepta": "Enlightened destruction.",
+            "swastha": "Focused research.",
+            "mudita": "Joy in discovery.",
+            "shanta": "Peaceful void.",
+            "deena": "Feeling destroyed.",
+            "dukhi": "Sorrow from loss.",
+            "vikala": "Terrified of void.",
+            "khala": "Cruel destruction.",
+            "kopi": "Rage of Kali.",
+        },
+        "yogas": {
+            "raja_yogas": "Jupiter in own sign (Sagittarius) gives hope/wisdom deeper than the destruction.",
+            "arishta_yogas": "Mula-Gandanta is notorious for danger to the native or family (parents/in-laws) at birth.",
+            "arishta_bhanga": "Shantipuja (peace ritual) and worship of Ganesha/Kali.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of sudden changes, losses leading to spiritual gain, surgery, or deep research."
+        },
+        "remedies": {
+            "mantra": "Om Nirritaye Namah / Om Pam Pham Mula Namah",
+            "deity_worship": "Kali, Bhairava, or Ganesha (Ketudesha)",
+            "fasting": "Tuesdays (Ketu/Mars energy)",
+            "donation": "Root vegetables, iron, mustard oil, helping those in disasters.",
+            "gemstone": "Cat's Eye (Ketu) - with extreme caution.",
+        },
+        "mythology": {
+            "puranic_story": "Nirrti is the opposite of Lakshmi. She lives in the south (direction of death). She pulled the life out of things. Mula is also the center of the Galaxy (Galactic Center), the black hole that devours and births stars.",
+            "symbolic_meaning": "The Tied Roots signify that we are bound by our past karmas (roots), and Mula is the goad that pokes us to cut them.",
+        },
+        "karmic_themes": {
+            "past_life": "Researcher, butcher, healer, or one who caused destruction.",
+            "present_lesson": "To surrender the ego and accept the necessary end of things.",
+            "destiny_pattern": "Life is a series of 'uprootings' leading eventually to the ultimate freedom.",
+        },
     },
     20: {
         "name": "Purva Ashadha",
         "sanskrit_name": "Pūrva Āṣāḍhā",
         "span": "13°20' - 26°40' Sagittarius",
         "lord": "Venus",
-        "deity": "Apah (The Goddess of Water)",
-        "symbol": "Fan / Winnowing Basket / Elephant Tusk",
-        "shakti": "Varchograhana Shakti (Power to invigorate/rekindle)",
+        "deity": {
+            "name": "Apah",
+            "description": "The Goddess of Water and Cosmic Ocean. Represents the purifying, life-giving, and invincible nature of water. She cures all ailments and grants invincibility.",
+        },
+        "symbol": "Winnowing Basket / Hand Fan / Elephant Tusk",
+        "shakti": {
+            "name": "Varchograhana Shakti",
+            "meaning": "Power to invigorate and rekindle; signifies the ability to gain energy, overcome weakness, and achieve victory through purification and inner strength.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Monkey (Male)",
             "animal": "Male Monkey",
-            "bird": "Wagtail",
-            "tree": "Ashoka",
+            "bird": "Francolin / Partridge",
+            "tree": "Ashoka / Rattan Cane",
             "guna": "Rajas",
-            "purushartha": "Moksha",
-            "caste": "Brahmin",
+            "purushartha": "Moksha (Liberation)",
+            "caste": "Brahmin (Priestly/Learned)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Purva Ashadha is the 'Invincible Star'. Apah represents the eternal waters "
-            "that cleanse and invigorate. It signifies the spirit that cannot be "
-            "conquered and the ability to win over others through grace and "
-            "persuasion. It is a star of artistic achievement and hidden strength."
-        ),
+        "descriptions": {
+            "essence": "The Invincible Star. 'Aparajita' (The Undefeated) is another name for this nakshatra. It represents the ability to flow like water around obstacles and eventually wear them down to achieve victory.",
+            "shakti_focus": "The energy to cleanse emotions and spirit, leading to unbeatable confidence.",
+            "cosmic_role": "The cosmic cleanser. Apah purifies the soul so it can face the Galactic Center (Mula) or move towards universal consciousness.",
+        },
         "attributes": {
             "physical": [
-                "Attractive eyes", "Fluid movements", "Healthy skin",
-                "Often has a smile that wins hearts", "Good stature"
+                "Tall stature",
+                "Bright, watery eyes",
+                "Graceful movements",
+                "Long ears or teeth",
+                "Magnetic smile",
             ],
             "psychological": {
-                "strengths": ["Optimistic", "Victorious", "Artistic", "Influential", "Kind"],
-                "weaknesses": ["Over-confident", "Stubborn", "Unrealistic", "Lazy if successful"],
-                "mental_style": "Fluid, victory-oriented, broad-minded"
+                "strengths": [
+                    "Invincible will",
+                    "Optimistic",
+                    "Philosophical",
+                    "Proud",
+                    "Truthful",
+                    "Artistic",
+                    "Loyal",
+                ],
+                "weaknesses": [
+                    "Obstinate",
+                    "Over-confident",
+                    "Snobbish",
+                    "Argumentative",
+                    "Lack of follow-through",
+                    "Superiority complex",
+                ],
+                "mental_style": "Fluid but forceful, philosophical, victory-oriented",
             },
             "karmic_patterns": {
-                "lesson": "To stay focused on the goal without becoming too prideful of early wins.",
-                "nadi_insight": "Past life connection to conquerors, poets, or water-related experts. Karma of invincibility."
-            }
+                "primary_lesson": "To realize that true invincibility comes from humility and divine grace, not ego.",
+                "nadi_insight": "Past life connection to sailors, healers, or high priests. Karma of 'purification'.",
+                "heroic_tendency": "Can persist against all odds, like water wearing down a rock, until victory is achieved.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Charismatic leader, proud, royal winner.",
-            "2": "Virgo Navamsa (Mercury) - Intelligent planner, detailed strategy for victory.",
-            "3": "Libra Navamsa (Venus) - Refined artist, diplomatic winner, social grace.",
-            "4": "Scorpio Navamsa (Mars) - Intense drive, secretive winner, occult strength."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Proud, regal, needs to be center of attention, spiritually confident.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Intellectual, health-conscious, analytical victory, practical.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Pushkara Navamsa. Graceful, artistic, social victory, luxurious.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense emotions, occult power, mystical cleansing, secretive.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Fame, wealth, winning debates/battles, happiness from spouse.",
+                "detailed": "Success in shipping, liquids, or fine arts. Natural ability to influence others. Unstoppable rise in career.",
+            },
+            "unfavorable_placement": {
+                "general": "Ego battles, blood disorders (water impurity), marital strife due to pride.",
+                "detailed": "Tendency to declare victory too soon. Issues with kidneys or bladder. Making enemies through arrogance.",
+            },
+            "neutral_placement": {"general": "Confident and comfortable life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past battles; internalizing confidence; delayed recognition of talent.",
+            "combust_effects": "Confidence burned; feeling defeated; internal struggle for self-worth.",
+        },
+        "avasthas": {
+            "deepta": "Invincible spirit.",
+            "swastha": "Healthy flow.",
+            "mudita": "Joy in winning.",
+            "shanta": "Peaceful waters.",
+            "deena": "Feeling conquered.",
+            "dukhi": "Sorrow from defeat.",
+            "vikala": "Nervous drying.",
+            "khala": "Manipulative grace.",
+            "kopi": "Raging flood.",
+        },
+        "yogas": {
+            "raja_yogas": "Venus and Jupiter combinations here are excellent for spiritual wisdom and counseling.",
+            "arishta_yogas": "Afflictions can lead to anemia or water retention.",
+            "arishta_bhanga": "Bathing in sacred rivers (tirthas) or worship of Varuna/Ganga.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of gaining confidence, overcoming long-standing problems, travel over water, marriage."
+        },
+        "remedies": {
+            "mantra": "Om Apah Namah / Om Bam Bham Purva Ashadha Namah",
+            "deity_worship": "Goddess Gangaa, Apah, or Lakshmi",
+            "fasting": "Fridays",
+            "donation": "Water, curd, ghee, camphor, white clothes.",
+            "gemstone": "Diamond (Venus) - with care.",
+        },
+        "mythology": {
+            "puranic_story": "The Apah (Waters) are the mothers of Agni (Fire). They are the primal substance. Varuna is their lord. Purva Ashadha is the beginning of the final victory over the lower self.",
+            "symbolic_meaning": "The Winnowing Basket separates grain (truth) from chaff (untruth). It signifies discernment and the uncovering of talent.",
+        },
+        "karmic_themes": {
+            "past_life": "Sailor, artist, priest, or warrior.",
+            "present_lesson": "To separate truth from illusion.",
+            "destiny_pattern": "Life is a journey of purification leading to an unshakeable state of being.",
+        },
     },
     21: {
         "name": "Uttara Ashadha",
         "sanskrit_name": "Uttara Āṣāḍhā",
         "span": "26°40' Sagittarius - 10°00' Capricorn",
         "lord": "Sun",
-        "deity": "The Vishvedevas (The Universal Gods / All-Gods)",
-        "symbol": "Elephant Tusk / Small Bed",
-        "shakti": "Apradhrisya Shakti (Power to be unchallengeable)",
+        "deity": {
+            "name": "Vishvedevas",
+            "description": "The Universal Gods (All-Gods). They represent the collective intelligence, virtues (goodness, truth, willpower), and the dharma that sustains the universe.",
+        },
+        "symbol": "Elephant Tusk / Planks of a Bed",
+        "shakti": {
+            "name": "Apradhrisya Shakti",
+            "meaning": "Power to be unchallengeable and gain permanent victory; signifies the ability to win through virtue, patience, and alliance with the divine.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Mongoose (Male)",
             "animal": "Male Mongoose",
-            "bird": "Cock",
-            "tree": "Jackfruit",
+            "bird": "Stork / Cock",
+            "tree": "Jackfruit / Breadfruit",
             "guna": "Sattva",
-            "purushartha": "Moksha",
-            "caste": "Kshatriya",
+            "purushartha": "Moksha (Liberation)",
+            "caste": "Kshatriya (Warrior)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Uttara Ashadha is the 'Universal Star'. The Vishvedevas represent the "
-            "qualities of all gods combined (will, discernment, time, etc.). It "
-            "signifies permanent achievement, enduring leadership, and the power of "
-            "virtuous action. It is a star of late but lasting honors."
-        ),
+        "descriptions": {
+            "essence": "The Universal Star. Represents the culmination of victory started in Purva Ashadha. It signifies integrity, responsibility, and leadership that serves the collective. It is the star of the 'perfect gentleman/lady'.",
+            "shakti_focus": "The energy to uphold dharma and achieve goals that benefit society.",
+            "cosmic_role": "The pillar of society. The Vishvedevas ensure that social and cosmic laws are respected.",
+        },
         "attributes": {
             "physical": [
-                "Rugged but dignified looks", "Firm jaw", "Penetrating gaze",
-                "Often has a distinguished appearance", "Strong bones"
+                "Broad head",
+                "Long nose",
+                "Distinguished appearance",
+                "Calm demeanor",
+                "Often tall or bone-heavy",
             ],
             "psychological": {
-                "strengths": ["Enduring", "Virtuous", "Helpful", "Focused", "Responsible"],
-                "weaknesses": ["Loneliness", "Strict with others", "Over-serious", "Initial failures"],
-                "mental_style": "Structural, universal, ethical"
+                "strengths": [
+                    "Virtuous",
+                    "Reliable",
+                    "Patient",
+                    "Determined",
+                    "Grateful",
+                    "Diplomatic",
+                    "Spiritual",
+                ],
+                "weaknesses": [
+                    "Rigid",
+                    "Dogmatic",
+                    "Workaholic",
+                    "Solitary",
+                    "Over-responsible",
+                    "Lacks spontaneity",
+                ],
+                "mental_style": "Structural, ethical, long-term planner, universal",
             },
             "karmic_patterns": {
-                "lesson": "To maintain faith during early struggles and lead with universal principles.",
-                "nadi_insight": "Past life connection to high-level administrators, judges, or spiritual counselors."
-            }
+                "primary_lesson": "To lead by example and integrate individual will with divine will.",
+                "nadi_insight": "Past life connection to judges, excessive bureaucrats, or spiritual leaders. Karma of 'duty'.",
+                "heroic_tendency": "Can bear the weight of the world on their shoulders without complaining.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Noble leader, philosophical, wide influence.",
-            "2": "Capricorn Navamsa (Saturn) - Materially successful, disciplined, patient.",
-            "3": "Aquarius Navamsa (Saturn) - Humanitarian authority, unconventional genius.",
-            "4": "Pisces Navamsa (Jupiter) - Compassionate guide, spiritual dissolution/moksha focus."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Vargottama (if in Sag). Highly ethical, philosophical, teacher, wisdom.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Vargottama (if in Cap). Ambitious, structural, government power, hardworking.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Humanitarian, scientific, group-oriented, democratic leader.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Spiritual, compassionate, letting go of ego, final liberation.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "High government post, respect from society, lasting fame, dutiful children.",
+                "detailed": "Success in law, politics, or corporate leadership. Reputation is unblemished. Gains through patience.",
+            },
+            "unfavorable_placement": {
+                "general": "Burdened by responsibilities, legal troubles, loneliness at the top.",
+                "detailed": "Bone/joint issues (arthritis). Strained relationship with father/authority. Too rigid to adapt.",
+            },
+            "neutral_placement": {"general": "Hardworking and respected life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting duties; internalizing leadership; delayed promotions; questioning authority.",
+            "combust_effects": "Authority burned; feeling invisible in public life; deep internal integrity struggles.",
+        },
+        "avasthas": {
+            "deepta": "Divine ruler.",
+            "swastha": "Secure leader.",
+            "mudita": "Joy in duty.",
+            "shanta": "Peaceful mind.",
+            "deena": "Burdened leader.",
+            "dukhi": "Sorrow from responsibility.",
+            "vikala": "Anxious about status.",
+            "khala": "Hypocritical leader.",
+            "kopi": "Righteous anger.",
+        },
+        "yogas": {
+            "raja_yogas": "Abhijit Nakshatra (intercalary) is located within the Capricorn part of this star, giving immense power.",
+            "arishta_yogas": "Sun afflicted here can make one a tyrant.",
+            "arishta_bhanga": "Worship of Ganesha or Dharma-raja.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of professional rise, assuming leadership, heavy responsibilities, interaction with government."
+        },
+        "remedies": {
+            "mantra": "Om Vishvebhyo Devebhyo Namah / Om Bhe Bho Ja Ji Uttara Ashadha Namah",
+            "deity_worship": "Ganesha (Lord of Beginnings) or Vishvedevas",
+            "fasting": "Sundays",
+            "donation": "Sweets, yellow clothes, helping public institutions.",
+            "gemstone": "Ruby (Sun).",
+        },
+        "mythology": {
+            "puranic_story": "The Vishvedevas are essentially all the gods/universal principles wrapped into one group. They were invited by Daksha to his sacrifice. Uttara Ashadha is the star of the 'Complete Human' who integrates all divine qualities.",
+            "symbolic_meaning": "The Tusk refers to Ganesha (remover of obstacles) and penetration. The Bed refers to rest after victory.",
+        },
+        "karmic_themes": {
+            "past_life": "Judge, king, high official, or community leader.",
+            "present_lesson": "To serve the collective good selflessly.",
+            "destiny_pattern": "Life is a slow, steady climb to a position of unchallengeable authority.",
+        },
     },
     22: {
         "name": "Shravana",
         "sanskrit_name": "Śravaṇa",
         "span": "10°00' - 23°20' Capricorn",
         "lord": "Moon",
-        "deity": "Vishnu (The Preserver)",
+        "deity": {
+            "name": "Vishnu",
+            "description": "The Preserver of the Universe. He pervades everything, maintains cosmic order (Dharma), and incarnates to restore balance. God of Truth and Silence.",
+        },
         "symbol": "The Ear / Three Footprints",
-        "shakti": "Apradhrisya Shakti (Power to be unchallengeable through wisdom)",
+        "shakti": {
+            "name": "Samhanana Shakti",
+            "meaning": "Power to connect and link together; signifies the ability to listen, learn, and connect people or ideas into a unified whole.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Monkey (Female)",
             "animal": "Female Monkey",
-            "bird": "Lapwing",
-            "tree": "Aak / Swallow Wort",
+            "bird": "Francolin / Lapwing",
+            "tree": "Arka / Swallow Wort",
             "guna": "Rajas",
-            "purushartha": "Artha",
-            "caste": "Mleccha",
+            "purushartha": "Artha (Wealth/Meaning)",
+            "caste": "Mleccha (Outcaste/Foreigner - traditionally, but represents those beyond caste/universal)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Shravana is the 'Star of Learning' or 'The Hearing One'. Vishnu represents "
-            "the cosmic order and preservation. It signifies the ability to listen, "
-            "learn, and spread knowledge. The three footprints refer to Vishnu’s "
-            "Vamana avatar, symbolizing the conquest of the three worlds through "
-            "wisdom."
-        ),
+        "descriptions": {
+            "essence": "The Star of Listening. 'Shravana' means 'To Hear'. It represents the oral tradition, learning, and the attentive ear. It is the nakshatra of scholars, students, and preservation of knowledge.",
+            "shakti_focus": "The energy to seek truth through listening, silence, and study.",
+            "cosmic_role": "The cosmic recorder. Vishnu listens to the prayers of the world and links the heaven and earth.",
+        },
         "attributes": {
             "physical": [
-                "Kind eyes", "Well-proportioned body", "Melodious voice",
-                "Likely to have big ears or sharp hearing", "Graceful walk"
+                "Walks with a limp (sometimes)",
+                "Distinctive ears",
+                "Wide forehead",
+                "Soft, thoughtful eyes",
+                "Usually slim or wiry",
             ],
             "psychological": {
-                "strengths": ["Learned", "Eloquent", "Disciplined", "Nurturing", "Patient listener"],
-                "weaknesses": ["Gullible", "Rigid with rules", "Isolated", "Sensitive to criticism"],
-                "mental_style": "Auditory, learning-focused, structured"
+                "strengths": [
+                    "Intelligent",
+                    "Learned",
+                    "Good listener",
+                    "Persevering",
+                    "Organizational",
+                    "Service-oriented",
+                    "Truth-seeking",
+                ],
+                "weaknesses": [
+                    "Gossiping",
+                    "Over-sensitive",
+                    "Rigid",
+                    "Calculating",
+                    "Unforgiving",
+                    "Feeling unappreciated",
+                ],
+                "mental_style": "Auditory, absorbent, organizational, traditional",
             },
             "karmic_patterns": {
-                "lesson": "To speak the truth after listening deeply and preserve dharma.",
-                "nadi_insight": "Past life connection to scholars, priests, or those who worked in oral traditions."
-            }
+                "primary_lesson": "To distinguish between truth and gossip, and to listen to the inner silence.",
+                "nadi_insight": "Past life connection to scribes, monks, listeners, or spies. Karma of 'hearing'.",
+                "heroic_tendency": "Can master any subject through pure dedication and listening.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Logical, engineering mind, energetic student.",
-            "2": "Taurus Navamsa (Venus) - Wealthy through learning, artistic student.",
-            "3": "Gemini Navamsa (Mercury) - Multi-lingual, communication expert, witty.",
-            "4": "Cancer Navamsa (Moon) - Intuitive learner, protective of traditions."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Mars exalted here. Logic, debate, aggressive learning, practical application.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Pushkara Navamsa. Artistic voice, singing, diplomacy, material structuring.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Communication, media, flexibility, jack of all trades, writing.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Deep emotional listening, empathy, public service, mass connection.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Wisdom, wealth, fame through learning, good reputation.",
+                "detailed": "Success in media, counseling, education, or linguistics. Ability to synthesize complex information. Saraswati Yoga potential.",
+            },
+            "unfavorable_placement": {
+                "general": "Ear problems, rumors/gossip affecting reputation, narrow-mindedness.",
+                "detailed": "Hearing loss (literal or metaphorical). Being misled by others' words. Struggle with gait/walking.",
+            },
+            "neutral_placement": {"general": "Knowledgeable and respectable life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting old lessons; internalizing knowledge; difficulty expressing what is heard; delayed education.",
+            "combust_effects": "Voice drowned out; feeling unheard; burning desire to learn but obstacles.",
+        },
+        "avasthas": {
+            "deepta": "Divine wisdom.",
+            "swastha": "Clear hearing.",
+            "mudita": "Joy in learning.",
+            "shanta": "Silent mind.",
+            "deena": "Feeling deaf/ignored.",
+            "dukhi": "Sorrow from gossip.",
+            "vikala": "Nervous chatter.",
+            "khala": "Twisting words.",
+            "kopi": "Angry speech.",
+        },
+        "yogas": {
+            "raja_yogas": "Moon and Mars can create Chandra-Mangala yoga here related to earnings/finance.",
+            "arishta_yogas": "Afflictions can cause hearing issues or trouble from enemies/competitors.",
+            "arishta_bhanga": "Chanting Vishnu Sahasranama or listening to sacred texts.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of returning to school, learning languages, spiritual initiation, travel (footprints)."
+        },
+        "remedies": {
+            "mantra": "Om Vishnave Namah / Om Ju Khi Khu Khe Shravana Namah",
+            "deity_worship": "Lord Vishnu or Saraswati",
+            "fasting": "Wednesdays (for learning) or Mondays (Moon)",
+            "donation": "Books, religious texts, yellow clothes, supporting education.",
+            "gemstone": "Pearl (Moon) or Emerald (Mercury) for learning.",
+        },
+        "mythology": {
+            "puranic_story": "Vishnu took three giant steps (Vamana Avatar) to measure the universe and reclaim it for the gods. Shravana represents the three steps: Earth, Heaven, and the Beyond. It is the star of expansion.",
+            "symbolic_meaning": "The Ear connects us to the ether (Akasha) element. Sound is the first manifestation of the universe (Om). Shravana hears the cosmic sound.",
+        },
+        "karmic_themes": {
+            "past_life": "Scholar, linguist, musician, or listener.",
+            "present_lesson": "To move from hearing to deep listening (Shravana to Manana).",
+            "destiny_pattern": "Life is a quest for knowledge that leads to wisdom.",
+        },
     },
     23: {
         "name": "Dhanishta",
         "sanskrit_name": "Dhaniṣṭhā",
         "span": "23°20' Capricorn - 06°40' Aquarius",
         "lord": "Mars",
-        "deity": "The Eight Vasus (Gods of Abundance/Wealth)",
-        "symbol": "The Drum / Flute",
-        "shakti": "Khyapayitri Shakti (Power to give fame and abundance)",
+        "deity": {
+            "name": "The Eight Vasus",
+            "description": "Grouping of 8 Elemental Gods (Earth, Water, Fire, Wind, Space, Sun, Moon, Stars) representing material abundance, wealth, and fame. They are the givers of jewels and treasures.",
+        },
+        "symbol": "The Drum (Mridangam) / Flute",
+        "shakti": {
+            "name": "Khyapayitri Shakti",
+            "meaning": "Power to give fame and abundance; signifies the ability to bring things into the public eye, gain recognition, and accumulate resources.",
+        },
         "nature": {
-            "gana": "Rakshasa (Demonic)",
+            "gana": "Rakshasa (Demonic/Fierce)",
             "yoni": "Lion (Female)",
             "animal": "Female Lion",
-            "bird": "Peacock",
-            "tree": "Khejri / Indian Mesquite",
+            "bird": "Golden Bee / Peacock",
+            "tree": "Shami / Indian Mesquite",
             "guna": "Tamas",
             "purushartha": "Dharma",
-            "caste": "Sudra",
+            "caste": "Shudra (Service/Labor)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Dhanishta is the 'Star of Wealth' or 'The Richest One'. The Vasus represent "
-            "the material elements of the world (Earth, Fire, etc.). It signifies "
-            "rhythm, music, fame, and the ability to find wealth in any situation. "
-            "Like a drum, it is hollow inside (spiritually seeking) but loud and influential outside."
-        ),
+        "descriptions": {
+            "essence": "The Star of Symphony. 'Dhanishta' means 'The Wealthiest'. It represents the perfect rhythm of life (music) and material prosperity. It is a star of high energy and social influence.",
+            "shakti_focus": "The energy to effectively time actions and gain recognition.",
+            "cosmic_role": "The cosmic musician. The Vasus allow the divine music to manifest as material wealth on earth.",
+        },
         "attributes": {
             "physical": [
-                "Radiant face", "Slightly large body", "Powerful eyes",
-                "Often has a 'royal' look", "Strong stamina"
+                "Radiant and lively face",
+                "Often has a wide smile",
+                "Sturdy, athletic body",
+                "Sparkling eyes",
+                "Rhythmic walk",
             ],
             "psychological": {
-                "strengths": ["Philanthropic", "Resourceful", "Musical", "Confident", "Bold"],
-                "weaknesses": ["Arrogant", "Self-centered", "Cold to family", "Stubbornly ambitious"],
-                "mental_style": "Rhythmic, wealth-oriented, strategic"
+                "strengths": [
+                    "Musical",
+                    "Confident",
+                    "Ambitious",
+                    "Charitable",
+                    "Group-oriented",
+                    "Optimistic",
+                    "Resilient",
+                ],
+                "weaknesses": [
+                    "Narcissistic",
+                    "Aggressive",
+                    "Greedy",
+                    "Insensitive",
+                    "Stubborn",
+                    "Difficult relationships",
+                ],
+                "mental_style": "Rhythmic, strategic, wealth-focused, socially ambitious",
             },
             "karmic_patterns": {
-                "lesson": "To stay generous while accumulating wealth and avoid ego-pride.",
-                "nadi_insight": "Past life connection to donors, musicians, or administrators. Karma of material abundance."
-            }
+                "primary_lesson": "To share wealth and fame without becoming arrogant.",
+                "nadi_insight": "Past life connection to musicians, royalty, or wealthy merchants. Karma of 'abundance' vs 'void'.",
+                "heroic_tendency": "Can march to the beat of their own drum and lead others to prosperity.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Creative winner, proud authority, fame-seeker.",
-            "2": "Virgo Navamsa (Mercury) - Technical expert, planning for wealth.",
-            "3": "Libra Navamsa (Venus) - Social success, artistic wealth, refined.",
-            "4": "Scorpio Navamsa (Mars) - Intense researcher, hidden wealth explorer."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Royal, ambitious, loves performative arts, seek center stage.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Skillful, precise rhythm, athletic, technical capability.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Social, artistic, musical, diplomatic, wealthy.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Intense energy, competitive prowess, occult rhythm, fighter.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Great wealth, fame in music/sports, successful real estate, influential friends.",
+                "detailed": "Natural timing in business. Ability to unite people for a cause. Generous nature attracts more wealth.",
+            },
+            "unfavorable_placement": {
+                "general": "Marital discord (Mangal Dosha type energy), greed, heart issues.",
+                "detailed": "Looking for validation outside. Shallow relationships. Loss of wealth through aggression or bad timing.",
+            },
+            "neutral_placement": {"general": "Active and prosperous life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past ambitions; internalizing trust; delayed fame; restructuring wealth.",
+            "combust_effects": "Public image burned; feeling unrecognized; intense drive for validation.",
+        },
+        "avasthas": {
+            "deepta": "Famous leader.",
+            "swastha": "Wealthy rhythm.",
+            "mudita": "Joy in music.",
+            "shanta": "Peaceful abundance.",
+            "deena": "Poorest rich man.",
+            "dukhi": "Sorrow from isolation.",
+            "vikala": "Anxious timing.",
+            "khala": "False fame.",
+            "kopi": "Angry arrogance.",
+        },
+        "yogas": {
+            "raja_yogas": "Mars exalted in the Capricorn part makes for powerful executives or generals.",
+            "arishta_yogas": "Marital disharmony is common due to the lion yoni and Rakshasa gana.",
+            "arishta_bhanga": "Music therapy or charitable acts involving gold/land.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of accumulating wealth, property, fame, but potential marital strife."
+        },
+        "remedies": {
+            "mantra": "Om Vasubhyo Namah / Om Gam Gham Dhanishta Namah",
+            "deity_worship": "Lord Shiva (Nataraja) or The Eight Vasus",
+            "fasting": "Tuesdays",
+            "donation": "Musical instruments, gold, red flowers, feeding lions (symbolically - stray cats).",
+            "gemstone": "Red Coral (Mars).",
+        },
+        "mythology": {
+            "puranic_story": "The Vasus were cursed to be born as mortals because they stole a divine cow. Bhishma (in Mahabharata) was the incarnation of the deity Dyaus (Sky), one of the Vasus. He remained celibate but immensely powerful.",
+            "symbolic_meaning": "The Drum is hollow, indicating that one must empty the ego to let the divine rhythm play through. It connects heaven and earth through sound.",
+        },
+        "karmic_themes": {
+            "past_life": "Musician, warrior, king, or wealthy donor.",
+            "present_lesson": "To realize that true wealth is spiritual abundance.",
+            "destiny_pattern": "Life involves a rise to prominence and learning to handle power/wealth responsibly.",
+        },
     },
     24: {
         "name": "Shatabhisha",
         "sanskrit_name": "Śatabhiṣā",
         "span": "06°40' - 20°00' Aquarius",
         "lord": "Rahu",
-        "deity": "Varuna (God of Cosmic Waters and Healing)",
-        "symbol": "Empty Circle / 100 Physicians / 100 Flowers",
-        "shakti": "Bheshaja Shakti (Power of healing and medicine)",
+        "deity": {
+            "name": "Varuna",
+            "description": "God of the Cosmic Ocean, Hidden Sky, and Moral Law (Rta). He is the keeper of secrets, the binder of demons, and the healer who possesses 1000 remedies.",
+        },
+        "symbol": "Empty Circle / 100 Physicians / 100 Stars",
+        "shakti": "Bheshaja Shakti",
+        "meaning": "Power of healing and medicine; signifies the ability to cure the impossible, overcome weakness, and rectify karmic errors.",
         "nature": {
             "gana": "Rakshasa (Demonic)",
             "yoni": "Horse (Female)",
             "animal": "Female Horse",
-            "bird": "Heron",
+            "bird": "Raven / Heron",
             "tree": "Kadamba",
-            "guna": "Sattva",
+            "guna": "Tamas",
             "purushartha": "Dharma",
             "caste": "Butcher (Mleccha)",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Shatabhisha is the 'Star of 100 Physicians'. Varuna is the god of the ocean "
-            "and the guardian of truth/right. It represents mystery, reclusiveness, "
-            "and profound healing. Like an empty circle, it signifies the infinite "
-            "void and the ability to solve the most complex problems."
-        ),
+        "descriptions": {
+            "essence": "The Veiling Star. 'Shatabhisha' means '100 Physicians'. It represents the power of secrecy, occlusion, and profound healing. It deals with things that are hidden, whether it be diseases, secrets, or the void of space.",
+            "shakti_focus": "The energy to heal difficult conditions and penetrate mysteries.",
+            "cosmic_role": "The cosmic judge and healer. Varuna binds sinners with his noose (disease/guilt) and releases them upon repentance (healing).",
+        },
         "attributes": {
             "physical": [
-                "Sharp features", "Often has a serious look", "Nimble body",
-                "Hypnotic or deep eyes", "Likely to stay slim"
+                "Mystery in eyes",
+                "High forehead",
+                "Often slender or wiry build",
+                "Alert expression",
+                "Distinctive voice",
             ],
             "psychological": {
-                "strengths": ["Philosophical", "Scientific", "Secretive", "Brave healer", "Independent"],
-                "weaknesses": ["Reclusive", "Suspicious", "Loneliness", "Abrasive social manners", "Vague"],
-                "mental_style": "Deeply analytical, investigative, scientific"
+                "strengths": [
+                    "Scientific",
+                    "Philosophical",
+                    "Healing ability",
+                    "Perceptive",
+                    "Independent",
+                    "Visionary",
+                    "Truth-seeker",
+                ],
+                "weaknesses": [
+                    "Secretive",
+                    "Suspicious",
+                    "Lonely",
+                    "Addictive personality",
+                    "Blunt",
+                    "Hard release of grudges",
+                ],
+                "mental_style": "Research-oriented, secretive, unconventional, expansive",
             },
             "karmic_patterns": {
-                "lesson": "To step out of isolation and share healing wisdom with the world.",
-                "nadi_insight": "Past life connection to physicians, secret researchers, or monks. Heavy 'truth-seeking' karma."
-            }
+                "primary_lesson": "To use the power of secrecy for healing rather than hiding from the truth.",
+                "nadi_insight": "Past life connection to healers, astrologers, spies, or hermits. Karma of 'solitude'.",
+                "heroic_tendency": "Can cure society's ills by exposing the hidden rot and applying the remedy.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Ethical researcher, noble seeker of truth.",
-            "2": "Capricorn Navamsa (Saturn) - Practical healer, disciplined materialist.",
-            "3": "Aquarius Navamsa (Saturn) - Eccentric genius, social reformer, technological visionary.",
-            "4": "Pisces Navamsa (Jupiter) - Spiritually profound, secret healer, imaginative traveler."
-        }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Optimistic healer, philosophical, benevolent, seeking truth.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Practical ambition, disciplined researcher, structured healing.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Vargottama. Visionary, futuristic, eccentric, scientific genius.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Pushkara Navamsa. Deeply mystical, imaginative, healing through compassion.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Success in medicine, astronomy, research, or alcohol industry (fermentation).",
+                "detailed": "Ability to see what others miss. Solving complex puzzles. Healing 'incurable' diseases.",
+            },
+            "unfavorable_placement": {
+                "general": "Chronic ailments, issues with addiction, fear of water, loneliness.",
+                "detailed": "Feeling trapped or bound by circumstances. Mental health struggles. Deception or being deceived.",
+            },
+            "neutral_placement": {"general": "Introspective and unique life path."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting deep psychological wounds; internalizing secrets; delayed healing; withdrawing from world.",
+            "combust_effects": "Healing power hidden; feeling exposed; intense internal pressure.",
+        },
+        "avasthas": {
+            "deepta": "Mystic healer.",
+            "swastha": "Secure in solitude.",
+            "mudita": "Joy in discovery.",
+            "shanta": "Silent observor.",
+            "deena": "Trapped illness.",
+            "dukhi": "Sorrow from isolation.",
+            "vikala": "Paranoid fear.",
+            "khala": "Deceptive cure.",
+            "kopi": "Punishing judge.",
+        },
+        "yogas": {
+            "raja_yogas": "Rahu in its own nakshatra here is very powerful for research and technology.",
+            "arishta_yogas": "Afflictions can lead to paralysis, dropsy (Varuna's disease), or mental instability.",
+            "arishta_bhanga": "Worship of Lord Shiva (Mrityunjaya) or Varuna.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of healing crises, research breakthroughs, foreign travel, or seclusion."
+        },
+        "remedies": {
+            "mantra": "Om Varunaya Namah / Om Sham Shatabhisha Namah",
+            "deity_worship": "Lord Shiva or Varuna",
+            "fasting": "Saturdays",
+            "donation": "Medicines to the poor, black clothes, mustard seeds/oil.",
+            "gemstone": "Gomed (Hessonite) - requires caution.",
+        },
+        "mythology": {
+            "puranic_story": "Varuna was once the King of Gods before Indra. He sees everything with his thousand eyes (stars). When the Moon (Soma) eloped with Tara, Varuna became the guardian of the moral law. He represents the dark, deep ocean of the subconscious.",
+            "symbolic_meaning": "The Empty Circle represents the Void (Shunya) from which all potential arises. It is the circle of containment or protection (quarantine).",
+        },
+        "karmic_themes": {
+            "past_life": "Healer, executioner, spy, or alcoholic/addict.",
+            "present_lesson": "To heal the self and others through facing the darkness.",
+            "destiny_pattern": "Life involves a journey into the unknown to retrieve the elixir of life.",
+        },
     },
     25: {
         "name": "Purva Bhadrapada",
         "sanskrit_name": "Pūrva Bhādrapadā",
         "span": "20°00' Aquarius - 03°20' Pisces",
         "lord": "Jupiter",
-        "deity": "Aja Ekapad (The One-Footed Serpent/Goat)",
-        "symbol": "Front Legs of a Funeral Cot / Two-Faced Man",
-        "shakti": "Yajamana Shakti (Power of sacrificial effort)",
+        "deity": {
+            "name": "Aja Ekapada",
+            "description": "The One-Footed Unborn/Goat. A form of Rudra (Shiva) representing the cosmic pillar, lightning, and the fire of penance (Tapas). Symbolic of spiritual aspiration.",
+        },
+        "symbol": "Front Legs of a Funeral Cot / Two-Faced Man / Sword",
+        "shakti": {
+            "name": "Yajamana Udyamana Shakti",
+            "meaning": "Power of the sacrificer to rise; signifies the ability to elevate consciousness through spiritual austerity, sacrifice, and fire.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Lion (Male)",
             "animal": "Male Lion",
             "bird": "Avocet / Peacock",
-            "tree": "Mango / Neem",
+            "tree": "Mango",
             "guna": "Sattva",
-            "purushartha": "Artha",
+            "purushartha": "Artha (Wealth) - but practically Moksha due to placement",
             "caste": "Brahmin",
             "nadi": "Adi (First)",
-            "dosha": "Vata"
+            "dosha": "Vata",
         },
-        "description": (
-            "Purva Bhadrapada is the 'Star of Transformation' or 'The Scorching Pair'. "
-            "Aja Ekapad represents spiritual discipline and the transition into "
-            "higher realms. It signifies the fiery desire to transcend dualities "
-            "(symbolized by the two-faced man). It represents extreme passion and "
-            "radical change."
-        ),
+        "descriptions": {
+            "essence": "The Star of Transformation. 'Bhadrapada' means 'Blessed Feet'. It represents the burning fire of purification that is necessary before enlightenment. It is intense, dual-faced (social vs private), and deeply esoteric.",
+            "shakti_focus": "The energy to burn away attachments and rise to a higher level of existence.",
+            "cosmic_role": "The cosmic purifier. Rudra's fire prepares the soul for the final ocean of consciousness.",
+        },
         "attributes": {
             "physical": [
-                "Powerful physique", "Intense, penetrating eyes", "Active gait",
-                "Often has a 'monastic' or 'intense' look", "Strong stamina"
+                "High cheekbones",
+                "Intense gaze",
+                "Often has a 'nervous' energy",
+                "Broad forehead",
+                "Distinctive ankles/feet",
             ],
             "psychological": {
-                "strengths": ["Scholarly", "Determined", "Visionary", "Idealistic", "Sacrificial"],
-                "weaknesses": ["Dual-natured", "Secretive", "Angry", "Fearful", "Self-centered if afflicted"],
-                "mental_style": "Deeply philosophical, transformative, radical"
+                "strengths": [
+                    "Idealistic",
+                    "Visionary",
+                    "Spiritual warrior",
+                    "Independent",
+                    "Reforming",
+                    "Deep thinker",
+                    "Versatile",
+                ],
+                "weaknesses": [
+                    "Cynical",
+                    "Harsh speech",
+                    "Two-faced",
+                    "Eccentric",
+                    "Morbid",
+                    "Feeling misunderstood",
+                ],
+                "mental_style": "Radical, transformative, intense, dual-natured",
             },
             "karmic_patterns": {
-                "lesson": "To find unity in human nature and sacrifice ego for higher truths.",
-                "nadi_insight": "Past life connection to saints, revolutionaries, or researchers of death. Deep spiritual cleansing karma."
-            }
+                "primary_lesson": "To integrate the duality of human nature and direct the fire of anger towards spiritual growth.",
+                "nadi_insight": "Past life connection to ascetics, revolutionaries, or executioners. Karma of 'radical change'.",
+                "heroic_tendency": "Can walk through fire to achieve a spiritual or social goal.",
+            },
         },
         "pada_effects": {
-            "1": "Aries Navamsa (Mars) - Warrior determination, extreme drive, leader.",
-            "2": "Taurus Navamsa (Venus) - Stable seeker, wealthy, artistically intense.",
-            "3": "Gemini Navamsa (Mercury) - Intelligent debater, skilled communicator.",
-            "4": "Cancer Navamsa (Moon) - Emotionally intense, protective of core beliefs."
-        }
+            "1": {
+                "navamsa": "Aries (Mars)",
+                "qualities": "Aggressive reformer, intense energy, warrior for a cause.",
+            },
+            "2": {
+                "navamsa": "Taurus (Venus)",
+                "qualities": "Pushkara Navamsa. Occult beauty, dark arts, materializing the spiritual.",
+            },
+            "3": {
+                "navamsa": "Gemini (Mercury)",
+                "qualities": "Intellectual duality, communicative about dark subjects, nervous energy.",
+            },
+            "4": {
+                "navamsa": "Cancer (Moon)",
+                "qualities": "Diadem of the Guru. Deeply compassionate yet fierce, protecting the oppressed, spiritual teacher.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Spiritual leadership, research into death/occult, psychology success.",
+                "detailed": "Ability to see the dark side of life without blinking. Profound wisdom gained through hardship. Tantric achievements.",
+            },
+            "unfavorable_placement": {
+                "general": "Split personality, paranoia, issues with ankles/feet, destructive anger.",
+                "detailed": "Being consumed by one's own fire. Regret and sorrow. Social alienation due to extreme views.",
+            },
+            "neutral_placement": {"general": "Intense and transformative life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting past traumas; internalizing fire; delayed transformation; introverted rage.",
+            "combust_effects": "Spiritual fire burned; feeling powerless against destiny; intense internal crisis.",
+        },
+        "avasthas": {
+            "deepta": "Enlightened fire.",
+            "swastha": "Controlled power.",
+            "mudita": "Joy in penance.",
+            "shanta": "Peaceful duality.",
+            "deena": "Suffering burnt.",
+            "dukhi": "Sorrow from duality.",
+            "vikala": "Nervous trembling.",
+            "khala": "Deceptive face.",
+            "kopi": "Raging Rudra.",
+        },
+        "yogas": {
+            "raja_yogas": "Jupiter in own sign (Pisces part) gives great wisdom (Hamsa Yoga).",
+            "arishta_yogas": "Afflictions here can cause issues with nervous system or feet.",
+            "arishta_bhanga": "Meditation and worship of Shiva/Hanuman.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of intense changes, interest in occult/death, potential danger from fire/falls, spiritual awakening."
+        },
+        "remedies": {
+            "mantra": "Om Aja Ekapade Namah / Om Vam Sham Sham Sam Purva Bhadrapada Namah",
+            "deity_worship": "Lord Shiva (Rudra/Nataraja) or Hanuman",
+            "fasting": "Thursdays (Jupiter) or Saturdays",
+            "donation": "Iron, pumpkin, black gram, supporting hospices/cemeteries.",
+            "gemstone": "Yellow Sapphire (Jupiter) - with caution.",
+        },
+        "mythology": {
+            "puranic_story": "Aja Ekapada is the goat that supports the world. He represents the stability needed amidst the storm. The 'Two Faced Man' symbolizes looking at the past and future simultaneously (Janus).",
+            "symbolic_meaning": "The Funeral Cot (front legs) implies that the soul is preparing for the great journey. It is the beginning of the end of the ego.",
+        },
+        "karmic_themes": {
+            "past_life": "Ascetic, executioner, radical thinker, or tantric.",
+            "present_lesson": "To purify the mind through the fire of knowledge.",
+            "destiny_pattern": "Life is a crucible where the base metal of the ego is turned into spiritual gold.",
+        },
     },
     26: {
         "name": "Uttara Bhadrapada",
         "sanskrit_name": "Uttara Bhādrapadā",
         "span": "03°20' - 16°40' Pisces",
         "lord": "Saturn",
-        "deity": "Ahir Budhnya (The Serpent of the Deep Seas)",
-        "symbol": "Back Legs of a Funeral Cot / Twins",
-        "shakti": "Varshodyamana Shakti (Power to bring spiritual rain/grace)",
+        "deity": {
+            "name": "Ahir Budhnya",
+            "description": "The Dragon of the Deep / Serpent of the Depths. A form of Rudra connected to the netherworld, holding the power of fertility, kundalini, and the stability of the earth.",
+        },
+        "symbol": "Back Legs of a Funeral Cot / Twins / Serpent",
+        "shakti": {
+            "name": "Varshodyamana Shakti",
+            "meaning": "Power to bring rain and stability; signifies the ability to provide nourishment from higher levels (cosmic rain) and wash away afflictions.",
+        },
         "nature": {
             "gana": "Manushya (Human)",
             "yoni": "Cow (Female)",
             "animal": "Female Cow",
-            "bird": "Owl / Peacock",
-            "tree": "Neem",
+            "bird": "Kotan / Owl",
+            "tree": "Neem / Indian Lilac",
             "guna": "Tamas",
-            "purushartha": "Kama",
-            "caste": "Kshatriya",
+            "purushartha": "Kama (Desire) - here meaning spiritual desire/contentment",
+            "caste": "Kshatriya (Warrior)",
             "nadi": "Madhya (Middle)",
-            "dosha": "Pitta"
+            "dosha": "Pitta",
         },
-        "description": (
-            "Uttara Bhadrapada is the 'Star of Wisdom'. Ahir Budhnya represents the "
-            "Kundalini sleeping at the base or the subconscious depth. It signifies "
-            "profundity, calm, and protection. Unlike the preceding fire, this is "
-            "the cool, deep water of spiritual contentment."
-        ),
+        "descriptions": {
+            "essence": "The Star of Warrior Priest. 'Uttara Bhadrapada' is the 'Latter Blessed Feet'. It represents deep wisdom, patience, and the power to control chaos. It is the star of the ascetic who has conquered the ego.",
+            "shakti_focus": "The energy to stabilize and nourish through spiritual rain.",
+            "cosmic_role": "The cosmic foundation. Ahir Budhnya stabilizes the world so that evolution can take place.",
+        },
         "attributes": {
             "physical": [
-                "Calm and dignified appearance", "Sturdy frame", "Pleasurable face",
-                "Steady gaze", "Quiet and deliberate movements"
+                "Serene countenance",
+                "Often has a 'sleepy' or deep look",
+                "Sturdy, enduring body",
+                "Large teeth/jaw sometimes",
+                "Slow, deliberate walk",
             ],
             "psychological": {
-                "strengths": ["Wise", "Benevolent", "Patient", "Self-sacrificing", "Disciplined"],
-                "weaknesses": ["Lazy", "Passive-aggressive", "Isolationist", "Stubbornly private"],
-                "mental_style": "Profound, introverted, patient"
+                "strengths": [
+                    "Wise",
+                    "Patient",
+                    "Compassionate",
+                    "Disciplined",
+                    "Protective",
+                    "Mystical",
+                    "Content",
+                ],
+                "weaknesses": [
+                    "Lazy",
+                    "Procrastinating",
+                    "Reclusive",
+                    "Stubborn",
+                    "Passive-aggressive",
+                    "Depressive tendencies",
+                ],
+                "mental_style": "Deep, philosophical, slow but profound, water-like stability",
             },
             "karmic_patterns": {
-                "lesson": "To utilize inner wisdom to nourish others without becoming lazy.",
-                "nadi_insight": "Past life connection to elders, mentors, or spiritual guardians. Karma of rest and fruition."
-            }
+                "primary_lesson": "To control the mind and emotions to achieve deep peace.",
+                "nadi_insight": "Past life connection to monks, yogis, or guardians of sacred sites. Karma of 'inner stability'.",
+                "heroic_tendency": "Can provide a safe harbor for others during the fiercest storms.",
+            },
         },
         "pada_effects": {
-            "1": "Leo Navamsa (Sun) - Creative authority, proud protector, leader.",
-            "2": "Virgo Navamsa (Mercury) - Strategic planner, detailed healer.",
-            "3": "Libra Navamsa (Venus) - Refined partner, master of social peace.",
-            "4": "Scorpio Navamsa (Mars) - Intense researcher, occult guardian, transformative."
-        }
+            "1": {
+                "navamsa": "Leo (Sun)",
+                "qualities": "Proud, spiritually ambitious, royal path to enlightenment.",
+            },
+            "2": {
+                "navamsa": "Virgo (Mercury)",
+                "qualities": "Pushkara Navamsa. Analytical wisdom, detailed occult knowledge, practical spirituality.",
+            },
+            "3": {
+                "navamsa": "Libra (Venus)",
+                "qualities": "Balanced, artistic approach to mysticism, seeking harmony in deep waters.",
+            },
+            "4": {
+                "navamsa": "Scorpio (Mars)",
+                "qualities": "Occult depths, intense Kundalini research, transformative stillness.",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Inheritance, spiritual realization, happy old age, proficiency in Tantra/Yoga.",
+                "detailed": "Success in psychology or deep sea research. Ability to remain calm in crisis. Blessings from elders/gurus.",
+            },
+            "unfavorable_placement": {
+                "general": "Chronic fatigue, rheumatism, excessive sleep, laziness.",
+                "detailed": "Feeling drowned by life's heaviness. Withdrawal from society. Issues with feet/legs.",
+            },
+            "neutral_placement": {"general": "Peaceful and somewhat withdrawn life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting deep subconscious patterns; internalizing wisdom; delayed spiritual flowering; passive resistance.",
+            "combust_effects": "Inner peace burned; feeling disturbed despite calmness; struggle for spiritual identity.",
+        },
+        "avasthas": {
+            "deepta": "Deep ocean sage.",
+            "swastha": "Stable foundation.",
+            "mudita": "Joy in rain.",
+            "shanta": "Sleeping dragon.",
+            "deena": "Drowning sorrow.",
+            "dukhi": "Heavy burden.",
+            "vikala": "Restless sleep.",
+            "khala": "Deceptive calm.",
+            "kopi": "Stormy depths.",
+        },
+        "yogas": {
+            "raja_yogas": "Saturn here creates a strong Sasa Yoga (if in angles) but with a very spiritual/detached flavor.",
+            "arishta_yogas": "Afflictions can lead to paralysis or cold diseases.",
+            "arishta_bhanga": "Worship of Vishnu/Shiva or bathing in sacred ponds.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of deep introspection, retirement, spiritual study, or gaining inheritance."
+        },
+        "remedies": {
+            "mantra": "Om Ahir Budhnyaya Namah / Om Sham Sam Ham Lam Uttara Bhadrapada Namah",
+            "deity_worship": "Lord Shiva or Vishnu (Lord of the Cosmic Ocean)",
+            "fasting": "Saturdays",
+            "donation": "Blue clothes, sesame seeds, milk to snakes/temples.",
+            "gemstone": "Blue Sapphire (Saturn).",
+        },
+        "mythology": {
+            "puranic_story": "Ahir Budhnya is the serpent that sits at the base of the world axis, balancing the earth. He is related to Shesha Naga (who holds Vishnu). Unlike the fierce Aja Ekapada, Ahir Budhnya is the watery, cooling aspect of Rudra.",
+            "symbolic_meaning": "The Funeral Cot (back legs) implies the exit from the world. It is the preparation for the final sleep (death) or the state of Samadhi.",
+        },
+        "karmic_themes": {
+            "past_life": "Monk, hermit, or keeper of secrets.",
+            "present_lesson": "To achieve stillness amidst the movement of life.",
+            "destiny_pattern": "Life leads towards a withdrawal from the world into a state of deep wisdom.",
+        },
     },
     27: {
         "name": "Revati",
         "sanskrit_name": "Revatī",
         "span": "16°40' - 30°00' Pisces",
         "lord": "Mercury",
-        "deity": "Pushan (The God of Nourishment and Travelers)",
-        "symbol": "Pair of Fish / Drum",
-        "shakti": "Kshiradyapani Shakti (Power to nourish/reveal light)",
+        "deity": {
+            "name": "Pushan",
+            "description": "The Nourisher / The Solar Shepherd. He ensures safe travel for the soul and flocks, recovers lost items, and conducts the soul to the next world. God of paths and meetings.",
+        },
+        "symbol": "Fish / Drum / A Pair of Fish",
+        "shakti": {
+            "name": "Kshiradyapani Shakti",
+            "meaning": "Power to nourish through milk; signifies the ability to protect, sustain, and offer spiritual food/light to others.",
+        },
         "nature": {
             "gana": "Deva (Divine)",
             "yoni": "Elephant (Female)",
             "animal": "Female Elephant",
-            "bird": "Kestrel / Peacock / Pigeon",
-            "tree": "Mahua / Indian Butter Tree",
+            "bird": "Kestrel / Peacock",
+            "tree": "Mahua / Butter Tree",
             "guna": "Sattva",
-            "purushartha": "Moksha",
-            "caste": "Sudra",
+            "purushartha": "Moksha (Liberation)",
+            "caste": "Shudra (Service)",
             "nadi": "Antya (Last)",
-            "dosha": "Kapha"
+            "dosha": "Kapha",
         },
-        "description": (
-            "Revati is the 'Star of Wealth' or 'The Wealthy One'. Pushan is the god "
-            "who guides souls and animals safely. It represents the final "
-            "attainment, completion, and spiritual transcendence (Moksha). It is the "
-            "end of the journey where one finds nourishment and returns home to the divine."
-        ),
+        "descriptions": {
+            "essence": "The Star of Wealth and Completion. 'Revati' means 'The Wealthy'. It represents the final journey, the protection of the divine shepherd, and the ultimate transcendence. It is the star of love, light, and guidance.",
+            "shakti_focus": "The energy to nourish all beings and guide them home.",
+            "cosmic_role": "The cosmic shepherd. Pushan ensures that no soul gets lost on the journey back to the source.",
+        },
         "attributes": {
             "physical": [
-                "Extremely kind eyes", "Soft and supple body", "Beautiful feet",
-                "Often has a youthful face", "Graceful aura"
+                "Soft, gentle appearance",
+                "Beautiful eyes",
+                "Perfect feet",
+                "Radiates kindness",
+                "Symmetrical features",
             ],
             "psychological": {
-                "strengths": ["Compassionate", "Intuitive", "Kind", "Prosperous", "Noble"],
-                "weaknesses": ["Gullible", "Lack of boundaries", "Escapist", "Over-sensitive", "Anxious"],
-                "mental_style": "Universal, imaginative, završetak (completion)-focused"
+                "strengths": [
+                    "Compassionate",
+                    "Protective",
+                    "Optimistic",
+                    "Sweet-spoken",
+                    "Spiritual",
+                    "Creative",
+                    "Universal lover",
+                ],
+                "weaknesses": [
+                    "Over-idealistic",
+                    "Spaced out",
+                    "Lack of boundaries",
+                    "Dependent",
+                    "Escapist",
+                    "Weak constitution",
+                ],
+                "mental_style": "Dreamy, intuitive, poetic, universal",
             },
             "karmic_patterns": {
-                "lesson": "To complete all earthly tasks with grace and surrender to the final liberation.",
-                "nadi_insight": "Past life connection to healers, travelers, or those who served orphans/animals. Final clearing karma."
-            }
+                "primary_lesson": "To surrender the ego completely and trust in divine guidance.",
+                "nadi_insight": "Past life connection to caregivers, foster parents, or travelers. Karma of 'final completion'.",
+                "heroic_tendency": "Can love unconditionally and guide others without clear maps, trusting purely in intuition.",
+            },
         },
         "pada_effects": {
-            "1": "Sagittarius Navamsa (Jupiter) - Noble traveler, expansive student, wise.",
-            "2": "Capricorn Navamsa (Saturn) - Practical achiever, grounded spiritualist.",
-            "3": "Aquarius Navamsa (Saturn) - Humanitarian visionary, unique servant of society.",
-            "4": "Pisces Navamsa (Jupiter) - Supreme mystic, spiritual dissolution/moksha achieved."
-        }
-    }
+            "1": {
+                "navamsa": "Sagittarius (Jupiter)",
+                "qualities": "Optimistic wanderer, enthusiastic about spiritual path, teacher.",
+            },
+            "2": {
+                "navamsa": "Capricorn (Saturn)",
+                "qualities": "Practical completion, organizing the final details, grounded spirituality.",
+            },
+            "3": {
+                "navamsa": "Aquarius (Saturn)",
+                "qualities": "Humanitarian end, universal service, network of souls.",
+            },
+            "4": {
+                "navamsa": "Pisces (Jupiter)",
+                "qualities": "Gandanta Point. The final dissolution. Infinite compassion, total surrender, Moksha (Liberation).",
+            },
+        },
+        "dignity_effects": {
+            "favorable_placement": {
+                "general": "Wealth through travel/livestock, happy foster children, spiritual liberation.",
+                "detailed": "Success in creative arts or caring professions. Finding lost things. Smooth transition to the afterlife/next phase.",
+            },
+            "unfavorable_placement": {
+                "general": "Foot issues, getting lost (physically/mentally), financial dependency.",
+                "detailed": "Living in a fantasy world. Vulnerable to deception. Orphans or adoption issues.",
+            },
+            "neutral_placement": {"general": "Gentle and supported life."},
+        },
+        "planetary_conditions": {
+            "retrograde_effects": "Revisiting the past to finish unfinished business; internalizing nourishment; delayed moksha; rethinking life path.",
+            "combust_effects": "Guidance obscured; feeling lost; burning desire for home but unable to find it.",
+        },
+        "avasthas": {
+            "deepta": "Divine shepherd.",
+            "swastha": "Well nourished.",
+            "mudita": "Joy in travel.",
+            "shanta": "Peaceful end.",
+            "deena": "Lost wanderer.",
+            "dukhi": "Sorrow from separation.",
+            "vikala": "Anxious waiting.",
+            "khala": "Misleading guide.",
+            "kopi": "Angry protector.",
+        },
+        "yogas": {
+            "raja_yogas": "Mercury (debilitated in sign but ruler of nakshatra) creates Neecha Bhanga Raja Yoga if placed well.",
+            "arishta_yogas": "Gandanta placement (last degrees) is critical for health and mental stability.",
+            "arishta_bhanga": "Worship of Vishnu/Krishna or feeding animals.",
+        },
+        "dasha_effects": {
+            "vimshottari": "Period of travel, finding direction, spiritual initiation, or ending a major life cycle."
+        },
+        "remedies": {
+            "mantra": "Om Pushne Namah / Om De Do Cha Chi Revati Namah",
+            "deity_worship": "Pushan or Lord Vishnu (Govinda/Krishna)",
+            "fasting": "Wednesdays or Thursdays",
+            "donation": "Food to animals (cows/elephants), green clothes, assisting travelers.",
+            "gemstone": "Emerald (Mercury) - but softer stones like Jade are often better.",
+        },
+        "mythology": {
+            "puranic_story": "Pushan is toothless (he lost them eating Shiva's offering too greedily or by Veerabhadra). Thus he eats soft food (gruel/milk). He is called the 'Good Shepherd'. Revati is also the name of Balarama's wife, indicating strength and beauty.",
+            "symbolic_meaning": "The Fish signifies fertility and the ocean of consciousness. The Drum signifies the final rhythm of the universe.",
+        },
+        "karmic_themes": {
+            "past_life": "Shepherd, navigator, foster parent, or mystic.",
+            "present_lesson": "To help others cross the bridge to the other side.",
+            "destiny_pattern": "Life is a journey of gathering the herd and bringing them safely home.",
+        },
+    },
 }

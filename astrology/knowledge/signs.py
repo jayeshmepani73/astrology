@@ -5,7 +5,11 @@ Sources (used in entity data):
 - BPHS (Brihat Parashara Hora Shastra) - Chapter 4 (Rashi Swarupa)
 - Jaimini Sutras - Rashi aspects, Purushartha associations
 - Garga Hora - Rashi attributes and effects
-- Bhrigu Nadi - Karmic observations
+- Lomasa Samhita - Primal drive and karmic maturation
+- Vyasa Hora - Soul's seat and philosophical depth
+- Suka Nadi - Intellectual and spiritual skillsets
+- Bhrigu Nandi Nadi - Material wealth and physical attributes
+- Saptarshi Nadi - Righteous paths and character traits
 - Agastya Nadi - Temple correlations, karmic insights
 
 This file contains an extremely detailed knowledge base for the 12 Zodiac Signs.
@@ -39,17 +43,21 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the pioneer. Represents raw energy, initiative, and the spark of creation.",
-            "bphs": "Blood-red in complexion, large/huge body, four-footed, strong at night, resides in the east, relates to kings, wanders in hills.",
+            "general": "The sign of the pioneer (Adya). Represents raw energy, initiative, and the spark of creation.",
+            "bphs": "Blood-red in complexion, large body, four-footed, strong at night, resides in the east, relates to kings, wanders in hills.",
             "jaimini": "Sign of Dharma (Righteousness). Represents the soul's journey toward leadership and protection.",
             "garga": {
                 "hora": "The sign of Kings and Warriors. Quick thinkers but sometimes impulsive. Governs the brain.",
                 "additional": "The 'First Born'. Represents the 'Deha' (Body) of the Kalapurusha.",
             },
+            "lomasa_samhita": "The primal drive for the Soul’s journey. First house of the Cosmic Man. Fearless protector nature if Mars is strong.",
+            "vyasa_hora": "The rising of the 'Atma' into 'Deha'. Signifies the first breath and the primordial will to exist.",
+            "kasyapa_hora": "Ruled by Mars; signifies government authority, police, soldiers, fire, and heat.",
             "nadi": {
                 "bhrigu": "A sign of 'Beginnings'. Planets here are forced to initiate new karma.",
                 "agastya": "Associated with 'Subrahmanya' temples on hilltops. Represents the 'Head' of the cosmic man.",
-                "general": "Mesha natives often have a scar on the head or forehead. Destiny involves learning patience through action. Past life connection to military or leadership roles.",
+                "suka_nadi": "Mercury in Aries grants rapid writing skill and bilingualism. Jupiter here makes one kind, charitable, and music-fond.",
+                "general": "Mesha natives often have a scar on the head or forehead. Destiny involves learning patience through action.",
             },
             "yavana_jataka": "Resembles a Ram. Its places are mines for jewels, lands of gold, and hills where goats roam.",
         },
@@ -196,17 +204,20 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the builder. Represents stability, wealth, and sensual pleasure.",
+            "general": "The sign of the builder (Dhana-Bhava). Represents stability, wealth, and sensual pleasure.",
             "bphs": "White in complexion, big body, quadruped, strong at night, resides in villages/ fields, relates to Vaishyas, wanders in agricultural lands.",
             "jaimini": "Sign of Artha (Wealth). Represents the soul's journey toward material security and artistic expression.",
             "garga": {
                 "hora": "The sign of Wealth and Speech. Fixed nature gives persistence. Governs the mouth and throat.",
                 "additional": "The 'Second Born'. Represents the 'Mukha' (Face/Speech) of the Kalapurusha.",
             },
+            "lomasa_samhita": "Represents the 'Maintenance' phase of the soul's manifestation. Abundant cattle, gems, and fixed assets are judged from here.",
             "nadi": {
                 "bhrigu": "A sign of 'Accumulation'. Planets here tend to grow resources slowly but surely.",
                 "agastya": "Associated with Shiva temples where the Nandi (Bull) is prominent. Represents the 'Face' of the cosmic man.",
-                "general": "Vrishabha natives often have a melodious voice or interest in music. Destiny involves learning detachment from possessions. Past life connection to wealth or artistic pursuits.",
+                "saptarshi_nadi": "Firm (Sthira) in values. Native is stubborn yet reliable. Signifies 'Sensuous Principles' earned from past-life abundance.",
+                "bhrigu_nandi_nadi": "Lakshmi's domain. Giver of fixed assets, jewelry, and beauty. Signifies the 'Face' and sensory pleasures.",
+                "general": "Vrishabha natives often have a melodious voice or interest in music. Destiny involves learning detachment from possessions.",
             },
             "yavana_jataka": "Resembles a Bull. Its places are fields, agricultural lands, gardens, and houses of beautiful women.",
         },
@@ -343,17 +354,19 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the communicator. Represents duality, intellect, and exchange of ideas.",
+            "general": "The sign of the communicator (Yugma). Represents duality, intellect, and exchange of ideas.",
             "bphs": "Green in complexion, biped, rising with head, strong at night, resides in villages, relates to Shudras, wanders in recreation places.",
             "jaimini": "Sign of Kama (Desire) and communication. Represents the soul's journey toward understanding through exchange.",
             "garga": {
-                "hora": "The sign of Communication and Siblings. Dual nature gives adaptability. Governs arms and nervous system.",
+                "hora": "The sign of 'Yugma' (Couples). Logic and debate are natural talents. Mercury provides wit and adaptability.",
                 "additional": "The 'Third Born'. Represents the 'Bahu' (Arms) of the Kalapurusha.",
             },
             "nadi": {
-                "bhrigu": "A sign of 'Duality' and 'Exchange'. Planets here create multiplicity and trade.",
+                "bhrigu": "A sign of 'Duality' and 'Exchange'. Planets here create multiplicity and trade connections.",
                 "agastya": "Associated with Vishnu temples. Represents the 'Arms' of the cosmic man. Natives often engage in trade or writing.",
-                "general": "Mithuna natives often have dual professions or interests. Destiny involves learning focus through diversity. Past life connection to teaching or trade.",
+                "suka_nadi": "Intellectual and bilingual nature. Signifies siblings and communication skills mastered in previous incarnations.",
+                "bharadvaja_nadi": "Governs 'Dwiguna' (Double) results. Success comes through two separate paths or a combination of distinct skills.",
+                "general": "Mithuna natives often have dual professions or interests. Destiny involves learning focus through diversity.",
             },
             "yavana_jataka": "Resembles a man and woman holding a mace and harp. Its places are gaming houses, bedrooms, and places of amusement.",
         },
@@ -490,7 +503,7 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the nurturer. Represents emotion, home, mother, and protective instincts.",
+            "general": "The sign of the nurturer (Hridaya). Represents emotion, home, mother (Matru), and protective instincts.",
             "bphs": "Pale red in complexion, bulky body, many-footed (Bahupada), strong at night, resides in forests and near water, relates to Brahmins.",
             "jaimini": "Sign of Moksha (Liberation) through emotional purification. Represents the soul's journey toward nurturing and protection.",
             "garga": {
@@ -498,9 +511,11 @@ ZODIAC_SIGNS = {
                 "additional": "The 'Fourth Born'. Represents the 'Hridaya' (Heart) of the Kalapurusha.",
             },
             "nadi": {
-                "bhrigu": "A sign of 'Emotion' and 'Nurturing'. Planets here function through feelings and intuition.",
-                "agastya": "Associated with Goddess temples near water bodies. Represents the 'Chest' of the cosmic man. Often connected to ancestral karma.",
-                "general": "Karka natives often have strong attachment to mother and home. Destiny involves learning emotional balance. Past life connection to caregiving or domestic roles.",
+                "bhrigu": "A sign of 'Emotion' and 'Nurturing'. Planets here function through feelings and deep-seated intuition.",
+                "agastya": "Associated with Goddess temples near water bodies. Represents the 'Heart' (Hridaya) of the cosmic man. Often connected to ancestral karma.",
+                "suka_nadi": "Native is fond of water and creative arts. Strong Moon here grants massive public popularity and deep attachment to the domestic environment.",
+                "visvamitra_nadi": "Janma Lagna for the first 30 years. Rules emotional foundations, the 'Womb' experience, and early security.",
+                "general": "Karka natives often have strong attachment to mother and home. Destiny involves learning emotional balance.",
             },
             "yavana_jataka": "Resembles a Crab. Its places are water bodies, river banks, scenic places, and holes in walls.",
         },
@@ -637,17 +652,20 @@ ZODIAC_SIGNS = {
             "Strong by Day",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the king. Represents authority, power, creativity, and self-expression.",
+            "general": "The sign of the king (Atma-Sthana). Represents authority, power, creativity, and self-expression.",
             "bphs": "Tawny/yellowish in complexion, big body, quadruped, rising with head, strong by day, resides in forests and caves, relates to Kshatriyas.",
             "jaimini": "Sign of Dharma (Righteousness) through leadership. Represents the soul's journey toward authority and creative expression.",
             "garga": {
                 "hora": "The sign of Progeny (Putra) and Knowledge (Vidya). The seat of power and creative intelligence. Rules stomach and heart.",
                 "additional": "The 'Fifth Born'. Represents the 'Udara' (Stomach/Upper Abdomen) of the Kalapurusha.",
             },
+            "vyasa_hora": "The Soul's Seat (Atma-Sthana). If the Sun is strong here, the native is a born leader of men and a protector of Dharma.",
             "nadi": {
                 "bhrigu": "A sign of 'Authority' and 'Ego'. Planets here are royal, demanding, and creative.",
                 "agastya": "Associated with Shiva temples in deep forests. Represents the 'Stomach' of the cosmic man. Natives often rise to leadership.",
-                "general": "Simha natives often have a commanding presence and desire for recognition. Destiny involves learning humility through power. Past life connection to royalty or leadership.",
+                "saptarshi_nadi": "Native is born to rule or advise kings. High sense of ego (Ahamkara). Mars in Leo makes one an exceptional commander.",
+                "lomasa_samhita": "Signifies the solar plexus and the seat of power. Represents the father's legacy (Pitri-Karma).",
+                "general": "Simha natives often have a commanding presence. Destiny involves learning humility through power.",
             },
             "yavana_jataka": "Resembles a Lion. Its places are forests, caves, mountains, and forts where wild animals roam.",
         },
@@ -788,7 +806,7 @@ ZODIAC_SIGNS = {
             "Strong by Day",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the analyst. Represents service, discrimination, healing, and methodical work.",
+            "general": "The sign of the analyst (Kati). Represents service, discrimination, healing, and methodical work.",
             "bphs": "Variegated in complexion, biped, rising with head, strong by day, resides in artisan workshops, relates to Vaishyas.",
             "jaimini": "Sign of Artha (Wealth) through service and skill. Represents the soul's journey toward perfection and healing.",
             "garga": {
@@ -798,7 +816,10 @@ ZODIAC_SIGNS = {
             "nadi": {
                 "bhrigu": "A sign of 'Service' and 'Analysis'. Planets here become critical, detailed, and healing-oriented.",
                 "agastya": "Associated with Devi temples (Shakti Peethas). Represents the 'Waist' of the cosmic man. Natives excel at healing.",
-                "general": "Kanya natives often have an analytical mind and interest in health. Destiny involves learning acceptance through discrimination. Past life connection to healing or service.",
+                "bhrigu_nandi_nadi": "Signifies purity (Soucham), details, and service. Represents the 'Virgin' soul seeking perfection through logic.",
+                "atri_nadi": "Past-life debts manifest as daily tasks and health focus. Mercury here grants mastery over the 'Veda-Angas'.",
+                "suka_nadi": "Native is skillful in crafts and calculations. If Venus is here (Debilitated), marital bliss may be delayed due to critical nature.",
+                "general": "Kanya natives often have an analytical mind. Destiny involves learning acceptance through discrimination.",
             },
             "yavana_jataka": "Resembles a maiden holding fire and corn. Its places are artisan workshops, green pastures, and places of learning.",
         },
@@ -941,17 +962,20 @@ ZODIAC_SIGNS = {
             "Strong by Day",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the diplomat. Represents balance, harmony, partnership, and justice.",
+            "general": "The sign of the balancer (Vanika). Represents harmony, justice, trade, and partnerships.",
             "bphs": "Black in complexion, biped, rising with head, strong by day, resides in towns and cities, relates to Shudras.",
             "jaimini": "Sign of Kama (Desire) through partnership. Represents the soul's journey toward balance and harmony.",
             "garga": {
                 "hora": "The sign of Spouse (Kalatra) and Desire (Kama). The balance point of the zodiac. Rules the kidneys and lower back.",
                 "additional": "The 'Seventh Born'. Represents the 'Vasti' (Lower Abdomen) of the Kalapurusha.",
             },
+            "lomasa_samhita": "The scales of Justice. If the Sun is here (Debilitated), the paternal legacy may be challenged. Signifies balance in absolute worldly partnerships.",
+            "vyasa_hora": "The sign of 'Tulya' (Equality). Signifies commercial transactions and the marketplace dynamics.",
             "nadi": {
-                "bhrigu": "A sign of 'Trade' and 'Relationship'. Planets here seek balance, justice, and exchange.",
+                "bhrigu": "A sign of 'Trade' and 'Relationship'. Planets here seek balance, justice, and fair exchange.",
                 "agastya": "Associated with Lakshmi temples. Represents the 'Lower Belly' of the cosmic man. Natives excel at partnerships.",
-                "general": "Tula natives often have strong relationship focus. Destiny involves learning to balance self with others. Past life connection to partnerships or commerce.",
+                "shukra_hora": "Rules beauty, trade, and restorative knowledge (Sanjivani). Venus here indicates a soul that harmonizes intense conflicts.",
+                "general": "Tula natives often have strong relationship focus. Destiny involves learning to balance self with others.",
             },
             "yavana_jataka": "Resembles a man holding scales in a marketplace. Its places are markets, cities, merchant quarters, and courts.",
         },
@@ -1096,7 +1120,7 @@ ZODIAC_SIGNS = {
             "Strong by Day",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the transformer. Represents secrets, death/rebirth, occult, and hidden matters.",
+            "general": "The sign of the transformer (Randhra). Represents secrets, death/rebirth, occult, and deep transformation.",
             "bphs": "Tawny/golden in complexion, many-footed (Bahupada), rising with head, strong by day, resides in holes and caves, relates to Brahmins.",
             "jaimini": "Sign of Moksha (Liberation) through transformation. Represents the soul's journey through death and rebirth.",
             "garga": {
@@ -1104,9 +1128,11 @@ ZODIAC_SIGNS = {
                 "additional": "The 'Eighth Born'. Represents the 'Guhya' (Hidden Parts) of the Kalapurusha.",
             },
             "nadi": {
-                "bhrigu": "A sign of 'Secrecy' and 'Occult'. Planets here work in hidden ways. Ketu's exaltation here grants deep intuition.",
-                "agastya": "Associated with fierce deities (Ugra Devatas) or underground shrines. Represents the 'Private parts' of the cosmic man. Natives face intense transformations.",
-                "general": "Vrishchika natives often go through profound transformations. Destiny involves deep healing through crisis. Past life connection to occult or hidden knowledge.",
+                "bhrigu": "A sign of 'Secrecy' and 'Occult'. Planets here work in hidden ways. Ketu's domain here grants deep intuition.",
+                "agastya": "The 'Vulnerable' (Randhra) sign. Hidden karma rising through sudden events. Associated with intense spiritual testing (Tapas).",
+                "bhrigu_nandi_nadi": "Mysticism and secrets. Ketu's domain for deep transformation (Parivartana). Native possesses deep 'Gupta' (Hidden) powers.",
+                "kaka_bhusundi_nadi": "Signifies the transition of the soul through the 'Valley of Death'. Native excels in research and occult sciences.",
+                "general": "Vrishchika natives often go through profound transformations. Destiny involves deep healing through crisis.",
             },
             "yavana_jataka": "Resembles a scorpion. Its places are holes, heavy stones, poisonous/hidden places, ant hills, and underground.",
         },
@@ -1248,17 +1274,20 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the philosopher. Represents truth-seeking, religion, higher learning, and expansion.",
+            "general": "The sign of the philosopher (Dharma-Bhava). Represents truth-seeking, religion, higher learning, and expansion.",
             "bphs": "Tawny in complexion, first half biped second half quadruped (Centaur), rising with back, strong at night, resides in East, relates to Kshatriyas.",
             "jaimini": "Sign of Dharma (Righteousness) through wisdom. Represents the soul's journey toward higher truth.",
             "garga": {
                 "hora": "The sign of Righteousness (Dharma) and Fortune (Bhagya). The sign of the Guru. Rules thighs and liver.",
                 "additional": "The 'Ninth Born'. Represents the 'Uru' (Thighs) of the Kalapurusha.",
             },
+            "vyasa_hora": "The target and the arrow. Signifies the goal-oriented soul and philosophical depth. Jupiter's influence provides divine guidance.",
             "nadi": {
                 "bhrigu": "A sign of 'Goal' and 'Optimism'. Planets here aim high and seek truth.",
-                "agastya": "Associated with large temples, monasteries, and pilgrimage sites. Represents the 'Thighs' of the cosmic man. Natives often become teachers.",
-                "general": "Dhanu natives often have a strong sense of purpose. Destiny involves spreading wisdom and truth. Past life connection to teaching or religion.",
+                "agastya": "Associated with large temples, monasteries, and pilgrimage sites. Represents the 'Thighs' of the cosmic man.",
+                "saptarshi_nadi": "Native is straightforward (Ruju) and learned in scriptures (Shastras). Planets here indicate a righteous path (Dharma-Marga).",
+                "lomasa_samhita": "Signifies the thighs and the capacity for long-distance spiritual travel. Represents the transformation of animal instincts into human wisdom.",
+                "general": "Dhanu natives often have a strong sense of purpose. Destiny involves spreading wisdom and truth.",
             },
             "yavana_jataka": "Resembles a Centaur with a bow. Its places are battlefields, stables, king's residence, and open grounds.",
         },
@@ -1399,7 +1428,7 @@ ZODIAC_SIGNS = {
             "Strong at Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the achiever. Represents ambition, structure, discipline, and worldly success.",
+            "general": "The sign of the achiever (Karma-Bhava). Represents ambition, structure, discipline, and worldly success.",
             "bphs": "Variegated in complexion, first half quadruped second half watery, rising with back, strong at night, resides in South, relates to Vaishyas.",
             "jaimini": "Sign of Artha (Wealth) through discipline. Represents the soul's journey toward material mastery and karma.",
             "garga": {
@@ -1408,8 +1437,11 @@ ZODIAC_SIGNS = {
             },
             "nadi": {
                 "bhrigu": "A sign of 'Practicality' and 'Persistence'. Planets here work hard for results. Mars exalted here grants disciplined action.",
-                "agastya": "Associated with dilapidated temples or caves. Represents the 'Knees' of the cosmic man. Natives achieve late but endure.",
-                "general": "Makara natives often have a slow but steady rise. Destiny involves karmic lessons about worldly achievement. Past life connection to authority or hard labor.",
+                "agastya": "Associated with dilapidated temples or caves. Represents the 'Knees' of the cosmic man.",
+                "saptarshi_nadi": "Reliable and artistic nature. Sometimes indicates a wealthy but miserly person if Sun or Saturn is present. Success comes through Persistence (Shrada).",
+                "lomasa_samhita": "Represents hard work (Shrama) and the maturation of karma through time. Signifies the knees and the ability to bear heavy world-burdens.",
+                "nandi_nadi": "Signifies the 'Crocodile'—patiently waiting for the right moment to act. Success is certain but often delayed.",
+                "general": "Makara natives often have a slow but steady rise. Destiny involves karmic lessons about worldly achievement.",
             },
             "yavana_jataka": "First half resembles a deer, second half a crocodile. Its places are rivers, forests, marshes, and inaccessible places.",
         },
@@ -1555,19 +1587,21 @@ ZODIAC_SIGNS = {
             "Strong by Day",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the humanitarian. Represents innovation, collective welfare, unconventional thinking, and science.",
+            "general": "The sign of the humanitarian (Kumbha). Represents innovation, collective welfare, and unconventional thinking.",
             "bphs": "Deep brown in complexion, biped, rising with head, strong by day, resides in West, relates to Shudras.",
             "jaimini": "Sign of Kama (Desire) through collective service. Represents the soul's journey toward universal brotherhood.",
             "garga": {
-                "hora": "The sign of Gain (Labha) and Desire (Kama). The sign of the collective. Rules calves and ankles.",
+                "hora": "Innovative and unconventional. Rules over 'Vichitra' (Strange) knowledge. Rahu's influence provides technological vision.",
                 "additional": "The 'Eleventh Born'. Represents the 'Jangha' (Calves) of the Kalapurusha.",
             },
+            "vyasa_hora": "The sign of 'Kumbha'—containing the 'Prana' (Life Force). Planets here indicate the vessel of one's destiny.",
             "nadi": {
-                "bhrigu": "A sign of 'Mystery' and 'Science'. Planets here act unconventionally. Rahu's exaltation here amplifies innovation.",
+                "bhrigu": "A sign of 'Mystery' and 'Science'. Planets here act unconventionally. Rahu's co-rulership here amplifies innovation.",
                 "agastya": "Associated with shrines near tanks/reservoirs. Represents the 'Calves' of the cosmic man. Natives often serve society.",
-                "general": "Kumbha natives often have unconventional views. Destiny involves collective service. Past life connection to science, reform, or humanitarian work.",
+                "narada_nadi": "The pot of wisdom (Kumbha). Native seeks to distribute knowledge to the masses. Signifies social reform.",
+                "general": "Kumbha natives often have unconventional views. Destiny involves collective service and humanitarian ideals.",
             },
-            "yavana_jataka": "Resembles a man holding a pot on his shoulder. Its places are water banks, gambling houses, toddy shops, and retreats.",
+            "yavana_jataka": "Resembles a man holding a pot on his shoulder. Its places are water banks, gambling houses, and retreats.",
         },
         "attributes": {
             "physical": {
@@ -1707,17 +1741,20 @@ ZODIAC_SIGNS = {
             "Strong by Day and Night",
         ],
         "descriptive_traditions": {
-            "general": "The sign of the mystic. Represents dissolution, compassion, spirituality, and the end of the zodiacal cycle.",
+            "general": "The sign of the mystic (Antya). Represents dissolution, compassion, spirituality, and the end of the cycles.",
             "bphs": "Crystal clear in complexion, watery/footless (Nirapada), rising both ways, strong by day and night, resides in North, relates to Brahmins.",
             "jaimini": "Sign of Moksha (Liberation) through surrender. Represents the soul's final journey toward dissolution and unity.",
             "garga": {
                 "hora": "The sign of Liberation (Moksha) and Expense (Vyaya). The sign of the end and new beginning. Rules feet.",
                 "additional": "The 'Twelfth Born'. Represents the 'Pada' (Feet) of the Kalapurusha.",
             },
+            "visvamitra_nadi": "The 'Final Dissolution' (Laya). Signifies liberation (Moksha) and the transcendence of duality. The soul returns to the source.",
             "nadi": {
                 "bhrigu": "A sign of 'Dissolution' and 'Compassion'. Planets here lose their material ego. Venus exalted here grants highest love.",
-                "agastya": "Associated with seashore temples or river goddess shrines. Represents the 'Feet' of the cosmic man. Natives often find spiritual liberation.",
-                "general": "Meena natives often have strong intuition and spiritual inclination. Destiny involves letting go and universal love. Past life connection to monasteries or healing.",
+                "agastya": "Associated with seashore temples or river goddess shrines. Represents the 'Feet'–the final point of contact with the world.",
+                "suka_nadi": "Spiritual and compassionate nature. Rules over the feet and the 'End' of cycles. Jupiter's domain for deep spiritual reflection.",
+                "lomasa_samhita": "Represents 'Tyaga' (Renunciation) and divine surrender. Signifies the culmination of the Soul's journey.",
+                "general": "Meena natives often have strong intuition and spiritual inclination. Destiny involves universal love.",
             },
             "yavana_jataka": "Resembles two fish swimming in opposite directions. Its places are oceans, rivers, holy pilgrimages, and isolated places.",
         },
