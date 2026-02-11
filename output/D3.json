@@ -27,9 +27,26 @@
             "Soma",
             "Indu",
             "Shashi",
+            "Vidhu",
             "Nishakara",
-            "Kumudini-Pati",
-            "Rijanikara"
+            "Kumudanatha",
+            "Sheetamshu",
+            "Shashank",
+            "Taradhipa",
+            "Nakshatrapati",
+            "Oshadhipati",
+            "Udupa",
+            "Uduraj",
+            "Himamshu",
+            "Chandrama",
+            "Sudhamshu",
+            "Glau",
+            "Mriganka",
+            "Kalanidhi",
+            "Dvijaraja",
+            "Kshaparaka",
+            "Amritasu",
+            "Jaivatrika"
           ],
           "is_retrograde": false,
           "is_combust": false
@@ -45,9 +62,17 @@
             "Saumya",
             "Rauhineya",
             "Tunga",
-            "Vid",
+            "Vida",
             "Jna",
-            "Kumar"
+            "Bodhana",
+            "Kumar",
+            "Indu-putra",
+            "Ekanga",
+            "Shyamanga",
+            "Hemna",
+            "Parada",
+            "Sutaka",
+            "Chandraja"
           ],
           "is_retrograde": true,
           "is_combust": false
@@ -67,11 +92,19 @@
           "nakshalord": "Rahu",
           "synonyms": [
             "Bhargava",
-            "Bhrigu",
-            "Sita",
+            "Bhrigusuta",
             "Kavi",
+            "Sita",
+            "Asuracharya",
+            "Kama",
+            "Kalatra",
+            "Usanas",
             "Daityaguru",
-            "Kamad"
+            "Kavya",
+            "Shveta",
+            "Pushpavan",
+            "Surashatruguru",
+            "Ditisutaguru"
           ],
           "is_retrograde": false,
           "is_combust": false
@@ -82,8 +115,7 @@
           "degree": "1\u00b0 37' 16.99\"",
           "nakshatra": "Punarvasu",
           "pada": 1,
-          "nakshalord": "Jupiter",
-          "aliases": []
+          "nakshalord": "Jupiter"
         },
         {
           "planet": "Pranapada",
@@ -123,11 +155,20 @@
           "pada": 1,
           "nakshalord": "Mercury",
           "synonyms": [
-            "Sikhi",
+            "Shikhi",
             "Dhvaja",
-            "Brahma",
+            "Dhumraketu",
             "Mokshakaraka",
-            "Shikhi"
+            "Ahi-Puchcha",
+            "Dragon's Tail",
+            "Brahma-putra",
+            "Anala",
+            "Akacha",
+            "Mrityu-putra",
+            "Rudra-netra",
+            "Aghi",
+            "Minda",
+            "Kuliya"
           ],
           "is_retrograde": true,
           "is_combust": false
@@ -140,9 +181,7 @@
           "pada": 4,
           "nakshalord": "Mercury",
           "aliases": [
-            "Sikhi",
-            "Ketu",
-            "Dhwaja"
+            "Sikhi"
           ]
         },
         {
@@ -168,13 +207,36 @@
           "nakshalord": "Sun",
           "synonyms": [
             "Aditya",
-            "Arka",
-            "Bhanu",
             "Ravi",
-            "Dinakara",
+            "Bhanu",
+            "Arka",
+            "Savita",
+            "Mitra",
             "Pusha",
-            "Hiranyagarbha",
-            "Savita"
+            "Tapana",
+            "Helios",
+            "\u0100ditya",
+            "Bh\u0101nu",
+            "Dinakara",
+            "Pu\u1e63\u0101",
+            "Hira\u1e47yagarbha",
+            "Bh\u0101skara",
+            "Vi\u1e63\u1e47u",
+            "Vivasv\u0101n",
+            "M\u0101rtanda",
+            "Div\u0101kara",
+            "Prabh\u0101kara",
+            "Sahasr\u0101\u1e41\u015bu",
+            "Jagaccak\u1e63u",
+            "Lokacak\u1e63u",
+            "Grahar\u0101ja",
+            "\u0100tm\u0101",
+            "Pitra",
+            "Jagatpati",
+            "Karmas\u0101k\u1e63\u012b",
+            "Sarv\u0101tmak",
+            "Puru\u1e63a",
+            "Praj\u0101pati"
           ]
         },
         {
@@ -185,7 +247,7 @@
           "pada": 2,
           "nakshalord": "Venus",
           "aliases": [
-            "Paridhi"
+            "Upaketu"
           ],
           "alias": "Paridhi"
         }
@@ -201,8 +263,7 @@
           "degree": "9\u00b0 25' 50.36\"",
           "nakshatra": "Shravana",
           "pada": 1,
-          "nakshalord": "Moon",
-          "aliases": []
+          "nakshalord": "Moon"
         },
         {
           "planet": "Kaala",
@@ -210,8 +271,7 @@
           "degree": "26\u00b0 5' 44.44\"",
           "nakshatra": "Krittika",
           "pada": 4,
-          "nakshalord": "Sun",
-          "aliases": []
+          "nakshalord": "Sun"
         }
       ]
     },
@@ -229,15 +289,22 @@
           "synonyms": [
             "Manda",
             "Sauri",
-            "Chayaputra",
+            "Kkona",
             "Yama",
             "Pangu",
             "Asita",
+            "Arkiputra",
+            "Shanaishchara",
+            "Chhayaputra",
             "Suryaputra",
-            "Senasuru",
-            "Kona",
-            "Krishna",
-            "Shanai\u015bcharam"
+            "Pingala",
+            "Babhru",
+            "Raudra",
+            "Antaka",
+            "Nilavasas",
+            "Kala",
+            "Kruradrishti",
+            "Sapti"
           ],
           "is_retrograde": false,
           "is_combust": false
@@ -286,7 +353,8 @@
           "pada": 1,
           "nakshalord": "Venus",
           "aliases": [
-            "Manda"
+            "Manda",
+            "Yamaputra"
           ]
         }
       ]
@@ -303,12 +371,23 @@
           "pada": 3,
           "nakshalord": "Moon",
           "synonyms": [
-            "Tama",
-            "Agu",
+            "Tamas",
+            "Svarbhanu",
+            "Vidhuntuda",
             "Asura",
             "Phani",
-            "Svarbhanu",
-            "Vidhuntuda"
+            "Gupta",
+            "Ahi",
+            "Saimhikeya",
+            "Agharipu",
+            "Sura-shatru",
+            "Chandravairi",
+            "Bhujanga",
+            "Krisnavarna",
+            "Ghora",
+            "Dhumra",
+            "Patila",
+            "Kala"
           ],
           "is_retrograde": true,
           "is_combust": false
@@ -359,7 +438,7 @@
           "pada": 4,
           "nakshalord": "Rahu",
           "aliases": [
-            "Patha"
+            "Pata"
           ]
         }
       ]
@@ -377,11 +456,20 @@
           "nakshalord": "Saturn",
           "synonyms": [
             "Brihaspati",
-            "Vachaspati",
             "Jiva",
             "Suracharya",
+            "Vachaspati",
+            "Ijya",
+            "Prajapati",
+            "Vakpati",
             "Angirasa",
-            "Ijya"
+            "Dhisana",
+            "Chitrashikhandija",
+            "Devaguru",
+            "Gishpati",
+            "Indrapurohita",
+            "Tridivesha",
+            "Devamantri"
           ],
           "is_retrograde": false,
           "is_combust": false
@@ -395,7 +483,7 @@
           "nakshalord": "Saturn",
           "aliases": [
             "Kodanda",
-            "Indradhanus"
+            "Rainbow"
           ],
           "alias": "Kodanda"
         },
@@ -406,7 +494,9 @@
           "nakshatra": "Revati",
           "pada": 4,
           "nakshalord": "Mercury",
-          "aliases": []
+          "aliases": [
+            "Kshana"
+          ]
         }
       ]
     },
@@ -423,11 +513,23 @@
           "nakshalord": "Venus",
           "synonyms": [
             "Kuja",
-            "Angaraka",
             "Bhauma",
+            "Angaraka",
             "Lohitanga",
             "Dhara-suta",
-            "Skanda"
+            "Skanda",
+            "Kartikeya",
+            "Vakra",
+            "Avaneya",
+            "Mahisuta",
+            "Raktavarna",
+            "Kshitija",
+            "Krura",
+            "Rudhira",
+            "Bhumiputra",
+            "Grahnayaka",
+            "Ara",
+            "Kona"
           ],
           "is_retrograde": false,
           "is_combust": true
