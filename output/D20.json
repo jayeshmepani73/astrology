@@ -683,6 +683,22 @@
       "strength_conditions": []
     },
     {
+      "name": "Daridra Yoga (Phaladeepika)",
+      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "11th_lord": "Saturn",
+        "placed_in": 8,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Lord of gains in dusthana. Financial struggles."
+      }
+    },
+    {
       "name": "Jaimini Ayu Yoga",
       "description": "Jaimini Ayu Yoga classifies longevity into three tiers based on sign modality per JUS 2.1.1-6. **Input Pairs Analyzed**: (1) Lagna Lord + 8th Lord; (2) Lagna + Moon; (3) Lagna + Hora Lagna. **Classification by Sign Modality (Movable/Fixed/Dual)**: **LONG LIFE (Dirgha Ayu, 66+ years)**: One input in Movable, other in Fixed; OR both inputs in Dual signs. **MIDDLE LIFE (Madhya Ayu, 33-66 years)**: Both inputs in Movable signs; OR both in Fixed signs; OR one Movable and one Dual. **SHORT LIFE (Alpa Ayu, 0-33 years)**: Both inputs in Fixed while also in Fixed (some variants); OR one Fixed and one Dual. **Consensus Rule**: If 2 or 3 of the input pairs agree, that longevity tier is confirmed. If all three disagree, the Lagna + Hora Lagna pair takes precedence. **Modifiers (Kakshya Hrasa/Vriddhi)**: Longevity can be reduced (Hrasa) if reference points are hemmed by malefics, or increased (Vriddhi) if protected by benefics. Jupiter's strength and placement strongly influence final outcome. **Context**: This is the classical Jaimini method - not based on individual planet strengths but on the geometric relationship of sign types.",
       "status": "Active",
@@ -830,6 +846,113 @@
       "rule": "Venus + Rahu conjunction (Bhu Dhana) OR Jupiter + Venus OR strong wealth-planet connections to 2/11. Bhrigu Nadi.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Venus-Node Raja Yoga",
+      "description": "A specific Nadi Raja Yoga where the nodes act as catalysts for sudden rise when the self is protected by Venus.",
+      "status": "Active",
+      "system": "Suka Nadi",
+      "rule": "Rahu or Ketu in 6th or 8th house AND Venus occupies the Ascendant.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "venus_house": 9,
+        "node": "Rahu",
+        "is_formed": true,
+        "note": "Venus-Rahu amplifies Venusian powers. Material success."
+      }
+    },
+    {
+      "name": "Pitra-Matra Yoga",
+      "description": "Indicates father travels frequently, support from eminent persons, and royal favor.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Sun and Moon planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Sun",
+        "planet2": "Moon",
+        "sign": 3,
+        "is_formed": true,
+        "note": "Sun-Moon pair. Father travels, support from eminent persons per Kashyapa."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 6
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 2
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Isharafa Yoga",

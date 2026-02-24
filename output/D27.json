@@ -667,6 +667,22 @@
       ]
     },
     {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "5th_lord": "Mercury",
+        "placed_in": 8,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Intelligence lord in dusthana. Struggles with progeny and creativity."
+      }
+    },
+    {
       "name": "Ardhargala",
       "description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively.",
       "status": "Active",
@@ -795,6 +811,90 @@
       "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "description": "Dharma Karmathipathi Yoga in Bhrigu Nadi differs from the Parashari version. Here, **planets ARE the principles**, not house lords. **Formation Logic**: **Jupiter** (Dharma/Righteousness personified) and **Saturn** (Karma/Duty personified) in **conjunction** or **mutual aspect**. **Planetary Mechanics**: Jupiter IS righteousness; Saturn IS work/karma. Their union creates a destiny centered on righteous profession. **Effects per Bhrigu Nandi Nadi**: Success in dharmic professions (judges, teachers, priests, counselors); career built on ethical foundations; success comes LATE (Saturn delays but solidifies); professional reputation for integrity; may face early career struggles before recognition; lasting career achievements. **Timing**: Results manifest after Saturn matures (age 36+). **Strength Conditions**: Stronger when Saturn is in own/exalted sign; Jupiter not debilitated. **Context**: Unlike Parashari (9th/10th lords), Bhrigu treats planets as autonomous cosmic principles.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Jupiter + Saturn in Conjunction OR Mutual Aspect. Bhrigu Nandi Nadi variant.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "9th_lord": "Saturn",
+        "10th_lord": "Saturn",
+        "link": "Conjunction",
+        "is_formed": true,
+        "note": "Most eminent Raja Yoga. Destiny and career aligned."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 5
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Karmadhipati Yoga",

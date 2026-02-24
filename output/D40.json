@@ -871,6 +871,21 @@
       "strength_conditions": []
     },
     {
+      "name": "Ashta Lakshmi Yoga",
+      "description": "Yields eight types of prosperity (wealth, grains, courage, progeny, etc.).",
+      "status": "Active",
+      "system": "Suka Nadi",
+      "rule": "(Lords of 4th and 9th join in Ascendant aspected by Jupiter/Venus AND Moon in 7th) OR (Rahu in 6th with Jupiter in a Kendra).",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "rahu_house": 6,
+        "jupiter_house": 1,
+        "is_formed": true,
+        "note": "Eight forms of Lakshmi. Wealth, victory, fame."
+      }
+    },
+    {
       "name": "Deva Mani Yoga",
       "description": "A 'yoga' formed by physical markings on a horse. Indicates the horse brings victory to the king.",
       "status": "Active",
@@ -878,6 +893,78 @@
       "rule": "Specific whorl on the neck/chest of the horse.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 2
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 4
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Karmadhipati Yoga",

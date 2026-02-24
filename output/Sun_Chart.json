@@ -635,6 +635,31 @@
       ]
     },
     {
+      "name": "Parijata Yoga",
+      "description": "Parijata Yoga ('Coral Tree') is formed when the Lord of the sign where the Lagna Lord is placed, is in a Kendra or Trikona from the Lagna. Named after the divine Parijata tree, it indicates a life of comfort, luxury, and fulfillment. **Formation Logic**: (1) Identify the Lagna Lord. (2) Identify the Lord of the sign where the Lagna Lord is placed (this is the dispositor of the Lagna Lord). (3) This dispositor must be in a Kendra (1/4/7/10) or Trikona (1/5/9) from the Lagna. **Effects per BPHS**: The native is a king or equal; enjoys all material comforts and luxuries; possesses a strong and healthy physique; lives a long life; respected and honored by society; charitable and generous; achieves success in all endeavors. **Context**: The Parijata tree is a wish-fulfilling tree in Hindu mythology, granting beauty and abundance. This yoga grants similar blessings through a strong connection between the self (Lagna) and its foundational support (Lagna Lord's dispositor).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Dispositor of Lagna Lord in Kendra or Trikona from Lagna.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "lagna_lord": "Sun",
+        "ll_house": 1,
+        "dispositor": "Sun",
+        "dispositor_dignity": "Own",
+        "dispositor_house": 1,
+        "is_formed": true,
+        "note": "Wealth, success, spiritual growth per BPHS."
+      }
+    },
+    {
       "name": "Sarpa",
       "description": "Sarpa Yoga ('Serpent') is one of the 2 Nabhasa Dala Yogas from BPHS Chapter 35, formed when natural MALEFIC planets (Sun, Mars, Saturn, Rahu, Ketu) occupy three or more Kendra houses (1st, 4th, 7th, 10th) with NO natural benefics in Kendras. The serpent symbolizes crookedness, venom, and hidden danger. **Formation Logic**: Malefics (Sun, Mars, Saturn, and optionally Rahu/Ketu) must occupy 3+ Kendras AND benefics (Jupiter, Venus, Mercury, Moon) must NOT be in any Kendra. **Effects per BPHS and Saravali**: The native tends to be crooked or deceptive; exhibits cruel behavior; experiences poverty and financial struggles; lives a miserable, unhappy life; dependent on others for sustenance; may be venomous in speech or action. **Context**: One of the most challenging Nabhasa yogas. The serpent analogy indicates a life where one may harm others or be harmed, lacking the protection of benefic influences in angular houses.",
       "status": "Active",
@@ -697,6 +722,22 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "5th_lord": "Jupiter",
+        "placed_in": 12,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Intelligence lord in dusthana. Struggles with progeny and creativity."
+      }
     },
     {
       "name": "Parijata Yoga (Parashara)",
@@ -838,6 +879,98 @@
       "rule": "Sun and Mars in Conjunction (Same Sign) or Mutual Aspect.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Bhagya Yoga",

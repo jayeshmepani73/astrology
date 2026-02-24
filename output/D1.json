@@ -811,6 +811,22 @@
       }
     },
     {
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "description": "Dharma Karmathipathi Yoga in Bhrigu Nadi differs from the Parashari version. Here, **planets ARE the principles**, not house lords. **Formation Logic**: **Jupiter** (Dharma/Righteousness personified) and **Saturn** (Karma/Duty personified) in **conjunction** or **mutual aspect**. **Planetary Mechanics**: Jupiter IS righteousness; Saturn IS work/karma. Their union creates a destiny centered on righteous profession. **Effects per Bhrigu Nandi Nadi**: Success in dharmic professions (judges, teachers, priests, counselors); career built on ethical foundations; success comes LATE (Saturn delays but solidifies); professional reputation for integrity; may face early career struggles before recognition; lasting career achievements. **Timing**: Results manifest after Saturn matures (age 36+). **Strength Conditions**: Stronger when Saturn is in own/exalted sign; Jupiter not debilitated. **Context**: Unlike Parashari (9th/10th lords), Bhrigu treats planets as autonomous cosmic principles.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Jupiter + Saturn in Conjunction OR Mutual Aspect. Bhrigu Nandi Nadi variant.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "9th_lord": "Saturn",
+        "10th_lord": "Saturn",
+        "link": "Conjunction",
+        "is_formed": true,
+        "note": "Most eminent Raja Yoga. Destiny and career aligned."
+      }
+    },
+    {
       "name": "Tejo Agni Yoga",
       "description": "Tejo Agni Yoga ('Radiant Fire') is a Nadi yoga formed by the combination of Sun (Tejas/Radiance) and Mars (Agni/Fire). **Formation Logic**: Sun and Mars in conjunction or mutual aspect. **Effects per Nadi Texts**: Intense heat and energy; high ambition and drive; leadership qualities; 'burning' capability; success in competitive fields; potential for aggression or temper; technical/mechanical skills; Pitta constitution dominance. **Context**: Combines the Soul's radiance (Sun) with Action's fire (Mars) - creates a powerhouse of energy.",
       "status": "Active",
@@ -827,6 +843,98 @@
       "rule": "(Rahu Lagna + Moon 6/9) OR (Rahu 4th + Moon in Angle).",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Vidya Yoga",

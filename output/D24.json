@@ -698,6 +698,27 @@
       ]
     },
     {
+      "name": "Shakti Pravrajya Yoga",
+      "description": "Sanyasa - Shakti Yoga is a specific ascetic combination from BPHS Ch 79. **Formation Logic**: (1) **Four or more planets** conjoin in a single sign. (2) **Mars** is the strongest planet among them. **Effects per BPHS**: The native becomes an ascetic of the Shakti order; associated with red robes, fire worship, or Tantra; powerful energy; may perform severe penance and difficult rituals. **Context**: A fiery path of renunciation often involving active or intense spiritual practices.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "4+ planets conjoined in one sign AND Mars is the strongest planet in the group.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "cluster_house": 9,
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Rahu",
+          "Ketu"
+        ],
+        "moon_saturn": "Conjunction",
+        "is_formed": true,
+        "note": "Renunciation yoga. Native inclined towards asceticism."
+      }
+    },
+    {
       "name": "Vasi",
       "description": "Vasi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 12th house from the Sun. The 12th from Sun represents what operates behind the Sun's conscious ego - hidden support for the native's identity. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 12th from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is skilled in various arts and crafts; charitable and generous in nature; endowed with fame and recognition; learned and educated; possesses physical and mental strength. Enhanced effects: increased leadership qualities, improved confidence, financial gains, spiritual awakening, aid in decision-making, creativity. **Benefic vs Malefic**: Benefics forming Vasi enhance positive traits; malefics may produce contrary effects or challenges. **Context**: Part of the Sun's yoga trio with Vesi and Ubhayachari - Vasi indicates hidden or subconscious support for the native's identity and self-expression.",
       "status": "Active",
@@ -712,6 +733,38 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Daridra Yoga (Phaladeepika)",
+      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "11th_lord": "Jupiter",
+        "placed_in": 6,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Lord of gains in dusthana. Financial struggles."
+      }
+    },
+    {
+      "name": "Duskrti Yoga",
+      "description": "Inclined to malefic/sinful acts under guise of knowledge, unrighteous conduct.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "7th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "7th_lord": "Sun",
+        "placed_in": 6,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Partnership lord in dusthana. Relationship difficulties."
+      }
     },
     {
       "name": "Ardhargala",
@@ -845,6 +898,142 @@
       "rule": "Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine relationship. Bhrigu Nadi.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Jivatma Yoga",
+      "description": "'Soul meets Wisdom'. Native is famous, commands respect, active in social service at a national level.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Sun and Jupiter planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Sun",
+        "planet2": "Jupiter",
+        "sign": 3,
+        "is_formed": true,
+        "note": "Sun-Jupiter pair. Fame, respect, national-level service per Kashyapa."
+      }
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 9
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 9
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 9
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 4
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
+    },
+    {
+      "name": "Shakravahana Yoga",
+      "description": "Signifies 'Chariot of Indra'. Universal fame, enjoyment of highest luxuries, unmatched power, akin to a demigod.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 9 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 9
+          }
+        ],
+        "required_vargas": 9,
+        "is_formed": true,
+        "note": "Chariot of Indra. 9+ beneficial vargas per Lomasa Shodashavarga."
+      }
     },
     {
       "name": "Shiva Yoga",

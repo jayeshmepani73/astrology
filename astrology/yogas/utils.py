@@ -1,4 +1,9 @@
-from astrology.core import normalize, get_sign, get_house_num_from_lagna, get_sign_lon as get_degree_in_sign
+from astrology.core import (
+    normalize,
+    get_sign,
+    get_house_num_from_lagna,
+    get_sign_lon as get_degree_in_sign,
+)
 
 
 # -----------------------------------------------------------------------------
@@ -6,29 +11,52 @@ from astrology.core import normalize, get_sign, get_house_num_from_lagna, get_si
 # -----------------------------------------------------------------------------
 
 from astrology.constants import (
-    PLANETS_LIST, ZODIAC_SIGNS, SIGN_LORDS, NAKSHATRA_LORDS,
-    NATURAL_BENEFICS, NATURAL_MALEFICS,
-    PARASHARA_RELATIONSHIPS, NODE_RELATIONSHIPS,
-    RAHU_KETU_DIGNITIES_BPHS, COMBUSTION_ORBS, MOOLATRIKONA_RANGES,
-    PLANETARY_RAYS, EXALTATION_SIGNS, DEBILITATION_SIGNS, ASPECT_RULES, JAIMINI_RASHI_ASPECTS,
-    ENEMY_HOUSES, CONJUNCTION_ORB_STRICT, RAHU_KETU_4RASI_OWNERSHIP_BPHS,
-    KENDRA_HOUSES, TRIKONA_HOUSES, PANAPARA_HOUSES, APOKLIMA_HOUSES, DUSTHANA_HOUSES,
-    UPACHAYA_HOUSES, TRISHADAYA_HOUSES, MARAKA_HOUSES,
-    MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS,
-    TAJIKA_DEEPTAMSHA, TAJIKA_ASPECTS, TAJIKA_SPEED_ORDER
+    PLANETS_LIST,
+    ZODIAC_SIGNS,
+    SIGN_LORDS,
+    NAKSHATRA_LORDS,
+    NATURAL_BENEFICS,
+    NATURAL_MALEFICS,
+    PARASHARA_RELATIONSHIPS,
+    NODE_RELATIONSHIPS,
+    RAHU_KETU_DIGNITIES_BPHS,
+    COMBUSTION_ORBS,
+    MOOLATRIKONA_RANGES,
+    PLANETARY_RAYS,
+    EXALTATION_SIGNS,
+    DEBILITATION_SIGNS,
+    ASPECT_RULES,
+    JAIMINI_RASHI_ASPECTS,
+    ENEMY_HOUSES,
+    CONJUNCTION_ORB_STRICT,
+    RAHU_KETU_4RASI_OWNERSHIP_BPHS,
+    KENDRA_HOUSES,
+    TRIKONA_HOUSES,
+    PANAPARA_HOUSES,
+    APOKLIMA_HOUSES,
+    DUSTHANA_HOUSES,
+    UPACHAYA_HOUSES,
+    TRISHADAYA_HOUSES,
+    MARAKA_HOUSES,
+    MOVABLE_SIGNS,
+    FIXED_SIGNS,
+    DUAL_SIGNS,
+    TAJIKA_DEEPTAMSHA,
+    TAJIKA_ASPECTS,
+    TAJIKA_SPEED_ORDER,
 )
-
 
 
 # -----------------------------------------------------------------------------
 # RESTORED LOGIC FUNCTIONS
 # -----------------------------------------------------------------------------
 
+
 def get_planetary_relationship(planet, target_planet, system="parashara"):
     """
     Get how PLANET views TARGET_PLANET.
     Returns: 'friend', 'neutral', 'enemy', or None
-    
+
     Example: get_planetary_relationship("Moon", "Saturn") -> "neutral"
              get_planetary_relationship("Saturn", "Moon") -> "enemy"
     """
@@ -43,14 +71,13 @@ def get_planetary_relationship(planet, target_planet, system="parashara"):
     return None
 
 
-
 def get_node_sign_quality_bphs(node, sign_idx, use_some_sages=False):
     """
     Strict BPHS-only sign-quality classifier for Nodes.
     """
     if node not in RAHU_KETU_DIGNITIES_BPHS:
         return "Neutral/Unspecified"
-        
+
     d = RAHU_KETU_DIGNITIES_BPHS[node]
 
     if sign_idx == d["exaltation_sign"]:
@@ -70,7 +97,8 @@ def get_node_sign_quality_bphs(node, sign_idx, use_some_sages=False):
 
     return "Neutral/Unspecified"
 
-def is_enemy_sign(planet, sign_idx, text='BPHS'):
+
+def is_enemy_sign(planet, sign_idx, text="BPHS"):
     """
     Check if planet is in an enemy sign using Host-Centric Asymmetric Logic.
     """
@@ -80,24 +108,27 @@ def is_enemy_sign(planet, sign_idx, text='BPHS'):
     # BPHS Logic: Planet-Centric.
     # "Is the planet in a sign owned by an enemy of the planet?"
     # We check: Does PLANET view HOST as an enemy?
-    
+
     if internal_is_node(planet):
-       # BPHS does not define standard relationships for Nodes in Ch 3.
-       # Checking "Enemy Sign" for Node is undefined in this strict context.
-       # Use Dignity checks (Exalted/Own) via get_node_sign_quality_bphs separately.
-       return False
+        # BPHS does not define standard relationships for Nodes in Ch 3.
+        # Checking "Enemy Sign" for Node is undefined in this strict context.
+        # Use Dignity checks (Exalted/Own) via get_node_sign_quality_bphs separately.
+        return False
 
     host_name = SIGN_LORDS.get(sign_idx)
-    if not host_name: return False
-    
+    if not host_name:
+        return False
+
     # Check if PLANET views HOST as Enemy
     relation = get_planetary_relationship(planet, host_name, system="parashara")
     return relation == "enemy"
 
+
 def is_enemy_house(house_num):
     return house_num in ENEMY_HOUSES
 
-def check_yoga_condition(planet, sign_idx, house_num, text='BPHS'):
+
+def check_yoga_condition(planet, sign_idx, house_num, text="BPHS"):
     """
     Helper to check standard negative conditions for Yogas.
     Returns True if condition allows Yoga (NOT in enemy sign/house).
@@ -106,72 +137,82 @@ def check_yoga_condition(planet, sign_idx, house_num, text='BPHS'):
         return False
     return True
 
+
 def internal_is_node(planet):
     return planet in ["Rahu", "Ketu"]
+
 
 def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
     """
     Check if a planet is in a friendly, neutral, or enemy sign.
     Uses the sign lord to determine relationship.
-    
+
     Returns: 'friend', 'neutral', 'enemy', or 'own'
     """
     sign_lord = SIGN_LORDS.get(sign_idx)
     if not sign_lord:
         return None
-    
+
     # Check if it's the planet's own sign
     owned_signs = [s for s, l in SIGN_LORDS.items() if l == planet]
     if sign_idx in owned_signs:
         return "own"
-    
+
     # User Research: Relationship is Host-Centric.
     # A sign is enemy for a planet if the sign's lord (Host) treats the planet (Guest) as enemy.
     # e.g. Moon in Capricorn: Host Saturn treats Guest Moon as Enemy -> Enemy Sign.
     return get_planetary_relationship(sign_lord, planet, system)
 
 
-
-
 # -----------------------------------------------------------------------------
 # HOUSE CLASSIFICATIONS (14 TYPES)
 # -----------------------------------------------------------------------------
+
 
 def check_kendra(house_num):
     """Kendra (Angular): 1, 4, 7, 10. Pillars of strength."""
     return house_num in KENDRA_HOUSES
 
+
 def check_trikona(house_num):
     """Trikona (Trinal): 1, 5, 9. Houses of Dharma/Luck."""
     return house_num in TRIKONA_HOUSES
+
 
 def check_panapara(house_num):
     """Panapara (Succedent): 2, 5, 8, 11. Accumulation/Stability."""
     return house_num in PANAPARA_HOUSES
 
+
 def check_apoklima(house_num):
     """Apoklima (Cadent): 3, 6, 9, 12. Decline/Change."""
     return house_num in APOKLIMA_HOUSES
+
 
 def check_dusthana(house_num):
     """Dusthana: 6, 8, 12. Houses of Suffering."""
     return house_num in DUSTHANA_HOUSES
 
+
 def check_trik(house_num):
     """Trik: 6, 8, 12. Same as Dusthana."""
     return house_num in DUSTHANA_HOUSES
+
 
 def check_upachaya(house_num):
     """Upachaya (Growth): 3, 6, 10, 11. Improve with time."""
     return house_num in UPACHAYA_HOUSES
 
+
 def check_trishadaya(house_num):
     """Trishadaya: 3, 6, 11. Houses of Desire/Proclivity to darker nature."""
     return house_num in TRISHADAYA_HOUSES
 
+
 def check_maraka(house_num):
     """Maraka (Killer): 2, 7. Houses of death infliction."""
     return house_num in MARAKA_HOUSES
+
 
 def check_badhaka(house_num, lagna_sign_idx):
     """
@@ -189,35 +230,47 @@ def check_badhaka(house_num, lagna_sign_idx):
         return house_num == 7
     return False
 
+
 def check_chara_rashi(sign_idx):
     """Chara (Movable) Signs: Aries, Cancer, Libra, Capricorn (0, 3, 6, 9)"""
     return sign_idx in MOVABLE_SIGNS
 
-check_cardinal = check_chara_rashi # Alias
-check_movable = check_chara_rashi # Alias for engine
+
+check_cardinal = check_chara_rashi  # Alias
+check_movable = check_chara_rashi  # Alias for engine
+
 
 def check_sthira_rashi(sign_idx):
     """Sthira (Fixed) Signs: Taurus, Leo, Scorpio, Aquarius (1, 4, 7, 10)"""
     return sign_idx in FIXED_SIGNS
 
-check_fixed = check_sthira_rashi # Alias
+
+check_fixed = check_sthira_rashi  # Alias
+
 
 def check_dwiswabhava_rashi(sign_idx):
     """Dwiswabhava (Dual) Signs: Gemini, Virgo, Sagittarius, Pisces (2, 5, 8, 11)"""
     return sign_idx in DUAL_SIGNS
 
-check_mutable = check_dwiswabhava_rashi # Alias
-check_dual = check_dwiswabhava_rashi # Alias for engine
+
+check_mutable = check_dwiswabhava_rashi  # Alias
+check_dual = check_dwiswabhava_rashi  # Alias for engine
+
 
 def check_purushartha(house_num):
     """
     Returns 'Dharma', 'Artha', 'Kama', or 'Moksha'.
     """
-    if house_num in [1, 5, 9]: return "Dharma"
-    if house_num in [2, 6, 10]: return "Artha"
-    if house_num in [3, 7, 11]: return "Kama"
-    if house_num in [4, 8, 12]: return "Moksha"
+    if house_num in [1, 5, 9]:
+        return "Dharma"
+    if house_num in [2, 6, 10]:
+        return "Artha"
+    if house_num in [3, 7, 11]:
+        return "Kama"
+    if house_num in [4, 8, 12]:
+        return "Moksha"
     return None
+
 
 # -----------------------------------------------------------------------------
 # CORE HELPERS
@@ -225,12 +278,15 @@ def check_purushartha(house_num):
 
 # (normalize, get_sign, get_degree_in_sign, get_house_num_from_lagna imported from astrology.core)
 
+
 def get_sign_lord(sign_idx):
     return SIGN_LORDS.get(sign_idx)
 
+
 def get_nakshatra(lon):
     """Returns nakshatra index (0-26) for given longitude"""
-    return int((lon % 360) / (13 + (20/60)))
+    return int((lon % 360) / (13 + (20 / 60)))
+
 
 def get_nakshatra_lord(lon):
     """Returns the lord of the nakshatra for a given longitude (Nadi)."""
@@ -239,29 +295,31 @@ def get_nakshatra_lord(lon):
         return NAKSHATRA_LORDS[idx]
     return None
 
+
 def get_dispositor(planet_name, planets, system="parashari"):
     """
     Get dispositor based on system.
-    
+
     Parashari: Sign Lord (standard rulership).
-    
+
     Jaimini: Sign Lord with dual-lordship resolution for Scorpio and Aquarius.
              Scorpio: Mars vs Ketu (resolved by strength).
              Aquarius: Saturn vs Rahu (resolved by strength).
              Resolution uses BPHS Ch 46 method: occupancy, planetary count, degrees.
-    
+
     Nadi: Nakshatra Lord.
     """
-    if planet_name not in planets: return None
+    if planet_name not in planets:
+        return None
     lon = planets[planet_name]
-    
+
     if system == "nadi":
         return get_nakshatra_lord(lon)
-        
+
     if system == "jaimini":
         # Jaimini Co-Lordship Logic (BPHS Ch 46 / Jaimini Sutras)
         sign = get_sign(lon)
-        
+
         # Helper to get sign strength (number of planets in sign)
         def get_sign_occupancy_count(target_sign, all_planets):
             count = 0
@@ -274,41 +332,46 @@ def get_dispositor(planet_name, planets, system="parashari"):
             # 1. Occupancy: If one is in the sign itself, it is stronger
             s1 = get_sign(all_planets.get(p1, 0))
             s2 = get_sign(all_planets.get(p2, 0))
-            
-            if s1 == sign_idx and s2 != sign_idx: return p1
-            if s2 == sign_idx and s1 != sign_idx: return p2
-            
+
+            if s1 == sign_idx and s2 != sign_idx:
+                return p1
+            if s2 == sign_idx and s1 != sign_idx:
+                return p2
+
             # 2. Number of Planets: Lord in sign with more planets is stronger
             count1 = get_sign_occupancy_count(s1, all_planets)
             count2 = get_sign_occupancy_count(s2, all_planets)
-            if count1 > count2: return p1
-            if count2 > count1: return p2
-            
+            if count1 > count2:
+                return p1
+            if count2 > count1:
+                return p2
+
             # 3. Degrees: Higher degree planet wins (Standard Jaimini)
             d1 = all_planets.get(p1, 0) % 30
             d2 = all_planets.get(p2, 0) % 30
-            
+
             # Note: For Nodes, Jaimini sometimes counts degrees from end of sign (30-deg)
             # but degree dominance usually uses absolute sign distance.
             return p1 if d1 >= d2 else p2
 
-        if sign == 7: # Scorpio (Mars vs Ketu)
+        if sign == 7:  # Scorpio (Mars vs Ketu)
             return resolve_lord("Mars", "Ketu", 7, planets)
-            
-        if sign == 10: # Aquarius (Saturn vs Rahu)
+
+        if sign == 10:  # Aquarius (Saturn vs Rahu)
             return resolve_lord("Saturn", "Rahu", 10, planets)
-            
+
         return get_sign_lord(sign)
 
     # Default Parashari
     sign = get_sign(lon)
     return get_sign_lord(sign)
 
+
 def get_planet_dignity(planet, lon, is_retro=False):
     """
     Returns: 'Exalted', 'Moolatrikona', 'Own', 'Debilitated', 'Neutral'
-    
-    Phaladeepika Rule: Retrograde planets (even in debilitation/enemy signs) 
+
+    Phaladeepika Rule: Retrograde planets (even in debilitation/enemy signs)
     are treated as Exalted in strength.
     """
     if is_retro:
@@ -316,32 +379,35 @@ def get_planet_dignity(planet, lon, is_retro=False):
 
     sign = get_sign(lon)
     deg = get_degree_in_sign(lon)
-    
+
     # 1. Exaltation
     ex_sign = EXALTATION_SIGNS.get(planet)
     if ex_sign is not None and sign == ex_sign:
         return "Exalted"
-        
+
     # 2. Debilitation
     deb_sign = DEBILITATION_SIGNS.get(planet)
     if deb_sign is not None and sign == deb_sign:
         return "Debilitated"
-        
+
     # 3. Moolatrikona
     if get_moolatrikona_status(planet, lon):
         return "Moolatrikona"
-        
+
     # 4. Own Sign
     owned = [s for s, l in SIGN_LORDS.items() if l == planet]
     if sign in owned:
         return "Own"
-        
+
     # 5. Relationship (Friend/Enemy/Neutral)
     rel = get_sign_relationship_for_planet(planet, sign)
-    if rel == "friend": return "Friend"
-    if rel == "enemy": return "Enemy"
-    
+    if rel == "friend":
+        return "Friend"
+    if rel == "enemy":
+        return "Enemy"
+
     return "Neutral"
+
 
 def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
     """
@@ -349,25 +415,32 @@ def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
     orb_deg: Manual float orb
     strict: If True, uses CONJUNCTION_ORB_STRICT (8 deg) instead of Sign match.
     """
-    if planet1 not in planets or planet2 not in planets: return False
-    
+    if planet1 not in planets or planet2 not in planets:
+        return False
+
     if strict and orb_deg is None:
         orb_deg = CONJUNCTION_ORB_STRICT
-        
+
     if orb_deg is None:
         return get_sign(planets[planet1]) == get_sign(planets[planet2])
     else:
         diff = abs(normalize(planets[planet1] - planets[planet2]))
-        if diff > 180: diff = 360 - diff
+        if diff > 180:
+            diff = 360 - diff
         return diff <= orb_deg
+
 
 # -----------------------------------------------------------------------------
 # ASPECT FUNCTIONS (Imported from centralized aspects module)
 # -----------------------------------------------------------------------------
 from astrology.aspects import (
-    get_aspects_to_house, get_aspects_to_planet, has_mutual_aspect, 
-    check_aspect_by_planet, GRAHA_DRISHTI_RULES as ASPECT_RULES
+    get_aspects_to_house,
+    get_aspects_to_planet,
+    has_mutual_aspect,
+    check_aspect_by_planet,
+    GRAHA_DRISHTI_RULES as ASPECT_RULES,
 )
+
 
 def get_planet_in_house(house_num, asc_sign, planets):
     target_sign = (asc_sign + (house_num - 1)) % 12
@@ -377,21 +450,24 @@ def get_planet_in_house(house_num, asc_sign, planets):
             found.append(p)
     return found
 
+
 def get_moolatrikona_status(planet_name, lon):
     """
     Checks if a planet is in its Moolatrikona range.
     Returns True/False.
     """
-    if planet_name not in MOOLATRIKONA_RANGES: return False
-    
+    if planet_name not in MOOLATRIKONA_RANGES:
+        return False
+
     mt_sign, start, end = MOOLATRIKONA_RANGES[planet_name]
     curr_sign = get_sign(lon)
     curr_deg = get_degree_in_sign(lon)
-    
+
     if curr_sign == mt_sign:
         if start <= curr_deg <= end:
             return True
     return False
+
 
 def get_functional_nature(planet_name, asc_sign_idx):
     """
@@ -403,71 +479,82 @@ def get_functional_nature(planet_name, asc_sign_idx):
     for sign_idx, lord in SIGN_LORDS.items():
         if lord == planet_name:
             owned_signs.append(sign_idx)
-            
-    if not owned_signs: return "Neutral" # Nodes
-    
+
+    if not owned_signs:
+        return "Neutral"  # Nodes
+
     owned_houses = [get_house_num_from_lagna(s, asc_sign_idx) for s in owned_signs]
-    
+
     is_trikona_lord = any(check_trikona(h) for h in owned_houses)
     is_kendra_lord = any(check_kendra(h) for h in owned_houses)
     is_trishadaya_lord = any(check_trishadaya(h) for h in owned_houses)
     is_dusthana_8_12 = any(h in [8, 12] for h in owned_houses)
-    
+
     # 1. Yogakaraka: Rules Kendra AND Trikona (e.g. 9 and 10)
     if is_kendra_lord and is_trikona_lord:
         return "Yogakaraka (Benefic)"
-        
+
     # 2. Trikona Lord: Always Auspicious
     # (Even if owning 8th, Trikona lordship dominates)
     if is_trikona_lord:
         return "Benefic"
-        
+
     # 3. Trishadaya Lords (3, 6, 11): Functional Malefics
     # (Unless they are also Lagna Lord, caught by Trikona check above)
     if is_trishadaya_lord:
         return "Malefic"
-        
+
     # 4. 8th Lord: Malefic unless Trikona/Lagna lord
     if 8 in owned_houses:
         return "Malefic"
-        
+
     # 5. Kendra Lords (Neutrality / Dosha)
     if is_kendra_lord:
         # Natural Benefic -> Malefic (Dosha)
         # Natural Malefic -> Neutral
-        is_nat_benefic = planet_name in NATURAL_BENEFICS or planet_name in ["Mercury", "Moon"]
+        is_nat_benefic = planet_name in NATURAL_BENEFICS or planet_name in [
+            "Mercury",
+            "Moon",
+        ]
         if is_nat_benefic:
             return "Malefic (Kendradhipati Dosha)"
         else:
             return "Neutral"
-            
+
     # 6. Neutral (2nd or 12th only)
     return "Neutral"
+
 
 # -----------------------------------------------------------------------------
 # ADVANCED UTILS: DISPOSITOR CHAINS
 # -----------------------------------------------------------------------------
+
 
 def get_dispositor_chain(start_planet, planets, system="parashari"):
     """
     Traces the dispositor chain with System Awareness (Parashari, Jaimini, Nadi).
     Returns dict with loop detection.
     """
-    chain = [] # List of dicts: {"planet": p, "dignity": d}
-    visited_map = {} # planet -> index in chain
-    
+    chain = []  # List of dicts: {"planet": p, "dignity": d}
+    visited_map = {}  # planet -> index in chain
+
     curr = start_planet
-    
+
     while True:
-        if curr not in planets: 
-            return {"type": "Broken", "chain": chain, "final_lord": None, "loop_planets": None}
-        
+        if curr not in planets:
+            return {
+                "type": "Broken",
+                "chain": chain,
+                "final_lord": None,
+                "loop_planets": None,
+            }
+
         # Calculate dignity (System specific? Use generic for now)
         curr_lon = planets[curr]
         dignity = get_planet_dignity(curr, curr_lon)
-        
+
         node = {"planet": curr, "dignity": dignity}
-        
+
         # 1. Check Loop (if curr seen before)
         if curr in visited_map:
             # Cycle detected.
@@ -475,24 +562,29 @@ def get_dispositor_chain(start_planet, planets, system="parashari"):
             # Content of the loop is from start_index to end.
             loop_part_nodes = chain[start_index:]
             loop_planets = [x["planet"] for x in loop_part_nodes]
-            
+
             return {
                 "type": "Parivartana" if len(loop_planets) == 2 else "Loop",
                 "chain": chain,
                 "final_lord": None,
-                "loop_planets": loop_planets
+                "loop_planets": loop_planets,
             }
 
         # Add to history
         visited_map[curr] = len(chain)
         chain.append(node)
-              
+
         # 2. Determine next dispositor
         disp = get_dispositor(curr, planets, system=system)
-        
+
         if not disp:
-             return {"type": "Broken", "chain": chain, "final_lord": None, "loop_planets": None}
-        
+            return {
+                "type": "Broken",
+                "chain": chain,
+                "final_lord": None,
+                "loop_planets": None,
+            }
+
         # 3. Check Final Lord (Own Sign Termination)
         # If the dispositor is the planet itself, it terminates here as Final.
         if disp == curr:
@@ -500,17 +592,24 @@ def get_dispositor_chain(start_planet, planets, system="parashari"):
                 "type": "Own" if len(chain) == 1 else "Final",
                 "chain": chain,
                 "final_lord": curr,
-                "loop_planets": None
+                "loop_planets": None,
             }
-            
+
         curr = disp
 
-        if len(chain) > 15: # Safety break
-            return {"type": "Infinite", "chain": chain, "final_lord": None, "loop_planets": None}
+        if len(chain) > 15:  # Safety break
+            return {
+                "type": "Infinite",
+                "chain": chain,
+                "final_lord": None,
+                "loop_planets": None,
+            }
+
 
 # -----------------------------------------------------------------------------
 # MISSING HELPERS FOR FULL COVERAGE
 # -----------------------------------------------------------------------------
+
 
 def get_house_lord(house_num, asc_sign):
     """
@@ -519,11 +618,13 @@ def get_house_lord(house_num, asc_sign):
     target_sign = (asc_sign + house_num - 1) % 12
     return get_sign_lord(target_sign)
 
+
 def get_rashi_aspects(sign_idx):
     """
     Returns list of signs aspected by the input sign (Jaimini Rashi Drishti).
     """
     return JAIMINI_RASHI_ASPECTS.get(sign_idx, [])
+
 
 def is_vargottama(planet_name, d1_planets, d9_planets):
     """
@@ -531,23 +632,29 @@ def is_vargottama(planet_name, d1_planets, d9_planets):
     """
     if planet_name not in d1_planets or planet_name not in d9_planets:
         return False
-    
+
     d1_sign = get_sign(d1_planets[planet_name])
     d9_sign = get_sign(d9_planets[planet_name])
-    
+
     return d1_sign == d9_sign
+
 
 def get_navamsa_sign(lon):
     """
     Returns the Navamsa sign index (0-11).
     """
     from astrology.divisional import divisional
+
     s, _ = divisional(lon, 9)
     return int(s)
 
+
 check_conjunction = is_conjunct
 
-def check_aspect_by_planet(source_planet, planets_source, target_planet, planets_target):
+
+def check_aspect_by_planet(
+    source_planet, planets_source, target_planet, planets_target
+):
     """
     Checks if source_planet aspects target_planet.
     """
@@ -555,9 +662,11 @@ def check_aspect_by_planet(source_planet, planets_source, target_planet, planets
     aspecting_list = get_aspects_to_planet(target_planet, planets_source)
     return source_planet in aspecting_list
 
+
 # -----------------------------------------------------------------------------
 # NADI / BHRIGU SPECIFIC HELPERS
 # -----------------------------------------------------------------------------
+
 
 def check_nadi_trine_connection(planet1, planet2, planets):
     """
@@ -567,13 +676,14 @@ def check_nadi_trine_connection(planet1, planet2, planets):
     """
     if planet1 not in planets or planet2 not in planets:
         return False
-        
+
     s1 = get_sign(planets[planet1])
     s2 = get_sign(planets[planet2])
-    
+
     # Check if they are in the same Trine group
     # 0,4,8 (Fire); 1,5,9 (Earth); 2,6,10 (Air); 3,7,11 (Water)
     return (s1 % 4) == (s2 % 4)
+
 
 def check_nadi_opposition(planet1, planet2, planets):
     """
@@ -581,36 +691,38 @@ def check_nadi_opposition(planet1, planet2, planets):
     """
     if planet1 not in planets or planet2 not in planets:
         return False
-        
+
     s1 = get_sign(planets[planet1])
     s2 = get_sign(planets[planet2])
-    
+
     # Opposition means 7th sign interaction
     return (s1 - s2) % 12 == 6
+
 
 # -----------------------------------------------------------------------------
 # TAJIKA / VARSHAPHALA SPECIFIC HELPERS
 # -----------------------------------------------------------------------------
 
+
 def get_tajika_aspect(lon1, lon2):
     """
-    Returns the Tajika aspect type ('Friendly', 'Hostile', 'Neutral') 
+    Returns the Tajika aspect type ('Friendly', 'Hostile', 'Neutral')
     based on the geometric relationship between two longitudes.
     """
     s1 = int(lon1 // 30)
     s2 = int(lon2 // 30)
-    
+
     # Calculate house distance (1-based)
     # distance = (s2 - s1) % 12 + 1
     # Actually Tajika looks at the angular relation.
     # Count from s1 to s2 (inclusive? usually it's mutual).
     # Distance forward:
     dist = (s2 - s1) % 12 + 1
-    
+
     # Friendly: 5, 9, 3, 11
     # Hostile: 1, 7, 4, 10
     # Neutral: 2, 12, 6, 8
-    
+
     if dist == 1:
         return "Conjunction"
     if dist in [5, 9, 3, 11]:
@@ -621,6 +733,7 @@ def get_tajika_aspect(lon1, lon2):
         return "Neutral"
     return "Neutral"
 
+
 def check_tajika_orb(p1_name, p1_lon, p2_name, p2_lon):
     """
     Checks if two planets are within the Tajika Deeptamsha (mean orb).
@@ -629,14 +742,15 @@ def check_tajika_orb(p1_name, p1_lon, p2_name, p2_lon):
     orb1 = TAJIKA_DEEPTAMSHA.get(p1_name, 0.0)
     orb2 = TAJIKA_DEEPTAMSHA.get(p2_name, 0.0)
     mean_orb = (orb1 + orb2) / 2.0
-    
+
     # Calculate shortest angular distance
     diff = abs(p1_lon - p2_lon)
     if diff > 180:
         diff = 360 - diff
-        
+
     return diff <= mean_orb, diff
-    
+
+
 def check_tajika_orb_diff(p1_name, p2_name, deg_diff):
     """
     Checks if degree difference is within Tajika Deeptamsha.
@@ -645,6 +759,7 @@ def check_tajika_orb_diff(p1_name, p2_name, deg_diff):
     orb2 = TAJIKA_DEEPTAMSHA.get(p2_name, 0.0)
     mean_orb = (orb1 + orb2) / 2.0
     return deg_diff <= mean_orb, mean_orb
+
 
 def get_faster_planet(p1, p2):
     """
@@ -656,7 +771,8 @@ def get_faster_planet(p1, p2):
         idx2 = TAJIKA_SPEED_ORDER.index(p2)
         return p1 if idx1 < idx2 else p2
     except ValueError:
-        return p1 # Default if one is Node/Unknown
+        return p1  # Default if one is Node/Unknown
+
 
 def check_ithasala(p1, p2, planets_lon):
     """
@@ -664,41 +780,42 @@ def check_ithasala(p1, p2, planets_lon):
     """
     lon1 = planets_lon.get(p1)
     lon2 = planets_lon.get(p2)
-    
+
     if lon1 is None or lon2 is None:
         return False, None
-        
+
     faster = get_faster_planet(p1, p2)
     slower = p2 if faster == p1 else p1
-    
+
     f_lon = lon1 if faster == p1 else lon2
     s_lon = lon2 if faster == p1 else lon1
-    
+
     # 1. Check Aspect
     aspect = get_tajika_aspect(f_lon, s_lon)
     if aspect == "Neutral":
         return False, None
-        
+
     # 2. Calculate Degree Difference
     f_deg = f_lon % 30
     s_deg = s_lon % 30
-    
+
     # Check Wrapping?
     # Usually: abs(f_deg - s_deg).
     # But for Ithasala: Fast < Slow.
     # So we strictly look at f_deg < s_deg.
     if f_deg >= s_deg:
         return False, None
-        
+
     diff = s_deg - f_deg
-    
+
     # 3. Check Orb
     in_orb, _ = check_tajika_orb_diff(faster, slower, diff)
-    
+
     if in_orb:
         return True, aspect
-        
+
     return False, None
+
 
 def check_eshapha(p1, p2, planets_lon):
     """
@@ -707,44 +824,35 @@ def check_eshapha(p1, p2, planets_lon):
     """
     lon1 = planets_lon.get(p1)
     lon2 = planets_lon.get(p2)
-    
+
     if lon1 is None or lon2 is None:
         return False, None
-        
+
     faster = get_faster_planet(p1, p2)
     slower = p2 if faster == p1 else p1
-    
+
     f_lon = lon1 if faster == p1 else lon2
     s_lon = lon2 if faster == p1 else lon1
-    
+
     # 1. Check Aspect
     aspect = get_tajika_aspect(f_lon, s_lon)
     if aspect == "Neutral":
         return False, None
-        
+
     # 2. Check Degree Relation
     f_deg = f_lon % 30
     s_deg = s_lon % 30
-    
+
     # Separation: Fast > Slow
     if f_deg <= s_deg:
         return False, None
-        
+
     diff = f_deg - s_deg
-    
+
     # 3. Check Orb
     in_orb, _ = check_tajika_orb_diff(faster, slower, diff)
-    
-    if in_orb:
-         return True, aspect
-         
-    return False, None
 
-    if planet1 not in planets or planet2 not in planets:
-        return False
-        
-    s1 = get_sign(planets[planet1])
-    s2 = get_sign(planets[planet2])
-    
-    # 1-7 Relationship means distance is 6 signs
-    return abs(s1 - s2) == 6
+    if in_orb:
+        return True, aspect
+
+    return False, None

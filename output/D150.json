@@ -570,6 +570,38 @@
       ]
     },
     {
+      "name": "Daridra Yoga (Phaladeepika)",
+      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "11th_lord": "Venus",
+        "placed_in": 12,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Lord of gains in dusthana. Financial struggles."
+      }
+    },
+    {
+      "name": "Duskrti Yoga",
+      "description": "Inclined to malefic/sinful acts under guise of knowledge, unrighteous conduct.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "7th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "7th_lord": "Saturn",
+        "placed_in": 12,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Partnership lord in dusthana. Relationship difficulties."
+      }
+    },
+    {
       "name": "Ardhargala",
       "description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively.",
       "status": "Active",
@@ -703,6 +735,21 @@
       }
     },
     {
+      "name": "Ashta Lakshmi Yoga",
+      "description": "Yields eight types of prosperity (wealth, grains, courage, progeny, etc.).",
+      "status": "Active",
+      "system": "Suka Nadi",
+      "rule": "(Lords of 4th and 9th join in Ascendant aspected by Jupiter/Venus AND Moon in 7th) OR (Rahu in 6th with Jupiter in a Kendra).",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "rahu_house": 6,
+        "jupiter_house": 4,
+        "is_formed": true,
+        "note": "Eight forms of Lakshmi. Wealth, victory, fame."
+      }
+    },
+    {
       "name": "Dhana-Karma Yoga",
       "description": "Expectation of wealth; benefits in future; artistic profession or wealth through women.",
       "status": "Active",
@@ -710,6 +757,150 @@
       "rule": "Saturn and Venus planetary pair.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 2
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
+    },
+    {
+      "name": "Shakravahana Yoga",
+      "description": "Signifies 'Chariot of Indra'. Universal fame, enjoyment of highest luxuries, unmatched power, akin to a demigod.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 9 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 9,
+        "is_formed": true,
+        "note": "Chariot of Indra. 9+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Shridhama Yoga",
+      "description": "Signifies 'Abode of Vishnu'. Emperor status, complete self-realization, and final liberation (Moksha).",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 10 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 10,
+        "is_formed": true,
+        "note": "Abode of Vishnu. Planet in ALL 10 beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Lakshmi-Narayana Yoga",

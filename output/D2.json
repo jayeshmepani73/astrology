@@ -764,6 +764,22 @@
       ]
     },
     {
+      "name": "Nirbhagya Yoga",
+      "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "9th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "9th_lord": "Mars",
+        "placed_in": 12,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Fortune lord in dusthana. Misfortune and lack of luck."
+      }
+    },
+    {
       "name": "Jaimini Rajayoga",
       "description": "Jaimini Rajayoga encompasses multiple powerful combinations in the Jaimini system. **Supreme Raja Yoga (JUS 1.3.24-27)**: One planet simultaneously aspects **Janma Lagna (JL)**, **Hora Lagna (HL)**, and **Ghatika Lagna (GL)**. This planet is called the Yogada or Drashta. This is the HIGHEST Jaimini Raja Yoga - the native becomes a ruler or equivalent. **Secondary Raja Yogas (Chara Karaka connections)**: (1) **Atmakaraka (AK)** conjoined or in mutual Jaimini aspect with **Amatyakaraka (AmK)** - the King (soul) and Minister (career) align perfectly. (2) AK with Putrakaraka (PK) - soul purpose connects with creativity/progeny. (3) AK with Darakaraka (DK) - soul purpose aligns with partnerships. **Jaimini Aspect Rules**: Cardinal signs aspect Fixed signs (except adjacent); Fixed signs aspect Cardinal signs (except adjacent); Dual signs aspect other Dual signs. **Effects per JUS**: Leadership qualities; wealth and prosperity; public recognition; charisma; intellectual growth; career advancement; support from benefactors. **Context**: The HL represents wealth/resources, GL represents power/authority, JL represents physical self. Their triple connection = complete manifestation.",
       "status": "Active",
@@ -886,6 +902,25 @@
       "strength_conditions": []
     },
     {
+      "name": "Kantaka Yoga (Nadi)",
+      "description": "Kantaka (Mullu) Yoga ('Thorn Yoga') is a Bhrigu Nadi combination indicating piercing/cutting experiences. **Formation Logic**: **Mars** (Sharp action/Body) + **Ketu** (Piercing/Separation) in **conjunction**. **Planetary Mechanics**: Mars represents the body, blood, and sharp instruments; Ketu represents piercing, separation, and precision. Together they create 'thorn' energy - sharp incisive action. **Effects per Bhrigu Nandi Nadi**: Physical injury potential (especially cuts, surgery); success in surgical fields; skill with needles (acupuncture, injection medicine, tattooing); precision in technical work; may indicate scars or wounds; ability to 'cut through' problems directly; separation from siblings or landed property. **House Placement**: Check the house for life area affected. **Strength Conditions**: Well-placed Mars+Ketu (in Upachaya houses 3/6/10/11) can give technical/surgical success rather than injury. **Context**: 'Kantaka (Mullu)' literally means thorn in Tamil - something that pricks and causes momentary pain.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Mars + Ketu in Conjunction. Bhrigu Nandi Nadi.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "jupiter_house": 1,
+        "afflictors": [
+          "Saturn",
+          "Rahu"
+        ],
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Obstacles to prosperity despite Jupiter in kendra."
+      }
+    },
+    {
       "name": "Sanjeevani Yoga",
       "description": "Sanjeevani Yoga is a highly auspicious Bhrigu Nadi combination involving Jupiter (Jiva) and Venus (Shukra/Sanjeevani Vidya). It bestows immense vitality, life force, and the ability to recover from severe illnesses or crises. Venus holds the secret of immortality (Mrita Sanjeevani) in mythology. This yoga indicates a native with a charming personality, long life, and latent healing powers or medical aptitude. They often enjoy luxury ('Golden Spoon') and spiritual protection.",
       "status": "Active",
@@ -915,6 +950,21 @@
       "strength_conditions": []
     },
     {
+      "name": "Venus-Node Raja Yoga",
+      "description": "A specific Nadi Raja Yoga where the nodes act as catalysts for sudden rise when the self is protected by Venus.",
+      "status": "Active",
+      "system": "Suka Nadi",
+      "rule": "Rahu or Ketu in 6th or 8th house AND Venus occupies the Ascendant.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "venus_house": 1,
+        "node": "Rahu",
+        "is_formed": true,
+        "note": "Venus-Rahu amplifies Venusian powers. Material success."
+      }
+    },
+    {
       "name": "Arishta Bhanga (Kendra-Shubha)",
       "description": "Arishta Bhanga ('Cancellation of Misfortune') occurs when an Arishta (misfortune) yoga in the chart is cancelled by the presence of strong benefic planets in Kendra houses (1st, 4th, 7th, 10th). Benefics in angles protect the chart from malefic effects. **Formation Logic**: When an Arishta yoga exists (malefic combinations indicating hardship), check if natural benefics (Jupiter, Venus, Mercury, waxing Moon) occupy Kendras. Strong Kendra benefics can cancel or significantly reduce Arishta effects. **Effects per BPHS**: Protection from the harshest effects of malefic combinations; recovery from setbacks; divine protection through benefic influence; obstacles overcome; health recovery despite challenging indications; financial recovery; relationship harmony restored. **Strength factors**: Multiple benefics in Kendras = stronger protection; dignified benefics (exalted, own sign) = more effective cancellation. **Context**: The Kendras are Vishnu Sthanas (protective houses) - benefics here provide divine shielding against chart weaknesses.",
       "status": "Active",
@@ -933,6 +983,23 @@
       "strength_conditions": []
     },
     {
+      "name": "Shubha Yoga (Garga - Jiva Lagna)",
+      "description": "Auspicious Yoga (Jupiter in Lagna) from Garga Hora is a simple but powerful yoga formed when Jupiter occupies the 1st house (Lagna/Ascendant). Jupiter in the house of self creates comprehensive protection and expansion of personality. **Formation Logic**: Jupiter placed in the 1st house from Lagna. Strongest when Jupiter is in own sign (Sagittarius/Pisces Lagna), exalted (Cancer Lagna), or at least not debilitated. **Effects per Garga Hora**: Divine protection throughout life; optimistic and philosophical nature; natural wisdom and ethical conduct; good health and robust constitution; respected and admired personality; success in education and learning; tendency toward weight gain; natural teacher or guide to others; generous and benevolent nature; long life indicated. **Context**: Jupiter is the Guru (teacher) and natural benefic - its presence in the house of self creates a 'blessed' individual with protective and expansive qualities.",
+      "status": "Active",
+      "system": "Garga Hora",
+      "rule": "Jupiter in 1st house (Lagna). Garga Hora - simple but powerful protection. Best in own/exalted signs. Grants wisdom, health, and divine blessing.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "benefics_with_jupiter": [
+          "Venus",
+          "Mercury"
+        ],
+        "is_formed": true,
+        "note": "Jupiter in lagna with benefics. Auspicious per Garga."
+      }
+    },
+    {
       "name": "Deva Mani Yoga",
       "description": "A 'yoga' formed by physical markings on a horse. Indicates the horse brings victory to the king.",
       "status": "Active",
@@ -949,6 +1016,195 @@
       "rule": "Saturn and Venus planetary pair.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Dharma-Karma Yoga (Kashyapa)",
+      "description": "Combining profession with wisdom. Native follows a prominent person; success comes after delay.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Saturn and Jupiter planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Saturn",
+        "planet2": "Jupiter",
+        "sign": 4,
+        "is_formed": true,
+        "note": "Saturn-Jupiter pair. Profession with wisdom, success after delay per Kashyapa."
+      }
+    },
+    {
+      "name": "Karma-Klesha Yoga",
+      "description": "'Snake binding the Worker'. Unnecessary strain and hardships.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Saturn and Rahu planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Saturn",
+        "planet2": "Rahu",
+        "sign": 4,
+        "is_formed": true,
+        "note": "Saturn-Rahu pair. Unnecessary strain and hardships per Kashyapa.",
+        "status": "Arishta"
+      }
+    },
+    {
+      "name": "Pitra-Matra Yoga",
+      "description": "Indicates father travels frequently, support from eminent persons, and royal favor.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Sun and Moon planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Sun",
+        "planet2": "Moon",
+        "sign": 3,
+        "is_formed": true,
+        "note": "Sun-Moon pair. Father travels, support from eminent persons per Kashyapa."
+      }
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 3
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 2
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 2
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
+    },
+    {
+      "name": "Shakravahana Yoga",
+      "description": "Signifies 'Chariot of Indra'. Universal fame, enjoyment of highest luxuries, unmatched power, akin to a demigod.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 9 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 9,
+        "is_formed": true,
+        "note": "Chariot of Indra. 9+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Shridhama Yoga",
+      "description": "Signifies 'Abode of Vishnu'. Emperor status, complete self-realization, and final liberation (Moksha).",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 10 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 10,
+        "is_formed": true,
+        "note": "Abode of Vishnu. Planet in ALL 10 beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Lakshmi-Narayana Yoga",

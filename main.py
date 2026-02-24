@@ -822,7 +822,7 @@ def main():
             planetary_states=planetary_states,
         ),
         "Amsayu": calculate_amsayu(planets, asc),
-        "Nisargayu": calculate_nisargayu(planets, asc),
+        "Nisargayu": calculate_nisargayu(planets, asc, sun_lon=planets.get("Sun", 0)),
         "Jaimini_Lung_Factors": {
             "Brahma": brahma,
             "Rudra": rudra,

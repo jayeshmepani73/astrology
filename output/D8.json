@@ -759,6 +759,162 @@
       }
     },
     {
+      "name": "Arishta Yoga (Garga - Rahu/Moon)",
+      "description": "Arishta Yoga (Rahu/Moon) from Garga Hora is formed when Rahu and Moon are in conjunction or specific afflicting positions. This combination, also known as Grahan Yoga (eclipse), indicates mental and emotional challenges. **Formation Logic**: Rahu conjunct Moon, OR Rahu aspecting Moon, OR Moon in Rahu's nakshatra. The closer the conjunction, the stronger the effect. **Effects per Garga Hora**: Mental disturbances and anxiety; emotional instability; mother-related concerns; confusion and unclear thinking; past-life karmic issues manifesting through psychological patterns; potential for unusual or unconventional thinking; obsessive tendencies; possible sudden events in life. **Remedial context**: Worship of Moon deity, Chandra mantras, white charity on Mondays. **Positive potential**: If well-placed, can give intuitive abilities, unconventional wisdom, and success in foreign lands. **Context**: Rahu eclipses the Moon (mind) - this creates the Arishta (adversity) of mental fog, but can also grant unique psychological insights.",
+      "status": "Active",
+      "system": "Garga Hora",
+      "rule": "Rahu conjunct or afflicting Moon. Garga Hora - creates mental/emotional Arishta (adversity). Also called Grahan (eclipse) yoga. Remedies prescribed.",
+      "cancellation_rules": [
+        "Benefic aspects can mitigate."
+      ],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Rahu-Moon conjunction (Grahan Yoga per Garga). Mental disturbance."
+      }
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 4
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
+    },
+    {
+      "name": "Shakravahana Yoga",
+      "description": "Signifies 'Chariot of Indra'. Universal fame, enjoyment of highest luxuries, unmatched power, akin to a demigod.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 9 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 9,
+        "is_formed": true,
+        "note": "Chariot of Indra. 9+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Shridhama Yoga",
+      "description": "Signifies 'Abode of Vishnu'. Emperor status, complete self-realization, and final liberation (Moksha).",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 10 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 10
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 10,
+        "is_formed": true,
+        "note": "Abode of Vishnu. Planet in ALL 10 beneficial vargas per Lomasa."
+      }
+    },
+    {
       "name": "Lakshmi-Narayana Yoga",
       "description": "Lakshmi-Narayana Yoga is a highly auspicious combination representing the union of Lakshmi (wealth) and Narayana (preservation/dharma). **Formation Logic**: Conjunction of Mercury (Intellect/Vishnu) and Venus (Wealth/Lakshmi) in a benefic house. **Effects**: The native is blessed with immense wealth, artistic talents, intelligence, and a spotless reputation; enjoys royal comforts and high status; possesses eloquence and personal charm. **Context**: Combines the 4th/9th Lord (Venus) and 9th/10th Lord (Mercury) energies for many ascendants.",
       "status": "Active",

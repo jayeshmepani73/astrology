@@ -666,6 +666,38 @@
       ]
     },
     {
+      "name": "Nirbhagya Yoga",
+      "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "9th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "9th_lord": "Moon",
+        "placed_in": 8,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Fortune lord in dusthana. Misfortune and lack of luck."
+      }
+    },
+    {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "5th_lord": "Jupiter",
+        "placed_in": 6,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Intelligence lord in dusthana. Struggles with progeny and creativity."
+      }
+    },
+    {
       "name": "Ardhargala",
       "description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively.",
       "status": "Active",
@@ -771,6 +803,22 @@
       }
     },
     {
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "description": "Dharma Karmathipathi Yoga in Bhrigu Nadi differs from the Parashari version. Here, **planets ARE the principles**, not house lords. **Formation Logic**: **Jupiter** (Dharma/Righteousness personified) and **Saturn** (Karma/Duty personified) in **conjunction** or **mutual aspect**. **Planetary Mechanics**: Jupiter IS righteousness; Saturn IS work/karma. Their union creates a destiny centered on righteous profession. **Effects per Bhrigu Nandi Nadi**: Success in dharmic professions (judges, teachers, priests, counselors); career built on ethical foundations; success comes LATE (Saturn delays but solidifies); professional reputation for integrity; may face early career struggles before recognition; lasting career achievements. **Timing**: Results manifest after Saturn matures (age 36+). **Strength Conditions**: Stronger when Saturn is in own/exalted sign; Jupiter not debilitated. **Context**: Unlike Parashari (9th/10th lords), Bhrigu treats planets as autonomous cosmic principles.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Jupiter + Saturn in Conjunction OR Mutual Aspect. Bhrigu Nandi Nadi variant.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "9th_lord": "Moon",
+        "10th_lord": "Sun",
+        "link": "Conjunction",
+        "is_formed": true,
+        "note": "Most eminent Raja Yoga. Destiny and career aligned."
+      }
+    },
+    {
       "name": "Guru Gangadhara Yoga",
       "description": "Guru Gangadhara Yoga is a spiritual combination in Bhrigu Nandi Nadi formed by Saturn, Moon, and Jupiter. 'Gangadhara' refers to Lord Shiva holding the Ganges (Moon) on his head. Saturn (Karma) meets Moon (Mind/Water) and Jupiter (Guru/Wisdom). This creates a person of deep philosophical wisdom, often a psychologist, counselor, or spiritual guide. They may have 'healing hands' and a destiny linked to serving others through knowledge and emotional support.",
       "status": "Active",
@@ -778,6 +826,38 @@
       "rule": "Saturn, Moon, and Jupiter in Conjunction or Mutual Trines (1-5-9 relationship).",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Arishta Yoga (Garga - Mars/Jupiter Exchange)",
+      "description": "Arishta Yoga (Mars/Jupiter Exchange) from Garga Hora is formed when Mars and Jupiter exchange houses (Parivartana). **Formation Logic**: Mars in Sagittarius or Pisces (Jupiter's signs) AND Jupiter in Aries or Scorpio (Mars' signs). **Effects per Garga Hora**: Mixed results depending on houses; strength through courage/wisdom exchange but potential for conflict; can reduce other Arishta effects if well-placed. **Context**: Specific Parivartana between Mars and Jupiter.",
+      "status": "Active",
+      "system": "Garga Hora",
+      "rule": "Mars in Sagittarius/Pisces AND Jupiter in Aries/Scorpio (Mutual Exchange of Signs).",
+      "cancellation_rules": [
+        "Strong Lagna can mitigate."
+      ],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Mars-Jupiter exchange. Conflicting energies per Garga."
+      }
+    },
+    {
+      "name": "Arishta Yoga (Garga - Rahu/Moon)",
+      "description": "Arishta Yoga (Rahu/Moon) from Garga Hora is formed when Rahu and Moon are in conjunction or specific afflicting positions. This combination, also known as Grahan Yoga (eclipse), indicates mental and emotional challenges. **Formation Logic**: Rahu conjunct Moon, OR Rahu aspecting Moon, OR Moon in Rahu's nakshatra. The closer the conjunction, the stronger the effect. **Effects per Garga Hora**: Mental disturbances and anxiety; emotional instability; mother-related concerns; confusion and unclear thinking; past-life karmic issues manifesting through psychological patterns; potential for unusual or unconventional thinking; obsessive tendencies; possible sudden events in life. **Remedial context**: Worship of Moon deity, Chandra mantras, white charity on Mondays. **Positive potential**: If well-placed, can give intuitive abilities, unconventional wisdom, and success in foreign lands. **Context**: Rahu eclipses the Moon (mind) - this creates the Arishta (adversity) of mental fog, but can also grant unique psychological insights.",
+      "status": "Active",
+      "system": "Garga Hora",
+      "rule": "Rahu conjunct or afflicting Moon. Garga Hora - creates mental/emotional Arishta (adversity). Also called Grahan (eclipse) yoga. Remedies prescribed.",
+      "cancellation_rules": [
+        "Benefic aspects can mitigate."
+      ],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Rahu-Moon conjunction (Grahan Yoga per Garga). Mental disturbance."
+      }
     },
     {
       "name": "Surya-Vyaya Daridra Yoga (Garga)",
@@ -796,6 +876,135 @@
       "rule": "Specific whorl on the neck/chest of the horse.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Pitra-Dosha Yoga (Kashyapa)",
+      "description": "Problems to father or elder son; mental aberrations if Moon is also involved.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Sun and Rahu planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Sun",
+        "planet2": "Rahu",
+        "sign": 2,
+        "is_formed": true,
+        "note": "Sun-Rahu pair. Problems to father/elder son per Kashyapa.",
+        "status": "Dosha"
+      }
+    },
+    {
+      "name": "Pitra-Matra Yoga",
+      "description": "Indicates father travels frequently, support from eminent persons, and royal favor.",
+      "status": "Active",
+      "system": "Kashyapa Hora",
+      "rule": "Sun and Moon planetary pair.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planet1": "Sun",
+        "planet2": "Moon",
+        "sign": 2,
+        "is_formed": true,
+        "note": "Sun-Moon pair. Father travels, support from eminent persons per Kashyapa."
+      }
+    },
+    {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
+      "name": "Parijata Yoga (Lomasa)",
+      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Moon",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 3
+          },
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 5
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 3
+          }
+        ],
+        "required_vargas": 2,
+        "is_formed": true,
+        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+      }
     },
     {
       "name": "Vidya Yoga",
