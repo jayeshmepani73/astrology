@@ -764,10 +764,10 @@
       "Vyasa Nadi"
     ],
     "nadi_amsa": {
-      "amsa_index": 28,
-      "sign_index": 1,
-      "degree_in_sign": 24.51897935852493,
-      "sign_type": "Fixed",
+      "nadi_index": 28,
+      "d1_physical_sign_index": 1,
+      "d1_physical_degree_in_sign": 24.518979359,
+      "d1_sign_type": "Fixed",
       "nadi_name": "Daamakaa"
     },
     "navamsa_positions": {

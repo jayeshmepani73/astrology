@@ -1,36 +1,60 @@
-
 import datetime
 from astronomy.ephemeris import normalize, get_planets
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime
 from astrology.constants import (
-    CHARA_KARANAS, STHIRA_KARANAS, NAKSHATRA_NAMES, 
-    VIMSHOTTARI_ORDER, NAK_SPAN_DEG, NAK_SPAN_MIN,
-    TITHI_NAMES, YOGA_NAMES, VARA_NAMES, RITU_NAMES, HINDU_MONTHS, SAMVATSARA_NAMES,
-    RITU_MONTH_MAPPING
+    CHARA_KARANAS,
+    STHIRA_KARANAS,
+    NAKSHATRA_NAMES,
+    VIMSHOTTARI_ORDER,
+    NAK_SPAN_DEG,
+    NAK_SPAN_MIN,
+    TITHI_NAMES,
+    YOGA_NAMES,
+    VARA_NAMES,
+    RITU_NAMES,
+    HINDU_MONTHS,
+    SAMVATSARA_NAMES,
+    RITU_MONTH_MAPPING,
 )
 
 # ==============================================================================
 # ELEMENT CALCULATORS
 # ==============================================================================
 
+
 def get_nakshatra_info(longitude):
     total_minutes = longitude * 60
     nak_idx = int(total_minutes // 800)
-    return NAKSHATRA_NAMES[nak_idx % 27], int((total_minutes % 800) // 200) + 1, VIMSHOTTARI_ORDER[nak_idx % 9]
+    return (
+        NAKSHATRA_NAMES[nak_idx % 27],
+        int((total_minutes % 800) // 200) + 1,
+        VIMSHOTTARI_ORDER[nak_idx % 9],
+    )
+
 
 def get_karana(sun_lon, moon_lon):
     t_angle = normalize(moon_lon - sun_lon)
     num = min(60, int(t_angle / 6) + 1)
-    return (STHIRA_KARANAS[num] if num in STHIRA_KARANAS else CHARA_KARANAS[(num - 2) % 7]), num
+    return (
+        STHIRA_KARANAS[num] if num in STHIRA_KARANAS else CHARA_KARANAS[(num - 2) % 7]
+    ), num
+
 
 def calculate_tithi(sun_lon, moon_lon):
     diff = normalize(moon_lon - sun_lon)
     num = int(diff / 12) + 1
-    return {"index": num, "name": TITHI_NAMES[num - 1], "paksha": "Shukla" if num <= 15 else "Krishna", "fraction_left": 1.0 - ((diff % 12) / 12.0)}
+    return {
+        "index": num,
+        "name": TITHI_NAMES[num - 1],
+        "paksha": "Shukla" if num <= 15 else "Krishna",
+        "fraction_left": 1.0 - ((diff % 12) / 12.0),
+    }
+
 
 def calculate_yoga(sun_lon, moon_lon):
     idx = min(26, int(normalize(sun_lon + moon_lon) / 13.3333333333))
     return {"index": idx + 1, "name": YOGA_NAMES[idx]}
+
 
 def calculate_vara(birth_data):
     sr, ss = get_sunrise_sunset(birth_data)
@@ -39,79 +63,285 @@ def calculate_vara(birth_data):
     v_idx = (actual.weekday() + 1) % 7
     return {"index": v_idx, "name": VARA_NAMES[v_idx]}
 
+
 # ==============================================================================
 # CALENDAR LOGIC
 # ==============================================================================
 
+
 def get_ayana(sun_lon):
     return "Dakshinayana" if 90 <= sun_lon < 270 else "Uttarayana"
+
 
 def get_ritu(sun_lon):
     s_idx = int(sun_lon / 30)
     m = RITU_MONTH_MAPPING
     return RITU_NAMES[m.get(s_idx, 0)]
 
+
 def get_samvat(year, month):
     adj = 0 if month >= 4 else -1
     return {"Vikram_Samvat": year + 57 + adj, "Saka_Samvat": year - 78 + adj}
 
+
 def get_samvatsara(v_samvat):
     return SAMVATSARA_NAMES[(v_samvat - 135 + 11) % 60]
+
 
 def get_hindu_month(sun_lon, moon_lon, paksha="Shukla"):
     base = (int(sun_lon / 30) + 1) % 12
     am = base if paksha == "Shukla" else (base - 1) % 12
-    return {"Amanta": HINDU_MONTHS[am], "Purnimanta": HINDU_MONTHS[base], "Amanta_Index": am, "Purnimanta_Index": base}
+    return {
+        "Amanta": HINDU_MONTHS[am],
+        "Purnimanta": HINDU_MONTHS[base],
+        "Amanta_Index": am,
+        "Purnimanta_Index": base,
+    }
 
-def get_kali_samvat(v_samvat): return v_samvat + 3044
-def get_gujarati_samvat(v_samvat, m_idx): return v_samvat - 1 if m_idx < 7 else v_samvat
 
-def get_samvatsara_north(v_samvat): return SAMVATSARA_NAMES[(v_samvat + 9) % 60]
+def get_kali_samvat(v_samvat):
+    return v_samvat + 3044
+
+
+def get_gujarati_samvat(v_samvat, m_idx):
+    return v_samvat - 1 if m_idx < 7 else v_samvat
+
+
+def get_samvatsara_north(v_samvat):
+    return SAMVATSARA_NAMES[(v_samvat + 9) % 60]
+
 
 # ==============================================================================
 # MAIN PANCHANGA
 # ==============================================================================
 
+
 def get_panchanga(sun_lon, moon_lon, birth_data):
-    tithi, vara, yoga, karana = calculate_tithi(sun_lon, moon_lon), calculate_vara(birth_data), calculate_yoga(sun_lon, moon_lon), get_karana(sun_lon, moon_lon)
+    tithi, vara, yoga, karana = (
+        calculate_tithi(sun_lon, moon_lon),
+        calculate_vara(birth_data),
+        calculate_yoga(sun_lon, moon_lon),
+        get_karana(sun_lon, moon_lon),
+    )
     nak = get_nakshatra_info(moon_lon)
     sr, ss = get_sunrise_sunset(birth_data)
     dt = get_birth_datetime(birth_data)
     rel_sr = sr
     if dt < sr:
         prev = birth_data.copy()
-        prev["day"] -= 1 # Simple day decrement for sr lookup
+        prev["day"] -= 1  # Simple day decrement for sr lookup
         # (Assuming get_sunrise_sunset handles date wraparound if we pass birth_data object correctly)
         # Actually sun_times.py might need a real datetime object.
-        rel_sr, _ = get_sunrise_sunset({"year":dt.year, "month":dt.month, "day":dt.day-1, "timezone":birth_data["timezone"], "latitude":birth_data["latitude"], "longitude":birth_data["longitude"]})
-    
+        rel_sr, _ = get_sunrise_sunset(
+            {
+                "year": dt.year,
+                "month": dt.month,
+                "day": dt.day - 1,
+                "timezone": birth_data["timezone"],
+                "latitude": birth_data["latitude"],
+                "longitude": birth_data["longitude"],
+            }
+        )
+
     sec = (dt - rel_sr).total_seconds()
-    gh, pl, vp = int(sec//1440), int((sec%1440)//24), int(((sec%1440)%24)//0.4)
-    
+    gh, pl, vp = (
+        int(sec // 1440),
+        int((sec % 1440) // 24),
+        int(((sec % 1440) % 24) // 0.4),
+    )
+
     # Calculate Sun at Sunrise
     # dictionary for get_planets
     sr_dict = {
-        "year": rel_sr.year, "month": rel_sr.month, "day": rel_sr.day,
-        "hour": rel_sr.hour, "minute": rel_sr.minute, "second": rel_sr.second,
-        "timezone": birth_data["timezone"], "latitude": birth_data["latitude"], "longitude": birth_data["longitude"]
+        "year": rel_sr.year,
+        "month": rel_sr.month,
+        "day": rel_sr.day,
+        "hour": rel_sr.hour,
+        "minute": rel_sr.minute,
+        "second": rel_sr.second,
+        "timezone": birth_data["timezone"],
+        "latitude": birth_data["latitude"],
+        "longitude": birth_data["longitude"],
     }
     sr_planets = get_planets(sr_dict)
     sun_at_sunrise = sr_planets["Sun"]
-    moon_at_sunrise = sr_planets["Moon"] # For Sree Lagna
+    moon_at_sunrise = sr_planets["Moon"]  # For Sree Lagna
 
     return {
-        "Tithi": tithi, "Vara": vara, "Nakshatra": {"name": nak[0], "pada": nak[1], "lord": nak[2]},
-        "Yoga": yoga, "Karana": {"name": karana[0], "index": karana[1]},
-        "Sunrise": rel_sr.strftime("%H:%M:%S"), "Sunset": ss.strftime("%H:%M:%S"), "Ishtkaal": f"{gh:02d}:{pl:02d}:{vp:02d}",
+        "Tithi": tithi,
+        "Vara": vara,
+        "Nakshatra": {"name": nak[0], "pada": nak[1], "lord": nak[2]},
+        "Yoga": yoga,
+        "Karana": {"name": karana[0], "index": karana[1]},
+        "Sunrise": rel_sr.strftime("%H:%M:%S"),
+        "Sunset": ss.strftime("%H:%M:%S"),
+        "Ishtkaal": f"{gh:02d}:{pl:02d}:{vp:02d}",
         "sun_sunrise_lon": sun_at_sunrise,
         "moon_sunrise_lon": moon_at_sunrise,
         "sunrise_hm": (rel_sr.hour, rel_sr.minute),
-        "sunrise_dt": rel_sr # Full datetime for precision
+        "sunrise_dt": rel_sr,  # Full datetime for precision
     }
+
 
 def is_vishti_karana(sun_lon, moon_lon):
     # Vishti is the 7th Karana names (Bhadra is another name for it)
     # It occurs in half of certain tithis.
     # Total karanas = 60.
     _, idx = get_karana(sun_lon, moon_lon)
-    return idx == 7 or idx == 8 # In some systems 7 and 8 are both Vishti variants
+    return idx == 7 or idx == 8  # In some systems 7 and 8 are both Vishti variants
+
+
+# ==============================================================================
+# MUHURTA (ELECTIONAL) MATHEMATICS
+# ==============================================================================
+
+
+def calculate_panchaka_rahita(
+    tithi_num: int, vara_num: int, nak_num: int, lagna_num: int
+) -> dict:
+    """
+    Calculates Panchaka Rahita for determining the auspiciousness of a Muhurta (time selection).
+    Sum = Tithi (1-30) + Vara (1=Sun...7=Sat) + Nakshatra (1-27) + Lagna (1-12)
+    Remainder = Sum % 9.
+
+    Interpretations of Remainder:
+    0 or 8: Auspicious (Nish-Panchaka / No Dosha)
+    1: Mrityu Panchaka (Death/Danger)
+    2: Agni Panchaka (Fire/Loss)
+    4: Raja Panchaka (Troublemaker/State issues)
+    6: Chora Panchaka (Theft/Fraud)
+    7: Roga Panchaka (Disease)
+    3, 5: Auspicious (Good)
+    """
+    total = tithi_num + vara_num + nak_num + lagna_num
+    r = total % 9
+
+    doshas = {
+        1: ("Mrityu Panchaka", "Highly Inauspicious - Danger"),
+        2: ("Agni Panchaka", "Inauspicious - Risk of Fire/Loss"),
+        4: ("Raja Panchaka", "Inauspicious - Administrative/State Troubles"),
+        6: ("Chora Panchaka", "Inauspicious - Risk of Theft"),
+        7: ("Roga Panchaka", "Inauspicious - Disease/Illness"),
+    }
+
+    if r in doshas:
+        name, desc = doshas[r]
+        is_good = False
+    elif r == 0 or r == 8:
+        name = "Nish-Panchaka"
+        desc = "Extremely Auspicious - Flawless"
+        is_good = True
+    else:  # 3, 5
+        name = "Shubha Panchaka"
+        desc = "Auspicious"
+        is_good = True
+
+    return {
+        "sum": total,
+        "remainder": r,
+        "panchaka_name": name,
+        "description": desc,
+        "is_auspicious": is_good,
+    }
+
+
+def check_21_mahadoshas(t_planets: dict, asc_lon: float, asc_sign: int) -> list:
+    """
+    Evaluates a given moment against a subset of the classical 21 Mahadoshas for Muhurta.
+    Returns a list of active doshas. If empty, the Muhurta is mathematically clean of these core flaws.
+    """
+    from astrology.core import get_sign
+
+    active_doshas = []
+
+    # Pre-calculate sign placements
+    signs = {p: get_sign(lon) for p, lon in t_planets.items()}
+
+    def get_house(p_sign):
+        return (p_sign - asc_sign + 12) % 12 + 1
+
+    houses = {p: get_house(s) for p, s in signs.items()}
+
+    # 1. Bhrigu Shatka (Venus in 6th house is an absolute flaw for marriages/starts)
+    if houses.get("Venus") == 6:
+        active_doshas.append(
+            {
+                "name": "Bhrigu Shatka",
+                "desc": "Venus in 6th House. Disastrous for partnerships.",
+                "severity": "High",
+            }
+        )
+
+    # 2. Kujasthama (Mars in 8th house)
+    if houses.get("Mars") == 8:
+        active_doshas.append(
+            {
+                "name": "Kujasthama",
+                "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
+                "severity": "High",
+            }
+        )
+
+    # 3. Karthari Dosha (Malefics in 12th and 2nd houses flanking the Lagna)
+    malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+    has_malefic_2nd = any(houses.get(m) == 2 for m in malefics)
+    has_malefic_12th = any(houses.get(m) == 12 for m in malefics)
+    if has_malefic_2nd and has_malefic_12th:
+        active_doshas.append(
+            {
+                "name": "Karthari Dosha",
+                "desc": "Lagna is hemmed between malefics in 2nd and 12th.",
+                "severity": "High",
+            }
+        )
+
+    # 4. Sagraha Chandra (Moon conjunct any planet)
+    if "Moon" in signs:
+        m_sign = signs["Moon"]
+        conjunct = [
+            p
+            for p, s in signs.items()
+            if p != "Moon" and p not in ["Rahu", "Ketu"] and s == m_sign
+        ]
+        if conjunct:
+            active_doshas.append(
+                {
+                    "name": "Sagraha Chandra",
+                    "desc": f"Moon conjunct {', '.join(conjunct)}. Mental stress/instability.",
+                    "severity": "Medium",
+                }
+            )
+
+    # 5. Udayasta Shuddhi constraint (1st and 7th house should ideally be benefic or empty)
+    malefics_in_1_7 = [m for m in malefics if houses.get(m) in [1, 7]]
+    if malefics_in_1_7:
+        active_doshas.append(
+            {
+                "name": "Udayasta Ashuddhi",
+                "desc": f"Malefics {', '.join(malefics_in_1_7)} in Ascendant or 7th house.",
+                "severity": "Medium",
+            }
+        )
+
+    return active_doshas
+
+
+def calculate_kunda_lagna(asc_lon: float) -> dict:
+    """
+    Calculates Kunda Lagna for Birth Time Rectification.
+    Formula: (Ascendant Longitude in Degrees * 81) % 360.
+    The resulting point must fall in the Birth Nakshatra or its trines (1, 10, 19).
+    Precision: 9 Decimals.
+    """
+    kunda_val = (asc_lon * 81.0) % 360.0
+
+    # Identify Nakshatra
+    nak_name, pada, lord = get_nakshatra_info(kunda_val)
+
+    return {
+        "kunda_longitude": round(kunda_val, 9),
+        "nakshatra": nak_name,
+        "pada": pada,
+        "lord": lord,
+        "formula": "(Asc * 81) % 360",
+    }

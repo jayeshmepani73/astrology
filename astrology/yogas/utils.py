@@ -469,60 +469,133 @@ def get_moolatrikona_status(planet_name, lon):
     return False
 
 
-def get_functional_nature(planet_name, asc_sign_idx):
+# -----------------------------------------------------------------------------
+# BPHS CHAPTER 34 - FUNCTIONAL NATURE (YOGAKARAKAS)
+# Exact textual mappings of Benefics, Malefics, and Neutrals per Ascendant
+# -----------------------------------------------------------------------------
+
+BPHS_FUNCTIONAL_NATURE = {
+    0: {  # Aries
+        "Sun": "Benefic",
+        "Moon": "Neutral",
+        "Mars": "Neutral",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    1: {  # Taurus
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Neutral",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Malefic",
+        "Saturn": "Yogakaraka (Benefic)",
+    },
+    2: {  # Gemini
+        "Sun": "Malefic",
+        "Moon": "Neutral",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic (Kendradhipati Dosha)",
+        "Venus": "Benefic",
+        "Saturn": "Neutral",
+    },
+    3: {  # Cancer
+        "Sun": "Neutral",
+        "Moon": "Neutral",
+        "Mars": "Yogakaraka (Benefic)",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    4: {  # Leo
+        "Sun": "Neutral",
+        "Moon": "Neutral",
+        "Mars": "Yogakaraka (Benefic)",
+        "Mercury": "Malefic",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    5: {  # Virgo
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic (Kendradhipati Dosha)",
+        "Venus": "Benefic",
+        "Saturn": "Neutral",
+    },
+    6: {  # Libra
+        "Sun": "Malefic",
+        "Moon": "Neutral",
+        "Mars": "Malefic",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Neutral",
+        "Saturn": "Yogakaraka (Benefic)",
+    },
+    7: {  # Scorpio
+        "Sun": "Benefic",
+        "Moon": "Benefic",
+        "Mars": "Neutral",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    8: {  # Sagittarius
+        "Sun": "Benefic",
+        "Moon": "Neutral",
+        "Mars": "Benefic",
+        "Mercury": "Malefic (Kendradhipati Dosha)",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    9: {  # Capricorn
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Yogakaraka (Benefic)",
+        "Saturn": "Neutral",
+    },
+    10: {  # Aquarius
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic",
+        "Venus": "Yogakaraka (Benefic)",
+        "Saturn": "Neutral",
+    },
+    11: {  # Pisces
+        "Sun": "Malefic",
+        "Moon": "Benefic",
+        "Mars": "Benefic",
+        "Mercury": "Malefic (Kendradhipati Dosha)",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+}
+
+
+def get_functional_nature(planet_name: str, asc_sign_idx: int) -> str:
     """
-    Determine Functional Nature (Benefic/Malefic/Neutral).
-    Refined logic using Trishadaya/Kendra/Trikona definitions.
+    Determine Functional Nature exactly as defined in BPHS Chapter 34.
+    Nodes are considered Neutral directly, yielding results based on placement.
     """
-    # 1. Identify Signs owned by Planet
-    owned_signs = []
-    for sign_idx, lord in SIGN_LORDS.items():
-        if lord == planet_name:
-            owned_signs.append(sign_idx)
+    if planet_name in ["Rahu", "Ketu"]:
+        return "Neutral"
 
-    if not owned_signs:
-        return "Neutral"  # Nodes
-
-    owned_houses = [get_house_num_from_lagna(s, asc_sign_idx) for s in owned_signs]
-
-    is_trikona_lord = any(check_trikona(h) for h in owned_houses)
-    is_kendra_lord = any(check_kendra(h) for h in owned_houses)
-    is_trishadaya_lord = any(check_trishadaya(h) for h in owned_houses)
-    is_dusthana_8_12 = any(h in [8, 12] for h in owned_houses)
-
-    # 1. Yogakaraka: Rules Kendra AND Trikona (e.g. 9 and 10)
-    if is_kendra_lord and is_trikona_lord:
-        return "Yogakaraka (Benefic)"
-
-    # 2. Trikona Lord: Always Auspicious
-    # (Even if owning 8th, Trikona lordship dominates)
-    if is_trikona_lord:
-        return "Benefic"
-
-    # 3. Trishadaya Lords (3, 6, 11): Functional Malefics
-    # (Unless they are also Lagna Lord, caught by Trikona check above)
-    if is_trishadaya_lord:
-        return "Malefic"
-
-    # 4. 8th Lord: Malefic unless Trikona/Lagna lord
-    if 8 in owned_houses:
-        return "Malefic"
-
-    # 5. Kendra Lords (Neutrality / Dosha)
-    if is_kendra_lord:
-        # Natural Benefic -> Malefic (Dosha)
-        # Natural Malefic -> Neutral
-        is_nat_benefic = planet_name in NATURAL_BENEFICS or planet_name in [
-            "Mercury",
-            "Moon",
-        ]
-        if is_nat_benefic:
-            return "Malefic (Kendradhipati Dosha)"
-        else:
-            return "Neutral"
-
-    # 6. Neutral (2nd or 12th only)
-    return "Neutral"
+    nature = BPHS_FUNCTIONAL_NATURE.get(asc_sign_idx, {}).get(planet_name, "Neutral")
+    return nature
 
 
 # -----------------------------------------------------------------------------

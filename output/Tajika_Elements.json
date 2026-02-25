@@ -64,6 +64,53 @@
       "Class": "Extraordinary"
     }
   },
+  "Harsha_Bala": {
+    "Sun": {
+      "score": 2,
+      "details": {
+        "Swavarga_Bala": true,
+        "Sex_Sign_Bala": true
+      }
+    },
+    "Moon": {
+      "score": 2,
+      "details": {
+        "Dina_Ratri_Bala": true,
+        "Sex_Sign_Bala": true
+      }
+    },
+    "Mars": {
+      "score": 1,
+      "details": {
+        "Sex_Sign_Bala": true
+      }
+    },
+    "Mercury": {
+      "score": 3,
+      "details": {
+        "Swavarga_Bala": true,
+        "Dina_Ratri_Bala": true,
+        "Sex_Sign_Bala": true
+      }
+    },
+    "Jupiter": {
+      "score": 0,
+      "details": {}
+    },
+    "Venus": {
+      "score": 2,
+      "details": {
+        "Swavarga_Bala": true,
+        "Dina_Ratri_Bala": true
+      }
+    },
+    "Saturn": {
+      "score": 1,
+      "details": {
+        "Sex_Sign_Bala": true
+      }
+    }
+  },
   "Muntha_Natal_Age_0": 1,
   "Sahams": {
     "Punya": 288.6319024252885,

@@ -7,9 +7,19 @@ from config import AYANAMSA, BIRTH
 from astrology.constants import ZODIAC_SIGNS as SIGNS
 from astrology.knowledge.planets import PLANETS
 
-def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_dir="output", filename=None, chart_name=None):
+
+def export_chart(
+    division,
+    planets,
+    asc,
+    planetary_states=None,
+    yogas=None,
+    out_dir="output",
+    filename=None,
+    chart_name=None,
+):
     houses_data = {i: [] for i in range(12)}
-    
+
     # Use passed planets dictionary directly
     # Assumes caller has merged Upagrahas if needed (like in D1)
     all_bodies = planets
@@ -17,16 +27,16 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
     for p, lon in all_bodies.items():
         s, d = divisional(lon, division)
         nak_name, pada, nak_lord = get_nakshatra_info(lon)
-        
+
         planet_entry = {
             "planet": p,
             "longitude": to_dms(lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,
             "pada": pada,
-            "nakshalord": nak_lord
+            "nakshalord": nak_lord,
         }
-        
+
         # Inject Synonyms (Navagrahas) or Aliases (Upagrahas)
         if p in PLANETS:
             # It's a main planet
@@ -37,45 +47,51 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
             up_data = PLANETS["Upagrahas"][p]
             if "aliases" in up_data:
                 planet_entry["aliases"] = up_data["aliases"]
-        
-        # Add Jataka Parijata aliases (Legacy/Specific Override if needed, 
+
+        # Add Jataka Parijata aliases (Legacy/Specific Override if needed,
         # though now covered by general aliases, we keep for backward compat/emphasis)
         if p == "Parivesha":
             planet_entry["alias"] = "Paridhi"
         elif p == "Indrachapa":
             planet_entry["alias"] = "Kodanda"
-        
+
         # Add planetary states if available (retrograde/combust)
         if planetary_states and p in planetary_states:
             planet_entry["is_retrograde"] = planetary_states[p]["is_retrograde"]
             planet_entry["is_combust"] = planetary_states[p]["is_combust"]
-        
+
         houses_data[s].append(planet_entry)
 
     # Determine Ascendant Sign for the chosen division
     asc_sign, d = divisional(asc, division)
     nak_name, pada, nak_lord = get_nakshatra_info(asc)
-    houses_data[asc_sign].append({
-        "planet": "Asc",
-        "longitude": to_dms(asc),
-        "degree": to_dms(d),
-        "nakshatra": nak_name,
-        "pada": pada,
-        "nakshalord": nak_lord
-    })
+    houses_data[asc_sign].append(
+        {
+            "planet": "Asc",
+            "longitude": to_dms(asc),
+            "degree": to_dms(d),
+            "nakshatra": nak_name,
+            "pada": pada,
+            "nakshalord": nak_lord,
+        }
+    )
 
     # Order houses starting from the sign containing the Ascendant (House 1)
     chart_houses = []
     for h in range(1, 13):
         rashi_idx = (asc_sign + h - 1) % 12
         # Sort planets in house for better readability (Asc first, then others)
-        sorted_planets = sorted(houses_data[rashi_idx], key=lambda x: x["planet"] != "Asc")
-        
-        chart_houses.append({
-            "house": h,
-            "rashi": SIGNS[rashi_idx],
-            "planetary_positions": sorted_planets
-        })
+        sorted_planets = sorted(
+            houses_data[rashi_idx], key=lambda x: x["planet"] != "Asc"
+        )
+
+        chart_houses.append(
+            {
+                "house": h,
+                "rashi": SIGNS[rashi_idx],
+                "planetary_positions": sorted_planets,
+            }
+        )
 
     final_filename = filename if filename else f"D{division}"
     final_chartname = chart_name if chart_name else f"D{division}"
@@ -85,9 +101,9 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
         "system": "Parashari",
         "ayanamsa": AYANAMSA,
         "source": "Derived from D1" if division > 1 else "Direct Calculation",
-        "houses": chart_houses
+        "houses": chart_houses,
     }
-    
+
     if yogas:
         chart["yogas"] = yogas
 
@@ -96,72 +112,76 @@ def export_chart(division, planets, asc, planetary_states=None, yogas=None, out_
     with open(out_path, "w") as f:
         json.dump(chart, f, indent=2)
 
+
 from astrology.bhava_chalit import calculate_bhava_bala
 
-def export_bhava_chart(cusps, planet_mapping, planets, midpoints=None, out_dir="output"):
+
+def export_bhava_chart(
+    cusps, planet_mapping, planets, midpoints=None, out_dir="output"
+):
     """Export Bhava Chalit in a chart-like format relative to Houses."""
     # cusps is list of 12 degrees (Sandhis - House Starts)
-    
-    houses_data = [] # 1-12
-    
+
+    houses_data = []  # 1-12
+
     # Organize planets by house
     p_by_h = {i: [] for i in range(1, 13)}
     for p, h_num in planet_mapping.items():
         if h_num != -1:
             p_by_h[h_num].append(p)
-            
+
     # Lookup Sign Names for Cusp Start
     for i in range(12):
         h_num = i + 1
         cusp_deg = cusps[i]
         mid_deg = midpoints[i] if midpoints else None
-        
+
         # Sign of the cusp
         sign_idx = int(cusp_deg / 30)
         sign_name = SIGNS[sign_idx]
-        
+
         # Planets in this house
         p_list = []
         for p_name in p_by_h[h_num]:
             lon = planets[p_name]
             nak, pad, lord = get_nakshatra_info(lon)
-            
+
             # Calculate Strength if midpoints available
             bala_val = None
             if midpoints:
                 bala_val = calculate_bhava_bala(lon, h_num, cusps, midpoints)
-                
+
             p_obj = {
                 "planet": p_name,
                 "longitude": to_dms(lon),
                 "nakshatra": nak,
                 "pada": pad,
-                "nakshalord": lord
+                "nakshalord": lord,
             }
             if bala_val is not None:
                 p_obj["bhava_bala"] = round(bala_val, 2)
                 p_obj["strength_desc"] = f"{bala_val:.1f}%"
-                
+
             p_list.append(p_obj)
-            
+
         h_obj = {
             "house": h_num,
             "cusp_longitude": to_dms(cusp_deg),
             "cusp_sign": sign_name,
-            "planetary_positions": p_list
+            "planetary_positions": p_list,
         }
         if mid_deg is not None:
             h_obj["midpoint_longitude"] = to_dms(mid_deg)
-            
+
         houses_data.append(h_obj)
-        
+
     chart = {
         "chart": "Bhava Chalit (Sripati)",
         "system": "Sripati Paddhati (Manual)",
         "ayanamsa": AYANAMSA,
-        "houses": houses_data
+        "houses": houses_data,
     }
-    
+
     os.makedirs(out_dir, exist_ok=True)
     with open(f"{out_dir}/Bhava_Chalit_Chart.json", "w") as f:
         json.dump(chart, f, indent=2)
@@ -172,12 +192,12 @@ def export_shadbala(shadbala_data, out_dir="output"):
     Export Shadbala, Shodashvarga, Friendship, Prasthara, and Bhava Bala data.
     """
     os.makedirs(out_dir, exist_ok=True)
-    
+
     # 1. Shadbala Breakdown
     if "Breakdown" in shadbala_data:
         with open(f"{out_dir}/Shadbala_Breakdown.json", "w") as f:
             json.dump(shadbala_data["Breakdown"], f, indent=2)
-    
+
     # 2. Shadbala Totals
     if "Totals" in shadbala_data:
         with open(f"{out_dir}/Shadbala_Totals.json", "w") as f:
@@ -187,7 +207,7 @@ def export_shadbala(shadbala_data, out_dir="output"):
     if "Analysis" in shadbala_data:
         with open(f"{out_dir}/Shadbala_Analysis.json", "w") as f:
             json.dump(shadbala_data["Analysis"], f, indent=2)
-            
+
     # 3. Shodashvarga Table (Sign positions - converted to names)
     if "Shodashvarga" in shadbala_data:
         raw_table = shadbala_data["Shodashvarga"]
@@ -218,16 +238,11 @@ def export_shadbala(shadbala_data, out_dir="output"):
     if "Friendship_Temporal" in shadbala_data:
         with open(f"{out_dir}/Friendship_Temporal.json", "w") as f:
             json.dump(shadbala_data["Friendship_Temporal"], f, indent=2)
-            
+
     # Legacy support for old key
     if "Friendship" in shadbala_data and "Friendship_Compound" not in shadbala_data:
         with open(f"{out_dir}/Friendship_Table.json", "w") as f:
             json.dump(shadbala_data["Friendship"], f, indent=2)
-
-    # 6. Prastharashtakavarga (Full 8x12 grids)
-    if "Prastharashtakavarga" in shadbala_data:
-        with open(f"{out_dir}/Prastharashtakavarga.json", "w") as f:
-            json.dump(shadbala_data["Prastharashtakavarga"], f, indent=2)
 
     # 7. Bhava Bala (House Strengths)
     if "Bhava_Bala" in shadbala_data:
@@ -238,7 +253,7 @@ def export_shadbala(shadbala_data, out_dir="output"):
 def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
     """Export Dasha Timeline with Date Handling."""
     os.makedirs(out_dir, exist_ok=True)
-    
+
     # helper for recursive date serialization
     def serialize(obj):
         if isinstance(obj, (datetime.date, datetime.datetime)):
@@ -248,27 +263,29 @@ def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output
         if isinstance(obj, list):
             return [serialize(i) for i in obj]
         return obj
-        
+
     serialized_data = serialize(timeline)
-    
+
     os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, f"{filename}.json")
     with open(out_path, "w") as f:
         json.dump(serialized_data, f, indent=2)
 
+
 def export_generic_data(filename, data, out_dir="output"):
     """Export arbitrary dictionary data to JSON."""
     os.makedirs(out_dir, exist_ok=True)
-    
+
     # Enhanced serializer for datetime
     def default_serializer(obj):
         if isinstance(obj, (datetime.date, datetime.datetime)):
             return obj.isoformat()
         return str(obj)
-        
+
     out_path = os.path.join(out_dir, f"{filename}.json")
     with open(out_path, "w") as f:
         json.dump(data, f, indent=2, default=default_serializer)
+
 
 def export_sudarshana(sudarshana_data, out_dir="output"):
     """Export Sudarshana Chakra data."""
@@ -276,11 +293,13 @@ def export_sudarshana(sudarshana_data, out_dir="output"):
     with open(f"{out_dir}/Sudarshana_Chakra.json", "w") as f:
         json.dump(sudarshana_data, f, indent=2)
 
+
 def export_tripataki(tripataki_data, out_dir="output"):
     """Export Tri-Pataki Chakra data."""
     os.makedirs(out_dir, exist_ok=True)
     with open(f"{out_dir}/TriPataki_Chakra.json", "w") as f:
         json.dump(tripataki_data, f, indent=2)
+
 
 def export_argala(argala_data, out_dir="output"):
     """Export Jaimini Argala report."""

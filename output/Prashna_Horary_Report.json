@@ -1,0 +1,58 @@
+{
+  "source": "Pra\u015bna M\u0101rga (1649 CE) / Pra\u015bna Tantra / Krishneeya",
+  "system_1_arudha_rashi": {
+    "note": "No question number provided \u2014 use Mook Prashna (System 4)"
+  },
+  "system_2_chhatra_rashi": {
+    "prashna_lagna_idx": 1,
+    "prashna_lagna_name": "Vrishabha (Taurus)",
+    "chhatra_rashi_idx": 7,
+    "chhatra_rashi_name": "Vrischika (Scorpio)",
+    "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
+    "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
+  },
+  "system_3_directional_significator": {
+    "note": "No direction provided \u2014 significator not computed"
+  },
+  "system_4_mook_prashna": {
+    "active_nadi": "Sushumna (Both)",
+    "answer_tendency": "VOID \u2014 question dismissed",
+    "querent_condition": "Question is invalid or the querent is not serious",
+    "success_probability": "None \u2014 rephrase or re-time the question"
+  },
+  "system_5_prashna_lagna_strength": {
+    "prashna_lagna": "Vrishabha (Taurus)",
+    "moon_sign": "Makara (Capricorn)",
+    "benefics_in_kendra": [],
+    "benefics_in_trikona": [
+      "Mercury",
+      "Moon"
+    ],
+    "malefics_in_dusthana": [],
+    "lagna_lord_dignity": "Unknown",
+    "is_lagna_strong": true,
+    "are_malefics_contained": false
+  },
+  "system_6_prashna_verdict": {
+    "score": 2,
+    "max_score": 6,
+    "verdict": "MODERATELY FAVORABLE \u2014 outcome possible with effort",
+    "factors": [
+      "Benefics in Kendra/Trikona \u2014 supportive"
+    ]
+  },
+  "reference_house_meanings": {
+    "1": "Self, body, health, appearance, character of querent",
+    "2": "Wealth, family, speech, food, possessions",
+    "3": "Siblings, courage, communication, short travel",
+    "4": "Mother, land, vehicles, home, happiness, education",
+    "5": "Children, intelligence, mantras, past merit (purva punya)",
+    "6": "Enemies, disease, debts, obstacles, servants, litigation",
+    "7": "Spouse, business partner, trade, missing person, war",
+    "8": "Death, longevity, hidden things, inheritance, occult",
+    "9": "Father, guru, dharma, fortune, long-distance travel, pilgrimage",
+    "10": "Career, karma, authority, government, public life",
+    "11": "Gains, fulfillment, elder siblings, income, desires",
+    "12": "Loss, expenditure, imprisonment, moksha, foreign lands"
+  }
+}

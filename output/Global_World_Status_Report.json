@@ -1,0 +1,56 @@
+{
+  "report_type": "World Status (Dynamic Samhita)",
+  "timestamp_context": "Current transit positions used",
+  "earthquake_risk": {
+    "source": "B\u1e5bhat Sa\u1e41hit\u0101 Ch. 32",
+    "mandala": "Varuna",
+    "risk_level": "Low",
+    "indicator": "Rainbows, heavy clouds"
+  },
+  "weather_rainfall": {
+    "source": "B\u1e5bhat Sa\u1e41hit\u0101 Ch. 21",
+    "weather_signatures": [
+      "Standard seasonal cycles"
+    ]
+  },
+  "commodity_markets": {
+    "trends": {
+      "Gold/Bullion": "Mandi (Fall)",
+      "Silver/Liquids": "Mandi (Fall)",
+      "Copper/Electronics": "Teji (Rise)",
+      "Grains/Agri": "Mandi (Fall)",
+      "Oil/Iron/Crude": "Teji (Rise)",
+      "Chemicals/Tech": "Teji (Rise)"
+    }
+  },
+  "general_mundane_context": {
+    "source": "B\u1e5bhat Sa\u1e41hit\u0101",
+    "planetary_wars": [],
+    "major_transits": [
+      {
+        "planet": "Saturn",
+        "direction": "E",
+        "region": "Yamuna basin, Bihar, Central Asia",
+        "mundane_effect": "Agricultural hardship, prolonged pressure"
+      },
+      {
+        "planet": "Jupiter",
+        "direction": "SE",
+        "region": "Bengal, Odisha, AP, Telangana",
+        "mundane_effect": "Prosperity and religious expansion"
+      },
+      {
+        "planet": "Rahu",
+        "direction": "NE-E",
+        "region": "UP, Haryana, Delhi NCR, Rajasthan (E)",
+        "mundane_effect": "Epidemics, hidden corruption, foreign intrigue"
+      },
+      {
+        "planet": "Mars",
+        "direction": "SE",
+        "region": "Bengal, Odisha, Central India, Karnataka",
+        "mundane_effect": "Conflicts, fires, and military action"
+      }
+    ]
+  }
+}

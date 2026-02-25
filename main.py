@@ -89,6 +89,7 @@ from astrology.tajika.engine import (
     calculate_tajika_yogas,
     calculate_varshpravesh,
     determine_year_lord,
+    calculate_harsha_bala,
 )
 from astrology.lalkitab.engine import (
     calculate_lk_chart,
@@ -435,12 +436,26 @@ def main():
         sp_data = calculate_shodhya_pinda(p, bav, planets, asc)
         shodhya_pindas[p] = sp_data["shodhya_pinda"]
 
+    # Prastara Ashtakavarga
+    print("  > Generating Prastara Ashtakavarga Matrices (8x12 precise binds)...")
+    from astrology.ashtakavarga import calculate_prastara_ashtakavarga
+
+    prasthara_tables = {}
+    for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+        res_pav = calculate_prastara_ashtakavarga(p, planets, asc)
+        # We store the grid and inject the totals to match the previous expected structure for JSON
+        if res_pav and "grid" in res_pav:
+            table = res_pav["grid"].copy()
+            table["Total"] = res_pav.get("totals", {})
+            prasthara_tables[p] = table
+
     export_generic_data(
         "Ashtakavarga",
         {
             "Sarvashtakavarga": sav,
             "Bhinnashtakavarga": all_bavs,
             "Shodhya_Pindas": shodhya_pindas,
+            "Prastharashtakavarga": prasthara_tables,
         },
     )
 
@@ -468,10 +483,14 @@ def main():
     # Re-using the updated calculate_sahams from engine
     sahams_val = calculate_sahams(planets, asc, is_day)
 
+    # Harsha Bala (4-fold)
+    harsha_bala = calculate_harsha_bala(planets, asc, is_day)
+
     export_generic_data(
         "Tajika_Elements",
         {
             "Pancha_Vergiya_Bala": pancha_bala,
+            "Harsha_Bala": harsha_bala,
             "Muntha_Natal_Age_0": muntha_0,
             "Sahams": sahams_val,
         },
@@ -591,12 +610,7 @@ def main():
     friendship_permanent = shad_calc.get_permanent_table()
     friendship_temporal = shad_calc.get_temporal_table()
 
-    # 5. Prastharashtakavarga (Full dot tables)
-    from astrology.ashtakavarga import calculate_prasthara_table
-
-    prasthara_tables = {}
-    for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
-        prasthara_tables[p] = calculate_prasthara_table(p, planets, asc)
+    # 5. Prastara Ashtakavarga (Full dot tables) - MOVED TO ASHTAKAVARGA SECTION
 
     # 6. Bhava Bala Breakdown
     from astrology.bhava_chalit import calculate_bhava_bala_breakdown
@@ -625,9 +639,8 @@ def main():
     drig_matrix = shad_calc.get_drig_bala_matrix()
 
     # Export
-    from exporters.json_exporter import export_shadbala
-
-    export_shadbala(
+    export_generic_data(
+        "Shadbala_Report",
         {
             "Breakdown": breakdown,
             "Totals": total_shadbala,
@@ -638,9 +651,8 @@ def main():
             "Friendship_Compound": friendship_compound,
             "Friendship_Permanent": friendship_permanent,
             "Friendship_Temporal": friendship_temporal,
-            "Prastharashtakavarga": prasthara_tables,
             "Bhava_Bala": bhava_bala,
-        }
+        },
     )
 
     # -------------------------------------------------------------------------
@@ -1837,6 +1849,318 @@ def main():
         }
     )
     export_generic_data("Nadi_Report", nadi_report)
+
+    # -------------------------------------------------------------------------
+    # 13. Occult Mathematical Systems (Final Refinements)
+    # -------------------------------------------------------------------------
+    print("[13/13] Calculating Occult Mathematical Systems...")
+    from astrology.points import (
+        calculate_sarvatobhadra_chakra,
+        calculate_kota_chakra,
+        generate_navagraha_yantra,
+    )
+    from astrology.horoscope import (
+        generate_ashtamangala_number,
+        calculate_navamsa_prasna_degree,
+    )
+    from astrology.panchanga import calculate_panchaka_rahita, check_21_mahadoshas
+    from astrology.vastu import calculate_ayadi_vargas, calculate_vastu_purusha_analysis
+    from astrology.numerology import get_katapayadi_number
+    from astrology.svara import calculate_svara_shastra
+    from astrology.muhurta import (
+        calculate_hora,
+        calculate_chogadiya,
+        calculate_bad_times,
+        calculate_tarabala,
+        calculate_chandrabala,
+        calculate_abhijit_muhurta,
+    )
+    from astrology.prashna import calculate_prashna_analysis
+    from astrology.samhita import (
+        calculate_samhita_analysis,
+        calculate_global_world_status,
+    )
+    from astrology.nadi.panchapakshi import calculate_panchapakshi
+    from astrology.panchanga import (
+        calculate_panchaka_rahita,
+        check_21_mahadoshas,
+        calculate_kunda_lagna,
+    )
+    from astrology.divisional import d150_nadi_amsha, d300_ardha_nadi_amsha
+    from astrology.nadi_systems.core import NadiSystem
+
+    # A. Sarvatobhadra Chakra
+    sbc = calculate_sarvatobhadra_chakra(planets)
+
+    # B. Kota Chakra (Using current planets as 'transit' against natal Moon)
+    # If this is a horary/transit chart, Moon is the transiting moon.
+    # In a natal context, we use the same planet set for a snapshot.
+    kota = calculate_kota_chakra(planets.get("Moon", 0.0), planets)
+
+    # C. Anka Yantras (Magic Squares for all 9 planets)
+    yantras = {
+        p: generate_navagraha_yantra(p)
+        for p in [
+            "Sun",
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Rahu",
+            "Ketu",
+        ]
+    }
+
+    # D. Traditional Prasna (Sample 108 Cowrie Pile and Selected Number Mapping)
+    # We use a theoretical pile sum 108: 33, 33, 42
+    prasna_seeds = {
+        "Sample_Ashtamangala_108_Pile": generate_ashtamangala_number(33, 33, 42),
+        "Navamsa_Number_Mapping": {
+            "1": calculate_navamsa_prasna_degree(1),
+            "54": calculate_navamsa_prasna_degree(54),
+            "108": calculate_navamsa_prasna_degree(108),
+        },
+    }
+
+    # E. Muhurta Engine (Current Moment Checks)
+    # Get current Panchanga indices for Panchaka Rahita
+    # We use the calculated panchanga from earlier block [4/10] if available,
+    # but here we'll re-extract or use current state.
+    tithi_idx = panchanga_data["Tithi"]["index"]
+    vara_idx = panchanga_data["Vara"]["index"] + 1  # 1-base
+    nak_idx = (int((planets["Moon"] * 60) // 800) % 27) + 1  # 1-base
+    lagna_idx = (int(asc / 30) % 12) + 1  # 1-base
+
+    panchaka = calculate_panchaka_rahita(tithi_idx, vara_idx, nak_idx, lagna_idx)
+    mahadoshas = check_21_mahadoshas(planets, asc, int(asc / 30))
+
+    # F. Ayadi Vastu Math (Geometric Occultism - Sthapatya Veda)
+    # Testing for a standard house plot of 45ft x 30ft
+    ayadi = calculate_ayadi_vargas(45.0, 30.0)
+
+    # G. Katapayadi Numerology (Precision Alphanumeric encoding)
+    # Applying the Right-to-Left (Ankaanam Vaamato Gatih) rule
+    katapayadi_val = get_katapayadi_number("Veda")
+
+    # H. Svara Shastra (Precision Breath cycles with Tithi/Paksha dependency)
+    svara = calculate_svara_shastra(
+        panchanga_data["sunrise_dt"],
+        birth_dt,
+        panchanga_data["Tithi"]["index"],
+        panchanga_data["Tithi"]["paksha"],
+    )
+
+    # I. Chogadiya, Hora, and Rahu Kaal (Unequal Hours & Precise Sequences)
+    # We estimate next sunrise as +24h for current logic
+    next_sr = panchanga_data["sunrise_dt"] + datetime.timedelta(days=1)
+    sunset_dt = panchanga_data["sunrise_dt"] + datetime.timedelta(hours=12)
+    # Fallback to 6 PM if ss not explicitly available as datetime
+    if "Sunset" in panchanga_data:
+        sunset_dt = panchanga_data["sunrise_dt"].replace(hour=18, minute=0, second=0)
+
+    hora = calculate_hora(
+        panchanga_data["sunrise_dt"],
+        sunset_dt,
+        next_sr,
+        birth_dt,
+        panchanga_data["Vara"]["index"],
+    )
+    chogadiya = calculate_chogadiya(
+        panchanga_data["sunrise_dt"],
+        sunset_dt,
+        next_sr,
+        birth_dt,
+        panchanga_data["Vara"]["index"],
+    )
+    bad_times = calculate_bad_times(
+        panchanga_data["sunrise_dt"], sunset_dt, panchanga_data["Vara"]["index"]
+    )
+
+    # I-b. Tarabala (Nakshatra Star Strength)
+    transit_nak_idx = nak_idx  # Current transit Moon Nakshatra
+    birth_nak_idx = nak_idx  # In natal chart, birth = transit at birth moment
+    tarabala = calculate_tarabala(birth_nak_idx, transit_nak_idx)
+
+    # I-c. Chandrabala (Lunar Strength for Muhurta)
+    birth_moon_sign = int(planets["Moon"] / 30) % 12  # 0-11
+    transit_moon_sign = birth_moon_sign  # At birth moment, transit = natal
+    chandrabala = calculate_chandrabala(birth_moon_sign, transit_moon_sign)
+
+    # I-d. Abhijit Muhurta (Universally Auspicious Window)
+    abhijit = calculate_abhijit_muhurta(panchanga_data["sunrise_dt"], sunset_dt)
+
+    # I-e. Vastu Purusha Mandala (9×9 Grid Analysis - sample 45x30 plot)
+    vastu_purusha = calculate_vastu_purusha_analysis(45.0, 30.0, "E")
+
+    # I-f. Prashna (Horary) Analysis
+    prashna_asc_sign = int(asc / 30) % 12
+    prashna_moon_sign = int(planets["Moon"] / 30) % 12
+    # Determine benefics in Kendra/Trikona from chart
+    benefic_planets = ["Jupiter", "Venus", "Mercury", "Moon"]
+    kendra_houses = [1, 4, 7, 10]
+    trikona_houses = [1, 5, 9]
+    dusthana_houses = [6, 8, 12]
+    malefic_list = ["Saturn", "Mars", "Rahu", "Ketu"]
+    # Simple Kendra/Trikona check based on planet sign vs Lagna sign
+    benefics_kendra = []
+    benefics_trikona = []
+    malefics_dusthana = []
+    for p_name in benefic_planets:
+        if p_name in planets:
+            p_sign = int(planets[p_name] / 30) % 12
+            house_from_lagna = ((p_sign - prashna_asc_sign) % 12) + 1
+            if house_from_lagna in kendra_houses:
+                benefics_kendra.append(p_name)
+            if house_from_lagna in trikona_houses:
+                benefics_trikona.append(p_name)
+    for p_name in malefic_list:
+        if p_name in planets:
+            p_sign = int(planets[p_name] / 30) % 12
+            house_from_lagna = ((p_sign - prashna_asc_sign) % 12) + 1
+            if house_from_lagna in dusthana_houses:
+                malefics_dusthana.append(p_name)
+
+    # Get active Nadi from Svara calculation
+    active_nadi = svara.get("system_1_nadi_dominance", {}).get(
+        "current_dominance", None
+    )
+
+    prashna = calculate_prashna_analysis(
+        asc_sign_idx=prashna_asc_sign,
+        moon_sign_idx=prashna_moon_sign,
+        question_number=None,  # No specific question number in natal chart
+        question_direction=None,
+        active_nadi=active_nadi,
+        planets_in_kendra=benefics_kendra,
+        planets_in_trikona=benefics_trikona,
+        malefics_in_dusthana=malefics_dusthana,
+        lagna_lord_sign_idx=None,
+    )
+
+    # J. Panchapakshi (The Five Birds Bio-Rhythms)
+    panchapakshi = calculate_panchapakshi(
+        birth_dt,
+        panchanga_data["sunrise_dt"],
+        sunset_dt,
+        next_sr,
+        panchanga_data["Nakshatra"]["pada"],  # Simple approximation for index?
+        panchanga_data["Tithi"]["paksha"] == "Shukla",
+        panchanga_data["Vara"]["index"],
+    )
+    # Correct nak index (1-27)
+    from astrology.constants import NAKSHATRA_NAMES
+
+    nak_idx = NAKSHATRA_NAMES.index(panchanga_data["Nakshatra"]["name"]) + 1
+    panchapakshi = calculate_panchapakshi(
+        birth_dt,
+        panchanga_data["sunrise_dt"],
+        sunset_dt,
+        next_sr,
+        nak_idx,
+        panchanga_data["Tithi"]["paksha"] == "Shukla",
+        panchanga_data["Vara"]["index"],
+    )
+
+    # K. Kunda Lagna (Birth Time Rectification Math)
+    kunda = calculate_kunda_lagna(asc)
+
+    # L. Nadi Amsa (D150) & Ardha Nadi Amsa (D300) Detailed
+    nadi_core = NadiSystem()
+    s_idx_asc = int(asc / 30)
+    s_type_asc = (
+        "Movable"
+        if s_idx_asc in [0, 3, 6, 9]
+        else ("Fixed" if s_idx_asc in [1, 4, 7, 10] else "Dual")
+    )
+    nadi_amsa_data = nadi_core.calculate_nadi_amsa(asc, s_type_asc)
+
+    d150_s, d150_deg = d150_nadi_amsha(asc)
+    d300_s, d300_deg = d300_ardha_nadi_amsha(asc)
+
+    export_generic_data(
+        "Occult_Calculations_Report",
+        {
+            "Sarvatobhadra_Chakra": sbc,
+            "Kota_Chakra": kota,
+            "Navagraha_Magic_Squares": yantras,
+            "Prasna_Mathematics": prasna_seeds,
+            "Muhurta_Engine": {
+                "Panchaka_Rahita": panchaka,
+                "Active_Mahadoshas": mahadoshas,
+                "Hora_Details": hora,
+                "Chogadiya": chogadiya,
+                "Rahu_Kala_Logic": bad_times,
+            },
+            "Ayadi_Vastu_Math": ayadi,
+            "Katapayadi_Numerology": katapayadi_val,
+            "Svara_Shastra_Precision": svara,
+            "Panchapakshi_Biorhythms": panchapakshi,
+            "Kunda_Lagna_Rectification": kunda,
+            "Nadi_Amsa_D150_Chart_Projection": {
+                "nadi_name": nadi_amsa_data["nadi_name"],
+                "nadi_index": nadi_amsa_data["nadi_index"],
+                "d150_varga_sign": ZODIAC_SIGNS[d150_s],
+                "d150_varga_degree": d150_deg,
+            },
+            "Ardha_Nadi_Amsa_D300_Chart_Projection": {
+                "d300_varga_sign": ZODIAC_SIGNS[d300_s],
+                "d300_varga_degree": d300_deg,
+            },
+        },
+    )
+
+    # -------------------------------------------------------------------------
+    # 14. Final Individual Natalia (Ayurveda & Gemology)
+    # -------------------------------------------------------------------------
+    print("[14/14] Calculating Medical Astrology & Gemology (Ratna Shastra)...")
+    from astrology.ayurveda import calculate_ayurvedic_profile
+    from astrology.gemology import calculate_comprehensive_gemstones
+
+    ayurvedic_profile = calculate_ayurvedic_profile(planets, asc, total_shadbala)
+
+    # Map house_lords_table to {int: str} format for gemology
+    mapped_lords = {}
+    for h in range(1, 13):
+        h_key = f"House_{h}"
+        if h_key in house_lords_table:
+            mapped_lords[h] = house_lords_table[h_key].get("lord", "")
+
+    ratna_data = calculate_comprehensive_gemstones(planets, asc, mapped_lords)
+
+    export_generic_data("Medical_Astrology_Report", ayurvedic_profile)
+    export_generic_data("Gemology_Ratna_Report", ratna_data)
+
+    # Export the remaining 4 Occult discipline reports individually
+    export_generic_data("Svara_Shastra_Report", svara)
+
+    muhurta = {
+        "Hora": hora,
+        "Chogadiya": chogadiya,
+        "Rahu_Kaal_Gulika_Yamaganda": bad_times,
+        "Panchaka_Rahita": panchaka,
+        "Mahadoshas": mahadoshas,
+        "Tarabala": tarabala,
+        "Chandrabala": chandrabala,
+        "Abhijit_Muhurta": abhijit,
+    }
+    vastu = {
+        "Ayadi_Shadvarga": ayadi,
+        "Vastu_Purusha_Mandala": vastu_purusha,
+    }
+
+    # Samhita (Mundane/Global Astrology) — Brihat Samhita
+    samhita = calculate_samhita_analysis(planets)
+    world_status = calculate_global_world_status(planets)
+
+    # 13. System Reports
+    export_generic_data("Muhurta_Report", muhurta)
+    export_generic_data("Vastu_Ayadi_Report", vastu)
+    export_generic_data("Prashna_Horary_Report", prashna)
+    export_generic_data("Samhita_Mundane_Report", samhita)
+    export_generic_data("Global_World_Status_Report", world_status)
+    export_generic_data("Katapayadi_Numerology_Report", katapayadi_val)
 
     print(
         "\n[SUCCESS] All astrological systems computed and exported to 'output/' directory."
