@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 2,
-    "prashna_lagna_name": "Mithuna (Gemini)",
-    "chhatra_rashi_idx": 8,
-    "chhatra_rashi_name": "Dhanu (Sagittarius)",
+    "prashna_lagna_idx": 4,
+    "prashna_lagna_name": "Simha (Leo)",
+    "chhatra_rashi_idx": 10,
+    "chhatra_rashi_name": "Kumbha (Aquarius)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -15,36 +15,34 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Sushumna (Both)",
-    "answer_tendency": "VOID \u2014 question dismissed",
-    "querent_condition": "Question is invalid or the querent is not serious",
-    "success_probability": "None \u2014 rephrase or re-time the question"
+    "active_nadi": "Left (Ida)",
+    "answer_tendency": "YES \u2014 favorable outcome",
+    "querent_condition": "Querent is calm, question relates to gentle/creative matters",
+    "success_probability": "High for constructive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Mithuna (Gemini)",
+    "prashna_lagna": "Simha (Leo)",
     "moon_sign": "Mithuna (Gemini)",
     "benefics_in_kendra": [
-      "Jupiter",
-      "Moon"
-    ],
-    "benefics_in_trikona": [
-      "Jupiter",
       "Venus",
-      "Mercury",
-      "Moon"
+      "Mercury"
     ],
-    "malefics_in_dusthana": [],
+    "benefics_in_trikona": [],
+    "malefics_in_dusthana": [
+      "Saturn"
+    ],
     "lagna_lord_dignity": "Unknown",
     "is_lagna_strong": true,
-    "are_malefics_contained": false
+    "are_malefics_contained": true
   },
   "system_6_prashna_verdict": {
-    "score": 3,
+    "score": 4,
     "max_score": 6,
-    "verdict": "MODERATELY FAVORABLE \u2014 outcome possible with effort",
+    "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
-      "Moon in 1th from Lagna (Kendra) \u2014 strong Prashna chart"
+      "Malefics contained in Dusthana \u2014 obstacles controlled",
+      "Ida Nadi active \u2014 favorable for gentle queries"
     ]
   },
   "reference_house_meanings": {

@@ -1,84 +1,193 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-02-26 14:42:41.478051",
+  "timestamp": "2026-02-26 18:02:16.471285",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
-    "is_solar_point_active": false,
-    "total_active_planetary_wars": 0
+    "is_solar_point_active": true,
+    "total_active_planetary_wars": 1
   },
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
-      "division": "North (Uttara)",
-      "affected_modern_regions": "Kashmir, Ladakh, Tibet, China",
-      "impact": "Crucial pivot",
-      "nakshatra_idx": 11
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 23,
+      "hierarchical_affected_regions": {
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+      },
+      "impact_category": "Malefic Pressure (Destructive)",
+      "predicted_consequences": [
+        "Severe destruction and hardship",
+        "Political instability and leadership crises",
+        "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+        "War, border conflicts, or military tension",
+        "Economic downturn and disruption of trade",
+        "Famine or agricultural failure"
+      ]
     },
     {
       "planet": "Moon",
-      "division": "East (P\u016brva)",
-      "affected_modern_regions": "Bengal, Odisha, Assam, SE Asia",
-      "impact": "Benefic influence",
-      "nakshatra_idx": 20
+      "kurma_direction": "West (Pa\u015bchima)",
+      "nakshatra_idx": 5,
+      "hierarchical_affected_regions": {
+        "global_regions": "Western Hemisphere, North America, Western Europe",
+        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
+        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)"
+      },
+      "impact_category": "Benefic Influence (Prosperity)",
+      "predicted_consequences": [
+        "Economic growth and prosperity",
+        "Agricultural success and food abundance",
+        "Peaceful relations and diplomatic success",
+        "Heavy but auspicious rainfall",
+        "Stability in leadership and public contentment",
+        "Flourishing of arts and culture"
+      ]
     },
     {
       "planet": "Mars",
-      "division": "North-West (V\u0101yavya)",
-      "affected_modern_regions": "Afghanistan, Central Asia",
-      "impact": "Malefic pressure",
-      "nakshatra_idx": 10
+      "kurma_direction": "East (P\u016brva)",
+      "nakshatra_idx": 22,
+      "hierarchical_affected_regions": {
+        "global_regions": "Eastern Hemisphere, East Asia, Far East",
+        "national_regions": "China, Japan, Koreas, Eastern Russia",
+        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
+      },
+      "impact_category": "Malefic Pressure (Destructive)",
+      "predicted_consequences": [
+        "Severe destruction and hardship",
+        "Political instability and leadership crises",
+        "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+        "War, border conflicts, or military tension",
+        "Economic downturn and disruption of trade",
+        "Famine or agricultural failure"
+      ]
     },
     {
       "planet": "Mercury",
-      "division": "North (Uttara)",
-      "affected_modern_regions": "Kashmir, Ladakh, Tibet, China",
-      "impact": "Benefic influence",
-      "nakshatra_idx": 12
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 24,
+      "hierarchical_affected_regions": {
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+      },
+      "impact_category": "Benefic Influence (Prosperity)",
+      "predicted_consequences": [
+        "Economic growth and prosperity",
+        "Agricultural success and food abundance",
+        "Peaceful relations and diplomatic success",
+        "Heavy but auspicious rainfall",
+        "Stability in leadership and public contentment",
+        "Flourishing of arts and culture"
+      ]
     },
     {
       "planet": "Jupiter",
-      "division": "West (Pa\u015bchima)",
-      "affected_modern_regions": "Rajasthan (W), Punjab (W), Pakistan, Iran",
-      "impact": "Benefic influence",
-      "nakshatra_idx": 7
+      "kurma_direction": "West (Pa\u015bchima)",
+      "nakshatra_idx": 6,
+      "hierarchical_affected_regions": {
+        "global_regions": "Western Hemisphere, North America, Western Europe",
+        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
+        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)"
+      },
+      "impact_category": "Benefic Influence (Prosperity)",
+      "predicted_consequences": [
+        "Economic growth and prosperity",
+        "Agricultural success and food abundance",
+        "Peaceful relations and diplomatic success",
+        "Heavy but auspicious rainfall",
+        "Stability in leadership and public contentment",
+        "Flourishing of arts and culture"
+      ]
     },
     {
       "planet": "Venus",
-      "division": "North-East (Ai\u015b\u0101nya)",
-      "affected_modern_regions": "NE India, Nepal, Bhutan",
-      "impact": "Benefic influence",
-      "nakshatra_idx": 14
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 24,
+      "hierarchical_affected_regions": {
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+      },
+      "impact_category": "Benefic Influence (Prosperity)",
+      "predicted_consequences": [
+        "Economic growth and prosperity",
+        "Agricultural success and food abundance",
+        "Peaceful relations and diplomatic success",
+        "Heavy but auspicious rainfall",
+        "Stability in leadership and public contentment",
+        "Flourishing of arts and culture"
+      ]
     },
     {
       "planet": "Saturn",
-      "division": "South-West (Nair\u1e5bta)",
-      "affected_modern_regions": "Gujarat, Maharashtra, SW Rajasthan",
-      "impact": "Malefic pressure",
-      "nakshatra_idx": 4
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 25,
+      "hierarchical_affected_regions": {
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+      },
+      "impact_category": "Malefic Pressure (Destructive)",
+      "predicted_consequences": [
+        "Severe destruction and hardship",
+        "Political instability and leadership crises",
+        "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+        "War, border conflicts, or military tension",
+        "Economic downturn and disruption of trade",
+        "Famine or agricultural failure"
+      ]
     },
     {
       "planet": "Rahu",
-      "division": "South-West (Nair\u1e5bta)",
-      "affected_modern_regions": "Gujarat, Maharashtra, SW Rajasthan",
-      "impact": "Malefic pressure",
-      "nakshatra_idx": 3
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 23,
+      "hierarchical_affected_regions": {
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+      },
+      "impact_category": "Malefic Pressure (Destructive)",
+      "predicted_consequences": [
+        "Severe destruction and hardship",
+        "Political instability and leadership crises",
+        "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+        "War, border conflicts, or military tension",
+        "Economic downturn and disruption of trade",
+        "Famine or agricultural failure"
+      ]
     },
     {
       "planet": "Ketu",
-      "division": "Central (Madhyade\u015ba)",
-      "affected_modern_regions": "Central India, MP, UP (Partial)",
-      "impact": "Malefic pressure",
-      "nakshatra_idx": 17
+      "kurma_direction": "North-West (V\u0101yavya)",
+      "nakshatra_idx": 10,
+      "hierarchical_affected_regions": {
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+      },
+      "impact_category": "Malefic Pressure (Destructive)",
+      "predicted_consequences": [
+        "Severe destruction and hardship",
+        "Political instability and leadership crises",
+        "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+        "War, border conflicts, or military tension",
+        "Economic downturn and disruption of trade",
+        "Famine or agricultural failure"
+      ]
     }
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "V\u0101yu",
+    "mandala_omens": "Dust storms, violent winds, dim sun",
+    "mandala_effect": "Crop failure, breathing issues, famine",
     "planetary_triggers": [
-      "Saturn in Airy Sign",
-      "Rahu in Earthy Sign"
+      "Mars in Airy Sign",
+      "Rahu in Airy Sign",
+      "Jupiter in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
     "planetary_pressure_score": 1.5
@@ -86,7 +195,7 @@
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
     "active_conception_markers": [
-      "Saturn in Airy Sign: Dry winds potentially obstructing delivery."
+      "Mercury-Venus Proximity: Sign of abundant cloud pregnancy."
     ],
     "note": "Cloud delivery expected ~195 days from current conception markers."
   },
@@ -118,9 +227,41 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [],
+  "active_planetary_wars": [
+    {
+      "is_yuddha": true,
+      "type": "Amsumardana",
+      "planets": [
+        "Mercury",
+        "Venus"
+      ],
+      "victor": "Venus",
+      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 2.4361
+    }
+  ],
   "eclipse_potential_analysis": {
-    "status": "No active solar eclipse configuration"
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 5",
+    "sign": "Kumbha",
+    "severity": "Severe",
+    "malefic_stress_level": 1,
+    "active_stressors": [
+      "Rahu in critical aspect (1.26 deg)"
+    ],
+    "affected_regions": [
+      "M\u0101\u1e47\u1e0davya",
+      "Tu\u1e63\u0101ra"
+    ],
+    "affected_peoples": [
+      "Water-men",
+      "Foreigners"
+    ],
+    "affected_crops": [
+      "Sugarcane"
+    ],
+    "general_effect": "Flooding, foreigner suffering",
+    "remedy_note": "Donations of specialized grains recommended for the affected sign."
   },
   "jupiter_saturn_junction": "Inactive"
 }

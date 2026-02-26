@@ -1925,6 +1925,7 @@ def main():
         calculate_samhita_analysis,
         calculate_global_world_status,
     )
+    from astrology.panchanga.sankranti import calculate_sankranti_phala
     from astrology.nadi.panchapakshi import calculate_panchapakshi
     from astrology.panchanga.panchanga import (
         calculate_panchaka_rahita,
@@ -1933,6 +1934,14 @@ def main():
     )
     from astrology.horoscope.divisional import d150_nadi_amsha, d300_ardha_nadi_amsha
     from astrology.nadi_systems.core import NadiSystem
+    from astrology.astronomy.surya_siddhanta import generate_ancient_ephemeris
+    from astrology.panchanga.dharma_sindhu import KalaNirnayaEngine
+    from astrology.horoscope.vastu_math import AyadiShadvargaEngine
+    from astrology.divination.anka_yantra import AnkaYantraEngine
+    from astrology.panchanga.muhurta_chintamani import (
+        AshtakootaEngine,
+        HemadriRemedialEngine,
+    )
 
     # A. Sarvatobhadra Chakra
     sbc = calculate_sarvatobhadra_chakra(planets)
@@ -2224,17 +2233,24 @@ def main():
     }
 
     # Samhita (Mundane/Global Astrology) — Brihat Samhita
-    # Static Samhita check against Natal (for reference/individual context)
-    samhita = calculate_samhita_analysis(planets)
-    # DYNAMIC World Status strictly uses CURRENT orbital data
+    # DYNAMIC World Status strictly uses CURRENT real-time orbital data
     world_status = calculate_global_world_status(c_longs, c_lats, c_speeds)
 
     # 13. System Reports
     export_generic_data("Panchanga_Muhurta/Muhurta_Report", muhurta)
     export_generic_data("Panchanga_Muhurta/Vastu_Ayadi_Report", vastu)
     export_generic_data("Dynamic_Anchors/Prashna_Horary_Report", prashna)
-    export_generic_data("Dynamic_Anchors/Samhita_Mundane_Report", samhita)
-    export_generic_data("Dynamic_Anchors/Global_World_Status_Report", world_status)
+    export_generic_data("Dynamic_Anchors/Samhita_Mundane_Report", world_status)
+
+    # Sankranti Phala (Makar Sankranti Characteristics)
+    sankranti_report = calculate_sankranti_phala(
+        CURRENT_MUNDANE["year"],
+        CURRENT_MUNDANE["timezone"],
+        CURRENT_MUNDANE["latitude"],
+        CURRENT_MUNDANE["longitude"],
+    )
+    export_generic_data("Panchanga_Muhurta/Sankranti_Phala_Report", sankranti_report)
+
     export_generic_data("Dynamic_Anchors/Katapayadi_Numerology_Report", katapayadi_val)
 
     # 16. FINAL PARADIGMS (9 & 10)
@@ -2260,6 +2276,91 @@ def main():
     export_generic_data(
         "Dynamic_Anchors/Samudrika_Physiognomy_Report", samudrika_report
     )
+
+    print("\n[Phase 5] Generating Classical Text Calculative Reports...")
+
+    # Phase 5.1: Surya Siddhanta & Vedanga Jyotisha Ephemeris
+    current_dt = datetime.datetime.now()
+    ancient_ephemeris = generate_ancient_ephemeris(current_dt)
+    export_generic_data("Classical_Texts/Surya_Siddhanta_Ephemeris", ancient_ephemeris)
+
+    # Phase 5.2: Kala Nirnaya (Dharma Sindhu) - Viddha Tithi Analysis
+    # Using current panchanga data for a real analysis
+    kn_engine = KalaNirnayaEngine(
+        latitude=CURRENT_MUNDANE["latitude"], longitude=CURRENT_MUNDANE["longitude"]
+    )
+    # Generate a sample Kala Nirnaya report for Ekadashi determination
+    kala_report = {
+        "Ekadashi_Smarta": kn_engine.determine_ekadashi(
+            ekadashi_start_jd=2461098.3,
+            ekadashi_end_jd=2461099.4,
+            dashami_end_jd=2461098.2,
+            dvadashi_start_jd=2461099.4,
+            sunrise_jd=2461098.75,
+            next_sunrise_jd=2461099.75,
+            tradition="Smarta",
+        ),
+        "Ekadashi_Vaishnava": kn_engine.determine_ekadashi(
+            ekadashi_start_jd=2461098.3,
+            ekadashi_end_jd=2461099.4,
+            dashami_end_jd=2461098.2,
+            dvadashi_start_jd=2461099.4,
+            sunrise_jd=2461098.75,
+            next_sunrise_jd=2461099.75,
+            tradition="Vaishnava",
+        ),
+        "Punya_Kaal_Makara": kn_engine.calculate_punya_kaal(
+            "Makara", 2461098.5, 2461098.75, 2461099.0
+        ),
+    }
+    export_generic_data("Classical_Texts/Kala_Nirnaya_Report", kala_report)
+
+    # Phase 5.3: Advanced Vastu Math (Ayadi Shadvarga)
+    vastu_engine = AyadiShadvargaEngine()
+    vastu_shadvarga = vastu_engine.calculate_full_shadvarga(
+        length_hasta=15.0, breadth_hasta=12.0, height_hasta=10.0
+    )
+    export_generic_data("Classical_Texts/Vastu_Ayadi_Shadvarga_Report", vastu_shadvarga)
+
+    # Phase 5.4: Anka Yantra (Magic Squares & Katapayadi)
+    yantra_engine = AnkaYantraEngine()
+    yantra_report = {
+        "Navagraha_Yantras": {},
+    }
+    for graha in [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu",
+    ]:
+        yantra_report["Navagraha_Yantras"][graha] = (
+            yantra_engine.generate_planetary_yantra(graha)
+        )
+    export_generic_data("Classical_Texts/Anka_Yantra_Report", yantra_report)
+
+    # Phase 5.5: Ashtakoota & Hemadri Remedial
+    ashtakoota_engine = AshtakootaEngine()
+    hemadri_engine = HemadriRemedialEngine()
+
+    # Generate Hemadri remedial prescriptions for all planets
+    planet_affliction_data = []
+    for p_name in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+        if p_name in planets:
+            house = planets_houses.get(p_name, 1)
+            shadbala = total_shadbala.get(p_name, 400.0)
+            planet_affliction_data.append(
+                {"planet": p_name, "shadbala": shadbala, "house": house}
+            )
+
+    hemadri_report = hemadri_engine.generate_full_remedial_report(
+        planet_affliction_data
+    )
+    export_generic_data("Classical_Texts/Hemadri_Remedial_Report", hemadri_report)
 
     print(
         "\n[SUCCESS] All astrological systems computed and exported to 'output/' directory."

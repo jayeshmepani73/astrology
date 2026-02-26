@@ -12,14 +12,17 @@ Fully Dynamic: Reflects current transits by default.
 from typing import Dict, Any, Optional, List
 import datetime
 import math
-from astrology.constants import ECLIPSE_EFFECTS_BY_SIGN, KURMA_NAKSHATRA_DIVISIONS, BHUKAMPA_MANDALAS, COMMODITY_RULES
+from astrology.constants import (
+    ECLIPSE_EFFECTS_BY_SIGN,
+    KURMA_CHAKRA_MAPPINGS,
+    KURMA_CHAKRA_PLANETARY_EFFECTS,
+    BHUKAMPA_MANDALAS,
+    COMMODITY_RULES,
+)
 
 # =============================================================================
 # DATA TABLES & CONSTANTS (EXTENDED & DYNAMIC)
 # =============================================================================
-
-
-
 
 
 # =============================================================================
@@ -142,37 +145,55 @@ def calculate_precise_graha_yuddha(
 def calculate_kurma_chakra_analysis(planets: Dict[str, float]) -> List[Dict[str, Any]]:
     """
     BS Ch. 14: Mapping transiting planets to geographical divisions via Nakshatra.
+    Expanded to Scalable Global Architecture.
     """
     results = []
+
+    # Pre-parse planetary effects for quick lookup
+    malefics = KURMA_CHAKRA_PLANETARY_EFFECTS["Malefics"]["planets"]
+    benefics = KURMA_CHAKRA_PLANETARY_EFFECTS["Benefics"]["planets"]
+    malefic_impacts = KURMA_CHAKRA_PLANETARY_EFFECTS["Malefics"]["impact_descriptors"]
+    benefic_impacts = KURMA_CHAKRA_PLANETARY_EFFECTS["Benefics"]["impact_descriptors"]
+
     for p_name, p_long in planets.items():
         # Get Nakshatra Index (0-26)
         nak_idx = int(p_long / (360 / 27)) % 27
 
         # Find which division this Nak belongs to
         affected_div = "Unknown"
-        modern_regions = "Global"
-        for div_name, info in KURMA_NAKSHATRA_DIVISIONS.items():
+        regions = {
+            "global_regions": "Global Analysis",
+            "national_regions": "Undetermined",
+            "local_regions": "Undetermined",
+        }
+
+        for div_name, info in KURMA_CHAKRA_MAPPINGS.items():
             if nak_idx in info["nak_indices"]:
                 affected_div = div_name
-                modern_regions = info["modern"]
+                regions["global_regions"] = info.get("global_regions", "")
+                regions["national_regions"] = info.get("national_regions", "")
+                regions["local_regions"] = info.get("local_regions", "")
                 break
 
-        # Determine nature of impact
-        nature = (
-            "Benefic influence"
-            if p_name in ["Jupiter", "Venus", "Moon", "Mercury"]
-            else "Malefic pressure"
-        )
-        if p_name == "Sun":
-            nature = "Crucial pivot"
+        # Determine highly-specific nature of impact
+        nature_label = "Neutral Influence"
+        detailed_impacts = []
+
+        if p_name in malefics:
+            nature_label = "Malefic Pressure (Destructive)"
+            detailed_impacts = malefic_impacts
+        elif p_name in benefics:
+            nature_label = "Benefic Influence (Prosperity)"
+            detailed_impacts = benefic_impacts
 
         results.append(
             {
                 "planet": p_name,
-                "division": affected_div,
-                "affected_modern_regions": modern_regions,
-                "impact": nature,
+                "kurma_direction": affected_div,
                 "nakshatra_idx": nak_idx,
+                "hierarchical_affected_regions": regions,
+                "impact_category": nature_label,
+                "predicted_consequences": detailed_impacts,
             }
         )
     return results

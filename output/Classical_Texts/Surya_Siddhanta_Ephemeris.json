@@ -1,0 +1,68 @@
+{
+  "Datetime_UTC": "2026-02-26 18:02:16",
+  "Julian_Day_UTC": 2461098.251574074,
+  "Surya_Siddhanta_Ahargana": 1872632.962037037,
+  "Vedanga_Jyotisha": {
+    "yuga_cycle": {
+      "yuga_year_name": "Parivatsara",
+      "yuga_year_index": 2,
+      "progress_within_year": 0.483502833
+    },
+    "tithi": {
+      "elapsed_tithis_in_yuga": 551.863054037,
+      "lunar_month_in_yuga": 19,
+      "tithi_number_in_month": 12,
+      "paksha": "Shukla",
+      "paksha_tithi": 12,
+      "tithi_fraction_elapsed": 0.863054037,
+      "is_kshaya_tithi": true,
+      "is_adhika_masa": false,
+      "tithi_duration_days": 0.983870968,
+      "kshaya_interval_days": 61.0
+    },
+    "nakshatra": {
+      "elapsed_nakshatras_in_yuga": 536.731325136,
+      "nakshatra_index": 23,
+      "nakshatra_name": "Shatabhisha",
+      "nakshatra_fraction_elapsed": 0.731325136,
+      "nakshatra_duration_days": 1.011608624
+    },
+    "constants": {
+      "civil_days_per_yuga": 1830,
+      "tithis_per_yuga": 1860,
+      "lunar_months_per_yuga": 62,
+      "sidereal_months_per_yuga": 67,
+      "adhika_masa_per_yuga": 2
+    }
+  },
+  "Planets": {
+    "Sun": {
+      "Madhyama_Graha_Mean_Lon": 312.018454436,
+      "Spashta_Graha_True_Lon": 313.794018452
+    },
+    "Moon": {
+      "Madhyama_Graha_Mean_Lon": 71.348980843,
+      "Spashta_Graha_True_Lon": 76.048551819
+    },
+    "Mars": {
+      "Madhyama_Graha_Mean_Lon": 295.96145619,
+      "Spashta_Graha_True_Lon": 300.777954075
+    },
+    "Mercury": {
+      "Madhyama_Graha_Mean_Lon": 89.660957947,
+      "Spashta_Graha_True_Lon": 325.270343518
+    },
+    "Jupiter": {
+      "Madhyama_Graha_Mean_Lon": 88.949667008,
+      "Spashta_Graha_True_Lon": 85.813117322
+    },
+    "Venus": {
+      "Madhyama_Graha_Mean_Lon": 352.149598609,
+      "Spashta_Graha_True_Lon": 329.653325938
+    },
+    "Saturn": {
+      "Madhyama_Graha_Mean_Lon": 339.550092785,
+      "Spashta_Graha_True_Lon": 330.024883676
+    }
+  }
+}

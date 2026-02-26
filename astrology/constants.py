@@ -2929,39 +2929,85 @@ BHUKAMPA_MANDALAS = {
 
 # BS Ch. 14: Kūrma Vibhāga (Nakshatra-based Geopolitical Mapping)
 # Each of 9 divisions maps to 3 Nakshatras
-KURMA_NAKSHATRA_DIVISIONS = {
+KURMA_CHAKRA_MAPPINGS = {
     "Central (Madhyadeśa)": {
-        "nak_indices": [17, 18, 19],
-        "modern": "Central India, MP, UP (Partial)",
+        "nak_indices": [17, 18, 19],  # Krittika, Rohini, Mrigashira
+        "global_regions": "Central parts of continents, Middle East, Central Africa",
+        "national_regions": "Central Asia, Egypt, Iraq, Saudi Arabia",
+        "local_regions": "Central India, Madhya Pradesh, Uttar Pradesh (partial), Delhi-NCR",
     },
     "East (Pūrva)": {
-        "nak_indices": [20, 21, 22],
-        "modern": "Bengal, Odisha, Assam, SE Asia",
+        "nak_indices": [20, 21, 22],  # Ardra, Punarvasu, Pushya
+        "global_regions": "Eastern Hemisphere, East Asia, Far East",
+        "national_regions": "China, Japan, Koreas, Eastern Russia",
+        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP",
     },
     "South-East (Āgneya)": {
-        "nak_indices": [23, 24, 25],
-        "modern": "Andhra, Odisha Coast",
+        "nak_indices": [23, 24, 25],  # Ashlesha, Magha, Purva Phalguni
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands",
     },
-    "South (Dakṣiṇa)": {"nak_indices": [26, 0, 1], "modern": "TN, Kerala, Sri Lanka"},
-    "South-West (Nairṛta)": {
-        "nak_indices": [2, 3, 4],
-        "modern": "Gujarat, Maharashtra, SW Rajasthan",
+    "South (Dakṣiṇa)": {
+        "nak_indices": [26, 0, 1],  # Uttara Phalguni, Hasta, Chitra
+        "global_regions": "Southern Hemisphere, South America, Southern Africa",
+        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
+        "local_regions": "Tamil Nadu, Kerala, Karnataka",
+    },
+    "South-West (Nairṛtha)": {
+        "nak_indices": [2, 3, 4],  # Swati, Vishakha, Anuradha
+        "global_regions": "South-Western borders, South-West Africa",
+        "national_regions": "Brazil, Argentina, West African nations",
+        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)",
     },
     "West (Paśchima)": {
-        "nak_indices": [5, 6, 7],
-        "modern": "Rajasthan (W), Punjab (W), Pakistan, Iran",
+        "nak_indices": [5, 6, 7],  # Jyeshtha, Mula, Purva Ashadha
+        "global_regions": "Western Hemisphere, North America, Western Europe",
+        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
+        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)",
     },
     "North-West (Vāyavya)": {
-        "nak_indices": [8, 9, 10],
-        "modern": "Afghanistan, Central Asia",
+        "nak_indices": [8, 9, 10],  # Uttara Ashadha, Shravana, Dhanishta
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders",
     },
     "North (Uttara)": {
-        "nak_indices": [11, 12, 13],
-        "modern": "Kashmir, Ladakh, Tibet, China",
+        "nak_indices": [11, 12, 13],  # Shatabhisha, Purva Bhadrapada, Uttara Bhadrapada
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet",
     },
     "North-East (Aiśānya)": {
-        "nak_indices": [14, 15, 16],
-        "modern": "NE India, Nepal, Bhutan",
+        "nak_indices": [14, 15, 16],  # Revati, Ashwini, Bharani
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh",
+    },
+}
+
+KURMA_CHAKRA_PLANETARY_EFFECTS = {
+    "Malefics": {
+        "planets": ["Saturn", "Mars", "Rahu", "Ketu", "Sun"],
+        "impact_descriptors": [
+            "Severe destruction and hardship",
+            "Political instability and leadership crises",
+            "High risk of natural disasters (earthquakes, tremors, tsunamis)",
+            "War, border conflicts, or military tension",
+            "Economic downturn and disruption of trade",
+            "Famine or agricultural failure",
+        ],
+    },
+    "Benefics": {
+        "planets": ["Jupiter", "Venus", "Mercury", "Moon"],
+        "impact_descriptors": [
+            "Economic growth and prosperity",
+            "Agricultural success and food abundance",
+            "Peaceful relations and diplomatic success",
+            "Heavy but auspicious rainfall",
+            "Stability in leadership and public contentment",
+            "Flourishing of arts and culture",
+        ],
     },
 }
 
@@ -3491,3 +3537,482 @@ OUTER_DEITIES_32 = [
     "Aditi",
     "Diti",
 ]
+
+# ==============================================================================
+# SANKRANTI PHALA (MUHURTA CHINTAMANI)
+# ==============================================================================
+# ==============================================================================
+# SANKRANTI PHALA (MUHURTA CHINTAMANI / DHARMASINDHU)
+# Fully precise implementation reflecting Nakshatra, Karana, Tithi, and Vara logic.
+# ==============================================================================
+
+# 1. Names based on Weekday (Sun=0 to Sat=6)
+SANKRANTI_NAMES_VARA = {
+    0: {
+        "name": "Ghora",
+        "prediction": "Extremely harsh and severe. Unyielding leadership, strict and oppressive laws, potential droughts, and an overall difficult survival year for the common masses. Leaders exhibit a lack of empathy, focusing entirely on state power and militarization over public welfare.",
+    },
+    1: {
+        "name": "Dhvankshi",
+        "prediction": "A period marked by deception, shadows, and mental instability among the populace. Increased crime rates, widespread confusion regarding government policies, and potential scandals involving high-ranking officials. The public sphere is clouded by misinformation and lack of clarity.",
+    },
+    2: {
+        "name": "Mahodari",
+        "prediction": "Translates to 'large-bellied', symbolizing insatiable greed. This indicates rampant inflation, corporate hoarding of essential resources, and severe economic disparities. While billionaires and massive corporations prosper greatly, the working class struggles to meet daily nutritional and financial needs.",
+    },
+    3: {
+        "name": "Manda",
+        "prediction": "Signifies a highly sluggish, delayed, but ultimately stable period. Bureaucracy moves at a glacial pace, and economic growth is extremely slow. However, this slowness prevents major catastrophic collisions, requiring immense patience from the public. Long-term investments fare better than short-term trading.",
+    },
+    4: {
+        "name": "Mandakini",
+        "prediction": "Represents a soft, gentle, and steadily flowing energy similar to a calm, holy river. It brings a slow spreading of auspiciousness, spiritual awakening, and steady, sustainable economic growth. The period favors scholars, religious leaders, and those involved in traditional healing and education.",
+    },
+    5: {
+        "name": "Mishra",
+        "prediction": "A highly mixed and fluctuating bag of results. The year brings a blend of sudden economic windfalls and unexpected diplomatic crises. Weather patterns will be highly unpredictable, affecting agriculture. Geopolitically, there will be a heavy reliance on compromises and constantly shifting alliances.",
+    },
+    6: {
+        "name": "Rakshasi",
+        "prediction": "A fiercely demonic and destructive energy warning of intense, aggressive warfare and widespread cruelty. Warns of major geographical and political upheavals, violent border clashes, and a surge in dictatorial power grabs. It brings immense suffering to the masses and a complete breakdown of diplomatic relations.",
+    },
+}
+
+# 2. Principal Vehicle (Vahana) based on KARANA (1 to 11 recurring sequence)
+SANKRANTI_VEHICLE_KARANA = {
+    "Bava": {
+        "name": "Simha (Lion)",
+        "prediction": "The lion embodies fierce, apex-predator royalty and absolute power. As a Sankranti vehicle, it strongly indicates that geopolitical leaders will roar with authority, displaying aggressive war-mongering tendencies and refusing to back down from border disputes. National defense budgets will skyrocket, and draconian laws may be enacted to maintain strict order. While the state appears unbreakably strong to external enemies, the internal populace may feel the heavy, uncompromising paw of their rulers.",
+    },
+    "Balava": {
+        "name": "Vyaghra (Tiger)",
+        "prediction": "The tiger symbolizes stealth, solitary power, and sudden, devastating strikes. In mundane astrology, this warns of unpredictable terrorist attacks, unannounced economic sanctions, and sudden diplomatic betrayals. The market forces become wild and untamed, with fierce competition leading to corporate takeovers. The political climate becomes highly volatile, where sudden actions replace planned, diplomatic discourse.",
+    },
+    "Kaulava": {
+        "name": "Varaaha (Boar)",
+        "prediction": "The boar represents the unearthing of deep-rooted issues and the aggressive pursuit of hidden wealth. It signifies a period of massive infrastructural digging, unearthing of historical scandals, and a heavy focus on mining and oil exploration. Agriculturally, root crops will see immense yields. However, it also indicates stubborn, head-down geopolitical standoffs where parties refuse to negotiate, much like a charging boar.",
+    },
+    "Taitila": {
+        "name": "Gardabha (Donkey)",
+        "prediction": "The donkey symbolizes extreme burden, slow movement, and a lack of refinement. When it is the Sankranti vehicle, it foreshadows an incredibly difficult year for the working class and daily wage laborers, who will bear the heavy brunt of economic downturns. Societal progress completely stalls, and there is a pervasive atmosphere of laziness and bureaucratic apathy among the ruling elite. It points towards a general economic slowdown and a lack of significant national achievements.",
+    },
+    "Gara": {
+        "name": "Gaja (Elephant)",
+        "prediction": "The elephant is the classic symbol of majestic royal procession, immense strength, and long-term memory. It acts as an incredibly auspicious sign for the nation, promising massive, though slow-moving, economic growth and unparalleled structural stability. It brings abundant, timely rainfall ensuring excellent agricultural harvests. Governance, guided by deep wisdom and long-term planning, leads to prosperity and satisfaction among the general public.",
+    },
+    "Vanija": {
+        "name": "Vrisha (Bull)",
+        "prediction": "The bull signifies raw agricultural power, fertility, and a stubborn adherence to traditional societal structures. It indicates a massive boom in the stock market (bullish trends) and substantial prosperity for the farming and dairy sectors. Politically, conservative and orthodox values will dominate the national narrative. The workforce becomes highly productive, driving steady, reliable GDP growth with a focus on tangible assets rather than speculative investments.",
+    },
+    "Vishti": {
+        "name": "Ashwa (Horse)",
+        "prediction": "The horse represents incredible speed, stamina, and swift transportation. As a vehicle, it dictates a year defined by very rapid technological advancements, booming aerospace industries, and high-speed infrastructural developments. Geopolitically, it warns of extremely swift military deployments and fast-paced, highly volatile trade negotiations. The pace of life accelerates dramatically, bringing prosperity but also high societal stress and burnout.",
+    },
+    "Shakuni": {
+        "name": "Kaka (Crow)",
+        "prediction": "The crow is a classic omen of scavenging, illness, and communication from the underworld. It is a highly inauspicious vehicle that warns of the widespread transmission of diseases, pestilence affecting crops, and public dissatisfaction. Political scavenging becomes the norm, with leaders capitalizing on tragedies. It indicates an atmosphere of paranoia, espionage, and the spread of dark, malicious rumors across the continent.",
+    },
+    "Chatushpada": {
+        "name": "Vrisha (Bull)",
+        "prediction": "The bull signifies raw agricultural power, fertility, and a stubborn adherence to traditional societal structures. It indicates a massive boom in the stock market (bullish trends) and substantial prosperity for the farming and dairy sectors. Politically, conservative and orthodox values will dominate the national narrative. The workforce becomes highly productive, driving steady, reliable GDP growth with a focus on tangible assets rather than speculative investments.",
+    },
+    "Naga": {
+        "name": "Sarpa (Serpent)",
+        "prediction": "The serpent points to hidden agendas, underground wealth, poison, and shedding of the old. It symbolizes a period rife with international espionage, state-sponsored assassinations, and secret diplomatic treaties. Economically, it can bring sudden discoveries of underground wealth like oil or rare earth minerals. However, it also warns of biological hazards, toxic leaks, and a general atmosphere of political deceit and betrayal.",
+    },
+    "Kintughna": {
+        "name": "Ashwa (Horse)",
+        "prediction": "The horse represents incredible speed, stamina, and swift transportation. As a vehicle, it dictates a year defined by very rapid technological advancements, booming aerospace industries, and high-speed infrastructural developments. Geopolitically, it warns of extremely swift military deployments and fast-paced, highly volatile trade negotiations. The pace of life accelerates dramatically, bringing prosperity but also high societal stress and burnout.",
+    },
+}
+
+# 3. Clothes (Vastra) based on Day of Week ruling planet color
+SANKRANTI_VASTRA_VARA = {
+    0: {
+        "name": "Rakta (Red)",
+        "prediction": "Red symbolizes surging energy, celebration, but primarily intense passion and aggression. In mundane terms, a Red Vastra year warns of literal bloodshed, heightened military conflicts, surgical strikes, and a sharp spike in fatal accidents. Inflation rates will aggressively rise. Societally, it signifies a highly spiritual yet volatile period where the energy of the masses is easily ignited into protests or revolutions.",
+    },
+    1: {
+        "name": "Shukla (White)",
+        "prediction": "White strongly signifies peace, purity, and diplomatic resolutions. When Sankranti dons white, nations will actively pursue de-escalation of conflicts and sign historic peace treaties. Economically, it promises massive prosperity in the dairy, silver, and educational sectors. The general public mood leans towards spiritual balance, devotion, and a cooling of previously heated political rhetorics.",
+    },
+    2: {
+        "name": "Rakta (Red)",
+        "prediction": "Red symbolizes surging energy, celebration, but primarily intense passion and aggression. In mundane terms, a Red Vastra year warns of literal bloodshed, heightened military conflicts, surgical strikes, and a sharp spike in fatal accidents. Inflation rates will aggressively rise. Societally, it signifies a highly spiritual yet volatile period where the energy of the masses is easily ignited into protests or revolutions.",
+    },
+    3: {
+        "name": "Pita/Harita (Yellow/Green)",
+        "prediction": "A dual-colored attire representing both the Sun's bright warmth and the Earth's fertility. Yellow is considered extremely auspicious, symbolizing an abundant agricultural harvest, environmental focus, and a major revival of Dharmic and cultural traditions. It attracts the blessings of nature, resulting in overflowing granaries, highly positive economic indicators, and a general aura of natural abundance.",
+    },
+    4: {
+        "name": "Pita (Yellow)",
+        "prediction": "Pure yellow signifies the unbridled grace of Jupiter and the Sun. This is an incredibly auspicious period indicating a massive boom in gold, banking, and financial markets. It strongly favors scholars, universities, and religious institutions. The government will enact beneficial educational frameworks, and there will be an overarching atmosphere of societal contentment and intellectual growth.",
+    },
+    5: {
+        "name": "Shukla/Chitra (White/Multicolor)",
+        "prediction": "A dazzling, multicolored appearance focuses strongly on the arts, entertainment, luxury, and fashion industries. There will be a massive surge in female empowerment movements and leadership. Diplomatic relations will be handled with high elegance and cultural exchange. It indicates a wealthy society deeply immersed in artistic pursuit, glamorous events, and the acquisition of luxury goods.",
+    },
+    6: {
+        "name": "Krishna (Black/Blue)",
+        "prediction": "Black is a highly nuanced color in Sankranti lore. While traditionally warning of sorrow, disease, and the unearthing of dark political secrets, it also acts as a powerful shield that absorbs the harshness of the elements. It indicates a booming demand for deep-earth commodities like iron, coal, and oil. The period demands immense practicality, endurance, and grounding to survive cold, harsh economic realities.",
+    },
+}
+
+# 4. Food (Bhakshana) based on Nakshatra Category
+# 1=Fixed(Dhruva), 2=Soft(Mridu), 3=Swift(Kshipra), 4=Cruel(Ugra), 5=Movable(Chara), 6=Sharp(Tikshna), 7=Mixed(Mishra)
+SANKRANTI_BHAKSHANA_NAK_CATEGORY = {
+    1: {
+        "name": "Apupa (Pua/Sweets)",
+        "prediction": "Signifies a society indulging in extreme luxury, celebration, and culinary delights. Sugarcane and bakery industries will see unprecedented economic booms. The general populace will experience a joyous, stable period marked by continuous festivity, weddings, and high consumer spending on non-essential, comforting goods.",
+    },
+    2: {
+        "name": "Paayasa (Kheer)",
+        "prediction": "Represents the ultimate traditional offering of sweetness and dairy. It promises incredible abundance for dairy farmers and the widespread availability of pure nourishment. The healthcare sector shifts focus towards wellness, Ayurveda, and preventative healing. A societal sweetness prevails, smoothing over past political or communal frictions.",
+    },
+    3: {
+        "name": "Dugdha (Milk)",
+        "prediction": "Milk signifies raw, liquid vitality and foundation. A year of milk indicates major national programs aimed at child nourishment, maternal health, and rapid transportation of essential goods. While dairy prospers immensely, it also implies a society that needs nurturing and tender care from its leadership.",
+    },
+    4: {
+        "name": "Dahi (Curd)",
+        "prediction": "Curd symbolizes the fermentation, cooling, and solidifying of elements. It points to a necessary cooling off of previously red-hot international geopolitical tensions. While some domestic relationships or trade pacts may 'sour' slightly during the transition, the ultimate result is a satisfying stability and settling of the domestic economy.",
+    },
+    5: {
+        "name": "Odana (Rice/Khichdi)",
+        "prediction": "A mixed dish of rice and lentils highlights a survivalist yet nourishing period. The nation's primary focus will shift intensely toward agricultural output, food security, and combating seasonal viral shifts through traditional Ayurvedic healing. The government will likely prioritize staple grain production and distribution to ensure no citizen goes hungry.",
+    },
+    6: {
+        "name": "Mamsa (Meat/Spicy)",
+        "prediction": "A harsh, purely survival-driven indicator. It acts as a severe warning of potential famine conditions, severe droughts affecting crop yields, and possible loss of national livestock due to disease. The economy shifts to a stark, bare-minimum survival mode, and martial law or military rationing of resources is a distinct possibility.",
+    },
+    7: {
+        "name": "Ghrita (Ghee)",
+        "prediction": "Ghee is the fuel of sacred fires and supreme wealth. This points to a year of massive religious spending, the performance of enormous national Yagnas (rituals), and unbridled wealth accumulation at the very top of society. It also heralds a highly fertile period, both demographically and agriculturally, though it may trigger lipid-related health crises among the elite.",
+    },
+}
+
+# 5. Caste (Varna/Jati) based on Navamsha Sign of the Moon (Nakshatra Pada)
+# Water=Brahmin, Fire=Kshatriya, Earth=Vaishya, Air=Shudra
+SANKRANTI_CASTE_NAVAMSHA = {
+    "Water": {
+        "name": "Brahmin",
+        "prediction": "The ruling intellectual class—scientists, supreme court judges, religious leaders, and leading scholars—will completely dictate national policy. Laws passed this year will focus heavily on educational reform, ethical frameworks, and scientific research. However, it risks creating an overly theoretical governance that ignores practical implementation.",
+    },
+    "Fire": {
+        "name": "Kshatriya",
+        "prediction": "Military generals, defense contractors, and bold, aggressive political leaders will take absolute center stage. The nation's budget will heavily pivot towards defense, border security, and law enforcement. The executive branch will wield immense power, often choosing swift, forceful action over prolonged democratic debate.",
+    },
+    "Earth": {
+        "name": "Vaishya",
+        "prediction": "Corporate billionaires, stock market manipulators, merchant guilds, and central bankers are the true rulers of the year. Every major national decision will be weighed entirely on its GDP impact. Trade treaties dominate foreign policy. While this creates massive wealth generation, it completely subjugates environmental and labor concerns.",
+    },
+    "Air": {
+        "name": "Shudra",
+        "prediction": "The working class, labor unions, gig-economy workers, and the general foundational masses will rise to become the most impactful voice in the nation. Mass strikes, unionization efforts, and populist political movements will dictate the terms for the elites. It is a year of the common people demanding their rightful share of the nation's progress.",
+    },
+}
+
+# 6. Posture (Avastha) based on Tithi Category
+# As per texts, Rikta=Standing, Purna=Sitting.
+SANKRANTI_AVASTHA_TITHI = {
+    "Nanda": {
+        "name": "Sitting (Upavishta)",
+        "prediction": "A state of deliberation, consolidation of power, and stable, seated governance.",
+    },
+    "Bhadra": {
+        "name": "Sitting (Upavishta)",
+        "prediction": "Focus on public welfare, judicial stability, and seating new legislation.",
+    },
+    "Jaya": {
+        "name": "Sitting (Upavishta)",
+        "prediction": "Completion of major projects and a resting phase of satisfaction and review.",
+    },
+    "Rikta": {
+        "name": "Standing (Urdhwa)",
+        "prediction": "The ruling forces are hyper-alert, active, and ready for immediate action or confrontation.",
+    },
+    "Purna": {
+        "name": "Sitting (Upavishta)",
+        "prediction": "A state of fulfilled treasury, total consolidation, and deep economic stability.",
+    },
+}
+
+# Minor Attributes mapped to Weekday (0:Sun to 6:Sat)
+SANKRANTI_AYUDHA_VARA = {
+    0: {
+        "name": "Khadga (Sword)",
+        "prediction": "Open combat, cutting of diplomatic ties, and decisive, sharp governmental actions.",
+    },
+    1: {
+        "name": "Paasha (Noose)",
+        "prediction": "Entrapment, secret arrests, political scandals, and economic strangulation/sanctions.",
+    },
+    2: {
+        "name": "Shula (Spear)",
+        "prediction": "Piercing pain, border skirmishes, and definitive strikes against enemies.",
+    },
+    3: {
+        "name": "Gada (Club)",
+        "prediction": "Stronger national defense, upholding honor against border conflicts, inflation in heavy machinery.",
+    },
+    4: {
+        "name": "Dhanush (Bow)",
+        "prediction": "Long-range planning, aerospace/missile defense focus, and achieving goals from a distance.",
+    },
+    5: {
+        "name": "Vajra (Thunderbolt)",
+        "prediction": "Sudden, shocking events, electrical/technological breakthroughs, and unpredictable weather.",
+    },
+    6: {
+        "name": "Parigha (Iron Mace)",
+        "prediction": "Blunt force trauma, destruction of property, crushing of rebellions, and harsh realities.",
+    },
+}
+
+SANKRANTI_LEPANA_VARA = {
+    0: {
+        "name": "Raktachandana (Red Sandal)",
+        "prediction": "Rising medical costs, intense passions, and high activity in defense sectors.",
+    },
+    1: {
+        "name": "Kasturi (Musk)",
+        "prediction": "A pervasive focus on luxury, arts, emotional ties, and sensual satisfaction.",
+    },
+    2: {
+        "name": "Kunkuma (Saffron)",
+        "prediction": "Rapid spread of orthodox religious sentiments and nationalistic fervor.",
+    },
+    3: {
+        "name": "Gorochana (Yellow Pigment)",
+        "prediction": "Creation of a protective aura, boom in Ayurvedic healing, and widespread auspicious events.",
+    },
+    4: {
+        "name": "Chandana (Sandalwood)",
+        "prediction": "A spread of peace, spiritual calm, and cooling appeasement policies to settle unrest.",
+    },
+    5: {
+        "name": "Kasturi (Musk)",
+        "prediction": "High society indulgence, growth in cosmetic industries, and pleasure-seeking trends.",
+    },
+    6: {
+        "name": "Kajjala (Collyrium)",
+        "prediction": "Spread of dark secrets, espionage, focus on the occult, and rise in pollution.",
+    },
+}
+
+SANKRANTI_BHUSHANA_VARA = {
+    0: {
+        "name": "Manikya (Ruby)",
+        "prediction": "Strong focus on restoring royal prestige and strengthening central government authority.",
+    },
+    1: {
+        "name": "Mukta (Pearl)",
+        "prediction": "Emphasis on water resources, mass emotional wellbeing, and soft foreign policy.",
+    },
+    2: {
+        "name": "Pravala (Coral)",
+        "prediction": "Surge in military expenditure, real estate deals, and heavy infrastructure development.",
+    },
+    3: {
+        "name": "Marakata (Emerald)",
+        "prediction": "Massive boom in financial markets, trade, journalism, and sweeping educational reforms.",
+    },
+    4: {
+        "name": "Pushparaga (Topaz)",
+        "prediction": "Expansion of religion and spirituality, banking sector prosperity, and demand for ethics.",
+    },
+    5: {
+        "name": "Vajra (Diamond)",
+        "prediction": "Boom in the luxury sector, entertainment, women's empowerment, and cinema industries.",
+    },
+    6: {
+        "name": "Nila (Sapphire)",
+        "prediction": "Focus on strict labor laws, mining, heavy industries, and highly structured progress.",
+    },
+}
+
+SANKRANTI_PUSHPA_VARA = {
+    0: {
+        "name": "Padma (Lotus)",
+        "prediction": "Symbolizes the rise of national glory, purity amidst geopolitical mud, and spiritual awakening.",
+    },
+    1: {
+        "name": "Kumuda (White Lily)",
+        "prediction": "Represents purity, lunar calm, and a period where night-time economies prosper.",
+    },
+    2: {
+        "name": "Japa (Hibiscus)",
+        "prediction": "Indicates the worshipping of fierce deities, aggressive nationalism, and forceful assertions.",
+    },
+    3: {
+        "name": "Champaka (Champa)",
+        "prediction": "Brings sweetness in diplomatic ties, focus on perfumery aesthetics, and joyful alliances.",
+    },
+    4: {
+        "name": "Malti (Jasmine)",
+        "prediction": "Highlights traditional celebrations, gentle economic progress, and a peaceful societal mood.",
+    },
+    5: {
+        "name": "Mendhi",
+        "prediction": "A surge in marriages, auspicious ceremonies, and a booming event-planning industry.",
+    },
+    6: {
+        "name": "Neelkamal (Blue Lotus)",
+        "prediction": "Focus turns to the occult, philosophical studies, and slow-blooming scientific results.",
+    },
+}
+
+SANKRANTI_PATRA_VARA = {
+    0: {
+        "name": "Tamra (Copper)",
+        "prediction": "Signifies a strict focus on public health, traditional medicine, and enduring foundational strength.",
+    },
+    1: {
+        "name": "Rajata (Silver)",
+        "prediction": "Indicates an increase in cash liquidity, dairy surplus, and general economic fairness.",
+    },
+    2: {
+        "name": "Tamra (Copper)",
+        "prediction": "Strict focus on public health, traditional medicine, and enduring foundational strength.",
+    },
+    3: {
+        "name": "Kamsya (Bronze)",
+        "prediction": "Represents middle-class stability, balanced economic growth, and practical utility.",
+    },
+    4: {
+        "name": "Suvarna (Gold)",
+        "prediction": "Extreme wealth accumulation at the top, high inflation for luxury goods, and an elite economy.",
+    },
+    5: {
+        "name": "Rajata (Silver)",
+        "prediction": "Increase in cash liquidity, dairy surplus, and general economic fairness.",
+    },
+    6: {
+        "name": "Lauha (Iron/Earthen)",
+        "prediction": "Focus shifts to heavy machinery, dealing with labor shortages, and surviving struggles.",
+    },
+}
+
+SANKRANTI_PAANA_VARA = {
+    0: {
+        "name": "Jala (Water)",
+        "prediction": "Focus on basic hydration, potential water scarcity issues or heavy floods depending on location.",
+    },
+    1: {
+        "name": "Ikshurasa (Sugarcane Juice)",
+        "prediction": "Sweetness in society, excellent agricultural yield of cash crops, and general satisfaction.",
+    },
+    2: {
+        "name": "Madya (Wine/Liquor)",
+        "prediction": "Rise in intoxication, moral decline, potential pharmaceutical growth but societal stress.",
+    },
+    3: {
+        "name": "Dugdha (Milk)",
+        "prediction": "Prosperity for dairy farmers, focus on children's health, and pure nourishment for the masses.",
+    },
+    4: {
+        "name": "Madhu (Honey)",
+        "prediction": "High medicinal focus, natural wealth, sweetness in diplomatic speech, and healing.",
+    },
+    5: {
+        "name": "Takra (Buttermilk)",
+        "prediction": "Cooling off of international tempers, agricultural satisfaction, and easy policies.",
+    },
+    6: {
+        "name": "Taila (Oil)",
+        "prediction": "Extremely high demand and prices for crude oil and edible oils. Potential international oil crises.",
+    },
+}
+
+SANKRANTI_CHATRA_VARA = {
+    0: {
+        "name": "Tamra (Copper)",
+        "prediction": "A protective shield of traditional medicine and aggressive law enforcement covering the state.",
+    },
+    1: {
+        "name": "Mukti (Pearl)",
+        "prediction": "Protection from oceanic storms and a general emotional safety net for the public.",
+    },
+    2: {
+        "name": "Rakta (Red)",
+        "prediction": "A shield of war-footing militarization, aggressive defensive postures, and martial law.",
+    },
+    3: {
+        "name": "Suvarna (Gold)",
+        "prediction": "The ruling class consolidates power and wealth, providing an elitist protective economic umbrella.",
+    },
+    4: {
+        "name": "Pushpa (Floral)",
+        "prediction": "Environmental protection policies and soft-power diplomacy act as the state's main defense.",
+    },
+    5: {
+        "name": "Rajata (Silver)",
+        "prediction": "Economic protectionism, focus on liquidity, and social welfare programs shielding the poor.",
+    },
+    6: {
+        "name": "Krishna (Black)",
+        "prediction": "Dark times requiring severe rationing, protection against famine, and a focus on bare survival.",
+    },
+}
+
+SANKRANTI_GAMAN_VARA = {
+    0: {
+        "name": "East",
+        "prediction": "Geopolitical shifts occur where the entity travels. The Eastern regions will face turmoil or sudden loss.",
+    },
+    1: {
+        "name": "South-West",
+        "prediction": "Turmoil or forced changes will impact the South-Western territories or borders.",
+    },
+    2: {
+        "name": "South",
+        "prediction": "Major destructive changes or upheavals will concentrate in the Southern hemisphere or states.",
+    },
+    3: {
+        "name": "West",
+        "prediction": "Geopolitical tension, struggles, and significant transformative pressure will fall upon Western nations.",
+    },
+    4: {
+        "name": "North",
+        "prediction": "Changes and potential turmoil will be focused on Northern border regions and geopolitical entities.",
+    },
+    5: {
+        "name": "South-East",
+        "prediction": "Focus of disruption and forced change shifts to South-Eastern nations and territories.",
+    },
+    6: {
+        "name": "North-West",
+        "prediction": "Heavy turmoil, border clashes, or political instability expected in the North-Western regions.",
+    },
+}
+
+SANKRANTI_DRISHTI_VARA = {
+    0: {
+        "name": "North-West",
+        "prediction": "The North-Western regions will experience relative peace, happiness, and targeted development.",
+    },
+    1: {
+        "name": "North-East",
+        "prediction": "The North-Eastern lands will see spiritual awakening and financial prosperity.",
+    },
+    2: {
+        "name": "North",
+        "prediction": "Northern border regions and states will experience a period of happiness, calm, and economic focus.",
+    },
+    3: {
+        "name": "East",
+        "prediction": "The Eastern nations and states will benefit from structural stability and economic treaties.",
+    },
+    4: {
+        "name": "South",
+        "prediction": "The Southern hemisphere and southern states will see increased focus and prosperity.",
+    },
+    5: {
+        "name": "North-West",
+        "prediction": "The North-Western areas will enjoy artistic and agricultural booming.",
+    },
+    6: {
+        "name": "South-East",
+        "prediction": "The South-Eastern regions will see heavy industrial and infrastructural investments.",
+    },
+}
