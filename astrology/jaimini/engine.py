@@ -1,7 +1,7 @@
 
 from astronomy.ephemeris import normalize, to_dms
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
-from astrology.yogas.utils import get_planet_dignity
+from astrology.utils import get_planet_dignity
 
 # ==============================================================================
 # KARAKAS

@@ -31,7 +31,7 @@ from astrology.horoscope.divisional import divisional
 from astrology.horoscope.relationships import compound_relation, own_signs_of
 
 # Re-use logic from other modules to reduce LOC
-from astrology.yogas.utils import get_moolatrikona_status
+from astrology.utils import get_moolatrikona_status
 from astrology.horoscope.bhava_chalit import _drishti_value_curve, _visesha_drishti_bonus
 
 

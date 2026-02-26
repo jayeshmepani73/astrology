@@ -583,7 +583,7 @@ def main():
     muntha_cur = calculate_muntha(int(asc / 30), current_year - BIRTH["year"])
 
     # Natal Asc Lord
-    from astrology.yogas.utils import get_sign_lord
+    from astrology.utils import get_sign_lord
 
     natal_asc_lord = get_sign_lord(int(asc / 30))
 
@@ -916,7 +916,7 @@ def main():
 
     # --- 10b. Dispositor Chains ---
     print("  Calculating Dispositor Chains...")
-    from astrology.yogas.utils import get_dispositor
+    from astrology.utils import get_dispositor
 
     dispositor_chains = {}
     final_dispositors = set()
@@ -1259,7 +1259,7 @@ def main():
     print(
         "  Exporting Planetary Analysis (Dignity, Classifications, Functional Nature)..."
     )
-    from astrology.yogas.utils import (
+    from astrology.utils import (
         get_planet_dignity,
         get_functional_nature,
         is_vargottama,
@@ -1378,7 +1378,7 @@ def main():
     # NEW: House Lords Table
     # -------------------------------------------------------------------------
     print("  Exporting House Lords Table...")
-    from astrology.yogas.utils import get_house_lord
+    from astrology.utils import get_house_lord
 
     house_lords_table = {}
     for h in range(1, 13):
@@ -1538,7 +1538,7 @@ def main():
     # NEW: Nadi Connections (Trine & Opposition Pairs)
     # -------------------------------------------------------------------------
     print("  Exporting Nadi Connections...")
-    from astrology.yogas.utils import check_nadi_trine_connection, check_nadi_opposition
+    from astrology.utils import check_nadi_trine_connection, check_nadi_opposition
 
     nadi_trines = []
     nadi_oppositions = []
@@ -1562,7 +1562,7 @@ def main():
     # NEW: Tajika Aspect Pairs (Ithasala & Eshapha)
     # -------------------------------------------------------------------------
     print("  Exporting Tajika Aspect Pairs...")
-    from astrology.yogas.utils import get_tajika_aspect, check_ithasala, check_eshapha
+    from astrology.utils import get_tajika_aspect, check_ithasala, check_eshapha
 
     tajika_pairs = {}
     tajika_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]

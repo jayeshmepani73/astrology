@@ -4,7 +4,7 @@ from astrology.horoscope.divisional import d3_drekkana, d9_navamsa
 from astrology.core import get_house_num_from_lagna, get_sign
 from astrology.strengths.combustion import is_combust
 from astrology.horoscope.aspects import get_aspects_to_planet
-from astrology.yogas.utils import get_planet_dignity
+from astrology.utils import get_planet_dignity
 
 PLANET_DOSHAS = {
     "Sun": "Pitta (Fire/Bile)",

@@ -4,7 +4,7 @@ import os
 # Ensure project root is in path
 sys.path.append(os.getcwd())
 
-from astrology.yogas.utils import is_enemy_sign, check_yoga_condition, get_node_sign_quality_bphs, get_planetary_relationship, PARASHARA_RELATIONSHIPS
+from astrology.utils import is_enemy_sign, check_yoga_condition, get_node_sign_quality_bphs, get_planetary_relationship, PARASHARA_RELATIONSHIPS
 
 def test_utils():
     print("Testing BPHS Utils...")

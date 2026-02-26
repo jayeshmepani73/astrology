@@ -74,7 +74,7 @@ def kp_sub_and_sublord(lon_deg):
 # ==============================================================================
 
 def get_node_agents(planets, h_map):
-    from astrology.yogas.utils import get_sign_lord, get_sign, get_aspects_to_planet, is_conjunct
+    from astrology.utils import get_sign_lord, get_sign, get_aspects_to_planet, is_conjunct
     agents = {"Rahu": set(), "Ketu": set()}
     for node in ["Rahu", "Ketu"]:
         if node not in planets: continue
@@ -147,7 +147,7 @@ def calculate_kp_ruling_planets(planets, ascendant, dt, lat, lon, retrograde_pla
     - Sign Lord: Node in the sign of an RP.
     Nodes are considered stronger than the planets they replace/represent.
     """
-    from astrology.yogas.utils import get_sign_lord, is_conjunct, get_sign
+    from astrology.utils import get_sign_lord, is_conjunct, get_sign
     from astrology.kp.aspects import calculate_planetary_aspects
     
     dl = get_day_lord(dt, lat, lon)

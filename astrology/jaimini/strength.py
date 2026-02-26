@@ -4,7 +4,7 @@ Jaimini Sources of Strength (BPHS/Jaimini Sutras)
 Determines the stronger of two signs/planets.
 """
 
-from astrology.yogas.utils import (
+from astrology.utils import (
     get_sign, get_house_num_from_lagna, get_sign_lord, get_planet_dignity
 )
 from astrology.constants import (

@@ -8,7 +8,7 @@ sys.path.append(project_root)
 sys.path.append(os.path.join(project_root, "tests/scripts/debug"))
 
 from astronomy.ephemeris import normalize
-from astrology.yogas.utils import (
+from astrology.utils import (
     get_moolatrikona_status, 
     check_kendra, check_trikona, check_upachaya, check_dusthana,
     check_panapara, check_apoklima, check_trishadaya, check_maraka,

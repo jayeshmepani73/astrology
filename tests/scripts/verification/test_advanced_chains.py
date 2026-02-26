@@ -6,7 +6,7 @@ project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../..
 sys.path.append(project_root)
 sys.path.append(os.path.join(project_root, "tests/scripts/debug"))
 
-from astrology.yogas.utils import (
+from astrology.utils import (
     get_dispositor_chain, 
     get_nakshatra_lord,
     get_dispositor

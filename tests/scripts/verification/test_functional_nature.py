@@ -1,6 +1,6 @@
 import json
 from astrology.constants import PLANETS_LIST, ZODIAC_SIGNS
-from astrology.yogas.utils import get_functional_nature
+from astrology.utils import get_functional_nature
 
 results = {}
 for i, sign in enumerate(ZODIAC_SIGNS):

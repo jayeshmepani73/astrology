@@ -17,7 +17,7 @@ old_results = {
 }
 
 # Real old heuristic (from user's previous code, not the updated one)
-from astrology.yogas.utils import BPHS_FUNCTIONAL_NATURE
+from astrology.utils import BPHS_FUNCTIONAL_NATURE
 from astrology.constants import ZODIAC_SIGNS
 import sys
 

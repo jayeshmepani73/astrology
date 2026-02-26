@@ -14,7 +14,7 @@ from astrology.constants import (
     NATURAL_MALEFICS,
     NATURAL_BENEFICS,
 )
-from astrology.yogas.utils import get_planet_dignity, get_house_num_from_lagna
+from astrology.utils import get_planet_dignity, get_house_num_from_lagna
 from astrology.strengths.shadbala import ShadbalaCalculator
 import math
 

@@ -3,7 +3,7 @@ import os
 import re
 
 sys.path.append(os.getcwd())
-from astrology.yogas.utils import PARASHARA_RELATIONSHIPS, NODE_RELATIONSHIPS, SIGN_LORDS
+from astrology.utils import PARASHARA_RELATIONSHIPS, NODE_RELATIONSHIPS, SIGN_LORDS
 
 # Map for Exalted/Debilitated to override simple Friend/Enemy logic
 EXALTED_DEBILITATED = {

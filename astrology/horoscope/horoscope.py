@@ -21,7 +21,7 @@ from astrology.constants import (
     FRIENDLY_SIGNS_MAPPING,
     PYTHAGOREAN_CHARMAP,
 )
-from astrology.yogas.utils import get_functional_nature
+from astrology.utils import get_functional_nature
 
 
 # ==============================================================================

@@ -1,6 +1,6 @@
 import json
 import os
-from .utils import (
+from astrology.utils import (
     get_sign,
     get_house_num_from_lagna,
     get_sign_lord,
@@ -2076,7 +2076,7 @@ class YogaVerifier:
             s9 = get_sign(l9_lon)
             s10 = get_sign(l10_lon)
             # Find lords of these signs
-            from astrology.yogas.utils import SIGN_LORDS
+            from astrology.utils import SIGN_LORDS
 
             lord_s9 = SIGN_LORDS[s9] if s9 < 12 else None
             lord_s10 = SIGN_LORDS[s10] if s10 < 12 else None
@@ -3756,7 +3756,7 @@ class YogaVerifier:
 
                 def get_rashi_aspects(s):
                     # s is 0-based index
-                    from .utils import check_movable, check_fixed, check_dual
+                    from astrology.utils import check_movable, check_fixed, check_dual
 
                     aspects = []
                     if check_movable(
@@ -4324,7 +4324,7 @@ class YogaVerifier:
             return False
 
         d9_moon_sign = int(d9_moon_pos / 30)
-        from astrology.yogas.utils import SIGN_LORDS
+        from astrology.utils import SIGN_LORDS
 
         navamsa_lord = SIGN_LORDS[d9_moon_sign]
 
@@ -4499,7 +4499,7 @@ class YogaVerifier:
         h8_from_kk = (karakamsa + 7) % 12
 
         # Lord of 8th from Karakamsha = Maheshwara
-        from astrology.yogas.utils import SIGN_LORDS
+        from astrology.utils import SIGN_LORDS
 
         maheshwara_planet = SIGN_LORDS[h8_from_kk]
 
@@ -4627,7 +4627,7 @@ class YogaVerifier:
         # We need to calc UL.
         # Arudha of 12th House.
         try:
-            from astrology.yogas.utils import get_arudha
+            from astrology.utils import get_arudha
 
             ul_sign = get_arudha(12, ctx["asc_sign"], ctx["planets"])
 
@@ -4642,7 +4642,7 @@ class YogaVerifier:
 
             # Aspect (Rashi Drishti)
             # Use strict Jaimini aspect logic
-            from astrology.yogas.utils import get_rashi_aspects
+            from astrology.utils import get_rashi_aspects
 
             aspecting_signs = get_rashi_aspects(ul_sign)
             for s in aspecting_signs:
@@ -4765,7 +4765,7 @@ class YogaVerifier:
 
     def _check_kendra_kona_rajayoga(self, ctx):
         # Kendra/Kona Rajayoga: Kendra Lord and Trikona Lord conjunct or mutually aspect.
-        from astrology.yogas.utils import SIGN_LORDS
+        from astrology.utils import SIGN_LORDS
 
         kendra_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 4, 7, 10]]
         trikona_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 5, 9]]

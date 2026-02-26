@@ -2,7 +2,7 @@ from typing import Dict, Any, List
 from .core import NadiSystem
 from astrology.constants import VIMSHOTTARI_ORDER, DASHA_YEARS
 from astronomy.ephemeris import to_dms
-from astrology.yogas.utils import check_nadi_trine_connection, check_nadi_opposition
+from astrology.utils import check_nadi_trine_connection, check_nadi_opposition
 from astrology.panchanga.panchanga import get_nakshatra_info
 
 class SageNadi(NadiSystem):

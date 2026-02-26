@@ -13,7 +13,7 @@ from astrology.satyacharya.engine import determine_satyacharya_birth_star, calcu
 from astrology.bhrigu.engine import get_bhrigu_permutation_keys
 from astrology.points import compute_all_upagrahas
 from astrology.shadbala import ShadbalaCalculator
-from astrology.yogas.utils import get_planet_dignity
+from astrology.utils import get_planet_dignity
 
 def test_satyacharya():
     print("\n--- Testing Satyacharya System ---")

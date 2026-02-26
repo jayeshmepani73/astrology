@@ -3,7 +3,7 @@
 Jaimini Yogada & Yogas
 """
 
-from astrology.yogas.utils import get_sign, get_house_num_from_lagna, get_sign_lord, check_aspect_by_planet
+from astrology.utils import get_sign, get_house_num_from_lagna, get_sign_lord, check_aspect_by_planet
 from astrology.jaimini.strength import get_sign_strength_details
 from astrology.constants import JAIMINI_RASHI_ASPECTS
 

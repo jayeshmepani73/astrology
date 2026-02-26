@@ -284,7 +284,7 @@ def calculate_satyacharya_longevity(
     as per Satyacharya's unique contribution.
     """
     from astrology.core import get_sign, get_sign_lon
-    from astrology.yogas.utils import is_vargottama, get_planet_dignity
+    from astrology.utils import is_vargottama, get_planet_dignity
     
     # Needs D9 and D1 for Vargottama/Own Navamsa check
     # If varga_charts not provided, we can't do full checks.

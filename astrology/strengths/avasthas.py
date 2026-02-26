@@ -1,7 +1,7 @@
 
 import math
 
-from astrology.yogas.utils import get_sign, get_house_num_from_lagna, get_navamsa_sign
+from astrology.utils import get_sign, get_house_num_from_lagna, get_navamsa_sign
 from astrology.constants import (
     PLANETS_LIST, EXALTATION_SIGNS, DEBILITATION_SIGNS,
     ODD_SIGNS, EVEN_SIGNS, MOOLATRIKONA_SIGNS,
@@ -63,7 +63,7 @@ def get_jagradadi_avastha(planet, lon, planets):
     - Swapna (Dreaming): Friend or Neutral Sign.
     - Nidra (Sleeping): Enemy or Debilitation Sign.
     """
-    from astrology.yogas.utils import get_planet_dignity
+    from astrology.utils import get_planet_dignity
     
     dignity = get_planet_dignity(planet, lon)
     
@@ -274,7 +274,7 @@ def get_lajjitadi_avasthas(planet, lon, planets, asc_lon, houses_map=None):
     5. Mudita (Delighted): In Friend sign, or with Friend/Jupiter, or aspected by Friend.
     6. Kshobhita (Agitated): With Sun, or with Enemy, or aspected by Enemy.
     """
-    from astrology.yogas.utils import (
+    from astrology.utils import (
         get_house_num_from_lagna, get_planet_dignity, get_sign, 
         check_conjunction, check_aspect_by_planet
     )
@@ -432,7 +432,7 @@ def get_deeptadi_avastha(planet, lon, planets):
     Computes Deeptadi Avasthas (9 States).
     Deepta, Svastha, Pramudita, Shanta, Dina, Duhkhita, Vikala, Khala, Kopi.
     """
-    from astrology.yogas.utils import get_planet_dignity, check_conjunction
+    from astrology.utils import get_planet_dignity, check_conjunction
     from astrology.constants import NATURAL_MALEFICS
     
     # 1. Deepta (Exalted)

@@ -10,7 +10,7 @@ sys.path.append(os.path.join(project_root, "tests/scripts/debug"))
 
 from config import BIRTH
 from astronomy.ephemeris import get_planets, get_ascendant
-from astrology.yogas.utils import (
+from astrology.utils import (
     get_sign, get_degree_in_sign, get_house_num_from_lagna,
     get_nakshatra, get_nakshatra_lord,
     get_planet_dignity, get_functional_nature,

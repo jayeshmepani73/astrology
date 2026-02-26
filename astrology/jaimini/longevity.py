@@ -3,7 +3,7 @@
 Jaimini Longevity (Brahma, Rudra, Maheshwara)
 """
 
-from astrology.yogas.utils import get_sign, get_house_num_from_lagna, get_sign_lord, get_planet_dignity
+from astrology.utils import get_sign, get_house_num_from_lagna, get_sign_lord, get_planet_dignity
 from astrology.jaimini.strength import find_stronger_sign, get_sign_occupants
 from astrology.jaimini import chara_karakas
 from astrology.constants import PLANETS_LIST
@@ -155,7 +155,7 @@ def calculate_jaimini_3pair_longevity(planets, asc_lon, hl_lon):
     Returns: 'Short', 'Middle', or 'Long'.
     """
     from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
-    from astrology.yogas.utils import get_house_lord
+    from astrology.utils import get_house_lord
     
     def _get_type(s_idx):
         if s_idx in MOVABLE_SIGNS: return "Movable"

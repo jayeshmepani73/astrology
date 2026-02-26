@@ -12,7 +12,7 @@ The Bhṛgu system relies on the specific permutation of planetary positions
 
 from typing import Dict, List, Any
 from astrology.core import get_sign
-from astrology.yogas.utils import get_house_num_from_lagna
+from astrology.utils import get_house_num_from_lagna
 from astrology.constants import ZODIAC_SIGNS
 
 # Standard Bhrigu Planet Order

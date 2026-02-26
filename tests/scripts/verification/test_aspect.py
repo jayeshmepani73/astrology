@@ -4,7 +4,7 @@ import os
 sys.path.append(os.path.abspath("."))
 sys.path.append(os.path.abspath("tests/scripts/debug"))
 
-from astrology.yogas.utils import get_aspects_to_planet
+from astrology.utils import get_aspects_to_planet
 from astrology.yogas.engine import YogaVerifier
 
 # Mock Context

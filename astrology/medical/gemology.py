@@ -3,7 +3,7 @@ from astrology.constants import ZODIAC_SIGNS, NATURAL_MALEFICS
 from astrology.core import get_sign, get_house_num_from_lagna
 from astrology.strengths.combustion import is_combust
 from astrology.horoscope.aspects import get_aspects_to_planet
-from astrology.yogas.utils import get_planet_dignity, get_functional_nature
+from astrology.utils import get_planet_dignity, get_functional_nature
 from astrology.constants import GEMSTONES, ANTAGONISTIC_GEMS, UPARATNAS, WEARING_RITUALS
 
 

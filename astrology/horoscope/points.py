@@ -295,7 +295,7 @@ def calculate_sphutas(planets, asc_lon, gulika_lon):
 
 def get_sudarshana_chakra(asc_lon, planet_positions):
     from astrology.core import get_sign
-    from astrology.yogas.utils import get_house_num_from_lagna
+    from astrology.utils import get_house_num_from_lagna
 
     def _chart(ref):
         rs = get_sign(ref)
@@ -332,7 +332,7 @@ def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
 
 def get_bhrigu_bindu_info(bindu_lon, asc_lon):
     from astrology.core import get_sign
-    from astrology.yogas.utils import get_house_num_from_lagna
+    from astrology.utils import get_house_num_from_lagna
 
     s = get_sign(bindu_lon)
     return {

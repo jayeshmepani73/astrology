@@ -9,7 +9,7 @@ from astrology.constants import (
     KCD_YEARS, SAVYA_NAKS, SAVYA_SEQS, AP_SEQS,
     NAK_SPAN_DEG as NAK_SPAN, TOTAL_DASHA_YEARS as TOTAL_DASHA_YEARS
 )
-from astrology.yogas.utils import get_sign, get_planet_dignity, get_functional_nature, get_house_num_from_lagna
+from astrology.utils import get_sign, get_planet_dignity, get_functional_nature, get_house_num_from_lagna
 from astrology.horoscope.divisional import divisional
 
 # ==============================================================================
