@@ -27,37 +27,8 @@ from astrology.strengths.shadbala import ShadbalaCalculator
 from astrology.panchanga.panchanga import get_nakshatra_info
 
 # Deep Exaltation Degrees (Paramoucha)
-DEEP_EXALTATION = {
-    "Sun": 10.0,
-    "Moon": 3.0,
-    "Mars": 28.0,
-    "Mercury": 15.0,
-    "Jupiter": 5.0,
-    "Venus": 27.0,
-    "Saturn": 20.0
-}
 
-# Deep Debilitation Degrees (Paramaneecha) - Exaltation + 180
-DEEP_DEBILITATION = {
-    "Sun": 190.0,
-    "Moon": 183.0,
-    "Mars": 208.0,
-    "Mercury": 195.0,
-    "Jupiter": 185.0,
-    "Venus": 207.0,
-    "Saturn": 200.0
-}
-
-# Maximum Rays at Deep Exaltation
-MAX_RAYS = {
-    "Sun": 10.0,
-    "Moon": 9.0,
-    "Mars": 5.0,
-    "Mercury": 5.0,
-    "Jupiter": 7.0,
-    "Venus": 8.0,
-    "Saturn": 5.0
-}
+from astrology.constants import DEEP_EXALTATION, DEEP_DEBILITATION, MAX_RAYS
 
 def determine_satyacharya_birth_star(
     planets: Dict[str, float],

@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-02-26 18:02:16.471285",
+  "timestamp": "2026-02-26 18:32:16.815806",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -238,7 +238,7 @@
       "victor": "Venus",
       "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
       "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 2.4361
+      "separation_deg": 2.4093
     }
   ],
   "eclipse_potential_analysis": {
@@ -247,7 +247,7 @@
     "severity": "Severe",
     "malefic_stress_level": 1,
     "active_stressors": [
-      "Rahu in critical aspect (1.26 deg)"
+      "Rahu in critical aspect (1.24 deg)"
     ],
     "affected_regions": [
       "M\u0101\u1e47\u1e0davya",

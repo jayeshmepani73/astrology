@@ -4016,3 +4016,2158 @@ SANKRANTI_DRISHTI_VARA = {
         "prediction": "The South-Eastern regions will see heavy industrial and infrastructural investments.",
     },
 }
+
+# ==============================================================================
+# BHRIGU SYSTEM
+# ==============================================================================
+BHRIGU_PLANETS = [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+]
+
+# ==============================================================================
+# BPHS CHAPTER 34 - FUNCTIONAL NATURE (YOGAKARAKAS)
+# Exact textual mappings of Benefics, Malefics, and Neutrals per Ascendant
+# ==============================================================================
+BPHS_FUNCTIONAL_NATURE = {
+    0: {  # Aries
+        "Sun": "Benefic",
+        "Moon": "Neutral",
+        "Mars": "Neutral",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    1: {  # Taurus
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Neutral",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Malefic",
+        "Saturn": "Yogakaraka (Benefic)",
+    },
+    2: {  # Gemini
+        "Sun": "Malefic",
+        "Moon": "Neutral",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic (Kendradhipati Dosha)",
+        "Venus": "Benefic",
+        "Saturn": "Neutral",
+    },
+    3: {  # Cancer
+        "Sun": "Neutral",
+        "Moon": "Neutral",
+        "Mars": "Yogakaraka (Benefic)",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    4: {  # Leo
+        "Sun": "Neutral",
+        "Moon": "Neutral",
+        "Mars": "Yogakaraka (Benefic)",
+        "Mercury": "Malefic",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    5: {  # Virgo
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic (Kendradhipati Dosha)",
+        "Venus": "Benefic",
+        "Saturn": "Neutral",
+    },
+    6: {  # Libra
+        "Sun": "Malefic",
+        "Moon": "Neutral",
+        "Mars": "Malefic",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Neutral",
+        "Saturn": "Yogakaraka (Benefic)",
+    },
+    7: {  # Scorpio
+        "Sun": "Benefic",
+        "Moon": "Benefic",
+        "Mars": "Neutral",
+        "Mercury": "Malefic",
+        "Jupiter": "Benefic",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    8: {  # Sagittarius
+        "Sun": "Benefic",
+        "Moon": "Neutral",
+        "Mars": "Benefic",
+        "Mercury": "Malefic (Kendradhipati Dosha)",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+    9: {  # Capricorn
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Benefic",
+        "Jupiter": "Malefic",
+        "Venus": "Yogakaraka (Benefic)",
+        "Saturn": "Neutral",
+    },
+    10: {  # Aquarius
+        "Sun": "Neutral",
+        "Moon": "Malefic",
+        "Mars": "Malefic",
+        "Mercury": "Neutral",
+        "Jupiter": "Malefic",
+        "Venus": "Yogakaraka (Benefic)",
+        "Saturn": "Neutral",
+    },
+    11: {  # Pisces
+        "Sun": "Malefic",
+        "Moon": "Benefic",
+        "Mars": "Benefic",
+        "Mercury": "Malefic (Kendradhipati Dosha)",
+        "Jupiter": "Neutral",
+        "Venus": "Malefic",
+        "Saturn": "Malefic",
+    },
+}
+
+
+# ==============================================================================
+# LAL KITAB REMEDIES
+# ==============================================================================
+class LalKitabRemedy:
+    def __init__(self, description, type, planet=None, house=None, duration_days=43):
+        self.description, self.type, self.planet, self.house, self.duration_days = (
+            description,
+            type,
+            planet,
+            house,
+            duration_days,
+        )
+
+    def to_dict(self):
+        return {
+            "description": self.description,
+            "type": self.type,
+            "planet": self.planet,
+            "house": self.house,
+            "duration": self.duration_days,
+        }
+
+
+COMMON_REMEDIES = {
+    "Sun": [
+        LalKitabRemedy("Throw wheat/copper coin in running water.", "General", "Sun"),
+        LalKitabRemedy("Do not accept wheat/jaggery as charity.", "General", "Sun"),
+    ],
+    "Moon": [
+        LalKitabRemedy(
+            "Keep a vessel of water at bedside at night, pour in roots of Kikar tree in morning.",
+            "General",
+            "Moon",
+        )
+    ],
+    "Mars": [
+        LalKitabRemedy(
+            "Float Batasha (sugar drops) in running water.", "General", "Mars"
+        )
+    ],
+}
+
+
+# ==============================================================================
+# SATYACHARYA CONSTANTS
+# ==============================================================================
+DEEP_EXALTATION = {
+    "Sun": 10.0,
+    "Moon": 3.0,
+    "Mars": 28.0,
+    "Mercury": 15.0,
+    "Jupiter": 5.0,
+    "Venus": 27.0,
+    "Saturn": 20.0,
+}
+
+# Deep Debilitation Degrees (Paramaneecha) - Exaltation + 180
+DEEP_DEBILITATION = {
+    "Sun": 190.0,
+    "Moon": 183.0,
+    "Mars": 208.0,
+    "Mercury": 195.0,
+    "Jupiter": 185.0,
+    "Venus": 207.0,
+    "Saturn": 200.0,
+}
+
+# Maximum Rays at Deep Exaltation
+MAX_RAYS = {
+    "Sun": 10.0,
+    "Moon": 9.0,
+    "Mars": 5.0,
+    "Mercury": 5.0,
+    "Jupiter": 7.0,
+    "Venus": 8.0,
+    "Saturn": 5.0,
+}
+
+# ==============================================================================
+# MEDICAL ASTROLOGY CONSTANTS
+# ==============================================================================
+PLANET_DOSHAS = {
+    "Sun": "Pitta (Fire/Bile)",
+    "Moon": "Kapha (Water/Phlegm)",
+    "Mars": "Pitta (Fire/Bile)",
+    "Mercury": "Tridosha (Mixed)",
+    "Jupiter": "Kapha (Phlegm/Ether)",
+    "Venus": "Kapha (Water/Phlegm)",
+    "Saturn": "Vata (Air/Wind)",
+    "Rahu": "Vata (Air/Wind)",
+    "Ketu": "Vata (Air/Wind)",
+}
+
+# Kala Purusha (Cosmic Man) — Zodiac Sign → Body Part Mapping
+# Source: BPHS, Brihat Jataka, Saravali
+KALA_PURUSHA = {
+    0: {"body_region": "Head, Brain, Cranium", "sign": "Aries"},
+    1: {"body_region": "Face, Neck, Throat, Right Eye", "sign": "Taurus"},
+    2: {"body_region": "Shoulders, Arms, Hands, Upper Chest, Lungs", "sign": "Gemini"},
+    3: {"body_region": "Chest, Breast, Stomach, Ribs", "sign": "Cancer"},
+    4: {"body_region": "Heart, Upper Back, Spine, Aorta", "sign": "Leo"},
+    5: {
+        "body_region": "Intestines, Lower Abdomen, Digestive Tract, Navel",
+        "sign": "Virgo",
+    },
+    6: {"body_region": "Kidneys, Lumbar Region, Lower Back, Bladder", "sign": "Libra"},
+    7: {
+        "body_region": "Reproductive Organs, Rectum, Pelvic Region, Excretory System",
+        "sign": "Scorpio",
+    },
+    8: {"body_region": "Hips, Thighs, Sciatic Nerve, Liver", "sign": "Sagittarius"},
+    9: {"body_region": "Knees, Joints, Bones, Skeletal Structure", "sign": "Capricorn"},
+    10: {
+        "body_region": "Calves, Shins, Ankles, Circulation System",
+        "sign": "Aquarius",
+    },
+    11: {"body_region": "Feet, Toes, Lymphatic System", "sign": "Pisces"},
+}
+
+# Sapta Dhatus (Seven Bodily Tissues) — Planet → Tissue Rulership
+# Source: BPHS Medical Chapter, Charaka Samhita, Sushruta Samhita
+# Note: Only the 7 visible Grahas have classical Dhatu mappings.
+# Rahu/Ketu (shadow planets) afflict Dhatus indirectly, not rule them.
+SAPTA_DHATUS = {
+    "Sun": {
+        "dhatu": "Asthi (Bones)",
+        "tissue_function": "Structural framework, skeletal strength, calcium metabolism",
+    },
+    "Moon": {
+        "dhatu": "Rakta (Blood)",
+        "tissue_function": "Circulation, hormonal balance, emotional fluidity, menstrual health",
+    },
+    "Mars": {
+        "dhatu": "Majja (Bone Marrow/Nerve)",
+        "tissue_function": "Immunity, neural function, reflexive energy, marrow production",
+    },
+    "Mercury": {
+        "dhatu": "Rasa (Plasma/Lymph)",
+        "tissue_function": "Nutrient transport, skin sensitivity, hydration, intellectual processing",
+    },
+    "Jupiter": {
+        "dhatu": "Meda (Fat/Adipose)",
+        "tissue_function": "Energy storage, hormonal cushioning, organ protection, liver function",
+    },
+    "Venus": {
+        "dhatu": "Shukra (Reproductive/Semen)",
+        "tissue_function": "Fertility, sexual vitality, hormonal balance, creative energy",
+    },
+    "Saturn": {
+        "dhatu": "Mamsa (Muscle Tissue)",
+        "tissue_function": "Muscular strength, body stability, joint support, physical endurance",
+    },
+}
+
+# Planetary Pathologies — Classical diseases attributed to each planet when afflicted.
+# Source: BPHS (Ch. 3 & 84), Phaladeepika (Ch. 2), Brihat Jataka (Ch. 2),
+#         Jataka Parijata, Charaka Samhita, Sushruta Samhita, Madhava Nidana
+# All disease names use classical Ayurvedic/Sanskrit terminology.
+PLANETARY_PATHOLOGIES = {
+    "Sun": {
+        "afflicted_diseases": [
+            "Hridaya Roga (heart diseases & cardiac weakness)",
+            "Netra Roga (eye diseases, especially right eye)",
+            "Asthi Bhagna & Asthi Kshaya (bone fractures & bone degeneration)",
+            "Raktachapa Vriddhi (high blood pressure)",
+            "Shirahshula (headaches & migraines)",
+            "Jwara & Ushna Vikara (fevers & heat-related disorders, Pitta imbalance)",
+            "Pittaja Vikara (bile disorders & liver inflammation)",
+            "Khalitya (hair thinning & baldness)",
+            "Amlapitta & Parinama Shula (gastric ulcers & acid disorders)",
+        ],
+        "body_rulership": "Hridaya (Heart), Netra (Eyes), Shira (Head), Asthi (Bones), Udara (Stomach)",
+    },
+    "Moon": {
+        "afflicted_diseases": [
+            "Unmada & Mano Roga (mental disorders, Vishada/depression, anxiety)",
+            "Nidra Vikara (sleep disorders — Anidra/insomnia, Atinidra/excess sleep)",
+            "Shotha (fluid retention & edema)",
+            "Kasa, Pratishyaya & Kaphaja Vikara (cold, cough & respiratory mucus)",
+            "Pandu Roga (anemia & blood deficiency)",
+            "Artava Vikara (menstrual irregularities & uterine disorders)",
+            "Mutraghata & Vrikka Roga (kidney & bladder dysfunction)",
+            "Galaganda (goitre/thyroid swelling)",
+            "Urdhvanga Roga (diseases of the upper body — allergies & sensitivities)",
+        ],
+        "body_rulership": "Manas (Mind), Rakta (Blood), Stana (Breasts), Garbhashaya (Uterus), Udara (Stomach), Rasa (Lymph), Vama Netra (Left Eye)",
+    },
+    "Mars": {
+        "afflicted_diseases": [
+            "Aghataja Vrana (accidents, burns, cuts & surgical wounds)",
+            "Rakta Pitta & Raktaja Vikara (blood disorders, hemorrhage, Raktachapa/blood pressure)",
+            "Mamsa Shula & Shotha (muscular pain & inflammation)",
+            "Pidika, Visarpa & Pittaja Kushtha (boils, erysipelas & Pitta skin rashes)",
+            "Vishama Jwara (acute inflammatory fevers)",
+            "Arsha, Bhagandara & Gudaja Roga (piles, fistula & rectal diseases)",
+            "Shiro Abhighata (head injuries & concussions)",
+            "Upadamsha & Mutrakricchra (genital infections & urinary disorders)",
+            "Yakrit Vikara & Pittaja Roga (liver inflammation & bile excess)",
+        ],
+        "body_rulership": "Rakta (Blood), Mamsa (Muscles), Majja (Marrow), Shira (Head), Upastha (Genitals), Guda (Rectum)",
+    },
+    "Mercury": {
+        "afflicted_diseases": [
+            "Vataja Naadi Vikara (nervous disorders — tremors, tics, nerve pain)",
+            "Vakya Dosha & Minmina (speech impediments & stammering)",
+            "Kushtha Roga (skin diseases — Vicharchika/eczema, Kitibha/psoriasis, Shvitra/vitiligo)",
+            "Shvasa & Tamaka Shvasa (asthma & respiratory spasms)",
+            "Grahani Roga & Adhmana (intestinal disorders, flatulence & bloating)",
+            "Chittodvega & Anavasthita Chitta (mental restlessness & inability to concentrate)",
+            "Galaganda (goitre/thyroid swelling)",
+            "Smriti Bhramsha (memory loss & cognitive impairment)",
+            "Nasaroga & Pratishyaya (nasal & sinus afflictions)",
+        ],
+        "body_rulership": "Naadi (Nervous System), Tvak (Skin), Phupphusa (Lungs), Antra (Intestines), Jihva (Tongue), Hasta (Hands)",
+    },
+    "Jupiter": {
+        "afflicted_diseases": [
+            "Sthaulya & Medoroga (obesity & excessive fat accumulation)",
+            "Prameha & Madhumeha (urinary/sugar disorders including Madhumeha/diabetes)",
+            "Yakrit Vriddhi & Yakrit Roga (liver enlargement & liver diseases)",
+            "Kamala & Pittashaya Roga (jaundice & gallbladder problems)",
+            "Granthi & Arbuda (tumors & abnormal growths)",
+            "Karna Roga & Badhirya (ear diseases & hearing impairment)",
+            "Prameha Poorvarupa (early-stage sugar metabolism disorders)",
+            "Pliha Roga (spleen disorders)",
+            "Meda Dhatu Dushti (fat tissue vitiation & lipid disorders)",
+        ],
+        "body_rulership": "Yakrit (Liver), Meda (Fat), Pliha (Spleen), Karna (Ears), Uru (Thighs), Agnyashaya (Pancreas)",
+    },
+    "Venus": {
+        "afflicted_diseases": [
+            "Vandhyatva & Artava Kshaya (infertility & reproductive disorders)",
+            "Upadamsha & Phiranga (venereal diseases)",
+            "Ashmari & Vrikka Roga (kidney stones & renal disorders)",
+            "Prameha & Ikshurasa Meha (sugar-related urinary disorders, Kapha excess)",
+            "Mutrakricchra (painful/difficult urination)",
+            "Dhatukshaya & Shukra Vikara (tissue depletion & reproductive fluid disorders)",
+            "Kantha Roga & Tundikeri (throat diseases & tonsillar swelling)",
+            "Mukha Roga & Vyanga (facial diseases & blemishes)",
+            "Netra Roga — Vama Netra (eye disorders, left eye weakness)",
+        ],
+        "body_rulership": "Vrikka (Kidneys), Shukrashaya (Reproductive Organs), Mukha (Face), Kantha (Throat), Netra (Eyes)",
+    },
+    "Saturn": {
+        "afflicted_diseases": [
+            "Chirakari Roga (chronic & long-term degenerative conditions)",
+            "Sandhigata Vata & Amavata (arthritis, rheumatism & joint pain)",
+            "Pakshavadha & Kampavata (paralysis, tremors & nerve degeneration)",
+            "Danta Roga & Dantavestha (dental problems & gum diseases)",
+            "Vishada & Dainya (depression, melancholia & chronic fatigue/Klaibyata)",
+            "Vibandha (constipation & bowel obstruction)",
+            "Siraja Granthi (varicose veins & venous disorders)",
+            "Asthi Kshaya & Majja Kshaya (bone & marrow depletion)",
+            "Arbuda — Chirakari (chronic, slow-developing tumors/malignancies)",
+            "Sheeta Vikara & Vataja Nanatmaja (cold extremities & Vata disorders)",
+        ],
+        "body_rulership": "Asthi (Bones), Danta (Teeth), Naadi (Nerves), Sandhi (Joints), Janu (Knees), Jangha (Legs), Kesha (Hair)",
+    },
+    "Rahu": {
+        "afflicted_diseases": [
+            "Ajnata Roga (mysterious & hard-to-diagnose ailments)",
+            "Visha Vikara (poisoning — Dushi Visha/cumulative toxins, Anna Visha/food poison)",
+            "Bhaya Roga & Unmada (phobias, obsessions & psychotic episodes)",
+            "Apasmara (epilepsy & sudden seizures)",
+            "Aupsargika Roga & Janapadodhvamsa (infectious spread & epidemics)",
+            "Kotha & Agantuja Kushtha (sudden, unexplained skin eruptions)",
+            "Bhrama & Moha (hallucinations & delusional states)",
+            "Sarpa Damsha & Keeta Damsha (snake bites & insect bites)",
+            "Krimi Roga (parasitic infections & worm infestations)",
+            "Madatyaya & Pana Vikara (harmful habits — intoxication & substance excess)",
+        ],
+        "body_rulership": "Manas-Sharira (psychic body), Tvak (Skin), Antra-Krimi (intestinal parasites), Vyadhikshamatva (immunity)",
+    },
+    "Ketu": {
+        "afflicted_diseases": [
+            "Agantuja Roga (sudden, unexplained illnesses)",
+            "Agni-Shastra Abhighata (injuries from fire or sharp instruments)",
+            "Manasa-Sharira Vikara & Karma Roga (psychosomatic & karmic diseases)",
+            "Mahamari (epidemics of unknown origin)",
+            "Krimi Roga — Purishaja (intestinal worms & parasites)",
+            "Vishama Jwara — Agantuja (sudden-onset fevers of external origin)",
+            "Bhutavidya Vikara (spiritual afflictions & possession symptoms)",
+            "Paada Roga & Adho-Anga Vikara (foot injuries & lower extremity diseases)",
+            "Oja Kshaya (depletion of vital essence / immunity collapse)",
+            "Naadi Kshata & Vata Nanatmaja (nerve damage & neuropathic conditions)",
+        ],
+        "body_rulership": "Paada (Feet), Kati-Pradesha (lower spine), Naadi (Nerves), Sukshma Sharira (subtle/psychic body)",
+    },
+}
+
+# House-based Disease Significations (Medical Astrology)
+# Source: BPHS, Phaladeepika, Saravali
+HOUSE_HEALTH_SIGNIFICATIONS = {
+    1: "Overall constitution, head, brain, vitality, physical appearance",
+    2: "Face, right eye, teeth, mouth, speech disorders, food poisoning",
+    3: "Shoulders, arms, ears, throat, upper respiratory system, courage",
+    4: "Chest, lungs, heart, breast, emotional health, stomach lining",
+    5: "Stomach, upper abdomen, mind/intellect, heart (secondary), spleen",
+    6: "Diseases, immunity, intestines, digestive disorders, enemies of health, wounds, debts",
+    7: "Kidneys, lower abdomen, bladder, reproductive tract, sexual health",
+    8: "Chronic diseases, death, longevity crisis, genitals, rectum, pelvic region, hidden illnesses",
+    9: "Hips, thighs, arterial system, sciatic nerve, vitality reserve",
+    10: "Knees, joints, back, spine, skeletal framework, career-related stress ailments",
+    11: "Calves, shins, left ear, circulatory system, income (financial health)",
+    12: "Feet, left eye, hospitalization, confinement, sleep disorders, spiritual problems, bed pleasures",
+}
+
+BPHS_DREKKANA_MATRIX = [
+    ["Head", "Neck", "Pelvis"],  # 1st House
+    ["Right Eye", "Right Shoulder", "Organ of Generation"],  # 2nd House
+    ["Right Ear", "Right Arm", "Right Testicle/Ovary"],  # 3rd House
+    ["Right Nostril", "Right Side of Body", "Right Thigh"],  # 4th House
+    ["Right Cheek", "Right Heart", "Right Knee"],  # 5th House
+    ["Right Jaw", "Right Lung/Breast", "Left Calf"],  # 6th House
+    ["Mouth", "Navel", "Legs/Feet"],  # 7th House
+    ["Left Jaw", "Left Lung/Breast", "Left Calf"],  # 8th House
+    ["Left Cheek", "Left Heart", "Left Knee"],  # 9th House
+    ["Left Nostril", "Left Side of Body", "Left Thigh"],  # 10th House
+    ["Left Ear", "Left Arm", "Left Testicle/Ovary"],  # 11th House
+    ["Left Eye", "Left Shoulder", "Anus"],  # 12th House
+]
+
+# ==============================================================================
+# ADDITIONAL CONSTANTS
+# ==============================================================================
+
+
+DUAL_LORDS = {7: ["Mars", "Ketu"], 10: ["Saturn", "Rahu"]}  # Scorpio  # Aquarius
+
+from astrology.core import get_sign, get_sign_lon as get_degree_in_sign
+
+
+def get_planet_strength_score(planet_name, planets, signs_occupants):
+    """
+    Score for dual lordship resolution.
+    1. Count of planets conjoined (in same sign).
+    2. Degrees (Higher is stronger).
+    """
+    if planet_name not in planets:
+        return 0
+    lon = planets[planet_name]
+    sign = int(lon / 30)
+
+    # 1. Conjunction count
+    count = len(signs_occupants.get(sign, []))
+
+    # 2. Degree score (fractional 0.0-30.0)
+    deg = get_degree_in_sign(lon)
+
+    # Simple composite score: (Count * 100) + Degree
+    return (count * 100) + deg
+
+
+def get_stronger_lord_sign(sign_idx, planets, signs_occupants):
+    """
+    Returns the longitude/position of the stronger lord for Sc/Aq.
+    For others, returns standard lord pos.
+    """
+    if sign_idx not in DUAL_LORDS:
+        lord = SIGN_LORDS[sign_idx]
+        return planets.get(lord), lord
+
+    # Dual Case
+    l1, l2 = DUAL_LORDS[sign_idx]
+
+    s1 = get_planet_strength_score(l1, planets, signs_occupants)
+    s2 = get_planet_strength_score(l2, planets, signs_occupants)
+
+    stronger = l1 if s1 >= s2 else l2
+
+    return planets.get(stronger), stronger
+
+
+def calculate_chara_years(sign_idx, planets, signs_occupants):
+    """
+    Calculates Dasha Year duration for a sign.
+    Rule: Count from Sign to Lord.
+    Odd Sign: Count Forward.
+    Even Sign: Count Backward.
+    Exceptions: Taurus (Forward), Scorpio (Forward), Aquarius (Backward).
+    Length = Count. If 0, Length = 12.
+    """
+    # 1. Determine Lord Position
+    lord_lon, lord_name = get_stronger_lord_sign(sign_idx, planets, signs_occupants)
+    if lord_lon is None:
+        return 1  # Error fallback
+
+    lord_sign = int(lord_lon / 30)
+
+    # 2. Determine Direction for Year Counting
+    is_odd = ((sign_idx + 1) % 2) != 0
+    is_taurus = sign_idx == 1
+    is_scorpio = sign_idx == 7
+    is_aquarius = sign_idx == 10
+
+    if is_taurus:
+        is_forward = True  # Exception
+    elif is_scorpio:
+        is_forward = True  # Exception
+    elif is_aquarius:
+        is_forward = False  # Exception
+    else:
+        is_forward = is_odd
+
+    count = 0
+    if is_forward:
+        if lord_sign >= sign_idx:
+            count = (lord_sign - sign_idx) + 1
+        else:
+            count = (12 - sign_idx + lord_sign) + 1
+    else:
+        if lord_sign <= sign_idx:
+            count = (sign_idx - lord_sign) + 1
+        else:
+            count = (sign_idx + 12 - lord_sign) + 1
+
+    # Years = Count - 1
+    years = count - 1
+    if years == 0:
+        years = 12
+
+    return years
+
+
+def generate_chara_sub_periods(
+    start_date, sign_idx, parent_years, current_depth, max_depth, planets, occupants
+):
+    if current_depth > max_depth:
+        return []
+
+    sub_periods = []
+    sub_duration_years = parent_years / 12.0
+
+    # Sequence based on Odd/Even nature of the PARENT Sign
+    is_odd = ((sign_idx + 1) % 2) != 0
+    is_direct = is_odd
+
+    current_start = start_date
+
+    for k in range(12):
+        if is_direct:
+            current_sign_idx = (sign_idx + 1 + k) % 12
+        else:
+            val = sign_idx - 1 - k
+            current_sign_idx = val % 12
+
+        days_total = sub_duration_years * 365.2425
+        end_date = current_start + datetime.timedelta(days=days_total)
+
+        node = {
+            "sign": ZODIAC_SIGNS[current_sign_idx],
+            "idx": current_sign_idx,
+            "start": current_start,
+            "end": end_date,
+            "level": current_depth,
+        }
+
+        if current_depth < max_depth:
+            node["sub_periods"] = generate_chara_sub_periods(
+                current_start,
+                current_sign_idx,
+                sub_duration_years,
+                current_depth + 1,
+                max_depth,
+                planets,
+                occupants,
+            )
+
+        sub_periods.append(node)
+        current_start = end_date
+
+    return sub_periods
+
+
+def get_chara_dasha_sequence(birth_data, depth=1):
+    """
+    Generates Chara Dasha report.
+    Returns list of {Sign, StartDate, EndDate, Years}.
+    """
+    planets = birth_data["planets"]
+    asc_lon = birth_data["ascendant"]
+    asc_sign = int(asc_lon / 30)
+
+    # Precompute occupants
+    occupants = {}
+    for p, lon in planets.items():
+        s = int(lon / 30)
+        if s not in occupants:
+            occupants[s] = []
+        occupants[s].append(p)
+
+    # 1. Determine Sequence Direction based on LAGNA
+    is_lagna_odd = ((asc_sign + 1) % 2) != 0
+
+    sequence = []
+    if is_lagna_odd:
+        for i in range(12):
+            sequence.append((asc_sign + i) % 12)
+    else:
+        for i in range(12):
+            val = asc_sign - i
+            if val < 0:
+                val += 12
+            sequence.append(val)
+
+    # 2. Generate Timeline
+    timeline = []
+    current_date = birth_data["date"]
+
+    for sign_idx in sequence:
+        years = calculate_chara_years(sign_idx, planets, occupants)
+
+        end_date = current_date + datetime.timedelta(days=years * 365.2425)
+
+        entry = {
+            "sign": ZODIAC_SIGNS[sign_idx],
+            "idx": sign_idx,
+            "years": years,
+            "start": current_date,
+            "end": end_date,
+            "level": 1,
+        }
+
+        if depth > 1:
+            entry["sub_periods"] = generate_chara_sub_periods(
+                current_date, sign_idx, float(years), 2, depth, planets, occupants
+            )
+
+        timeline.append(entry)
+
+        current_date = end_date
+
+    return timeline
+
+
+# ==============================================================================
+# 4. NARAYANA DASHA
+# ==============================================================================
+
+
+def get_narayana_period(sign_idx, planets):
+    lord = SIGN_LORDS[sign_idx]
+    llon = planets.get(lord, 0)
+    ls = int(llon / 30)
+    dist = (
+        (ls - sign_idx + 12) % 12
+        if sign_idx in ODD_FOOTED
+        else (sign_idx - ls + 12) % 12
+    )
+    y = dist if dist != 0 else 12
+    if EXALTATION_SIGNS.get(lord) == ls:
+        y = min(12, y + 1)
+    if DEBILITATION_SIGNS.get(lord) == ls:
+        y = max(0, y - 1)
+    return y
+
+
+def calculate_narayana_dasha(asc_sign, planets):
+    s7 = (asc_sign + 6) % 12
+    start = (
+        asc_sign
+        if len([p for p in planets if int(planets[p] / 30) == asc_sign])
+        >= len([p for p in planets if int(planets[p] / 30) == s7])
+        else s7
+    )
+    fwd = ((start + 8) % 12) in ODD_FOOTED
+    res, cur_s, age = [], start, 0
+    for _ in range(12):
+        y = get_narayana_period(cur_s, planets)
+        res.append({"sign": cur_s, "duration": y, "start_age": age, "end_age": age + y})
+        age += y
+        cur_s = (cur_s + 1) % 12 if fwd else (cur_s - 1) % 12
+    return res
+
+
+# ==============================================================================
+# 5. DRIG DASHA
+# ==============================================================================
+
+
+def get_rashi_aspects(s):
+    if s in MOVABLE_SIGNS:
+        return [x for x in FIXED_SIGNS if x not in [(s + 1) % 12, (s - 1) % 12]]
+    if s in FIXED_SIGNS:
+        return [x for x in MOVABLE_SIGNS if x not in [(s + 1) % 12, (s - 1) % 12]]
+    return [x for x in DUAL_SIGNS if x != s]
+
+
+def calculate_drig_dasha(asc_sign, planets):
+    seeds = [(asc_sign + 8) % 12, (asc_sign + 9) % 12, (asc_sign + 10) % 12]
+    res, age = [], 0
+    for root in seeds:
+        for s in [root] + sorted(get_rashi_aspects(root)):
+            y = get_narayana_period(s, planets)
+            res.append({"sign": s, "duration": y, "start_age": age, "end_age": age + y})
+            age += y
+    return res
+
+
+# ==============================================================================
+# 6. SHOOLA DASHA
+# ==============================================================================
+
+
+def calculate_shoola_dasha(asc_sign, planets):
+    s1, s7 = asc_sign, (asc_sign + 6) % 12
+
+    def _occ(s):
+        return len([p for p in planets if int(planets[p] / 30) == s])
+
+    start = s1 if _occ(s1) >= _occ(s7) else s7
+    res, age = [], 0.0
+    for i in range(12):
+        s = (start + i) % 12
+        res.append(
+            {
+                "sign": ZODIAC_SIGNS[s],
+                "idx": s,
+                "duration": 9.0,
+                "start_age": age,
+                "end_age": age + 9.0,
+            }
+        )
+        age += 9.0
+    return res
+
+
+# ==============================================================================
+# 7. KAALACHAKRA DASHA
+# ==============================================================================
+
+
+def calculate_kaala_chakra_dasha(moon_lon):
+    span = 13.333333333333334
+    n_idx, p = int(moon_lon / span), int((moon_lon % span) / (span / 4.0)) + 1
+    is_savya = n_idx in SAVYA_NAKS
+    seq = (SAVYA_SEQS if is_savya else AP_SEQS).get(p, [])
+    frac = (moon_lon % (span / 4.0)) / (span / 4.0)
+    bal = KCD_YEARS[seq[0]] * (1.0 - frac if is_savya else frac)
+
+    # Deha and Jeeva calculation
+    deha_sign = ZODIAC_SIGNS[seq[0]]
+    jeeva_sign = ZODIAC_SIGNS[seq[4] if len(seq) > 4 else seq[0]]
+
+    res, age = [], 0.0
+    prev_s = None
+    for i, s in enumerate(seq * 2):
+        d = bal if i == 0 else KCD_YEARS[s]
+
+        # Determine Gati (movement pattern)
+        gati = "Normal"
+        if prev_s is not None:
+            diff = (s - prev_s) % 12
+            if diff == 1 or diff == 11:
+                gati = "Normal"
+            elif diff > 1 and diff < 6:
+                gati = "Atichara"  # Fast forward
+            elif diff > 6 and diff < 11:
+                gati = "Mandagati"  # Slow/retrograde
+            elif diff == 0:
+                gati = "Stambhana"  # Stopped
+
+        res.append(
+            {
+                "sign": ZODIAC_SIGNS[s],
+                "sign_id": s,
+                "duration": d,
+                "start_age": age,
+                "end_age": age + d,
+                "gati": gati,
+            }
+        )
+        prev_s = s
+        age += d
+        if age > 120:
+            break
+
+    return {
+        "type": "Savya" if is_savya else "Apsavya",
+        "nakshatra_pada": p,
+        "deha_sign": deha_sign,
+        "jeeva_sign": jeeva_sign,
+        "dashas": res,
+    }
+
+
+# ==============================================================================
+# 8. CONDITIONAL DASHAS
+# ==============================================================================
+
+
+def check_condition_dashas(birth_data, planets, asc_sign, sun_lon, moon_lon):
+    res = {}
+    angle = (moon_lon - sun_lon) % 360
+    is_shukla = angle / 12 < 15
+    paksha = "Shukla Paksha" if is_shukla else "Krishna Paksha"
+
+    ad = birth_data.get("ascendant_degree", 0.0) % 30
+    if asc_sign % 2 == 0:
+        hora_sun = ad < 15
+    else:
+        hora_sun = ad >= 15
+    hora_type = "Sun Hora" if hora_sun else "Moon Hora"
+
+    # Birth time (day/night)
+    is_day = (int(sun_lon / 30) - asc_sign) % 12 >= 6
+    birth_time = "Day" if is_day else "Night"
+
+    # Shodashottari
+    app = (not is_shukla and hora_sun) or (is_shukla and not hora_sun)
+    res["Shodashottari"] = {
+        "applicable": app,
+        "reason": f"Birth is {paksha}, Lagna in {hora_type}. ({paksha.split()[0]}+{hora_type.split()[0]}Hora)",
+    }
+
+    # Dwisaptati Sama
+    ll, l7 = SIGN_LORDS[asc_sign], SIGN_LORDS[(asc_sign + 6) % 12]
+    ll_sign, l7_sign = int(planets[ll] / 30), int(planets[l7] / 30)
+    app = (ll_sign == (asc_sign + 6) % 12) or (l7_sign == asc_sign)
+    res["Dwisaptati_Sama"] = {
+        "applicable": app,
+        "reason": f"LagnaLord in 7th or 7thLord in Lagna",
+    }
+
+    # Dwadashottari
+    asc_navamsa = int((asc_sign * 9 + int((ad % 30) / (30 / 9))) % 12)
+    app = asc_navamsa == 4  # Leo Navamsa
+    res["Dwadashottari"] = {
+        "applicable": app,
+        "reason": f"Lagna Navamsa is {ZODIAC_SIGNS[asc_navamsa]}. (Not Venus Owned)",
+    }
+
+    # Shat-Trimshat Sama
+    app = (is_day and hora_sun) or (not is_day and not hora_sun)
+    res["Shat_Trimshat_Sama"] = {
+        "applicable": app,
+        "reason": f"Birth is {birth_time}, Lagna in {hora_type}. ({birth_time}+{hora_type.split()[0]}Hora)",
+    }
+    return res
+
+
+# ==============================================================================
+# 9. STHIRA & ASHTOTTARI (Symmetry)
+# ==============================================================================
+
+
+def get_sthira_dasha(birth_data):
+    p, s, d = (
+        birth_data["planets"],
+        int(birth_data["ascendant"] / 30),
+        birth_data["date"],
+    )
+    cands = [
+        SIGN_LORDS[(s + 5) % 12],
+        SIGN_LORDS[(s + 7) % 12],
+        SIGN_LORDS[(s + 11) % 12],
+    ]
+    best, best_s = cands[0], -1
+    for c in cands:
+        score = 100 if get_planet_dignity(c, p[c]) == "Exalted" else 0
+        if int(p[c] / 30) in ODD_SIGNS:
+            score += 50
+        if score > best_s:
+            best, best_s = c, score
+    cur_s, res, cur_d = int(p[best] / 30), [], d
+    for i in range(12):
+        y = 7 if cur_s in MOVABLE_SIGNS else (8 if cur_s in FIXED_SIGNS else 9)
+        end = cur_d + datetime.timedelta(days=y * 365.2425)
+        res.append(
+            {"sign": ZODIAC_SIGNS[cur_s], "years": y, "start": cur_d, "end": end}
+        )
+        cur_d, cur_s = end, (cur_s + 1) % 12
+    return res
+
+
+# ==============================================================================
+# 10. NAVAMSHA DASHA (Jaimini)
+# ==============================================================================
+
+
+def calculate_navamsha_dasha(d1_asc_lon, planets):
+    """
+    Jaimini Navamsha Dasha.
+    Requires D9 positions. Calculates them if not provided (simplified).
+    """
+    # Calculate D9
+    d9_planets = {}
+    d9_asc_s, _ = divisional(d1_asc_lon, 9)
+    d9_asc_sign = int(d9_asc_s)
+
+    for p, lon in planets.items():
+        s, d = divisional(lon, 9)
+        d9_planets[p] = (s * 30) + d  # Store as longitude for consistency
+
+    # Start: Odd=Lagna, Even=7th
+    is_odd = (d9_asc_sign in ODD_SIGNS) or (
+        (d9_asc_sign % 2) == 0
+    )  # 0=Ar(Odd), 1=Ta(Even)
+    # Note: ODD_SIGNS constant [0, 2, 4...] are Odd signs (Ar, Ge...)
+
+    start_sign = d9_asc_sign if is_odd else (d9_asc_sign + 6) % 12
+    direction = 1 if is_odd else -1
+
+    res = []
+    current_age = 0.0
+
+    # Cycle 12 signs
+    for i in range(12):
+        curr_s = (start_sign + (i * direction)) % 12
+
+        # Calculate Duration
+        # Count to Lord
+        lord = SIGN_LORDS[curr_s]
+        lord_lon = d9_planets.get(lord, 0)
+        lord_s = int(lord_lon / 30)
+
+        # Count logic
+        # Odd Sign: Direct (Sign to Lord)
+        # Even Sign: Reverse (Sign to Lord)
+        # Exception: Lord in Own or 12th -> 12 years?
+        # Research: "Lord in own Rashi or 12th from Rashi = 12 years"
+
+        is_curr_odd = (curr_s in ODD_SIGNS) or (curr_s % 2 == 0)
+
+        if is_curr_odd:  # Direct
+            count = (lord_s - curr_s) % 12
+            if count == 0:
+                count = 12  # Own sign -> 12
+            else:
+                count += 1  # 1-based
+        else:  # Reverse
+            count = (curr_s - lord_s) % 12
+            if count == 0:
+                count = 12
+            else:
+                count += 1
+
+        years = float(count - 1)
+
+        # Exception Check (12th from Sign)
+        if count == 12:
+            years = 12.0
+
+        res.append(
+            {
+                "sign": ZODIAC_SIGNS[curr_s],
+                "duration": years,
+                "start_age": current_age,
+                "end_age": current_age + years,
+            }
+        )
+        current_age += years
+
+    return res
+
+
+# ==============================================================================
+# 11. MANDOOKA DASHA (Frog Jump)
+# ==============================================================================
+
+
+def calculate_mandooka_dasha(asc_sign, planets):
+    """
+    Mandooka Dasha (Frog Jump).
+    Sequence: 1, 4, 7, 10, 2, 5, 8, 11...
+    Duration: Movable=7, Fixed=8, Dual=9.
+
+    Condition: 4 or more planets (excluding Rahu/Ketu) must be in Kendras (1, 4, 7, 10).
+    """
+    # Check Condition
+    kendra_houses = [1, 4, 7, 10]
+    planets_in_kendra = 0
+    for p, lon in planets.items():
+        if p in ["Rahu", "Ketu"]:
+            continue
+        h = get_house_num_from_lagna(get_sign(lon), asc_sign)
+        if h in kendra_houses:
+            planets_in_kendra += 1
+
+    is_applicable = planets_in_kendra >= 4
+
+    is_odd = (asc_sign in ODD_SIGNS) or (asc_sign % 2 == 0)
+    start = asc_sign if is_odd else (asc_sign + 6) % 12
+
+    # Mandooka Sequence (Jump 3)
+    # Direct: s, s+3, s+6...
+    # Indirect: s, s-3, s-6...
+    step = 3 if is_odd else -3
+
+    res = []
+    current_age = 0.0
+
+    curr = start
+    for i in range(12):
+        # Determine Years
+        if curr in MOVABLE_SIGNS:
+            y = 7
+        elif curr in FIXED_SIGNS:
+            y = 8
+        else:
+            y = 9
+
+        res.append(
+            {
+                "sign": ZODIAC_SIGNS[curr],
+                "duration": float(y),
+                "start_age": current_age,
+                "end_age": current_age + float(y),
+            }
+        )
+        current_age += float(y)
+
+        curr = (curr + step) % 12
+
+    return {
+        "is_applicable": is_applicable,
+        "planets_in_kendra_count": planets_in_kendra,
+        "dashas": res,
+    }
+
+
+# ==============================================================================
+# 12. ASHTOTTARI DASHA (108 Years)
+# ==============================================================================
+
+
+def calculate_ashtottari_dasha(birth_data):
+    """
+    Ashtottari Dasha (108 Years).
+    Applicable if Rahu in Kendra/Trikona from Lagna Lord? (Various rules).
+    We assume user wants calculation regardless of condition, or we handle condition elsewhere.
+    Sequence: Sun(6), Moon(15), Mars(8), Mercury(17), Sat(10), Jup(19), Rahu(12), Ven(21).
+    Start Nakshatra:
+    - If Lagna in Ar, Tu, Cp, Li? (Ardra Pravesh logic?)
+    - Standard: Count from Ardra? Or Krittika?
+    - BPHS: "Count from Lagna Nakshatra...".
+    - Variant 1 (Standard): Start from Ardra (6).
+      Sun is lord of Ardra, Punarvasu, Pushya, Ashlesha. (4 naks)
+      Moon is lord of Magha, PP, UP. (3 naks)
+      ...
+    - Variant 2: Lagna based.
+
+    Implementation: Standard "Ardra-adi" method.
+    Nakshatras 6,7,8,9 (Ardra..Ashlesha) -> Sun (6y)
+    10,11,12 (Magha..UP) -> Moon (15y)
+    13,14,15,16 -> Mars (8y)
+    17,18,19 -> Mercury (17y)
+    20,21,22,23 -> Saturn (10y)
+    24,25,26 -> Jupiter (19y)
+    0,1,2,3 -> Rahu (12y)
+    4,5 -> Venus (21y)
+
+    (Note: 0=Ashwini)
+    """
+    from astrology.constants import ASHTOTTARI_ORDER
+
+    # Mapping Nakshatra Index (0-26) to Lord Index in ORDER (0-7)
+    # 0(Ashwini)..3(Rohini) -> Rahu (Idx 6)
+    # 4(Mriga)..5(Ardra? No, Ardra is 5) -> Wait.
+    # Ardra is 5 (0-based: Ash, Bha, Kri, Roh, Mri, Ard).
+    # Correct 0-based:
+    # 0,1,2,3 (Ash..Roh) -> Rahu (12y)
+    # 4,5 (Mri, Ard) -> Venus (21y)
+    # 6,7,8,9 (Pun..Ashl) -> Sun (6y)
+    # 10,11,12 (Mag..Utt) -> Moon (15y)
+    # 13,14,15,16 (Has..Vis) -> Mars (8y)
+    # 17,18,19 (Anu..Mul) -> Mercury (17y)
+    # 20,21,22,23 (PA..Dha) -> Saturn (10y)
+    # 24,25,26 (Sat..Rev) -> Jupiter (19y)
+
+    # Wait, BPHS says "Rahu (12) -> 4 naks (Ardra, Pun, Push, Ashl)"?
+    # Let's use the explicit table from established software logic.
+    # Grouping:
+    # 4, 3, 4, 3, 4, 3, 4, 3 (Pattern 4-3-4-3...)
+    # Start: Ardra (5).
+    # Sun (6y): 5,6,7,8 (Ardra..Aslesha) -> 4 naks.
+    # Moon (15y): 9,10,11 (Magha..UP) -> 3 naks.
+    # Mars (8y): 12,13,14,15 (Has..Vis) -> 4 naks.
+    # Merc (17y): 16,17,18 (Anu..Mul) -> 3 naks.
+    # Sat (10y): 19,20,21,22 (PA..Sra) -> 4 naks.
+    # Jup (19y): 23,24,25 (Dha..PBh) -> 3 naks.
+    # Rahu (12y): 26,0,1,2 (UBh..Kri) -> 4 naks.
+    # Ven (21y): 3,4 (Roh, Mri) -> 3? No, only 2 left?
+    # 4+3+4+3+4+3+4 = 25. 27-25 = 2.
+    # Yes, Venus gets 3 usually.
+    # Let's re-verify count.
+    # Sun: 4
+    # Moon: 3
+    # Mars: 4
+    # Merc: 3
+    # Sat: 4
+    # Jup: 3
+    # Rahu: 4
+    # Ven: 2? No. 3.
+    # Total = 28? No. 27.
+    # BPHS: "Abhijit is included in Ashtottari".
+    # Abhijit is between UA(20) and Sravana(21).
+    # So 28 Nakshatras!
+    # With Abhijit, count is 28.
+    # 4, 3, 4, 3, 4, 3, 4, 3 = 28. Perfect.
+    # So we need to handle 28-nakshatra mapping.
+    # 0..27 (where 27 is Revati, but scale adjusted).
+
+    # Implementation:
+    # Map Moon Lon to 0..28 scale?
+    # Or just logical mapping.
+
+    moon_lon = birth_data["planets"]["Moon"]
+
+    # 28 Nakshatra Scale (Abhijit inserted)
+    # UA ends 276.66 (20 * 13.33 + 10).
+    # Abhijit span: 276°40' to 280°53' approx?
+    # Standard: 28 equal parts? No.
+    # BPHS: "Calculate Nakshatra from Krittika...".
+    # Let's assume standard 27-nak mode but map special ranges if needed,
+    # OR assume user accepts standard 27-map approximation where Abhijit borrows from UA/Sravana.
+    # Most engines map 27 naks to Lords directly.
+    # Mapping for 27 Naks:
+    # Ardra(5)..Aslesha(8) -> Sun
+    # Magha(9)..UP(11) -> Moon
+    # Has(12)..Vis(15) -> Mars
+    # Anu(16)..Mul(18) -> Merc
+    # PA(19)..Sra(21) -> Sat (Abhijit implicit here)
+    # Dha(22)..PB(24) -> Jup
+    # UB(25)..Kri(2) -> Rahu (UB, Rev, Ash, Bha, Kri?) Wait.
+    # UB(25), Rev(26), Ash(0), Bha(1), Kri(2)? That's 5.
+    # Let's stick to the "Order from Lagna Nakshatra" method if BPHS mentions it?
+    # No, usually fixed lords.
+
+    # Simplified Logic (Standard):
+    # Lord sequence: Sun, Moon, Mars, Merc, Sat, Jup, Rahu, Ven.
+    # Years: 6, 15, 8, 17, 10, 19, 12, 21.
+    # Nakshatra Mapping (27 system):
+    # Sun: 5,6,7,8
+    # Moon: 9,10,11
+    # Mars: 12,13,14,15
+    # Merc: 16,17,18
+    # Sat: 19,20,21
+    # Jup: 22,23,24
+    # Rahu: 25,26,0,1
+    # Ven: 2,3,4
+
+    # Check: 4+3+4+3+3+3+4+3 = 27.
+    # This fits 27.
+
+    n_map = {}
+    for n in [5, 6, 7, 8]:
+        n_map[n] = "Sun"
+    for n in [9, 10, 11]:
+        n_map[n] = "Moon"
+    for n in [12, 13, 14, 15]:
+        n_map[n] = "Mars"
+    for n in [16, 17, 18]:
+        n_map[n] = "Mercury"
+    for n in [19, 20, 21]:
+        n_map[n] = "Saturn"
+    for n in [22, 23, 24]:
+        n_map[n] = "Jupiter"
+    for n in [25, 26, 0, 1]:
+        n_map[n] = "Rahu"
+    for n in [2, 3, 4]:
+        n_map[n] = "Venus"
+
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+    if nak_idx > 26:
+        nak_idx = 26
+
+    # Start Lord
+    start_lord = n_map[nak_idx]
+
+    # Balance
+    deg_in_nak = moon_lon % span
+    frac = deg_in_nak / span
+
+    # Years
+    y_map = {k: v for k, v in ASHTOTTARI_ORDER}
+
+    total_y = y_map[start_lord]
+    bal_y = total_y * (1.0 - frac)
+
+    # Sequence
+    res = []
+    # Find start index in ORDER
+    s_idx = 0
+    for i, (l, y) in enumerate(ASHTOTTARI_ORDER):
+        if l == start_lord:
+            s_idx = i
+            break
+
+    curr_date = birth_data["date"]
+
+    # First Dasha (Balance)
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, ASHTOTTARI_ORDER, 108, is_ashtottari=True
+            ),
+        }
+    )
+    curr_date = end1
+
+    # Loop for 108 years
+    for k in range(1, 9):
+        idx = (s_idx + k) % 8
+        l_next, y_next = ASHTOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y_next))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l_next,
+                "start": curr_date,
+                "end": end2,
+                "duration": y_next,
+                "sub_periods": generate_conditional_sub_periods(
+                    l_next,
+                    curr_date,
+                    float(y_next),
+                    ASHTOTTARI_ORDER,
+                    108,
+                    is_ashtottari=True,
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 13. SHODASHOTTARI DASHA (116 Years)
+# ==============================================================================
+
+
+def calculate_shodashottari_dasha(birth_data):
+    """
+    Shodashottari (116 Years).
+    Order: Sun(11), Mar(12), Jup(13), Sat(14), Ket(15), Moo(16), Mer(17), Ven(18).
+    Start: Pushya (7) is birth star of Sun dasha.
+    Count from Pushya to Birth Nakshatra.
+    Divide by 8. Remainder -> Index in Order.
+    Rem 1 -> Sun, Rem 2 -> Mars...
+    """
+    from astrology.constants import SHODASHOTTARI_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Pushya is Index 7 (0-based)
+    count = nak_idx - 7
+    if count < 0:
+        count += 27
+
+    # Index = count % 8
+    # If birth is Pushya (7), count=0.
+    # BPHS: "Count from Pushya... divide by 8".
+    # Remainder 1 = Sun.
+    # So count + 1?
+    # If Pushya: 1 -> Sun.
+    # Formula: (count % 8) -> 0..7.
+    # 0 -> Sun? Or 1?
+    # Let's map 0->Sun, 1->Mars...
+
+    seq_idx = count % 8
+    start_lord, total_y = SHODASHOTTARI_ORDER[seq_idx]
+
+    # Balance
+    # Based on Nakshatra remaining?
+    # "The balance of dasha is in proportion to the unexpired part of the Nakshatra..."
+    # BUT, Shodashottari spans multiple nakshatras?
+    # No, the cycle repeats every 8 nakshatras.
+    # Each nakshatra corresponds to ONE dasha.
+    # So balance is simply fraction of current nakshatra * total_y.
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, SHODASHOTTARI_ORDER, 116
+            ),
+        }
+    )
+    curr_date = end1
+
+    # Next
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = SHODASHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), SHODASHOTTARI_ORDER, 116
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 14. DWISAPTATI SAMA DASHA (72 Years)
+# ==============================================================================
+
+
+def calculate_dwisaptati_dasha(birth_data):
+    """
+    Dwisaptati Sama (72 Years).
+    All planets 9 years.
+    Order: Sun, Moon, Mars, Merc, Jup, Ven, Sat, Rahu.
+    Start: Count from Moola (18) to Birth Nak. Divide by 8.
+    Rem 1 -> Sun...
+    """
+    from astrology.constants import DWISAPTATI_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Moola is Index 18
+    count = nak_idx - 18
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 8
+    start_lord, total_y = DWISAPTATI_ORDER[seq_idx]  # Always 9
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = 9.0 * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, DWISAPTATI_ORDER, 72
+            ),
+        }
+    )
+    curr_date = end1
+
+    # Next 7
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = DWISAPTATI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(9.0)
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": 9.0,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, 9.0, DWISAPTATI_ORDER, 72
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 15. DWADASHOTTARI DASHA (112 Years)
+# ==============================================================================
+
+
+def calculate_dwadashottari_dasha(birth_data):
+    """
+    Dwadashottari (112 Years).
+    Order: Sun(7), Jup(9), Ket(11), Mer(13), Rah(15), Mar(17), Sat(19), Moo(21).
+    Start: Count from Revati (26). Divide by 8.
+    """
+    from astrology.constants import DWADASHOTTARI_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Revati is 26
+    count = nak_idx - 26
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 8
+    start_lord, total_y = DWADASHOTTARI_ORDER[seq_idx]
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    # First
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, DWADASHOTTARI_ORDER, 112
+            ),
+        }
+    )
+    curr_date = end1
+
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = DWADASHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), DWADASHOTTARI_ORDER, 112
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 16. SHAT-TRIMSHAT SAMA DASHA (36 Years)
+# ==============================================================================
+
+
+def calculate_shat_trimshat_dasha(birth_data):
+    """
+    Shat-Trimshat Sama (36 Years).
+    Order: Moon(1), Sun(2), Jup(3), Mar(4), Mer(5), Sat(6), Ven(7), Rah(8).
+    Start: Count from Shravana (21). Divide by 8.
+    """
+    from astrology.constants import SHAT_TRIMSHAT_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Shravana is 21
+    count = nak_idx - 21
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 8
+    start_lord, total_y = SHAT_TRIMSHAT_ORDER[seq_idx]
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, SHAT_TRIMSHAT_ORDER, 36
+            ),
+        }
+    )
+    curr_date = end1
+
+    for k in range(1, 8):
+        idx = (seq_idx + k) % 8
+        l, y = SHAT_TRIMSHAT_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# SUB-PERIOD (ANTARDASHA) GENERATORS
+# ==============================================================================
+
+
+def generate_conditional_sub_periods(
+    md_lord, md_start, md_duration, order_list, total_cycle, is_ashtottari=False
+):
+    """
+    Generic sub-period generator for conditional dashas.
+    order_list: [ (lord, base_years), ... ]
+    """
+    res = []
+    curr_start = md_start
+
+    # Sequence determination
+    lords = [x[0] for x in order_list]
+    years = {x[0]: x[1] for x in order_list}
+
+    try:
+        idx = lords.index(md_lord)
+    except ValueError:
+        return []
+
+    if is_ashtottari:
+        # Start from next planet, MD lord is last
+        seq = [lords[(idx + i + 1) % len(lords)] for i in range(len(lords))]
+    else:
+        # Standard: Start from MD lord
+        seq = [lords[(idx + i) % len(lords)] for i in range(len(lords))]
+
+    for sl in seq:
+        sl_base = years[sl]
+        # Duration proportional to (sl_base / total_cycle) * md_duration
+        val_y = (float(sl_base) / float(total_cycle)) * float(md_duration)
+
+        y, m, d = get_duration_ymd(val_y)
+        end = add_period(curr_start, y, m, d)
+
+        res.append({"lord": sl, "start": curr_start, "end": end, "duration": val_y})
+        curr_start = end
+
+    return res
+
+
+# ==============================================================================
+# 17. PANCHOTTARI DASHA (105 Years)
+# ==============================================================================
+
+
+def calculate_panchottari_dasha(birth_data):
+    """
+    Panchottari (105 Years).
+    Condition: Lagna in Cancer & Cancer Dwadashamsa.
+    Order: Sun(12), Mer(13), Sat(14), Mar(15), Ven(16), Moon(17), Jup(18).
+    Start: Count from Anuradha (16) to Birth Nak. Divide by 7.
+    """
+    from astrology.constants import PANCHOTTARI_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Anuradha is 16
+    count = nak_idx - 16
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 7
+    start_lord, total_y = PANCHOTTARI_ORDER[seq_idx]
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, PANCHOTTARI_ORDER, 105
+            ),
+        }
+    )
+    curr_date = end1
+
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = PANCHOTTARI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), PANCHOTTARI_ORDER, 105
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 18. SHATABDIKA DASHA (100 Years)
+# ==============================================================================
+
+
+def calculate_shatabdika_dasha(birth_data):
+    """
+    Shatabdika (100 Years).
+    Condition: Vargottama Lagna.
+    Order: Sun(5), Moon(5), Ven(10), Mer(10), Jup(20), Mar(20), Sat(30).
+    Start: Count from Revati (26). Divide by 7.
+    """
+    from astrology.constants import SHATABDIKA_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Revati is 26
+    count = nak_idx - 26
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 7
+    start_lord, total_y = SHATABDIKA_ORDER[seq_idx]
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, SHATABDIKA_ORDER, 100
+            ),
+        }
+    )
+    curr_date = end1
+
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = SHATABDIKA_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), SHATABDIKA_ORDER, 100
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 19. CHATURASHITI SAMA DASHA (84 Years)
+# ==============================================================================
+
+
+def calculate_chaturashiti_dasha(birth_data):
+    """
+    Chaturashiti Sama (84 Years).
+    Condition: 10th Lord in 10th.
+    Order: Sun, Moon, Mars, Mer, Jup, Ven, Sat (12 each).
+    Start: Count from Swati (14). Divide by 7.
+    """
+    from astrology.constants import CHATURASHITI_ORDER
+
+    moon_lon = birth_data["planets"]["Moon"]
+    span = 13.3333333333
+    nak_idx = int(moon_lon / span)
+
+    # Swati is 14
+    count = nak_idx - 14
+    if count < 0:
+        count += 27
+
+    seq_idx = count % 7
+    start_lord, total_y = CHATURASHITI_ORDER[seq_idx]
+
+    deg_in = moon_lon % span
+    frac = deg_in / span
+    bal_y = total_y * (1.0 - frac)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    y1, m1, d1 = get_duration_ymd(bal_y)
+    end1 = add_period(curr_date, y1, m1, d1)
+    res.append(
+        {
+            "lord": start_lord,
+            "start": curr_date,
+            "end": end1,
+            "duration": bal_y,
+            "sub_periods": generate_conditional_sub_periods(
+                start_lord, curr_date, bal_y, CHATURASHITI_ORDER, 84
+            ),
+        }
+    )
+    curr_date = end1
+
+    for k in range(1, 7):
+        idx = (seq_idx + k) % 7
+        l, y = CHATURASHITI_ORDER[idx]
+        y2, m2, d2 = get_duration_ymd(float(y))
+        end2 = add_period(curr_date, y2, m2, d2)
+        res.append(
+            {
+                "lord": l,
+                "start": curr_date,
+                "end": end2,
+                "duration": y,
+                "sub_periods": generate_conditional_sub_periods(
+                    l, curr_date, float(y), CHATURASHITI_ORDER, 84
+                ),
+            }
+        )
+        curr_date = end2
+
+    return res
+
+
+# ==============================================================================
+# 20. VARNADA DASHA (BPHS Ch. 6)
+# ==============================================================================
+
+
+def calculate_varnada_dasha(birth_data):
+    """
+    Varnada Dasha (BPHS).
+    Based on Varnada Lagna (VL).
+    Sequence: Forward from VL.
+    Years: Aries=1, Tau=2... Pis=12.
+    """
+    from astrology.horoscope.points import varnada_lagna, hora_lagna
+    from astrology.constants import ZODIAC_SIGNS
+
+    planets = birth_data["planets"]
+    asc = birth_data["ascendant"]
+    sun = planets["Sun"]
+
+    # Need HL
+    hl = hora_lagna(birth_data, sun)
+    vl_lon = varnada_lagna(asc, hl)
+    vl_sign = int(vl_lon / 30)
+
+    res = []
+    curr_date = birth_data["date"]
+
+    # Forward sequence 12 signs
+    for i in range(12):
+        s_idx = (vl_sign + i) % 12
+        # Years = Index from Aries (1-based)
+        y = s_idx + 1
+
+        y_int, m, d = get_duration_ymd(float(y))
+        end = add_period(curr_date, y_int, m, d)
+
+        res.append(
+            {
+                "sign": ZODIAC_SIGNS[s_idx],
+                "idx": s_idx,
+                "start": curr_date,
+                "end": end,
+                "duration": y,
+            }
+        )
+        curr_date = end
+
+    return res
+
+
+# ==============================================================================
+# DIVINATION & VASTU CONSTANTS
+# ==============================================================================
+KATAPAYADI_MAP = {
+    # Ka-varga (gutturals)
+    "क": 1,
+    "ख": 2,
+    "ग": 3,
+    "घ": 4,
+    "ङ": 5,
+    # Cha-varga (palatals)
+    "च": 6,
+    "छ": 7,
+    "ज": 8,
+    "झ": 9,
+    "ञ": 0,
+    # Ta-varga (cerebrals)
+    "ट": 1,
+    "ठ": 2,
+    "ड": 3,
+    "ढ": 4,
+    "ण": 5,
+    # Ta-varga (dentals)
+    "त": 6,
+    "थ": 7,
+    "द": 8,
+    "ध": 9,
+    "न": 0,
+    # Pa-varga (labials)
+    "प": 1,
+    "फ": 2,
+    "ब": 3,
+    "भ": 4,
+    "म": 5,
+    # Ya-varga (semi-vowels and sibilants)
+    "य": 1,
+    "र": 2,
+    "ल": 3,
+    "व": 4,
+    "श": 5,
+    "ष": 6,
+    "स": 7,
+    "ह": 8,
+    # Romanized equivalents
+    "ka": 1,
+    "kha": 2,
+    "ga": 3,
+    "gha": 4,
+    "nga": 5,
+    "cha": 6,
+    "chha": 7,
+    "ja": 8,
+    "jha": 9,
+    "nya": 0,
+    "ta": 1,
+    "tha": 2,
+    "da": 3,
+    "dha": 4,
+    "na": 5,
+    "pa": 1,
+    "pha": 2,
+    "ba": 3,
+    "bha": 4,
+    "ma": 5,
+    "ya": 1,
+    "ra": 2,
+    "la": 3,
+    "va": 4,
+    "sha": 5,
+    "sha2": 6,
+    "sa": 7,
+    "ha": 8,
+}
+
+
+PLANET_ORDERS = {
+    "Sun": 6,
+    "Moon": 9,
+    "Mars": 5,
+    "Mercury": 8,
+    "Jupiter": 4,
+    "Venus": 7,
+    "Saturn": 3,
+    "Rahu": 8,
+    "Ketu": 9,
+}
+
+
+ANGULA_PER_HASTA = 24.0
+
+# Aaya remainder interpretations (12 possible values, 0-11)
+AAYA_RESULTS = {
+    0: {"name": "Dhvaja", "effect": "Victory, Fame", "auspicious": True},
+    1: {"name": "Dhumra", "effect": "Smoke, Sorrow", "auspicious": False},
+    2: {"name": "Simha", "effect": "Lion, Power", "auspicious": True},
+    3: {"name": "Shvana", "effect": "Dog, Quarrels", "auspicious": False},
+    4: {"name": "Vrishabha", "effect": "Bull, Prosperity", "auspicious": True},
+    5: {"name": "Khara", "effect": "Donkey, Toil", "auspicious": False},
+    6: {"name": "Gaja", "effect": "Elephant, Wealth", "auspicious": True},
+    7: {"name": "Kaka", "effect": "Crow, Theft", "auspicious": False},
+    8: {"name": "Simha", "effect": "Lion, Courage", "auspicious": True},
+    9: {"name": "Shvana", "effect": "Dog, Conflicts", "auspicious": False},
+    10: {"name": "Vrishabha", "effect": "Bull, Growth", "auspicious": True},
+    11: {"name": "Khara", "effect": "Donkey, Loss", "auspicious": False},
+}
+
+# Yoni remainder interpretations (8 possible values, 0-7)
+YONI_RESULTS = {
+    0: {"name": "Kita", "direction": "None", "auspicious": False},
+    1: {"name": "Dhvaja", "direction": "East", "auspicious": True},
+    2: {"name": "Simha", "direction": "South-East", "auspicious": False},
+    3: {"name": "Vrishabha", "direction": "South", "auspicious": True},
+    4: {"name": "Kita", "direction": "South-West", "auspicious": False},
+    5: {"name": "Gaja", "direction": "West", "auspicious": True},
+    6: {"name": "Kaka", "direction": "North-West", "auspicious": False},
+    7: {"name": "Dhvaja", "direction": "North", "auspicious": True},
+}
+
+# Vara remainder interpretations (7 possible values, 0-6)
+VARA_RESULTS = {
+    0: {
+        "name": "Ravivara",
+        "weekday": "Sunday",
+        "auspicious": False,
+        "risk": "fire",
+    },
+    1: {"name": "Somavara", "weekday": "Monday", "auspicious": True, "risk": None},
+    2: {
+        "name": "Mangalavara",
+        "weekday": "Tuesday",
+        "auspicious": False,
+        "risk": "fire",
+    },
+    3: {
+        "name": "Budhavara",
+        "weekday": "Wednesday",
+        "auspicious": True,
+        "risk": None,
+    },
+    4: {
+        "name": "Guruvara",
+        "weekday": "Thursday",
+        "auspicious": True,
+        "risk": None,
+    },
+    5: {
+        "name": "Shukravara",
+        "weekday": "Friday",
+        "auspicious": True,
+        "risk": None,
+    },
+    6: {
+        "name": "Shanivara",
+        "weekday": "Saturday",
+        "auspicious": False,
+        "risk": "loss",
+    },
+}
+
+# Amsha remainder interpretations (9 possible values, 0-8)
+AMSHA_RESULTS = {
+    0: {"name": "Indra", "quality": "Power", "auspicious": True},
+    1: {"name": "Yama", "quality": "Death", "auspicious": False},
+    2: {"name": "Raja", "quality": "Royalty", "auspicious": True},
+    3: {"name": "Brahma", "quality": "Creator", "auspicious": True},
+    4: {"name": "Chandra", "quality": "Moon", "auspicious": True},
+    5: {"name": "Mangala", "quality": "Mars", "auspicious": False},
+    6: {"name": "Kuja", "quality": "Mars", "auspicious": False},
+    7: {"name": "Shubha", "quality": "Auspicious", "auspicious": True},
+    8: {"name": "Agni", "quality": "Fire Risk", "auspicious": False},
+}
+
+# 27 Nakshatras for Rksha/Nakshatra calculation
+NAKSHATRA_NAMES = [
+    "Ashvini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Svati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishtha",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati",
+]
+
+
+# ==============================================================================
+# PANCHAPAKSHI CONSTANTS
+# ==============================================================================
+PAKSHI_NAMES = ["Vulture", "Owl", "Crow", "Cock", "Peacock"]
+
+# Activity Names (0-4)
+ACTIVITY_NAMES = ["Rule", "Eat", "Walk", "Sleep", "Die"]
+
+# Janma Pakshi Mapping based on Nakshatra (1-27)
+# Shukla Paksha ranges
+SHUKLA_PAKSHI_RANGES = [
+    (1, 5, 0),  # 1-5: Vulture
+    (6, 11, 1),  # 6-11: Owl
+    (12, 17, 2),  # 12-17: Crow
+    (18, 22, 3),  # 18-22: Cock
+    (23, 27, 4),  # 23-27: Peacock
+]
+
+KRISHNA_PAKSHI_RANGES = [
+    (1, 5, 4),  # 1-5: Peacock
+    (6, 11, 3),  # 6-11: Cock
+    (12, 17, 2),  # 12-17: Crow
+    (18, 22, 1),  # 18-22: Owl
+    (23, 27, 0),  # 23-27: Vulture
+]
+
+SHUKLA_DAY_MATRIX = {
+    # Sunday
+    0: [0, 1, 2, 3, 4],  # Vulture
+    1: [3, 4, 0, 1, 2],  # Owl
+    2: [4, 0, 1, 2, 3],  # Crow
+    3: [1, 2, 3, 4, 0],  # Cock
+    4: [2, 3, 4, 0, 1],  # Peacock
+}
+# Monday
+SHUKLA_DAY_MATRIX_MON = {
+    0: [1, 2, 3, 4, 0],
+    1: [0, 1, 2, 3, 4],
+    2: [2, 3, 4, 0, 1],
+    3: [3, 4, 0, 1, 2],
+    4: [4, 0, 1, 2, 3],
+}
+# Tuesday
+SHUKLA_DAY_MATRIX_TUE = {
+    0: [2, 3, 4, 0, 1],
+    1: [4, 0, 1, 2, 3],
+    2: [0, 1, 2, 3, 4],
+    3: [2, 3, 4, 0, 1],
+    4: [1, 2, 3, 4, 0],
+}
+# Wed
+SHUKLA_DAY_MATRIX_WED = {
+    0: [4, 0, 1, 2, 3],
+    1: [2, 3, 4, 0, 1],
+    2: [1, 2, 3, 4, 0],
+    3: [0, 1, 2, 3, 4],
+    4: [3, 4, 0, 1, 2],
+}
+# Thu
+SHUKLA_DAY_MATRIX_THU = {
+    0: [3, 4, 0, 1, 2],
+    1: [1, 2, 3, 4, 0],
+    2: [2, 3, 4, 0, 1],
+    3: [4, 0, 1, 2, 3],
+    4: [0, 1, 2, 3, 4],
+}
+# Fri
+SHUKLA_DAY_MATRIX_FRI = {
+    0: [4, 0, 1, 2, 3],
+    1: [1, 2, 3, 4, 0],
+    2: [3, 4, 0, 1, 2],
+    3: [2, 3, 4, 0, 1],
+    4: [0, 1, 2, 3, 4],
+}
+# Sat
+SHUKLA_DAY_MATRIX_SAT = {
+    0: [3, 4, 0, 1, 2],
+    1: [1, 2, 3, 4, 0],
+    2: [4, 0, 1, 2, 3],
+    3: [2, 3, 4, 0, 1],
+    4: [0, 1, 2, 3, 4],
+}

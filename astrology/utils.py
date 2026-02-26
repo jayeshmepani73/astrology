@@ -44,6 +44,7 @@ from astrology.constants import (
     TAJIKA_DEEPTAMSHA,
     TAJIKA_ASPECTS,
     TAJIKA_SPEED_ORDER,
+    BPHS_FUNCTIONAL_NATURE,
 )
 
 
@@ -467,123 +468,6 @@ def get_moolatrikona_status(planet_name, lon):
         if start <= curr_deg <= end:
             return True
     return False
-
-
-# -----------------------------------------------------------------------------
-# BPHS CHAPTER 34 - FUNCTIONAL NATURE (YOGAKARAKAS)
-# Exact textual mappings of Benefics, Malefics, and Neutrals per Ascendant
-# -----------------------------------------------------------------------------
-
-BPHS_FUNCTIONAL_NATURE = {
-    0: {  # Aries
-        "Sun": "Benefic",
-        "Moon": "Neutral",
-        "Mars": "Neutral",
-        "Mercury": "Malefic",
-        "Jupiter": "Benefic",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-    1: {  # Taurus
-        "Sun": "Neutral",
-        "Moon": "Malefic",
-        "Mars": "Neutral",
-        "Mercury": "Benefic",
-        "Jupiter": "Malefic",
-        "Venus": "Malefic",
-        "Saturn": "Yogakaraka (Benefic)",
-    },
-    2: {  # Gemini
-        "Sun": "Malefic",
-        "Moon": "Neutral",
-        "Mars": "Malefic",
-        "Mercury": "Neutral",
-        "Jupiter": "Malefic (Kendradhipati Dosha)",
-        "Venus": "Benefic",
-        "Saturn": "Neutral",
-    },
-    3: {  # Cancer
-        "Sun": "Neutral",
-        "Moon": "Neutral",
-        "Mars": "Yogakaraka (Benefic)",
-        "Mercury": "Malefic",
-        "Jupiter": "Benefic",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-    4: {  # Leo
-        "Sun": "Neutral",
-        "Moon": "Neutral",
-        "Mars": "Yogakaraka (Benefic)",
-        "Mercury": "Malefic",
-        "Jupiter": "Neutral",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-    5: {  # Virgo
-        "Sun": "Neutral",
-        "Moon": "Malefic",
-        "Mars": "Malefic",
-        "Mercury": "Neutral",
-        "Jupiter": "Malefic (Kendradhipati Dosha)",
-        "Venus": "Benefic",
-        "Saturn": "Neutral",
-    },
-    6: {  # Libra
-        "Sun": "Malefic",
-        "Moon": "Neutral",
-        "Mars": "Malefic",
-        "Mercury": "Benefic",
-        "Jupiter": "Malefic",
-        "Venus": "Neutral",
-        "Saturn": "Yogakaraka (Benefic)",
-    },
-    7: {  # Scorpio
-        "Sun": "Benefic",
-        "Moon": "Benefic",
-        "Mars": "Neutral",
-        "Mercury": "Malefic",
-        "Jupiter": "Benefic",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-    8: {  # Sagittarius
-        "Sun": "Benefic",
-        "Moon": "Neutral",
-        "Mars": "Benefic",
-        "Mercury": "Malefic (Kendradhipati Dosha)",
-        "Jupiter": "Neutral",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-    9: {  # Capricorn
-        "Sun": "Neutral",
-        "Moon": "Malefic",
-        "Mars": "Malefic",
-        "Mercury": "Benefic",
-        "Jupiter": "Malefic",
-        "Venus": "Yogakaraka (Benefic)",
-        "Saturn": "Neutral",
-    },
-    10: {  # Aquarius
-        "Sun": "Neutral",
-        "Moon": "Malefic",
-        "Mars": "Malefic",
-        "Mercury": "Neutral",
-        "Jupiter": "Malefic",
-        "Venus": "Yogakaraka (Benefic)",
-        "Saturn": "Neutral",
-    },
-    11: {  # Pisces
-        "Sun": "Malefic",
-        "Moon": "Benefic",
-        "Mars": "Benefic",
-        "Mercury": "Malefic (Kendradhipati Dosha)",
-        "Jupiter": "Neutral",
-        "Venus": "Malefic",
-        "Saturn": "Malefic",
-    },
-}
 
 
 def get_functional_nature(planet_name: str, asc_sign_idx: int) -> str:

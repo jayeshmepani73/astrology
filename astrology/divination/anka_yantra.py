@@ -6,6 +6,7 @@ import math
 # and the Katapayadi alphanumeric encoding system.
 # All calculations are real mathematical algorithms with 9-decimal precision.
 # ==============================================================================
+from astrology.constants import KATAPAYADI_MAP, PLANET_ORDERS
 
 
 class AnkaYantraEngine:
@@ -25,81 +26,6 @@ class AnkaYantraEngine:
     - Threshold: Magic constant validation (sum == n*(n²+1)/2)
     - Conditional: Quadrant-based placement rules
     """
-
-    # Katapayadi encoding table (Sanskrit consonants -> digits)
-    # ka=1, kha=2, ga=3, gha=4, nga=5, cha=6, chha=7, ja=8, jha=9, nya=0
-    # ta=1, tha=2, da=3, dha=4, na=5, pa=6, pha=7, ba=8, bha=9, ma=0
-    # ya=1, ra=2, la=3, va=4, sha=5, sha=6, sa=7, ha=8
-    KATAPAYADI_MAP = {
-        # Ka-varga (gutturals)
-        "क": 1,
-        "ख": 2,
-        "ग": 3,
-        "घ": 4,
-        "ङ": 5,
-        # Cha-varga (palatals)
-        "च": 6,
-        "छ": 7,
-        "ज": 8,
-        "झ": 9,
-        "ञ": 0,
-        # Ta-varga (cerebrals)
-        "ट": 1,
-        "ठ": 2,
-        "ड": 3,
-        "ढ": 4,
-        "ण": 5,
-        # Ta-varga (dentals)
-        "त": 6,
-        "थ": 7,
-        "द": 8,
-        "ध": 9,
-        "न": 0,
-        # Pa-varga (labials)
-        "प": 1,
-        "फ": 2,
-        "ब": 3,
-        "भ": 4,
-        "म": 5,
-        # Ya-varga (semi-vowels and sibilants)
-        "य": 1,
-        "र": 2,
-        "ल": 3,
-        "व": 4,
-        "श": 5,
-        "ष": 6,
-        "स": 7,
-        "ह": 8,
-        # Romanized equivalents
-        "ka": 1,
-        "kha": 2,
-        "ga": 3,
-        "gha": 4,
-        "nga": 5,
-        "cha": 6,
-        "chha": 7,
-        "ja": 8,
-        "jha": 9,
-        "nya": 0,
-        "ta": 1,
-        "tha": 2,
-        "da": 3,
-        "dha": 4,
-        "na": 5,
-        "pa": 1,
-        "pha": 2,
-        "ba": 3,
-        "bha": 4,
-        "ma": 5,
-        "ya": 1,
-        "ra": 2,
-        "la": 3,
-        "va": 4,
-        "sha": 5,
-        "sha2": 6,
-        "sa": 7,
-        "ha": 8,
-    }
 
     def __init__(self):
         pass
@@ -344,17 +270,6 @@ class AnkaYantraEngine:
         Sun = 6x6, Moon = 9x9, Mars = 5x5, Mercury = 8x8,
         Jupiter = 4x4, Venus = 7x7, Saturn = 3x3, Rahu = 8x8, Ketu = 9x9
         """
-        PLANET_ORDERS = {
-            "Sun": 6,
-            "Moon": 9,
-            "Mars": 5,
-            "Mercury": 8,
-            "Jupiter": 4,
-            "Venus": 7,
-            "Saturn": 3,
-            "Rahu": 8,
-            "Ketu": 9,
-        }
 
         if planet not in PLANET_ORDERS:
             return {"error": f"Unknown planet: {planet}"}

@@ -12,7 +12,7 @@
           "planet": "Asc",
           "longitude": "54\u00b0 31' 8.33\"",
           "degree": "16\u00b0 9' 6.61\"",
-          "nakshatra": "Mrigashirsha",
+          "nakshatra": "Mrigashira",
           "pada": 1,
           "nakshalord": "Mars"
         },
@@ -75,7 +75,7 @@
           "planet": "Venus",
           "longitude": "192\u00b0 31' 44.23\"",
           "degree": "10\u00b0 13' 53.84\"",
-          "nakshatra": "Swati",
+          "nakshatra": "Svati",
           "pada": 2,
           "nakshalord": "Rahu",
           "synonyms": [
@@ -122,7 +122,7 @@
           "planet": "Vighati Lagna",
           "longitude": "239\u00b0 37' 51.7\"",
           "degree": "27\u00b0 2' 53.61\"",
-          "nakshatra": "Jyeshta",
+          "nakshatra": "Jyeshtha",
           "pada": 4,
           "nakshalord": "Mercury"
         }
@@ -181,7 +181,7 @@
           "planet": "Saturn",
           "longitude": "64\u00b0 38' 3.37\"",
           "degree": "7\u00b0 4' 27.0\"",
-          "nakshatra": "Mrigashirsha",
+          "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
           "synonyms": [
@@ -249,7 +249,7 @@
           "planet": "Hora Lagna",
           "longitude": "299\u00b0 12' 32.49\"",
           "degree": "23\u00b0 40' 19.88\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
         },
@@ -265,7 +265,7 @@
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
           "degree": "16\u00b0 46' 3.35\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
         }
@@ -302,7 +302,7 @@
           "planet": "Varnada Lagna",
           "longitude": "300\u00b0 0' 0.0\"",
           "degree": "0\u00b0 0' 0.0\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 3,
           "nakshalord": "Mars"
         }
@@ -511,7 +511,7 @@
           "planet": "Ketu",
           "longitude": "228\u00b0 45' 53.35\"",
           "degree": "0\u00b0 7' 6.81\"",
-          "nakshatra": "Jyeshta",
+          "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
           "synonyms": [

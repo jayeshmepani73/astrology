@@ -1,13 +1,8 @@
-from astrology.core import normalize, get_sign
-
-
-def get_house_from_source(target_sign, source_sign):
-    """
-    Returns 1-based house number of target_sign relative to source_sign.
-    Example: Target Aries (0) from Source Aries (0) is House 1.
-    Target Taurus (1) from Source Aries (0) is House 2.
-    """
-    return ((target_sign - source_sign) % 12) + 1
+from astrology.core import (
+    normalize,
+    get_sign,
+    get_house_num_from_lagna as get_house_from_source,
+)
 
 
 # -----------------------------------------------------------------------------

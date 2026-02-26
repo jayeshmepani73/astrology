@@ -12,7 +12,7 @@
           "planet": "Asc",
           "longitude": "54\u00b0 31' 8.33\"",
           "degree": "6\u00b0 2' 14.38\"",
-          "nakshatra": "Mrigashirsha",
+          "nakshatra": "Mrigashira",
           "pada": 1,
           "nakshalord": "Mars"
         },
@@ -20,7 +20,7 @@
           "planet": "Venus",
           "longitude": "192\u00b0 31' 44.23\"",
           "degree": "24\u00b0 50' 42.63\"",
-          "nakshatra": "Swati",
+          "nakshatra": "Svati",
           "pada": 2,
           "nakshalord": "Rahu",
           "synonyms": [
@@ -57,7 +57,7 @@
           "planet": "Hora Lagna",
           "longitude": "299\u00b0 12' 32.49\"",
           "degree": "25\u00b0 55' 51.3\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
         }
@@ -76,7 +76,7 @@
           "planet": "Ketu",
           "longitude": "228\u00b0 45' 53.35\"",
           "degree": "19\u00b0 57' 1.49\"",
-          "nakshatra": "Jyeshta",
+          "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
           "synonyms": [
@@ -116,7 +116,7 @@
           "planet": "Saturn",
           "longitude": "64\u00b0 38' 3.37\"",
           "degree": "15\u00b0 22' 33.35\"",
-          "nakshatra": "Mrigashirsha",
+          "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
           "synonyms": [
@@ -146,7 +146,7 @@
           "planet": "Varnada Lagna",
           "longitude": "300\u00b0 0' 0.0\"",
           "degree": "0\u00b0 0' 0.0\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 3,
           "nakshalord": "Mars"
         }
@@ -396,7 +396,7 @@
           "planet": "Vighati Lagna",
           "longitude": "239\u00b0 37' 51.7\"",
           "degree": "0\u00b0 6' 47.84\"",
-          "nakshatra": "Jyeshta",
+          "nakshatra": "Jyeshtha",
           "pada": 4,
           "nakshalord": "Mercury"
         }
@@ -501,7 +501,7 @@
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
           "degree": "16\u00b0 1' 18.96\"",
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
         }

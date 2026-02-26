@@ -1,29 +1,12 @@
 import datetime
 from typing import Dict, Any, List
 
-# Pakshi Names (0-4)
-PAKSHI_NAMES = ["Vulture", "Owl", "Crow", "Cock", "Peacock"]
-
-# Activity Names (0-4)
-ACTIVITY_NAMES = ["Rule", "Eat", "Walk", "Sleep", "Die"]
-
-# Janma Pakshi Mapping based on Nakshatra (1-27)
-# Shukla Paksha ranges
-SHUKLA_PAKSHI_RANGES = [
-    (1, 5, 0),  # 1-5: Vulture
-    (6, 11, 1),  # 6-11: Owl
-    (12, 17, 2),  # 12-17: Crow
-    (18, 22, 3),  # 18-22: Cock
-    (23, 27, 4),  # 23-27: Peacock
-]
-
-KRISHNA_PAKSHI_RANGES = [
-    (1, 5, 4),  # 1-5: Peacock
-    (6, 11, 3),  # 6-11: Cock
-    (12, 17, 2),  # 12-17: Crow
-    (18, 22, 1),  # 18-22: Owl
-    (23, 27, 0),  # 23-27: Vulture
-]
+from astrology.constants import (
+    PAKSHI_NAMES,
+    ACTIVITY_NAMES,
+    SHUKLA_PAKSHI_RANGES,
+    KRISHNA_PAKSHI_RANGES,
+)
 
 
 def get_janma_pakshi(nak_idx: int, is_shukla: bool) -> str:
@@ -35,72 +18,6 @@ def get_janma_pakshi(nak_idx: int, is_shukla: bool) -> str:
         if start <= nak_idx <= end:
             return PAKSHI_NAMES[bird_idx]
     return PAKSHI_NAMES[0]  # Fallback
-
-
-# Activity Sequences for each Bird by Weekday (Shukla Paksha Day)
-# format: { bird_idx: { weekday_idx: [y1, y2, y3, y4, y5] } }
-# Activities: Rule(0), Eat(1), Walk(2), Sleep(3), Die(4)
-
-SHUKLA_DAY_MATRIX = {
-    # Sunday
-    0: [0, 1, 2, 3, 4],  # Vulture
-    1: [3, 4, 0, 1, 2],  # Owl
-    2: [4, 0, 1, 2, 3],  # Crow
-    3: [1, 2, 3, 4, 0],  # Cock
-    4: [2, 3, 4, 0, 1],  # Peacock
-}
-# Monday
-SHUKLA_DAY_MATRIX_MON = {
-    0: [1, 2, 3, 4, 0],
-    1: [0, 1, 2, 3, 4],
-    2: [2, 3, 4, 0, 1],
-    3: [3, 4, 0, 1, 2],
-    4: [4, 0, 1, 2, 3],
-}
-# Tuesday
-SHUKLA_DAY_MATRIX_TUE = {
-    0: [2, 3, 4, 0, 1],
-    1: [4, 0, 1, 2, 3],
-    2: [0, 1, 2, 3, 4],
-    3: [2, 3, 4, 0, 1],
-    4: [1, 2, 3, 4, 0],
-}
-# Wed
-SHUKLA_DAY_MATRIX_WED = {
-    0: [4, 0, 1, 2, 3],
-    1: [2, 3, 4, 0, 1],
-    2: [1, 2, 3, 4, 0],
-    3: [0, 1, 2, 3, 4],
-    4: [3, 4, 0, 1, 2],
-}
-# Thu
-SHUKLA_DAY_MATRIX_THU = {
-    0: [3, 4, 0, 1, 2],
-    1: [1, 2, 3, 4, 0],
-    2: [2, 3, 4, 0, 1],
-    3: [4, 0, 1, 2, 3],
-    4: [0, 1, 2, 3, 4],
-}
-# Fri
-SHUKLA_DAY_MATRIX_FRI = {
-    0: [4, 0, 1, 2, 3],
-    1: [1, 2, 3, 4, 0],
-    2: [3, 4, 0, 1, 2],
-    3: [2, 3, 4, 0, 1],
-    4: [0, 1, 2, 3, 4],
-}
-# Sat
-SHUKLA_DAY_MATRIX_SAT = {
-    0: [3, 4, 0, 1, 2],
-    1: [1, 2, 3, 4, 0],
-    2: [4, 0, 1, 2, 3],
-    3: [2, 3, 4, 0, 1],
-    4: [0, 1, 2, 3, 4],
-}
-
-# Realistically we should map them properly.
-# Based on the refined research, the sequences for each bird follow a cyclic shift.
-# I'll implement a robust lookup for both Pakshas.
 
 
 def calculate_panchapakshi(

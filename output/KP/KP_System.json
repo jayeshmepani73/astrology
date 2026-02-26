@@ -23,14 +23,14 @@
       ]
     },
     "retrograde_status": {
-      "Saturn": false,
-      "Sun": false,
-      "Ketu": true,
-      "Mars": false,
       "Mercury": true,
-      "Venus": false,
+      "Mars": false,
       "Rahu": true,
-      "Moon": false
+      "Saturn": false,
+      "Moon": false,
+      "Ketu": true,
+      "Venus": false,
+      "Sun": false
     },
     "ordered_candidates": [
       "Ketu",
@@ -108,7 +108,7 @@
     "Venus": {
       "sign_lord": "Venus",
       "star_lord": "Rahu",
-      "nakshatra": "Swati",
+      "nakshatra": "Svati",
       "nakshatra_lord": "Rahu",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Mercury",
@@ -120,7 +120,7 @@
     "Saturn": {
       "sign_lord": "Mercury",
       "star_lord": "Mars",
-      "nakshatra": "Mrigashirsha",
+      "nakshatra": "Mrigashira",
       "nakshatra_lord": "Mars",
       "sub_lord": "Venus",
       "sub_sub_lord": "Mercury",
@@ -144,7 +144,7 @@
     "Ketu": {
       "sign_lord": "Mars",
       "star_lord": "Mercury",
-      "nakshatra": "Jyeshta",
+      "nakshatra": "Jyeshtha",
       "nakshatra_lord": "Mercury",
       "sub_lord": "Ketu",
       "sub_sub_lord": "Mars",
@@ -156,7 +156,7 @@
     "Ascendant": {
       "sign_lord": "Venus",
       "star_lord": "Mars",
-      "nakshatra": "Mrigashirsha",
+      "nakshatra": "Mrigashira",
       "nakshatra_lord": "Mars",
       "sub_lord": "Rahu",
       "sub_sub_lord": "Jupiter",

@@ -22,121 +22,14 @@ class AyadiShadvargaEngine:
     - Threshold Logic: Aaya > Vyaya comparison for financial prosperity
     """
 
-    # 1 Hasta = 24 Angulas (traditional unit conversion)
-    ANGULA_PER_HASTA = 24.0
-
-    # Aaya remainder interpretations (12 possible values, 0-11)
-    AAYA_RESULTS = {
-        0: {"name": "Dhvaja", "effect": "Victory, Fame", "auspicious": True},
-        1: {"name": "Dhumra", "effect": "Smoke, Sorrow", "auspicious": False},
-        2: {"name": "Simha", "effect": "Lion, Power", "auspicious": True},
-        3: {"name": "Shvana", "effect": "Dog, Quarrels", "auspicious": False},
-        4: {"name": "Vrishabha", "effect": "Bull, Prosperity", "auspicious": True},
-        5: {"name": "Khara", "effect": "Donkey, Toil", "auspicious": False},
-        6: {"name": "Gaja", "effect": "Elephant, Wealth", "auspicious": True},
-        7: {"name": "Kaka", "effect": "Crow, Theft", "auspicious": False},
-        8: {"name": "Simha", "effect": "Lion, Courage", "auspicious": True},
-        9: {"name": "Shvana", "effect": "Dog, Conflicts", "auspicious": False},
-        10: {"name": "Vrishabha", "effect": "Bull, Growth", "auspicious": True},
-        11: {"name": "Khara", "effect": "Donkey, Loss", "auspicious": False},
-    }
-
-    # Yoni remainder interpretations (8 possible values, 0-7)
-    YONI_RESULTS = {
-        0: {"name": "Kita", "direction": "None", "auspicious": False},
-        1: {"name": "Dhvaja", "direction": "East", "auspicious": True},
-        2: {"name": "Simha", "direction": "South-East", "auspicious": False},
-        3: {"name": "Vrishabha", "direction": "South", "auspicious": True},
-        4: {"name": "Kita", "direction": "South-West", "auspicious": False},
-        5: {"name": "Gaja", "direction": "West", "auspicious": True},
-        6: {"name": "Kaka", "direction": "North-West", "auspicious": False},
-        7: {"name": "Dhvaja", "direction": "North", "auspicious": True},
-    }
-
-    # Vara remainder interpretations (7 possible values, 0-6)
-    VARA_RESULTS = {
-        0: {
-            "name": "Ravivara",
-            "weekday": "Sunday",
-            "auspicious": False,
-            "risk": "fire",
-        },
-        1: {"name": "Somavara", "weekday": "Monday", "auspicious": True, "risk": None},
-        2: {
-            "name": "Mangalavara",
-            "weekday": "Tuesday",
-            "auspicious": False,
-            "risk": "fire",
-        },
-        3: {
-            "name": "Budhavara",
-            "weekday": "Wednesday",
-            "auspicious": True,
-            "risk": None,
-        },
-        4: {
-            "name": "Guruvara",
-            "weekday": "Thursday",
-            "auspicious": True,
-            "risk": None,
-        },
-        5: {
-            "name": "Shukravara",
-            "weekday": "Friday",
-            "auspicious": True,
-            "risk": None,
-        },
-        6: {
-            "name": "Shanivara",
-            "weekday": "Saturday",
-            "auspicious": False,
-            "risk": "loss",
-        },
-    }
-
-    # Amsha remainder interpretations (9 possible values, 0-8)
-    AMSHA_RESULTS = {
-        0: {"name": "Indra", "quality": "Power", "auspicious": True},
-        1: {"name": "Yama", "quality": "Death", "auspicious": False},
-        2: {"name": "Raja", "quality": "Royalty", "auspicious": True},
-        3: {"name": "Brahma", "quality": "Creator", "auspicious": True},
-        4: {"name": "Chandra", "quality": "Moon", "auspicious": True},
-        5: {"name": "Mangala", "quality": "Mars", "auspicious": False},
-        6: {"name": "Kuja", "quality": "Mars", "auspicious": False},
-        7: {"name": "Shubha", "quality": "Auspicious", "auspicious": True},
-        8: {"name": "Agni", "quality": "Fire Risk", "auspicious": False},
-    }
-
-    # 27 Nakshatras for Rksha/Nakshatra calculation
-    NAKSHATRA_NAMES = [
-        "Ashvini",
-        "Bharani",
-        "Krittika",
-        "Rohini",
-        "Mrigashira",
-        "Ardra",
-        "Punarvasu",
-        "Pushya",
-        "Ashlesha",
-        "Magha",
-        "Purva Phalguni",
-        "Uttara Phalguni",
-        "Hasta",
-        "Chitra",
-        "Svati",
-        "Vishakha",
-        "Anuradha",
-        "Jyeshtha",
-        "Mula",
-        "Purva Ashadha",
-        "Uttara Ashadha",
-        "Shravana",
-        "Dhanishtha",
-        "Shatabhisha",
-        "Purva Bhadrapada",
-        "Uttara Bhadrapada",
-        "Revati",
-    ]
+    from astrology.constants import (
+        ANGULA_PER_HASTA,
+        AAYA_RESULTS,
+        YONI_RESULTS,
+        VARA_RESULTS,
+        AMSHA_RESULTS,
+        NAKSHATRA_NAMES,
+    )
 
     def __init__(self):
         pass

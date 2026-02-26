@@ -7,10 +7,11 @@
   "astrological_weather": {
     "tithi": 10,
     "nakshatra": "Ardra",
-    "hora_lord": "Mercury",
-    "malefic_count": 1
+    "hora_lord": "Mars",
+    "malefic_count": 2
   },
   "details": [
-    "Nakshatra (Ardra) is of fierce/dreadful nature."
+    "Nakshatra (Ardra) is of fierce/dreadful nature.",
+    "Hora Lord (Mars) is a natural malefic."
   ]
 }

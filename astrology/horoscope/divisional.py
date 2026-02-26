@@ -511,6 +511,7 @@ def d300_ardha_nadi_amsha(lon):
 
 
 # Map dispatch
+
 DISPATCH = {
     1: d1_rasi,
     2: d2_hora,

@@ -40,7 +40,7 @@
     "symbol": "Flower"
   },
   "Venus": {
-    "nakshatra": "Swati",
+    "nakshatra": "Svati",
     "pada": 2,
     "gana": "Deva",
     "yoni": "Buffalo",
@@ -48,7 +48,7 @@
     "symbol": "Coral"
   },
   "Saturn": {
-    "nakshatra": "Mrigashirsha",
+    "nakshatra": "Mrigashira",
     "pada": 4,
     "gana": "Deva",
     "yoni": "Serpent",
@@ -64,7 +64,7 @@
     "symbol": "Chariot"
   },
   "Ketu": {
-    "nakshatra": "Jyeshta",
+    "nakshatra": "Jyeshtha",
     "pada": 1,
     "gana": "Rakshasa",
     "yoni": "Deer",
@@ -72,7 +72,7 @@
     "symbol": "Umbrella"
   },
   "Ascendant": {
-    "nakshatra": "Mrigashirsha",
+    "nakshatra": "Mrigashira",
     "pada": 1,
     "gana": "Deva",
     "yoni": "Serpent",
