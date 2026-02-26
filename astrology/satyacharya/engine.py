@@ -23,8 +23,8 @@ from astrology.constants import (
     SIGN_LORDS
 )
 from astrology.core import normalize, get_sign_lon, get_sign
-from astrology.shadbala import ShadbalaCalculator
-from astrology.panchanga import get_nakshatra_info
+from astrology.strengths.shadbala import ShadbalaCalculator
+from astrology.panchanga.panchanga import get_nakshatra_info
 
 # Deep Exaltation Degrees (Paramoucha)
 DEEP_EXALTATION = {
@@ -164,8 +164,8 @@ def calculate_rashmi(
     We will implement this detailed modifier set.
     """
     
-    from astrology.shadbala import ShadbalaCalculator
-    from astrology.relationships import compound_relation
+    from astrology.strengths.shadbala import ShadbalaCalculator
+    from astrology.horoscope.relationships import compound_relation
     
     # We need relations. Assuming we can get them or standard natural relations.
     # Ideally, we should compute them. We can use ShadbalaCalculator for relation logic.
@@ -299,7 +299,7 @@ def calculate_satyacharya_longevity(
     # Helper to check Own Navamsa/Drekkana if charts missing
     # (Simplified: Skip complex varga checks if data missing, or calculate on fly)
     # We will calculate D1/D9/D3 positions on the fly for the check.
-    from astrology.divisional import divisional
+    from astrology.horoscope.divisional import divisional
     
     for p in targets:
         if p == "Ascendant":

@@ -1,0 +1,159 @@
+{
+  "report_type": "World Status (Dynamic Samhita Snapshot)",
+  "timestamp": "2026-02-26 14:42:41.478139",
+  "ephemeris_context": "Reflects current transit-time coordinates",
+  "astrological_meta": {
+    "is_solar_point_active": true,
+    "total_active_planetary_wars": 1
+  },
+  "geopolitical_kurma_vibhaga": [
+    {
+      "planet": "Sun",
+      "division": "South-East (\u0100gneya)",
+      "affected_modern_regions": "Andhra, Odisha Coast",
+      "impact": "Crucial pivot",
+      "nakshatra_idx": 23
+    },
+    {
+      "planet": "Moon",
+      "division": "West (Pa\u015bchima)",
+      "affected_modern_regions": "Rajasthan (W), Punjab (W), Pakistan, Iran",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 5
+    },
+    {
+      "planet": "Mars",
+      "division": "East (P\u016brva)",
+      "affected_modern_regions": "Bengal, Odisha, Assam, SE Asia",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 22
+    },
+    {
+      "planet": "Mercury",
+      "division": "South-East (\u0100gneya)",
+      "affected_modern_regions": "Andhra, Odisha Coast",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 24
+    },
+    {
+      "planet": "Jupiter",
+      "division": "West (Pa\u015bchima)",
+      "affected_modern_regions": "Rajasthan (W), Punjab (W), Pakistan, Iran",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 6
+    },
+    {
+      "planet": "Venus",
+      "division": "South-East (\u0100gneya)",
+      "affected_modern_regions": "Andhra, Odisha Coast",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 24
+    },
+    {
+      "planet": "Saturn",
+      "division": "South-East (\u0100gneya)",
+      "affected_modern_regions": "Andhra, Odisha Coast",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 25
+    },
+    {
+      "planet": "Rahu",
+      "division": "South-East (\u0100gneya)",
+      "affected_modern_regions": "Andhra, Odisha Coast",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 23
+    },
+    {
+      "planet": "Ketu",
+      "division": "North-West (V\u0101yavya)",
+      "affected_modern_regions": "Afghanistan, Central Asia",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 10
+    }
+  ],
+  "earthquake_prediction": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
+    "current_mandala": "V\u0101yu",
+    "mandala_omens": "Dust storms, violent winds, dim sun",
+    "mandala_effect": "Crop failure, breathing issues, famine",
+    "planetary_triggers": [
+      "Mars in Airy Sign",
+      "Rahu in Airy Sign",
+      "Jupiter in Airy Sign"
+    ],
+    "earthquake_risk_level": "Low",
+    "planetary_pressure_score": 1.5
+  },
+  "rainfall_megha_garbha": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
+    "active_conception_markers": [
+      "Mercury-Venus Proximity: Sign of abundant cloud pregnancy."
+    ],
+    "note": "Cloud delivery expected ~195 days from current conception markers."
+  },
+  "commodity_teji_mandi": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 42 (Arghya-K\u0101\u1e47\u1e0da)",
+    "trends": {
+      "Gold": "Mandi (Fall)",
+      "Silver": "Mandi (Fall)",
+      "Copper": "Teji (Rise)",
+      "Iron": "Teji (Rise)",
+      "Lead/Zinc": "Teji (Rise)",
+      "Grains (Wheat/Rice)": "Mandi (Fall)",
+      "Pulses": "Teji (Rise)",
+      "Oil/Gas": "Teji (Rise)",
+      "Silk/Textiles": "Mandi (Fall)",
+      "Sugar/Sweets": "Mandi (Fall)",
+      "Spices": "Teji (Rise)",
+      "Gems": "Mandi (Fall)",
+      "Chemicals": "Teji (Rise)",
+      "Cattle": "Mandi (Fall)",
+      "Horses": "Steady",
+      "Flowers": "Mandi (Fall)",
+      "Medicines": "Steady",
+      "Perfumes": "Mandi (Fall)",
+      "Sandalwood": "Mandi (Fall)",
+      "Ivory": "Steady",
+      "Slaves/Labor": "Teji (Rise)",
+      "Salt": "Steady"
+    },
+    "market_sentiment": "Bearish/Liquid"
+  },
+  "active_planetary_wars": [
+    {
+      "is_yuddha": true,
+      "type": "Amsumardana",
+      "planets": [
+        "Mercury",
+        "Venus"
+      ],
+      "victor": "Venus",
+      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 2.6129
+    }
+  ],
+  "eclipse_potential_analysis": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 5",
+    "sign": "Kumbha",
+    "severity": "Severe",
+    "malefic_stress_level": 1,
+    "active_stressors": [
+      "Rahu in critical aspect (1.41 deg)"
+    ],
+    "affected_regions": [
+      "M\u0101\u1e47\u1e0davya",
+      "Tu\u1e63\u0101ra"
+    ],
+    "affected_peoples": [
+      "Water-men",
+      "Foreigners"
+    ],
+    "affected_crops": [
+      "Sugarcane"
+    ],
+    "general_effect": "Flooding, foreigner suffering",
+    "remedy_note": "Donations of specialized grains recommended for the affected sign."
+  },
+  "jupiter_saturn_junction": "Inactive"
+}

@@ -3,7 +3,7 @@ from .core import NadiSystem
 from astrology.constants import VIMSHOTTARI_ORDER, DASHA_YEARS
 from astronomy.ephemeris import to_dms
 from astrology.yogas.utils import check_nadi_trine_connection, check_nadi_opposition
-from astrology.panchanga import get_nakshatra_info
+from astrology.panchanga.panchanga import get_nakshatra_info
 
 class SageNadi(NadiSystem):
     """
@@ -28,7 +28,7 @@ class SageNadi(NadiSystem):
         nadi_amsa = self.calculate_nadi_amsa(asc_lon, s_type)
         
         # 2. Calculate Navamsa (Secondary Key)
-        from astrology.divisional import d9_navamsa
+        from astrology.horoscope.divisional import d9_navamsa
         from astrology.constants import ZODIAC_SIGNS
         planets = birth_data["planets"]
         d9_positions = {}
@@ -165,7 +165,7 @@ class SageNadi(NadiSystem):
         Saptarishi Nadi: Heavily reliant on Navamsa (D9) positions.
         Calculates D9 positions.
         """
-        from astrology.divisional import d9_navamsa
+        from astrology.horoscope.divisional import d9_navamsa
         from astrology.constants import ZODIAC_SIGNS
         
         planets = birth_data["planets"]

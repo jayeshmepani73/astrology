@@ -2,7 +2,7 @@ from astrology.core import get_angular_distance as get_angle_diff
 from astrology.constants import KP_ASPECTS
 
 # Import centralized aspect calculation
-from astrology.aspects import get_western_aspect_type, WESTERN_ASPECTS
+from astrology.horoscope.aspects import get_western_aspect_type, WESTERN_ASPECTS
 
 # Re-export for backward compatibility
 def get_aspect_type(diff: float, max_orb: float = 8.0):

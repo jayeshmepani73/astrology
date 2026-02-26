@@ -1,6 +1,6 @@
 import datetime
 from astrology.constants import DASHA_YEARS, VIMSHOTTARI_ORDER, NAKSHATRA_LORDS
-from astrology.panchanga import get_nakshatra_info
+from astrology.panchanga.panchanga import get_nakshatra_info
 
 def calculate_mudda_dasha(moon_lon, start_date, years_duration=1.0):
     """

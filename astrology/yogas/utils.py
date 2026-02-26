@@ -433,7 +433,7 @@ def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
 # -----------------------------------------------------------------------------
 # ASPECT FUNCTIONS (Imported from centralized aspects module)
 # -----------------------------------------------------------------------------
-from astrology.aspects import (
+from astrology.horoscope.aspects import (
     get_aspects_to_house,
     get_aspects_to_planet,
     has_mutual_aspect,
@@ -716,7 +716,7 @@ def get_navamsa_sign(lon):
     """
     Returns the Navamsa sign index (0-11).
     """
-    from astrology.divisional import divisional
+    from astrology.horoscope.divisional import divisional
 
     s, _ = divisional(lon, 9)
     return int(s)

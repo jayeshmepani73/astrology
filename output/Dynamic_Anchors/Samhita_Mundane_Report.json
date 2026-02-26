@@ -1,0 +1,126 @@
+{
+  "report_type": "World Status (Dynamic Samhita Snapshot)",
+  "timestamp": "2026-02-26 14:42:41.478051",
+  "ephemeris_context": "Reflects current transit-time coordinates",
+  "astrological_meta": {
+    "is_solar_point_active": false,
+    "total_active_planetary_wars": 0
+  },
+  "geopolitical_kurma_vibhaga": [
+    {
+      "planet": "Sun",
+      "division": "North (Uttara)",
+      "affected_modern_regions": "Kashmir, Ladakh, Tibet, China",
+      "impact": "Crucial pivot",
+      "nakshatra_idx": 11
+    },
+    {
+      "planet": "Moon",
+      "division": "East (P\u016brva)",
+      "affected_modern_regions": "Bengal, Odisha, Assam, SE Asia",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 20
+    },
+    {
+      "planet": "Mars",
+      "division": "North-West (V\u0101yavya)",
+      "affected_modern_regions": "Afghanistan, Central Asia",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 10
+    },
+    {
+      "planet": "Mercury",
+      "division": "North (Uttara)",
+      "affected_modern_regions": "Kashmir, Ladakh, Tibet, China",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 12
+    },
+    {
+      "planet": "Jupiter",
+      "division": "West (Pa\u015bchima)",
+      "affected_modern_regions": "Rajasthan (W), Punjab (W), Pakistan, Iran",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 7
+    },
+    {
+      "planet": "Venus",
+      "division": "North-East (Ai\u015b\u0101nya)",
+      "affected_modern_regions": "NE India, Nepal, Bhutan",
+      "impact": "Benefic influence",
+      "nakshatra_idx": 14
+    },
+    {
+      "planet": "Saturn",
+      "division": "South-West (Nair\u1e5bta)",
+      "affected_modern_regions": "Gujarat, Maharashtra, SW Rajasthan",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 4
+    },
+    {
+      "planet": "Rahu",
+      "division": "South-West (Nair\u1e5bta)",
+      "affected_modern_regions": "Gujarat, Maharashtra, SW Rajasthan",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 3
+    },
+    {
+      "planet": "Ketu",
+      "division": "Central (Madhyade\u015ba)",
+      "affected_modern_regions": "Central India, MP, UP (Partial)",
+      "impact": "Malefic pressure",
+      "nakshatra_idx": 17
+    }
+  ],
+  "earthquake_prediction": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
+    "current_mandala": "Varu\u1e47a",
+    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
+    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "planetary_triggers": [
+      "Saturn in Airy Sign",
+      "Rahu in Earthy Sign"
+    ],
+    "earthquake_risk_level": "Low",
+    "planetary_pressure_score": 1.5
+  },
+  "rainfall_megha_garbha": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
+    "active_conception_markers": [
+      "Saturn in Airy Sign: Dry winds potentially obstructing delivery."
+    ],
+    "note": "Cloud delivery expected ~195 days from current conception markers."
+  },
+  "commodity_teji_mandi": {
+    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 42 (Arghya-K\u0101\u1e47\u1e0da)",
+    "trends": {
+      "Gold": "Mandi (Fall)",
+      "Silver": "Mandi (Fall)",
+      "Copper": "Teji (Rise)",
+      "Iron": "Teji (Rise)",
+      "Lead/Zinc": "Teji (Rise)",
+      "Grains (Wheat/Rice)": "Mandi (Fall)",
+      "Pulses": "Teji (Rise)",
+      "Oil/Gas": "Teji (Rise)",
+      "Silk/Textiles": "Mandi (Fall)",
+      "Sugar/Sweets": "Mandi (Fall)",
+      "Spices": "Teji (Rise)",
+      "Gems": "Mandi (Fall)",
+      "Chemicals": "Teji (Rise)",
+      "Cattle": "Mandi (Fall)",
+      "Horses": "Steady",
+      "Flowers": "Mandi (Fall)",
+      "Medicines": "Steady",
+      "Perfumes": "Mandi (Fall)",
+      "Sandalwood": "Mandi (Fall)",
+      "Ivory": "Steady",
+      "Slaves/Labor": "Teji (Rise)",
+      "Salt": "Steady"
+    },
+    "market_sentiment": "Bearish/Liquid"
+  },
+  "active_planetary_wars": [],
+  "eclipse_potential_analysis": {
+    "status": "No active solar eclipse configuration"
+  },
+  "jupiter_saturn_junction": "Inactive"
+}

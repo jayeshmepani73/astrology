@@ -2480,4 +2480,1014 @@ NON_SAGE_NADI_LIST = [
     "Chandra_Kala",
 ]
 
-from .sahams import SAHAMS
+from .tajika.sahams import SAHAMS
+
+
+# --- MIGRATED CONSTANTS ---
+
+# Wearing Rituals — Source: BPHS (Ch. 34), Ratna Pariksha, Phaladeepika
+WEARING_RITUALS = {
+    "Sun": {
+        "Day": "Sunday",
+        "Metal": "Gold or Copper",
+        "Finger": "Ring Finger",
+        "Mantra": "Om Ghrini Suryaya Namah",
+    },
+    "Moon": {
+        "Day": "Monday",
+        "Metal": "Silver",
+        "Finger": "Little or Ring Finger",
+        "Mantra": "Om Som Somaya Namah",
+    },
+    "Mars": {
+        "Day": "Tuesday",
+        "Metal": "Gold or Copper",
+        "Finger": "Ring Finger",
+        "Mantra": "Om Ang Angarakaya Namah",
+    },
+    "Mercury": {
+        "Day": "Wednesday",
+        "Metal": "Gold or Silver",
+        "Finger": "Little Finger",
+        "Mantra": "Om Bum Budhaya Namah",
+    },
+    "Jupiter": {
+        "Day": "Thursday",
+        "Metal": "Gold",
+        "Finger": "Index Finger",
+        "Mantra": "Om Brim Brihaspataye Namah",
+    },
+    "Venus": {
+        "Day": "Friday",
+        "Metal": "Silver or Platinum",
+        "Finger": "Middle or Little Finger",
+        "Mantra": "Om Shum Shukraya Namah",
+    },
+    "Saturn": {
+        "Day": "Saturday",
+        "Metal": "Silver, Iron, or Panchdhatu",
+        "Finger": "Middle Finger",
+        "Mantra": "Om Sham Shanaischaraya Namah",
+    },
+    "Rahu": {
+        "Day": "Saturday or Wednesday",
+        "Metal": "Ashtadhatu or Silver",
+        "Finger": "Middle Finger",
+        "Mantra": "Om Ram Rahave Namah",
+    },
+    "Ketu": {
+        "Day": "Tuesday",
+        "Metal": "Panchdhatu or Silver",
+        "Finger": "Middle or Ring Finger",
+        "Mantra": "Om Kem Ketave Namah",
+    },
+}
+
+# Uparatnas (Substitute Stones) — Affordable alternatives per Garuda Purana & Ratna Pariksha
+UPARATNAS = {
+    "Sun": ["Red Spinel", "Red Garnet", "Rubellite"],
+    "Moon": ["Moonstone", "Cultured Pearl", "White Coral"],
+    "Mars": ["Red Agate", "Carnelian", "Bloodstone"],
+    "Mercury": ["Peridot", "Green Tourmaline", "Tsavorite", "Green Jade"],
+    "Jupiter": ["Citrine", "Yellow Topaz", "Golden Beryl"],
+    "Venus": ["White Zircon", "White Topaz", "Opal", "White Quartz"],
+    "Saturn": ["Amethyst", "Iolite", "Blue Tourmaline", "Lapis Lazuli"],
+    "Rahu": ["Orange Zircon", "Spessartite", "Brown Tourmaline"],
+    "Ketu": ["Tiger's Eye", "Turquoise", "Chrysoberyl"],
+}
+
+# Classical Planetary Friendships for Gemstones
+# Source: BPHS (Ch. 34), Garuda Purana, Ratna Pariksha
+# NEVER wear antagonistic stones together (e.g. Venus [Diamond] and Sun [Ruby])
+# Group 1 (Deva/Divine): Sun, Moon, Mars, Jupiter
+# Group 2 (Daitya/Demon): Venus, Saturn, Mercury, Rahu, Ketu
+# Mixing stones across groups creates energetic discord.
+ANTAGONISTIC_GEMS = {
+    "Ruby (Manikya)": [
+        "Diamond (Heera) or White Sapphire",
+        "Blue Sapphire (Neelam)",
+        "Hessonite (Gomed)",
+        "Cat's Eye (Lehsuniya)",
+    ],
+    "Natural Pearl (Moti)": [
+        "Hessonite (Gomed)",
+        "Cat's Eye (Lehsuniya)",
+        "Blue Sapphire (Neelam)",
+    ],
+    "Red Coral (Moonga)": [
+        "Emerald (Panna)",
+        "Diamond (Heera) or White Sapphire",
+        "Blue Sapphire (Neelam)",
+        "Hessonite (Gomed)",
+        "Cat's Eye (Lehsuniya)",
+    ],
+    "Emerald (Panna)": ["Natural Pearl (Moti)", "Red Coral (Moonga)"],
+    "Yellow Sapphire (Pukhraj)": [
+        "Diamond (Heera) or White Sapphire",
+        "Emerald (Panna)",
+    ],
+    "Diamond (Heera) or White Sapphire": [
+        "Ruby (Manikya)",
+        "Natural Pearl (Moti)",
+        "Red Coral (Moonga)",
+        "Yellow Sapphire (Pukhraj)",
+    ],
+    "Blue Sapphire (Neelam)": [
+        "Ruby (Manikya)",
+        "Natural Pearl (Moti)",
+        "Red Coral (Moonga)",
+    ],
+    "Hessonite (Gomed)": [
+        "Ruby (Manikya)",
+        "Natural Pearl (Moti)",
+        "Red Coral (Moonga)",
+        "Yellow Sapphire (Pukhraj)",
+    ],
+    "Cat's Eye (Lehsuniya)": [
+        "Ruby (Manikya)",
+        "Natural Pearl (Moti)",
+        "Red Coral (Moonga)",
+    ],
+}
+
+# Core Gemology Matrix (Ratna Shastra)
+# Source: Ratna Pariksha (Buddhabatta), Garuda Purana (Ratna Chapters),
+#         Agni Purana (Ch. 246), BPHS (Ch. 34 — Ratna Adhyaya)
+# Each planet is associated with a primary gemstone (Navaratna).
+GEMSTONES = {
+    "Sun": "Ruby (Manikya)",
+    "Moon": "Natural Pearl (Moti)",
+    "Mars": "Red Coral (Moonga)",
+    "Mercury": "Emerald (Panna)",
+    "Jupiter": "Yellow Sapphire (Pukhraj)",
+    "Venus": "Diamond (Heera) or White Sapphire",
+    "Saturn": "Blue Sapphire (Neelam)",
+    "Rahu": "Hessonite (Gomed)",
+    "Ketu": "Cat's Eye (Lehsuniya)",
+}
+
+# =============================================================================
+# CHANDRABALA — Lunar Strength for Muhurta
+# Source: Muhūrta Chintāmaṇi, Kālaprakāśikā
+# =============================================================================
+CHANDRABALA_HOUSES = {
+    1: {"nature": "Auspicious", "effect": "Happiness & satisfaction", "good": True},
+    2: {"nature": "Inauspicious", "effect": "Financial loss", "good": False},
+    3: {"nature": "Auspicious", "effect": "Courage & victory", "good": True},
+    4: {"nature": "Inauspicious", "effect": "Fear & anxiety", "good": False},
+    5: {"nature": "Inauspicious", "effect": "Loss of position", "good": False},
+    6: {"nature": "Auspicious", "effect": "Defeat of enemies", "good": True},
+    7: {"nature": "Auspicious", "effect": "Success & fulfillment", "good": True},
+    8: {
+        "nature": "Very Inauspicious",
+        "effect": "Ashtama Chandra — danger, illness, emotional instability",
+        "good": False,
+    },
+    9: {"nature": "Inauspicious", "effect": "Mental disturbance", "good": False},
+    10: {
+        "nature": "Auspicious",
+        "effect": "Success in career & endeavors",
+        "good": True,
+    },
+    11: {"nature": "Auspicious", "effect": "Gains & profits", "good": True},
+    12: {"nature": "Inauspicious", "effect": "Expenditure & loss", "good": False},
+}
+
+# =============================================================================
+# NAVATARA (Nine Stars) — Tarabala System
+# Source: Muhūrta Chintāmaṇi, Nārada Saṁhitā, Kālaprakāśikā
+# =============================================================================
+NAVATARA_NAMES = {
+    1: {
+        "name": "Janma",
+        "english": "Birth Star",
+        "nature": "Neutral",
+        "auspicious": False,
+    },
+    2: {
+        "name": "Sampat",
+        "english": "Wealth Star",
+        "nature": "Auspicious",
+        "auspicious": True,
+    },
+    3: {
+        "name": "Vipat",
+        "english": "Danger Star",
+        "nature": "Inauspicious",
+        "auspicious": False,
+    },
+    4: {
+        "name": "Kshema",
+        "english": "Well-being Star",
+        "nature": "Auspicious",
+        "auspicious": True,
+    },
+    5: {
+        "name": "Pratyak",
+        "english": "Obstruction Star",
+        "nature": "Inauspicious",
+        "auspicious": False,
+    },
+    6: {
+        "name": "Sadhana",
+        "english": "Achievement Star",
+        "nature": "Auspicious",
+        "auspicious": True,
+    },
+    7: {
+        "name": "Naidhana",
+        "english": "Destruction Star",
+        "nature": "Very Inauspicious",
+        "auspicious": False,
+    },
+    8: {
+        "name": "Mitra",
+        "english": "Friendly Star",
+        "nature": "Auspicious",
+        "auspicious": True,
+    },
+    9: {
+        "name": "Parama Mitra",
+        "english": "Best Friend Star",
+        "nature": "Most Auspicious",
+        "auspicious": True,
+    },
+}
+
+# =============================================================================
+# Prashna House Significations
+# Source: Praśna Mārga (Ch. 8-20)
+# =============================================================================
+PRASHNA_HOUSE_MEANINGS = {
+    1: "Self, body, health, appearance, character of querent",
+    2: "Wealth, family, speech, food, possessions",
+    3: "Siblings, courage, communication, short travel",
+    4: "Mother, land, vehicles, home, happiness, education",
+    5: "Children, intelligence, mantras, past merit (purva punya)",
+    6: "Enemies, disease, debts, obstacles, servants, litigation",
+    7: "Spouse, business partner, trade, missing person, war",
+    8: "Death, longevity, hidden things, inheritance, occult",
+    9: "Father, guru, dharma, fortune, long-distance travel, pilgrimage",
+    10: "Career, karma, authority, government, public life",
+    11: "Gains, fulfillment, elder siblings, income, desires",
+    12: "Loss, expenditure, imprisonment, moksha, foreign lands",
+}
+
+# =============================================================================
+# Prashna Dosha (Flaws in Question Timing)
+# Source: Praśna Mārga (Ch. 5-6)
+# =============================================================================
+PRASHNA_TIMING_DOSHAS = {
+    "rahu_kaal": "Question asked during Rahu Kaal — answer unreliable",
+    "gulika_kaal": "Question asked during Gulika Kaal — inauspicious, deceived",
+    "yamaganda": "Question asked during Yamaganda — delays & obstacles in result",
+    "ashtama_chandra": "Moon in 8th from natal — mental confusion, wrong question",
+    "naidhana_tara": "Transit in Naidhana Tara — destructive forces active",
+}
+
+# =============================================================================
+# Mook Prashna (Silent Question) Rules
+# Source: Praśna Mārga (Ch. 2), Shiva Svarodaya (cross-reference)
+# When querent doesn't speak — use breath/Svara state
+# =============================================================================
+MOOK_PRASHNA_RULES = {
+    "Left (Ida)": {
+        "answer_tendency": "YES — favorable outcome",
+        "querent_condition": "Querent is calm, question relates to gentle/creative matters",
+        "success_probability": "High for constructive queries",
+    },
+    "Right (Pingala)": {
+        "answer_tendency": "YES with effort — outcome requires action",
+        "querent_condition": "Querent is agitated, question relates to conflict/competition",
+        "success_probability": "High for aggressive/assertive queries",
+    },
+    "Sushumna (Both)": {
+        "answer_tendency": "VOID — question dismissed",
+        "querent_condition": "Question is invalid or the querent is not serious",
+        "success_probability": "None — rephrase or re-time the question",
+    },
+}
+
+# =============================================================================
+# Directional Significators — Planets associated with question direction
+# Source: Praśna Mārga (Ch. 4), Praśna Tantra
+# =============================================================================
+DIRECTIONAL_SIGNIFICATORS = {
+    "E": {
+        "planet": "Sun",
+        "nature": "Royal authority, father, government",
+        "element": "Fire",
+    },
+    "SE": {
+        "planet": "Venus",
+        "nature": "Romance, luxury, women, art",
+        "element": "Fire",
+    },
+    "S": {
+        "planet": "Mars",
+        "nature": "Conflict, surgery, land, brothers",
+        "element": "Fire",
+    },
+    "SW": {
+        "planet": "Rahu",
+        "nature": "Hidden forces, foreign, unconventional",
+        "element": "Earth",
+    },
+    "W": {
+        "planet": "Saturn",
+        "nature": "Labor, servants, delays, longevity",
+        "element": "Air",
+    },
+    "NW": {
+        "planet": "Moon",
+        "nature": "Mind, mother, travel, fluids",
+        "element": "Air",
+    },
+    "N": {
+        "planet": "Mercury",
+        "nature": "Commerce, speech, intellect, youth",
+        "element": "Water",
+    },
+    "NE": {
+        "planet": "Jupiter",
+        "nature": "Wisdom, dharma, children, guru",
+        "element": "Water",
+    },
+}
+
+# Nature classification per Rashi for Prashna interpretation
+RASHI_NATURE = {
+    0: {"mobility": "Chara (Movable)", "element": "Fire", "gender": "Male"},
+    1: {"mobility": "Sthira (Fixed)", "element": "Earth", "gender": "Female"},
+    2: {"mobility": "Dvisvabhava (Dual)", "element": "Air", "gender": "Male"},
+    3: {"mobility": "Chara (Movable)", "element": "Water", "gender": "Female"},
+    4: {"mobility": "Sthira (Fixed)", "element": "Fire", "gender": "Male"},
+    5: {"mobility": "Dvisvabhava (Dual)", "element": "Earth", "gender": "Female"},
+    6: {"mobility": "Chara (Movable)", "element": "Air", "gender": "Male"},
+    7: {"mobility": "Sthira (Fixed)", "element": "Water", "gender": "Female"},
+    8: {"mobility": "Dvisvabhava (Dual)", "element": "Fire", "gender": "Male"},
+    9: {"mobility": "Chara (Movable)", "element": "Earth", "gender": "Female"},
+    10: {"mobility": "Sthira (Fixed)", "element": "Air", "gender": "Male"},
+    11: {"mobility": "Dvisvabhava (Dual)", "element": "Water", "gender": "Female"},
+}
+
+# =============================================================================
+# Arūḍha Rāśi Table — Maps question number to zodiac sign
+# Source: Praśna Mārga (Ch. 1-3), Krishneeya
+# Formula: question_number mod 12 → Rashi (0 = 12th sign = Pisces)
+# =============================================================================
+RASHI_NAMES = [
+    "Mesha (Aries)",
+    "Vrishabha (Taurus)",
+    "Mithuna (Gemini)",
+    "Karka (Cancer)",
+    "Simha (Leo)",
+    "Kanya (Virgo)",
+    "Tula (Libra)",
+    "Vrischika (Scorpio)",
+    "Dhanu (Sagittarius)",
+    "Makara (Capricorn)",
+    "Kumbha (Aquarius)",
+    "Meena (Pisces)",
+]
+
+MALEFIC_TITHIS = [4, 9, 14, 19, 24, 29]  # Rikta + Amavasya roughly
+
+# Directional Omen Rules (Brihat Samhita)
+# Format: (Good Omens Keywords, Bad Omens Keywords)
+DIRECTIONAL_OMENS = {
+    "East": (["horse", "white", "flower", "umbrella"], ["dog", "net", "hunter"]),
+    "South": (["corpse", "flesh", "fire"], ["weapon", "torture", "crying"]),
+    "West": (["virgin", "curd", "milk"], ["liquor", "hermaphrodite", "weapon"]),
+    "North": (["cow", "brahmana", "sadhu", "bell"], ["plough", "wicked", "seat"]),
+    "Left": (["jackal", "cuckoo", "mongoose", "peacock"], ["snake", "cat"]),
+    "Right": (["snake", "cat"], ["jackal", "mongoose"]),
+}
+
+# BS Ch. 42: Arghya-Kāṇḍa (Commodities/Teji-Mandi)
+# Expanded to 22+ articles
+COMMODITY_RULES = {
+    "Gold": {
+        "rulers": ["Sun", "Jupiter"],
+        "teji_trigger": "Malefics in Leo/Sagittarius",
+    },
+    "Silver": {"rulers": ["Moon", "Venus"], "teji_trigger": "Venus in Cancer/Taurus"},
+    "Copper": {"rulers": ["Mars"], "teji_trigger": "Mars in Aries/Scorpio"},
+    "Iron": {"rulers": ["Saturn"], "teji_trigger": "Saturn retro/in Aquarius"},
+    "Lead/Zinc": {"rulers": ["Rahu"], "teji_trigger": "Rahu in Gemini"},
+    "Grains (Wheat/Rice)": {
+        "rulers": ["Jupiter", "Moon"],
+        "teji_trigger": "Jupiter in 1/4/7/10",
+    },
+    "Pulses": {"rulers": ["Mars"], "teji_trigger": "Mars in Taurus"},
+    "Oil/Gas": {"rulers": ["Saturn", "Rahu"], "teji_trigger": "Saturn in Air signs"},
+    "Silk/Textiles": {"rulers": ["Venus"], "teji_trigger": "Venus in Pisces"},
+    "Sugar/Sweets": {
+        "rulers": ["Venus", "Jupiter"],
+        "teji_trigger": "Benefics in Gemini",
+    },
+    "Spices": {"rulers": ["Mars", "Sun"], "teji_trigger": "Sun in Virgo"},
+    "Gems": {
+        "rulers": ["Sun", "Venus"],
+        "teji_trigger": "Sun in Libra (Mandi) or Leo (Teji)",
+    },
+    "Chemicals": {"rulers": ["Rahu", "Mars"], "teji_trigger": "Rahu in Aries"},
+    "Cattle": {"rulers": ["Moon", "Venus"], "teji_trigger": "Moon in Taurus"},
+    "Horses": {"rulers": ["Mars", "Jupiter"], "teji_trigger": "Mars in Dhanu"},
+    "Flowers": {"rulers": ["Venus"], "teji_trigger": "Venus in Pushya"},
+    "Medicines": {"rulers": ["Sun", "Moon"], "teji_trigger": "Sun in Aquarius"},
+    "Perfumes": {"rulers": ["Venus"], "teji_trigger": "Venus in Karka"},
+    "Sandalwood": {"rulers": ["Jupiter"], "teji_trigger": "Jupiter in Scorpio"},
+    "Ivory": {"rulers": ["Sun", "Mercury"], "teji_trigger": "Mercury in Leo"},
+    "Slaves/Labor": {"rulers": ["Saturn"], "teji_trigger": "Saturn in Makara"},
+    "Salt": {"rulers": ["Moon"], "teji_trigger": "Moon in Scorpio"},
+}
+
+# BS Ch. 32: Bhūkampa (Earthquake) Mandalas
+BHUKAMPA_MANDALAS = {
+    "Vāyu": {
+        "nak_indices": [0, 5, 7, 12, 13, 14, 15],
+        "omens": "Dust storms, violent winds, dim sun",
+        "effect": "Crop failure, breathing issues, famine",
+    },
+    "Agni": {
+        "nak_indices": [1, 2, 8, 10, 11, 16, 25],
+        "omens": "Fiery skies, meteors, glowing horizons",
+        "effect": "Fires, drought, military conflict, royal unrest",
+    },
+    "Indra": {
+        "nak_indices": [3, 17, 18, 21, 22, 23, 27],
+        "omens": "Thunder without rain, rainbow at night",
+        "effect": "Destruction of elitist structures, harm to leaders",
+    },
+    "Varuṇa": {
+        "nak_indices": [6, 9, 19, 20, 24, 26, 27],
+        "omens": "Rainbows, sea turbulence, unusual cloud shapes",
+        "effect": "Heavy floods, oceanic prosperity, health of people",
+    },
+}
+
+# BS Ch. 14: Kūrma Vibhāga (Nakshatra-based Geopolitical Mapping)
+# Each of 9 divisions maps to 3 Nakshatras
+KURMA_NAKSHATRA_DIVISIONS = {
+    "Central (Madhyadeśa)": {
+        "nak_indices": [17, 18, 19],
+        "modern": "Central India, MP, UP (Partial)",
+    },
+    "East (Pūrva)": {
+        "nak_indices": [20, 21, 22],
+        "modern": "Bengal, Odisha, Assam, SE Asia",
+    },
+    "South-East (Āgneya)": {
+        "nak_indices": [23, 24, 25],
+        "modern": "Andhra, Odisha Coast",
+    },
+    "South (Dakṣiṇa)": {"nak_indices": [26, 0, 1], "modern": "TN, Kerala, Sri Lanka"},
+    "South-West (Nairṛta)": {
+        "nak_indices": [2, 3, 4],
+        "modern": "Gujarat, Maharashtra, SW Rajasthan",
+    },
+    "West (Paśchima)": {
+        "nak_indices": [5, 6, 7],
+        "modern": "Rajasthan (W), Punjab (W), Pakistan, Iran",
+    },
+    "North-West (Vāyavya)": {
+        "nak_indices": [8, 9, 10],
+        "modern": "Afghanistan, Central Asia",
+    },
+    "North (Uttara)": {
+        "nak_indices": [11, 12, 13],
+        "modern": "Kashmir, Ladakh, Tibet, China",
+    },
+    "North-East (Aiśānya)": {
+        "nak_indices": [14, 15, 16],
+        "modern": "NE India, Nepal, Bhutan",
+    },
+}
+
+# BS Ch. 5: Eclipse Effects by Rashi
+ECLIPSE_EFFECTS_BY_SIGN = {
+    0: {
+        "sign": "Mesha",
+        "affected_regions": ["Pañchāla", "Kaliṅga", "Kāśmīra"],
+        "peoples": ["Warriors", "Hunters"],
+        "crops": ["Wheat", "Barley"],
+        "general_effect": "Fire disasters, suffering for warriors",
+    },
+    1: {
+        "sign": "Vṛṣabha",
+        "affected_regions": ["Kuru", "Pañchāla"],
+        "peoples": ["Shepherds", "Traders"],
+        "crops": ["Rice", "Sugarcane"],
+        "general_effect": "Loss of cattle, agricultural hardship",
+    },
+    2: {
+        "sign": "Mithuna",
+        "affected_regions": ["Yamunā banks", "Virāṭa"],
+        "peoples": ["Artists", "Royalty"],
+        "crops": ["Cotton"],
+        "general_effect": "Harm to royalty and artists",
+    },
+    3: {
+        "sign": "Karka",
+        "affected_regions": ["Vaṅga", "Kosala"],
+        "peoples": ["Fishermen", "Wrestlers"],
+        "crops": ["Paddy"],
+        "general_effect": "Food grain threats, regional affliction",
+    },
+    4: {
+        "sign": "Siṃha",
+        "affected_regions": ["Vidarbha", "Kaliṅga"],
+        "peoples": ["Kings", "Forest dwellers"],
+        "crops": ["Wild herbs"],
+        "general_effect": "General destruction, royal suffering",
+    },
+    5: {
+        "sign": "Kanyā",
+        "affected_regions": ["Sindhu", "Sauvīra"],
+        "peoples": ["Women", "Artisans", "Scribes"],
+        "crops": ["Sesame"],
+        "general_effect": "Harm to women and artisans",
+    },
+    6: {
+        "sign": "Tulā",
+        "affected_regions": ["Avantī", "Maru"],
+        "peoples": ["Merchants", "Weavers"],
+        "crops": ["Flowers"],
+        "general_effect": "Trading class suffering",
+    },
+    7: {
+        "sign": "Vṛśchika",
+        "affected_regions": ["Madra", "Choḷa"],
+        "peoples": ["Soldiers", "Poison-dealers"],
+        "crops": ["Medicinals"],
+        "general_effect": "Venomous threats, military conflicts",
+    },
+    8: {
+        "sign": "Dhanu",
+        "affected_regions": ["Pārata", "Śaka"],
+        "peoples": ["Horse-riders", "Priests"],
+        "crops": ["Fruits"],
+        "general_effect": "Affliction for travelers and archers",
+    },
+    9: {
+        "sign": "Makara",
+        "affected_regions": ["Madra", "Kulūta"],
+        "peoples": ["Laborers", "Farmers"],
+        "crops": ["Roots"],
+        "general_effect": "Agricultural hardship, labor suffering",
+    },
+    10: {
+        "sign": "Kumbha",
+        "affected_regions": ["Māṇḍavya", "Tuṣāra"],
+        "peoples": ["Water-men", "Foreigners"],
+        "crops": ["Sugarcane"],
+        "general_effect": "Flooding, foreigner suffering",
+    },
+    11: {
+        "sign": "Mīna",
+        "affected_regions": ["Kāśmīra", "Cīna"],
+        "peoples": ["Fishermen", "Ascetics"],
+        "crops": ["Aquatic produce"],
+        "general_effect": "Maritime disasters, ascetic suffering",
+    },
+}
+
+# Samudrika Shastra: Measurements are traditionally in "Angulas" (finger widths)
+# Ideal proportions according to classical texts (e.g., face length = 12 angulas, forehead = 4, nose = 4)
+IDEAL_PROPORTIONS = {
+    "face_length_angulas": 12.0,
+    "forehead_height_angulas": 4.0,
+    "nose_length_angulas": 4.0,
+    "chin_to_nose_angulas": 4.0,  # Lower face
+    "ear_length_angulas": 4.0,
+    "eye_length_angulas": 2.0,
+    "mouth_width_angulas": 4.0,
+}
+
+# System 10: Death Sign Rules (Reference Data)
+# Source: Shiva Svarodaya — Mrityu Lakshana (Signs of Death)
+DEATH_SIGNS = {
+    "cannot_see_eyebrow_shadow": "Death predicted in 9 days",
+    "cannot_hear_sound_when_ears_closed": "Death predicted in 7 days",
+    "tongue_appears_black": "Death predicted in 6 months",
+    "note": "These are observational signs, not chart-computed",
+}
+
+# System 9: Gender Prediction at Conception (Reference Data)
+# Source: Shiva Svarodaya — Fertilization section
+GENDER_PREDICTION = {
+    "ida_dominant": "Female child predicted",
+    "pingala_dominant": "Male child predicted",
+    "sushumna_dominant": "Indeterminate / Napumsaka (neither) / miscarriage risk",
+    "note": "Requires observation of active Nadi at the exact moment of conception",
+}
+
+# System 7: Longevity Prediction via Continuous Nadi Flow (Reference Data)
+# Source: Shiva Svarodaya — Signs of forthcoming death
+# NOTE: These require real-time breath observation, not chart computation.
+# Included here as reference constants per classical text.
+LONGEVITY_RULES = {
+    "continuous_pingala_16_prahars": "Life expectancy: approximately 2 more years",
+    "continuous_pingala_3_days_nights": "Life expectancy: approximately 1 more year",
+    "continuous_pingala_1_month": "Life expectancy: approximately 2 more days",
+    "continuous_sushumna_5_ghatis": "Indicates immediate death / extremely critical condition",
+    "ideal_pattern": "Left (Ida) flows during day, Right (Pingala) at night → long life",
+    "daily_breath_count": "21,600 breaths per 24 hours (15 per minute) is the ideal rate",
+    "note": "These rules require real-time breath observation and cannot be computed from a birth chart",
+}
+
+# System 6: Prashna (Question Answering) via Svara
+# Source: Shiva Svarodaya — Divination section
+PRASHNA_RULES = {
+    "question_from_active_side": "YES — The desired object/outcome will be attained (Siddhi)",
+    "question_from_inactive_side": "NO — The desired outcome will not be fulfilled",
+    "question_during_sushumna": "VOID — There is no valid question; the query itself is empty",
+    "question_direction_match": {
+        "Left (Ida)": ["South", "West"],
+        "Right (Pingala)": ["East", "North"],
+    },
+}
+
+# System 5b: Nadi-Activity Compatibility
+# Source: Shiva Svarodaya Verses 113, 123
+NADI_ACTIVITY_MATRIX = {
+    "Left (Ida)": {
+        "nature": "Lunar/Chandra Swara — gentle, creative, nurturing",
+        "suitable_activities": [
+            "Meditation & spiritual pursuits",
+            "Charity & acts of service",
+            "Healing & administering medicine",
+            "Learning, study & teaching",
+            "Long-distance travel",
+            "Wearing new ornaments/clothes",
+            "Treaty signing & peace-making",
+            "Marriage & auspicious rites",
+            "Building temples & religious works",
+            "Cultivating land & agriculture",
+            "Singing, music & art",
+            "Emotional conversations",
+        ],
+        "unsuitable_for": "Warfare, confrontation, harsh or cruel tasks",
+        "verse_ref": "Verse 113: All works performed during lunar swara are successful",
+    },
+    "Right (Pingala)": {
+        "nature": "Solar/Surya Swara — active, assertive, physical",
+        "suitable_activities": [
+            "Warfare & combat",
+            "Physical exercise & sports",
+            "Studying scriptures (intensive study)",
+            "Hunting & controlling animals",
+            "Debate & argumentation",
+            "Short-distance travel",
+            "Eating & drinking",
+            "Harsh or difficult tasks",
+            "Gambling & competitive ventures",
+            "Administrative & governmental work",
+        ],
+        "unsuitable_for": "Gentle activities, healing, peace-making, spiritual rites",
+        "verse_ref": "Verse 123: Cruel, harsh, and dynamic works succeed during solar swara",
+    },
+    "Sushumna (Both)": {
+        "nature": "Transition/Void — highly spiritual, worldly-inactive",
+        "suitable_activities": [
+            "Worship & devotion only",
+            "Meditation & Yoga",
+        ],
+        "unsuitable_for": "ALL worldly activities — will not succeed",
+        "verse_ref": "Sushumna flow occurs briefly during Nadi transitions; avoid all mundane work",
+    },
+}
+
+# System 5: Activity-Tattva Compatibility Matrix
+# Source: Shiva Svarodaya Verses 152-153, and commentarial tradition
+TATTVA_ACTIVITY_MATRIX = {
+    "Vayu (Air)": {
+        "nature": "Inauspicious for material work",
+        "suitable_activities": [
+            "Uchatan (driving away/separation)",
+            "Physical exercise & training",
+            "Movement & short travel",
+            "Mantra for protection",
+        ],
+        "unsuitable_for": "Stable endeavors, new beginnings, financial transactions",
+        "general_outcome": "More negative than positive results expected",
+        "special_rule": "If Air flows in Ida Nadi, it becomes auspicious",
+    },
+    "Tejas (Fire)": {
+        "nature": "Mixed — sharp/destructive work",
+        "suitable_activities": [
+            "Warfare & competition",
+            "Difficult tasks requiring aggression",
+            "Fire oblations (specific Homas)",
+            "Metallurgy & forge work",
+            "Debate & confrontation",
+            "Administration of poison/medicine",
+        ],
+        "unsuitable_for": "Peaceful work, charity, marriage, new ventures",
+        "general_outcome": "Loss or damage likely for peaceful activities; success for sharp work",
+        "special_rule": "If Fire flows in Ida (Left) Nadi, it is auspicious; otherwise destructive",
+    },
+    "Prithvi (Earth)": {
+        "nature": "Most Auspicious — stable & grounding",
+        "suitable_activities": [
+            "Long-distance travel",
+            "Charity & donations",
+            "Marriage & auspicious ceremonies",
+            "Installing deities (Murti Pratishtha)",
+            "Starting education & study",
+            "Entering new homes/cities/villages",
+            "Agriculture (sowing seeds, land purchase)",
+            "Trade & business dealings",
+            "Treaty agreements & friendships",
+            "Wearing new clothes/ornaments",
+            "Coronation & meeting officials",
+            "Singing, dancing, music",
+            "Collecting wealth & grains",
+            "Starting construction (wells, tanks, buildings)",
+        ],
+        "unsuitable_for": "Nothing — all work undertaken is fruitful",
+        "general_outcome": "All works expected to succeed",
+        "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis",
+    },
+    "Aap (Water)": {
+        "nature": "Auspicious — growth & movement",
+        "suitable_activities": [
+            "Short-term activities yielding quick results",
+            "Mental work & creative projects",
+            "Healing & cleansing rituals",
+            "Peaceful negotiations",
+            "Water-related ceremonies",
+            "Administering medicine & treatment",
+            "Planting & nurturing growth",
+        ],
+        "unsuitable_for": "May yield mediocre results for long-term material ventures",
+        "general_outcome": "Auspicious; traveler will return safely",
+        "special_rule": "If Water flows in Ida Nadi → abundant rains & good crops predicted",
+    },
+    "Akasha (Ether)": {
+        "nature": "Inauspicious for all material work",
+        "suitable_activities": [
+            "Meditation & spiritual practice",
+            "Worship & devotion",
+            "Yoga & Pranayama",
+            "Contemplation of Brahman",
+        ],
+        "unsuitable_for": "ALL material ventures — will not bring any material gain",
+        "general_outcome": "Ordinary or nil results for worldly activities",
+        "special_rule": "In Prashna (questioning): if Akasha flows, 'there is NO question at all'",
+    },
+}
+
+# System 4: Directional Travel Prediction
+# Source: Shiva Svarodaya Verses 75-76, 113, 123
+# Ida (Left/Lunar) = East, North directions
+# Pingala (Right/Solar) = West, South directions
+NADI_AUSPICIOUS_DIRECTIONS = {
+    "Left (Ida)": {
+        "auspicious": ["South", "West"],
+        "inauspicious": ["North", "East"],
+        "travel_note": "Long-distance travel is auspicious during Ida flow (Verse 113).",
+    },
+    "Right (Pingala)": {
+        "auspicious": ["East", "North"],
+        "inauspicious": ["South", "West"],
+        "travel_note": "Short-distance travel and assertive journeys are auspicious during Pingala flow (Verse 123).",
+    },
+}
+
+# System 3: Breath Length per Tattva (measured in finger-widths from nose tip)
+# Source: Shiva Svarodaya Verse 71-72
+TATTVA_BREATH_LENGTH = {
+    "Vayu (Air)": {
+        "fingers": 8,
+        "inches": 6,
+        "quality": "Acidic/Sour taste, Blue/Grey, Circular shape on mirror",
+    },
+    "Tejas (Fire)": {
+        "fingers": 4,
+        "inches": 3,
+        "quality": "Pungent/Hot taste, Red, Triangular shape on mirror",
+    },
+    "Prithvi (Earth)": {
+        "fingers": 12,
+        "inches": 9,
+        "quality": "Sweet taste, Yellow, Square shape on mirror",
+    },
+    "Aap (Water)": {
+        "fingers": 16,
+        "inches": 12,
+        "quality": "Salty taste, White, Half-moon shape on mirror",
+    },
+    "Akasha (Ether)": {
+        "fingers": 0,
+        "inches": 0,
+        "quality": "Bitter taste, Black/Indistinct, Scattered dots on mirror",
+    },
+}
+
+# Direction mapping for entrance analysis
+ENTRANCE_AUSPICIOUSNESS = {
+    "N": {"overall": "Auspicious", "best_padas": [4, 5], "deity": "Kubera (Wealth)"},
+    "NE": {
+        "overall": "Most Auspicious",
+        "best_padas": [1],
+        "deity": "Isha (Divine Grace)",
+    },
+    "E": {"overall": "Auspicious", "best_padas": [4, 5], "deity": "Indra (Power)"},
+    "SE": {"overall": "Neutral/Caution", "best_padas": [4], "deity": "Agni (Fire)"},
+    "S": {
+        "overall": "Inauspicious (mostly)",
+        "best_padas": [4],
+        "deity": "Yama (Death)",
+    },
+    "SW": {
+        "overall": "Inauspicious",
+        "best_padas": [],
+        "deity": "Nirrti (Destruction)",
+    },
+    "W": {"overall": "Neutral", "best_padas": [4, 5], "deity": "Varuna (Water)"},
+    "NW": {"overall": "Neutral/Caution", "best_padas": [4], "deity": "Vayu (Wind)"},
+}
+
+# Classical Room Placement Rules — Source: Mānasāra, Viśvakarmā Prakāśa, Mayamata
+ROOM_PLACEMENT_RULES = {
+    "NE (Ishanya)": {
+        "recommended": ["Puja Room / Temple", "Meditation Room", "Water Tank / Well"],
+        "avoid": ["Toilet", "Kitchen", "Heavy Storage"],
+        "reason": "Most sacred direction — abode of Isha; water element zone",
+    },
+    "N (Uttara)": {
+        "recommended": ["Treasury / Vault", "Living Room", "Open Space"],
+        "avoid": ["Kitchen", "Toilet"],
+        "reason": "Kubera's direction — keep open for wealth flow",
+    },
+    "NW (Vayavya)": {
+        "recommended": ["Guest Room", "Granary / Storage", "Garage / Vehicle Storage"],
+        "avoid": ["Master Bedroom", "Puja Room"],
+        "reason": "Vayu (Wind) zone — transient occupancy, storage",
+    },
+    "E (Purva)": {
+        "recommended": ["Main Entrance", "Study / Library", "Bath / Washroom"],
+        "avoid": ["Toilet (septic)"],
+        "reason": "Surya/Indra direction — morning sunlight, knowledge, vitality",
+    },
+    "Center (Brahma)": {
+        "recommended": ["Open Courtyard (Chowk)", "Brahmasthan — keep open & clear"],
+        "avoid": ["ANY construction — pillars, walls, stairs, toilets"],
+        "reason": "Brahmasthan must remain unobstructed — cosmic navel",
+    },
+    "W (Paschima)": {
+        "recommended": ["Dining Room", "Children's Room", "Study"],
+        "avoid": ["Main Entrance"],
+        "reason": "Varuna's direction — evening calm, moderation",
+    },
+    "SE (Agneya)": {
+        "recommended": ["Kitchen", "Fire Pit / Havan Kund", "Electrical Room"],
+        "avoid": ["Water Tank", "Bedroom", "Puja Room"],
+        "reason": "Agni (Fire) direction — cooking, transformation",
+    },
+    "S (Dakshina)": {
+        "recommended": ["Bedroom", "Store Room", "Heavy Furniture"],
+        "avoid": ["Main Entrance", "Water Tank"],
+        "reason": "Yama's direction — rest, heaviness, stability",
+    },
+    "SW (Nairutya)": {
+        "recommended": ["Master Bedroom", "Owner's Study", "Heavy Storage"],
+        "avoid": ["Kitchen", "Main Entrance", "Children's Room"],
+        "reason": "Nirrti's direction — stability, authority, heaviest construction here",
+    },
+}
+
+# 9 Marma (Vulnerable) Points — Source: Mānasāra, Mayamata
+# These are sensitive intersection points where NO construction/piercing should occur
+MARMA_POINTS = {
+    "Brahma_Marma": {
+        "location": "Center of plot",
+        "fraction": (0.5, 0.5),
+        "severity": "Most critical — never obstruct",
+    },
+    "NE_Marma": {
+        "location": "NE corner junction",
+        "fraction": (0.0, 0.0),
+        "severity": "Highly sensitive — keep open/water",
+    },
+    "NW_Marma": {
+        "location": "NW corner junction",
+        "fraction": (0.0, 1.0),
+        "severity": "Sensitive — air element zone",
+    },
+    "SE_Marma": {
+        "location": "SE corner junction",
+        "fraction": (1.0, 0.0),
+        "severity": "Sensitive — fire element zone",
+    },
+    "SW_Marma": {
+        "location": "SW corner junction",
+        "fraction": (1.0, 1.0),
+        "severity": "Sensitive — earth element zone",
+    },
+    "N_Marma": {
+        "location": "Center of North wall",
+        "fraction": (0.0, 0.5),
+        "severity": "Moderate",
+    },
+    "S_Marma": {
+        "location": "Center of South wall",
+        "fraction": (1.0, 0.5),
+        "severity": "Moderate",
+    },
+    "E_Marma": {
+        "location": "Center of East wall",
+        "fraction": (0.5, 0.0),
+        "severity": "Moderate",
+    },
+    "W_Marma": {
+        "location": "Center of West wall",
+        "fraction": (0.5, 1.0),
+        "severity": "Moderate",
+    },
+}
+
+# 9×9 Grid layout (simplified — deity assignment per direction zone)
+VASTU_PURUSHA_GRID_ZONES = {
+    "NE (Ishanya)": {
+        "deity": "Isha / Parjanya",
+        "element": "Water",
+        "planet": "Jupiter",
+    },
+    "N (Uttara)": {"deity": "Kubera / Soma", "element": "Water", "planet": "Mercury"},
+    "NW (Vayavya)": {"deity": "Vayu / Antariksha", "element": "Air", "planet": "Moon"},
+    "E (Purva)": {"deity": "Indra / Surya", "element": "Fire", "planet": "Sun"},
+    "Center (Brahma)": {
+        "deity": "Brahma (9 padas)",
+        "element": "Akasha",
+        "planet": "None",
+    },
+    "W (Paschima)": {"deity": "Varuna", "element": "Water", "planet": "Saturn"},
+    "SE (Agneya)": {"deity": "Agni / Vithi", "element": "Fire", "planet": "Venus"},
+    "S (Dakshina)": {"deity": "Yama / Gandharva", "element": "Earth", "planet": "Mars"},
+    "SW (Nairutya)": {"deity": "Nirrti / Pitri", "element": "Earth", "planet": "Rahu"},
+}
+
+# Brahma — center 9 padas (3×3 in the center of 9×9)
+BRAHMA_CENTER = "Brahma (Brahmasthan — 9 central padas)"
+
+# Inner 13 Deities (Antara Devatas / Devika Vithi) — within the 32 outer ring
+# Source: Matsya Purāṇa, Mānasāra
+INNER_DEITIES_13 = [
+    "Apa (Water)",
+    "Apavatsa",
+    "Savitra",
+    "Savitri",
+    "Vivasvan",
+    "Aryama",
+    "Mitra",
+    "Rajyakshma",
+    "Prithvidhara",
+    "Indra (Inner)",
+    "Jaya",
+    "Rudra",
+    "Isha (Inner)",
+]
+
+# 32 Outer Deities (Paishacha Vithi / Parivara Devatas) — clockwise from NE
+# Source: Matsya Purāṇa (Ch. 252-270), Kamakoti.org verified canonical list
+OUTER_DEITIES_32 = [
+    # NE to East (positions 1-8):
+    "Shikhi (Isha)",
+    "Parjanya",
+    "Jayanta",
+    "Mahendra (Indra)",
+    "Surya",
+    "Satya",
+    "Bhrisha",
+    "Antariksha (Akash)",
+    # East to SE (positions 9-16):
+    "Vayu",
+    "Pusha",
+    "Vitatha",
+    "Brihatsakshatha",
+    "Yama",
+    "Gandharva",
+    "Bhringiraja",
+    "Mriga",
+    # SE to SW (positions 17-24):
+    "Pitrugana (Pitra)",
+    "Dauvarika",
+    "Sugreeva",
+    "Pushpadanta",
+    "Jalaadhusha (Varuna)",
+    "Asura",
+    "Shosha (Sesha)",
+    "Papayakshma (Paapa)",
+    # SW to NW (positions 25-32):
+    "Roga",
+    "Ahi (Naga)",
+    "Mukhya",
+    "Bhallata",
+    "Soma (Kubera)",
+    "Sarpa (Bhujanga)",
+    "Aditi",
+    "Diti",
+]

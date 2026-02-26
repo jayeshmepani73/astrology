@@ -34,9 +34,9 @@ from .utils import (
 
 # from astronomy.ephemeris import normalize
 
-from astrology.divisional import divisional
+from astrology.horoscope.divisional import divisional
 from astrology.jaimini import chara_karakas
-from astrology.points import indu_lagna
+from astrology.horoscope.points import indu_lagna
 
 from astrology.constants import PLANETS_LIST as YOGA_PLANETS
 from astrology.constants import (
@@ -5528,7 +5528,7 @@ class YogaVerifier:
         Cancellation: If Jupiter is in the Lagna or strongly aspects the Moon/Lagna, the dosha is mitigated.
         Context: Vishti is the 'poisonous tail' time period, unsuitable for auspicious beginnings but good for aggressive acts.
         """
-        from astrology.panchanga import is_vishti_karana
+        from astrology.panchanga.panchanga import is_vishti_karana
 
         sun = ctx["planets"].get("Sun")
         moon = ctx["planets"].get("Moon")

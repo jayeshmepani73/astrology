@@ -10,7 +10,7 @@ from astrology.constants import (
     NAK_SPAN_DEG as NAK_SPAN, TOTAL_DASHA_YEARS as TOTAL_DASHA_YEARS
 )
 from astrology.yogas.utils import get_sign, get_planet_dignity, get_functional_nature, get_house_num_from_lagna
-from astrology.divisional import divisional
+from astrology.horoscope.divisional import divisional
 
 # ==============================================================================
 # COMMON HELPERS
@@ -1448,7 +1448,7 @@ def calculate_varnada_dasha(birth_data):
     Sequence: Forward from VL.
     Years: Aries=1, Tau=2... Pis=12.
     """
-    from astrology.points import varnada_lagna, hora_lagna
+    from astrology.horoscope.points import varnada_lagna, hora_lagna
     from astrology.constants import ZODIAC_SIGNS
     
     planets = birth_data["planets"]

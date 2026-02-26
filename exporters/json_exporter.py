@@ -1,7 +1,7 @@
 import json, os, datetime
 from astronomy.ephemeris import to_dms
-from astrology.divisional import divisional
-from astrology.panchanga import get_nakshatra_info
+from astrology.horoscope.divisional import divisional
+from astrology.panchanga.panchanga import get_nakshatra_info
 from config import AYANAMSA, BIRTH
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS
@@ -93,7 +93,7 @@ def export_chart(
             }
         )
 
-    final_filename = filename if filename else f"D{division}"
+    final_filename = filename if filename else f"Divisional_Charts/D{division}"
     final_chartname = chart_name if chart_name else f"D{division}"
 
     chart = {
@@ -107,13 +107,13 @@ def export_chart(
     if yogas:
         chart["yogas"] = yogas
 
-    os.makedirs(out_dir, exist_ok=True)
     out_path = os.path.join(out_dir, f"{final_filename}.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(chart, f, indent=2)
 
 
-from astrology.bhava_chalit import calculate_bhava_bala
+from astrology.horoscope.bhava_chalit import calculate_bhava_bala
 
 
 def export_bhava_chart(
@@ -182,8 +182,9 @@ def export_bhava_chart(
         "houses": houses_data,
     }
 
-    os.makedirs(out_dir, exist_ok=True)
-    with open(f"{out_dir}/Bhava_Chalit_Chart.json", "w") as f:
+    out_path = os.path.join(out_dir, "Core_Horoscope", "Bhava_Chalit_Chart.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w") as f:
         json.dump(chart, f, indent=2)
 
 
@@ -191,21 +192,22 @@ def export_shadbala(shadbala_data, out_dir="output"):
     """
     Export Shadbala, Shodashvarga, Friendship, Prasthara, and Bhava Bala data.
     """
-    os.makedirs(out_dir, exist_ok=True)
+    base_dir = os.path.join(out_dir, "Shadbala_Avasthas")
+    os.makedirs(base_dir, exist_ok=True)
 
     # 1. Shadbala Breakdown
     if "Breakdown" in shadbala_data:
-        with open(f"{out_dir}/Shadbala_Breakdown.json", "w") as f:
+        with open(f"{base_dir}/Shadbala_Breakdown.json", "w") as f:
             json.dump(shadbala_data["Breakdown"], f, indent=2)
 
     # 2. Shadbala Totals
     if "Totals" in shadbala_data:
-        with open(f"{out_dir}/Shadbala_Totals.json", "w") as f:
+        with open(f"{base_dir}/Shadbala_Totals.json", "w") as f:
             json.dump(shadbala_data["Totals"], f, indent=2)
 
     # 2a. Shadbala Analysis (Rupas, Ratio, Rank)
     if "Analysis" in shadbala_data:
-        with open(f"{out_dir}/Shadbala_Analysis.json", "w") as f:
+        with open(f"{base_dir}/Shadbala_Analysis.json", "w") as f:
             json.dump(shadbala_data["Analysis"], f, indent=2)
 
     # 3. Shodashvarga Table (Sign positions - converted to names)
@@ -220,39 +222,38 @@ def export_shadbala(shadbala_data, out_dir="output"):
                 else:
                     readable_row[p] = str(sign_idx)
             readable_table[varga] = readable_row
-        with open(f"{out_dir}/Shodashvarga_Table.json", "w") as f:
+        with open(f"{base_dir}/Shodashvarga_Table.json", "w") as f:
             json.dump(readable_table, f, indent=2)
 
     # 4. Shodashvarga Bhav Table (House positions)
     if "Shodashvarga_Bhav" in shadbala_data:
-        with open(f"{out_dir}/Shodashvarga_Bhav_Table.json", "w") as f:
+        with open(f"{base_dir}/Shodashvarga_Bhav_Table.json", "w") as f:
             json.dump(shadbala_data["Shodashvarga_Bhav"], f, indent=2)
 
     # 5. Friendship Tables (Compound, Permanent, Temporal)
     if "Friendship_Compound" in shadbala_data:
-        with open(f"{out_dir}/Friendship_Compound.json", "w") as f:
+        with open(f"{base_dir}/Friendship_Compound.json", "w") as f:
             json.dump(shadbala_data["Friendship_Compound"], f, indent=2)
     if "Friendship_Permanent" in shadbala_data:
-        with open(f"{out_dir}/Friendship_Permanent.json", "w") as f:
+        with open(f"{base_dir}/Friendship_Permanent.json", "w") as f:
             json.dump(shadbala_data["Friendship_Permanent"], f, indent=2)
     if "Friendship_Temporal" in shadbala_data:
-        with open(f"{out_dir}/Friendship_Temporal.json", "w") as f:
+        with open(f"{base_dir}/Friendship_Temporal.json", "w") as f:
             json.dump(shadbala_data["Friendship_Temporal"], f, indent=2)
 
     # Legacy support for old key
     if "Friendship" in shadbala_data and "Friendship_Compound" not in shadbala_data:
-        with open(f"{out_dir}/Friendship_Table.json", "w") as f:
+        with open(f"{base_dir}/Friendship_Table.json", "w") as f:
             json.dump(shadbala_data["Friendship"], f, indent=2)
 
     # 7. Bhava Bala (House Strengths)
     if "Bhava_Bala" in shadbala_data:
-        with open(f"{out_dir}/Bhava_Bala.json", "w") as f:
+        with open(f"{base_dir}/Bhava_Bala.json", "w") as f:
             json.dump(shadbala_data["Bhava_Bala"], f, indent=2)
 
 
 def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
     """Export Dasha Timeline with Date Handling."""
-    os.makedirs(out_dir, exist_ok=True)
 
     # helper for recursive date serialization
     def serialize(obj):
@@ -266,15 +267,17 @@ def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output
 
     serialized_data = serialize(timeline)
 
-    os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, f"{filename}.json")
+    out_path = os.path.join(out_dir, "Dashas", f"{filename}.json")
+    if "/" in filename:
+        out_path = os.path.join(out_dir, f"{filename}.json")
+
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(serialized_data, f, indent=2)
 
 
 def export_generic_data(filename, data, out_dir="output"):
     """Export arbitrary dictionary data to JSON."""
-    os.makedirs(out_dir, exist_ok=True)
 
     # Enhanced serializer for datetime
     def default_serializer(obj):
@@ -283,26 +286,30 @@ def export_generic_data(filename, data, out_dir="output"):
         return str(obj)
 
     out_path = os.path.join(out_dir, f"{filename}.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(data, f, indent=2, default=default_serializer)
 
 
 def export_sudarshana(sudarshana_data, out_dir="output"):
     """Export Sudarshana Chakra data."""
-    os.makedirs(out_dir, exist_ok=True)
-    with open(f"{out_dir}/Sudarshana_Chakra.json", "w") as f:
+    out_path = os.path.join(out_dir, "Esoteric_Mystic", "Sudarshana_Chakra.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w") as f:
         json.dump(sudarshana_data, f, indent=2)
 
 
 def export_tripataki(tripataki_data, out_dir="output"):
     """Export Tri-Pataki Chakra data."""
-    os.makedirs(out_dir, exist_ok=True)
-    with open(f"{out_dir}/TriPataki_Chakra.json", "w") as f:
+    out_path = os.path.join(out_dir, "Esoteric_Mystic", "TriPataki_Chakra.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w") as f:
         json.dump(tripataki_data, f, indent=2)
 
 
 def export_argala(argala_data, out_dir="output"):
     """Export Jaimini Argala report."""
-    os.makedirs(out_dir, exist_ok=True)
-    with open(f"{out_dir}/Jaimini_Argala.json", "w") as f:
+    out_path = os.path.join(out_dir, "Jaimini", "Jaimini_Argala.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w") as f:
         json.dump(argala_data, f, indent=2)

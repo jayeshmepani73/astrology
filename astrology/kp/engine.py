@@ -6,7 +6,7 @@ from astrology.constants import (
     DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS
 )
 from astrology.core import get_sign, get_sign_lon
-from astrology.panchanga import get_nakshatra_info
+from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy.sun_times import get_sunrise_sunset
 from math import isclose
 import datetime
