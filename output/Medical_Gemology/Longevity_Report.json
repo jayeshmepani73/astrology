@@ -94,8 +94,17 @@
     }
   },
   "Jaimini_Lung_Factors": {
-    "Brahma": "Mars",
-    "Rudra": "Mercury",
-    "Maheshwara": "Jupiter"
+    "Brahma": {
+      "planet": "Mars",
+      "reasoning": "Mars won the Brahma calculation: The strongest eligible lord of the 6th/8th/12th house evaluated from the stronger of either the Ascendant or the 7th house."
+    },
+    "Rudra": {
+      "planet": "Mercury",
+      "reasoning": "Mercury is the lord of the 2nd house and is mathematically stronger than the 8th lord Jupiter by structural sign strength rules. Thus it functions as Prani Rudra (Stronger Destroyer)."
+    },
+    "Maheshwara": {
+      "planet": "Jupiter",
+      "reasoning": "Jupiter is Maheshwara because it is the lord of the 8th house from the Atmakaraka (Sun)."
+    }
   }
 }

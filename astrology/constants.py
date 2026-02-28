@@ -6171,3 +6171,101 @@ SHUKLA_DAY_MATRIX_SAT = {
     3: [2, 3, 4, 0, 1],
     4: [0, 1, 2, 3, 4],
 }
+
+# ==============================================================================
+# PHASE 9: ADVANCED DEATH PREDICTION ENGINE CONSTANTS (MARAKA/TRISADAYA/KHARESH)
+# ==============================================================================
+
+# D30 Trimsamsa: Planets in the 8th house or aspecting the 8th lord dictate the fatal physical cause
+FATAL_DISEASES_D30 = {
+    "Sun": "Heart failure, severe fever, sudden cardiac arrest, or fire-related accidents (Pitta/Fiery).",
+    "Moon": "Drowning, severe fluid buildup (edema), tuberculosis, or blood/lymphatic failure (Kapha/Watery).",
+    "Mars": "Surgical trauma, weapons, extreme inflammation, blood loss, or violent accidents (Pitta/Fiery).",
+    "Mercury": "Nervous system collapse, severe respiratory failure, or brain stroke.",
+    "Jupiter": "Multi-organ failure, complications from tumors/growths, or severe metabolic exhaustion (Kapha).",
+    "Venus": "Kidney failure, venereal diseases, or severe glandular complications (Kapha).",
+    "Saturn": "Chronic wasting diseases (cancer, paralysis), starvation, or intense enduring pain (Vata/Airy).",
+    "Rahu": "Undiagnosable poisoning, snake bites, sudden catastrophic accidents, or allergic anaphylaxis.",
+    "Ketu": "Assassination, mysterious epidemics, fatal diagnostic errors, or decapitation/amputation shock.",
+}
+
+# D11 Rudramsa (Destruction) and D16 Shodashamsha (Vehicles) Specific Modifiers
+ACUTE_DEATH_MODIFIERS = {
+    "D11_8th_Malefic": "Indicates a high probability of an unnatural, violent, or sudden destructive end.",
+    "D16_8th_Afflicted_4th_Lord": "Strongly points towards fatal vehicular accidents or extreme blunt trauma.",
+}
+
+# D1/D8 8th Lord Modality Mapping (Where does death occur?)
+DEATH_LOCATIONS = {
+    "Movable": "Death occurs in a foreign land, in transit, or far away from the ancestral home.",
+    "Fixed": "Death occurs at home, in the individual's own bed, or in a very familiar, stationary environment.",
+    "Dual": "Death occurs on a journey to a specific destination or in a public facility like a hospital.",
+    "Watery_Sign": "Near a river, ocean, bathroom, or in a hospital bed with IVs/fluids.",
+    "Fiery_Sign": "Near kitchens, electrical environments, or hot outdoors.",
+    "Airy_Sign": "High altitudes, open plains, or while flying.",
+    "Earthy_Sign": "In a forest, garden, basement, or directly connected to the ground."
+}
+
+# D60 Shashtiamsha Deities (1-60). The deity occupying the D1 8th Lord specifies the Soul's Karma at exit.
+D60_KARMA_DEITIES = {
+    1: {"name": "Ghoraya", "meaning": "Terrible. A painful, terrifying physical exit resulting from heavy past-life violence debts."},
+    2: {"name": "Rakshasaya", "meaning": "Demonic. Sudden violence, murder, or intense spiritual possession/agony at the end."},
+    3: {"name": "Devaya", "meaning": "Divine. A peaceful, highly conscious, and spiritually elevated transition."},
+    4: {"name": "Kuberaya", "meaning": "Wealthy. Death surrounded by intense material wealth, inheritances, or in absolute luxury."},
+    5: {"name": "Yaksha", "meaning": "Guardian. Passing away while protecting someone or guarding a secret/treasure."},
+    6: {"name": "Kinnara", "meaning": "Celestial Musician. A gentle slipping away, perhaps surrounded by music or chanting."},
+    7: {"name": "Bhrashta", "meaning": "Fallen. Death in exile, disgrace, or separated from all family and societal honor."},
+    8: {"name": "Kulaghna", "meaning": "Family Destroyer. A death that uniquely triggers the collapse of the immediate family structure."},
+    9: {"name": "Garala", "meaning": "Poison. Retribution via toxic substances, modern chemical treatments, or venom."},
+    10: {"name": "Agni", "meaning": "Fire. Direct karmic debt paid through fire, burns, or intense acute fever."},
+    11: {"name": "Maya", "meaning": "Illusion. Passing away in a state of dementia, coma, or complete detachment from reality."},
+    12: {"name": "Purishaka", "meaning": "Filth. Death in extremely unhygienic conditions or from severe bowel/rectal diseases."},
+    13: {"name": "Apampati", "meaning": "Lord of Waters. Karmic release through drowning or massive bodily fluid failure."},
+    14: {"name": "Marutvan", "meaning": "Wind God. Sudden stroke, asphyxiation, or falling from a high altitude."},
+    15: {"name": "Kaala", "meaning": "Time. A destined, natural death occurring exactly at the predetermined hour. Old age."},
+    16: {"name": "Sarpa", "meaning": "Serpent. Assassination, betrayal, or death caused by hidden, creeping diseases (cancer)."},
+    17: {"name": "Amrita", "meaning": "Nectar. A highly auspicious, painless exit leading to immediate upper-realm ascension."},
+    18: {"name": "Indu", "meaning": "Moon. A peaceful, quiet, and cool passing, often during sleep."},
+    19: {"name": "Mridu", "meaning": "Soft. Gradual and soft drifting into the afterlife with minimal physical pain."},
+    20: {"name": "Komala", "meaning": "Tender. Surrounded by immense love and emotional care during the final moments."},
+    21: {"name": "Heramba", "meaning": "Ganesha. A death that removes a massive obstacle for the surviving lineage."},
+    22: {"name": "Brahma", "meaning": "Creator. The soul exits having successfully built a lasting legacy or foundation."},
+    23: {"name": "Vishnu", "meaning": "Sustainer. Supreme Moksha. Absolute spiritual liberation and protection at the end."},
+    24: {"name": "Maheshwara", "meaning": "Destroyer. Complete ego obliteration. A harsh physical end but massive spiritual upgrading."},
+    25: {"name": "Deva", "meaning": "Shining One. Enlightenment at the exact moment of physical death."},
+    26: {"name": "Ardra", "meaning": "Moist/Tearful. A passing surrounded by intense, inconsolable grief from survivors."},
+    27: {"name": "Kalinasha", "meaning": "Destroyer of Strife. Their death miraculously ends a long-standing family feud or war."},
+    28: {"name": "Kshitisha", "meaning": "Ruler of Earth. Death in a position of supreme worldly power or political climax."},
+    29: {"name": "Kamalakara", "meaning": "Lotus Pond. Beautiful, serene exit near peaceful aesthetic or natural environments."},
+    30: {"name": "Gulika", "meaning": "Son of Saturn. A highly delayed, painful, and obstinate disease process marking heavy karma."},
+    31: {"name": "Mrityu", "meaning": "Death Personified. Terrifying or overwhelmingly final presence; sudden and undeniable end."},
+    32: {"name": "Kaala", "meaning": "Time. Exactly predestined. The culmination of a specific time-bound curse or boon."},
+    33: {"name": "Davagni", "meaning": "Forest Fire. Mass casualty events, epidemics, or dying alongside many others."},
+    34: {"name": "Ghora", "meaning": "Dreadful. Excruciating physical degradation before the soul is permitted to leave."},
+    35: {"name": "Yama", "meaning": "God of Justice. Sudden heart failure; exactly proportional to the native's actions in life."},
+    36: {"name": "Kantaka", "meaning": "Thorn. Choking, asphyxiation, or death caused by a small, sharp piercing object or injury."},
+    37: {"name": "Sudha", "meaning": "Nectar/Moksha. Instantaneous spiritual illumination bridging the transition."},
+    38: {"name": "Amrita", "meaning": "Immortal. The native's name reaches absolute immortality immediately following their passing."},
+    39: {"name": "PurnaChandra", "meaning": "Full Moon. Dying in the absolute fullness of life, leaving nothing undone."},
+    40: {"name": "Vishadgdha", "meaning": "Consumed by Poison. Sepsis, massive infection, or surgical intoxication."},
+    41: {"name": "Kulanasha", "meaning": "End of Lineage. The death marks the absolute end of the family bloodline."},
+    42: {"name": "Vamshakshaya", "meaning": "Decay of Dynasty. Passing away after witnessing the complete loss of family wealth/status."},
+    43: {"name": "Utpata", "meaning": "Calamity. Cosmic phenomenons (earthquakes/storms) occurring during the transition."},
+    44: {"name": "Kaalarupa", "meaning": "Form of Time. The body turns completely black or incredibly aged right before passing."},
+    45: {"name": "Saumya", "meaning": "Gentle. Exiting easily without disturbing anyone or causing any worldly burden."},
+    46: {"name": "Komal", "meaning": "Delicate. The physical body becomes extraordinarily frail and glass-like at the end."},
+    47: {"name": "Shitala", "meaning": "Cold. Freezing to death or passing from severe hypothermia/chills."},
+    48: {"name": "Karaladamstra", "meaning": "Fierce Teeth. Mutilation, animal attacks, or extreme vehicle/machinery accidents."},
+    49: {"name": "Chandramukhi", "meaning": "Moon Faced. The face glows with unmistakable peace post-mortem."},
+    50: {"name": "Praveena", "meaning": "Expert/Skillful. Passing away while actively engaged in one's highest masterful life skill."},
+    51: {"name": "Kaalagni", "meaning": "Fires of Time. Total consumption of the physical form; typically requiring massive cremation."},
+    52: {"name": "Dandayudha", "meaning": "Staff Weapon. Death via state execution, police action, or governmental punishment."},
+    53: {"name": "Nirmala", "meaning": "Pure. Complete absolvement of all sins recorded in the astral body at death."},
+    54: {"name": "Saumya", "meaning": "Auspicious. Giving away all wealth and possessions joyfully right before dying."},
+    55: {"name": "Krura", "meaning": "Cruel. Subjected to intense medical malpractice, torture, or cruelty at the end."},
+    56: {"name": "Atishitala", "meaning": "Extremely Cold. Complete lymphatic shutdown, lifelessness setting in hours before actual death."},
+    57: {"name": "Amrita", "meaning": "Divine Drink. The soul is greeted instantly by spiritual guardians/ancestors."},
+    58: {"name": "Payodhi", "meaning": "Ocean. Lost at sea, or passing away in a foreign land across an ocean with no body recovered."},
+    59: {"name": "Brahmana", "meaning": "Seeker of Truth. Dying in a state of deep meditation or while listening to scriptures."},
+    60: {"name": "Indurekha", "meaning": "Crescent Moon. A subtle, almost unnoticed passing in the quiet hours of the early dawn."},
+}

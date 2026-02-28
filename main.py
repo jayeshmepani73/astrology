@@ -854,6 +854,7 @@ def main():
         calculate_amsayu,
         calculate_nisargayu,
     )
+    from astrology.medical.death_prediction import DeathPredictionEngine
     from astrology.jaimini.longevity import (
         calculate_brahma,
         calculate_rudra,
@@ -913,6 +914,24 @@ def main():
 
     nadi_timings = calculate_nadi_timings(planets, datetime.datetime.now())
     export_generic_data("Nadi/Nadi_Transit_Timing", nadi_timings)
+
+    # -------------------------------------------------------------------------
+    # 15. Advanced Death & Longevity Prediction Engine (Synthesized)
+    # -------------------------------------------------------------------------
+    print("  Synthesizing Death Prediction Matrix...")
+    death_engine = DeathPredictionEngine(
+        d1_planets=planets,
+        asc_lon=asc,
+        moon_lon=planets.get("Moon", 0),
+        vimsottari_dasha=v_seq,
+        yogini_dasha=yogini_seq,
+        longevity_report=longevity_report,
+        nadi_transits=nadi_timings,
+        bhava_chalit_mapping=mapping,
+        birth_datetime=birth_dt,
+    )
+    death_report = death_engine.generate_full_death_synthesis()
+    export_generic_data("Medical_Gemology/Death_and_Longevity_Prediction", death_report)
 
     # --- 10b. Dispositor Chains ---
     print("  Calculating Dispositor Chains...")

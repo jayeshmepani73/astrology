@@ -37,32 +37,44 @@
       ]
     },
     "Moon": {
-      "transit_sign": "Gemini",
+      "transit_sign": "Cancer",
       "transit_type": "fast",
       "links": [
         {
           "type": "2nd House (Next)",
-          "natal_planet": "Jupiter",
-          "sign": "Cancer",
-          "desc": "Transit Moon is moving towards Natal Jupiter."
+          "natal_planet": "Sun",
+          "sign": "Leo",
+          "desc": "Transit Moon is moving towards Natal Sun."
         },
         {
-          "type": "Trine (5/9)",
-          "natal_planet": "Venus",
-          "sign": "Libra",
-          "desc": "Transit Moon connects to Natal Venus."
+          "type": "Opposition (7)",
+          "natal_planet": "Moon",
+          "sign": "Capricorn",
+          "desc": "Transit Moon aspects Natal Moon."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Mars",
+          "sign": "Leo",
+          "desc": "Transit Moon is moving towards Natal Mars."
         },
         {
           "type": "Conjunction (1)",
-          "natal_planet": "Saturn",
-          "sign": "Gemini",
-          "desc": "Transit Moon is with Natal Saturn."
+          "natal_planet": "Jupiter",
+          "sign": "Cancer",
+          "desc": "Transit Moon is with Natal Jupiter."
         },
         {
           "type": "12th House (Prev)",
-          "natal_planet": "Rahu",
-          "sign": "Taurus",
-          "desc": "Transit Moon is supported by/leaving Natal Rahu."
+          "natal_planet": "Saturn",
+          "sign": "Gemini",
+          "desc": "Transit Moon is supported by/leaving Natal Saturn."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Ketu",
+          "sign": "Scorpio",
+          "desc": "Transit Moon connects to Natal Ketu."
         }
       ]
     },
@@ -305,9 +317,9 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Ardra",
-        "region": "Bahya (Exterior)",
-        "path": "Egress",
+        "nakshatra": "Pushya",
+        "region": "Prakaara (Boundary)",
+        "path": "Ingress",
         "danger_level": "Low"
       },
       "Mars": {
@@ -358,11 +370,11 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 6,
-    "count": 13,
-    "tara_number": 4,
-    "tara_name": "Kshema",
-    "tara_english": "Well-being Star",
+    "transit_nakshatra_idx": 8,
+    "count": 15,
+    "tara_number": 6,
+    "tara_name": "Sadhana",
+    "tara_english": "Achievement Star",
     "tara_nature": "Auspicious",
     "is_tarabala_good": true,
     "paryaya": 2,
@@ -372,10 +384,10 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 2,
-    "house_from_moon": 6,
+    "transit_moon_sign_idx": 3,
+    "house_from_moon": 7,
     "nature": "Auspicious",
-    "effect": "Defeat of enemies",
+    "effect": "Success & fulfillment",
     "is_chandrabala_good": true,
     "is_ashtama_chandra": false,
     "auspicious_houses": [

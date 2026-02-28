@@ -3,15 +3,14 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Auspicious",
+  "final_interpretation": "Highly Auspicious (Unobstructed)",
   "astrological_weather": {
-    "tithi": 10,
-    "nakshatra": "Ardra",
-    "hora_lord": "Mars",
-    "malefic_count": 2
+    "tithi": 12,
+    "nakshatra": "Pushya",
+    "hora_lord": "Moon",
+    "malefic_count": 0
   },
   "details": [
-    "Nakshatra (Ardra) is of fierce/dreadful nature.",
-    "Hora Lord (Mars) is a natural malefic."
+    "Astrological conditions are pure, securing the omen's blessing."
   ]
 }
