@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-02-28 13:14:48.145498",
+  "timestamp": "2026-03-02 11:00:46.476007",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "West (Pa\u015bchima)",
-      "nakshatra_idx": 7,
+      "kurma_direction": "North-West (V\u0101yavya)",
+      "nakshatra_idx": 9,
       "hierarchical_affected_regions": {
-        "global_regions": "Western Hemisphere, North America, Western Europe",
-        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
-        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)"
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "V\u0101yu",
-    "mandala_omens": "Dust storms, violent winds, dim sun",
-    "mandala_effect": "Crop failure, breathing issues, famine",
+    "current_mandala": "Varu\u1e47a",
+    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
+    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
     "planetary_triggers": [
       "Mars in Airy Sign",
       "Rahu in Airy Sign",
@@ -230,15 +230,15 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Bheda",
+      "type": "Amsumardana",
       "planets": [
         "Mercury",
         "Venus"
       ],
       "victor": "Venus",
       "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
-      "mundane_effect": "Famine, drought, betrayal among leaders.",
-      "separation_deg": 0.1411
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 3.4073
     }
   ],
   "eclipse_potential_analysis": {
@@ -247,7 +247,7 @@
     "severity": "Severe",
     "malefic_stress_level": 1,
     "active_stressors": [
-      "Rahu in critical aspect (0.64 deg)"
+      "Rahu in critical aspect (2.66 deg)"
     ],
     "affected_regions": [
       "M\u0101\u1e47\u1e0davya",

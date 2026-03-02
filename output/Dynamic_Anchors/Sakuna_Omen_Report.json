@@ -3,14 +3,16 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Highly Auspicious (Unobstructed)",
+  "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 12,
-    "nakshatra": "Pushya",
-    "hora_lord": "Moon",
-    "malefic_count": 0
+    "tithi": 14,
+    "nakshatra": "Magha",
+    "hora_lord": "Sun",
+    "malefic_count": 3
   },
   "details": [
-    "Astrological conditions are pure, securing the omen's blessing."
+    "Tithi (14) is harsh/rikta.",
+    "Nakshatra (Magha) is of fierce/dreadful nature.",
+    "Hora Lord (Sun) is a natural malefic."
   ]
 }
