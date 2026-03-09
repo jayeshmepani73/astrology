@@ -262,13 +262,10 @@ def compute_all_upagrahas(sun_lon, birth):
 
 
 def calculate_bhrigu_bindu(moon_lon, rahu_lon):
-    diff = abs(rahu_lon - moon_lon)
-    if diff > 180:
-        if rahu_lon < moon_lon:
-            rahu_lon += 360
-        else:
-            moon_lon += 360
-    return normalize((moon_lon + rahu_lon) / 2)
+    # classical BNN rule: R + ((M - R) mod 360) / 2
+    # represents the midpoint of the forward arc travelled by the Moon from Rahu
+    forward_arc = (moon_lon - rahu_lon) % 360.0
+    return normalize(rahu_lon + (forward_arc / 2.0))
 
 
 def calculate_sphutas(planets, asc_lon, gulika_lon):

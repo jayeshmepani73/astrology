@@ -37,32 +37,32 @@
       ]
     },
     "Moon": {
-      "transit_sign": "Leo",
+      "transit_sign": "Libra",
       "transit_type": "fast",
       "links": [
         {
-          "type": "Conjunction (1)",
-          "natal_planet": "Sun",
-          "sign": "Leo",
-          "desc": "Transit Moon is with Natal Sun."
+          "type": "12th House (Prev)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Moon is supported by/leaving Natal Mercury."
         },
         {
           "type": "Conjunction (1)",
-          "natal_planet": "Mars",
-          "sign": "Leo",
-          "desc": "Transit Moon is with Natal Mars."
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Moon is with Natal Venus."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Saturn",
+          "sign": "Gemini",
+          "desc": "Transit Moon connects to Natal Saturn."
         },
         {
           "type": "2nd House (Next)",
-          "natal_planet": "Mercury",
-          "sign": "Virgo",
-          "desc": "Transit Moon is moving towards Natal Mercury."
-        },
-        {
-          "type": "12th House (Prev)",
-          "natal_planet": "Jupiter",
-          "sign": "Cancer",
-          "desc": "Transit Moon is supported by/leaving Natal Jupiter."
+          "natal_planet": "Ketu",
+          "sign": "Scorpio",
+          "desc": "Transit Moon is moving towards Natal Ketu."
         }
       ]
     },
@@ -287,22 +287,22 @@
     "janma_nakshatra": "Uttarashadha",
     "transits": {
       "Sun": {
-        "nakshatra": "Shatabhisha",
-        "region": "Madhya (Inner-Middle)",
+        "nakshatra": "Purva Bhadrapada",
+        "region": "Prakaara (Boundary)",
         "path": "Egress",
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Magha",
-        "region": "Stambha (Innermost)",
+        "nakshatra": "Swati",
+        "region": "Prakaara (Boundary)",
         "path": "Ingress",
         "danger_level": "Low"
       },
       "Mars": {
-        "nakshatra": "Dhanishta",
-        "region": "Stambha (Innermost)",
-        "path": "Ingress",
-        "danger_level": "High"
+        "nakshatra": "Shatabhisha",
+        "region": "Madhya (Inner-Middle)",
+        "path": "Egress",
+        "danger_level": "Low"
       },
       "Mercury": {
         "nakshatra": "Purva Bhadrapada",
@@ -317,8 +317,8 @@
         "danger_level": "Low"
       },
       "Venus": {
-        "nakshatra": "Purva Bhadrapada",
-        "region": "Prakaara (Boundary)",
+        "nakshatra": "Uttara Bhadrapada",
+        "region": "Bahya (Exterior)",
         "path": "Egress",
         "danger_level": "Low"
       },
@@ -346,26 +346,26 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 10,
-    "count": 17,
-    "tara_number": 8,
-    "tara_name": "Mitra",
-    "tara_english": "Friendly Star",
+    "transit_nakshatra_idx": 15,
+    "count": 22,
+    "tara_number": 4,
+    "tara_name": "Kshema",
+    "tara_english": "Well-being Star",
     "tara_nature": "Auspicious",
     "is_tarabala_good": true,
-    "paryaya": 2,
+    "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 4,
-    "house_from_moon": 8,
-    "nature": "Very Inauspicious",
-    "effect": "Ashtama Chandra \u2014 danger, illness, emotional instability",
-    "is_chandrabala_good": false,
-    "is_ashtama_chandra": true,
+    "transit_moon_sign_idx": 6,
+    "house_from_moon": 10,
+    "nature": "Auspicious",
+    "effect": "Success in career & endeavors",
+    "is_chandrabala_good": true,
+    "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
       3,

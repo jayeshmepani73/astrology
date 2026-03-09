@@ -377,7 +377,7 @@
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2028-04-05"
+          "Date": "2028-04-06"
         }
       ]
     }
@@ -412,8 +412,10 @@
     "Combust_Death_Lords": [
       "Mars is violently Combust by the Sun (Kopi Avastha). It will execute suddenly and unnaturally."
     ],
-    "Bhrigu_Bindu_Sign": "Pisces",
-    "Bhrigu_Bindu_Afflictions": "No Death Lords occupy the Bhrigu Bindu destiny point.",
+    "Bhrigu_Bindu_Sign": "Virgo",
+    "Bhrigu_Bindu_Afflictions": [
+      "Mercury (A Death Lord) occupies the destined Bhrigu Bindu sign (Virgo), anchoring fatal fate securely."
+    ],
     "Severe_Karmic_Dosha": "No Kaalsarp Dosha detected to blanket-restrict longevity."
   },
   "Part_7_Protective_Factors": {
