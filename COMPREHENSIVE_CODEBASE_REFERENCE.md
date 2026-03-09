@@ -564,6 +564,8 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 #### Special Lagnas:
 - `hora_lagna`, `ghati_lagna`, `vighati_lagna`, `bhava_lagna`, `sree_lagna`, `indu_lagna`, `varnada_lagna`: Fully implements all mathematically derived Jaimini and Parashari alternate ascendants.
 - `compute_pranapada()`: Models the rapidly shifting degree point mapping to individual breaths via Sunrise or Natal Sun.
+- `get_ishta_ghati()`: Calculates the exact Ishta Ghati (time passed since sunrise in Ghatis).
+- `get_all_special_lagnas()`: Aggregated engine returning formatted coordinates for all sensitive points.
 
 #### Upagrahas:
 - `compute_all_upagrahas()`: Executes classical logic for 11 invisible/mathematical nodes. Divides Day/Night spans into exact 1/8th increments and traces day-lords to define Gulika, Mrityu, Yama Ghantaka, etc.
@@ -571,6 +573,7 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 #### Bhrigu Bindu & Sphutas:
 - `calculate_bhrigu_bindu()`: Highly precise formulation aligning with core BNN rules measuring the exact midpoint of the forward lunar arc originating from Rahu.
 - `calculate_sphutas()`: Calculates sensitive fertility metrics including TriSphuta, ChatusSphuta, Beeja/Kshetra Sphuta.
+- `get_formatted_sphutas()`: Returns human-readable sign/degree strings for all computed sphutas.
 
 #### Advanced Dignities:
 - `check_mrityu_bhaga()`: Validates planetary coordinates against an array of known dangerous degrees (<1 degree orb).
@@ -580,9 +583,31 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 - `get_28_nakshatra()`: Alters coordinate mappings to integrate the 'Abhijit' span for Chakras utilizing 28 Nakshatras.
 - `calculate_sarvatobhadra_chakra()`: Maps coordinates into SBC. Features mapping models for Forward, Hind, and Across Vedhas.
 - `calculate_kota_chakra()`: Evaluates 'Durga' fortress zones (Stambha, Madhya, Prakaara, Bahya) mapping Transiting planets against the Janma Nakshatra and defines Ingress/Egress tracking danger levels.
+- `get_sudarshana_chakra()`: Generates the three-layered Sudarshana wheel (Lagna, Moon, Sun) for integrated house analysis.
 - `generate_navagraha_yantra()`: Programmatically crafts functional 3x3 Bhadra Ganita magic squares producing invariant row/column sums targeting specific planets (e.g. 15 for Sun, 33 for Saturn).
 
-### 3.3 `astrology/horoscope/aspects.py`
+### 3.3 `astrology/advanced_transit_dasha.py`
+- **Purpose:** High-level integration engine for advanced transit analysis and specialized dasha systems.
+
+#### Classes:
+- `SarvatobhadraChakra`: Advanced Vedha (aspect) analyzer for the 81-square grid incorporating vowels, consonants, and tithis.
+- `KotaChakra`: Evaluates the "Fortress" of the native against transiting malefics, identifying Ingress (entry) and Egress (exit) dangers.
+- `SudarshanaChakraDasha`: Implements the 12-year cyclic dasha progressing simultaneously from Lagna, Moon, and Sun.
+- `NiryanaShoolaDasha`: A specialized Jaimini dasha used for timing critical health events and longevity.
+- `DoubleTransitAnalyzer`: Focuses on the "Saturn-Jupiter" double transit rule for timing significant life events.
+
+### 3.4 `astrology/transit_vedha.py`
+- **Purpose:** Specialized module for checking obstructions (Vedha) and sensitive transit points.
+
+#### Functions:
+- `check_moon_lagna_vedha()`, `check_lagna_vedha()`: Calculates the Gochara (Transit) house and checks for neutralizing Vedha from other transiting planets.
+- `calculate_saptashalaka_chakra()`: A 7x7 grid system used to identify "piercing" transits against natal nakshatras.
+- `check_prasna_gochara()`: Evaluates the transit of planets relative to the Prashna (Horary) Lagna.
+- `get_transit_moorthy()`: Determines the "Moorthy" status (Gold, Silver, Copper, Iron) of a transiting planet based on Moon's position.
+- `check_kakshya_transit()`: Implements the 8-fold division of signs (Kakshyas) used in Ashtakavarga transit analysis.
+- `check_saturn_destruction_transit()`: Specifically monitors Saturn's transit over the 6th or 8th lord for potential "Arishta" (misfortune).
+
+### 3.5 `astrology/horoscope/aspects.py`
 - **Purpose:** Engine responsible for evaluating "Drishti" (Aspects / Sight) rules connecting planets or signs.
 
 #### Functions:
@@ -591,7 +616,7 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 - `get_rashi_aspects()`: Employs strict Jaimini geometry identifying optical sightlines between whole signs based on Modality classifications.
 - `calculate_western_aspects()`: Processes geometric relationships using strict numerical orbs implementing Konas/Kendras using traditional western angles (Conjunction, Sextile, Square, Trine, Opposition).
 
-### 3.4 `astrology/horoscope/divisional.py`
+### 3.6 `astrology/horoscope/divisional.py`
 - **Purpose:** Master harmonic framework capable of parsing exact ecliptic longitude into over 25 unique Varga (Divisional) formats.
 
 #### Divisional Implementations:
@@ -626,7 +651,7 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 #### Dispatch Mechanism:
 `DISPATCH` dictionary maps `n` to functions; `divisional(lon, n)` is the primary entry point.
 
-### 3.5 `astrology/horoscope/bhava_chalit.py`
+### 3.7 `astrology/horoscope/bhava_chalit.py`
 - **Purpose:** Implements the intricate Sripati (Porphyry) house system and computes structural Bhava strength (Bhava Bala).
 
 #### Functions:
@@ -637,7 +662,7 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 - `calculate_bhava_drishti_bala()`: Models classical Drishti values dynamically via exact geometric sight-curves incorporating Visesha Drishti additions for Mars, Jupiter, and Saturn.
 - `calculate_bhava_bala_breakdown()`: Composes the final Shadbala-compatible aggregate Bhava Bala out of Bhavadhipati, Dig, and Drishti balas.
 
-### 3.6 `astrology/horoscope/relationships.py`
+### 3.8 `astrology/horoscope/relationships.py`
 - **Purpose:** Centralized logic governing fluid planetary affinities.
 
 #### Functions:
@@ -645,13 +670,13 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 - `temporary_relation()`: Evaluates dynamic Tatkalika (temporary) relationships analyzing planets positioned in houses 2, 3, 4, 10, 11, 12 from one another.
 - `compound_relation()`: Synthesizes both vectors into the 5-tiered Panchadha Maitri scale (Great Friend, Friend, Neutral, Enemy, Great Enemy).
 
-### 3.7 `astrology/horoscope/varga_deities.py`
+### 3.9 `astrology/horoscope/varga_deities.py`
 - **Purpose:** Orchestrates mapping longitudes to complex cycles of divine hierarchies across the 16 primary Divisional charts (Shodashavargas).
 
 #### Functions:
 - `get_varga_deity()`, `calculate_all_varga_deities()`: Employs intricate counting rules (Direct, Reverse, Displacement by Elements/Modality) to isolate precise subdivisions spanning Hora to Shashtyamsa identifying ruling deities (e.g., Brahma, Vishnu, Shiva matrices; Digpalas; 60 Shashtyamsa deities).
 
-### 3.8 `astrology/horoscope/vastu_math.py`
+### 3.10 `astrology/horoscope/vastu_math.py`
 - **Purpose:** Implements Ayadi Shadvarga, 6 modulus-based architectural harmony formulas from Manasara and Mayamata.
 
 #### Functions:
@@ -721,10 +746,22 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 - `generate_vimsottari_sequence(birth_data, depth)`: Calculates balance based on Moon's nakshatra position. Generates 120-year cycle. Returns Nested list of periods with start/end dates.
 - `generate_yogini_sequence(birth_data, depth)`: 36-year cycle based on `(Nakshatra Index + 3) % 8`. Returns Nested list of periods.
 - `get_chara_dasha_sequence(birth_data, depth)`: Jaimini Rashi dasha. Direction based on Lagna (Odd/Even). Years calculated by counting from sign to lord (resolving Sc/Aq dual lords). Returns Timeline of Rashi periods.
-- `calculate_kaala_chakra_dasha(moon_lon)`: Maps Moon to 9-sign sequences (Savya/Apsavya). Detects Gatis (Atichara, Mandagati, etc.) and Deha/Jeeva signs. Returns Dictionary with sequence and specific KCD metrics.
+- `calculate_kaala_chakra_dasha(moon_lon)`: Maps Moon to 9-sign sequences (Savya/Apsavya). Detects Gatis (Mandooka, Markati, Simhaavalokana jumps) and Deha/Jeeva signs. Returns Dictionary with sequence and specific KCD metrics.
 - `calculate_narayana_dasha(asc_sign, planets)`: Progression from Lagna or 7th house (whichever is stronger). Years based on lord's distance. Returns List of Rashi periods with start/end ages.
-- `check_condition_dashas(birth_data, planets, ...)`: Checks applicability for Shodashottari, Dwisaptati, Dwadashottari, and Shat-Trimshat based on Paksha, Hora, and Lagna. Returns Applicability report.
-- `calculate_ashtottari_dasha()`, `calculate_shodashottari_dasha()`, etc.: Dedicated generators for all 8 conditional dasha systems.
+- `calculate_drig_dasha()`, `calculate_shoola_dasha()`: Implements Jaimini's aspect-based and death-inflicting dasha systems.
+- `calculate_ashtakavarga_dasha()`: Computes dasha periods based on Bindu counts in each sign.
+- `calculate_conditional_dashas()`: Automated check and generation for Shodashottari, Dwisaptati, Dwadashottari, Shat-Trimshat, Panchottari, Shatabdika, and Chaturashiti systems based on specific birth chart conditions.
+- `calculate_shastihayani_dasha()`: 60-year cycle applicable if Sun is in Lagna.
+- `calculate_saptashiti_dasha()`: 87-year cycle applicable if 10th lord is in Lagna.
+- `calculate_shishu_dasha()`: Scales Vimshottari to the first 12 years (Balarishta).
+- `calculate_sthira_dasha()`: Starts from Brahma Graha sign.
+- `calculate_kendra_dasha()`, `calculate_karaka_dasha()`, `calculate_yogardha_dasha()`.
+- `calculate_trikona_dasha()`: BPHS lord-based trine start.
+- `calculate_chakra_dasha()`: 10-year house progression.
+- `calculate_ayur_dasha()`: Pindayu and Amshayu timelines using calculated longevity years.
+- `calculate_panchasvara_dasha()`: 5-svara phonetic cycle.
+- `calculate_sandhya_dasha()`: 108-year twilight cycle with internal Pachaka sub-divisions.
+- `calculate_tara_dasha()`: Nakshatra distance-based timing mapping to Vimshottari years.
 
 ### 5.2 Tajika Systems (Varshphal) (`astrology/tajika/engine.py`)
 - **Purpose:** Core Varshphal engine for annual predictions.
@@ -736,6 +773,9 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 - `determine_year_lord(varsha_data, natal_asc_lord, muntha_sign)`: Evaluates 5 candidates (Munthesh, Janma Lagnesh, Varsha Lagnesh, TriRashi Lord, Pati) based on Panchavargiya strength and aspect to Varsha Lagna. Returns The winning Year Lord.
 - `calculate_harsha_bala(planets, asc_lon, is_day)`: 4-fold strength based on House placement, Swavarga, Day/Night chart type, and Gender sign match. Returns Scores out of 4 for each planet.
 - `calculate_tajika_yogas(planets)`: Detects applying (Ithasala) and separating (Easarpha) relationships based on planetary speed and Deeptamsha orbs.
+- `calculate_tripataki_vedha()`: Monitors annual transits against the Tripataki Chakra for identifying beneficial and harmful influences.
+- `calculate_muntha()`: Tracks the progression of the "Muntha" point (Yearly Ascendant) through the signs.
+- `calculate_yogini_annual_dasha(moon_lon)`: Compresses the 36-year Yogini cycle into a 360-day annual framework for Varshphal.
 
 ### 5.3 Classic Yogas (`astrology/yogas/engine.py`)
 - **Purpose:** Massive execution engine for hundreds of Jyotish Yogas. (9000+ lines)
@@ -757,7 +797,7 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 ## 6. Jaimini Astrology & KP System
 
 ### 6.1 Jaimini System (`astrology/jaimini/engine.py`)
-- **Purpose:** Computes core Jaimini metrics and significators.
+- **Purpose:** Computes core Jaimini metrics, significators, and primary Dashas.
 
 #### Functions:
 - `chara_karakas(planets, scheme)`: Ranks 7 or 8 planets by degree (0-30) within their signs. Rahu's degree is inverted (30 - deg). Returns Dictionary mapping Atmakaraka (highest) to Darakaraka (lowest).
@@ -765,8 +805,23 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 - `calculate_arudha(house_num, asc_lon, planets)`: Finds the Arudha Pada (reflection) of a house. Formula: `Sign_of_Lord + Distance_from_House_to_Lord`. Includes BPHS exceptions for 1st and 7th house reflections. Returns Longitude of the Arudha Pada.
 - `calculate_argala(house_planet_map, sign_idx)`: Determines planetary intervention (Argala) and obstruction (Virodhargala) from houses 2, 4, 11 (Primary) and 5 (Secondary). Handles Ketu's reverse counting. Returns Dictionary of active Argalas and net strength.
 - `get_karakamsha_info(planets, d9_planets)`: Locates the Atmakaraka's sign in the Navamsa chart (Swamsha) and maps it back to the Rashi chart (Karakamsha). Returns Info on Swamsha and Karakamsha signs.
+- `calculate_jaimini_chara_paryaya`: Computes the Chara Paryaya Dasha sequence.
+- `calculate_moola_dasha`: Computes the Lagna Kendradi Rashi (Moola) Dasha.
+- `calculate_surya_dasha`: Computes the Surya Dasha starting from the Sun's sign.
+- `calculate_jaimini_trikona_dasha`: Computes the Trikona Dasha based on Jaimini rules.
+- `calculate_jaimini_drekkana_dasha`: Computes the Drekkana Dasha using the Parivritti Traya D3 chart.
+- `calculate_moola_dasha()`, `calculate_jaimini_drekkana_dasha()`: Implements specialized Jaimini dashas based on Karaka positions and divisional strengths.
 
-### 6.2 KP System (Krishnamurti Paddhati) (`astrology/kp/engine.py`)
+### 6.2 Jaimini Transits (`astrology/jaimini/transits.py`)
+- **Purpose:** Specialized module for Jaimini-specific transit analysis.
+
+#### Functions:
+- `check_arudha_lagna_transit()`: Analyzes transits relative to the Arudha Lagna (AL) for public status and professional events.
+- `check_karakamsha_transit()`: Monitors planetary movements relative to the Atmakaraka's Navamsa position (Karakamsha).
+- `check_upapada_transit()`: Evaluates transits relative to the Upapada Lagna (UL) for matters of marriage and relationships.
+- `check_trinity_transit()`: A specialized Jaimini technique analyzing transits of Jupiter, Saturn, and Rahu relative to sensitive points.
+
+### 6.3 KP System (Krishnamurti Paddhati) (`astrology/kp/engine.py`)
 - **Purpose:** Core algorithms for sub-lord precision and significator mapping.
 
 #### Functions:
@@ -785,11 +840,20 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 #### Functions:
 - `calculate_nadi_progression(name, natal_lon, age)`: Progresses Jupiter (30 deg/year) and Saturn (12 deg/year) through the zodiac. Returns Progressed longitude.
 - `calculate_d150_nadiamsa(lon)`: Divides each sign into 150 arcs of 12 minutes (0.2 degrees). Logic varies for Movable (1..150), Fixed (150..1), and Dual signs. Returns Nadi Amsa number (1-150).
+- `calculate_nadiamsa_600_progression()`: Hyper-precise progression dividing a sign into 600 parts (3' arc each) moving at 30 degrees per year.
+- `calculate_bnn_transits()`: Master hook for Bhrigu Nandi Nadi transit analysis.
 
-#### Class: `BhriguTransitEngine`
-- `analyze()`: Compares transit planets to natal planets, identifying BNN-style links (1-5-9, 1-7, and adjacent signs).
+### 7.2 Nadi Transits & BNN (`astrology/nadi/transits.py`)
+- **Purpose:** Implementation of Bhrigu Nandi Nadi (BNN) and other Nadi transit systems.
 
-### 7.2 Specific Sage Nadis (`astrology/nadi_systems/sage_nadi.py`)
+#### Functions:
+- `analyze_bnn_transits()`: Core BNN engine identifying connections between transiting and natal planets using trines (1-5-9), oppositions (1-7), and adjacent sign links.
+- `check_directional_transit()`: Analyzes planetary movements relative to the four cardinal directions (East, South, West, North) in the Nadi system.
+- `check_navamsa_tulya_rasi_transit()`: Implements the "Navamsa-Tulya-Rashi" technique where transits in the Rashi chart are mapped to the natal Navamsa positions.
+- `check_600_amsha_transit()`: Evaluates micro-transits down to 0.05-degree precision to identify hyper-specific event triggers.
+- `check_bhrigu_progression()`: Steps the Bhrigu Chakra Paddhati (BCP) moving the focus point one house per year.
+
+### 7.3 Specific Sage Nadis (`astrology/nadi_systems/sage_nadi.py`)
 - **Purpose:** Implementations of traditional Rishi Nadi logic.
 
 #### Methods in `SageNadi`:
@@ -798,7 +862,7 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 - `calculate_dhruva_nadi()`: Unique system using Sayana (Tropical) positions and conjunctions with fixed stars (Regulus, Spica, etc.).
 - `calculate_kaushika_nadi()`: Analyzes "Karmic Blocks" based on planets in the 12th house (expenditure/loss) from specific Karakas.
 
-### 7.3 Bhrigu System (`astrology/bhrigu/engine.py`)
+### 7.4 Bhrigu System (`astrology/bhrigu/engine.py`)
 - **Purpose:** Combinatorial logic and BCP progression.
 
 #### Functions:
@@ -829,8 +893,9 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 - **Purpose:** Implements classical mathematical Ayurdaya (Lifespan) models from BPHS Chapters 43-45: Pindayu, Amsayu, and Nisargayu.
 - `calculate_pindayu(planets, asc_lon, sun_lon, moon_lon, ...)`: Sun-based longevity model. Base Years, Effective Arc, Haranas (Reductions). Returns Exact fractional years contributed per planet and the Total Pindayu.
 - `calculate_amsayu(planets, asc_lon)`: Navamsa-based longevity model. Base Years, Bharana (Additions), Haranas (Reductions).
-- `calculate_nisargayu(planets, asc_lon, sun_lon, ...)`: Moon-based/Natural longevity model. Base years are the "Natural Years". Arc interpolation identical to Pindayu. Executes all standard Haranas, plus Krurodaya.
+- `calculate_nisargayu(planets, asc_lon, sun_lon, ...)`: Moon-based/Natural longevity model. Base years are the "Natural Years". Arc interpolation identical to Pindayu. Executes all standard Haranas (Astangata, Shatrukshetra, Chakrapata, Krurodaya).
 - `calculate_varahamihira_ayurdaya(...)`: The Brihat Jataka selector logic. Evaluates the dignity/strength of the Sun vs the Ascendant Lord. If Sun is stronger, forces `Pindayu`. If Ascendant is stronger, forces `Amsayu`.
+- **Integration Note:** The fractional years generated by these mathematical models are passed directly into `calculate_ayur_dasha` in the dasha engine to construct the customized timing sequence.
 
 #### `samudrika.py`:
 - **Purpose:** Evaluates physical dimensions and qualitative traits against classical Samudrika Shastra ideals to determine auspiciousness and planetary correlations.
