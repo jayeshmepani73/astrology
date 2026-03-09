@@ -1,51 +1,57 @@
 {
   "Hora": {
-    "hora_number": 4,
+    "hora_number": 7,
     "is_day_hora": true,
-    "ruler": "Moon",
-    "hora_duration_seconds": 5066.5,
-    "hora_duration_minutes": 84.44
+    "ruler": "Mercury",
+    "hora_duration_seconds": 5070.583333333,
+    "hora_duration_minutes": 84.51
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 3,
-    "name": "Labh",
-    "is_auspicious": true,
-    "division_duration_minutes": 126.66
+    "division": 5,
+    "name": "Udveg",
+    "is_auspicious": false,
+    "division_duration_minutes": 126.76
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu_Kaal": {
-      "start": "15:53:20",
-      "end": "18:00:00",
-      "duration_min": 126.66
+      "start": "03:12:39",
+      "end": "05:19:25",
+      "duration_min": 126.76
     },
     "Gulika": {
-      "start": "13:46:41",
-      "end": "15:53:20",
-      "duration_min": 126.66
+      "start": "11:39:42",
+      "end": "13:46:28",
+      "duration_min": 126.76
     },
     "Yamaganda": {
-      "start": "09:33:21",
-      "end": "11:40:01",
-      "duration_min": 126.66
+      "start": "07:26:11",
+      "end": "09:32:56",
+      "duration_min": 126.76
     }
   },
   "Panchaka_Rahita": {
-    "sum": 38,
-    "remainder": 2,
-    "panchaka_name": "Agni Panchaka",
-    "description": "Inauspicious - Risk of Fire/Loss",
-    "is_auspicious": false
+    "sum": 44,
+    "remainder": 8,
+    "panchaka_name": "Nish-Panchaka",
+    "description": "Extremely Auspicious - Flawless",
+    "is_auspicious": true
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Kujasthama",
+      "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
+      "severity": "High"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 15,
-    "count": 22,
-    "tara_number": 4,
-    "tara_name": "Kshema",
-    "tara_english": "Well-being Star",
+    "transit_nakshatra_idx": 17,
+    "count": 24,
+    "tara_number": 6,
+    "tara_name": "Sadhana",
+    "tara_english": "Achievement Star",
     "tara_nature": "Auspicious",
     "is_tarabala_good": true,
     "paryaya": 3,
@@ -55,10 +61,10 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 6,
-    "house_from_moon": 10,
+    "transit_moon_sign_idx": 7,
+    "house_from_moon": 11,
     "nature": "Auspicious",
-    "effect": "Success in career & endeavors",
+    "effect": "Gains & profits",
     "is_chandrabala_good": true,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
@@ -80,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:59:34",
-    "abhijit_end": "10:07:08",
-    "solar_noon": "09:33:21",
-    "muhurta_duration_minutes": 67.55,
+    "abhijit_start": "08:59:08",
+    "abhijit_end": "10:06:45",
+    "solar_noon": "09:32:56",
+    "muhurta_duration_minutes": 67.61,
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

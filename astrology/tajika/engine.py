@@ -278,11 +278,6 @@ def calculate_tajika_yogas(planets):
 # TRIPATAKI & MUNTHA
 # ==============================================================================
 
-
-def calculate_muntha(birth_asc_sign, age):
-    return (birth_asc_sign + age) % 12
-
-
 def calculate_tripataki_vedha(by, cy, natal, annual_lagna):
     age = cy - by + 1
     prog = {"Moon": (natal.get("Moon", 0) + (age % 9 or 9) - 1) % 12}
@@ -303,7 +298,50 @@ def calculate_tripataki_vedha(by, cy, natal, annual_lagna):
 
 
 def calculate_muntha(birth_asc_sign_idx, age_completed):
+    """
+    Calculates the Muntha sign for a given year.
+    Muntha is the progressed Lagna, moving 1 sign per year.
+    """
     return (birth_asc_sign_idx + age_completed) % 12
+
+
+def calculate_yogini_annual_dasha(moon_lon):
+    """
+    Annual Yogini Dasha (Tajika).
+    Compresses the 36-year cycle into 360 days (1 Tajika Year).
+    Formula: (Nakshatra + 3) / 8.
+    """
+    span = 13.3333333333
+    nk_idx = int(moon_lon / span) + 1
+    
+    # Yogini Lord
+    y_idx = (nk_idx + 3) % 8
+    if y_idx == 0: y_idx = 8
+    
+    order = ["Mangala", "Pingala", "Dhanya", "Bhramari", "Bhadrika", "Ulka", "Siddha", "Sankata"]
+    years = [1, 2, 3, 4, 5, 6, 7, 8] # In the 36-year cycle
+    
+    # Scale to 360 days
+    total_days = 360.0
+    scale = total_days / 36.0 # 10 days per 36-cycle year
+    
+    res = []
+    # Start from the calculated lord
+    start_lord_idx = y_idx - 1
+    
+    curr_day = 0.0
+    for i in range(8):
+        idx = (start_lord_idx + i) % 8
+        dur_days = years[idx] * scale
+        res.append({
+            "yogini": order[idx],
+            "duration_days": dur_days,
+            "start_day": curr_day,
+            "end_day": curr_day + dur_days
+        })
+        curr_day += dur_days
+        
+    return res
 
 
 def calculate_varshpravesh(birth_data, target_year):

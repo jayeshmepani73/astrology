@@ -22,31 +22,33 @@ def calculate_d150_nadiamsa(lon):
     num = max(1, min(150, num))
     return {"sign_index": sid, "d150_number": num, "note": "Nadi Amsa Number (1-150)"}
 
-# ==============================================================================
-# TRANSITS (BNN)
-# ==============================================================================
+def calculate_nadiamsa_600_progression(birth_data, age_years):
+    """
+    Hyper-precise Nadi 600-Amsha Progression.
+    A sign (30 deg) is divided into 600 parts of 0.05 degrees (3' arc) each.
+    Rate: 30 degrees per year (Progressed planet moves 1 sign/yr).
+    """
+    planets = birth_data["planets"]
+    res = {}
+    
+    rate = 30.0 # 30 deg per year
+    
+    for p, lon in planets.items():
+        prog_lon = (lon + age_years * rate) % 360
+        sign_idx = int(prog_lon / 30)
+        deg_in_sign = prog_lon % 30
+        
+        div_idx = int(deg_in_sign / 0.05) + 1
+        
+        res[p] = {
+            "longitude": round(float(prog_lon), 9),
+            "sign": ZODIAC_SIGNS[sign_idx],
+            "nadiamsa_600_index": div_idx,
+            "degree_in_sign": round(float(deg_in_sign), 9)
+        }
+        
+    return res
 
-class BhriguTransitEngine:
-    def __init__(self, natal, transit): self.natal, self.transit = natal, transit
-    def analyze(self):
-        res = {}
-        slow_planets = ["Jupiter", "Saturn", "Rahu", "Ketu"]
-        for t_p, t_lon in self.transit.items():
-            if t_p in ["Ascendant", "Uranus", "Neptune", "Pluto"]: continue
-            ts = int(t_lon / 30)
-            links = []
-            t_type = "slow" if t_p in slow_planets else "fast"
-            for n_p, n_lon in self.natal.items():
-                if n_p in ["Ascendant", "Uranus", "Neptune", "Pluto"]: continue
-                ns = int(n_lon / 30)
-                diff = (ns - ts) % 12
-                # Detailed descriptions
-                if ts == ns: links.append({"type": "Conjunction (1)", "natal_planet": n_p, "sign": ZODIAC_SIGNS[ts], "desc": f"Transit {t_p} is with Natal {n_p}."})
-                elif diff in [4, 8]: links.append({"type": "Trine (5/9)", "natal_planet": n_p, "sign": ZODIAC_SIGNS[ns], "desc": f"Transit {t_p} connects to Natal {n_p}."})
-                elif diff == 6: links.append({"type": "Opposition (7)", "natal_planet": n_p, "sign": ZODIAC_SIGNS[ns], "desc": f"Transit {t_p} aspects Natal {n_p}."})
-                elif diff == 1: links.append({"type": "2nd House (Next)", "natal_planet": n_p, "sign": ZODIAC_SIGNS[ns], "desc": f"Transit {t_p} is moving towards Natal {n_p}."})
-                elif diff == 11: links.append({"type": "12th House (Prev)", "natal_planet": n_p, "sign": ZODIAC_SIGNS[ns], "desc": f"Transit {t_p} is supported by/leaving Natal {n_p}."})
-            if links: res[t_p] = {"transit_sign": ZODIAC_SIGNS[ts], "transit_type": t_type, "links": links}
-        return res
-
-def calculate_bnn_transits(n_chart, t_chart): return BhriguTransitEngine(n_chart, t_chart).analyze()
+def calculate_bnn_transits(n_chart, t_chart): 
+    from astrology.nadi.transits import analyze_bnn_transits
+    return analyze_bnn_transits(n_chart, t_chart)

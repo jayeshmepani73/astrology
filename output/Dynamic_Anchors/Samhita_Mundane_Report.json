@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-08 12:12:01.069736",
+  "timestamp": "2026-03-09 15:47:22.241364",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -29,7 +29,7 @@
     {
       "planet": "Moon",
       "kurma_direction": "North-East (Ai\u015b\u0101nya)",
-      "nakshatra_idx": 14,
+      "nakshatra_idx": 16,
       "hierarchical_affected_regions": {
         "global_regions": "North-Eastern Eurasia",
         "national_regions": "Nepal, Bhutan, Tibet (East)",
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "V\u0101yu",
-    "mandala_omens": "Dust storms, violent winds, dim sun",
-    "mandala_effect": "Crop failure, breathing issues, famine",
+    "current_mandala": "Agni",
+    "mandala_omens": "Fiery skies, meteors, glowing horizons",
+    "mandala_effect": "Fires, drought, military conflict, royal unrest",
     "planetary_triggers": [
       "Mars in Airy Sign",
       "Rahu in Airy Sign",
@@ -230,25 +230,23 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Bheda",
+      "type": "Ullekha",
       "planets": [
         "Venus",
         "Saturn"
       ],
       "victor": "Venus",
       "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
-      "mundane_effect": "Famine, drought, betrayal among leaders.",
-      "separation_deg": 0.3253
+      "mundane_effect": "Quarrels among kings, internal rebellions.",
+      "separation_deg": 0.9635
     }
   ],
   "eclipse_potential_analysis": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 5",
     "sign": "Kumbha",
-    "severity": "Severe",
-    "malefic_stress_level": 1,
-    "active_stressors": [
-      "Rahu in critical aspect (9.04 deg)"
-    ],
+    "severity": "Moderate",
+    "malefic_stress_level": 0,
+    "active_stressors": [],
     "affected_regions": [
       "M\u0101\u1e47\u1e0davya",
       "Tu\u1e63\u0101ra"

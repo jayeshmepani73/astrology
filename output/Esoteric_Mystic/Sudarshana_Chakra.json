@@ -1,5 +1,5 @@
 {
-  "Lagna_Chart": {
+  "Lagna_Wheel": {
     "1": [
       "Rahu"
     ],
@@ -30,7 +30,7 @@
     "11": [],
     "12": []
   },
-  "Moon_Chart": {
+  "Moon_Wheel": {
     "1": [
       "Moon"
     ],
@@ -61,7 +61,7 @@
     ],
     "12": []
   },
-  "Sun_Chart": {
+  "Sun_Wheel": {
     "1": [
       "Sun",
       "Mars"

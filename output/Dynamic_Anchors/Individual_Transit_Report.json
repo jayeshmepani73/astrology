@@ -37,32 +37,32 @@
       ]
     },
     "Moon": {
-      "transit_sign": "Libra",
+      "transit_sign": "Scorpio",
       "transit_type": "fast",
       "links": [
         {
+          "type": "Trine (5/9)",
+          "natal_planet": "Jupiter",
+          "sign": "Cancer",
+          "desc": "Transit Moon connects to Natal Jupiter."
+        },
+        {
           "type": "12th House (Prev)",
-          "natal_planet": "Mercury",
-          "sign": "Virgo",
-          "desc": "Transit Moon is supported by/leaving Natal Mercury."
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Moon is supported by/leaving Natal Venus."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Rahu",
+          "sign": "Taurus",
+          "desc": "Transit Moon aspects Natal Rahu."
         },
         {
           "type": "Conjunction (1)",
-          "natal_planet": "Venus",
-          "sign": "Libra",
-          "desc": "Transit Moon is with Natal Venus."
-        },
-        {
-          "type": "Trine (5/9)",
-          "natal_planet": "Saturn",
-          "sign": "Gemini",
-          "desc": "Transit Moon connects to Natal Saturn."
-        },
-        {
-          "type": "2nd House (Next)",
           "natal_planet": "Ketu",
           "sign": "Scorpio",
-          "desc": "Transit Moon is moving towards Natal Ketu."
+          "desc": "Transit Moon is with Natal Ketu."
         }
       ]
     },
@@ -293,8 +293,8 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Swati",
-        "region": "Prakaara (Boundary)",
+        "nakshatra": "Anuradha",
+        "region": "Stambha (Innermost)",
         "path": "Ingress",
         "danger_level": "Low"
       },
@@ -340,17 +340,16 @@
         "path": "Ingress",
         "danger_level": "Low"
       }
-    },
-    "fort_analysis": {}
+    }
   },
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 15,
-    "count": 22,
-    "tara_number": 4,
-    "tara_name": "Kshema",
-    "tara_english": "Well-being Star",
+    "transit_nakshatra_idx": 17,
+    "count": 24,
+    "tara_number": 6,
+    "tara_name": "Sadhana",
+    "tara_english": "Achievement Star",
     "tara_nature": "Auspicious",
     "is_tarabala_good": true,
     "paryaya": 3,
@@ -360,10 +359,10 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 6,
-    "house_from_moon": 10,
+    "transit_moon_sign_idx": 7,
+    "house_from_moon": 11,
     "nature": "Auspicious",
-    "effect": "Success in career & endeavors",
+    "effect": "Gains & profits",
     "is_chandrabala_good": true,
     "is_ashtama_chandra": false,
     "auspicious_houses": [

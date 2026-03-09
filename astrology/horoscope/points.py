@@ -291,21 +291,17 @@ def calculate_sphutas(planets, asc_lon, gulika_lon):
 
 
 def get_sudarshana_chakra(asc_lon, planet_positions):
+    """Unified wrapper for Sudarshana Chakra logic."""
+    from astrology.advanced_transit_dasha import SudarshanaChakraDasha
     from astrology.core import get_sign
-    from astrology.utils import get_house_num_from_lagna
-
-    def _chart(ref):
-        rs = get_sign(ref)
-        h = {i: [] for i in range(1, 13)}
-        for p, lon in planet_positions.items():
-            h[get_house_num_from_lagna(get_sign(lon), rs)].append(p)
-        return h
-
-    return {
-        "Lagna_Chart": _chart(asc_lon),
-        "Moon_Chart": _chart(planet_positions.get("Moon", 0.0)),
-        "Sun_Chart": _chart(planet_positions.get("Sun", 0.0)),
-    }
+    
+    scd = SudarshanaChakraDasha(
+        lagna_idx=get_sign(asc_lon),
+        moon_idx=get_sign(planet_positions.get("Moon", 0.0)),
+        sun_idx=get_sign(planet_positions.get("Sun", 0.0)),
+        planet_positions=planet_positions
+    )
+    return scd.build_wheels()
 
 
 def get_all_special_lagnas_raw(birth, sun_lon, moon_lon, asc_lon, pp_lon):
@@ -431,119 +427,63 @@ def get_28_nakshatra(longitude: float) -> dict:
 
 
 def calculate_sarvatobhadra_chakra(planets: dict) -> dict:
-    """
-    Calculates the Sarvatobhadra Chakra (SBC) placements.
-    Returns which planets are in which of the 28 Nakshatras.
-    Includes basic Vedha mapping vectors (Across, Fore, Hind) based on Nakshatras.
-    """
+    """Unified wrapper for Sarvatobhadra Chakra logic."""
+    from astrology.advanced_transit_dasha import SarvatobhadraChakra
+    # Use Ashwini as default Janma for mapping vectors
+    sbc = SarvatobhadraChakra(janma_nakshatra_idx=0)
+    
     sbc_data = {
         "nakshatra_placements": {},
-        "vowels": {"NE": "A", "SE": "I", "SW": "U", "NW": "E"},
         "vedhas": {},
     }
-
-    # Place planets in 28 Nakshatra system
+    
     for p_name, lon in planets.items():
         nk_info = get_28_nakshatra(lon)
         nk_name = nk_info["name"]
-
+        
         if nk_name not in sbc_data["nakshatra_placements"]:
             sbc_data["nakshatra_placements"][nk_name] = []
         sbc_data["nakshatra_placements"][nk_name].append(p_name)
-
-        # Simplified Vedha vectors (Across = opposite Nakshatra in 28 grid)
-        # 14 steps away in a 28 Nak grid is direct opposition (Across Vedha)
-        opposite_idx = (nk_info["index"] + 14) % 28
-        from astrology.constants import NAKSHATRAS_28
-
-        opp_name = NAKSHATRAS_28[opposite_idx]
-
+        
+        # Calculate vedhas using the class logic
+        vedha_res = sbc.check_vedha(nk_info["index"], 0) # Just to get vectors
         sbc_data["vedhas"][p_name] = {
             "source_nakshatra": nk_name,
-            "across_vedha_target": opp_name,
-            "fore_vedha_target": NAKSHATRAS_28[(nk_info["index"] + 7) % 28],
-            "hind_vedha_target": NAKSHATRAS_28[(nk_info["index"] - 7) % 28],
+            "across_vedha_target": vedha_res["vedha_vectors"]["across"],
+            "fore_vedha_target": vedha_res["vedha_vectors"]["fore"],
+            "hind_vedha_target": vedha_res["vedha_vectors"]["hind"],
         }
-
+        
     return sbc_data
 
 
 def calculate_kota_chakra(natal_moon_lon: float, transiting_planets: dict) -> dict:
-    """
-    Calculates Kota Chakra (Durga Chakra) using the 28 Nakshatras.
-    Divides the fort into Stambha, Madhya, Prakaara, and Bahya based on Janma Nakshatra.
-    Maps transiting planets to these zones and classifies as Ingress/Egress.
-    """
-    from astrology.constants import NAKSHATRAS_28
-
-    janma_nk_info = get_28_nakshatra(natal_moon_lon)
-    janma_idx = janma_nk_info["index"]
-
-    # Kota Chakra fort regions from Janma Nakshatra (1-based relative mapping)
-    # Stambha: 4, 11, 18, 25
-    # Madhya: 3, 5, 10, 12, 17, 19, 24, 26
-    # Prakaara: 2, 6, 9, 13, 16, 20, 23, 27
-    # Bahya: 1, 7, 8, 14, 15, 21, 22, 28
-
-    # 0-based relative indices for Python
-    stambha_rel = [3, 10, 17, 24]
-    madhya_rel = [2, 4, 9, 11, 16, 18, 23, 25]
-    prakaara_rel = [1, 5, 8, 12, 15, 19, 22, 26]
-    bahya_rel = [0, 6, 7, 13, 14, 20, 21, 27]
-
-    # Transform relative to absolute NAKSHATRAS_28 names
-    def get_names(rel_list):
-        return [NAKSHATRAS_28[(janma_idx + r) % 28] for r in rel_list]
-
-    regions = {
-        "Stambha (Innermost)": get_names(stambha_rel),
-        "Madhya (Inner-Middle)": get_names(madhya_rel),
-        "Prakaara (Boundary)": get_names(prakaara_rel),
-        "Bahya (Exterior)": get_names(bahya_rel),
+    """Unified wrapper for Kota Chakra logic."""
+    from astrology.advanced_transit_dasha import KotaChakra
+    nk_info = get_28_nakshatra(natal_moon_lon)
+    kc = KotaChakra(janma_nakshatra_idx=nk_info["index"])
+    
+    res = {
+        "janma_nakshatra": nk_info["name"],
+        "transits": {}
     }
-
-    # Paths: Ingress (entering) vs Egress (exiting)
-    # Even groups in traditional counting form ingress, odds form egress.
-    ingress_rel = [0, 1, 2, 3, 7, 8, 9, 10, 14, 15, 16, 17, 21, 22, 23, 24]
-    egress_rel = [4, 5, 6, 11, 12, 13, 18, 19, 20, 25, 26, 27]
-    ingress_names = get_names(ingress_rel)
-    egress_names = get_names(egress_rel)
-
-    kota_status = {
-        "janma_nakshatra": janma_nk_info["name"],
-        "transits": {},
-        "fort_analysis": {},
-    }
-
+    
     for p_name, lon in transiting_planets.items():
         t_nk_info = get_28_nakshatra(lon)
-        t_nk_name = t_nk_info["name"]
-
-        region_found = "Unknown"
-        for r_name, nks in regions.items():
-            if t_nk_name in nks:
-                region_found = r_name
-                break
-
-        path = "Ingress" if t_nk_name in ingress_names else "Egress"
-
-        # Retrograde planets reverse their path logic (Rahu/Ketu always retro)
-        if p_name in ["Rahu", "Ketu"]:
-            path = "Egress" if path == "Ingress" else "Ingress"
-
-        kota_status["transits"][p_name] = {
-            "nakshatra": t_nk_name,
-            "region": region_found,
-            "path": path,
+        analysis = kc.analyze_transit(p_name, t_nk_info["index"])
+        res["transits"][p_name] = {
+            "nakshatra": t_nk_info["name"],
+            "region": analysis["zone"],
+            "path": analysis["path"],
             "danger_level": (
                 "High"
-                if region_found == "Stambha (Innermost)"
+                if "Stambha" in analysis["zone"]
                 and p_name in ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
                 else "Low"
             ),
         }
-
-    return kota_status
+        
+    return res
 
 
 def generate_navagraha_yantra(planet_name: str) -> dict:

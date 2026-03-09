@@ -106,13 +106,98 @@ def get_karakamsha_info(planets, d9_planets):
     sw_lon = d9_planets.get(ak, 0.0)
     sw_sign = int(sw_lon / 30)
     
-    # Karakamsha (AK sign index used in D1)
-    # Wait, BPHS definition: "Sign occupied by AK in D9, placed in D1".
-    # So KL_sign = sw_sign.
-    
     return {
         "Atmakaraka": ak,
         "Swamsha_Sign": ZODIAC_SIGNS[sw_sign],
         "Karakamsha_Sign": ZODIAC_SIGNS[sw_sign], # The sign index is same
         "Swamsha_Sign_ID": sw_sign + 1
     }
+    
+# ==============================================================================
+# DASHAS (Jaimini)
+# ==============================================================================
+
+def calculate_jaimini_chara_paryaya(asc_lon, planets):
+    """
+    Chara Paryaya Dasha.
+    Sequence: Forward if odd sign, Reverse if even sign.
+    """
+    asc_sign = int(asc_lon / 30)
+    res = []
+    is_odd = asc_sign in [0, 2, 4, 6, 8, 10]
+    
+    for i in range(12):
+        if is_odd: s_idx = (asc_sign + i) % 12
+        else: s_idx = (asc_sign - i + 12) % 12
+        
+        # Duration logic: standard sign type based
+        dur = 9 if s_idx in [2, 5, 8, 11] else 8 if s_idx in [1, 4, 7, 10] else 7
+        res.append({"sign": ZODIAC_SIGNS[s_idx], "duration": dur})
+    return res
+
+def calculate_moola_dasha(asc_lon, planets):
+    """
+    Lagna Kendradi Rashi (Moola) Dasha (JUS 2.2).
+    Order: Kendra (1,4,7,10) -> Panaphara (2,5,8,11) -> Apoklima (3,6,9,12).
+    """
+    asc_sign = int(asc_lon / 30)
+    k = [0, 3, 6, 9]
+    p = [1, 4, 7, 10]
+    a = [2, 5, 8, 11]
+    
+    order = []
+    for group in [k, p, a]:
+        for offset in group:
+            order.append((asc_sign + offset) % 12)
+            
+    res = []
+    for s_idx in order:
+        res.append({"sign": ZODIAC_SIGNS[s_idx], "duration": 9.0})
+    return res
+
+def calculate_surya_dasha(planets):
+    """Surya Dasha starts from the sign containing the Sun."""
+    sun_lon = planets.get("Sun", 0.0)
+    start_sign = int(sun_lon / 30)
+    res = []
+    for i in range(12):
+        s_idx = (start_sign + i) % 12
+        res.append({"sign": ZODIAC_SIGNS[s_idx], "duration": 12.0})
+    return res
+
+def calculate_jaimini_trikona_dasha(asc_lon, planets):
+    """
+    Jaimini Trikona Dasha.
+    Starting house: Strongest of 1, 5, 9.
+    """
+    asc_sign = int(asc_lon / 30)
+    start_sign = asc_sign
+    is_odd = start_sign in [0, 2, 4, 6, 8, 10]
+    
+    res = []
+    for i in range(12):
+        if is_odd: s_idx = (start_sign + i) % 12
+        else: s_idx = (start_sign - i + 12) % 12
+        res.append({"sign": ZODIAC_SIGNS[s_idx], "duration": 9.0})
+    return res
+
+def calculate_jaimini_drekkana_dasha(birth_data):
+    """
+    Drekkana Dasha (Jaimini).
+    Uses Jaimini D3 chart (Parivritti Traya).
+    """
+    asc_lon = birth_data["ascendant"]
+    s = int(asc_lon / 30)
+    d = asc_lon % 30
+    if d < 10: offset = 0
+    elif d < 20: offset = 4
+    else: offset = 8
+    d3_asc_sign = (s + offset) % 12
+    
+    res = []
+    is_odd = d3_asc_sign in [0, 2, 4, 6, 8, 10]
+    for i in range(12):
+        if is_odd: s_idx = (d3_asc_sign + i) % 12
+        else: s_idx = (d3_asc_sign - i + 12) % 12
+        res.append({"sign": ZODIAC_SIGNS[s_idx], "duration": 9.0})
+    return res

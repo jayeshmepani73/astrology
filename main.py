@@ -81,6 +81,22 @@ from astrology.dasha import (
     get_sthira_dasha,
     get_dasha_balance,
     get_duration_ymd,
+    calculate_ashtakavarga_dasha,
+    calculate_shishu_dasha,
+    calculate_shastihayani_dasha,
+    calculate_saptashiti_dasha,
+    calculate_sthira_dasha,
+    calculate_kendra_dasha,
+    calculate_karaka_dasha,
+    calculate_yogardha_dasha,
+    calculate_naisargika_dasha,
+    calculate_chakra_dasha,
+    calculate_panchasvara_dasha,
+    calculate_sandhya_dasha,
+    calculate_pachaka_dasha,
+    calculate_ayur_dasha,
+    calculate_tara_dasha,
+    calculate_trikona_dasha,
 )
 from astrology.panchanga.panchanga import get_panchanga
 from astrology.ashtakavarga.engine import calculate_sav, calculate_bav
@@ -94,6 +110,7 @@ from astrology.tajika.engine import (
     calculate_varshpravesh,
     determine_year_lord,
     calculate_harsha_bala,
+    calculate_yogini_annual_dasha,
 )
 from astrology.lalkitab.engine import (
     calculate_lk_chart,
@@ -103,9 +120,25 @@ from astrology.lalkitab.engine import (
     calculate_lk_35_year_cycle,
     check_sleeping_planets_and_houses,
 )
+from astrology.jaimini import (
+    calculate_jaimini_chara_paryaya, calculate_moola_dasha, calculate_surya_dasha,
+    calculate_jaimini_trikona_dasha, calculate_jaimini_drekkana_dasha, get_karakamsha_info,
+    check_arudha_lagna_transit, check_karakamsha_transit, check_upapada_transit,
+    check_amsha_lagna_transit, check_trinity_transit
+)
+from astrology.nadi import (
+    check_directional_transit, check_navamsa_tulya_rasi_transit, 
+    check_600_amsha_transit, check_bhrigu_progression, analyze_bnn_transits,
+    calculate_nadiamsa_600_progression
+)
+from astrology.transit_vedha import (
+    check_dual_reference_transit, calculate_saptashalaka_chakra, check_prasna_gochara,
+    check_moon_lagna_vedha, check_lagna_vedha, get_transit_moorthy, get_kakshya_lord,
+    check_kakshya_transit, check_ashtakavarga_transit_strength, check_saturn_destruction_transit
+)
 from astrology.mundane.sakuna import evaluate_omen
 from astrology.medical.samudrika import evaluate_samudrika_traits
-from astrology.constants import ZODIAC_SIGNS, D60_DEITIES
+from astrology.constants import ZODIAC_SIGNS, D60_DEITIES, SHADBALA_GRAHAS
 
 
 def main():
@@ -209,6 +242,8 @@ def main():
         if name in yoga_rules:
             yoga["rule"] = yoga_rules[name]
 
+    d9_planets = {}
+    d9_asc = 0.0
     for d in DIVISIONS:
         # Calculate Divisional Planets (Absolute Longitude) to run Yogas
         planets_d = {}
@@ -219,6 +254,10 @@ def main():
         # Calculate Divisional Ascendant
         das, dadeg = divisional(asc, d)
         asc_d = (das * 30.0) + dadeg
+        
+        if d == 9:
+            d9_planets = planets_d
+            d9_asc = asc_d
 
         # Verify Yogas for this specific divisional chart
         # Note: Some yogas only apply to D1, but user requested appending logical ones.
@@ -320,6 +359,91 @@ def main():
     # Mandooka Dasha (Jaimini)
     mandooka_seq = calculate_mandooka_dasha(int(asc / 30), planets)
     export_dasha_timeline(mandooka_seq, filename="Jaimini_Mandooka_Dasha")
+
+    # NEW: BPHS Conditional and Special Dashas
+    print("  Calculating Special BPHS Dashas...")
+    
+    # Shishu Dasha
+    shishu_seq = calculate_shishu_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Shishu_Dasha", shishu_seq)
+    
+    # Shastihayani Dasha
+    shastihayani_seq = calculate_shastihayani_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Shastihayani_Dasha", shastihayani_seq)
+    
+    # Saptashiti-Sama Dasha
+    saptashiti_seq = calculate_saptashiti_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Saptashiti_Dasha", saptashiti_seq)
+    
+    # Sthira Dasha (Parashari)
+    sthira_seq = calculate_sthira_dasha({"planets": planets, "ascendant": asc, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Sthira_Dasha", sthira_seq)
+    
+    # Kendra Dasha
+    kendra_seq = calculate_kendra_dasha({"planets": planets, "ascendant": asc, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Kendra_Dasha", kendra_seq)
+    
+    # Karaka Dasha
+    karaka_seq = calculate_karaka_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Karaka_Dasha", karaka_seq)
+    
+    # Yogardha Dasha
+    yogardha_seq = calculate_yogardha_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Yogardha_Dasha", yogardha_seq)
+    
+    # Naisargika Dasha
+    naisargika_seq = calculate_naisargika_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Naisargika_Dasha", naisargika_seq)
+    
+    # Chakra Dasha
+    chakra_seq = calculate_chakra_dasha({"planets": planets, "ascendant": asc, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Chakra_Dasha", chakra_seq)
+    
+    # Panchasvara Dasha
+    panchasvara_seq = calculate_panchasvara_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Panchasvara_Dasha", panchasvara_seq)
+    
+    # Sandhya Dasha
+    sandhya_seq = calculate_sandhya_dasha({"planets": planets, "ascendant": asc, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Sandhya_Dasha", sandhya_seq)
+    
+    # Tara Dasha
+    tara_seq = calculate_tara_dasha({"planets": planets, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Tara_Dasha", tara_seq)
+    
+    # Trikona Dasha (BPHS)
+    trikona_bphs_seq = calculate_trikona_dasha({"planets": planets, "ascendant": asc, "date": birth_dt})
+    export_generic_data("Dashas/BPHS_Trikona_Dasha", trikona_bphs_seq)
+
+    # NEW: Jaimini Special Dashas
+    print("  Calculating Special Jaimini Dashas...")
+    
+    # Chara Paryaya
+    chara_paryaya = calculate_jaimini_chara_paryaya(asc, planets)
+    export_generic_data("Dashas/Jaimini_Chara_Paryaya", chara_paryaya)
+    
+    # Moola Dasha
+    moola_seq = calculate_moola_dasha(asc, planets)
+    export_generic_data("Dashas/Jaimini_Moola_Dasha", moola_seq)
+    
+    # Surya Dasha
+    surya_jaimini_seq = calculate_surya_dasha(planets)
+    export_generic_data("Dashas/Jaimini_Surya_Dasha", surya_jaimini_seq)
+    
+    # Trikona Dasha (Jaimini)
+    trikona_jaimini_seq = calculate_jaimini_trikona_dasha(asc, planets)
+    export_generic_data("Dashas/Jaimini_Trikona_Dasha", trikona_jaimini_seq)
+    
+    # Drekkana Dasha (Jaimini)
+    drekkana_seq = calculate_jaimini_drekkana_dasha({"planets": planets, "ascendant": asc})
+    export_generic_data("Dashas/Jaimini_Drekkana_Dasha", drekkana_seq)
+
+    # Ashtakavarga Dasha
+    # Need BAVs
+    print("  Calculating Ashtakavarga Dasha...")
+    all_bavs = {p: calculate_bav(p, planets, asc) for p in SHADBALA_GRAHAS}
+    ashtakavarga_dasha = calculate_ashtakavarga_dasha({"planets": planets, "ascendant": asc, "date": birth_dt}, all_bavs)
+    export_generic_data("Dashas/Ashtakavarga_Dasha", ashtakavarga_dasha)
 
     # -------------------------------------------------------------------------
     # 5. KP System (Full) - Uses KP Ayanamsa
@@ -516,7 +640,6 @@ def main():
             "Pancha_Vergiya_Bala": pancha_bala,
             "Harsha_Bala": harsha_bala,
             "Muntha_Natal_Age_0": muntha_0,
-            "Sahams": sahams_val,
         },
     )
 
@@ -882,6 +1005,22 @@ def main():
             "Maheshwara": maheshwara,
         },
     }
+
+    # NEW: Ayur Dasha (Pindayu/Amshayu)
+    print("  Calculating Ayur Dashas...")
+    pindayu_dasha = calculate_ayur_dasha(
+        {"planets": planets, "ascendant": asc, "date": birth_dt},
+        longevity_report["Pindayu"]["Contributions"],
+        system_name="Pinda"
+    )
+    amsayu_dasha = calculate_ayur_dasha(
+        {"planets": planets, "ascendant": asc, "date": birth_dt},
+        longevity_report["Amsayu"]["Contributions"],
+        system_name="Amsha"
+    )
+    export_generic_data("Dashas/BPHS_Pindayu_Ayur_Dasha", pindayu_dasha)
+    export_generic_data("Dashas/BPHS_Amshayu_Ayur_Dasha", amsayu_dasha)
+
     export_generic_data("Medical_Gemology/Longevity_Report", longevity_report)
 
     # -------------------------------------------------------------------------
@@ -1204,6 +1343,80 @@ def main():
     bnn_data = calculate_bnn_transits(planets, current_transits)
     export_generic_data("Nadi/Bhrigu_Nandi_Nadi", bnn_data)
 
+    # NEW: Advanced Nadi Transit & Progression
+    print("  Calculating Advanced Nadi Systems...")
+    nadi_directional = check_directional_transit(current_transits, planets)
+    
+    # Safety fallback if D9 not in DIVISIONS
+    if not d9_planets:
+        from astrology.horoscope.divisional import divisional
+        d9_planets = {}
+        for p_name, p_lon in all_bodies_d1.items():
+            ds, ddeg = divisional(p_lon, 9)
+            d9_planets[p_name] = (ds * 30.0) + ddeg
+        das, dadeg = divisional(asc, 9)
+        d9_asc = (das * 30.0) + dadeg
+
+    nadi_navamsa_tulya = check_navamsa_tulya_rasi_transit(current_transits, planets, d9_planets, asc)
+    nadi_600_micro = check_600_amsha_transit(current_transits, planets)
+    
+    # Bhrigu Annual Progression (Sample ages)
+    bhrigu_prog = {}
+    for age in [0, 1, 12, 24, 36, 48, 60, 72, 84, 96]:
+        bhrigu_prog[f"Age_{age}"] = check_bhrigu_progression(planets, age)
+        
+    export_generic_data("Nadi/Nadi_Directional_Transits", nadi_directional)
+    export_generic_data("Nadi/Nadi_Navamsa_Tulya_Rasi", nadi_navamsa_tulya)
+    export_generic_data("Nadi/Nadi_600_Amsha_Micro_Transits", nadi_600_micro)
+    export_generic_data("Nadi/Bhrigu_Annual_Progression", bhrigu_prog)
+    
+    # current age for precision Nadiamsa
+    current_age_float = (now_utc - birth_dt).days / 365.25
+    nadi_600_prog = calculate_nadiamsa_600_progression({"planets": planets, "ascendant": asc}, current_age_float)
+    export_generic_data("Nadi/Nadi_600_Amsha_Progression", nadi_600_prog)
+
+    # NEW: Jaimini Transits
+    print("  Calculating Jaimini Transits...")
+    jaimini_al_transit = check_arudha_lagna_transit(current_transits, planets, asc)
+    jaimini_kl_transit = check_karakamsha_transit(current_transits, planets, d9_planets)
+    jaimini_ul_transit = check_upapada_transit(current_transits, planets, asc)
+    
+    # Need D9 Asc for Amsha Lagna
+    from astrology.horoscope.divisional import divisional
+    d9_asc_sign, _ = divisional(asc, 9)
+    d9_asc_lon = d9_asc_sign * 30.0 # Approximation or needs precise D9 Asc
+    jaimini_amsha_transit = check_amsha_lagna_transit(current_transits, d9_asc_lon)
+    jaimini_trinity_transit = check_trinity_transit(current_transits, planets, asc)
+    
+    export_generic_data("Jaimini/Jaimini_AL_Transits", jaimini_al_transit)
+    export_generic_data("Jaimini/Jaimini_Karakamsha_Transits", jaimini_kl_transit)
+    export_generic_data("Jaimini/Jaimini_Upapada_Transits", jaimini_ul_transit)
+    export_generic_data("Jaimini/Jaimini_Amsha_Lagna_Transits", jaimini_amsha_transit)
+    export_generic_data("Jaimini/Jaimini_Trinity_Transits", jaimini_trinity_transit)
+
+    # NEW: Transit Vedha & Advanced Gochara
+    print("  Calculating Advanced Transit Vedha...")
+    moon_sign_idx = int(planets["Moon"] / 30)
+    transit_vedha_report = {}
+    for p, lon in current_transits.items():
+        t_sign = int(lon / 30)
+        h_from_moon = (t_sign - moon_sign_idx + 12) % 12 + 1
+        transit_vedha_report[p] = check_moon_lagna_vedha(h_from_moon, planets, moon_sign_idx)
+        
+    dual_ref = {p: check_dual_reference_transit(p, lon, planets["Moon"], asc) for p, lon in current_transits.items()}
+    saptashalaka = calculate_saptashalaka_chakra(planets["Moon"], current_transits)
+    prasna_gochara = check_prasna_gochara(c_asc, current_transits)
+    
+    export_generic_data("Dynamic_Anchors/Transit_Vedha_Full_Report", transit_vedha_report)
+    export_generic_data("Dynamic_Anchors/Dual_Reference_Transits", dual_ref)
+    export_generic_data("Dynamic_Anchors/Saptashalaka_Chakra", saptashalaka)
+    export_generic_data("Dynamic_Anchors/Prasna_Gochara_Transits", prasna_gochara)
+
+    # NEW: Annual Yogini Dasha (Tajika)
+    print("  Calculating Annual Yogini Dasha...")
+    annual_yogini = calculate_yogini_annual_dasha(planets["Moon"])
+    export_generic_data("Tajika_Varshphal/Tajika_Annual_Yogini_Dasha", annual_yogini)
+
     # --- 8b. Tajika Extensions (Phase 6/8) ---
     # ... (existing varshphal code if any) ...
     # New: Sahams and Yogas
@@ -1226,9 +1439,6 @@ def main():
         }
     )
     is_day = sro <= birth_dt <= sso
-
-    tajika_sahams = calculate_sahams(planets, asc, is_day)
-    export_generic_data("Tajika_Varshphal/Tajika_Sahams", tajika_sahams)
 
     tajika_yogas_list = calculate_tajika_yogas(planets)
     export_generic_data("Tajika_Varshphal/Tajika_Yogas", tajika_yogas_list)

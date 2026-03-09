@@ -1,0 +1,18 @@
+{
+  "Amsha_Lagna_Sign": "Leo",
+  "Transits": {
+    "Saturn": {
+      "House_From_Amsha": 8,
+      "Effects": [
+        "Saturn in 8H from Amsha Lagna: Challenging period of significant karmic clearing."
+      ]
+    },
+    "Ketu": {
+      "House_From_Amsha": 1,
+      "Effects": [
+        "Ketu in 1H from Amsha Lagna: Direct activation of core identity and physical health.",
+        "Ketu in 1H from Amsha Lagna: Excellent for spiritual renunciation or deep research."
+      ]
+    }
+  }
+}

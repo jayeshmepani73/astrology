@@ -1747,6 +1747,98 @@ TAJIKA_ASPECTS = {
 TAJIKA_SPEED_ORDER = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Saturn"]
 
 # ==============================================================================
+# TRANSIT VEDHA CONSTANTS (Phaladeepika Chapter 26)
+# ==============================================================================
+
+# Moon Lagna Transit Vedha Points
+# When Moon transits a house from natal Moon, these houses cause Vedha (obstruction)
+# Format: {transit_house: [vedha_house1, vedha_house2, ...]}
+# Source: Phaladeepika Ch. 26, verses 1-20
+MOON_LAGNA_VEDHA = {
+    1: [12],      # Moon in 1st: Vedha if planet in 12th
+    2: [11],      # Moon in 2nd: Vedha if planet in 11th
+    3: [10],      # Moon in 3rd: Vedha if planet in 10th
+    4: [9],       # Moon in 4th: Vedha if planet in 9th
+    5: [8],       # Moon in 5th: Vedha if planet in 8th
+    6: [7],       # Moon in 6th: Vedha if planet in 7th
+    7: [6],       # Moon in 7th: Vedha if planet in 6th
+    8: [5],       # Moon in 8th: Vedha if planet in 5th
+    9: [4],       # Moon in 9th: Vedha if planet in 4th
+    10: [3],      # Moon in 10th: Vedha if planet in 3rd
+    11: [2],      # Moon in 11th: Vedha if planet in 2nd
+    12: [1],      # Moon in 12th: Vedha if planet in 1st
+}
+
+# Lagna Transit Vedha Points
+# When any planet transits a house from natal Lagna, these houses cause Vedha
+# Source: Phaladeepika Ch. 26, verses 21-40
+LAGNA_VEDHA = {
+    1: [12, 8],   # Transit in 1st: Vedha if planets in 12th or 8th
+    2: [11, 7],   # Transit in 2nd: Vedha if planets in 11th or 7th
+    3: [10, 6],   # Transit in 3rd: Vedha if planets in 10th or 6th
+    4: [9, 5],    # Transit in 4th: Vedha if planets in 9th or 5th
+    5: [8, 4],    # Transit in 5th: Vedha if planets in 8th or 4th
+    6: [7, 3],    # Transit in 6th: Vedha if planets in 7th or 3rd
+    7: [6, 2],    # Transit in 7th: Vedha if planets in 6th or 2nd
+    8: [5, 1],    # Transit in 8th: Vedha if planets in 5th or 1st
+    9: [4, 12],   # Transit in 9th: Vedha if planets in 4th or 12th
+    10: [3, 11],  # Transit in 10th: Vedha if planets in 3rd or 11th
+    11: [2, 10],  # Transit in 11th: Vedha if planets in 2nd or 10th
+    12: [1, 9],   # Transit in 12th: Vedha if planets in 1st or 9th
+}
+
+# Vipreet Vedha (Reverse Obstruction) - Phaladeepika Ch. 26, verses 41-50
+# When a malefic in Vedha position actually CANCELS the negative effect
+# and produces positive results
+VIPREET_VEDHA_PAIRS = {
+    # (transit_planet, vedha_planet): result
+    ("Saturn", "Mars"): "Vipreet Vedha - Saturn transit benefits despite Mars vedha",
+    ("Mars", "Saturn"): "Vipreet Vedha - Mars transit benefits despite Saturn vedha",
+    ("Rahu", "Ketu"): "Vipreet Vedha - Rahu transit benefits despite Ketu vedha",
+    ("Ketu", "Rahu"): "Vipreet Vedha - Ketu transit benefits despite Rahu vedha",
+}
+
+# Transit Moorthy Classification (Phaladeepika Ch. 26)
+# Based on Nakshatra type, transits are classified as Divya (good), Nara (avg), Preta (bad)
+# Source: Phaladeepika Ch. 26, verses 51-60
+TRANSIT_MOORTHY = {
+    # Divya (Divine) Nakshatras - Most auspicious transits
+    "Divya": ["Ashwini", "Mrigashirsha", "Punarvasu", "Pushya", "Hasta", 
+              "Swati", "Anuradha", "Uttarashadha", "Uttarabhadra", "Revati"],
+    # Nara (Human) Nakshatras - Moderate results
+    "Nara": ["Bharani", "Rohini", "Ardra", "Punarvasu", "Purva Phalguni", 
+             "Uttara Phalguni", "Chitra", "Vishakha", "Jyeshtha", "Mula",
+             "Purvashadha", "Shravana", "Dhanishta", "Shatabhisha", "Purva Bhadrapada"],
+    # Preta (Demonic/Ghost) Nakshatras - Inauspicious transits
+    "Preta": ["Ashlesha", "Magha", "Chitra", "Vishakha", "Jyeshtha", "Mula"],
+}
+
+# Kakshya Lords (3.75° each within a sign) - Phaladeepika Ch. 27
+# Each sign divided into 8 Kakshyas ruled by planets in Chaldean order
+# Source: Phaladeepika Ch. 27, verses 1-10
+KAKSHYA_LORDS_SEQUENCE = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon", "Lagna"]
+KAKSHYA_SPAN_DEGREES = 3.75  # Each Kakshya = 3°45' = 3.75 degrees
+
+# Ashtakavarga Transit Rules (Phaladeepika Ch. 28-29)
+# Bindu thresholds for transit results
+ASHTAKAVARGA_TRANSIT_THRESHOLDS = {
+    "excellent": 8,    # 8+ bindus = excellent results
+    "good": 6,         # 6-7 bindus = good results
+    "average": 4,      # 4-5 bindus = average results
+    "poor": 2,         # 2-3 bindus = poor results
+    "bad": 0,          # 0-1 bindus = bad results
+}
+
+# Saturn Special Transit Rules (Phaladeepika Ch. 29)
+# Saturn destroys significations when transiting specific positions
+SATURN_DESTRUCTION_RULES = {
+    "6th_lord_house": "Saturn transiting 6th lord's sign destroys that house's significations",
+    "8th_lord_house": "Saturn transiting 8th lord's sign destroys that house's significations",
+    "trine_from_6l": "Saturn in trine (5/9) from 6th lord destroys significations",
+    "trine_from_8l": "Saturn in trine (5/9) from 8th lord destroys significations",
+}
+
+# ==============================================================================
 # LAL KITAB CONSTANTS
 # ==============================================================================
 

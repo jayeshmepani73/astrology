@@ -1,0 +1,26 @@
+{
+  "Arudha_Lagna_Sign": "Pisces",
+  "Transits": {
+    "Moon": {
+      "House_From_AL": 9,
+      "Effects": [
+        "Favorable Moon (Transit in 9H from AL): Fruitful emotional and material period."
+      ],
+      "Is_Favorable": true
+    },
+    "Jupiter": {
+      "House_From_AL": 4,
+      "Effects": [
+        "Blessing of Jupiter (Transit in 4H from AL): Major expansion, increase in public trust, and prosperity."
+      ],
+      "Is_Favorable": true
+    },
+    "Saturn": {
+      "House_From_AL": 1,
+      "Effects": [
+        "Kantaka Shani (Transit in 1H from AL): Obstacles, fall in status, or intense pressure."
+      ],
+      "Is_Favorable": false
+    }
+  }
+}

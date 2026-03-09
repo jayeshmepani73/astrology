@@ -17,6 +17,22 @@ from .engine import (
     calculate_dwisaptati_dasha, calculate_dwadashottari_dasha, 
     calculate_shat_trimshat_dasha, calculate_panchottari_dasha, 
     calculate_shatabdika_dasha, calculate_chaturashiti_dasha, 
-    calculate_varnada_dasha
+    calculate_varnada_dasha,
+    calculate_ashtakavarga_dasha,
+    calculate_shishu_dasha,
+    calculate_shastihayani_dasha,
+    calculate_saptashiti_dasha,
+    calculate_sthira_dasha,
+    calculate_kendra_dasha,
+    calculate_karaka_dasha,
+    calculate_yogardha_dasha,
+    calculate_naisargika_dasha,
+    calculate_chakra_dasha,
+    calculate_panchasvara_dasha,
+    calculate_sandhya_dasha,
+    calculate_pachaka_dasha,
+    calculate_ayur_dasha,
+    calculate_tara_dasha,
+    calculate_trikona_dasha
 )
 from .mudda import calculate_mudda_dasha

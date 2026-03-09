@@ -28,12 +28,6 @@
       "Ketu"
     ]
   },
-  "vowels": {
-    "NE": "A",
-    "SE": "I",
-    "SW": "U",
-    "NW": "E"
-  },
   "vedhas": {
     "Sun": {
       "source_nakshatra": "Uttara Phalguni",
@@ -63,11 +57,11 @@
       "source_nakshatra": "Pushya",
       "across_vedha_target": "Abhijit",
       "fore_vedha_target": "Swati",
-      "hind_vedha_target": "Ashvini"
+      "hind_vedha_target": "Ashwini"
     },
     "Venus": {
       "source_nakshatra": "Swati",
-      "across_vedha_target": "Ashvini",
+      "across_vedha_target": "Ashwini",
       "fore_vedha_target": "Abhijit",
       "hind_vedha_target": "Pushya"
     },
