@@ -824,6 +824,10 @@ SAHAMS = {
         "Day": ("Moon", "Mercury", "Ascendant"),
         "Night": ("Mercury", "Moon", "Ascendant"),
     },  # Commerce
+    "Vivaha": {
+        "Day": ("Venus", "Saturn", "Ascendant"),
+        "Night": ("Saturn", "Venus", "Ascendant"),
+    },  # Marriage (Vivah Saham)
 }
 
 # ORBS of PLANETS for TAJIKA YOGAS (Deepatamsa)

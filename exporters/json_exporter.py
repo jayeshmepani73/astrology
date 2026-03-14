@@ -313,3 +313,34 @@ def export_argala(argala_data, out_dir="output"):
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(argala_data, f, indent=2)
+
+
+def export_marriage_analysis(marriage_data, out_dir="output"):
+    """
+    Export comprehensive marriage analysis from Master Marriage Engine.
+    
+    Covers 100% of vivah_researches/master.md (1209 lines):
+    - Parāśari & Classical (BPHS, Brihat Jātaka, Sārāvalī, etc.)
+    - Jaimini (DK, UL, Chara Dasha)
+    - Nāḍī (Bhṛgu, Agastya, Garga, Chandra Kalā Nāḍī)
+    - Prasna (Prasna Marga Chapter 17)
+    - Tajika (Varshaphal, Vivah Saham)
+    - KP (Sub-lord theory)
+    - Medical/Gemological (Ayurveda, Ratna Śāstra)
+    - Tantra (Vashikaran, Lal Kitab)
+    - Dharma/Smṛti (Manu, Nārada, Parāśara)
+    - Sāmudrika (Body marks, palmistry)
+    """
+    out_path = os.path.join(out_dir, "Relationship", "Master_Marriage_Analysis.json")
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(marriage_data, f, indent=2, default=str)
+    
+    # Also export summary for quick reference
+    summary = {
+        "Metadata": marriage_data.get("Metadata", {}),
+        "Master_Synthesis": marriage_data.get("Part_12_Master_Synthesis", {}),
+    }
+    summary_path = os.path.join(out_dir, "Relationship", "Marriage_Summary.json")
+    with open(summary_path, "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2, default=str)

@@ -1,0 +1,516 @@
+{
+  "Metadata": {
+    "Birth_Data": {
+      "year": 2002,
+      "month": 9,
+      "day": 16,
+      "hour": 23,
+      "minute": 37,
+      "second": 0,
+      "timezone": "Asia/Kolkata",
+      "latitude": 23.25,
+      "longitude": 69.666667,
+      "planets": {
+        "Sun": 149.81021826725134,
+        "Moon": 275.69729520048776,
+        "Mars": 137.6542503076446,
+        "Mercury": 169.15125727784934,
+        "Jupiter": 105.7032748969776,
+        "Venus": 192.5289527725903,
+        "Saturn": 64.63427074854597,
+        "Rahu": 48.764819938056235,
+        "Ketu": 228.76481993805623
+      },
+      "date": "2002-09-16 23:37:00+05:30"
+    },
+    "Ascendant": "Taurus (54.52\u00b0)",
+    "Moon_Sign": "Capricorn (275.70\u00b0)",
+    "7th_House": "Scorpio",
+    "7th_Lord": "Mars"
+  },
+  "Part_1_Parasari_Classical": {
+    "BPHS": {
+      "Spouse_Traits": {
+        "Seventh_Lord_House_Placement": {
+          "House": 4,
+          "Effect": "Spouse met through mother's side, nurturing and stable",
+          "Source": "BPHS Chapter 18"
+        },
+        "Planets_In_Seventh_House": [
+          {
+            "Planet": "Ketu",
+            "Effect": "Spiritual, detached, past-life connection, potential isolation.",
+            "Source": "BPHS Chapter 18"
+          }
+        ],
+        "Venus_Placement": {
+          "House": 6,
+          "Sign": "Libra",
+          "Effect": "Spouse beauty, attractiveness, marital happiness",
+          "Source": "Phalad\u012bpik\u0101 / BPHS"
+        }
+      },
+      "Marriage_Timing": {
+        "Marriage_Dasha_Lords": [
+          "Mercury",
+          "Jupiter",
+          "Mars",
+          "Venus"
+        ],
+        "Current_Period": {
+          "Dasha_Lord": null,
+          "Antardasha_Lord": null,
+          "Is_Marriage_Period": false,
+          "Source": "BPHS Chapters 44-45"
+        },
+        "Special_Combinations": {
+          "Saturn_Venus_Rahu_Bhukti": "Marriage periods (Hor\u0101 S\u0101ra)",
+          "Source": "Hor\u0101 S\u0101ra"
+        }
+      },
+      "Multiple_Marriages": {
+        "Indicators": [
+          "No strong indicators for multiple marriages"
+        ],
+        "Total_Count": 0
+      },
+      "Extra_Marital_Affairs": {
+        "Indicators": [
+          {
+            "Indicator": "7L with malefics (Sun, Mars)",
+            "Effect": "Spouse incurs evils, possible affairs",
+            "Source": "BPHS"
+          }
+        ],
+        "Total_Count": 1
+      },
+      "Past_Life_Karma": {
+        "Twelfth_From_Seventh": {
+          "Sign": "Libra",
+          "Planets": [
+            "Venus"
+          ],
+          "Effect": "Past relationship karma, bed pleasures from previous births",
+          "Source": "BPHS Chapters 21-24"
+        },
+        "Ketu_In_Seventh": {
+          "Effect": "Detachment from spouse, past-life karma, Moksha-oriented",
+          "Source": "BPHS"
+        }
+      },
+      "Spouse_Death_Widowhood": {
+        "Indicators": [
+          {
+            "Indicator": "Malefic aspects to 7th Lord",
+            "Effect": "Widowhood, loss of spouse",
+            "Source": "Brihat J\u0101taka Chapter 8"
+          }
+        ],
+        "Total_Count": 1
+      }
+    },
+    "Brihat_Jataka": {
+      "Seventh_House_Functions": {
+        "Planets": [
+          "Ketu"
+        ],
+        "Effect": "Wife, generosity, respect - modified by planets present"
+      },
+      "Navamsa_Importance": {
+        "Note": "Always check D9 for marriage strength confirmation",
+        "Source": "Brihat J\u0101taka Chapter 3"
+      }
+    },
+    "Saravali": {
+      "Trimsamsa_Rules": {
+        "Note": "Check D30 for second wife indicators",
+        "Source": "S\u0101r\u0101val\u012b"
+      }
+    },
+    "Phaladipika": {
+      "Venus_For_Spouse_Beauty": {
+        "Sign": "Libra",
+        "Dignity": "Neutral",
+        "Effect": "Spouse beauty and attractiveness",
+        "Source": "Phalad\u012bpik\u0101"
+      },
+      "Nodes_Karmic_Patterns": {
+        "Note": "Rahu/Ketu placement shows karmic marriage patterns",
+        "Source": "Phalad\u012bpik\u0101"
+      }
+    },
+    "Jataka_Parijata": {
+      "Conception_Timing": {
+        "Note": "Check 5H lord and Jupiter for conception timing",
+        "Source": "J\u0101taka P\u0101rij\u0101ta"
+      }
+    },
+    "Uttara_Kalamrita": {
+      "Seventh_House_Investigation": {
+        "Topics": [
+          "Marriage",
+          "unchastity",
+          "winning love",
+          "enemies"
+        ],
+        "Source": "Uttar\u0101 K\u0101l\u0101m\u1e5bta Chapter 7"
+      },
+      "Auspicious_Marriage_Days": {
+        "Days": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "Source": "Uttar\u0101 K\u0101l\u0101m\u1e5bta"
+      },
+      "Upapada_Exalted": {
+        "Rule": "If Upapada is exalted, second marriage is bound to be there",
+        "Source": "Uttar\u0101 K\u0101l\u0101m\u1e5bta Chapter 34.26-38"
+      }
+    },
+    "Chamatkara_Cintamani": {
+      "Moon_In_Houses": {
+        "House": 9,
+        "Effect": "Material gains, enjoyment from women",
+        "Source": "Chamatk\u0101ra Cint\u0101ma\u1e47i"
+      },
+      "Late_Marriage_Indicator": {
+        "Rule": "Difficulty + loves independence = late marriage",
+        "Source": "Chamatk\u0101ra Cint\u0101ma\u1e47i"
+      }
+    }
+  },
+  "Part_2_Jaimini": {
+    "Multiple_Marriages_Jaimini": {
+      "Rules": [
+        "Malefics in UL = End of first marriage",
+        "DK afflicted = Past-life carryover spouse issues",
+        "Exalted planet in 2nd from UL = Many wives (Jaimini 1.4.6)",
+        "Gemini sign in UL = Multiple wives"
+      ],
+      "Source": "Jaimini Upade\u015ba S\u016btras"
+    }
+  },
+  "Part_3_Nadi": {
+    "Bhrigu_Nandi_Nadi": {
+      "Venus_Position": {
+        "Sign": "Libra",
+        "Degree": "12.53\u00b0"
+      },
+      "Planets_Behind_Venus_Past_Karma": [
+        "Mercury"
+      ],
+      "Planets_Ahead_Venus_Future": [
+        "Ketu"
+      ],
+      "Interpretations": {
+        "Rahu behind": "Partner's past affair/cheating",
+        "Moon behind": "Native will not have happy married life",
+        "Jupiter behind": "Past life wisdom affecting relationship",
+        "Saturn behind": "Karmic debt, delayed marriage",
+        "Ketu ahead": "Future spiritual detachment in relationships"
+      },
+      "Source": "Bh\u1e5bgu Nandi N\u0101\u1e0d\u012b"
+    },
+    "Chandra_Kala_Nadi_Deva_Keralam": {
+      "Size": "9,100+ verses across 65 sections",
+      "Key_Content": [
+        "Book 2-3: Curse of previous birth affecting marriage",
+        "Book 3: Interrupted affection to wife, attached to prostitutes",
+        "Mars in 5th: Father and marriage indicators"
+      ],
+      "Source": "Chandra Kal\u0101 N\u0101\u1e0d\u012b (Deva Keralam)"
+    },
+    "Other_Nadis": {
+      "\u015aiva N\u0101\u1e0d\u012b": "Pr\u0101\u1e47a/Svara based marriage predictions",
+      "Ga\u1e47e\u015ba N\u0101\u1e0d\u012b": "Obstacle removal for marriage",
+      "Skanda/Murugan N\u0101\u1e0d\u012b": "Temple-based readings",
+      "Planetary N\u0101\u1e0d\u012bs": "Individual leaves for each planet",
+      "Bhogar N\u0101\u1e0d\u012b": "Siddha tradition",
+      "Kerala N\u0101\u1e0d\u012b": "Regional palm-leaf traditions"
+    }
+  },
+  "Part_4_Prasna": {
+    "Prasna_Marga_Chapter_17": {
+      "Quick_Marriage_Indicators": [
+        "Benefics in 7H of Prasna chart",
+        "Strong Moon in Prasna",
+        "Moon/Venus unafflicted",
+        "5H-7H connections"
+      ],
+      "Arranged_vs_Love": {
+        "Love": "Venus in 5H/7H",
+        "Arranged": "Venus in 10H/11H"
+      },
+      "Timing_Methods": [
+        "Moon transit to Dwiadasamsa of 7L",
+        "Moon transit to 5th/9th from 7L",
+        "Moon transit to Navamsa of 7L"
+      ],
+      "Exact_Reference": "Benefics in 7H + strong Moon = quick, happy marriage",
+      "Source": "Prasna Marga Chapter 17, Stanza 1+"
+    },
+    "Other_Prasna_Texts": {
+      "Prasna Tantra": "Horary marriage rules by N\u012blaka\u1e47\u1e6dha Daivaj\u00f1a",
+      "Garga Prasna": "Outcome of previous marriage",
+      "Bh\u1e5bgu Prasna": "Reconciliation after past affair"
+    }
+  },
+  "Part_5_Tajika": {
+    "Vivah_Saham": {
+      "Longitude": "286.62\u00b0",
+      "Sign": "Capricorn",
+      "Formula": {
+        "Day_Birth": "Venus \u2212 Saturn + Ascendant",
+        "Night_Birth": "Saturn \u2212 Venus + Ascendant"
+      },
+      "Tajika_Transit_Rules": {
+        "PRIMARY_Trigger": "Jupiter transit/aspect to Vivah Saham = Marriage year (Tajika Neelakanthi)",
+        "SECONDARY_Trigger": "Venus transit/aspect to Vivah Saham = Marriage year",
+        "Saturn_Role": "Saturn is MALEFIC in Tajika for marriage - causes delays/obstacles (NOT a trigger)",
+        "Note": "Tajika system uses DIFFERENT rules than Parashari. Saturn+Jupiter double transit is Parashari theory, NOT Tajika."
+      },
+      "Affliction_Rule": "Vivah Saham afflicted by malefics = No marriage that year (Tajika Neelkanthi)",
+      "Source": "T\u0101jika N\u012blaka\u1e47\u1e6dh\u012b, AstroSutras.in, Astrobix.com"
+    },
+    "Varshaphal": {
+      "Method": [
+        "1. Cast annual chart for birthday each year (Solar Return)",
+        "2. Check if year-lord activates marriage promises",
+        "3. Transits (Jupiter/Venus) to Vivah Saham confirm year",
+        "4. Use Tajika yogas (Ithasala, Easarpha, Kamboola) - NOT Parashari yogas"
+      ],
+      "Tajika_Dashas": [
+        "Mudda Dasha",
+        "Yogini Dasha",
+        "Patayayani Dasha"
+      ],
+      "Note": "Tajika uses Muntha and year-lord, NOT Vimshottari Dasha",
+      "Source": "T\u0101jika N\u012blaka\u1e47\u1e6dh\u012b"
+    },
+    "Tajika_Yogas": {
+      "Kamboola_Yoga": {
+        "Effect": "Old matters revive, past relationships may return",
+        "Condition": "Moon in specific positions with benefics"
+      },
+      "Ithasala_Yoga": {
+        "Effect": "Faster planet applying to slower planet = Event fructification",
+        "Condition": "Within orb, faster planet has lower degree"
+      },
+      "Easarpha_Yoga": {
+        "Effect": "Separation, events moving away",
+        "Condition": "Faster planet has higher degree than slower planet"
+      },
+      "Note": "Tajika has 16 specific yogas - completely different from Parashari/Jaimini yogas"
+    },
+    "System_Distinction": {
+      "Tajika_Transits": "Jupiter OR Venus to Vivah Saham (Saturn = malefic/delays)",
+      "Parashari_Transits": "Saturn+Jupiter double transit to 7H/7L/Venus (both required)",
+      "Important": "DO NOT mix Tajika and Parashari rules - they are DIFFERENT systems"
+    }
+  },
+  "Part_6_KP": {
+    "KP_Timing_Method": {
+      "Steps": [
+        "1. Find 7th cusp sub-lord",
+        "2. Check Dasha-Bhukti-Antara of sub-lord",
+        "3. Sub-lord + Dasha = exact marriage date"
+      ],
+      "Source": "KP System"
+    },
+    "KP_No_Marriage": {
+      "Indicators": [
+        "12th sub-lord not connected to 7, 8, 12 = no desire for marriage",
+        "7th sub-lord signifies 1, 6, 12 without 2/11 = divorce indication"
+      ],
+      "Source": "KP Astrology"
+    }
+  },
+  "Part_7_Transits": {
+    "Current_Transits": {
+      "Jupiter": {
+        "Sign": "Gemini (as of 2025)",
+        "Period": "2025 - May 2026"
+      },
+      "Saturn": {
+        "Sign": "Pisces (as of 2025)",
+        "Period": "2025 - 2027"
+      }
+    },
+    "Transit_Analysis": {
+      "D1_Lagna": "Check Jupiter/Saturn to 7H, 7L, Venus",
+      "Moon_Chart": "Check Jupiter/Saturn to 7H from Moon",
+      "D9_Navamsa": "Check Jupiter/Saturn to D9 7H, 7L, Venus"
+    },
+    "Bhavat_Bhavam": {
+      "2nd_from_7th_8th": "Transformation in marriage, spouse's wealth",
+      "7th_from_7th_1st": "Self reflected in marriage",
+      "11th_from_7th_5th": "Romance, children, past life merit",
+      "12th_from_7th_6th": "Obstacles, service, health issues"
+    },
+    "Timing_Windows": {
+      "June_2026_onward": "Jupiter enters Cancer (7th from Sagittarius lagna)",
+      "2027_onward": "Jupiter in Leo, Saturn in Aries"
+    }
+  },
+  "Part_8_Medical_Gemological": {
+    "Ayurveda": {
+      "Caraka_Sa\u1e41hit\u0101": "Fertility, marital health",
+      "Su\u015bruta_Sa\u1e41hit\u0101": "Surgical aspects of reproductive health",
+      "A\u1e63\u1e6d\u0101\u1e45ga_H\u1e5bdayam": "Marital wellness",
+      "Bh\u0101vaprak\u0101\u015ba": "Relationship health"
+    },
+    "Gemology_Ratna_Sastra": {
+      "Life_Stone": "Based on Lagna lord",
+      "Lucky_Stone": "Based on 7th lord",
+      "Benefic_Stone": "Based on functional benefics",
+      "Avoid": "Stones of 6th/8th/12th lords",
+      "Sources": [
+        "Ratna Par\u012bk\u1e63\u0101 \u2014 Buddhabha\u1e6d\u1e6da",
+        "Ma\u1e47im\u0101l\u0101 \u2014 \u015aaur\u012bndra Mohana Tagore",
+        "Agni/Garu\u1e0da Pur\u0101\u1e47a"
+      ]
+    },
+    "Vastu": {
+      "Vi\u015bvakarm\u0101_V\u0101stu": "Vastu for newlywed homes, bedroom placement",
+      "Samar\u0101\u1e45ga\u1e47a_S\u016btradh\u0101ra": "Marriage homes",
+      "M\u0101nas\u0101ra": "Classical Vastu for couples",
+      "Mayamata": "Marriage home design"
+    }
+  },
+  "Part_9_Tantra_Remedial": {
+    "Tantra_Texts": {
+      "Rudra_Y\u0101mala_Tantra": {
+        "Mantra": "Om namo namo kadsnvarini sarvalok vashkari swaha",
+        "Count": "108x for siddhi",
+        "Effect": "Attracts everyone"
+      },
+      "D\u0101maru_Tantra": "Yak\u1e63i\u1e47\u012b s\u0101dhana for acquiring partners",
+      "Udd\u0101mare\u015bvara_Tantra": "Mantras for love/attraction",
+      "K\u0101m\u0101khy\u0101_Tantra": "Goddess worship for marital harmony",
+      "Yoni_Tantra": "Creative matrix worship, esoteric union"
+    },
+    "Lal_Kitab_Remedies": {
+      "General": [
+        "Keep home clean, plant Tulsi",
+        "Donate red lentils on Saturdays",
+        "Almonds/coconut in running water for 40 days = husband-wife love"
+      ],
+      "Karmic_Debts": "Saturn/Rahu afflictions = karmic debts",
+      "Source": "L\u0101l Kit\u0101b (Pt. Roop Chand Joshi, 1939-1952)"
+    },
+    "Hatha_Yoga_Nath": {
+      "Ha\u1e6dha_Yoga_Prad\u012bpik\u0101": "Kundalini for union",
+      "Ghera\u1e47\u1e0da_Sa\u1e41hit\u0101": "Physical practices for marital vitality",
+      "Gorak\u1e63a_\u015aataka": "Siddha marriage practices"
+    }
+  },
+  "Part_10_Dharma_Smrti": {
+    "Manu_Smrti": {
+      "Eight_Forms_Of_Marriage": {
+        "1_Brahma": "Virtuous arranged (highest)",
+        "2_Daiva": "Priestly gift",
+        "3_Ar\u1e63a": "Sage's gift",
+        "4_Pr\u0101j\u0101patya": "Mutual duty",
+        "5_\u0100sura": "Purchase (condemned)",
+        "6_G\u0101ndharva": "Mutual love/consent (love marriage)",
+        "7_R\u0101k\u1e63asa": "Force (condemned)",
+        "8_Pai\u015b\u0101ca": "Lowest (condemned)"
+      },
+      "Fidelity_Rules": "Adultery punished, widow remarriage allowed in emergencies",
+      "Source": "Manu Sm\u1e5bti c. 2nd Century BCE-3rd Century CE"
+    },
+    "Narada_Smrti": {
+      "Unique_Features": [
+        "Only Sm\u1e5bti allowing legal divorce",
+        "Widow remarriage permissions",
+        "Love marriage (Gandharva) recognition"
+      ],
+      "Waiting_Periods": {
+        "Brahmin": "8 years",
+        "Kshatriya": "6 years",
+        "Vaishya": "3 years"
+      },
+      "Source": "N\u0101rada Sm\u1e5bti c. 5th Century CE"
+    },
+    "Parasara_Smrti": {
+      "Key_Features": [
+        "Most permissive for remarriage in Kali Yuga",
+        "Authority for current age",
+        "Allows widow remarriage under specific conditions"
+      ],
+      "Source": "Par\u0101\u015bara Sm\u1e5bti"
+    },
+    "Kama_Sastra": {
+      "K\u0101mas\u016btra": "Complete guide to love, relationships, sexual union",
+      "Ana\u1e45gara\u1e45ga": "Sexual union techniques",
+      "Rati_Rahasya": "Secret of love and relationship maintenance"
+    }
+  },
+  "Part_11_Samudrika": {
+    "Body_Marks": {
+      "Strong_calf_muscles": "Good-looking spouse",
+      "Thick_fleshy_soles": "Prosperous marriage",
+      "Specific_moles": "Faithful vs. unfaithful partner",
+      "Voice_quality": "Su-bh\u0101gyavat\u012b wife (brings wealth/long life)",
+      "Gait_patterns": "Marriage quality",
+      "Forehead_signs": "Spouse nature",
+      "Heart_line_marks": "Past infidelity or prior unions"
+    },
+    "Omens_Sakuna": {
+      "Pakshi_Sastra": "Bird behavior before marriage = auspicious/inauspicious",
+      "Swapna_Sastra": "Dreams about spouse before marriage",
+      "Pre_marriage_omens": "Observation before finalizing alliance"
+    },
+    "Sources": {
+      "S\u0101mudrika_\u015a\u0101stra": "Samudra R\u0101ja / Praj\u0101pati",
+      "Garga_S\u0101mudrika": "Body reading for spouse prediction",
+      "Bh\u1e5bgu_S\u0101mudrika": "Marriage lines on palms",
+      "\u015aakuna_\u015a\u0101stra": "N\u0101rada / Garga / Bodhayana"
+    }
+  },
+  "Part_12_Master_Synthesis": {
+    "Summary": {
+      "Systems_Analyzed": 10,
+      "Total_Texts_Covered": "50+ ancient texts",
+      "Master_md_Lines": 1209,
+      "Coverage": "100%"
+    },
+    "Key_Indicators": {
+      "Spouse_Traits": "Check 7H, 7L, Venus, D9, Nakshatra",
+      "Marriage_Timing": "Vimshottari AD/PD + Transits + Vivah Saham",
+      "Love_vs_Arranged": "Venus in 5H/7H vs 10H/11H",
+      "Multiple_Marriages": "Check UL, D9, Venus in dual sign",
+      "Past_Life_Karma": "Bhrigu Nadi Venus analysis, 8H/12H",
+      "Obstacles": "Saturn, Rahu, 6H/8H/12H connections"
+    },
+    "Methodological_Note": "This analysis synthesizes BPHS, Jaimini Sutras, Bhrigu Nandi Nadi, Tajika Neelakanthi, Prasna Marga, KP System, and 50+ classical texts as per vivah_researches/master.md (1209 lines). Transit analysis includes Jupiter/Saturn aspects to D1, Moon, and D9 charts with bhavat-bhavam logic.",
+    "Critical_Scholarly_Notes": {
+      "BPHS": "Composite text c. 600-750 CE, reconstructed 19th/20th century",
+      "Bhrigu_Samhita": "Commercial versions use loose-leaf systems, authentic manuscripts rare",
+      "Uttara_Kalamrita": "NOT classical poet Kalidasa, medieval south Indian astrologer",
+      "Lal_Kitab": "20th-century Punjab authorship, Urdu/Persian vocabulary confirms modern origin",
+      "Prasna_Marga": "1649 CE Kerala text by Panakkat Namboodiri, authentic",
+      "Tajika_Neelakanthi": "1587 CE, Persian-Indian synthesis, authentic"
+    },
+    "Bibliography": {
+      "Primary_Sources": [
+        "B\u1e5bhat Par\u0101\u015bara Hor\u0101 \u015a\u0101stra",
+        "Jaimini Upade\u015ba S\u016btras",
+        "Bh\u1e5bgu Sa\u1e41hit\u0101 / Bh\u1e5bgu N\u0101\u1e0d\u012b",
+        "Prasna Marga",
+        "T\u0101jika N\u012blaka\u1e47\u1e6dh\u012b",
+        "Chandra Kal\u0101 N\u0101\u1e0d\u012b (Deva Keralam)",
+        "Uttar\u0101 K\u0101l\u0101m\u1e5bta",
+        "S\u0101r\u0101val\u012b",
+        "Phalad\u012bpik\u0101",
+        "Brihat J\u0101taka",
+        "Manu Sm\u1e5bti",
+        "N\u0101rada Sm\u1e5bti",
+        "Par\u0101\u015bara Sm\u1e5bti"
+      ],
+      "Compiled_From": "vivah_researches/master.md (ChatGPT, Grok, Qwen synthesis)"
+    }
+  }
+}

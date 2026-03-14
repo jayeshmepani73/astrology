@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-09 15:47:22.241364",
+  "timestamp": "2026-03-14 19:01:52.245692",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
-      "nakshatra_idx": 16,
+      "kurma_direction": "East (P\u016brva)",
+      "nakshatra_idx": 20,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Eastern Eurasia",
-        "national_regions": "Nepal, Bhutan, Tibet (East)",
-        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
+        "global_regions": "Eastern Hemisphere, East Asia, Far East",
+        "national_regions": "China, Japan, Koreas, Eastern Russia",
+        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -67,7 +67,7 @@
     {
       "planet": "Mercury",
       "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 24,
+      "nakshatra_idx": 23,
       "hierarchical_affected_regions": {
         "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
         "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Agni",
-    "mandala_omens": "Fiery skies, meteors, glowing horizons",
-    "mandala_effect": "Fires, drought, military conflict, royal unrest",
+    "current_mandala": "Varu\u1e47a",
+    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
+    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
     "planetary_triggers": [
       "Mars in Airy Sign",
       "Rahu in Airy Sign",
@@ -230,35 +230,37 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Ullekha",
+      "type": "Amsumardana",
       "planets": [
-        "Venus",
-        "Saturn"
+        "Mars",
+        "Mercury"
       ],
-      "victor": "Venus",
-      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
-      "mundane_effect": "Quarrels among kings, internal rebellions.",
-      "separation_deg": 0.9635
+      "victor": "Mercury",
+      "victory_reason": "Higher Northern Latitude",
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 1.0812
     }
   ],
   "eclipse_potential_analysis": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 5",
-    "sign": "Kumbha",
-    "severity": "Moderate",
-    "malefic_stress_level": 0,
-    "active_stressors": [],
+    "sign": "M\u012bna",
+    "severity": "Severe",
+    "malefic_stress_level": 1,
+    "active_stressors": [
+      "Saturn in critical aspect (9.4 deg)"
+    ],
     "affected_regions": [
-      "M\u0101\u1e47\u1e0davya",
-      "Tu\u1e63\u0101ra"
+      "K\u0101\u015bm\u012bra",
+      "C\u012bna"
     ],
     "affected_peoples": [
-      "Water-men",
-      "Foreigners"
+      "Fishermen",
+      "Ascetics"
     ],
     "affected_crops": [
-      "Sugarcane"
+      "Aquatic produce"
     ],
-    "general_effect": "Flooding, foreigner suffering",
+    "general_effect": "Maritime disasters, ascetic suffering",
     "remedy_note": "Donations of specialized grains recommended for the affected sign."
   },
   "jupiter_saturn_junction": "Inactive"
