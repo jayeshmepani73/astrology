@@ -1,56 +1,56 @@
 {
   "Sun": {
-    "longitude": 134.450875351,
+    "longitude": 134.533010875,
     "sign": "Leo",
-    "nadiamsa_600_index": 290,
-    "degree_in_sign": 14.450875351
+    "nadiamsa_600_index": 291,
+    "degree_in_sign": 14.533010875
   },
   "Moon": {
-    "longitude": 260.337952285,
+    "longitude": 260.420087808,
     "sign": "Sagittarius",
-    "nadiamsa_600_index": 407,
-    "degree_in_sign": 20.337952285
+    "nadiamsa_600_index": 409,
+    "degree_in_sign": 20.420087808
   },
   "Mars": {
-    "longitude": 122.294907392,
+    "longitude": 122.377042915,
     "sign": "Leo",
-    "nadiamsa_600_index": 46,
-    "degree_in_sign": 2.294907392
+    "nadiamsa_600_index": 48,
+    "degree_in_sign": 2.377042915
   },
   "Mercury": {
-    "longitude": 153.791914362,
+    "longitude": 153.874049886,
     "sign": "Virgo",
-    "nadiamsa_600_index": 76,
-    "degree_in_sign": 3.791914362
+    "nadiamsa_600_index": 78,
+    "degree_in_sign": 3.874049886
   },
   "Jupiter": {
-    "longitude": 90.343931981,
+    "longitude": 90.426067505,
     "sign": "Cancer",
-    "nadiamsa_600_index": 7,
-    "degree_in_sign": 0.343931981
+    "nadiamsa_600_index": 9,
+    "degree_in_sign": 0.426067505
   },
   "Venus": {
-    "longitude": 177.169609857,
+    "longitude": 177.25174538,
     "sign": "Virgo",
-    "nadiamsa_600_index": 544,
-    "degree_in_sign": 27.169609857
+    "nadiamsa_600_index": 546,
+    "degree_in_sign": 27.25174538
   },
   "Saturn": {
-    "longitude": 49.274927833,
+    "longitude": 49.357063356,
     "sign": "Taurus",
-    "nadiamsa_600_index": 386,
-    "degree_in_sign": 19.274927833
+    "nadiamsa_600_index": 388,
+    "degree_in_sign": 19.357063356
   },
   "Rahu": {
-    "longitude": 33.405477022,
+    "longitude": 33.487612546,
     "sign": "Taurus",
-    "nadiamsa_600_index": 69,
-    "degree_in_sign": 3.405477022
+    "nadiamsa_600_index": 70,
+    "degree_in_sign": 3.487612546
   },
   "Ketu": {
-    "longitude": 213.405477022,
+    "longitude": 213.487612546,
     "sign": "Scorpio",
-    "nadiamsa_600_index": 69,
-    "degree_in_sign": 3.405477022
+    "nadiamsa_600_index": 70,
+    "degree_in_sign": 3.487612546
   }
 }

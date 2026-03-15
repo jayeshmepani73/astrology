@@ -1,62 +1,62 @@
 {
   "Hora": {
-    "hora_number": 9,
+    "hora_number": 8,
     "is_day_hora": true,
-    "ruler": "Jupiter",
-    "hora_duration_seconds": 5091.5,
-    "hora_duration_minutes": 84.86
+    "ruler": "Sun",
+    "hora_duration_seconds": 5095.75,
+    "hora_duration_minutes": 84.93
   },
   "Chogadiya": {
     "mode": "Day",
     "division": 6,
-    "name": "Labh",
+    "name": "Shubh",
     "is_auspicious": true,
-    "division_duration_minutes": 127.29
+    "division_duration_minutes": 127.39
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu_Kaal": {
-      "start": "05:16:16",
-      "end": "07:23:34",
-      "duration_min": 127.29
+      "start": "15:52:36",
+      "end": "18:00:00",
+      "duration_min": 127.39
     },
     "Gulika": {
-      "start": "01:01:42",
-      "end": "03:08:59",
-      "duration_min": 127.29
+      "start": "13:45:13",
+      "end": "15:52:36",
+      "duration_min": 127.39
     },
     "Yamaganda": {
-      "start": "11:38:08",
-      "end": "13:45:25",
-      "duration_min": 127.29
+      "start": "09:30:25",
+      "end": "11:37:49",
+      "duration_min": 127.39
     }
   },
   "Panchaka_Rahita": {
-    "sum": 60,
-    "remainder": 6,
-    "panchaka_name": "Chora Panchaka",
-    "description": "Inauspicious - Risk of Theft",
+    "sum": 55,
+    "remainder": 1,
+    "panchaka_name": "Mrityu Panchaka",
+    "description": "Highly Inauspicious - Danger",
     "is_auspicious": false
   },
   "Mahadoshas": [
     {
       "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Sun, Saturn in Ascendant or 7th house.",
+      "desc": "Malefics Mars, Rahu, Ketu in Ascendant or 7th house.",
       "severity": "Medium"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 21,
-    "count": 1,
-    "tara_number": 1,
-    "tara_name": "Janma",
-    "tara_english": "Birth Star",
-    "tara_nature": "Neutral",
-    "is_tarabala_good": false,
+    "transit_nakshatra_idx": 22,
+    "count": 2,
+    "tara_number": 2,
+    "tara_name": "Sampat",
+    "tara_english": "Wealth Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
     "paryaya": 1,
-    "paryaya_rejected": true,
-    "rejection_reason": "Janma Tara in 1st Paryaya (Nakshatras 1-9) \u2014 reject"
+    "paryaya_rejected": false,
+    "rejection_reason": ""
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
@@ -86,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:56:54",
-    "abhijit_end": "10:04:48",
-    "solar_noon": "09:30:51",
-    "muhurta_duration_minutes": 67.89,
+    "abhijit_start": "08:56:27",
+    "abhijit_end": "10:04:24",
+    "solar_noon": "09:30:25",
+    "muhurta_duration_minutes": 67.94,
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

@@ -1,7 +1,7 @@
 """
 Comprehensive Marriage & Relationship Prediction Module
 
-Complete implementation of vivah_researches/master.md (1209 lines):
+Complete implementation of vivah_researches/master.md (1219 lines):
 - Parāśari & Classical (BPHS, Brihat Jātaka, Sārāvalī, Phaladīpikā, etc.)
 - Jaimini (Upadeśa Sūtras, Chara Dasha, Karakas, UL)
 - Nāḍī (Bhṛgu, Agastya, Garga, Chandra Kalā Nāḍī)
@@ -18,24 +18,8 @@ No lossy algorithms - thorough and detailed implementation.
 Uses existing output data from main.py exporters.
 """
 
-from astrology.relationship.master_engine import MasterMarriageEngine
-from astrology.relationship.classical.bphs import BPHSEngine
-from astrology.relationship.classical.consolidated import (
-    BrihatJatakaEngine,
-    SaravaliEngine,
-    PhaladipikaEngine,
-    JatakaParijataEngine,
-    UttaraKalamritaEngine,
-    ChamatkaraCintamaniEngine,
-)
+from .master_engine import MasterMarriageEngine
 
 __all__ = [
-    "MasterMarriageEngine",
-    "BPHSEngine",
-    "BrihatJatakaEngine",
-    "SaravaliEngine",
-    "PhaladipikaEngine",
-    "JatakaParijataEngine",
-    "UttaraKalamritaEngine",
-    "ChamatkaraCintamaniEngine",
+    "MasterMarriageEngine"
 ]

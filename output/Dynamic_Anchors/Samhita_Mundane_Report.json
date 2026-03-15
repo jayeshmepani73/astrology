@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-14 19:01:52.245692",
+  "timestamp": "2026-03-15 17:26:24.985683",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -29,7 +29,7 @@
     {
       "planet": "Moon",
       "kurma_direction": "East (P\u016brva)",
-      "nakshatra_idx": 20,
+      "nakshatra_idx": 21,
       "hierarchical_affected_regions": {
         "global_regions": "Eastern Hemisphere, East Asia, Far East",
         "national_regions": "China, Japan, Koreas, Eastern Russia",
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 25,
+      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
+      "nakshatra_idx": 26,
       "hierarchical_affected_regions": {
-        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
-        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
-        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+        "global_regions": "Southern Hemisphere, South America, Southern Africa",
+        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
+        "local_regions": "Tamil Nadu, Kerala, Karnataka"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "Indra",
+    "mandala_omens": "Thunder without rain, rainbow at night",
+    "mandala_effect": "Destruction of elitist structures, harm to leaders",
     "planetary_triggers": [
       "Mars in Airy Sign",
       "Rahu in Airy Sign",
@@ -230,15 +230,15 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Amsumardana",
+      "type": "Bheda",
       "planets": [
         "Mars",
         "Mercury"
       ],
       "victor": "Mercury",
       "victory_reason": "Higher Northern Latitude",
-      "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 1.0812
+      "mundane_effect": "Famine, drought, betrayal among leaders.",
+      "separation_deg": 0.2138
     }
   ],
   "eclipse_potential_analysis": {
@@ -247,7 +247,7 @@
     "severity": "Severe",
     "malefic_stress_level": 1,
     "active_stressors": [
-      "Saturn in critical aspect (9.4 deg)"
+      "Saturn in critical aspect (8.59 deg)"
     ],
     "affected_regions": [
       "K\u0101\u015bm\u012bra",
