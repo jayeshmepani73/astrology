@@ -23,9 +23,19 @@
         "role": "Janma_Lagnesh"
       },
       {
+        "planet": "Sun",
+        "strength": 0,
+        "role": "Varsha_Lagnesh"
+      },
+      {
         "planet": "Mars",
         "strength": 0,
         "role": "Pati"
+      },
+      {
+        "planet": "Sun",
+        "strength": 0,
+        "role": "TriRashi"
       }
     ]
   }

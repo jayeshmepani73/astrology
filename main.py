@@ -2,6 +2,7 @@ import sys
 import os
 import json
 import datetime
+from pathlib import Path
 
 # Add debug config path
 sys.path.append(
@@ -569,8 +570,10 @@ def main():
         kp_cusps_detailed.append(info)
     export_generic_data("KP/KP_Cusps_Detailed", kp_cusps_detailed)
 
-    # Restore Lahiri Ayanamsa for Sripati/Others
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    # Restore configured default sidereal mode (typically Lahiri).
+    from config import AYANAMSA
+    from astrology.constants import SIDM_MAP
+    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
 
     export_generic_data("KP/KP_Cusps_Detailed", kp_cusps_detailed)
 
@@ -2126,7 +2129,7 @@ def main():
         {
             "planets": planets,
             "ascendant": asc,
-            "ayanamsa_value": 23.89,  # Approx Lahiri, should use exact if available
+            "ayanamsa_value": ayanamsa_val,
         }
     )
     export_generic_data("Nadi/Nadi_Report", nadi_report)
@@ -2609,45 +2612,115 @@ def main():
     # -------------------------------------------------------------------------
     print("\n[17/17] Calculating Master Marriage Prediction (1209 lines master.md)...")
     
-    # Load required data for marriage engine
-    d9_data = load_output_json("Divisional_Charts/D9.json")
-    d9_planets = {}
-    d9_asc_lon = 0.0
-    if d9_data and "houses" in d9_data:
-        for house in d9_data["houses"]:
-            for planet_pos in house.get("planetary_positions", []):
-                p_name = planet_pos.get("planet")
-                if p_name and p_name != "Asc":
-                    # Parse from DMS - simplified for now
-                    d9_planets[p_name] = 0.0
-            if house.get("house") == 1:
-                for planet_pos in house.get("planetary_positions", []):
-                    if planet_pos.get("planet") == "Asc":
-                        d9_asc_lon = 0.0
+    # D9 calculations computed instantly as var 'div_charts' may not persist in memory from Phase 3 loop
+    from astrology.horoscope.divisional import divisional
+    d9_planets_lon = {}
+    for p_name, p_lon in planets.items():
+        ds, ddeg = divisional(p_lon, 9)
+        d9_planets_lon[p_name] = (ds * 30.0) + ddeg
+        
+    asc_s, asc_d = divisional(asc, 9)
+    d9_asc_lon = (asc_s * 30.0) + asc_d
     
-    # Load supporting data
-    vimsottari_data = load_output_json("Dashas/Vimsottari_Dasha_Timeline.json")
-    jaimini_data = load_output_json("Jaimini/Jaimini_Argala.json")
-    tajika_data = load_output_json("Tajika_Varshphal/Tajika_Sahams.json")
-    kp_data = load_output_json("KP/KP_System.json")
+    # Calculate exact chronological age based on current dt
+    # now_utc and birth_dt are already guaranteed to be offset-aware by this point in main.py
+    age_seconds = (now_utc - birth_dt).total_seconds()
+    current_year_age = int(age_seconds / (365.25 * 24 * 3600))
     
     # Initialize and run Master Marriage Engine
-    marriage_engine = MasterMarriageEngine(
-        birth_data=BIRTH,
-        planets=planets,
-        asc_lon=asc,
-        moon_lon=planets.get("Moon", 0.0),
-        d9_planets=d9_planets,
-        d9_asc_lon=d9_asc_lon,
-        dasha_data=vimsottari_data,
-        planetary_states=planetary_states,
-        kp_data=kp_data,
-        tajika_data=tajika_data,
-        jaimini_data=jaimini_data,
-    )
-    
-    marriage_analysis = marriage_engine.generate_complete_analysis()
-    export_marriage_analysis(marriage_analysis)
+    try:
+        marriage_engine = MasterMarriageEngine(
+            birth_data=BIRTH,
+            planets=planets,
+            asc_lon=asc,
+            moon_lon=planets.get("Moon", 0.0),
+            d9_planets=d9_planets_lon,
+            d9_asc_lon=d9_asc_lon,
+            dasha_data=v_seq,
+            planetary_states=planetary_states,
+            kp_data={
+                "Ruling_Planets": kp_ruling_planets,
+                "House_Significators": kp_house_significators,
+                "Planetary_Significators": kp_planetary_sigs,
+                "significators": kp_sigs_raw,
+            },
+            tajika_data=sahams_val,
+            jaimini_data={
+                 "Chara_Karakas": chara_karakas(planets),
+                 "Arudha_Lagnas": all_arudhas(asc, planets),
+                 "Chara_Dasha": chara_seq
+            },
+            current_mundane_planets=CURRENT_MUNDANE,
+            current_year_age=current_year_age,
+            additional_dashas={
+                 "Kaala_Chakra_Dasha": kcd_data if "kcd_data" in locals() else None,
+                 "Yogini_Dasha": yogini_seq if "yogini_seq" in locals() else None,
+                 "Narayana_Dasha": narayana_seq if "narayana_seq" in locals() else None,
+                 "Jaimini_Sthira_Dasha": sthira_seq if "sthira_seq" in locals() else None,
+                 "Ashtakavarga_Dasha": ashtakavarga_dasha if "ashtakavarga_dasha" in locals() else None
+            },
+            system_context={
+                "master_md_path": "tests/docs/vivah_researches/master.md",
+                "panchanga_data": panchanga_data if "panchanga_data" in locals() else None,
+                "prashna_report": prashna if "prashna" in locals() else None,
+                "kp_horary_chart": horary_chart if "horary_chart" in locals() else None,
+                "tajika_yogas": tajika_yogas_list if "tajika_yogas_list" in locals() else None,
+                "tajika_annual_yogini": annual_yogini if "annual_yogini" in locals() else None,
+                "tajika_patyayini": patyayini_seq if "patyayini_seq" in locals() else None,
+                "lal_kitab_debts": lk_debts if "lk_debts" in locals() else None,
+                "lal_kitab_35y": lk_dasha_now if "lk_dasha_now" in locals() else None,
+                "jaimini_advanced": jaimini_advanced if "jaimini_advanced" in locals() else None,
+                "nadi_report": nadi_report if "nadi_report" in locals() else None,
+                "nadi_timings": nadi_timings if "nadi_timings" in locals() else None,
+                "nadi_bnn": bnn_data if "bnn_data" in locals() else None,
+                "nadi_directional_transits": nadi_directional if "nadi_directional" in locals() else None,
+                "nadi_600_micro_transits": nadi_600_micro if "nadi_600_micro" in locals() else None,
+                "nadi_600_progression": nadi_600_prog if "nadi_600_prog" in locals() else None,
+                "bhrigu_annual_progression": bhrigu_prog if "bhrigu_prog" in locals() else None,
+                "jaimini_al_transit": jaimini_al_transit if "jaimini_al_transit" in locals() else None,
+                "jaimini_karakamsha_transit": jaimini_kl_transit if "jaimini_kl_transit" in locals() else None,
+                "jaimini_upapada_transit": jaimini_ul_transit if "jaimini_ul_transit" in locals() else None,
+                "jaimini_amsha_transit": jaimini_amsha_transit if "jaimini_amsha_transit" in locals() else None,
+                "jaimini_trinity_transit": jaimini_trinity_transit if "jaimini_trinity_transit" in locals() else None,
+                "transit_vedha_report": transit_vedha_report if "transit_vedha_report" in locals() else None,
+                "dual_reference_transits": dual_ref if "dual_ref" in locals() else None,
+                "saptashalaka_chakra": saptashalaka if "saptashalaka" in locals() else None,
+                "prasna_gochara_transits": prasna_gochara if "prasna_gochara" in locals() else None,
+                "medical_report": ayurvedic_profile if "ayurvedic_profile" in locals() else None,
+                "gemology_report": ratna_data if "ratna_data" in locals() else None,
+                "longevity_report": longevity_report if "longevity_report" in locals() else None,
+                "samudrika_report": samudrika_report if "samudrika_report" in locals() else None,
+                "svara_report": svara if "svara" in locals() else None,
+                "muhurta_report": muhurta if "muhurta" in locals() else None,
+                "vastu_report": vastu if "vastu" in locals() else None,
+                "world_status": world_status if "world_status" in locals() else None,
+                "sankranti_report": sankranti_report if "sankranti_report" in locals() else None,
+                "sakuna_report": sakuna_report if "sakuna_report" in locals() else None,
+                "classical_texts": {
+                    "surya_siddhanta_ephemeris": ancient_ephemeris if "ancient_ephemeris" in locals() else None,
+                    "kala_nirnaya": kala_report if "kala_report" in locals() else None,
+                    "vastu_ayadi_shadvarga": vastu_shadvarga if "vastu_shadvarga" in locals() else None,
+                    "anka_yantra": yantra_report if "yantra_report" in locals() else None,
+                    "hemadri_remedial": hemadri_report if "hemadri_report" in locals() else None,
+                },
+            },
+        )
+        
+        marriage_analysis = marriage_engine.generate_complete_analysis()
+        
+        # Export logic with Pathlib
+        output_dir = Path("output") / "Relationship"
+        output_dir.mkdir(parents=True, exist_ok=True)
+        output_file = output_dir / "Master_Marriage_Analysis.json"
+        
+        with output_file.open("w", encoding="utf-8") as f:
+             json.dump(marriage_analysis, f, indent=4, default=str)
+             
+    except Exception as e:
+        print(f"CRITICAL: Error calculating Master Marriage Engine: {e}")
+        import traceback
+        traceback.print_exc()
+
     
     print("\n[SUCCESS] All astrological systems computed and exported to 'output/' directory.")
 

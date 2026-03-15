@@ -95,7 +95,7 @@
         {
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "15\u00b0 6' 48.77\"",
+          "degree": "15\u00b0 6' 48.8\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -312,7 +312,7 @@
         {
           "planet": "Moon",
           "longitude": "275\u00b0 41' 50.26\"",
-          "degree": "21\u00b0 16' 32.36\"",
+          "degree": "21\u00b0 16' 32.37\"",
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
@@ -347,7 +347,7 @@
         {
           "planet": "Indu Lagna",
           "longitude": "155\u00b0 41' 50.26\"",
-          "degree": "21\u00b0 16' 32.36\"",
+          "degree": "21\u00b0 16' 32.37\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 3,
           "nakshalord": "Sun"

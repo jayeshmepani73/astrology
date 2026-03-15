@@ -71,39 +71,39 @@
     "navamsa_chart": {
       "Sun": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 268.2919644052621
+        "navamsa_longitude": 268.2919646619415
       },
       "Moon": {
         "sign": "Aquarius",
-        "navamsa_longitude": 321.2756568043898
+        "navamsa_longitude": 321.27565706106975
       },
       "Mars": {
         "sign": "Virgo",
-        "navamsa_longitude": 158.8882527688013
+        "navamsa_longitude": 158.8882530254807
       },
       "Mercury": {
         "sign": "Gemini",
-        "navamsa_longitude": 82.36131550064405
+        "navamsa_longitude": 82.36131575732347
       },
       "Jupiter": {
         "sign": "Scorpio",
-        "navamsa_longitude": 231.3294740728084
+        "navamsa_longitude": 231.32947432948782
       },
       "Venus": {
         "sign": "Capricorn",
-        "navamsa_longitude": 292.7605749533126
+        "navamsa_longitude": 292.760575209992
       },
       "Saturn": {
         "sign": "Scorpio",
-        "navamsa_longitude": 221.70843673691377
+        "navamsa_longitude": 221.7084369935933
       },
       "Rahu": {
         "sign": "Gemini",
-        "navamsa_longitude": 78.88337944250611
+        "navamsa_longitude": 78.88337969918553
       },
       "Ketu": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 258.8833794425061
+        "navamsa_longitude": 258.8833796991855
       }
     },
     "note": "Predictions based on D9 planetary dispositions."
@@ -112,15 +112,15 @@
     "system": "Dhruva Nadi",
     "basis": "Sayana (Tropical)",
     "sayana_planets": {
-      "Sun": "173\u00b0 42' 0.79\"",
-      "Moon": "299\u00b0 35' 14.26\"",
-      "Mars": "161\u00b0 32' 39.3\"",
-      "Mercury": "193\u00b0 2' 28.53\"",
-      "Jupiter": "129\u00b0 35' 35.79\"",
-      "Venus": "216\u00b0 25' 8.23\"",
-      "Saturn": "88\u00b0 31' 27.37\"",
-      "Rahu": "72\u00b0 39' 17.35\"",
-      "Ketu": "252\u00b0 39' 17.35\""
+      "Sun": "173\u00b0 42' 18.52\"",
+      "Moon": "299\u00b0 35' 32.0\"",
+      "Mars": "161\u00b0 32' 57.04\"",
+      "Mercury": "193\u00b0 2' 46.26\"",
+      "Jupiter": "129\u00b0 35' 53.52\"",
+      "Venus": "216\u00b0 25' 25.96\"",
+      "Saturn": "88\u00b0 31' 45.11\"",
+      "Rahu": "72\u00b0 39' 35.09\"",
+      "Ketu": "252\u00b0 39' 35.09\""
     },
     "fixed_star_conjunctions": []
   },
@@ -766,7 +766,7 @@
     "nadi_amsa": {
       "nadi_index": 28,
       "d1_physical_sign_index": 1,
-      "d1_physical_degree_in_sign": 24.518979359,
+      "d1_physical_degree_in_sign": 24.518979387,
       "d1_sign_type": "Fixed",
       "nadi_name": "Daamakaa"
     },

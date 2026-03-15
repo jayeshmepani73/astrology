@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-15 17:26:24.985683",
+  "timestamp": "2026-03-15 23:16:48.024155",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -230,15 +230,15 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Bheda",
+      "type": "Ullekha",
       "planets": [
         "Mars",
         "Mercury"
       ],
       "victor": "Mercury",
       "victory_reason": "Higher Northern Latitude",
-      "mundane_effect": "Famine, drought, betrayal among leaders.",
-      "separation_deg": 0.2138
+      "mundane_effect": "Quarrels among kings, internal rebellions.",
+      "separation_deg": 0.5368
     }
   ],
   "eclipse_potential_analysis": {
@@ -247,7 +247,7 @@
     "severity": "Severe",
     "malefic_stress_level": 1,
     "active_stressors": [
-      "Saturn in critical aspect (8.59 deg)"
+      "Saturn in critical aspect (8.37 deg)"
     ],
     "affected_regions": [
       "K\u0101\u015bm\u012bra",

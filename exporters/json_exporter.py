@@ -254,7 +254,8 @@ def export_shadbala(shadbala_data, out_dir="output"):
 
 def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
     """Export Dasha Timeline with Date Handling."""
-
+    from pathlib import Path
+    
     # helper for recursive date serialization
     def serialize(obj):
         if isinstance(obj, (datetime.date, datetime.datetime)):
@@ -267,51 +268,74 @@ def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output
 
     serialized_data = serialize(timeline)
 
-    out_path = os.path.join(out_dir, "Dashas", f"{filename}.json")
-    if "/" in filename:
-        out_path = os.path.join(out_dir, f"{filename}.json")
+    def sanitize_filename(name):
+        return "".join([c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]).strip()
 
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w") as f:
+    # Build reliable path with pathlib
+    base = Path(out_dir).resolve()
+    
+    if "/" in filename or "\\" in filename:
+        parts = filename.replace("\\", "/").split("/")
+        safe_parts = [sanitize_filename(p) for p in parts if p]
+        out_path = base.joinpath(*safe_parts).with_suffix(".json")
+    else:
+        out_path = base / "Dashas" / f"{sanitize_filename(filename)}.json"
+
+    print(f"DEBUG: Exporting Dasha Timeline to {out_path}")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8") as f:
         json.dump(serialized_data, f, indent=2)
 
 
 def export_generic_data(filename, data, out_dir="output"):
     """Export arbitrary dictionary data to JSON."""
+    from pathlib import Path
 
     # Enhanced serializer for datetime
     def default_serializer(obj):
         if isinstance(obj, (datetime.date, datetime.datetime)):
             return obj.isoformat()
         return str(obj)
+    
+    def sanitize_filename(name):
+        return "".join([c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]).strip()
 
-    out_path = os.path.join(out_dir, f"{filename}.json")
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w") as f:
+    base = Path(out_dir).resolve()
+    
+    if "/" in filename or "\\" in filename:
+        parts = filename.replace("\\", "/").split("/")
+        safe_parts = [sanitize_filename(p) for p in parts if p]
+        out_path = base.joinpath(*safe_parts).with_suffix(".json")
+    else:
+        out_path = base / f"{sanitize_filename(filename)}.json"
+
+    print(f"DEBUG: Exporting Generic Data to {out_path}")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, default=default_serializer)
 
 
 def export_sudarshana(sudarshana_data, out_dir="output"):
     """Export Sudarshana Chakra data."""
-    out_path = os.path.join(out_dir, "Esoteric_Mystic", "Sudarshana_Chakra.json")
+    out_path = os.path.abspath(os.path.join(out_dir, "Esoteric_Mystic", "Sudarshana_Chakra.json"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(sudarshana_data, f, indent=2)
 
 
 def export_tripataki(tripataki_data, out_dir="output"):
     """Export Tri-Pataki Chakra data."""
-    out_path = os.path.join(out_dir, "Esoteric_Mystic", "TriPataki_Chakra.json")
+    out_path = os.path.abspath(os.path.join(out_dir, "Esoteric_Mystic", "TriPataki_Chakra.json"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(tripataki_data, f, indent=2)
 
 
 def export_argala(argala_data, out_dir="output"):
     """Export Jaimini Argala report."""
-    out_path = os.path.join(out_dir, "Jaimini", "Jaimini_Argala.json")
+    out_path = os.path.abspath(os.path.join(out_dir, "Jaimini", "Jaimini_Argala.json"))
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(argala_data, f, indent=2)
 
 

@@ -1,9 +1,9 @@
 
-from astronomy.ephemeris import normalize, to_dms, get_planets
+from astronomy.ephemeris import normalize, to_dms
 from astrology.constants import (
     NAKSHATRA_NAMES as NAKSHATRAS, NAK_SPAN_DEG, NAK_SPAN_MIN, TOTAL_DASHA_YEARS, 
     KP_EPS as EPS, NAKSHATRA_LORDS as NAKSHATRA_OWNERS, VIMSHOTTARI_ORDER, 
-    DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS
+    DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS, SIDM_MAP, SWISSEPH_PLANET_IDS
 )
 from astrology.core import get_sign, get_sign_lon
 from astrology.panchanga.panchanga import get_nakshatra_info
@@ -11,6 +11,7 @@ from astronomy.sun_times import get_sunrise_sunset
 from math import isclose
 import datetime
 import swisseph as swe
+from config import AYANAMSA
 
 # ==============================================================================
 # CORE KP (STAR/SUB)
@@ -263,7 +264,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     # swe.get_sid_mode() returns (method, ayan_t0, ayan_initial_value)
     # But pyswisseph might not expose easy 'get'. We assume Lahiri is standard.
     
-    j_start = swe.julday(dt.year, dt.month, dt.day, 12.0)
+    j_start = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
     
     # Calculate KP New (Balachandran) Logic
     epoch_1900_jd = 2415125.0
@@ -292,17 +293,18 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         # If we found a coarse time, refine it (simplified placeholder)
         if not ft: ft = dt # Fallback
         
-        # Calculate Planets with KP settings
-        planets = get_planets({
-            "year": dt.year, "month": dt.month, "day": dt.day,
-            "hour": dt.hour, "minute": dt.minute, "second": dt.second,
-            "timezone": "UTC", "latitude": lat, "longitude": lon
-        })
+        # Calculate planets directly under the currently active KP sidereal mode.
+        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+        jd_dt = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
+        planets = {}
+        for p, pid in SWISSEPH_PLANET_IDS.items():
+            planets[p] = normalize(swe.calc_ut(jd_dt, pid, flags)[0][0])
+        planets["Ketu"] = normalize(planets["Rahu"] + 180.0)
         return {"seed":seed, "asc":target, "planets":planets}
         
     finally:
-        # Restore Standard Lahiri Mode
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
+        # Restore configured default mode (typically Lahiri).
+        swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
 
 def get_house_significators(h_num, h_map, planets, cusps):
     return calculate_all_kp_significators(planets, cusps, h_map).get(h_num, {'A':[], 'B':[], 'C':[], 'D':[]})

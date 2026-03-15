@@ -25,7 +25,7 @@
         {
           "planet": "Upaketu",
           "longitude": "119\u00b0 48' 36.79\"",
-          "degree": "28\u00b0 51' 40.71\"",
+          "degree": "28\u00b0 51' 40.72\"",
           "nakshatra": "Ashlesha",
           "pada": 4,
           "nakshalord": "Mercury",
@@ -71,7 +71,7 @@
         {
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "20\u00b0 4' 32.52\"",
+          "degree": "20\u00b0 4' 32.53\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -196,7 +196,7 @@
         {
           "planet": "Vyatipata",
           "longitude": "76\u00b0 51' 23.21\"",
-          "degree": "11\u00b0 8' 19.29\"",
+          "degree": "11\u00b0 8' 19.28\"",
           "nakshatra": "Ardra",
           "pada": 4,
           "nakshalord": "Rahu",
@@ -207,7 +207,7 @@
         {
           "planet": "Parivesha",
           "longitude": "256\u00b0 51' 23.21\"",
-          "degree": "11\u00b0 8' 19.29\"",
+          "degree": "11\u00b0 8' 19.28\"",
           "nakshatra": "Purva Ashadha",
           "pada": 2,
           "nakshalord": "Venus",
@@ -267,7 +267,7 @@
         {
           "planet": "Sun",
           "longitude": "149\u00b0 48' 36.79\"",
-          "degree": "28\u00b0 51' 40.71\"",
+          "degree": "28\u00b0 51' 40.72\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun",
@@ -384,7 +384,7 @@
         {
           "planet": "Dhuma",
           "longitude": "283\u00b0 8' 36.79\"",
-          "degree": "18\u00b0 51' 40.71\"",
+          "degree": "18\u00b0 51' 40.72\"",
           "nakshatra": "Shravana",
           "pada": 1,
           "nakshalord": "Moon"
@@ -392,7 +392,7 @@
         {
           "planet": "Indrachapa",
           "longitude": "103\u00b0 8' 36.79\"",
-          "degree": "18\u00b0 51' 40.71\"",
+          "degree": "18\u00b0 51' 40.72\"",
           "nakshatra": "Pushya",
           "pada": 3,
           "nakshalord": "Saturn",

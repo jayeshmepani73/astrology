@@ -188,7 +188,18 @@ class SageNadi(NadiSystem):
         """
         Dhruva Nadi: Uses SAYANA (Tropical) positions and Fixed Stars.
         """
-        ayanamsa_val = birth_data.get("ayanamsa_value", 23.89) # Default Lahiri
+        ayanamsa_val = birth_data.get("ayanamsa_value")
+        if ayanamsa_val is None:
+            # Fallback: derive Lahiri dynamically from birth JD, not a hardcoded constant.
+            try:
+                from config import BIRTH
+                from astronomy.ephemeris import to_jd_utc, get_ayanamsa
+                jd_birth, _ = to_jd_utc(BIRTH)
+                ayanamsa_val = float(get_ayanamsa(jd_birth))
+            except Exception:
+                raise ValueError(
+                    "Dhruva_Nadi requires exact ayanamsa_value; dynamic Lahiri fallback derivation failed."
+                )
         sayana_planets = {k: (v + ayanamsa_val) % 360 for k, v in birth_data["planets"].items()}
         
         # Major Fixed Stars (Tropical approx longitudes for epoch 2000, adjusted would be better)

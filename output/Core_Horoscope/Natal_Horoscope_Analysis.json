@@ -59,7 +59,7 @@
       "index": 11,
       "name": "Ekadashi",
       "paksha": "Shukla",
-      "fraction_left": 0.5094102555636322
+      "fraction_left": 0.5094102555636273
     },
     "Vara": {
       "index": 1,
@@ -81,8 +81,8 @@
     "Sunrise": "06:38:12",
     "Sunset": "18:54:06",
     "Ishtkaal": "42:26:59",
-    "sun_sunrise_lon": 149.12050554135726,
-    "moon_sunrise_lon": 266.7634825235498,
+    "sun_sunrise_lon": 149.12053262832973,
+    "moon_sunrise_lon": 266.7635096105222,
     "sunrise_hm": [
       6,
       38

@@ -256,7 +256,7 @@
         {
           "planet": "Ghati Lagna",
           "longitude": "343\u00b0 18' 26.03\"",
-          "degree": "16\u00b0 27' 28.27\"",
+          "degree": "16\u00b0 27' 28.28\"",
           "nakshatra": "Uttara Bhadrapada",
           "pada": 3,
           "nakshalord": "Saturn"
@@ -264,7 +264,7 @@
         {
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "16\u00b0 46' 3.35\"",
+          "degree": "16\u00b0 46' 3.38\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -481,7 +481,7 @@
         {
           "planet": "Rahu",
           "longitude": "48\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 7' 6.81\"",
+          "degree": "0\u00b0 7' 6.82\"",
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
@@ -510,7 +510,7 @@
         {
           "planet": "Ketu",
           "longitude": "228\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 7' 6.81\"",
+          "degree": "0\u00b0 7' 6.82\"",
           "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",

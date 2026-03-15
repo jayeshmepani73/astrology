@@ -33,7 +33,7 @@
         {
           "planet": "Pranapada",
           "longitude": "83\u00b0 47' 53.78\"",
-          "degree": "1\u00b0 9' 30.72\"",
+          "degree": "1\u00b0 9' 30.73\"",
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"
@@ -41,7 +41,7 @@
         {
           "planet": "Pranapada Lagna",
           "longitude": "83\u00b0 47' 53.78\"",
-          "degree": "1\u00b0 9' 30.72\"",
+          "degree": "1\u00b0 9' 30.73\"",
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"
@@ -81,7 +81,7 @@
         {
           "planet": "Ghati Lagna",
           "longitude": "343\u00b0 18' 26.03\"",
-          "degree": "19\u00b0 22' 24.82\"",
+          "degree": "19\u00b0 22' 24.83\"",
           "nakshatra": "Uttara Bhadrapada",
           "pada": 3,
           "nakshalord": "Saturn"
@@ -89,7 +89,7 @@
         {
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "20\u00b0 18' 10.06\"",
+          "degree": "20\u00b0 18' 10.13\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -159,7 +159,7 @@
         {
           "planet": "Hora Lagna",
           "longitude": "299\u00b0 12' 32.49\"",
-          "degree": "11\u00b0 0' 59.64\"",
+          "degree": "11\u00b0 0' 59.65\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -374,7 +374,7 @@
         {
           "planet": "Rahu",
           "longitude": "48\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 21' 20.44\"",
+          "degree": "0\u00b0 21' 20.45\"",
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
@@ -403,7 +403,7 @@
         {
           "planet": "Ketu",
           "longitude": "228\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 21' 20.44\"",
+          "degree": "0\u00b0 21' 20.45\"",
           "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
@@ -470,7 +470,7 @@
         {
           "planet": "Saturn",
           "longitude": "64\u00b0 38' 3.37\"",
-          "degree": "21\u00b0 13' 20.99\"",
+          "degree": "21\u00b0 13' 21.0\"",
           "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",

@@ -1,56 +1,56 @@
 {
   "Sun": {
-    "longitude": 134.533010875,
+    "longitude": 134.533010904,
     "sign": "Leo",
     "nadiamsa_600_index": 291,
-    "degree_in_sign": 14.533010875
+    "degree_in_sign": 14.533010904
   },
   "Moon": {
-    "longitude": 260.420087808,
+    "longitude": 260.420087837,
     "sign": "Sagittarius",
     "nadiamsa_600_index": 409,
-    "degree_in_sign": 20.420087808
+    "degree_in_sign": 20.420087837
   },
   "Mars": {
-    "longitude": 122.377042915,
+    "longitude": 122.377042944,
     "sign": "Leo",
     "nadiamsa_600_index": 48,
-    "degree_in_sign": 2.377042915
+    "degree_in_sign": 2.377042944
   },
   "Mercury": {
-    "longitude": 153.874049886,
+    "longitude": 153.874049914,
     "sign": "Virgo",
     "nadiamsa_600_index": 78,
-    "degree_in_sign": 3.874049886
+    "degree_in_sign": 3.874049914
   },
   "Jupiter": {
-    "longitude": 90.426067505,
+    "longitude": 90.426067533,
     "sign": "Cancer",
     "nadiamsa_600_index": 9,
-    "degree_in_sign": 0.426067505
+    "degree_in_sign": 0.426067533
   },
   "Venus": {
-    "longitude": 177.25174538,
+    "longitude": 177.251745409,
     "sign": "Virgo",
     "nadiamsa_600_index": 546,
-    "degree_in_sign": 27.25174538
+    "degree_in_sign": 27.251745409
   },
   "Saturn": {
-    "longitude": 49.357063356,
+    "longitude": 49.357063385,
     "sign": "Taurus",
     "nadiamsa_600_index": 388,
-    "degree_in_sign": 19.357063356
+    "degree_in_sign": 19.357063385
   },
   "Rahu": {
-    "longitude": 33.487612546,
+    "longitude": 33.487612574,
     "sign": "Taurus",
     "nadiamsa_600_index": 70,
-    "degree_in_sign": 3.487612546
+    "degree_in_sign": 3.487612574
   },
   "Ketu": {
-    "longitude": 213.487612546,
+    "longitude": 213.487612574,
     "sign": "Scorpio",
     "nadiamsa_600_index": 70,
-    "degree_in_sign": 3.487612546
+    "degree_in_sign": 3.487612574
   }
 }

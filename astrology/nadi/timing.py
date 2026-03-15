@@ -1,6 +1,8 @@
 import swisseph as swe
 import datetime
 from astronomy.ephemeris import normalize
+from config import AYANAMSA
+from astrology.constants import SIDM_MAP
 
 def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5):
     """
@@ -19,6 +21,8 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     """
     
     hits = []
+    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
+    flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
     
     # Map name to ID
     p_map = {
@@ -40,12 +44,14 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     # Step size depends on planet
     step_days = 5 if planet_name in ["Saturn", "Jupiter", "Rahu", "Ketu"] else 1
     
-    current_jd = swe.julday(t.year, t.month, t.day)
-    end_jd = swe.julday(end_t.year, end_t.month, end_t.day)
+    start_hour = t.hour + t.minute / 60.0 + t.second / 3600.0
+    end_hour = end_t.hour + end_t.minute / 60.0 + end_t.second / 3600.0
+    current_jd = swe.julday(t.year, t.month, t.day, start_hour)
+    end_jd = swe.julday(end_t.year, end_t.month, end_t.day, end_hour)
     
     while current_jd < end_jd:
         # Get Position
-        res = swe.calc_ut(current_jd, pid)
+        res = swe.calc_ut(current_jd, pid, flags)
         lon = res[0][0] # res is ((lon, lat, dist...), flags)
         
         # Check against targets

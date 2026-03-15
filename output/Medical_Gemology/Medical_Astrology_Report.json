@@ -2,8 +2,8 @@
   "constitutional_dosha": {
     "lagna_lord": "Venus",
     "moon_lord": "Saturn",
-    "strongest_planet": "Moon",
-    "primary_dosha_makeup": "Primary: Kapha (Water/Phlegm) (Strongest Planet), Secondary: Kapha (Water/Phlegm) (Lagna Lord)",
+    "strongest_planet": "Jupiter",
+    "primary_dosha_makeup": "Primary: Kapha (Phlegm/Ether) (Strongest Planet), Secondary: Kapha (Water/Phlegm) (Lagna Lord)",
     "dosha_breakdown_by_planet": {
       "Sun": "Pitta (Fire/Bile)",
       "Moon": "Kapha (Water/Phlegm)",

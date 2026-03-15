@@ -347,12 +347,14 @@ def calculate_yogini_annual_dasha(moon_lon):
 def calculate_varshpravesh(birth_data, target_year):
     import swisseph as swe
     from datetime import timedelta
+    from config import AYANAMSA
+    from astrology.constants import SIDM_MAP
 
     natal_sun_lon = birth_data["planets"]["Sun"]
     birth_date = birth_data["date"]
     approx_return = birth_date.replace(year=target_year)
     start_window = approx_return - timedelta(days=2)
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
 
     def get_sun_lon(dt):
         jd = swe.julday(

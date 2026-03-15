@@ -44,7 +44,10 @@ def to_jd_utc(birth):
 def _set_ayanamsa(jd):
     from config import AYANAMSA, AYANAMSA_DEG
 
-    if AYANAMSA_DEG is not None:
+    # Use a fixed user ayanamsa only when explicitly requested.
+    # For standard named sidereal modes (e.g., LAHIRI), Swiss Ephemeris
+    # computes date-specific ayanamsa dynamically from the provided JD.
+    if str(AYANAMSA).upper() == "USER" and AYANAMSA_DEG is not None:
         swe.set_sid_mode(swe.SIDM_USER, jd, AYANAMSA_DEG)
         return
     swe.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI))

@@ -1,16 +1,16 @@
 {
   "Hora": {
-    "hora_number": 8,
+    "hora_number": 12,
     "is_day_hora": true,
-    "ruler": "Sun",
+    "ruler": "Saturn",
     "hora_duration_seconds": 5095.75,
     "hora_duration_minutes": 84.93
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 6,
-    "name": "Shubh",
-    "is_auspicious": true,
+    "division": 8,
+    "name": "Udveg",
+    "is_auspicious": false,
     "division_duration_minutes": 127.39
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
@@ -31,19 +31,13 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 55,
-    "remainder": 1,
-    "panchaka_name": "Mrityu Panchaka",
-    "description": "Highly Inauspicious - Danger",
+    "sum": 58,
+    "remainder": 4,
+    "panchaka_name": "Raja Panchaka",
+    "description": "Inauspicious - Administrative/State Troubles",
     "is_auspicious": false
   },
-  "Mahadoshas": [
-    {
-      "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Mars, Rahu, Ketu in Ascendant or 7th house.",
-      "severity": "Medium"
-    }
-  ],
+  "Mahadoshas": [],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,

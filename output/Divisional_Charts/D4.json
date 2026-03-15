@@ -63,7 +63,7 @@
         {
           "planet": "Mercury",
           "longitude": "169\u00b0 9' 4.53\"",
-          "degree": "16\u00b0 36' 18.1\"",
+          "degree": "16\u00b0 36' 18.11\"",
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
@@ -363,7 +363,7 @@
         {
           "planet": "Sree Lagna",
           "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "23\u00b0 23' 1.68\"",
+          "degree": "23\u00b0 23' 1.69\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
