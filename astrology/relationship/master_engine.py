@@ -2,13 +2,13 @@ import json
 import os
 import datetime
 import re
-from typing import Dict, Any, List, Optional
+from typing import Dict, Any, List, Optional, Tuple
 from astrology.core import normalize, get_sign, get_sign_lon, get_angular_distance, count_signs
 from astrology.constants import (
     ZODIAC_SIGNS, PLANETS_LIST, NATURAL_BENEFICS, NATURAL_MALEFICS,
     EXALTATION_SIGNS, DEBILITATION_SIGNS, MOOLATRIKONA_RANGES,
     SIGN_LORDS, DUAL_SIGNS, PARASHARA_RELATIONSHIPS,
-    NATURAL_MALEFICS_WITHOUT_NODES, NAKSHATRA_ATTRS
+    NATURAL_MALEFICS_WITHOUT_NODES, NAKSHATRA_ATTRS, NAKSHATRA_NAMES
 )
 from astrology.utils import (
     get_house_num_from_lagna, get_planet_dignity, get_nakshatra, get_nakshatra_lord,
@@ -35,6 +35,7 @@ import astrology.horoscope.horoscope as horoscope_profile
 import astrology.horoscope.vastu_math as vastu_engine
 import astrology.strengths.shadbala as shadbala_engine
 import astrology.yogas.engine as yoga_engine
+import swisseph as swe
 
 # 9. Knowledge Base Integration (Loss-less Synthesis)
 try:
@@ -467,7 +468,6 @@ class MasterMarriageEngine:
         where BOTH Transit Jupiter and Transit Saturn aspect/conjunct relevant marriage axes.
         Includes 1H/1L (Bhavat Bhavam) and detailed hit reasoning.
         """
-        import swisseph as swe
         import datetime
         from dateutil.parser import parse
         
@@ -604,9 +604,15 @@ class MasterMarriageEngine:
             # Classical gate for Parashari double transit:
             # Both Jupiter and Saturn must activate Moon/Lagna core frame.
             if j_hits and s_hits and j_core and s_core:
-                reason = f"Transit Jupiter in {ZODIAC_SIGNS[j_sign]} ({', '.join(set(j_hits))}); Transit Saturn in {ZODIAC_SIGNS[s_sign]} ({', '.join(set(s_hits))})"
+                reason = {
+                    "Transit_Status": f"Jup in {ZODIAC_SIGNS[j_sign]}, Sat in {ZODIAC_SIGNS[s_sign]}",
+                    "Jupiter_Aspects": list(set(j_hits)),
+                    "Saturn_Aspects": list(set(s_hits)),
+                    "Confirmations": []
+                }
                 if j_has_d9 or s_has_d9:
-                    reason += " | D9 confirmation present."
+                    reason["Confirmations"].append("D9 Navamsa confirmation present.")
+                
                 if window_start is None:
                     window_start = current_dt
                     current_reason = reason
@@ -618,6 +624,7 @@ class MasterMarriageEngine:
                         "Reasoning": current_reason
                     })
                     window_start = None
+
             
             current_dt += datetime.timedelta(days=15)
 
@@ -633,6 +640,181 @@ class MasterMarriageEngine:
             return self._calculate_double_transits(str(start), str(end))
         except Exception:
             return []
+
+    def _get_sign_at(self, planet_id: int, dt: datetime.datetime, flags: int) -> int:
+        jd = swe.julday(
+            dt.year,
+            dt.month,
+            dt.day,
+            dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
+        )
+        lon = swe.calc_ut(jd, planet_id, flags)[0][0]
+        return get_sign(lon)
+
+    def _locate_sign_boundary(
+        self,
+        planet_id: int,
+        low: datetime.datetime,
+        high: datetime.datetime,
+        current_sign: int,
+        flags: int,
+    ) -> datetime.datetime:
+        if high <= low:
+            return high
+        if self._get_sign_at(planet_id, high, flags) == current_sign:
+            return high
+        for _ in range(40):
+            mid = low + (high - low) / 2
+            sign = self._get_sign_at(planet_id, mid, flags)
+            if sign == current_sign:
+                low = mid
+            else:
+                high = mid
+        return high
+
+    def _get_planet_sign_windows(
+        self, planet_id: int, start_dt: datetime.datetime, end_dt: datetime.datetime
+    ) -> List[Dict[str, Any]]:
+        swe.set_sid_mode(swe.SIDM_LAHIRI)
+        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+        windows = []
+        current = start_dt
+        while current < end_dt:
+            current_sign = self._get_sign_at(planet_id, current, flags)
+            candidate = current + datetime.timedelta(days=1)
+            while candidate < end_dt and self._get_sign_at(planet_id, candidate, flags) == current_sign:
+                candidate += datetime.timedelta(days=1)
+            boundary = self._locate_sign_boundary(planet_id, current, min(candidate, end_dt), current_sign, flags)
+            windows.append({"sign": current_sign, "start": current, "end": boundary})
+            current = boundary
+        return windows
+
+    def _prepare_future_axes(self) -> List[Tuple[int, str, str]]:
+        moon_sign = get_sign(self.moon_lon)
+        axes = [
+            (self.asc_sign, "D1-Lagna (1H)", "lagna_secondary"),
+            (self.seventh_sign, "D1-7H (Marriage House)", "lagna_secondary"),
+            (get_sign(self.planets.get("Venus", self.asc_lon)), "D1-Venus (Karaka)", "lagna_secondary"),
+            (get_sign(self.planets.get(self.seventh_lord, self.asc_lon)), "D1-7L Location", "lagna_secondary"),
+            (moon_sign, "Moon-1H (Chandra Lagna)", "moon_primary"),
+            ((moon_sign + 6) % 12, "Moon-7H (Marriage House)", "moon_primary"),
+            ((moon_sign + 1) % 12, "Moon-2H (Family)", "moon_primary"),
+            ((moon_sign + 10) % 12, "Moon-11H (Gains)", "moon_primary"),
+        ]
+        if self.d9_asc_sign is not None:
+            axes.extend(
+                [
+                    (self.d9_asc_sign, "D9-1H (Confirmatory)", "d9_confirmatory"),
+                    (self.d9_seventh_sign, "D9-7H (Confirmatory)", "d9_confirmatory"),
+                ]
+            )
+        if self.d9_seventh_lord in self.d9_planets:
+            axes.append(
+                (get_sign(self.d9_planets[self.d9_seventh_lord]), f"D9-7L ({self.d9_seventh_lord})", "d9_confirmatory")
+            )
+        if "Venus" in self.planets:
+            v_d9, _ = d9_navamsa(self.planets["Venus"])
+            axes.append((v_d9, "D9-Venus (Kalatrakaraka)", "d9_confirmatory"))
+        return axes
+
+    def _evaluate_sign_state(
+        self, dt: datetime.datetime, j_sign: int, s_sign: int, axes: List[Tuple[int, str, str]]
+    ) -> Tuple[Dict[str, Any], Dict[str, int]]:
+        swe.set_sid_mode(swe.SIDM_LAHIRI)
+        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+        jd = swe.julday(
+            dt.year,
+            dt.month,
+            dt.day,
+            dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
+        )
+        j_lon = swe.calc_ut(jd, swe.JUPITER, flags)[0][0]
+        s_lon = swe.calc_ut(jd, swe.SATURN, flags)[0][0]
+        j_asp = {
+            j_sign: "Transit",
+            (j_sign + 4) % 12: "5th Aspect",
+            (j_sign + 6) % 12: "7th Aspect",
+            (j_sign + 8) % 12: "9th Aspect",
+        }
+        s_asp = {
+            s_sign: "Transit",
+            (s_sign + 2) % 12: "3rd Aspect",
+            (s_sign + 6) % 12: "7th Aspect",
+            (s_sign + 9) % 12: "10th Aspect",
+        }
+        snapshot_hits = {"Transits": [], "Conjunctions": [], "Aspects": [], "Returns": []}
+        category_hits = {"moon_primary": 0, "lagna_secondary": 0, "d9_confirmatory": 0}
+        for s_idx, label, category in axes:
+            if j_sign == s_idx:
+                for n, lon in self.planets.items():
+                    if get_sign(lon) == s_idx:
+                        dist = get_angular_distance(lon, j_lon)
+                        if dist < 8.0:
+                            if n == "Jupiter":
+                                snapshot_hits["Returns"].append(f"Jupiter Return (Orb {dist:.2f}°) - Activating {label}")
+                            else:
+                                snapshot_hits["Conjunctions"].append(
+                                    f"Transit Jupiter Conjunct Natal {n} (Orb {dist:.2f}°) - Activating {label}"
+                                )
+                snapshot_hits["Transits"].append(f"Jupiter Transit through {ZODIAC_SIGNS[s_idx]} ({label})")
+                category_hits[category] += 1
+            elif s_idx in j_asp:
+                snapshot_hits["Aspects"].append(f"Jupiter {j_asp[s_idx]} on {label}")
+                category_hits[category] += 1
+
+            if s_sign == s_idx:
+                for n, lon in self.planets.items():
+                    if get_sign(lon) == s_idx:
+                        dist = get_angular_distance(lon, s_lon)
+                        if dist < 8.0:
+                            if n == "Saturn":
+                                snapshot_hits["Returns"].append(
+                                    f"Saturn Return (Orb {dist:.2f}°) - Activating {label}"
+                                )
+                            else:
+                                snapshot_hits["Conjunctions"].append(
+                                    f"Transit Saturn Conjunct Natal {n} (Orb {dist:.2f}°) - Activating {label}"
+                                )
+                snapshot_hits["Transits"].append(f"Saturn Transit through {ZODIAC_SIGNS[s_idx]} ({label})")
+                category_hits[category] += 1
+            elif s_idx in s_asp:
+                snapshot_hits["Aspects"].append(f"Saturn {s_asp[s_idx]} on {label}")
+                category_hits[category] += 1
+
+        active_events = {k: v for k, v in snapshot_hits.items() if v}
+        return active_events, category_hits
+
+    def _build_future_window(
+        self,
+        window_start: datetime.datetime,
+        window_end: datetime.datetime,
+        j_sign: int,
+        s_sign: int,
+        axes: List[Tuple[int, str, str]],
+    ) -> Dict[str, Any]:
+        midpoint = window_start + (window_end - window_start) / 2
+        active_events, category_hits = self._evaluate_sign_state(midpoint, j_sign, s_sign, axes)
+        rule_profile = {
+            "Parashari_Core": {
+                "Moon_Primary": category_hits["moon_primary"],
+                "Lagna_Secondary": category_hits["lagna_secondary"],
+                "D9_Confirmatory": category_hits["d9_confirmatory"],
+            },
+            "Note": "Vivaha Saham and Tajika annual triggers are intentionally excluded from this Parashari transit summary.",
+        }
+        return {
+            "Window_Start": window_start.isoformat(),
+            "Window_End": window_end.isoformat(),
+            "Sign_State": f"Jup-{ZODIAC_SIGNS[j_sign]}, Sat-{ZODIAC_SIGNS[s_sign]}",
+            "Active_Events": active_events,
+            "Trigger_Status": {
+                "Primary_Moon_Active": category_hits["moon_primary"] > 0,
+                "Secondary_Lagna_Active": category_hits["lagna_secondary"] > 0,
+                "D9_Confirmation_Active": category_hits["d9_confirmatory"] > 0,
+                "Parashari_Transit_Qualified": category_hits["moon_primary"] > 0 or category_hits["lagna_secondary"] > 0,
+            },
+            "Rule_Profile": rule_profile,
+        }
 
     def _is_age_like_value(self, val: Any) -> bool:
         """True for age-style period bounds like 19, 32.5, '96'."""
@@ -2006,11 +2188,6 @@ class MasterMarriageEngine:
         Computes date-time windows when Jupiter, Venus, and Saturn come within an orb
         of Vivaha Saham. Each window has explicit From/To timestamps.
         """
-        try:
-            import swisseph as swe
-        except Exception as e:
-            return {"Error": f"Swiss Ephemeris unavailable: {e}"}
-
         # Config tuned for practical timing windows.
         orb_deg = 1.0
         step_hours = 6
@@ -2111,88 +2288,236 @@ class MasterMarriageEngine:
     def analyze_kp(self) -> Dict[str, Any]:
         """
         SECTION 5: KP SYSTEM
-        Implements master.md Section 8.A through 8.C completely.
-        Focuses on 2, 7, 11 cusp sub-lords as per Section 8 of master.md.
+        Performs ACTUAL KP calculations for marriage prediction.
+        Uses existing kp_engine to calculate real sub-lords, significators, and timing.
         """
         result = {}
+        
         if not self.kp_system:
-            # Basic significators calculation if not provided
-            cusps = [i * 30 for i in range(12)]
-            h_map = {p: get_house_num_from_lagna(get_sign(lon), self.asc_sign) for p, lon in self.planets.items()}
-            sigs = kp_engine.calculate_all_kp_significators(self.planets, cusps, h_map)
-            house_sig = {}
+            return {"Error": "KP data not provided. Calculate KP system in main.py first."}
+        
+        # Get actual KP data from calculated system
+        cusps = self.kp_system.get("Cusps", [])
+        cusps_detailed = self.kp_system.get("Cusps_Detailed", [])
+        house_significators = self.kp_system.get("House_Significators", {})
+        ruling_planets = self.kp_system.get("Ruling_Planets", {})
+        
+        # ==========================================
+        # 1. ACTUAL 7th Cusp Sub-Lord Calculation
+        # ==========================================
+        cusp_7_idx = 6  # 0-indexed
+        cusp_7_lon = cusps[cusp_7_idx] if cusp_7_idx < len(cusps) else 0
+        cusp_7_sign = get_sign(cusp_7_lon)
+        cusp_7_nak = get_nakshatra(cusp_7_lon)
+        cusp_7_nak_lord = get_nakshatra_lord(cusp_7_lon)
+        
+        # Get actual sub-lord/star-lord from detailed cusp payload (KP cusps)
+        cusp_7_detail = {}
+        if isinstance(cusps_detailed, list) and len(cusps_detailed) > cusp_7_idx:
+            cusp_7_detail = cusps_detailed[cusp_7_idx] or {}
+        cusp_7_sub = cusp_7_detail.get("sub_lord", "Unknown")
+        cusp_7_star = cusp_7_detail.get("star_lord", cusp_7_detail.get("nakshatra_lord", "Unknown"))
+        cusp_7_subsub = cusp_7_detail.get("sub_sub_lord", "Unknown")
+        
+        # ==========================================
+        # 2. ACTUAL Significators Calculation
+        # ==========================================
+        def _get_house_significators(hnum: int) -> Dict[str, List[str]]:
+            """Get actual KP significators for a house (Levels A/B/C/D or I/II/III/IV)."""
+            hs = house_significators.get(str(hnum), house_significators.get(hnum, {}))
+            if not isinstance(hs, dict):
+                return {"All": []}
+            a = hs.get("A", hs.get("I", [])) or []
+            b = hs.get("B", hs.get("II", [])) or []
+            c = hs.get("C", hs.get("III", [])) or []
+            d = hs.get("D", hs.get("IV", [])) or []
+            all_sigs = hs.get("significators")
+            if not isinstance(all_sigs, list):
+                # Build full set when not provided
+                all_sigs = sorted(list({*a, *b, *c, *d}))
+            return {
+                "A_Star_Lord_Occupants": a,
+                "B_Occupants": b,
+                "C_Star_Lord_Owners": c,
+                "D_Owners": d,
+                "All": all_sigs,
+            }
+        
+        h2_sig = _get_house_significators(2)
+        h7_sig = _get_house_significators(7)
+        h11_sig = _get_house_significators(11)
+        h1_sig = _get_house_significators(1)
+        h6_sig = _get_house_significators(6)
+        h8_sig = _get_house_significators(8)
+        h12_sig = _get_house_significators(12)
+        
+        # ==========================================
+        # 3. ACTUAL Marriage Promise Calculation
+        # ==========================================
+        # Rule: 7th sub-lord must signify 2, 7, 11 (Primary) or 5 (Love)
+        h7_sub_planet = cusp_7_sub if cusp_7_sub != "Unknown" else None
+        
+        marriage_promised = False
+        promise_reasons = []
+        
+        if h7_sub_planet:
+            h2_all = h2_sig.get("All", [])
+            h7_all = h7_sig.get("All", [])
+            h11_all = h11_sig.get("All", [])
+            h5_all = h5_sig.get("All", []) if 'h5_sig' in locals() else _get_house_significators(5).get("All", [])
+            
+            # Primary Promise
+            if h7_sub_planet in h7_all:
+                promise_reasons.append(f"7th Sub-Lord {h7_sub_planet} signifies 7th House (Marriage).")
+                marriage_promised = True
+            if h7_sub_planet in h2_all:
+                promise_reasons.append(f"7th Sub-Lord {h7_sub_planet} signifies 2nd House (Family).")
+                marriage_promised = True
+            if h7_sub_planet in h11_all:
+                promise_reasons.append(f"7th Sub-Lord {h7_sub_planet} signifies 11th House (Desires).")
+                marriage_promised = True
+            
+            # Secondary Promise (Love)
+            if h7_sub_planet in h5_all:
+                promise_reasons.append(f"7th Sub-Lord {h7_sub_planet} signifies 5th House (Love/Romance).")
+                if not marriage_promised:
+                    promise_reasons.append("Connection to 5H indicates relationship potential, likely self-chosen.")
+                    marriage_promised = True
+
+            # If no promise found
+            if not marriage_promised:
+                promise_reasons.append(f"7th Sub-Lord {h7_sub_planet} does not strongly signify 2, 7, 5, or 11.")
         else:
-            sigs = self.kp_system.get("significators", {})
-            house_sig = self.kp_system.get("House_Significators", {})
+            promise_reasons.append("7th Cusp Sub-Lord could not be uniquely identified.")
 
-        def _house_list(hnum: int) -> List[str]:
-            # Primary: normalized format produced in main.py KP system export.
-            hs = house_sig.get(str(hnum), house_sig.get(hnum, {}))
-            if isinstance(hs, dict):
-                merged = []
-                for key in ["I", "II", "III", "IV", "A", "B", "C", "D", "significators"]:
-                    vals = hs.get(key, [])
-                    if isinstance(vals, list):
-                        merged.extend(vals)
-                if merged:
-                    return sorted(list(dict.fromkeys(merged)))
-
-            # Secondary: direct significators object from legacy path.
-            s = sigs.get(hnum, sigs.get(str(hnum), {}))
-            if isinstance(s, dict):
-                vals = s.get("significators", [])
-                if isinstance(vals, list):
-                    return vals
-            return []
-
-        h2 = _house_list(2)
-        h7 = _house_list(7)
-        h11 = _house_list(11)
-        
-        # Marriage Promise Rules - master.md Section 8.A
-        promise = "High" if (h7 and (h2 or h11)) else "Neutral"
-        
-        result["7H_SubLord_Significations"] = {
-            "Promise": promise,
-            "Significators": h7,
-            "Rule": "7th cusp sub-lord must signify 2, 7, 11 for marriage promise",
-            "Reference": "KP System"
-        }
-        
-        result["Significant_Houses"] = {
-            "2H": h2,
-            "7H": h7,
-            "11H": h11,
-            "Rule": "2=Family formation, 7=Marriage, 11=Fulfillment of desires"
-        }
-        
-        # No Marriage Indicators - master.md Section 8.C
+        # ==========================================
+        # 4. ACTUAL No Marriage / Denial Calculation
+        # ==========================================
         no_marriage_indicators = []
+        divorce_indicators = []
         
-        # 12th sub-lord not connected to 7, 8, 12 = no desire for marriage
-        h12 = _house_list(12)
-        if h12 and not any(h in h12 for h in [7, 8, 12]):
-            no_marriage_indicators.append("12th sub-lord not connected to 7, 8, 12 = no desire for marriage")
+        # Houses of denial: 1, 6, 10
+        if h7_sub_planet:
+            h1_all = h1_sig.get("All", [])
+            h6_all = h6_sig.get("All", [])
+            h10_all = _get_house_significators(10).get("All", [])
+            
+            if h7_sub_planet in h1_all:
+                no_marriage_indicators.append(f"7th Sub-Lord {h7_sub_planet} signifies 1st House (Self over partnership).")
+            if h7_sub_planet in h6_all:
+                no_marriage_indicators.append(f"7th Sub-Lord {h7_sub_planet} signifies 6th House (Separation/Litigation).")
+            if h7_sub_planet in h10_all:
+                no_marriage_indicators.append(f"7th Sub-Lord {h7_sub_planet} signifies 10th House (Denial of 11th).")
+
+            if signifies_1_6_12 := (h7_sub_planet in h1_all or h7_sub_planet in h6_all or h7_sub_planet in h12_sig.get("All", [])):
+                if not (h7_sub_planet in h2_all or h7_sub_planet in h11_all):
+                    divorce_indicators.append(f"7th Sub-Lord {h7_sub_planet} signifies 1/6/12 without 2/11 backup.")
+
+        # ==========================================
+        # 5. ACTUAL Timing Calculation (Dasha-Bhukti)
+        # ==========================================
+        timing_planets = list(set([
+            cusp_7_sub if cusp_7_sub != "Unknown" else None,
+            cusp_7_star if cusp_7_star != "Unknown" else None,
+            h7_sub_planet
+        ]))
+        timing_planets = [p for p in timing_planets if p]
         
-        # 7th sub-lord signifies 1, 6, 12 without 2/11 = divorce indication
-        if h7 and any(h in h7 for h in [1, 6, 12]) and not any(h in h7 for h in [2, 11]):
-            no_marriage_indicators.append("7th sub-lord signifies 1, 6, 12 without 2/11 = divorce indication")
+        timing_periods = []
+        if timing_planets and self.vimsottari_dasha:
+            level_names = {1: "Maha Dasha", 2: "Antar Dasha", 3: "Pratyantar Dasha", 4: "Sookshma Dasha", 5: "Prana Dasha"}
+            def walk(node, level=1):
+                if not isinstance(node, dict):
+                    return
+                lord = node.get("lord")
+                s = node.get("start")
+                e = node.get("end")
+                
+                # APPLY AGE FILTERING (Fix 1998 issue)
+                if s and e and self._is_period_relevant(s, e):
+                    if lord in timing_planets:
+                        timing_periods.append({
+                            "Level": level_names.get(level, f"Level_{level}"),
+                            "Planet": lord,
+                            "Start": self._as_display_datetime(s),
+                            "End": self._as_display_datetime(e),
+                        })
+                    for sub in node.get("sub_periods", []):
+                        walk(sub, level + 1)
+            
+            for dasha in self.vimsottari_dasha:
+                walk(dasha, 1)
+
+        
+        # ==========================================
+        # 6. ACTUAL Ruling Planets Verification
+        # ==========================================
+        # Verify if 7th sub-lord matches ruling planets
+        rp_match = False
+        rp_candidates = []
+        if isinstance(ruling_planets, dict):
+            rp_candidates = ruling_planets.get("ordered_candidates", []) or []
+        elif isinstance(ruling_planets, list):
+            rp_candidates = ruling_planets
+        if h7_sub_planet and rp_candidates:
+            rp_match = h7_sub_planet in rp_candidates
+        
+        # ==========================================
+        # BUILD ACTUAL KP OUTPUT
+        # ==========================================
+        result["7th_Cusp_Analysis"] = {
+            "Longitude": round(cusp_7_lon, 6),
+            "Sign": ZODIAC_SIGNS[cusp_7_sign],
+            "Nakshatra": NAKSHATRA_NAMES[cusp_7_nak] if cusp_7_nak < 27 else "Unknown",
+            "Nakshatra_Lord": cusp_7_nak_lord,
+            "Star_Lord": cusp_7_star,
+            "Sub_Lord": cusp_7_sub,
+            "Sub_Sub_Lord": cusp_7_subsub
+        }
+        
+        result["Marriage_Promise"] = {
+            "Promised": marriage_promised,
+            "Reasons": promise_reasons,
+            "7th_Sub_Lord": h7_sub_planet,
+            "Signifies_2_7_11": marriage_promised,
+        }
+        
+        result["House_Significators"] = {
+            "2H_Family": h2_sig,
+            "7H_Marriage": h7_sig,
+            "11H_Fulfillment": h11_sig,
+            "1H_Self": h1_sig,
+            "6H_Obstacles": h6_sig,
+            "8H_Disturbance": h8_sig,
+            "12H_Loss": h12_sig
+        }
         
         if no_marriage_indicators:
             result["No_Marriage_Indicators"] = {
                 "Indicators": no_marriage_indicators,
-                "Reference": "KP System"
+                "Calculated_From": "Actual KP sub-lord analysis"
             }
         
-        # Timing to Exact Day - master.md Section 8.B
-        result["KP_Timing_Method"] = {
-            "Steps": [
-                "1. Find 7th cusp sub-lord",
-                "2. Check Dasha-Bhukti-Antara of sub-lord",
-                "3. Sub-lord + Dasha = exact marriage date"
-            ],
-            "Precision": "Can time to exact day",
-            "Reference": "KP System"
+        if divorce_indicators:
+            result["Divorce_Indicators"] = {
+                "Indicators": divorce_indicators,
+                "Calculated_From": "Actual KP sub-lord analysis"
+            }
+        
+        result["Marriage_Timing_Periods"] = {
+            "Calculated_Periods": timing_periods[:50] if timing_periods else [],
+            "Planets_Analyzed": timing_planets,
+        }
+        
+        result["Ruling_Planets_Verification"] = {
+            "Ruling_Planets": ruling_planets,
+            "7th_Sub_In_RP": rp_match,
+        }
+        
+        result["KP_Summary"] = {
+            "Marriage_Promised": marriage_promised,
+            "Divorce_Risk": len(divorce_indicators) > 0,
+            "Timing_Available": len(timing_periods) > 0,
         }
         
         return result
@@ -2702,7 +3027,7 @@ class MasterMarriageEngine:
     def analyze_future_transits(self, years: int = 15) -> List[Dict[str, Any]]:
         """
         [Section 15: Significant Future Transits]
-        Generates a chronological timeline of Jupiter and Saturn sign-entry and aspect hits 
+        Generates a chronological timeline of Jupiter and Saturn sign-entry and aspect hits
         to D1/Moon/D9 marriage axes for the next 15 years.
         """
         pw = self.prediction_window or {}
@@ -2713,11 +3038,6 @@ class MasterMarriageEngine:
                 "Configured_Age_Window": "18-35"
             }]
 
-        import swisseph as swe
-        import datetime
-
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-
         start_dt, end_dt = self._prediction_window_dates()
         if not (start_dt and end_dt):
             start_dt = self.analysis_start_dt
@@ -2726,144 +3046,21 @@ class MasterMarriageEngine:
             if start_dt.tzinfo is None:
                 start_dt = start_dt.replace(tzinfo=datetime.timezone.utc)
             end_dt = start_dt + datetime.timedelta(days=self.analysis_window_days)
+
+        axes = self._prepare_future_axes()
+        j_windows = self._get_planet_sign_windows(swe.JUPITER, start_dt, end_dt)
+        s_windows = self._get_planet_sign_windows(swe.SATURN, start_dt, end_dt)
+        overlap_windows = []
+        for jw in j_windows:
+            for sw in s_windows:
+                window_start = max(jw["start"], sw["start"])
+                window_end = min(jw["end"], sw["end"])
+                if window_start < window_end:
+                    detail = self._build_future_window(window_start, window_end, jw["sign"], sw["sign"], axes)
+                    overlap_windows.append(detail)
         
-        # 1. Define targets: Lagna houses and Moon houses
-        moon_sign = get_sign(self.moon_lon)
-        
-        # Axis targets for Lagna Chart
-        lagna_axes = [
-            (self.asc_sign, "D1-Lagna (1H)", "lagna_secondary"),
-            (self.seventh_sign, "D1-7H (Marriage House)", "lagna_secondary"),
-            (get_sign(self.planets.get("Venus", 0)), "D1-Venus (Karaka)", "lagna_secondary"),
-            (get_sign(self.planets.get(self.seventh_lord, 0)), "D1-7L Location", "lagna_secondary")
-        ]
-        
-        # Axis targets for Moon Chart
-        moon_axes = [
-            (moon_sign, "Moon-1H", "moon_primary"),
-            ((moon_sign + 6) % 12, "Moon-7H (Marriage House)", "moon_primary"),
-            ((moon_sign + 1) % 12, "Moon-2H (Family)", "moon_primary"),
-            ((moon_sign + 10) % 12, "Moon-11H (Gains)", "moon_primary")
-        ]
+        return overlap_windows
 
-        d9_axes = []
-        if self.d9_asc_sign is not None:
-            d9_axes.extend([
-                (self.d9_asc_sign, "D9-1H (Confirmatory)", "d9_confirmatory"),
-                (self.d9_seventh_sign, "D9-7H (Confirmatory)", "d9_confirmatory"),
-            ])
-        if self.d9_seventh_lord in self.d9_planets:
-            d9_axes.append((get_sign(self.d9_planets[self.d9_seventh_lord]), f"D9-7L ({self.d9_seventh_lord})", "d9_confirmatory"))
-        if "Venus" in self.planets:
-            v_d9, _ = d9_navamsa(self.planets["Venus"])
-            d9_axes.append((v_d9, "D9-Venus (Kalatrakaraka)", "d9_confirmatory"))
-
-        all_targets = lagna_axes + moon_axes + d9_axes
-        
-        current_dt = start_dt
-        
-        import swisseph as swe
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-        ingress_summary = []
-        step_hours = 6
-
-        while current_dt <= end_dt:
-            jd = swe.julday(
-                current_dt.year,
-                current_dt.month,
-                current_dt.day,
-                current_dt.hour + (current_dt.minute / 60.0) + (current_dt.second / 3600.0),
-            )
-            j_lon = swe.calc_ut(jd, swe.JUPITER, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
-            s_lon = swe.calc_ut(jd, swe.SATURN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
-            
-            j_sign = get_sign(j_lon)
-            s_sign = get_sign(s_lon)
-            
-            # Aspects logic (Standard Parashari)
-            j_asp = {j_sign: "Transit", (j_sign+4)%12: "5th Aspect", (j_sign+6)%12: "7th Aspect", (j_sign+8)%12: "9th Aspect"}
-            s_asp = {s_sign: "Transit", (s_sign+2)%12: "3rd Aspect", (s_sign+6)%12: "7th Aspect", (s_sign+9)%12: "10th Aspect"}
-            
-            # Structured results for this snapshot
-            snapshot_hits = {
-                "Transits": [],
-                "Conjunctions": [],
-                "Aspects": [],
-                "Returns": []
-            }
-            category_hits = {"moon_primary": 0, "lagna_secondary": 0, "d9_confirmatory": 0}
-            
-            for s_idx, label, category in all_targets:
-                # 1. Jupiter Analysis
-                if j_sign == s_idx:
-                    # Conjunctions & Returns (Orb < 8.0)
-                    for n, lon in self.planets.items():
-                        if get_sign(lon) == s_idx:
-                            dist = get_angular_distance(lon, j_lon)
-                            if dist < 8.0:
-                                if n == "Jupiter":
-                                    snapshot_hits["Returns"].append(f"Jupiter Return (Orb {dist:.2f}°) - Activating {label}")
-                                else:
-                                    snapshot_hits["Conjunctions"].append(f"Transit Jupiter Conjunct Natal {n} (Orb {dist:.2f}°) - Activating {label}")
-                    
-                    # Transit (Always added if in sign)
-                    snapshot_hits["Transits"].append(f"Jupiter Transit through {ZODIAC_SIGNS[s_idx]} ({label})")
-                    category_hits[category] += 1
-                elif s_idx in j_asp:
-                    snapshot_hits["Aspects"].append(f"Jupiter {j_asp[s_idx]} on {label}")
-                    category_hits[category] += 1
-                
-                # 2. Saturn Analysis
-                if s_sign == s_idx:
-                    for n, lon in self.planets.items():
-                        if get_sign(lon) == s_idx:
-                            dist = get_angular_distance(lon, s_lon)
-                            if dist < 8.0:
-                                if n == "Saturn":
-                                    snapshot_hits["Returns"].append(f"Saturn Return (Orb {dist:.2f}°) - Activating {label}")
-                                else:
-                                    snapshot_hits["Conjunctions"].append(f"Transit Saturn Conjunct Natal {n} (Orb {dist:.2f}°) - Activating {label}")
-                    
-                    snapshot_hits["Transits"].append(f"Saturn Transit through {ZODIAC_SIGNS[s_idx]} ({label})")
-                    category_hits[category] += 1
-                elif s_idx in s_asp:
-                    snapshot_hits["Aspects"].append(f"Saturn {s_asp[s_idx]} on {label}")
-                    category_hits[category] += 1
-
-            # Filter empty lists
-            active_events = {k: v for k, v in snapshot_hits.items() if v}
-
-            if active_events:
-                state_key = f"Jup-{ZODIAC_SIGNS[j_sign]}, Sat-{ZODIAC_SIGNS[s_sign]}"
-                if not ingress_summary or ingress_summary[-1]["Sign_State"] != state_key:
-                    if ingress_summary:
-                        ingress_summary[-1]["Window_End"] = current_dt.isoformat()
-                    ingress_summary.append({
-                        "Window_Start": current_dt.isoformat(),
-                        "Sign_State": state_key,
-                        "Active_Events": active_events,
-                        "Trigger_Status": {
-                            "Primary_Moon_Active": category_hits["moon_primary"] > 0,
-                            "Secondary_Lagna_Active": category_hits["lagna_secondary"] > 0,
-                            "D9_Confirmation_Active": category_hits["d9_confirmatory"] > 0,
-                            "Parashari_Transit_Qualified": (category_hits["moon_primary"] > 0 or category_hits["lagna_secondary"] > 0)
-                        },
-                        "Rule_Profile": {
-                            "Parashari_Core": {
-                                "Moon_Primary": category_hits["moon_primary"],
-                                "Lagna_Secondary": category_hits["lagna_secondary"],
-                                "D9_Confirmatory": category_hits["d9_confirmatory"],
-                            },
-                            "Note": "Vivaha Saham and Tajika annual triggers are intentionally excluded from this Parashari transit summary."
-                        }
-                    })
-            
-            current_dt += datetime.timedelta(hours=step_hours)
-
-        if ingress_summary and "Window_End" not in ingress_summary[-1]:
-            ingress_summary[-1]["Window_End"] = end_dt.isoformat()
-            
-        return ingress_summary
 
     def analyze_practical_synthesis(self) -> Dict[str, Any]:
         """

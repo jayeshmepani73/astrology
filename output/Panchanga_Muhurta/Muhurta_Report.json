@@ -2,52 +2,58 @@
   "Hora": {
     "hora_number": 12,
     "is_day_hora": true,
-    "ruler": "Saturn",
-    "hora_duration_seconds": 5095.75,
-    "hora_duration_minutes": 84.93
+    "ruler": "Sun",
+    "hora_duration_seconds": 5100.083333333,
+    "hora_duration_minutes": 85.0
   },
   "Chogadiya": {
     "mode": "Day",
     "division": 8,
-    "name": "Udveg",
-    "is_auspicious": false,
-    "division_duration_minutes": 127.39
+    "name": "Amrit",
+    "is_auspicious": true,
+    "division_duration_minutes": 127.5
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu_Kaal": {
-      "start": "15:52:36",
-      "end": "18:00:00",
-      "duration_min": 127.39
+      "start": "03:07:30",
+      "end": "05:15:00",
+      "duration_min": 127.5
     },
     "Gulika": {
-      "start": "13:45:13",
-      "end": "15:52:36",
-      "duration_min": 127.39
+      "start": "11:37:30",
+      "end": "13:45:00",
+      "duration_min": 127.5
     },
     "Yamaganda": {
-      "start": "09:30:25",
-      "end": "11:37:49",
-      "duration_min": 127.39
+      "start": "07:22:30",
+      "end": "09:30:00",
+      "duration_min": 127.5
     }
   },
   "Panchaka_Rahita": {
-    "sum": 58,
-    "remainder": 4,
-    "panchaka_name": "Raja Panchaka",
-    "description": "Inauspicious - Administrative/State Troubles",
+    "sum": 61,
+    "remainder": 7,
+    "panchaka_name": "Roga Panchaka",
+    "description": "Inauspicious - Disease/Illness",
     "is_auspicious": false
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Sagraha Chandra",
+      "desc": "Moon conjunct Mars, Mercury. Mental stress/instability.",
+      "severity": "Medium"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 22,
-    "count": 2,
-    "tara_number": 2,
-    "tara_name": "Sampat",
-    "tara_english": "Wealth Star",
-    "tara_nature": "Auspicious",
-    "is_tarabala_good": true,
+    "transit_nakshatra_idx": 23,
+    "count": 3,
+    "tara_number": 3,
+    "tara_name": "Vipat",
+    "tara_english": "Danger Star",
+    "tara_nature": "Inauspicious",
+    "is_tarabala_good": false,
     "paryaya": 1,
     "paryaya_rejected": false,
     "rejection_reason": ""
@@ -55,11 +61,11 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 9,
-    "house_from_moon": 1,
-    "nature": "Auspicious",
-    "effect": "Happiness & satisfaction",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 10,
+    "house_from_moon": 2,
+    "nature": "Inauspicious",
+    "effect": "Financial loss",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -80,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:56:27",
-    "abhijit_end": "10:04:24",
-    "solar_noon": "09:30:25",
-    "muhurta_duration_minutes": 67.94,
+    "abhijit_start": "08:56:00",
+    "abhijit_end": "10:04:00",
+    "solar_noon": "09:30:00",
+    "muhurta_duration_minutes": 68.0,
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

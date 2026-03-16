@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-15 23:16:48.024155",
+  "timestamp": "2026-03-16 23:07:14.081386",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": true,
@@ -29,7 +29,7 @@
     {
       "planet": "Moon",
       "kurma_direction": "East (P\u016brva)",
-      "nakshatra_idx": 21,
+      "nakshatra_idx": 22,
       "hierarchical_affected_regions": {
         "global_regions": "Eastern Hemisphere, East Asia, Far East",
         "national_regions": "China, Japan, Koreas, Eastern Russia",
@@ -230,15 +230,15 @@
   "active_planetary_wars": [
     {
       "is_yuddha": true,
-      "type": "Ullekha",
+      "type": "Amsumardana",
       "planets": [
         "Mars",
         "Mercury"
       ],
       "victor": "Mercury",
       "victory_reason": "Higher Northern Latitude",
-      "mundane_effect": "Quarrels among kings, internal rebellions.",
-      "separation_deg": 0.5368
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 1.7912
     }
   ],
   "eclipse_potential_analysis": {
@@ -247,7 +247,7 @@
     "severity": "Severe",
     "malefic_stress_level": 1,
     "active_stressors": [
-      "Saturn in critical aspect (8.37 deg)"
+      "Saturn in critical aspect (7.51 deg)"
     ],
     "affected_regions": [
       "K\u0101\u015bm\u012bra",

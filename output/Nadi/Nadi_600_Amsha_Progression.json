@@ -1,56 +1,56 @@
 {
   "Sun": {
-    "longitude": 134.533010904,
+    "longitude": 134.615146427,
     "sign": "Leo",
-    "nadiamsa_600_index": 291,
-    "degree_in_sign": 14.533010904
+    "nadiamsa_600_index": 293,
+    "degree_in_sign": 14.615146427
   },
   "Moon": {
-    "longitude": 260.420087837,
+    "longitude": 260.50222336,
     "sign": "Sagittarius",
-    "nadiamsa_600_index": 409,
-    "degree_in_sign": 20.420087837
+    "nadiamsa_600_index": 411,
+    "degree_in_sign": 20.50222336
   },
   "Mars": {
-    "longitude": 122.377042944,
+    "longitude": 122.459178468,
     "sign": "Leo",
-    "nadiamsa_600_index": 48,
-    "degree_in_sign": 2.377042944
+    "nadiamsa_600_index": 50,
+    "degree_in_sign": 2.459178468
   },
   "Mercury": {
-    "longitude": 153.874049914,
+    "longitude": 153.956185438,
     "sign": "Virgo",
-    "nadiamsa_600_index": 78,
-    "degree_in_sign": 3.874049914
+    "nadiamsa_600_index": 80,
+    "degree_in_sign": 3.956185438
   },
   "Jupiter": {
-    "longitude": 90.426067533,
+    "longitude": 90.508203057,
     "sign": "Cancer",
-    "nadiamsa_600_index": 9,
-    "degree_in_sign": 0.426067533
+    "nadiamsa_600_index": 11,
+    "degree_in_sign": 0.508203057
   },
   "Venus": {
-    "longitude": 177.251745409,
+    "longitude": 177.333880933,
     "sign": "Virgo",
-    "nadiamsa_600_index": 546,
-    "degree_in_sign": 27.251745409
+    "nadiamsa_600_index": 547,
+    "degree_in_sign": 27.333880933
   },
   "Saturn": {
-    "longitude": 49.357063385,
+    "longitude": 49.439198908,
     "sign": "Taurus",
-    "nadiamsa_600_index": 388,
-    "degree_in_sign": 19.357063385
+    "nadiamsa_600_index": 389,
+    "degree_in_sign": 19.439198908
   },
   "Rahu": {
-    "longitude": 33.487612574,
+    "longitude": 33.569748098,
     "sign": "Taurus",
-    "nadiamsa_600_index": 70,
-    "degree_in_sign": 3.487612574
+    "nadiamsa_600_index": 72,
+    "degree_in_sign": 3.569748098
   },
   "Ketu": {
-    "longitude": 213.487612574,
+    "longitude": 213.569748098,
     "sign": "Scorpio",
-    "nadiamsa_600_index": 70,
-    "degree_in_sign": 3.487612574
+    "nadiamsa_600_index": 72,
+    "degree_in_sign": 3.569748098
   }
 }

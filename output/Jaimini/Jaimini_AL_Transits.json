@@ -8,6 +8,13 @@
       ],
       "Is_Favorable": true
     },
+    "Moon": {
+      "House_From_AL": 12,
+      "Effects": [
+        "Favorable Moon (Transit in 12H from AL): Fruitful emotional and material period."
+      ],
+      "Is_Favorable": true
+    },
     "Jupiter": {
       "House_From_AL": 4,
       "Effects": [

@@ -22,9 +22,10 @@
   },
   "system_5_prashna_lagna_strength": {
     "prashna_lagna": "Vrischika (Scorpio)",
-    "moon_sign": "Makara (Capricorn)",
+    "moon_sign": "Kumbha (Aquarius)",
     "benefics_in_kendra": [
-      "Mercury"
+      "Mercury",
+      "Moon"
     ],
     "benefics_in_trikona": [
       "Venus"
@@ -35,12 +36,13 @@
     "are_malefics_contained": false
   },
   "system_6_prashna_verdict": {
-    "score": 3,
+    "score": 4,
     "max_score": 6,
-    "verdict": "MODERATELY FAVORABLE \u2014 outcome possible with effort",
+    "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
-      "Ida Nadi active \u2014 favorable for gentle queries"
+      "Ida Nadi active \u2014 favorable for gentle queries",
+      "Moon in 4th from Lagna (Kendra) \u2014 strong Prashna chart"
     ]
   },
   "reference_house_meanings": {

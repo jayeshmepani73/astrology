@@ -2643,6 +2643,9 @@ def main():
                 "House_Significators": kp_house_significators,
                 "Planetary_Significators": kp_planetary_sigs,
                 "significators": kp_sigs_raw,
+                "Cusps": kp_cusps,
+                "Cusps_Detailed": kp_cusps_detailed,
+                "Planetary_Details": kp_sub_lords,
             },
             tajika_data=sahams_val,
             jaimini_data={
