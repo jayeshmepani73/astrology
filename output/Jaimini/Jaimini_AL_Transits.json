@@ -1,20 +1,6 @@
 {
   "Arudha_Lagna_Sign": "Pisces",
   "Transits": {
-    "Sun": {
-      "House_From_AL": 1,
-      "Effects": [
-        "Sun in Trines (Transit in 1H from AL): Energizes the Arudha, bringing focus and authority."
-      ],
-      "Is_Favorable": true
-    },
-    "Moon": {
-      "House_From_AL": 12,
-      "Effects": [
-        "Favorable Moon (Transit in 12H from AL): Fruitful emotional and material period."
-      ],
-      "Is_Favorable": true
-    },
     "Jupiter": {
       "House_From_AL": 4,
       "Effects": [

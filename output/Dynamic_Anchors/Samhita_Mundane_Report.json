@@ -1,20 +1,20 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-03-16 23:07:14.081386",
+  "timestamp": "2026-04-26 19:12:11.772720",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
-    "is_solar_point_active": true,
+    "is_solar_point_active": false,
     "total_active_planetary_wars": 1
   },
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
-      "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 24,
+      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
+      "nakshatra_idx": 0,
       "hierarchical_affected_regions": {
-        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
-        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
-        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+        "global_regions": "Southern Hemisphere, South America, Southern Africa",
+        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
+        "local_regions": "Tamil Nadu, Kerala, Karnataka"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "East (P\u016brva)",
-      "nakshatra_idx": 22,
+      "kurma_direction": "North-West (V\u0101yavya)",
+      "nakshatra_idx": 9,
       "hierarchical_affected_regions": {
-        "global_regions": "Eastern Hemisphere, East Asia, Far East",
-        "national_regions": "China, Japan, Koreas, Eastern Russia",
-        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -47,12 +47,12 @@
     },
     {
       "planet": "Mars",
-      "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 23,
+      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
+      "nakshatra_idx": 26,
       "hierarchical_affected_regions": {
-        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
-        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
-        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+        "global_regions": "Southern Hemisphere, South America, Southern Africa",
+        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
+        "local_regions": "Tamil Nadu, Kerala, Karnataka"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -66,12 +66,12 @@
     },
     {
       "planet": "Mercury",
-      "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 23,
+      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
+      "nakshatra_idx": 26,
       "hierarchical_affected_regions": {
-        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
-        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
-        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+        "global_regions": "Southern Hemisphere, South America, Southern Africa",
+        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
+        "local_regions": "Tamil Nadu, Kerala, Karnataka"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 26,
+      "kurma_direction": "South-West (Nair\u1e5btha)",
+      "nakshatra_idx": 2,
       "hierarchical_affected_regions": {
-        "global_regions": "Southern Hemisphere, South America, Southern Africa",
-        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
-        "local_regions": "Tamil Nadu, Kerala, Karnataka"
+        "global_regions": "South-Western borders, South-West Africa",
+        "national_regions": "Brazil, Argentina, West African nations",
+        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -162,7 +162,7 @@
     {
       "planet": "Ketu",
       "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 10,
+      "nakshatra_idx": 9,
       "hierarchical_affected_regions": {
         "global_regions": "North-Western vast lands, Northern Europe, Greenland",
         "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
@@ -181,16 +181,15 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Indra",
-    "mandala_omens": "Thunder without rain, rainbow at night",
-    "mandala_effect": "Destruction of elitist structures, harm to leaders",
+    "current_mandala": "Varu\u1e47a",
+    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
+    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
     "planetary_triggers": [
-      "Mars in Airy Sign",
       "Rahu in Airy Sign",
       "Jupiter in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
-    "planetary_pressure_score": 1.5
+    "planetary_pressure_score": 1.0
   },
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
@@ -233,35 +232,16 @@
       "type": "Amsumardana",
       "planets": [
         "Mars",
-        "Mercury"
+        "Saturn"
       ],
-      "victor": "Mercury",
+      "victor": "Mars",
       "victory_reason": "Higher Northern Latitude",
       "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 1.7912
+      "separation_deg": 4.3324
     }
   ],
   "eclipse_potential_analysis": {
-    "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 5",
-    "sign": "M\u012bna",
-    "severity": "Severe",
-    "malefic_stress_level": 1,
-    "active_stressors": [
-      "Saturn in critical aspect (7.51 deg)"
-    ],
-    "affected_regions": [
-      "K\u0101\u015bm\u012bra",
-      "C\u012bna"
-    ],
-    "affected_peoples": [
-      "Fishermen",
-      "Ascetics"
-    ],
-    "affected_crops": [
-      "Aquatic produce"
-    ],
-    "general_effect": "Maritime disasters, ascetic suffering",
-    "remedy_note": "Donations of specialized grains recommended for the affected sign."
+    "status": "No active solar eclipse configuration"
   },
   "jupiter_saturn_junction": "Inactive"
 }

@@ -3,14 +3,14 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Highly Auspicious (Unobstructed)",
+  "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 28,
-    "nakshatra": "Dhanishtha",
+    "tithi": 11,
+    "nakshatra": "Magha",
     "hora_lord": "Venus",
-    "malefic_count": 0
+    "malefic_count": 1
   },
   "details": [
-    "Astrological conditions are pure, securing the omen's blessing."
+    "Nakshatra (Magha) is of fierce/dreadful nature."
   ]
 }

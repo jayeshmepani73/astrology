@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 7,
-    "prashna_lagna_name": "Vrischika (Scorpio)",
-    "chhatra_rashi_idx": 1,
-    "chhatra_rashi_name": "Vrishabha (Taurus)",
+    "prashna_lagna_idx": 6,
+    "prashna_lagna_name": "Tula (Libra)",
+    "chhatra_rashi_idx": 0,
+    "chhatra_rashi_name": "Mesha (Aries)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -21,19 +21,19 @@
     "success_probability": "High for constructive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Vrischika (Scorpio)",
-    "moon_sign": "Kumbha (Aquarius)",
-    "benefics_in_kendra": [
-      "Mercury",
-      "Moon"
-    ],
+    "prashna_lagna": "Tula (Libra)",
+    "moon_sign": "Simha (Leo)",
+    "benefics_in_kendra": [],
     "benefics_in_trikona": [
-      "Venus"
+      "Jupiter"
     ],
-    "malefics_in_dusthana": [],
+    "malefics_in_dusthana": [
+      "Saturn",
+      "Mars"
+    ],
     "lagna_lord_dignity": "Unknown",
     "is_lagna_strong": true,
-    "are_malefics_contained": false
+    "are_malefics_contained": true
   },
   "system_6_prashna_verdict": {
     "score": 4,
@@ -41,8 +41,8 @@
     "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
-      "Ida Nadi active \u2014 favorable for gentle queries",
-      "Moon in 4th from Lagna (Kendra) \u2014 strong Prashna chart"
+      "Malefics contained in Dusthana \u2014 obstacles controlled",
+      "Ida Nadi active \u2014 favorable for gentle queries"
     ]
   },
   "reference_house_meanings": {
