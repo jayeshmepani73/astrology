@@ -464,7 +464,7 @@ def main():
     # -------------------------------------------------------------------------
     print("[6/10] Calculating KP System (Significators)...")
     from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators
-    import swisseph as swe
+    from astronomy import swisseph_ffi_compat as swe
     from astrology.core import normalize
     from astrology.constants import SWISSEPH_PLANET_IDS
     from astrology.horoscope.bhava_chalit import get_house_planet_mapping
@@ -675,7 +675,7 @@ def main():
 
     # Need Varsha Chart details (Planets at entry time)
     # Re-calc planets for exact entry time
-    import swisseph as swe  # Ensure swe avail
+    from astronomy import swisseph_ffi_compat as swe  # Ensure swe avail
 
     # Helper to get full chart for varsha time
     def get_varsha_chart(dt):
@@ -1328,7 +1328,7 @@ def main():
             "Configuration": {
                 "Ayanamsa": "Lahiri (Chitrapaksha)",
                 "Ayanamsa_Degree": f"{ayanamsa_val:.6f}",
-                "Calculation_Engine": "Swiss Ephemeris (pyswisseph)",
+                "Calculation_Engine": "Swiss Ephemeris (swisseph-ffi)",
             },
         },
     )

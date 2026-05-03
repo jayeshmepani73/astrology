@@ -1,6 +1,6 @@
-import swisseph as swe
 import datetime
 import pytz
+from astronomy import swisseph_ffi_compat as swe
 from astrology.constants import PLANETS_LIST, SIDM_MAP, SWISSEPH_PLANET_IDS as PLANETS
 
 # ==============================================================================

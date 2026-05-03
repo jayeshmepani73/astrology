@@ -2,7 +2,7 @@
 Centralized constants for the Astrology & Astronomy Engine.
 """
 
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 # ==============================================================================
 # BASIC LISTS

@@ -1,6 +1,6 @@
 import datetime
 from astronomy.ephemeris import get_planets
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 from astrology.panchanga.panchanga import (
     get_karana,

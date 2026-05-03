@@ -32,10 +32,9 @@ import astrology.nadi.engine as nadi_engine
 import astrology.nadi.transits as nadi_transits
 import astrology.bhrigu.engine as bhrigu_engine
 import astrology.horoscope.horoscope as horoscope_profile
-import astrology.horoscope.vastu_math as vastu_engine
 import astrology.strengths.shadbala as shadbala_engine
 import astrology.yogas.engine as yoga_engine
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 # 9. Knowledge Base Integration (Loss-less Synthesis)
 try:
@@ -337,7 +336,7 @@ class MasterMarriageEngine:
                     return None
 
                 def _cast_age(v: float) -> Any:
-                    return int(round(v)) if abs(v - round(v)) < 1e-9 else round(v, 6)
+                    return v
 
                 return (_cast_age(cs), _cast_age(ce))
             except Exception:
@@ -2197,7 +2196,7 @@ class MasterMarriageEngine:
             return {
                 "Status": "Skipped",
                 "Reason": pw.get("reason", "Outside configured age window."),
-                "Config": {"Reference_Point": "Vivaha_Saham", "Reference_Longitude_Deg": round(vivah_saham_lon, 6)}
+                "Config": {"Reference_Point": "Vivaha_Saham", "Reference_Longitude_Deg": vivah_saham_lon}
             }
         start_dt, end_dt = self._prediction_window_dates()
         if not (start_dt and end_dt):
@@ -2250,7 +2249,7 @@ class MasterMarriageEngine:
                         "From": win_start.isoformat(),
                         "To": current_dt.isoformat(),
                         "Peak_Exact_UTC": best_dt.isoformat() if best_dt else None,
-                        "Minimum_Orb_Deg": round(best_orb, 6),
+                        "Minimum_Orb_Deg": best_orb,
                     })
                     win_start = None
                     best_orb = 999.0
@@ -2264,13 +2263,13 @@ class MasterMarriageEngine:
                     "From": win_start.isoformat(),
                     "To": end_dt.isoformat(),
                     "Peak_Exact_UTC": best_dt.isoformat() if best_dt else None,
-                    "Minimum_Orb_Deg": round(best_orb, 6),
+                    "Minimum_Orb_Deg": best_orb,
                 })
 
         return {
             "Config": {
                 "Reference_Point": "Vivaha_Saham",
-                "Reference_Longitude_Deg": round(vivah_saham_lon, 6),
+                "Reference_Longitude_Deg": vivah_saham_lon,
                 "Sidereal_Mode": "Lahiri",
                 "Orb_Deg": orb_deg,
                 "Sampling_Step_Hours": step_hours,
@@ -2466,7 +2465,7 @@ class MasterMarriageEngine:
         # BUILD ACTUAL KP OUTPUT
         # ==========================================
         result["7th_Cusp_Analysis"] = {
-            "Longitude": round(cusp_7_lon, 6),
+            "Longitude": cusp_7_lon,
             "Sign": ZODIAC_SIGNS[cusp_7_sign],
             "Nakshatra": NAKSHATRA_NAMES[cusp_7_nak] if cusp_7_nak < 27 else "Unknown",
             "Nakshatra_Lord": cusp_7_nak_lord,

@@ -46,13 +46,13 @@ def get_time_diff_minutes_precise(target_dt, reference_dt) -> float:
 
 
 def r9(x):
-    """Round to 9 decimal places for consistent precision."""
-    return round(float(x), 9)
+    """Return numeric values without applying project-level precision rounding."""
+    return float(x)
 
 
 def to_dms(deg):
     """Convert decimal degrees to degrees-minutes-seconds string."""
     d = int(deg)
     m = int((deg - d) * 60)
-    s = round((deg - d - m / 60) * 3600, 2)
+    s = (deg - d - m / 60) * 3600
     return f"{d}° {m}' {s}\""

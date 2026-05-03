@@ -18,14 +18,14 @@ References (traceable):
               Jupiter & Mercury taken in full, others taken as 1/4).
 
 All angles are in degrees in [0, 360).
-All numeric outputs are rounded to 9 decimals (round(x, 9)) where appropriate.
+Numeric outputs are returned without applying project-level precision rounding.
 """
 
 from __future__ import annotations
 
 from typing import Dict, List, Tuple, Any
 import math
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
 from astrology.core import normalize  # normalize(angle)->0..360

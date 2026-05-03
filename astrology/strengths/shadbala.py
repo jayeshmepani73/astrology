@@ -14,7 +14,7 @@ from typing import Dict, Any, Tuple, List
 import math
 import datetime
 from zoneinfo import ZoneInfo
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 from astrology.constants import (
     ZODIAC_SIGNS, SIGN_LORDS, NAISARGIKA_BALA_VALUES, 

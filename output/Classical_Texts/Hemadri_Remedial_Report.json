@@ -26,7 +26,7 @@
     },
     {
       "planet": "Moon",
-      "shadbala_value": 504.803343565,
+      "shadbala_value": 504.803343564,
       "shadbala_threshold": 360.0,
       "house_placement": 10,
       "severity": "NONE",
@@ -43,7 +43,7 @@
         "mantra_count": 11000
       },
       "logic_trace": [
-        "Shadbala(504.803343565) < Threshold(360.0) = False",
+        "Shadbala(504.803343564) < Threshold(360.0) = False",
         "House(10) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
@@ -98,7 +98,7 @@
     },
     {
       "planet": "Jupiter",
-      "shadbala_value": 506.333857153,
+      "shadbala_value": 506.333857152,
       "shadbala_threshold": 390.0,
       "house_placement": 4,
       "severity": "NONE",
@@ -115,14 +115,14 @@
         "mantra_count": 19000
       },
       "logic_trace": [
-        "Shadbala(506.333857153) < Threshold(390.0) = False",
+        "Shadbala(506.333857152) < Threshold(390.0) = False",
         "House(4) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Venus",
-      "shadbala_value": 484.666430855,
+      "shadbala_value": 484.666430854,
       "shadbala_threshold": 330.0,
       "house_placement": 7,
       "severity": "NONE",
@@ -139,14 +139,14 @@
         "mantra_count": 16000
       },
       "logic_trace": [
-        "Shadbala(484.666430855) < Threshold(330.0) = False",
+        "Shadbala(484.666430854) < Threshold(330.0) = False",
         "House(7) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Saturn",
-      "shadbala_value": 247.046495663,
+      "shadbala_value": 247.046495664,
       "shadbala_threshold": 300.0,
       "house_placement": 3,
       "severity": "MODERATE",
@@ -163,7 +163,7 @@
         "mantra_count": 23000
       },
       "logic_trace": [
-        "Shadbala(247.046495663) < Threshold(300.0) = True",
+        "Shadbala(247.046495664) < Threshold(300.0) = True",
         "House(3) in Dusthana{8, 12, 6} = False",
         "DECISION: Weak but NOT Dusthana -> MODERATE -> Dana + Mantra"
       ]

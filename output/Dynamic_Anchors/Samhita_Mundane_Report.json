@@ -1,16 +1,16 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-04-26 19:12:11.772720",
+  "timestamp": "2026-05-03 12:08:21.723696",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
-    "total_active_planetary_wars": 1
+    "total_active_planetary_wars": 0
   },
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
       "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 0,
+      "nakshatra_idx": 1,
       "hierarchical_affected_regions": {
         "global_regions": "Southern Hemisphere, South America, Southern Africa",
         "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 9,
+      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
+      "nakshatra_idx": 16,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -67,7 +67,7 @@
     {
       "planet": "Mercury",
       "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 26,
+      "nakshatra_idx": 0,
       "hierarchical_affected_regions": {
         "global_regions": "Southern Hemisphere, South America, Southern Africa",
         "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
@@ -105,7 +105,7 @@
     {
       "planet": "Venus",
       "kurma_direction": "South-West (Nair\u1e5btha)",
-      "nakshatra_idx": 2,
+      "nakshatra_idx": 3,
       "hierarchical_affected_regions": {
         "global_regions": "South-Western borders, South-West Africa",
         "national_regions": "Brazil, Argentina, West African nations",
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "Agni",
+    "mandala_omens": "Fiery skies, meteors, glowing horizons",
+    "mandala_effect": "Fires, drought, military conflict, royal unrest",
     "planetary_triggers": [
       "Rahu in Airy Sign",
       "Jupiter in Airy Sign"
@@ -226,20 +226,7 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [
-    {
-      "is_yuddha": true,
-      "type": "Amsumardana",
-      "planets": [
-        "Mars",
-        "Saturn"
-      ],
-      "victor": "Mars",
-      "victory_reason": "Higher Northern Latitude",
-      "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 4.3324
-    }
-  ],
+  "active_planetary_wars": [],
   "eclipse_potential_analysis": {
     "status": "No active solar eclipse configuration"
   },

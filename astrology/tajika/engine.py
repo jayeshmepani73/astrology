@@ -146,12 +146,12 @@ def calculate_panchavargiya_bala(planets, asc_lon):
             else ("Medium" if tot <= 10 else ("Full" if tot <= 15 else "Extraordinary"))
         )
         out[p] = {
-            "Kshetra": round(kshetra, 2),
-            "Uchcha": round(uchcha, 2),
-            "Hadda": round(hadda, 2),
-            "Drekkana": round(drekkana, 2),
-            "Navamsa": round(navamsa, 2),
-            "Total": round(tot, 2),
+            "Kshetra": kshetra,
+            "Uchcha": uchcha,
+            "Hadda": hadda,
+            "Drekkana": drekkana,
+            "Navamsa": navamsa,
+            "Total": tot,
             "Class": cls,
         }
     return out
@@ -345,7 +345,7 @@ def calculate_yogini_annual_dasha(moon_lon):
 
 
 def calculate_varshpravesh(birth_data, target_year):
-    import swisseph as swe
+    from astronomy import swisseph_ffi_compat as swe
     from datetime import timedelta
     from config import AYANAMSA
     from astrology.constants import SIDM_MAP

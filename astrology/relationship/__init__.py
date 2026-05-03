@@ -20,6 +20,9 @@ Uses existing output data from main.py exporters.
 
 from .master_engine import MasterMarriageEngine
 
+MarriagePredictionEngine = MasterMarriageEngine
+
 __all__ = [
-    "MasterMarriageEngine"
+    "MasterMarriageEngine",
+    "MarriagePredictionEngine",
 ]

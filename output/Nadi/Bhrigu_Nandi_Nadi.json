@@ -30,32 +30,32 @@
     ]
   },
   "Moon": {
-    "transit_sign": "Leo",
+    "transit_sign": "Scorpio",
     "transit_type": "fast",
     "links": [
       {
-        "type": "Conjunction (1)",
-        "natal_planet": "Sun",
-        "sign": "Leo",
-        "desc": "Transit Moon is with Natal Sun."
-      },
-      {
-        "type": "Conjunction (1)",
-        "natal_planet": "Mars",
-        "sign": "Leo",
-        "desc": "Transit Moon is with Natal Mars."
-      },
-      {
-        "type": "2nd House (Next)",
-        "natal_planet": "Mercury",
-        "sign": "Virgo",
-        "desc": "Transit Moon is moving towards Natal Mercury."
+        "type": "Trine (5/9)",
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Moon connects to Natal Jupiter."
       },
       {
         "type": "12th House (Prev)",
-        "natal_planet": "Jupiter",
-        "sign": "Cancer",
-        "desc": "Transit Moon is supported by/leaving Natal Jupiter."
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Moon is supported by/leaving Natal Venus."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Moon aspects Natal Rahu."
+      },
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Ketu",
+        "sign": "Scorpio",
+        "desc": "Transit Moon is with Natal Ketu."
       }
     ]
   },
@@ -84,26 +84,32 @@
     ]
   },
   "Mercury": {
-    "transit_sign": "Pisces",
+    "transit_sign": "Aries",
     "transit_type": "fast",
     "links": [
       {
+        "type": "Trine (5/9)",
+        "natal_planet": "Sun",
+        "sign": "Leo",
+        "desc": "Transit Mercury connects to Natal Sun."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Mercury connects to Natal Mars."
+      },
+      {
         "type": "Opposition (7)",
-        "natal_planet": "Mercury",
-        "sign": "Virgo",
-        "desc": "Transit Mercury aspects Natal Mercury."
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Mercury aspects Natal Venus."
       },
       {
-        "type": "Trine (5/9)",
-        "natal_planet": "Jupiter",
-        "sign": "Cancer",
-        "desc": "Transit Mercury connects to Natal Jupiter."
-      },
-      {
-        "type": "Trine (5/9)",
-        "natal_planet": "Ketu",
-        "sign": "Scorpio",
-        "desc": "Transit Mercury connects to Natal Ketu."
+        "type": "2nd House (Next)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Mercury is moving towards Natal Rahu."
       }
     ]
   },

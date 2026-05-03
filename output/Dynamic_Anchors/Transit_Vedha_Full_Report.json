@@ -31,13 +31,13 @@
   "Mercury": {
     "has_vedha": true,
     "vedha_planets": [
-      "Venus"
+      "Mercury"
     ],
     "vedha_houses": [
-      10
+      9
     ],
     "is_vipreet": false,
-    "result": "Vedha present from Venus in houses [10]. Transit results obstructed."
+    "result": "Vedha present from Mercury in houses [9]. Transit results obstructed."
   },
   "Jupiter": {
     "has_vedha": true,

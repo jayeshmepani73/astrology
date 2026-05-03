@@ -18,6 +18,14 @@
 
 ---
 
+In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique swe.* symbols via swisseph-ffi:
+
+  - 10 functions: calc_ut, day_of_week, get_ayanamsa_ut, get_sid_mode, houses, julday, revjul, rise_trans, set_sid_mode, time_equ
+  - 23 constants: BIT_DISC_CENTER, CALC_RISE, CALC_SET, FLG_EQUATORIAL, FLG_HELCTR, FLG_SIDEREAL, FLG_SPEED, FLG_SWIEPH, GREG_CAL, HELIO, JUPITER, MARS,
+    MEAN_NODE, MERCURY, MOON, SATURN, SIDM_FAGAN_BRADLEY, SIDM_KRISHNAMURTI, SIDM_LAHIRI, SIDM_RAMAN, SIDM_USER, SUN, VENUS
+
+---
+
 ## 1. Astronomy Module
 
 The `astronomy` module handles fundamental astronomical interactions, acting as the primary bridge to the Swiss Ephemeris (`swisseph`) for planetary positions and `astral` for geographical sun timings.

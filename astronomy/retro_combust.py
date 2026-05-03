@@ -13,7 +13,7 @@ Sources:
 - Wikipedia Vakri grahas, Sri Garuda combustion references
 """
 
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 from astronomy.ephemeris import normalize
 
 def minimal_angular_separation(a, b):

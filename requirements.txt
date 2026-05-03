@@ -1,4 +1,3 @@
-pyswisseph
+swisseph-ffi
 pytz
-astral
 python-dateutil

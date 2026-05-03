@@ -10,16 +10,16 @@
       "planetary_positions": [
         {
           "planet": "Asc",
-          "longitude": "54\u00b0 31' 8.33\"",
-          "degree": "2\u00b0 18' 13.21\"",
+          "longitude": "54\u00b0 31' 8.325793361515066\"",
+          "degree": "2\u00b0 18' 13.212693784244077\"",
           "nakshatra": "Mrigashira",
           "pada": 1,
           "nakshalord": "Mars"
         },
         {
           "planet": "Artha Prahara",
-          "longitude": "99\u00b0 51' 45.21\"",
-          "degree": "7\u00b0 48' 3.33\"",
+          "longitude": "99\u00b0 49' 33.78128933447107\"",
+          "degree": "7\u00b0 13' 0.5006293515361637\"",
           "nakshatra": "Pushya",
           "pada": 2,
           "nakshalord": "Saturn"
@@ -32,8 +32,8 @@
       "planetary_positions": [
         {
           "planet": "Mercury",
-          "longitude": "169\u00b0 9' 4.53\"",
-          "degree": "6\u00b0 25' 12.42\"",
+          "longitude": "169\u00b0 9' 4.526302929386949\"",
+          "degree": "6\u00b0 25' 12.420846870190804\"",
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
@@ -58,8 +58,8 @@
         },
         {
           "planet": "Venus",
-          "longitude": "192\u00b0 31' 44.23\"",
-          "degree": "20\u00b0 27' 47.68\"",
+          "longitude": "192\u00b0 31' 44.23008399679911\"",
+          "degree": "20\u00b0 27' 47.681343948788665\"",
           "nakshatra": "Svati",
           "pada": 2,
           "nakshalord": "Rahu",
@@ -84,8 +84,8 @@
         },
         {
           "planet": "Mrityu",
-          "longitude": "80\u00b0 32' 25.66\"",
-          "degree": "28\u00b0 38' 50.59\"",
+          "longitude": "80\u00b0 31' 32.5345442968533\"",
+          "degree": "28\u00b0 24' 40.55270874965564\"",
           "nakshatra": "Punarvasu",
           "pada": 1,
           "nakshalord": "Jupiter"
@@ -98,8 +98,8 @@
       "planetary_positions": [
         {
           "planet": "Sun",
-          "longitude": "149\u00b0 48' 36.79\"",
-          "degree": "26\u00b0 57' 48.57\"",
+          "longitude": "149\u00b0 48' 36.78586477660231\"",
+          "degree": "26\u00b0 57' 48.57383642563961\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun",
@@ -139,16 +139,16 @@
         },
         {
           "planet": "Dhuma",
-          "longitude": "283\u00b0 8' 36.79\"",
-          "degree": "0\u00b0 17' 48.57\"",
+          "longitude": "283\u00b0 8' 36.785864656617385\"",
+          "degree": "0\u00b0 17' 48.57383450587807\"",
           "nakshatra": "Shravana",
           "pada": 1,
           "nakshalord": "Moon"
         },
         {
           "planet": "Indrachapa",
-          "longitude": "103\u00b0 8' 36.79\"",
-          "degree": "0\u00b0 17' 48.57\"",
+          "longitude": "103\u00b0 8' 36.785864656617385\"",
+          "degree": "0\u00b0 17' 48.57383450587807\"",
           "nakshatra": "Pushya",
           "pada": 3,
           "nakshalord": "Saturn",
@@ -157,14 +157,6 @@
             "Rainbow"
           ],
           "alias": "Kodanda"
-        },
-        {
-          "planet": "Vighati Lagna",
-          "longitude": "239\u00b0 37' 51.7\"",
-          "degree": "24\u00b0 5' 47.23\"",
-          "nakshatra": "Jyeshtha",
-          "pada": 4,
-          "nakshalord": "Mercury"
         }
       ]
     },
@@ -174,8 +166,8 @@
       "planetary_positions": [
         {
           "planet": "Jupiter",
-          "longitude": "105\u00b0 42' 11.79\"",
-          "degree": "11\u00b0 15' 8.64\"",
+          "longitude": "105\u00b0 42' 11.78973179108782\"",
+          "degree": "11\u00b0 15' 8.635708657402574\"",
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
@@ -201,16 +193,16 @@
         },
         {
           "planet": "Kaala",
-          "longitude": "38\u00b0 41' 54.81\"",
-          "degree": "19\u00b0 10' 37.02\"",
+          "longitude": "38\u00b0 43' 45.5342632688041\"",
+          "degree": "19\u00b0 40' 8.548212300866131\"",
           "nakshatra": "Krittika",
           "pada": 4,
           "nakshalord": "Sun"
         },
         {
           "planet": "Mandi",
-          "longitude": "16\u00b0 25' 5.43\"",
-          "degree": "22\u00b0 41' 26.9\"",
+          "longitude": "16\u00b0 28' 40.99512200618673\"",
+          "degree": "23\u00b0 38' 55.92195209898829\"",
           "nakshatra": "Bharani",
           "pada": 1,
           "nakshalord": "Venus",
@@ -218,19 +210,25 @@
             "Manda",
             "Yamaputra"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "house": 5,
+      "rashi": "Capricorn",
+      "planetary_positions": [
         {
           "planet": "Pranapada",
-          "longitude": "83\u00b0 47' 53.78\"",
-          "degree": "20\u00b0 46' 20.48\"",
+          "longitude": "85\u00b0 44' 20.437664774508633\"",
+          "degree": "21\u00b0 49' 27.002636392135226\"",
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"
         },
         {
           "planet": "Pranapada Lagna",
-          "longitude": "83\u00b0 47' 53.78\"",
-          "degree": "20\u00b0 46' 20.48\"",
+          "longitude": "85\u00b0 44' 20.437664774508633\"",
+          "degree": "21\u00b0 49' 27.002636392135226\"",
           "nakshatra": "Punarvasu",
           "pada": 2,
           "nakshalord": "Jupiter"
@@ -238,18 +236,13 @@
       ]
     },
     {
-      "house": 5,
-      "rashi": "Capricorn",
-      "planetary_positions": []
-    },
-    {
       "house": 6,
       "rashi": "Aquarius",
       "planetary_positions": [
         {
           "planet": "Saturn",
-          "longitude": "64\u00b0 38' 3.37\"",
-          "degree": "14\u00b0 8' 54.0\"",
+          "longitude": "64\u00b0 38' 3.3747974373183\"",
+          "degree": "14\u00b0 8' 53.9967589970911\"",
           "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
@@ -283,28 +276,25 @@
       "rashi": "Pisces",
       "planetary_positions": [
         {
-          "planet": "Gulika",
-          "longitude": "359\u00b0 58' 53.2\"",
-          "degree": "29\u00b0 42' 11.26\"",
-          "nakshatra": "Revati",
-          "pada": 4,
-          "nakshalord": "Mercury",
-          "aliases": [
-            "Kshana"
-          ]
+          "planet": "Vighati Lagna",
+          "longitude": "268\u00b0 44' 31.562864736188388\"",
+          "degree": "9\u00b0 52' 25.005835779011143\"",
+          "nakshatra": "Uttara Ashadha",
+          "pada": 1,
+          "nakshalord": "Sun"
         },
         {
           "planet": "Bhava Lagna",
-          "longitude": "44\u00b0 30' 34.64\"",
-          "degree": "22\u00b0 9' 14.17\"",
+          "longitude": "44\u00b0 36' 23.96845477664109\"",
+          "degree": "23\u00b0 42' 23.49527642625633\"",
           "nakshatra": "Rohini",
           "pada": 2,
           "nakshalord": "Moon"
         },
         {
           "planet": "Indu Lagna",
-          "longitude": "155\u00b0 41' 50.26\"",
-          "degree": "1\u00b0 9' 24.21\"",
+          "longitude": "155\u00b0 41' 50.262824427900284\"",
+          "degree": "1\u00b0 9' 24.20519084640548\"",
           "nakshatra": "Uttara Phalguni",
           "pada": 3,
           "nakshalord": "Sun"
@@ -314,7 +304,19 @@
     {
       "house": 8,
       "rashi": "Aries",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Gulika",
+          "longitude": "0\u00b0 4' 2.1129750669649674\"",
+          "degree": "1\u00b0 4' 33.80760107143942\"",
+          "nakshatra": "Ashvini",
+          "pada": 1,
+          "nakshalord": "Ketu",
+          "aliases": [
+            "Kshana"
+          ]
+        }
+      ]
     },
     {
       "house": 9,
@@ -322,8 +324,8 @@
       "planetary_positions": [
         {
           "planet": "Mars",
-          "longitude": "137\u00b0 39' 15.3\"",
-          "degree": "12\u00b0 28' 4.82\"",
+          "longitude": "137\u00b0 39' 15.301210192283099\"",
+          "degree": "12\u00b0 28' 4.819363076530836\"",
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
@@ -358,8 +360,8 @@
       "planetary_positions": [
         {
           "planet": "Rahu",
-          "longitude": "48\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 14' 13.63\"",
+          "longitude": "48\u00b0 45' 53.35187967421007\"",
+          "degree": "0\u00b0 14' 13.630074787361067\"",
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
@@ -387,8 +389,8 @@
         },
         {
           "planet": "Ketu",
-          "longitude": "228\u00b0 45' 53.35\"",
-          "degree": "0\u00b0 14' 13.63\"",
+          "longitude": "228\u00b0 45' 53.35187967421007\"",
+          "degree": "0\u00b0 14' 13.630074787361067\"",
           "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
@@ -419,8 +421,8 @@
       "planetary_positions": [
         {
           "planet": "Moon",
-          "longitude": "275\u00b0 41' 50.26\"",
-          "degree": "1\u00b0 9' 24.21\"",
+          "longitude": "275\u00b0 41' 50.262824427900284\"",
+          "degree": "1\u00b0 9' 24.20519084640548\"",
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
@@ -454,8 +456,8 @@
         },
         {
           "planet": "Upaketu",
-          "longitude": "119\u00b0 48' 36.79\"",
-          "degree": "26\u00b0 57' 48.57\"",
+          "longitude": "119\u00b0 48' 36.78586477660231\"",
+          "degree": "26\u00b0 57' 48.57383642563961\"",
           "nakshatra": "Ashlesha",
           "pada": 4,
           "nakshalord": "Mercury",
@@ -465,32 +467,32 @@
         },
         {
           "planet": "Yama Ghantaka",
-          "longitude": "119\u00b0 18' 21.95\"",
-          "degree": "18\u00b0 53' 51.19\"",
+          "longitude": "119\u00b0 15' 1.0395062853376658\"",
+          "degree": "18\u00b0 0' 16.632100565402652\"",
           "nakshatra": "Ashlesha",
           "pada": 4,
           "nakshalord": "Mercury"
         },
         {
           "planet": "Hora Lagna",
-          "longitude": "299\u00b0 12' 32.49\"",
-          "degree": "17\u00b0 20' 39.76\"",
+          "longitude": "299\u00b0 24' 11.151044776270203\"",
+          "degree": "20\u00b0 26' 58.41671642032446\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
         },
         {
           "planet": "Ghati Lagna",
-          "longitude": "343\u00b0 18' 26.03\"",
-          "degree": "2\u00b0 54' 56.55\"",
+          "longitude": "343\u00b0 47' 32.69881477597667\"",
+          "degree": "10\u00b0 40' 43.18103641562643\"",
           "nakshatra": "Uttara Bhadrapada",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Saturn"
         },
         {
           "planet": "Sree Lagna",
-          "longitude": "298\u00b0 20' 45.42\"",
-          "degree": "3\u00b0 32' 6.75\"",
+          "longitude": "298\u00b0 20' 45.42211990799394\"",
+          "degree": "3\u00b0 32' 6.753918527902014\"",
           "nakshatra": "Dhanishtha",
           "pada": 2,
           "nakshalord": "Mars"
@@ -503,8 +505,8 @@
       "planetary_positions": [
         {
           "planet": "Vyatipata",
-          "longitude": "76\u00b0 51' 23.21\"",
-          "degree": "29\u00b0 42' 11.43\"",
+          "longitude": "76\u00b0 51' 23.2141353433827\"",
+          "degree": "29\u00b0 42' 11.42616549412212\"",
           "nakshatra": "Ardra",
           "pada": 4,
           "nakshalord": "Rahu",
@@ -514,8 +516,8 @@
         },
         {
           "planet": "Parivesha",
-          "longitude": "256\u00b0 51' 23.21\"",
-          "degree": "29\u00b0 42' 11.43\"",
+          "longitude": "256\u00b0 51' 23.2141353433827\"",
+          "degree": "29\u00b0 42' 11.42616549412212\"",
           "nakshatra": "Purva Ashadha",
           "pada": 2,
           "nakshalord": "Venus",

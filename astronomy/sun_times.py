@@ -1,7 +1,66 @@
 import datetime
 import pytz
-from astral import Observer
-from astral.sun import sun
+
+from astronomy import swisseph_ffi_compat as swe
+
+
+def _local_midnight_jd(date, tz):
+    local_midnight = tz.localize(datetime.datetime(date.year, date.month, date.day))
+    utc_dt = local_midnight.astimezone(pytz.UTC)
+    hour_decimal = utc_dt.hour + utc_dt.minute / 60.0 + utc_dt.second / 3600.0
+    return swe.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)
+
+
+def _jd_ut_to_datetime(jd_ut, tz):
+    year, month, day, hour = swe.revjul(jd_ut, swe.GREG_CAL)
+    whole_hour = int(hour)
+    minute_float = (hour - whole_hour) * 60.0
+    minute = int(minute_float)
+    second_float = (minute_float - minute) * 60.0
+    second = int(second_float)
+    microsecond = int((second_float - second) * 1_000_000.0)
+    if microsecond >= 1_000_000:
+        second += 1
+        microsecond -= 1_000_000
+    utc_dt = datetime.datetime(
+        year,
+        month,
+        day,
+        whole_hour,
+        minute,
+        second,
+        microsecond,
+        tzinfo=pytz.UTC,
+    )
+    return utc_dt.astimezone(tz)
+
+
+def _sun_event_for_date(date, tz, latitude, longitude, event_flag):
+    geopos = (longitude, latitude, 0.0)
+    local_start_jd = _local_midnight_jd(date, tz)
+    candidates = []
+
+    for offset in (-0.5, 0.0, 0.5):
+        retflag, tret = swe.rise_trans(
+            local_start_jd + offset,
+            swe.SUN,
+            event_flag,
+            geopos,
+            0.0,
+            0.0,
+            swe.FLG_SWIEPH,
+        )
+        if retflag < 0:
+            continue
+        event_dt = _jd_ut_to_datetime(tret[0], tz)
+        candidates.append(event_dt)
+
+    same_day = [event_dt for event_dt in candidates if event_dt.date() == date]
+    if same_day:
+        return min(same_day)
+    if candidates:
+        return min(candidates, key=lambda event_dt: abs((event_dt.date() - date).days))
+    raise RuntimeError("Swiss Ephemeris could not calculate the requested Sun event.")
 
 def get_sunrise_sunset(birth):
     """
@@ -9,11 +68,23 @@ def get_sunrise_sunset(birth):
     Returns (sunrise, sunset) as timezone-aware datetime objects.
     """
     tz = pytz.timezone(birth["timezone"])
-    observer = Observer(latitude=birth["latitude"], longitude=birth["longitude"])
     date = datetime.date(birth["year"], birth["month"], birth["day"])
-    
-    s = sun(observer, date=date, tzinfo=tz)
-    return s["sunrise"], s["sunset"]
+
+    sunrise = _sun_event_for_date(
+        date,
+        tz,
+        float(birth["latitude"]),
+        float(birth["longitude"]),
+        swe.CALC_RISE,
+    )
+    sunset = _sun_event_for_date(
+        date,
+        tz,
+        float(birth["latitude"]),
+        float(birth["longitude"]),
+        swe.CALC_SET,
+    )
+    return sunrise, sunset
 
 def get_birth_datetime(birth):
     """
@@ -48,10 +119,15 @@ def get_interval_and_start(birth):
         start = sunrise
     else:
         # Night birth - need next day's sunrise
-        tz = pytz.timezone(birth["timezone"])
-        observer = Observer(latitude=birth["latitude"], longitude=birth["longitude"])
         next_day = datetime.date(birth["year"], birth["month"], birth["day"]) + datetime.timedelta(days=1)
-        next_sunrise = sun(observer, date=next_day, tzinfo=tz)["sunrise"]
+        tz = pytz.timezone(birth["timezone"])
+        next_sunrise = _sun_event_for_date(
+            next_day,
+            tz,
+            float(birth["latitude"]),
+            float(birth["longitude"]),
+            swe.CALC_RISE,
+        )
         
         interval = (next_sunrise - sunset).total_seconds()
         start = sunset

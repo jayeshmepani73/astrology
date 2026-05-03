@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 import datetime
 from astronomy.ephemeris import normalize
 from config import AYANAMSA
@@ -76,8 +76,8 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
                          hits.append({
                             "planet": planet_name,
                             "aspect": "Trine/Conjunct",
-                            "natal_degree": round(target_deg, 2),
-                            "current_degree": round(lon, 2),
+                            "natal_degree": target_deg,
+                            "current_degree": lon,
                             "date": hit_date
                         })
         

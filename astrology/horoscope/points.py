@@ -16,7 +16,7 @@ from astronomy.sun_times import (
 from config import AYANAMSA
 import datetime
 import math
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 
 # ==============================================================================
 # HELPERS
@@ -416,7 +416,7 @@ def get_28_nakshatra(longitude: float) -> dict:
         nk = "Abhijit"
     else:
         # Standard 27 calculation, but shift index if past Abhijit
-        standard_idx = int(round(lon, 9) / 13.333333333)
+        standard_idx = int(lon / 13.333333333)
         if standard_idx >= 21:  # Passed Uttarashadha (index 20)
             idx = standard_idx + 1
         else:

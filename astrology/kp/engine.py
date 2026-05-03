@@ -10,7 +10,7 @@ from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy.sun_times import get_sunrise_sunset
 from math import isclose
 import datetime
-import swisseph as swe
+from astronomy import swisseph_ffi_compat as swe
 from config import AYANAMSA
 
 # ==============================================================================
@@ -64,10 +64,10 @@ def kp_sub_and_sublord(lon_deg):
         "nakshatra_lord": star_lord, 
         "sub_lord": sub_lord, 
         "sub_sub_lord": ss_lord or VIMSHOTTARI_ORDER[(s_sub_idx+8)%9],
-        "degrees_in_nak": round(degrees_in_nak, 6), 
-        "minutes_in_nak": round(min_in_nak, 6), 
+        "degrees_in_nak": degrees_in_nak,
+        "minutes_in_nak": min_in_nak,
         "sub_index": sub_idx, 
-        "minutes_into_sub": round(min_into_sub, 6)
+        "minutes_into_sub": min_into_sub,
     }
 
 # ==============================================================================
@@ -262,7 +262,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     
     # Save current Ayanamsa mode to restore later (Default Lahiri)
     # swe.get_sid_mode() returns (method, ayan_t0, ayan_initial_value)
-    # But pyswisseph might not expose easy 'get'. We assume Lahiri is standard.
+    # The compatibility layer tracks the mode used by this application.
     
     j_start = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
     

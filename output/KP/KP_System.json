@@ -23,18 +23,18 @@
       ]
     },
     "retrograde_status": {
-      "Sun": false,
-      "Saturn": false,
-      "Venus": false,
-      "Mercury": true,
-      "Moon": false,
-      "Rahu": true,
       "Ketu": true,
-      "Mars": false
+      "Rahu": true,
+      "Moon": false,
+      "Mars": false,
+      "Venus": false,
+      "Saturn": false,
+      "Sun": false,
+      "Mercury": true
     },
     "ordered_candidates": [
-      "Rahu",
       "Ketu",
+      "Rahu",
       "Mars",
       "Venus",
       "Rahu",
@@ -52,10 +52,10 @@
       "nakshatra_lord": "Sun",
       "sub_lord": "Rahu",
       "sub_sub_lord": "Saturn",
-      "degrees_in_nak": 3.233815,
-      "minutes_in_nak": 194.028923,
+      "degrees_in_nak": 3.2338153829279577,
+      "minutes_in_nak": 194.02892297567746,
       "sub_index": 3,
-      "minutes_into_sub": 40.69559
+      "minutes_into_sub": 40.695589642344146
     },
     "Moon": {
       "sign_lord": "Saturn",
@@ -64,10 +64,10 @@
       "nakshatra_lord": "Sun",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Venus",
-      "degrees_in_nak": 9.120892,
-      "minutes_in_nak": 547.253539,
+      "degrees_in_nak": 9.12089231616443,
+      "minutes_in_nak": 547.2535389698658,
       "sub_index": 6,
-      "minutes_into_sub": 40.586872
+      "minutes_into_sub": 40.58687230319913
     },
     "Mars": {
       "sign_lord": "Sun",
@@ -76,10 +76,10 @@
       "nakshatra_lord": "Venus",
       "sub_lord": "Mars",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 4.411181,
-      "minutes_in_nak": 264.670845,
+      "degrees_in_nak": 4.411180756654545,
+      "minutes_in_nak": 264.6708453992727,
       "sub_index": 3,
-      "minutes_into_sub": 24.670845
+      "minutes_into_sub": 24.670845399272736
     },
     "Mercury": {
       "sign_lord": "Mercury",
@@ -88,10 +88,10 @@
       "nakshatra_lord": "Moon",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Jupiter",
-      "degrees_in_nak": 9.241521,
-      "minutes_in_nak": 554.491264,
+      "degrees_in_nak": 9.24152106019261,
+      "minutes_in_nak": 554.4912636115566,
       "sub_index": 5,
-      "minutes_into_sub": 87.824597
+      "minutes_into_sub": 87.82459694489
     },
     "Jupiter": {
       "sign_lord": "Moon",
@@ -100,10 +100,10 @@
       "nakshatra_lord": "Saturn",
       "sub_lord": "Jupiter",
       "sub_sub_lord": "Venus",
-      "degrees_in_nak": 12.460205,
-      "minutes_in_nak": 747.612321,
+      "degrees_in_nak": 12.460205345987546,
+      "minutes_in_nak": 747.6123207592527,
       "sub_index": 8,
-      "minutes_into_sub": 54.278987
+      "minutes_into_sub": 54.27898742591947
     },
     "Venus": {
       "sign_lord": "Venus",
@@ -112,10 +112,10 @@
       "nakshatra_lord": "Rahu",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 5.95255,
-      "minutes_in_nak": 357.152993,
+      "degrees_in_nak": 5.952549888266873,
+      "minutes_in_nak": 357.15299329601237,
       "sub_index": 3,
-      "minutes_into_sub": 3.81966
+      "minutes_into_sub": 3.8196599626789975
     },
     "Saturn": {
       "sign_lord": "Mercury",
@@ -124,10 +124,10 @@
       "nakshatra_lord": "Mars",
       "sub_lord": "Venus",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 11.391201,
-      "minutes_in_nak": 683.472072,
+      "degrees_in_nak": 11.391201197555937,
+      "minutes_in_nak": 683.4720718533562,
       "sub_index": 6,
-      "minutes_into_sub": 123.472072
+      "minutes_into_sub": 123.47207185335617
     },
     "Rahu": {
       "sign_lord": "Venus",
@@ -136,10 +136,10 @@
       "nakshatra_lord": "Moon",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Rahu",
-      "degrees_in_nak": 8.855084,
-      "minutes_in_nak": 531.305023,
+      "degrees_in_nak": 8.855083720399527,
+      "minutes_in_nak": 531.3050232239716,
       "sub_index": 5,
-      "minutes_into_sub": 64.638357
+      "minutes_into_sub": 64.63835655730497
     },
     "Ketu": {
       "sign_lord": "Mars",
@@ -148,10 +148,10 @@
       "nakshatra_lord": "Mercury",
       "sub_lord": "Ketu",
       "sub_sub_lord": "Mars",
-      "degrees_in_nak": 2.188417,
-      "minutes_in_nak": 131.305023,
+      "degrees_in_nak": 2.1884170537328487,
+      "minutes_in_nak": 131.30502322397092,
       "sub_index": 1,
-      "minutes_into_sub": 17.97169
+      "minutes_into_sub": 17.97168989063759
     },
     "Ascendant": {
       "sign_lord": "Venus",
@@ -160,10 +160,10 @@
       "nakshatra_lord": "Mars",
       "sub_lord": "Rahu",
       "sub_sub_lord": "Jupiter",
-      "degrees_in_nak": 1.27591,
-      "minutes_in_nak": 76.554588,
+      "degrees_in_nak": 1.2759098075348945,
+      "minutes_in_nak": 76.55458845209367,
       "sub_index": 1,
-      "minutes_into_sub": 29.887922
+      "minutes_into_sub": 29.887921785427004
     }
   },
   "House_Significators": {
