@@ -159,9 +159,9 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 376.70131785,
+      "minutes_since_sunrise": 378.008494717,
       "current_hour_block": 7,
-      "minutes_in_current_tattva": 16.70131785
+      "minutes_in_current_tattva": 18.008494717
     },
     "system_1_nadi_dominance": {
       "initial_at_sunrise": "Right (Pingala)",
@@ -272,7 +272,7 @@
       "mode": "Day",
       "yama_number": 2,
       "activity": "Eat",
-      "minutes_into_yama": 165.03131785,
+      "minutes_into_yama": 166.338494717,
       "yama_duration_min": 211.67
     }
   },
