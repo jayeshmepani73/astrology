@@ -139,4 +139,5 @@ cython_debug/
 # Project specific
 # output/
 *.log
-*.bspephe/
+*.bsp
+
