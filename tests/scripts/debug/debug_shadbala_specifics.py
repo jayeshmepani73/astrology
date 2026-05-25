@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 from astrology.shadbala import ShadbalaCalculator
 from astronomy.ephemeris import get_planets, get_ascendant
 from astronomy.time_utils import to_jd_utc

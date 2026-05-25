@@ -1,5 +1,5 @@
 from config import BIRTH
-import swisseph as swe
+from astronomy import jme_compat as swe
 from astronomy.time_utils import to_jd_utc
 from astronomy.ephemeris import to_dms
 

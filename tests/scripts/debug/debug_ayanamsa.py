@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 from astronomy.time_utils import to_jd_utc
 from config import BIRTH
 

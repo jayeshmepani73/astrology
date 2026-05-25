@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 import datetime
 import pytz
 

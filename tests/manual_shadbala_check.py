@@ -4,7 +4,7 @@ sys.path.append(os.getcwd())
 
 from astrology.shadbala import ShadbalaCalculator
 from astrology.constants import SHADBALA_GRAHAS
-import swisseph as swe
+from astronomy import jme_compat as swe
 
 def run_check():
     # Sample Test Case: 2024-01-01 12:00 UTC, Delh

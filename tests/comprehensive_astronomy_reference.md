@@ -9,11 +9,11 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 ---
 
 ## File: `astronomy/ephemeris.py`
-- **Purpose**: Core wrapper for the Swiss Ephemeris (`swisseph`). Translates local birth coordinates and times into precise sidereal planetary matrices.
+- **Purpose**: Core wrapper for the JPL Moshier Ephemeris (`jme_compat`). Translates local birth coordinates and times into precise sidereal planetary matrices.
 - **Imports**:
-  - `swisseph as swe`
+  - `from astronomy import jme_compat as swe`
   - `datetime`, `pytz`
-  - Constants from `astrology.constants`: `PLANETS_LIST`, `SIDM_MAP`, `SWISSEPH_PLANET_IDS as PLANETS`
+  - Constants from `astrology.constants`: `PLANETS_LIST`, `SIDM_MAP`, `JME_PLANET_IDS as PLANETS`
   - Core utilities from `astrology.core`: `normalize`, `to_dms`
 
 ### Function: `to_jd_utc(birth)`
@@ -100,9 +100,9 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 
 ## File: `astronomy/retro_combust.py`
 - **Purpose**: Identifies classical Vedic planetary states: Retrograde (Vakri), Stationary pausing, and Combustion (Astangata).
-- **Imports**: `swisseph as swe`, `normalize`, `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `SWISSEPH_PLANET_IDS`.
+- **Imports**: `from astronomy import jme_compat as swe`, `normalize`, `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `JME_PLANET_IDS`.
 - **Global Objects**:
-  - `PLANET_IDS`: A filtered dict of `SWISSEPH_PLANET_IDS` explicitly omitting the 'Sun' because combustion is measured relative to the Sun.
+  - `PLANET_IDS`: A filtered dict of `JME_PLANET_IDS` explicitly omitting the 'Sun' because combustion is measured relative to the Sun.
 
 ### Function: `minimal_angular_separation(a, b)`
 - **Parameters**: `a`, `b` (longitude degrees).

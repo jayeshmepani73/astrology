@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 
 def probe():
     swe.set_ephe_path('') # Force Moshier if files bad

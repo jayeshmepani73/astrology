@@ -14,12 +14,12 @@ from typing import Dict, Any, Tuple, List
 import math
 import datetime
 from zoneinfo import ZoneInfo
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 from astrology.constants import (
     ZODIAC_SIGNS, SIGN_LORDS, NAISARGIKA_BALA_VALUES, 
     DIG_BALA_ANGLES, EXALTATION_SIGNS, MOOLATRIKONA_RANGES,
-    MEAN_DAILY_MOTION, SWISSEPH_PLANET_IDS, MINIMUM_SHADBALA_REQUIREMENTS,
+    MEAN_DAILY_MOTION, JME_PLANET_IDS, MINIMUM_SHADBALA_REQUIREMENTS,
     CHALDEAN_ORDER, PLANETS_LIST, STHANA_BALA_POINTS,
     BIMBA_MANA, DEEP_EXALTATION_DEGREES, SHADBALA_GRAHAS
 )
@@ -345,7 +345,7 @@ class ShadbalaCalculator:
         # My code `int(jd+1.5)%7` produces:
         # JD=0 -> ? 
         # Standard JD 0 is Mon noon? 
-        # Let's use `swe.day_of_week(jd)` to be safe if `swisseph` has it. `swe.day_of_week` returns 0=Sun, 1=Mon?
+        # Let's use `swe.day_of_week(jd)` to be safe if `jme_compat` has it. `swe.day_of_week` returns 0=Sun, 1=Mon?
         # Let's check current logic in `lords_strength_detailed`:
         # `wd_local = int(jd_local + 1.5) % 7 # 0=Sun, 1=Mon...`
         # `day_lords = {0: "Sun", ...}`
@@ -388,7 +388,7 @@ class ShadbalaCalculator:
         # BPHS Ch 27 V 15-17: Use 24 degrees for Obliquity (Kranti)
         eps, denom = 24.0, 48.0
         for p in SHADBALA_GRAHAS:
-            dec = swe.calc_ut(self.jd, SWISSEPH_PLANET_IDS[p], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
+            dec = swe.calc_ut(self.jd, JME_PLANET_IDS[p], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
             decl_abs = abs(dec)
             is_north = (dec >= 0)
             
@@ -416,8 +416,8 @@ class ShadbalaCalculator:
                     if diff_d < 1e-9: continue
                     val = diff_s / diff_d
                     
-                    dec1 = swe.calc_ut(self.jd, SWISSEPH_PLANET_IDS[p1], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
-                    dec2 = swe.calc_ut(self.jd, SWISSEPH_PLANET_IDS[p2], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
+                    dec1 = swe.calc_ut(self.jd, JME_PLANET_IDS[p1], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
+                    dec2 = swe.calc_ut(self.jd, JME_PLANET_IDS[p2], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
                     
                     winner = p1 if dec1 > dec2 else p2
                     loser = p2 if winner == p1 else p1
@@ -454,7 +454,7 @@ class ShadbalaCalculator:
                 # We use swe.HELIO if available, or calc with swe.FLG_HELCTR
                 # Check for flag existence safely
                 helio_flag = getattr(swe, 'FLG_HELCTR', 8) # 8 is standard bit for Helio
-                pid = SWISSEPH_PLANET_IDS[p]
+                pid = JME_PLANET_IDS[p]
                 
                 # Heliocentric Longitude of Planet
                 helio_res = swe.calc_ut(self.jd, pid, swe.FLG_SWIEPH | helio_flag)

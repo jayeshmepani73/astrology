@@ -34,8 +34,8 @@ This section provides a complete breakdown of the distinct Nadi astrology engine
 ---
 
 ## File: `astrology/nadi/timing.py`
-- **Purpose**: Computes future event timing by physically running the Swiss Ephemeris forward to detect specific Nadi transits.
-- **Imports**: `swe` (Swiss Ephemeris), `datetime`, `normalize`.
+- **Purpose**: Computes future event timing by physically running the JPL Moshier Ephemeris forward to detect specific Nadi transits.
+- **Imports**: `swe` (JPL Moshier Ephemeris), `datetime`, `normalize`.
 
 ### Function: `find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan)`
 - **Logic**:

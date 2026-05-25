@@ -16,7 +16,7 @@ from astronomy.sun_times import (
 from config import AYANAMSA
 import datetime
 import math
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 # ==============================================================================
 # HELPERS

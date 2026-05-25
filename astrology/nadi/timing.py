@@ -1,4 +1,4 @@
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 import datetime
 from astronomy.ephemeris import normalize
 from config import AYANAMSA

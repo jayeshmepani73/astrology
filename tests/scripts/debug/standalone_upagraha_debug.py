@@ -1,7 +1,7 @@
 import datetime
 from astronomy.sun_times import get_sunrise_sunset
 from config import BIRTH
-import swisseph as swe
+from astronomy import jme_compat as swe
 
 # COPY OF LOGIC
 def get_upagraha_part_index(target_planet_id, weekday_vedic, is_day):

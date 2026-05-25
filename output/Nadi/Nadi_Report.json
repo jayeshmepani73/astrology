@@ -3,55 +3,55 @@
     "system": "Agastya Nadi",
     "planetary_details": {
       "Sun": {
-        "longitude": "149\u00b0 48' 36.78586477660231\"",
+        "longitude": "149\u00b0 48' 0.803180981604168\"",
         "nakshatra_lord": "Sun",
         "sub_lord": "Rahu",
         "strength_hierarchy": "Rahu (Sub) > Sun (Nak) > Sun"
       },
       "Moon": {
-        "longitude": "275\u00b0 41' 50.262824427900284\"",
+        "longitude": "275\u00b0 41' 45.62701575211116\"",
         "nakshatra_lord": "Sun",
         "sub_lord": "Mercury",
         "strength_hierarchy": "Mercury (Sub) > Sun (Nak) > Moon"
       },
       "Mars": {
-        "longitude": "137\u00b0 39' 15.301210192283099\"",
+        "longitude": "137\u00b0 38' 39.8457832736268\"",
         "nakshatra_lord": "Venus",
         "sub_lord": "Mars",
         "strength_hierarchy": "Mars (Sub) > Venus (Nak) > Mars"
       },
       "Mercury": {
-        "longitude": "169\u00b0 9' 4.526302929386949\"",
+        "longitude": "169\u00b0 8' 29.497965373850555\"",
         "nakshatra_lord": "Moon",
         "sub_lord": "Mercury",
         "strength_hierarchy": "Mercury (Sub) > Moon (Nak) > Mercury"
       },
       "Jupiter": {
-        "longitude": "105\u00b0 42' 11.78973179108782\"",
+        "longitude": "105\u00b0 41' 41.74875876144819\"",
         "nakshatra_lord": "Saturn",
         "sub_lord": "Jupiter",
         "strength_hierarchy": "Jupiter (Sub) > Saturn (Nak) > Jupiter"
       },
       "Venus": {
-        "longitude": "192\u00b0 31' 44.23008399679911\"",
+        "longitude": "192\u00b0 31' 13.373584994544485\"",
         "nakshatra_lord": "Rahu",
         "sub_lord": "Saturn",
         "strength_hierarchy": "Saturn (Sub) > Rahu (Nak) > Venus"
       },
       "Saturn": {
-        "longitude": "64\u00b0 38' 3.3747974373183\"",
+        "longitude": "64\u00b0 37' 46.75403083042955\"",
         "nakshatra_lord": "Mars",
         "sub_lord": "Venus",
         "strength_hierarchy": "Venus (Sub) > Mars (Nak) > Saturn"
       },
       "Rahu": {
-        "longitude": "48\u00b0 45' 53.35187967421007\"",
+        "longitude": "48\u00b0 45' 53.65307103692771\"",
         "nakshatra_lord": "Moon",
         "sub_lord": "Mercury",
         "strength_hierarchy": "Mercury (Sub) > Moon (Nak) > Rahu"
       },
       "Ketu": {
-        "longitude": "228\u00b0 45' 53.35187967421007\"",
+        "longitude": "228\u00b0 45' 53.65307103697887\"",
         "nakshatra_lord": "Mercury",
         "sub_lord": "Ketu",
         "strength_hierarchy": "Ketu (Sub) > Mercury (Nak) > Ketu"
@@ -71,39 +71,39 @@
     "navamsa_chart": {
       "Sun": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 268.2919646619415
+        "navamsa_longitude": 268.202007952454
       },
       "Moon": {
         "sign": "Aquarius",
-        "navamsa_longitude": 321.27565706106975
+        "navamsa_longitude": 321.2640675393803
       },
       "Mars": {
         "sign": "Virgo",
-        "navamsa_longitude": 158.8882530254807
+        "navamsa_longitude": 158.79961445818407
       },
       "Mercury": {
         "sign": "Gemini",
-        "navamsa_longitude": 82.36131575732347
+        "navamsa_longitude": 82.27374491343463
       },
       "Jupiter": {
         "sign": "Scorpio",
-        "navamsa_longitude": 231.3294743294777
+        "navamsa_longitude": 231.25437189690362
       },
       "Venus": {
         "sign": "Capricorn",
-        "navamsa_longitude": 292.760575209992
+        "navamsa_longitude": 292.68343396248633
       },
       "Saturn": {
         "sign": "Scorpio",
-        "navamsa_longitude": 221.7084369935933
+        "navamsa_longitude": 221.66688507707607
       },
       "Rahu": {
         "sign": "Gemini",
-        "navamsa_longitude": 78.88337969918553
+        "navamsa_longitude": 78.88413267759233
       },
       "Ketu": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 258.8833796991855
+        "navamsa_longitude": 258.88413267759245
       }
     },
     "note": "Predictions based on D9 planetary dispositions."
@@ -112,15 +112,15 @@
     "system": "Dhruva Nadi",
     "basis": "Sayana (Tropical)",
     "sayana_planets": {
-      "Sun": "173\u00b0 42' 18.520695842635337\"",
-      "Moon": "299\u00b0 35' 31.997655493932918\"",
-      "Mars": "161\u00b0 32' 57.03604125831592\"",
-      "Mercury": "193\u00b0 2' 46.26113399541964\"",
-      "Jupiter": "129\u00b0 35' 53.52456285706908\"",
-      "Venus": "216\u00b0 25' 25.96491506283194\"",
-      "Saturn": "88\u00b0 31' 45.10962850335072\"",
-      "Rahu": "72\u00b0 39' 35.0867107402427\"",
-      "Ketu": "252\u00b0 39' 35.0867107402427\""
+      "Sun": "173\u00b0 41' 42.21377037880751\"",
+      "Moon": "299\u00b0 35' 27.037605149416642\"",
+      "Mars": "161\u00b0 32' 21.25637267082996\"",
+      "Mercury": "193\u00b0 2' 10.908554771053788\"",
+      "Jupiter": "129\u00b0 35' 23.159348158651348\"",
+      "Venus": "216\u00b0 24' 54.78417439174783\"",
+      "Saturn": "88\u00b0 31' 28.16462022763271\"",
+      "Rahu": "72\u00b0 39' 35.063660434130874\"",
+      "Ketu": "252\u00b0 39' 35.06366043418203\""
     },
     "fixed_star_conjunctions": []
   },
@@ -135,7 +135,7 @@
     "Surya": {
       "system": "Sun Nadi",
       "pivot_planet": "Sun",
-      "pivot_longitude": "149\u00b0 48' 36.78586477660231\"",
+      "pivot_longitude": "149\u00b0 48' 0.803180981604168\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -220,7 +220,7 @@
     "Chandra": {
       "system": "Moon Nadi",
       "pivot_planet": "Moon",
-      "pivot_longitude": "275\u00b0 41' 50.262824427900284\"",
+      "pivot_longitude": "275\u00b0 41' 45.62701575211116\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -305,7 +305,7 @@
     "Kuja": {
       "system": "Mars Nadi",
       "pivot_planet": "Mars",
-      "pivot_longitude": "137\u00b0 39' 15.301210192283099\"",
+      "pivot_longitude": "137\u00b0 38' 39.8457832736268\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -390,7 +390,7 @@
     "Budha": {
       "system": "Mercury Nadi",
       "pivot_planet": "Mercury",
-      "pivot_longitude": "169\u00b0 9' 4.526302929386949\"",
+      "pivot_longitude": "169\u00b0 8' 29.497965373850555\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -475,7 +475,7 @@
     "Guru": {
       "system": "Jupiter Nadi",
       "pivot_planet": "Jupiter",
-      "pivot_longitude": "105\u00b0 42' 11.78973179108782\"",
+      "pivot_longitude": "105\u00b0 41' 41.74875876144819\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -560,7 +560,7 @@
     "Shukra": {
       "system": "Venus Nadi",
       "pivot_planet": "Venus",
-      "pivot_longitude": "192\u00b0 31' 44.23008399679911\"",
+      "pivot_longitude": "192\u00b0 31' 13.373584994544485\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -645,7 +645,7 @@
     "Shani": {
       "system": "Saturn Nadi",
       "pivot_planet": "Saturn",
-      "pivot_longitude": "64\u00b0 38' 3.3747974373183\"",
+      "pivot_longitude": "64\u00b0 37' 46.75403083042955\"",
       "rotated_chart": [
         {
           "house": 1,
@@ -766,7 +766,7 @@
     "nadi_amsa": {
       "nadi_index": 28,
       "d1_physical_sign_index": 1,
-      "d1_physical_degree_in_sign": 24.518979387,
+      "d1_physical_degree_in_sign": 24.519078104,
       "d1_sign_type": "Fixed",
       "nadi_name": "Daamakaa"
     },

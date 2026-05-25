@@ -13,7 +13,7 @@ Sources:
 - Wikipedia Vakri grahas, Sri Garuda combustion references
 """
 
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 from astronomy.ephemeris import normalize
 
 def minimal_angular_separation(a, b):
@@ -22,10 +22,10 @@ def minimal_angular_separation(a, b):
     return min(d, 360.0 - d)
 
 from astrology.constants import COMBUSTION_ORBS as COMBUST_ORBS, COMBUSTION_ORBS_RETRO as COMBUST_ORBS_RETRO
-from astrology.constants import SWISSEPH_PLANET_IDS
+from astrology.constants import JME_PLANET_IDS
 
 # Planet mapping (excluding Sun for combustion check)
-PLANET_IDS = {k: v for k, v in SWISSEPH_PLANET_IDS.items() if k != 'Sun'}
+PLANET_IDS = {k: v for k, v in JME_PLANET_IDS.items() if k != 'Sun'}
 
 def compute_retrograde_and_combust(jd_ut, use_nodes='mean', station_tol=1e-6, flags=None):
     """
@@ -35,7 +35,7 @@ def compute_retrograde_and_combust(jd_ut, use_nodes='mean', station_tol=1e-6, fl
         jd_ut: Julian Day (UT) as float
         use_nodes: 'mean' or 'true' - affects Rahu/Ketu handling
         station_tol: degrees/day threshold for stationary detection
-        flags: Swiss Ephemeris flags (defaults to SWIEPH|SIDEREAL|SPEED)
+        flags: compatibility flags (defaults to SWIEPH|SIDEREAL|SPEED)
     
     Returns:
         dict: planet_name -> state dict with keys:

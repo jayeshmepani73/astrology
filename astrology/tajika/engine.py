@@ -345,7 +345,7 @@ def calculate_yogini_annual_dasha(moon_lon):
 
 
 def calculate_varshpravesh(birth_data, target_year):
-    from astronomy import swisseph_ffi_compat as swe
+    from astronomy import jme_compat as swe
     from datetime import timedelta
     from config import AYANAMSA
     from astrology.constants import SIDM_MAP

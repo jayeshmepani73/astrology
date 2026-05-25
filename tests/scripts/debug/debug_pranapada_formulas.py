@@ -1,4 +1,4 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 from config import BIRTH, AYANAMSA_DEG
 from astronomy.ephemeris import get_ascendant, normalize, get_planets
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime, get_interval_and_start

@@ -59,7 +59,7 @@
       "index": 11,
       "name": "Ekadashi",
       "paksha": "Shukla",
-      "fraction_left": 0.5094102555636273
+      "fraction_left": 0.5086846334543864
     },
     "Vara": {
       "index": 1,
@@ -78,16 +78,16 @@
       "name": "Vanija",
       "index": 21
     },
-    "Sunrise": "06:37:48",
-    "Sunset": "18:54:27",
-    "Ishtkaal": "42:27:57",
-    "sun_sunrise_lon": 149.12026188920245,
-    "moon_sunrise_lon": 266.75997921701054,
+    "Sunrise": "06:37:57",
+    "Sunset": "18:54:15",
+    "Ishtkaal": "42:27:36",
+    "sun_sunrise_lon": 149.11036331448173,
+    "moon_sunrise_lon": 266.7593525439071,
     "sunrise_hm": [
       6,
       37
     ],
-    "sunrise_dt": "2002-09-16T06:37:48.854494+05:30"
+    "sunrise_dt": "2002-09-16T06:37:57.328276+05:30"
   },
   "Avkahada_Chakra": {
     "Varna": "Vaishya",
@@ -171,7 +171,7 @@
   },
   "Configuration": {
     "Ayanamsa": "Lahiri (Chitrapaksha)",
-    "Ayanamsa_Degree": "23.894926",
-    "Calculation_Engine": "Swiss Ephemeris (swisseph-ffi)"
+    "Ayanamsa_Degree": "23.894836",
+    "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)"
   }
 }

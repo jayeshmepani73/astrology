@@ -1,6 +1,6 @@
-import swisseph as swe
+from astronomy import jme_compat as swe
 
-import swisseph as swe
+from astronomy import jme_compat as swe
 from astronomy.ephemeris import normalize
 
 def bhava_chalit_cusps(jd, lat, lon):
@@ -115,7 +115,7 @@ def get_placidus_cusps(jd, lat, lon):
     Returns:
         tuple: (cusps, ascmc)
         cusps: List of 12 float longitudes (Start of House 1..12).
-               Note: swisseph returns 13 values (0 is usually 0.0, 1..12 are cusps).
+               Note: jme_compat returns 13 values (0 is usually 0.0, 1..12 are cusps).
                We will return a clean list of 12 values.
         ascmc: Array of Asc/MC/Vertex etc.
     """
@@ -124,7 +124,7 @@ def get_placidus_cusps(jd, lat, lon):
     # 'P' for Placidus
     cusps_raw, ascmc = swe.houses(jd, lat, lon, b'P')
     
-    # Handle different swisseph versions/outputs
+    # Handle different jme_compat versions/outputs
     # Standard C-swe returns 13 doubles (0.0 at index 0).
     # Some wrappers return 12 doubles (H1 at index 0).
     if len(cusps_raw) == 13:

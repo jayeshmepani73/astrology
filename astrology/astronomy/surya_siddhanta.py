@@ -10,7 +10,7 @@ import datetime
 class SuryaSiddhantaEngine:
     """
     Implements the Surya Siddhanta algorithms for planetary positions.
-    Zero modern ephemeris (swisseph) dependencies.
+    Zero modern ephemeris (JPL Moshier Ephemeris) dependencies.
     """
 
     # 1. Ephemeris Constants (Revolutions per Mahayuga - 4,320,000 Earth years)

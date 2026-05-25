@@ -18,7 +18,7 @@
 
 ---
 
-In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique swe.* symbols via swisseph-ffi:
+In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique swe.* symbols via jpl-moshier-ephemeris-python:
 
   - 10 functions: calc_ut, day_of_week, get_ayanamsa_ut, get_sid_mode, houses, julday, revjul, rise_trans, set_sid_mode, time_equ
   - 23 constants: BIT_DISC_CENTER, CALC_RISE, CALC_SET, FLG_EQUATORIAL, FLG_HELCTR, FLG_SIDEREAL, FLG_SPEED, FLG_SWIEPH, GREG_CAL, HELIO, JUPITER, MARS,
@@ -28,17 +28,17 @@ In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 u
 
 ## 1. Astronomy Module
 
-The `astronomy` module handles fundamental astronomical interactions, acting as the primary bridge to the Swiss Ephemeris (`swisseph`) for planetary positions and `astral` for geographical sun timings.
+The `astronomy` module handles fundamental astronomical interactions, acting as the primary bridge to the JPL Moshier Ephemeris (`jme_compat`) for planetary positions and `astral` for geographical sun timings.
 
 ### 1.1 `astronomy/__init__.py`
 - **File Size:** 0 bytes
 - **Description:** Empty initialization file ensuring Python treats the directory as a package.
 
 ### 1.2 `astronomy/ephemeris.py`
-- **Purpose:** Core wrapper for Swiss Ephemeris (`swisseph`). Translates local birth coordinates and times into precise sidereal planetary matrices.
+- **Purpose:** Core wrapper for JPL Moshier Ephemeris (`jme_compat`). Translates local birth coordinates and times into precise sidereal planetary matrices.
 - **Imports:**
-  - Third-party: `swisseph as swe`, `datetime`, `pytz`.
-  - Internal Constants: `PLANETS_LIST`, `SIDM_MAP`, `SWISSEPH_PLANET_IDS` (aliased as `PLANETS`).
+  - Third-party: `from astronomy import jme_compat as swe`, `datetime`, `pytz`.
+  - Internal Constants: `PLANETS_LIST`, `SIDM_MAP`, `JME_PLANET_IDS` (aliased as `PLANETS`).
   - Internal Core: `normalize`, `to_dms`.
 
 #### Functions:
@@ -122,7 +122,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
 
 ### 1.3 `astronomy/retro_combust.py`
 - **Purpose:** Identifies intricate states of planetary movement including Retrograde (Vakri), Stationary pausing, and Combustion (Astangata / Burning).
-- **Dependencies:** `swisseph`, `normalize` (from `astronomy.ephemeris`), internal constants `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `SWISSEPH_PLANET_IDS`.
+- **Dependencies:** `jme_compat`, `normalize` (from `astronomy.ephemeris`), internal constants `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `JME_PLANET_IDS`.
 - **Global Objects:**
   - `PLANET_IDS`: A filtered planetary dictionary explicitly excluding the 'Sun', as combustion tests the relationship *against* the Sun.
 
@@ -193,7 +193,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
 - **Returns:** A tuple of three discrete components `(interval_seconds, start_datetime, is_day_bool)`.
 
 ### 1.5 `astronomy/surya_siddhanta.py`
-- **Purpose:** A standalone, fully-functional implementation of the ancient `Surya Siddhanta` and `Vedanga Jyotisha` manual astronomical calculations for deriving coordinates completely independently from modern Swiss Ephemeris tools, exact to 9 decimal places.
+- **Purpose:** A standalone, fully-functional implementation of the ancient `Surya Siddhanta` and `Vedanga Jyotisha` manual astronomical calculations for deriving coordinates completely independently from modern JPL Moshier Ephemeris tools, exact to 9 decimal places.
 
 #### Class: `SuryaSiddhantaEngine`
 - **Constants:** Native matrices mapping 4,320,000 Earth year periods (`REVOLUTIONS_MAHAYUGA`), 3102 BCE epoch apogees (`MANDOCCA`), Sine lookup table `JYA_TABLE`, Epicycle perimeters `MANDA_PARIDHI` and `SHIGHRA_PARIDHI`.
@@ -216,7 +216,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   - `generate_full_report(ahargana)`: Master assembly of the ancient structural data points.
 
 #### Function: `generate_ancient_ephemeris(date_utc)`
-- **Purpose:** Main execution hook converting arbitrary Python datetimes into a massive nested JSON structural dictionary populated strictly via these ancient algorithms without Swisseph.
+- **Purpose:** Main execution hook converting arbitrary Python datetimes into a massive nested JSON structural dictionary populated strictly via these ancient algorithms without JPL Moshier Ephemeris.
 
 ---
 
@@ -333,7 +333,7 @@ The `astrology` module holds the bulk of the computational logic and interpretat
 
 #### Astronomical:
 - `SIDM_MAP`: Preconfigured Ayanamsas (Lahiri, KP, Raman, Fagan).
-- `SWISSEPH_PLANET_IDS`: Swiss ephemeris ID values mapped.
+- `JME_PLANET_IDS`: JME body ID values mapped.
 
 #### Shadbala Logic Vectors (BPHS):
 - `NAISARGIKA_BALA_VALUES`: Pre-calculated 9-decimal literal Virupa values (Sun: 60.0 to Sat/Rahu: 8.57).
@@ -663,7 +663,7 @@ The `astrology/horoscope` subsystem manages the compilation of high-level astrol
 - **Purpose:** Implements the intricate Sripati (Porphyry) house system and computes structural Bhava strength (Bhava Bala).
 
 #### Functions:
-- `bhava_chalit_cusps()`: Employs Swiss Ephemeris outputs to calculate exact Bhava Sandhis (boundaries) and Midpoints.
+- `bhava_chalit_cusps()`: Employs JPL Moshier Ephemeris outputs to calculate exact Bhava Sandhis (boundaries) and Midpoints.
 - `get_house_planet_mapping()`: Geometrically assigns planetary longitudes to Sripati houses.
 - `calculate_bhava_bala()`: Calculates a percentage strength map based linearly on distance between a planet and the Bhava's midpoint.
 - `calculate_bhava_dig_bala()`: Computes directional strength referencing specific signs (Keeta, Chatushpada, Nara, Jalachara) according to B.V. Raman definitions.

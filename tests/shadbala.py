@@ -1,6 +1,6 @@
 
 import math
-import swisseph as swe
+from astronomy import jme_compat as swe
 from astrology.constants import (
     PLANETS_LIST, ZODIAC_SIGNS,
     NAISARGIKA_BALA_VALUES,
@@ -9,7 +9,7 @@ from astrology.constants import (
     VARGA_BALA_SCORE,
     STHANA_BALA_POINTS,
     MEAN_DAILY_MOTION,
-    SWISSEPH_PLANET_IDS
+    JME_PLANET_IDS
 )
 from astrology.core import normalize, get_angular_distance
 from astrology.divisional import divisional # Direct function
@@ -324,10 +324,10 @@ class ShadbalaCalculator:
         Formula: 30 * (eps ± Kranti) / eps, capped at 60.
         eps (Obliquity) ≈ 23.44°
         """
-        import swisseph as swe
-        from astrology.constants import SWISSEPH_PLANET_IDS
+        from astronomy import jme_compat as swe
+        from astrology.constants import JME_PLANET_IDS
         
-        pid = SWISSEPH_PLANET_IDS.get(planet)
+        pid = JME_PLANET_IDS.get(planet)
         if pid is None:
             return 30.0
             
@@ -556,11 +556,11 @@ class ShadbalaCalculator:
                 # But calculating Tri-Bala here might cause cycles.
                 # Simplified Victor Logic: Venus always wins. North (Higher Declination) wins.
                 
-                import swisseph as swe
-                from astrology.constants import SWISSEPH_PLANET_IDS
+                from astronomy import jme_compat as swe
+                from astrology.constants import JME_PLANET_IDS
                 
-                p_dec = swe.calc_ut(self.jd, SWISSEPH_PLANET_IDS[planet], swe.FLG_EQUATORIAL)[0][1]
-                o_dec = swe.calc_ut(self.jd, SWISSEPH_PLANET_IDS[opponent], swe.FLG_EQUATORIAL)[0][1]
+                p_dec = swe.calc_ut(self.jd, JME_PLANET_IDS[planet], swe.FLG_EQUATORIAL)[0][1]
+                o_dec = swe.calc_ut(self.jd, JME_PLANET_IDS[opponent], swe.FLG_EQUATORIAL)[0][1]
                 
                 is_winner = False
                 if planet == "Venus":

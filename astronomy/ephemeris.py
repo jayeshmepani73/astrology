@@ -1,7 +1,7 @@
 import datetime
 import pytz
-from astronomy import swisseph_ffi_compat as swe
-from astrology.constants import PLANETS_LIST, SIDM_MAP, SWISSEPH_PLANET_IDS as PLANETS
+from astronomy import jme_compat as swe
+from astrology.constants import PLANETS_LIST, SIDM_MAP, JME_PLANET_IDS as PLANETS
 
 # ==============================================================================
 # UTILITIES (Centralized imports where possible)
@@ -45,7 +45,7 @@ def _set_ayanamsa(jd):
     from config import AYANAMSA, AYANAMSA_DEG
 
     # Use a fixed user ayanamsa only when explicitly requested.
-    # For standard named sidereal modes (e.g., LAHIRI), Swiss Ephemeris
+    # For standard named sidereal modes (e.g., LAHIRI), JPL Moshier Ephemeris
     # computes date-specific ayanamsa dynamically from the provided JD.
     if str(AYANAMSA).upper() == "USER" and AYANAMSA_DEG is not None:
         swe.set_sid_mode(swe.SIDM_USER, jd, AYANAMSA_DEG)

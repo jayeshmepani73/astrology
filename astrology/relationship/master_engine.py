@@ -34,7 +34,7 @@ import astrology.bhrigu.engine as bhrigu_engine
 import astrology.horoscope.horoscope as horoscope_profile
 import astrology.strengths.shadbala as shadbala_engine
 import astrology.yogas.engine as yoga_engine
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 # 9. Knowledge Base Integration (Loss-less Synthesis)
 try:

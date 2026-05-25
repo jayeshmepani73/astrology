@@ -47,7 +47,7 @@ This section provides a complete, line-by-line breakdown of the horoscope calcul
   2. **Gulikadi Set (Time Division)**:
      - Splits Day/Night into 8 parts (`idx / 8.0`).
      - Maps the weekday lord sequence sequentially.
-     - Projects the ascendant at the specific derived time using Swiss Ephemeris `swe.houses` to find the exact longitude of Kaala, Gulika, Mrityu, Artha, Yama, and Mandi.
+     - Projects the ascendant at the specific derived time using JPL Moshier Ephemeris `swe.houses` to find the exact longitude of Kaala, Gulika, Mrityu, Artha, Yama, and Mandi.
 
 ### Function: `calculate_bhrigu_bindu(moon_lon, rahu_lon)`
 - **Logic**: Calculates exact geometric midpoint of the forward lunar arc bounded from Rahu. `normalize(rahu_lon + (forward_arc / 2.0))`.

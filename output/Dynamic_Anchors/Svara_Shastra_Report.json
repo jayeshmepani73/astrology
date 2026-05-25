@@ -1,9 +1,9 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 378.008494717,
-    "current_hour_block": 7,
-    "minutes_in_current_tattva": 18.008494717
+    "minutes_since_sunrise": 752.7972449,
+    "current_hour_block": 13,
+    "minutes_in_current_tattva": 12.7972449
   },
   "system_1_nadi_dominance": {
     "initial_at_sunrise": "Right (Pingala)",
@@ -11,15 +11,15 @@
     "nadi_type": "Solar/Surya"
   },
   "system_2_tattva_cycle": {
-    "active_tattva": "Prithvi (Earth)",
-    "description": "Auspicious, Stable/Grounding (20 mins)",
+    "active_tattva": "Aap (Water)",
+    "description": "Auspicious, Growth/Nourishment (16 mins)",
     "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
   },
   "system_3_breath_length": {
-    "tattva": "Prithvi (Earth)",
-    "exhalation_length_fingers": 12,
-    "exhalation_length_inches": 9,
-    "identification_quality": "Sweet taste, Yellow, Square shape on mirror"
+    "tattva": "Aap (Water)",
+    "exhalation_length_fingers": 16,
+    "exhalation_length_inches": 12,
+    "identification_quality": "Salty taste, White, Half-moon shape on mirror"
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
@@ -34,26 +34,19 @@
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
-      "nature": "Most Auspicious \u2014 stable & grounding",
+      "nature": "Auspicious \u2014 growth & movement",
       "suitable_activities": [
-        "Long-distance travel",
-        "Charity & donations",
-        "Marriage & auspicious ceremonies",
-        "Installing deities (Murti Pratishtha)",
-        "Starting education & study",
-        "Entering new homes/cities/villages",
-        "Agriculture (sowing seeds, land purchase)",
-        "Trade & business dealings",
-        "Treaty agreements & friendships",
-        "Wearing new clothes/ornaments",
-        "Coronation & meeting officials",
-        "Singing, dancing, music",
-        "Collecting wealth & grains",
-        "Starting construction (wells, tanks, buildings)"
+        "Short-term activities yielding quick results",
+        "Mental work & creative projects",
+        "Healing & cleansing rituals",
+        "Peaceful negotiations",
+        "Water-related ceremonies",
+        "Administering medicine & treatment",
+        "Planting & nurturing growth"
       ],
-      "unsuitable_for": "Nothing \u2014 all work undertaken is fruitful",
-      "general_outcome": "All works expected to succeed",
-      "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis"
+      "unsuitable_for": "May yield mediocre results for long-term material ventures",
+      "general_outcome": "Auspicious; traveler will return safely",
+      "special_rule": "If Water flows in Ida Nadi \u2192 abundant rains & good crops predicted"
     },
     "by_nadi": {
       "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
@@ -79,7 +72,7 @@
   },
   "overall_auspiciousness": {
     "is_auspicious": true,
-    "reason": "Prithvi (Earth) is auspicious in Pingala Nadi"
+    "reason": "Aap (Water) is auspicious in Pingala Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

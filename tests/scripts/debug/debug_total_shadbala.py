@@ -3,7 +3,7 @@ from astrology.divisional import divisional
 from astrology.shadbala import ShadbalaCalculator
 from astrology.constants import SIGN_LORDS
 from tests.scripts.debug.config import BIRTH
-import swisseph as swe
+from astronomy import jme_compat as swe
 
 planets = get_planets(BIRTH)
 asc = planets.get("Ascendant", 0.0)

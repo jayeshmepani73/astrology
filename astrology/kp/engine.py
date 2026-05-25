@@ -3,14 +3,14 @@ from astronomy.ephemeris import normalize, to_dms
 from astrology.constants import (
     NAKSHATRA_NAMES as NAKSHATRAS, NAK_SPAN_DEG, NAK_SPAN_MIN, TOTAL_DASHA_YEARS, 
     KP_EPS as EPS, NAKSHATRA_LORDS as NAKSHATRA_OWNERS, VIMSHOTTARI_ORDER, 
-    DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS, SIDM_MAP, SWISSEPH_PLANET_IDS
+    DASHA_YEARS, SIGN_LORDS, NAKSHATRA_LORDS, SIDM_MAP, JME_PLANET_IDS
 )
 from astrology.core import get_sign, get_sign_lon
 from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy.sun_times import get_sunrise_sunset
 from math import isclose
 import datetime
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 from config import AYANAMSA
 
 # ==============================================================================
@@ -297,7 +297,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
         jd_dt = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
         planets = {}
-        for p, pid in SWISSEPH_PLANET_IDS.items():
+        for p, pid in JME_PLANET_IDS.items():
             planets[p] = normalize(swe.calc_ut(jd_dt, pid, flags)[0][0])
         planets["Ketu"] = normalize(planets["Rahu"] + 180.0)
         return {"seed":seed, "asc":target, "planets":planets}

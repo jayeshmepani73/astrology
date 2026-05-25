@@ -14,7 +14,7 @@ BIRTH = {
 
 NAME = "Jayesh Mepani"
 
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 from astronomy.ephemeris import to_jd_utc
 
 # Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)

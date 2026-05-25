@@ -2,7 +2,7 @@
 Centralized constants for the Astrology & Astronomy Engine.
 """
 
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 # ==============================================================================
 # BASIC LISTS
@@ -390,7 +390,7 @@ RAHU_KETU_DIGNITIES_BPHS = {
 }
 
 # ==============================================================================
-# ASTRONOMICAL / SWISSEPH CONSTANTS
+# ASTRONOMICAL / JME CONSTANTS
 # ==============================================================================
 
 SIDM_MAP = {
@@ -400,7 +400,7 @@ SIDM_MAP = {
     "FAGAN": swe.SIDM_FAGAN_BRADLEY,
 }
 
-SWISSEPH_PLANET_IDS = {
+JME_PLANET_IDS = {
     "Sun": swe.SUN,
     "Moon": swe.MOON,
     "Mars": swe.MARS,

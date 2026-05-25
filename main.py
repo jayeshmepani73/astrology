@@ -464,9 +464,9 @@ def main():
     # -------------------------------------------------------------------------
     print("[6/10] Calculating KP System (Significators)...")
     from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators
-    from astronomy import swisseph_ffi_compat as swe
+    from astronomy import jme_compat as swe
     from astrology.core import normalize
-    from astrology.constants import SWISSEPH_PLANET_IDS
+    from astrology.constants import JME_PLANET_IDS
     from astrology.horoscope.bhava_chalit import get_house_planet_mapping
 
     # KP New Ayanamsa (Prof. K. Balachandran, 2003)
@@ -494,7 +494,7 @@ def main():
     # Recalculate Planets (KP Sidereal)
     planets_kp = {}
     flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
-    for p, pid in SWISSEPH_PLANET_IDS.items():
+    for p, pid in JME_PLANET_IDS.items():
         planets_kp[p] = normalize(swe.calc_ut(jd, pid, flags)[0][0])
     planets_kp["Ketu"] = normalize(planets_kp["Rahu"] + 180.0)
 
@@ -675,7 +675,7 @@ def main():
 
     # Need Varsha Chart details (Planets at entry time)
     # Re-calc planets for exact entry time
-    from astronomy import swisseph_ffi_compat as swe  # Ensure swe avail
+    from astronomy import jme_compat as swe  # Ensure swe avail
 
     # Helper to get full chart for varsha time
     def get_varsha_chart(dt):
@@ -1328,7 +1328,7 @@ def main():
             "Configuration": {
                 "Ayanamsa": "Lahiri (Chitrapaksha)",
                 "Ayanamsa_Degree": f"{ayanamsa_val:.6f}",
-                "Calculation_Engine": "Swiss Ephemeris (swisseph-ffi)",
+                "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)",
             },
         },
     )

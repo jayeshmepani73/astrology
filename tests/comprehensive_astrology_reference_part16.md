@@ -6,7 +6,7 @@ This section provides a complete, line-by-line breakdown of the Shadbala (Six-fo
 
 ## File: `astrology/strengths/shadbala.py`
 - **Purpose**: Computes the exact planetary strengths (Shadbala) according to Brihat Parashara Hora Shastra (Ch. 27). Returns precise Virupa and Rupa scores.
-- **Imports**: Swiss Ephemeris (`swe`), `normalize`, `get_angular_distance`, Divisional charts, and `get_moolatrikona_status`.
+- **Imports**: JPL Moshier Ephemeris (`swe`), `normalize`, `get_angular_distance`, Divisional charts, and `get_moolatrikona_status`.
 
 ### Class: `ShadbalaCalculator`
 - **`__init__`**: Initializes with planetary longitudes, ascendant, Julian Day (`jd_ut`), and birth location/timezone to compute localized time factors.

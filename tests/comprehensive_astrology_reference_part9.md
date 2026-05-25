@@ -107,6 +107,6 @@ This section provides a breakdown of the structural schema used in the Zodiac Si
 - **Logic**:
   1. Looks up the target starting longitude from the `generate_kp_horary_table`.
   2. Implements the specific **KP New Ayanamsa (Balachandran Formula)** which slightly differs from standard Lahiri.
-  3. Configures Swiss Ephemeris with the custom Ayanamsa.
+  3. Configures JPL Moshier Ephemeris with the custom Ayanamsa.
   4. Performs a time-search iterating through hours of the day to find the exact moment the local Ascendant reaches the target longitude.
 - **Returns**: The generated horary chart data.

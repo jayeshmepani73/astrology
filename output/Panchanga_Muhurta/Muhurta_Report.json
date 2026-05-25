@@ -1,53 +1,59 @@
 {
   "Hora": {
-    "hora_number": 5,
+    "hora_number": 9,
     "is_day_hora": true,
     "ruler": "Saturn",
-    "hora_duration_seconds": 5291.75,
-    "hora_duration_minutes": 88.2
+    "hora_duration_seconds": 5334.75,
+    "hora_duration_minutes": 88.91
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 3,
-    "name": "Labh",
-    "is_auspicious": true,
-    "division_duration_minutes": 132.29
+    "division": 6,
+    "name": "Chal",
+    "is_auspicious": false,
+    "division_duration_minutes": 133.37
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu_Kaal": {
-      "start": "15:47:42",
-      "end": "18:00:00",
-      "duration_min": 132.29
+      "start": "02:26:25",
+      "end": "04:39:47",
+      "duration_min": 133.37
     },
     "Gulika": {
-      "start": "13:35:25",
-      "end": "15:47:42",
-      "duration_min": 132.29
+      "start": "11:19:53",
+      "end": "13:33:15",
+      "duration_min": 133.37
     },
     "Yamaganda": {
-      "start": "09:10:50",
-      "end": "11:23:07",
-      "duration_min": 132.29
+      "start": "06:53:09",
+      "end": "09:06:31",
+      "duration_min": 133.37
     }
   },
   "Panchaka_Rahita": {
-    "sum": 39,
-    "remainder": 3,
+    "sum": 32,
+    "remainder": 5,
     "panchaka_name": "Shubha Panchaka",
     "description": "Auspicious",
     "is_auspicious": true
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Sun in Ascendant or 7th house.",
+      "severity": "Medium"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 17,
-    "count": 24,
-    "tara_number": 6,
-    "tara_name": "Sadhana",
-    "tara_english": "Achievement Star",
-    "tara_nature": "Auspicious",
-    "is_tarabala_good": true,
+    "transit_nakshatra_idx": 12,
+    "count": 19,
+    "tara_number": 1,
+    "tara_name": "Janma",
+    "tara_english": "Birth Star",
+    "tara_nature": "Neutral",
+    "is_tarabala_good": false,
     "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
@@ -55,11 +61,11 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 7,
-    "house_from_moon": 11,
-    "nature": "Auspicious",
-    "effect": "Gains & profits",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 5,
+    "house_from_moon": 9,
+    "nature": "Inauspicious",
+    "effect": "Mental disturbance",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -80,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:35:33",
-    "abhijit_end": "09:46:06",
-    "solar_noon": "09:10:50",
-    "muhurta_duration_minutes": 70.56,
+    "abhijit_start": "08:30:57",
+    "abhijit_end": "09:42:05",
+    "solar_noon": "09:06:31",
+    "muhurta_duration_minutes": 71.13,
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

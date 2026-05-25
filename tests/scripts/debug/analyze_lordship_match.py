@@ -2,7 +2,7 @@ import datetime
 from astronomy.sun_times import get_sunrise_sunset, get_interval_and_start
 from astronomy.ephemeris import normalize, to_dms
 from config import BIRTH
-import swisseph as swe
+from astronomy import jme_compat as swe
 
 # User Reference Data (from prompt)
 REF_VALUES = {

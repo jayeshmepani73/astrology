@@ -3,7 +3,7 @@
 Bhava Chalit (Sripati) + Bhava Bala
 
 This module provides:
-1) Sripati Bhava-Chalit cusps (sandhi boundaries) derived from Swiss Ephemeris house cusps.
+1) Sripati Bhava-Chalit cusps (sandhi boundaries) derived from JPL Moshier Ephemeris house cusps.
 2) Planet-to-house mapping in Sripati system.
 3) Bhava Bala (House Strength) as per the classic 3-part composition:
    - Bhavadhipati Bala (lord's Shadbala Pinda)
@@ -25,7 +25,7 @@ from __future__ import annotations
 
 from typing import Dict, List, Tuple, Any
 import math
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
 from astrology.core import normalize  # normalize(angle)->0..360
@@ -90,7 +90,7 @@ def deg_in_sign(lon: float) -> float:
 
 def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O') -> Tuple[List[float], List[float]]:
     """
-    Compute Sripati Bhava-Chalit boundaries from Swiss Ephemeris house cusps.
+    Compute Sripati Bhava-Chalit boundaries from JPL Moshier Ephemeris house cusps.
     Sripati is Porphyry (Trisection of Ecliptic Quadrants).
     
     :param hsys: House system code. b'O' = Porphyry.

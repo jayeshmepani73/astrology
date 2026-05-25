@@ -1,0 +1,293 @@
+"""Compatibility surface for the app's JME compatibility imports.
+
+The project now uses ``jpl-moshier-ephemeris-python`` underneath. This module
+preserves the small legacy call shape already used by this codebase.
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+from ctypes import byref, c_double, c_int, create_string_buffer
+from pathlib import Path
+from typing import Sequence
+
+
+def _import_jme():
+    try:
+        import jpl_moshier_ephemeris as ffi
+
+        return ffi
+    except ModuleNotFoundError:
+        candidates = [
+            Path(__file__).resolve().parents[2]
+            / "astro_packages"
+            / "user-ffi-wrappers"
+            / "jpl-moshier-ephemeris-python"
+            / "src",
+            Path(__file__).resolve().parents[2] / "jpl-moshier-ephemeris-python" / "src",
+        ]
+        for candidate in candidates:
+            if candidate.exists():
+                sys.path.insert(0, str(candidate))
+                import jpl_moshier_ephemeris as ffi
+
+                return ffi
+        raise
+
+
+ffi = _import_jme()
+_swe = ffi.JmeEph()
+_sid_mode = (ffi.JME_SIDEREAL_FAGAN_BRADLEY, 0.0, 0.0)
+
+_DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "ephe" / "de440.bsp"
+_JPL_PROBE_JD = 2451545.0
+
+GREG_CAL = ffi.JME_CALENDAR_GREGORIAN
+JUL_CAL = ffi.JME_CALENDAR_JULIAN
+
+SUN = ffi.JME_BODY_SUN
+MOON = ffi.JME_BODY_MOON
+MERCURY = ffi.JME_BODY_MERCURY
+VENUS = ffi.JME_BODY_VENUS
+MARS = ffi.JME_BODY_MARS_BARYCENTER
+JUPITER = ffi.JME_BODY_JUPITER_BARYCENTER
+SATURN = ffi.JME_BODY_SATURN_BARYCENTER
+MEAN_NODE = ffi.JME_BODY_MEAN_NODE
+TRUE_NODE = ffi.JME_BODY_TRUE_NODE
+
+FLG_SWIEPH = ffi.JME_CALC_NONE
+FLG_SIDEREAL = ffi.JME_CALC_SIDEREAL
+FLG_SPEED = ffi.JME_CALC_SPEED
+FLG_HELCTR = ffi.JME_CALC_HELIOCENTRIC
+FLG_EQUATORIAL = ffi.JME_CALC_EQUATORIAL
+HELIO = ffi.JME_CALC_HELIOCENTRIC
+
+SIDM_FAGAN_BRADLEY = ffi.JME_SIDEREAL_FAGAN_BRADLEY
+SIDM_LAHIRI = ffi.JME_SIDEREAL_LAHIRI
+SIDM_RAMAN = ffi.JME_SIDEREAL_RAMAN
+SIDM_KRISHNAMURTI = ffi.JME_SIDEREAL_KRISHNAMURTI
+SIDM_TRUE_CITRA = ffi.JME_SIDEREAL_TRUE_CITRA
+SIDM_USER = ffi.JME_SIDEREAL_USER
+
+CALC_RISE = ffi.JME_RISE_RISE
+CALC_SET = ffi.JME_RISE_SET
+CALC_MTRANSIT = ffi.JME_RISE_MERIDIAN_TRANSIT
+CALC_ITRANSIT = ffi.JME_RISE_ANTI_MERIDIAN_TRANSIT
+BIT_DISC_CENTER = ffi.JME_RISE_DISC_CENTER
+BIT_CIVIL_TWILIGHT = ffi.JME_RISE_CIVIL_TWILIGHT
+BIT_NAUTIC_TWILIGHT = ffi.JME_RISE_NAUTICAL_TWILIGHT
+BIT_ASTRO_TWILIGHT = ffi.JME_RISE_ASTRONOMICAL_TWILIGHT
+
+_HOUSE_SYSTEMS = {
+    "A": ffi.JME_HOUSE_EQUAL,
+    "B": ffi.JME_HOUSE_ALCABITIUS,
+    "C": ffi.JME_HOUSE_CAMPANUS,
+    "E": ffi.JME_HOUSE_EQUAL,
+    "G": ffi.JME_HOUSE_GAUQUELIN,
+    "H": ffi.JME_HOUSE_AZIMUTHAL,
+    "K": ffi.JME_HOUSE_KOCH,
+    "M": ffi.JME_HOUSE_MORINUS,
+    "O": ffi.JME_HOUSE_PORPHYRIUS,
+    "P": ffi.JME_HOUSE_PLACIDUS,
+    "R": ffi.JME_HOUSE_REGIOMONTANUS,
+    "T": ffi.JME_HOUSE_POLICH_PAGE,
+    "U": ffi.JME_HOUSE_KRUSINSKI,
+    "V": ffi.JME_HOUSE_VEHLOW_EQUAL,
+    "W": ffi.JME_HOUSE_WHOLE_SIGN,
+    "X": ffi.JME_HOUSE_MERIDIAN,
+}
+
+
+def _serr():
+    return create_string_buffer(256)
+
+
+def _as_bytes(value: str | bytes | None) -> bytes | None:
+    if value is None:
+        return None
+    if isinstance(value, bytes):
+        return value
+    return value.encode("utf-8")
+
+
+def _geopos(values: Sequence[float]):
+    lon, lat = values[0], values[1]
+    altitude = values[2] if len(values) > 2 else 0.0
+    return (c_double * 3)(float(lon), float(lat), float(altitude))
+
+
+def _house_system(value: bytes | str | int = b"P") -> int:
+    if isinstance(value, int):
+        return value
+    if isinstance(value, bytes):
+        key = chr(value[0]).upper()
+    else:
+        key = value[0].upper()
+    return _HOUSE_SYSTEMS.get(key, ffi.JME_HOUSE_PLACIDUS)
+
+
+def _activate_jpl_if_usable(kernel_path: Path) -> bool:
+    if not kernel_path.exists():
+        return False
+
+    error = _serr()
+    _swe.jme_set_ephemeris_path(str(kernel_path.parent).encode("utf-8"))
+    if _swe.jme_jpl_open(str(kernel_path).encode("utf-8"), error) != ffi.JME_OK:
+        return False
+
+    # Only keep JPL active if the kernel can serve the bodies this app relies on.
+    for body in (
+        SUN,
+        MOON,
+        MERCURY,
+        VENUS,
+        MARS,
+        JUPITER,
+        SATURN,
+    ):
+        values = (c_double * 6)()
+        if _swe.jme_calc_ut(_JPL_PROBE_JD, int(body), ffi.JME_CALC_NONE, values, _serr()) != ffi.JME_OK:
+            close_fn = getattr(_swe, "jme_jpl_close", None)
+            if close_fn is not None:
+                close_fn()
+            return False
+
+    _swe.jme_set_astro_models(b"ENGINE=JPL", 0)
+    return True
+
+
+def _configure_runtime() -> None:
+    requested = os.environ.get("JME_RUNTIME_ENGINE", "JPL").strip().upper()
+    kernel_override = os.environ.get("JME_KERNEL_PATH", "").strip()
+    kernel_path = Path(kernel_override) if kernel_override else _DEFAULT_JPL_KERNEL
+
+    if requested == "AUTO":
+        _swe.jme_set_astro_models(b"ENGINE=AUTO", 0)
+        return
+
+    if requested == "VSOP_ELP_MEEUS":
+        _swe.jme_set_astro_models(b"ENGINE=VSOP_ELP_MEEUS", 0)
+        return
+
+    if requested == "MOSHIER":
+        _swe.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+        return
+
+    if requested == "JPL":
+        if _activate_jpl_if_usable(kernel_path):
+            return
+        raise RuntimeError(f"ENGINE=JPL requested but kernel is unusable: {kernel_path}")
+
+    _swe.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+
+
+_configure_runtime()
+
+
+def julday(
+    year: int,
+    month: int,
+    day: int,
+    hour: float,
+    gregflag: int = GREG_CAL,
+) -> float:
+    return float(_swe.jme_julian_day(year, month, day, float(hour), gregflag))
+
+
+def revjul(jd: float, gregflag: int = GREG_CAL) -> tuple[int, int, int, float]:
+    year = c_int()
+    month = c_int()
+    day = c_int()
+    hour = c_double()
+    _swe.jme_reverse_julian_day(
+        float(jd),
+        gregflag,
+        byref(year),
+        byref(month),
+        byref(day),
+        byref(hour),
+    )
+    return year.value, month.value, day.value, hour.value
+
+
+def set_ephe_path(path: str | bytes) -> None:
+    _swe.jme_set_ephemeris_path(_as_bytes(path) or b"")
+
+
+def set_sid_mode(mode: int, t0: float = 0.0, ayan_t0: float = 0.0) -> None:
+    global _sid_mode
+    _sid_mode = (int(mode), float(t0), float(ayan_t0))
+    _swe.jme_set_sidereal_mode(int(mode), float(t0), float(ayan_t0))
+
+
+def get_sid_mode() -> tuple[int, float, float]:
+    return _sid_mode
+
+
+def get_ayanamsa_ut(jd: float) -> float:
+    return float(_swe.jme_get_ayanamsa_ut(float(jd)))
+
+
+def calc_ut(jd: float, planet: int, flags: int = FLG_SWIEPH):
+    values = (c_double * 6)()
+    retflag = _swe.jme_calc_ut(float(jd), int(planet), int(flags), values, _serr())
+    return tuple(float(values[i]) for i in range(6)), int(retflag)
+
+
+def houses(
+    jd: float,
+    latitude: float,
+    longitude: float,
+    hsys: bytes | str | int = b"P",
+) -> tuple[tuple[float, ...], tuple[float, ...]]:
+    cusps = (c_double * 13)()
+    ascmc = (c_double * 10)()
+    _swe.jme_houses(
+        float(jd),
+        float(latitude),
+        float(longitude),
+        _house_system(hsys),
+        cusps,
+        ascmc,
+    )
+    return tuple(float(cusps[i]) for i in range(1, 13)), tuple(float(ascmc[i]) for i in range(10))
+
+
+def rise_trans(
+    jd: float,
+    body: int,
+    rsmi: int,
+    geopos: Sequence[float],
+    atpress: float = 0.0,
+    attemp: float = 0.0,
+    flags: int = FLG_SWIEPH,
+):
+    tret = (c_double * 10)()
+    retflag = _swe.jme_rise_trans(
+        float(jd),
+        int(body),
+        None,
+        int(flags),
+        int(rsmi),
+        _geopos(geopos),
+        float(atpress),
+        float(attemp),
+        tret,
+        _serr(),
+    )
+    return int(retflag), tuple(float(tret[i]) for i in range(10))
+
+
+def time_equ(jd: float) -> float:
+    value = c_double()
+    _swe.jme_time_equ(float(jd), byref(value), _serr())
+    return float(value.value)
+
+
+def day_of_week(jd: float) -> int:
+    return int(_swe.jme_day_of_week(float(jd)))
+
+
+def sidtime(jd: float) -> float:
+    return float(_swe.jme_sidereal_time(float(jd)))

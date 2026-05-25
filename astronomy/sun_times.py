@@ -1,7 +1,7 @@
 import datetime
 import pytz
 
-from astronomy import swisseph_ffi_compat as swe
+from astronomy import jme_compat as swe
 
 
 def _local_midnight_jd(date, tz):
@@ -60,7 +60,7 @@ def _sun_event_for_date(date, tz, latitude, longitude, event_flag):
         return min(same_day)
     if candidates:
         return min(candidates, key=lambda event_dt: abs((event_dt.date() - date).days))
-    raise RuntimeError("Swiss Ephemeris could not calculate the requested Sun event.")
+    raise RuntimeError("JPL Moshier Ephemeris could not calculate the requested Sun event.")
 
 def get_sunrise_sunset(birth):
     """
