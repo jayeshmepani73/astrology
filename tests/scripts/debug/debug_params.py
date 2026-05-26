@@ -1,5 +1,5 @@
 from config import BIRTH
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.time_utils import to_jd_utc
 from astronomy.ephemeris import to_dms
 
@@ -15,20 +15,20 @@ def debug():
     jd_ut, _ = to_jd_utc(BIRTH) # This uses 23:37:00
     
     # Ayanamsa Check
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
-    lahiri = swe.get_ayanamsa_ut(jd_ut)
+    jme.set_sid_mode(jme.SIDM_LAHIRI)
+    lahiri = jme.get_ayanamsa_ut(jd_ut)
     
-    swe.set_sid_mode(swe.SIDM_RAMAN)
-    raman = swe.get_ayanamsa_ut(jd_ut)
+    jme.set_sid_mode(jme.SIDM_RAMAN)
+    raman = jme.get_ayanamsa_ut(jd_ut)
     
     # Ascendant
-    swe.set_sid_mode(swe.SIDM_LAHIRI) # Reset to Lahiri for now
+    jme.set_sid_mode(jme.SIDM_LAHIRI) # Reset to Lahiri for now
     
     # Ascendant
     lat = BIRTH["latitude"]
     lon = BIRTH["longitude"]
     
-    cups, ascmc = swe.houses(jd_ut, lat, lon)
+    cups, ascmc = jme.houses(jd_ut, lat, lon)
     asc = ascmc[0]
     
     print(f"JD (UTC): {jd_ut}")
@@ -37,8 +37,8 @@ def debug():
     print(f"Ascendant (Lahiri): {to_dms(asc)} (Ref: 25° 41' 40\")")
     
     # Check planets
-    flags = swe.FLG_SIDEREAL | swe.FLG_SPEED
-    sun = swe.calc_ut(jd_ut, swe.SUN, flags)[0]
+    flags = jme.FLG_SIDEREAL | jme.FLG_SPEED
+    sun = jme.calc_ut(jd_ut, jme.SUN, flags)[0]
     print(f"Sun: {to_dms(sun[0])}")
 
 if __name__ == "__main__":

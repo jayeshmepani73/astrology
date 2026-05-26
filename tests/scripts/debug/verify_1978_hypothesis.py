@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astrology.shadbala import ShadbalaCalculator
 from astronomy.ephemeris import get_planets, get_ascendant
 from astronomy.time_utils import to_jd_utc
@@ -17,7 +17,7 @@ def verify_1978():
         "longitude": 69.666667
     }
     
-    swe.set_ephe_path('/usr/share/libswe/ephe')
+    jme.set_ephe_path('/usr/share/libswe/ephe')
     jd, _ = to_jd_utc(BIRTH_1978)
     
     # Check Planets
@@ -37,7 +37,7 @@ def verify_1978():
     
     print("\n--- 1978 Ingress Check ---")
     ingress_jd = calc.get_sun_ingress(0.0, jd)
-    y, m, d, h_decimal = swe.revjul(ingress_jd, swe.GREG_CAL)
+    y, m, d, h_decimal = jme.revjul(ingress_jd, jme.GREG_CAL)
     # Weekday
     # Check Sunrise
     import math
@@ -48,7 +48,7 @@ def verify_1978():
     lon = BIRTH_1978['longitude']
     
     try:
-        res = swe.rise_trans(ingress_jd - 1.0, swe.SUN, swe.CALC_RISE, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)
+        res = jme.rise_trans(ingress_jd - 1.0, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)
         sunrise_jd = res[1][0]
         if ingress_jd < sunrise_jd:
             wd_idx = int((ingress_jd + 0.5) % 7)

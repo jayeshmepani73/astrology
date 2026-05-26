@@ -1,7 +1,7 @@
 import datetime
 from astronomy.sun_times import get_sunrise_sunset
 from config import BIRTH
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # COPY OF LOGIC
 def get_upagraha_part_index(target_planet_id, weekday_vedic, is_day):
@@ -50,27 +50,27 @@ def debug():
     
     # Calculate Ascendant at this time
     time_u = calc_time.astimezone(datetime.timezone.utc)
-    jd = swe.julday(time_u.year, time_u.month, time_u.day, time_u.hour + time_u.minute/60 + time_u.second/3600)
+    jd = jme.julday(time_u.year, time_u.month, time_u.day, time_u.hour + time_u.minute/60 + time_u.second/3600)
     print(f"Calculated JD: {jd}")
     
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
-    st = swe.sidtime(jd)
+    jme.set_sid_mode(jme.SIDM_LAHIRI)
+    st = jme.sidtime(jd)
     print(f"Sidereal Time: {st:.4f}")
     
-    ayan = swe.get_ayanamsa_ut(jd)
-    _, ascmc = swe.houses(jd, bd["latitude"], bd["longitude"])
+    ayan = jme.get_ayanamsa_ut(jd)
+    _, ascmc = jme.houses(jd, bd["latitude"], bd["longitude"])
     asc = (ascmc[0] - ayan) % 360
     
     print(f"Ascendant at Kaala Time: {to_dms(asc)} ({asc})")
     
     # Birth Comparison
     birth_u = birth_dt.astimezone(datetime.timezone.utc)
-    jd_birth = swe.julday(birth_u.year, birth_u.month, birth_u.day, birth_u.hour + birth_u.minute/60 + birth_u.second/3600)
+    jd_birth = jme.julday(birth_u.year, birth_u.month, birth_u.day, birth_u.hour + birth_u.minute/60 + birth_u.second/3600)
     print(f"Birth JD: {jd_birth}")
-    st_b = swe.sidtime(jd_birth)
+    st_b = jme.sidtime(jd_birth)
     print(f"Birth Sidereal Time: {st_b:.4f}")
     
-    _, ascmc_b = swe.houses(jd_birth, bd["latitude"], bd["longitude"])
+    _, ascmc_b = jme.houses(jd_birth, bd["latitude"], bd["longitude"])
     asc_b = (ascmc_b[0] - ayan) % 360
     print(f"Ascendant at Birth: {to_dms(asc_b)} ({asc_b})")
 

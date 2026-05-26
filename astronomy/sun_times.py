@@ -1,18 +1,18 @@
 import datetime
 import pytz
 
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 
 def _local_midnight_jd(date, tz):
     local_midnight = tz.localize(datetime.datetime(date.year, date.month, date.day))
     utc_dt = local_midnight.astimezone(pytz.UTC)
     hour_decimal = utc_dt.hour + utc_dt.minute / 60.0 + utc_dt.second / 3600.0
-    return swe.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)
+    return jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)
 
 
 def _jd_ut_to_datetime(jd_ut, tz):
-    year, month, day, hour = swe.revjul(jd_ut, swe.GREG_CAL)
+    year, month, day, hour = jme.revjul(jd_ut, jme.GREG_CAL)
     whole_hour = int(hour)
     minute_float = (hour - whole_hour) * 60.0
     minute = int(minute_float)
@@ -41,14 +41,14 @@ def _sun_event_for_date(date, tz, latitude, longitude, event_flag):
     candidates = []
 
     for offset in (-0.5, 0.0, 0.5):
-        retflag, tret = swe.rise_trans(
+        retflag, tret = jme.rise_trans(
             local_start_jd + offset,
-            swe.SUN,
+            jme.SUN,
             event_flag,
             geopos,
             0.0,
             0.0,
-            swe.FLG_SWIEPH,
+            jme.FLG_JME,
         )
         if retflag < 0:
             continue
@@ -75,14 +75,14 @@ def get_sunrise_sunset(birth):
         tz,
         float(birth["latitude"]),
         float(birth["longitude"]),
-        swe.CALC_RISE,
+        jme.CALC_RISE,
     )
     sunset = _sun_event_for_date(
         date,
         tz,
         float(birth["latitude"]),
         float(birth["longitude"]),
-        swe.CALC_SET,
+        jme.CALC_SET,
     )
     return sunrise, sunset
 
@@ -126,7 +126,7 @@ def get_interval_and_start(birth):
             tz,
             float(birth["latitude"]),
             float(birth["longitude"]),
-            swe.CALC_RISE,
+            jme.CALC_RISE,
         )
         
         interval = (next_sunrise - sunset).total_seconds()

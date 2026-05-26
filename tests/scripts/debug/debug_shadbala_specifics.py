@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astrology.shadbala import ShadbalaCalculator
 from astronomy.ephemeris import get_planets, get_ascendant
 from astronomy.time_utils import to_jd_utc
@@ -6,7 +6,7 @@ from tests.scripts.debug.config import BIRTH
 
 def debug_specifics():
     # 1. Setup Context
-    swe.set_ephe_path('/usr/share/libswe/ephe') # Standard path
+    jme.set_ephe_path('/usr/share/libswe/ephe') # Standard path
     jd, _ = to_jd_utc(BIRTH)
     lat = BIRTH['latitude']
     lon = BIRTH['longitude']
@@ -27,7 +27,7 @@ def debug_specifics():
         ingress_jd = calc.get_sun_ingress(target_lon, jd)
         import datetime
         # Convert to UTC string
-        y, m, d, h_decimal = swe.revjul(ingress_jd, swe.GREG_CAL)
+        y, m, d, h_decimal = jme.revjul(ingress_jd, jme.GREG_CAL)
         h = int(h_decimal)
         mi = int((h_decimal - h) * 60)
         s = int(((h_decimal - h) * 60 - mi) * 60)

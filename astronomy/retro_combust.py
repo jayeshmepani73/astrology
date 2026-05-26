@@ -13,7 +13,7 @@ Sources:
 - Wikipedia Vakri grahas, Sri Garuda combustion references
 """
 
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.ephemeris import normalize
 
 def minimal_angular_separation(a, b):
@@ -49,16 +49,16 @@ def compute_retrograde_and_combust(jd_ut, use_nodes='mean', station_tol=1e-6, fl
             - notes: explanatory text
     """
     if flags is None:
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_SPEED
     
     out = {}
     
     # Get Sun position first
-    sun_xx = swe.calc_ut(jd_ut, swe.SUN, flags)[0]
+    sun_xx = jme.calc_ut(jd_ut, jme.SUN, flags)[0]
     sun_lon = normalize(sun_xx[0])
     
     for pname, pid in PLANET_IDS.items():
-        xx = swe.calc_ut(jd_ut, pid, flags)[0]
+        xx = jme.calc_ut(jd_ut, pid, flags)[0]
         lon = normalize(xx[0])
         speed = xx[3]  # longitudinal speed in degrees/day
         

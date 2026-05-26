@@ -464,7 +464,7 @@ def main():
     # -------------------------------------------------------------------------
     print("[6/10] Calculating KP System (Significators)...")
     from astrology.kp import kp_sub_and_sublord, calculate_all_kp_significators
-    from astronomy import jme_compat as swe
+    from astronomy import jme_compat as jme
     from astrology.core import normalize
     from astrology.constants import JME_PLANET_IDS
     from astrology.horoscope.bhava_chalit import get_house_planet_mapping
@@ -489,18 +489,18 @@ def main():
     ayan_seconds = (T_years * rate_p) + ((T_years**2) * accel_a)
     kp_ayan_formula = base_val + (ayan_seconds / 3600.0)
 
-    swe.set_sid_mode(swe.SIDM_USER, jd, kp_ayan_formula)
+    jme.set_sid_mode(jme.SIDM_USER, jd, kp_ayan_formula)
 
     # Recalculate Planets (KP Sidereal)
     planets_kp = {}
-    flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+    flags = jme.FLG_JME | jme.FLG_SIDEREAL
     for p, pid in JME_PLANET_IDS.items():
-        planets_kp[p] = normalize(swe.calc_ut(jd, pid, flags)[0][0])
+        planets_kp[p] = normalize(jme.calc_ut(jd, pid, flags)[0][0])
     planets_kp["Ketu"] = normalize(planets_kp["Rahu"] + 180.0)
 
     # Recalculate Placidus Cusps (KP Sidereal)
-    kp_cusps_trop = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b"P")[0]
-    kp_ayan = float(swe.get_ayanamsa_ut(jd))
+    kp_cusps_trop = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b"P")[0]
+    kp_ayan = float(jme.get_ayanamsa_ut(jd))
     from astronomy.ephemeris import to_dms
 
     print(
@@ -573,7 +573,7 @@ def main():
     # Restore configured default sidereal mode (typically Lahiri).
     from config import AYANAMSA
     from astrology.constants import SIDM_MAP
-    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
+    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
 
     export_generic_data("KP/KP_Cusps_Detailed", kp_cusps_detailed)
 
@@ -675,11 +675,11 @@ def main():
 
     # Need Varsha Chart details (Planets at entry time)
     # Re-calc planets for exact entry time
-    from astronomy import jme_compat as swe  # Ensure swe avail
+    from astronomy import jme_compat as jme  # Ensure jme avail
 
     # Helper to get full chart for varsha time
     def get_varsha_chart(dt):
-        jd = swe.julday(
+        jd = jme.julday(
             dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
         )
         # Use existing robust function
@@ -703,7 +703,7 @@ def main():
         # Varshphal is usually cast for Birth Place logic (though current residence is debated).
         # We use Birth Place.
         # Calc Ascendant
-        res_asc = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"])[0]
+        res_asc = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"])[0]
         v_asc = res_asc[0]
 
         return {

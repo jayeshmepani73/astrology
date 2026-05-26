@@ -14,7 +14,7 @@ from typing import Dict, Any, Tuple, List
 import math
 import datetime
 from zoneinfo import ZoneInfo
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 from astrology.constants import (
     ZODIAC_SIGNS, SIGN_LORDS, NAISARGIKA_BALA_VALUES, 
@@ -199,7 +199,7 @@ class ShadbalaCalculator:
         ut_frac = jd_civil - math.floor(jd_civil)
         ut_hours = ut_frac * 24.0
         lon_hours = self.lon / 15.0
-        eq_days = float(swe.time_equ(self.jd))
+        eq_days = float(jme.time_equ(self.jd))
         eq_hours = eq_days * 24.0
         lat_hours = (ut_hours + lon_hours + eq_hours) % 24.0
         return float(normalize(lat_hours * 15.0))
@@ -244,10 +244,10 @@ class ShadbalaCalculator:
         out["Jupiter"] = 60.0
         
         geopos = (self.lon, self.lat, 0.0)
-        rsmi = swe.CALC_RISE | swe.BIT_DISC_CENTER
-        ssmi = swe.CALC_SET | swe.BIT_DISC_CENTER
+        rsmi = jme.CALC_RISE | jme.BIT_DISC_CENTER
+        ssmi = jme.CALC_SET | jme.BIT_DISC_CENTER
         
-        t, sr, ss = self.jd, float(swe.rise_trans(self.jd, swe.SUN, rsmi, geopos)[1][0]), float(swe.rise_trans(self.jd, swe.SUN, ssmi, geopos)[1][0])
+        t, sr, ss = self.jd, float(jme.rise_trans(self.jd, jme.SUN, rsmi, geopos)[1][0]), float(jme.rise_trans(self.jd, jme.SUN, ssmi, geopos)[1][0])
         
         is_day = False
         if sr <= t < ss:
@@ -255,11 +255,11 @@ class ShadbalaCalculator:
             part_len = (ss - sr) / 3.0
             elapsed = t - sr
         elif t < sr: # Pre-dawn
-            ss_prev = swe.rise_trans(t - 1.0, swe.SUN, ssmi, geopos)[1][0]
+            ss_prev = jme.rise_trans(t - 1.0, jme.SUN, ssmi, geopos)[1][0]
             part_len = (sr - ss_prev) / 3.0
             elapsed = t - ss_prev
         else: # Post-dusk
-            sr_next = swe.rise_trans(t + 1.0, swe.SUN, rsmi, geopos)[1][0]
+            sr_next = jme.rise_trans(t + 1.0, jme.SUN, rsmi, geopos)[1][0]
             part_len = (sr_next - ss) / 3.0
             elapsed = t - ss
             
@@ -278,10 +278,10 @@ class ShadbalaCalculator:
         # 1. Abda Lord (Year Lord)
         # Search backward for Sun crossing 0 deg Sidereal
         
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_SPEED
         
         # Find current sign ingress (Masa)
-        sun_now = swe.calc_ut(self.jd, swe.SUN, flags)[0][0]
+        sun_now = jme.calc_ut(self.jd, jme.SUN, flags)[0][0]
         curr_sign_start_deg = float(int(sun_now / 30) * 30)
         
         # Search backwards for when Sun was at curr_sign_start_deg
@@ -290,7 +290,7 @@ class ShadbalaCalculator:
         
         # Refine
         for _ in range(3):
-            pos = swe.calc_ut(t_est, swe.SUN, flags)[0][0]
+            pos = jme.calc_ut(t_est, jme.SUN, flags)[0][0]
             diff = normalize(pos - curr_sign_start_deg)
             if diff > 180: diff -= 360
             if abs(diff) < 0.0001: break
@@ -316,7 +316,7 @@ class ShadbalaCalculator:
         
         # Refine for 0 deg
         for _ in range(5):
-             pos = swe.calc_ut(t_aries, swe.SUN, flags)[0][0]
+             pos = jme.calc_ut(t_aries, jme.SUN, flags)[0][0]
              diff = normalize(pos - 0.0)
              # We want diff to be 0.
              # If pos is 1.0, diff is 1.0. We need to go back 1.0 day.
@@ -345,7 +345,7 @@ class ShadbalaCalculator:
         # My code `int(jd+1.5)%7` produces:
         # JD=0 -> ? 
         # Standard JD 0 is Mon noon? 
-        # Let's use `swe.day_of_week(jd)` to be safe if `jme_compat` has it. `swe.day_of_week` returns 0=Sun, 1=Mon?
+        # Let's use `jme.day_of_week(jd)` to be safe if `jme_compat` has it. `jme.day_of_week` returns 0=Sun, 1=Mon?
         # Let's check current logic in `lords_strength_detailed`:
         # `wd_local = int(jd_local + 1.5) % 7 # 0=Sun, 1=Mon...`
         # `day_lords = {0: "Sun", ...}`
@@ -364,8 +364,8 @@ class ShadbalaCalculator:
         
         # 2. Hora
         geopos = (self.lon, self.lat, 0.0)
-        sr = swe.rise_trans(self.jd, swe.SUN, swe.CALC_RISE | swe.BIT_DISC_CENTER, geopos)[1][0]
-        if self.jd < sr: sr = swe.rise_trans(self.jd - 1.0, swe.SUN, swe.CALC_RISE | swe.BIT_DISC_CENTER, geopos)[1][0]
+        sr = jme.rise_trans(self.jd, jme.SUN, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos)[1][0]
+        if self.jd < sr: sr = jme.rise_trans(self.jd - 1.0, jme.SUN, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos)[1][0]
         hora = hora_lord(vara, int((self.jd - sr) * 24.0))
         
         abda, masa = self._get_abda_masa_lords_accurate()
@@ -388,7 +388,7 @@ class ShadbalaCalculator:
         # BPHS Ch 27 V 15-17: Use 24 degrees for Obliquity (Kranti)
         eps, denom = 24.0, 48.0
         for p in SHADBALA_GRAHAS:
-            dec = swe.calc_ut(self.jd, JME_PLANET_IDS[p], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
+            dec = jme.calc_ut(self.jd, JME_PLANET_IDS[p], jme.FLG_JME | jme.FLG_EQUATORIAL)[0][1]
             decl_abs = abs(dec)
             is_north = (dec >= 0)
             
@@ -416,8 +416,8 @@ class ShadbalaCalculator:
                     if diff_d < 1e-9: continue
                     val = diff_s / diff_d
                     
-                    dec1 = swe.calc_ut(self.jd, JME_PLANET_IDS[p1], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
-                    dec2 = swe.calc_ut(self.jd, JME_PLANET_IDS[p2], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][1]
+                    dec1 = jme.calc_ut(self.jd, JME_PLANET_IDS[p1], jme.FLG_JME | jme.FLG_EQUATORIAL)[0][1]
+                    dec2 = jme.calc_ut(self.jd, JME_PLANET_IDS[p2], jme.FLG_JME | jme.FLG_EQUATORIAL)[0][1]
                     
                     winner = p1 if dec1 > dec2 else p2
                     loser = p2 if winner == p1 else p1
@@ -445,22 +445,22 @@ class ShadbalaCalculator:
         for p in ["Mercury", "Venus", "Mars", "Jupiter", "Saturn"]:
             if p in ["Mars", "Jupiter", "Saturn"]:
                 # Superior: Seeghra is Sun. Planet is Planet.
-                seeghra = swe.calc_ut(self.jd, swe.SUN, swe.FLG_SWIEPH)[0][0]
+                seeghra = jme.calc_ut(self.jd, jme.SUN, jme.FLG_JME)[0][0]
                 planet_long = self.planets[p]
                 ck = normalize(seeghra - planet_long)
                 
             else:
                 # Inferior: Seeghra is Helio Planet. Planet is Sun (Mean).
-                # We use swe.HELIO if available, or calc with swe.FLG_HELCTR
+                # We use jme.HELIO if available, or calc with jme.FLG_HELCTR
                 # Check for flag existence safely
-                helio_flag = getattr(swe, 'FLG_HELCTR', 8) # 8 is standard bit for Helio
+                helio_flag = getattr(jme, 'FLG_HELCTR', 8) # 8 is standard bit for Helio
                 pid = JME_PLANET_IDS[p]
                 
                 # Heliocentric Longitude of Planet
-                helio_res = swe.calc_ut(self.jd, pid, swe.FLG_SWIEPH | helio_flag)
+                helio_res = jme.calc_ut(self.jd, pid, jme.FLG_JME | helio_flag)
                 helio_long = helio_res[0][0]
                 
-                mean_sun = swe.calc_ut(self.jd, swe.SUN, swe.FLG_SWIEPH)[0][0] # Using True as proxy for Mean per research
+                mean_sun = jme.calc_ut(self.jd, jme.SUN, jme.FLG_JME)[0][0] # Using True as proxy for Mean per research
                 
                 ck = normalize(helio_long - mean_sun)
                 

@@ -4,7 +4,7 @@ from astronomy.ephemeris import get_ascendant, normalize
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime, get_interval_and_start
 from astrology.upagraha import time_based_upagrahas, GULIKA_DAY_PART_IDX, GULIKA_NIGHT_PART_IDX
 from astrology.special_lagnas import pranapada_lagna, get_ishta_ghati
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 def to_dms(deg):
     d = int(deg)
@@ -14,7 +14,7 @@ def to_dms(deg):
 
 def debug():
     print(f"--- Debug Special Bodies (Ayanamsa: {AYANAMSA}) ---")
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    jme.set_sid_mode(jme.SIDM_LAHIRI)
     
     birth_dt = get_birth_datetime(BIRTH)
     print(f"Birth Time: {birth_dt}")

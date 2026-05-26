@@ -345,7 +345,7 @@ def calculate_yogini_annual_dasha(moon_lon):
 
 
 def calculate_varshpravesh(birth_data, target_year):
-    from astronomy import jme_compat as swe
+    from astronomy import jme_compat as jme
     from datetime import timedelta
     from config import AYANAMSA
     from astrology.constants import SIDM_MAP
@@ -354,13 +354,13 @@ def calculate_varshpravesh(birth_data, target_year):
     birth_date = birth_data["date"]
     approx_return = birth_date.replace(year=target_year)
     start_window = approx_return - timedelta(days=2)
-    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
+    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
 
     def get_sun_lon(dt):
-        jd = swe.julday(
+        jd = jme.julday(
             dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
         )
-        return swe.calc_ut(jd, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
+        return jme.calc_ut(jd, jme.SUN, jme.FLG_JME | jme.FLG_SIDEREAL)[0][0]
 
     low, high = start_window, start_window + timedelta(days=5)
     for _ in range(30):

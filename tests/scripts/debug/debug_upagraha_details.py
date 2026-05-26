@@ -3,7 +3,7 @@ from astronomy.sun_times import get_sunrise_sunset
 from astrology.upagraha import get_upagraha_part_index, time_based_upagrahas, GULIKA_DAY_PART_IDX, GULIKA_NIGHT_PART_IDX, MANDI_GHATI_DAY, MANDI_GHATI_NIGHT
 from astronomy.ephemeris import normalize, to_dms, get_ascendant
 from config import BIRTH
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 def debug_upagrahas():
     print("--- Debug Upagraha Details ---")

@@ -1,7 +1,7 @@
 
 import sys
 import os
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # Patch Path for Config FIRST
 sys.path.append(os.path.abspath("tests/scripts/debug"))
@@ -31,7 +31,7 @@ def verify_kp():
     print(f"Julian Day: {jd}")
     
     # Set KP Ayanamsa
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    jme.set_sid_mode(jme.SIDM_LAHIRI)
     
     # 1. Calc Placidus Cusps
     lat = birth_data['latitude']

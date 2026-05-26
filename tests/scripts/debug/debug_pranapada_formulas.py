@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from config import BIRTH, AYANAMSA_DEG
 from astronomy.ephemeris import get_ascendant, normalize, get_planets
 from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime, get_interval_and_start
@@ -15,7 +15,7 @@ def debug():
     print("--- Pranapada Formula Sandbox ---")
     
     # 1. Setup exact context
-    jd_birth = swe.julday(2002, 9, 16, 23 + 37/60.0) # Local? No, needs UTC conversion usually but let's trust existing utils
+    jd_birth = jme.julday(2002, 9, 16, 23 + 37/60.0) # Local? No, needs UTC conversion usually but let's trust existing utils
     # Actually, we need to be strict.
     birth_dt = get_birth_datetime(BIRTH) # TZ Aware
     print(f"Birth Time: {birth_dt}")

@@ -1,6 +1,6 @@
 
 import math
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astrology.constants import (
     PLANETS_LIST, ZODIAC_SIGNS,
     NAISARGIKA_BALA_VALUES,
@@ -156,11 +156,11 @@ class ShadbalaCalculator:
         Strength = (180 - dist from strongest point) / 3
         """
         lat, lon = self._get_geo()
-        ayanamsa = swe.get_ayanamsa_ut(self.jd)
+        ayanamsa = jme.get_ayanamsa_ut(self.jd)
         
         try:
-            # swe.houses returns Sayana positions. Convert to Sidereal.
-            res = swe.houses(self.jd, lat, lon, b'P') 
+            # jme.houses returns Sayana positions. Convert to Sidereal.
+            res = jme.houses(self.jd, lat, lon, b'P') 
             ascmc = res[1]
             asc = (ascmc[0] - ayanamsa) % 360
             mc = (ascmc[1] - ayanamsa) % 360
@@ -324,7 +324,7 @@ class ShadbalaCalculator:
         Formula: 30 * (eps ± Kranti) / eps, capped at 60.
         eps (Obliquity) ≈ 23.44°
         """
-        from astronomy import jme_compat as swe
+        from astronomy import jme_compat as jme
         from astrology.constants import JME_PLANET_IDS
         
         pid = JME_PLANET_IDS.get(planet)
@@ -333,7 +333,7 @@ class ShadbalaCalculator:
             
         # Get Kranti (Declination)
         # res[0][1] is Declination in degrees
-        res = swe.calc_ut(self.jd, pid, swe.FLG_EQUATORIAL | swe.FLG_SWIEPH)
+        res = jme.calc_ut(self.jd, pid, jme.FLG_EQUATORIAL | jme.FLG_JME)
         kranti = res[0][1] # North is positive, South is negative
         
         eps = 23.439291 # Standard Obliquity
@@ -375,12 +375,12 @@ class ShadbalaCalculator:
         if lat == 0.0 and lon == 0.0: return 0.0
         
         # Current Rise (Day X or X-1)
-        # rise = swe.rise_trans(jd, body, rsmi, geopos, ..., flags)
+        # rise = jme.rise_trans(jd, body, rsmi, geopos, ..., flags)
         try:
-            rise = swe.rise_trans(self.jd - 1.0, swe.SUN, swe.CALC_RISE, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)[1][0]
-            sett = swe.rise_trans(self.jd - 1.0, swe.SUN, swe.CALC_SET, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)[1][0]
-            next_rise = swe.rise_trans(self.jd, swe.SUN, swe.CALC_RISE, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)[1][0]
-        except swe.Error:
+            rise = jme.rise_trans(self.jd - 1.0, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+            sett = jme.rise_trans(self.jd - 1.0, jme.SUN, jme.CALC_SET, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+            next_rise = jme.rise_trans(self.jd, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+        except jme.Error:
             return 0.0
         
         is_day = False
@@ -399,8 +399,8 @@ class ShadbalaCalculator:
         elif self.jd < rise:
             # Pre-dawn. Belongs to prev night.
             try:
-                prev_set = swe.rise_trans(self.jd - 2.0, swe.SUN, swe.CALC_SET, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)[1][0]
-                prev_rise = swe.rise_trans(self.jd - 1.5, swe.SUN, swe.CALC_RISE, (lon, lat, 0.0), 0, 0, swe.FLG_SWIEPH)[1][0]
+                prev_set = jme.rise_trans(self.jd - 2.0, jme.SUN, jme.CALC_SET, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+                prev_rise = jme.rise_trans(self.jd - 1.5, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
                 is_day = False
                 start = prev_set
                 end = rise
@@ -442,17 +442,17 @@ class ShadbalaCalculator:
             return 0.0
             
         # Calculate Sunrise
-        # swe.rise_trans(tjd, body, rsmi, geopos, atpress, attemp, flags)
+        # jme.rise_trans(tjd, body, rsmi, geopos, atpress, attemp, flags)
         try:
-            res = swe.rise_trans(
+            res = jme.rise_trans(
                 self.jd - 1.0, 
-                swe.SUN, 
-                swe.CALC_RISE, 
+                jme.SUN, 
+                jme.CALC_RISE, 
                 (lon, lat, 0.0),
                 0, 0,
-                swe.FLG_SWIEPH
+                jme.FLG_JME
             )
-        except swe.Error: 
+        except jme.Error: 
             return 0.0
             
         if not res: return 0.0
@@ -461,13 +461,13 @@ class ShadbalaCalculator:
         if self.jd < sunrise_jd:
              # Birth before sunrise. Use prev day rise.
              try:
-                 res_prev = swe.rise_trans(
+                 res_prev = jme.rise_trans(
                     self.jd - 2.0, 
-                    swe.SUN, 
-                    swe.CALC_RISE, 
+                    jme.SUN, 
+                    jme.CALC_RISE, 
                     (lon, lat, 0.0),
                     0, 0, 
-                    swe.FLG_SWIEPH
+                    jme.FLG_JME
                  )
                  if res_prev: sunrise_jd = res_prev[1][0]
              except: pass
@@ -556,11 +556,11 @@ class ShadbalaCalculator:
                 # But calculating Tri-Bala here might cause cycles.
                 # Simplified Victor Logic: Venus always wins. North (Higher Declination) wins.
                 
-                from astronomy import jme_compat as swe
+                from astronomy import jme_compat as jme
                 from astrology.constants import JME_PLANET_IDS
                 
-                p_dec = swe.calc_ut(self.jd, JME_PLANET_IDS[planet], swe.FLG_EQUATORIAL)[0][1]
-                o_dec = swe.calc_ut(self.jd, JME_PLANET_IDS[opponent], swe.FLG_EQUATORIAL)[0][1]
+                p_dec = jme.calc_ut(self.jd, JME_PLANET_IDS[planet], jme.FLG_EQUATORIAL)[0][1]
+                o_dec = jme.calc_ut(self.jd, JME_PLANET_IDS[opponent], jme.FLG_EQUATORIAL)[0][1]
                 
                 is_winner = False
                 if planet == "Venus":

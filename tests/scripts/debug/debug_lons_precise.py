@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.time_utils import to_jd_utc
 
 BIRTH = {
@@ -8,19 +8,19 @@ BIRTH = {
 }
 
 jd_utc, _ = to_jd_utc(BIRTH)
-swe.set_sid_mode(swe.SIDM_LAHIRI)
+jme.set_sid_mode(jme.SIDM_LAHIRI)
 
 PLANETS = {
-    "Sun": swe.SUN, "Moon": swe.MOON, "Mars": swe.MARS,
-    "Mercury": swe.MERCURY, "Jupiter": swe.JUPITER,
-    "Venus": swe.VENUS, "Saturn": swe.SATURN
+    "Sun": jme.SUN, "Moon": jme.MOON, "Mars": jme.MARS,
+    "Mercury": jme.MERCURY, "Jupiter": jme.JUPITER,
+    "Venus": jme.VENUS, "Saturn": jme.SATURN
 }
 
 print(f"JD UTC: {jd_utc}")
-ayan = swe.get_ayanamsa_ut(jd_utc)
+ayan = jme.get_ayanamsa_ut(jd_utc)
 print(f"Ayanamsa: {ayan}")
 
 for name, pid in PLANETS.items():
-    res = swe.calc_ut(jd_utc, pid, swe.FLG_SIDEREAL)
+    res = jme.calc_ut(jd_utc, pid, jme.FLG_SIDEREAL)
     lon = res[0][0]
     print(f"{name}: {lon}")

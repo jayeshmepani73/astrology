@@ -11,7 +11,7 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 ## File: `astronomy/ephemeris.py`
 - **Purpose**: Core wrapper for the JPL Moshier Ephemeris (`jme_compat`). Translates local birth coordinates and times into precise sidereal planetary matrices.
 - **Imports**:
-  - `from astronomy import jme_compat as swe`
+  - `from astronomy import jme_compat as jme`
   - `datetime`, `pytz`
   - Constants from `astrology.constants`: `PLANETS_LIST`, `SIDM_MAP`, `JME_PLANET_IDS as PLANETS`
   - Core utilities from `astrology.core`: `normalize`, `to_dms`
@@ -24,15 +24,15 @@ This section provides a complete, line-by-line, and entirely comprehensive break
   3. Uses a `try-except` block to localize `local_dt` with `tz.localize(local_dt)`. Catches `ValueError` silently (likely to handle edge cases in timezone transitions).
   4. Converts `local_dt` to UTC using `.astimezone(pytz.UTC)`.
   5. Computes `hour_decimal` by adding `utc_dt.hour`, `utc_dt.minute / 60.0`, and `utc_dt.second / 3600.0`.
-  6. Calls `swe.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)` to get the Julian Day.
+  6. Calls `jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)` to get the Julian Day.
 - **Returns**: A tuple `(Julian Day, 0)`.
 
 ### Function: `_set_ayanamsa(jd)`
 - **Parameters**: `jd` (Julian Day).
 - **Line-by-line Logic**:
   1. Dynamically imports `AYANAMSA` and `AYANAMSA_DEG` from `config` module.
-  2. If `AYANAMSA_DEG` is not `None`, calls `swe.set_sid_mode(swe.SIDM_USER, jd, AYANAMSA_DEG)` to set a custom fixed ayanamsa offset and returns immediately.
-  3. Otherwise, calls `swe.set_sid_mode` using the mapped value from `SIDM_MAP` based on `AYANAMSA.upper()`, defaulting to `swe.SIDM_LAHIRI`.
+  2. If `AYANAMSA_DEG` is not `None`, calls `jme.set_sid_mode(jme.SIDM_USER, jd, AYANAMSA_DEG)` to set a custom fixed ayanamsa offset and returns immediately.
+  3. Otherwise, calls `jme.set_sid_mode` using the mapped value from `SIDM_MAP` based on `AYANAMSA.upper()`, defaulting to `jme.SIDM_LAHIRI`.
 
 ### Function: `get_planets(birth)`
 - **Parameters**: `birth` (dict).
@@ -40,9 +40,9 @@ This section provides a complete, line-by-line, and entirely comprehensive break
   1. Extracts Julian Day `jd` by calling `to_jd_utc(birth)`.
   2. Sets the appropriate Ayanamsa for the `jd` by calling `_set_ayanamsa(jd)`.
   3. Initializes an empty dictionary `out`.
-  4. Sets `flags` to `swe.FLG_SWIEPH | swe.FLG_SIDEREAL`.
+  4. Sets `flags` to `jme.FLG_JME | jme.FLG_SIDEREAL`.
   5. Iterates through the imported `PLANETS` dictionary (name `p`, id `pid`).
-  6. For each planet, calls `swe.calc_ut(jd, pid, flags)` to get coordinate results `res`.
+  6. For each planet, calls `jme.calc_ut(jd, pid, flags)` to get coordinate results `res`.
   7. Stores the normalized primary longitude (`res[0]`) in `out[p]`.
   8. Computes `Ketu`'s longitude as exactly 180 degrees opposite to `Rahu` (`out["Rahu"] + 180`), normalizes it, and adds it to `out`.
 - **Returns**: Dictionary mapping planet names to their normalized sidereal longitudes.
@@ -52,9 +52,9 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 - **Line-by-line Logic**:
   1. Gets Julian Day and sets Ayanamsa.
   2. Initializes three dictionaries: `longs`, `lats`, `speeds`.
-  3. Defines ephemeris flags `swe.FLG_SWIEPH | swe.FLG_SIDEREAL`.
+  3. Defines ephemeris flags `jme.FLG_JME | jme.FLG_SIDEREAL`.
   4. Iterates over standard `PLANETS`.
-  5. Extracts longitude `res[0]`, latitude `res[1]`, and speed `res[3]` from `swe.calc_ut`.
+  5. Extracts longitude `res[0]`, latitude `res[1]`, and speed `res[3]` from `jme.calc_ut`.
   6. Normalizes the longitude and stores them in respective dictionaries.
   7. Explicitly handles `Ketu`: Longitude is `Rahu + 180` (normalized). Latitude is `-lats["Rahu"]` (exact opposite mirror). Speed is `speeds["Rahu"]` (nodes move together).
 - **Returns**: Tuple of dictionaries `(longs, lats, speeds)`.
@@ -63,8 +63,8 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 - **Parameters**: `birth` (dict).
 - **Line-by-line Logic**:
   1. Computes Julian Day and sets Ayanamsa.
-  2. Queries current exact ayanamsa offset using `swe.get_ayanamsa_ut(jd)`.
-  3. Generates house cusps and angles by calling `swe.houses(jd, birth["latitude"], birth["longitude"])`.
+  2. Queries current exact ayanamsa offset using `jme.get_ayanamsa_ut(jd)`.
+  3. Generates house cusps and angles by calling `jme.houses(jd, birth["latitude"], birth["longitude"])`.
   4. Extracts the tropical Ascendant from `ascmc[0]`.
   5. Normalizes and subtracts the `ayanamsa` to return the sidereal Ascendant.
 - **Returns**: Float representing normalized sidereal ascendant degree.
@@ -73,7 +73,7 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 - **Returns**: The Julian Day component from `to_jd_utc(birth)`.
 
 ### Function: `get_ayanamsa(jd)`
-- **Returns**: Sets the sidereal mode then returns the exact ayanamsa degree via `swe.get_ayanamsa_ut(jd)`.
+- **Returns**: Sets the sidereal mode then returns the exact ayanamsa degree via `jme.get_ayanamsa_ut(jd)`.
 
 ### Function: `calculate_planets(dt, lat, lon)`
 - **Parameters**: `dt` (datetime), `lat` (float), `lon` (float).
@@ -81,8 +81,8 @@ This section provides a complete, line-by-line, and entirely comprehensive break
   1. Directly synthesizes Julian Day `jd` from the python `datetime` object (`dt`).
   2. Sets Ayanamsa.
   3. Initializes `out` dictionary.
-  4. Uses standard flags `swe.FLG_SWIEPH | swe.FLG_SIDEREAL`.
-  5. Computes normalized longitudes for all standard planets using `swe.calc_ut`.
+  4. Uses standard flags `jme.FLG_JME | jme.FLG_SIDEREAL`.
+  5. Computes normalized longitudes for all standard planets using `jme.calc_ut`.
   6. Calculates `Ketu`'s longitude as `Rahu + 180`.
 - **Returns**: Dictionary of planet longitudes.
 
@@ -92,7 +92,7 @@ This section provides a complete, line-by-line, and entirely comprehensive break
   1. Generates Julian Day from `dt`.
   2. Sets Ayanamsa.
   3. Retrieves `ayan` offset.
-  4. Calculates tropical house `cusps` and `ascmc` arrays via `swe.houses`.
+  4. Calculates tropical house `cusps` and `ascmc` arrays via `jme.houses`.
   5. Iterates through both arrays, subtracting the `ayan` offset and normalizing each to convert to sidereal.
 - **Returns**: Tuple of two arrays `([sidereal house cusps], [sidereal angles])`.
 
@@ -100,7 +100,7 @@ This section provides a complete, line-by-line, and entirely comprehensive break
 
 ## File: `astronomy/retro_combust.py`
 - **Purpose**: Identifies classical Vedic planetary states: Retrograde (Vakri), Stationary pausing, and Combustion (Astangata).
-- **Imports**: `from astronomy import jme_compat as swe`, `normalize`, `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `JME_PLANET_IDS`.
+- **Imports**: `from astronomy import jme_compat as jme`, `normalize`, `COMBUSTION_ORBS`, `COMBUSTION_ORBS_RETRO`, `JME_PLANET_IDS`.
 - **Global Objects**:
   - `PLANET_IDS`: A filtered dict of `JME_PLANET_IDS` explicitly omitting the 'Sun' because combustion is measured relative to the Sun.
 
@@ -119,7 +119,7 @@ This section provides a complete, line-by-line, and entirely comprehensive break
   - `station_tol`: Float threshold for determining stationary speed.
   - `flags`: Ephemeris flags.
 - **Line-by-line Logic**:
-  1. Defaults `flags` to `swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED`.
+  1. Defaults `flags` to `jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_SPEED`.
   2. Initializes empty `out` dict.
   3. Computes the Sun's position and normalizes its longitude into `sun_lon`.
   4. Iterates through `PLANET_IDS`.

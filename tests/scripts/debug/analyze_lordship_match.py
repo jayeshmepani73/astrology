@@ -2,7 +2,7 @@ import datetime
 from astronomy.sun_times import get_sunrise_sunset, get_interval_and_start
 from astronomy.ephemeris import normalize, to_dms
 from config import BIRTH
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # User Reference Data (from prompt)
 REF_VALUES = {
@@ -30,10 +30,10 @@ def analyze():
         
         # Calc Ascendant
         time_u = time.astimezone(datetime.timezone.utc)
-        jd = swe.julday(time_u.year, time_u.month, time_u.day, time_u.hour + time_u.minute/60 + time_u.second/3600)
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-        ayan = swe.get_ayanamsa_ut(jd)
-        _, ascmc = swe.houses(jd, BIRTH["latitude"], BIRTH["longitude"])
+        jd = jme.julday(time_u.year, time_u.month, time_u.day, time_u.hour + time_u.minute/60 + time_u.second/3600)
+        jme.set_sid_mode(jme.SIDM_LAHIRI)
+        ayan = jme.get_ayanamsa_ut(jd)
+        _, ascmc = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"])
         asc = (ascmc[0] - ayan) % 360
         
         parts.append({

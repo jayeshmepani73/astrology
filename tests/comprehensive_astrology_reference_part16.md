@@ -6,7 +6,7 @@ This section provides a complete, line-by-line breakdown of the Shadbala (Six-fo
 
 ## File: `astrology/strengths/shadbala.py`
 - **Purpose**: Computes the exact planetary strengths (Shadbala) according to Brihat Parashara Hora Shastra (Ch. 27). Returns precise Virupa and Rupa scores.
-- **Imports**: JPL Moshier Ephemeris (`swe`), `normalize`, `get_angular_distance`, Divisional charts, and `get_moolatrikona_status`.
+- **Imports**: JPL Moshier Ephemeris (`jme`), `normalize`, `get_angular_distance`, Divisional charts, and `get_moolatrikona_status`.
 
 ### Class: `ShadbalaCalculator`
 - **`__init__`**: Initializes with planetary longitudes, ascendant, Julian Day (`jd_ut`), and birth location/timezone to compute localized time factors.
@@ -27,7 +27,7 @@ This section provides a complete, line-by-line breakdown of the Shadbala (Six-fo
 - **`tribhaga_bala()`**: Divides Day and Night into 3 equal parts. Assigns 60 points to the specific ruling planet of that exact temporal part.
 - **`_get_abda_masa_lords_accurate()`**: Reverses the Sun's transit to find the exact day it crossed 0° Aries (Abda Lord) and the start of the current sign (Masa Lord).
 - **`lords_strength_detailed()`**: Calculates Vara (Weekday) and Hora (Hour) lords. Applies strict scoring: Abda (15), Masa (30), Vara (45), Hora (60).
-- **`ayana_bala()`**: Declination strength. Uses Equatorial coordinates `swe.FLG_EQUATORIAL`. Computes relative to 24° obliquity. Sun's score is doubled.
+- **`ayana_bala()`**: Declination strength. Uses Equatorial coordinates `jme.FLG_EQUATORIAL`. Computes relative to 24° obliquity. Sun's score is doubled.
 - **`yuddha_bala_adj()`**: Planetary War adjustment. If two planets are within 1°, calculates difference in total bala and adjusts scores proportionally based on their disk diameters (`BIMBA_MANA`). Winner takes points from Loser.
 - **`cheshta_bala()`**: Retrogression strength. Uses Heliocentric coordinates for inferior planets and Sun for superior planets to compute the Seeghra Kendra (anomaly). Score = `Kendra / 3.0`.
 - **`naisargika_bala()`**: Assigns static natural strength values (Sun=60.0, Moon=51.42... Saturn=8.57).

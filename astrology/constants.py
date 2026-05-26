@@ -2,7 +2,7 @@
 Centralized constants for the Astrology & Astronomy Engine.
 """
 
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # ==============================================================================
 # BASIC LISTS
@@ -394,21 +394,21 @@ RAHU_KETU_DIGNITIES_BPHS = {
 # ==============================================================================
 
 SIDM_MAP = {
-    "LAHIRI": swe.SIDM_LAHIRI,
-    "KP": swe.SIDM_KRISHNAMURTI,
-    "RAMAN": swe.SIDM_RAMAN,
-    "FAGAN": swe.SIDM_FAGAN_BRADLEY,
+    "LAHIRI": jme.SIDM_LAHIRI,
+    "KP": jme.SIDM_KRISHNAMURTI,
+    "RAMAN": jme.SIDM_RAMAN,
+    "FAGAN": jme.SIDM_FAGAN_BRADLEY,
 }
 
 JME_PLANET_IDS = {
-    "Sun": swe.SUN,
-    "Moon": swe.MOON,
-    "Mars": swe.MARS,
-    "Mercury": swe.MERCURY,
-    "Jupiter": swe.JUPITER,
-    "Venus": swe.VENUS,
-    "Saturn": swe.SATURN,
-    "Rahu": swe.MEAN_NODE,
+    "Sun": jme.SUN,
+    "Moon": jme.MOON,
+    "Mars": jme.MARS,
+    "Mercury": jme.MERCURY,
+    "Jupiter": jme.JUPITER,
+    "Venus": jme.VENUS,
+    "Saturn": jme.SATURN,
+    "Rahu": jme.MEAN_NODE,
 }
 
 # ==============================================================================

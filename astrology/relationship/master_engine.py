@@ -34,7 +34,7 @@ import astrology.bhrigu.engine as bhrigu_engine
 import astrology.horoscope.horoscope as horoscope_profile
 import astrology.strengths.shadbala as shadbala_engine
 import astrology.yogas.engine as yoga_engine
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # 9. Knowledge Base Integration (Loss-less Synthesis)
 try:
@@ -493,7 +493,7 @@ class MasterMarriageEngine:
             if start_dt > end_dt:
                 return []
              
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
+        jme.set_sid_mode(jme.SIDM_LAHIRI)
         
         # Define hit targets as:
         # (sign_index, label, precise_lon_or_none, profile_category)
@@ -535,15 +535,15 @@ class MasterMarriageEngine:
         step_hours = 6
 
         while current_dt <= end_dt:
-            jd = swe.julday(
+            jd = jme.julday(
                 current_dt.year,
                 current_dt.month,
                 current_dt.day,
                 current_dt.hour + (current_dt.minute / 60.0) + (current_dt.second / 3600.0),
             )
-            flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
-            j_lon = swe.calc_ut(jd, swe.JUPITER, flags)[0][0]
-            s_lon = swe.calc_ut(jd, swe.SATURN, flags)[0][0]
+            flags = jme.FLG_JME | jme.FLG_SIDEREAL
+            j_lon = jme.calc_ut(jd, jme.JUPITER, flags)[0][0]
+            s_lon = jme.calc_ut(jd, jme.SATURN, flags)[0][0]
             j_sign = get_sign(j_lon)
             s_sign = get_sign(s_lon)
             
@@ -641,13 +641,13 @@ class MasterMarriageEngine:
             return []
 
     def _get_sign_at(self, planet_id: int, dt: datetime.datetime, flags: int) -> int:
-        jd = swe.julday(
+        jd = jme.julday(
             dt.year,
             dt.month,
             dt.day,
             dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
         )
-        lon = swe.calc_ut(jd, planet_id, flags)[0][0]
+        lon = jme.calc_ut(jd, planet_id, flags)[0][0]
         return get_sign(lon)
 
     def _locate_sign_boundary(
@@ -674,8 +674,8 @@ class MasterMarriageEngine:
     def _get_planet_sign_windows(
         self, planet_id: int, start_dt: datetime.datetime, end_dt: datetime.datetime
     ) -> List[Dict[str, Any]]:
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+        jme.set_sid_mode(jme.SIDM_LAHIRI)
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL
         windows = []
         current = start_dt
         while current < end_dt:
@@ -719,16 +719,16 @@ class MasterMarriageEngine:
     def _evaluate_sign_state(
         self, dt: datetime.datetime, j_sign: int, s_sign: int, axes: List[Tuple[int, str, str]]
     ) -> Tuple[Dict[str, Any], Dict[str, int]]:
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
-        jd = swe.julday(
+        jme.set_sid_mode(jme.SIDM_LAHIRI)
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL
+        jd = jme.julday(
             dt.year,
             dt.month,
             dt.day,
             dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
         )
-        j_lon = swe.calc_ut(jd, swe.JUPITER, flags)[0][0]
-        s_lon = swe.calc_ut(jd, swe.SATURN, flags)[0][0]
+        j_lon = jme.calc_ut(jd, jme.JUPITER, flags)[0][0]
+        s_lon = jme.calc_ut(jd, jme.SATURN, flags)[0][0]
         j_asp = {
             j_sign: "Transit",
             (j_sign + 4) % 12: "5th Aspect",
@@ -2207,13 +2207,13 @@ class MasterMarriageEngine:
                 start_dt = start_dt.replace(tzinfo=datetime.timezone.utc)
             end_dt = start_dt + datetime.timedelta(days=self.analysis_window_days)
 
-        swe.set_sid_mode(swe.SIDM_LAHIRI)
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+        jme.set_sid_mode(jme.SIDM_LAHIRI)
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL
 
         planet_map = {
-            "Jupiter": swe.JUPITER,
-            "Venus": swe.VENUS,
-            "Saturn": swe.SATURN,
+            "Jupiter": jme.JUPITER,
+            "Venus": jme.VENUS,
+            "Saturn": jme.SATURN,
         }
 
         transit_windows: Dict[str, List[Dict[str, Any]]] = {p: [] for p in planet_map}
@@ -2226,11 +2226,11 @@ class MasterMarriageEngine:
             best_dt = None
 
             while current_dt <= end_dt:
-                jd = swe.julday(
+                jd = jme.julday(
                     current_dt.year, current_dt.month, current_dt.day,
                     current_dt.hour + (current_dt.minute / 60.0) + (current_dt.second / 3600.0)
                 )
-                p_lon = swe.calc_ut(jd, p_id, flags)[0][0]
+                p_lon = jme.calc_ut(jd, p_id, flags)[0][0]
                 orb_now = get_angular_distance(p_lon, vivah_saham_lon)
                 is_active = orb_now <= orb_deg
 
@@ -3047,8 +3047,8 @@ class MasterMarriageEngine:
             end_dt = start_dt + datetime.timedelta(days=self.analysis_window_days)
 
         axes = self._prepare_future_axes()
-        j_windows = self._get_planet_sign_windows(swe.JUPITER, start_dt, end_dt)
-        s_windows = self._get_planet_sign_windows(swe.SATURN, start_dt, end_dt)
+        j_windows = self._get_planet_sign_windows(jme.JUPITER, start_dt, end_dt)
+        s_windows = self._get_planet_sign_windows(jme.SATURN, start_dt, end_dt)
         overlap_windows = []
         for jw in j_windows:
             for sw in s_windows:

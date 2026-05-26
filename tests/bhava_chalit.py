@@ -1,6 +1,6 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.ephemeris import normalize
 
 def bhava_chalit_cusps(jd, lat, lon):
@@ -18,10 +18,10 @@ def bhava_chalit_cusps(jd, lat, lon):
         midpoints: List of 12 degrees representing PEAK of Houses 1-12.
     """
     # 1. Get Ascendant (Lagna) and MC (Dasham Lagna)
-    # swe.houses returns (cusps, ascmc). ascmc[0]=Asc, ascmc[1]=MC.
+    # jme.houses returns (cusps, ascmc). ascmc[0]=Asc, ascmc[1]=MC.
     # Note: For Sripati, these are the MIDPOINTS of H1 and H10.
-    flags = swe.FLG_SIDEREAL
-    _, ascmc = swe.houses(jd, lat, lon, b'P') # Method irrelevant for Asc/MC, but P is standard
+    flags = jme.FLG_SIDEREAL
+    _, ascmc = jme.houses(jd, lat, lon, b'P') # Method irrelevant for Asc/MC, but P is standard
     
     asc = ascmc[0] # Midpoint of House 1
     mc = ascmc[1]  # Midpoint of House 10
@@ -119,13 +119,13 @@ def get_placidus_cusps(jd, lat, lon):
                We will return a clean list of 12 values.
         ascmc: Array of Asc/MC/Vertex etc.
     """
-    flags = swe.FLG_SIDEREAL
+    flags = jme.FLG_SIDEREAL
     
     # 'P' for Placidus
-    cusps_raw, ascmc = swe.houses(jd, lat, lon, b'P')
+    cusps_raw, ascmc = jme.houses(jd, lat, lon, b'P')
     
     # Handle different jme_compat versions/outputs
-    # Standard C-swe returns 13 doubles (0.0 at index 0).
+    # Standard C-jme returns 13 doubles (0.0 at index 0).
     # Some wrappers return 12 doubles (H1 at index 0).
     if len(cusps_raw) == 13:
         # Index 0 is padding, 1..12 are Houses

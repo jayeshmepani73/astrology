@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.time_utils import to_jd_utc
 from config import BIRTH
 
@@ -7,13 +7,13 @@ def debug():
     print(f"JD: {jd}")
     
     # 1. Standard Lahiri
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
-    lahiri = swe.get_ayanamsa_ut(jd)
+    jme.set_sid_mode(jme.SIDM_LAHIRI)
+    lahiri = jme.get_ayanamsa_ut(jd)
     print(f"Standard Lahiri: {lahiri} ({int(lahiri)}° {int((lahiri%1)*60)}' {round(((lahiri*60)%1)*60, 2)}\")")
     
     # 2. True Chitrapaksha (Spica @ 180)
-    swe.set_sid_mode(swe.SIDM_TRUE_CITRA)
-    citra = swe.get_ayanamsa_ut(jd)
+    jme.set_sid_mode(jme.SIDM_TRUE_CITRA)
+    citra = jme.get_ayanamsa_ut(jd)
     print(f"True Citra: {citra} ({int(citra)}° {int((citra%1)*60)}' {round(((citra*60)%1)*60, 2)}\")")
     
     # 3. User Reference

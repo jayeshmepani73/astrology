@@ -1,7 +1,7 @@
 
 import sys
 import os
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # Patch Path for Config FIRST
 sys.path.append(os.path.abspath("tests/scripts/debug"))

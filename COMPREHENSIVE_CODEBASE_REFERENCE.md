@@ -18,10 +18,10 @@
 
 ---
 
-In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique swe.* symbols via jpl-moshier-ephemeris-python:
+In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique jme.* symbols via jpl-moshier-ephemeris-python:
 
   - 10 functions: calc_ut, day_of_week, get_ayanamsa_ut, get_sid_mode, houses, julday, revjul, rise_trans, set_sid_mode, time_equ
-  - 23 constants: BIT_DISC_CENTER, CALC_RISE, CALC_SET, FLG_EQUATORIAL, FLG_HELCTR, FLG_SIDEREAL, FLG_SPEED, FLG_SWIEPH, GREG_CAL, HELIO, JUPITER, MARS,
+  - 23 constants: BIT_DISC_CENTER, CALC_RISE, CALC_SET, FLG_EQUATORIAL, FLG_HELCTR, FLG_SIDEREAL, FLG_SPEED, FLG_JME, GREG_CAL, HELIO, JUPITER, MARS,
     MEAN_NODE, MERCURY, MOON, SATURN, SIDM_FAGAN_BRADLEY, SIDM_KRISHNAMURTI, SIDM_LAHIRI, SIDM_RAMAN, SIDM_USER, SUN, VENUS
 
 ---
@@ -37,7 +37,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
 ### 1.2 `astronomy/ephemeris.py`
 - **Purpose:** Core wrapper for JPL Moshier Ephemeris (`jme_compat`). Translates local birth coordinates and times into precise sidereal planetary matrices.
 - **Imports:**
-  - Third-party: `from astronomy import jme_compat as swe`, `datetime`, `pytz`.
+  - Third-party: `from astronomy import jme_compat as jme`, `datetime`, `pytz`.
   - Internal Constants: `PLANETS_LIST`, `SIDM_MAP`, `JME_PLANET_IDS` (aliased as `PLANETS`).
   - Internal Core: `normalize`, `to_dms`.
 
@@ -51,15 +51,15 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   3. Uses a `try-except` block to localize `local_dt` with `tz.localize(local_dt)`. Catches `ValueError` silently (likely to handle edge cases in timezone transitions).
   4. Converts `local_dt` to UTC using `.astimezone(pytz.UTC)`.
   5. Computes `hour_decimal` by adding `utc_dt.hour`, `utc_dt.minute / 60.0`, and `utc_dt.second / 3600.0`.
-  6. Calls `swe.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)` to get the Julian Day.
-- **Returns:** Tuple of `(Julian Day in UTC via swe.julday, 0)`.
+  6. Calls `jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)` to get the Julian Day.
+- **Returns:** Tuple of `(Julian Day in UTC via jme.julday, 0)`.
 
 ##### `_set_ayanamsa(jd)`
 - **Parameters:** `jd` (Julian Day).
 - **Logic:**
   1. Dynamically imports `AYANAMSA` and `AYANAMSA_DEG` from `config` module.
-  2. If `AYANAMSA_DEG` is not `None`, calls `swe.set_sid_mode(swe.SIDM_USER, jd, AYANAMSA_DEG)` to set a custom fixed ayanamsa offset and returns immediately.
-  3. Otherwise, calls `swe.set_sid_mode` using the mapped value from `SIDM_MAP` based on `AYANAMSA.upper()`, defaulting to `swe.SIDM_LAHIRI`.
+  2. If `AYANAMSA_DEG` is not `None`, calls `jme.set_sid_mode(jme.SIDM_USER, jd, AYANAMSA_DEG)` to set a custom fixed ayanamsa offset and returns immediately.
+  3. Otherwise, calls `jme.set_sid_mode` using the mapped value from `SIDM_MAP` based on `AYANAMSA.upper()`, defaulting to `jme.SIDM_LAHIRI`.
 
 ##### `get_planets(birth)`
 - **Parameters:** `birth` (dict).
@@ -67,9 +67,9 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   1. Extracts Julian Day `jd` by calling `to_jd_utc(birth)`.
   2. Sets the appropriate Ayanamsa for the `jd` by calling `_set_ayanamsa(jd)`.
   3. Initializes an empty dictionary `out`.
-  4. Sets `flags` to `swe.FLG_SWIEPH | swe.FLG_SIDEREAL`.
+  4. Sets `flags` to `jme.FLG_JME | jme.FLG_SIDEREAL`.
   5. Iterates through the imported `PLANETS` dictionary (name `p`, id `pid`).
-  6. For each planet, calls `swe.calc_ut(jd, pid, flags)` to get coordinate results `res`.
+  6. For each planet, calls `jme.calc_ut(jd, pid, flags)` to get coordinate results `res`.
   7. Stores the normalized primary longitude (`res[0]`) in `out[p]`.
   8. Computes `Ketu`'s longitude as exactly 180 degrees opposite to `Rahu` (`out["Rahu"] + 180`), normalizes it, and adds it to `out`.
 - **Returns:** A hashmap of planet string keys mapped to their normalized float longitudes.
@@ -88,11 +88,11 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
 - **Parameters:** `birth` (dict).
 - **Logic:**
   1. Secures Julian Day and configures Ayanamsa.
-  2. Explicitly queries the current Ayanamsa degree offset via `swe.get_ayanamsa_ut(jd)`.
-  3. Generates house cusps and angles calling `swe.houses(jd, birth["latitude"], birth["longitude"])`.
+  2. Explicitly queries the current Ayanamsa degree offset via `jme.get_ayanamsa_ut(jd)`.
+  3. Generates house cusps and angles calling `jme.houses(jd, birth["latitude"], birth["longitude"])`.
   4. The ascendant is the first angle in the `ascmc` array.
   5. Returns the normalized ascendant degree (`ascmc[0] - ayanamsa`).
-- **Note:** `swe.houses` returns tropical ascendants, requiring manual subtraction of the sidereal ayanamsa.
+- **Note:** `jme.houses` returns tropical ascendants, requiring manual subtraction of the sidereal ayanamsa.
 - **Returns:** The normalized ascendant degree.
 
 ##### `get_julian_day(birth)`
@@ -116,7 +116,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   1. Generates Julian Day from `dt`.
   2. Sets Ayanamsa.
   3. Retrieves `ayan` offset.
-  4. Calculates tropical house `cusps` and `ascmc` arrays via `swe.houses`.
+  4. Calculates tropical house `cusps` and `ascmc` arrays via `jme.houses`.
   5. Iterates through both arrays, subtracting the `ayan` offset and normalizing each to convert to sidereal.
 - **Returns:** Tuple of arrays: `([12 house cusps sidereal], [10 fundamental axes sidereal])`.
 
@@ -143,8 +143,8 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   - `station_tol`: Float threshold for determining stationary speed.
   - `flags`: Ephemeris flags.
 - **Logic:**
-  1. **Configuration:** Flags default to `swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED`.
-  2. **Sun Matrix:** Identifies tracking target by querying `swe.SUN` and normalizing the result to `sun_lon`.
+  1. **Configuration:** Flags default to `jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_SPEED`.
+  2. **Sun Matrix:** Identifies tracking target by querying `jme.SUN` and normalizing the result to `sun_lon`.
   3. **Iteration Logic:** Loops through every planet in `PLANET_IDS`. Collects generic position `xx[0]` and daily travel speed `xx[3]`.
   4. **Retrograde Detection (`is_retrograde`):**
      - The 'Moon' is explicitly forced to `False` (never retrograde).

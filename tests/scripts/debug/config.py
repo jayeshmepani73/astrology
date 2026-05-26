@@ -14,15 +14,15 @@ BIRTH = {
 
 NAME = "Jayesh Mepani"
 
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from astronomy.ephemeris import to_jd_utc
 
 # Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
 # Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
 # Target: ~23° 53' 40" for Sept 16, 2002.
 jd_birth, _ = to_jd_utc(BIRTH)
-swe.set_sid_mode(swe.SIDM_LAHIRI) # Standard Lahiri (matches AstroSage)
-AYANAMSA_DEG = swe.get_ayanamsa_ut(jd_birth)
+jme.set_sid_mode(jme.SIDM_LAHIRI) # Standard Lahiri (matches AstroSage)
+AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 AYANAMSA = "LAHIRI"
 
 print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")

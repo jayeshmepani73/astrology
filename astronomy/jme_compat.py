@@ -1,7 +1,8 @@
 """Compatibility surface for the app's JME compatibility imports.
 
-The project now uses ``jpl-moshier-ephemeris-python`` underneath. This module
-preserves the small legacy call shape already used by this codebase.
+The project now uses ``jpl-moshier-ephemeris-python`` (JPL Ephemeris / JME)
+underneath. This module preserves the small legacy call shape already used by
+this codebase.
 """
 
 from __future__ import annotations
@@ -37,7 +38,7 @@ def _import_jme():
 
 
 ffi = _import_jme()
-_swe = ffi.JmeEph()
+_jme = ffi.JmeEph()
 _sid_mode = (ffi.JME_SIDEREAL_FAGAN_BRADLEY, 0.0, 0.0)
 
 _DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "ephe" / "de440.bsp"
@@ -56,7 +57,7 @@ SATURN = ffi.JME_BODY_SATURN_BARYCENTER
 MEAN_NODE = ffi.JME_BODY_MEAN_NODE
 TRUE_NODE = ffi.JME_BODY_TRUE_NODE
 
-FLG_SWIEPH = ffi.JME_CALC_NONE
+FLG_JME = ffi.JME_CALC_NONE
 FLG_SIDEREAL = ffi.JME_CALC_SIDEREAL
 FLG_SPEED = ffi.JME_CALC_SPEED
 FLG_HELCTR = ffi.JME_CALC_HELIOCENTRIC
@@ -132,8 +133,8 @@ def _activate_jpl_if_usable(kernel_path: Path) -> bool:
         return False
 
     error = _serr()
-    _swe.jme_set_ephemeris_path(str(kernel_path.parent).encode("utf-8"))
-    if _swe.jme_jpl_open(str(kernel_path).encode("utf-8"), error) != ffi.JME_OK:
+    _jme.jme_set_ephemeris_path(str(kernel_path.parent).encode("utf-8"))
+    if _jme.jme_jpl_open(str(kernel_path).encode("utf-8"), error) != ffi.JME_OK:
         return False
 
     # Only keep JPL active if the kernel can serve the bodies this app relies on.
@@ -147,13 +148,13 @@ def _activate_jpl_if_usable(kernel_path: Path) -> bool:
         SATURN,
     ):
         values = (c_double * 6)()
-        if _swe.jme_calc_ut(_JPL_PROBE_JD, int(body), ffi.JME_CALC_NONE, values, _serr()) != ffi.JME_OK:
-            close_fn = getattr(_swe, "jme_jpl_close", None)
+        if _jme.jme_calc_ut(_JPL_PROBE_JD, int(body), ffi.JME_CALC_NONE, values, _serr()) != ffi.JME_OK:
+            close_fn = getattr(_jme, "jme_jpl_close", None)
             if close_fn is not None:
                 close_fn()
             return False
 
-    _swe.jme_set_astro_models(b"ENGINE=JPL", 0)
+    _jme.jme_set_astro_models(b"ENGINE=JPL", 0)
     return True
 
 
@@ -163,15 +164,15 @@ def _configure_runtime() -> None:
     kernel_path = Path(kernel_override) if kernel_override else _DEFAULT_JPL_KERNEL
 
     if requested == "AUTO":
-        _swe.jme_set_astro_models(b"ENGINE=AUTO", 0)
+        _jme.jme_set_astro_models(b"ENGINE=AUTO", 0)
         return
 
     if requested == "VSOP_ELP_MEEUS":
-        _swe.jme_set_astro_models(b"ENGINE=VSOP_ELP_MEEUS", 0)
+        _jme.jme_set_astro_models(b"ENGINE=VSOP_ELP_MEEUS", 0)
         return
 
     if requested == "MOSHIER":
-        _swe.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+        _jme.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
         return
 
     if requested == "JPL":
@@ -179,7 +180,7 @@ def _configure_runtime() -> None:
             return
         raise RuntimeError(f"ENGINE=JPL requested but kernel is unusable: {kernel_path}")
 
-    _swe.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+    _jme.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
 
 
 _configure_runtime()
@@ -192,7 +193,7 @@ def julday(
     hour: float,
     gregflag: int = GREG_CAL,
 ) -> float:
-    return float(_swe.jme_julian_day(year, month, day, float(hour), gregflag))
+    return float(_jme.jme_julian_day(year, month, day, float(hour), gregflag))
 
 
 def revjul(jd: float, gregflag: int = GREG_CAL) -> tuple[int, int, int, float]:
@@ -200,7 +201,7 @@ def revjul(jd: float, gregflag: int = GREG_CAL) -> tuple[int, int, int, float]:
     month = c_int()
     day = c_int()
     hour = c_double()
-    _swe.jme_reverse_julian_day(
+    _jme.jme_reverse_julian_day(
         float(jd),
         gregflag,
         byref(year),
@@ -212,13 +213,13 @@ def revjul(jd: float, gregflag: int = GREG_CAL) -> tuple[int, int, int, float]:
 
 
 def set_ephe_path(path: str | bytes) -> None:
-    _swe.jme_set_ephemeris_path(_as_bytes(path) or b"")
+    _jme.jme_set_ephemeris_path(_as_bytes(path) or b"")
 
 
 def set_sid_mode(mode: int, t0: float = 0.0, ayan_t0: float = 0.0) -> None:
     global _sid_mode
     _sid_mode = (int(mode), float(t0), float(ayan_t0))
-    _swe.jme_set_sidereal_mode(int(mode), float(t0), float(ayan_t0))
+    _jme.jme_set_sidereal_mode(int(mode), float(t0), float(ayan_t0))
 
 
 def get_sid_mode() -> tuple[int, float, float]:
@@ -226,12 +227,12 @@ def get_sid_mode() -> tuple[int, float, float]:
 
 
 def get_ayanamsa_ut(jd: float) -> float:
-    return float(_swe.jme_get_ayanamsa_ut(float(jd)))
+    return float(_jme.get_ayanamsa_ut(float(jd))) if hasattr(_jme, 'get_ayanamsa_ut') else float(_jme.jme_get_ayanamsa_ut(float(jd)))
 
 
-def calc_ut(jd: float, planet: int, flags: int = FLG_SWIEPH):
+def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
     values = (c_double * 6)()
-    retflag = _swe.jme_calc_ut(float(jd), int(planet), int(flags), values, _serr())
+    retflag = _jme.jme_calc_ut(float(jd), int(planet), int(flags), values, _serr())
     return tuple(float(values[i]) for i in range(6)), int(retflag)
 
 
@@ -243,7 +244,7 @@ def houses(
 ) -> tuple[tuple[float, ...], tuple[float, ...]]:
     cusps = (c_double * 13)()
     ascmc = (c_double * 10)()
-    _swe.jme_houses(
+    _jme.jme_houses(
         float(jd),
         float(latitude),
         float(longitude),
@@ -261,10 +262,10 @@ def rise_trans(
     geopos: Sequence[float],
     atpress: float = 0.0,
     attemp: float = 0.0,
-    flags: int = FLG_SWIEPH,
+    flags: int = FLG_JME,
 ):
     tret = (c_double * 10)()
-    retflag = _swe.jme_rise_trans(
+    retflag = _jme.jme_rise_trans(
         float(jd),
         int(body),
         None,
@@ -281,13 +282,13 @@ def rise_trans(
 
 def time_equ(jd: float) -> float:
     value = c_double()
-    _swe.jme_time_equ(float(jd), byref(value), _serr())
+    _jme.jme_time_equ(float(jd), byref(value), _serr())
     return float(value.value)
 
 
 def day_of_week(jd: float) -> int:
-    return int(_swe.jme_day_of_week(float(jd)))
+    return int(_jme.jme_day_of_week(float(jd)))
 
 
 def sidtime(jd: float) -> float:
-    return float(_swe.jme_sidereal_time(float(jd)))
+    return float(_jme.jme_sidereal_time(float(jd)))

@@ -10,7 +10,7 @@ from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy.sun_times import get_sunrise_sunset
 from math import isclose
 import datetime
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 from config import AYANAMSA
 
 # ==============================================================================
@@ -261,10 +261,10 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     target = ent["start"]
     
     # Save current Ayanamsa mode to restore later (Default Lahiri)
-    # swe.get_sid_mode() returns (method, ayan_t0, ayan_initial_value)
+    # jme.get_sid_mode() returns (method, ayan_t0, ayan_initial_value)
     # The compatibility layer tracks the mode used by this application.
     
-    j_start = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
+    j_start = jme.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
     
     # Calculate KP New (Balachandran) Logic
     epoch_1900_jd = 2415125.0
@@ -276,7 +276,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
     kp_ayan_formula = base_val + (ayan_seconds / 3600.0)
     
     # Set KP Mode
-    swe.set_sid_mode(swe.SIDM_USER, j_start, kp_ayan_formula)
+    jme.set_sid_mode(jme.SIDM_USER, j_start, kp_ayan_formula)
     
     try:
         # Search for time with this Asc
@@ -284,9 +284,9 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         ft = None
         for h in range(0,24,1):
             t = low + datetime.timedelta(hours=h)
-            jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute/60.0)
-            ayan = swe.get_ayanamsa_ut(jd)
-            asc = (swe.houses(jd, lat, lon, b'P')[1][0] - ayan) % 360
+            jd = jme.julday(t.year, t.month, t.day, t.hour + t.minute/60.0)
+            ayan = jme.get_ayanamsa_ut(jd)
+            asc = (jme.houses(jd, lat, lon, b'P')[1][0] - ayan) % 360
             if abs((asc - target + 180)%360-180) < 15: # Close enough to start iterative
                  ft = t; break
         
@@ -294,17 +294,17 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         if not ft: ft = dt # Fallback
         
         # Calculate planets directly under the currently active KP sidereal mode.
-        flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
-        jd_dt = swe.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
+        flags = jme.FLG_JME | jme.FLG_SIDEREAL
+        jd_dt = jme.julday(dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0)
         planets = {}
         for p, pid in JME_PLANET_IDS.items():
-            planets[p] = normalize(swe.calc_ut(jd_dt, pid, flags)[0][0])
+            planets[p] = normalize(jme.calc_ut(jd_dt, pid, flags)[0][0])
         planets["Ketu"] = normalize(planets["Rahu"] + 180.0)
         return {"seed":seed, "asc":target, "planets":planets}
         
     finally:
         # Restore configured default mode (typically Lahiri).
-        swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
+        jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
 
 def get_house_significators(h_num, h_map, planets, cusps):
     return calculate_all_kp_significators(planets, cusps, h_map).get(h_num, {'A':[], 'B':[], 'C':[], 'D':[]})

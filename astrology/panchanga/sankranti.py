@@ -1,6 +1,6 @@
 import datetime
 from astronomy.ephemeris import get_planets
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 from astrology.panchanga.panchanga import (
     get_karana,

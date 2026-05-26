@@ -17,7 +17,7 @@ This section provides a complete, line-by-line breakdown of the remaining files 
 
 ### Function: `bhava_chalit_cusps(jd_ut, lat, lon, hsys=b'O')`
 - **Logic**:
-  1. Computes raw tropical house cusps using JPL Moshier Ephemeris (`swe.houses`) with the Porphyry system (`b'O'`).
+  1. Computes raw tropical house cusps using JPL Moshier Ephemeris (`jme.houses`) with the Porphyry system (`b'O'`).
   2. Extracts exact `ayanamsa`.
   3. Computes `midpoints` (Bhava Madhya) by subtracting ayanamsa from each tropical cusp and normalizing.
   4. Iteratively calculates the `sandhis` (junctions/boundaries) as the exact circular midpoint between consecutive Bhava Madhyas.

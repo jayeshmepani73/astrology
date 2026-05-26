@@ -1,4 +1,4 @@
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 import datetime
 from astronomy.ephemeris import normalize
 from config import AYANAMSA
@@ -21,14 +21,14 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     """
     
     hits = []
-    swe.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), swe.SIDM_LAHIRI))
-    flags = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
+    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
+    flags = jme.FLG_JME | jme.FLG_SIDEREAL
     
     # Map name to ID
     p_map = {
-        "Sun": swe.SUN, "Moon": swe.MOON, "Mars": swe.MARS, "Mercury": swe.MERCURY, 
-        "Jupiter": swe.JUPITER, "Venus": swe.VENUS, "Saturn": swe.SATURN, 
-        "Rahu": swe.MEAN_NODE, "Ketu": swe.MEAN_NODE # Ketu handled logic
+        "Sun": jme.SUN, "Moon": jme.MOON, "Mars": jme.MARS, "Mercury": jme.MERCURY, 
+        "Jupiter": jme.JUPITER, "Venus": jme.VENUS, "Saturn": jme.SATURN, 
+        "Rahu": jme.MEAN_NODE, "Ketu": jme.MEAN_NODE # Ketu handled logic
     }
     
     if planet_name not in p_map: return []
@@ -46,12 +46,12 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     
     start_hour = t.hour + t.minute / 60.0 + t.second / 3600.0
     end_hour = end_t.hour + end_t.minute / 60.0 + end_t.second / 3600.0
-    current_jd = swe.julday(t.year, t.month, t.day, start_hour)
-    end_jd = swe.julday(end_t.year, end_t.month, end_t.day, end_hour)
+    current_jd = jme.julday(t.year, t.month, t.day, start_hour)
+    end_jd = jme.julday(end_t.year, end_t.month, end_t.day, end_hour)
     
     while current_jd < end_jd:
         # Get Position
-        res = swe.calc_ut(current_jd, pid, flags)
+        res = jme.calc_ut(current_jd, pid, flags)
         lon = res[0][0] # res is ((lon, lat, dist...), flags)
         
         # Check against targets
@@ -66,7 +66,7 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
             
             if diff < 1.0: # Close match
                 # Convert back to date
-                y, m, d, h = swe.revjul(current_jd)
+                y, m, d, h = jme.revjul(current_jd)
                 hit_date = f"{int(y)}-{int(m):02d}-{int(d):02d}"
                 
                 # Check duplication (slow planets stay in orb for weeks)

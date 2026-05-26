@@ -25,7 +25,7 @@ from __future__ import annotations
 
 from typing import Dict, List, Tuple, Any
 import math
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
 from astrology.core import normalize  # normalize(angle)->0..360
@@ -96,8 +96,8 @@ def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O')
     :param hsys: House system code. b'O' = Porphyry.
     :return: (sandhis, midpoints) - both lists of 12 floats (degrees 0-360)
     """
-    cusps_trop = swe.houses(jd_ut, lat, lon, hsys)[0]  # list length 12
-    ay = float(swe.get_ayanamsa_ut(jd_ut))
+    cusps_trop = jme.houses(jd_ut, lat, lon, hsys)[0]  # list length 12
+    ay = float(jme.get_ayanamsa_ut(jd_ut))
 
     midpoints = [normalize(float(cusps_trop[i]) - ay) for i in range(12)]
     sandhis: List[float] = []

@@ -16,7 +16,7 @@ from astronomy.sun_times import (
 from config import AYANAMSA
 import datetime
 import math
-from astronomy import jme_compat as swe
+from astronomy import jme_compat as jme
 
 # ==============================================================================
 # HELPERS
@@ -24,8 +24,8 @@ from astronomy import jme_compat as swe
 
 
 def _ensure_sidereal():
-    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), swe.SIDM_LAHIRI)
-    swe.set_sid_mode(sid_mode)
+    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI)
+    jme.set_sid_mode(sid_mode)
 
 
 def _dt_to_jd_ut(dt):
@@ -33,7 +33,7 @@ def _dt_to_jd_ut(dt):
         dt_utc = dt.astimezone(datetime.timezone.utc)
     else:
         dt_utc = dt
-    return swe.julday(
+    return jme.julday(
         dt_utc.year,
         dt_utc.month,
         dt_utc.day,
@@ -181,7 +181,7 @@ def compute_pranapada(birth, sun_reference="natal"):
     else:
         # Sunrise sun
         jd_sr = _dt_to_jd_ut(sunrise_ref)
-        sun_lon = swe.calc_ut(jd_sr, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
+        sun_lon = jme.calc_ut(jd_sr, jme.SUN, jme.FLG_JME | jme.FLG_SIDEREAL)[0][0]
 
     sun_sign = int(math.floor(sun_lon / 30.0))
     rem3 = sun_sign % 3
@@ -215,8 +215,8 @@ def compute_all_upagrahas(sun_lon, birth):
     def _asc_at(dt):
         _ensure_sidereal()
         jd = _dt_to_jd_ut(dt)
-        ayan = swe.get_ayanamsa_ut(jd)
-        _, ascmc = swe.houses(jd, birth["latitude"], birth["longitude"])
+        ayan = jme.get_ayanamsa_ut(jd)
+        _, ascmc = jme.houses(jd, birth["latitude"], birth["longitude"])
         return normalize(ascmc[0] - ayan)
 
     def _get_time(p_idx, pos="middle"):
