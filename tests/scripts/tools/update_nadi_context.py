@@ -1,4 +1,4 @@
-with open('vivah_researches/master.md', 'r') as f:
+with open("vivah_researches/master.md") as f:
     content = f.read()
 
 # Enhance Planets table with Nadi context from knowledge/planets.py
@@ -45,6 +45,6 @@ new_signs = """| **Aries** | Bold, impulsive, pioneering. Passionate but conflic
 
 content = content.replace(old_signs, new_signs)
 
-with open('vivah_researches/master.md', 'w') as f:
+with open("vivah_researches/master.md", "w") as f:
     f.write(content)
 print("Updated master.md with Nadi contexts")

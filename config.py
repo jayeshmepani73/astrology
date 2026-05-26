@@ -1,4 +1,6 @@
 # config.py
+from astronomy import jme_compat as jme
+from astronomy.ephemeris import to_jd_utc
 
 BIRTH = {
     "year": 2002,
@@ -9,13 +11,10 @@ BIRTH = {
     "second": 0,
     "timezone": "Asia/Kolkata",
     "latitude": 23.250000,
-    "longitude": 69.666667
+    "longitude": 69.666667,
 }
 
 NAME = "Jayesh Mepani"
-
-from astronomy import jme_compat as jme
-from astronomy.ephemeris import to_jd_utc
 
 # Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
 # Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
@@ -29,6 +28,30 @@ print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")
 print(f"AYANAMSA: {AYANAMSA}")
 
 DIVISIONS = [
-    1,2,3,4,5,6,7,8,9,10,11,12,16,20,24,27,30,40,45,60,
-    72,81,108,144,150,300
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    20,
+    24,
+    27,
+    30,
+    40,
+    45,
+    60,
+    72,
+    81,
+    108,
+    144,
+    150,
+    300,
 ]

@@ -1,5 +1,4 @@
 import sys
-import os
 
 # Add the project root to the python path
 sys.path.append("/home/shreesoftech/projects/astrology")

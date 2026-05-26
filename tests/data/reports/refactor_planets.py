@@ -339,19 +339,19 @@ def merge_batches():
     planets_data = {"Sun": SUN_DATA}
 
     # Read Batch 1 (Moon, Mars)
-    with open(os.path.join(TEMP_DIR, "batch_1.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_1.json")) as f:
         planets_data.update(json.load(f))
 
     # Read Batch 2 (Mercury, Jupiter, Venus)
-    with open(os.path.join(TEMP_DIR, "batch_2.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_2.json")) as f:
         planets_data.update(json.load(f))
 
     # Read Batch 3 (Saturn, Rahu, Ketu)
-    with open(os.path.join(TEMP_DIR, "batch_3.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_3.json")) as f:
         planets_data.update(json.load(f))
 
     # Read Batch 4 (Upagrahas - needs to be under "Upagrahas" key)
-    with open(os.path.join(TEMP_DIR, "batch_4.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_4.json")) as f:
         # Check if "Upagrahas" key exists in batch, if not, assume the whole file is upagrahas
         # Our batch_4.json was written as { "Upagrahas": { ... } }
         planets_data.update(json.load(f))

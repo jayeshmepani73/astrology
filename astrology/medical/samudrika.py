@@ -1,13 +1,13 @@
-from typing import Dict, Any
-from astrology.constants import IDEAL_PROPORTIONS
+from typing import Any
 
+from astrology.constants import IDEAL_PROPORTIONS
 
 
 # The 7 Golden Principles of Samudrika evaluation factors
 # (Simplified computational model based on classical texts)
 def evaluate_samudrika_traits(
-    physical_measurements: Dict[str, float], traits: Dict[str, str]
-) -> Dict[str, Any]:
+    physical_measurements: dict[str, float], traits: dict[str, str]
+) -> dict[str, Any]:
     """
     Evaluates physical measurements and traits against classical Samudrika Shastra ideals.
 

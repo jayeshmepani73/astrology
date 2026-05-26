@@ -9,15 +9,15 @@ Implements 7+ calculative subsystems for 100% Mundane coverage.
 Fully Dynamic: Reflects current transits by default.
 """
 
-from typing import Dict, Any, Optional, List
 import datetime
-import math
+from typing import Any
+
 from astrology.constants import (
+    BHUKAMPA_MANDALAS,
+    COMMODITY_RULES,
     ECLIPSE_EFFECTS_BY_SIGN,
     KURMA_CHAKRA_MAPPINGS,
     KURMA_CHAKRA_PLANETARY_EFFECTS,
-    BHUKAMPA_MANDALAS,
-    COMMODITY_RULES,
 )
 
 # =============================================================================
@@ -31,8 +31,8 @@ from astrology.constants import (
 
 
 def calculate_advanced_eclipse_severity(
-    sign_idx: int, planets: Dict[str, float], is_total: bool = False
-) -> Dict[str, Any]:
+    sign_idx: int, planets: dict[str, float], is_total: bool = False
+) -> dict[str, Any]:
     """
     BS Ch. 5: Detailed eclipse analysis with malefic aspects and timing.
     """
@@ -87,7 +87,7 @@ def calculate_precise_graha_yuddha(
     lat2: float,
     speed1: float,
     speed2: float,
-) -> Dict[str, Any]:
+) -> dict[str, Any]:
     """
     BS Ch. 17: Planetary War with relative size and motion influence.
     Logic:
@@ -142,7 +142,7 @@ def calculate_precise_graha_yuddha(
     }
 
 
-def calculate_kurma_chakra_analysis(planets: Dict[str, float]) -> List[Dict[str, Any]]:
+def calculate_kurma_chakra_analysis(planets: dict[str, float]) -> list[dict[str, Any]]:
     """
     BS Ch. 14: Mapping transiting planets to geographical divisions via Nakshatra.
     Expanded to Scalable Global Architecture.
@@ -200,8 +200,8 @@ def calculate_kurma_chakra_analysis(planets: Dict[str, float]) -> List[Dict[str,
 
 
 def calculate_bhukampa_refined(
-    moon_long: float, planets: Dict[str, float]
-) -> Dict[str, Any]:
+    moon_long: float, planets: dict[str, float]
+) -> dict[str, Any]:
     """
     BS Ch. 32: Refined Earthquake analysis.
     """
@@ -248,7 +248,7 @@ def calculate_bhukampa_refined(
     }
 
 
-def calculate_megha_garbha_markers(planets: Dict[str, float]) -> Dict[str, Any]:
+def calculate_megha_garbha_markers(planets: dict[str, float]) -> dict[str, Any]:
     """
     BS Ch. 21: Rainfall pregnancy (Cloud conception) markers.
     Pregnancy matures in 195 days.
@@ -287,14 +287,13 @@ def calculate_megha_garbha_markers(planets: Dict[str, float]) -> Dict[str, Any]:
     }
 
 
-def calculate_advanced_teji_mandi(planets: Dict[str, float]) -> Dict[str, Any]:
+def calculate_advanced_teji_mandi(planets: dict[str, float]) -> dict[str, Any]:
     """
     BS Ch. 42: Comprehensive Commodity Price Trends.
     """
     trends = {}
     for item, rule in COMMODITY_RULES.items():
         score = 0
-        has_transit_trigger = False
 
         # Evaluate based on rulers
         for r in rule["rulers"]:
@@ -328,10 +327,10 @@ def calculate_advanced_teji_mandi(planets: Dict[str, float]) -> Dict[str, Any]:
 
 
 def calculate_global_world_status(
-    planets: Dict[str, float],
-    planet_latitudes: Optional[Dict[str, float]] = None,
-    planet_speeds: Optional[Dict[str, float]] = None,
-) -> Dict[str, Any]:
+    planets: dict[str, float],
+    planet_latitudes: dict[str, float] | None = None,
+    planet_speeds: dict[str, float] | None = None,
+) -> dict[str, Any]:
     """
     Comprehensive World Status (Person-Independent).
     Uses Current Transits by default.
@@ -400,7 +399,7 @@ def calculate_global_world_status(
 
 def calculate_jupiter_saturn_conjunction(
     sign_idx: int, jlong: float, slong: float
-) -> Dict[str, Any]:
+) -> dict[str, Any]:
     """BS Ch. 18 relative: J-S cycle influence."""
     elements = ["Fire", "Earth", "Air", "Water"]
     element = elements[sign_idx % 4]
@@ -421,6 +420,6 @@ def calculate_jupiter_saturn_conjunction(
     }
 
 
-def calculate_samhita_analysis(planets: Dict[str, float]) -> Dict[str, Any]:
+def calculate_samhita_analysis(planets: dict[str, float]) -> dict[str, Any]:
     """Standard generic analysis (Compat with old main.py)."""
     return calculate_global_world_status(planets)

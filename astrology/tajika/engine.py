@@ -1,14 +1,12 @@
-import math
-from astrology.core import normalize, get_sign
 from astrology.constants import (
     HADDA_TERMS,
-    SAHAMS,
-    DEEPATAMSA,
-    SIGN_LORDS,
     PARASHARA_RELATIONSHIPS,
+    SAHAMS,
+    SIGN_LORDS,
     TAJIKA_DEEPTAMSHA as TA_ORBS,
     TAJIKA_SPEED_ORDER as SPEED,
 )
+from astrology.core import normalize
 
 # ==============================================================================
 # HELPERS
@@ -35,8 +33,9 @@ def get_natural_relationship(p1, p2):
 def get_compound_relationship(p1_name, p1_lon, p2_name, p2_lon):
     if p1_name == p2_name:
         return "Own"
-    nat, temp = get_natural_relationship(p1_name, p2_name), get_temporal_relationship(
-        p1_name, p1_lon, p2_name, p2_lon
+    nat, temp = (
+        get_natural_relationship(p1_name, p2_name),
+        get_temporal_relationship(p1_name, p1_lon, p2_name, p2_lon),
     )
     if nat == "Friend":
         return "Friend" if temp == "Friend" else "Neutral"
@@ -92,9 +91,9 @@ def calculate_panchavargiya_bala(planets, asc_lon):
 
         # Hadda
         h_lrd = None
-        for lim, l in HADDA_TERMS.get(sign, []):
+        for lim, lord in HADDA_TERMS.get(sign, []):
             if deg < lim:
-                h_lrd = l
+                h_lrd = lord
                 break
         hadda = (
             _score(
@@ -278,6 +277,7 @@ def calculate_tajika_yogas(planets):
 # TRIPATAKI & MUNTHA
 # ==============================================================================
 
+
 def calculate_tripataki_vedha(by, cy, natal, annual_lagna):
     age = cy - by + 1
     prog = {"Moon": (natal.get("Moon", 0) + (age % 9 or 9) - 1) % 12}
@@ -313,42 +313,55 @@ def calculate_yogini_annual_dasha(moon_lon):
     """
     span = 13.3333333333
     nk_idx = int(moon_lon / span) + 1
-    
+
     # Yogini Lord
     y_idx = (nk_idx + 3) % 8
-    if y_idx == 0: y_idx = 8
-    
-    order = ["Mangala", "Pingala", "Dhanya", "Bhramari", "Bhadrika", "Ulka", "Siddha", "Sankata"]
-    years = [1, 2, 3, 4, 5, 6, 7, 8] # In the 36-year cycle
-    
+    if y_idx == 0:
+        y_idx = 8
+
+    order = [
+        "Mangala",
+        "Pingala",
+        "Dhanya",
+        "Bhramari",
+        "Bhadrika",
+        "Ulka",
+        "Siddha",
+        "Sankata",
+    ]
+    years = [1, 2, 3, 4, 5, 6, 7, 8]  # In the 36-year cycle
+
     # Scale to 360 days
     total_days = 360.0
-    scale = total_days / 36.0 # 10 days per 36-cycle year
-    
+    scale = total_days / 36.0  # 10 days per 36-cycle year
+
     res = []
     # Start from the calculated lord
     start_lord_idx = y_idx - 1
-    
+
     curr_day = 0.0
     for i in range(8):
         idx = (start_lord_idx + i) % 8
         dur_days = years[idx] * scale
-        res.append({
-            "yogini": order[idx],
-            "duration_days": dur_days,
-            "start_day": curr_day,
-            "end_day": curr_day + dur_days
-        })
+        res.append(
+            {
+                "yogini": order[idx],
+                "duration_days": dur_days,
+                "start_day": curr_day,
+                "end_day": curr_day + dur_days,
+            }
+        )
         curr_day += dur_days
-        
+
     return res
 
 
 def calculate_varshpravesh(birth_data, target_year):
-    from astronomy import jme_compat as jme
     from datetime import timedelta
-    from config import AYANAMSA
+
     from astrology.constants import SIDM_MAP
+    from astronomy import jme_compat as jme
+    from config import AYANAMSA
 
     natal_sun_lon = birth_data["planets"]["Sun"]
     birth_date = birth_data["date"]

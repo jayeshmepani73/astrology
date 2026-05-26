@@ -1,11 +1,11 @@
 from astrology.constants import (
-    OUTER_DEITIES_32,
-    INNER_DEITIES_13,
     BRAHMA_CENTER,
-    VASTU_PURUSHA_GRID_ZONES,
-    MARMA_POINTS,
-    ROOM_PLACEMENT_RULES,
     ENTRANCE_AUSPICIOUSNESS,
+    INNER_DEITIES_13,
+    MARMA_POINTS,
+    OUTER_DEITIES_32,
+    ROOM_PLACEMENT_RULES,
+    VASTU_PURUSHA_GRID_ZONES,
 )
 
 
@@ -133,9 +133,9 @@ def calculate_vastu_purusha_analysis(
     5. Entrance direction analysis
     """
     w = round(plot_width, 9)
-    l = round(plot_length, 9)
+    length = round(plot_length, 9)
     pada_w = round(w / 9.0, 9)  # Width of each pada
-    pada_l = round(l / 9.0, 9)  # Length of each pada
+    pada_l = round(length / 9.0, 9)  # Length of each pada
 
     # Brahmasthan: center 3×3 padas (padas 4-6 in both dimensions)
     brahma_x_start = round(3 * pada_w, 9)
@@ -151,7 +151,7 @@ def calculate_vastu_purusha_analysis(
     for name, info in MARMA_POINTS.items():
         fx, fy = info["fraction"]
         marma_coords[name] = {
-            "x": round(fx * l, 9),
+            "x": round(fx * length, 9),
             "y": round(fy * w, 9),
             "severity": info["severity"],
         }
@@ -165,8 +165,8 @@ def calculate_vastu_purusha_analysis(
         "source": "Mānasāra / Mayamata / Matsya Purāṇa",
         "plot": {
             "width": w,
-            "length": l,
-            "total_area": round(w * l, 9),
+            "length": length,
+            "total_area": round(w * length, 9),
             "pada_width": pada_w,
             "pada_length": pada_l,
             "total_padas": 81,
@@ -177,7 +177,7 @@ def calculate_vastu_purusha_analysis(
             "x_range": f"{brahma_x_start} to {brahma_x_end}",
             "y_range": f"{brahma_y_start} to {brahma_y_end}",
             "area": brahma_area,
-            "area_percentage": round((brahma_area / (w * l)) * 100, 2),
+            "area_percentage": round((brahma_area / (w * length)) * 100, 2),
             "rule": "MUST remain open — no pillars, walls, stairs, or toilets",
         },
         "deity_zones": VASTU_PURUSHA_GRID_ZONES,

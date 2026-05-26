@@ -1,18 +1,15 @@
 import datetime
-from typing import Dict, Any, Tuple
+from typing import Any
 
-from astrology.panchanga.panchanga import get_panchanga
+from astrology.constants import DIRECTIONAL_OMENS, MALEFIC_TITHIS, NATURAL_MALEFICS
 from astrology.panchanga.muhurta import calculate_hora
-from astrology.constants import NATURAL_MALEFICS
+from astrology.panchanga.panchanga import get_panchanga
 from astronomy.sun_times import get_sunrise_sunset
-from astrology.constants import DIRECTIONAL_OMENS, MALEFIC_TITHIS
-
-
 
 
 def evaluate_omen(
-    omen_keyword: str, direction: str, current_snapshot: Dict[str, Any]
-) -> Dict[str, Any]:
+    omen_keyword: str, direction: str, current_snapshot: dict[str, Any]
+) -> dict[str, Any]:
     """
     Evaluates an omen (Sakuna/Nimitta) based on its direction and the astrological
     weather at the exact time of occurrence (Deva-Dipta principle).
@@ -51,8 +48,6 @@ def evaluate_omen(
                 break
 
     # Evaluate Deva-Dipta (Astrological Weather Amplification)
-    import sys
-    import os
 
     # We must fetch the actual orbital positions for the exact time
     from astronomy.ephemeris import get_planets
@@ -80,7 +75,6 @@ def evaluate_omen(
 
     # Calculate Hora (Hour Lord)
     sunrise, sunset = get_sunrise_sunset(t_dict)
-    import datetime
 
     # Ensure current time is a datetime object
     # (CURRENT_MUNDANE passed from main.py does not have a "date" key directly, we rebuild it)
@@ -91,7 +85,7 @@ def evaluate_omen(
         t_dict["hour"],
         t_dict["minute"],
         t_dict["second"],
-        tzinfo=datetime.timezone.utc,
+        tzinfo=datetime.UTC,
     )
     # The sunrise/sunset from sun_times.py are timezone aware (usually local depending on timezone string in dict)
     # If t_dict timezone was UTC, then sunrise is UTC.
@@ -131,7 +125,7 @@ def evaluate_omen(
             hora_idx = 0  # simplified night fallback
             is_day = False
 
-        hora_data = calculate_hora(
+        calculate_hora(
             {"datetime": curr_time}, current_snapshot, is_day
         )  # Approximation, standard hora func needs exact formatting
         # We will use a simplified direct hora calculation if the import fails or is complex
@@ -150,7 +144,7 @@ def evaluate_omen(
         elapsed = (curr_time - sunrise).total_seconds()
     else:
         # Night
-        next_date = curr_time + datetime.timedelta(days=1)
+        curr_time + datetime.timedelta(days=1)
         # Getting next sunrise requires another call, we'll approximate night hora
         hora_duration = (24 * 3600 - (sunset - sunrise).total_seconds()) / 12.0
         if curr_time >= sunset:

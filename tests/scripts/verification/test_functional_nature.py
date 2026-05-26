@@ -1,5 +1,6 @@
 import json
-from astrology.constants import PLANETS_LIST, ZODIAC_SIGNS
+
+from astrology.constants import ZODIAC_SIGNS
 from astrology.utils import get_functional_nature
 
 results = {}
@@ -10,7 +11,7 @@ for i, sign in enumerate(ZODIAC_SIGNS):
         asc_results[planet] = nature
     results[sign] = asc_results
 
-with open('functional_nature_test_results.json', 'w') as f:
+with open("functional_nature_test_results.json", "w") as f:
     json.dump(results, f, indent=2)
 
 print("Test complete. Results saved.")

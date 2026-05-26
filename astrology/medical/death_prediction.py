@@ -1,28 +1,26 @@
-import math
 import datetime
-from typing import Dict, Any, Optional
+import math
+from typing import Any
 
-from astrology.core import normalize, get_sign
 from astrology.constants import (
+    ACUTE_DEATH_MODIFIERS,
+    D60_KARMA_DEITIES,
+    DEATH_LOCATIONS,
+    DUAL_SIGNS,
+    FATAL_DISEASES_D30,
+    FIXED_SIGNS,
+    MOVABLE_SIGNS,
     PLANETS_LIST,
     SIGN_LORDS,
-    FATAL_DISEASES_D30,
-    ACUTE_DEATH_MODIFIERS,
-    DEATH_LOCATIONS,
-    D60_KARMA_DEITIES,
     ZODIAC_SIGNS,
-    NATURAL_MALEFICS,
-    MOVABLE_SIGNS,
-    FIXED_SIGNS,
-    DUAL_SIGNS,
 )
-from astrology.utils import get_house_num_from_lagna
+from astrology.core import get_sign, normalize
+from astrology.doshas.engine import check_kaalsarp
 from astrology.horoscope.divisional import divisional
-
+from astrology.horoscope.points import calculate_bhrigu_bindu, check_mrityu_bhaga
 from astrology.strengths.avasthas import get_baaladi_avastha
 from astrology.strengths.combustion import check_combustion_simple
-from astrology.horoscope.points import check_mrityu_bhaga, calculate_bhrigu_bindu
-from astrology.doshas.engine import check_kaalsarp
+from astrology.core import get_house_num_from_lagna
 
 
 class DeathPredictionEngine:
@@ -35,7 +33,7 @@ class DeathPredictionEngine:
 
     def __init__(
         self,
-        d1_planets: Dict[str, float],
+        d1_planets: dict[str, float],
         asc_lon: float,
         moon_lon: float,
         vimsottari_dasha: list = None,
@@ -43,7 +41,7 @@ class DeathPredictionEngine:
         longevity_report: dict = None,
         nadi_transits: dict = None,
         bhava_chalit_mapping: dict = None,
-        birth_datetime: Optional[datetime.datetime] = None,
+        birth_datetime: datetime.datetime | None = None,
     ):
         self.planets = d1_planets
         self.asc_lon = asc_lon
@@ -72,7 +70,7 @@ class DeathPredictionEngine:
             60: self._batch_divisional(60),
         }
 
-    def _batch_divisional(self, div_number: int) -> Dict[str, int]:
+    def _batch_divisional(self, div_number: int) -> dict[str, int]:
         res = {}
         for p in PLANETS_LIST:
             if p in self.planets:
@@ -509,7 +507,7 @@ class DeathPredictionEngine:
 
         return factors
 
-    def calculate_64th_navamsha(self) -> Dict[str, Any]:
+    def calculate_64th_navamsha(self) -> dict[str, Any]:
         """BPHS — 64th Navamsha from BOTH Moon AND Lagna."""
         # From Moon (primary health trigger per BPHS)
         moon_d9_sign = self.d_charts[9]["Moon"]
@@ -538,7 +536,7 @@ class DeathPredictionEngine:
             },
         }
 
-    def calculate_22nd_drekkana(self) -> Dict[str, Any]:
+    def calculate_22nd_drekkana(self) -> dict[str, Any]:
         asc_d3_sign = self.d_charts[3]["Ascendant"]
         target_sign = (asc_d3_sign + 7) % 12
         kharesh = SIGN_LORDS[target_sign]
@@ -550,7 +548,7 @@ class DeathPredictionEngine:
             "significance": f"{kharesh} is the Kharesh (Lord of 22nd Drekkana).",
         }
 
-    def synthesize_ayurdaya_danger_zone(self) -> Dict[str, Any]:
+    def synthesize_ayurdaya_danger_zone(self) -> dict[str, Any]:
         """Calculates mathematical Danger Zone from internal Pindayu/Amsayu/Nisargayu calculations."""
         if not self.longevity_report:
             return {"status": "Longevity data not provided"}
@@ -602,7 +600,7 @@ class DeathPredictionEngine:
             "Mathematical_Danger_Zone": f"Critical vulnerability peaks aggressively between ages {math.floor(avg_longevity - 2)} and {math.ceil(avg_longevity + 2)}.",
         }
 
-    def overlay_dasha_transits(self) -> Dict[str, Any]:
+    def overlay_dasha_transits(self) -> dict[str, Any]:
         """Exhaustively scans Vimshottari/Yogini/Nadi overlapping Maraka/Trisadaya/Kharesh periods."""
         report = {}
         maraka_result = self.calculate_maraka_hierarchy()
@@ -770,7 +768,7 @@ class DeathPredictionEngine:
     def determine_location(self) -> str:
         eighth_sign_d1 = (self.asc_sign + 7) % 12
         asc_d8 = self.d_charts[8].get("Ascendant")
-        eighth_sign_d8 = (asc_d8 + 7) % 12
+        (asc_d8 + 7) % 12
 
         mod_d1 = eighth_sign_d1 % 3
         modality_keys = {0: "Movable", 1: "Fixed", 2: "Dual"}
@@ -786,7 +784,7 @@ class DeathPredictionEngine:
         el_text = DEATH_LOCATIONS.get(element_keys.get(el_d1, "Fiery_Sign"))
         return f"{mod_text} Specifically: {el_text}"
 
-    def analyze_d60_karmic_exit(self) -> Dict[str, str]:
+    def analyze_d60_karmic_exit(self) -> dict[str, str]:
         eighth_lord_d1 = SIGN_LORDS[(self.asc_sign + 7) % 12]
         if eighth_lord_d1 not in self.planets:
             return {}
@@ -804,7 +802,7 @@ class DeathPredictionEngine:
             "karmic_meaning": deity["meaning"],
         }
 
-    def analyze_astringent_modifiers(self) -> Dict[str, Any]:
+    def analyze_astringent_modifiers(self) -> dict[str, Any]:
         modifiers = {}
         maraka_result = self.calculate_maraka_hierarchy()
         marakas = [m["planet"] for m in maraka_result.get("Maraka_Planets", [])]
@@ -819,16 +817,16 @@ class DeathPredictionEngine:
                 res = check_mrityu_bhaga(p, lon)
                 if res.get("is_active"):
                     mrityu_bhaga_hits.append(
-                        f"{p} is exactly placed on a fatal Mrityu Bhaga degree (Diff: {round(res.get('diff',0),2)}°)."
+                        f"{p} is exactly placed on a fatal Mrityu Bhaga degree (Diff: {round(res.get('diff', 0), 2)}°)."
                     )
 
         asc_mb = check_mrityu_bhaga("Ascendant", self.asc_lon)
         if asc_mb.get("is_active"):
-            mrityu_bhaga_hits.append(f"Ascendant is on a fatal Mrityu Bhaga degree.")
+            mrityu_bhaga_hits.append("Ascendant is on a fatal Mrityu Bhaga degree.")
 
         moon_mb = check_mrityu_bhaga("Moon", self.moon_lon)
         if moon_mb.get("is_active"):
-            mrityu_bhaga_hits.append(f"Moon is on a fatal Mrityu Bhaga degree.")
+            mrityu_bhaga_hits.append("Moon is on a fatal Mrityu Bhaga degree.")
 
         modifiers["Mrityu_Bhaga_Afflictions"] = (
             mrityu_bhaga_hits
@@ -899,7 +897,7 @@ class DeathPredictionEngine:
 
         return modifiers
 
-    def synthesize_final_prediction(self) -> Dict[str, Any]:
+    def synthesize_final_prediction(self) -> dict[str, Any]:
         """
         Part 8: Final Synthesis — Exact Date, Cause, Place, and Reason.
         Per BPHS and Laghu Parashari, death requires 3-condition convergence:
@@ -1073,7 +1071,9 @@ class DeathPredictionEngine:
                 "Confidence": (
                     "HIGH"
                     if top["maraka_score"] >= 20
-                    else "MEDIUM" if top["maraka_score"] >= 12 else "LOW"
+                    else "MEDIUM"
+                    if top["maraka_score"] >= 12
+                    else "LOW"
                 ),
             }
 
@@ -1082,9 +1082,9 @@ class DeathPredictionEngine:
                 try:
                     mid_date = datetime.datetime.strptime(top["date_start"], "%Y-%m-%d")
                     predicted_age = mid_date.year - self.birth_datetime.year
-                    synthesis["Primary_Predicted_Window"][
-                        "Predicted_Age"
-                    ] = predicted_age
+                    synthesis["Primary_Predicted_Window"]["Predicted_Age"] = (
+                        predicted_age
+                    )
                 except Exception:
                     pass
         else:
@@ -1101,7 +1101,6 @@ class DeathPredictionEngine:
         fiery_signs = ["Aries", "Leo", "Sagittarius"]
         watery_signs = ["Cancer", "Scorpio", "Pisces"]
         earthy_signs = ["Taurus", "Virgo", "Capricorn"]
-        airy_signs = ["Gemini", "Libra", "Aquarius"]
 
         if drekkana_sign in fiery_signs:
             drekkana_mode = "Fiery — death by fire, high fever, sudden heart failure, weapons, or acute inflammation"
@@ -1271,7 +1270,7 @@ class DeathPredictionEngine:
             f"Death arrives when the karmic purpose indicated by the Atmakaraka is fulfilled."
         )
 
-    def generate_full_death_synthesis(self) -> Dict[str, Any]:
+    def generate_full_death_synthesis(self) -> dict[str, Any]:
         return {
             "Part_1_Ayurdaya_Calculated_Longevity_Ages": self.synthesize_ayurdaya_danger_zone(),
             "Part_2_The_Timing_Engine_When_Dasha_Transits": {

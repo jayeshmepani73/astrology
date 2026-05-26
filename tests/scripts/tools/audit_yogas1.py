@@ -1,10 +1,9 @@
-
 import json
 
 file_path = "tests/data/yogas_merged_comprehensive.json"
 
 try:
-    with open(file_path, 'r') as f:
+    with open(file_path) as f:
         data = json.load(f)
 except Exception as e:
     print(f"Error loading JSON: {e}")
@@ -14,12 +13,7 @@ yogas = data.get("yogas", [])
 print(f"Total Yogas: {len(yogas)}")
 
 systems = {}
-nadi_stats = {
-    "total": 0,
-    "attributed": 0,
-    "unspecified": 0,
-    "missing_sage_name": 0
-}
+nadi_stats = {"total": 0, "attributed": 0, "unspecified": 0, "missing_sage_name": 0}
 
 all_categories = set()
 missing_fields = []
@@ -30,7 +24,7 @@ for idx, yoga in enumerate(yogas):
     if isinstance(sys_list, list):
         for s in sys_list:
             systems[s] = systems.get(s, 0) + 1
-    
+
     main_sys = yoga.get("system")
     if main_sys == "Nadi":
         nadi_stats["total"] += 1

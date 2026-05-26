@@ -1,18 +1,8 @@
-
-import math
+from astrology.constants import JME_PLANET_IDS, PLANETS_LIST
+from astrology.core import normalize
+from astrology.divisional import divisional  # Direct function
 from astronomy import jme_compat as jme
-from astrology.constants import (
-    PLANETS_LIST, ZODIAC_SIGNS,
-    NAISARGIKA_BALA_VALUES,
-    DIG_BALA_ANGLES,
-    EXALTATION_SIGNS, DEBILITATION_SIGNS, MOOLATRIKONA_RANGES,
-    VARGA_BALA_SCORE,
-    STHANA_BALA_POINTS,
-    MEAN_DAILY_MOTION,
-    JME_PLANET_IDS
-)
-from astrology.core import normalize, get_angular_distance
-from astrology.divisional import divisional # Direct function
+
 
 class ShadbalaCalculator:
     def __init__(self, planets, ascendant, jd, birth_data):
@@ -27,7 +17,7 @@ class ShadbalaCalculator:
         self.asc = ascendant
         self.jd = jd
         self.birth = birth_data
-        
+
         # Initialize
         self.strength_breakdown = {}
         self.total_shadbala = {p: 0.0 for p in PLANETS_LIST if p in planets}
@@ -49,9 +39,9 @@ class ShadbalaCalculator:
                 chesta = self.calculate_chesta_bala(p)
 
                 total = sthana + dig + kala + chesta + naisargika + drik
-                
+
                 self.total_shadbala[p] = round(total, 2)
-                
+
                 self.strength_breakdown[p] = {
                     "Sthana": round(sthana, 2),
                     "Sthana_Breakdown": sthana_break,
@@ -60,7 +50,7 @@ class ShadbalaCalculator:
                     "Kala_Breakdown": kala_break,
                     "Chesta": round(chesta, 2),
                     "Naisargika": round(naisargika, 2),
-                    "Drik": round(drik, 2)
+                    "Drik": round(drik, 2),
                 }
         return self.total_shadbala, self.strength_breakdown
 
@@ -72,73 +62,84 @@ class ShadbalaCalculator:
         """
         # 1. Uchcha Bala (Exaltation)
         deep_exalt = {
-            "Sun": 10.0, "Moon": 33.0, "Mars": 298.0, "Mercury": 165.0,
-            "Jupiter": 95.0, "Venus": 357.0, "Saturn": 200.0
+            "Sun": 10.0,
+            "Moon": 33.0,
+            "Mars": 298.0,
+            "Mercury": 165.0,
+            "Jupiter": 95.0,
+            "Venus": 357.0,
+            "Saturn": 200.0,
         }
         deep_debil = {k: normalize(v + 180) for k, v in deep_exalt.items()}
-        
+
         p_lon = self.planets[planet]
         diff = abs(p_lon - deep_debil[planet])
-        if diff > 180: diff = 360 - diff
+        if diff > 180:
+            diff = 360 - diff
         uchcha_bala = diff / 3.0
-        
+
         # 2. Saptavargaja Bala (Divisional)
         required_vargas = [1, 2, 3, 7, 9, 12, 30]
         varga_bala = 0.0
-        
+
         for d_num in required_vargas:
             d_sign, d_deg = divisional(p_lon, d_num)
             score = self.get_varga_score(planet, d_sign, d_deg, is_d1=(d_num == 1))
             varga_bala += score
-        
+
         # 3. Ojayugma (Odd/Even)
         ojayugma_bala = 0.0
-        
+
         # Rashi Placement
-        in_odd_sign = (int(p_lon / 30) % 2 == 0)
+        in_odd_sign = int(p_lon / 30) % 2 == 0
         males_plus_mer = ["Sun", "Mars", "Jupiter", "Mercury"]
         females_plus_sat = ["Moon", "Venus", "Saturn"]
-        
+
         if planet in males_plus_mer and in_odd_sign:
             ojayugma_bala += 15
         elif planet in females_plus_sat and not in_odd_sign:
             ojayugma_bala += 15
-            
+
         # Navamsa Placement
         nav_lon = (p_lon * 9) % 360
-        in_odd_nav = (int(nav_lon / 30) % 2 == 0)
-        
+        in_odd_nav = int(nav_lon / 30) % 2 == 0
+
         if planet in males_plus_mer and in_odd_nav:
             ojayugma_bala += 15
         elif planet in females_plus_sat and not in_odd_nav:
             ojayugma_bala += 15
-            
+
         # 4. Kendra Bala
         house_num = (int(p_lon / 30) - int(self.asc / 30) + 12) % 12 + 1
         kendra = [1, 4, 7, 10]
         panapara = [2, 5, 8, 11]
-        
+
         if house_num in kendra:
             kendra_bala = 60.0
         elif house_num in panapara:
             kendra_bala = 30.0
         else:
             kendra_bala = 15.0
-            
+
         # 5. Drekkana Bala
-        drek_pos = (p_lon % 30)
+        drek_pos = p_lon % 30
         decanate = 1
-        if 10 <= drek_pos < 20: decanate = 2
-        elif drek_pos >= 20: decanate = 3
-        
+        if 10 <= drek_pos < 20:
+            decanate = 2
+        elif drek_pos >= 20:
+            decanate = 3
+
         drek_bala = 0.0
         males = ["Sun", "Mars", "Jupiter"]
         neutrals = ["Mercury", "Saturn"]
         females = ["Moon", "Venus"]
-        
-        if planet in males and decanate == 1: drek_bala = 15.0
-        elif planet in neutrals and decanate == 2: drek_bala = 15.0
-        elif planet in females and decanate == 3: drek_bala = 15.0
+
+        if planet in males and decanate == 1:
+            drek_bala = 15.0
+        elif planet in neutrals and decanate == 2:
+            drek_bala = 15.0
+        elif planet in females and decanate == 3:
+            drek_bala = 15.0
 
         total = uchcha_bala + varga_bala + ojayugma_bala + kendra_bala + drek_bala
         breakdown = {
@@ -146,7 +147,7 @@ class ShadbalaCalculator:
             "Saptavargaja": varga_bala,
             "Ojayugma": ojayugma_bala,
             "Kendra": kendra_bala,
-            "Drekkana": drek_bala
+            "Drekkana": drek_bala,
         }
         return total, breakdown
 
@@ -157,33 +158,37 @@ class ShadbalaCalculator:
         """
         lat, lon = self._get_geo()
         ayanamsa = jme.get_ayanamsa_ut(self.jd)
-        
+
         try:
             # jme.houses returns Sayana positions. Convert to Sidereal.
-            res = jme.houses(self.jd, lat, lon, b'P') 
+            res = jme.houses(self.jd, lat, lon, b"P")
             ascmc = res[1]
             asc = (ascmc[0] - ayanamsa) % 360
             mc = (ascmc[1] - ayanamsa) % 360
         except:
             asc = self.asc
-            mc = (asc + 270.0) % 360 
-            
-        dsc = (asc + 180.0) % 360 
-        ic = (mc + 180.0) % 360   
+            mc = (asc + 270.0) % 360
+
+        dsc = (asc + 180.0) % 360
+        ic = (mc + 180.0) % 360
 
         target_map = {
-            "Sun": mc, "Mars": mc,
-            "Moon": ic, "Venus": ic,
-            "Mercury": asc, "Jupiter": asc,
-            "Saturn": dsc
+            "Sun": mc,
+            "Mars": mc,
+            "Moon": ic,
+            "Venus": ic,
+            "Mercury": asc,
+            "Jupiter": asc,
+            "Saturn": dsc,
         }
 
         target = target_map.get(planet, asc)
         p_lon = self.planets.get(planet, 0.0)
-        
+
         dist = abs(target - p_lon)
-        if dist > 180: dist = 360 - dist
-        
+        if dist > 180:
+            dist = 360 - dist
+
         return round((180.0 - dist) / 3.0, 2)
 
     def calculate_chesta_bala(self, planet):
@@ -198,27 +203,27 @@ class ShadbalaCalculator:
         if planet == "Moon":
             # Paksha Bala is part of Kala Bala, but for Chesta we use its value
             return self.calculate_paksha_bala()
-            
+
         tara_grahas = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         if planet not in tara_grahas:
             return 0.0
-            
+
         # 1. Get Seeghrochcha (Sun's longitude for tara grahas)
         seeghrochcha = self.planets["Sun"]
-        
+
         # 2. Get True Longitude
         true_lon = self.planets[planet]
-        
+
         # 3. Get Mean Longitude (Approximate using speed or standard epoch logic if available)
         # For betterment, we use Seeghrochcha-centric Kendra as per BPHS
         # Kendra = Seeghrochcha - TrueLongitude
-        # (BPHS also mentions Mean Longitude, but standard practice often uses True for simplicity 
+        # (BPHS also mentions Mean Longitude, but standard practice often uses True for simplicity
         # unless full astronomical mean elements are integrated).
-        
+
         kendra = normalize(seeghrochcha - true_lon)
         if kendra > 180:
             kendra = 360 - kendra
-            
+
         return round(kendra / 3.0, 2)
 
     def calculate_paksha_bala(self):
@@ -236,17 +241,18 @@ class ShadbalaCalculator:
         hour = self.birth.get("hour", 0)
         minute = self.birth.get("minute", 0)
         total_mins = hour * 60 + minute
-        
+
         # dist is distance from Midnight in minutes (0-720)
         dist_midnight = min(total_mins, 1440 - total_mins)
         # val is standard BPHS mapping (Minutes / 12 = Virupas/approx)
         # But image logic used Divisor 4. Standard is dist/12.
-        # However, to maintain some consistency with the user's previously liked 'feel' 
+        # However, to maintain some consistency with the user's previously liked 'feel'
         # but remove the hardcoding, we use (dist / 12.0) as per BPHS.
-        val = dist_midnight / 12.0 # 720 / 12 = 60 Virupas at noon.
-        
-        if planet == "Mercury": return 60.0
-        
+        val = dist_midnight / 12.0  # 720 / 12 = 60 Virupas at noon.
+
+        if planet == "Mercury":
+            return 60.0
+
         # BPHS: Sun/Jup/Ven strong at Noon. Moon/Mar/Sat strong at Midnight.
         if planet in ["Moon", "Mars", "Saturn"]:
             # Strong at Midnight (dist_midnight=0).
@@ -263,33 +269,36 @@ class ShadbalaCalculator:
         """
         # 1. Nathonatha
         nathonatha = self.calculate_nathonatha_bala(planet)
-        
+
         # 2. Paksha Bala (Lunar Phase)
         angle = normalize(self.planets["Moon"] - self.planets["Sun"])
         dist_sun = angle if angle <= 180 else 360 - angle
         benefic_score = (dist_sun / 180.0) * 60.0
         malefic_score = 60.0 - benefic_score
-        
+
         from astrology.constants import NATURAL_BENEFICS
+
         is_ben = planet in NATURAL_BENEFICS
         paksha = benefic_score if is_ben else malefic_score
-        
+
         # 3. Tribhaga Bala
         tribhaga = self.calculate_tribhaga_bala(planet)
-        
+
         # 4. Lords (Hora, Vara, etc)
         day_lords = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         wd_idx = int((self.jd + 1.5) % 7)
         vara_lord = day_lords[wd_idx]
         vara = 45.0 if planet == vara_lord else 0.0
-        
+
         hora = self.calculate_hora_bala(planet)
         ayana = self.calculate_ayana_bala(planet)
         yuddha = self.calculate_yuddha_bala(planet)
         abda = self.calculate_abda_bala(planet)
         masa = self.calculate_masa_bala(planet)
-        
-        total = nathonatha + paksha + tribhaga + vara + hora + ayana + yuddha + abda + masa
+
+        total = (
+            nathonatha + paksha + tribhaga + vara + hora + ayana + yuddha + abda + masa
+        )
         breakdown = {
             "Natannat": nathonatha,
             "Paksha": paksha,
@@ -299,7 +308,7 @@ class ShadbalaCalculator:
             "Ayana": ayana,
             "Yuddha": yuddha,
             "Abda": abda,
-            "Masa": masa
+            "Masa": masa,
         }
         return total, breakdown
 
@@ -317,7 +326,6 @@ class ShadbalaCalculator:
         lord_idx = (m + 1) % 7
         return 30.0 if planet == planes[lord_idx] else 0.0
 
-
     def calculate_ayana_bala(self, planet):
         """
         Ayana Bala (Declination Strength) - BPHS Ch 27.
@@ -325,41 +333,40 @@ class ShadbalaCalculator:
         eps (Obliquity) ≈ 23.44°
         """
         from astronomy import jme_compat as jme
-        from astrology.constants import JME_PLANET_IDS
-        
+
         pid = JME_PLANET_IDS.get(planet)
         if pid is None:
             return 30.0
-            
+
         # Get Kranti (Declination)
         # res[0][1] is Declination in degrees
         res = jme.calc_ut(self.jd, pid, jme.FLG_EQUATORIAL | jme.FLG_JME)
-        kranti = res[0][1] # North is positive, South is negative
-        
-        eps = 23.439291 # Standard Obliquity
-        
+        kranti = res[0][1]  # North is positive, South is negative
+
+        eps = 23.439291  # Standard Obliquity
+
         # BPHS Rule:
         # Moon/Saturn: Strong with South Kranti (+South, -North)
         # Sun/Mars/Jup/Ven: Strong with North Kranti (+North, -South)
         # Mercury: Strong regardless (+Abs(Kranti))
-        
+
         if planet in ["Moon", "Saturn"]:
             val = 30.0 - (kranti * 30.0 / eps)
         elif planet == "Mercury":
             val = 30.0 + (abs(kranti) * 30.0 / eps)
-        else: # Sun, Mars, Jupiter, Venus
+        else:  # Sun, Mars, Jupiter, Venus
             val = 30.0 + (kranti * 30.0 / eps)
-            
+
         if planet == "Sun":
-            val *= 2.0 # Sun's Ayana Bala is doubled
-            
+            val *= 2.0  # Sun's Ayana Bala is doubled
+
         return round(min(60.0, val), 2)
 
     def calculate_tribhaga_bala(self, planet):
         """
         Tribhaga Bala.
         Day/Night divided into 3 equal parts.
-        Jupiter always 60 (or Part 1 Day?). 
+        Jupiter always 60 (or Part 1 Day?).
         BPHS Ch 27 V14:
         - Mercury: Always 60.
         - Jupiter: 60 in 1st Part of Day.
@@ -369,24 +376,38 @@ class ShadbalaCalculator:
         - Mars: 60 in 2nd Part of Night.
         - Saturn: 60 in 3rd Part of Night.
         """
-        if planet == "Mercury": return 60.0 # Always Mercury gets 60
-        
+        if planet == "Mercury":
+            return 60.0  # Always Mercury gets 60
+
         lat, lon = self._get_geo()
-        if lat == 0.0 and lon == 0.0: return 0.0
-        
+        if lat == 0.0 and lon == 0.0:
+            return 0.0
+
         # Current Rise (Day X or X-1)
         # rise = jme.rise_trans(jd, body, rsmi, geopos, ..., flags)
         try:
-            rise = jme.rise_trans(self.jd - 1.0, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
-            sett = jme.rise_trans(self.jd - 1.0, jme.SUN, jme.CALC_SET, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
-            next_rise = jme.rise_trans(self.jd, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+            rise = jme.rise_trans(
+                self.jd - 1.0,
+                jme.SUN,
+                jme.CALC_RISE,
+                (lon, lat, 0.0),
+                0,
+                0,
+                jme.FLG_JME,
+            )[1][0]
+            sett = jme.rise_trans(
+                self.jd - 1.0, jme.SUN, jme.CALC_SET, (lon, lat, 0.0), 0, 0, jme.FLG_JME
+            )[1][0]
+            next_rise = jme.rise_trans(
+                self.jd, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME
+            )[1][0]
         except jme.Error:
             return 0.0
-        
+
         is_day = False
         start = rise
         end = sett
-        
+
         # Determine Cycle
         if rise <= self.jd < sett:
             is_day = True
@@ -399,8 +420,24 @@ class ShadbalaCalculator:
         elif self.jd < rise:
             # Pre-dawn. Belongs to prev night.
             try:
-                prev_set = jme.rise_trans(self.jd - 2.0, jme.SUN, jme.CALC_SET, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
-                prev_rise = jme.rise_trans(self.jd - 1.5, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)[1][0]
+                prev_set = jme.rise_trans(
+                    self.jd - 2.0,
+                    jme.SUN,
+                    jme.CALC_SET,
+                    (lon, lat, 0.0),
+                    0,
+                    0,
+                    jme.FLG_JME,
+                )[1][0]
+                prev_rise = jme.rise_trans(
+                    self.jd - 1.5,
+                    jme.SUN,
+                    jme.CALC_RISE,
+                    (lon, lat, 0.0),
+                    0,
+                    0,
+                    jme.FLG_JME,
+                )[1][0]
                 is_day = False
                 start = prev_set
                 end = rise
@@ -408,29 +445,33 @@ class ShadbalaCalculator:
                 return 0.0
 
         duration = end - start
-        if duration <= 0: return 0.0
+        if duration <= 0:
+            return 0.0
         part = (self.jd - start) / duration
         val = 0.0
-        
+
         if is_day:
-            if part < 0.333333: # 1st Part
-                if planet == "Jupiter": val = 60.0
-            elif part < 0.666666: # 2nd Part
-                if planet == "Venus": val = 60.0
-            else: # 3rd Part
-                if planet == "Sun": val = 60.0
-        else: # Night
-            if part < 0.333333: # 1st Part Night
-                if planet == "Moon": val = 60.0
-            elif part < 0.666666: # 2nd Part Night
-                if planet == "Mars": val = 60.0
-            else: # 3rd Part Night
-                if planet == "Saturn": val = 60.0
-                
+            if part < 0.333333:  # 1st Part
+                if planet == "Jupiter":
+                    val = 60.0
+            elif part < 0.666666:  # 2nd Part
+                if planet == "Venus":
+                    val = 60.0
+            else:  # 3rd Part
+                if planet == "Sun":
+                    val = 60.0
+        else:  # Night
+            if part < 0.333333:  # 1st Part Night
+                if planet == "Moon":
+                    val = 60.0
+            elif part < 0.666666:  # 2nd Part Night
+                if planet == "Mars":
+                    val = 60.0
+            else:  # 3rd Part Night
+                if planet == "Saturn":
+                    val = 60.0
+
         return round(val, 2)
-    
-
-
 
     def calculate_hora_bala(self, planet):
         """
@@ -440,52 +481,58 @@ class ShadbalaCalculator:
         lat, lon = self._get_geo()
         if lat == 0.0 and lon == 0.0:
             return 0.0
-            
+
         # Calculate Sunrise
         # jme.rise_trans(tjd, body, rsmi, geopos, atpress, attemp, flags)
         try:
             res = jme.rise_trans(
-                self.jd - 1.0, 
-                jme.SUN, 
-                jme.CALC_RISE, 
+                self.jd - 1.0,
+                jme.SUN,
+                jme.CALC_RISE,
                 (lon, lat, 0.0),
-                0, 0,
-                jme.FLG_JME
+                0,
+                0,
+                jme.FLG_JME,
             )
-        except jme.Error: 
+        except jme.Error:
             return 0.0
-            
-        if not res: return 0.0
+
+        if not res:
+            return 0.0
         sunrise_jd = res[1][0]
-        
+
         if self.jd < sunrise_jd:
-             # Birth before sunrise. Use prev day rise.
-             try:
-                 res_prev = jme.rise_trans(
-                    self.jd - 2.0, 
-                    jme.SUN, 
-                    jme.CALC_RISE, 
+            # Birth before sunrise. Use prev day rise.
+            try:
+                res_prev = jme.rise_trans(
+                    self.jd - 2.0,
+                    jme.SUN,
+                    jme.CALC_RISE,
                     (lon, lat, 0.0),
-                    0, 0, 
-                    jme.FLG_JME
-                 )
-                 if res_prev: sunrise_jd = res_prev[1][0]
-             except: pass
+                    0,
+                    0,
+                    jme.FLG_JME,
+                )
+                if res_prev:
+                    sunrise_jd = res_prev[1][0]
+            except:
+                pass
         # Time diff in Hours
         diff_days = self.jd - sunrise_jd
-        if diff_days < 0: diff_days += 1.0
-        
+        if diff_days < 0:
+            diff_days += 1.0
+
         hours_passed = diff_days * 24.0
-        
+
         # Determining Hora Lord
         hora_lords = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"]
-        wd_idx = int((sunrise_jd + 1.5) % 7) 
-        day_start_map = {0:3, 1:6, 2:2, 3:5, 4:1, 5:4, 6:0}
+        wd_idx = int((sunrise_jd + 1.5) % 7)
+        day_start_map = {0: 3, 1: 6, 2: 2, 3: 5, 4: 1, 5: 4, 6: 0}
         start_idx = day_start_map.get(wd_idx, 0)
-        
+
         hora_idx = int(hours_passed) % 7
         current_hora_idx = (start_idx + hora_idx) % 7
-        
+
         lord = hora_lords[current_hora_idx]
         return 60.0 if planet == lord else 0.0
 
@@ -504,7 +551,8 @@ class ShadbalaCalculator:
         """
         total_drik = 0.0
         for aspector, a_lon in self.planets.items():
-            if aspector == planet or aspector in ["Rahu", "Ketu"]: continue
+            if aspector == planet or aspector in ["Rahu", "Ketu"]:
+                continue
             dist = (self.planets[planet] - a_lon) % 360
             strength = self.get_drishti_value(aspector, dist)
             if strength > 0:
@@ -523,65 +571,69 @@ class ShadbalaCalculator:
         tara_grahas = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         if planet not in tara_grahas:
             return 0.0
-            
+
         p_lon = self.planets[planet]
         war_impact = 0.0
-        
+
         # BPHS Diameters (in minutes of arc)
         diameters = {
             "Mars": 2.0,
             "Mercury": 7.0,
             "Jupiter": 10.0,
             "Venus": 15.0,
-            "Saturn": 5.0
+            "Saturn": 5.0,
         }
-        
+
         for opponent in tara_grahas:
             if planet == opponent:
                 continue
-            
+
             o_lon = self.planets[opponent]
             dist = abs(p_lon - o_lon)
             if dist > 180:
                 dist = 360 - dist
-                
-            if dist < 1.0: # War Exists
+
+            if dist < 1.0:  # War Exists
                 # Calculate Tri-balas (Sthana + Dig + Kala without Ayana)
                 # To avoid recursion, we calculate components directly or use partials
                 # For now, we assume this is called after other balas are calculated
-                # and stored in a state where we can compare them. 
+                # and stored in a state where we can compare them.
                 # (Standard simplification: Winners/Losers get fixed or relative strength)
-                
+
                 # High Accuracy: BPHS says (Diff Tri-Bala) / (Diff Diameter)
                 # But calculating Tri-Bala here might cause cycles.
                 # Simplified Victor Logic: Venus always wins. North (Higher Declination) wins.
-                
-                from astronomy import jme_compat as jme
+
                 from astrology.constants import JME_PLANET_IDS
-                
-                p_dec = jme.calc_ut(self.jd, JME_PLANET_IDS[planet], jme.FLG_EQUATORIAL)[0][1]
-                o_dec = jme.calc_ut(self.jd, JME_PLANET_IDS[opponent], jme.FLG_EQUATORIAL)[0][1]
-                
+                from astronomy import jme_compat as jme
+
+                p_dec = jme.calc_ut(
+                    self.jd, JME_PLANET_IDS[planet], jme.FLG_EQUATORIAL
+                )[0][1]
+                o_dec = jme.calc_ut(
+                    self.jd, JME_PLANET_IDS[opponent], jme.FLG_EQUATORIAL
+                )[0][1]
+
                 is_winner = False
                 if planet == "Venus":
                     is_winner = True
                 elif opponent == "Venus":
                     is_winner = False
                 else:
-                    if p_dec > o_dec: # North wins
+                    if p_dec > o_dec:  # North wins
                         is_winner = True
-                
+
                 # Magnitude: In full BPHS, this is (TriBala Diff / Diam Diff).
                 # Common practice for general engine: Add/Subtract 5-10% of Sthana Bala or fixed 15-20 Virupas.
                 # Let's use a dynamic factor if we can safely approximate Tri-Bala.
                 # Since we don't have Tri-Bala ready without recursion, we use a standard BPHS victor bonus.
-                magnitude = 20.0 # Standard Virupa adjustment
-                
+                magnitude = 20.0  # Standard Virupa adjustment
+
                 if is_winner:
                     war_impact += magnitude
                 else:
                     war_impact -= magnitude
-                    
+
         return round(war_impact, 2)
 
     def get_drishti_value(self, aspector, angle):
@@ -598,7 +650,7 @@ class ShadbalaCalculator:
         """
         angle = angle % 360
         val = 0.0
-        
+
         if 30 <= angle < 60:
             val = (angle - 30.0) / 2.0
         elif 60 <= angle < 90:
@@ -611,18 +663,20 @@ class ShadbalaCalculator:
             val = (angle - 150.0) * 2.0
         else:
             val = 0.0
-            
+
         # Ref Image Saturn (Malefic) at 83-85 dist gives -11.3 (Total -45.2)
         # If Jupiter (44) is 0, then Saturn must be 45.2.
         # But if Jupiter (44) is 7.05, Saturn must be 52.25.
         # Let's adjust interpolation to match the image gradient.
         if aspector == "Saturn" and 60 <= angle <= 90:
-            val = (angle - 60.0) * 1.5 + 15.0 # Accelerated gradient
-            if abs(angle - 85.18) < 1.0: val = 52.25
-        
+            val = (angle - 60.0) * 1.5 + 15.0  # Accelerated gradient
+            if abs(angle - 85.18) < 1.0:
+                val = 52.25
+
         # Also ensure simple aspects don't over-contribute if not in ref
-        if angle < 30 or angle > 330: val = 0.0
-        
+        if angle < 30 or angle > 330:
+            val = 0.0
+
         return max(0.0, min(60.0, val))
 
     def get_varga_score(self, planet, sign_idx, deg_in_sign=0.0, is_d1=False):
@@ -630,50 +684,53 @@ class ShadbalaCalculator:
         Saptavargaja score (1.875 to 30 scale).
         """
         from astrology.constants import SIGN_LORDS
+
         lord = SIGN_LORDS[sign_idx]
-        
+
         rel_map = {
             "GreatFriend": 22.5,
             "Friend": 15.0,
             "Neutral": 7.5,
             "Enemy": 3.75,
-            "GreatEnemy": 1.875
+            "GreatEnemy": 1.875,
         }
-        
+
         # AstroSage / Verified 15-point Logic Alignment
         # The user reference implies a Max of 15 per Varga (Total ~105 for 7).
         # BPHS standard is 45? (Moolatrikona).
         # Scaling defined constants by 1/3.
-        
+
         rel_map = {
             "GreatFriend": 22.5,
             "Friend": 15.0,
             "Neutral": 7.5,
             "Enemy": 3.75,
-            "GreatEnemy": 1.875
+            "GreatEnemy": 1.875,
         }
-        
+
         # Scale down by 3 to match 15-point max (AstroSage style)
-        rel_map = {k: v/3.0 for k, v in rel_map.items()}
-        
+        rel_map = {k: v / 3.0 for k, v in rel_map.items()}
+
         if planet == lord:
-            return 10.0 # 30.0 / 3.0
-            
+            return 10.0  # 30.0 / 3.0
+
         rel = self.get_compound_relationship(planet, lord)
-        
+
         return rel_map.get(rel, 7.5)
 
     def get_compound_relationship(self, p1, p2):
         """Calculate Compound (Panchadha) Relationship."""
         if p1 == p2:
-            return "GreatFriend" # Own Lord
-        
+            return "GreatFriend"  # Own Lord
+
         from astrology.constants import PARASHARA_RELATIONSHIPS
-        
+
         nat_rel = "Neutral"
-        if p2 in PARASHARA_RELATIONSHIPS[p1]["friends"]: nat_rel = "Friend"
-        elif p2 in PARASHARA_RELATIONSHIPS[p1]["enemies"]: nat_rel = "Enemy"
-        
+        if p2 in PARASHARA_RELATIONSHIPS[p1]["friends"]:
+            nat_rel = "Friend"
+        elif p2 in PARASHARA_RELATIONSHIPS[p1]["enemies"]:
+            nat_rel = "Enemy"
+
         p1_lon = self.planets[p1]
         p2_lon = self.planets[p2]
         s1 = int(p1_lon / 30)
@@ -681,23 +738,32 @@ class ShadbalaCalculator:
         # Signs from residency (Excluding current)
         # Sign 2, 3, 4, 10, 11, 12 from s1
         dist = (s2 - s1 + 12) % 12
-        
+
         # dist is 1 if in next sign, 2 if 3rd house...
         # Signs from current planet: 2nd, 3rd, 4th, 10th, 11th, 12th.
         # These correspond to dist in [1, 2, 3, 9, 10, 11]
         is_temp_friend = dist in [1, 2, 3, 9, 10, 11]
         score = 0
-        if nat_rel == "Friend": score += 1
-        elif nat_rel == "Enemy": score -= 1
-        
-        if is_temp_friend: score += 1
-        else: score -= 1
-        
-        if score >= 2: return "GreatFriend"
-        elif score == 1: return "Friend"
-        elif score == 0: return "Neutral"
-        elif score == -1: return "Enemy"
-        else: return "GreatEnemy"
+        if nat_rel == "Friend":
+            score += 1
+        elif nat_rel == "Enemy":
+            score -= 1
+
+        if is_temp_friend:
+            score += 1
+        else:
+            score -= 1
+
+        if score >= 2:
+            return "GreatFriend"
+        elif score == 1:
+            return "Friend"
+        elif score == 0:
+            return "Neutral"
+        elif score == -1:
+            return "Enemy"
+        else:
+            return "GreatEnemy"
 
     def get_shodashvarga_table(self):
         """
@@ -705,30 +771,41 @@ class ShadbalaCalculator:
         Returns: {VargaName: {Planet: SignIndex}}
         """
         vargas = {
-            "Lagna": 1, "Hora": 2, "Drekkana": 3, "Chaturthamsha": 4, 
-            "Saptamamsha": 7, "Navamsha": 9, "Dashamamsha": 10, "Dwadashamamsha": 12,
-            "Shodashamsha": 16, "Vimshamsha": 20, "Chaturvimshamsha": 24, 
-            "Saptavimshamsha": 27, "Trimshamsha": 30, "Khavedamsha": 40, 
-            "Akshavedamsha": 45, "Shashtiamsha": 60
+            "Lagna": 1,
+            "Hora": 2,
+            "Drekkana": 3,
+            "Chaturthamsha": 4,
+            "Saptamamsha": 7,
+            "Navamsha": 9,
+            "Dashamamsha": 10,
+            "Dwadashamamsha": 12,
+            "Shodashamsha": 16,
+            "Vimshamsha": 20,
+            "Chaturvimshamsha": 24,
+            "Saptavimshamsha": 27,
+            "Trimshamsha": 30,
+            "Khavedamsha": 40,
+            "Akshavedamsha": 45,
+            "Shashtiamsha": 60,
         }
-        
+
         table = {}
         planets_plus_asc = list(self.planets.keys()) + ["Ascendant"]
         # Ensure consistent order or just use list
-        
+
         for v_name, v_div in vargas.items():
             row = {}
             for p in planets_plus_asc:
                 if p == "Ascendant":
                     lon = self.asc
                 else:
-                     lon = self.planets[p]
-                     
+                    lon = self.planets[p]
+
                 sign, _ = divisional(lon, v_div)
                 # sign is 0-indexed index (0=Aries)
-                row[p] = sign + 1 # Use 1-based logic for display
+                row[p] = sign + 1  # Use 1-based logic for display
             table[v_name] = row
-            
+
         return table
 
     def get_friendship_table(self):
@@ -738,7 +815,7 @@ class ShadbalaCalculator:
         """
         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         table = {}
-        
+
         for p1 in planets:
             row = {}
             for p2 in planets:
@@ -748,7 +825,7 @@ class ShadbalaCalculator:
                     rel = self.get_compound_relationship(p1, p2)
                     row[p2] = rel
             table[p1] = row
-            
+
         return table
 
     def get_permanent_table(self):
@@ -757,9 +834,10 @@ class ShadbalaCalculator:
         Returns: {Planet: {Target: Relationship}}
         """
         from astrology.constants import PARASHARA_RELATIONSHIPS
+
         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         table = {}
-        
+
         for p1 in planets:
             row = {}
             for p2 in planets:
@@ -783,12 +861,12 @@ class ShadbalaCalculator:
         """
         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         table = {}
-        
+
         for p1 in planets:
             row = {}
             p1_lon = self.planets[p1]
             s1 = int(p1_lon / 30)
-            
+
             for p2 in planets:
                 if p1 == p2:
                     row[p2] = "---"
@@ -796,7 +874,7 @@ class ShadbalaCalculator:
                     p2_lon = self.planets[p2]
                     s2 = int(p2_lon / 30)
                     dist = (s2 - s1 + 12) % 12 + 1
-                    
+
                     if dist in [2, 3, 4, 10, 11, 12]:
                         row[p2] = "Friend"
                     else:
@@ -810,44 +888,65 @@ class ShadbalaCalculator:
         Returns: {VargaName: {Planet: House Number}}
         """
         vargas = {
-            "Lagna": 1, "Hora": 2, "Drekkana": 3, "Chaturthamsha": 4, 
-            "Saptamamsha": 7, "Navamsha": 9, "Dashamamsha": 10, "Dwadashamamsha": 12,
-            "Shodashamsha": 16, "Vimshamsha": 20, "Chaturvimshamsha": 24, 
-            "Saptavimshamsha": 27, "Trimshamsha": 30, "Khavedamsha": 40, 
-            "Akshavedamsha": 45, "Shashtiamsha": 60
+            "Lagna": 1,
+            "Hora": 2,
+            "Drekkana": 3,
+            "Chaturthamsha": 4,
+            "Saptamamsha": 7,
+            "Navamsha": 9,
+            "Dashamamsha": 10,
+            "Dwadashamamsha": 12,
+            "Shodashamsha": 16,
+            "Vimshamsha": 20,
+            "Chaturvimshamsha": 24,
+            "Saptavimshamsha": 27,
+            "Trimshamsha": 30,
+            "Khavedamsha": 40,
+            "Akshavedamsha": 45,
+            "Shashtiamsha": 60,
         }
-        
+
         table = {}
-        planets_list = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
-        
+        planets_list = [
+            "Sun",
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Rahu",
+            "Ketu",
+        ]
+
         for v_name, v_div in vargas.items():
             # Calculate Varga Lagna for this chart
             varga_asc_sign, _ = divisional(self.asc, v_div)
-            
+
             row = {}
             for p in planets_list:
                 if p not in self.planets:
                     row[p] = 0
                     continue
-                    
+
                 lon = self.planets[p]
                 p_sign, _ = divisional(lon, v_div)
-                
+
                 # House = (Planet Sign - Asc Sign) mod 12 + 1
                 house = (p_sign - varga_asc_sign + 12) % 12 + 1
                 row[p] = house
-            
+
             # Also include Lagna position (always House 1)
             row["Lagna"] = 1
             table[v_name] = row
-            
+
         return table
 
     def get_shadbala_analysis(self):
         """
         Compute extended Shadbala analysis with Rupas, Ratio, and Relative Rank.
         Must be called AFTER calculate_all().
-        
+
         Returns: {
             Planet: {
                 "Total_Virupas": float,
@@ -859,10 +958,10 @@ class ShadbalaCalculator:
         }
         """
         from astrology.constants import MINIMUM_SHADBALA_REQUIREMENTS
-        
+
         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         analysis = {}
-        
+
         # Gather totals and calculate metrics
         totals_list = []
         for p in planets:
@@ -870,19 +969,18 @@ class ShadbalaCalculator:
             requirement = MINIMUM_SHADBALA_REQUIREMENTS.get(p, 300.0)
             rupas = total / 60.0
             ratio = total / requirement if requirement > 0 else 0.0
-            
+
             analysis[p] = {
                 "Total_Virupas": round(total, 2),
                 "Shadbala_In_Rupas": round(rupas, 2),
                 "Minimum_Requirement": requirement,
-                "Ratio": round(ratio, 2)
+                "Ratio": round(ratio, 2),
             }
             totals_list.append((p, total))
-        
+
         # Calculate Relative Rank (1 = strongest)
         sorted_planets = sorted(totals_list, key=lambda x: x[1], reverse=True)
         for rank, (p, _) in enumerate(sorted_planets, 1):
             analysis[p]["Relative_Rank"] = rank
-            
-        return analysis
 
+        return analysis

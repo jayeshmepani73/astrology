@@ -1,4 +1,4 @@
-with open('vivah_researches/master.md', 'r') as f:
+with open("vivah_researches/master.md") as f:
     content = f.read()
 
 # Make absolutely sure there are no trailing specific references missing that you asked for.
@@ -39,7 +39,7 @@ new_houses = """### **3. Houses for Relationships (Bhavas)**
 
 if old_houses in content:
     content = content.replace(old_houses, new_houses)
-    with open('vivah_researches/master.md', 'w') as f:
+    with open("vivah_researches/master.md", "w") as f:
         f.write(content)
     print("Successfully expanded houses.")
 else:

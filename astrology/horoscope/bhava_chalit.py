@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 Bhava Chalit (Sripati) + Bhava Bala
 
@@ -23,19 +22,18 @@ Numeric outputs are returned without applying project-level precision rounding.
 
 from __future__ import annotations
 
-from typing import Dict, List, Tuple, Any
-import math
-from astronomy import jme_compat as jme
+from typing import Any
 
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
-from astrology.core import normalize  # normalize(angle)->0..360
-
 
 # -----------------------------------------------------------------------------
 # Helpers
 # -----------------------------------------------------------------------------
-
-from astrology.core import r9  # Use centralized r9
+from astrology.core import (
+    normalize,  # normalize(angle)->0..360
+    r9,  # Use centralized r9
+)
+from astronomy import jme_compat as jme
 
 
 def norm360(x: float) -> float:
@@ -88,11 +86,14 @@ def deg_in_sign(lon: float) -> float:
 # 1) Sripati Bhava-Chalit cusps
 # -----------------------------------------------------------------------------
 
-def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O') -> Tuple[List[float], List[float]]:
+
+def bhava_chalit_cusps(
+    jd_ut: float, lat: float, lon: float, hsys: bytes = b"O"
+) -> tuple[list[float], list[float]]:
     """
     Compute Sripati Bhava-Chalit boundaries from JPL Moshier Ephemeris house cusps.
     Sripati is Porphyry (Trisection of Ecliptic Quadrants).
-    
+
     :param hsys: House system code. b'O' = Porphyry.
     :return: (sandhis, midpoints) - both lists of 12 floats (degrees 0-360)
     """
@@ -100,7 +101,7 @@ def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O')
     ay = float(jme.get_ayanamsa_ut(jd_ut))
 
     midpoints = [normalize(float(cusps_trop[i]) - ay) for i in range(12)]
-    sandhis: List[float] = []
+    sandhis: list[float] = []
     for i in range(12):
         prev_i = (i - 1) % 12
         sandhis.append(midpoint_circular(midpoints[prev_i], midpoints[i]))
@@ -108,7 +109,9 @@ def bhava_chalit_cusps(jd_ut: float, lat: float, lon: float, hsys: bytes = b'O')
     return [r9(x) for x in sandhis], [r9(x) for x in midpoints]
 
 
-def get_house_planet_mapping(planets: Dict[str, float], bhava_data: Tuple[List[float], List[float]]) -> Dict[str, int]:
+def get_house_planet_mapping(
+    planets: dict[str, float], bhava_data: tuple[list[float], list[float]]
+) -> dict[str, int]:
     """
     Map each planet longitude to Sripati house number (1..12).
 
@@ -118,7 +121,7 @@ def get_house_planet_mapping(planets: Dict[str, float], bhava_data: Tuple[List[f
       {planet: house_number}  (house_number = -1 if not found, but should not happen)
     """
     sandhis, _ = bhava_data
-    out: Dict[str, int] = {}
+    out: dict[str, int] = {}
     for p, lon in planets.items():
         x = norm360(lon)
         assigned = -1
@@ -136,7 +139,10 @@ def get_house_planet_mapping(planets: Dict[str, float], bhava_data: Tuple[List[f
 # 2) Bhava "percentage strength" inside a house (for bhava-chalit export)
 # -----------------------------------------------------------------------------
 
-def calculate_bhava_bala(planet_lon: float, house_num: int, sandhis: List[float], midpoints: List[float]) -> float:
+
+def calculate_bhava_bala(
+    planet_lon: float, house_num: int, sandhis: list[float], midpoints: list[float]
+) -> float:
     """
     A geometrical bhava-strength (%) for a *planet inside its assigned Sripati bhava*:
     - 100 at Bhava Madhya (cusp)
@@ -181,6 +187,7 @@ def calculate_bhava_bala(planet_lon: float, house_num: int, sandhis: List[float]
 # 3) Bhava Bala (Parashari) : Bhavadhipati + Dig + Drishti
 # -----------------------------------------------------------------------------
 
+
 def _bhava_sign_type(bhava_madhya_lon: float) -> str:
     """
     Sign-type classification for Bhava Digbala (B.V. Raman Art. 127-130).
@@ -202,15 +209,15 @@ def _bhava_sign_type(bhava_madhya_lon: float) -> str:
 
     if s in {2, 5, 6, 10}:  # Gemini, Virgo, Libra, Aquarius
         return "Nara"
-    if s in {3, 11}:        # Cancer, Pisces
+    if s in {3, 11}:  # Cancer, Pisces
         return "Jalachara"
-    if s in {0, 1, 4}:      # Aries, Taurus, Leo
+    if s in {0, 1, 4}:  # Aries, Taurus, Leo
         return "Chatushpada"
 
     return "Nara"
 
 
-def calculate_bhava_dig_bala(midpoints: List[float]) -> Dict[int, float]:
+def calculate_bhava_dig_bala(midpoints: list[float]) -> dict[int, float]:
     """
     Bhava Digbala as per B.V. Raman Art. 131.
 
@@ -224,7 +231,7 @@ def calculate_bhava_dig_bala(midpoints: List[float]) -> Dict[int, float]:
     - if diff > 6: diff = 12 - diff
     - Digbala = diff * 10  (0..60)
     """
-    out: Dict[int, float] = {}
+    out: dict[int, float] = {}
     for i in range(12):
         bhava_num = i + 1
         t = _bhava_sign_type(midpoints[i])
@@ -245,7 +252,7 @@ def calculate_bhava_dig_bala(midpoints: List[float]) -> Dict[int, float]:
     return out
 
 
-def _is_mercury_benefic(planets: Dict[str, float]) -> bool:
+def _is_mercury_benefic(planets: dict[str, float]) -> bool:
     """
     Deterministic Mercury rule (no orbs):
       - Association is taken as same-rasi (same sign) placement.
@@ -309,7 +316,9 @@ def _visesha_drishti_bonus(planet: str, angle: float) -> float:
     return 0.0
 
 
-def calculate_bhava_drishti_bala(midpoints: List[float], planets: Dict[str, float]) -> Dict[int, float]:
+def calculate_bhava_drishti_bala(
+    midpoints: list[float], planets: dict[str, float]
+) -> dict[int, float]:
     """
     Bhava Drishti Bala per B.V. Raman Art. 132.
 
@@ -330,7 +339,7 @@ def calculate_bhava_drishti_bala(midpoints: List[float], planets: Dict[str, floa
     if "Ketu" in planets:
         malefic_planets.add("Ketu")
 
-    out: Dict[int, float] = {}
+    out: dict[int, float] = {}
     for i in range(12):
         bhava_num = i + 1
         bh_lon = float(midpoints[i])
@@ -343,7 +352,9 @@ def calculate_bhava_drishti_bala(midpoints: List[float], planets: Dict[str, floa
             v *= w
 
             is_benefic = (p in benefic_planets) or (p == "Mercury" and mercury_benefic)
-            is_malefic = (p in malefic_planets) or (p == "Mercury" and not mercury_benefic)
+            is_malefic = (p in malefic_planets) or (
+                p == "Mercury" and not mercury_benefic
+            )
 
             if is_benefic and not is_malefic:
                 total += v
@@ -355,12 +366,14 @@ def calculate_bhava_drishti_bala(midpoints: List[float], planets: Dict[str, floa
     return out
 
 
-def calculate_bhavadhipati_bala(midpoints: List[float], shadbala_total: Dict[str, float]) -> Dict[int, float]:
+def calculate_bhavadhipati_bala(
+    midpoints: list[float], shadbala_total: dict[str, float]
+) -> dict[int, float]:
     """
     Bhavadhipati Bala (Raman Art. 125):
       Shadbala Pinda of the lord of the sign containing Bhava Madhya.
     """
-    out: Dict[int, float] = {}
+    out: dict[int, float] = {}
     for i in range(12):
         bhava_num = i + 1
         s = sign_index(midpoints[i])
@@ -370,11 +383,11 @@ def calculate_bhavadhipati_bala(midpoints: List[float], shadbala_total: Dict[str
 
 
 def calculate_bhava_bala_breakdown(
-    midpoints: List[float],
-    planets: Dict[str, float],
+    midpoints: list[float],
+    planets: dict[str, float],
     asc: float,
-    shadbala_total: Dict[str, float],
-) -> Dict[str, Any]:
+    shadbala_total: dict[str, float],
+) -> dict[str, Any]:
     """
     Full Bhava Bala:
       total = Bhavadhipati Bala + Bhava Digbala + Bhava Drishti Bala
@@ -383,7 +396,7 @@ def calculate_bhava_bala_breakdown(
     dig = calculate_bhava_dig_bala(midpoints)
     drishti = calculate_bhava_drishti_bala(midpoints, planets)
 
-    houses: Dict[int, Dict[str, Any]] = {}
+    houses: dict[int, dict[str, Any]] = {}
     for i in range(12):
         bhava_num = i + 1
         s = sign_index(midpoints[i])
@@ -411,7 +424,7 @@ def calculate_bhava_bala_breakdown(
     }
 
 
-def calculate_bhava_midpoints(asc: float) -> List[float]:
+def calculate_bhava_midpoints(asc: float) -> list[float]:
     """
     Whole-sign bhava midpoints (15° of each whole-sign house from Lagna sign).
     """

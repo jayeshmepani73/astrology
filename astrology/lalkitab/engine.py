@@ -1,12 +1,11 @@
-from astrology.utils import get_house_num_from_lagna, get_sign
 from astrology.constants import (
     ARTIFICIAL_PLANETS,
-    HOUSE_SIGNIFICATORS_LK,
-    LK_DASHA_SEQ,
     COMMON_REMEDIES,
+    LK_DASHA_SEQ,
 )
-from astronomy.ephemeris import calculate_planets, calculate_houses
 from astrology.tajika.engine import calculate_varshpravesh
+from astrology.core import get_house_num_from_lagna, get_sign
+from astronomy.ephemeris import calculate_houses, calculate_planets
 
 # ==============================================================================
 # CORE ENGINE

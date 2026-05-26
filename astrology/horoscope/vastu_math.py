@@ -1,5 +1,3 @@
-import math
-
 # ==============================================================================
 # ADVANCED VASTU MATH ENGINE (from Manasara, Mayamata, Visvakarma Prakasha)
 # Implements Ayadi Shadvarga: 6 modulus-based architectural harmony formulas.
@@ -23,12 +21,12 @@ class AyadiShadvargaEngine:
     """
 
     from astrology.constants import (
-        ANGULA_PER_HASTA,
         AAYA_RESULTS,
-        YONI_RESULTS,
-        VARA_RESULTS,
         AMSHA_RESULTS,
+        ANGULA_PER_HASTA,
         NAKSHATRA_NAMES,
+        VARA_RESULTS,
+        YONI_RESULTS,
     )
 
     def __init__(self):

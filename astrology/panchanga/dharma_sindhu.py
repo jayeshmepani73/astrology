@@ -1,6 +1,3 @@
-import math
-import datetime
-
 # ==============================================================================
 # KALA NIRNAYA ENGINE (from Nirnaya Sindhu & Dharma Sindhu)
 # Implements Viddha Tithi Boolean overlap logic, Punya Kaal computation,

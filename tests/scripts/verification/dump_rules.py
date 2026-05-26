@@ -1,8 +1,7 @@
-
 import json
 
 path = "tests/data/yogas_merged_comprehensive.json"
-with open(path, 'r') as f:
+with open(path) as f:
     data = json.load(f)["yogas"]
 
 print(f"{'Name':<30} | {'Category':<20} | Rule")

@@ -1,17 +1,12 @@
-from astrology.core import (
-    normalize,
-    get_sign,
-    get_house_num_from_lagna as get_house_from_source,
-)
-
-
 # -----------------------------------------------------------------------------
 # ASHTAKAVARGA BINDU TABLES (BPHS Basis)
 # Signs (Houses) from the Reference Planet where a dot (Bindu/Point) is contributed.
 # -----------------------------------------------------------------------------
-
 # Format: "SourcePlanet": [List of Houses from SourcePlanet]
-from astrology.constants import BAV_POINTS, RASHI_GUNAKARAS, GRAHA_GUNAKARAS
+from astrology.constants import BAV_POINTS, GRAHA_GUNAKARAS, RASHI_GUNAKARAS
+from astrology.core import (
+    get_sign,
+)
 
 # -----------------------------------------------------------------------------
 # CORE FUNCTIONS
@@ -35,7 +30,7 @@ def calculate_bav(planet_name, planets, asc_lon):
         return {}
 
     # Initialize 12 signs with 0 points
-    bav_sign_counts = {i: 0 for i in range(12)}
+    bav_sign_counts = {_i: 0 for _i in range(12)}
 
     contributions = BAV_POINTS[planet_name]
 
@@ -83,7 +78,7 @@ def calculate_sav(planets, asc_lon):
         dict: {sign_index: total_points}
         dict: {planet_name: bav_dict} (All BAVs details)
     """
-    sav_counts = {i: 0 for i in range(12)}
+    sav_counts = {_i: 0 for _i in range(12)}
     all_bavs = {}
 
     # Standard 7 planets for Ashtakavarga
@@ -158,7 +153,7 @@ def calculate_prastara_ashtakavarga(planet_name, planets, asc_lon):
 
     # Initialize the 8x12 grid with 0s
     for lord in kakshya_sequence:
-        pav_grid[lord] = {i: 0 for i in range(12)}
+        pav_grid[lord] = {_i: 0 for _i in range(12)}
 
     contributions = BAV_POINTS[planet_name]
 
@@ -181,7 +176,7 @@ def calculate_prastara_ashtakavarga(planet_name, planets, asc_lon):
             pav_grid[source][target_sign] = 1
 
     # Add Total row
-    total_row = {i: 0 for i in range(12)}
+    total_row = {_i: 0 for _i in range(12)}
     for source in kakshya_sequence:
         for sign_idx in range(12):
             total_row[sign_idx] += pav_grid[source][sign_idx]
@@ -258,7 +253,7 @@ def perform_ekadhipatya_shodhana(bav_counts, planets):
     # We need to know if a sign is occupied by ANY planet (excluding R/K usually? BPHS says "Occupied by Grahas")
     # Usually standard 7 planets count as occupants.
 
-    signs_occupied = {i: False for i in range(12)}
+    signs_occupied = {_i: False for _i in range(12)}
     for p_name, lon in planets.items():
         if p_name in ["Rahu", "Ketu"]:
             continue  # Exclude nodes for occupancy check in Shodhana? Standard: Yes.

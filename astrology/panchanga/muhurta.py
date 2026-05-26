@@ -1,6 +1,6 @@
 import datetime
-from astrology.constants import VARA_NAMES
-from astrology.constants import NAVATARA_NAMES, CHANDRABALA_HOUSES
+
+from astrology.constants import CHANDRABALA_HOUSES, NAVATARA_NAMES
 
 
 def calculate_hora(
@@ -212,8 +212,6 @@ def calculate_bad_times(
     }
 
 
-
-
 def calculate_tarabala(birth_nak_idx: int, transit_nak_idx: int) -> dict:
     """
     Calculates Tarabala (Star Strength) using the Navatara system.
@@ -276,8 +274,6 @@ def calculate_tarabala(birth_nak_idx: int, transit_nak_idx: int) -> dict:
         "paryaya_rejected": paryaya_rejected,
         "rejection_reason": rejection_reason,
     }
-
-
 
 
 def calculate_chandrabala(birth_moon_sign: int, transit_moon_sign: int) -> dict:

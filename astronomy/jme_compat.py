@@ -9,9 +9,9 @@ from __future__ import annotations
 
 import os
 import sys
+from collections.abc import Sequence
 from ctypes import byref, c_double, c_int, create_string_buffer
 from pathlib import Path
-from typing import Sequence
 
 
 def _import_jme():
@@ -26,7 +26,9 @@ def _import_jme():
             / "user-ffi-wrappers"
             / "jpl-moshier-ephemeris-python"
             / "src",
-            Path(__file__).resolve().parents[2] / "jpl-moshier-ephemeris-python" / "src",
+            Path(__file__).resolve().parents[2]
+            / "jpl-moshier-ephemeris-python"
+            / "src",
         ]
         for candidate in candidates:
             if candidate.exists():
@@ -148,7 +150,12 @@ def _activate_jpl_if_usable(kernel_path: Path) -> bool:
         SATURN,
     ):
         values = (c_double * 6)()
-        if _jme.jme_calc_ut(_JPL_PROBE_JD, int(body), ffi.JME_CALC_NONE, values, _serr()) != ffi.JME_OK:
+        if (
+            _jme.jme_calc_ut(
+                _JPL_PROBE_JD, int(body), ffi.JME_CALC_NONE, values, _serr()
+            )
+            != ffi.JME_OK
+        ):
             close_fn = getattr(_jme, "jme_jpl_close", None)
             if close_fn is not None:
                 close_fn()
@@ -178,7 +185,9 @@ def _configure_runtime() -> None:
     if requested == "JPL":
         if _activate_jpl_if_usable(kernel_path):
             return
-        raise RuntimeError(f"ENGINE=JPL requested but kernel is unusable: {kernel_path}")
+        raise RuntimeError(
+            f"ENGINE=JPL requested but kernel is unusable: {kernel_path}"
+        )
 
     _jme.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
 
@@ -227,7 +236,11 @@ def get_sid_mode() -> tuple[int, float, float]:
 
 
 def get_ayanamsa_ut(jd: float) -> float:
-    return float(_jme.get_ayanamsa_ut(float(jd))) if hasattr(_jme, 'get_ayanamsa_ut') else float(_jme.jme_get_ayanamsa_ut(float(jd)))
+    return (
+        float(_jme.get_ayanamsa_ut(float(jd)))
+        if hasattr(_jme, "get_ayanamsa_ut")
+        else float(_jme.jme_get_ayanamsa_ut(float(jd)))
+    )
 
 
 def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
@@ -252,7 +265,9 @@ def houses(
         cusps,
         ascmc,
     )
-    return tuple(float(cusps[i]) for i in range(1, 13)), tuple(float(ascmc[i]) for i in range(10))
+    return tuple(float(cusps[i]) for i in range(1, 13)), tuple(
+        float(ascmc[i]) for i in range(10)
+    )
 
 
 def rise_trans(

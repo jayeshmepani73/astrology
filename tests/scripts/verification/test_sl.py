@@ -1,6 +1,5 @@
-
 from astronomy.ephemeris import normalize
-from astrology.constants import NAK_SPAN_DEG
+
 
 def get_nakshatra_progress(moon_lon):
     # Nak span = 13.3333...
@@ -10,6 +9,7 @@ def get_nakshatra_progress(moon_lon):
     traversed = moon_lon - nak_start
     proportion = traversed / span
     return proportion
+
 
 def calculate_sree_lagna_prop(asc_lon, moon_lon):
     prop = get_nakshatra_progress(moon_lon)

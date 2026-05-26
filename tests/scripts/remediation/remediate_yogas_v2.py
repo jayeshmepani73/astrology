@@ -11,8 +11,7 @@ Changes:
 """
 
 import json
-import re
-from typing import Dict, List, Any
+from typing import Any
 
 FILE_PATH = "tests/data/yogas_merged_comprehensive.json"
 
@@ -71,7 +70,6 @@ YOGA_CHAPTER_MAP = {
     "Yuga": "35",
     "Gola": "35",
     "Padma Yoga": "35",
-    
     # Lunar Yogas (Chapter 37)
     "Sunapha Yoga": "37",
     "Anapha Yoga": "37",
@@ -79,20 +77,17 @@ YOGA_CHAPTER_MAP = {
     "Kemadruma": "37",
     "Adhi Yoga": "37",
     "Pushkala": "37",
-    
     # Solar Yogas (Chapter 38)
     "Vesi": "38",
     "Vasi": "38",
     "Ubhayachari": "38",
     "Budhaditya": "38",
-    
     # Mahapurusha Yogas (Chapter 75)
     "Ruchaka": "75",
     "Bhadra": "75",
     "Hamsa": "75",
     "Malavya": "75",
     "Sasa": "75",
-    
     # Trimurti Yogas (Chapter 36)
     "Brahma": "36",
     "Hari (Trimurti)": "36",
@@ -101,10 +96,10 @@ YOGA_CHAPTER_MAP = {
 
 # Duplicates to remove (keep the first, merge into it)
 DUPLICATES_TO_REMOVE = [
-    "Hara (Trimurti)",      # Keep "Hara"
-    "Kalpadruma Yoga",      # Keep "Kalpa-Druma Yoga"
-    "Sarpa Yoga (Nabhasa)", # Keep "Sarpa"
-    "Koorma",               # Keep "Kurma Yoga" with corrected rule
+    "Hara (Trimurti)",  # Keep "Hara"
+    "Kalpadruma Yoga",  # Keep "Kalpa-Druma Yoga"
+    "Sarpa Yoga (Nabhasa)",  # Keep "Sarpa"
+    "Koorma",  # Keep "Kurma Yoga" with corrected rule
 ]
 
 # Aliases to add when merging duplicates
@@ -116,16 +111,16 @@ MERGE_ALIASES = {
 }
 
 
-def get_chapter_for_yoga(yoga: Dict[str, Any]) -> str | None:
+def get_chapter_for_yoga(yoga: dict[str, Any]) -> str | None:
     """Determine the correct BPHS chapter for a yoga based on name and category."""
     name = yoga.get("name", "")
     category = yoga.get("category", "")
     categories = yoga.get("categories", [])
-    
+
     # Check direct name mapping first
     if name in YOGA_CHAPTER_MAP:
         return YOGA_CHAPTER_MAP[name]
-    
+
     # Check category-based mapping
     all_categories = [category] + categories if category else categories
     for cat in all_categories:
@@ -133,11 +128,11 @@ def get_chapter_for_yoga(yoga: Dict[str, Any]) -> str | None:
         for key, chapter in CHAPTER_MAPPINGS.items():
             if key in cat_lower:
                 return chapter
-    
+
     return None
 
 
-def merge_duplicates(yogas: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+def merge_duplicates(yogas: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Remove duplicates and merge their data into the primary entry."""
     # First pass: identify primary entries and collect data from duplicates
     duplicate_data = {}
@@ -145,23 +140,23 @@ def merge_duplicates(yogas: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         name = yoga.get("name", "")
         if name in DUPLICATES_TO_REMOVE:
             duplicate_data[name] = yoga
-    
+
     # Second pass: filter and merge
     result = []
     seen_names = set()
-    
+
     for yoga in yogas:
         name = yoga.get("name", "")
-        
+
         # Skip duplicates
         if name in DUPLICATES_TO_REMOVE:
             print(f"  Removing duplicate: {name}")
             continue
-        
+
         # Skip if we've already seen this name
         if name in seen_names:
             continue
-        
+
         # Add merge aliases if this is a primary entry
         if name in MERGE_ALIASES:
             existing_aliases = yoga.get("aliases", [])
@@ -170,38 +165,43 @@ def merge_duplicates(yogas: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                     existing_aliases.append(alias)
             yoga["aliases"] = existing_aliases
             print(f"  Merged aliases into: {name}")
-        
+
         result.append(yoga)
         seen_names.add(name)
-    
+
     return result
 
 
-def update_chapter_references(yogas: List[Dict[str, Any]]) -> int:
+def update_chapter_references(yogas: list[dict[str, Any]]) -> int:
     """Update 'Unspecified' chapter references with verified BPHS chapters."""
     updated_count = 0
-    
+
     for yoga in yogas:
         sources = yoga.get("sources", [])
         name = yoga.get("name", "")
-        
+
         for source in sources:
-            if source.get("system") == "Parashara" and source.get("chapter") == "Unspecified":
+            if (
+                source.get("system") == "Parashara"
+                and source.get("chapter") == "Unspecified"
+            ):
                 chapter = get_chapter_for_yoga(yoga)
                 if chapter:
                     source["chapter"] = chapter
                     updated_count += 1
                     print(f"  Updated chapter for '{name}': {chapter}")
-    
+
     return updated_count
 
 
-def correct_kurma_yoga(yogas: List[Dict[str, Any]]) -> bool:
+def correct_kurma_yoga(yogas: list[dict[str, Any]]) -> bool:
     """Correct the Kurma Yoga formation rule based on web research."""
     for yoga in yogas:
         if yoga.get("name") == "Kurma Yoga":
             # Corrected rule per BPHS and web research
-            yoga["rule"] = "Benefics in 5th, 6th, 7th houses in own/exaltation/friendly signs, AND malefics in 1st, 3rd, 11th houses in own/exaltation signs."
+            yoga["rule"] = (
+                "Benefics in 5th, 6th, 7th houses in own/exaltation/friendly signs, AND malefics in 1st, 3rd, 11th houses in own/exaltation signs."
+            )
             yoga["description"] = (
                 "Kurma Yoga ('Tortoise') is a powerful Akriti-type yoga from BPHS, named after Lord Vishnu's Kurma (tortoise) avatar. "
                 "**Formation per BPHS**: Benefic planets (Jupiter, Venus, Mercury, waxing Moon) occupy the 5th, 6th, and 7th houses "
@@ -213,29 +213,29 @@ def correct_kurma_yoga(yogas: List[Dict[str, Any]]) -> bool:
                 "the stability that allows spiritual progress; the ability to withdraw inward for self-reflection like a tortoise in its shell."
             )
             yoga["aliases"] = ["Kurma", "Koorma", "Koorma Yoga", "Tortoise Yoga"]
-            print(f"  Corrected Kurma Yoga rule and description")
+            print("  Corrected Kurma Yoga rule and description")
             return True
     return False
 
 
-def standardize_categories(yogas: List[Dict[str, Any]]) -> int:
+def standardize_categories(yogas: list[dict[str, Any]]) -> int:
     """Standardize category naming conventions."""
     changes = 0
-    
+
     category_replacements = {
         "Nabhasa/Akriti": "Nabhasa (Akriti)",
         "Nabhasa/Sankhya": "Nabhasa (Sankhya)",
         "Vipareeta": "Viparita Raja",
         "Sankhya Nabhasa": "Nabhasa (Sankhya)",
     }
-    
+
     for yoga in yogas:
         # Update primary category
         category = yoga.get("category", "")
         if category in category_replacements:
             yoga["category"] = category_replacements[category]
             changes += 1
-        
+
         # Update categories list
         categories = yoga.get("categories", [])
         updated_categories = []
@@ -247,7 +247,7 @@ def standardize_categories(yogas: List[Dict[str, Any]]) -> int:
                 updated_categories.append(cat)
         if categories:
             yoga["categories"] = updated_categories
-    
+
     return changes
 
 
@@ -256,44 +256,44 @@ def remediate():
     print("=" * 60)
     print("Yoga Dataset Remediation v2")
     print("=" * 60)
-    
+
     # Load data
-    with open(FILE_PATH, 'r', encoding='utf-8') as f:
+    with open(FILE_PATH, encoding="utf-8") as f:
         data = json.load(f)
-    
+
     yogas = data.get("yogas", [])
     initial_count = len(yogas)
     print(f"\nInitial yoga count: {initial_count}")
-    
+
     # Step 1: Merge duplicates
     print("\n--- Step 1: Merging Duplicates ---")
     yogas = merge_duplicates(yogas)
     print(f"Count after duplicate removal: {len(yogas)}")
-    
+
     # Step 2: Update chapter references
     print("\n--- Step 2: Updating Chapter References ---")
     chapter_updates = update_chapter_references(yogas)
     print(f"Chapter references updated: {chapter_updates}")
-    
+
     # Step 3: Correct Kurma Yoga
     print("\n--- Step 3: Correcting Kurma Yoga ---")
     correct_kurma_yoga(yogas)
-    
+
     # Step 4: Standardize categories
     print("\n--- Step 4: Standardizing Categories ---")
     cat_changes = standardize_categories(yogas)
     print(f"Category standardizations: {cat_changes}")
-    
+
     # Sort yogas alphabetically by name
     yogas.sort(key=lambda x: x.get("name", "").lower())
-    
+
     # Save
     data["yogas"] = yogas
-    with open(FILE_PATH, 'w', encoding='utf-8') as f:
+    with open(FILE_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-    
+
     print("\n" + "=" * 60)
-    print(f"Remediation complete!")
+    print("Remediation complete!")
     print(f"  Initial count: {initial_count}")
     print(f"  Final count: {len(yogas)}")
     print(f"  Duplicates removed: {initial_count - len(yogas)}")

@@ -1,11 +1,13 @@
-import json, os, datetime
-from astronomy.ephemeris import to_dms
-from astrology.horoscope.divisional import divisional
-from astrology.panchanga.panchanga import get_nakshatra_info
-from config import AYANAMSA, BIRTH
+import datetime
+import json
+import os
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS
+from astrology.horoscope.divisional import divisional
 from astrology.knowledge.planets import PLANETS
+from astrology.panchanga.panchanga import get_nakshatra_info
+from astronomy.ephemeris import to_dms
+from config import AYANAMSA
 
 
 def export_chart(
@@ -255,7 +257,7 @@ def export_shadbala(shadbala_data, out_dir="output"):
 def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output"):
     """Export Dasha Timeline with Date Handling."""
     from pathlib import Path
-    
+
     # helper for recursive date serialization
     def serialize(obj):
         if isinstance(obj, (datetime.date, datetime.datetime)):
@@ -269,11 +271,13 @@ def export_dasha_timeline(timeline, filename="Vimsottari_Dasha", out_dir="output
     serialized_data = serialize(timeline)
 
     def sanitize_filename(name):
-        return "".join([c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]).strip()
+        return "".join(
+            [c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]
+        ).strip()
 
     # Build reliable path with pathlib
     base = Path(out_dir).resolve()
-    
+
     if "/" in filename or "\\" in filename:
         parts = filename.replace("\\", "/").split("/")
         safe_parts = [sanitize_filename(p) for p in parts if p]
@@ -296,12 +300,14 @@ def export_generic_data(filename, data, out_dir="output"):
         if isinstance(obj, (datetime.date, datetime.datetime)):
             return obj.isoformat()
         return str(obj)
-    
+
     def sanitize_filename(name):
-        return "".join([c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]).strip()
+        return "".join(
+            [c for c in name if c.isalnum() or c in (" ", ".", "_", "-")]
+        ).strip()
 
     base = Path(out_dir).resolve()
-    
+
     if "/" in filename or "\\" in filename:
         parts = filename.replace("\\", "/").split("/")
         safe_parts = [sanitize_filename(p) for p in parts if p]
@@ -317,7 +323,9 @@ def export_generic_data(filename, data, out_dir="output"):
 
 def export_sudarshana(sudarshana_data, out_dir="output"):
     """Export Sudarshana Chakra data."""
-    out_path = os.path.abspath(os.path.join(out_dir, "Esoteric_Mystic", "Sudarshana_Chakra.json"))
+    out_path = os.path.abspath(
+        os.path.join(out_dir, "Esoteric_Mystic", "Sudarshana_Chakra.json")
+    )
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(sudarshana_data, f, indent=2)
@@ -325,7 +333,9 @@ def export_sudarshana(sudarshana_data, out_dir="output"):
 
 def export_tripataki(tripataki_data, out_dir="output"):
     """Export Tri-Pataki Chakra data."""
-    out_path = os.path.abspath(os.path.join(out_dir, "Esoteric_Mystic", "TriPataki_Chakra.json"))
+    out_path = os.path.abspath(
+        os.path.join(out_dir, "Esoteric_Mystic", "TriPataki_Chakra.json")
+    )
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(tripataki_data, f, indent=2)
@@ -342,7 +352,7 @@ def export_argala(argala_data, out_dir="output"):
 def export_marriage_analysis(marriage_data, out_dir="output"):
     """
     Export comprehensive marriage analysis from Master Marriage Engine.
-    
+
     Covers 100% of vivah_researches/master.md (1209 lines):
     - Parāśari & Classical (BPHS, Brihat Jātaka, Sārāvalī, etc.)
     - Jaimini (DK, UL, Chara Dasha)
@@ -359,7 +369,7 @@ def export_marriage_analysis(marriage_data, out_dir="output"):
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(marriage_data, f, indent=2, default=str)
-    
+
     # Also export summary for quick reference
     summary = {
         "Metadata": marriage_data.get("Metadata", {}),

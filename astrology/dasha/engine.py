@@ -1,87 +1,43 @@
-import datetime
 import calendar
+import datetime
+
 from astrology.constants import (
-    VIMSHOTTARI_ORDER,
+    AP_SEQS,
     DASHA_YEARS,
-    ZODIAC_SIGNS,
-    PLANETS_LIST,
-    SIGN_LORDS,
-    MOVABLE_SIGNS,
-    FIXED_SIGNS,
+    DEBILITATION_SIGNS,
+    DUAL_LORDS,
     DUAL_SIGNS,
     EXALTATION_SIGNS,
-    DEBILITATION_SIGNS,
-    ODD_SIGNS,
-    EVEN_SIGNS,
-    YOGINI_ORDER,
-    YOGINI_YEARS,
-    ODD_FOOTED,
+    FIXED_SIGNS,
     KCD_YEARS,
+    MOVABLE_SIGNS,
+    NAK_SPAN_DEG as NAK_SPAN,
+    ODD_FOOTED,
+    ODD_SIGNS,
     SAVYA_NAKS,
     SAVYA_SEQS,
-    AP_SEQS,
-    NAK_SPAN_DEG as NAK_SPAN,
+    SIGN_LORDS,
     TOTAL_DASHA_YEARS as TOTAL_DASHA_YEARS,
+    VIMSHOTTARI_ORDER,
+    YOGINI_ORDER,
+    YOGINI_YEARS,
+    ZODIAC_SIGNS,
 )
-from astrology.utils import (
-    get_sign,
-    get_planet_dignity,
-    get_functional_nature,
-    get_house_num_from_lagna,
+from astrology.core import (
+    add_period,
+    get_duration_ymd,
+    get_sign_lon as get_degree_in_sign,
 )
 from astrology.horoscope.divisional import divisional
+from astrology.utils import (
+    get_house_num_from_lagna,
+    get_planet_dignity,
+    get_sign,
+)
 
 # ==============================================================================
 # COMMON HELPERS
 # ==============================================================================
-
-
-def get_duration_ymd(total_years, fraction_of_120=1.0):
-    """
-    Converts a fractional period into Years, Months, Days.
-    """
-    val = total_years * fraction_of_120
-
-    years = int(val)
-    rem_y = val - years
-
-    start_months = rem_y * 12
-    months = int(start_months)
-    rem_m = start_months - months
-
-    days = rem_m * 30
-
-    return years, months, days
-
-
-def add_period(start_dt, y, m, d_float):
-    """
-    Adds Y, M, D to a date.
-    D is float, so we add seconds too.
-    """
-    # 1. Add Years
-    try:
-        dt = start_dt.replace(year=start_dt.year + y)
-    except ValueError:
-        dt = start_dt.replace(year=start_dt.year + y, day=28)
-
-    # 2. Add Months
-    year_diff = (dt.month + m - 1) // 12
-    new_month = (dt.month + m - 1) % 12 + 1
-    new_year = dt.year + year_diff
-
-    # Clamp day
-    import calendar
-
-    _, days_in_month = calendar.monthrange(new_year, new_month)
-    new_day = min(dt.day, days_in_month)
-
-    dt = dt.replace(year=new_year, month=new_month, day=new_day)
-
-    # 3. Add Days
-    dt = dt + datetime.timedelta(days=d_float)
-
-    return dt
 
 
 def subtract_period(birth_date, y, m, d):
@@ -98,7 +54,6 @@ def subtract_period(birth_date, y, m, d):
         target_m += 12
         target_y -= 1
 
-    import calendar
 
     _, days_in_month = calendar.monthrange(target_y, target_m)
     new_day = min(dt.day, days_in_month)
@@ -151,7 +106,6 @@ def get_dasha_balance(moon_lon, birth_date):
         target_m += 12
         target_y -= 1
 
-    import calendar
 
     _, days_in_month = calendar.monthrange(target_y, target_m)
     new_day = min(dt.day, days_in_month)
@@ -342,9 +296,6 @@ def generate_yogini_sequence(birth_data, depth=1):
 # Jaimini specific mapping for Dual Lordship
 # Scorpio: Mars, Ketu
 # Aquarius: Saturn, Rahu
-from astrology.constants import DUAL_LORDS
-
-from astrology.core import get_sign, get_sign_lon as get_degree_in_sign
 
 
 def get_planet_strength_score(planet_name, planets, signs_occupants):
@@ -751,7 +702,7 @@ def check_condition_dashas(birth_data, planets, asc_sign, sun_lon, moon_lon):
     app = (ll_sign == (asc_sign + 6) % 12) or (l7_sign == asc_sign)
     res["Dwisaptati_Sama"] = {
         "applicable": app,
-        "reason": f"LagnaLord in 7th or 7thLord in Lagna",
+        "reason": "LagnaLord in 7th or 7thLord in Lagna",
     }
 
     # Dwadashottari
@@ -795,7 +746,7 @@ def get_sthira_dasha(birth_data):
         if score > best_s:
             best, best_s = c, score
     cur_s, res, cur_d = int(p[best] / 30), [], d
-    for i in range(12):
+    for _ in range(12):
         y = 7 if cur_s in MOVABLE_SIGNS else (8 if cur_s in FIXED_SIGNS else 9)
         end = cur_d + datetime.timedelta(days=y * 365.2425)
         res.append(
@@ -923,7 +874,7 @@ def calculate_mandooka_dasha(asc_sign, planets):
     current_age = 0.0
 
     curr = start
-    for i in range(12):
+    for _i in range(12):
         # Determine Years
         if curr in MOVABLE_SIGNS:
             y = 7
@@ -1115,8 +1066,8 @@ def calculate_ashtottari_dasha(birth_data):
     res = []
     # Find start index in ORDER
     s_idx = 0
-    for i, (l, y) in enumerate(ASHTOTTARI_ORDER):
-        if l == start_lord:
+    for i, (lord, _y) in enumerate(ASHTOTTARI_ORDER):
+        if lord == start_lord:
             s_idx = i
             break
 
@@ -1237,17 +1188,17 @@ def calculate_shodashottari_dasha(birth_data):
     # Next
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = SHODASHOTTARI_ORDER[idx]
+        lord, y = SHODASHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHODASHOTTARI_ORDER, 116
+                    lord, curr_date, float(y), SHODASHOTTARI_ORDER, 116
                 ),
             }
         )
@@ -1309,17 +1260,17 @@ def calculate_dwisaptati_dasha(birth_data):
     # Next 7
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = DWISAPTATI_ORDER[idx]
+        lord, y = DWISAPTATI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(9.0)
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": 9.0,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, 9.0, DWISAPTATI_ORDER, 72
+                    lord, curr_date, 9.0, DWISAPTATI_ORDER, 72
                 ),
             }
         )
@@ -1378,17 +1329,17 @@ def calculate_dwadashottari_dasha(birth_data):
 
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = DWADASHOTTARI_ORDER[idx]
+        lord, y = DWADASHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), DWADASHOTTARI_ORDER, 112
+                    lord, curr_date, float(y), DWADASHOTTARI_ORDER, 112
                 ),
             }
         )
@@ -1446,17 +1397,17 @@ def calculate_shat_trimshat_dasha(birth_data):
 
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = SHAT_TRIMSHAT_ORDER[idx]
+        lord, y = SHAT_TRIMSHAT_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36
+                    lord, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36
                 ),
             }
         )
@@ -1560,17 +1511,17 @@ def calculate_panchottari_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = PANCHOTTARI_ORDER[idx]
+        lord, y = PANCHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), PANCHOTTARI_ORDER, 105
+                    lord, curr_date, float(y), PANCHOTTARI_ORDER, 105
                 ),
             }
         )
@@ -1629,17 +1580,17 @@ def calculate_shatabdika_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = SHATABDIKA_ORDER[idx]
+        lord, y = SHATABDIKA_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHATABDIKA_ORDER, 100
+                    lord, curr_date, float(y), SHATABDIKA_ORDER, 100
                 ),
             }
         )
@@ -1698,17 +1649,17 @@ def calculate_chaturashiti_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = CHATURASHITI_ORDER[idx]
+        lord, y = CHATURASHITI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), CHATURASHITI_ORDER, 84
+                    lord, curr_date, float(y), CHATURASHITI_ORDER, 84
                 ),
             }
         )
@@ -1729,8 +1680,8 @@ def calculate_varnada_dasha(birth_data):
     Sequence: Forward from VL.
     Years: Aries=1, Tau=2... Pis=12.
     """
-    from astrology.horoscope.points import varnada_lagna, hora_lagna
     from astrology.constants import ZODIAC_SIGNS
+    from astrology.horoscope.points import hora_lagna, varnada_lagna
 
     planets = birth_data["planets"]
     asc = birth_data["ascendant"]
@@ -1834,7 +1785,6 @@ def calculate_shastihayani_dasha(birth_data):
     Applicable if Sun is in Lagna.
     Lords: Jup(10), Sun(10), Mars(10), Moon(6), Merc(6), Ven(6), Sat(6), Rahu(6).
     """
-    from astrology.constants import NAKSHATRAS_28
     
     moon_lon = birth_data["planets"]["Moon"]
     dob = birth_data["date"]
@@ -1916,11 +1866,11 @@ def calculate_saptashiti_dasha(birth_data):
     
     for i in range(8):
         l_idx = (start_idx + i) % 8
-        l = order[l_idx]
+        lord = order[l_idx]
         
         y, m, d = get_duration_ymd(dur)
         end = add_period(curr_date, y, m, d)
-        res.append({"lord": l, "start": curr_date, "end": end, "duration": dur})
+        res.append({"lord": lord, "start": curr_date, "end": end, "duration": dur})
         curr_date = end
         
     return res
@@ -1977,7 +1927,6 @@ def calculate_sthira_dasha(birth_data):
 
 def calculate_kendra_dasha(birth_data):
     """Starts from strongest Kendra planet's sign."""
-    planets = birth_data["planets"]
     asc_sign = int(birth_data["ascendant"] / 30)
     
     k_signs = [asc_sign, (asc_sign+3)%12, (asc_sign+6)%12, (asc_sign+9)%12]
@@ -2114,15 +2063,15 @@ def calculate_pachaka_dasha(total_duration_years):
     Divides duration D into 12 parts: X, X/2, X/2, X/2, X/3 (for rest).
     X = (D * 6) / 31.
     """
-    D = float(total_duration_years)
-    X = (D * 6.0) / 31.0
+    d = float(total_duration_years)
+    x = (d * 6.0) / 31.0
     
     # Ratios for 12 houses
     ratios = [1.0, 0.5, 0.5, 0.5] + [1.0/3.0] * 8
     
     parts = []
     for r in ratios:
-        parts.append(X * r)
+        parts.append(x * r)
         
     return parts
 
@@ -2222,8 +2171,6 @@ def calculate_trikona_dasha(birth_data):
     asc_sign = int(birth_data["ascendant"] / 30)
     # Trikona lords
     l1 = SIGN_LORDS[asc_sign]
-    l5 = SIGN_LORDS[(asc_sign + 4) % 12]
-    l9 = SIGN_LORDS[(asc_sign + 8) % 12]
     
     # Placeholder: Start from Lagna lord's sign
     start_lon = birth_data["planets"].get(l1, 0.0)
@@ -2288,7 +2235,7 @@ def calculate_shishu_dasha(birth_data):
     Used for first 12 years of life.
     Based on Moon's Nakshatra.
     """
-    from astrology.constants import VIMSHOTTARI_ORDER, DASHA_YEARS
+    from astrology.constants import DASHA_YEARS, VIMSHOTTARI_ORDER
     
     moon_lon = birth_data["planets"]["Moon"]
     dob = birth_data["date"]
@@ -2307,9 +2254,9 @@ def calculate_shishu_dasha(birth_data):
     curr_date = dob
     
     # Scale factor for 12 years
-    SCALE_FACTOR = 0.1
+    scale_factor = 0.1
     
-    base_y = DASHA_YEARS[start_lord] * SCALE_FACTOR
+    base_y = DASHA_YEARS[start_lord] * scale_factor
     bal_y = base_y * (1.0 - frac)
     
     y1, m1, d1 = get_duration_ymd(bal_y)
@@ -2319,12 +2266,12 @@ def calculate_shishu_dasha(birth_data):
     
     for i in range(1, 9):
         idx = (lord_idx + i) % 9
-        l = VIMSHOTTARI_ORDER[idx]
-        dur = DASHA_YEARS[l] * SCALE_FACTOR
+        lord = VIMSHOTTARI_ORDER[idx]
+        dur = DASHA_YEARS[lord] * scale_factor
         
         y2, m2, d2 = get_duration_ymd(dur)
         end2 = add_period(curr_date, y2, m2, d2)
-        res.append({"lord": l, "start": curr_date, "end": end2, "duration_years": round(float(dur), 9)})
+        res.append({"lord": lord, "start": curr_date, "end": end2, "duration_years": round(float(dur), 9)})
         curr_date = end2
         
     return res

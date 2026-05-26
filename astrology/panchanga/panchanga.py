@@ -1,21 +1,20 @@
 import datetime
-from astronomy.ephemeris import normalize, get_planets
-from astronomy.sun_times import get_sunrise_sunset, get_birth_datetime
+
 from astrology.constants import (
     CHARA_KARANAS,
-    STHIRA_KARANAS,
-    NAKSHATRA_NAMES,
-    VIMSHOTTARI_ORDER,
-    NAK_SPAN_DEG,
-    NAK_SPAN_MIN,
-    TITHI_NAMES,
-    YOGA_NAMES,
-    VARA_NAMES,
-    RITU_NAMES,
     HINDU_MONTHS,
-    SAMVATSARA_NAMES,
+    NAKSHATRA_NAMES,
     RITU_MONTH_MAPPING,
+    RITU_NAMES,
+    SAMVATSARA_NAMES,
+    STHIRA_KARANAS,
+    TITHI_NAMES,
+    VARA_NAMES,
+    VIMSHOTTARI_ORDER,
+    YOGA_NAMES,
 )
+from astronomy.ephemeris import get_planets, normalize
+from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
 
 # ==============================================================================
 # ELEMENT CALCULATORS

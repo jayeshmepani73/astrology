@@ -24,30 +24,37 @@ with open("astrology/yogas/engine.py") as f:
 covered = []
 missing = []
 
+
 # Heuristic Mapping for specific cases where name in DB != code string
 # e.g. "Adhi Yoga (Chandradhi)" might be matched by "adhi"
 def is_implemented(name):
     n_lower = name.lower()
-    
+
     # Direct check
     if n_lower in code:
         return True
-        
+
     # Keyword check
     keywords = n_lower.split()
     # Filter generic words
-    keywords = [k for k in keywords if k not in ["yoga", "variation", "imp", "(", ")", "-", "nadi", "garga"]]
-    
-    if not keywords: return False
-    
+    keywords = [
+        k
+        for k in keywords
+        if k not in ["yoga", "variation", "imp", "(", ")", "-", "nadi", "garga"]
+    ]
+
+    if not keywords:
+        return False
+
     # If all significant keywords are present (loose check)
     # Actually, let's just check if the *main* name part is in the code
     # e.g. "Vasi" in "Vasi Yoga"
     for k in keywords:
         if k in code:
             return True
-            
+
     return False
+
 
 for name in db_names:
     if is_implemented(name):
@@ -55,11 +62,11 @@ for name in db_names:
     else:
         # Special manual checks for Known Aliases implemented
         if "Trimurti" in name and ("brahma" in code or "hari" in code):
-           covered.append(name)
+            covered.append(name)
         elif "Sankhya" in name and ("gola" in code or "kedara" in code):
-           covered.append(name)
+            covered.append(name)
         else:
-           missing.append(name)
+            missing.append(name)
 
 print(f"Total Yogas in DB: {total_db}")
 print(f"Implemented/Covered: {len(covered)}")

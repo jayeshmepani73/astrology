@@ -1,52 +1,41 @@
-from astrology.core import (
-    normalize,
-    get_sign,
-    get_house_num_from_lagna,
-    get_sign_lon as get_degree_in_sign,
-)
-
-
 # -----------------------------------------------------------------------------
 # CONSTANTS & DEFINITIONS
 # -----------------------------------------------------------------------------
-
 from astrology.constants import (
-    PLANETS_LIST,
-    ZODIAC_SIGNS,
-    SIGN_LORDS,
-    NAKSHATRA_LORDS,
-    NATURAL_BENEFICS,
-    NATURAL_MALEFICS,
-    PARASHARA_RELATIONSHIPS,
-    NODE_RELATIONSHIPS,
-    RAHU_KETU_DIGNITIES_BPHS,
-    COMBUSTION_ORBS,
-    MOOLATRIKONA_RANGES,
-    PLANETARY_RAYS,
-    EXALTATION_SIGNS,
-    DEBILITATION_SIGNS,
-    ASPECT_RULES,
-    JAIMINI_RASHI_ASPECTS,
-    ENEMY_HOUSES,
-    CONJUNCTION_ORB_STRICT,
-    RAHU_KETU_4RASI_OWNERSHIP_BPHS,
-    KENDRA_HOUSES,
-    TRIKONA_HOUSES,
-    PANAPARA_HOUSES,
     APOKLIMA_HOUSES,
-    DUSTHANA_HOUSES,
-    UPACHAYA_HOUSES,
-    TRISHADAYA_HOUSES,
-    MARAKA_HOUSES,
-    MOVABLE_SIGNS,
-    FIXED_SIGNS,
-    DUAL_SIGNS,
-    TAJIKA_DEEPTAMSHA,
-    TAJIKA_ASPECTS,
-    TAJIKA_SPEED_ORDER,
     BPHS_FUNCTIONAL_NATURE,
+    CONJUNCTION_ORB_STRICT,
+    DEBILITATION_SIGNS,
+    DUAL_SIGNS,
+    DUSTHANA_HOUSES,
+    ENEMY_HOUSES,
+    EXALTATION_SIGNS,
+    FIXED_SIGNS,
+    JAIMINI_RASHI_ASPECTS,
+    KENDRA_HOUSES,
+    MARAKA_HOUSES,
+    MOOLATRIKONA_RANGES,
+    MOVABLE_SIGNS,
+    NAKSHATRA_LORDS,
+    PANAPARA_HOUSES,
+    PARASHARA_RELATIONSHIPS,
+    RAHU_KETU_DIGNITIES_BPHS,
+    SIGN_LORDS,
+    TAJIKA_DEEPTAMSHA,
+    TAJIKA_SPEED_ORDER,
+    TRIKONA_HOUSES,
+    TRISHADAYA_HOUSES,
+    UPACHAYA_HOUSES,
 )
-
+from astrology.core import (
+    get_house_num_from_lagna,
+    get_sign,
+    get_sign_lon as get_degree_in_sign,
+    normalize,
+)
+from astrology.horoscope.aspects import (
+    get_aspects_to_planet,
+)
 
 # -----------------------------------------------------------------------------
 # RESTORED LOGIC FUNCTIONS
@@ -155,7 +144,7 @@ def get_sign_relationship_for_planet(planet, sign_idx, system="parashara"):
         return None
 
     # Check if it's the planet's own sign
-    owned_signs = [s for s, l in SIGN_LORDS.items() if l == planet]
+    owned_signs = [s for s, lord in SIGN_LORDS.items() if lord == planet]
     if sign_idx in owned_signs:
         return "own"
 
@@ -324,7 +313,7 @@ def get_dispositor(planet_name, planets, system="parashari"):
         # Helper to get sign strength (number of planets in sign)
         def get_sign_occupancy_count(target_sign, all_planets):
             count = 0
-            for p, p_lon in all_planets.items():
+            for _p, p_lon in all_planets.items():
                 if get_sign(p_lon) == target_sign:
                     count += 1
             return count
@@ -379,7 +368,6 @@ def get_planet_dignity(planet, lon, is_retro=False):
         return "Exalted"
 
     sign = get_sign(lon)
-    deg = get_degree_in_sign(lon)
 
     # 1. Exaltation
     ex_sign = EXALTATION_SIGNS.get(planet)
@@ -396,7 +384,7 @@ def get_planet_dignity(planet, lon, is_retro=False):
         return "Moolatrikona"
 
     # 4. Own Sign
-    owned = [s for s, l in SIGN_LORDS.items() if l == planet]
+    owned = [s for s, lord in SIGN_LORDS.items() if lord == planet]
     if sign in owned:
         return "Own"
 
@@ -432,15 +420,10 @@ def is_conjunct(planet1, planet2, planets, orb_deg=None, strict=False):
 
 
 # -----------------------------------------------------------------------------
-# ASPECT FUNCTIONS (Imported from centralized aspects module)
+# CORE HELPERS
 # -----------------------------------------------------------------------------
-from astrology.horoscope.aspects import (
-    get_aspects_to_house,
-    get_aspects_to_planet,
-    has_mutual_aspect,
-    check_aspect_by_planet,
-    GRAHA_DRISHTI_RULES as ASPECT_RULES,
-)
+
+# (normalize, get_sign, get_degree_in_sign, get_house_num_from_lagna imported from astrology.core)
 
 
 def get_planet_in_house(house_num, asc_sign, planets):

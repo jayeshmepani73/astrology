@@ -1,20 +1,22 @@
-from typing import Dict, Any, List
-from astrology.constants import ZODIAC_SIGNS, NATURAL_MALEFICS
-from astrology.core import get_sign, get_house_num_from_lagna
-from astrology.strengths.combustion import is_combust
+from typing import Any
+
+from astrology.constants import (
+    ANTAGONISTIC_GEMS,
+    GEMSTONES,
+    NATURAL_MALEFICS,
+    UPARATNAS,
+    WEARING_RITUALS,
+    ZODIAC_SIGNS,
+)
+from astrology.core import get_house_num_from_lagna, get_sign
 from astrology.horoscope.aspects import get_aspects_to_planet
-from astrology.utils import get_planet_dignity, get_functional_nature
-from astrology.constants import GEMSTONES, ANTAGONISTIC_GEMS, UPARATNAS, WEARING_RITUALS
-
-
-
-
-
+from astrology.strengths.combustion import is_combust
+from astrology.utils import get_functional_nature, get_planet_dignity
 
 
 def calculate_comprehensive_gemstones(
-    planets: Dict[str, float], asc_degree: float, house_lords: Dict[int, str]
-) -> Dict[str, Any]:
+    planets: dict[str, float], asc_degree: float, house_lords: dict[int, str]
+) -> dict[str, Any]:
     """
     Calculates a comprehensive, massive 9-Planet Ratna Shastra profile.
     Categorizes every planet into Life Stone, Auspicious, Neutral/Conditional, or Destructive.

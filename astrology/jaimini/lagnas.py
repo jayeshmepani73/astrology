@@ -1,15 +1,13 @@
-import math
-from typing import Dict, Optional, Tuple, List
 import datetime
-from astrology.constants import SIGN_LORDS, PLANETARY_RAYS
+
+from astrology.constants import PLANETARY_RAYS, SIGN_LORDS
 
 # ==============================================================================
 # HELPERS
 # ==============================================================================
-
 from astrology.core import (
-    get_sign,
     count_signs as get_sign_count_from_start,
+    get_sign,
     get_time_diff_minutes_precise,
 )
 
@@ -175,7 +173,7 @@ def calculate_all_jaimini_lagnas(
     moon_natal_lon: float,
     birth_dt: datetime.datetime,
     sunrise_dt: datetime.datetime,
-) -> Dict[str, float]:
+) -> dict[str, float]:
 
     # Calculate precise difference in minutes (float)
     diff_min = get_time_diff_minutes_precise(birth_dt, sunrise_dt)

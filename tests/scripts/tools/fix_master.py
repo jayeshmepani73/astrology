@@ -1,6 +1,4 @@
-import re
-
-with open('vivah_researches/master.md', 'r') as f:
+with open("vivah_researches/master.md") as f:
     content = f.read()
 
 # Expand specific references and logic from @astrology/knowledge
@@ -60,7 +58,7 @@ houses_new = """### **3. Houses for Relationships (Bhavas)**
 
 content = content.replace(houses_old, houses_new)
 
-with open('vivah_researches/master.md', 'w') as f:
+with open("vivah_researches/master.md", "w") as f:
     f.write(content)
 
 print("Updated master.md with knowledge base context")

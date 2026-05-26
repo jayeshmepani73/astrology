@@ -1,14 +1,14 @@
-
 import json
 
+
 def add_yogas():
-    filepath = '/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json'
-    
-    with open(filepath, 'r') as f:
+    filepath = "/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json"
+
+    with open(filepath) as f:
         data = json.load(f)
-    
-    existing_names = {y['name'].lower() for y in data['yogas']}
-    
+
+    existing_names = {y["name"].lower() for y in data["yogas"]}
+
     new_yogas = [
         {
             "name": "Dattatreya Yoga",
@@ -20,7 +20,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": []
+            "strength_conditions": [],
         },
         {
             "name": "Kala Bhairava Yoga",
@@ -32,7 +32,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": ["Analysis of the house placement is crucial."]
+            "strength_conditions": ["Analysis of the house placement is crucial."],
         },
         {
             "name": "Mullu Yoga",
@@ -44,7 +44,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": []
+            "strength_conditions": [],
         },
         {
             "name": "Agni Marutha Yoga",
@@ -56,7 +56,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": []
+            "strength_conditions": [],
         },
         {
             "name": "Tejo Agni Yoga",
@@ -68,7 +68,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": []
+            "strength_conditions": [],
         },
         {
             "name": "Brihat Dhana Yoga",
@@ -80,7 +80,7 @@ def add_yogas():
             "sources": [{"text": "Bhrigu Nandi Nadi", "chapter": "Unspecified"}],
             "nadi_attribution": "Sage Bhrigu",
             "cancellation_rules": [],
-            "strength_conditions": []
+            "strength_conditions": [],
         },
         {
             "name": "Mithuna Rajayoga",
@@ -92,28 +92,29 @@ def add_yogas():
             "sources": [{"text": "Garga Hora Shastra", "chapter": "Unspecified"}],
             "nadi_attribution": None,
             "cancellation_rules": [],
-            "strength_conditions": []
-        }
+            "strength_conditions": [],
+        },
     ]
 
     added_count = 0
     for yoga in new_yogas:
-        if yoga['name'].lower() not in existing_names:
-            data['yogas'].append(yoga)
-            existing_names.add(yoga['name'].lower())
+        if yoga["name"].lower() not in existing_names:
+            data["yogas"].append(yoga)
+            existing_names.add(yoga["name"].lower())
             added_count += 1
             print(f"Added: {yoga['name']}")
         else:
             print(f"Skipped (Duplicate): {yoga['name']}")
-    
+
     # Sort by name
-    data['yogas'].sort(key=lambda x: x['name'])
-    
-    with open(filepath, 'w') as f:
+    data["yogas"].sort(key=lambda x: x["name"])
+
+    with open(filepath, "w") as f:
         json.dump(data, f, indent=2)
-    
+
     print(f"\nTotal yogas added: {added_count}")
     print(f"Total yogas in file: {len(data['yogas'])}")
+
 
 if __name__ == "__main__":
     add_yogas()

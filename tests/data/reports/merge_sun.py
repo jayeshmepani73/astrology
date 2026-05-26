@@ -1,5 +1,5 @@
-import sys
 import pprint
+import sys
 
 # Add project to path
 sys.path.append("/home/shreesoftech/projects/astrology")

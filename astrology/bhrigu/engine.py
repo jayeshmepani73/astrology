@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 Bhṛgu Saṁhitā Engine.
 
@@ -10,18 +9,19 @@ The Bhṛgu system relies on the specific permutation of planetary positions
 (by House or Sign) rather than just mathematical strength.
 """
 
-from typing import Dict, List, Any
+from typing import Any
+
+from astrology.constants import BHRIGU_PLANETS, ZODIAC_SIGNS
 from astrology.core import get_sign
-from astrology.utils import get_house_num_from_lagna
-from astrology.constants import ZODIAC_SIGNS, BHRIGU_PLANETS
+from astrology.core import get_house_num_from_lagna
 
 # Note: Some Bhrigu collections exclude Rahu/Ketu in the primary key,
 # but most comprehensive ones include them. We will generate keys for both.
 
 
 def get_bhrigu_permutation_keys(
-    planets: Dict[str, float], ascendant: float
-) -> Dict[str, str]:
+    planets: dict[str, float], ascendant: float
+) -> dict[str, str]:
     """
     Generates unique permutation keys for the chart.
 
@@ -82,7 +82,7 @@ def get_bhrigu_permutation_keys(
     # Useful for finding charts with similar conjunctions.
     # Format: "Ari:Sun,Mer|Tau:Ven|..." (Only populated signs)
 
-    sign_groups = {i: [] for i in range(12)}
+    sign_groups = {_i: [] for _i in range(12)}
     for p in BHRIGU_PLANETS:
         if p not in planets:
             continue
@@ -109,7 +109,7 @@ def get_bhrigu_permutation_keys(
 
 def calculate_bhrigu_chakra_paddhati(
     asc_sign_idx: int, current_age_years: float
-) -> Dict[str, Any]:
+) -> dict[str, Any]:
     """
     Calculates the active house/sign according to Bhṛgu Chakra Paddhati (BCP).
     BCP Cycle is 12 years.

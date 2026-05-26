@@ -3,7 +3,6 @@
 # Implemented primary source: BPHS (Parāśara) references for nakshatra naming & Vimśottarī sequence; spans/padas are derived mathematically from 360°/27.
 # Generated: 2026-02-09T05:57:55
 
-import math
 
 BPHS_CH3_URL = "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-3/"
 BPHS_CH46_URL = "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-46/"

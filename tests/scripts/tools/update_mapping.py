@@ -1,4 +1,4 @@
-with open('vivah_researches/master.md', 'r') as f:
+with open("vivah_researches/master.md") as f:
     content = f.read()
 
 old_string = """## HOUSES & PLANETS: COMPREHENSIVE MAPPING
@@ -108,14 +108,14 @@ The zodiac sign of the 7th house indicates the broader environment of the marria
 
 if old_string in content:
     content = content.replace(old_string, new_string)
-    
+
     # Also update the table of contents to reflect the new header
     content = content.replace(
-        '15. [Houses & Planets: Comprehensive Mapping](#houses--planets-comprehensive-mapping)',
-        '15. [Planets, Signs, Nakshatras & Houses: Comprehensive Mapping](#planets-signs-nakshatras--houses-comprehensive-mapping)'
+        "15. [Houses & Planets: Comprehensive Mapping](#houses--planets-comprehensive-mapping)",
+        "15. [Planets, Signs, Nakshatras & Houses: Comprehensive Mapping](#planets-signs-nakshatras--houses-comprehensive-mapping)",
     )
-    
-    with open('vivah_researches/master.md', 'w') as f:
+
+    with open("vivah_researches/master.md", "w") as f:
         f.write(content)
     print("Successfully updated master.md")
 else:

@@ -1,31 +1,29 @@
 import datetime
-from astronomy.ephemeris import get_planets
-from astronomy import jme_compat as jme
 
-from astrology.panchanga.panchanga import (
-    get_karana,
-    calculate_tithi,
-    get_nakshatra_info,
-    calculate_vara,
-)
 from astrology.constants import (
-    SANKRANTI_NAMES_VARA,
-    SANKRANTI_VEHICLE_KARANA,
-    SANKRANTI_VASTRA_VARA,
+    SANKRANTI_AVASTHA_TITHI,
     SANKRANTI_AYUDHA_VARA,
     SANKRANTI_BHAKSHANA_NAK_CATEGORY,
     SANKRANTI_BHUSHANA_VARA,
-    SANKRANTI_LEPANA_VARA,
-    SANKRANTI_PUSHPA_VARA,
-    SANKRANTI_AVASTHA_TITHI,
-    SANKRANTI_PATRA_VARA,
     SANKRANTI_CASTE_NAVAMSHA,
-    SANKRANTI_GAMAN_VARA,
-    SANKRANTI_PAANA_VARA,
     SANKRANTI_CHATRA_VARA,
     SANKRANTI_DRISHTI_VARA,
+    SANKRANTI_GAMAN_VARA,
+    SANKRANTI_LEPANA_VARA,
+    SANKRANTI_NAMES_VARA,
+    SANKRANTI_PAANA_VARA,
+    SANKRANTI_PATRA_VARA,
+    SANKRANTI_PUSHPA_VARA,
+    SANKRANTI_VASTRA_VARA,
+    SANKRANTI_VEHICLE_KARANA,
 )
-from astrology.core import normalize
+from astrology.panchanga.panchanga import (
+    calculate_tithi,
+    calculate_vara,
+    get_karana,
+    get_nakshatra_info,
+)
+from astronomy.ephemeris import get_planets
 
 
 def get_tithi_category(tithi_num: int) -> str:

@@ -100,7 +100,7 @@ def d9_navamsa(lon):
     # Fixed: 1(Ta), 4(Le), 7(Sc), 10(Aq)
     # Dual: 2(Ge), 5(Vi), 8(Sg), 11(Pi)
 
-    rem = s % 4
+    s % 4
     # Rem 0 -> Movable (Start from Sign itself)
     # Rem 1 -> Fixed (Start from 9th aka Sign+8)
     # Rem 2 -> Moveable? No.

@@ -1,5 +1,5 @@
-import math
 import datetime
+import math
 
 # ==============================================================================
 # SURYA SIDDHANTA & VEDANGA JYOTISHA CORE ENGINE
@@ -200,12 +200,6 @@ class SuryaSiddhantaEngine:
 
         return round(correction, 9)
 
-    def calculate_true_longitude(self, planet: str, ahargana: float) -> float:
-        """
-        Spashta Graha (True Longitude) via the Manda and Shighra operations.
-        Outputs exact 9-decimal precision coordinates as dictated by ancient texts.
-        """
-
     def _shighra_equation(
         self, planet: str, mean_lon: float, shighrocca: float
     ) -> float:
@@ -231,20 +225,20 @@ class SuryaSiddhantaEngine:
         bhuja_phala = (bhuja_jya * p) / 360.0
         koti_phala = (koti_jya * p) / 360.0
 
-        R = 3438.0
+        r_val = 3438.0
 
         # Extreme Boolean Quadrant Logic for Sphota Koti (Adjusted base of the epicycle triangle)
         if shighra_kendra < 90.0 or shighra_kendra >= 270.0:
-            sphota_koti = R + koti_phala
+            sphota_koti = r_val + koti_phala
         else:
-            sphota_koti = R - koti_phala
+            sphota_koti = r_val - koti_phala
 
         shighra_karna = math.sqrt((sphota_koti**2) + (bhuja_phala**2))
 
         # Sine of Shighra Phala = (Bhuja_phala * R) / Shighra_Karna
-        shighra_jya = (bhuja_phala * R) / shighra_karna
+        shighra_jya = (bhuja_phala * r_val) / shighra_karna
 
-        val = shighra_jya / R
+        val = shighra_jya / r_val
         if val > 1.0:
             val = 1.0
         if val < -1.0:
@@ -288,27 +282,27 @@ class SuryaSiddhantaEngine:
 
             # Inferior vs Superior planets logic for Mean and Shighrocca
             if planet in ["Mercury", "Venus"]:
-                M = sun_mean_lon  # Their madhyama is identical to Sun's
-                S_u = base_mean_lon  # Their shighrocca is their fast orbit calculation
+                m_lon = sun_mean_lon  # Their madhyama is identical to Sun's
+                s_u = base_mean_lon  # Their shighrocca is their fast orbit calculation
             else:
-                M = base_mean_lon  # Superior planets use their own madhyama
-                S_u = sun_mean_lon  # Their shighrocca is Sun's madhyama
+                m_lon = base_mean_lon  # Superior planets use their own madhyama
+                s_u = sun_mean_lon  # Their shighrocca is Sun's madhyama
 
             # Step 1: Shighra 1 (Half)
-            s_phala_1 = self._shighra_equation(planet, M, S_u)
-            M1 = (M + (s_phala_1 / 2.0)) % 360.0
+            s_phala_1 = self._shighra_equation(planet, m_lon, s_u)
+            m1 = (m_lon + (s_phala_1 / 2.0)) % 360.0
 
             # Step 2: Manda 1 (Half)
-            m_phala_1 = self._manda_equation(planet, M1, apogee)
-            M2 = (M1 + (m_phala_1 / 2.0)) % 360.0
+            m_phala_1 = self._manda_equation(planet, m1, apogee)
+            m2 = (m1 + (m_phala_1 / 2.0)) % 360.0
 
             # Step 3: Manda 2 (Full) -> Applied to original Mean (M)
-            m_phala_2 = self._manda_equation(planet, M2, apogee)
-            M3 = (M + m_phala_2) % 360.0  # Manda Spashta Graha
+            m_phala_2 = self._manda_equation(planet, m2, apogee)
+            m3 = (m_lon + m_phala_2) % 360.0  # Manda Spashta Graha
 
             # Step 4: Shighra 2 (Full) -> Applied to Manda Spashta (M3)
-            s_phala_2 = self._shighra_equation(planet, M3, S_u)
-            spashta = (M3 + s_phala_2) % 360.0  # True Longitude
+            s_phala_2 = self._shighra_equation(planet, m3, s_u)
+            spashta = (m3 + s_phala_2) % 360.0  # True Longitude
 
             return round(spashta, 9)
 

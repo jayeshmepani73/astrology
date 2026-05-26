@@ -1,9 +1,7 @@
-from astronomy.ephemeris import get_planets, get_julian_day
 from astrology.divisional import divisional
 from astrology.shadbala import ShadbalaCalculator
-from astrology.constants import SIGN_LORDS
+from astronomy.ephemeris import get_julian_day, get_planets
 from tests.scripts.debug.config import BIRTH
-from astronomy import jme_compat as jme
 
 planets = get_planets(BIRTH)
 asc = planets.get("Ascendant", 0.0)
@@ -19,7 +17,7 @@ for p in planet_names:
     row = []
     for v in vargas:
         sign, deg = divisional(planets[p], v)
-        score = calc.get_varga_score(p, sign, deg, is_d1=(v==1))
+        score = calc.get_varga_score(p, sign, deg, is_d1=(v == 1))
         row.append(f"D{v}:{score}")
         total += score
     print(f"{p}: {total} | {' '.join(row)}")

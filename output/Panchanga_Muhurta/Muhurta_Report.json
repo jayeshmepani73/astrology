@@ -1,15 +1,15 @@
 {
   "Hora": {
-    "hora_number": 3,
+    "hora_number": 4,
     "is_day_hora": true,
-    "ruler": "Venus",
+    "ruler": "Mercury",
     "hora_duration_seconds": 5335.75,
     "hora_duration_minutes": 88.93
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 2,
-    "name": "Udveg",
+    "division": 3,
+    "name": "Chal",
     "is_auspicious": false,
     "division_duration_minutes": 133.39
   },
@@ -31,11 +31,11 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 30,
-    "remainder": 3,
-    "panchaka_name": "Shubha Panchaka",
-    "description": "Auspicious",
-    "is_auspicious": true
+    "sum": 31,
+    "remainder": 4,
+    "panchaka_name": "Raja Panchaka",
+    "description": "Inauspicious - Administrative/State Troubles",
+    "is_auspicious": false
   },
   "Mahadoshas": [],
   "Tarabala": {

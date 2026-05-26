@@ -1,9 +1,9 @@
-
 import json
 
+
 def fix_vcb_compliance():
-    path = 'tests/data/yogas_merged_comprehensive.json'
-    with open(path, 'r', encoding='utf-8') as f:
+    path = "tests/data/yogas_merged_comprehensive.json"
+    with open(path, encoding="utf-8") as f:
         data = json.load(f)
 
     # Convert to BPHS 'Chora Bhaya' aligned definition
@@ -14,36 +14,38 @@ def fix_vcb_compliance():
         "aliases": ["Vanchana Chora Bheethi Yoga", "Chora Bhaya Yoga"],
         "sources": [
             {"text": "BPHS", "chapter": "Effects of 12th House / Upagrahas"},
-            {"text": "Classical Tradition"}
+            {"text": "Classical Tradition"},
         ],
         "category": "Named",
         "system": "Parashara",
         "cancellation_rules": [
-             "Benefic aspect on the forming planets (especially Jupiter).",
-             "Strong Lagna Lord or Dispositor of the afflicted house."
+            "Benefic aspect on the forming planets (especially Jupiter).",
+            "Strong Lagna Lord or Dispositor of the afflicted house.",
         ],
         "strength_conditions": [
-             "Stronger if Gulika/Ketu are in Lagna or 2nd (Wealth) house.",
-             "Stronger if the 12th lord is also weak."
-        ]
+            "Stronger if Gulika/Ketu are in Lagna or 2nd (Wealth) house.",
+            "Stronger if the 12th lord is also weak.",
+        ],
     }
 
     found = False
-    for i, y in enumerate(data['yogas']):
-        if "Vanchana" in y['name'] or "Chora Bhaya" in y['name']:
-            data['yogas'][i] = compliant_vcb
+    for i, y in enumerate(data["yogas"]):
+        if "Vanchana" in y["name"] or "Chora Bhaya" in y["name"]:
+            data["yogas"][i] = compliant_vcb
             print(f"FIXED & COMPLIANT: {y['name']} -> BPHS Version")
             found = True
             break
 
     if found:
-        with open(path, 'w', encoding='utf-8') as f:
+        with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-            
+
     # Verify Audit again
     print("Re-running audit check...")
     import audit_sources_strict
+
     audit_sources_strict.audit_sources_strict()
+
 
 if __name__ == "__main__":
     fix_vcb_compliance()

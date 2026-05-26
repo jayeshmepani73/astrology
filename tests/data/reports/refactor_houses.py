@@ -66,11 +66,11 @@ def merge_batches():
     houses_data = {}
 
     # Read Batch 1 (Houses 1-6)
-    with open(os.path.join(TEMP_DIR, "batch_1.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_1.json")) as f:
         houses_data.update(json.load(f))
 
     # Read Batch 2 (Houses 7-12)
-    with open(os.path.join(TEMP_DIR, "batch_2.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_2.json")) as f:
         houses_data.update(json.load(f))
 
     # Python dictionary should strictly be integer keys 1-12

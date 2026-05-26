@@ -1,28 +1,25 @@
 from astrology.constants import (
-    ZODIAC_SIGNS,
-    NAKSHATRA_NAMES,
-    SIGN_LORDS,
-    PLANETS_LIST as PL,
+    CHALDEAN_CHARMAP,
+    FINGER_MAPPING,
+    FRIENDLY_SIGNS_MAPPING,
+    FUNCTIONAL_BENEFICS_MAPPING as FB,
+    GEMSTONE_MAPPING,
+    GHATAK_TABLE,
+    LUCKY_NUMBERS_MAPPING,
+    METAL_MAPPING,
     NAKSHATRA_ATTRS,
     NAKSHATRA_SOUNDS,
-    GHATAK_TABLE,
-    GEMSTONE_MAPPING,
-    METAL_MAPPING,
-    FINGER_MAPPING,
-    YOGAKARAKA_MAPPING as YK,
-    FUNCTIONAL_BENEFICS_MAPPING as FB,
-    VEDIC_NUMEROLOGY_RELATIONSHIPS,
-    CHALDEAN_CHARMAP,
+    PAYA_NAKSHATRA_MAPPING,
+    PLANETS_LIST as PL,
+    PYTHAGOREAN_CHARMAP,
+    SIGN_LORDS,
+    TATVA_MAPPING,
     VARNA_MAPPING,
     VASHYA_MAPPING,
-    TATVA_MAPPING,
-    PAYA_NAKSHATRA_MAPPING,
-    LUCKY_NUMBERS_MAPPING,
-    FRIENDLY_SIGNS_MAPPING,
-    PYTHAGOREAN_CHARMAP,
+    VEDIC_NUMEROLOGY_RELATIONSHIPS,
+    YOGAKARAKA_MAPPING as YK,
 )
 from astrology.utils import get_functional_nature
-
 
 # ==============================================================================
 # HELPERS
@@ -107,26 +104,26 @@ def get_ghatak_details(moon_sig):
 
 
 def get_favourable_points(lagna_sig, moon_sig, name_str="User", birth_date=None):
-    ll, rl = SIGN_LORDS[lagna_sig], SIGN_LORDS[moon_sig]
+    ll, _rl = SIGN_LORDS[lagna_sig], SIGN_LORDS[moon_sig]
     yk_raw = YK.get(lagna_sig, FB.get(lagna_sig, ll))
-    yk = yk_raw if isinstance(yk_raw, str) else yk_raw[0]
+    yk_raw if isinstance(yk_raw, str) else yk_raw[0]
     gs = {
         k: {
             "Type": t,
-            "Stone": GEMSTONE_MAPPING.get(l, "?"),
-            "Planet": l,
-            "Metal": METAL_MAPPING.get(l, "?"),
-            "Finger": FINGER_MAPPING.get(l, "Ring"),
-            "Mantra": f"Om {l[:3]} Namah",
+            "Stone": GEMSTONE_MAPPING.get(pl, "?"),
+            "Planet": pl,
+            "Metal": METAL_MAPPING.get(pl, "?"),
+            "Finger": FINGER_MAPPING.get(pl, "Ring"),
+            "Mantra": f"Om {pl[:3]} Namah",
         }
-        for k, l, t in [
+        for k, pl, t in [
             ("Life_Stone", ll, "Life Stone"),
             ("Lucky_Stone", SIGN_LORDS[(lagna_sig + 8) % 12], "Lucky Stone"),
             ("Benefic_Stone", SIGN_LORDS[(lagna_sig + 4) % 12], "Benefic Stone"),
         ]
     }
     ln = LUCKY_NUMBERS_MAPPING.get(lagna_sig, "")
-    fs = FRIENDLY_SIGNS_MAPPING.get(lagna_sig, "")
+    FRIENDLY_SIGNS_MAPPING.get(lagna_sig, "")
     gp = ", ".join(
         [
             p
@@ -283,7 +280,7 @@ def get_panchanga_predictions(panchanga_data):
     # 1. Tithi
     tithi = panchanga_data.get("Tithi", {})
     t_name = tithi.get("name", "")
-    t_idx = tithi.get("index", 1)
+    tithi.get("index", 1)
 
     if t_name in ["Nanda", "Pratipada", "Shashti", "Ekadashi"]:
         preds["Tithi"] = (

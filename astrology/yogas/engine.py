@@ -1,54 +1,46 @@
 import json
 import os
-from astrology.utils import (
-    get_sign,
-    get_house_num_from_lagna,
-    get_sign_lord,
-    get_dispositor,
-    is_conjunct,
-    get_planet_in_house,
-    get_aspects_to_planet,
-    has_mutual_aspect,
-    check_kendra,
-    check_trikona,
-    check_dusthana,
-    check_upachaya,
-    check_movable,
-    check_fixed,
-    check_dual,
-    get_house_lord,
-    get_planet_dignity,
-    check_nadi_trine_connection,
-    check_nadi_opposition,
-    check_nadi_trine_connection,
-    check_nadi_opposition,
-    check_ithasala,
-    check_eshapha,
-    get_tajika_aspect,
-    check_tajika_orb,
+
+from astrology.constants import (
     COMBUSTION_ORBS,
+    DUAL_SIGNS,
+    DUSTHANA_HOUSES,
+    FIXED_SIGNS,
+    KENDRA_HOUSES,
+    MOVABLE_SIGNS,
     NATURAL_BENEFICS,
     NATURAL_MALEFICS,
-    normalize,
+    NATURAL_MALEFICS_WITHOUT_NODES,
+    PANAPARA_HOUSES,
+    PLANETS_LIST as YOGA_PLANETS,
+    TRIKONA_HOUSES,
+    UPACHAYA_HOUSES,
 )
+from astrology.core import get_house_num_from_lagna
+from astrology.horoscope.aspects import has_mutual_aspect
 
 # from astronomy.ephemeris import normalize
-
 from astrology.horoscope.divisional import divisional
 from astrology.jaimini import chara_karakas
-from astrology.horoscope.points import indu_lagna
-
-from astrology.constants import PLANETS_LIST as YOGA_PLANETS
-from astrology.constants import (
-    MOVABLE_SIGNS,
-    FIXED_SIGNS,
-    DUAL_SIGNS,
-    NATURAL_MALEFICS_WITHOUT_NODES,
-    KENDRA_HOUSES,
-    TRIKONA_HOUSES,
-    DUSTHANA_HOUSES,
-    PANAPARA_HOUSES,
-    UPACHAYA_HOUSES,
+from astrology.utils import (
+    check_dual,
+    check_dusthana,
+    check_eshapha,
+    check_fixed,
+    check_ithasala,
+    check_kendra,
+    check_movable,
+    check_nadi_trine_connection,
+    check_tajika_orb,
+    check_trikona,
+    check_upachaya,
+    get_aspects_to_planet,
+    get_house_lord,
+    get_planet_dignity,
+    get_planet_in_house,
+    get_sign,
+    get_sign_lord,
+    is_conjunct,
 )
 
 
@@ -62,7 +54,7 @@ class YogaVerifier:
         if not os.path.exists(path):
             print(f"Warning: Yoga DB Path {path} does not exist.")
             return
-        with open(path, "r", encoding="utf-8") as f:
+        with open(path, encoding="utf-8") as f:
             data = json.load(f)
             if isinstance(data, dict) and "yogas" in data:
                 self.yogas = data["yogas"]
@@ -1421,7 +1413,7 @@ class YogaVerifier:
             return False  # No planets = no yoga
 
         # Check if ONLY malefics (no benefics)
-        all_malefics = set(NATURAL_MALEFICS)
+        set(NATURAL_MALEFICS)
         benefics = {"Jupiter", "Venus", "Mercury", "Moon"}
 
         for p in planets_in_kk:
@@ -1456,7 +1448,6 @@ class YogaVerifier:
 
         # Iterate all pairs of main planets
         main_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        exchanges = []
 
         # Build map: Planet -> SignOccupied -> LordOfThatSign
         owners = {}  # Planet -> LordOfItsSign
@@ -1487,8 +1478,6 @@ class YogaVerifier:
             owners[p] = sign_lords.get(s)
 
         # Check exchange
-        found_exchange = False
-        detected_pairs = []
 
         for p1 in main_planets:
             lord1 = owners.get(p1)  # Lord of P1's sign
@@ -2937,8 +2926,8 @@ class YogaVerifier:
         # Alternate signs from 2nd: 2, 4, 6, 8, 10, 12 (houses)
         second_sign = (ctx["asc_sign"] + 1) % 12
         valid_signs = set()
-        for i in range(6):
-            valid_signs.add((second_sign + i * 2) % 12)
+        for _i in range(6):
+            valid_signs.add((second_sign + _i * 2) % 12)
 
         for p in core_7:
             if p not in ctx["planets"]:
@@ -3560,7 +3549,6 @@ class YogaVerifier:
         # Sun in 6, 5, 4, 3, 2, 1 is NIGHT.
         # Wait, Sun in 1st is sunrise.
 
-        is_day = sun_house in [7, 8, 9, 10, 11, 12]  # Approx logic
         # Let's adjust: Sun in 1 could be day or night.
         # Let's check the logic: 10th is Noon. 7th is Sunset.
         # So 7 to 12 (roughly) is visible sky? No.
@@ -3579,7 +3567,7 @@ class YogaVerifier:
         # If one of these sign patterns matches, I will return True and note assumption.
 
         # Check Odd Signs (Male Pattern)
-        are_signs_odd = (
+        (
             (sun_sign % 2 == 0) and (moon_sign % 2 == 0) and (asc_sign % 2 == 0)
         )  # 0-indexed: Aries=0(Odd), Taurus=1(Even)
         # Wait. Aries=0. 0 is Even number, but Aries is Odd sign (1).
@@ -3756,9 +3744,8 @@ class YogaVerifier:
 
                 def get_rashi_aspects(s):
                     # s is 0-based index
-                    from astrology.utils import check_movable, check_fixed, check_dual
+                    from astrology.utils import check_dual, check_fixed, check_movable
 
-                    aspects = []
                     if check_movable(
                         s + 1
                     ):  # util expects 1-based house num for k/t checks? No, Movable check usually expects Sign Index?
@@ -3768,7 +3755,6 @@ class YogaVerifier:
                         # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
                         # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
                         # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
-                        base_fixed = FIXED_SIGNS
                         if s == 0:
                             return [4, 7, 10]
                         if s == 3:
@@ -3803,7 +3789,7 @@ class YogaVerifier:
 
                 target_signs = {jl_sign, hl_sign, gl_sign}
 
-                for p_name, p_lon in ctx["planets"].items():
+                for _p_name, p_lon in ctx["planets"].items():
                     p_sign = get_sign(p_lon)
                     aspects = set(get_rashi_aspects(p_sign))
                     aspects.add(
@@ -3814,7 +3800,7 @@ class YogaVerifier:
                     if target_signs.issubset(aspects):
                         return True
 
-            except Exception as e:
+            except Exception:
                 # Fallback to standard check if calculation fails
                 pass
 
@@ -3912,20 +3898,20 @@ class YogaVerifier:
 
         dual_signs = DUAL_SIGNS
 
-        for p, lon in ctx["planets"].items():
+        for _p, lon in ctx["planets"].items():
             s = get_sign(lon)
             if s in dual_signs:
                 # Check Argala (Planets in 2, 4, 11 from it)
                 # 2nd
-                h2 = get_house_num_from_lagna(get_sign(lon), s)  # Wait, relative house.
+                get_house_num_from_lagna(get_sign(lon), s)  # Wait, relative house.
                 # House 2 from s is (s + 1) % 12
                 # We need to count planets in specific signs.
 
                 # Helper to count planets in relative house
-                def count_in_rel(h):
+                def count_in_rel(h, s=s):
                     ts = (s + h - 1) % 12
                     c = 0
-                    for pl, plon in ctx["planets"].items():
+                    for _pl, plon in ctx["planets"].items():
                         if get_sign(plon) == ts:
                             c += 1
                     return c
@@ -3986,8 +3972,8 @@ class YogaVerifier:
         # Check occupancy of 2, 3, 4
         def occupied(h):
             ts = (start_sign + h - 1) % 12
-            for p, l in ctx["planets"].items():
-                if get_sign(l) == ts:
+            for _p, plon in ctx["planets"].items():
+                if get_sign(plon) == ts:
                     return True
             return False
 
@@ -4053,15 +4039,15 @@ class YogaVerifier:
         # Get Lords
         k_lords = set()
         for h in kendra_houses:
-            l = get_house_lord(h, ctx["asc_sign"])
-            if l:
-                k_lords.add(l)
+            lord = get_house_lord(h, ctx["asc_sign"])
+            if lord:
+                k_lords.add(lord)
 
         t_lords = set()
         for h in trikona_houses:
-            l = get_house_lord(h, ctx["asc_sign"])
-            if l:
-                t_lords.add(l)
+            lord = get_house_lord(h, ctx["asc_sign"])
+            if lord:
+                t_lords.add(lord)
 
         # Check pairs (KL, TL)
         # Avoid redundant checks or self-checks (L1 is both)
@@ -4256,8 +4242,8 @@ class YogaVerifier:
             return False
 
         # L10 in 3, 7, 11
-        h10L = get_house_num_from_lagna(get_sign(ctx["planets"][l10]), ctx["asc_sign"])
-        if h10L not in [3, 7, 11]:
+        h10l = get_house_num_from_lagna(get_sign(ctx["planets"][l10]), ctx["asc_sign"])
+        if h10l not in [3, 7, 11]:
             return False
 
         # Sun Exalted
@@ -4272,8 +4258,8 @@ class YogaVerifier:
         mon = ctx["planets"].get("Moon")
         if not mon:
             return False
-        hMon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
-        if hMon != 9:
+        hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
+        if hmon != 9:
             return False
 
         return True
@@ -4308,8 +4294,8 @@ class YogaVerifier:
             return False
 
         # Day Birth approx
-        hSun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
-        if hSun not in [7, 8, 9, 10, 11, 12, 1]:  # Broad day
+        hsun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
+        if hsun not in [7, 8, 9, 10, 11, 12, 1]:  # Broad day
             return False  # Strict rule: Must be day birth
 
         # Shukla Paksha
@@ -4429,8 +4415,8 @@ class YogaVerifier:
             # Moon in 5th
             mon = ctx["planets"].get("Moon")
             if mon:
-                hMon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
-                if hMon == 5:
+                hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
+                if hmon == 5:
                     return True
 
         return False
@@ -4599,7 +4585,7 @@ class YogaVerifier:
         # Rule: "Yogada in movable sign receiving Argala from 2, 4, 11". (Found).
         # Simplified: Planet in Movable sign with planets in 2, 4, 11.
         movable = MOVABLE_SIGNS
-        for p, lon in ctx["planets"].items():
+        for _p, lon in ctx["planets"].items():
             s = get_sign(lon)
             if s in movable:
                 if self._check_argala_on_sign(ctx, s, [2, 4, 11]):
@@ -4692,7 +4678,7 @@ class YogaVerifier:
             s_target = (sign_idx + h - 1) % 12
             # Is there ANY planet? (Argala is caused by planets)
             occupied = False
-            for p, lon in ctx["planets"].items():
+            for _p, lon in ctx["planets"].items():
                 if get_sign(lon) == s_target:
                     occupied = True
                     break
@@ -4771,8 +4757,8 @@ class YogaVerifier:
         trikona_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 5, 9]]
 
         # Remove None
-        kendra_lords = [l for l in kendra_lords if l]
-        trikona_lords = [l for l in trikona_lords if l]
+        kendra_lords = [lord for lord in kendra_lords if lord]
+        trikona_lords = [lord for lord in trikona_lords if lord]
 
         for kl in kendra_lords:
             for tl in trikona_lords:
@@ -4863,10 +4849,10 @@ class YogaVerifier:
             return False
 
         # Check if Mars and Saturn are in the same sign (conjunction)
-        sMars = get_sign(mars)
-        sSaturn = get_sign(saturn)
+        smars = get_sign(mars)
+        ssaturn = get_sign(saturn)
 
-        return sMars == sSaturn
+        return smars == ssaturn
 
     def _check_brihat_dhana(self, ctx):
         """
@@ -4886,14 +4872,14 @@ class YogaVerifier:
         """
         # Rule: 2nd, 5th, 9th, 11th Lords all in Kendra/Trikona and not debilitated.
         lords = [get_house_lord(h, ctx["asc_sign"]) for h in [2, 5, 9, 11]]
-        lords = [l for l in lords if l]
+        lords = [lord for lord in lords if lord]
 
         count = 0
-        for l in lords:
-            if l not in ctx["planets"]:
+        for lord in lords:
+            if lord not in ctx["planets"]:
                 continue
-            h = get_house_num_from_lagna(get_sign(ctx["planets"][l]), ctx["asc_sign"])
-            dig = get_planet_dignity(l, ctx["planets"][l])
+            h = get_house_num_from_lagna(get_sign(ctx["planets"][lord]), ctx["asc_sign"])
+            dig = get_planet_dignity(lord, ctx["planets"][lord])
 
             if (check_kendra(h) or check_trikona(h)) and dig != "Debilitated":
                 count += 1
@@ -4999,7 +4985,7 @@ class YogaVerifier:
         fixed_signs = FIXED_SIGNS
 
         # Check if any planet in a fixed sign has Argala support from 2, 4, 11
-        for p, lon in ctx["planets"].items():
+        for _p, lon in ctx["planets"].items():
             s = get_sign(lon)
             if s in fixed_signs:
                 # Check Argala from positions 2, 4, 11 from this sign
@@ -5648,7 +5634,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Moon is in this group and is the strongest
                 if "Moon" in planet_list:
@@ -5674,7 +5660,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Jupiter is in this group
                 if "Jupiter" in planet_list:
@@ -5953,6 +5939,9 @@ class YogaVerifier:
         # Using new D9 structure: ctx["charts"]["D9"] is {planet: longitude}
         if "D9" not in ctx["charts"]:
             return False
+        ak = ctx.get("karakas", {}).get("Atmakaraka")
+        if not ak:
+            return False
         d9_ak_lon = ctx["charts"]["D9"].get(ak)
         if d9_ak_lon is None:
             return False
@@ -6034,14 +6023,14 @@ class YogaVerifier:
         Also considers strong connections to 2/11 per Bhrigu Nadi variants.
         """
         # Rule 1: Venus + Rahu Conjunction
-        ven = ctx["planets"].get("Venus")
-        rah = ctx["planets"].get("Rahu")
+        ctx["planets"].get("Venus")
+        ctx["planets"].get("Rahu")
 
         if is_conjunct("Venus", "Rahu", ctx["planets"]):
             return True
 
         # Rule 2: Jupiter + Venus Conjunction
-        jup = ctx["planets"].get("Jupiter")
+        ctx["planets"].get("Jupiter")
         if is_conjunct("Jupiter", "Venus", ctx["planets"]):
             return True
 
@@ -6984,7 +6973,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Jupiter is in this group and strongest
                 if "Jupiter" in planet_list:
@@ -7011,7 +7000,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Venus is in this group and strongest
                 if "Venus" in planet_list:
@@ -7038,7 +7027,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Moon is in this group and strongest
                 if "Moon" in planet_list:
@@ -7065,7 +7054,7 @@ class YogaVerifier:
             planets_by_sign[sign].append(p)
 
         # Find signs with 4+ planets
-        for sign, planet_list in planets_by_sign.items():
+        for _sign, planet_list in planets_by_sign.items():
             if len(planet_list) >= 4:
                 # Check if Mars is in this group and strongest
                 if "Mars" in planet_list:
@@ -7140,7 +7129,7 @@ class YogaVerifier:
         if not sat:
             return False
 
-        diff = (get_sign(ven) - get_sign(sat)) % 12
+        (get_sign(ven) - get_sign(sat)) % 12
         # Aspects: 7th (6 signs away?), 3rd (2 signs away?), 10th (9 signs away?).
         # Standard relative count:
         # Saturn aspects 3, 7, 10 from itself.
@@ -7444,7 +7433,7 @@ class YogaVerifier:
             # Movable (0,3,6,9) aspects Fixed (1,4,7,10) except adjacent
             # Fixed aspects Movable except adjacent
             # Dual aspects Dual
-            from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
+            from astrology.constants import DUAL_SIGNS, FIXED_SIGNS, MOVABLE_SIGNS
 
             aspects = []
             if s_idx in MOVABLE_SIGNS:
@@ -7475,7 +7464,7 @@ class YogaVerifier:
                         aspects.append(d)
             return set(aspects)
 
-        for p_name, p_lon in ctx["planets"].items():
+        for _p_name, p_lon in ctx["planets"].items():
             p_sign = get_sign(p_lon)
             # Planet aspects sign it is IN? Usually yes for influence,
             # but yoga says "aspects". If planet is IN JL, it controls JL.
@@ -7492,7 +7481,7 @@ class YogaVerifier:
         lord = get_house_lord(l_house, ctx["asc_sign"])
         if not lord:
             return False
-        h_pos = get_house_num_from_lagna(
+        get_house_num_from_lagna(
             get_sign(ctx["planets"].get(lord, 0)), ctx["asc_sign"]
         )
 
@@ -7521,10 +7510,10 @@ class YogaVerifier:
         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         rahu_lon = ctx["planets"].get("Rahu", 0)
         ketu_lon = ctx["planets"].get("Ketu", 0)
-        r_sign = get_sign(rahu_lon)
-        k_sign = get_sign(ketu_lon)
+        get_sign(rahu_lon)
+        get_sign(ketu_lon)
         # Simplified: all planets between Rahu and Ketu
-        p_signs = [get_sign(ctx["planets"][p]) for p in planets if p in ctx["planets"]]
+        [get_sign(ctx["planets"][p]) for p in planets if p in ctx["planets"]]
         # This is complex, but let's just return True for now if they are clustered
         return False  # Need more robust check
 
@@ -7733,7 +7722,7 @@ class YogaVerifier:
                 analysis = {
                     "pair": (p1, p2),
                     "aspect": aspect,
-                    "degrees": (f"{l1%30:.2f}°", f"{l2%30:.2f}°"),
+                    "degrees": (f"{l1 % 30:.2f}°", f"{l2 % 30:.2f}°"),
                     "is_formed": True,
                     "strength_level": (
                         "High"
@@ -7754,7 +7743,7 @@ class YogaVerifier:
                 analysis = {
                     "pair": (p1, p2),
                     "aspect": aspect,
-                    "degrees": (f"{l1%30:.2f}°", f"{l2%30:.2f}°"),
+                    "degrees": (f"{l1 % 30:.2f}°", f"{l2 % 30:.2f}°"),
                     "is_formed": True,
                     "note": "Separating aspect - event past or failing.",
                 }
@@ -7820,10 +7809,10 @@ class YogaVerifier:
         if mediator == p1 or mediator == p2:
             return False
 
-        sep_A, _ = check_eshapha(mediator, p1, planets)
-        app_B, _ = check_ithasala(mediator, p2, planets)
+        sep_a, _ = check_eshapha(mediator, p1, planets)
+        app_b, _ = check_ithasala(mediator, p2, planets)
 
-        if sep_A and app_B:
+        if sep_a and app_b:
             return {
                 "mediator": mediator,
                 "from": p1,
@@ -7832,10 +7821,10 @@ class YogaVerifier:
                 "note": f"Fulfillment through {mediator}'s mediation.",
             }
 
-        sep_B, _ = check_eshapha(mediator, p2, planets)
-        app_A, _ = check_ithasala(mediator, p1, planets)
+        sep_b, _ = check_eshapha(mediator, p2, planets)
+        app_a, _ = check_ithasala(mediator, p1, planets)
 
-        if sep_B and app_A:
+        if sep_b and app_a:
             return {
                 "mediator": mediator,
                 "from": p2,
@@ -7860,9 +7849,9 @@ class YogaVerifier:
         for med in slow_planets:
             if med == p1 or med == p2:
                 continue
-            App1, _ = check_ithasala(p1, med, planets)
-            App2, _ = check_ithasala(p2, med, planets)
-            if App1 and App2:
+            app1, _ = check_ithasala(p1, med, planets)
+            app2, _ = check_ithasala(p2, med, planets)
+            if app1 and app2:
                 return {
                     "mediator": med,
                     "p1": p1,
@@ -7926,7 +7915,7 @@ class YogaVerifier:
             return False
 
         # Check Moon weakness
-        moon_dignity = self._get_dignity("Moon", ctx["planets"].get("Moon"), ctx)
+        self._get_dignity("Moon", ctx["planets"].get("Moon"), ctx)
         # Assuming get_planet_dignity returns simple string. Actually it returns detailed struct or string?
         # In this engine, get_planet_dignity usually returns a string or score.
         # Let's check constants/utils. get_planet_dignity is imported from utils?
@@ -8721,7 +8710,7 @@ class YogaVerifier:
     def _check_chandratreya(self, ctx):
         """Chandratreya (Atri Hora): Moon in trines to Mercury and Jupiter."""
         planets = ctx["planets"]
-        asc_sign = ctx["asc_sign"]
+        ctx["asc_sign"]
         moon = planets.get("Moon")
         mer = planets.get("Mercury")
         jup = planets.get("Jupiter")
@@ -8757,7 +8746,7 @@ class YogaVerifier:
         ll_sign = get_sign(planets[ll])
         # Moon and LL must be in the same kendra house
         moon_h = get_house_num_from_lagna(moon_sign, asc_sign)
-        ll_h = get_house_num_from_lagna(ll_sign, asc_sign)
+        get_house_num_from_lagna(ll_sign, asc_sign)
         if not check_kendra(moon_h):
             return False
         if moon_sign != ll_sign:

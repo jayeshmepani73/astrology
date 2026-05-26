@@ -1,10 +1,10 @@
-import sys
-import os
 import json
+import sys
 
-sys.path.append('e:/project/astrology/vedic_astrology')
+sys.path.append("e:/project/astrology/vedic_astrology")
 
 from main import main
+
 
 def find_sets(obj, path="root"):
     if isinstance(obj, set):
@@ -16,18 +16,22 @@ def find_sets(obj, path="root"):
         for i, v in enumerate(obj):
             find_sets(v, f"{path}[{i}]")
 
+
 # We will monkey-patch json.dump to intercept dicts
 original_dump = json.dump
+
 
 def mock_dump(obj, fp, *args, **kwargs):
     find_sets(obj)
     original_dump(obj, fp, *args, **kwargs)
+
 
 json.dump = mock_dump
 
 if __name__ == "__main__":
     try:
         main()
-    except Exception as e:
+    except Exception:
         import traceback
+
         traceback.print_exc()

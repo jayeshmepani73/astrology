@@ -1,22 +1,20 @@
-from astronomy.ephemeris import normalize, to_dms, SIDM_MAP
-from astrology.constants import (
-    PLANETARY_RAYS,
-    SIGN_LORDS,
-    MOVABLE_SIGNS,
-    FIXED_SIGNS,
-    DUAL_SIGNS,
-    MANDI_GHATI_DAY,
-    MANDI_GHATI_NIGHT,
-)
-from astronomy.sun_times import (
-    get_sunrise_sunset,
-    get_birth_datetime,
-    get_interval_and_start,
-)
-from config import AYANAMSA
 import datetime
 import math
+
+from astrology.constants import (
+    MANDI_GHATI_DAY,
+    MANDI_GHATI_NIGHT,
+    PLANETARY_RAYS,
+    SIGN_LORDS,
+)
 from astronomy import jme_compat as jme
+from astronomy.ephemeris import SIDM_MAP, normalize, to_dms
+from astronomy.sun_times import (
+    get_birth_datetime,
+    get_interval_and_start,
+    get_sunrise_sunset,
+)
+from config import AYANAMSA
 
 # ==============================================================================
 # HELPERS
@@ -30,7 +28,7 @@ def _ensure_sidereal():
 
 def _dt_to_jd_ut(dt):
     if dt.tzinfo is not None:
-        dt_utc = dt.astimezone(datetime.timezone.utc)
+        dt_utc = dt.astimezone(datetime.UTC)
     else:
         dt_utc = dt
     return jme.julday(
@@ -294,12 +292,12 @@ def get_sudarshana_chakra(asc_lon, planet_positions):
     """Unified wrapper for Sudarshana Chakra logic."""
     from astrology.advanced_transit_dasha import SudarshanaChakraDasha
     from astrology.core import get_sign
-    
+
     scd = SudarshanaChakraDasha(
         lagna_idx=get_sign(asc_lon),
         moon_idx=get_sign(planet_positions.get("Moon", 0.0)),
         sun_idx=get_sign(planet_positions.get("Sun", 0.0)),
-        planet_positions=planet_positions
+        planet_positions=planet_positions,
     )
     return scd.build_wheels()
 
@@ -325,7 +323,7 @@ def get_all_special_lagnas(birth, sun_lon, moon_lon, asc_lon, pp_lon):
 
 def get_bhrigu_bindu_info(bindu_lon, asc_lon):
     from astrology.core import get_sign
-    from astrology.utils import get_house_num_from_lagna
+    from astrology.core import get_house_num_from_lagna
 
     s = get_sign(bindu_lon)
     return {
@@ -429,45 +427,44 @@ def get_28_nakshatra(longitude: float) -> dict:
 def calculate_sarvatobhadra_chakra(planets: dict) -> dict:
     """Unified wrapper for Sarvatobhadra Chakra logic."""
     from astrology.advanced_transit_dasha import SarvatobhadraChakra
+
     # Use Ashwini as default Janma for mapping vectors
     sbc = SarvatobhadraChakra(janma_nakshatra_idx=0)
-    
+
     sbc_data = {
         "nakshatra_placements": {},
         "vedhas": {},
     }
-    
+
     for p_name, lon in planets.items():
         nk_info = get_28_nakshatra(lon)
         nk_name = nk_info["name"]
-        
+
         if nk_name not in sbc_data["nakshatra_placements"]:
             sbc_data["nakshatra_placements"][nk_name] = []
         sbc_data["nakshatra_placements"][nk_name].append(p_name)
-        
+
         # Calculate vedhas using the class logic
-        vedha_res = sbc.check_vedha(nk_info["index"], 0) # Just to get vectors
+        vedha_res = sbc.check_vedha(nk_info["index"], 0)  # Just to get vectors
         sbc_data["vedhas"][p_name] = {
             "source_nakshatra": nk_name,
             "across_vedha_target": vedha_res["vedha_vectors"]["across"],
             "fore_vedha_target": vedha_res["vedha_vectors"]["fore"],
             "hind_vedha_target": vedha_res["vedha_vectors"]["hind"],
         }
-        
+
     return sbc_data
 
 
 def calculate_kota_chakra(natal_moon_lon: float, transiting_planets: dict) -> dict:
     """Unified wrapper for Kota Chakra logic."""
     from astrology.advanced_transit_dasha import KotaChakra
+
     nk_info = get_28_nakshatra(natal_moon_lon)
     kc = KotaChakra(janma_nakshatra_idx=nk_info["index"])
-    
-    res = {
-        "janma_nakshatra": nk_info["name"],
-        "transits": {}
-    }
-    
+
+    res = {"janma_nakshatra": nk_info["name"], "transits": {}}
+
     for p_name, lon in transiting_planets.items():
         t_nk_info = get_28_nakshatra(lon)
         analysis = kc.analyze_transit(p_name, t_nk_info["index"])
@@ -482,7 +479,7 @@ def calculate_kota_chakra(natal_moon_lon: float, transiting_planets: dict) -> di
                 else "Low"
             ),
         }
-        
+
     return res
 
 

@@ -1,17 +1,17 @@
-from typing import Dict, List, Optional
 from astrology.constants import LAL_KITAB_DEBT_REMEDIES
+
 
 class LalKitabDebtEngine:
     """
     Engine to calculate and identify Lal Kitab Karmic Debts (Rin).
     Based on specific planetary positions in Houses.
     """
-    
+
     def __init__(self):
         # Intentional pass: No per-instance state required for this engine.
         pass
 
-    def get_debts(self, planets_in_houses: Dict[str, int]) -> List[Dict[str, str]]:
+    def get_debts(self, planets_in_houses: dict[str, int]) -> list[dict[str, str]]:
         """
         Identifies karmic debts based on House Placements.
         Args:
@@ -20,38 +20,42 @@ class LalKitabDebtEngine:
             List of dicts: [{"debt": "Pitra Rin", "remedy": "..."}]
         """
         debts = []
-        
+
         # 1. Pitra Rin (Father's Debt)
-        # Indicator: Jupiter (implied). 
+        # Indicator: Jupiter (implied).
         # Trigger: Venus, Mercury, or Rahu in 2, 5, 9, or 12.
-        # Or Jupiter Afflicted? Simplified logic: 
+        # Or Jupiter Afflicted? Simplified logic:
         # Check if Enemy of Jupiter (Ven/Mer/Rah) is in Jupiter's Houses (2, 5, 9, 12).
         pitra_houses = [2, 5, 9, 12]
         enemies_of_jupiter = ["Venus", "Mercury", "Rahu"]
-        
+
         has_pitra = False
         for p in enemies_of_jupiter:
             h = planets_in_houses.get(p)
             if h in pitra_houses:
                 has_pitra = True
                 break
-        
+
         if has_pitra:
-            debts.append({
-                "debt": "Pitra Rin",
-                "description": "Ancestral Debt / Father's Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Pitra Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Pitra Rin",
+                    "description": "Ancestral Debt / Father's Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Pitra Rin"],
+                }
+            )
 
         # 2. Matru Rin (Mother's Debt)
         # Indicator: Moon.
         # Trigger: Ketu in 4th House.
         if planets_in_houses.get("Ketu") == 4:
-            debts.append({
-                "debt": "Matru Rin",
-                "description": "Mother's Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Matru Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Matru Rin",
+                    "description": "Mother's Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Matru Rin"],
+                }
+            )
 
         # 3. Bhratri Rin (Brother's Debt)
         # Indicator: Mercury/Mars.
@@ -61,11 +65,13 @@ class LalKitabDebtEngine:
         h_mer = planets_in_houses.get("Mercury")
         h_ven = planets_in_houses.get("Venus")
         if h_mer == 3 or h_ven == 3:
-            debts.append({
-                "debt": "Bhratri Rin",
-                "description": "Brother's Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Bhratri Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Bhratri Rin",
+                    "description": "Brother's Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Bhratri Rin"],
+                }
+            )
 
         # 4. Stri Rin (Wife's/Woman's Debt)
         # Indicator: Venus.
@@ -78,11 +84,13 @@ class LalKitabDebtEngine:
                 has_stri = True
                 break
         if has_stri:
-             debts.append({
-                "debt": "Stri Rin",
-                "description": "Wife's Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Stri Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Stri Rin",
+                    "description": "Wife's Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Stri Rin"],
+                }
+            )
 
         # 5. Putra Rin (Son's Debt)
         # Indicator: Ketu.
@@ -98,11 +106,13 @@ class LalKitabDebtEngine:
                 has_putra = True
                 break
         if has_putra:
-             debts.append({
-                "debt": "Putra Rin",
-                "description": "Son's Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Putra Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Putra Rin",
+                    "description": "Son's Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Putra Rin"],
+                }
+            )
 
         # 6. Swa Rin (Self Debt)
         # Indicator: Sun.
@@ -115,11 +125,13 @@ class LalKitabDebtEngine:
                 has_swa = True
                 break
         if has_swa:
-             debts.append({
-                "debt": "Swa Rin",
-                "description": "Self Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Swa Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Swa Rin",
+                    "description": "Self Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Swa Rin"],
+                }
+            )
 
         # 7. Daiva Rin (Divine Debt)
         # Indicator: Rahu? No, Jup?
@@ -131,11 +143,13 @@ class LalKitabDebtEngine:
                 has_daiva = True
                 break
         if has_daiva:
-             debts.append({
-                "debt": "Daiva Rin",
-                "description": "Divine Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Daiva Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Daiva Rin",
+                    "description": "Divine Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Daiva Rin"],
+                }
+            )
 
         # 8. Nirdayata Rin (Cruelty Debt)
         # Indicator: Saturn.
@@ -149,11 +163,13 @@ class LalKitabDebtEngine:
                 has_nir = True
                 break
         if has_nir:
-             debts.append({
-                "debt": "Nirdayata Rin",
-                "description": "Cruelty Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Nirdayata Rin"]
-            })
+            debts.append(
+                {
+                    "debt": "Nirdayata Rin",
+                    "description": "Cruelty Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Nirdayata Rin"],
+                }
+            )
 
         # 9. Ajanma Rin (Unborn Debt)
         # Trigger: Sun or Venus afflicting 12th?
@@ -171,10 +187,12 @@ class LalKitabDebtEngine:
                 has_ajanma = True
                 break
         if has_ajanma:
-             debts.append({
-                "debt": "Ajanma Rin",
-                "description": "Unborn Debt",
-                "remedy": LAL_KITAB_DEBT_REMEDIES["Ajanma Rin"]
-            })
-            
+            debts.append(
+                {
+                    "debt": "Ajanma Rin",
+                    "description": "Unborn Debt",
+                    "remedy": LAL_KITAB_DEBT_REMEDIES["Ajanma Rin"],
+                }
+            )
+
         return debts

@@ -1,11 +1,11 @@
 import datetime
-from typing import Dict, Any, List
+from typing import Any
 
 from astrology.constants import (
-    PAKSHI_NAMES,
     ACTIVITY_NAMES,
-    SHUKLA_PAKSHI_RANGES,
     KRISHNA_PAKSHI_RANGES,
+    PAKSHI_NAMES,
+    SHUKLA_PAKSHI_RANGES,
 )
 
 
@@ -28,7 +28,7 @@ def calculate_panchapakshi(
     nak_idx: int,
     is_shukla: bool,
     weekday_idx: int,  # 0=Sun, 1=Mon...
-) -> Dict[str, Any]:
+) -> dict[str, Any]:
     """
     Calculates the Panchapakshi activity for a given time.
     Precision: 9 decimal places for durations.
@@ -60,25 +60,7 @@ def calculate_panchapakshi(
     # -------------------------------------------------------------------------
     # Format: Activities per bird for Yama 1-5.
     # 0=Rule, 1=Eat, 2=Walk, 3=Sleep, 4=Die
-    day_shukla = {
-        0: [0, 1, 2, 3, 4],  # Sun: V=R,E,W,S,D
-        1: [1, 2, 3, 4, 0],  # Mon: V=E,W,S,D,R
-        2: [2, 3, 4, 0, 1],  # Tue: V=W,S,D,R,E
-        3: [4, 0, 1, 2, 3],  # Wed: V=D,R,E,W,S
-        4: [3, 4, 0, 1, 2],  # Thu: V=S,D,R,E,W
-        5: [2, 3, 4, 0, 1],  # Fri: V=W,S,D,R,E
-        6: [3, 4, 0, 1, 2],  # Sat: V=S,D,R,E,W
-    }
 
-    day_krishna = {
-        0: [4, 3, 2, 1, 0],  # Sun
-        1: [3, 2, 1, 0, 4],  # Mon
-        2: [0, 4, 3, 2, 1],  # Tue
-        3: [2, 1, 0, 4, 3],  # Wed
-        4: [4, 3, 2, 1, 0],  # Thu
-        5: [1, 0, 4, 3, 2],  # Fri
-        6: [4, 3, 2, 1, 0],  # Sat
-    }
 
     # For other birds, the activities are shifted.
     # Standard Shift logic:

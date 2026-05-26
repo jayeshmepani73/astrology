@@ -3,20 +3,13 @@ Ayurdaya (Longevity) Calculations - BPHS Ch. 43-45
 Implements Pindayu, Amsayu, and Nisargayu.
 """
 
-from astrology.core import normalize, get_sign
 from astrology.constants import (
-    PLANETS_LIST,
-    EXALTATION_SIGNS,
-    DEBILITATION_SIGNS,
-    SIGN_LORDS,
-    ODD_SIGNS,
-    EVEN_SIGNS,
-    NATURAL_MALEFICS,
     NATURAL_BENEFICS,
+    NATURAL_MALEFICS,
+    SIGN_LORDS,
 )
-from astrology.utils import get_planet_dignity, get_house_num_from_lagna
-from astrology.strengths.shadbala import ShadbalaCalculator
-import math
+from astrology.core import normalize
+from astrology.utils import get_house_num_from_lagna, get_planet_dignity
 
 # ==============================================================================
 # 1. PINDAYU
@@ -58,7 +51,7 @@ def calculate_pindayu(planets, asc_lon, sun_lon, moon_lon, planetary_states=None
         exalt_point = deep_exalt[p]
 
         # Arc = Lon - Exalt (normalized)
-        arc = normalize(lon - exalt_point)
+        normalize(lon - exalt_point)
 
         # Effective Arc: If > 180, deduct from 360? Or reduce by 180?
         # BPHS: "If arc > 180, reduce it by 180?"
@@ -267,7 +260,7 @@ def calculate_amsayu(planets, asc_lon):
     s_asc, _ = divisional(asc_lon, 9)
     d9_map["Ascendant"] = int(s_asc)
 
-    for p, val in contributions.items():
+    for p, _val in contributions.items():
         multiplier = 1.0
 
         # Check Exaltation (D1)

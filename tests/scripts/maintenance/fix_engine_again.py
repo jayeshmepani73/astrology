@@ -1,4 +1,4 @@
-with open('astrology/relationship/marriage_prediction.py', 'r') as f:
+with open("astrology/relationship/marriage_prediction.py") as f:
     content = f.read()
 
 # Make sure `check_arudha_lagna_transit` or any other complex logic is well formed.
@@ -136,6 +136,6 @@ old_karma = """    def _analyze_past_life_karma(self) -> Dict[str, Any]:
 
 if old_karma in content:
     content = content.replace(old_karma, new_karma)
-    with open('astrology/relationship/marriage_prediction.py', 'w') as f:
+    with open("astrology/relationship/marriage_prediction.py", "w") as f:
         f.write(content)
     print("Fixed 12th house logic in engine.")

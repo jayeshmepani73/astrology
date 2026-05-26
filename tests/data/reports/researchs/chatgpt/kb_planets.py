@@ -4,7 +4,6 @@
 # Upagraha computation rules: BPHS (kāla-vela portions + computed Dhuma..Upaketu).
 # Generated: 2026-02-09T05:57:55
 
-import math
 
 BPHS_CH3_URL = "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-3/"
 

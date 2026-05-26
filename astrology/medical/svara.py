@@ -1,7 +1,16 @@
 import datetime
-from typing import Dict, Any, Optional
-from astrology.constants import TATTVA_BREATH_LENGTH, NADI_AUSPICIOUS_DIRECTIONS, TATTVA_ACTIVITY_MATRIX, NADI_ACTIVITY_MATRIX, PRASHNA_RULES, LONGEVITY_RULES, GENDER_PREDICTION, DEATH_SIGNS
+from typing import Any
 
+from astrology.constants import (
+    DEATH_SIGNS,
+    GENDER_PREDICTION,
+    LONGEVITY_RULES,
+    NADI_ACTIVITY_MATRIX,
+    NADI_AUSPICIOUS_DIRECTIONS,
+    PRASHNA_RULES,
+    TATTVA_ACTIVITY_MATRIX,
+    TATTVA_BREATH_LENGTH,
+)
 
 # =============================================================================
 # Shiva Svarodaya Constants (395 Verses)
@@ -10,21 +19,13 @@ from astrology.constants import TATTVA_BREATH_LENGTH, NADI_AUSPICIOUS_DIRECTIONS
 # =============================================================================
 
 
-
-
-
-
-
-
-
-
 def calculate_svara_shastra(
     sunrise_dt: datetime.datetime,
     current_dt: datetime.datetime,
     tithi_num: int,
     paksha: str,
-    query_direction: Optional[str] = None,
-) -> Dict[str, Any]:
+    query_direction: str | None = None,
+) -> dict[str, Any]:
     """
     Comprehensive Shiva Svarodaya (Breath Occultism) Engine — 395 Verses.
     Source: Shiva Svarodaya / Svarodaya Tantra (occult.md Section E)

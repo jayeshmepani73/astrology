@@ -1,5 +1,3 @@
-import math
-
 # ==============================================================================
 # ANKA YANTRA ENGINE (from Ganita Kaumudi by Narayana Pandita, 1356 CE)
 # Implements classical Indian Magic Square (Bhadra-Ganita) generation algorithms
@@ -164,7 +162,7 @@ class AnkaYantraEngine:
         base = self.generate_odd_magic_square(m)
         if "error" in base:
             return base
-        A = [row[:] for row in base["square"]]
+        a = [row[:] for row in base["square"]]
 
         # Create 4 quadrants from the base
         # Quadrant C (top-left): A
@@ -176,10 +174,10 @@ class AnkaYantraEngine:
 
         for i in range(m):
             for j in range(m):
-                square[i][j] = A[i][j]  # Quadrant C (top-left)
-                square[i][j + m] = A[i][j] + 2 * m_sq  # Quadrant D (top-right)
-                square[i + m][j] = A[i][j] + 3 * m_sq  # Quadrant B (bottom-left)
-                square[i + m][j + m] = A[i][j] + m_sq  # Quadrant A (bottom-right)
+                square[i][j] = a[i][j]  # Quadrant C (top-left)
+                square[i][j + m] = a[i][j] + 2 * m_sq  # Quadrant D (top-right)
+                square[i + m][j] = a[i][j] + 3 * m_sq  # Quadrant B (bottom-left)
+                square[i + m][j + m] = a[i][j] + m_sq  # Quadrant A (bottom-right)
 
         # Exchange columns to balance:
         # For k columns starting from leftmost (except middle row uses column 1 instead of 0)
@@ -299,8 +297,8 @@ class AnkaYantraEngine:
         char_mapping = []
 
         for char in text:
-            if char in self.KATAPAYADI_MAP:
-                digit = self.KATAPAYADI_MAP[char]
+            if char in KATAPAYADI_MAP:
+                digit = KATAPAYADI_MAP[char]
                 digits.append(digit)
                 char_mapping.append({"char": char, "digit": digit})
 

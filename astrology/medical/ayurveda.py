@@ -1,21 +1,30 @@
-from typing import Dict, Any, List
-from astrology.constants import ZODIAC_SIGNS, SIGN_LORDS, NATURAL_MALEFICS
-from astrology.horoscope.divisional import d3_drekkana, d9_navamsa
+from typing import Any
+
+from astrology.constants import (
+    BPHS_DREKKANA_MATRIX,
+    HOUSE_HEALTH_SIGNIFICATIONS,
+    KALA_PURUSHA,
+    NATURAL_MALEFICS,
+    PLANET_DOSHAS,
+    PLANETARY_PATHOLOGIES,
+    SAPTA_DHATUS,
+    SIGN_LORDS,
+    ZODIAC_SIGNS,
+)
 from astrology.core import get_house_num_from_lagna, get_sign
-from astrology.strengths.combustion import is_combust
 from astrology.horoscope.aspects import get_aspects_to_planet
+from astrology.horoscope.divisional import d3_drekkana, d9_navamsa
+from astrology.strengths.combustion import is_combust
 from astrology.utils import get_planet_dignity
 
-
-from astrology.constants import PLANET_DOSHAS, KALA_PURUSHA, SAPTA_DHATUS, PLANETARY_PATHOLOGIES, HOUSE_HEALTH_SIGNIFICATIONS, BPHS_DREKKANA_MATRIX
 
 def analyze_vitality_planet(
     planet_name: str,
     lon: float,
     asc_sign_idx: int,
     sun_lon: float,
-    planets: Dict[str, float],
-) -> List[str]:
+    planets: dict[str, float],
+) -> list[str]:
     """Analyzes a planet (like Lagna Lord or Moon) for strict classical afflictions."""
     afflictions = []
 
@@ -28,7 +37,7 @@ def analyze_vitality_planet(
     # 2. Combustion
     combust, _, _ = is_combust(planet_name, lon, sun_lon)
     if combust:
-        afflictions.append(f"Combust (Burned by Sun)")
+        afflictions.append("Combust (Burned by Sun)")
 
     # 3. Debilitation
     dignity = get_planet_dignity(planet_name, lon)
@@ -45,8 +54,8 @@ def analyze_vitality_planet(
 
 
 def calculate_ayurvedic_profile(
-    planets: Dict[str, float], asc_deg: float, shadbala: Dict[str, float] = None
-) -> Dict[str, Any]:
+    planets: dict[str, float], asc_deg: float, shadbala: dict[str, float] = None
+) -> dict[str, Any]:
     """
     Calculates a comprehensive Ayurvedic and Medical Astrology profile based on the D1 chart.
     Implements classical BPHS Medical Astrology with:

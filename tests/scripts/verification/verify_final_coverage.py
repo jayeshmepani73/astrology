@@ -21,11 +21,11 @@ with open("astrology/yogas/engine.py") as f:
 # 3. Check for specific implementation keywords
 # We manually map some tricky ones, otherwise standard heuristic
 heuristic_map = {
-    "Brihat Dhana Yoga": "dhana", # General dhana check? Or specific? I implemented 'dhana' checks.
+    "Brihat Dhana Yoga": "dhana",  # General dhana check? Or specific? I implemented 'dhana' checks.
     "Dhana Yoga (Lunar)": "dhana",
-    "Dhana Yoga (Garga - Jupiter/Saturn/Mercury)": "garga", # Covered by 'garga' dispatcher
+    "Dhana Yoga (Garga - Jupiter/Saturn/Mercury)": "garga",  # Covered by 'garga' dispatcher
     "Dhana Yoga (Garga - Saturn/Mars/Moon/Sun)": "garga",
-    "Garga Daridra Yoga": "daridra", # Covered by 'daridra'
+    "Garga Daridra Yoga": "daridra",  # Covered by 'daridra'
     "Arishta Yoga (Garga - Mars/Jupiter Exchange)": "garga",
     "Arishta Yoga (Garga - Rahu/Moon)": "garga",
     "Rajayoga (Garga - Rahu/Moon 10th)": "garga",
@@ -36,22 +36,22 @@ heuristic_map = {
     "Jaimini Rajayoga (AK-PK)": "jaimini",
     "Jaimini Rajayoga (AmK-PK)": "jaimini",
     "Jaimini Rajayoga": "jaimini",
-    "Karakamsa-Guru Krishi Yoga": "karakamsa", # Did I implement 'karakamsa'? Wait. I implemented 'Jaimini Rajayoga' general.
+    "Karakamsa-Guru Krishi Yoga": "karakamsa",  # Did I implement 'karakamsa'? Wait. I implemented 'Jaimini Rajayoga' general.
     # Karakamsa itself is a specific Jaimini chart D9 concept.
     # If I missed 'karakamsa', I should flag it.
-    "Upapada Yoga": "upapada", # Missed?
-    "Niska Yoga": "niska", # Missed?
-    "Gulika Dosha": "gulika", # Missed?
-    "Kendra/Kona Rajayoga": "rajayoga", # Covered by general checks or Parashari logic?
-    "Maala": "mala", # Covered by 'mala'
-    "Sarada Yoga": "sarada", # Missed?
+    "Upapada Yoga": "upapada",  # Missed?
+    "Niska Yoga": "niska",  # Missed?
+    "Gulika Dosha": "gulika",  # Missed?
+    "Kendra/Kona Rajayoga": "rajayoga",  # Covered by general checks or Parashari logic?
+    "Maala": "mala",  # Covered by 'mala'
+    "Sarada Yoga": "sarada",  # Missed?
     "Sreemanta": "sreemanta",
     "Sivaraja": "sivaraja",
     "Srikantha": "srikantha",
     "Virinchi": "virinchi",
     "Indra Yoga": "indra",
-    "Agni Marutha Yoga": "agni", # Missed?
-    "Angaraka Yoga": "angaraka", # Missed?
+    "Agni Marutha Yoga": "agni",  # Missed?
+    "Angaraka Yoga": "angaraka",  # Missed?
     "Bhrigu-Mangala": "bhrigu",
     "Budhaditya": "budha",
     "Sarpa": "sarpa",
@@ -81,7 +81,7 @@ heuristic_map = {
     "Siva": "siva",
     "Kedara": "kedara",
     "Pasha": "pasha",
-    "Khadaga": "khadga", # Spelling variation 'khadaga' vs 'khadga'
+    "Khadaga": "khadga",  # Spelling variation 'khadaga' vs 'khadga'
     "Khadga": "khadga",
     "Mahabhagya": "mahabhagya",
     "Sanyasa": "sanyasa",
@@ -96,14 +96,14 @@ heuristic_map = {
     "Ardhargala": "ardhargala",
     "Padargala": "padargala",
     "Manipravala": "manipravala",
-    "Tripadargala": "padargala", # Covered by padargala
-    "Sanjeevani Yoga": "sanjeevani", # Missed?
+    "Tripadargala": "padargala",  # Covered by padargala
+    "Sanjeevani Yoga": "sanjeevani",  # Missed?
 }
 
 missing = []
 for name in db_names:
     n_lower = name.lower()
-    
+
     # 1. Check Heuristic Map
     found_map = False
     for k, v in heuristic_map.items():
@@ -111,33 +111,38 @@ for name in db_names:
             if v in code:
                 found_map = True
                 break
-    
-    if found_map: continue
-    
+
+    if found_map:
+        continue
+
     # 2. Check direct name match
     # Remove 'yoga', 'imp', 'major'
-    clean_name = n_lower.replace("yoga", "").replace("major", "").replace("imp", "").strip()
+    clean_name = (
+        n_lower.replace("yoga", "").replace("major", "").replace("imp", "").strip()
+    )
     clean_parts = clean_name.split()
-    
+
     # Check if ANY main part matches a dispatched string in code
     # e.g. "Vesi" -> if "vesi" in code
     found_code = False
     for part in clean_parts:
-        if len(part) > 3 and f'"{part}"' in code or f"'{part}'" in code: # Check for string literal usage
+        if (
+            len(part) > 3 and f'"{part}"' in code or f"'{part}'" in code
+        ):  # Check for string literal usage
             found_code = True
             break
         # Also check simple string presence in implementation calls
-        if part in code and "def _check_" in code: 
-             # Rough check
-             pass
-    
+        if part in code and "def _check_" in code:
+            # Rough check
+            pass
+
     # More strict check: does the name appear in a condition?
     if clean_name in code:
         found_code = True
-        
+
     for part in clean_parts:
-        if part in code: # simple substring check
-             found_code = True
+        if part in code:  # simple substring check
+            found_code = True
 
     if not found_code:
         missing.append(name)

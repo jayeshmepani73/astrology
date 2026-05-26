@@ -2,6 +2,16 @@
 Centralized constants for the Astrology & Astronomy Engine.
 """
 
+import datetime
+
+from astrology.core import (
+    add_period,
+    get_duration_ymd,
+    get_house_num_from_lagna,
+    get_sign,
+    get_sign_lon as get_degree_in_sign,
+)
+from astrology.horoscope.divisional import divisional
 from astronomy import jme_compat as jme
 
 # ==============================================================================
@@ -1534,7 +1544,7 @@ FRIENDLY_SIGNS_MAPPING = {
     10: "Tau,Lib,Cap,Aqu,Sag,Pis,Can",
     11: "Sag,Pis,Ari,Sco,Can",
 }
-PYTHAGOREAN_CHARMAP = {chr(i + 65): (i % 9) + 1 for i in range(26)}
+PYTHAGOREAN_CHARMAP = {chr(_i + 65): (_i % 9) + 1 for _i in range(26)}
 
 # From panchanga.py
 RITU_MONTH_MAPPING = {
@@ -1759,36 +1769,36 @@ TAJIKA_SPEED_ORDER = ["Moon", "Mercury", "Venus", "Sun", "Mars", "Jupiter", "Sat
 # Format: {transit_house: [vedha_house1, vedha_house2, ...]}
 # Source: Phaladeepika Ch. 26, verses 1-20
 MOON_LAGNA_VEDHA = {
-    1: [12],      # Moon in 1st: Vedha if planet in 12th
-    2: [11],      # Moon in 2nd: Vedha if planet in 11th
-    3: [10],      # Moon in 3rd: Vedha if planet in 10th
-    4: [9],       # Moon in 4th: Vedha if planet in 9th
-    5: [8],       # Moon in 5th: Vedha if planet in 8th
-    6: [7],       # Moon in 6th: Vedha if planet in 7th
-    7: [6],       # Moon in 7th: Vedha if planet in 6th
-    8: [5],       # Moon in 8th: Vedha if planet in 5th
-    9: [4],       # Moon in 9th: Vedha if planet in 4th
-    10: [3],      # Moon in 10th: Vedha if planet in 3rd
-    11: [2],      # Moon in 11th: Vedha if planet in 2nd
-    12: [1],      # Moon in 12th: Vedha if planet in 1st
+    1: [12],  # Moon in 1st: Vedha if planet in 12th
+    2: [11],  # Moon in 2nd: Vedha if planet in 11th
+    3: [10],  # Moon in 3rd: Vedha if planet in 10th
+    4: [9],  # Moon in 4th: Vedha if planet in 9th
+    5: [8],  # Moon in 5th: Vedha if planet in 8th
+    6: [7],  # Moon in 6th: Vedha if planet in 7th
+    7: [6],  # Moon in 7th: Vedha if planet in 6th
+    8: [5],  # Moon in 8th: Vedha if planet in 5th
+    9: [4],  # Moon in 9th: Vedha if planet in 4th
+    10: [3],  # Moon in 10th: Vedha if planet in 3rd
+    11: [2],  # Moon in 11th: Vedha if planet in 2nd
+    12: [1],  # Moon in 12th: Vedha if planet in 1st
 }
 
 # Lagna Transit Vedha Points
 # When any planet transits a house from natal Lagna, these houses cause Vedha
 # Source: Phaladeepika Ch. 26, verses 21-40
 LAGNA_VEDHA = {
-    1: [12, 8],   # Transit in 1st: Vedha if planets in 12th or 8th
-    2: [11, 7],   # Transit in 2nd: Vedha if planets in 11th or 7th
-    3: [10, 6],   # Transit in 3rd: Vedha if planets in 10th or 6th
-    4: [9, 5],    # Transit in 4th: Vedha if planets in 9th or 5th
-    5: [8, 4],    # Transit in 5th: Vedha if planets in 8th or 4th
-    6: [7, 3],    # Transit in 6th: Vedha if planets in 7th or 3rd
-    7: [6, 2],    # Transit in 7th: Vedha if planets in 6th or 2nd
-    8: [5, 1],    # Transit in 8th: Vedha if planets in 5th or 1st
-    9: [4, 12],   # Transit in 9th: Vedha if planets in 4th or 12th
+    1: [12, 8],  # Transit in 1st: Vedha if planets in 12th or 8th
+    2: [11, 7],  # Transit in 2nd: Vedha if planets in 11th or 7th
+    3: [10, 6],  # Transit in 3rd: Vedha if planets in 10th or 6th
+    4: [9, 5],  # Transit in 4th: Vedha if planets in 9th or 5th
+    5: [8, 4],  # Transit in 5th: Vedha if planets in 8th or 4th
+    6: [7, 3],  # Transit in 6th: Vedha if planets in 7th or 3rd
+    7: [6, 2],  # Transit in 7th: Vedha if planets in 6th or 2nd
+    8: [5, 1],  # Transit in 8th: Vedha if planets in 5th or 1st
+    9: [4, 12],  # Transit in 9th: Vedha if planets in 4th or 12th
     10: [3, 11],  # Transit in 10th: Vedha if planets in 3rd or 11th
     11: [2, 10],  # Transit in 11th: Vedha if planets in 2nd or 10th
-    12: [1, 9],   # Transit in 12th: Vedha if planets in 1st or 9th
+    12: [1, 9],  # Transit in 12th: Vedha if planets in 1st or 9th
 }
 
 # Vipreet Vedha (Reverse Obstruction) - Phaladeepika Ch. 26, verses 41-50
@@ -1807,12 +1817,36 @@ VIPREET_VEDHA_PAIRS = {
 # Source: Phaladeepika Ch. 26, verses 51-60
 TRANSIT_MOORTHY = {
     # Divya (Divine) Nakshatras - Most auspicious transits
-    "Divya": ["Ashwini", "Mrigashirsha", "Punarvasu", "Pushya", "Hasta", 
-              "Swati", "Anuradha", "Uttarashadha", "Uttarabhadra", "Revati"],
+    "Divya": [
+        "Ashwini",
+        "Mrigashirsha",
+        "Punarvasu",
+        "Pushya",
+        "Hasta",
+        "Swati",
+        "Anuradha",
+        "Uttarashadha",
+        "Uttarabhadra",
+        "Revati",
+    ],
     # Nara (Human) Nakshatras - Moderate results
-    "Nara": ["Bharani", "Rohini", "Ardra", "Punarvasu", "Purva Phalguni", 
-             "Uttara Phalguni", "Chitra", "Vishakha", "Jyeshtha", "Mula",
-             "Purvashadha", "Shravana", "Dhanishta", "Shatabhisha", "Purva Bhadrapada"],
+    "Nara": [
+        "Bharani",
+        "Rohini",
+        "Ardra",
+        "Punarvasu",
+        "Purva Phalguni",
+        "Uttara Phalguni",
+        "Chitra",
+        "Vishakha",
+        "Jyeshtha",
+        "Mula",
+        "Purvashadha",
+        "Shravana",
+        "Dhanishta",
+        "Shatabhisha",
+        "Purva Bhadrapada",
+    ],
     # Preta (Demonic/Ghost) Nakshatras - Inauspicious transits
     "Preta": ["Ashlesha", "Magha", "Chitra", "Vishakha", "Jyeshtha", "Mula"],
 }
@@ -1820,17 +1854,26 @@ TRANSIT_MOORTHY = {
 # Kakshya Lords (3.75° each within a sign) - Phaladeepika Ch. 27
 # Each sign divided into 8 Kakshyas ruled by planets in Chaldean order
 # Source: Phaladeepika Ch. 27, verses 1-10
-KAKSHYA_LORDS_SEQUENCE = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon", "Lagna"]
+KAKSHYA_LORDS_SEQUENCE = [
+    "Saturn",
+    "Jupiter",
+    "Mars",
+    "Sun",
+    "Venus",
+    "Mercury",
+    "Moon",
+    "Lagna",
+]
 KAKSHYA_SPAN_DEGREES = 3.75  # Each Kakshya = 3°45' = 3.75 degrees
 
 # Ashtakavarga Transit Rules (Phaladeepika Ch. 28-29)
 # Bindu thresholds for transit results
 ASHTAKAVARGA_TRANSIT_THRESHOLDS = {
-    "excellent": 8,    # 8+ bindus = excellent results
-    "good": 6,         # 6-7 bindus = good results
-    "average": 4,      # 4-5 bindus = average results
-    "poor": 2,         # 2-3 bindus = poor results
-    "bad": 0,          # 0-1 bindus = bad results
+    "excellent": 8,  # 8+ bindus = excellent results
+    "good": 6,  # 6-7 bindus = good results
+    "average": 4,  # 4-5 bindus = average results
+    "poor": 2,  # 2-3 bindus = poor results
+    "bad": 0,  # 0-1 bindus = bad results
 }
 
 # Saturn Special Transit Rules (Phaladeepika Ch. 29)
@@ -2575,8 +2618,6 @@ NON_SAGE_NADI_LIST = [
     "Dhruva",
     "Chandra_Kala",
 ]
-
-from .tajika.sahams import SAHAMS
 
 
 # --- MIGRATED CONSTANTS ---
@@ -4573,8 +4614,6 @@ BPHS_DREKKANA_MATRIX = [
 
 DUAL_LORDS = {7: ["Mars", "Ketu"], 10: ["Saturn", "Rahu"]}  # Scorpio  # Aquarius
 
-from astrology.core import get_sign, get_sign_lon as get_degree_in_sign
-
 
 def get_planet_strength_score(planet_name, planets, signs_occupants):
     """
@@ -4740,11 +4779,11 @@ def get_chara_dasha_sequence(birth_data, depth=1):
 
     sequence = []
     if is_lagna_odd:
-        for i in range(12):
-            sequence.append((asc_sign + i) % 12)
+        for _i in range(12):
+            sequence.append((asc_sign + _i) % 12)
     else:
-        for i in range(12):
-            val = asc_sign - i
+        for _i in range(12):
+            val = asc_sign - _i
             if val < 0:
                 val += 12
             sequence.append(val)
@@ -4856,8 +4895,8 @@ def calculate_shoola_dasha(asc_sign, planets):
 
     start = s1 if _occ(s1) >= _occ(s7) else s7
     res, age = [], 0.0
-    for i in range(12):
-        s = (start + i) % 12
+    for _i in range(12):
+        s = (start + _i) % 12
         res.append(
             {
                 "sign": ZODIAC_SIGNS[s],
@@ -4965,7 +5004,7 @@ def check_condition_dashas(birth_data, planets, asc_sign, sun_lon, moon_lon):
     app = (ll_sign == (asc_sign + 6) % 12) or (l7_sign == asc_sign)
     res["Dwisaptati_Sama"] = {
         "applicable": app,
-        "reason": f"LagnaLord in 7th or 7thLord in Lagna",
+        "reason": "LagnaLord in 7th or 7thLord in Lagna",
     }
 
     # Dwadashottari
@@ -4991,6 +5030,8 @@ def check_condition_dashas(birth_data, planets, asc_sign, sun_lon, moon_lon):
 
 
 def get_sthira_dasha(birth_data):
+    from astrology.utils import get_planet_dignity
+
     p, s, d = (
         birth_data["planets"],
         int(birth_data["ascendant"] / 30),
@@ -5009,7 +5050,7 @@ def get_sthira_dasha(birth_data):
         if score > best_s:
             best, best_s = c, score
     cur_s, res, cur_d = int(p[best] / 30), [], d
-    for i in range(12):
+    for _ in range(12):
         y = 7 if cur_s in MOVABLE_SIGNS else (8 if cur_s in FIXED_SIGNS else 9)
         end = cur_d + datetime.timedelta(days=y * 365.2425)
         res.append(
@@ -5051,8 +5092,8 @@ def calculate_navamsha_dasha(d1_asc_lon, planets):
     current_age = 0.0
 
     # Cycle 12 signs
-    for i in range(12):
-        curr_s = (start_sign + (i * direction)) % 12
+    for _i in range(12):
+        curr_s = (start_sign + (_i * direction)) % 12
 
         # Calculate Duration
         # Count to Lord
@@ -5137,7 +5178,7 @@ def calculate_mandooka_dasha(asc_sign, planets):
     current_age = 0.0
 
     curr = start
-    for i in range(12):
+    for _ in range(12):
         # Determine Years
         if curr in MOVABLE_SIGNS:
             y = 7
@@ -5329,12 +5370,13 @@ def calculate_ashtottari_dasha(birth_data):
     res = []
     # Find start index in ORDER
     s_idx = 0
-    for i, (l, y) in enumerate(ASHTOTTARI_ORDER):
-        if l == start_lord:
-            s_idx = i
+    for _i, (lord, _y) in enumerate(ASHTOTTARI_ORDER):
+        if lord == start_lord:
+            s_idx = _i
             break
 
     curr_date = birth_data["date"]
+    from astrology.dasha.engine import add_period, get_duration_ymd
 
     # First Dasha (Balance)
     y1, m1, d1 = get_duration_ymd(bal_y)
@@ -5355,17 +5397,17 @@ def calculate_ashtottari_dasha(birth_data):
     # Loop for 108 years
     for k in range(1, 9):
         idx = (s_idx + k) % 8
-        l_next, y_next = ASHTOTTARI_ORDER[idx]
+        lord_next, y_next = ASHTOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y_next))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l_next,
+                "lord": lord_next,
                 "start": curr_date,
                 "end": end2,
                 "duration": y_next,
                 "sub_periods": generate_conditional_sub_periods(
-                    l_next,
+                    lord_next,
                     curr_date,
                     float(y_next),
                     ASHTOTTARI_ORDER,
@@ -5431,6 +5473,7 @@ def calculate_shodashottari_dasha(birth_data):
 
     res = []
     curr_date = birth_data["date"]
+    from astrology.dasha.engine import add_period, get_duration_ymd
 
     # First
     y1, m1, d1 = get_duration_ymd(bal_y)
@@ -5451,17 +5494,17 @@ def calculate_shodashottari_dasha(birth_data):
     # Next
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = SHODASHOTTARI_ORDER[idx]
+        lord, y = SHODASHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHODASHOTTARI_ORDER, 116
+                    lord, curr_date, float(y), SHODASHOTTARI_ORDER, 116
                 ),
             }
         )
@@ -5503,6 +5546,7 @@ def calculate_dwisaptati_dasha(birth_data):
 
     res = []
     curr_date = birth_data["date"]
+    from astrology.dasha.engine import add_period, get_duration_ymd
 
     # First
     y1, m1, d1 = get_duration_ymd(bal_y)
@@ -5523,17 +5567,17 @@ def calculate_dwisaptati_dasha(birth_data):
     # Next 7
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = DWISAPTATI_ORDER[idx]
+        lord, y = DWISAPTATI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(9.0)
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": 9.0,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, 9.0, DWISAPTATI_ORDER, 72
+                    lord, curr_date, 9.0, DWISAPTATI_ORDER, 72
                 ),
             }
         )
@@ -5573,6 +5617,7 @@ def calculate_dwadashottari_dasha(birth_data):
 
     res = []
     curr_date = birth_data["date"]
+    from astrology.dasha.engine import add_period, get_duration_ymd
 
     # First
     y1, m1, d1 = get_duration_ymd(bal_y)
@@ -5592,17 +5637,17 @@ def calculate_dwadashottari_dasha(birth_data):
 
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = DWADASHOTTARI_ORDER[idx]
+        lord, y = DWADASHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), DWADASHOTTARI_ORDER, 112
+                    lord, curr_date, float(y), DWADASHOTTARI_ORDER, 112
                 ),
             }
         )
@@ -5642,6 +5687,7 @@ def calculate_shat_trimshat_dasha(birth_data):
 
     res = []
     curr_date = birth_data["date"]
+    from astrology.dasha.engine import add_period, get_duration_ymd
 
     y1, m1, d1 = get_duration_ymd(bal_y)
     end1 = add_period(curr_date, y1, m1, d1)
@@ -5660,17 +5706,17 @@ def calculate_shat_trimshat_dasha(birth_data):
 
     for k in range(1, 8):
         idx = (seq_idx + k) % 8
-        l, y = SHAT_TRIMSHAT_ORDER[idx]
+        lord, y = SHAT_TRIMSHAT_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36
+                    lord, curr_date, float(y), SHAT_TRIMSHAT_ORDER, 36
                 ),
             }
         )
@@ -5691,6 +5737,8 @@ def generate_conditional_sub_periods(
     Generic sub-period generator for conditional dashas.
     order_list: [ (lord, base_years), ... ]
     """
+    from astrology.dasha.engine import add_period, get_duration_ymd
+
     res = []
     curr_start = md_start
 
@@ -5705,10 +5753,10 @@ def generate_conditional_sub_periods(
 
     if is_ashtottari:
         # Start from next planet, MD lord is last
-        seq = [lords[(idx + i + 1) % len(lords)] for i in range(len(lords))]
+        seq = [lords[(idx + _i + 1) % len(lords)] for _i in range(len(lords))]
     else:
         # Standard: Start from MD lord
-        seq = [lords[(idx + i) % len(lords)] for i in range(len(lords))]
+        seq = [lords[(idx + _i) % len(lords)] for _i in range(len(lords))]
 
     for sl in seq:
         sl_base = years[sl]
@@ -5774,17 +5822,17 @@ def calculate_panchottari_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = PANCHOTTARI_ORDER[idx]
+        lord, y = PANCHOTTARI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), PANCHOTTARI_ORDER, 105
+                    lord, curr_date, float(y), PANCHOTTARI_ORDER, 105
                 ),
             }
         )
@@ -5843,17 +5891,17 @@ def calculate_shatabdika_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = SHATABDIKA_ORDER[idx]
+        lord, y = SHATABDIKA_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), SHATABDIKA_ORDER, 100
+                    lord, curr_date, float(y), SHATABDIKA_ORDER, 100
                 ),
             }
         )
@@ -5912,17 +5960,17 @@ def calculate_chaturashiti_dasha(birth_data):
 
     for k in range(1, 7):
         idx = (seq_idx + k) % 7
-        l, y = CHATURASHITI_ORDER[idx]
+        lord, y = CHATURASHITI_ORDER[idx]
         y2, m2, d2 = get_duration_ymd(float(y))
         end2 = add_period(curr_date, y2, m2, d2)
         res.append(
             {
-                "lord": l,
+                "lord": lord,
                 "start": curr_date,
                 "end": end2,
                 "duration": y,
                 "sub_periods": generate_conditional_sub_periods(
-                    l, curr_date, float(y), CHATURASHITI_ORDER, 84
+                    lord, curr_date, float(y), CHATURASHITI_ORDER, 84
                 ),
             }
         )
@@ -5943,8 +5991,8 @@ def calculate_varnada_dasha(birth_data):
     Sequence: Forward from VL.
     Years: Aries=1, Tau=2... Pis=12.
     """
-    from astrology.horoscope.points import varnada_lagna, hora_lagna
     from astrology.constants import ZODIAC_SIGNS
+    from astrology.horoscope.points import hora_lagna, varnada_lagna
 
     planets = birth_data["planets"]
     asc = birth_data["ascendant"]
@@ -5959,8 +6007,8 @@ def calculate_varnada_dasha(birth_data):
     curr_date = birth_data["date"]
 
     # Forward sequence 12 signs
-    for i in range(12):
-        s_idx = (vl_sign + i) % 12
+    for _i in range(12):
+        s_idx = (vl_sign + _i) % 12
         # Years = Index from Aries (1-based)
         y = s_idx + 1
 
@@ -6299,69 +6347,249 @@ DEATH_LOCATIONS = {
     "Watery_Sign": "Near a river, ocean, bathroom, or in a hospital bed with IVs/fluids.",
     "Fiery_Sign": "Near kitchens, electrical environments, or hot outdoors.",
     "Airy_Sign": "High altitudes, open plains, or while flying.",
-    "Earthy_Sign": "In a forest, garden, basement, or directly connected to the ground."
+    "Earthy_Sign": "In a forest, garden, basement, or directly connected to the ground.",
 }
 
 # D60 Shashtiamsha Deities (1-60). The deity occupying the D1 8th Lord specifies the Soul's Karma at exit.
 D60_KARMA_DEITIES = {
-    1: {"name": "Ghoraya", "meaning": "Terrible. A painful, terrifying physical exit resulting from heavy past-life violence debts."},
-    2: {"name": "Rakshasaya", "meaning": "Demonic. Sudden violence, murder, or intense spiritual possession/agony at the end."},
-    3: {"name": "Devaya", "meaning": "Divine. A peaceful, highly conscious, and spiritually elevated transition."},
-    4: {"name": "Kuberaya", "meaning": "Wealthy. Death surrounded by intense material wealth, inheritances, or in absolute luxury."},
-    5: {"name": "Yaksha", "meaning": "Guardian. Passing away while protecting someone or guarding a secret/treasure."},
-    6: {"name": "Kinnara", "meaning": "Celestial Musician. A gentle slipping away, perhaps surrounded by music or chanting."},
-    7: {"name": "Bhrashta", "meaning": "Fallen. Death in exile, disgrace, or separated from all family and societal honor."},
-    8: {"name": "Kulaghna", "meaning": "Family Destroyer. A death that uniquely triggers the collapse of the immediate family structure."},
-    9: {"name": "Garala", "meaning": "Poison. Retribution via toxic substances, modern chemical treatments, or venom."},
-    10: {"name": "Agni", "meaning": "Fire. Direct karmic debt paid through fire, burns, or intense acute fever."},
-    11: {"name": "Maya", "meaning": "Illusion. Passing away in a state of dementia, coma, or complete detachment from reality."},
-    12: {"name": "Purishaka", "meaning": "Filth. Death in extremely unhygienic conditions or from severe bowel/rectal diseases."},
-    13: {"name": "Apampati", "meaning": "Lord of Waters. Karmic release through drowning or massive bodily fluid failure."},
-    14: {"name": "Marutvan", "meaning": "Wind God. Sudden stroke, asphyxiation, or falling from a high altitude."},
-    15: {"name": "Kaala", "meaning": "Time. A destined, natural death occurring exactly at the predetermined hour. Old age."},
-    16: {"name": "Sarpa", "meaning": "Serpent. Assassination, betrayal, or death caused by hidden, creeping diseases (cancer)."},
-    17: {"name": "Amrita", "meaning": "Nectar. A highly auspicious, painless exit leading to immediate upper-realm ascension."},
-    18: {"name": "Indu", "meaning": "Moon. A peaceful, quiet, and cool passing, often during sleep."},
-    19: {"name": "Mridu", "meaning": "Soft. Gradual and soft drifting into the afterlife with minimal physical pain."},
-    20: {"name": "Komala", "meaning": "Tender. Surrounded by immense love and emotional care during the final moments."},
-    21: {"name": "Heramba", "meaning": "Ganesha. A death that removes a massive obstacle for the surviving lineage."},
-    22: {"name": "Brahma", "meaning": "Creator. The soul exits having successfully built a lasting legacy or foundation."},
-    23: {"name": "Vishnu", "meaning": "Sustainer. Supreme Moksha. Absolute spiritual liberation and protection at the end."},
-    24: {"name": "Maheshwara", "meaning": "Destroyer. Complete ego obliteration. A harsh physical end but massive spiritual upgrading."},
-    25: {"name": "Deva", "meaning": "Shining One. Enlightenment at the exact moment of physical death."},
-    26: {"name": "Ardra", "meaning": "Moist/Tearful. A passing surrounded by intense, inconsolable grief from survivors."},
-    27: {"name": "Kalinasha", "meaning": "Destroyer of Strife. Their death miraculously ends a long-standing family feud or war."},
-    28: {"name": "Kshitisha", "meaning": "Ruler of Earth. Death in a position of supreme worldly power or political climax."},
-    29: {"name": "Kamalakara", "meaning": "Lotus Pond. Beautiful, serene exit near peaceful aesthetic or natural environments."},
-    30: {"name": "Gulika", "meaning": "Son of Saturn. A highly delayed, painful, and obstinate disease process marking heavy karma."},
-    31: {"name": "Mrityu", "meaning": "Death Personified. Terrifying or overwhelmingly final presence; sudden and undeniable end."},
-    32: {"name": "Kaala", "meaning": "Time. Exactly predestined. The culmination of a specific time-bound curse or boon."},
-    33: {"name": "Davagni", "meaning": "Forest Fire. Mass casualty events, epidemics, or dying alongside many others."},
-    34: {"name": "Ghora", "meaning": "Dreadful. Excruciating physical degradation before the soul is permitted to leave."},
-    35: {"name": "Yama", "meaning": "God of Justice. Sudden heart failure; exactly proportional to the native's actions in life."},
-    36: {"name": "Kantaka", "meaning": "Thorn. Choking, asphyxiation, or death caused by a small, sharp piercing object or injury."},
-    37: {"name": "Sudha", "meaning": "Nectar/Moksha. Instantaneous spiritual illumination bridging the transition."},
-    38: {"name": "Amrita", "meaning": "Immortal. The native's name reaches absolute immortality immediately following their passing."},
-    39: {"name": "PurnaChandra", "meaning": "Full Moon. Dying in the absolute fullness of life, leaving nothing undone."},
-    40: {"name": "Vishadgdha", "meaning": "Consumed by Poison. Sepsis, massive infection, or surgical intoxication."},
-    41: {"name": "Kulanasha", "meaning": "End of Lineage. The death marks the absolute end of the family bloodline."},
-    42: {"name": "Vamshakshaya", "meaning": "Decay of Dynasty. Passing away after witnessing the complete loss of family wealth/status."},
-    43: {"name": "Utpata", "meaning": "Calamity. Cosmic phenomenons (earthquakes/storms) occurring during the transition."},
-    44: {"name": "Kaalarupa", "meaning": "Form of Time. The body turns completely black or incredibly aged right before passing."},
-    45: {"name": "Saumya", "meaning": "Gentle. Exiting easily without disturbing anyone or causing any worldly burden."},
-    46: {"name": "Komal", "meaning": "Delicate. The physical body becomes extraordinarily frail and glass-like at the end."},
-    47: {"name": "Shitala", "meaning": "Cold. Freezing to death or passing from severe hypothermia/chills."},
-    48: {"name": "Karaladamstra", "meaning": "Fierce Teeth. Mutilation, animal attacks, or extreme vehicle/machinery accidents."},
-    49: {"name": "Chandramukhi", "meaning": "Moon Faced. The face glows with unmistakable peace post-mortem."},
-    50: {"name": "Praveena", "meaning": "Expert/Skillful. Passing away while actively engaged in one's highest masterful life skill."},
-    51: {"name": "Kaalagni", "meaning": "Fires of Time. Total consumption of the physical form; typically requiring massive cremation."},
-    52: {"name": "Dandayudha", "meaning": "Staff Weapon. Death via state execution, police action, or governmental punishment."},
-    53: {"name": "Nirmala", "meaning": "Pure. Complete absolvement of all sins recorded in the astral body at death."},
-    54: {"name": "Saumya", "meaning": "Auspicious. Giving away all wealth and possessions joyfully right before dying."},
-    55: {"name": "Krura", "meaning": "Cruel. Subjected to intense medical malpractice, torture, or cruelty at the end."},
-    56: {"name": "Atishitala", "meaning": "Extremely Cold. Complete lymphatic shutdown, lifelessness setting in hours before actual death."},
-    57: {"name": "Amrita", "meaning": "Divine Drink. The soul is greeted instantly by spiritual guardians/ancestors."},
-    58: {"name": "Payodhi", "meaning": "Ocean. Lost at sea, or passing away in a foreign land across an ocean with no body recovered."},
-    59: {"name": "Brahmana", "meaning": "Seeker of Truth. Dying in a state of deep meditation or while listening to scriptures."},
-    60: {"name": "Indurekha", "meaning": "Crescent Moon. A subtle, almost unnoticed passing in the quiet hours of the early dawn."},
+    1: {
+        "name": "Ghoraya",
+        "meaning": "Terrible. A painful, terrifying physical exit resulting from heavy past-life violence debts.",
+    },
+    2: {
+        "name": "Rakshasaya",
+        "meaning": "Demonic. Sudden violence, murder, or intense spiritual possession/agony at the end.",
+    },
+    3: {
+        "name": "Devaya",
+        "meaning": "Divine. A peaceful, highly conscious, and spiritually elevated transition.",
+    },
+    4: {
+        "name": "Kuberaya",
+        "meaning": "Wealthy. Death surrounded by intense material wealth, inheritances, or in absolute luxury.",
+    },
+    5: {
+        "name": "Yaksha",
+        "meaning": "Guardian. Passing away while protecting someone or guarding a secret/treasure.",
+    },
+    6: {
+        "name": "Kinnara",
+        "meaning": "Celestial Musician. A gentle slipping away, perhaps surrounded by music or chanting.",
+    },
+    7: {
+        "name": "Bhrashta",
+        "meaning": "Fallen. Death in exile, disgrace, or separated from all family and societal honor.",
+    },
+    8: {
+        "name": "Kulaghna",
+        "meaning": "Family Destroyer. A death that uniquely triggers the collapse of the immediate family structure.",
+    },
+    9: {
+        "name": "Garala",
+        "meaning": "Poison. Retribution via toxic substances, modern chemical treatments, or venom.",
+    },
+    10: {
+        "name": "Agni",
+        "meaning": "Fire. Direct karmic debt paid through fire, burns, or intense acute fever.",
+    },
+    11: {
+        "name": "Maya",
+        "meaning": "Illusion. Passing away in a state of dementia, coma, or complete detachment from reality.",
+    },
+    12: {
+        "name": "Purishaka",
+        "meaning": "Filth. Death in extremely unhygienic conditions or from severe bowel/rectal diseases.",
+    },
+    13: {
+        "name": "Apampati",
+        "meaning": "Lord of Waters. Karmic release through drowning or massive bodily fluid failure.",
+    },
+    14: {
+        "name": "Marutvan",
+        "meaning": "Wind God. Sudden stroke, asphyxiation, or falling from a high altitude.",
+    },
+    15: {
+        "name": "Kaala",
+        "meaning": "Time. A destined, natural death occurring exactly at the predetermined hour. Old age.",
+    },
+    16: {
+        "name": "Sarpa",
+        "meaning": "Serpent. Assassination, betrayal, or death caused by hidden, creeping diseases (cancer).",
+    },
+    17: {
+        "name": "Amrita",
+        "meaning": "Nectar. A highly auspicious, painless exit leading to immediate upper-realm ascension.",
+    },
+    18: {
+        "name": "Indu",
+        "meaning": "Moon. A peaceful, quiet, and cool passing, often during sleep.",
+    },
+    19: {
+        "name": "Mridu",
+        "meaning": "Soft. Gradual and soft drifting into the afterlife with minimal physical pain.",
+    },
+    20: {
+        "name": "Komala",
+        "meaning": "Tender. Surrounded by immense love and emotional care during the final moments.",
+    },
+    21: {
+        "name": "Heramba",
+        "meaning": "Ganesha. A death that removes a massive obstacle for the surviving lineage.",
+    },
+    22: {
+        "name": "Brahma",
+        "meaning": "Creator. The soul exits having successfully built a lasting legacy or foundation.",
+    },
+    23: {
+        "name": "Vishnu",
+        "meaning": "Sustainer. Supreme Moksha. Absolute spiritual liberation and protection at the end.",
+    },
+    24: {
+        "name": "Maheshwara",
+        "meaning": "Destroyer. Complete ego obliteration. A harsh physical end but massive spiritual upgrading.",
+    },
+    25: {
+        "name": "Deva",
+        "meaning": "Shining One. Enlightenment at the exact moment of physical death.",
+    },
+    26: {
+        "name": "Ardra",
+        "meaning": "Moist/Tearful. A passing surrounded by intense, inconsolable grief from survivors.",
+    },
+    27: {
+        "name": "Kalinasha",
+        "meaning": "Destroyer of Strife. Their death miraculously ends a long-standing family feud or war.",
+    },
+    28: {
+        "name": "Kshitisha",
+        "meaning": "Ruler of Earth. Death in a position of supreme worldly power or political climax.",
+    },
+    29: {
+        "name": "Kamalakara",
+        "meaning": "Lotus Pond. Beautiful, serene exit near peaceful aesthetic or natural environments.",
+    },
+    30: {
+        "name": "Gulika",
+        "meaning": "Son of Saturn. A highly delayed, painful, and obstinate disease process marking heavy karma.",
+    },
+    31: {
+        "name": "Mrityu",
+        "meaning": "Death Personified. Terrifying or overwhelmingly final presence; sudden and undeniable end.",
+    },
+    32: {
+        "name": "Kaala",
+        "meaning": "Time. Exactly predestined. The culmination of a specific time-bound curse or boon.",
+    },
+    33: {
+        "name": "Davagni",
+        "meaning": "Forest Fire. Mass casualty events, epidemics, or dying alongside many others.",
+    },
+    34: {
+        "name": "Ghora",
+        "meaning": "Dreadful. Excruciating physical degradation before the soul is permitted to leave.",
+    },
+    35: {
+        "name": "Yama",
+        "meaning": "God of Justice. Sudden heart failure; exactly proportional to the native's actions in life.",
+    },
+    36: {
+        "name": "Kantaka",
+        "meaning": "Thorn. Choking, asphyxiation, or death caused by a small, sharp piercing object or injury.",
+    },
+    37: {
+        "name": "Sudha",
+        "meaning": "Nectar/Moksha. Instantaneous spiritual illumination bridging the transition.",
+    },
+    38: {
+        "name": "Amrita",
+        "meaning": "Immortal. The native's name reaches absolute immortality immediately following their passing.",
+    },
+    39: {
+        "name": "PurnaChandra",
+        "meaning": "Full Moon. Dying in the absolute fullness of life, leaving nothing undone.",
+    },
+    40: {
+        "name": "Vishadgdha",
+        "meaning": "Consumed by Poison. Sepsis, massive infection, or surgical intoxication.",
+    },
+    41: {
+        "name": "Kulanasha",
+        "meaning": "End of Lineage. The death marks the absolute end of the family bloodline.",
+    },
+    42: {
+        "name": "Vamshakshaya",
+        "meaning": "Decay of Dynasty. Passing away after witnessing the complete loss of family wealth/status.",
+    },
+    43: {
+        "name": "Utpata",
+        "meaning": "Calamity. Cosmic phenomenons (earthquakes/storms) occurring during the transition.",
+    },
+    44: {
+        "name": "Kaalarupa",
+        "meaning": "Form of Time. The body turns completely black or incredibly aged right before passing.",
+    },
+    45: {
+        "name": "Saumya",
+        "meaning": "Gentle. Exiting easily without disturbing anyone or causing any worldly burden.",
+    },
+    46: {
+        "name": "Komal",
+        "meaning": "Delicate. The physical body becomes extraordinarily frail and glass-like at the end.",
+    },
+    47: {
+        "name": "Shitala",
+        "meaning": "Cold. Freezing to death or passing from severe hypothermia/chills.",
+    },
+    48: {
+        "name": "Karaladamstra",
+        "meaning": "Fierce Teeth. Mutilation, animal attacks, or extreme vehicle/machinery accidents.",
+    },
+    49: {
+        "name": "Chandramukhi",
+        "meaning": "Moon Faced. The face glows with unmistakable peace post-mortem.",
+    },
+    50: {
+        "name": "Praveena",
+        "meaning": "Expert/Skillful. Passing away while actively engaged in one's highest masterful life skill.",
+    },
+    51: {
+        "name": "Kaalagni",
+        "meaning": "Fires of Time. Total consumption of the physical form; typically requiring massive cremation.",
+    },
+    52: {
+        "name": "Dandayudha",
+        "meaning": "Staff Weapon. Death via state execution, police action, or governmental punishment.",
+    },
+    53: {
+        "name": "Nirmala",
+        "meaning": "Pure. Complete absolvement of all sins recorded in the astral body at death.",
+    },
+    54: {
+        "name": "Saumya",
+        "meaning": "Auspicious. Giving away all wealth and possessions joyfully right before dying.",
+    },
+    55: {
+        "name": "Krura",
+        "meaning": "Cruel. Subjected to intense medical malpractice, torture, or cruelty at the end.",
+    },
+    56: {
+        "name": "Atishitala",
+        "meaning": "Extremely Cold. Complete lymphatic shutdown, lifelessness setting in hours before actual death.",
+    },
+    57: {
+        "name": "Amrita",
+        "meaning": "Divine Drink. The soul is greeted instantly by spiritual guardians/ancestors.",
+    },
+    58: {
+        "name": "Payodhi",
+        "meaning": "Ocean. Lost at sea, or passing away in a foreign land across an ocean with no body recovered.",
+    },
+    59: {
+        "name": "Brahmana",
+        "meaning": "Seeker of Truth. Dying in a state of deep meditation or while listening to scriptures.",
+    },
+    60: {
+        "name": "Indurekha",
+        "meaning": "Crescent Moon. A subtle, almost unnoticed passing in the quiet hours of the early dawn.",
+    },
 }

@@ -2,15 +2,12 @@
 Jaimini Longevity (Brahma, Rudra, Maheshwara)
 """
 
+from astrology.jaimini import chara_karakas
+from astrology.jaimini.strength import find_stronger_sign, get_sign_occupants
 from astrology.utils import (
     get_sign,
-    get_house_num_from_lagna,
     get_sign_lord,
-    get_planet_dignity,
 )
-from astrology.jaimini.strength import find_stronger_sign, get_sign_occupants
-from astrology.jaimini import chara_karakas
-from astrology.constants import PLANETS_LIST
 
 
 def calculate_brahma(planets, asc_lon, gender="Male", karakas=None):
@@ -62,9 +59,7 @@ def calculate_brahma(planets, asc_lon, gender="Male", karakas=None):
         # Men: Planet in Odd Sign.
         # Women: Planet in Even Sign.
         p_sign = int(planets[lord] / 30)
-        is_odd = (
-            p_sign % 2 == 0
-        )  # 0, 2, 4... (Aries is 0, which is Odd Footed but numerically even in index)
+        # 0, 2, 4... (Aries is 0, which is Odd Footed but numerically even in index)
         # Wait, Signs 0, 2, 4, 6, 8, 10 are ODD (Aries, Gemini...).
         # So p_sign % 2 == 0 means ODD.
 
@@ -128,7 +123,7 @@ def calculate_maheshwara(planets, karakas=None):
     s_ak = int(ak_lon / 30)
 
     # Check Rahu/Ketu with AK
-    ak_occupants = get_sign_occupants(
+    get_sign_occupants(
         s_ak, planets
     )  # Excludes R/K in helper, check manually
 
@@ -202,7 +197,7 @@ def calculate_jaimini_3pair_longevity(planets, asc_lon, hl_lon):
     Jaimini 3-Pairs Longevity Method.
     Returns: 'Short', 'Middle', or 'Long'.
     """
-    from astrology.constants import MOVABLE_SIGNS, FIXED_SIGNS, DUAL_SIGNS
+    from astrology.constants import FIXED_SIGNS, MOVABLE_SIGNS
     from astrology.utils import get_house_lord
 
     def _get_type(s_idx):

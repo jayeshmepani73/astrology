@@ -1,7 +1,9 @@
-from astronomy import jme_compat as jme
-from astrology.shadbala import ShadbalaCalculator
-from astronomy.ephemeris import get_planets, get_ascendant
 from astronomy.time_utils import to_jd_utc
+
+from astrology.shadbala import ShadbalaCalculator
+from astronomy import jme_compat as jme
+from astronomy.ephemeris import get_ascendant, get_planets
+
 
 def verify_1978():
     # Hypothesis: Images are for 1978
@@ -14,12 +16,12 @@ def verify_1978():
         "second": 0,
         "timezone": "Asia/Kolkata",
         "latitude": 23.250000,
-        "longitude": 69.666667
+        "longitude": 69.666667,
     }
-    
-    jme.set_ephe_path('/usr/share/libswe/ephe')
+
+    jme.set_ephe_path("/usr/share/libswe/ephe")
     jd, _ = to_jd_utc(BIRTH_1978)
-    
+
     # Check Planets
     p = get_planets(BIRTH_1978)
     print("1978 Planets:")
@@ -34,21 +36,22 @@ def verify_1978():
 
     # Check Abda Bala
     calc = ShadbalaCalculator(p, asc, jd, BIRTH_1978)
-    
+
     print("\n--- 1978 Ingress Check ---")
     ingress_jd = calc.get_sun_ingress(0.0, jd)
     y, m, d, h_decimal = jme.revjul(ingress_jd, jme.GREG_CAL)
     # Weekday
     # Check Sunrise
-    import math
     wd_utc = int((ingress_jd + 1.5) % 7)
-    
+
     # Approximate Sunrise check
-    lat = BIRTH_1978['latitude']
-    lon = BIRTH_1978['longitude']
-    
+    lat = BIRTH_1978["latitude"]
+    lon = BIRTH_1978["longitude"]
+
     try:
-        res = jme.rise_trans(ingress_jd - 1.0, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME)
+        res = jme.rise_trans(
+            ingress_jd - 1.0, jme.SUN, jme.CALC_RISE, (lon, lat, 0.0), 0, 0, jme.FLG_JME
+        )
         sunrise_jd = res[1][0]
         if ingress_jd < sunrise_jd:
             wd_idx = int((ingress_jd + 0.5) % 7)
@@ -58,9 +61,10 @@ def verify_1978():
             print(f"Ingress ({h_decimal:.2f}) AFTER Sunrise. Current Day.")
     except:
         wd_idx = wd_utc
-        
+
     day_lords = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
     print(f"1978 Year Lord: {day_lords[wd_idx]}")
+
 
 if __name__ == "__main__":
     verify_1978()

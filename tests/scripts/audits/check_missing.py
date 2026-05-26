@@ -17,8 +17,8 @@ for item in data:
     if isinstance(item, dict) and "name" in item:
         all_names.append(item["name"].lower())
     elif isinstance(item, str):
-         # Skip or handle if just a string list
-         pass
+        # Skip or handle if just a string list
+        pass
 
 with open("implemented_keywords.txt") as f:
     keywords = [l.strip().lower() for l in f if l.strip()]

@@ -1,29 +1,28 @@
 from astronomy import jme_compat as jme
-import datetime
-import pytz
+
 
 def debug():
     # Hardcoded check for Sep 16 2002, 18:07 UTC
     year, month, day = 2002, 9, 16
-    hour = 18 + 7/60.0
-    
+    hour = 18 + 7 / 60.0
+
     jd = jme.julday(year, month, day, hour)
     print(f"Manual JD: {jd}")
-    
+
     # Tropical Sun
     # Default is Tropical if FLG_SIDEREAL not set
     # But we explicitly unset any previous mode just in case (though file is fresh run)
-    jme.set_sid_mode(0, 0, 0) # Turn off sidereal mode
+    jme.set_sid_mode(0, 0, 0)  # Turn off sidereal mode
     flags = jme.FLG_JME | jme.FLG_SPEED
     sun_trop = jme.calc_ut(jd, jme.SUN, flags)[0][0]
     print(f"Tropical Sun (Expected ~173): {sun_trop}")
-    
+
     # Lahiri Sun
     jme.set_sid_mode(jme.SIDM_LAHIRI)
     flags_sid = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_SPEED
     sun_lahiri = jme.calc_ut(jd, jme.SUN, flags_sid)[0][0]
     print(f"Lahiri Sun (Expected ~150): {sun_lahiri}")
-    
+
     # Custom Ayanamsa
     # Ref says 23-52-44 = 23.879
     # Custom Ayanamsa Fix Test
@@ -33,26 +32,30 @@ def debug():
     jme.set_sid_mode(jme.SIDM_USER, jd, custom_val)
     sun_custom = jme.calc_ut(jd, jme.SUN, flags_sid)[0][0]
     print(f"Custom Fixed (mode(USER, jd, val)): {sun_custom:.4f} (Expected ~149.8)")
-    
+
     # Reproduce Bug
     jme.set_sid_mode(jme.SIDM_USER, custom_val, 0)
     sun_bug = jme.calc_ut(jd, jme.SUN, flags_sid)[0][0]
     print(f"Bug Repro (mode(USER, val, 0)): {sun_bug:.4f} (Expected ~81)")
-    
+
     # Config Check
     try:
-        from config import BIRTH, AYANAMSA_DEG
         from astronomy.time_utils import to_jd_utc
+
+        from config import BIRTH
+
         jd_conf, _ = to_jd_utc(BIRTH)
         print(f"Config JD: {jd_conf}")
         print(f"Config Year: {BIRTH['year']}, Month: {BIRTH['month']}")
-        
+
         # Check what our ephemeris module does
         from astronomy import ephemeris
+
         planets = ephemeris.get_planets(BIRTH)
         print(f"Ephemeris Module Sun: {planets['Sun']}")
     except Exception as e:
         print(f"Config Error: {e}")
+
 
 if __name__ == "__main__":
     debug()

@@ -1,4 +1,4 @@
-with open('vivah_researches/master.md', 'r') as f:
+with open("vivah_researches/master.md") as f:
     content = f.read()
 
 # I want to add some details from the signs.py and nakshatras.py to really flush out the details. I know they're in there, but I'll add the Guna, Element and Lord to the signs table to make it a true 1:1 mapping with the deep knowledge base.
@@ -35,7 +35,7 @@ new_signs = """| 7th House Sign (Lord) | Element & Guna | Characteristics of Spo
 
 if old_signs in content:
     content = content.replace(old_signs, new_signs)
-    with open('vivah_researches/master.md', 'w') as f:
+    with open("vivah_researches/master.md", "w") as f:
         f.write(content)
     print("Added Element, Guna and Lords to signs table")
 else:

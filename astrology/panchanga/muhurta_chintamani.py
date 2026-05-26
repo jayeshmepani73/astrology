@@ -1,5 +1,3 @@
-import math
-
 # ==============================================================================
 # MUHURTA CHINTAMANI & HEMADRI ENGINE
 # Implements Ashtakoota (36-point) marriage compatibility with Boolean decision trees

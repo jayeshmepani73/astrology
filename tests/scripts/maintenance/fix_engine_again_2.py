@@ -1,7 +1,7 @@
-with open('astrology/relationship/marriage_prediction.py', 'r') as f:
+with open("astrology/relationship/marriage_prediction.py") as f:
     content = f.read()
 
-# Make the engine output the exact traits dictionary from master.md. 
+# Make the engine output the exact traits dictionary from master.md.
 
 new_init = """    def __init__(
         self,
@@ -79,9 +79,9 @@ old_init = """    def __init__(
             1: self._batch_divisional(1),
             9: self._batch_divisional(9),
         }"""
-        
+
 if old_init in content:
     content = content.replace(old_init, new_init)
-    with open('astrology/relationship/marriage_prediction.py', 'w') as f:
+    with open("astrology/relationship/marriage_prediction.py", "w") as f:
         f.write(content)
     print("Init adjusted.")

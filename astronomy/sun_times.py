@@ -1,4 +1,5 @@
 import datetime
+
 import pytz
 
 from astronomy import jme_compat as jme
@@ -60,7 +61,10 @@ def _sun_event_for_date(date, tz, latitude, longitude, event_flag):
         return min(same_day)
     if candidates:
         return min(candidates, key=lambda event_dt: abs((event_dt.date() - date).days))
-    raise RuntimeError("JPL Moshier Ephemeris could not calculate the requested Sun event.")
+    raise RuntimeError(
+        "JPL Moshier Ephemeris could not calculate the requested Sun event."
+    )
+
 
 def get_sunrise_sunset(birth):
     """
@@ -86,15 +90,23 @@ def get_sunrise_sunset(birth):
     )
     return sunrise, sunset
 
+
 def get_birth_datetime(birth):
     """
     Get birth time as a timezone-aware datetime.
     """
     tz = pytz.timezone(birth["timezone"])
-    return tz.localize(datetime.datetime(
-        birth["year"], birth["month"], birth["day"],
-        birth["hour"], birth["minute"], birth["second"]
-    ))
+    return tz.localize(
+        datetime.datetime(
+            birth["year"],
+            birth["month"],
+            birth["day"],
+            birth["hour"],
+            birth["minute"],
+            birth["second"],
+        )
+    )
+
 
 def is_day_birth(birth):
     """
@@ -104,6 +116,7 @@ def is_day_birth(birth):
     birth_dt = get_birth_datetime(birth)
     return sunrise <= birth_dt < sunset
 
+
 def get_interval_and_start(birth):
     """
     Get the day/night interval duration and start time.
@@ -112,14 +125,16 @@ def get_interval_and_start(birth):
     """
     sunrise, sunset = get_sunrise_sunset(birth)
     birth_dt = get_birth_datetime(birth)
-    
+
     if sunrise <= birth_dt < sunset:
         # Day birth
         interval = (sunset - sunrise).total_seconds()
         start = sunrise
     else:
         # Night birth - need next day's sunrise
-        next_day = datetime.date(birth["year"], birth["month"], birth["day"]) + datetime.timedelta(days=1)
+        next_day = datetime.date(
+            birth["year"], birth["month"], birth["day"]
+        ) + datetime.timedelta(days=1)
         tz = pytz.timezone(birth["timezone"])
         next_sunrise = _sun_event_for_date(
             next_day,
@@ -128,8 +143,8 @@ def get_interval_and_start(birth):
             float(birth["longitude"]),
             jme.CALC_RISE,
         )
-        
+
         interval = (next_sunrise - sunset).total_seconds()
         start = sunset
-    
+
     return interval, start, is_day_birth(birth)

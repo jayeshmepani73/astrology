@@ -1,5 +1,5 @@
-from typing import Dict, Any, List
-import math
+from typing import Any
+
 from astrology.constants import NADI_AMSA_NAMES
 
 
@@ -7,7 +7,7 @@ class NadiSystem:
     def __init__(self):
         pass
 
-    def calculate_nadi_amsa(self, longitude: float, sign_type: str) -> Dict[str, Any]:
+    def calculate_nadi_amsa(self, longitude: float, sign_type: str) -> dict[str, Any]:
         """
         Calculates the Nadi Amsa (150th division of a sign).
 

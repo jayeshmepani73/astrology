@@ -1,9 +1,9 @@
-
 import json
 
+
 def enrich_batch13_part2():
-    path = 'tests/data/yogas_merged_comprehensive.json'
-    with open(path, 'r', encoding='utf-8') as f:
+    path = "tests/data/yogas_merged_comprehensive.json"
+    with open(path, encoding="utf-8") as f:
         data = json.load(f)
 
     # 1. ADD AMSAVATARA (New Entry)
@@ -14,14 +14,14 @@ def enrich_batch13_part2():
         "description": "Amsavatara Yoga ('Incarnation of a Portion of God') is a rare and powerful yoga described in BPHS (Chapter 35/36). It forms when Venus and Jupiter are in Kendra houses, while Saturn is exalted in a Kendra house, and the Ascendant is a Movable sign. **Formation Logic**: Combines the wisdom of Jupiter, the luxury/arts of Venus, and the disciplined power of Exalted Saturn (Shasha Yoga component) in a dynamic Movable Lagna. **Effects**: The native is said to be an unsullied scholar, an equal to a ruler, fond of pleasures but with controlled passions, highly intelligent, and knowledgeable in scriptures (Vedanta). They possess executive power and artistic sensitivity. **Context**: Represents a high-level incarnation of divine qualities - mixing enjoyment (Venus) with wisdom (Jupiter) and authority (Saturn).",
         "aliases": ["Amshavatara", "Amsavatara"],
         "system": "Parashara",
-        "sources": [{"text": "BPHS", "chapter": "35/36"}]
+        "sources": [{"text": "BPHS", "chapter": "35/36"}],
     }
 
     # Check if exists
-    if not any(y['name'] == 'Amsavatara Yoga' for y in data['yogas']):
-        data['yogas'].append(amsavatara)
+    if not any(y["name"] == "Amsavatara Yoga" for y in data["yogas"]):
+        data["yogas"].append(amsavatara)
         print("ADDED: Amsavatara Yoga")
-    
+
     # 2. ENRICH DEVENDRA
     devendra_desc = (
         "Devendra Yoga is a superior Raja Yoga described in BPHS/various classics, named after the King of Gods (Indra). "
@@ -56,24 +56,27 @@ def enrich_batch13_part2():
     updates = [
         {"name": "Devendra Yoga", "rule": devendra_rule, "desc": devendra_desc},
         {"name": "Makuta Yoga", "rule": makuta_rule, "desc": makuta_desc},
-        {"name": "Chandika Yoga", "rule": chandika_rule, "desc": chandika_desc}
+        {"name": "Chandika Yoga", "rule": chandika_rule, "desc": chandika_desc},
     ]
 
     for item in updates:
-        target = item['name']
+        target = item["name"]
         found = False
-        for y in data['yogas']:
-            if y['name'] == target:
-                y['rule'] = item['rule']
-                y['description'] = item['desc']
+        for y in data["yogas"]:
+            if y["name"] == target:
+                y["rule"] = item["rule"]
+                y["description"] = item["desc"]
                 print(f"ENRICHED: {target}")
                 found = True
                 break
         if not found:
-            print(f"WARNING: {target} not found (will not add automatically, verify spelling).")
+            print(
+                f"WARNING: {target} not found (will not add automatically, verify spelling)."
+            )
 
-    with open(path, 'w', encoding='utf-8') as f:
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
 
 if __name__ == "__main__":
     enrich_batch13_part2()

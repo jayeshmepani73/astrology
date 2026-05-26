@@ -66,15 +66,15 @@ def merge_batches():
     signs_data = {}
 
     # Read Batch 1 (Aries - Cancer)
-    with open(os.path.join(TEMP_DIR, "batch_1.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_1.json")) as f:
         signs_data.update(json.load(f))
 
     # Read Batch 2 (Leo - Scorpio)
-    with open(os.path.join(TEMP_DIR, "batch_2.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_2.json")) as f:
         signs_data.update(json.load(f))
 
     # Read Batch 3 (Sagittarius - Pisces)
-    with open(os.path.join(TEMP_DIR, "batch_3.json"), "r") as f:
+    with open(os.path.join(TEMP_DIR, "batch_3.json")) as f:
         signs_data.update(json.load(f))
 
     # Sort keys to ensure 0-11 order (keys in JSON are str, convert to int for sorting then back to check)

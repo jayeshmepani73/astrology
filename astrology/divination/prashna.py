@@ -12,22 +12,18 @@ Implements 6 calculative subsystems:
 6. Prashna Timing — favorable/unfavorable assessment
 """
 
-from typing import Dict, Any, Optional, List
-from astrology.constants import RASHI_NAMES, RASHI_NATURE, DIRECTIONAL_SIGNIFICATORS, MOOK_PRASHNA_RULES, PRASHNA_TIMING_DOSHAS, PRASHNA_HOUSE_MEANINGS
+from typing import Any
+
+from astrology.constants import (
+    DIRECTIONAL_SIGNIFICATORS,
+    MOOK_PRASHNA_RULES,
+    PRASHNA_HOUSE_MEANINGS,
+    RASHI_NAMES,
+    RASHI_NATURE,
+)
 
 
-
-
-
-
-
-
-
-
-
-
-
-def calculate_arudha_rashi(question_number: int) -> Dict[str, Any]:
+def calculate_arudha_rashi(question_number: int) -> dict[str, Any]:
     """
     Calculates the Arūḍha Rāśi from a question number.
     Source: Praśna Mārga (Ch. 1-3), Krishneeya
@@ -59,7 +55,7 @@ def calculate_arudha_rashi(question_number: int) -> Dict[str, Any]:
     }
 
 
-def calculate_chhatra_rashi(prashna_lagna_idx: int) -> Dict[str, Any]:
+def calculate_chhatra_rashi(prashna_lagna_idx: int) -> dict[str, Any]:
     """
     Calculates the Chhatra (Umbrella) Rāśi for protection analysis.
     Source: Praśna Mārga (Ch. 3)
@@ -82,14 +78,14 @@ def calculate_chhatra_rashi(prashna_lagna_idx: int) -> Dict[str, Any]:
 def calculate_prashna_analysis(
     asc_sign_idx: int,
     moon_sign_idx: int,
-    question_number: Optional[int] = None,
-    question_direction: Optional[str] = None,
-    active_nadi: Optional[str] = None,
-    planets_in_kendra: Optional[List[str]] = None,
-    planets_in_trikona: Optional[List[str]] = None,
-    malefics_in_dusthana: Optional[List[str]] = None,
-    lagna_lord_sign_idx: Optional[int] = None,
-) -> Dict[str, Any]:
+    question_number: int | None = None,
+    question_direction: str | None = None,
+    active_nadi: str | None = None,
+    planets_in_kendra: list[str] | None = None,
+    planets_in_trikona: list[str] | None = None,
+    malefics_in_dusthana: list[str] | None = None,
+    lagna_lord_sign_idx: int | None = None,
+) -> dict[str, Any]:
     """
     Comprehensive Prashna (Horary) Analysis Engine.
     Source: Praśna Mārga (1649 CE), Praśna Tantra, Krishneeya

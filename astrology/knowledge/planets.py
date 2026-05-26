@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 PLANETS = {
     "Sun": {
         "name": "Sun",
@@ -1821,7 +1820,7 @@ PLANETS = {
         "Demons multiple times.",
         "karmic_patterns": "Past life teaching/religious karma. Debt to gurus and children.",
         "nadi_insights": "With Ketu: Moksha marga (Path of Liberation); With Mars: Brigham (Leader).",
-        "avasthas": {
+        "_avasthas": {
             "baladi": {
                 "balya": "Infant (0°-6°): 1/4 effect; developing wisdom.",
                 "kumara": "Adolescent (6°-12°): 1/2 effect; focus on education.",
@@ -2460,7 +2459,7 @@ PLANETS = {
         "myths_puranic_stories": "Son of Sun and Chhaya. Cursed by wife to have a gaze of destruction. Slow mover due to Ravana/Hanuman incident.",
         "karmic_patterns": "Heavy karmic debt, settling of accounts. Evolution through endurance.",
         "nadi_insights": "With Rahu: Curse of ancestors (Pitra Dosha); With Mars: Accident/Technical skill.",
-        "avasthas": {
+        "_avasthas": {
             "baladi": {
                 "balya": "Infant (0°-6°): 1/4 effect; early life struggle.",
                 "kumara": "Adolescent (6°-12°): 1/2 effect; rigorous training and work.",
