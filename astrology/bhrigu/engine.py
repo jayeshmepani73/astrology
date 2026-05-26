@@ -12,8 +12,7 @@ The Bhṛgu system relies on the specific permutation of planetary positions
 from typing import Any
 
 from astrology.constants import BHRIGU_PLANETS, ZODIAC_SIGNS
-from astrology.core import get_sign
-from astrology.core import get_house_num_from_lagna
+from astrology.core import get_house_num_from_lagna, get_sign
 
 # Note: Some Bhrigu collections exclude Rahu/Ketu in the primary key,
 # but most comprehensive ones include them. We will generate keys for both.

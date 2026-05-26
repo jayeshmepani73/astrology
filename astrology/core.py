@@ -2,14 +2,6 @@ import calendar
 import datetime
 
 
-def r9(x):
-    """Universal standardization helper casting input to float and rounding to precisely 9 decimal places."""
-    try:
-        return round(float(x), 9)
-    except (ValueError, TypeError):
-        return 0.0
-
-
 def to_dms(deg):
     """Converts decimal degrees to (Degrees, Minutes, Seconds) tuple."""
     d = int(deg)

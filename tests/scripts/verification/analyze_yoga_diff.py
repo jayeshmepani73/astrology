@@ -21,7 +21,6 @@ def analyze_diff(diff_file):
     # But chunks can be mixed.
 
     # Let's iterate.
-    block_has_change = False
 
     for line in lines:
         if line.startswith("@@"):
@@ -37,15 +36,12 @@ def analyze_diff(diff_file):
 
             if sign == " ":
                 current_yoga_name = name
-                block_has_change = False  # Reset for this yoga
             elif sign == "+":
                 changes["added"].add(name)
                 current_yoga_name = name  # Focus
-                block_has_change = True
             elif sign == "-":
                 changes["removed"].add(name)
                 current_yoga_name = name
-                block_has_change = True
         else:
             # Check for other changes (+/- lines)
             if current_yoga_name:

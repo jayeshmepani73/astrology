@@ -1375,13 +1375,12 @@ PLANETS = {
         "favorable_placement": {
             "houses": [1, 4, 5, 10],
             "signs": ["Gemini", "Virgo", "Libra", "Aquarius", "Taurus"],
-            "detailed_effects": "Academic success, oratorical skills, business "
-            "acumen.",
+            "detailed_effects": "Academic success, oratorical skills, business acumen.",
         },
         "unfavorable_placement": {
             "signs": ["Pisces", "Cancer"],
             "houses": [6, 8, 12],
-            "detailed_effects": "Nervous disorders, skin diseases, speech " "defects.",
+            "detailed_effects": "Nervous disorders, skin diseases, speech defects.",
         },
         "neutral_placement": {
             "signs": ["Aries", "Leo", "Sagittarius", "Capricorn", "Scorpio"],

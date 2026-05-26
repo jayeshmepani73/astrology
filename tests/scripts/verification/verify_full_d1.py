@@ -114,7 +114,7 @@ def verify():
     for ref_name, ref_tuple in REF_DATA.items():
         ref_sign_id, d, m, s = ref_tuple
         ref_sign = SIGNS_MAP[ref_sign_id]
-        ref_abs = dms_to_dec(ref_sign_id, d, m, s)
+        dms_to_dec(ref_sign_id, d, m, s)
 
         calc_name = KEYS_MAP.get(ref_name)
         calc_data = d1_vals.get(calc_name)

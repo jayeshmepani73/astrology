@@ -7,7 +7,7 @@ def remediate_sources_phase17():
     with open(filepath) as f:
         data = json.load(f)
 
-    initial_count = len(data["yogas"])
+    len(data["yogas"])
 
     # 1. REMOVE NON-CLASSICAL "Kala Sarpa Yoga"
     data["yogas"] = [y for y in data["yogas"] if y["name"] != "Kala Sarpa Yoga"]

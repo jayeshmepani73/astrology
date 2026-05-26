@@ -58,8 +58,6 @@ This section provides a complete, line-by-line breakdown of the foundational uti
   3. Divides total valid seconds by `60.0`.
 - **Returns**: Float (exact minutes passed).
 
-### Function: `r9(x)`
-- **Parameters**: `x` (number).
 - **Line-by-line Logic**: Casts input to `float`, then runs Python's built in `round(..., 9)` to lock floating-point precision to exactly 9 decimal places. This stabilizes mathematical drift across systems.
 - **Returns**: Float.
 

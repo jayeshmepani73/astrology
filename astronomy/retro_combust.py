@@ -25,7 +25,11 @@ def minimal_angular_separation(a, b):
 
 from astrology.constants import (
     COMBUSTION_ORBS as COMBUST_ORBS,
+)
+from astrology.constants import (
     COMBUSTION_ORBS_RETRO as COMBUST_ORBS_RETRO,
+)
+from astrology.constants import (
     JME_PLANET_IDS,
 )
 

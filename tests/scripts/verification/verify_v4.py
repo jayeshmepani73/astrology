@@ -66,7 +66,6 @@ def verify_v4(file_path):
 
     # 4. Check Content Fixes
     # Dharma-Karmadhipati
-    dk_name = "Dharma-Karmadhipati Yoga"  # or alias?
     # In file it might be "Dharma-Karmadhipati Yoga" or similar.
     # We'll search by key.
     found_dk = False

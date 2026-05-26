@@ -151,7 +151,7 @@ def main():
                 planet_name = planet_pos.get("planet")
                 if planet_name and planet_name != "Asc":
                     # Parse longitude from DMS
-                    lon_str = planet_pos.get("longitude", "0° 0' 0\"")
+                    planet_pos.get("longitude", "0° 0' 0\"")
                     # Simple parsing
                     d9_planets[planet_name] = 0.0  # Placeholder
 

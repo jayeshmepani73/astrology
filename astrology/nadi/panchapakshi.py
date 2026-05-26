@@ -61,7 +61,6 @@ def calculate_panchapakshi(
     # Format: Activities per bird for Yama 1-5.
     # 0=Rule, 1=Eat, 2=Walk, 3=Sleep, 4=Die
 
-
     # For other birds, the activities are shifted.
     # Standard Shift logic:
     # bird_idx 0 (Vulture) is base.

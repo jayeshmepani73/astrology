@@ -18,7 +18,7 @@ nadi_stats = {"total": 0, "attributed": 0, "unspecified": 0, "missing_sage_name"
 all_categories = set()
 missing_fields = []
 
-for idx, yoga in enumerate(yogas):
+for _idx, yoga in enumerate(yogas):
     # System stats
     sys_list = yoga.get("systems", [])
     if isinstance(sys_list, list):

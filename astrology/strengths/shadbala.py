@@ -28,10 +28,13 @@ from astrology.constants import (
 )
 from astrology.core import (
     get_angular_distance,
-    get_sign as sign_index,
-    get_sign_lon as deg_in_sign,
     normalize,
-    r9,
+)
+from astrology.core import (
+    get_sign as sign_index,
+)
+from astrology.core import (
+    get_sign_lon as deg_in_sign,
 )
 from astrology.horoscope.bhava_chalit import (
     _drishti_value_curve,
@@ -117,7 +120,7 @@ class ShadbalaCalculator:
             diff = get_angular_distance(
                 self.planets[p], deep_debil_lon
             )  # Returns 0..180
-            out[p] = r9(diff / 3.0)
+            out[p] = diff / 3.0
         return out
 
     def saptavargaja_bala(self) -> dict[str, float]:
@@ -165,7 +168,7 @@ class ShadbalaCalculator:
                 rel = compound_relation(p, lord, self.all_bodies)
                 total += scores.get(rel, scores["Neutral"])
 
-            out[p] = r9(total)
+            out[p] = total
         return out
 
     def ojayugma_bala(self) -> dict[str, float]:
@@ -223,7 +226,7 @@ class ShadbalaCalculator:
         o = self.ojayugma_bala()
         k = self.kendradi_bala()
         d = self.drekkana_bala()
-        total = {p: r9(u[p] + s[p] + o[p] + k[p] + d[p]) for p in SHADBALA_GRAHAS}
+        total = {p: u[p] + s[p] + o[p] + k[p] + d[p] for p in SHADBALA_GRAHAS}
         return {
             "uchcha": u,
             "saptavargaja": s,
@@ -241,7 +244,7 @@ class ShadbalaCalculator:
             rel = normalize(self.planets[p] - self.asc)
             power_angle = DIG_BALA_ANGLES[p]
             diff = get_angular_distance(rel, power_angle)
-            out[p] = r9((180.0 - diff) / 3.0)
+            out[p] = (180.0 - diff) / 3.0
         return out
 
     # ========================== KALA BALA ==========================
@@ -268,7 +271,7 @@ class ShadbalaCalculator:
             else:
                 dist_noon = abs(bt - 180.0)
                 out[p] = dist_noon / 3.0
-        return {p: r9(v) for p, v in out.items()}
+        return {p: v for p, v in out.items()}
 
     def paksha_bala(self) -> dict[str, float]:
         diff = get_angular_distance(self.planets["Moon"], self.planets["Sun"])  # 0..180
@@ -290,7 +293,7 @@ class ShadbalaCalculator:
         for p in SHADBALA_GRAHAS:
             is_ben = (p in benefics) or (p == "Mercury" and mercury_benefic)
             out[p] = base if is_ben else (60.0 - base)
-        return {p: r9(v) for p, v in out.items()}
+        return {p: v for p, v in out.items()}
 
     def tribhaga_bala(self) -> dict[str, float]:
         out = {p: 0.0 for p in SHADBALA_GRAHAS}
@@ -485,7 +488,7 @@ class ShadbalaCalculator:
                 p_val = eps + decl_abs if not is_north else eps - decl_abs
 
             score = 60.0 * (p_val / denom)
-            out[p] = r9(score * 2.0 if p == "Sun" else score)
+            out[p] = score * 2.0 if p == "Sun" else score
         return out
 
     def yuddha_bala_adj(self, pre_total: dict[str, float]) -> dict[str, float]:
@@ -565,7 +568,7 @@ class ShadbalaCalculator:
                 ck = 360.0 - ck
 
             # Bala = ck / 3.0
-            val = r9(ck / 3.0)
+            val = ck / 3.0
             out[p] = val
 
         return out
@@ -573,7 +576,7 @@ class ShadbalaCalculator:
     # ========================== NAISARGIKA BALA ==========================
 
     def naisargika_bala(self) -> dict[str, float]:
-        return {p: r9(NAISARGIKA_BALA_VALUES[p]) for p in SHADBALA_GRAHAS}
+        return {p: NAISARGIKA_BALA_VALUES[p] for p in SHADBALA_GRAHAS}
 
     # ========================== DRIK BALA ==========================
 
@@ -729,7 +732,7 @@ class ShadbalaCalculator:
                 else:
                     net_score -= raw / 4.0
 
-            out[aspected] = r9(net_score)
+            out[aspected] = net_score
         return out
 
     # ========================== MAIN ==========================
@@ -750,7 +753,7 @@ class ShadbalaCalculator:
         aya = self.ayana_bala()
 
         k_partial = {
-            p: r9(lords_det["total"][p] + nath[p] + pak[p] + tri[p] + aya[p])
+            p: lords_det["total"][p] + nath[p] + pak[p] + tri[p] + aya[p]
             for p in SHADBALA_GRAHAS
         }
         pre_total = {
@@ -760,7 +763,7 @@ class ShadbalaCalculator:
 
         y_adj = self.yuddha_bala_adj(pre_total)
         k_final = {p: k_partial[p] + y_adj[p] for p in SHADBALA_GRAHAS}
-        totals = {p: r9(pre_total[p] + y_adj[p]) for p in SHADBALA_GRAHAS}
+        totals = {p: pre_total[p] + y_adj[p] for p in SHADBALA_GRAHAS}
 
         breakdown = {
             "Sthana_Bala": s,
@@ -803,16 +806,16 @@ class ShadbalaCalculator:
             min_req = float(MINIMUM_SHADBALA_REQUIREMENTS.get(p, 0.0))
             ratio = (val / min_req) if min_req > 0 else None
             rows[p] = {
-                "virupas": r9(val),
-                "rupas": r9(val / 60.0),
-                "minimum_required": r9(min_req) if min_req > 0 else 0.0,
-                "ratio_to_minimum": r9(ratio) if ratio is not None else None,
+                "virupas": val,
+                "rupas": val / 60.0,
+                "minimum_required": min_req if min_req > 0 else 0.0,
+                "ratio_to_minimum": ratio if ratio is not None else None,
             }
         ranking = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)
         return {
             "by_planet": rows,
             "ranking": [
-                {"planet": p, "virupas": r9(v), "rank": i + 1}
+                {"planet": p, "virupas": v, "rank": i + 1}
                 for i, (p, v) in enumerate(ranking)
             ],
         }
@@ -928,7 +931,7 @@ class ShadbalaCalculator:
                 if special_val > raw:
                     raw = special_val
 
-                row[aspector] = r9(raw)
+                row[aspector] = raw
             matrix[aspected] = row
         return matrix
 
@@ -984,10 +987,10 @@ class VimshopakaCalculator:
                     "relationship": rel,
                     "dignity_points": pts,
                     "weight": weight,
-                    "weighted_contribution": r9(weighted / 20.0),
+                    "weighted_contribution": weighted / 20.0,
                 }
 
-            p_details["total_vimsopaka"] = r9(total_weighted / 20.0)
+            p_details["total_vimsopaka"] = total_weighted / 20.0
             report[p] = p_details
 
         return report
@@ -1019,7 +1022,7 @@ def calculate_ishta_kashta_phala(
         k_c = max(0.0, 60.0 - c_bala)
         kashta = math.sqrt(k_u * k_c)
 
-        output[p] = {"Ishta_Phala": r9(ishta), "Kashta_Phala": r9(kashta)}
+        output[p] = {"Ishta_Phala": ishta, "Kashta_Phala": kashta}
     return output
 
 
@@ -1030,4 +1033,4 @@ def calculate_aspect_virupas(aspector_lon, aspected_lon, aspector_name=None):
         val += _visesha_drishti_bonus(aspector_name, diff)
     if val > 60.0:
         val = 60.0
-    return r9(val)
+    return val

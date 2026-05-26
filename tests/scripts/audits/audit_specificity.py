@@ -26,7 +26,7 @@ def is_vague(rule_text):
 
 
 findings = []
-for i, y in enumerate(data["yogas"]):
+for _i, y in enumerate(data["yogas"]):
     rule = y.get("rule", "")
 
     match = is_vague(rule)

@@ -108,7 +108,6 @@ The `astrology` module holds the bulk of the computational logic and interpretat
   - `get_house_num_from_lagna(sign_idx, asc_sign_idx)`: Convenience wrapper delegating to `count_signs` to determine the house placement (1-12) of a sign relative to the ascendant sign.
   - `count_signs(target_sign, start_sign, forward=True)`: Calculates inclusive distance between two signs (1-12). Can handle reverse counting.
   - `get_time_diff_minutes_precise(target_dt, reference_dt)`: Returns the time difference between two `datetime` objects in exact fractional minutes. Wraps properly around the 24-hour limit using 86400 seconds.
-  - `r9(x)`: Universal standardization helper casting input to float and rounding to precisely 9 decimal places.
   - `to_dms(deg)`: Converts raw decimal degrees to a human-readable Degrees, Minutes, Seconds string (e.g. `14° 5' 20"`).
 
 ### 2.3 `astrology/constants.py`

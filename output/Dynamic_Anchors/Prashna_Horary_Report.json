@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 3,
-    "prashna_lagna_name": "Karka (Cancer)",
-    "chhatra_rashi_idx": 9,
-    "chhatra_rashi_name": "Makara (Capricorn)",
+    "prashna_lagna_idx": 4,
+    "prashna_lagna_name": "Simha (Leo)",
+    "chhatra_rashi_idx": 10,
+    "chhatra_rashi_name": "Kumbha (Aquarius)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -15,31 +15,33 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Right (Pingala)",
-    "answer_tendency": "YES with effort \u2014 outcome requires action",
-    "querent_condition": "Querent is agitated, question relates to conflict/competition",
-    "success_probability": "High for aggressive/assertive queries"
+    "active_nadi": "Left (Ida)",
+    "answer_tendency": "YES \u2014 favorable outcome",
+    "querent_condition": "Querent is calm, question relates to gentle/creative matters",
+    "success_probability": "High for constructive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Karka (Cancer)",
+    "prashna_lagna": "Simha (Leo)",
     "moon_sign": "Kanya (Virgo)",
-    "benefics_in_kendra": [],
+    "benefics_in_kendra": [
+      "Mercury"
+    ],
     "benefics_in_trikona": [],
     "malefics_in_dusthana": [
-      "Rahu"
+      "Saturn"
     ],
     "lagna_lord_dignity": "Unknown",
-    "is_lagna_strong": false,
+    "is_lagna_strong": true,
     "are_malefics_contained": true
   },
   "system_6_prashna_verdict": {
-    "score": 2,
+    "score": 4,
     "max_score": 6,
-    "verdict": "MODERATELY FAVORABLE \u2014 outcome possible with effort",
+    "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
-      "No benefics in Kendra/Trikona \u2014 weak support",
+      "Benefics in Kendra/Trikona \u2014 supportive",
       "Malefics contained in Dusthana \u2014 obstacles controlled",
-      "Pingala active \u2014 favorable for assertive queries"
+      "Ida Nadi active \u2014 favorable for gentle queries"
     ]
   },
   "reference_house_meanings": {

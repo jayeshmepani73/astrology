@@ -28,10 +28,14 @@ from astrology.constants import (
     UPACHAYA_HOUSES,
 )
 from astrology.core import (
-    get_house_num_from_lagna,
+    get_house_num_from_lagna as get_house_num_from_lagna,
+)
+from astrology.core import (
     get_sign,
-    get_sign_lon as get_degree_in_sign,
     normalize,
+)
+from astrology.core import (
+    get_sign_lon as get_degree_in_sign,
 )
 from astrology.horoscope.aspects import (
     get_aspects_to_planet,

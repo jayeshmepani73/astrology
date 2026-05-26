@@ -429,7 +429,7 @@ class ShadbalaCalculator:
                     0,
                     jme.FLG_JME,
                 )[1][0]
-                prev_rise = jme.rise_trans(
+                jme.rise_trans(
                     self.jd - 1.5,
                     jme.SUN,
                     jme.CALC_RISE,
@@ -576,13 +576,6 @@ class ShadbalaCalculator:
         war_impact = 0.0
 
         # BPHS Diameters (in minutes of arc)
-        diameters = {
-            "Mars": 2.0,
-            "Mercury": 7.0,
-            "Jupiter": 10.0,
-            "Venus": 15.0,
-            "Saturn": 5.0,
-        }
 
         for opponent in tara_grahas:
             if planet == opponent:

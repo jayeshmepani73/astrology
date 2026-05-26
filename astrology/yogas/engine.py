@@ -12,9 +12,11 @@ from astrology.constants import (
     NATURAL_MALEFICS,
     NATURAL_MALEFICS_WITHOUT_NODES,
     PANAPARA_HOUSES,
-    PLANETS_LIST as YOGA_PLANETS,
     TRIKONA_HOUSES,
     UPACHAYA_HOUSES,
+)
+from astrology.constants import (
+    PLANETS_LIST as YOGA_PLANETS,
 )
 from astrology.core import get_house_num_from_lagna
 from astrology.horoscope.aspects import has_mutual_aspect
@@ -4878,7 +4880,9 @@ class YogaVerifier:
         for lord in lords:
             if lord not in ctx["planets"]:
                 continue
-            h = get_house_num_from_lagna(get_sign(ctx["planets"][lord]), ctx["asc_sign"])
+            h = get_house_num_from_lagna(
+                get_sign(ctx["planets"][lord]), ctx["asc_sign"]
+            )
             dig = get_planet_dignity(lord, ctx["planets"][lord])
 
             if (check_kendra(h) or check_trikona(h)) and dig != "Debilitated":
@@ -7481,9 +7485,7 @@ class YogaVerifier:
         lord = get_house_lord(l_house, ctx["asc_sign"])
         if not lord:
             return False
-        get_house_num_from_lagna(
-            get_sign(ctx["planets"].get(lord, 0)), ctx["asc_sign"]
-        )
+        get_house_num_from_lagna(get_sign(ctx["planets"].get(lord, 0)), ctx["asc_sign"])
 
     def _check_asubha_yoga(self, ctx):
         return self._check_asubha(ctx)

@@ -40,13 +40,13 @@ def run_tests():
     d9 = {"Jupiter": 4 * 30 + 15}
     v_status = is_vargottama("Jupiter", d1, d9)
     print(f"Vargottama (D1=Leo, D9=Leo): {v_status}")
-    assert v_status == True
+    assert v_status
 
     # Case: Jup D1=Leo (4), D9=Virgo (5) -> False
     d9_diff = {"Jupiter": 5 * 30 + 5}
     v_status_bad = is_vargottama("Jupiter", d1, d9_diff)
     print(f"Vargottama (D1=Leo, D9=Virgo): {v_status_bad}")
-    assert v_status_bad == False
+    assert not v_status_bad
 
 
 if __name__ == "__main__":

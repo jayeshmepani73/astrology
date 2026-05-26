@@ -201,7 +201,7 @@ def remediate_yogas(input_file, output_file):
     ]
 
     # Check existence before adding
-    existing_names = {y["name"].lower() for y in cleaned_yogas}
+    {y["name"].lower() for y in cleaned_yogas}
     for ny in new_nitya_yogas:
         # Check against base name or aliases
         is_present = False

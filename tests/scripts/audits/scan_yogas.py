@@ -13,7 +13,7 @@ targets = {
     "shakti": 74,
     "yupa": 93,
 }
-for name, idx in targets.items():
+for _name, idx in targets.items():
     y = data["yogas"][idx]
     print(f"=== {y['name']} (idx {idx}) ===")
     print(f"Desc: {y.get('description', '')[:100]}...")

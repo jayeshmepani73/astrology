@@ -3,7 +3,11 @@ from astrology.constants import (
     PARASHARA_RELATIONSHIPS,
     SAHAMS,
     SIGN_LORDS,
+)
+from astrology.constants import (
     TAJIKA_DEEPTAMSHA as TA_ORBS,
+)
+from astrology.constants import (
     TAJIKA_SPEED_ORDER as SPEED,
 )
 from astrology.core import normalize
@@ -393,7 +397,11 @@ def calculate_varshpravesh(birth_data, target_year):
 def determine_year_lord(varsha_data, natal_asc_lord, muntha_sign):
     from astrology.constants import (
         DAY_TRI_RASHI_LORDS as DTRL,
+    )
+    from astrology.constants import (
         NIGHT_TRI_RASHI_LORDS as NTRL,
+    )
+    from astrology.constants import (
         SIGN_LORDS,
     )
     from astronomy.sun_times import get_sunrise_sunset

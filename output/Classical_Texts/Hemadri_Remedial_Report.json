@@ -98,7 +98,7 @@
     },
     {
       "planet": "Jupiter",
-      "shadbala_value": 506.344378206,
+      "shadbala_value": 506.344378207,
       "shadbala_threshold": 390.0,
       "house_placement": 4,
       "severity": "NONE",
@@ -115,7 +115,7 @@
         "mantra_count": 19000
       },
       "logic_trace": [
-        "Shadbala(506.344378206) < Threshold(390.0) = False",
+        "Shadbala(506.344378207) < Threshold(390.0) = False",
         "House(4) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]

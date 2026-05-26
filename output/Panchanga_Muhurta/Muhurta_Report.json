@@ -31,13 +31,19 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 31,
-    "remainder": 4,
-    "panchaka_name": "Raja Panchaka",
-    "description": "Inauspicious - Administrative/State Troubles",
-    "is_auspicious": false
+    "sum": 32,
+    "remainder": 5,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Rahu, Ketu in Ascendant or 7th house.",
+      "severity": "Medium"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,

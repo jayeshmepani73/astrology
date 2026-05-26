@@ -21,7 +21,7 @@ for item in data:
         pass
 
 with open("implemented_keywords.txt") as f:
-    keywords = [l.strip().lower() for l in f if l.strip()]
+    keywords = [line.strip().lower() for line in f if line.strip()]
 
 missing = []
 for name in all_names:

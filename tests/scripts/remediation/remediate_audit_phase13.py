@@ -7,7 +7,7 @@ def remediate_audit_phase13():
     with open(filepath) as f:
         data = json.load(f)
 
-    initial_count = len(data["yogas"])
+    len(data["yogas"])
 
     # 1. REMOVALS
     data["yogas"] = [

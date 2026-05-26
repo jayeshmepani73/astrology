@@ -23,7 +23,6 @@ def compare():
         data = json.load(f)
 
     print("--- D1.json Analysis ---")
-    asc = None
     planets = {}
 
     # Extract Planets

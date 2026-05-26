@@ -49,8 +49,8 @@ def verify_kp():
     planets_lon = get_planets(birth_data)
 
     print("\nPlanets:")
-    for p, l in planets_lon.items():
-        print(f"{p}: {l:.4f}")
+    for p, lon in planets_lon.items():
+        print(f"{p}: {lon:.4f}")
 
     # 3. House Mapping
     house_map = get_house_planet_mapping(

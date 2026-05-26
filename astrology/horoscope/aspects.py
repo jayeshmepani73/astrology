@@ -10,6 +10,8 @@ Based on: BPHS Ch. 26 (Aspects of Planets)
 
 from astrology.constants import (
     ASPECT_RULES as GRAHA_DRISHTI_RULES,
+)
+from astrology.constants import (
     KP_ASPECTS as WESTERN_ASPECTS,
 )
 from astrology.core import get_angular_distance, get_sign

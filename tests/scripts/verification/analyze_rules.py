@@ -44,8 +44,6 @@ def analyze_coverage():
         "Sign": 0,
     }
 
-    missing_features_suspect = []
-
     print(f"Scanning {len(yogas)} Yoga Rules...\n")
 
     for y in yogas:

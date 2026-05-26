@@ -7,7 +7,7 @@ from astronomy.ephemeris import get_ascendant, get_planets
 
 def verify_1978():
     # Hypothesis: Images are for 1978
-    BIRTH_1978 = {
+    birth_1978 = {
         "year": 1978,
         "month": 9,
         "day": 16,
@@ -20,10 +20,10 @@ def verify_1978():
     }
 
     jme.set_ephe_path("/usr/share/libswe/ephe")
-    jd, _ = to_jd_utc(BIRTH_1978)
+    jd, _ = to_jd_utc(birth_1978)
 
     # Check Planets
-    p = get_planets(BIRTH_1978)
+    p = get_planets(birth_1978)
     print("1978 Planets:")
     for k, v in p.items():
         s = int(v / 30) + 1
@@ -31,11 +31,11 @@ def verify_1978():
         print(f"{k}: Sign {s} Deg {d:.2f}")
 
     # Check Ascendant
-    asc = get_ascendant(BIRTH_1978)
+    asc = get_ascendant(birth_1978)
     print(f"Ascendant: {asc}")
 
     # Check Abda Bala
-    calc = ShadbalaCalculator(p, asc, jd, BIRTH_1978)
+    calc = ShadbalaCalculator(p, asc, jd, birth_1978)
 
     print("\n--- 1978 Ingress Check ---")
     ingress_jd = calc.get_sun_ingress(0.0, jd)
@@ -45,8 +45,8 @@ def verify_1978():
     wd_utc = int((ingress_jd + 1.5) % 7)
 
     # Approximate Sunrise check
-    lat = BIRTH_1978["latitude"]
-    lon = BIRTH_1978["longitude"]
+    lat = birth_1978["latitude"]
+    lon = birth_1978["longitude"]
 
     try:
         res = jme.rise_trans(

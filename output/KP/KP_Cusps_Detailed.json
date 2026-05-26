@@ -6,10 +6,10 @@
     "nakshatra_lord": "Mars",
     "sub_lord": "Rahu",
     "sub_sub_lord": "Jupiter",
-    "degrees_in_nak": 1.1857447706666662,
-    "minutes_in_nak": 71.14468623999997,
+    "degrees_in_nak": 1.1857447708336863,
+    "minutes_in_nak": 71.14468625002118,
     "sub_index": 1,
-    "minutes_into_sub": 24.478019573333306,
+    "minutes_into_sub": 24.478019583354516,
     "cusp_number": 1
   },
   {
@@ -19,10 +19,10 @@
     "nakshatra_lord": "Jupiter",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Jupiter",
-    "degrees_in_nak": 0.0803376700000058,
-    "minutes_in_nak": 4.820260200000348,
+    "degrees_in_nak": 0.08033766962883249,
+    "minutes_in_nak": 4.820260177729949,
     "sub_index": 0,
-    "minutes_into_sub": 4.820260200000348,
+    "minutes_into_sub": 4.820260177729949,
     "cusp_number": 2
   },
   {
@@ -32,10 +32,10 @@
     "nakshatra_lord": "Saturn",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Mercury",
-    "degrees_in_nak": 12.308263901666663,
-    "minutes_in_nak": 738.4958340999998,
+    "degrees_in_nak": 12.3082639017573,
+    "minutes_in_nak": 738.495834105438,
     "sub_index": 8,
-    "minutes_into_sub": 45.16250076666654,
+    "minutes_into_sub": 45.16250077210475,
     "cusp_number": 3
   },
   {
@@ -45,10 +45,10 @@
     "nakshatra_lord": "Ketu",
     "sub_lord": "Saturn",
     "sub_sub_lord": "Jupiter",
-    "degrees_in_nak": 11.202856800999996,
-    "minutes_in_nak": 672.1714080599997,
+    "degrees_in_nak": 11.20285680055244,
+    "minutes_in_nak": 672.1714080331463,
     "sub_index": 7,
-    "minutes_into_sub": 112.17140805999975,
+    "minutes_into_sub": 112.17140803314635,
     "cusp_number": 4
   },
   {
@@ -58,10 +58,10 @@
     "nakshatra_lord": "Moon",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Rahu",
-    "degrees_in_nak": 5.641597235000006,
-    "minutes_in_nak": 338.49583410000037,
+    "degrees_in_nak": 5.641597235090643,
+    "minutes_in_nak": 338.4958341054386,
     "sub_index": 3,
-    "minutes_into_sub": 105.16250076666705,
+    "minutes_into_sub": 105.16250077210526,
     "cusp_number": 5
   },
   {
@@ -71,10 +71,10 @@
     "nakshatra_lord": "Jupiter",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Jupiter",
-    "degrees_in_nak": 0.0803376700000058,
-    "minutes_in_nak": 4.820260200000348,
+    "degrees_in_nak": 0.0803376696288467,
+    "minutes_in_nak": 4.820260177730802,
     "sub_index": 0,
-    "minutes_into_sub": 4.820260200000348,
+    "minutes_into_sub": 4.820260177730802,
     "cusp_number": 6
   },
   {
@@ -84,10 +84,10 @@
     "nakshatra_lord": "Mercury",
     "sub_lord": "Rahu",
     "sub_sub_lord": "Jupiter",
-    "degrees_in_nak": 7.852411437333302,
-    "minutes_in_nak": 471.1446862399981,
+    "degrees_in_nak": 7.852411437500365,
+    "minutes_in_nak": 471.1446862500219,
     "sub_index": 6,
-    "minutes_into_sub": 24.478019573331437,
+    "minutes_into_sub": 24.478019583355206,
     "cusp_number": 7
   },
   {
@@ -97,10 +97,10 @@
     "nakshatra_lord": "Venus",
     "sub_lord": "Rahu",
     "sub_sub_lord": "Mars",
-    "degrees_in_nak": 6.747004336666663,
-    "minutes_in_nak": 404.8202601999998,
+    "degrees_in_nak": 6.7470043362954755,
+    "minutes_in_nak": 404.8202601777285,
     "sub_index": 4,
-    "minutes_into_sub": 118.15359353333315,
+    "minutes_into_sub": 118.1535935110619,
     "cusp_number": 8
   },
   {
@@ -110,10 +110,10 @@
     "nakshatra_lord": "Moon",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Rahu",
-    "degrees_in_nak": 5.641597235000006,
-    "minutes_in_nak": 338.49583410000037,
+    "degrees_in_nak": 5.641597235090671,
+    "minutes_in_nak": 338.4958341054403,
     "sub_index": 3,
-    "minutes_into_sub": 105.16250076666705,
+    "minutes_into_sub": 105.16250077210697,
     "cusp_number": 9
   },
   {
@@ -123,10 +123,10 @@
     "nakshatra_lord": "Rahu",
     "sub_lord": "Saturn",
     "sub_sub_lord": "Venus",
-    "degrees_in_nak": 4.53619013433331,
-    "minutes_in_nak": 272.1714080599986,
+    "degrees_in_nak": 4.536190133885782,
+    "minutes_in_nak": 272.1714080331469,
     "sub_index": 2,
-    "minutes_into_sub": 45.504741393331926,
+    "minutes_into_sub": 45.50474136648023,
     "cusp_number": 10
   },
   {
@@ -136,10 +136,10 @@
     "nakshatra_lord": "Saturn",
     "sub_lord": "Jupiter",
     "sub_sub_lord": "Mercury",
-    "degrees_in_nak": 12.308263901666635,
-    "minutes_in_nak": 738.4958340999981,
+    "degrees_in_nak": 12.308263901757243,
+    "minutes_in_nak": 738.4958341054346,
     "sub_index": 8,
-    "minutes_into_sub": 45.162500766664834,
+    "minutes_into_sub": 45.16250077210134,
     "cusp_number": 11
   },
   {
@@ -149,10 +149,10 @@
     "nakshatra_lord": "Venus",
     "sub_lord": "Rahu",
     "sub_sub_lord": "Mars",
-    "degrees_in_nak": 6.747004336666665,
-    "minutes_in_nak": 404.8202601999999,
+    "degrees_in_nak": 6.747004336295509,
+    "minutes_in_nak": 404.8202601777306,
     "sub_index": 4,
-    "minutes_into_sub": 118.15359353333326,
+    "minutes_into_sub": 118.15359351106395,
     "cusp_number": 12
   }
 ]

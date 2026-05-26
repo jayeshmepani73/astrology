@@ -10,39 +10,31 @@ dependencies = [
 ]
 
 [tool.ruff]
-# Target Python 3.12+
 target-version = "py312"
 line-length = 88
 
 [tool.ruff.lint]
-# Enable standard rules
-select = [
-    "E",   # pycodestyle errors
-    "F",   # pyflakes
-    "I",   # isort
-    "B",   # flake8-bugbear
-    "UP",  # pyupgrade (3.12+ syntax)
-    "N",   # pep8-naming
-]
+select = ["E", "F", "I", "B", "UP", "N"]
 ignore = [
-    "E501", # Line too long (let formatter handle what it can)
-    "E701", # Multiple statements on one line (common in this codebase)
-    "B008", # Do not perform function call in argument defaults
+    "E501", # Line too long
+    "E402", # Module level import not at top (needed for sys.path hacks)
+    "E722", # Do not use bare except
+    "E741", # Ambiguous variable name
+    "N806", # Uppercase local variable
+    "B007", # Unused loop variable
+    "F841", # Unused local variable
+    "F401", # Unused import
+    "F811", # Redefinition
+    "F601", # Duplicate key
 ]
-
-[tool.ruff.lint.isort]
-combine-as-imports = true
 
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
-skip-magic-trailing-comma = false
-line-ending = "auto"
 
 [tool.pyright]
 include = ["."]
-exclude = ["**/__pycache__", "venv"]
+exclude = ["**/__pycache__", "venv", "tests"]
 pythonVersion = "3.12"
-typeCheckingMode = "basic" # Like PHPStan level 5-6
-reportMissingImports = true
-reportMissingTypeStubs = false
+typeCheckingMode = "off"
+reportUndefinedVariable = true

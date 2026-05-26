@@ -18,7 +18,7 @@ def debug():
     print("--- Pranapada Formula Sandbox ---")
 
     # 1. Setup exact context
-    jd_birth = jme.julday(
+    jme.julday(
         2002, 9, 16, 23 + 37 / 60.0
     )  # Local? No, needs UTC conversion usually but let's trust existing utils
     # Actually, we need to be strict.

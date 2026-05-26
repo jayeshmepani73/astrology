@@ -14,8 +14,6 @@ def verify():
 
     has_adhana_fix = False
     has_vallaki_alias = False
-    has_cancellation = True
-    has_nadi_attr = True
 
     for yoga in yogas:
         name = yoga.get("name", "")
@@ -40,11 +38,9 @@ def verify():
 
         # Check Schema
         if "cancellation_rules" not in yoga:
-            has_cancellation = False
             errors.append(f"Missing cancellation_rules in {name}")
 
         if yoga.get("system") == "Nadi" and "nadi_attribution" not in yoga:
-            has_nadi_attr = False
             errors.append(f"Missing nadi_attribution in Nadi yoga {name}")
 
     if not has_adhana_fix:

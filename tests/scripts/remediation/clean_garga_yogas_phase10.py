@@ -10,7 +10,7 @@ def clean_garga_yogas_phase10():
     # Names to remove
     to_remove = ["Garga Daridra Yoga"]  # Confirmed BV Raman
 
-    initial_count = len(data["yogas"])
+    len(data["yogas"])
 
     # Filter removals
     data["yogas"] = [y for y in data["yogas"] if y["name"] not in to_remove]

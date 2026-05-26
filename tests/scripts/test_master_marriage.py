@@ -49,7 +49,7 @@ def main():
     planets = get_planets(BIRTH)
     asc = get_ascendant(BIRTH)
     jd = get_julian_day(BIRTH)
-    birth_dt = get_birth_datetime(BIRTH)
+    get_birth_datetime(BIRTH)
 
     print(f"  Ascendant: {asc:.4f}°")
     print(f"  Planets calculated: {len(planets)}")
@@ -73,7 +73,7 @@ def main():
                 p_name = planet_pos.get("planet")
                 if p_name and p_name != "Asc":
                     # Parse from DMS string
-                    lon_str = planet_pos.get("longitude", "0° 0' 0\"")
+                    planet_pos.get("longitude", "0° 0' 0\"")
                     # Simplified - in real implementation parse DMS
                     d9_planets[p_name] = 0.0
             if house.get("house") == 1:

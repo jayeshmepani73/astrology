@@ -3,16 +3,22 @@ import datetime
 from astrology.constants import (
     DASHA_YEARS,
     JME_PLANET_IDS,
-    KP_EPS as EPS,
     NAK_SPAN_DEG,
     NAK_SPAN_MIN,
     NAKSHATRA_LORDS,
-    NAKSHATRA_LORDS as NAKSHATRA_OWNERS,
-    NAKSHATRA_NAMES as NAKSHATRAS,
     SIDM_MAP,
     SIGN_LORDS,
     TOTAL_DASHA_YEARS,
     VIMSHOTTARI_ORDER,
+)
+from astrology.constants import (
+    KP_EPS as EPS,
+)
+from astrology.constants import (
+    NAKSHATRA_LORDS as NAKSHATRA_OWNERS,
+)
+from astrology.constants import (
+    NAKSHATRA_NAMES as NAKSHATRAS,
 )
 from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy import jme_compat as jme

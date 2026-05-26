@@ -60,9 +60,9 @@ def verify():
     print("Verifying yoga entries...")
     for yoga in yogas:
         name = yoga.get("name", "")
-        desc = yoga.get("description", "")
+        yoga.get("description", "")
 
-        for check_name, check_data in checks.items():
+        for _check_name, check_data in checks.items():
             if check_data["criteria"](yoga):
                 check_data["found"] = True
                 # Optional: Print found entry details for visual confirmation

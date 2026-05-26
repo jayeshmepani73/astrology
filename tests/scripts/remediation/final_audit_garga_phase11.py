@@ -20,7 +20,7 @@ def final_audit_garga_phase11():
         "Mercury/Venus 6th",  # Rajayoga 6th
     ]
 
-    initial_count = len(data["yogas"])
+    len(data["yogas"])
     yogas_kept = []
     removed_count = 0
 

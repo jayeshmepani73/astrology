@@ -67,7 +67,7 @@ def enrich_batch14():
     ]
 
     count = 0
-    names = [y["name"] for y in data["yogas"]]
+    [y["name"] for y in data["yogas"]]
 
     for item in updates:
         target = item["name"]

@@ -14,13 +14,12 @@ from astrology.constants import (
     SIGN_LORDS,
     ZODIAC_SIGNS,
 )
-from astrology.core import get_sign, normalize
+from astrology.core import get_house_num_from_lagna, get_sign, normalize
 from astrology.doshas.engine import check_kaalsarp
 from astrology.horoscope.divisional import divisional
 from astrology.horoscope.points import calculate_bhrigu_bindu, check_mrityu_bhaga
 from astrology.strengths.avasthas import get_baaladi_avastha
 from astrology.strengths.combustion import check_combustion_simple
-from astrology.core import get_house_num_from_lagna
 
 
 class DeathPredictionEngine:

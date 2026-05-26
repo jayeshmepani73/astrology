@@ -280,8 +280,6 @@ The `astrology` module holds the bulk of the computational logic and interpretat
   3. Divides total valid seconds by `60.0`.
 - **Returns:** Float (exact minutes passed).
 
-##### `r9(x)`
-- **Parameters:** `x` (number).
 - **Logic:** Casts input to `float`, then runs Python's built in `round(..., 9)` to lock floating-point precision to exactly 9 decimal places. This stabilizes mathematical drift across systems.
 - **Returns:** Float.
 

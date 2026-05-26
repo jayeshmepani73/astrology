@@ -7,20 +7,6 @@ def deep_audit_v3():
         data = json.load(f)
 
     # Known BPHS Chapters (for quick validation)
-    bphs_terms = [
-        "Nabhasa",
-        "Mahapurusha",
-        "Chandra",
-        "Raja",
-        "Dhana",
-        "Arishta",
-        "Pravrajya",
-        "Chapter 35",
-        "Chapter 36",
-        "Chapter 37",
-        "Chapter 41",
-        "Chapter 42",
-    ]
 
     yogas = data["yogas"]
     yogas.sort(key=lambda x: x["name"])
@@ -32,7 +18,7 @@ def deep_audit_v3():
         for y in yogas:
             name = y["name"]
             sources = str(y.get("sources", []))
-            desc = y.get("description", "")[:100].replace("\n", " ")
+            y.get("description", "")[:100].replace("\n", " ")
 
             f.write(f"NAME: {name}\n")
             f.write(f"SRC:  {sources}\n")

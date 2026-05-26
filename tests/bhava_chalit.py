@@ -19,7 +19,6 @@ def bhava_chalit_cusps(jd, lat, lon):
     # 1. Get Ascendant (Lagna) and MC (Dasham Lagna)
     # jme.houses returns (cusps, ascmc). ascmc[0]=Asc, ascmc[1]=MC.
     # Note: For Sripati, these are the MIDPOINTS of H1 and H10.
-    flags = jme.FLG_SIDEREAL
     _, ascmc = jme.houses(
         jd, lat, lon, b"P"
     )  # Method irrelevant for Asc/MC, but P is standard
@@ -133,7 +132,6 @@ def get_placidus_cusps(jd, lat, lon):
                We will return a clean list of 12 values.
         ascmc: Array of Asc/MC/Vertex etc.
     """
-    flags = jme.FLG_SIDEREAL
 
     # 'P' for Placidus
     cusps_raw, ascmc = jme.houses(jd, lat, lon, b"P")
@@ -162,7 +160,6 @@ def get_house_planet_mapping(planets, cusps_tuple):
         cusps_tuple: (sandhis, midpoints) returned by bhava_chalit_cusps
     """
     sandhis, midpoints = cusps_tuple
-    num_houses = 12
     mapping = {}
 
     for planet, lon in planets.items():
@@ -224,8 +221,8 @@ def calculate_bhava_bala(planet_lon, placed_house, sandhis, midpoints):
 
     # Is planet between Start and Mid OR Mid and End?
     # Normalize positions relative to Start
-    rel_planet = normalize(planet_lon - sandhis[idx])
-    rel_mid = normalize(mid - sandhis[idx])
+    normalize(planet_lon - sandhis[idx])
+    normalize(mid - sandhis[idx])
 
     # If rel_planet < rel_mid, it's in the first half (Start to Mid)
     # Current simplistic check: which sandhi is closer?

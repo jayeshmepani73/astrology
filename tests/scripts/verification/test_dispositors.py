@@ -70,14 +70,14 @@ def run_tests():
     conj_sign = is_conjunct("Sun", "Moon", p_wide, strict=False)
     conj_strict = is_conjunct("Sun", "Moon", p_wide, strict=True)
     print(f"Wide (15 deg): Sign={conj_sign}, Strict={conj_strict}")
-    assert conj_sign == True
-    assert conj_strict == False
+    assert conj_sign
+    assert not conj_strict
 
     # P3: 10 deg, P4: 15 deg (Diff 5) -> Conjunct Both
     p_close = {"Sun": 10.0, "Moon": 15.0}
     conj_strict_close = is_conjunct("Sun", "Moon", p_close, strict=True)
     print(f"Close (5 deg): Strict={conj_strict_close}")
-    assert conj_strict_close == True
+    assert conj_strict_close
 
 
 if __name__ == "__main__":

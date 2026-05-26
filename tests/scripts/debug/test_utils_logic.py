@@ -18,7 +18,7 @@ def test_utils():
     print(
         f"Sun in Capricorn (Host Saturn hates Sun): is_enemy_sign? {res} (Expected: True)"
     )
-    assert res == True, "Sun in Capricorn should be Enemy Sign"
+    assert res, "Sun in Capricorn should be Enemy Sign"
 
     # 2. Test Symmetric/Neutral: Moon in Capricorn
     # Host: Saturn (9). Saturn's view of Moon: Enemy?
@@ -27,7 +27,7 @@ def test_utils():
     print(
         f"Moon in Capricorn (Host Saturn hates Moon): is_enemy_sign? {res} (Expected: True)"
     )
-    assert res == True, "Moon in Capricorn should be Enemy Sign"
+    assert res, "Moon in Capricorn should be Enemy Sign"
 
     # Wait, reverse check? Saturn in Cancer (3). Host Moon.
     # Moon's view of Saturn: Neutral.
@@ -36,7 +36,7 @@ def test_utils():
     print(
         f"Saturn in Cancer (Host Moon is neutral to Saturn): is_enemy_sign? {res} (Expected: False)"
     )
-    assert res == False, "Saturn in Cancer should be Neutral Sign"
+    assert not res, "Saturn in Cancer should be Neutral Sign"
 
     # 3. Test Mars-Ketu update
     # Host: Mars (0 - Aries). Guest: Ketu.
@@ -46,7 +46,7 @@ def test_utils():
     print(
         f"Ketu in Aries (Host Mars friends Ketu): is_enemy_sign? {res} (Expected: False)"
     )
-    assert res == False, "Ketu in Aries should be Friend Sign"
+    assert not res, "Ketu in Aries should be Friend Sign"
 
     # 4. Test Node Dignities (BPHS)
     # Rahu in Taurus (1) -> Exalted

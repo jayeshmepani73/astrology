@@ -1197,7 +1197,7 @@ def main():
     moon_lon = planets["Moon"]
     nak_info = get_nakshatra_info(moon_lon)  # (Name, Pada, Lord)
     # Convert name to index for Avkahada
-    from astrology.constants import SIGN_LORDS, NAKSHATRA_NAMES
+    from astrology.constants import NAKSHATRA_NAMES, SIGN_LORDS
 
     try:
         nak_idx = NAKSHATRA_NAMES.index(nak_info[0])

@@ -15,7 +15,10 @@ def check_kaalsarp(planets, asc_deg):
     def _b(lon, s, e):
         return (s <= lon <= e) if s < e else (s <= lon < 360 or 0 <= lon <= e)
 
-    ak, ka = all(_b(lon, rahu, ketu) for lon in lons), all(_b(lon, ketu, rahu) for lon in lons)
+    ak, ka = (
+        all(_b(lon, rahu, ketu) for lon in lons),
+        all(_b(lon, ketu, rahu) for lon in lons),
+    )
     has = ak or ka
     dr = "Ascending" if ak else ("Descending" if ka else "None")
     rh = (int(rahu / 30) - int(asc_deg / 30)) % 12 + 1

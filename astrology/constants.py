@@ -9,6 +9,8 @@ from astrology.core import (
     get_duration_ymd,
     get_house_num_from_lagna,
     get_sign,
+)
+from astrology.core import (
     get_sign_lon as get_degree_in_sign,
 )
 from astrology.horoscope.divisional import divisional

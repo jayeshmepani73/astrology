@@ -8,7 +8,7 @@
       "cusp_longitude": [
         37,
         17,
-        58.94839319998823
+        58.94839283256374
       ],
       "cusp_sign": "Taurus",
       "planetary_positions": [
@@ -42,7 +42,7 @@
       "midpoint_longitude": [
         54,
         31,
-        8.68117440000674
+        8.681175001279371
       ]
     },
     {
@@ -50,14 +50,14 @@
       "cusp_longitude": [
         67,
         17,
-        58.94839319998823
+        58.94839283251258
       ],
       "cusp_sign": "Gemini",
       "planetary_positions": [],
       "midpoint_longitude": [
         80,
         4,
-        49.21561200002088
+        49.21561066379695
       ]
     },
     {
@@ -65,7 +65,7 @@
       "cusp_longitude": [
         92,
         51,
-        39.48282719998929
+        39.48282849508132
       ],
       "cusp_sign": "Cancer",
       "planetary_positions": [
@@ -86,7 +86,7 @@
       "midpoint_longitude": [
         105,
         38,
-        29.75004600002194
+        29.750046326314532
       ]
     },
     {
@@ -94,7 +94,7 @@
       "cusp_longitude": [
         118,
         25,
-        20.01726480000343
+        20.017264157547743
       ],
       "cusp_sign": "Cancer",
       "planetary_positions": [
@@ -115,7 +115,7 @@
       "midpoint_longitude": [
         131,
         12,
-        10.284483599984924
+        10.284481988780954
       ]
     },
     {
@@ -123,7 +123,7 @@
       "cusp_longitude": [
         148,
         25,
-        20.01726480000343
+        20.017264157547743
       ],
       "cusp_sign": "Leo",
       "planetary_positions": [
@@ -157,7 +157,7 @@
       "midpoint_longitude": [
         165,
         38,
-        29.75004600002194
+        29.750046326314532
       ]
     },
     {
@@ -165,7 +165,7 @@
       "cusp_longitude": [
         182,
         51,
-        39.48282720004045
+        39.48282849508132
       ],
       "cusp_sign": "Libra",
       "planetary_positions": [
@@ -186,7 +186,7 @@
       "midpoint_longitude": [
         200,
         4,
-        49.21561200002088
+        49.21561066384811
       ]
     },
     {
@@ -194,7 +194,7 @@
       "cusp_longitude": [
         217,
         17,
-        58.94839320003939
+        58.9483928326149
       ],
       "cusp_sign": "Scorpio",
       "planetary_positions": [
@@ -215,7 +215,7 @@
       "midpoint_longitude": [
         234,
         31,
-        8.68117439995558
+        8.681175001381689
       ]
     },
     {
@@ -223,14 +223,14 @@
       "cusp_longitude": [
         247,
         17,
-        58.94839320003939
+        58.94839283251258
       ],
       "cusp_sign": "Sagittarius",
       "planetary_positions": [],
       "midpoint_longitude": [
         260,
         4,
-        49.21561200002088
+        49.21561066374579
       ]
     },
     {
@@ -238,7 +238,7 @@
       "cusp_longitude": [
         272,
         51,
-        39.48282720004045
+        39.48282849518364
       ],
       "cusp_sign": "Capricorn",
       "planetary_positions": [
@@ -259,7 +259,7 @@
       "midpoint_longitude": [
         285,
         38,
-        29.75004600002194
+        29.75004632641685
       ]
     },
     {
@@ -267,14 +267,14 @@
       "cusp_longitude": [
         298,
         25,
-        20.01726480000343
+        20.01726415765006
       ],
       "cusp_sign": "Capricorn",
       "planetary_positions": [],
       "midpoint_longitude": [
         311,
         12,
-        10.284483599984924
+        10.284481988883272
       ]
     },
     {
@@ -282,14 +282,14 @@
       "cusp_longitude": [
         328,
         25,
-        20.01726480000343
+        20.01726415765006
       ],
       "cusp_sign": "Aquarius",
       "planetary_positions": [],
       "midpoint_longitude": [
         345,
         38,
-        29.75004600002194
+        29.750046326212214
       ]
     },
     {
@@ -297,14 +297,14 @@
       "cusp_longitude": [
         2,
         51,
-        39.48282720000037
+        39.482828494979
       ],
       "cusp_sign": "Aries",
       "planetary_positions": [],
       "midpoint_longitude": [
         20,
         4,
-        49.2156119999953
+        49.21561066383532
       ]
     }
   ]

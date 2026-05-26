@@ -31,7 +31,6 @@ from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
 # -----------------------------------------------------------------------------
 from astrology.core import (
     normalize,  # normalize(angle)->0..360
-    r9,  # Use centralized r9
 )
 from astronomy import jme_compat as jme
 
@@ -106,7 +105,7 @@ def bhava_chalit_cusps(
         prev_i = (i - 1) % 12
         sandhis.append(midpoint_circular(midpoints[prev_i], midpoints[i]))
 
-    return [r9(x) for x in sandhis], [r9(x) for x in midpoints]
+    return [x for x in sandhis], [x for x in midpoints]
 
 
 def get_house_planet_mapping(
@@ -136,7 +135,7 @@ def get_house_planet_mapping(
 
 
 # -----------------------------------------------------------------------------
-# 2) Bhava "percentage strength" inside a house (for bhava-chalit export)
+# 2 Bhava "percentage strength" inside a house (for bhava-chalit export)
 # -----------------------------------------------------------------------------
 
 
@@ -184,7 +183,7 @@ def calculate_bhava_bala(
 
 
 # -----------------------------------------------------------------------------
-# 3) Bhava Bala (Parashari) : Bhavadhipati + Dig + Drishti
+# 3 Bhava Bala (Parashari) : Bhavadhipati + Dig + Drishti
 # -----------------------------------------------------------------------------
 
 
@@ -248,7 +247,7 @@ def calculate_bhava_dig_bala(midpoints: list[float]) -> dict[int, float]:
         diff = (ref - bhava_num) % 12
         if diff > 6:
             diff = 12 - diff
-        out[bhava_num] = r9(diff * 10.0)
+        out[bhava_num] = diff * 10.0
     return out
 
 
@@ -362,7 +361,7 @@ def calculate_bhava_drishti_bala(
                 total -= v
             else:
                 total += v
-        out[bhava_num] = r9(total)
+        out[bhava_num] = total
     return out
 
 
@@ -378,7 +377,7 @@ def calculate_bhavadhipati_bala(
         bhava_num = i + 1
         s = sign_index(midpoints[i])
         lord = SIGN_LORDS[s]
-        out[bhava_num] = r9(float(shadbala_total.get(lord, 0.0)))
+        out[bhava_num] = float(shadbala_total.get(lord, 0.0))
     return out
 
 
@@ -404,14 +403,14 @@ def calculate_bhava_bala_breakdown(
         total = bhavadhipati[bhava_num] + dig[bhava_num] + drishti[bhava_num]
         houses[bhava_num] = {
             "bhava": bhava_num,
-            "bhava_madhya_deg": r9(midpoints[i]),
+            "bhava_madhya_deg": midpoints[i],
             "bhava_madhya_sign": ZODIAC_SIGNS[s],
             "bhava_lord": lord,
-            "bhavadhipati_bala": r9(bhavadhipati[bhava_num]),
-            "bhava_dig_bala": r9(dig[bhava_num]),
-            "bhava_drishti_bala": r9(drishti[bhava_num]),
-            "bhava_bala_total": r9(total),
-            "bhava_bala_rupas": r9(total / 60.0),
+            "bhavadhipati_bala": bhavadhipati[bhava_num],
+            "bhava_dig_bala": dig[bhava_num],
+            "bhava_drishti_bala": drishti[bhava_num],
+            "bhava_bala_total": total,
+            "bhava_bala_rupas": total / 60.0,
         }
 
     return {
@@ -432,5 +431,5 @@ def calculate_bhava_midpoints(asc: float) -> list[float]:
     mids = []
     for h in range(12):
         sign = (asc_sign + h) % 12
-        mids.append(r9(sign * 30.0 + 15.0))
+        mids.append(sign * 30.0 + 15.0)
     return mids

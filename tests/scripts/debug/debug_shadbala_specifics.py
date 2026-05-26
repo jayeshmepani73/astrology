@@ -10,8 +10,8 @@ def debug_specifics():
     # 1. Setup Context
     jme.set_ephe_path("/usr/share/libswe/ephe")  # Standard path
     jd, _ = to_jd_utc(BIRTH)
-    lat = BIRTH["latitude"]
-    lon = BIRTH["longitude"]
+    BIRTH["latitude"]
+    BIRTH["longitude"]
 
     planets = get_planets(BIRTH)
     asc = get_ascendant(BIRTH)
@@ -49,7 +49,7 @@ def debug_specifics():
     print("\n--- Debugging Drekkana Bala ---")
     for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
         # Call calculate_sthana_bala and extract Drekkana
-        sthana = calc.calculate_sthana_bala(p)
+        calc.calculate_sthana_bala(p)
         # sthana returns (total, breakdown_dict) or just total?
         # Check Shadbala.py signature.
         # Based on previous output: sthana_total, sthana_break = self.calculate_sthana_bala(p)

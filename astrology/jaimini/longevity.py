@@ -123,9 +123,7 @@ def calculate_maheshwara(planets, karakas=None):
     s_ak = int(ak_lon / 30)
 
     # Check Rahu/Ketu with AK
-    get_sign_occupants(
-        s_ak, planets
-    )  # Excludes R/K in helper, check manually
+    get_sign_occupants(s_ak, planets)  # Excludes R/K in helper, check manually
 
     has_nodes = False
     for node in ["Rahu", "Ketu"]:

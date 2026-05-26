@@ -2,7 +2,6 @@ from astrology.constants import (
     CHALDEAN_CHARMAP,
     FINGER_MAPPING,
     FRIENDLY_SIGNS_MAPPING,
-    FUNCTIONAL_BENEFICS_MAPPING as FB,
     GEMSTONE_MAPPING,
     GHATAK_TABLE,
     LUCKY_NUMBERS_MAPPING,
@@ -10,13 +9,20 @@ from astrology.constants import (
     NAKSHATRA_ATTRS,
     NAKSHATRA_SOUNDS,
     PAYA_NAKSHATRA_MAPPING,
-    PLANETS_LIST as PL,
     PYTHAGOREAN_CHARMAP,
     SIGN_LORDS,
     TATVA_MAPPING,
     VARNA_MAPPING,
     VASHYA_MAPPING,
     VEDIC_NUMEROLOGY_RELATIONSHIPS,
+)
+from astrology.constants import (
+    FUNCTIONAL_BENEFICS_MAPPING as FB,
+)
+from astrology.constants import (
+    PLANETS_LIST as PL,
+)
+from astrology.constants import (
     YOGAKARAKA_MAPPING as YK,
 )
 from astrology.utils import get_functional_nature

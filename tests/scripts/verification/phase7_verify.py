@@ -28,7 +28,6 @@ def test_phase7_features():
         "Ketu": 240.0,  # Sagittarius 0
     }
     asc_lon = 0.0  # Aries Ascendant
-    asc_sign = 0
 
     # 1. Sudarshana Chakra
     print("\n[1] Sudarshana Chakra")
@@ -97,7 +96,7 @@ def test_phase7_features():
     # Reverse 11th (Aquarius) Empty.
     # So if code works, we should see NO Argala from Mars (which is in standard 2nd).
     has_mars = False
-    for h, planets in k_arg["Argala"].items():
+    for _h, planets in k_arg["Argala"].items():
         if "Mars" in planets:
             has_mars = True
     print(f"Does Mars (in 2nd Forward) cause Argala? {has_mars}")

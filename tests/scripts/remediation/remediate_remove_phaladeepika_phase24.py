@@ -7,7 +7,7 @@ def remediate_remove_phaladeepika_phase24():
     with open(filepath) as f:
         data = json.load(f)
 
-    original_count = len(data["yogas"])
+    len(data["yogas"])
 
     # Identify Phaladeepika yogas and decide action
     # Keep: Neechabhanga (BPHS Ch 41), Chandra Mangala (BPHS Ch 37)

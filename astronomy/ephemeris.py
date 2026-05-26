@@ -2,14 +2,15 @@ import datetime
 
 import pytz
 
-from astrology.constants import JME_PLANET_IDS as PLANETS, SIDM_MAP
+from astrology.constants import JME_PLANET_IDS as PLANETS
+from astrology.constants import SIDM_MAP
 
 # ==============================================================================
 # UTILITIES (Centralized imports where possible)
 # ==============================================================================
 # Import normalize from central location for consistency
 # Import to_dms from central location for consistency
-from astrology.core import normalize, r9, to_dms
+from astrology.core import normalize, to_dms
 from astronomy import jme_compat as jme
 
 

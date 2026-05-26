@@ -7,6 +7,8 @@ from astrology.constants import PLANETARY_RAYS, SIGN_LORDS
 # ==============================================================================
 from astrology.core import (
     count_signs as get_sign_count_from_start,
+)
+from astrology.core import (
     get_sign,
     get_time_diff_minutes_precise,
 )
