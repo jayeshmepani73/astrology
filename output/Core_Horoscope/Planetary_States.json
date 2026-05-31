@@ -1,7 +1,7 @@
 {
   "Moon": {
     "lon": 275.6960075043756,
-    "speed_deg_per_day": 12.549224286313864,
+    "speed_deg_per_day": 12.549224286313866,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
@@ -11,7 +11,7 @@
   },
   "Mars": {
     "lon": 137.6444016064649,
-    "speed_deg_per_day": 0.63603099453805,
+    "speed_deg_per_day": 0.6360309945380499,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": true,
@@ -21,7 +21,7 @@
   },
   "Mercury": {
     "lon": 169.14152721260385,
-    "speed_deg_per_day": -0.21200734899619555,
+    "speed_deg_per_day": -0.21200734899619564,
     "is_retrograde": true,
     "is_stationary": false,
     "is_combust": false,
@@ -41,7 +41,7 @@
   },
   "Venus": {
     "lon": 192.52038155138737,
-    "speed_deg_per_day": 0.6756632191296373,
+    "speed_deg_per_day": 0.6756632191296372,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,

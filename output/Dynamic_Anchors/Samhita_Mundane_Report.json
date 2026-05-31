@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-05-26 11:37:04.879666",
+  "timestamp": "2026-05-31 19:05:41.010013",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 12,
+      "kurma_direction": "Central (Madhyade\u015ba)",
+      "nakshatra_idx": 17,
       "hierarchical_affected_regions": {
-        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
-        "national_regions": "Russia (North), Northern China, Mongolia",
-        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
+        "global_regions": "Central parts of continents, Middle East, Central Africa",
+        "national_regions": "Central Asia, Egypt, Iraq, Saudi Arabia",
+        "local_regions": "Central India, Madhya Pradesh, Uttar Pradesh (partial), Delhi-NCR"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -48,7 +48,7 @@
     {
       "planet": "Mars",
       "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 0,
+      "nakshatra_idx": 1,
       "hierarchical_affected_regions": {
         "global_regions": "Southern Hemisphere, South America, Southern Africa",
         "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
@@ -105,7 +105,7 @@
     {
       "planet": "Venus",
       "kurma_direction": "West (Pa\u015bchima)",
-      "nakshatra_idx": 5,
+      "nakshatra_idx": 6,
       "hierarchical_affected_regions": {
         "global_regions": "Western Hemisphere, North America, Western Europe",
         "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "V\u0101yu",
-    "mandala_omens": "Dust storms, violent winds, dim sun",
-    "mandala_effect": "Crop failure, breathing issues, famine",
+    "current_mandala": "Indra",
+    "mandala_omens": "Thunder without rain, rainbow at night",
+    "mandala_effect": "Destruction of elitist structures, harm to leaders",
     "planetary_triggers": [
       "Rahu in Airy Sign",
       "Jupiter in Airy Sign"

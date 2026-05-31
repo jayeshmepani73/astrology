@@ -1,5 +1,4 @@
 # Makefile for Astrology Project
-# Mirroring PHP Composer scripts workflow
 
 .PHONY: help lint lint-fix lint-check pyright test quality
 

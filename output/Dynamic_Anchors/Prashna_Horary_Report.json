@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 4,
-    "prashna_lagna_name": "Simha (Leo)",
-    "chhatra_rashi_idx": 10,
-    "chhatra_rashi_name": "Kumbha (Aquarius)",
+    "prashna_lagna_idx": 7,
+    "prashna_lagna_name": "Vrischika (Scorpio)",
+    "chhatra_rashi_idx": 1,
+    "chhatra_rashi_name": "Vrishabha (Taurus)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -15,33 +15,36 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Left (Ida)",
-    "answer_tendency": "YES \u2014 favorable outcome",
-    "querent_condition": "Querent is calm, question relates to gentle/creative matters",
-    "success_probability": "High for constructive queries"
+    "active_nadi": "Right (Pingala)",
+    "answer_tendency": "YES with effort \u2014 outcome requires action",
+    "querent_condition": "Querent is agitated, question relates to conflict/competition",
+    "success_probability": "High for aggressive/assertive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Simha (Leo)",
-    "moon_sign": "Kanya (Virgo)",
+    "prashna_lagna": "Vrischika (Scorpio)",
+    "moon_sign": "Vrischika (Scorpio)",
     "benefics_in_kendra": [
-      "Mercury"
+      "Moon"
     ],
-    "benefics_in_trikona": [],
+    "benefics_in_trikona": [
+      "Moon"
+    ],
     "malefics_in_dusthana": [
-      "Saturn"
+      "Mars"
     ],
     "lagna_lord_dignity": "Unknown",
     "is_lagna_strong": true,
     "are_malefics_contained": true
   },
   "system_6_prashna_verdict": {
-    "score": 4,
+    "score": 5,
     "max_score": 6,
     "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
       "Malefics contained in Dusthana \u2014 obstacles controlled",
-      "Ida Nadi active \u2014 favorable for gentle queries"
+      "Pingala active \u2014 favorable for assertive queries",
+      "Moon in 1th from Lagna (Kendra) \u2014 strong Prashna chart"
     ]
   },
   "reference_house_meanings": {

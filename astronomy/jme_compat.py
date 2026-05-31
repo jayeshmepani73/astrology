@@ -43,7 +43,7 @@ ffi = _import_jme()
 _jme = ffi.JmeEph()
 _sid_mode = (ffi.JME_SIDEREAL_FAGAN_BRADLEY, 0.0, 0.0)
 
-_DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "ephe" / "de440.bsp"
+_DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "data" / "de440.bsp"
 _JPL_PROBE_JD = 2451545.0
 
 GREG_CAL = ffi.JME_CALENDAR_GREGORIAN
