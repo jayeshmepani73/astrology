@@ -800,3 +800,98 @@ def check_eshapha(p1, p2, planets_lon):
         return True, aspect
 
     return False, None
+
+# -----------------------------------------------------------------------------
+# PANCHANGA & ELECTIONAL UTILS (Ported 1:1)
+# -----------------------------------------------------------------------------
+from typing import Dict, Any
+
+def calculate_transit_moorthy(nak_name: str) -> Dict[str, Any]:
+    """Moorthy classification for transits."""
+    from astrology.enums import Nakshatra
+    normalized = nak_name.replace(" ", "").lower()
+    nak_num = 1
+    for nak in Nakshatra:
+        if nak.name.lower() == normalized:
+            nak_num = int(nak) + 1
+            break
+    mapping = {1: ('Suvarna', 'Excellent', 4), 2: ('Rajata', 'Good', 3), 3: ('Tamra', 'Mixed', 2), 0: ('Lauha', 'Challenging', 1)}
+    name, qual, score = mapping[nak_num % 4]
+    return {'moorthy': name, 'quality': qual, 'score': score}
+
+def calculate_panchaka_dosha(tithi: int, vara: int, nak: int, lagna: int) -> Dict[str, Any]:
+    """Panchaka validation logic."""
+    from astrology.panchanga.electional_evaluator import ElectionalEvaluator
+    v_num = vara + 1
+    total = tithi + v_num + nak + lagna
+    remainder = total % 9
+    info = ElectionalEvaluator.PANCHAKA_TYPES[remainder]
+    has_dosha = remainder in [1, 2, 4, 6, 8]
+    return {
+        'sum': total, 'remainder': remainder, 'panchaka_name': info['name'],
+        'has_dosha': has_dosha, 'is_panchaka_rahita': not has_dosha,
+        'severity': info['severity']
+    }
+
+def calculate_dagdha_tithi(tithi_num: int, moon_sign_idx: int) -> Dict[str, Any]:
+    from astrology.panchanga.electional_evaluator import ElectionalEvaluator
+    is_dagdha = tithi_num in ElectionalEvaluator.DAGDHA_TITHI_MAP.get(moon_sign_idx, [])
+    return {'is_dagdha': is_dagdha, 'has_dosha': is_dagdha, 'severity': 'high' if is_dagdha else 'none'}
+
+def calculate_bhadra_status(moon_sign_idx: int) -> Dict[str, Any]:
+    from astrology.panchanga.electional_evaluator import ElectionalEvaluator
+    abode = 'unknown'
+    if moon_sign_idx in ElectionalEvaluator.BHADRA_ABODES['earth']: abode = 'Earth'
+    elif moon_sign_idx in ElectionalEvaluator.BHADRA_ABODES['heaven']: abode = 'Heaven'
+    elif moon_sign_idx in ElectionalEvaluator.BHADRA_ABODES['underworld']: abode = 'Underworld'
+    return {'abode_name': abode, 'is_auspicious': abode != 'Earth'}
+
+def determine_viddha_tithi(t_num: int, start_jd: float, end_jd: float, sr1: float, sr2: float, prev_end_jd: float) -> Dict[str, Any]:
+    """Logic for Shuddha/Viddha/Kshaya Tithi resolution."""
+    at_sr1 = start_jd <= sr1 < end_jd
+    at_sr2 = start_jd <= sr2 < end_jd
+    pierced = prev_end_jd > sr1
+    if at_sr1 and not pierced: status, obs_jd = 'Shuddha', sr1
+    elif at_sr1: status, obs_jd = 'Viddha', (sr2 if at_sr2 else sr1)
+    elif at_sr2: status, obs_jd = 'Shuddha', sr2
+    else: status, obs_jd = 'Kshaya', sr2
+    return {'status': status, 'observance_jd': obs_jd}
+
+def determine_ekadashi(e_start: float, e_end: float, d_end: float, dv_start: float, sr: float, nsr: float, tradition: str = 'Vaishnava') -> Dict[str, Any]:
+    """Resolves Ekadashi fasting day based on tradition and Vedha."""
+    from astrology.constants import ARUNODAYA_MINUTES
+    arun = sr - (ARUNODAYA_MINUTES / 1440.0)
+    at_sr, at_nsr = (e_start <= sr < e_end), (e_start <= nsr < e_end)
+    res = {'status': '', 'fasting_day': ''}
+    if tradition == 'Vaishnava':
+        dash_at_arun = d_end > arun
+        if at_sr and not dash_at_arun: res.update({'status': 'Shuddha', 'fasting_day': 'Today'})
+        elif dash_at_arun: res.update({'status': 'Viddha', 'fasting_day': 'Tomorrow_Mahadvadashi'})
+        elif at_nsr: res.update({'status': 'Next_Day', 'fasting_day': 'Tomorrow'})
+        else: res.update({'status': 'Unmillani', 'fasting_day': 'Tomorrow_Mahadvadashi'})
+    else: # Smarta
+        dash_at_sr = d_end > sr
+        if at_sr and not dash_at_sr: res.update({'status': 'Shuddha', 'fasting_day': 'Today'})
+        elif at_sr: res.update({'status': 'Viddha', 'fasting_day': 'Today_With_Vedha'})
+        else: res.update({'status': 'Next_Day', 'fasting_day': 'Tomorrow'})
+    return res
+
+def calculate_punya_kaal(name: str, s_jd: float, sr: float, ss: float) -> Dict[str, Any]:
+    """Sankranti Punya Kaal windows."""
+    from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+    cfg = KalaNirnayaEngine.SANKRANTI_PUNYA_KAAL.get(name, {'before': 7, 'after': 7, 'type': 'Punya_Kaal'})
+    start, end = s_jd - (cfg['before'] * 24.0 / 1440.0), s_jd + (cfg['after'] * 24.0 / 1440.0)
+    if not (sr <= s_jd <= ss):
+        if s_jd < sr: start, end = s_jd - (cfg['before'] * 24.0 / 1440.0), sr + (cfg['after'] * 24.0 / 1440.0)
+        else: start, end = s_jd - (cfg['before'] * 24.0 / 1440.0), (sr + 1.0) + (cfg['after'] * 24.0 / 1440.0)
+    return {'start_jd': start, 'end_jd': end, 'type': cfg['type']}
+
+def calculate_abhijit_cancellation(sunrise: float, sunset: float, vara_num: int, current_time: float) -> Dict[str, Any]:
+    day_dur = (sunset - sunrise) * 3600.0
+    muhurta_dur = day_dur / 15.0
+    start = sunrise + (7 * muhurta_dur / 3600.0)
+    end = start + (muhurta_dur / 3600.0)
+    is_in = start <= current_time < end
+    is_wed = vara_num == 3
+    has_power = is_in and not is_wed
+    return {'is_in_abhijit': is_in, 'is_wednesday': is_wed, 'has_cancellation_power': has_power, 'abhijit_start': start, 'abhijit_end': end}

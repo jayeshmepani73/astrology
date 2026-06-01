@@ -1,0 +1,280 @@
+import datetime
+import pytz
+import json
+import os
+from typing import Dict, Any, List, Optional
+from astrology.panchanga.panchang_service import PanchangService
+from astronomy.eclipse_service import EclipseService
+from astrology.enums import CalendarType
+from astrology.core import format_date_time
+
+class OutputGeneratorService:
+    """
+    Output Generator Service.
+    Centralizes all output array building for festivals, eclipses, today's panchang,
+    and combined output. 
+    Ported 1:1 from PHP panchang-core.
+    """
+    
+    def __init__(self, panchang_service: PanchangService, eclipse_service: EclipseService):
+        self.panchang_service = panchang_service
+        self.eclipse_service = eclipse_service
+
+    def _calendar_type(self, calendar_type: Optional[str] = None) -> str:
+        return calendar_type or self.panchang_service.default_calendar_type()
+
+    def generate_festivals(
+        self, year: int, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calendar_type: Optional[str] = None
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        fest_cal = self.panchang_service.get_festival_year_calendar(
+            year=year, lat=lat, lon=lon, tz=tz, elevation=elevation,
+            calculation_at=None, calendar_type=calendar_type
+        )
+        
+        meta = {
+            'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+            'type': 'festivals',
+            'year': year,
+            'calendar_type': calendar_type.lower(),
+            'location': {
+                'city': 'Bhuj',
+                'country': 'IN',
+                'latitude': lat,
+                'longitude': lon,
+                'timezone': tz,
+                'elevation': int(elevation) if elevation == int(elevation) else elevation,
+            },
+        }
+        
+        return {
+            'meta': meta,
+            'festivals': {
+                'title': f'Festivals {year} - All festivals for the entire year',
+                'year': year,
+                'calendar_type': calendar_type.lower(),
+                'festival_day_count': fest_cal['festival_day_count'],
+                'festival_entry_count': fest_cal['festival_entry_count'],
+                'total_festivals': self.panchang_service.festival_service.get_festival_count(),
+                'by_date': fest_cal['by_date'],
+                'flat': fest_cal['flat'],
+            }
+        }
+
+    def generate_eclipses(self, start_year: int, end_year: int, lat: float, lon: float, tz: str) -> Dict[str, Any]:
+        by_year = {}
+        flat = []
+        for year in range(start_year, end_year + 1):
+            events = self.eclipse_service.get_eclipses_for_year(year, lat, lon, tz)
+            by_year[str(year)] = events
+            flat.extend(events)
+            
+        return {
+            'meta': {
+                'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+                'type': 'eclipses',
+                'from_year': start_year,
+                'to_year': end_year,
+                'location': {
+                    'latitude': lat,
+                    'longitude': lon,
+                    'timezone': tz,
+                },
+            },
+            'eclipses': {
+                'title': f'Eclipses {start_year}-{end_year} - All eclipses for {end_year - start_year + 1} years',
+                'from_year': start_year,
+                'to_year': end_year,
+                'total_eclipse_count': len(flat),
+                'by_year': by_year,
+                'flat': flat,
+            }
+        }
+
+    def generate_today_panchang(
+        self, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calendar_type: Optional[str] = None,
+        current_at: Optional[datetime.datetime] = None,
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        now = current_at or datetime.datetime.now(pytz.timezone(tz))
+        if now.tzinfo is None:
+            now = pytz.timezone(tz).localize(now)
+        else:
+            now = now.astimezone(pytz.timezone(tz))
+        today_date = now.date()
+        
+        today_details = self.panchang_service.get_day_details(
+            date=today_date, lat=lat, lon=lon, tz=tz, elevation=elevation,
+            calculation_at=now, calendar_type=calendar_type
+        )
+        today_details = dict(today_details)
+        festival_calendar = self.panchang_service.get_festival_year_calendar(
+            today_date.year, lat, lon, tz, elevation, None, calendar_type
+        )
+        festival_date = self._effective_panchang_date(today_details, today_date)
+        if festival_date.year != today_date.year:
+            festival_calendar = self.panchang_service.get_festival_year_calendar(
+                festival_date.year, lat, lon, tz, elevation, None, calendar_type
+            )
+        festivals_for_today = festival_calendar['by_date'].get(festival_date.isoformat(), [])
+        if festival_date != today_date:
+            festivals_for_today = json.loads(json.dumps(festivals_for_today, ensure_ascii=False))
+            for festival in festivals_for_today:
+                resolution = festival.get('resolution')
+                if isinstance(resolution, dict):
+                    resolution['standard_date'] = today_date.isoformat()
+                    resolution['observance_date'] = today_date.isoformat()
+        today_details['Festivals'] = festivals_for_today
+        if isinstance(today_details.get('Resolution_Context'), dict):
+            for key in ('moonrise_jd', 'moonset_jd', 'nakshatra_end_jd', 'nakshatra_index', 'nakshatra_start_jd', 'tithi_intervals'):
+                today_details['Resolution_Context'].pop(key, None)
+        for key in self._today_detail_excluded_keys():
+            today_details.pop(key, None)
+        
+        muhurta_eval = self.panchang_service.get_daily_muhurta_evaluation(
+            date=today_date, lat=lat, lon=lon, tz=tz, current_at=now, elevation=elevation
+        )
+        
+        return {
+            'meta': {
+                'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+                'type': 'today_panchang',
+                'calendar_type': calendar_type.lower(),
+                'location': {
+                    'city': 'Bhuj',
+                    'country': 'IN',
+                    'latitude': lat,
+                    'longitude': lon,
+                    'timezone': tz,
+                    'elevation': int(elevation) if elevation == int(elevation) else elevation,
+                },
+            },
+            'today': {
+                'title': "Today's Complete Details - Every single data point from the package",
+                'input_now': now.isoformat(),
+                'date': today_date.isoformat(),
+                'details': today_details,
+            },
+            'muhurta_evaluation': {
+                'scope': 'transit_only',
+                'notes': [
+                    'No natal or person-specific inputs are used.',
+                    'Evaluation is derived only from current Panchang and transit state for the configured location/time.',
+                ],
+                **muhurta_eval
+            }
+        }
+
+    def generate_month_calendar(
+        self, year: int, month: int, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calendar_type: Optional[str] = None
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        cal = self.panchang_service.get_month_calendar(year, month, lat, lon, tz, elevation, cal_type=calendar_type)
+        
+        return {
+            'meta': {
+                'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+                'year': year,
+                'month': month,
+                'calendar_type': calendar_type.lower(),
+                'location': {
+                    'latitude': lat,
+                    'longitude': lon,
+                    'timezone': tz,
+                },
+            },
+            'calendar': cal
+        }
+
+    def generate_all(
+        self, festival_year: int, eclipse_start_year: int, eclipse_end_year: int,
+        lat: float, lon: float, tz: str, elevation: float = 0.0, calendar_type: Optional[str] = None
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        output = {}
+        
+        fest_out = self.generate_festivals(festival_year, lat, lon, tz, elevation, calendar_type)
+        output[f'festivals_{festival_year}'] = {
+            'title': f'Festivals {festival_year} - All festivals for the entire year',
+            **fest_out['festivals']
+        }
+        
+        ecl_out = self.generate_eclipses(eclipse_start_year, eclipse_end_year, lat, lon, tz)
+        output[f'eclipses_{eclipse_start_year}_{eclipse_end_year}'] = {
+            'title': f'Eclipses {eclipse_start_year}-{eclipse_end_year} - All eclipses for {eclipse_end_year - eclipse_start_year + 1} years',
+            **ecl_out['eclipses']
+        }
+        
+        today_out = self.generate_today_panchang(lat, lon, tz, elevation, calendar_type)
+        output['todays_complete_details'] = today_out['today']
+        output['muhurta_evaluation'] = today_out['muhurta_evaluation']
+        
+        return output
+
+    def _build_meta(self, type_str, tz, lat, lon, elev=0.0, cal_type=None, **kwargs):
+        cal_type = self._calendar_type(cal_type)
+        meta = {
+            'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+            'type': type_str,
+            'location': {
+                'latitude': lat,
+                'longitude': lon,
+                'timezone': tz,
+            }
+        }
+        if type_str != 'eclipses':
+            meta['calendar_type'] = cal_type.lower()
+            meta['location']['elevation'] = elev
+            
+        meta.update(kwargs)
+        return meta
+
+    def _today_detail_excluded_keys(self) -> List[str]:
+        return [
+            'Chogadiya_Table',
+            'Daylight_Fivefold',
+            'Hora_Table',
+            'Karana_Windows',
+            'Moon_Sign',
+            'Moon_Sign_Index',
+            'Moonrise',
+            'Moonrise_Date',
+            'Moonrise_ISO',
+            'Moonrise_iso',
+            'Moonset',
+            'Moonset_Date',
+            'Moonset_Day_Relation',
+            'Moonset_ISO',
+            'Moonset_iso',
+            'Nakshatra_Padas',
+            'Nakshatra_Windows',
+            'Sun_Sign',
+            'Sun_Sign_Index',
+            'Tithi_Windows',
+            'Yoga_Windows',
+        ]
+
+    def _effective_panchang_date(self, details: Dict[str, Any], fallback: datetime.date) -> datetime.date:
+        sunrise = details.get('Sunrise_iso') or details.get('sunrise_dt')
+        if isinstance(sunrise, str):
+            for fmt in ('%d/%m/%Y %I:%M:%S %p',):
+                try:
+                    return datetime.datetime.strptime(sunrise, fmt).date()
+                except ValueError:
+                    pass
+            try:
+                return datetime.datetime.fromisoformat(sunrise).date()
+            except ValueError:
+                pass
+        return fallback
+
+    def save_output(self, data: Dict[str, Any], filename: str, amanta: bool = True):
+        folder = "output/panchanga"
+        os.makedirs(folder, exist_ok=True)
+        path = os.path.join(folder, filename)
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(data, f, indent=4, ensure_ascii=False)
+        print(f"Saved: {path}")

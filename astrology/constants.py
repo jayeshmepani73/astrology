@@ -430,11 +430,10 @@ JME_PLANET_IDS = {
 CHARA_KARANAS = ["Bava", "Balava", "Kaulava", "Taitila", "Gara", "Vanija", "Vishti"]
 
 STHIRA_KARANAS = {
-    1: "Kimstughna",
-    57: "Shakuni",
-    58: "Chatushpada",
-    59: "Naga",
-    60: "Kimstughna",
+    1: "Kintughna",
+    58: "Shakuni",
+    59: "Chatushpada",
+    60: "Naga",
 }
 
 # ==============================================================================
@@ -1057,7 +1056,7 @@ YOGA_NAMES = [
     "Vajra",
     "Siddhi",
     "Vyatipata",
-    "Variyan",
+    "Variyana",
     "Parigha",
     "Shiva",
     "Siddha",
@@ -6205,7 +6204,7 @@ AMSHA_RESULTS = {
 
 # 27 Nakshatras for Rksha/Nakshatra calculation
 NAKSHATRA_NAMES = [
-    "Ashvini",
+    "Ashwini",
     "Bharani",
     "Krittika",
     "Rohini",
@@ -6219,7 +6218,7 @@ NAKSHATRA_NAMES = [
     "Uttara Phalguni",
     "Hasta",
     "Chitra",
-    "Svati",
+    "Swati",
     "Vishakha",
     "Anuradha",
     "Jyeshtha",
@@ -6227,7 +6226,7 @@ NAKSHATRA_NAMES = [
     "Purva Ashadha",
     "Uttara Ashadha",
     "Shravana",
-    "Dhanishtha",
+    "Dhanishta",
     "Shatabhisha",
     "Purva Bhadrapada",
     "Uttara Bhadrapada",
@@ -6594,4 +6593,39 @@ D60_KARMA_DEITIES = {
         "name": "Indurekha",
         "meaning": "Crescent Moon. A subtle, almost unnoticed passing in the quiet hours of the early dawn.",
     },
+}
+
+# ===== PANCHANGA & FESTIVAL SCORING CONSTANTS =====
+SCORE_TITHI_AT_KARMAKALA = 1000
+SCORE_TITHI_DURING_DAY = 750
+SCORE_TITHI_DURING_NIGHT = 250
+SCORE_TITHI_AT_SUNRISE = 500
+SCORE_TITHI_END_AT_SUNRISE = 100
+SCORE_WEEKDAY_MATCH = 300
+SCORE_NAKSHATRA_MATCH = 400
+SCORE_VRIDDHI_FIRST_DAY = 50
+SCORE_KSHAYA_PENALTY = -100
+
+GHATIKA_IN_MINUTES = 24
+PALA_IN_SECONDS = 24
+SECONDS_PER_HOUR = 3600.0
+
+PRADOSHA_MINUTES = 144  # 2.4 hours (1/5th of 12 hour night)
+ARUNODAYA_MINUTES = 96  # 1 hour 36 minutes before sunrise
+
+UNIVERSAL_BAD_TITHIS = [4, 9, 14] # Rikta
+
+VARA_TITHI_YOGAS = {
+    "Mrityu": {
+        "Sunday": 1, "Monday": 6, "Tuesday": 11,
+        "Wednesday": 2, "Thursday": 7, "Friday": 12, "Saturday": 3
+    },
+    "Dagdha": {
+        "Sunday": 12, "Monday": 11, "Tuesday": 5,
+        "Wednesday": 3, "Thursday": 6, "Friday": 8, "Saturday": 9
+    },
+    "Visha": {
+        "Sunday": 4, "Monday": 6, "Tuesday": 7,
+        "Wednesday": 2, "Thursday": 8, "Friday": 9, "Saturday": 7
+    }
 }

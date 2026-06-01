@@ -24,6 +24,9 @@ jme.set_sid_mode(jme.SIDM_LAHIRI)
 AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 AYANAMSA = "LAHIRI"
 
+# Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".
+PANCHANGA_CALENDAR_TYPE = "Amanta"
+
 print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")
 print(f"AYANAMSA: {AYANAMSA}")
 

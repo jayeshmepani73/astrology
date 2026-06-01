@@ -1,0 +1,3459 @@
+{
+    "meta": {
+        "generated_at": "2026-06-01T02:33:49.171971+00:00",
+        "type": "today_panchang",
+        "calendar_type": "amanta",
+        "location": {
+            "city": "Bhuj",
+            "country": "IN",
+            "latitude": 23.25,
+            "longitude": 69.666667,
+            "timezone": "Asia/Kolkata",
+            "elevation": 0
+        }
+    },
+    "today": {
+        "title": "Today's Complete Details - Every single data point from the package",
+        "input_now": "2026-06-01T08:03:16.144366+05:30",
+        "date": "2026-06-01",
+        "details": {
+            "Display_Settings": {
+                "measurement_system": "indian_metric",
+                "date_time_format": "indian_12h",
+                "time_notation": "12h",
+                "coordinate_format": "decimal",
+                "angle_unit": "degree",
+                "duration_format": "mixed",
+                "timezone": "Asia/Kolkata"
+            },
+            "Units": {
+                "Ayanamsa_Degree": "degree",
+                "Ayanamsa_JD": "julian_day",
+                "sun_sunrise_lon": "degree",
+                "moon_sunrise_lon": "degree",
+                "Hora.hora_duration_seconds": "second",
+                "Hora.hora_duration_minutes": "minute",
+                "Chogadiya.division_duration_minutes": "minute",
+                "Rahu_Kaal_Gulika_Yamaganda.Rahu_Kaal.duration_min": "minute",
+                "Rahu_Kaal_Gulika_Yamaganda.Gulika.duration_min": "minute",
+                "Rahu_Kaal_Gulika_Yamaganda.Yamaganda.duration_min": "minute",
+                "Abhijit_Muhurta.muhurta_duration_minutes": "minute",
+                "Day_Types.civil_day_length_seconds": "second",
+                "Day_Types.mean_solar_day_seconds": "second",
+                "Day_Types.apparent_solar_day_seconds": "second",
+                "Dharma_Sindhu.Punya_Kaal.duration_minutes": "minute",
+                "Dharma_Sindhu.Punya_Kaal.duration_ghatikas": "ghatika",
+                "Dharma_Sindhu.Punya_Kaal.sankranti_jd": "julian_day",
+                "Dharma_Sindhu.Punya_Kaal.punya_kaal_start_jd": "julian_day",
+                "Dharma_Sindhu.Punya_Kaal.punya_kaal_end_jd": "julian_day",
+                "Prahara.duration_seconds": "second",
+                "Prahara.duration_hours": "hour",
+                "Daylight_Fivefold_Division.duration_seconds": "second",
+                "Daylight_Fivefold_Division.duration_hours": "hour",
+                "Brahma_Muhurta.duration_minutes": "minute",
+                "Brahma_Muhurta.duration_seconds": "second",
+                "Dur_Muhurta.duration_seconds": "second",
+                "Nishita_Muhurta.muhurta_duration_seconds": "second",
+                "Nishita_Muhurta.muhurta_duration_minutes": "minute",
+                "Vijaya_Muhurta.muhurta_duration_seconds": "second",
+                "Vijaya_Muhurta.muhurta_duration_minutes": "minute",
+                "Godhuli_Muhurta.duration_seconds": "second",
+                "Godhuli_Muhurta.duration_minutes": "minute",
+                "Sandhya.Pratah_Sandhya.duration_seconds": "second",
+                "Sandhya.Pratah_Sandhya.duration_minutes": "minute",
+                "Sandhya.Madhyahna_Sandhya.duration_seconds": "second",
+                "Sandhya.Madhyahna_Sandhya.duration_minutes": "minute",
+                "Sandhya.Sayahna_Sandhya.duration_seconds": "second",
+                "Sandhya.Sayahna_Sandhya.duration_minutes": "minute",
+                "Gowri_Panchangam.division_duration_seconds": "second",
+                "Gowri_Panchangam.division_duration_minutes": "minute",
+                "Kala_Vela.division_duration_seconds": "second",
+                "Kala_Vela.division_duration_minutes": "minute",
+                "Varjyam.duration_minutes": "minute",
+                "Amrita_Kaal.duration_minutes": "minute",
+                "Pradosha_Kaal.duration_minutes": "minute",
+                "Lagna.lagna_longitude_nirayana": "degree",
+                "Lagna.lagna_longitude_sayana": "degree",
+                "Lagna.degree_in_sign": "degree",
+                "Lagna.ayanamsa_applied": "degree"
+            },
+            "Tithi": {
+                "index": 16,
+                "name": "Krishna Pratipada",
+                "paksha": "Krishna",
+                "paksha_name": "Krishna Paksha (waning)",
+                "fraction_left": 0.3989526796409256
+            },
+            "Tithi_At_Sunrise": {
+                "index": 16,
+                "name": "Krishna Pratipada",
+                "paksha": "Krishna",
+                "paksha_name": "Krishna Paksha (waning)",
+                "fraction_left": 0.3989526796409256
+            },
+            "Current_Tithi_At_Input_Now": {
+                "index": 16,
+                "name": "Krishna Pratipada",
+                "paksha": "Krishna",
+                "paksha_name": "Krishna Paksha (waning)",
+                "fraction_left": 0.3238167251256433
+            },
+            "Vara": {
+                "index": 1,
+                "name": "Monday"
+            },
+            "Nakshatra": {
+                "name": "Jyeshtha",
+                "pada": 3,
+                "lord": "Mercury"
+            },
+            "Nakshatra_At_Sunrise": {
+                "name": "Jyeshtha",
+                "pada": 3,
+                "lord": "Mercury"
+            },
+            "Current_Nakshatra_At_Input_Now": {
+                "name": "Jyeshtha",
+                "pada": 3,
+                "lord": "Mercury"
+            },
+            "Yoga": {
+                "index": 21,
+                "name": "Siddha"
+            },
+            "Current_Yoga_At_Input_Now": {
+                "index": 22,
+                "name": "Sadhya"
+            },
+            "Karana": {
+                "name": "Kaulava",
+                "index": 32
+            },
+            "Karana_At_Sunrise": {
+                "name": "Kaulava",
+                "index": 32
+            },
+            "Current_Karana_At_Input_Now": {
+                "name": "Kaulava",
+                "index": 32
+            },
+            "Is_Vishti_Karana": false,
+            "Sunrise": "06:04:19 AM",
+            "Sunset": "07:34:11 PM",
+            "Ishtkaal": "04:57:22",
+            "Ishtkaal_iso": "01/06/2026 08:03:16 AM",
+            "sun_sunrise_lon": 46.32961184881364,
+            "moon_sunrise_lon": 233.54217969312253,
+            "sunrise_hm": [
+                6,
+                4
+            ],
+            "sunrise_dt": "01/06/2026 06:04:19 AM",
+            "Ayanamsa": "LAHIRI (Chitra Paksha)",
+            "Ayanamsa_Degree": 24.226013465587794,
+            "Ayanamsa_JD": 2461192.6064351853,
+            "Hindu_Calendar": {
+                "Month_Amanta": "Jyeshtha (Adhika)",
+                "Month_Amanta_En": "Jyeshtha (Adhika)",
+                "Month_Purnimanta": "Ashadha",
+                "Month_Purnimanta_En": "Ashadha",
+                "Amanta_Index": 2,
+                "Purnimanta_Index": 3,
+                "Is_Adhika": true,
+                "Is_Kshaya": false,
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Gujarati_Samvat": 2082,
+                "Kali_Samvat": 5127,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_North": "Siddharthi",
+                "Ritu": "Grishma",
+                "Ayana": "Uttarayana",
+                "Calendar_Type": "amanta"
+            },
+            "Panchanga": {
+                "Tithi": {
+                    "index": 16,
+                    "name": "Krishna Pratipada",
+                    "paksha": "Krishna",
+                    "paksha_name": "Krishna Paksha (waning)",
+                    "fraction_left": 0.3989526796409256
+                },
+                "Tithi_At_Sunrise": {
+                    "index": 16,
+                    "name": "Krishna Pratipada",
+                    "paksha": "Krishna",
+                    "paksha_name": "Krishna Paksha (waning)",
+                    "fraction_left": 0.3989526796409256
+                },
+                "Current_Tithi_At_Input_Now": {
+                    "index": 16,
+                    "name": "Krishna Pratipada",
+                    "paksha": "Krishna",
+                    "paksha_name": "Krishna Paksha (waning)",
+                    "fraction_left": 0.3238167251256433
+                },
+                "Vara": {
+                    "index": 1,
+                    "name": "Monday"
+                },
+                "Nakshatra": {
+                    "name": "Jyeshtha",
+                    "pada": 3,
+                    "lord": "Mercury"
+                },
+                "Nakshatra_At_Sunrise": {
+                    "name": "Jyeshtha",
+                    "pada": 3,
+                    "lord": "Mercury"
+                },
+                "Current_Nakshatra_At_Input_Now": {
+                    "name": "Jyeshtha",
+                    "pada": 3,
+                    "lord": "Mercury"
+                },
+                "Yoga": {
+                    "index": 21,
+                    "name": "Siddha"
+                },
+                "Current_Yoga_At_Input_Now": {
+                    "index": 22,
+                    "name": "Sadhya"
+                },
+                "Karana": {
+                    "name": "Kaulava",
+                    "index": 32
+                },
+                "Karana_At_Sunrise": {
+                    "name": "Kaulava",
+                    "index": 32
+                },
+                "Current_Karana_At_Input_Now": {
+                    "name": "Kaulava",
+                    "index": 32
+                },
+                "Sunrise": {
+                    "jd": 2461192.5238310187,
+                    "iso": "01/06/2026 06:04:19 AM",
+                    "display": "06:04:19 AM",
+                    "timestamp": 1780274059,
+                    "display_iso": "01/06/2026 06:04:19 AM"
+                },
+                "Sunset": {
+                    "jd": 2461193.086238426,
+                    "iso": "01/06/2026 07:34:11 PM",
+                    "display": "07:34:11 PM",
+                    "timestamp": 1780322651,
+                    "display_iso": "01/06/2026 07:34:11 PM"
+                },
+                "Moonrise": {
+                    "jd": 2461193.1322916667,
+                    "iso": "01/06/2026 08:40:30 PM",
+                    "display": "08:40:30 PM",
+                    "timestamp": 1780326630,
+                    "display_iso": "01/06/2026 08:40:30 PM"
+                },
+                "Moonset": {
+                    "jd": 2461193.5750694443,
+                    "iso": "02/06/2026 07:18:06 AM",
+                    "display": "07:18:06 AM",
+                    "timestamp": 1780364886,
+                    "display_iso": "01/06/2026 07:18:06 AM"
+                },
+                "Ishtkaal": "04:57:22",
+                "Ishtkaal_iso": "01/06/2026 08:03:16 AM",
+                "sun_sunrise_lon": 46.32961184881364,
+                "moon_sunrise_lon": 233.54217969312253,
+                "sunrise_hm": [
+                    6,
+                    4
+                ],
+                "sunrise_dt": "01/06/2026 06:04:19 AM",
+                "tithi_start_dt": "31/05/2026 02:13:37 PM",
+                "tithi_end_dt": "01/06/2026 04:36:05 PM",
+                "nakshatra_end_dt": "01/06/2026 07:07:46 PM",
+                "yoga_end_dt": "01/06/2026 06:18:42 AM",
+                "karana_end_dt": "01/06/2026 04:36:05 PM"
+            },
+            "Transitions": {
+                "tithi": {
+                    "current": "Krishna Pratipada",
+                    "windows": [
+                        {
+                            "name": "Krishna Pratipada",
+                            "type": "tithi",
+                            "start_jd": 2461191.863628136,
+                            "end_jd": 2461192.962560839,
+                            "start_iso": "31/05/2026 02:13:37 PM",
+                            "end_iso": "01/06/2026 04:36:05 PM"
+                        },
+                        {
+                            "name": "Krishna Dwitiya",
+                            "type": "tithi",
+                            "start_jd": 2461192.962560839,
+                            "end_jd": 2461194.0625797724,
+                            "start_iso": "01/06/2026 04:36:05 PM",
+                            "end_iso": "02/06/2026 07:00:06 PM"
+                        }
+                    ],
+                    "current_at_sunrise": "Krishna Pratipada",
+                    "current_at_input_now": "Krishna Pratipada"
+                },
+                "nakshatra": {
+                    "current": "Jyeshtha",
+                    "windows": [
+                        {
+                            "name": "Jyeshtha",
+                            "type": "nakshatra",
+                            "start_jd": 2461191.945175127,
+                            "end_jd": 2461193.067897738,
+                            "start_iso": "31/05/2026 04:11:03 PM",
+                            "end_iso": "01/06/2026 07:07:46 PM"
+                        },
+                        {
+                            "name": "Mula",
+                            "type": "nakshatra",
+                            "start_jd": 2461193.067897738,
+                            "end_jd": 2461194.191384387,
+                            "start_iso": "01/06/2026 07:07:46 PM",
+                            "end_iso": "02/06/2026 10:05:35 PM"
+                        }
+                    ],
+                    "padas": [
+                        {
+                            "name": "Jyeshtha Pada 3",
+                            "type": "pada",
+                            "start_jd": 2461192.506243095,
+                            "end_jd": 2461192.7870199922,
+                            "start_iso": "01/06/2026 05:38:59 AM",
+                            "end_iso": "01/06/2026 12:23:18 PM"
+                        },
+                        {
+                            "name": "Jyeshtha Pada 4",
+                            "type": "pada",
+                            "start_jd": 2461192.7870199922,
+                            "end_jd": 2461193.067897738,
+                            "start_iso": "01/06/2026 12:23:18 PM",
+                            "end_iso": "01/06/2026 07:07:46 PM"
+                        },
+                        {
+                            "name": "Mula Pada 1",
+                            "type": "pada",
+                            "start_jd": 2461193.067897738,
+                            "end_jd": 2461193.348827469,
+                            "start_iso": "01/06/2026 07:07:46 PM",
+                            "end_iso": "02/06/2026 01:52:18 AM"
+                        },
+                        {
+                            "name": "Mula Pada 2",
+                            "type": "pada",
+                            "start_jd": 2461193.348827469,
+                            "end_jd": 2461193.6297568018,
+                            "start_iso": "02/06/2026 01:52:18 AM",
+                            "end_iso": "02/06/2026 08:36:50 AM"
+                        }
+                    ],
+                    "current_at_sunrise": "Jyeshtha",
+                    "current_at_input_now": "Jyeshtha"
+                },
+                "yoga": {
+                    "current": "Sadhya",
+                    "windows": [
+                        {
+                            "name": "Siddha",
+                            "type": "yoga",
+                            "start_jd": 2461191.4960307283,
+                            "end_jd": 2461192.533822016,
+                            "start_iso": "31/05/2026 05:24:17 AM",
+                            "end_iso": "01/06/2026 06:18:42 AM"
+                        },
+                        {
+                            "name": "Sadhya",
+                            "type": "yoga",
+                            "start_jd": 2461192.533822016,
+                            "end_jd": 2461193.5734115774,
+                            "start_iso": "01/06/2026 06:18:42 AM",
+                            "end_iso": "02/06/2026 07:15:42 AM"
+                        }
+                    ],
+                    "current_at_sunrise": "Siddha",
+                    "current_at_input_now": "Sadhya"
+                },
+                "karana": {
+                    "current": "Kaulava",
+                    "windows": [
+                        {
+                            "name": "Kaulava",
+                            "type": "karana",
+                            "start_jd": 2461192.412761962,
+                            "end_jd": 2461192.962560839,
+                            "start_iso": "01/06/2026 03:24:22 AM",
+                            "end_iso": "01/06/2026 04:36:05 PM"
+                        },
+                        {
+                            "name": "Taitila",
+                            "type": "karana",
+                            "start_jd": 2461192.962560839,
+                            "end_jd": 2461193.512644355,
+                            "start_iso": "01/06/2026 04:36:05 PM",
+                            "end_iso": "02/06/2026 05:48:12 AM"
+                        },
+                        {
+                            "name": "Gara",
+                            "type": "karana",
+                            "start_jd": 2461193.512644355,
+                            "end_jd": 2461194.0625797724,
+                            "start_iso": "02/06/2026 05:48:12 AM",
+                            "end_iso": "02/06/2026 07:00:06 PM"
+                        }
+                    ],
+                    "current_at_sunrise": "Kaulava",
+                    "current_at_input_now": "Kaulava"
+                },
+                "moon_sign": {
+                    "current": "Vrischika",
+                    "transitions": [
+                        {
+                            "from": "Vrischika",
+                            "to": "Dhanu",
+                            "at_jd": 2461193.067897738,
+                            "at_iso": "01/06/2026 07:07:46 PM"
+                        }
+                    ],
+                    "current_at_sunrise": "Vrischika",
+                    "current_at_input_now": "Vrischika"
+                },
+                "sun_sign": {
+                    "current": "Vrishabha",
+                    "current_at_sunrise": "Vrishabha",
+                    "current_at_input_now": "Vrishabha",
+                    "sankranti_today": false,
+                    "next_sign": null
+                }
+            },
+            "Resolution_Context": {
+                "sunrise_jd": 2461192.5238310187,
+                "sunset_jd": 2461193.086238426,
+                "next_sunrise_jd": 2461193.523738426,
+                "next_sunrise_iso": "02/06/2026 06:04:11 AM",
+                "tithi_index_abs": 16,
+                "tithi_index_phase": 1,
+                "paksha": "Krishna",
+                "sunrise_iso": "01/06/2026 06:04:19 AM",
+                "sunset_iso": "01/06/2026 07:34:11 PM",
+                "prev_tithi_end_jd": 2461191.863628136,
+                "tithi_start_jd": 2461191.863628136,
+                "tithi_end_jd": 2461192.962560839,
+                "sankranti_rashi": null
+            },
+            "Special_Yogas": {
+                "sarvartha_siddhi": {
+                    "name": "Sarvartha Siddhi Yoga",
+                    "name_key": "Sarvartha Siddhi Yoga",
+                    "basis": "weekday_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "amrit_siddhi": {
+                    "name": "Amrit Siddhi Yoga",
+                    "name_key": "Amrit Siddhi Yoga",
+                    "basis": "weekday_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "ravi_pushya": {
+                    "name": "Ravi Pushya Yoga",
+                    "name_key": "Ravi Pushya Yoga",
+                    "basis": "weekday_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "guru_pushya": {
+                    "name": "Guru Pushya Yoga",
+                    "name_key": "Guru Pushya Yoga",
+                    "basis": "weekday_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "dwipushkar": {
+                    "name": "Dwipushkar Yoga",
+                    "name_key": "Dwipushkar Yoga",
+                    "basis": "weekday_tithi_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "tripushkar": {
+                    "name": "Tripushkar Yoga",
+                    "name_key": "Tripushkar Yoga",
+                    "basis": "weekday_tithi_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "ganda_mula": {
+                    "name": "Ganda Mula",
+                    "name_key": "Ganda Mula",
+                    "basis": "nakshatra",
+                    "is_present": true,
+                    "window_count": 2,
+                    "windows": [
+                        {
+                            "start_jd": 2461191.945175127,
+                            "end_jd": 2461193.067897738,
+                            "start": "31/05/2026 04:11:03 PM",
+                            "end": "01/06/2026 07:07:46 PM",
+                            "nakshatra": "Jyeshtha"
+                        },
+                        {
+                            "start_jd": 2461193.067897738,
+                            "end_jd": 2461194.191384387,
+                            "start": "01/06/2026 07:07:46 PM",
+                            "end": "02/06/2026 10:05:35 PM",
+                            "nakshatra": "Mula"
+                        }
+                    ]
+                },
+                "vinchhudo": {
+                    "name": "Vinchhudo",
+                    "name_key": "Vinchhudo",
+                    "basis": "moon_sign",
+                    "is_present": true,
+                    "window_count": 1,
+                    "windows": [
+                        {
+                            "start_jd": 2461192.5238310187,
+                            "end_jd": 2461193.067897738,
+                            "start": "01/06/2026 06:04:19 AM",
+                            "end": "01/06/2026 07:07:46 PM",
+                            "moon_sign": "Vrischika"
+                        }
+                    ]
+                },
+                "ravi_yoga": {
+                    "name": "Ravi Yoga",
+                    "name_key": "Ravi Yoga",
+                    "basis": "sun_moon_nakshatra_distance",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "aadal": {
+                    "name": "Aadal Yoga",
+                    "name_key": "Aadal Yoga",
+                    "basis": "sun_moon_nakshatra_count_with_abhijit",
+                    "is_present": true,
+                    "window_count": 1,
+                    "windows": [
+                        {
+                            "start_jd": 2461193.067897738,
+                            "end_jd": 2461193.523738426,
+                            "start": "01/06/2026 07:07:46 PM",
+                            "end": "02/06/2026 06:04:11 AM",
+                            "nakshatra": "Mula",
+                            "sun_nakshatra": "Rohini",
+                            "count_with_abhijit": 16,
+                            "classification": "Aadal"
+                        }
+                    ]
+                },
+                "vidaal": {
+                    "name": "Vidaal Yoga",
+                    "name_key": "Vidaal Yoga",
+                    "basis": "sun_moon_nakshatra_count_with_abhijit",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "jwalamukhi": {
+                    "name": "Jwalamukhi Yoga",
+                    "name_key": "Jwalamukhi Yoga",
+                    "basis": "tithi_nakshatra",
+                    "is_present": false,
+                    "window_count": 0,
+                    "windows": []
+                },
+                "summary": {
+                    "active_yoga_keys": [
+                        "ganda_mula",
+                        "vinchhudo",
+                        "aadal"
+                    ],
+                    "sunrise_tithi": "Krishna Pratipada",
+                    "weekday": "Monday",
+                    "date": "2026-06-01"
+                }
+            },
+            "Bhadra": [],
+            "Dharma_Sindhu": {
+                "Shiva_Vaasa": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "valid_until": "01/06/2026 04:36:05 PM",
+                    "valid_until_jd": 2461192.962560839,
+                    "method_1": {
+                        "index": 1,
+                        "state": "In Cemetery",
+                        "state_key": "In Cemetery",
+                        "effect": "Death / severe inauspiciousness",
+                        "effect_key": "Death / severe inauspiciousness"
+                    },
+                    "method_2": {
+                        "index": 2,
+                        "state": "With Gowri",
+                        "state_key": "With Gowri",
+                        "effect": "Happiness and wealth",
+                        "effect_key": "Happiness and wealth"
+                    },
+                    "calculated_for": "input_now",
+                    "input_now_iso": "01/06/2026 08:03:16 AM",
+                    "at_sunrise": {
+                        "tithi_number": 16,
+                        "tithi_name": "Krishna Pratipada",
+                        "valid_until": "01/06/2026 04:36:05 PM",
+                        "valid_until_jd": 2461192.962560839,
+                        "method_1": {
+                            "index": 1,
+                            "state": "In Cemetery",
+                            "state_key": "In Cemetery",
+                            "effect": "Death / severe inauspiciousness",
+                            "effect_key": "Death / severe inauspiciousness"
+                        },
+                        "method_2": {
+                            "index": 2,
+                            "state": "With Gowri",
+                            "state_key": "With Gowri",
+                            "effect": "Happiness and wealth",
+                            "effect_key": "Happiness and wealth"
+                        },
+                        "calculated_for": "sunrise",
+                        "sunrise_iso": "01/06/2026 06:04:19 AM"
+                    }
+                },
+                "Agni_Vaasa": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "weekday": "Monday",
+                    "index": 1,
+                    "state": "Prithvi (Earth)",
+                    "state_key": "Prithvi (Earth)",
+                    "effect": "Bestows comfort",
+                    "effect_key": "Bestows comfort",
+                    "valid_until": "01/06/2026 04:36:05 PM",
+                    "valid_until_jd": 2461192.962560839,
+                    "calculated_for": "input_now",
+                    "input_now_iso": "01/06/2026 08:03:16 AM",
+                    "at_sunrise": {
+                        "tithi_number": 16,
+                        "tithi_name": "Krishna Pratipada",
+                        "weekday": "Monday",
+                        "index": 1,
+                        "state": "Prithvi (Earth)",
+                        "state_key": "Prithvi (Earth)",
+                        "effect": "Bestows comfort",
+                        "effect_key": "Bestows comfort",
+                        "valid_until": "01/06/2026 04:36:05 PM",
+                        "valid_until_jd": 2461192.962560839,
+                        "calculated_for": "sunrise",
+                        "sunrise_iso": "01/06/2026 06:04:19 AM"
+                    }
+                },
+                "Yogini_Vaasa": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "direction_index": 0,
+                    "direction": "East",
+                    "direction_key": "East",
+                    "calculated_for": "input_now",
+                    "input_now_iso": "01/06/2026 08:03:16 AM",
+                    "at_sunrise": {
+                        "tithi_number": 16,
+                        "tithi_name": "Krishna Pratipada",
+                        "direction_index": 0,
+                        "direction": "East",
+                        "direction_key": "East",
+                        "calculated_for": "sunrise",
+                        "sunrise_iso": "01/06/2026 06:04:19 AM"
+                    }
+                }
+            },
+            "Brahma_Muhurta": {
+                "source": "Night divided into 15 Muhurtas; Brahma Muhurta is the penultimate night Muhurta before sunrise",
+                "calculation_convention": "dynamic_night_muhurta",
+                "calculation_convention_label": "Dynamic night Muhurta convention",
+                "previous_sunset_iso": "31/05/2026 07:33:45 PM",
+                "sunrise_iso": "01/06/2026 06:04:19 AM",
+                "brahma_muhurta_start": "04:40:14 AM",
+                "brahma_muhurta_end": "05:22:16 AM",
+                "duration_minutes": 42.037777777777784,
+                "duration_seconds": 2522.266666666667,
+                "night_duration_seconds": 37834,
+                "significance": "Most auspicious time for meditation, study, and spiritual practices. Sattvik period filled with purity, calmness, and clarity.",
+                "brahma_muhurta_start_iso": "01/06/2026 04:40:14 AM",
+                "brahma_muhurta_end_iso": "01/06/2026 05:22:16 AM",
+                "fixed_48_minute_convention": {
+                    "calculation_convention": "fixed_48_minute_muhurta",
+                    "calculation_convention_label": "Fixed 48-minute Muhurta convention",
+                    "brahma_muhurta_start": "04:28:19 AM",
+                    "brahma_muhurta_end": "05:16:19 AM",
+                    "duration_minutes": 48,
+                    "duration_seconds": 2880,
+                    "brahma_muhurta_start_iso": "01/06/2026 04:28:19 AM",
+                    "brahma_muhurta_end_iso": "01/06/2026 05:16:19 AM"
+                }
+            },
+            "Nishita_Muhurta": {
+                "source": "15-part night Muhurta model",
+                "nishita_start": "12:28:11 AM",
+                "nishita_end": "01:10:11 AM",
+                "nishita_start_iso": "02/06/2026 12:28:11 AM",
+                "nishita_end_iso": "02/06/2026 01:10:11 AM",
+                "night_midpoint": "12:49:11 AM",
+                "night_midpoint_iso": "02/06/2026 12:49:11 AM",
+                "muhurta_duration_minutes": "42m 0s",
+                "muhurta_number": "8th of 15 (Nishita)"
+            },
+            "Vijaya_Muhurta": {
+                "source": "30 Muhurta day division",
+                "vijaya_start": "03:04:13 PM",
+                "vijaya_end": "03:58:13 PM",
+                "vijaya_start_iso": "01/06/2026 03:04:13 PM",
+                "vijaya_end_iso": "01/06/2026 03:58:13 PM",
+                "muhurta_duration_minutes": "53m 59.466666666667s",
+                "muhurta_number": "11th of 15 (Vijaya)"
+            },
+            "Godhuli_Muhurta": {
+                "source": "Observed Panchang convention; tradition-dependent",
+                "godhuli_start": "07:34:11 PM",
+                "godhuli_end": "07:55:11 PM",
+                "godhuli_start_iso": "01/06/2026 07:34:11 PM",
+                "godhuli_end_iso": "01/06/2026 07:55:11 PM",
+                "duration_minutes": "21m 0s"
+            },
+            "Ayanamsa_At": "01/06/2026 08:03:16 AM",
+            "Day_Types": {
+                "civil_day_start": "01/06/2026 12:00:00 AM",
+                "civil_day_end": "02/06/2026 12:00:00 AM",
+                "civil_day_length_seconds": 86400,
+                "mean_solar_day_seconds": 86400,
+                "apparent_solar_day_seconds": 86409,
+                "apparent_solar_noon": "01/06/2026 12:49:10 PM",
+                "solar_midnight": "01/06/2026 12:49:05 AM"
+            },
+            "Twilight": {
+                "civil": {
+                    "dawn": "01/06/2026 05:40:08 AM",
+                    "dusk": "01/06/2026 07:58:23 PM"
+                },
+                "nautical": {
+                    "dawn": "01/06/2026 05:10:19 AM",
+                    "dusk": "01/06/2026 08:28:14 PM"
+                },
+                "astronomical": {
+                    "dawn": "01/06/2026 04:39:19 AM",
+                    "dusk": "01/06/2026 08:59:17 PM"
+                }
+            },
+            "Festivals": [],
+            "Daily_Observances": [
+                {
+                    "name": "Pratipada Vrata",
+                    "deity": "Agni",
+                    "benefit": "Removal of physical ailments; purification of internal fire (Jatharagni)",
+                    "paksha": "Krishna",
+                    "paksha_name": "Krishna Paksha (waning)"
+                }
+            ],
+            "Panchak": {
+                "rule_system": "moon_dhanishta_pada_3_to_revati",
+                "is_complete_system": true,
+                "moon_longitude_start": 300,
+                "moon_longitude_end": 360,
+                "is_present": false,
+                "window_count": 0,
+                "windows": []
+            },
+            "Disha_Shool": {
+                "weekday": "Monday",
+                "direction_to_avoid": "East",
+                "direction_to_avoid_key": "East",
+                "has_disha_shool": true,
+                "is_safe_for_all_directions": false,
+                "guidance": "Avoid travel in the indicated direction if possible.",
+                "remedies": [
+                    "Consume or carry jaggery, curd, or barley before travel.",
+                    "Begin travel in an auspicious muhurta if direction cannot be changed.",
+                    "Offer prayer to Ganesha or Ishta Devata before departure."
+                ]
+            },
+            "Rahu_Vaasa": {
+                "rule_system": "weekday_rahu_direction_7_day",
+                "is_complete_system": true,
+                "weekday": "Monday",
+                "direction": "East",
+                "direction_key": "East",
+                "guidance": "Rahu is considered to reside in the indicated direction for this weekday."
+            },
+            "Chandra_Vaasa": {
+                "rule_system": "moon_rashi_direction_4_direction",
+                "source_family": "drik_nivas_shool_panchang_style",
+                "is_complete_system": true,
+                "moon_sign_index": 7,
+                "moon_sign": "Vrischika",
+                "direction": "North",
+                "direction_key": "North",
+                "current": {
+                    "moon_sign_index": 7,
+                    "moon_sign": "Vrischika",
+                    "direction": "North",
+                    "direction_key": "North",
+                    "start_jd": 2461192.506243095,
+                    "end_jd": 2461193.067897738,
+                    "start": "01/06/2026 05:38:59 AM",
+                    "end": "01/06/2026 07:07:46 PM"
+                },
+                "window_count": 2,
+                "windows": [
+                    {
+                        "moon_sign_index": 7,
+                        "moon_sign": "Vrischika",
+                        "direction": "North",
+                        "direction_key": "North",
+                        "start_jd": 2461192.506243095,
+                        "end_jd": 2461193.067897738,
+                        "start": "01/06/2026 05:38:59 AM",
+                        "end": "01/06/2026 07:07:46 PM"
+                    },
+                    {
+                        "moon_sign_index": 8,
+                        "moon_sign": "Dhanu",
+                        "direction": "East",
+                        "direction_key": "East",
+                        "start_jd": 2461193.067897738,
+                        "end_jd": 2461193.6297568018,
+                        "start": "01/06/2026 07:07:46 PM",
+                        "end": "02/06/2026 08:36:50 AM"
+                    }
+                ],
+                "nakshatra_pada_vaasa": {
+                    "rule_system": "nakshatra_pada_abode_4_part",
+                    "source_family": "modern_nivas_shool_panchang_style",
+                    "current": {
+                        "abode": "Pashava",
+                        "abode_key": "Pashava",
+                        "quality": "Mixed",
+                        "quality_key": "Mixed",
+                        "nakshatra": "Jyeshtha",
+                        "nakshatra_index": 17,
+                        "pada": 3,
+                        "start_jd": 2461192.506243095,
+                        "end_jd": 2461192.7870199922,
+                        "start": "01/06/2026 05:38:59 AM",
+                        "end": "01/06/2026 12:23:18 PM"
+                    },
+                    "window_count": 4,
+                    "windows": [
+                        {
+                            "abode": "Pashava",
+                            "abode_key": "Pashava",
+                            "quality": "Mixed",
+                            "quality_key": "Mixed",
+                            "nakshatra": "Jyeshtha",
+                            "nakshatra_index": 17,
+                            "pada": 3,
+                            "start_jd": 2461192.506243095,
+                            "end_jd": 2461192.7870199922,
+                            "start": "01/06/2026 05:38:59 AM",
+                            "end": "01/06/2026 12:23:18 PM"
+                        },
+                        {
+                            "abode": "Rakshasa",
+                            "abode_key": "Rakshasa",
+                            "quality": "Inauspicious",
+                            "quality_key": "Inauspicious",
+                            "nakshatra": "Jyeshtha",
+                            "nakshatra_index": 17,
+                            "pada": 4,
+                            "start_jd": 2461192.7870199922,
+                            "end_jd": 2461193.067897738,
+                            "start": "01/06/2026 12:23:18 PM",
+                            "end": "01/06/2026 07:07:46 PM"
+                        },
+                        {
+                            "abode": "Deva",
+                            "abode_key": "Deva",
+                            "quality": "Auspicious",
+                            "quality_key": "Auspicious",
+                            "nakshatra": "Mula",
+                            "nakshatra_index": 18,
+                            "pada": 1,
+                            "start_jd": 2461193.067897738,
+                            "end_jd": 2461193.348827469,
+                            "start": "01/06/2026 07:07:46 PM",
+                            "end": "02/06/2026 01:52:18 AM"
+                        },
+                        {
+                            "abode": "Nara",
+                            "abode_key": "Nara",
+                            "quality": "Neutral",
+                            "quality_key": "Neutral",
+                            "nakshatra": "Mula",
+                            "nakshatra_index": 18,
+                            "pada": 2,
+                            "start_jd": 2461193.348827469,
+                            "end_jd": 2461193.6297568018,
+                            "start": "02/06/2026 01:52:18 AM",
+                            "end": "02/06/2026 08:36:50 AM"
+                        }
+                    ]
+                }
+            },
+            "Shiva_Vaasa": {
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "valid_until": "01/06/2026 04:36:05 PM",
+                "valid_until_jd": 2461192.962560839,
+                "method_1": {
+                    "index": 1,
+                    "state": "In Cemetery",
+                    "state_key": "In Cemetery",
+                    "effect": "Death / severe inauspiciousness",
+                    "effect_key": "Death / severe inauspiciousness"
+                },
+                "method_2": {
+                    "index": 2,
+                    "state": "With Gowri",
+                    "state_key": "With Gowri",
+                    "effect": "Happiness and wealth",
+                    "effect_key": "Happiness and wealth"
+                },
+                "calculated_for": "input_now",
+                "input_now_iso": "01/06/2026 08:03:16 AM",
+                "at_sunrise": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "valid_until": "01/06/2026 04:36:05 PM",
+                    "valid_until_jd": 2461192.962560839,
+                    "method_1": {
+                        "index": 1,
+                        "state": "In Cemetery",
+                        "state_key": "In Cemetery",
+                        "effect": "Death / severe inauspiciousness",
+                        "effect_key": "Death / severe inauspiciousness"
+                    },
+                    "method_2": {
+                        "index": 2,
+                        "state": "With Gowri",
+                        "state_key": "With Gowri",
+                        "effect": "Happiness and wealth",
+                        "effect_key": "Happiness and wealth"
+                    },
+                    "calculated_for": "sunrise",
+                    "sunrise_iso": "01/06/2026 06:04:19 AM"
+                }
+            },
+            "Agni_Vaasa": {
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "weekday": "Monday",
+                "index": 1,
+                "state": "Prithvi (Earth)",
+                "state_key": "Prithvi (Earth)",
+                "effect": "Bestows comfort",
+                "effect_key": "Bestows comfort",
+                "valid_until": "01/06/2026 04:36:05 PM",
+                "valid_until_jd": 2461192.962560839,
+                "calculated_for": "input_now",
+                "input_now_iso": "01/06/2026 08:03:16 AM",
+                "at_sunrise": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "weekday": "Monday",
+                    "index": 1,
+                    "state": "Prithvi (Earth)",
+                    "state_key": "Prithvi (Earth)",
+                    "effect": "Bestows comfort",
+                    "effect_key": "Bestows comfort",
+                    "valid_until": "01/06/2026 04:36:05 PM",
+                    "valid_until_jd": 2461192.962560839,
+                    "calculated_for": "sunrise",
+                    "sunrise_iso": "01/06/2026 06:04:19 AM"
+                }
+            },
+            "Yogini_Vaasa": {
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "direction_index": 0,
+                "direction": "East",
+                "direction_key": "East",
+                "calculated_for": "input_now",
+                "input_now_iso": "01/06/2026 08:03:16 AM",
+                "at_sunrise": {
+                    "tithi_number": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "direction_index": 0,
+                    "direction": "East",
+                    "direction_key": "East",
+                    "calculated_for": "sunrise",
+                    "sunrise_iso": "01/06/2026 06:04:19 AM"
+                }
+            },
+            "Ekadashi_Observance": null,
+            "Hora": {
+                "hora_number": 2,
+                "is_day_hora": true,
+                "ruler": "Saturn",
+                "hora_duration_seconds": 4049.3333333333335,
+                "hora_duration_minutes": "1h 7m 29.333333333333s"
+            },
+            "Chogadiya": {
+                "mode": "Day",
+                "division": 2,
+                "name": "Kaal",
+                "is_auspicious": false,
+                "division_duration_minutes": "1h 41m 14s"
+            },
+            "Chogadiya_Duration": {
+                "day_each_seconds": 6074.0,
+                "night_each_seconds": 4725.0
+            },
+            "Hora_Full_Day": [
+                {
+                    "hora_number": 1,
+                    "is_day_hora": true,
+                    "ruler": "Moon",
+                    "start": "06:04:19 AM",
+                    "end": "07:11:48 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 07:11:48 AM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 2,
+                    "is_day_hora": true,
+                    "ruler": "Saturn",
+                    "start": "07:11:48 AM",
+                    "end": "08:19:17 AM",
+                    "start_iso": "01/06/2026 07:11:48 AM",
+                    "end_iso": "01/06/2026 08:19:17 AM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 3,
+                    "is_day_hora": true,
+                    "ruler": "Jupiter",
+                    "start": "08:19:17 AM",
+                    "end": "09:26:47 AM",
+                    "start_iso": "01/06/2026 08:19:17 AM",
+                    "end_iso": "01/06/2026 09:26:47 AM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 4,
+                    "is_day_hora": true,
+                    "ruler": "Mars",
+                    "start": "09:26:47 AM",
+                    "end": "10:34:16 AM",
+                    "start_iso": "01/06/2026 09:26:47 AM",
+                    "end_iso": "01/06/2026 10:34:16 AM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 5,
+                    "is_day_hora": true,
+                    "ruler": "Sun",
+                    "start": "10:34:16 AM",
+                    "end": "11:41:45 AM",
+                    "start_iso": "01/06/2026 10:34:16 AM",
+                    "end_iso": "01/06/2026 11:41:45 AM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 6,
+                    "is_day_hora": true,
+                    "ruler": "Venus",
+                    "start": "11:41:45 AM",
+                    "end": "12:49:15 PM",
+                    "start_iso": "01/06/2026 11:41:45 AM",
+                    "end_iso": "01/06/2026 12:49:15 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 7,
+                    "is_day_hora": true,
+                    "ruler": "Mercury",
+                    "start": "12:49:15 PM",
+                    "end": "01:56:44 PM",
+                    "start_iso": "01/06/2026 12:49:15 PM",
+                    "end_iso": "01/06/2026 01:56:44 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 8,
+                    "is_day_hora": true,
+                    "ruler": "Moon",
+                    "start": "01:56:44 PM",
+                    "end": "03:04:13 PM",
+                    "start_iso": "01/06/2026 01:56:44 PM",
+                    "end_iso": "01/06/2026 03:04:13 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 9,
+                    "is_day_hora": true,
+                    "ruler": "Saturn",
+                    "start": "03:04:13 PM",
+                    "end": "04:11:43 PM",
+                    "start_iso": "01/06/2026 03:04:13 PM",
+                    "end_iso": "01/06/2026 04:11:43 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 10,
+                    "is_day_hora": true,
+                    "ruler": "Jupiter",
+                    "start": "04:11:43 PM",
+                    "end": "05:19:12 PM",
+                    "start_iso": "01/06/2026 04:11:43 PM",
+                    "end_iso": "01/06/2026 05:19:12 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 11,
+                    "is_day_hora": true,
+                    "ruler": "Mars",
+                    "start": "05:19:12 PM",
+                    "end": "06:26:41 PM",
+                    "start_iso": "01/06/2026 05:19:12 PM",
+                    "end_iso": "01/06/2026 06:26:41 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 12,
+                    "is_day_hora": true,
+                    "ruler": "Sun",
+                    "start": "06:26:41 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 06:26:41 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 4049.3333333333335
+                },
+                {
+                    "hora_number": 13,
+                    "is_day_hora": false,
+                    "ruler": "Venus",
+                    "start": "07:34:11 PM",
+                    "end": "08:26:41 PM",
+                    "start_iso": "01/06/2026 07:34:11 PM",
+                    "end_iso": "01/06/2026 08:26:41 PM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 14,
+                    "is_day_hora": false,
+                    "ruler": "Mercury",
+                    "start": "08:26:41 PM",
+                    "end": "09:19:11 PM",
+                    "start_iso": "01/06/2026 08:26:41 PM",
+                    "end_iso": "01/06/2026 09:19:11 PM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 15,
+                    "is_day_hora": false,
+                    "ruler": "Moon",
+                    "start": "09:19:11 PM",
+                    "end": "10:11:41 PM",
+                    "start_iso": "01/06/2026 09:19:11 PM",
+                    "end_iso": "01/06/2026 10:11:41 PM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 16,
+                    "is_day_hora": false,
+                    "ruler": "Saturn",
+                    "start": "10:11:41 PM",
+                    "end": "11:04:11 PM",
+                    "start_iso": "01/06/2026 10:11:41 PM",
+                    "end_iso": "01/06/2026 11:04:11 PM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 17,
+                    "is_day_hora": false,
+                    "ruler": "Jupiter",
+                    "start": "11:04:11 PM",
+                    "end": "11:56:41 PM",
+                    "start_iso": "01/06/2026 11:04:11 PM",
+                    "end_iso": "01/06/2026 11:56:41 PM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 18,
+                    "is_day_hora": false,
+                    "ruler": "Mars",
+                    "start": "11:56:41 PM",
+                    "end": "12:49:11 AM",
+                    "start_iso": "01/06/2026 11:56:41 PM",
+                    "end_iso": "02/06/2026 12:49:11 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 19,
+                    "is_day_hora": false,
+                    "ruler": "Sun",
+                    "start": "12:49:11 AM",
+                    "end": "01:41:41 AM",
+                    "start_iso": "02/06/2026 12:49:11 AM",
+                    "end_iso": "02/06/2026 01:41:41 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 20,
+                    "is_day_hora": false,
+                    "ruler": "Venus",
+                    "start": "01:41:41 AM",
+                    "end": "02:34:11 AM",
+                    "start_iso": "02/06/2026 01:41:41 AM",
+                    "end_iso": "02/06/2026 02:34:11 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 21,
+                    "is_day_hora": false,
+                    "ruler": "Mercury",
+                    "start": "02:34:11 AM",
+                    "end": "03:26:41 AM",
+                    "start_iso": "02/06/2026 02:34:11 AM",
+                    "end_iso": "02/06/2026 03:26:41 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 22,
+                    "is_day_hora": false,
+                    "ruler": "Moon",
+                    "start": "03:26:41 AM",
+                    "end": "04:19:11 AM",
+                    "start_iso": "02/06/2026 03:26:41 AM",
+                    "end_iso": "02/06/2026 04:19:11 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 23,
+                    "is_day_hora": false,
+                    "ruler": "Saturn",
+                    "start": "04:19:11 AM",
+                    "end": "05:11:41 AM",
+                    "start_iso": "02/06/2026 04:19:11 AM",
+                    "end_iso": "02/06/2026 05:11:41 AM",
+                    "duration_seconds": 3150.0
+                },
+                {
+                    "hora_number": 24,
+                    "is_day_hora": false,
+                    "ruler": "Jupiter",
+                    "start": "05:11:41 AM",
+                    "end": "06:04:11 AM",
+                    "start_iso": "02/06/2026 05:11:41 AM",
+                    "end_iso": "02/06/2026 06:04:11 AM",
+                    "duration_seconds": 3150.0
+                }
+            ],
+            "Chogadiya_Full_Day": [
+                {
+                    "mode": "Day",
+                    "division": 1,
+                    "name": "Amrit",
+                    "is_auspicious": true,
+                    "start": "06:04:19 AM",
+                    "end": "07:45:33 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 07:45:33 AM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 2,
+                    "name": "Kaal",
+                    "is_auspicious": false,
+                    "start": "07:45:33 AM",
+                    "end": "09:26:47 AM",
+                    "start_iso": "01/06/2026 07:45:33 AM",
+                    "end_iso": "01/06/2026 09:26:47 AM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 3,
+                    "name": "Shubh",
+                    "is_auspicious": true,
+                    "start": "09:26:47 AM",
+                    "end": "11:08:01 AM",
+                    "start_iso": "01/06/2026 09:26:47 AM",
+                    "end_iso": "01/06/2026 11:08:01 AM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 4,
+                    "name": "Rog",
+                    "is_auspicious": false,
+                    "start": "11:08:01 AM",
+                    "end": "12:49:15 PM",
+                    "start_iso": "01/06/2026 11:08:01 AM",
+                    "end_iso": "01/06/2026 12:49:15 PM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 5,
+                    "name": "Udveg",
+                    "is_auspicious": false,
+                    "start": "12:49:15 PM",
+                    "end": "02:30:29 PM",
+                    "start_iso": "01/06/2026 12:49:15 PM",
+                    "end_iso": "01/06/2026 02:30:29 PM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 6,
+                    "name": "Chal",
+                    "is_auspicious": false,
+                    "start": "02:30:29 PM",
+                    "end": "04:11:43 PM",
+                    "start_iso": "01/06/2026 02:30:29 PM",
+                    "end_iso": "01/06/2026 04:11:43 PM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 7,
+                    "name": "Labh",
+                    "is_auspicious": true,
+                    "start": "04:11:43 PM",
+                    "end": "05:52:57 PM",
+                    "start_iso": "01/06/2026 04:11:43 PM",
+                    "end_iso": "01/06/2026 05:52:57 PM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Day",
+                    "division": 8,
+                    "name": "Amrit",
+                    "is_auspicious": true,
+                    "start": "05:52:57 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 05:52:57 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 6074.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 1,
+                    "name": "Chal",
+                    "is_auspicious": false,
+                    "start": "07:34:11 PM",
+                    "end": "08:52:56 PM",
+                    "start_iso": "01/06/2026 07:34:11 PM",
+                    "end_iso": "01/06/2026 08:52:56 PM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 2,
+                    "name": "Rog",
+                    "is_auspicious": false,
+                    "start": "08:52:56 PM",
+                    "end": "10:11:41 PM",
+                    "start_iso": "01/06/2026 08:52:56 PM",
+                    "end_iso": "01/06/2026 10:11:41 PM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 3,
+                    "name": "Kaal",
+                    "is_auspicious": false,
+                    "start": "10:11:41 PM",
+                    "end": "11:30:26 PM",
+                    "start_iso": "01/06/2026 10:11:41 PM",
+                    "end_iso": "01/06/2026 11:30:26 PM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 4,
+                    "name": "Labh",
+                    "is_auspicious": true,
+                    "start": "11:30:26 PM",
+                    "end": "12:49:11 AM",
+                    "start_iso": "01/06/2026 11:30:26 PM",
+                    "end_iso": "02/06/2026 12:49:11 AM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 5,
+                    "name": "Udveg",
+                    "is_auspicious": false,
+                    "start": "12:49:11 AM",
+                    "end": "02:07:56 AM",
+                    "start_iso": "02/06/2026 12:49:11 AM",
+                    "end_iso": "02/06/2026 02:07:56 AM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 6,
+                    "name": "Shubh",
+                    "is_auspicious": true,
+                    "start": "02:07:56 AM",
+                    "end": "03:26:41 AM",
+                    "start_iso": "02/06/2026 02:07:56 AM",
+                    "end_iso": "02/06/2026 03:26:41 AM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 7,
+                    "name": "Amrit",
+                    "is_auspicious": true,
+                    "start": "03:26:41 AM",
+                    "end": "04:45:26 AM",
+                    "start_iso": "02/06/2026 03:26:41 AM",
+                    "end_iso": "02/06/2026 04:45:26 AM",
+                    "duration_seconds": 4725.0
+                },
+                {
+                    "mode": "Night",
+                    "division": 8,
+                    "name": "Chal",
+                    "is_auspicious": false,
+                    "start": "04:45:26 AM",
+                    "end": "06:04:11 AM",
+                    "start_iso": "02/06/2026 04:45:26 AM",
+                    "end_iso": "02/06/2026 06:04:11 AM",
+                    "duration_seconds": 4725.0
+                }
+            ],
+            "Muhurta_Full_Day": [
+                {
+                    "period": "Day",
+                    "muhurta_number": 1,
+                    "name": "Rudra",
+                    "start": "06:04:19 AM",
+                    "end": "06:58:18 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 06:58:18 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 2,
+                    "name": "Sarpa",
+                    "start": "06:58:18 AM",
+                    "end": "07:52:18 AM",
+                    "start_iso": "01/06/2026 06:58:18 AM",
+                    "end_iso": "01/06/2026 07:52:18 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 3,
+                    "name": "Mitra",
+                    "start": "07:52:18 AM",
+                    "end": "08:46:17 AM",
+                    "start_iso": "01/06/2026 07:52:18 AM",
+                    "end_iso": "01/06/2026 08:46:17 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 4,
+                    "name": "Pitri",
+                    "start": "08:46:17 AM",
+                    "end": "09:40:17 AM",
+                    "start_iso": "01/06/2026 08:46:17 AM",
+                    "end_iso": "01/06/2026 09:40:17 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 5,
+                    "name": "Vasu",
+                    "start": "09:40:17 AM",
+                    "end": "10:34:16 AM",
+                    "start_iso": "01/06/2026 09:40:17 AM",
+                    "end_iso": "01/06/2026 10:34:16 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 6,
+                    "name": "Vara",
+                    "start": "10:34:16 AM",
+                    "end": "11:28:15 AM",
+                    "start_iso": "01/06/2026 10:34:16 AM",
+                    "end_iso": "01/06/2026 11:28:15 AM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 7,
+                    "name": "Vishvedeva",
+                    "start": "11:28:15 AM",
+                    "end": "12:22:15 PM",
+                    "start_iso": "01/06/2026 11:28:15 AM",
+                    "end_iso": "01/06/2026 12:22:15 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 8,
+                    "name": "Vidhi",
+                    "start": "12:22:15 PM",
+                    "end": "01:16:14 PM",
+                    "start_iso": "01/06/2026 12:22:15 PM",
+                    "end_iso": "01/06/2026 01:16:14 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 9,
+                    "name": "Brahma",
+                    "start": "01:16:14 PM",
+                    "end": "02:10:14 PM",
+                    "start_iso": "01/06/2026 01:16:14 PM",
+                    "end_iso": "01/06/2026 02:10:14 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 10,
+                    "name": "Indra",
+                    "start": "02:10:14 PM",
+                    "end": "03:04:13 PM",
+                    "start_iso": "01/06/2026 02:10:14 PM",
+                    "end_iso": "01/06/2026 03:04:13 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 11,
+                    "name": "Indragni",
+                    "start": "03:04:13 PM",
+                    "end": "03:58:13 PM",
+                    "start_iso": "01/06/2026 03:04:13 PM",
+                    "end_iso": "01/06/2026 03:58:13 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 12,
+                    "name": "Daitya",
+                    "start": "03:58:13 PM",
+                    "end": "04:52:12 PM",
+                    "start_iso": "01/06/2026 03:58:13 PM",
+                    "end_iso": "01/06/2026 04:52:12 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 13,
+                    "name": "Varuna",
+                    "start": "04:52:12 PM",
+                    "end": "05:46:12 PM",
+                    "start_iso": "01/06/2026 04:52:12 PM",
+                    "end_iso": "01/06/2026 05:46:12 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 14,
+                    "name": "Aryaman",
+                    "start": "05:46:12 PM",
+                    "end": "06:40:11 PM",
+                    "start_iso": "01/06/2026 05:46:12 PM",
+                    "end_iso": "01/06/2026 06:40:11 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 15,
+                    "name": "Bhaga",
+                    "start": "06:40:11 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 06:40:11 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 3239.4666666666667
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 1,
+                    "name": "Ishvara",
+                    "start": "07:34:11 PM",
+                    "end": "08:16:11 PM",
+                    "start_iso": "01/06/2026 07:34:11 PM",
+                    "end_iso": "01/06/2026 08:16:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 2,
+                    "name": "Ajapada",
+                    "start": "08:16:11 PM",
+                    "end": "08:58:11 PM",
+                    "start_iso": "01/06/2026 08:16:11 PM",
+                    "end_iso": "01/06/2026 08:58:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 3,
+                    "name": "Ahirbudhnya",
+                    "start": "08:58:11 PM",
+                    "end": "09:40:11 PM",
+                    "start_iso": "01/06/2026 08:58:11 PM",
+                    "end_iso": "01/06/2026 09:40:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 4,
+                    "name": "Pushya",
+                    "start": "09:40:11 PM",
+                    "end": "10:22:11 PM",
+                    "start_iso": "01/06/2026 09:40:11 PM",
+                    "end_iso": "01/06/2026 10:22:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 5,
+                    "name": "Nasatya",
+                    "start": "10:22:11 PM",
+                    "end": "11:04:11 PM",
+                    "start_iso": "01/06/2026 10:22:11 PM",
+                    "end_iso": "01/06/2026 11:04:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 6,
+                    "name": "Yama",
+                    "start": "11:04:11 PM",
+                    "end": "11:46:11 PM",
+                    "start_iso": "01/06/2026 11:04:11 PM",
+                    "end_iso": "01/06/2026 11:46:11 PM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 7,
+                    "name": "Vahni",
+                    "start": "11:46:11 PM",
+                    "end": "12:28:11 AM",
+                    "start_iso": "01/06/2026 11:46:11 PM",
+                    "end_iso": "02/06/2026 12:28:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 8,
+                    "name": "Dhala",
+                    "start": "12:28:11 AM",
+                    "end": "01:10:11 AM",
+                    "start_iso": "02/06/2026 12:28:11 AM",
+                    "end_iso": "02/06/2026 01:10:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 9,
+                    "name": "Shashi",
+                    "start": "01:10:11 AM",
+                    "end": "01:52:11 AM",
+                    "start_iso": "02/06/2026 01:10:11 AM",
+                    "end_iso": "02/06/2026 01:52:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 10,
+                    "name": "Aditya",
+                    "start": "01:52:11 AM",
+                    "end": "02:34:11 AM",
+                    "start_iso": "02/06/2026 01:52:11 AM",
+                    "end_iso": "02/06/2026 02:34:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 11,
+                    "name": "Guru",
+                    "start": "02:34:11 AM",
+                    "end": "03:16:11 AM",
+                    "start_iso": "02/06/2026 02:34:11 AM",
+                    "end_iso": "02/06/2026 03:16:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 12,
+                    "name": "Acyuta",
+                    "start": "03:16:11 AM",
+                    "end": "03:58:11 AM",
+                    "start_iso": "02/06/2026 03:16:11 AM",
+                    "end_iso": "02/06/2026 03:58:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 13,
+                    "name": "Arka",
+                    "start": "03:58:11 AM",
+                    "end": "04:40:11 AM",
+                    "start_iso": "02/06/2026 03:58:11 AM",
+                    "end_iso": "02/06/2026 04:40:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 14,
+                    "name": "Tvashta",
+                    "start": "04:40:11 AM",
+                    "end": "05:22:11 AM",
+                    "start_iso": "02/06/2026 04:40:11 AM",
+                    "end_iso": "02/06/2026 05:22:11 AM",
+                    "duration_seconds": 2520.0
+                },
+                {
+                    "period": "Night",
+                    "muhurta_number": 15,
+                    "name": "Vayu",
+                    "start": "05:22:11 AM",
+                    "end": "06:04:11 AM",
+                    "start_iso": "02/06/2026 05:22:11 AM",
+                    "end_iso": "02/06/2026 06:04:11 AM",
+                    "duration_seconds": 2520.0
+                }
+            ],
+            "Rahu_Kaal_Gulika_Yamaganda": {
+                "Rahu Kaal": {
+                    "start": "07:45:33 AM",
+                    "end": "09:26:47 AM",
+                    "duration_min": "1h 41m 14s",
+                    "start_iso": "01/06/2026 07:45:33 AM",
+                    "end_iso": "01/06/2026 09:26:47 AM"
+                },
+                "Gulika": {
+                    "start": "02:30:29 PM",
+                    "end": "04:11:43 PM",
+                    "duration_min": "1h 41m 14s",
+                    "start_iso": "01/06/2026 02:30:29 PM",
+                    "end_iso": "01/06/2026 04:11:43 PM"
+                },
+                "Yamaganda": {
+                    "start": "11:08:01 AM",
+                    "end": "12:49:15 PM",
+                    "duration_min": "1h 41m 14s",
+                    "start_iso": "01/06/2026 11:08:01 AM",
+                    "end_iso": "01/06/2026 12:49:15 PM"
+                }
+            },
+            "Abhijit_Muhurta": {
+                "source": "Muhūrta Chintāmaṇi / Nārada Saṁhitā",
+                "abhijit_start": "12:22:15 PM",
+                "abhijit_end": "01:16:14 PM",
+                "daylight_midpoint": "12:49:15 PM",
+                "muhurta_duration_minutes": "53m 59.466666666667s",
+                "muhurta_number": "8th of 15 (Abhijit)",
+                "abhijit_start_iso": "01/06/2026 12:22:15 PM",
+                "abhijit_end_iso": "01/06/2026 01:16:14 PM",
+                "daylight_midpoint_iso": "01/06/2026 12:49:15 PM"
+            },
+            "Prahara_Full_Day": [
+                {
+                    "period": "Day",
+                    "prahara_number": 1,
+                    "name": "Pratah Prahara",
+                    "start": "06:04:19 AM",
+                    "end": "09:26:47 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 09:26:47 AM",
+                    "duration_seconds": 12148.0
+                },
+                {
+                    "period": "Day",
+                    "prahara_number": 2,
+                    "name": "Sangava Prahara",
+                    "start": "09:26:47 AM",
+                    "end": "12:49:15 PM",
+                    "start_iso": "01/06/2026 09:26:47 AM",
+                    "end_iso": "01/06/2026 12:49:15 PM",
+                    "duration_seconds": 12148.0
+                },
+                {
+                    "period": "Day",
+                    "prahara_number": 3,
+                    "name": "Madhyahna Prahara",
+                    "start": "12:49:15 PM",
+                    "end": "04:11:43 PM",
+                    "start_iso": "01/06/2026 12:49:15 PM",
+                    "end_iso": "01/06/2026 04:11:43 PM",
+                    "duration_seconds": 12148.0
+                },
+                {
+                    "period": "Day",
+                    "prahara_number": 4,
+                    "name": "Aparahna Prahara",
+                    "start": "04:11:43 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 04:11:43 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 12148.0
+                },
+                {
+                    "period": "Night",
+                    "prahara_number": 5,
+                    "name": "Pradosha Prahara",
+                    "start": "07:34:11 PM",
+                    "end": "10:11:41 PM",
+                    "start_iso": "01/06/2026 07:34:11 PM",
+                    "end_iso": "01/06/2026 10:11:41 PM",
+                    "duration_seconds": 9450.0
+                },
+                {
+                    "period": "Night",
+                    "prahara_number": 6,
+                    "name": "Nishitha Prahara",
+                    "start": "10:11:41 PM",
+                    "end": "12:49:11 AM",
+                    "start_iso": "01/06/2026 10:11:41 PM",
+                    "end_iso": "02/06/2026 12:49:11 AM",
+                    "duration_seconds": 9450.0
+                },
+                {
+                    "period": "Night",
+                    "prahara_number": 7,
+                    "name": "Triyama Prahara",
+                    "start": "12:49:11 AM",
+                    "end": "03:26:41 AM",
+                    "start_iso": "02/06/2026 12:49:11 AM",
+                    "end_iso": "02/06/2026 03:26:41 AM",
+                    "duration_seconds": 9450.0
+                },
+                {
+                    "period": "Night",
+                    "prahara_number": 8,
+                    "name": "Usha Prahara",
+                    "start": "03:26:41 AM",
+                    "end": "06:04:11 AM",
+                    "start_iso": "02/06/2026 03:26:41 AM",
+                    "end_iso": "02/06/2026 06:04:11 AM",
+                    "duration_seconds": 9450.0
+                }
+            ],
+            "Daylight_Fivefold_Division": [
+                {
+                    "name": "Pratah",
+                    "division_number": 1,
+                    "start": "06:04:19 AM",
+                    "end": "08:46:17 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 08:46:17 AM",
+                    "duration_seconds": 9718.4
+                },
+                {
+                    "name": "Sangava",
+                    "division_number": 2,
+                    "start": "08:46:17 AM",
+                    "end": "11:28:15 AM",
+                    "start_iso": "01/06/2026 08:46:17 AM",
+                    "end_iso": "01/06/2026 11:28:15 AM",
+                    "duration_seconds": 9718.4
+                },
+                {
+                    "name": "Madhyahna",
+                    "division_number": 3,
+                    "start": "11:28:15 AM",
+                    "end": "02:10:14 PM",
+                    "start_iso": "01/06/2026 11:28:15 AM",
+                    "end_iso": "01/06/2026 02:10:14 PM",
+                    "duration_seconds": 9718.4
+                },
+                {
+                    "name": "Aparahna",
+                    "division_number": 4,
+                    "start": "02:10:14 PM",
+                    "end": "04:52:12 PM",
+                    "start_iso": "01/06/2026 02:10:14 PM",
+                    "end_iso": "01/06/2026 04:52:12 PM",
+                    "duration_seconds": 9718.4
+                },
+                {
+                    "name": "Sayahna",
+                    "division_number": 5,
+                    "start": "04:52:12 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 04:52:12 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 9718.4
+                }
+            ],
+            "Dur_Muhurta_Full_Day": [
+                {
+                    "period": "Day",
+                    "muhurta_number": 9,
+                    "name": "Brahma",
+                    "start": "01:16:14 PM",
+                    "end": "02:10:14 PM",
+                    "start_iso": "01/06/2026 01:16:14 PM",
+                    "end_iso": "01/06/2026 02:10:14 PM",
+                    "duration_seconds": 3239.4666666666667,
+                    "is_auspicious": false
+                },
+                {
+                    "period": "Day",
+                    "muhurta_number": 11,
+                    "name": "Indragni",
+                    "start": "03:04:13 PM",
+                    "end": "03:58:13 PM",
+                    "start_iso": "01/06/2026 03:04:13 PM",
+                    "end_iso": "01/06/2026 03:58:13 PM",
+                    "duration_seconds": 3239.4666666666667,
+                    "is_auspicious": false
+                }
+            ],
+            "Sandhya": {
+                "pratah_sandhya": {
+                    "start": "05:01:19 AM",
+                    "end": "06:04:19 AM",
+                    "start_iso": "01/06/2026 05:01:19 AM",
+                    "end_iso": "01/06/2026 06:04:19 AM",
+                    "duration_seconds": 3780,
+                    "duration_human": "1h 3m 0s"
+                },
+                "madhyahna_sandhya": {
+                    "start": "12:13:10 PM",
+                    "end": "01:25:10 PM",
+                    "start_iso": "01/06/2026 12:13:10 PM",
+                    "end_iso": "01/06/2026 01:25:10 PM",
+                    "duration_seconds": 4320,
+                    "duration_human": "1h 12m 0s"
+                },
+                "sayahna_sandhya": {
+                    "start": "07:34:11 PM",
+                    "end": "08:37:11 PM",
+                    "start_iso": "01/06/2026 07:34:11 PM",
+                    "end_iso": "01/06/2026 08:37:11 PM",
+                    "duration_seconds": 3780,
+                    "duration_human": "1h 3m 0s"
+                }
+            },
+            "Gowri_Panchangam": {
+                "source": "Published Gowri/Pambu table convention",
+                "day": [
+                    {
+                        "division": 1,
+                        "label": "Amirdha",
+                        "quality": "best",
+                        "is_auspicious": true,
+                        "is_day": true,
+                        "start": "06:04:19 AM",
+                        "end": "07:45:33 AM",
+                        "start_iso": "01/06/2026 06:04:19 AM",
+                        "end_iso": "01/06/2026 07:45:33 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 2,
+                        "label": "Visham",
+                        "quality": "bad",
+                        "is_auspicious": false,
+                        "is_day": true,
+                        "start": "07:45:33 AM",
+                        "end": "09:26:47 AM",
+                        "start_iso": "01/06/2026 07:45:33 AM",
+                        "end_iso": "01/06/2026 09:26:47 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 3,
+                        "label": "Rogam",
+                        "quality": "evil",
+                        "is_auspicious": false,
+                        "is_day": true,
+                        "start": "09:26:47 AM",
+                        "end": "11:08:01 AM",
+                        "start_iso": "01/06/2026 09:26:47 AM",
+                        "end_iso": "01/06/2026 11:08:01 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 4,
+                        "label": "Laabam",
+                        "quality": "gain",
+                        "is_auspicious": true,
+                        "is_day": true,
+                        "start": "11:08:01 AM",
+                        "end": "12:49:15 PM",
+                        "start_iso": "01/06/2026 11:08:01 AM",
+                        "end_iso": "01/06/2026 12:49:15 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 5,
+                        "label": "Dhanam",
+                        "quality": "wealth",
+                        "is_auspicious": true,
+                        "is_day": true,
+                        "start": "12:49:15 PM",
+                        "end": "02:30:29 PM",
+                        "start_iso": "01/06/2026 12:49:15 PM",
+                        "end_iso": "01/06/2026 02:30:29 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 6,
+                        "label": "Sugam",
+                        "quality": "good",
+                        "is_auspicious": true,
+                        "is_day": true,
+                        "start": "02:30:29 PM",
+                        "end": "04:11:43 PM",
+                        "start_iso": "01/06/2026 02:30:29 PM",
+                        "end_iso": "01/06/2026 04:11:43 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 7,
+                        "label": "Soram",
+                        "quality": "bad",
+                        "is_auspicious": false,
+                        "is_day": true,
+                        "start": "04:11:43 PM",
+                        "end": "05:52:57 PM",
+                        "start_iso": "01/06/2026 04:11:43 PM",
+                        "end_iso": "01/06/2026 05:52:57 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 8,
+                        "label": "Uthi",
+                        "quality": "good",
+                        "is_auspicious": true,
+                        "is_day": true,
+                        "start": "05:52:57 PM",
+                        "end": "07:34:11 PM",
+                        "start_iso": "01/06/2026 05:52:57 PM",
+                        "end_iso": "01/06/2026 07:34:11 PM",
+                        "duration_seconds": 6074.0
+                    }
+                ],
+                "night": [
+                    {
+                        "division": 1,
+                        "label": "Sugam",
+                        "quality": "good",
+                        "is_auspicious": true,
+                        "is_day": false,
+                        "start": "07:34:11 PM",
+                        "end": "08:52:56 PM",
+                        "start_iso": "01/06/2026 07:34:11 PM",
+                        "end_iso": "01/06/2026 08:52:56 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 2,
+                        "label": "Soram",
+                        "quality": "bad",
+                        "is_auspicious": false,
+                        "is_day": false,
+                        "start": "08:52:56 PM",
+                        "end": "10:11:41 PM",
+                        "start_iso": "01/06/2026 08:52:56 PM",
+                        "end_iso": "01/06/2026 10:11:41 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 3,
+                        "label": "Uthi",
+                        "quality": "good",
+                        "is_auspicious": true,
+                        "is_day": false,
+                        "start": "10:11:41 PM",
+                        "end": "11:30:26 PM",
+                        "start_iso": "01/06/2026 10:11:41 PM",
+                        "end_iso": "01/06/2026 11:30:26 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 4,
+                        "label": "Amirdha",
+                        "quality": "best",
+                        "is_auspicious": true,
+                        "is_day": false,
+                        "start": "11:30:26 PM",
+                        "end": "12:49:11 AM",
+                        "start_iso": "01/06/2026 11:30:26 PM",
+                        "end_iso": "02/06/2026 12:49:11 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 5,
+                        "label": "Visham",
+                        "quality": "bad",
+                        "is_auspicious": false,
+                        "is_day": false,
+                        "start": "12:49:11 AM",
+                        "end": "02:07:56 AM",
+                        "start_iso": "02/06/2026 12:49:11 AM",
+                        "end_iso": "02/06/2026 02:07:56 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 6,
+                        "label": "Rogam",
+                        "quality": "evil",
+                        "is_auspicious": false,
+                        "is_day": false,
+                        "start": "02:07:56 AM",
+                        "end": "03:26:41 AM",
+                        "start_iso": "02/06/2026 02:07:56 AM",
+                        "end_iso": "02/06/2026 03:26:41 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 7,
+                        "label": "Laabam",
+                        "quality": "gain",
+                        "is_auspicious": true,
+                        "is_day": false,
+                        "start": "03:26:41 AM",
+                        "end": "04:45:26 AM",
+                        "start_iso": "02/06/2026 03:26:41 AM",
+                        "end_iso": "02/06/2026 04:45:26 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 8,
+                        "label": "Dhanam",
+                        "quality": "wealth",
+                        "is_auspicious": true,
+                        "is_day": false,
+                        "start": "04:45:26 AM",
+                        "end": "06:04:11 AM",
+                        "start_iso": "02/06/2026 04:45:26 AM",
+                        "end_iso": "02/06/2026 06:04:11 AM",
+                        "duration_seconds": 4725.0
+                    }
+                ],
+                "auspicious_labels": [
+                    "Amirdha",
+                    "Dhanam",
+                    "Uthi",
+                    "Laabam",
+                    "Sugam"
+                ],
+                "inauspicious_labels": [
+                    "Rogam",
+                    "Soram",
+                    "Visham"
+                ]
+            },
+            "Kala_Vela": {
+                "named_kala_velas": {
+                    "kala": [
+                        {
+                            "division": 7,
+                            "start": "04:11:43 PM",
+                            "end": "05:52:57 PM",
+                            "start_iso": "01/06/2026 04:11:43 PM",
+                            "end_iso": "01/06/2026 05:52:57 PM"
+                        },
+                        {
+                            "division": 3,
+                            "start": "10:11:41 PM",
+                            "end": "11:30:26 PM",
+                            "start_iso": "01/06/2026 10:11:41 PM",
+                            "end_iso": "01/06/2026 11:30:26 PM"
+                        }
+                    ],
+                    "mrityu": [
+                        {
+                            "division": 2,
+                            "start": "07:45:33 AM",
+                            "end": "09:26:47 AM",
+                            "start_iso": "01/06/2026 07:45:33 AM",
+                            "end_iso": "01/06/2026 09:26:47 AM"
+                        },
+                        {
+                            "division": 5,
+                            "start": "12:49:11 AM",
+                            "end": "02:07:56 AM",
+                            "start_iso": "02/06/2026 12:49:11 AM",
+                            "end_iso": "02/06/2026 02:07:56 AM"
+                        }
+                    ],
+                    "ardhaprahara": [
+                        {
+                            "division": 3,
+                            "start": "09:26:47 AM",
+                            "end": "11:08:01 AM",
+                            "start_iso": "01/06/2026 09:26:47 AM",
+                            "end_iso": "01/06/2026 11:08:01 AM"
+                        },
+                        {
+                            "division": 6,
+                            "start": "02:07:56 AM",
+                            "end": "03:26:41 AM",
+                            "start_iso": "02/06/2026 02:07:56 AM",
+                            "end_iso": "02/06/2026 03:26:41 AM"
+                        }
+                    ],
+                    "yamaghantaka": [
+                        {
+                            "division": 4,
+                            "start": "11:08:01 AM",
+                            "end": "12:49:15 PM",
+                            "start_iso": "01/06/2026 11:08:01 AM",
+                            "end_iso": "01/06/2026 12:49:15 PM"
+                        },
+                        {
+                            "division": 7,
+                            "start": "03:26:41 AM",
+                            "end": "04:45:26 AM",
+                            "start_iso": "02/06/2026 03:26:41 AM",
+                            "end_iso": "02/06/2026 04:45:26 AM"
+                        }
+                    ],
+                    "gulika": [
+                        {
+                            "division": 6,
+                            "start": "02:30:29 PM",
+                            "end": "04:11:43 PM",
+                            "start_iso": "01/06/2026 02:30:29 PM",
+                            "end_iso": "01/06/2026 04:11:43 PM"
+                        },
+                        {
+                            "division": 2,
+                            "start": "08:52:56 PM",
+                            "end": "10:11:41 PM",
+                            "start_iso": "01/06/2026 08:52:56 PM",
+                            "end_iso": "01/06/2026 10:11:41 PM"
+                        }
+                    ]
+                },
+                "day": [
+                    {
+                        "division": 1,
+                        "planetary_lord": "Moon",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Moon",
+                        "start": "06:04:19 AM",
+                        "end": "07:45:33 AM",
+                        "start_iso": "01/06/2026 06:04:19 AM",
+                        "end_iso": "01/06/2026 07:45:33 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 2,
+                        "planetary_lord": "Mars",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Mars",
+                        "start": "07:45:33 AM",
+                        "end": "09:26:47 AM",
+                        "start_iso": "01/06/2026 07:45:33 AM",
+                        "end_iso": "01/06/2026 09:26:47 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 3,
+                        "planetary_lord": "Mercury",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Mercury",
+                        "start": "09:26:47 AM",
+                        "end": "11:08:01 AM",
+                        "start_iso": "01/06/2026 09:26:47 AM",
+                        "end_iso": "01/06/2026 11:08:01 AM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 4,
+                        "planetary_lord": "Jupiter",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Jupiter",
+                        "start": "11:08:01 AM",
+                        "end": "12:49:15 PM",
+                        "start_iso": "01/06/2026 11:08:01 AM",
+                        "end_iso": "01/06/2026 12:49:15 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 5,
+                        "planetary_lord": "Venus",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Venus",
+                        "start": "12:49:15 PM",
+                        "end": "02:30:29 PM",
+                        "start_iso": "01/06/2026 12:49:15 PM",
+                        "end_iso": "01/06/2026 02:30:29 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 6,
+                        "planetary_lord": "Saturn",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Saturn",
+                        "start": "02:30:29 PM",
+                        "end": "04:11:43 PM",
+                        "start_iso": "01/06/2026 02:30:29 PM",
+                        "end_iso": "01/06/2026 04:11:43 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 7,
+                        "planetary_lord": "Sun",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Sun",
+                        "start": "04:11:43 PM",
+                        "end": "05:52:57 PM",
+                        "start_iso": "01/06/2026 04:11:43 PM",
+                        "end_iso": "01/06/2026 05:52:57 PM",
+                        "duration_seconds": 6074.0
+                    },
+                    {
+                        "division": 8,
+                        "planetary_lord": null,
+                        "is_optional_eighth_portion": true,
+                        "planetary_lord_en": null,
+                        "start": "05:52:57 PM",
+                        "end": "07:34:11 PM",
+                        "start_iso": "01/06/2026 05:52:57 PM",
+                        "end_iso": "01/06/2026 07:34:11 PM",
+                        "duration_seconds": 6074.0
+                    }
+                ],
+                "night": [
+                    {
+                        "division": 1,
+                        "planetary_lord": "Venus",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Venus",
+                        "start": "07:34:11 PM",
+                        "end": "08:52:56 PM",
+                        "start_iso": "01/06/2026 07:34:11 PM",
+                        "end_iso": "01/06/2026 08:52:56 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 2,
+                        "planetary_lord": "Saturn",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Saturn",
+                        "start": "08:52:56 PM",
+                        "end": "10:11:41 PM",
+                        "start_iso": "01/06/2026 08:52:56 PM",
+                        "end_iso": "01/06/2026 10:11:41 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 3,
+                        "planetary_lord": "Sun",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Sun",
+                        "start": "10:11:41 PM",
+                        "end": "11:30:26 PM",
+                        "start_iso": "01/06/2026 10:11:41 PM",
+                        "end_iso": "01/06/2026 11:30:26 PM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 4,
+                        "planetary_lord": "Moon",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Moon",
+                        "start": "11:30:26 PM",
+                        "end": "12:49:11 AM",
+                        "start_iso": "01/06/2026 11:30:26 PM",
+                        "end_iso": "02/06/2026 12:49:11 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 5,
+                        "planetary_lord": "Mars",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Mars",
+                        "start": "12:49:11 AM",
+                        "end": "02:07:56 AM",
+                        "start_iso": "02/06/2026 12:49:11 AM",
+                        "end_iso": "02/06/2026 02:07:56 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 6,
+                        "planetary_lord": "Mercury",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Mercury",
+                        "start": "02:07:56 AM",
+                        "end": "03:26:41 AM",
+                        "start_iso": "02/06/2026 02:07:56 AM",
+                        "end_iso": "02/06/2026 03:26:41 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 7,
+                        "planetary_lord": "Jupiter",
+                        "is_optional_eighth_portion": false,
+                        "planetary_lord_en": "Jupiter",
+                        "start": "03:26:41 AM",
+                        "end": "04:45:26 AM",
+                        "start_iso": "02/06/2026 03:26:41 AM",
+                        "end_iso": "02/06/2026 04:45:26 AM",
+                        "duration_seconds": 4725.0
+                    },
+                    {
+                        "division": 8,
+                        "planetary_lord": null,
+                        "is_optional_eighth_portion": true,
+                        "planetary_lord_en": null,
+                        "start": "04:45:26 AM",
+                        "end": "06:04:11 AM",
+                        "start_iso": "02/06/2026 04:45:26 AM",
+                        "end_iso": "02/06/2026 06:04:11 AM",
+                        "duration_seconds": 4725.0
+                    }
+                ]
+            },
+            "Varjyam": {
+                "varjyam_start": "04:34:00 AM",
+                "varjyam_end": "06:21:51 AM",
+                "varjyam_start_iso": "02/06/2026 04:34:00 AM",
+                "varjyam_end_iso": "02/06/2026 06:21:51 AM",
+                "type": "varjyam",
+                "duration_minutes": "1h 47m 51.283099651337s",
+                "duration_seconds_raw": 6471.283099651337,
+                "duration_ghati": 4,
+                "offset_ghati": 21,
+                "nakshatra_start_jd": 2461193.067897738,
+                "nakshatra_end_jd": 2461194.191384387,
+                "nakshatra_start_iso": "01/06/2026 07:07:46 PM",
+                "nakshatra_end_iso": "02/06/2026 10:05:35 PM",
+                "nakshatra_duration_seconds_raw": 97069.24649477005,
+                "nakshatra_index": 18,
+                "nakshatra_name": "Mula",
+                "window_start_jd": 2461193.4611180653,
+                "window_end_jd": 2461193.5360171753,
+                "window_start_iso": "02/06/2026 04:34:00 AM",
+                "window_end_iso": "02/06/2026 06:21:51 AM",
+                "visible_start_jd": 2461193.4611180653,
+                "visible_end_jd": 2461193.523738426,
+                "visible_start_iso": "02/06/2026 04:34:00 AM",
+                "visible_end_iso": "02/06/2026 06:04:11 AM",
+                "is_partial_start": false,
+                "is_partial_end": true,
+                "is_auspicious": false,
+                "is_available": true,
+                "window_count": 1,
+                "windows": [
+                    {
+                        "varjyam_start": "04:34:00 AM",
+                        "varjyam_end": "06:21:51 AM",
+                        "varjyam_start_iso": "02/06/2026 04:34:00 AM",
+                        "varjyam_end_iso": "02/06/2026 06:21:51 AM",
+                        "type": "varjyam",
+                        "duration_minutes": "1h 47m 51.283099651337s",
+                        "duration_seconds_raw": 6471.283099651337,
+                        "duration_ghati": 4,
+                        "offset_ghati": 21,
+                        "nakshatra_start_jd": 2461193.067897738,
+                        "nakshatra_end_jd": 2461194.191384387,
+                        "nakshatra_start_iso": "01/06/2026 07:07:46 PM",
+                        "nakshatra_end_iso": "02/06/2026 10:05:35 PM",
+                        "nakshatra_duration_seconds_raw": 97069.24649477005,
+                        "nakshatra_index": 18,
+                        "nakshatra_name": "Mula",
+                        "window_start_jd": 2461193.4611180653,
+                        "window_end_jd": 2461193.5360171753,
+                        "window_start_iso": "02/06/2026 04:34:00 AM",
+                        "window_end_iso": "02/06/2026 06:21:51 AM",
+                        "visible_start_jd": 2461193.4611180653,
+                        "visible_end_jd": 2461193.523738426,
+                        "visible_start_iso": "02/06/2026 04:34:00 AM",
+                        "visible_end_iso": "02/06/2026 06:04:11 AM",
+                        "is_partial_start": false,
+                        "is_partial_end": true,
+                        "is_auspicious": false
+                    }
+                ]
+            },
+            "Amrita_Kaal": {
+                "amrita_kaal_start": "09:14:58 AM",
+                "amrita_kaal_end": "11:02:45 AM",
+                "amrita_kaal_start_iso": "01/06/2026 09:14:58 AM",
+                "amrita_kaal_end_iso": "01/06/2026 11:02:45 AM",
+                "type": "amrita_kaal",
+                "duration_minutes": "1h 47m 46.882238388062s",
+                "duration_seconds_raw": 6466.8822383880615,
+                "duration_ghati": 4,
+                "offset_ghati": 38,
+                "nakshatra_start_jd": 2461191.945175127,
+                "nakshatra_end_jd": 2461193.067897738,
+                "nakshatra_start_iso": "31/05/2026 04:11:03 PM",
+                "nakshatra_end_iso": "01/06/2026 07:07:46 PM",
+                "nakshatra_duration_seconds_raw": 97003.23357582092,
+                "nakshatra_index": 17,
+                "nakshatra_name": "Jyeshtha",
+                "window_start_jd": 2461192.656232781,
+                "window_end_jd": 2461192.731080955,
+                "window_start_iso": "01/06/2026 09:14:58 AM",
+                "window_end_iso": "01/06/2026 11:02:45 AM",
+                "visible_start_jd": 2461192.656232781,
+                "visible_end_jd": 2461192.731080955,
+                "visible_start_iso": "01/06/2026 09:14:58 AM",
+                "visible_end_iso": "01/06/2026 11:02:45 AM",
+                "is_partial_start": false,
+                "is_partial_end": false,
+                "is_auspicious": true,
+                "is_available": true,
+                "window_count": 1,
+                "windows": [
+                    {
+                        "amrita_kaal_start": "09:14:58 AM",
+                        "amrita_kaal_end": "11:02:45 AM",
+                        "amrita_kaal_start_iso": "01/06/2026 09:14:58 AM",
+                        "amrita_kaal_end_iso": "01/06/2026 11:02:45 AM",
+                        "type": "amrita_kaal",
+                        "duration_minutes": "1h 47m 46.882238388062s",
+                        "duration_seconds_raw": 6466.8822383880615,
+                        "duration_ghati": 4,
+                        "offset_ghati": 38,
+                        "nakshatra_start_jd": 2461191.945175127,
+                        "nakshatra_end_jd": 2461193.067897738,
+                        "nakshatra_start_iso": "31/05/2026 04:11:03 PM",
+                        "nakshatra_end_iso": "01/06/2026 07:07:46 PM",
+                        "nakshatra_duration_seconds_raw": 97003.23357582092,
+                        "nakshatra_index": 17,
+                        "nakshatra_name": "Jyeshtha",
+                        "window_start_jd": 2461192.656232781,
+                        "window_end_jd": 2461192.731080955,
+                        "window_start_iso": "01/06/2026 09:14:58 AM",
+                        "window_end_iso": "01/06/2026 11:02:45 AM",
+                        "visible_start_jd": 2461192.656232781,
+                        "visible_end_jd": 2461192.731080955,
+                        "visible_start_iso": "01/06/2026 09:14:58 AM",
+                        "visible_end_iso": "01/06/2026 11:02:45 AM",
+                        "is_partial_start": false,
+                        "is_partial_end": false,
+                        "is_auspicious": true
+                    }
+                ]
+            },
+            "Pradosha_Kaal": {
+                "pradosha_start": "07:34:11 PM",
+                "pradosha_end": "09:40:11 PM",
+                "pradosha_start_iso": "01/06/2026 07:34:11 PM",
+                "pradosha_end_iso": "01/06/2026 09:40:11 PM",
+                "sunset": "07:34:11 PM",
+                "sunset_iso": "07/01/2026 07:34:11 PM",
+                "duration_minutes": 125.99999986588955,
+                "base_pradosha_start": "07:34:11 PM",
+                "base_pradosha_end": "09:40:11 PM",
+                "base_pradosha_start_iso": "01/06/2026 07:34:11 PM",
+                "base_pradosha_end_iso": "01/06/2026 09:40:11 PM",
+                "base_duration_minutes": 125.99999986588955,
+                "is_trayodashi": false,
+                "is_auspicious": false,
+                "trayodashi_overlap_minutes": 0,
+                "trayodashi_overlaps": [],
+                "significance": "No Trayodashi overlap in Pradosha Kaal for this day."
+            },
+            "Lagna": {
+                "lagna_longitude_nirayana": 73.31174290940919,
+                "lagna_longitude_sayana": 97.53775637499699,
+                "sign_index": 2,
+                "sign_name": "Mithuna",
+                "degree_in_sign": 13.31174290940919,
+                "ayanamsa_applied": 24.226013465587794
+            },
+            "Lagna_Full_Day": [
+                {
+                    "lagna_number": 2,
+                    "sign_name": "Vrishabha",
+                    "sign_index": 1,
+                    "start": "05:07:08 AM",
+                    "start_iso": "01/06/2026 05:07:08 AM",
+                    "start_jd": 2461192.484130081,
+                    "end": "07:05:15 AM",
+                    "end_iso": "01/06/2026 07:05:15 AM",
+                    "end_jd": 2461192.566151459,
+                    "visible_start": "06:04:19 AM",
+                    "visible_start_iso": "01/06/2026 06:04:19 AM",
+                    "visible_start_jd": 2461192.5238310187,
+                    "visible_end": "07:05:15 AM",
+                    "visible_end_iso": "01/06/2026 07:05:15 AM",
+                    "visible_end_jd": 2461192.566151459,
+                    "is_partial_start": true,
+                    "is_partial_end": false,
+                    "duration_minutes": 118.11078429222107,
+                    "visible_duration_minutes": 60.94143368303776,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 3,
+                    "sign_name": "Mithuna",
+                    "sign_index": 2,
+                    "start": "07:05:15 AM",
+                    "start_iso": "01/06/2026 07:05:15 AM",
+                    "start_jd": 2461192.566151459,
+                    "end": "09:18:43 AM",
+                    "end_iso": "01/06/2026 09:18:43 AM",
+                    "end_jd": 2461192.65883166,
+                    "visible_start": "07:05:15 AM",
+                    "visible_start_iso": "01/06/2026 07:05:15 AM",
+                    "visible_start_jd": 2461192.566151459,
+                    "visible_end": "09:18:43 AM",
+                    "visible_end_iso": "01/06/2026 09:18:43 AM",
+                    "visible_end_jd": 2461192.65883166,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 133.4594900161028,
+                    "visible_duration_minutes": 133.4594900161028,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 4,
+                    "sign_name": "Karka",
+                    "sign_index": 3,
+                    "start": "09:18:43 AM",
+                    "start_iso": "01/06/2026 09:18:43 AM",
+                    "start_jd": 2461192.65883166,
+                    "end": "11:34:53 AM",
+                    "end_iso": "01/06/2026 11:34:53 AM",
+                    "end_jd": 2461192.7534020403,
+                    "visible_start": "09:18:43 AM",
+                    "visible_start_iso": "01/06/2026 09:18:43 AM",
+                    "visible_start_jd": 2461192.65883166,
+                    "visible_end": "11:34:53 AM",
+                    "visible_end_iso": "01/06/2026 11:34:53 AM",
+                    "visible_end_jd": 2461192.7534020403,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 136.1813474446535,
+                    "visible_duration_minutes": 136.1813474446535,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 5,
+                    "sign_name": "Simha",
+                    "sign_index": 4,
+                    "start": "11:34:53 AM",
+                    "start_iso": "01/06/2026 11:34:53 AM",
+                    "start_jd": 2461192.7534020403,
+                    "end": "01:46:50 PM",
+                    "end_iso": "01/06/2026 01:46:50 PM",
+                    "end_jd": 2461192.8450324354,
+                    "visible_start": "11:34:53 AM",
+                    "visible_start_iso": "01/06/2026 11:34:53 AM",
+                    "visible_start_jd": 2461192.7534020403,
+                    "visible_end": "01:46:50 PM",
+                    "visible_end_iso": "01/06/2026 01:46:50 PM",
+                    "visible_end_jd": 2461192.8450324354,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 131.94776885211468,
+                    "visible_duration_minutes": 131.94776885211468,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 6,
+                    "sign_name": "Kanya",
+                    "sign_index": 5,
+                    "start": "01:46:50 PM",
+                    "start_iso": "01/06/2026 01:46:50 PM",
+                    "start_jd": 2461192.8450324354,
+                    "end": "03:57:40 PM",
+                    "end_iso": "01/06/2026 03:57:40 PM",
+                    "end_jd": 2461192.9358801804,
+                    "visible_start": "01:46:50 PM",
+                    "visible_start_iso": "01/06/2026 01:46:50 PM",
+                    "visible_start_jd": 2461192.8450324354,
+                    "visible_end": "03:57:40 PM",
+                    "visible_end_iso": "01/06/2026 03:57:40 PM",
+                    "visible_end_jd": 2461192.9358801804,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 130.82075290381908,
+                    "visible_duration_minutes": 130.82075290381908,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 7,
+                    "sign_name": "Tula",
+                    "sign_index": 6,
+                    "start": "03:57:40 PM",
+                    "start_iso": "01/06/2026 03:57:40 PM",
+                    "start_jd": 2461192.9358801804,
+                    "end": "06:12:23 PM",
+                    "end_iso": "01/06/2026 06:12:23 PM",
+                    "end_jd": 2461193.029433084,
+                    "visible_start": "03:57:40 PM",
+                    "visible_start_iso": "01/06/2026 03:57:40 PM",
+                    "visible_start_jd": 2461192.9358801804,
+                    "visible_end": "06:12:23 PM",
+                    "visible_end_iso": "01/06/2026 06:12:23 PM",
+                    "visible_end_jd": 2461193.029433084,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 134.7161813825369,
+                    "visible_duration_minutes": 134.7161813825369,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 8,
+                    "sign_name": "Vrischika",
+                    "sign_index": 7,
+                    "start": "06:12:23 PM",
+                    "start_iso": "01/06/2026 06:12:23 PM",
+                    "start_jd": 2461193.029433084,
+                    "end": "08:28:24 PM",
+                    "end_iso": "01/06/2026 08:28:24 PM",
+                    "end_jd": 2461193.1238970924,
+                    "visible_start": "06:12:23 PM",
+                    "visible_start_iso": "01/06/2026 06:12:23 PM",
+                    "visible_start_jd": 2461193.029433084,
+                    "visible_end": "08:28:24 PM",
+                    "visible_end_iso": "01/06/2026 08:28:24 PM",
+                    "visible_end_jd": 2461193.1238970924,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 136.02817185223103,
+                    "visible_duration_minutes": 136.02817185223103,
+                    "is_day_lagna": true
+                },
+                {
+                    "lagna_number": 9,
+                    "sign_name": "Dhanu",
+                    "sign_index": 8,
+                    "start": "08:28:24 PM",
+                    "start_iso": "01/06/2026 08:28:24 PM",
+                    "start_jd": 2461193.1238970924,
+                    "end": "10:33:33 PM",
+                    "end_iso": "01/06/2026 10:33:33 PM",
+                    "end_jd": 2461193.210802329,
+                    "visible_start": "08:28:24 PM",
+                    "visible_start_iso": "01/06/2026 08:28:24 PM",
+                    "visible_start_jd": 2461193.1238970924,
+                    "visible_end": "10:33:33 PM",
+                    "visible_end_iso": "01/06/2026 10:33:33 PM",
+                    "visible_end_jd": 2461193.210802329,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 125.14354035258293,
+                    "visible_duration_minutes": 125.14354035258293,
+                    "is_day_lagna": false
+                },
+                {
+                    "lagna_number": 10,
+                    "sign_name": "Makara",
+                    "sign_index": 9,
+                    "start": "10:33:33 PM",
+                    "start_iso": "01/06/2026 10:33:33 PM",
+                    "start_jd": 2461193.210802329,
+                    "end": "12:19:58 AM",
+                    "end_iso": "02/06/2026 12:19:58 AM",
+                    "end_jd": 2461193.284700508,
+                    "visible_start": "10:33:33 PM",
+                    "visible_start_iso": "01/06/2026 10:33:33 PM",
+                    "visible_start_jd": 2461193.210802329,
+                    "visible_end": "12:19:58 AM",
+                    "visible_end_iso": "02/06/2026 12:19:58 AM",
+                    "visible_end_jd": 2461193.284700508,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 106.41337841749191,
+                    "visible_duration_minutes": 106.41337841749191,
+                    "is_day_lagna": false
+                },
+                {
+                    "lagna_number": 11,
+                    "sign_name": "Kumbha",
+                    "sign_index": 10,
+                    "start": "12:19:58 AM",
+                    "start_iso": "02/06/2026 12:19:58 AM",
+                    "start_jd": 2461193.284700508,
+                    "end": "01:52:44 AM",
+                    "end_iso": "02/06/2026 01:52:44 AM",
+                    "end_jd": 2461193.3491293476,
+                    "visible_start": "12:19:58 AM",
+                    "visible_start_iso": "02/06/2026 12:19:58 AM",
+                    "visible_start_jd": 2461193.284700508,
+                    "visible_end": "01:52:44 AM",
+                    "visible_end_iso": "02/06/2026 01:52:44 AM",
+                    "visible_end_jd": 2461193.3491293476,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 92.77752868831158,
+                    "visible_duration_minutes": 92.77752868831158,
+                    "is_day_lagna": false
+                },
+                {
+                    "lagna_number": 12,
+                    "sign_name": "Meena",
+                    "sign_index": 11,
+                    "start": "01:52:44 AM",
+                    "start_iso": "02/06/2026 01:52:44 AM",
+                    "start_jd": 2461193.3491293476,
+                    "end": "03:23:11 AM",
+                    "end_iso": "02/06/2026 03:23:11 AM",
+                    "end_jd": 2461193.4119336465,
+                    "visible_start": "01:52:44 AM",
+                    "visible_start_iso": "02/06/2026 01:52:44 AM",
+                    "visible_start_jd": 2461193.3491293476,
+                    "visible_end": "03:23:11 AM",
+                    "visible_end_iso": "02/06/2026 03:23:11 AM",
+                    "visible_end_jd": 2461193.4119336465,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 90.43819047510624,
+                    "visible_duration_minutes": 90.43819047510624,
+                    "is_day_lagna": false
+                },
+                {
+                    "lagna_number": 1,
+                    "sign_name": "Mesha",
+                    "sign_index": 0,
+                    "start": "03:23:11 AM",
+                    "start_iso": "02/06/2026 03:23:11 AM",
+                    "start_jd": 2461193.4119336465,
+                    "end": "05:03:12 AM",
+                    "end_iso": "02/06/2026 05:03:12 AM",
+                    "end_jd": 2461193.481399569,
+                    "visible_start": "03:23:11 AM",
+                    "visible_start_iso": "02/06/2026 03:23:11 AM",
+                    "visible_start_jd": 2461193.4119336465,
+                    "visible_end": "05:03:12 AM",
+                    "visible_end_iso": "02/06/2026 05:03:12 AM",
+                    "visible_end_jd": 2461193.481399569,
+                    "is_partial_start": false,
+                    "is_partial_end": false,
+                    "duration_minutes": 100.03092862665653,
+                    "visible_duration_minutes": 100.03092862665653,
+                    "is_day_lagna": false
+                },
+                {
+                    "lagna_number": 2,
+                    "sign_name": "Vrishabha",
+                    "sign_index": 1,
+                    "start": "05:03:12 AM",
+                    "start_iso": "02/06/2026 05:03:12 AM",
+                    "start_jd": 2461193.481399569,
+                    "end": "07:01:19 AM",
+                    "end_iso": "02/06/2026 07:01:19 AM",
+                    "end_jd": 2461193.5634209453,
+                    "visible_start": "05:03:12 AM",
+                    "visible_start_iso": "02/06/2026 05:03:12 AM",
+                    "visible_start_jd": 2461193.481399569,
+                    "visible_end": "06:04:11 AM",
+                    "visible_end_iso": "02/06/2026 06:04:11 AM",
+                    "visible_end_jd": 2461193.523738426,
+                    "is_partial_start": false,
+                    "is_partial_end": true,
+                    "duration_minutes": 118.11078161001205,
+                    "visible_duration_minutes": 60.96795402467251,
+                    "is_day_lagna": false
+                }
+            ],
+            "Panchaka_Rahita": {
+                "source": "Muhurta Chintamani / Brihat Samhita",
+                "tithi": 16,
+                "tithi_name": "Krishna Pratipada",
+                "tithi_number_base": 1,
+                "vara": 2,
+                "vara_name": "Monday",
+                "vara_number_base": 1,
+                "nakshatra": 18,
+                "nakshatra_name": "Jyeshtha",
+                "nakshatra_number_base": 1,
+                "lagna": 3,
+                "lagna_name": "Mithuna",
+                "lagna_number_base": 1,
+                "sum": 39,
+                "remainder": 3,
+                "panchaka_name": "Rahita",
+                "panchaka_english": "Auspicious",
+                "severity": "none",
+                "has_dosha": false,
+                "is_panchaka_rahita": true,
+                "description": "Rahita - Auspicious",
+                "is_auspicious": true,
+                "calculated_for": "input_now",
+                "input_now_iso": "01/06/2026 08:03:16 AM",
+                "at_sunrise": {
+                    "sum": 39,
+                    "remainder": 3,
+                    "panchaka_name": "Shubha Panchaka",
+                    "is_auspicious": true,
+                    "calculated_for": "sunrise",
+                    "sunrise_iso": "01/06/2026 06:04:19 AM",
+                    "tithi": 16,
+                    "tithi_name": "Krishna Pratipada",
+                    "nakshatra": 18,
+                    "nakshatra_name": "Jyeshtha"
+                }
+            },
+            "Karmakala_Windows": {
+                "sunrise": {
+                    "label": "Sunrise",
+                    "type": "instant",
+                    "time": "06:04:19 AM",
+                    "time_iso": "01/06/2026 06:04:19 AM"
+                },
+                "pratah": {
+                    "name": "Pratah",
+                    "division_number": 1,
+                    "start": "06:04:19 AM",
+                    "end": "08:46:17 AM",
+                    "start_iso": "01/06/2026 06:04:19 AM",
+                    "end_iso": "01/06/2026 08:46:17 AM",
+                    "duration_seconds": 9718.4
+                },
+                "sangava": {
+                    "name": "Sangava",
+                    "division_number": 2,
+                    "start": "08:46:17 AM",
+                    "end": "11:28:15 AM",
+                    "start_iso": "01/06/2026 08:46:17 AM",
+                    "end_iso": "01/06/2026 11:28:15 AM",
+                    "duration_seconds": 9718.4
+                },
+                "madhyahna": {
+                    "name": "Madhyahna",
+                    "division_number": 3,
+                    "start": "11:28:15 AM",
+                    "end": "02:10:14 PM",
+                    "start_iso": "01/06/2026 11:28:15 AM",
+                    "end_iso": "01/06/2026 02:10:14 PM",
+                    "duration_seconds": 9718.4
+                },
+                "aparahna": {
+                    "name": "Aparahna",
+                    "division_number": 4,
+                    "start": "02:10:14 PM",
+                    "end": "04:52:12 PM",
+                    "start_iso": "01/06/2026 02:10:14 PM",
+                    "end_iso": "01/06/2026 04:52:12 PM",
+                    "duration_seconds": 9718.4
+                },
+                "sayahna": {
+                    "name": "Sayahna",
+                    "division_number": 5,
+                    "start": "04:52:12 PM",
+                    "end": "07:34:11 PM",
+                    "start_iso": "01/06/2026 04:52:12 PM",
+                    "end_iso": "01/06/2026 07:34:11 PM",
+                    "duration_seconds": 9718.4
+                },
+                "pradosha": {
+                    "pradosha_start": "07:34:11 PM",
+                    "pradosha_end": "09:40:11 PM",
+                    "pradosha_start_iso": "01/06/2026 07:34:11 PM",
+                    "pradosha_end_iso": "01/06/2026 09:40:11 PM",
+                    "sunset": "07:34:11 PM",
+                    "sunset_iso": "07/01/2026 07:34:11 PM",
+                    "duration_minutes": 125.99999986588955,
+                    "base_pradosha_start": "07:34:11 PM",
+                    "base_pradosha_end": "09:40:11 PM",
+                    "base_pradosha_start_iso": "01/06/2026 07:34:11 PM",
+                    "base_pradosha_end_iso": "01/06/2026 09:40:11 PM",
+                    "base_duration_minutes": 125.99999986588955,
+                    "is_trayodashi": false,
+                    "is_auspicious": false,
+                    "trayodashi_overlap_minutes": 0,
+                    "trayodashi_overlaps": [],
+                    "significance": "No Trayodashi overlap in Pradosha Kaal for this day."
+                },
+                "nishitha": {
+                    "source": "15-part night Muhurta model",
+                    "nishita_start": "12:28:11 AM",
+                    "nishita_end": "01:10:11 AM",
+                    "nishita_start_iso": "02/06/2026 12:28:11 AM",
+                    "nishita_end_iso": "02/06/2026 01:10:11 AM",
+                    "night_midpoint": "12:49:11 AM",
+                    "night_midpoint_iso": "02/06/2026 12:49:11 AM",
+                    "muhurta_duration_minutes": "42m 0s",
+                    "muhurta_number": "8th of 15 (Nishita)"
+                },
+                "brahma_muhurta": {
+                    "source": "Night divided into 15 Muhurtas; Brahma Muhurta is the penultimate night Muhurta before sunrise",
+                    "calculation_convention": "dynamic_night_muhurta",
+                    "calculation_convention_label": "Dynamic night Muhurta convention",
+                    "previous_sunset_iso": "31/05/2026 07:33:45 PM",
+                    "sunrise_iso": "01/06/2026 06:04:19 AM",
+                    "brahma_muhurta_start": "04:40:14 AM",
+                    "brahma_muhurta_end": "05:22:16 AM",
+                    "duration_minutes": 42.037777777777784,
+                    "duration_seconds": 2522.266666666667,
+                    "night_duration_seconds": 37834,
+                    "significance": "Most auspicious time for meditation, study, and spiritual practices. Sattvik period filled with purity, calmness, and clarity.",
+                    "brahma_muhurta_start_iso": "01/06/2026 04:40:14 AM",
+                    "brahma_muhurta_end_iso": "01/06/2026 05:22:16 AM",
+                    "fixed_48_minute_convention": {
+                        "calculation_convention": "fixed_48_minute_muhurta",
+                        "calculation_convention_label": "Fixed 48-minute Muhurta convention",
+                        "brahma_muhurta_start": "04:28:19 AM",
+                        "brahma_muhurta_end": "05:16:19 AM",
+                        "duration_minutes": 48,
+                        "duration_seconds": 2880,
+                        "brahma_muhurta_start_iso": "01/06/2026 04:28:19 AM",
+                        "brahma_muhurta_end_iso": "01/06/2026 05:16:19 AM"
+                    }
+                },
+                "abhijit": {
+                    "source": "Muhūrta Chintāmaṇi / Nārada Saṁhitā",
+                    "abhijit_start": "12:22:15 PM",
+                    "abhijit_end": "01:16:14 PM",
+                    "daylight_midpoint": "12:49:15 PM",
+                    "muhurta_duration_minutes": "53m 59.466666666667s",
+                    "muhurta_number": "8th of 15 (Abhijit)",
+                    "abhijit_start_iso": "01/06/2026 12:22:15 PM",
+                    "abhijit_end_iso": "01/06/2026 01:16:14 PM",
+                    "daylight_midpoint_iso": "01/06/2026 12:49:15 PM"
+                },
+                "vijaya": {
+                    "source": "30 Muhurta day division",
+                    "vijaya_start": "03:04:13 PM",
+                    "vijaya_end": "03:58:13 PM",
+                    "vijaya_start_iso": "01/06/2026 03:04:13 PM",
+                    "vijaya_end_iso": "01/06/2026 03:58:13 PM",
+                    "muhurta_duration_minutes": "53m 59.466666666667s",
+                    "muhurta_number": "11th of 15 (Vijaya)"
+                },
+                "godhuli": {
+                    "source": "Observed Panchang convention; tradition-dependent",
+                    "godhuli_start": "07:34:11 PM",
+                    "godhuli_end": "07:55:11 PM",
+                    "godhuli_start_iso": "01/06/2026 07:34:11 PM",
+                    "godhuli_end_iso": "01/06/2026 07:55:11 PM",
+                    "duration_minutes": "21m 0s"
+                }
+            },
+            "Anandadi_Yoga": {
+                "rule_system": "sripati_jyotisha_ratnamala_28_nakshatra",
+                "is_complete_system": true,
+                "system_size": 28,
+                "weekday": "Monday",
+                "weekday_index": 1,
+                "weekday_start_nakshatra": "Mrigashira",
+                "current": {
+                    "index": 14,
+                    "name": "Padma",
+                    "name_key": "Padma",
+                    "effect": "Dhanagama",
+                    "effect_key": "Dhanagama",
+                    "nakshatra": "Jyeshtha",
+                    "nakshatra_order_index": 17,
+                    "start_jd": 2461192.5238310187,
+                    "end_jd": 2461193.067897738,
+                    "start": "01/06/2026 06:04:19 AM",
+                    "end": "01/06/2026 07:07:46 PM"
+                },
+                "window_count": 2,
+                "windows": [
+                    {
+                        "index": 14,
+                        "name": "Padma",
+                        "name_key": "Padma",
+                        "effect": "Dhanagama",
+                        "effect_key": "Dhanagama",
+                        "nakshatra": "Jyeshtha",
+                        "nakshatra_order_index": 17,
+                        "start_jd": 2461192.5238310187,
+                        "end_jd": 2461193.067897738,
+                        "start": "01/06/2026 06:04:19 AM",
+                        "end": "01/06/2026 07:07:46 PM"
+                    },
+                    {
+                        "index": 15,
+                        "name": "Lumbaka",
+                        "name_key": "Lumbaka",
+                        "effect": "Dhanakshaya",
+                        "effect_key": "Dhanakshaya",
+                        "nakshatra": "Mula",
+                        "nakshatra_order_index": 18,
+                        "start_jd": 2461193.0678987377,
+                        "end_jd": 2461193.523738426,
+                        "start": "01/06/2026 07:07:46 PM",
+                        "end": "02/06/2026 06:04:11 AM"
+                    }
+                ]
+            },
+            "Amritadi_Yoga": {
+                "rule_system": "amritadi_yoga_27_nakshatra_7_weekday",
+                "is_complete_system": true,
+                "system_size": 189,
+                "weekday": "Monday",
+                "weekday_index": 1,
+                "current": {
+                    "classification": "Siddha",
+                    "classification_key": "Siddha",
+                    "is_auspicious": true,
+                    "nakshatra": "Jyeshtha",
+                    "nakshatra_index": 17,
+                    "weekday": "Monday",
+                    "start_jd": 2461191.945175127,
+                    "end_jd": 2461193.067897738,
+                    "start": "31/05/2026 04:11:03 PM",
+                    "end": "01/06/2026 07:07:46 PM"
+                },
+                "window_count": 2,
+                "windows": [
+                    {
+                        "classification": "Siddha",
+                        "classification_key": "Siddha",
+                        "is_auspicious": true,
+                        "nakshatra": "Jyeshtha",
+                        "nakshatra_index": 17,
+                        "weekday": "Monday",
+                        "start_jd": 2461191.945175127,
+                        "end_jd": 2461193.067897738,
+                        "start": "31/05/2026 04:11:03 PM",
+                        "end": "01/06/2026 07:07:46 PM"
+                    },
+                    {
+                        "classification": "Siddha",
+                        "classification_key": "Siddha",
+                        "is_auspicious": true,
+                        "nakshatra": "Mula",
+                        "nakshatra_index": 18,
+                        "weekday": "Monday",
+                        "start_jd": 2461193.067897738,
+                        "end_jd": 2461194.191384387,
+                        "start": "01/06/2026 07:07:46 PM",
+                        "end": "02/06/2026 10:05:35 PM"
+                    }
+                ],
+                "classifications": [
+                    "Amrita",
+                    "Siddha",
+                    "Marana",
+                    "Prabalarishta"
+                ]
+            },
+            "Maitreya_Yoga": {
+                "rule_system": "weekday_nakshatra_lagna_debt_repayment",
+                "is_complete_system": true,
+                "is_present": false,
+                "window_count": 0,
+                "windows": [],
+                "rules": [
+                    {
+                        "weekday_index": 2,
+                        "nakshatra_index": 0,
+                        "lagna_sign_index": 0,
+                        "combination": "Tuesday + Ashwini + Mesha Lagna"
+                    },
+                    {
+                        "weekday_index": 2,
+                        "nakshatra_index": 16,
+                        "lagna_sign_index": 7,
+                        "combination": "Tuesday + Anuradha + Vrischika Lagna"
+                    }
+                ]
+            },
+            "Gajachchhaya_Yoga": {
+                "is_complete_known_variant_set": true,
+                "variant_count": 3,
+                "month_context": {
+                    "amanta": "Jyeshtha (Adhika)",
+                    "purnimanta": "Ashadha"
+                },
+                "is_present": false,
+                "variants": {
+                    "trayodashi_hasta_magha": {
+                        "rule_system": "trayodashi_tithi_sun_hasta_moon_magha",
+                        "description": "Trayodashi tithi with Sun in Hasta and Moon in Magha",
+                        "requires_bhadrapada_pitru_paksha": false,
+                        "month_qualified": true,
+                        "is_present": false,
+                        "window_count": 0,
+                        "windows": []
+                    },
+                    "amavasya_hasta_magha": {
+                        "rule_system": "amavasya_tithi_sun_hasta_moon_magha",
+                        "description": "Amavasya tithi with Sun in Hasta and Moon in Magha",
+                        "requires_bhadrapada_pitru_paksha": false,
+                        "month_qualified": true,
+                        "is_present": false,
+                        "window_count": 0,
+                        "windows": []
+                    },
+                    "pitru_paksha_bhadrapada_krishna_trayodashi": {
+                        "rule_system": "bhadrapada_krishna_trayodashi_sun_hasta_moon_magha",
+                        "description": "Bhadrapada Krishna Trayodashi / Pitru Paksha with Sun in Hasta and Moon in Magha",
+                        "requires_bhadrapada_pitru_paksha": true,
+                        "month_qualified": false,
+                        "is_present": false,
+                        "window_count": 0,
+                        "windows": []
+                    }
+                }
+            },
+            "Nakshatra_Shool": {
+                "rule_system": "simple_travel_nakshatra_direction_table",
+                "source_family": "popular_travel_muhurta_panchang_table",
+                "is_complete_system": true,
+                "is_present": true,
+                "current": {
+                    "direction": "East",
+                    "direction_key": "East",
+                    "nakshatra": "Jyeshtha",
+                    "start_jd": 2461191.945175127,
+                    "end_jd": 2461193.067897738,
+                    "start": "31/05/2026 04:11:03 PM",
+                    "end": "01/06/2026 07:07:46 PM"
+                },
+                "window_count": 2,
+                "windows": [
+                    {
+                        "direction": "East",
+                        "direction_key": "East",
+                        "nakshatra": "Jyeshtha",
+                        "start_jd": 2461191.945175127,
+                        "end_jd": 2461193.067897738,
+                        "start": "31/05/2026 04:11:03 PM",
+                        "end": "01/06/2026 07:07:46 PM"
+                    },
+                    {
+                        "direction": "East",
+                        "direction_key": "East",
+                        "nakshatra": "Mula",
+                        "start_jd": 2461193.067897738,
+                        "end_jd": 2461194.191384387,
+                        "start": "01/06/2026 07:07:46 PM",
+                        "end": "02/06/2026 10:05:35 PM"
+                    }
+                ]
+            },
+            "Chart_Auxiliary": {
+                "Sun_Sign": "Vrishabha",
+                "Moon_Sign": "Vrischika"
+            },
+            "Sunrise_iso": "01/06/2026 06:04:19 AM",
+            "Sunset_iso": "01/06/2026 07:34:11 PM"
+        }
+    },
+    "muhurta_evaluation": {
+        "scope": "transit_only",
+        "notes": [
+            "No natal or person-specific inputs are used.",
+            "Evaluation is derived only from current Panchang and transit state for the configured location/time."
+        ],
+        "title": "Complete Muhurta Evaluation - Centralized package output",
+        "input_now": "01/06/2026 08:03:16 AM",
+        "date": "2026-06-01",
+        "input_parameters": {
+            "tithi_number": 16,
+            "tithi_name": "Krishna Pratipada",
+            "tithi_number_base": 1,
+            "vara_number": 1,
+            "vara_name": "Monday",
+            "vara_index_base": 0,
+            "vara_sequence_number": 2,
+            "vara_sequence_number_base": 1,
+            "nakshatra_number": 18,
+            "nakshatra_name": "Jyeshtha",
+            "nakshatra_number_base": 1,
+            "lagna_number": 3,
+            "lagna_name": "Mithuna",
+            "lagna_number_base": 1,
+            "moon_sign_idx": 7,
+            "moon_sign_name": "Vrischika",
+            "moon_sign_index_base": 0,
+            "moon_sign_number": 8,
+            "moon_sign_number_base": 1,
+            "is_krishna_paksha": true,
+            "sunrise": "06:04:19 AM",
+            "sunrise_iso": "01/06/2026 06:04:19 AM",
+            "sunrise_decimal_hours": 6.071944444444444,
+            "sunset": "07:34:11 PM",
+            "sunset_iso": "01/06/2026 07:34:11 PM",
+            "sunset_decimal_hours": 19.56972222222222,
+            "next_sunrise": "06:04:11 AM",
+            "next_sunrise_iso": "02/06/2026 06:04:11 AM",
+            "next_sunrise_decimal_hours": 30.06972222222222,
+            "current_time": "08:03:16 AM",
+            "current_time_iso": "01/06/2026 08:03:16 AM",
+            "current_time_decimal_hours": 8.054444444444444
+        },
+        "evaluation_results": {
+            "panchaka_dosha": {
+                "source": "Muhurta Chintamani / Brihat Samhita",
+                "tithi": 16,
+                "tithi_name": "Krishna Pratipada",
+                "tithi_number_base": 1,
+                "vara": 2,
+                "vara_name": "Monday",
+                "vara_number_base": 1,
+                "nakshatra": 18,
+                "nakshatra_name": "Jyeshtha",
+                "nakshatra_number_base": 1,
+                "lagna": 3,
+                "lagna_name": "Mithuna",
+                "lagna_number_base": 1,
+                "sum": 39,
+                "remainder": 3,
+                "panchaka_name": "Rahita",
+                "panchaka_english": "Auspicious",
+                "severity": "none",
+                "has_dosha": false,
+                "is_panchaka_rahita": true,
+                "description": "Rahita - Auspicious"
+            },
+            "dagdha_tithi": {
+                "source": "Muhurta Chintamani",
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "tithi_number_base": 1,
+                "moon_sign_idx": 7,
+                "moon_sign_index_base": 0,
+                "moon_sign_number": 8,
+                "moon_sign_number_base": 1,
+                "moon_sign_name": "Vrischika",
+                "dagdha_tithis_for_sign": [
+                    6,
+                    28
+                ],
+                "dagdha_tithi_names_for_sign": [
+                    "Shukla Shashthi",
+                    "Krishna Trayodashi"
+                ],
+                "is_dagdha": false,
+                "has_dosha": false,
+                "severity": "none",
+                "description": "Not Dagdha Tithi"
+            },
+            "dagdha_yoga": {
+                "source": "Classical Muhurta texts",
+                "vara_number": 1,
+                "vara_name": "Monday",
+                "vara_index_base": 0,
+                "vara_sequence_number": 2,
+                "vara_sequence_number_base": 1,
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "tithi_number_base": 1,
+                "dagdha_tithis_for_vara": [
+                    11
+                ],
+                "dagdha_tithi_names_for_vara": [
+                    "Shukla Ekadashi"
+                ],
+                "is_dagdha": false,
+                "has_dosha": false,
+                "severity": "none",
+                "description": "Not Dagdha Yoga"
+            },
+            "bhadra": {
+                "source": "Muhurta Martanda / Bhadra (Vishti Karana) window from Panchang day calculation",
+                "is_active": false,
+                "active_part": null,
+                "active_period": null,
+                "has_dosha": false,
+                "severity": "none",
+                "is_auspicious": true,
+                "description": "Bhadra (Vishti Karana) is not active at the evaluation time."
+            },
+            "rikta_tithi": {
+                "source": "Muhurta Chintamani / Gargiya Jyotisha",
+                "tithi_number": 16,
+                "tithi_name": "Krishna Pratipada",
+                "tithi_number_base": 1,
+                "is_krishna_paksha": true,
+                "paksha_name": "Krishna Paksha (waning)",
+                "is_rikta": false,
+                "is_special_avoid": false,
+                "has_dosha": false,
+                "severity": "none",
+                "description": "Not Rikta Tithi"
+            },
+            "varjyam": {
+                "source": "Varjyam (Tyajyam) window from Panchang day calculation",
+                "is_active": false,
+                "is_available": true,
+                "period_is_auspicious": false,
+                "is_current_time_safe": true,
+                "is_currently_blocking": false,
+                "has_dosha": false,
+                "active_window": null,
+                "window_count": 1,
+                "severity": "none",
+                "is_auspicious": false,
+                "description": "Varjyam is not active at the evaluation time."
+            },
+            "amrita_kaal": {
+                "source": "Classical Panchanga Calculation Texts",
+                "label": "Amrita Kaal",
+                "is_active": false,
+                "is_available": true,
+                "period_is_auspicious": true,
+                "is_currently_auspicious": false,
+                "is_auspicious": true,
+                "window": {
+                    "start_iso": "01/06/2026 09:14:58 AM",
+                    "end_iso": "01/06/2026 11:02:45 AM"
+                },
+                "description": "Amrita Kaal Window is not active at the evaluation time."
+            },
+            "abhijit_cancellation": {
+                "source": "Muhurta Chintamani / Muhurta Martanda",
+                "sunrise": 6.071944444444444,
+                "sunset": 19.56972222222222,
+                "vara_number": 1,
+                "vara_name": "Monday",
+                "current_time": 8.054444444444444,
+                "abhijit_start": 12.370907407407408,
+                "abhijit_end": 13.27075925925926,
+                "abhijit_duration_minutes": 53.99111111111111,
+                "muhurta_number": "8th of 15 (Abhijit)",
+                "is_in_abhijit": false,
+                "is_wednesday": false,
+                "has_cancellation_power": false,
+                "cancellation_note": "Not in Abhijit Muhurta",
+                "cancellable_doshas": {
+                    "rikta_tithi": true,
+                    "nakshatra_dosha": true,
+                    "yoga_dosha": true,
+                    "karana_dosha": true,
+                    "minor_graha_dosha": true,
+                    "varjyam": false,
+                    "grahan": false
+                },
+                "description": "Not in Abhijit Muhurta"
+            }
+        },
+        "rejection_report": {
+            "source": "Transit-only evaluation",
+            "overall_verdict": "Accepted",
+            "confidence_level": "low",
+            "rejection_count": 0,
+            "warning_count": 0,
+            "acceptance_count": 1,
+            "critical_rejections": [],
+            "high_severity_rejections": [],
+            "medium_severity_warnings": [],
+            "low_severity_acceptances": [],
+            "detailed_rejections": [],
+            "detailed_warnings": [],
+            "detailed_acceptances": [],
+            "remedies_available": false,
+            "recommendation": "Muhurta is auspicious. Proceed with confidence."
+        }
+    }
+}

@@ -15,6 +15,7 @@ from astrology.constants import (
 )
 from astronomy.ephemeris import get_planets, normalize
 from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
+from astrology.enums import Paksha, Tithi, Vara
 
 # ==============================================================================
 # ELEMENT CALCULATORS
@@ -42,10 +43,13 @@ def get_karana(sun_lon, moon_lon):
 def calculate_tithi(sun_lon, moon_lon):
     diff = normalize(moon_lon - sun_lon)
     num = int(diff / 12) + 1
+    tithi = Tithi(num)
+    paksha = tithi.get_paksha()
     return {
         "index": num,
-        "name": TITHI_NAMES[num - 1],
-        "paksha": "Shukla" if num <= 15 else "Krishna",
+        "name": tithi.get_name(),
+        "paksha": "Shukla" if paksha == Paksha.Shukla else "Krishna",
+        "paksha_name": paksha.get_name(),
         "fraction_left": 1.0 - ((diff % 12) / 12.0),
     }
 
@@ -58,9 +62,9 @@ def calculate_yoga(sun_lon, moon_lon):
 def calculate_vara(birth_data):
     sr, ss = get_sunrise_sunset(birth_data)
     dt = get_birth_datetime(birth_data)
-    actual = dt + datetime.timedelta(days=(-1 if dt < sr else 0))
+    actual = dt + datetime.timedelta(days=(-1 if int(dt.timestamp()) < int(sr.timestamp()) else 0))
     v_idx = (actual.weekday() + 1) % 7
-    return {"index": v_idx, "name": VARA_NAMES[v_idx]}
+    return {"index": v_idx, "name": Vara(v_idx).get_name()}
 
 
 # ==============================================================================
@@ -75,7 +79,7 @@ def get_ayana(sun_lon):
 def get_ritu(sun_lon):
     s_idx = int(sun_lon / 30)
     m = RITU_MONTH_MAPPING
-    return RITU_NAMES[m.get(s_idx, 0)]
+    return RITU_NAMES[m.get(s_idx, 0)].split(" (", 1)[0]
 
 
 def get_samvat(year, month):
@@ -127,15 +131,12 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
     dt = get_birth_datetime(birth_data)
     rel_sr = sr
     if dt < sr:
-        prev = birth_data.copy()
-        prev["day"] -= 1  # Simple day decrement for sr lookup
-        # (Assuming get_sunrise_sunset handles date wraparound if we pass birth_data object correctly)
-        # Actually sun_times.py might need a real datetime object.
+        prev_date = (dt - datetime.timedelta(days=1)).date()
         rel_sr, _ = get_sunrise_sunset(
             {
-                "year": dt.year,
-                "month": dt.month,
-                "day": dt.day - 1,
+                "year": prev_date.year,
+                "month": prev_date.month,
+                "day": prev_date.day,
                 "timezone": birth_data["timezone"],
                 "latitude": birth_data["latitude"],
                 "longitude": birth_data["longitude"],
@@ -344,3 +345,42 @@ def calculate_kunda_lagna(asc_lon: float) -> dict:
         "lord": lord,
         "formula": "(Asc * 81) % 360",
     }
+
+
+class PanchangaEngine:
+    @staticmethod
+    def calculate_tithi(sun_lon, moon_lon): return calculate_tithi(sun_lon, moon_lon)
+    @staticmethod
+    def get_karana(sun_lon, moon_lon): return get_karana(sun_lon, moon_lon)
+    @staticmethod
+    def calculate_yoga(sun_lon, moon_lon): return calculate_yoga(sun_lon, moon_lon)
+    @staticmethod
+    def get_nakshatra_info(moon_lon): return get_nakshatra_info(moon_lon)
+    @staticmethod
+    def calculate_vara(birth_data, sun_service=None):
+        if sun_service:
+            sr, ss = sun_service.get_sunrise_sunset(birth_data)
+        else:
+            sr, ss = get_sunrise_sunset(birth_data)
+        dt = get_birth_datetime(birth_data)
+        actual = dt + datetime.timedelta(days=(-1 if int(dt.timestamp()) < int(sr.timestamp()) else 0))
+        v_idx = (actual.weekday() + 1) % 7
+        return {"index": v_idx, "name": Vara(v_idx).get_name()}
+    @staticmethod
+    def get_samvat(y, m): return get_samvat(y, m)
+    @staticmethod
+    def get_samvatsara(v): return get_samvatsara(v)
+    @staticmethod
+    def get_samvatsara_north(v): return get_samvatsara_north(v)
+    @staticmethod
+    def get_kali_samvat(v): return get_kali_samvat(v)
+    @staticmethod
+    def get_gujarati_samvat(v, m): return get_gujarati_samvat(v, m)
+    @staticmethod
+    def get_ritu(s): return get_ritu(s)
+    @staticmethod
+    def get_ayana(s): return get_ayana(s)
+    @staticmethod
+    def is_vishti_karana(s, m): return is_vishti_karana(s, m)
+    @staticmethod
+    def calculate_panchaka_rahita(t, v, n, l): return calculate_panchaka_rahita(t, v, n, l)

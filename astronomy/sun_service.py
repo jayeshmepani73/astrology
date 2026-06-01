@@ -1,0 +1,118 @@
+import datetime
+import pytz
+from typing import Dict, Any, List, Optional, Tuple
+from astrology.core import normalize
+from astronomy.jme_compat import (
+    julday, rise_trans, revjul,
+    SUN, MOON, GREG_CAL,
+    CALC_RISE, CALC_SET, BIT_CIVIL_TWILIGHT, BIT_NAUTIC_TWILIGHT, BIT_ASTRO_TWILIGHT,
+    CALC_MTRANSIT, CALC_ITRANSIT, FLG_TRUE_POSITION
+)
+
+class SunService:
+    """
+    Sun Service - Handles high-precision sunrise, sunset, and solar events.
+    Ported 1:1 from PHP panchang-core.
+    """
+    
+    RISE_TRANS_FLAGS = FLG_TRUE_POSITION
+
+    def __init__(self, jme_lib=None):
+        self.jme = jme_lib if jme_lib else __import__('astronomy.jme_compat', fromlist=[''])
+        self.sunrise_sunset_cache = {}
+        self.moonrise_moonset_cache = {}
+
+    def get_sunrise_sunset(self, birth: Dict[str, Any]) -> Tuple[datetime.datetime, datetime.datetime]:
+        cache_key = self._date_location_cache_key(birth)
+        if cache_key in self.sunrise_sunset_cache: return self.sunrise_sunset_cache[cache_key]
+        jd = self._local_date_start_julian_day(birth)
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        tz = birth['timezone']
+        res = (self._run_rise_transit(jd, geo, SUN, CALC_RISE, tz), self._run_rise_transit(jd, geo, SUN, CALC_SET, tz))
+        self.sunrise_sunset_cache[cache_key] = res
+        return res
+
+    def get_moonrise_moonset(self, birth: Dict[str, Any]) -> Tuple[Optional[datetime.datetime], Optional[datetime.datetime]]:
+        cache_key = self._date_location_cache_key(birth)
+        if cache_key in self.moonrise_moonset_cache: return self.moonrise_moonset_cache[cache_key]
+        day_start = self._local_date_start(birth)
+        jd = self._to_julian_day(day_start)
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        moonrise = self._run_rise_transit(jd, geo, MOON, CALC_RISE, birth['timezone'], strict=False)
+        if not moonrise or moonrise >= day_start + datetime.timedelta(days=1): return (None, None)
+        moonset = self._run_rise_transit(self._to_julian_day(moonrise + datetime.timedelta(seconds=1)), geo, MOON, CALC_SET, birth['timezone'], strict=False)
+        res = (moonrise, moonset)
+        self.moonrise_moonset_cache[cache_key] = res
+        return res
+
+    def get_solar_transits(self, birth: Dict[str, Any]) -> Dict[str, datetime.datetime]:
+        jd = self._local_date_start_julian_day(birth)
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        return {
+            'solar_noon': self._run_rise_transit(jd, geo, SUN, CALC_MTRANSIT, birth['timezone']),
+            'solar_midnight': self._run_rise_transit(jd, geo, SUN, CALC_ITRANSIT, birth['timezone']),
+        }
+
+    def get_twilight_times(self, birth: Dict[str, Any]) -> Dict[str, Dict[str, datetime.datetime]]:
+        jd = self._local_date_start_julian_day(birth)
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        return {
+            'civil': {
+                'dawn': self._run_rise_transit(jd, geo, SUN, CALC_RISE | BIT_CIVIL_TWILIGHT, birth['timezone']),
+                'dusk': self._run_rise_transit(jd, geo, SUN, CALC_SET | BIT_CIVIL_TWILIGHT, birth['timezone']),
+            },
+            'nautical': {
+                'dawn': self._run_rise_transit(jd, geo, SUN, CALC_RISE | BIT_NAUTIC_TWILIGHT, birth['timezone']),
+                'dusk': self._run_rise_transit(jd, geo, SUN, CALC_SET | BIT_NAUTIC_TWILIGHT, birth['timezone']),
+            },
+            'astronomical': {
+                'dawn': self._run_rise_transit(jd, geo, SUN, CALC_RISE | BIT_ASTRO_TWILIGHT, birth['timezone']),
+                'dusk': self._run_rise_transit(jd, geo, SUN, CALC_SET | BIT_ASTRO_TWILIGHT, birth['timezone']),
+            },
+        }
+
+    def get_birth_datetime(self, birth: Dict[str, Any]) -> datetime.datetime:
+        dt = datetime.datetime(int(birth['year']), int(birth['month']), int(birth['day']), int(birth['hour']), int(birth['minute']), int(birth['second']))
+        return pytz.timezone(birth['timezone']).localize(dt)
+
+    def is_day_birth(self, birth: Dict[str, Any]) -> bool:
+        sr, ss = self.get_sunrise_sunset(birth)
+        return sr <= self.get_birth_datetime(birth) < ss
+
+    def get_interval_and_start(self, birth: Dict[str, Any]) -> Tuple[float, datetime.datetime, bool]:
+        sr, ss = self.get_sunrise_sunset(birth)
+        is_day = sr <= self.get_birth_datetime(birth) < ss
+        if is_day: return (ss - sr).total_seconds(), sr, True
+        next_sr, _ = self.get_sunrise_sunset({**birth, 'day': (self._local_date_start(birth) + datetime.timedelta(days=1)).day})
+        return (next_sr - ss).total_seconds(), ss, False
+
+    def jd_to_datetime_public(self, jd: float, tz: str) -> datetime.datetime:
+        return self._jd_to_datetime(jd, tz)
+
+    def to_julian_day(self, dt: datetime.datetime) -> float:
+        return self._to_julian_day(dt)
+
+    def _local_date_start_julian_day(self, b: Dict[str, Any]) -> float: return self._to_julian_day(self._local_date_start(b))
+    def _local_date_start(self, b: Dict[str, Any]) -> datetime.datetime:
+        return pytz.timezone(b['timezone']).localize(datetime.datetime(int(b['year']), int(b['month']), int(b['day']), 0, 0, 0))
+    def _to_julian_day(self, dt: datetime.datetime) -> float:
+        u = dt.astimezone(pytz.UTC)
+        h = u.hour + u.minute / 60.0 + (u.second + u.microsecond / 1e6) / 3600.0
+        return self.jme.julday(u.year, u.month, u.day, h)
+
+    def _run_rise_transit(self, jd, geo, body, flag, tz, strict=True) -> Optional[datetime.datetime]:
+        ret, tret = self.jme.rise_trans(jd, body, flag, geo, 1013.25, 15.0, self.RISE_TRANS_FLAGS)
+        if ret < 0:
+            if not strict: return None
+            raise RuntimeError(f"jme_rise_trans failed with code {ret}")
+        return self._jd_to_datetime(tret[0], tz)
+
+    def _jd_to_datetime(self, jd, tz) -> datetime.datetime:
+        y, m, d, h_dec = self.jme.revjul(jd)
+        h, mi = int(h_dec), int((h_dec - int(h_dec)) * 60)
+        s_dec = (h_dec - h - mi / 60.0) * 3600.0
+        s, micro = int(s_dec), int((s_dec - int(s_dec)) * 1e6)
+        return datetime.datetime(y, m, d, h, mi, s, micro, tzinfo=pytz.UTC).astimezone(pytz.timezone(tz))
+
+    def _date_location_cache_key(self, b: Dict[str, Any]) -> str:
+        return "|".join([str(b.get(k, '')) for k in ['year', 'month', 'day', 'timezone']] + [f"{float(b.get(k, 0)):.6f}" for k in ['latitude', 'longitude']])

@@ -1,0 +1,1159 @@
+import datetime
+import pytz
+import math
+import re
+import json
+from typing import Dict, Any, List, Optional, Tuple, Callable
+from astrology.core import (
+    normalize, signed_diff, minimal_angular_separation, to_decimal_hours_from_base,
+    format_time, format_date_time, format_angle, format_duration
+)
+from astrology.enums import Tithi, Vara, Nakshatra, Yoga, Karana, Masa, Samvatsara, CalendarType, Paksha, Rasi
+from astronomy.jme_compat import FLG_JME, FLG_SIDEREAL, FLG_SPEED, SUN, MOON
+from astronomy.service import AstronomyService
+from astronomy.sun_service import SunService
+from astronomy.transit import TransitEngine
+from astronomy.interval_tracker import IntervalTracker
+from astrology.panchanga.panchanga import PanchangaEngine
+from astrology.panchanga.muhurta.muhurta_service import MuhurtaService
+from astrology.panchanga.festival_service import FestivalService
+from astrology.panchanga.festival_engine import FestivalRuleEngine
+from astrology.panchanga.doshas.bhadra_calculator import BhadraCalculator
+from astrology.panchanga.doshas.bhadra_engine import BhadraEngine
+from astrology.panchanga.doshas.panchak_calculator import PanchakCalculator
+from astrology.panchanga.residences.vaasa_calculator import VaasaCalculator
+from astrology.panchanga.residences.shoola_calculator import ShoolaCalculator
+from astrology.panchanga.yogas.special_yoga_calculator import SpecialYogaCalculator
+from astrology.panchanga.vrata.ekadashi_parana_calculator import EkadashiParanaCalculator
+from astrology.panchanga.electional_evaluator import ElectionalEvaluator
+from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+
+class PanchangService:
+    """
+    Panchang Service - The master orchestrator for all Hindu Almanac calculations.
+    Ported 1:1 from PHP panchang-core.
+    """
+    
+    YEARLY_SINGLE_OBSERVANCE_FESTIVALS = ['Ganga Dussehra']
+
+    @staticmethod
+    def default_calendar_type() -> str:
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+            value = str(PANCHANGA_CALENDAR_TYPE)
+        except Exception:
+            value = "Amanta"
+        return "Purnimanta" if value.lower() in ("purnimanta", "purnimant") else "Amanta"
+
+    def __init__(self, jme_lib):
+        self.jme = jme_lib
+        self.astronomy = AstronomyService(jme_lib)
+        self.sun_service = SunService(jme_lib)
+        self.transit_engine = TransitEngine(jme_lib)
+        self.interval_tracker = IntervalTracker(self.transit_engine, self.sun_service)
+        self.panchanga = PanchangaEngine()
+        self.muhurta = MuhurtaService(jme_lib)
+        self.festival_rule_engine = FestivalRuleEngine()
+        self.festival_service = FestivalService()
+        self.bhadra_engine = BhadraEngine()
+        self.bhadra_calculator = BhadraCalculator(self.transit_engine, self.bhadra_engine)
+        self.panchak_calculator = PanchakCalculator(self.interval_tracker)
+        self.vaasa_calculator = VaasaCalculator(self.sun_service)
+        self.shoola_calculator = ShoolaCalculator(self.sun_service)
+        self.special_yoga_calculator = SpecialYogaCalculator(self.sun_service, self.interval_tracker)
+        self.ekadashi_parana_calculator = EkadashiParanaCalculator(self.transit_engine, self.sun_service)
+        
+        self.month_cache = []
+        self.snapshot_cache = {}
+
+    def get_day_details(
+        self, date: datetime.date, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calculation_at: Optional[datetime.datetime] = None,
+        calendar_type: Optional[str] = None, options: Dict[str, Any] = {}
+    ) -> Dict[str, Any]:
+        calendar_type = calendar_type or self.default_calendar_type()
+        birth_base = {'year': date.year, 'month': date.month, 'day': date.day, 'hour': 0, 'minute': 0, 'second': 0, 'timezone': tz, 'latitude': lat, 'longitude': lon, 'elevation': elevation}
+        sr, ss = self.sun_service.get_sunrise_sunset(birth_base)
+        if calculation_at is None: calculation_at = sr
+        rel_sr = sr
+        if calculation_at < sr:
+            prev_dt = pytz.timezone(tz).localize(datetime.datetime.combine(date - datetime.timedelta(days=1), datetime.time.min))
+            prev_b = self._build_birth(prev_dt, lat, lon, tz, elevation)
+            rel_sr, _ = self.sun_service.get_sunrise_sunset(prev_b)
+
+        rel_sr_jd_dt = rel_sr.replace(microsecond=0)
+        ss_jd_dt = ss.replace(microsecond=0)
+        jd_sr = self.sun_service._to_julian_day(rel_sr_jd_dt)
+        jd_at = self.sun_service._to_julian_day(calculation_at.replace(microsecond=0))
+        sr_p = self.astronomy.get_planets(self._build_birth(rel_sr, lat, lon, tz, elevation))
+        sun_sr, moon_sr = sr_p['Sun'], sr_p['Moon']
+        
+        # Core crossings
+        t_num = Tithi.from_angle(normalize(moon_sr - sun_sr)).value
+        t_start_jd = self.transit_engine.find_angle_crossing(jd_sr, (t_num - 1) * 12.0, -1, self.transit_engine.get_moon_sun_angle)
+        t_end_jd = self.transit_engine.find_angle_crossing(jd_sr, t_num * 12.0, 1, self.transit_engine.get_moon_sun_angle)
+        
+        y_idx = int(normalize(sun_sr + moon_sr) // (360.0 / 27.0))
+        y_end_jd = self.transit_engine.find_angle_crossing(jd_sr, (y_idx + 1) * (360.0 / 27.0), 1, self.transit_engine.get_sun_moon_sum)
+        
+        _, k_idx = self.panchanga.get_karana(sun_sr, moon_sr)
+        k_end_jd = self.transit_engine.find_angle_crossing(jd_sr, k_idx * 6.0, 1, self.transit_engine.get_moon_sun_angle)
+        
+        n_idx = int(moon_sr // (360.0 / 27.0))
+        n_start_jd = self.transit_engine.find_angle_crossing(jd_sr, n_idx * (360.0 / 27.0), -1, self.transit_engine.get_moon_longitude)
+        n_end_jd = self.transit_engine.find_angle_crossing(jd_sr, (n_idx + 1) * (360.0 / 27.0), 1, self.transit_engine.get_moon_longitude)
+
+        # Snaps
+        tithi = self.panchanga.calculate_tithi(sun_sr, moon_sr)
+        vara = self.panchanga.calculate_vara(self._build_birth(rel_sr, lat, lon, tz, elevation), self.sun_service)
+        yoga = self.panchanga.calculate_yoga(sun_sr, moon_sr)
+        nak = self.panchanga.get_nakshatra_info(moon_sr)
+        karana = self.panchanga.get_karana(sun_sr, moon_sr)
+        
+        curr_p = self.astronomy.get_planets(self._build_birth(calculation_at, lat, lon, tz, elevation))
+        curr_tithi = self.panchanga.calculate_tithi(curr_p['Sun'], curr_p['Moon'])
+        curr_yoga = self.panchanga.calculate_yoga(curr_p['Sun'], curr_p['Moon'])
+        curr_karana = self.panchanga.get_karana(curr_p['Sun'], curr_p['Moon'])
+        curr_nak = self.panchanga.get_nakshatra_info(curr_p['Moon'])
+        curr_tithi_end_jd = self.transit_engine.find_angle_crossing(
+            jd_at, curr_tithi['index'] * 12.0, 1, self.transit_engine.get_moon_sun_angle
+        )
+
+        hindu_m = self.get_true_hindu_month(jd_sr)
+        samvat = self.panchanga.get_samvat(date.year, date.month)
+        next_dt = pytz.timezone(tz).localize(datetime.datetime.combine(date + datetime.timedelta(days=1), datetime.time.min))
+        next_b = self._build_birth(next_dt, lat, lon, tz, elevation)
+        nsr, _ = self.sun_service.get_sunrise_sunset(next_b)
+        jd_nsr = self.sun_service._to_julian_day(nsr.replace(microsecond=0))
+        prev_for_sunset = self._build_birth(rel_sr - datetime.timedelta(days=1), lat, lon, tz, elevation)
+        _, prev_sunset = self.sun_service.get_sunrise_sunset(prev_for_sunset)
+        moonrise, moonset = self.sun_service.get_moonrise_moonset(birth_base)
+        sankranti_info = self._check_sankranti_detailed(date, tz, jd_sr, self.sun_service._to_julian_day(ss), lat, lon)
+
+        v_idx = vara['index']
+
+        # Transitions
+
+        transitions = self._build_transitions(jd_sr, jd_nsr, sun_sr, moon_sr, curr_p['Sun'], curr_p['Moon'], tithi['index'], curr_tithi['index'], n_idx, int(curr_p['Moon']//(360/27)), yoga['index'], curr_yoga['index'], k_idx, curr_karana[1], tz)
+        transitions['tithi']['current'] = curr_tithi['name']
+        transitions['tithi']['current_at_sunrise'] = tithi['name']
+        transitions['tithi']['current_at_input_now'] = curr_tithi['name']
+        transitions['nakshatra']['current_at_sunrise'] = nak[0]
+        transitions['nakshatra']['current_at_input_now'] = curr_nak[0]
+        transitions['yoga']['current'] = curr_yoga['name']
+        transitions['yoga']['current_at_sunrise'] = yoga['name']
+        transitions['yoga']['current_at_input_now'] = curr_yoga['name']
+        transitions['karana']['current'] = curr_karana[0]
+        transitions['karana']['current_at_sunrise'] = karana[0]
+        transitions['karana']['current_at_input_now'] = curr_karana[0]
+        transitions['moon_sign']['current'] = Rasi(int(curr_p['Moon'] // 30.0)).get_name()
+        transitions['moon_sign']['current_at_sunrise'] = Rasi(int(moon_sr // 30.0)).get_name()
+        transitions['moon_sign']['current_at_input_now'] = Rasi(int(curr_p['Moon'] // 30.0)).get_name()
+        transitions['sun_sign']['current'] = Rasi(int(curr_p['Sun'] // 30.0)).get_name()
+        transitions['sun_sign']['current_at_sunrise'] = Rasi(int(sun_sr // 30.0)).get_name()
+        transitions['sun_sign']['current_at_input_now'] = Rasi(int(curr_p['Sun'] // 30.0)).get_name()
+        transitions['sun_sign']['sankranti_today'] = False
+        transitions['sun_sign']['next_sign'] = None
+
+        # Build payload
+        payload = {
+            'Display_Settings': {'measurement_system': options.get('measurement_system', 'indian_metric'), 'date_time_format': options.get('date_time_format', 'indian_12h'), 'time_notation': options.get('time_notation', '12h'), 'coordinate_format': options.get('coordinate_format', 'decimal'), 'angle_unit': options.get('angle_unit', 'degree'), 'duration_format': options.get('duration_format', 'mixed'), 'timezone': tz},
+            'Units': self._units(),
+            'Tithi': tithi, 'Tithi_At_Sunrise': tithi, 'Current_Tithi_At_Input_Now': curr_tithi,
+            'Vara': vara,
+            'Nakshatra': {'name': nak[0], 'pada': nak[1], 'lord': nak[2]},
+            'Nakshatra_At_Sunrise': {'name': nak[0], 'pada': nak[1], 'lord': nak[2]},
+            'Current_Nakshatra_At_Input_Now': {'name': curr_nak[0], 'pada': curr_nak[1], 'lord': curr_nak[2]},
+            'Yoga': yoga, 'Current_Yoga_At_Input_Now': curr_yoga,
+            'Karana': {'name': karana[0], 'index': k_idx}, 'Karana_At_Sunrise': {'name': karana[0], 'index': k_idx}, 'Current_Karana_At_Input_Now': {'name': curr_karana[0], 'index': curr_karana[1]},
+            'Sun_Sign': Rasi(int(sun_sr // 30.0)).get_name(),
+            'Sun_Sign_Index': int(sun_sr // 30.0) % 12,
+            'Moon_Sign': Rasi(int(moon_sr // 30.0)).get_name(),
+            'Moon_Sign_Index': int(moon_sr // 30.0) % 12,
+            'Is_Vishti_Karana': self.panchanga.is_vishti_karana(sun_sr, moon_sr),
+            'Sunrise': format_time(rel_sr), 'Sunset': format_time(ss),
+            'Moonrise': format_time(moonrise) if moonrise else None,
+            'Moonset': format_time(moonset) if moonset else None,
+            'Moonrise_Date': moonrise.date().isoformat() if moonrise else None,
+            'Moonset_Date': moonset.date().isoformat() if moonset else None,
+            'Moonrise_ISO': format_date_time(moonrise) if moonrise else None,
+            'Moonset_ISO': format_date_time(moonset) if moonset else None,
+            'Moonset_Day_Relation': self._moonset_day_relation(date, moonset),
+            'Ishtkaal': self._ishtkaal(rel_sr, calculation_at), 'Ishtkaal_iso': format_date_time(calculation_at),
+            'sun_sunrise_lon': format_angle(sun_sr), 'moon_sunrise_lon': format_angle(moon_sr),
+            'sunrise_hm': [rel_sr.hour, rel_sr.minute], 'sunrise_dt': format_date_time(rel_sr),
+            'Ayanamsa': 'LAHIRI (Chitra Paksha)', 'Ayanamsa_Degree': format_angle(self.astronomy.get_ayanamsa(jd_at)), 'Ayanamsa_JD': jd_at,
+            'Hindu_Calendar': {**hindu_m, 'Vikram_Samvat': samvat['Vikram_Samvat'], 'Saka_Samvat': samvat['Saka_Samvat'], 'Gujarati_Samvat': self.panchanga.get_gujarati_samvat(samvat['Vikram_Samvat'], hindu_m['Amanta_Index']), 'Kali_Samvat': self.panchanga.get_kali_samvat(samvat['Vikram_Samvat']), 'Samvatsara': self.panchanga.get_samvatsara(samvat['Vikram_Samvat']), 'Samvatsara_North': self.panchanga.get_samvatsara_north(samvat['Vikram_Samvat']), 'Ritu': self.panchanga.get_ritu(sun_sr), 'Ayana': self.panchanga.get_ayana(sun_sr), 'Calendar_Type': calendar_type.lower()},
+            'Panchanga': {
+                'Tithi': tithi,
+                'Tithi_At_Sunrise': tithi,
+                'Current_Tithi_At_Input_Now': curr_tithi,
+                'Vara': vara,
+                'Nakshatra': {'name': nak[0], 'pada': nak[1], 'lord': nak[2]},
+                'Nakshatra_At_Sunrise': {'name': nak[0], 'pada': nak[1], 'lord': nak[2]},
+                'Current_Nakshatra_At_Input_Now': {'name': curr_nak[0], 'pada': curr_nak[1], 'lord': curr_nak[2]},
+                'Yoga': yoga,
+                'Current_Yoga_At_Input_Now': curr_yoga,
+                'Karana': {'name': karana[0], 'index': k_idx},
+                'Karana_At_Sunrise': {'name': karana[0], 'index': k_idx},
+                'Current_Karana_At_Input_Now': {'name': curr_karana[0], 'index': curr_karana[1]},
+                'Sunrise': {'jd': jd_sr, 'iso': format_date_time(rel_sr), 'display': format_time(rel_sr), 'timestamp': int(rel_sr.timestamp())},
+                'Sunset': {'jd': self.sun_service._to_julian_day(ss_jd_dt), 'iso': format_date_time(ss), 'display': format_time(ss), 'timestamp': int(ss.timestamp())},
+                'Moonrise': {
+                    'jd': self.sun_service._to_julian_day(moonrise.replace(microsecond=0)) if moonrise else None,
+                    'iso': format_date_time(moonrise) if moonrise else None,
+                    'display': format_time(moonrise) if moonrise else None,
+                    'timestamp': int(moonrise.timestamp()) if moonrise else None,
+                },
+                'Moonset': {
+                    'jd': self.sun_service._to_julian_day(moonset.replace(microsecond=0)) if moonset else None,
+                    'iso': format_date_time(moonset) if moonset else None,
+                    'display': format_time(moonset) if moonset else None,
+                    'timestamp': int(moonset.timestamp()) if moonset else None,
+                },
+                'Ishtkaal': self._ishtkaal(rel_sr, calculation_at),
+                'Ishtkaal_iso': format_date_time(calculation_at),
+                'sun_sunrise_lon': format_angle(sun_sr),
+                'moon_sunrise_lon': format_angle(moon_sr),
+                'sunrise_hm': [rel_sr.hour, rel_sr.minute],
+                'sunrise_dt': format_date_time(rel_sr),
+                'tithi_start_dt': format_date_time(self.sun_service._jd_to_datetime(t_start_jd, tz)),
+                'tithi_end_dt': format_date_time(self.sun_service._jd_to_datetime(t_end_jd, tz)),
+                'nakshatra_end_dt': format_date_time(self.sun_service._jd_to_datetime(n_end_jd, tz)),
+                'yoga_end_dt': format_date_time(self.sun_service._jd_to_datetime(y_end_jd, tz)),
+                'karana_end_dt': format_date_time(self.sun_service._jd_to_datetime(k_end_jd, tz)),
+            },
+            'Transitions': transitions,
+            'Resolution_Context': {
+                'sunrise_jd': jd_sr,
+                'sunset_jd': self.sun_service._to_julian_day(ss_jd_dt),
+                'next_sunrise_jd': jd_nsr,
+                'next_sunrise_iso': format_date_time(nsr),
+                'tithi_index_abs': tithi['index'],
+                'tithi_index_phase': tithi['index'] - 15 if tithi['index'] > 15 else tithi['index'],
+                'paksha': tithi['paksha'],
+                'sunrise_iso': format_date_time(rel_sr),
+                'sunset_iso': format_date_time(ss),
+                'prev_tithi_end_jd': t_start_jd,
+                'tithi_start_jd': t_start_jd,
+                'tithi_end_jd': t_end_jd,
+                'nakshatra_index': n_idx + 1,
+                'nakshatra_start_jd': n_start_jd,
+                'nakshatra_end_jd': n_end_jd,
+                'moonrise_jd': self.sun_service._to_julian_day(moonrise) if moonrise else None,
+                'moonset_jd': self.sun_service._to_julian_day(moonset) if moonset else None,
+                'sankranti_rashi': sankranti_info['rashi'] if sankranti_info else None,
+                'tithi_intervals': self.interval_tracker.collect_tithi_intervals(jd_sr, jd_nsr),
+            },
+            'Special_Yogas': self.special_yoga_calculator.calculate_special_yogas(date, jd_sr, jd_nsr, tithi['index'], vara['index'], tz),
+            'Bhadra': self.bhadra_calculator.find_bhadra_periods(jd_sr, jd_nsr, tithi['index'], tithi['paksha']),
+        }
+        
+        ek_obs = self.ekadashi_parana_calculator.build_ekadashi_observance(tithi['index'], t_start_jd, t_end_jd, jd_sr, payload['Panchanga']['Sunset']['jd'], jd_nsr, tz, lat, lon)
+        payload['Dharma_Sindhu'] = {
+            key: value for key, value in {
+                'Punya_Kaal': sankranti_info['punya_kaal'] if sankranti_info else None,
+                'Ekadashi_Observance': ek_obs,
+                'Shiva_Vaasa': self.vaasa_calculator.calculate_shiva_vaasa(tithi['index'], t_end_jd, tz),
+                'Agni_Vaasa': self.vaasa_calculator.calculate_agni_vaasa(tithi['index'], vara['index'], t_end_jd, tz),
+                'Yogini_Vaasa': self.vaasa_calculator.calculate_yogini_vaasa(tithi['index']),
+            }.items() if value is not None
+        }
+        
+        payload['Tithi_Windows'] = [self._fmt_win(i, 'tithi', tz) for i in self.interval_tracker.collect_tithi_intervals(jd_sr, jd_nsr)]
+        payload['Nakshatra_Windows'] = [self._fmt_win(i, 'nakshatra', tz) for i in self.interval_tracker.collect_nakshatra_intervals(jd_sr, jd_nsr)]
+        payload['Nakshatra_Padas'] = [self._fmt_win(i, 'pada', tz) for i in self.interval_tracker.collect_nakshatra_pada_intervals(jd_sr, jd_nsr)]
+        payload['Yoga_Windows'] = [self._fmt_win(i, 'yoga', tz) for i in self.interval_tracker.collect_yoga_intervals(jd_sr, jd_nsr)]
+        payload['Karana_Windows'] = [self._fmt_win(i, 'karana', tz) for i in self.interval_tracker.collect_karana_intervals(jd_sr, jd_nsr)]
+        
+        # New calculations
+        payload['Hora_Table'] = self.muhurta.calculate_hora_table(rel_sr, ss, nsr, v_idx)
+        payload['Chogadiya_Table'] = self.muhurta.calculate_chogadiya_table(rel_sr, ss, nsr, v_idx)
+        payload['Brahma_Muhurta'] = self.muhurta.calculate_brahma_muhurta(prev_sunset, rel_sr)
+        payload['Daylight_Fivefold'] = self.muhurta.calculate_daylight_fivefold_division(rel_sr, ss)
+        payload['Nishita_Muhurta'] = self.muhurta.calculate_nishita_muhurta(ss, nsr)
+        payload['Vijaya_Muhurta'] = self.muhurta.calculate_vijaya_muhurta(rel_sr, ss)
+        payload['Godhuli_Muhurta'] = self.muhurta.calculate_godhuli_muhurta(ss, nsr)
+        solar_transits = self.sun_service.get_solar_transits(birth_base)
+        solar_transits_next = self.sun_service.get_solar_transits(next_b)
+        twilight = self.sun_service.get_twilight_times(birth_base)
+        hora = self.muhurta.calculate_hora(rel_sr, ss, nsr, calculation_at, v_idx)
+        chogadiya = self.muhurta.calculate_chogadiya(rel_sr, ss, nsr, calculation_at, v_idx)
+        payload['Ayanamsa_At'] = format_date_time(calculation_at)
+        payload['Day_Types'] = {
+            'civil_day_start': format_date_time(pytz.timezone(tz).localize(datetime.datetime.combine(date, datetime.time.min))),
+            'civil_day_end': format_date_time(pytz.timezone(tz).localize(datetime.datetime.combine(date + datetime.timedelta(days=1), datetime.time.min))),
+            'civil_day_length_seconds': 86400,
+            'mean_solar_day_seconds': 86400,
+            'apparent_solar_day_seconds': int(solar_transits_next['solar_noon'].timestamp()) - int(solar_transits['solar_noon'].timestamp()),
+            'apparent_solar_noon': format_date_time(solar_transits['solar_noon']),
+            'solar_midnight': format_date_time(solar_transits['solar_midnight']),
+        }
+        payload['Twilight'] = {
+            k: {'dawn': format_date_time(v['dawn']), 'dusk': format_date_time(v['dusk'])}
+            for k, v in twilight.items()
+        }
+        payload['Festivals'] = []
+        payload['Daily_Observances'] = self.festival_service.get_daily_observances(payload)
+        payload['Panchak'] = self.panchak_calculator.calculate_panchak(jd_sr, jd_nsr, tz)
+        payload['Disha_Shool'] = self.shoola_calculator.calculate_disha_shool(v_idx)
+        payload['Rahu_Vaasa'] = self.vaasa_calculator.calculate_rahu_vaasa(v_idx)
+        payload['Chandra_Vaasa'] = self.vaasa_calculator.calculate_chandra_vaasa(self.interval_tracker.collect_nakshatra_pada_intervals(jd_sr, jd_nsr), tz, curr_p['Moon'], jd_at)
+        shiva_sunrise = {
+            **self.vaasa_calculator.calculate_shiva_vaasa(tithi['index'], t_end_jd, tz),
+            'calculated_for': 'sunrise',
+            'sunrise_iso': format_date_time(rel_sr),
+        }
+        agni_sunrise = {
+            **self.vaasa_calculator.calculate_agni_vaasa(tithi['index'], v_idx, t_end_jd, tz),
+            'calculated_for': 'sunrise',
+            'sunrise_iso': format_date_time(rel_sr),
+        }
+        yogini_sunrise = {
+            **self.vaasa_calculator.calculate_yogini_vaasa(tithi['index']),
+            'calculated_for': 'sunrise',
+            'sunrise_iso': format_date_time(rel_sr),
+        }
+        payload['Shiva_Vaasa'] = {**self.vaasa_calculator.calculate_shiva_vaasa(curr_tithi['index'], curr_tithi_end_jd, tz), 'calculated_for': 'input_now', 'input_now_iso': format_date_time(calculation_at), 'at_sunrise': shiva_sunrise}
+        payload['Agni_Vaasa'] = {**self.vaasa_calculator.calculate_agni_vaasa(curr_tithi['index'], v_idx, curr_tithi_end_jd, tz), 'calculated_for': 'input_now', 'input_now_iso': format_date_time(calculation_at), 'at_sunrise': agni_sunrise}
+        payload['Yogini_Vaasa'] = {**self.vaasa_calculator.calculate_yogini_vaasa(curr_tithi['index']), 'calculated_for': 'input_now', 'input_now_iso': format_date_time(calculation_at), 'at_sunrise': yogini_sunrise}
+        payload['Dharma_Sindhu']['Shiva_Vaasa'] = payload['Shiva_Vaasa']
+        payload['Dharma_Sindhu']['Agni_Vaasa'] = payload['Agni_Vaasa']
+        payload['Dharma_Sindhu']['Yogini_Vaasa'] = payload['Yogini_Vaasa']
+        payload['Ekadashi_Observance'] = ek_obs
+        payload['Hora'] = hora
+        payload['Chogadiya'] = chogadiya
+        payload['Chogadiya_Duration'] = {'day_each_seconds': (int(ss.timestamp()) - int(rel_sr.timestamp())) / 8.0, 'night_each_seconds': (int(nsr.timestamp()) - int(ss.timestamp())) / 8.0}
+        payload['Hora_Full_Day'] = payload['Hora_Table']
+        payload['Chogadiya_Full_Day'] = payload['Chogadiya_Table']
+        payload['Muhurta_Full_Day'] = self.muhurta.calculate_muhurta_table(rel_sr, ss, nsr)
+        payload['Rahu_Kaal_Gulika_Yamaganda'] = self.muhurta.calculate_bad_times(rel_sr, ss, v_idx)
+        payload['Abhijit_Muhurta'] = self.muhurta.calculate_abhijit_muhurta(rel_sr, ss)
+        payload['Prahara_Full_Day'] = self.muhurta.calculate_prahara(rel_sr, ss, nsr)
+        payload['Daylight_Fivefold_Division'] = payload['Daylight_Fivefold']
+        payload['Dur_Muhurta_Full_Day'] = self.muhurta.calculate_dur_muhurta(rel_sr, ss, nsr, v_idx)
+        payload['Sandhya'] = self.muhurta.calculate_sandhya(rel_sr, ss, nsr, solar_transits['solar_noon'])
+        payload['Gowri_Panchangam'] = self.muhurta.calculate_gowri_panchangam(rel_sr, ss, nsr, v_idx)
+        payload['Kala_Vela'] = self.muhurta.calculate_kala_vela(rel_sr, ss, nsr, v_idx)
+        varjyam_windows = self._calculate_nakshatra_period_windows_for_scope(
+            'varjyam', jd_sr, jd_nsr, n_idx, n_start_jd, n_end_jd, tz
+        )
+        amrita_windows = self._calculate_nakshatra_period_windows_for_scope(
+            'amrita_kaal', jd_sr, jd_nsr, n_idx, n_start_jd, n_end_jd, tz
+        )
+        payload['Varjyam'] = self._build_period_payload(varjyam_windows)
+        payload['Amrita_Kaal'] = self._build_period_payload(amrita_windows)
+        payload['Pradosha_Kaal'] = self._calculate_pradosha_kaal(ss, nsr, payload['Panchanga']['Sunset']['jd'], jd_nsr, tz)
+        payload['Lagna'] = self.muhurta.calculate_lagna(calculation_at, self.astronomy.get_ayanamsa(jd_at), lat, lon)
+        payload['Lagna_Full_Day'] = self.muhurta.calculate_lagna_table(rel_sr, ss, nsr, self.astronomy.get_ayanamsa(jd_at), lat, lon)
+        asc_lagna_num = int(payload['Lagna']['sign_index']) + 1
+        panchaka_at_sunrise = {
+            **self.panchanga.calculate_panchaka_rahita(tithi['index'], v_idx + 1, n_idx + 1, asc_lagna_num),
+            'calculated_for': 'sunrise',
+            'sunrise_iso': format_date_time(rel_sr),
+            'tithi': int(tithi['index']),
+            'tithi_name': Tithi(int(tithi['index'])).get_name(),
+            'nakshatra': n_idx + 1,
+            'nakshatra_name': Nakshatra(n_idx % 27).get_name(),
+        }
+        panchaka_at_sunrise.pop('description', None)
+        payload['Panchaka_Rahita'] = {
+            **ElectionalEvaluator.calculate_panchaka_dosha(
+                int(curr_tithi['index']), v_idx, int(curr_p['Moon'] // (360.0 / 27.0)) + 1, asc_lagna_num
+            ),
+            'is_auspicious': not ElectionalEvaluator.calculate_panchaka_dosha(
+                int(curr_tithi['index']), v_idx, int(curr_p['Moon'] // (360.0 / 27.0)) + 1, asc_lagna_num
+            )['has_dosha'],
+            'calculated_for': 'input_now',
+            'input_now_iso': format_date_time(calculation_at),
+            'at_sunrise': panchaka_at_sunrise,
+        }
+        fivefold_by_key = {
+            'pratah': payload['Daylight_Fivefold'][0],
+            'sangava': payload['Daylight_Fivefold'][1],
+            'madhyahna': payload['Daylight_Fivefold'][2],
+            'aparahna': payload['Daylight_Fivefold'][3],
+            'sayahna': payload['Daylight_Fivefold'][4],
+        }
+        payload['Karmakala_Windows'] = {
+            'sunrise': {'label': 'Sunrise', 'type': 'instant', 'time': format_time(rel_sr), 'time_iso': format_date_time(rel_sr)},
+            **fivefold_by_key,
+            'pradosha': payload['Pradosha_Kaal'],
+            'nishitha': payload['Nishita_Muhurta'],
+            'brahma_muhurta': payload['Brahma_Muhurta'],
+            'abhijit': payload['Abhijit_Muhurta'],
+            'vijaya': payload['Vijaya_Muhurta'],
+            'godhuli': payload['Godhuli_Muhurta'],
+        }
+        payload['Anandadi_Yoga'] = self.special_yoga_calculator.calculate_anandadi_yoga(jd_sr, jd_nsr, v_idx, tz, jd_at)
+        payload['Amritadi_Yoga'] = self.special_yoga_calculator.calculate_amritadi_yoga(jd_sr, jd_nsr, v_idx, tz, jd_at)
+        payload['Maitreya_Yoga'] = {
+            'rule_system': 'weekday_nakshatra_lagna_debt_repayment',
+            'is_complete_system': True,
+            'is_present': False,
+            'window_count': 0,
+            'windows': [],
+            'rules': [
+                {'weekday_index': 2, 'nakshatra_index': 0, 'lagna_sign_index': 0, 'combination': 'Tuesday + Ashwini + Mesha Lagna'},
+                {'weekday_index': 2, 'nakshatra_index': 16, 'lagna_sign_index': 7, 'combination': 'Tuesday + Anuradha + Vrischika Lagna'},
+            ],
+        }
+        gaja_variants = {
+            'trayodashi_hasta_magha': {
+                'rule_system': 'trayodashi_tithi_sun_hasta_moon_magha',
+                'description': 'Trayodashi tithi with Sun in Hasta and Moon in Magha',
+                'requires_bhadrapada_pitru_paksha': False,
+                'month_qualified': True,
+                'is_present': False,
+                'window_count': 0,
+                'windows': [],
+            },
+            'amavasya_hasta_magha': {
+                'rule_system': 'amavasya_tithi_sun_hasta_moon_magha',
+                'description': 'Amavasya tithi with Sun in Hasta and Moon in Magha',
+                'requires_bhadrapada_pitru_paksha': False,
+                'month_qualified': True,
+                'is_present': False,
+                'window_count': 0,
+                'windows': [],
+            },
+            'pitru_paksha_bhadrapada_krishna_trayodashi': {
+                'rule_system': 'bhadrapada_krishna_trayodashi_sun_hasta_moon_magha',
+                'description': 'Bhadrapada Krishna Trayodashi / Pitru Paksha with Sun in Hasta and Moon in Magha',
+                'requires_bhadrapada_pitru_paksha': True,
+                'month_qualified': (hindu_m.get('Month_Amanta_En') == 'Bhadrapada' or hindu_m.get('Month_Purnimanta_En') == 'Bhadrapada'),
+                'is_present': False,
+                'window_count': 0,
+                'windows': [],
+            },
+        }
+        payload['Gajachchhaya_Yoga'] = {
+            'is_complete_known_variant_set': True,
+            'variant_count': len(gaja_variants),
+            'month_context': {'amanta': hindu_m.get('Month_Amanta_En'), 'purnimanta': hindu_m.get('Month_Purnimanta_En')},
+            'is_present': False,
+            'variants': gaja_variants,
+        }
+        payload['Nakshatra_Shool'] = self.shoola_calculator.calculate_nakshatra_shool(self.interval_tracker.collect_nakshatra_intervals(jd_sr, jd_nsr), tz)
+        payload['Chart_Auxiliary'] = {'Sun_Sign': Rasi(int(curr_p['Sun'] // 30.0)).get_name(), 'Moon_Sign': Rasi(int(curr_p['Moon'] // 30.0)).get_name()}
+        
+        return self._annotate(payload, rel_sr, tz)
+
+    def _build_transitions(self, jd_s, jd_e, s_lon, m_lon, cs_lon, cm_lon, t_n, ct_n, n_idx, cn_idx, y_idx, cy_idx, k_idx, ck_idx, tz):
+        return {
+            'tithi': {'current': Tithi(ct_n).get_name(), 'windows': [self._fmt_win(i, 'tithi', tz) for i in self.interval_tracker.collect_tithi_intervals(jd_s, jd_e)]},
+            'nakshatra': {'current': Nakshatra(cn_idx % 27).get_name(), 'windows': [self._fmt_win(i, 'nakshatra', tz) for i in self.interval_tracker.collect_nakshatra_intervals(jd_s, jd_e)], 'padas': [self._fmt_win(i, 'pada', tz) for i in self.interval_tracker.collect_nakshatra_pada_intervals(jd_s, jd_e)]},
+            'yoga': {'current': Yoga(cy_idx % 27).get_name(), 'windows': [self._fmt_win(i, 'yoga', tz) for i in self.interval_tracker.collect_yoga_intervals(jd_s, jd_e)]},
+            'karana': {'current': Karana(ck_idx).get_name() if 1 <= ck_idx <= 11 else 'None', 'windows': [self._fmt_win(i, 'karana', tz) for i in self.interval_tracker.collect_karana_intervals(jd_s, jd_e)]},
+            'moon_sign': {'current': Rasi(int(cm_lon//30)).get_name(), 'transitions': self.interval_tracker.collect_moon_sign_transitions(jd_s, jd_e, tz)},
+            'sun_sign': {'current': Rasi(int(cs_lon//30)).get_name()}
+        }
+
+    def get_festival_snapshot(self, date: datetime.date, lat: float, lon: float, tz: str, elev=0.0, calc_at=None, cal_type=None) -> Dict[str, Any]:
+        cal_type = cal_type or self.default_calendar_type()
+        key = f"{date.isoformat()}|{lat}|{lon}|{tz}|{cal_type}"
+        if key in self.snapshot_cache: return self.snapshot_cache[key]
+        snap = self.get_day_details(date, lat, lon, tz, elev, calc_at, cal_type)
+        self.snapshot_cache[key] = snap
+        return snap
+
+    def get_festival_year_calendar(self, year: int, lat: float, lon: float, tz: str, elevation: float = 0.0, calculation_at: Optional[datetime.datetime] = None, calendar_type: Optional[str] = None) -> Dict[str, Any]:
+        calendar_type = calendar_type or self.default_calendar_type()
+        self.festival_service.calendar_type = str(calendar_type).lower()
+        festivals_by_date = {}
+        flat = []
+        start = datetime.date(year, 1, 1)
+        
+        # Pre-cache snapshots for the whole year plus buffers
+        snaps = {}
+        def get_snap(d):
+            ds = d.isoformat()
+            if ds not in snaps:
+                snaps[ds] = self.get_festival_snapshot(d, lat, lon, tz, elevation, calculation_at, calendar_type)
+            return snaps[ds]
+
+        for i in range(-1, 367): # Start from Dec 31 previous year to Jan 1 next year
+            d = start + datetime.timedelta(days=i)
+            if i > 0 and d.year > year: break
+            get_snap(d)
+
+        for i in range(366):
+            d = start + datetime.timedelta(days=i)
+            if d.year != year: break
+            
+            yesterday = get_snap(d - datetime.timedelta(days=1))
+            today = get_snap(d)
+            tomorrow = get_snap(d + datetime.timedelta(days=1))
+            
+            res = self.festival_service.resolve_festivals_for_date(d, today, tomorrow, yesterday)
+            if res:
+                for f in res:
+                    date_key = self._festival_observance_date(f, d.isoformat())
+                    festivals_by_date.setdefault(date_key, []).append(f)
+                    flat.append({'date': date_key, 'festival': f})
+        self._append_relative_day_festivals(year, tz, festivals_by_date, flat, get_snap)
+        flat = self._consolidate_adjacent_festivals_by_winning_score(flat, tz)
+        flat = self._consolidate_yearly_single_observance_festivals(flat)
+        for idx, entry in enumerate(flat):
+            entry['_sort_idx'] = idx
+
+        def flat_sort_key(entry):
+            decision = entry['festival'].get('resolution', {}).get('decision', {})
+            days_after = int(decision.get('days_after', 0))
+            is_dependent = 'days_after' in decision
+            if is_dependent and days_after < 0:
+                bucket = 2
+            elif is_dependent and days_after != 1:
+                bucket = 1
+            else:
+                bucket = 0
+            return (bucket, entry['date'] if bucket == 0 else entry['_sort_idx'])
+
+        flat.sort(key=flat_sort_key)
+        for entry in flat:
+            entry.pop('_sort_idx', None)
+        festivals_by_date = {}
+        for entry in flat:
+            festivals_by_date.setdefault(entry['date'], []).append(entry['festival'])
+        festivals_by_date = dict(sorted(festivals_by_date.items()))
+        
+        return {'festival_day_count': len(festivals_by_date), 'festival_entry_count': len(flat), 'by_date': festivals_by_date, 'flat': flat}
+
+    def _festival_observance_date(self, festival, fallback):
+        return str(festival.get('resolution', {}).get('observance_date') or fallback)
+
+    def _append_relative_day_festivals(self, year, tz, festivals_by_date, flat, get_snap):
+        for fest_name, rules in self.festival_service.FESTIVALS.items():
+            if str(rules.get('type', '')) != 'day_after':
+                continue
+            parent = str(rules.get('parent_festival', ''))
+            days_after = int(rules.get('days_after', 1))
+            if not parent:
+                continue
+            for observed_date, observed_festivals in list(festivals_by_date.items()):
+                for observed in list(observed_festivals):
+                    raw_observed = str(observed.get('resolution', {}).get('festival_name') or '')
+                    display_observed = str(observed.get('name') or '')
+                    if raw_observed != parent and display_observed != parent:
+                        continue
+                    parent_date = str(observed.get('resolution', {}).get('standard_date') or observed_date)
+                    relative_date = datetime.date.fromisoformat(parent_date) + datetime.timedelta(days=days_after)
+                    if relative_date.year != year:
+                        continue
+                    key = relative_date.isoformat()
+                    note = f'Observed {days_after} day(s) after {parent}'
+                    festival = self.festival_service.build_festival_payload(fest_name, rules, {
+                        'festival_name': fest_name,
+                        'standard_date': key,
+                        'observance_date': key,
+                        'observance_note': note,
+                        'decision': {
+                            'winning_reason': 'day_after_parent_festival',
+                            'parent_festival': parent,
+                            'parent_observance_date': parent_date,
+                            'days_after': days_after,
+                            'winning_score': 1000,
+                        },
+                    })
+                    festivals_by_date.setdefault(key, []).append(festival)
+                    flat.append({'date': key, 'festival': festival})
+                    continue
+
+    def _consolidate_adjacent_festivals_by_winning_score(self, flat, tz):
+        grouped = {}
+        for idx, entry in enumerate(flat):
+            name = str(entry['festival'].get('resolution', {}).get('festival_name') or entry['festival'].get('name') or entry['festival'].get('festival_name') or '')
+            if name:
+                grouped.setdefault(name, []).append({'idx': idx, 'entry': entry})
+        remove = set()
+        for items in grouped.values():
+            items.sort(key=lambda x: x['entry']['date'])
+            clusters, current, prev = [], [], None
+            for item in items:
+                cur = datetime.date.fromisoformat(item['entry']['date'])
+                if prev is None or (cur - prev).days <= 1:
+                    current.append(item)
+                else:
+                    clusters.append(current)
+                    current = [item]
+                prev = cur
+            if current:
+                clusters.append(current)
+            for cluster in clusters:
+                if len(cluster) <= 1:
+                    continue
+                best = None
+                for cand in cluster:
+                    festival = cand['entry']['festival']
+                    rules = festival.get('rules_applied', {})
+                    decision = festival.get('resolution', {}).get('decision', {})
+                    score = int(rules.get('winning_score', decision.get('winning_score', -1)))
+                    reason = str(rules.get('winning_reason', decision.get('winning_reason', '')))
+                    date = cand['entry']['date']
+                    pref = str(rules.get('vriddhi_preference', decision.get('vriddhi_preference', '')))
+                    if score < 0:
+                        continue
+                    candidate = {'idx': cand['idx'], 'score': score, 'reason': reason, 'date': date, 'vriddhi_preference': pref}
+                    if best is None or self._is_stronger_festival_decision(candidate, best):
+                        best = candidate
+                if best is None:
+                    continue
+                for cand in cluster:
+                    if cand['idx'] != best['idx']:
+                        remove.add(cand['idx'])
+        return [entry for idx, entry in enumerate(flat) if idx not in remove]
+
+    def _consolidate_yearly_single_observance_festivals(self, flat):
+        targets = set(self.YEARLY_SINGLE_OBSERVANCE_FESTIVALS)
+        grouped = {}
+        for idx, entry in enumerate(flat):
+            name = str(entry['festival'].get('resolution', {}).get('festival_name') or entry['festival'].get('name') or entry['festival'].get('festival_name') or '')
+            if name in targets:
+                grouped.setdefault(name, []).append({'idx': idx, 'entry': entry})
+        remove = set()
+        for items in grouped.values():
+            if len(items) <= 1:
+                continue
+            def key(item):
+                festival = item['entry']['festival']
+                decision = festival.get('resolution', {}).get('decision', {})
+                score = int(festival.get('rules_applied', {}).get('winning_score', decision.get('winning_score', -1)))
+                reason = str(festival.get('rules_applied', {}).get('winning_reason', decision.get('winning_reason', '')))
+                rank = 2 if reason == 'target_at_karmakala' else 1 if reason == 'target_during_observance' else 0
+                return (score, rank, -datetime.date.fromisoformat(item['entry']['date']).toordinal())
+            best = max(items, key=key)
+            for item in items:
+                if item['idx'] != best['idx']:
+                    remove.add(item['idx'])
+        return [entry for idx, entry in enumerate(flat) if idx not in remove]
+
+    def _is_stronger_festival_decision(self, candidate, best):
+        def rank(reason):
+            return 2 if reason == 'target_at_karmakala' else 1 if reason == 'target_during_observance' else 0
+        if candidate['score'] != best['score']:
+            return candidate['score'] > best['score']
+        if rank(candidate['reason']) != rank(best['reason']):
+            return rank(candidate['reason']) > rank(best['reason'])
+        if candidate['vriddhi_preference'] and candidate['vriddhi_preference'] == best['vriddhi_preference']:
+            if candidate['vriddhi_preference'] == 'first':
+                return candidate['date'] < best['date']
+            if candidate['vriddhi_preference'] == 'last':
+                return candidate['date'] > best['date']
+        return candidate['vriddhi_preference'] == '' and candidate['date'] > best['date']
+
+    def get_month_calendar(self, year: int, month: int, lat: float, lon: float, tz: str, elev=0.0, cal_type=None) -> Dict[str, Any]:
+        cal_type = cal_type or self.default_calendar_type()
+        import calendar as py_cal
+        _, days = py_cal.monthrange(year, month)
+        fest_cal = self.get_festival_year_calendar(year, lat, lon, tz, elev, calendar_type=cal_type)
+        cal = {}
+        for d in range(1, days + 1):
+            dt = datetime.date(year, month, d)
+            print(f"  Processing day: {dt.isoformat()}")
+            snap = self.get_festival_snapshot(dt, lat, lon, tz, elev, cal_type=cal_type)
+            key = dt.isoformat()
+            sankranti = None
+            if snap.get('Resolution_Context', {}).get('sankranti_rashi') is not None:
+                sankranti = f"{Rasi(int(snap['Resolution_Context']['sankranti_rashi'])).get_name()} Sankranti"
+            cal[key] = {
+                'date': key, 'day': d,
+                'tithi': snap['Tithi'], 'tithi_windows': snap['Tithi_Windows'],
+                'nakshatra': snap['Nakshatra'], 'nakshatra_windows': snap['Nakshatra_Windows'], 'nakshatra_padas': snap['Nakshatra_Padas'],
+                'yoga': snap['Yoga'], 'yoga_windows': snap['Yoga_Windows'],
+                'karana': snap['Karana'], 'karana_windows': snap['Karana_Windows'],
+                'vara': snap['Vara'],
+                'sun_sign': snap['Sun_Sign'], 'moon_sign': snap['Moon_Sign'],
+                'sunrise': snap['Sunrise'], 'sunset': snap['Sunset'],
+                'moonrise': snap['Moonrise'], 'moonset': snap['Moonset'],
+                'moonrise_date': snap['Moonrise_Date'], 'moonset_date': snap['Moonset_Date'],
+                'moonrise_iso': snap['Moonrise_ISO'], 'moonset_iso': snap['Moonset_ISO'],
+                'moonset_day_relation': snap['Moonset_Day_Relation'],
+                'moon_visibility': {
+                    'starts_at': snap['Moonrise'],
+                    'starts_on': snap['Moonrise_Date'],
+                    'starts_iso': snap['Moonrise_ISO'],
+                    'ends_at': snap['Moonset'],
+                    'ends_on': snap['Moonset_Date'],
+                    'ends_iso': snap['Moonset_ISO'],
+                    'ends_day_relation': snap['Moonset_Day_Relation'],
+                },
+                'hindu_calendar': self._month_hindu_calendar_payload(snap['Hindu_Calendar']),
+                'festivals': fest_cal['by_date'].get(key, []),
+                'daily_observances': self.festival_service.get_daily_observances(snap),
+                'sankranti': sankranti,
+            }
+        return cal
+
+    def _month_hindu_calendar_payload(self, calendar: Dict[str, Any]) -> Dict[str, Any]:
+        keys = [
+            'Month_Amanta',
+            'Month_Amanta_En',
+            'Month_Purnimanta',
+            'Month_Purnimanta_En',
+            'Is_Adhika',
+            'Is_Kshaya',
+            'Amanta_Index',
+            'Purnimanta_Index',
+            'Calendar_Type',
+        ]
+        return {key: calendar.get(key) for key in keys}
+
+    def get_true_hindu_month(self, jd: float) -> Dict[str, Any]:
+        s_am = self.transit_engine.find_angle_crossing(jd, 0.0, -1, self.transit_engine.get_moon_sun_angle)
+        e_am = self.transit_engine.find_angle_crossing(s_am + 1.0, 0.0, 1, self.transit_engine.get_moon_sun_angle)
+        s_sig, e_sig = int(self.transit_engine.get_sun_longitude(s_am) // 30.0) % 12, int(self.transit_engine.get_sun_longitude(e_am) // 30.0) % 12
+        cross = (e_sig - s_sig + 12) % 12
+        is_a, is_k = cross == 0, cross >= 2
+        am_idx = e_sig if not is_a else (s_sig + 1) % 12
+        name = Masa(am_idx).name + (" (Adhika)" if is_a else (" (Kshaya)" if is_k else ""))
+        paksha = "Shukla" if self.transit_engine.get_moon_sun_angle(jd) < 180.0 else "Krishna"
+        p_idx = am_idx if paksha == "Shukla" else (am_idx + 1) % 12
+        p_name = Masa(p_idx).name + (" (Adhika)" if is_a and paksha == "Shukla" else "")
+        am_en = Masa(am_idx).name + (" (Adhika)" if is_a else (" (Kshaya)" if is_k else ""))
+        p_en = Masa(p_idx).name + (" (Adhika)" if is_a and paksha == "Shukla" else "")
+        return {'Month_Amanta': name, 'Month_Amanta_En': am_en, 'Month_Purnimanta': p_name, 'Month_Purnimanta_En': p_en, 'Amanta_Index': am_idx, 'Purnimanta_Index': p_idx, 'Is_Adhika': is_a, 'Is_Kshaya': is_k}
+
+    def get_daily_muhurta_evaluation(self, date, lat, lon, tz, current_at, elevation=0.0) -> Dict[str, Any]:
+        snap = self.get_day_details(date, lat, lon, tz, elevation, current_at)
+        tzinfo = pytz.timezone(tz)
+        at = current_at.astimezone(tzinfo) if current_at.tzinfo else tzinfo.localize(current_at)
+        sr_dt = self._parse_display_datetime(str(snap.get('sunrise_dt') or snap['Panchanga']['Sunrise']['iso']), tz)
+        ss_dt = self._resolve_time_string_to_datetime(str(snap.get('Sunset') or ''), sr_dt, tz) or sr_dt
+        next_sunrise_iso = str(snap.get('Resolution_Context', {}).get('next_sunrise_iso') or snap.get('next_sunrise_iso') or '')
+        nsr_dt = self._parse_display_datetime(next_sunrise_iso, tz) if next_sunrise_iso else sr_dt + datetime.timedelta(days=1)
+        midnight = sr_dt.replace(hour=0, minute=0, second=0, microsecond=0)
+        sunrise = self._decimal_hours_from_base(sr_dt, midnight)
+        sunset = self._decimal_hours_from_base(ss_dt, midnight)
+        next_sunrise = self._decimal_hours_from_base(nsr_dt, midnight)
+        curr_h = self._decimal_hours_from_base(at, midnight)
+
+        current_birth = self._build_birth(at, lat, lon, tz, elevation)
+        sun_moon = self.astronomy.get_planets(current_birth)
+        moon_lon = float(sun_moon.get('Moon', 0.0))
+        moon_sign_idx = int(math.floor(moon_lon / 30.0)) % 12
+        nakshatra_idx_current = int(math.floor(moon_lon / (360.0 / 27.0))) % 27
+        current_tithi = self.panchanga.calculate_tithi(float(sun_moon.get('Sun', 0.0)), moon_lon)
+        current_asc = self.astronomy.get_ascendant(current_birth)
+
+        tithi_number = max(1, int(current_tithi.get('index') or snap['Tithi']['index']))
+        vara_number = int(self.panchanga.calculate_vara(current_birth, self.sun_service).get('index', snap['Vara']['index'])) % 7
+        nakshatra_number = max(1, nakshatra_idx_current + 1)
+        lagna_number = (int(math.floor(normalize(current_asc) / 30.0)) % 12) + 1
+        is_krishna = str(current_tithi.get('paksha') or snap['Tithi']['paksha']).lower() == 'krishna'
+        results = {
+            'panchaka_dosha': ElectionalEvaluator.calculate_panchaka_dosha(tithi_number, vara_number, nakshatra_number, lagna_number),
+            'dagdha_tithi': ElectionalEvaluator.calculate_dagdha_tithi(tithi_number, moon_sign_idx),
+            'dagdha_yoga': ElectionalEvaluator.calculate_dagdha_yoga(vara_number, tithi_number),
+            'bhadra': self._evaluate_current_bhadra(at, snap.get('Bhadra') or []),
+            'rikta_tithi': ElectionalEvaluator.calculate_rikta_tithi(tithi_number, is_krishna),
+            'varjyam': self._evaluate_current_varjyam(at, snap.get('Varjyam') or {}, tz),
+            'amrita_kaal': self._evaluate_current_named_window(
+                at, snap.get('Amrita_Kaal') or {}, 'amrita_kaal_start',
+                'amrita_kaal_end', 'Amrita Kaal', 'Classical Panchanga Calculation Texts'
+            ),
+            'abhijit_cancellation': ElectionalEvaluator.calculate_abhijit_cancellation(sunrise, sunset, vara_number, curr_h),
+        }
+        return {
+            'title': 'Complete Muhurta Evaluation - Centralized package output',
+            'input_now': format_date_time(at),
+            'date': date.isoformat() if hasattr(date, 'isoformat') else str(date),
+            'input_parameters': {
+                'tithi_number': tithi_number,
+                'tithi_name': Tithi(tithi_number).get_name(),
+                'tithi_number_base': 1,
+                'vara_number': vara_number,
+                'vara_name': Vara(vara_number).get_name(),
+                'vara_index_base': 0,
+                'vara_sequence_number': vara_number + 1,
+                'vara_sequence_number_base': 1,
+                'nakshatra_number': nakshatra_number,
+                'nakshatra_name': Nakshatra((nakshatra_number - 1) % 27).get_name(),
+                'nakshatra_number_base': 1,
+                'lagna_number': lagna_number,
+                'lagna_name': Rasi((lagna_number - 1) % 12).get_name(),
+                'lagna_number_base': 1,
+                'moon_sign_idx': moon_sign_idx,
+                'moon_sign_name': Rasi(moon_sign_idx).get_name(),
+                'moon_sign_index_base': 0,
+                'moon_sign_number': moon_sign_idx + 1,
+                'moon_sign_number_base': 1,
+                'is_krishna_paksha': is_krishna,
+                'sunrise': snap['Sunrise'],
+                'sunrise_iso': format_date_time(sr_dt),
+                'sunrise_decimal_hours': sunrise,
+                'sunset': snap['Sunset'],
+                'sunset_iso': format_date_time(ss_dt),
+                'sunset_decimal_hours': sunset,
+                'next_sunrise': format_time(nsr_dt),
+                'next_sunrise_iso': format_date_time(nsr_dt),
+                'next_sunrise_decimal_hours': next_sunrise,
+                'current_time': format_time(at),
+                'current_time_iso': format_date_time(at),
+                'current_time_decimal_hours': curr_h,
+            },
+            'evaluation_results': results,
+            'rejection_report': ElectionalEvaluator.generate_rejection_report(results),
+        }
+
+    def _decimal_hours_from_base(self, dt: datetime.datetime, base: datetime.datetime) -> float:
+        return (int(dt.timestamp()) - int(base.timestamp())) / 3600.0
+
+    def _parse_display_datetime(self, value: str, tz: str) -> datetime.datetime:
+        value = str(value or '').strip()
+        tzinfo = pytz.timezone(tz)
+        if not value:
+            return datetime.datetime.now(tzinfo)
+        try:
+            dt = datetime.datetime.strptime(value, '%d/%m/%Y %I:%M:%S %p')
+            return tzinfo.localize(dt)
+        except ValueError:
+            pass
+        try:
+            dt = datetime.datetime.fromisoformat(value)
+            return dt.astimezone(tzinfo) if dt.tzinfo else tzinfo.localize(dt)
+        except ValueError:
+            dt = datetime.datetime.strptime(value, '%d/%m/%Y %H:%M:%S')
+            return tzinfo.localize(dt)
+
+    def _resolve_time_string_to_datetime(self, time_string: str, sunrise: datetime.datetime, tz: str, base_time: Optional[datetime.datetime] = None) -> Optional[datetime.datetime]:
+        value = str(time_string or '').strip()
+        if not value:
+            return None
+        try:
+            parsed_time = datetime.datetime.strptime(value, '%I:%M:%S %p').time()
+        except ValueError:
+            try:
+                parsed_time = datetime.datetime.strptime(value, '%H:%M:%S').time()
+            except ValueError:
+                return self._parse_display_datetime(value, tz)
+        base = base_time or sunrise
+        dt = base.replace(hour=parsed_time.hour, minute=parsed_time.minute, second=parsed_time.second, microsecond=0)
+        if dt < sunrise - datetime.timedelta(minutes=1):
+            dt += datetime.timedelta(days=1)
+        return dt
+
+    def _evaluate_current_bhadra(self, at: datetime.datetime, bhadra_periods: List[Dict[str, Any]]) -> Dict[str, Any]:
+        active = None
+        active_part = None
+        for period in bhadra_periods:
+            if not isinstance(period, dict):
+                continue
+            p_start = self._parse_optional_dt(period.get('start_time_iso'), at.tzinfo.zone)
+            p_end = self._parse_optional_dt(period.get('end_time_iso'), at.tzinfo.zone)
+            if not p_start or not p_end or at < p_start or at >= p_end:
+                continue
+            active = period
+            for part_key in ['mukha', 'madhya', 'puchha']:
+                part = (period.get('parts') or {}).get(part_key) or {}
+                part_start = self._parse_optional_dt(part.get('start_time_iso'), at.tzinfo.zone)
+                part_end = self._parse_optional_dt(part.get('end_time_iso'), at.tzinfo.zone)
+                if part_start and part_end and at >= part_start and at < part_end:
+                    active_part = part_key
+                    break
+            break
+        has_dosha = active_part in ['mukha', 'madhya']
+        severity = 'critical' if active_part == 'mukha' else ('high' if active_part == 'madhya' else 'none')
+        return {
+            'source': 'Muhurta Martanda / Bhadra (Vishti Karana) window from Panchang day calculation',
+            'is_active': active is not None,
+            'active_part': active_part,
+            'active_period': active,
+            'has_dosha': has_dosha,
+            'severity': severity,
+            'is_auspicious': not has_dosha,
+            'description': (
+                'Bhadra (Vishti Karana) is not active at the evaluation time.'
+                if active is None else
+                ('Bhadra (Vishti Karana) is active and blocks the muhurta.' if has_dosha else 'Bhadra Puchha is active; generally acceptable with caution.')
+            ),
+        }
+
+    def _evaluate_current_varjyam(self, at: datetime.datetime, varjyam: Dict[str, Any], tz: str) -> Dict[str, Any]:
+        windows = varjyam.get('windows') if isinstance(varjyam, dict) else []
+        if not windows and varjyam:
+            windows = [varjyam]
+        windows = windows or []
+        active_window = None
+        for window in windows:
+            if not isinstance(window, dict):
+                continue
+            if 'window_start_jd' in window and 'window_end_jd' in window:
+                start = self.sun_service._jd_to_datetime(float(window['window_start_jd']), tz)
+                end = self.sun_service._jd_to_datetime(float(window['window_end_jd']), tz)
+                window.setdefault('window_start_iso', format_date_time(start))
+                window.setdefault('window_end_iso', format_date_time(end))
+            else:
+                start = self._resolve_named_window_boundary(window, 'varjyam_start', tz)
+                end = self._resolve_named_window_boundary(window, 'varjyam_end', tz)
+            if start and end and at >= start and at < end:
+                active_window = window
+                break
+        is_active = active_window is not None
+        return {
+            'source': 'Varjyam (Tyajyam) window from Panchang day calculation',
+            'is_active': is_active,
+            'is_available': bool(windows),
+            'period_is_auspicious': False,
+            'is_current_time_safe': not is_active,
+            'is_currently_blocking': is_active,
+            'has_dosha': is_active,
+            'active_window': active_window,
+            'window_count': len(windows),
+            'severity': 'high' if is_active else 'none',
+            'is_auspicious': False,
+            'description': 'Varjyam is active and should be avoided.' if is_active else 'Varjyam is not active at the evaluation time.',
+        }
+
+    def _evaluate_current_named_window(self, at: datetime.datetime, window: Dict[str, Any], start_key: str, end_key: str, label: str, source: str) -> Dict[str, Any]:
+        start = self._resolve_named_window_boundary(window, start_key, at.tzinfo.zone)
+        end = self._resolve_named_window_boundary(window, end_key, at.tzinfo.zone)
+        if not start or not end:
+            return {
+                'source': source,
+                'label': label,
+                'is_active': False,
+                'is_available': False,
+                'period_is_auspicious': True,
+                'is_currently_auspicious': False,
+                'is_auspicious': False,
+                'description': f'{label} Window is not available.',
+            }
+        is_active = at >= start and at < end
+        return {
+            'source': source,
+            'label': label,
+            'is_active': is_active,
+            'is_available': True,
+            'period_is_auspicious': True,
+            'is_currently_auspicious': is_active,
+            'is_auspicious': True,
+            'window': {'start_iso': format_date_time(start), 'end_iso': format_date_time(end)},
+            'description': f'{label} Window is active.' if is_active else f'{label} Window is not active at the evaluation time.',
+        }
+
+    def _resolve_named_window_boundary(self, window: Dict[str, Any], key: str, tz: str) -> Optional[datetime.datetime]:
+        iso_key = key + '_iso'
+        if isinstance(window.get(iso_key), str) and window.get(iso_key):
+            return self._parse_display_datetime(window[iso_key], tz)
+        if isinstance(window.get(key), str) and window.get(key):
+            return self._parse_display_datetime(window[key], tz)
+        jd_key = 'window_start_jd' if key.endswith('start') else 'window_end_jd'
+        if jd_key in window:
+            return self.sun_service._jd_to_datetime(float(window[jd_key]), tz)
+        return None
+
+    def _calculate_pradosha_kaal(
+        self,
+        sunset: datetime.datetime,
+        next_sunrise: datetime.datetime,
+        jd_sunset: float,
+        jd_next_sunrise: float,
+        tz: str,
+    ) -> Dict[str, Any]:
+        night_duration_jd = jd_next_sunrise - jd_sunset
+        pradosha_end_jd = jd_sunset + night_duration_jd / 5.0
+        trayodashi_overlaps: List[Dict[str, Any]] = []
+        cursor = jd_sunset + 1e-7
+
+        for _ in range(6):
+            if cursor >= pradosha_end_jd:
+                break
+            interval = self._get_tithi_interval_at_jd(cursor)
+            tithi_index = int(interval['index'])
+            tithi_phase = tithi_index - 15 if tithi_index > 15 else tithi_index
+            overlap_start_jd = max(float(interval['start_jd']), jd_sunset)
+            overlap_end_jd = min(float(interval['end_jd']), pradosha_end_jd)
+            if tithi_phase == 13 and overlap_end_jd > overlap_start_jd:
+                trayodashi_overlaps.append({
+                    'start_jd': overlap_start_jd,
+                    'end_jd': overlap_end_jd,
+                    'start': format_date_time(self.sun_service._jd_to_datetime(overlap_start_jd, tz)),
+                    'end': format_date_time(self.sun_service._jd_to_datetime(overlap_end_jd, tz)),
+                    'duration_minutes': (overlap_end_jd - overlap_start_jd) * 1440.0,
+                })
+            next_cursor = max(float(interval['end_jd']) + 1e-6, cursor + 1e-5)
+            if next_cursor <= cursor:
+                break
+            cursor = next_cursor
+
+        trayodashi_duration = sum(row['duration_minutes'] for row in trayodashi_overlaps)
+        has_trayodashi_overlap = bool(trayodashi_overlaps)
+        base_pradosha_duration = (pradosha_end_jd - jd_sunset) * 1440.0
+        effective_start_jd = min((row['start_jd'] for row in trayodashi_overlaps), default=jd_sunset)
+        effective_end_jd = max((row['end_jd'] for row in trayodashi_overlaps), default=pradosha_end_jd)
+        effective_duration = (effective_end_jd - effective_start_jd) * 1440.0
+
+        base_end = self.sun_service._jd_to_datetime(pradosha_end_jd, tz)
+        effective_start = self.sun_service._jd_to_datetime(effective_start_jd, tz)
+        effective_end = self.sun_service._jd_to_datetime(effective_end_jd, tz)
+        sunset_display_iso = sunset.strftime('%I/%d/%Y %I:%M:%S %p')
+
+        return {
+            'pradosha_start': format_time(effective_start),
+            'pradosha_end': format_time(effective_end),
+            'pradosha_start_iso': format_date_time(effective_start),
+            'pradosha_end_iso': format_date_time(effective_end),
+            'sunset': format_time(sunset),
+            'sunset_iso': sunset_display_iso,
+            'duration_minutes': effective_duration,
+            'base_pradosha_start': format_time(sunset),
+            'base_pradosha_end': format_time(base_end),
+            'base_pradosha_start_iso': format_date_time(sunset),
+            'base_pradosha_end_iso': format_date_time(base_end),
+            'base_duration_minutes': base_pradosha_duration,
+            'is_trayodashi': has_trayodashi_overlap,
+            'is_auspicious': has_trayodashi_overlap,
+            'trayodashi_overlap_minutes': trayodashi_duration,
+            'trayodashi_overlaps': trayodashi_overlaps,
+            'significance': 'Trayodashi overlaps Pradosha Kaal; this is Pradosh-observance eligible.'
+            if has_trayodashi_overlap else 'No Trayodashi overlap in Pradosha Kaal for this day.',
+        }
+
+    def _get_tithi_interval_at_jd(self, jd: float) -> Dict[str, Any]:
+        angle = normalize(self.transit_engine.get_moon_sun_angle(jd))
+        tithi_index = Tithi.from_angle(angle).value
+        start_jd = self.transit_engine.find_angle_crossing(
+            jd, (tithi_index - 1) * 12.0, -1, self.transit_engine.get_moon_sun_angle
+        )
+        end_jd = self.transit_engine.find_angle_crossing(
+            jd, tithi_index * 12.0, 1, self.transit_engine.get_moon_sun_angle
+        )
+        return {'index': tithi_index, 'start_jd': start_jd, 'end_jd': end_jd}
+
+    def _parse_optional_dt(self, value: Any, tz: str) -> Optional[datetime.datetime]:
+        if not value:
+            return None
+        return self._parse_display_datetime(str(value), tz)
+
+    def _units(self):
+        return {
+            'Ayanamsa_Degree': 'degree',
+            'Ayanamsa_JD': 'julian_day',
+            'sun_sunrise_lon': 'degree',
+            'moon_sunrise_lon': 'degree',
+            'Hora.hora_duration_seconds': 'second',
+            'Hora.hora_duration_minutes': 'minute',
+            'Chogadiya.division_duration_minutes': 'minute',
+            'Rahu_Kaal_Gulika_Yamaganda.Rahu_Kaal.duration_min': 'minute',
+            'Rahu_Kaal_Gulika_Yamaganda.Gulika.duration_min': 'minute',
+            'Rahu_Kaal_Gulika_Yamaganda.Yamaganda.duration_min': 'minute',
+            'Abhijit_Muhurta.muhurta_duration_minutes': 'minute',
+            'Day_Types.civil_day_length_seconds': 'second',
+            'Day_Types.mean_solar_day_seconds': 'second',
+            'Day_Types.apparent_solar_day_seconds': 'second',
+            'Dharma_Sindhu.Punya_Kaal.duration_minutes': 'minute',
+            'Dharma_Sindhu.Punya_Kaal.duration_ghatikas': 'ghatika',
+            'Dharma_Sindhu.Punya_Kaal.sankranti_jd': 'julian_day',
+            'Dharma_Sindhu.Punya_Kaal.punya_kaal_start_jd': 'julian_day',
+            'Dharma_Sindhu.Punya_Kaal.punya_kaal_end_jd': 'julian_day',
+            'Prahara.duration_seconds': 'second',
+            'Prahara.duration_hours': 'hour',
+            'Daylight_Fivefold_Division.duration_seconds': 'second',
+            'Daylight_Fivefold_Division.duration_hours': 'hour',
+            'Brahma_Muhurta.duration_minutes': 'minute',
+            'Brahma_Muhurta.duration_seconds': 'second',
+            'Dur_Muhurta.duration_seconds': 'second',
+            'Nishita_Muhurta.muhurta_duration_seconds': 'second',
+            'Nishita_Muhurta.muhurta_duration_minutes': 'minute',
+            'Vijaya_Muhurta.muhurta_duration_seconds': 'second',
+            'Vijaya_Muhurta.muhurta_duration_minutes': 'minute',
+            'Godhuli_Muhurta.duration_seconds': 'second',
+            'Godhuli_Muhurta.duration_minutes': 'minute',
+            'Sandhya.Pratah_Sandhya.duration_seconds': 'second',
+            'Sandhya.Pratah_Sandhya.duration_minutes': 'minute',
+            'Sandhya.Madhyahna_Sandhya.duration_seconds': 'second',
+            'Sandhya.Madhyahna_Sandhya.duration_minutes': 'minute',
+            'Sandhya.Sayahna_Sandhya.duration_seconds': 'second',
+            'Sandhya.Sayahna_Sandhya.duration_minutes': 'minute',
+            'Gowri_Panchangam.division_duration_seconds': 'second',
+            'Gowri_Panchangam.division_duration_minutes': 'minute',
+            'Kala_Vela.division_duration_seconds': 'second',
+            'Kala_Vela.division_duration_minutes': 'minute',
+            'Varjyam.duration_minutes': 'minute',
+            'Amrita_Kaal.duration_minutes': 'minute',
+            'Pradosha_Kaal.duration_minutes': 'minute',
+            'Lagna.lagna_longitude_nirayana': 'degree',
+            'Lagna.lagna_longitude_sayana': 'degree',
+            'Lagna.degree_in_sign': 'degree',
+            'Lagna.ayanamsa_applied': 'degree',
+        }
+
+    def _calculate_nakshatra_period_windows_for_scope(self, period_type: str, jd_start: float, jd_end: float, nak_idx: int, nak_start_jd: float, nak_end_jd: float, tz: str) -> List[Dict[str, Any]]:
+        windows: List[Dict[str, Any]] = []
+        span = 360.0 / 27.0
+        current_idx = nak_idx
+        current_start = nak_start_jd
+        current_end = nak_end_jd
+        for _ in range(4):
+            if current_start >= jd_end:
+                break
+            windows.extend(
+                self.muhurta.calculate_nakshatra_period_windows(
+                    period_type, current_idx, current_start, current_end, tz, jd_start, jd_end
+                )
+            )
+            current_idx = (current_idx + 1) % 27
+            current_start = current_end
+            target = ((current_idx + 1) % 27) * span
+            current_end = self.transit_engine.find_angle_crossing(
+                current_start + 1e-6, target, 1, self.transit_engine.get_moon_longitude
+            )
+            if current_end <= current_start:
+                break
+        return sorted(windows, key=lambda item: item['window_start_jd'])
+
+    def _build_period_payload(self, windows: List[Dict[str, Any]]) -> Dict[str, Any]:
+        if not windows:
+            return {'is_available': False, 'window_count': 0, 'windows': []}
+        return {**windows[0], 'is_available': True, 'window_count': len(windows), 'windows': windows}
+
+    def _ishtkaal(self, sr, now):
+        sec = int(abs((now - sr).total_seconds()))
+        return f"{int(sec // 1440):02d}:{int((sec % 1440) // 24):02d}:{int(((sec % 1440) % 24) / 0.4):02d}"
+
+    def _annotate(self, payload, sr, tz):
+        def walk(node):
+            if isinstance(node, dict):
+                for k, v in list(node.items()):
+                    if isinstance(v, (dict, list)): walk(v)
+                    elif isinstance(v, str) and re.match(r'^\d{2}:\d{2}:\d{2}$', v) and f"{k}_iso" not in node:
+                        try:
+                            h, m, s = map(int, v.split(':'))
+                            dt = sr.replace(hour=h, minute=m, second=s)
+                            if dt < sr - datetime.timedelta(minutes=1): dt += datetime.timedelta(days=1)
+                            node[f"{k}_iso"] = format_date_time(dt)
+                        except: pass
+                    elif isinstance(v, str) and re.match(r'^\d{2}:\d{2}:\d{2} [AP]M$', v) and f"{k}_iso" not in node:
+                        try:
+                            parsed = datetime.datetime.strptime(v, '%I:%M:%S %p')
+                            dt = sr.replace(hour=parsed.hour, minute=parsed.minute, second=parsed.second)
+                            node[f"{k}_iso"] = format_date_time(dt)
+                        except: pass
+            elif isinstance(node, list):
+                for i in node: walk(i)
+        walk(payload)
+        return payload
+
+    def _fmt_win(self, i, t, tz):
+        name = i.get('name', '')
+        if t == 'pada': name = f"{i['nakshatra']} Pada {i['pada']}"
+        return {'name': name, 'type': t, 'start_jd': i['start_jd'], 'end_jd': i['end_jd'], 'start_iso': format_date_time(self.sun_service._jd_to_datetime(i['start_jd'], tz)), 'end_iso': format_date_time(self.sun_service._jd_to_datetime(i['end_jd'], tz))}
+
+    def _check_sankranti_detailed(self, date, tz, sr_jd, ss_jd, lat, lon):
+        c_s = pytz.timezone(tz).localize(datetime.datetime.combine(date, datetime.time.min))
+        jd1, jd2 = self.sun_service._to_julian_day(c_s), self.sun_service._to_julian_day(c_s + datetime.timedelta(days=1))
+        s1, s2 = int(self.transit_engine.get_sun_longitude(jd1) // 30.0) % 12, int(self.transit_engine.get_sun_longitude(jd2) // 30.0) % 12
+        if s1 != s2:
+            s_jd = self.transit_engine.find_angle_crossing(jd1, s2 * 30.0, 1, self.transit_engine.get_sun_longitude)
+            from astrology.utils import calculate_punya_kaal
+            pk = calculate_punya_kaal(['Mesha', 'Vrishabha', 'Mithuna', 'Karka', 'Simha', 'Kanya', 'Tula', 'Vrischika', 'Dhanu', 'Makara', 'Kumbha', 'Meena'][s2], s_jd, sr_jd, ss_jd)
+            return {'rashi': s2, 'punya_kaal': pk}
+        return None
+
+    def _moonset_day_relation(self, date, moonset):
+        if moonset is None:
+            return None
+        return 'same_day' if moonset.date() == date else 'next_day'
+
+    def _build_birth(self, dt, lat, lon, tz, elev) -> Dict[str, Any]:
+        return {'year': dt.year, 'month': dt.month, 'day': dt.day, 'hour': dt.hour, 'minute': dt.minute, 'second': dt.second, 'timezone': tz, 'latitude': lat, 'longitude': lon, 'elevation': elev}

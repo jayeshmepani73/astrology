@@ -11,7 +11,7 @@
   },
   "Hindu_Calendar": {
     "Ayana": "Dakshinayana",
-    "Ritu": "Varsha (Monsoon)",
+    "Ritu": "Varsha",
     "Vikram_Samvat": 2059,
     "Gujarati_Samvat": 2058,
     "Saka_Samvat": 1924,
@@ -57,13 +57,14 @@
   "Panchanga": {
     "Tithi": {
       "index": 11,
-      "name": "Ekadashi",
+      "name": "Shukla Ekadashi",
       "paksha": "Shukla",
+      "paksha_name": "Shukla Paksha (waxing)",
       "fraction_left": 0.5086846334543864
     },
     "Vara": {
       "index": 1,
-      "name": "Somavara"
+      "name": "Monday"
     },
     "Nakshatra": {
       "name": "Uttara Ashadha",

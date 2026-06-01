@@ -1,6 +1,9 @@
 import calendar
 import datetime
+import math
+from typing import Any
 
+SECONDS_PER_HOUR = 3600.0
 
 def to_dms(deg):
     """Converts decimal degrees to (Degrees, Minutes, Seconds) tuple."""
@@ -102,3 +105,66 @@ def add_period(start_dt, y, m, d_float):
     dt = dt + datetime.timedelta(days=d_float)
 
     return dt
+
+
+# ===== NEW MATH HELPERS (Ported from panchang-core) =====
+
+def signed_diff(angle: float, target: float) -> float:
+    """Calculates signed angular difference within (-180, 180]."""
+    diff = normalize(angle - target)
+    if diff > 180.0:
+        diff -= 360.0
+    return diff
+
+
+def minimal_angular_separation(a: float, b: float) -> float:
+    """Shortest arc between two longitudes (0-180)."""
+    delta = abs(normalize(a) - normalize(b))
+    return min(delta, 360.0 - delta)
+
+
+def to_decimal_hours(dt: datetime.datetime) -> float:
+    """Converts datetime to decimal hours (0-24)."""
+    return dt.hour + dt.minute / 60.0 + (dt.second + dt.microsecond / 1_000_000) / 3600.0
+
+
+def to_decimal_hours_from_base(dt: datetime.datetime, base: datetime.datetime) -> float:
+    """Calculates decimal hours passed from a base datetime."""
+    diff = (dt - base).total_seconds()
+    return diff / 3600.0
+
+
+def format_time(dt: datetime.datetime, notation: str = "12h") -> str:
+    """Formats time according to 12h or 24h notation."""
+    if notation == "24h":
+        return dt.strftime('%H:%M:%S')
+    return dt.strftime('%I:%M:%S %p')
+
+
+def format_date_time(dt: datetime.datetime, fmt: str = "indian_12h") -> str:
+    """Formats date and time according to Indian or ISO standards."""
+    if fmt == "indian_24h":
+        return dt.strftime('%d/%m/%Y %H:%M:%S')
+    if fmt == "iso8601":
+        return dt.isoformat()
+    # Default indian_12h
+    return dt.strftime('%d/%m/%Y %I:%M:%S %p')
+
+
+def format_angle(angle: float, unit: str = "degree") -> Any:
+    """Formats an angle as decimal degrees or DMS string."""
+    if unit == "dms":
+        d, m, s = to_dms(angle)
+        return f"{d}° {m}' {s:.2f}\""
+    return normalize(angle)
+
+
+def format_duration(minutes: float) -> str:
+    """Formats minutes using the panchang-core mixed duration convention."""
+    h = int(math.floor(minutes / 60.0))
+    m = int(math.floor(minutes % 60.0))
+    s = (minutes * 60.0) % 60.0
+    s_str = f"{s:.14g}"
+    if h > 0:
+        return f"{h}h {m}m {s_str}s"
+    return f"{m}m {s_str}s"

@@ -1,49 +1,49 @@
 {
   "Hora": {
-    "hora_number": 10,
+    "hora_number": 2,
     "is_day_hora": true,
-    "ruler": "Mercury",
-    "hora_duration_seconds": 5339.5,
-    "hora_duration_minutes": 88.99
+    "ruler": "Saturn",
+    "hora_duration_seconds": 5340.0,
+    "hora_duration_minutes": "1h 29m 0s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 7,
-    "name": "Rog",
+    "division": 2,
+    "name": "Kaal",
     "is_auspicious": false,
-    "division_duration_minutes": 133.49
+    "division_duration_minutes": "2h 13m 30s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
-    "Rahu_Kaal": {
-      "start": "15:46:30",
-      "end": "18:00:00",
-      "duration_min": 133.49
+    "Rahu Kaal": {
+      "start": "02:25:30 AM",
+      "end": "04:39:00 AM",
+      "duration_min": "2h 13m 30s",
+      "start_iso": "01/06/2026 02:25:30 AM",
+      "end_iso": "01/06/2026 04:39:00 AM"
     },
     "Gulika": {
-      "start": "13:33:01",
-      "end": "15:46:30",
-      "duration_min": 133.49
+      "start": "11:19:30 AM",
+      "end": "01:33:00 PM",
+      "duration_min": "2h 13m 30s",
+      "start_iso": "01/06/2026 11:19:30 AM",
+      "end_iso": "01/06/2026 01:33:00 PM"
     },
     "Yamaganda": {
-      "start": "09:06:03",
-      "end": "11:19:32",
-      "duration_min": 133.49
+      "start": "06:52:30 AM",
+      "end": "09:06:00 AM",
+      "duration_min": "2h 13m 30s",
+      "start_iso": "01/06/2026 06:52:30 AM",
+      "end_iso": "01/06/2026 09:06:00 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 43,
-    "remainder": 7,
-    "panchaka_name": "Roga Panchaka",
-    "description": "Inauspicious - Disease/Illness",
-    "is_auspicious": false
+    "sum": 39,
+    "remainder": 3,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
-  "Mahadoshas": [
-    {
-      "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Sun in Ascendant or 7th house.",
-      "severity": "Medium"
-    }
-  ],
+  "Mahadoshas": [],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
@@ -86,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:30:27",
-    "abhijit_end": "09:41:38",
-    "solar_noon": "09:06:03",
-    "muhurta_duration_minutes": 71.19,
+    "abhijit_start": "08:30:24 AM",
+    "abhijit_end": "09:41:36 AM",
+    "solar_noon": "09:06:00 AM",
+    "muhurta_duration_minutes": "1h 11m 12s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
