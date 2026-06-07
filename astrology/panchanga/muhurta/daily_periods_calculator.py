@@ -177,7 +177,7 @@ class DailyPeriodsCalculator:
 
     def calculate_daylight_fivefold_division(self, sunrise: datetime.datetime, sunset: datetime.datetime) -> List[Dict[str, Any]]:
         dur = (int(sunset.timestamp()) - int(sunrise.timestamp())) / 5.0
-        names = ['Pratah', 'Sangava', 'Madhyahna', 'Aparahna', 'Sayahna']
+        names = ['Morning', 'Forenoon', 'Midday', 'Afternoon', 'Evening']
         rows = []
         for i, name in enumerate(names):
             s = sunrise + datetime.timedelta(seconds=i * dur)
@@ -187,8 +187,8 @@ class DailyPeriodsCalculator:
     def calculate_prahara(self, sunrise: datetime.datetime, sunset: datetime.datetime, next_sunrise: datetime.datetime) -> List[Dict[str, Any]]:
         day_dur = (int(sunset.timestamp()) - int(sunrise.timestamp())) / 4.0
         night_dur = (int(next_sunrise.timestamp()) - int(sunset.timestamp())) / 4.0
-        day_names = ['Pratah Prahara', 'Sangava Prahara', 'Madhyahna Prahara', 'Aparahna Prahara']
-        night_names = ['Pradosha Prahara', 'Nishitha Prahara', 'Triyama Prahara', 'Usha Prahara']
+        day_names = ['Morning Watch', 'Forenoon Watch', 'Midday Watch', 'Afternoon Watch']
+        night_names = ['Dusk Watch', 'Midnight Watch', 'Late Night Watch', 'Dawn Watch']
 
         praharas = []
         for i in range(4):

@@ -1,5 +1,6 @@
 import datetime
 import math
+import re
 from typing import Dict, Any, List, Optional, Tuple, Callable
 from astrology.enums import Nakshatra, Rasi, Tithi, Vara, Paksha
 
@@ -59,6 +60,7 @@ class FestivalRuleEngine:
         kshayaPreference = str(rule.get('kshaya_preference', 'first'))
         strictKarmakala = bool(rule.get('strict_karmakala', karmakalaType != 'sunrise'))
         preferFirstKarmakala = bool(rule.get('prefer_first_karmakala', False))
+        preferGrowthBeforeScore = bool(rule.get('prefer_growth_before_score', False))
         preferNakshatra = bool(rule.get('prefer_nakshatra', False))
         requiredWeekday = rule.get('weekday')
 
@@ -71,9 +73,15 @@ class FestivalRuleEngine:
             self.buildCandidate(date, today, targetInterval, karmakalaType, 0, rule),
             self.buildCandidate(date + datetime.timedelta(days=1), tomorrow, targetInterval, karmakalaType, 1, rule)
         ]
+        specialWinner = self.resolveSpecialFestivalCandidate(rule, candidates, today, targetInterval)
+        exclusiveTruthTable = self.usesExclusiveTruthTable(rule)
+        if specialWinner is None and exclusiveTruthTable:
+            return None
         forceEkadashiKshayaNextDay = kshaya and kshayaPreference == 'last'
 
-        if forceEkadashiKshayaNextDay:
+        if specialWinner is not None:
+            winner = specialWinner
+        elif forceEkadashiKshayaNextDay:
             winner = candidates[1]
             winner['reason'] = 'kshaya_next_day'
             winner['score'] = max(int(winner.get('score', 0)), 1100)
@@ -85,8 +93,16 @@ class FestivalRuleEngine:
             filtered = eligible
             if strictKarmakala:
                 atKarmakala = [c for c in filtered if c['target_at_karmakala']]
+                if not atKarmakala and bool(rule.get('require_karmakala_match', False)):
+                    return None
                 if atKarmakala:
                     filtered = atKarmakala
+
+            forbiddenPrevTithiKarmakala = rule.get('forbid_previous_tithi_at')
+            if isinstance(forbiddenPrevTithiKarmakala, str) and forbiddenPrevTithiKarmakala:
+                withoutForbiddenCarry = [c for c in filtered if not c['prev_tithi_at_forbidden_karmakala']]
+                if withoutForbiddenCarry:
+                    filtered = withoutForbiddenCarry
 
             matchingWeekday = [c for c in filtered if c['weekday_matches']]
             if matchingWeekday:
@@ -98,6 +114,10 @@ class FestivalRuleEngine:
                 matchingNakshatra = [c for c in filtered if c['nakshatra_matches']]
                 if matchingNakshatra:
                     filtered = matchingNakshatra
+
+            filtered = [c for c in filtered if not c['rule_rejected']]
+            if not filtered:
+                return None
 
             # Sort by score desc, then fallback logic
             def sort_key(c):
@@ -115,6 +135,11 @@ class FestivalRuleEngine:
             # Let's sort candidates using the logic from compareCandidates
             from functools import cmp_to_key
             def compare_candidates_func(left, right):
+                if preferGrowthBeforeScore:
+                    growth = self.compareGrowthPreference(left, right, vriddhi, kshaya, vriddhiPreference, kshayaPreference)
+                    if growth != 0:
+                        return growth
+
                 if left['score'] != right['score']:
                     return -1 if left['score'] > right['score'] else 1
                 
@@ -172,6 +197,8 @@ class FestivalRuleEngine:
             'karmakala_type': karmakalaType,
             'tithi_at_karmakala_today': candidates[0]['target_at_karmakala'],
             'tithi_at_karmakala_tomorrow': candidates[1]['target_at_karmakala'],
+            'tithi_coverage_seconds_today': candidates[0]['target_window_overlap_seconds'],
+            'tithi_coverage_seconds_tomorrow': candidates[1]['target_window_overlap_seconds'],
             'tithi_at_sunrise_today': tithiAtSunriseToday,
             'tithi_at_sunrise_tomorrow': tithiAtSunriseTomorrow,
             'is_tithi_vriddhi': vriddhi,
@@ -183,11 +210,16 @@ class FestivalRuleEngine:
             'observance_note': observanceNote,
             'decision': {
                 'strict_karmakala': strictKarmakala,
+                'require_karmakala_match': rule.get('require_karmakala_match'),
                 'vriddhi_preference': vriddhiPreference,
                 'kshaya_preference': kshayaPreference,
                 'preferred_nakshatra': rule.get('nakshatra'),
                 'winning_reason': winner['reason'],
                 'winning_score': winner['score'],
+                'winning_window_overlap_seconds': winner['target_window_overlap_seconds'],
+                'winning_window_coverage_ratio': winner['target_window_coverage_ratio'],
+                'bhadra_decision': winner['bhadra_decision'],
+                'rule_rejection_reason': winner['rule_rejection_reason'],
             }
         }
 
@@ -214,6 +246,8 @@ class FestivalRuleEngine:
         karmakalaType = str(rule.get('karmakala_type', 'sunrise'))
         todayNakshatraNumber = self.resolveSnapshotNakshatraNumber(today.get('Nakshatra', {}))
         tomorrowNakshatraNumber = self.resolveSnapshotNakshatraNumber(tomorrow.get('Nakshatra', {}))
+        todayNakshatraWindow = self.nakshatraWindowOverlapSeconds(today, requiredNakshatra, karmakalaType)
+        tomorrowNakshatraWindow = self.nakshatraWindowOverlapSeconds(tomorrow, requiredNakshatra, karmakalaType)
 
         if requiredNakshatraNumber is not None and todayNakshatraNumber is not None and tomorrowNakshatraNumber is not None:
             nakshatraTodayMatch = todayNakshatraNumber == requiredNakshatraNumber
@@ -223,6 +257,9 @@ class FestivalRuleEngine:
             nakshatraTomorrow = str(tomorrow.get('Nakshatra', {}).get('name', ''))
             nakshatraTodayMatch = (requiredNakshatra.lower() == nakshatraToday.lower())
             nakshatraTomorrowMatch = (requiredNakshatra.lower() == nakshatraTomorrow.lower())
+
+        nakshatraTodayMatch = nakshatraTodayMatch or todayNakshatraWindow > 0.0
+        nakshatraTomorrowMatch = nakshatraTomorrowMatch or tomorrowNakshatraWindow > 0.0
 
         if not nakshatraTodayMatch and not nakshatraTomorrowMatch:
             return None
@@ -278,18 +315,26 @@ class FestivalRuleEngine:
             isPurnimaTomorrow = (pakshaTomorrow == 'Shukla' and tithiIndexTomorrow == 15)
 
             if nakshatraTodayMatch and isPurnimaToday:
-                return self.buildNakshatraResult(festivalName, rule, date, karmakalaType, requiredNakshatra, 'nakshatra_and_purnima_match')
+                return self.buildNakshatraResult(festivalName, rule, date, karmakalaType, requiredNakshatra, 'nakshatra_and_purnima_match', todayNakshatraWindow)
             if nakshatraTomorrowMatch and isPurnimaTomorrow:
-                return self.buildNakshatraResult(festivalName, rule, date + datetime.timedelta(days=1), karmakalaType, requiredNakshatra, 'nakshatra_and_purnima_match')
+                return self.buildNakshatraResult(festivalName, rule, date + datetime.timedelta(days=1), karmakalaType, requiredNakshatra, 'nakshatra_and_purnima_match', tomorrowNakshatraWindow)
             return None
 
         if nakshatraTodayMatch:
-            return self.buildNakshatraResult(festivalName, rule, date, karmakalaType, requiredNakshatra, 'nakshatra_match')
-        return self.buildNakshatraResult(festivalName, rule, date + datetime.timedelta(days=1), karmakalaType, requiredNakshatra, 'nakshatra_match')
+            return self.buildNakshatraResult(
+                festivalName, rule, date, karmakalaType, requiredNakshatra,
+                'nakshatra_overlaps_karmakala_window' if todayNakshatraWindow > 0.0 else 'nakshatra_match',
+                todayNakshatraWindow
+            )
+        return self.buildNakshatraResult(
+            festivalName, rule, date + datetime.timedelta(days=1), karmakalaType, requiredNakshatra,
+            'nakshatra_overlaps_karmakala_window' if tomorrowNakshatraWindow > 0.0 else 'nakshatra_match',
+            tomorrowNakshatraWindow
+        )
 
     def buildNakshatraResult(
         self, festivalName: str, rule: Dict[str, Any], observanceDate: datetime.date,
-        karmakalaType: str, nakshatraName: str, reason: str
+        karmakalaType: str, nakshatraName: str, reason: str, nakshatraWindowOverlapSeconds: float = 0.0
     ) -> Dict[str, Any]:
         return {
             'festival_name': festivalName,
@@ -302,8 +347,28 @@ class FestivalRuleEngine:
                 'nakshatra_based': True,
                 'nakshatra_name': nakshatraName,
                 'winning_reason': reason,
+                'winning_nakshatra_window_overlap_seconds': nakshatraWindowOverlapSeconds,
             }
         }
+
+    def nakshatraWindowOverlapSeconds(self, details: Dict[str, Any], requiredNakshatra: str, karmakalaType: str) -> float:
+        ctx = details.get('Resolution_Context', {})
+        if not ctx:
+            return 0.0
+        window = self.karmakalaWindowJd(karmakalaType, ctx)
+        maxOverlap = 0.0
+        for interval in details.get('Nakshatra_Windows', []) or []:
+            if not isinstance(interval, dict):
+                continue
+            name = str(interval.get('name') or interval.get('nakshatra') or '')
+            if not name or name.lower() != requiredNakshatra.lower():
+                continue
+            start = self.extractJd(interval.get('start_jd') if 'start_jd' in interval else (interval.get('start') or {}))
+            end = self.extractJd(interval.get('end_jd') if 'end_jd' in interval else (interval.get('end') or {}))
+            if start is None or end is None or end <= start:
+                continue
+            maxOverlap = max(maxOverlap, self.intervalOverlapSeconds({'start_jd': start, 'end_jd': end}, window))
+        return maxOverlap
 
     def deriveTargetInterval(self, targetAbs: int, todayAbs: int, tomorrowAbs: int, ctxToday: Dict[str, Any], ctxTomorrow: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         if todayAbs == targetAbs:
@@ -333,6 +398,7 @@ class FestivalRuleEngine:
     ) -> Dict[str, Any]:
         ctx = details.get('Resolution_Context', {})
         karmakalaJd = self.karmakalaJd(karmakalaType, ctx)
+        karmakalaWindow = self.karmakalaWindowJd(karmakalaType, ctx)
         sunriseJd = float(ctx.get('sunrise_jd', 0.0))
         nextSunriseJd = float(ctx.get('next_sunrise_jd', 0.0))
         prevTithiEndJd = float(ctx.get('prev_tithi_end_jd', 0.0))
@@ -340,9 +406,14 @@ class FestivalRuleEngine:
         requiredNakshatra = str(rule.get('nakshatra', ''))
         requiredWeekday = rule.get('weekday')
 
-        targetAtKarmakala = self.isTargetAtPoint(karmakalaJd, targetInterval)
+        targetWindowOverlapSeconds = self.intervalOverlapSeconds(targetInterval, karmakalaWindow)
         targetAtSunrise = self.isTargetAtPoint(sunriseJd, targetInterval)
+        targetAtKarmakalaPoint = targetAtSunrise if bool(rule.get('require_sunrise_vyapini', False)) else self.isTargetAtPoint(karmakalaJd, targetInterval)
+        targetAtKarmakala = targetAtKarmakalaPoint or (targetWindowOverlapSeconds > 0.0 and not bool(rule.get('require_sunrise_vyapini', False)))
         targetDuringObservance = (targetInterval['start_jd'] < nextSunriseJd) and (targetInterval['end_jd'] > sunriseJd)
+        forbiddenPrevTithiAt = rule.get('forbid_previous_tithi_at')
+        forbiddenPrevTithiJd = self.karmakalaJd(forbiddenPrevTithiAt, ctx) if isinstance(forbiddenPrevTithiAt, str) and forbiddenPrevTithiAt else None
+        prevTithiAtForbiddenPoint = isinstance(forbiddenPrevTithiJd, float) and prevTithiEndJd > forbiddenPrevTithiJd
 
         score = 0
         reason = 'target_during_observance'
@@ -350,11 +421,31 @@ class FestivalRuleEngine:
         if targetAtKarmakala:
             score += 1000
             reason = 'target_at_karmakala'
+            score += min(240, int(math.floor(targetWindowOverlapSeconds / 60.0)))
         elif targetAtSunrise:
             score += 700
             reason = 'target_at_sunrise'
         elif targetDuringObservance:
             score += 300
+
+        if bool(rule.get('prefer_growth_before_score', False)):
+            if rule.get('vriddhi_preference') == 'last':
+                score += dayOffset * 500
+            elif rule.get('vriddhi_preference') == 'first':
+                score -= dayOffset * 500
+
+        karmakalaWindowDurationSeconds = max(0.0, (karmakalaWindow['end_jd'] - karmakalaWindow['start_jd']) * 86400.0)
+        targetWindowCoverageRatio = min(1.0, targetWindowOverlapSeconds / karmakalaWindowDurationSeconds) if karmakalaWindowDurationSeconds > 0.0 else 0.0
+        if bool(rule.get('prefer_full_karmakala_coverage', False)) and targetWindowCoverageRatio >= 0.999:
+            score += 300
+            reason = 'target_covers_full_karmakala'
+
+        bhadraDecision = self.bhadraDecision(details, karmakalaWindow, rule)
+        if bhadraDecision['rejected']:
+            score -= 10000
+        elif bhadraDecision['preferred']:
+            score += 180
+            reason = 'bhadra_puchha_or_clear_pradosha'
 
         # Carbon weekday maps 0 (Mon) -> 6 (Sun). Rule weekday uses 0 (Sun) -> 6 (Sat)
         # Python weekday maps 0 (Mon) -> 6 (Sun). 
@@ -364,8 +455,17 @@ class FestivalRuleEngine:
         if requiredWeekday is not None and int(requiredWeekday) == carbon_weekday:
             score += 150
 
+        preferWeekdays = [int(w) for w in rule.get('prefer_weekdays', [])]
+        preferredWeekdayMatches = bool(preferWeekdays) and carbon_weekday in preferWeekdays
+        if preferredWeekdayMatches:
+            score += 100
+
         if requiredNakshatra and requiredNakshatra.lower() == nakshatraName.lower():
             score += 125
+
+        ruleRejectionReason = self.ruleRejectionReason(date, details, rule) or (bhadraDecision['reason'] if bhadraDecision['rejected'] else None)
+        if ruleRejectionReason is not None:
+            score -= 10000
 
         if prevTithiEndJd > karmakalaJd:
             score -= 50
@@ -377,8 +477,20 @@ class FestivalRuleEngine:
             'target_at_sunrise': targetAtSunrise,
             'target_during_observance': targetDuringObservance,
             'weekday_matches': requiredWeekday is None or int(requiredWeekday) == carbon_weekday,
+            'preferred_weekday_matches': preferredWeekdayMatches,
             'nakshatra_matches': requiredNakshatra != '' and requiredNakshatra.lower() == nakshatraName.lower(),
             'prev_tithi_at_karmakala': prevTithiEndJd > karmakalaJd,
+            'prev_tithi_at_forbidden_karmakala': prevTithiAtForbiddenPoint,
+            'target_window_start_jd': karmakalaWindow['start_jd'],
+            'target_window_end_jd': karmakalaWindow['end_jd'],
+            'target_interval_start_jd': targetInterval['start_jd'],
+            'target_interval_end_jd': targetInterval['end_jd'],
+            'target_window_overlap_seconds': targetWindowOverlapSeconds,
+            'target_window_duration_seconds': karmakalaWindowDurationSeconds,
+            'target_window_coverage_ratio': targetWindowCoverageRatio,
+            'bhadra_decision': bhadraDecision,
+            'rule_rejected': ruleRejectionReason is not None,
+            'rule_rejection_reason': ruleRejectionReason,
             'score': score,
             'reason': reason,
         }
@@ -387,21 +499,276 @@ class FestivalRuleEngine:
         return targetInterval['start_jd'] <= jd < targetInterval['end_jd']
 
     def karmakalaJd(self, type_str: str, ctx: Dict[str, Any]) -> float:
+        window = self.karmakalaWindowJd(type_str, ctx)
+        return (window['start_jd'] + window['end_jd']) / 2.0
+
+    def karmakalaWindowJd(self, type_str: str, ctx: Dict[str, Any]) -> Dict[str, float]:
         sunrise = float(ctx.get('sunrise_jd', 0.0))
         sunset = float(ctx.get('sunset_jd', 0.0))
         nextSunrise = float(ctx.get('next_sunrise_jd', 0.0))
         dayDuration = sunset - sunrise
+        nightDuration = nextSunrise - sunset
+        ghati = 24.0 / 1440.0
 
+        if type_str == 'arunodaya':
+            return {'start_jd': sunrise - (4.0 * ghati), 'end_jd': sunrise}
+        if type_str == 'sangava':
+            return {'start_jd': sunrise + (dayDuration / 5.0), 'end_jd': sunrise + (dayDuration * 2.0 / 5.0)}
         if type_str == 'madhyahna':
-            return sunrise + (dayDuration / 2.0)
-        elif type_str == 'aparahna':
-            return sunrise + (dayDuration * 3.0 / 4.0)
-        elif type_str == 'nishitha':
-            return sunset + ((nextSunrise - sunset) / 2.0)
-        elif type_str == 'pradosha':
-            return sunset + (3.0 / 24.0)
-        else: # sunrise / default
-            return sunrise
+            return {'start_jd': sunrise + (dayDuration * 2.0 / 5.0), 'end_jd': sunrise + (dayDuration * 3.0 / 5.0)}
+        if type_str == 'aparahna':
+            return {'start_jd': sunrise + (dayDuration * 3.0 / 5.0), 'end_jd': sunrise + (dayDuration * 4.0 / 5.0)}
+        if type_str == 'vijaya_kaal':
+            return {'start_jd': sunrise + (dayDuration * 4.0 / 5.0), 'end_jd': sunset + (nightDuration / 10.0)}
+        if type_str in ('sayankala', 'sunset'):
+            return {'start_jd': sunset, 'end_jd': sunset + (nightDuration / 5.0)}
+        if type_str == 'nishitha':
+            return {'start_jd': sunset + (nightDuration / 2.0) - ghati, 'end_jd': sunset + (nightDuration / 2.0) + ghati}
+        if type_str == 'pradosha':
+            return {'start_jd': sunset, 'end_jd': sunset + (6.0 * ghati)}
+        return {'start_jd': sunrise, 'end_jd': sunrise + min(dayDuration / 5.0, 1.0 / 24.0)}
+
+    def intervalOverlapSeconds(self, targetInterval: Dict[str, float], window: Dict[str, float]) -> float:
+        start = max(float(targetInterval['start_jd']), float(window['start_jd']))
+        end = min(float(targetInterval['end_jd']), float(window['end_jd']))
+        return max(0.0, (end - start) * 86400.0)
+
+    def compareGrowthPreference(
+        self, left: Dict[str, Any], right: Dict[str, Any],
+        vriddhi: bool, kshaya: bool, vriddhiPreference: str, kshayaPreference: str
+    ) -> int:
+        if vriddhi:
+            if vriddhiPreference == 'last':
+                return -1 if right['day_offset'] > left['day_offset'] else (1 if right['day_offset'] < left['day_offset'] else 0)
+            return -1 if left['day_offset'] < right['day_offset'] else (1 if left['day_offset'] > right['day_offset'] else 0)
+        if kshaya:
+            if kshayaPreference == 'last':
+                return -1 if right['day_offset'] > left['day_offset'] else (1 if right['day_offset'] < left['day_offset'] else 0)
+            return -1 if left['day_offset'] < right['day_offset'] else (1 if left['day_offset'] > right['day_offset'] else 0)
+        return 0
+
+    def resolveSpecialFestivalCandidate(
+        self, rule: Dict[str, Any], candidates: List[Dict[str, Any]],
+        today: Dict[str, Any], targetInterval: Dict[str, Any]
+    ) -> Optional[Dict[str, Any]]:
+        if bool(rule.get('holika_lunar_eclipse_exception', False)):
+            return self.resolveHolikaLunarEclipseException(candidates, today)
+        if bool(rule.get('janmashtami_truth_table', False)):
+            return self.resolveJanmashtamiTruthTable(candidates, today, targetInterval)
+        if bool(rule.get('vijayadashami_truth_table', False)):
+            return self.resolveVijayadashamiTruthTable(candidates)
+        if bool(rule.get('govatsa_truth_table', False)):
+            return self.resolveGovatsaTruthTable(candidates)
+        if bool(rule.get('mahashivaratri_truth_table', False)):
+            return self.resolveMahashivaratriTruthTable(candidates)
+        return None
+
+    def usesExclusiveTruthTable(self, rule: Dict[str, Any]) -> bool:
+        return any(bool(rule.get(flag, False)) for flag in (
+            'janmashtami_truth_table',
+            'vijayadashami_truth_table',
+            'govatsa_truth_table',
+            'mahashivaratri_truth_table',
+        ))
+
+    def resolveHolikaLunarEclipseException(self, candidates: List[Dict[str, Any]], today: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        if not self.lunarEclipseOnDay(today):
+            return None
+        if candidates[1]['target_at_karmakala'] and not candidates[1]['rule_rejected']:
+            return self.markSpecialWinner(candidates[1], 'holika_lunar_eclipse_shift_to_second_pradosha')
+        if candidates[0]['target_during_observance'] and not candidates[0]['rule_rejected']:
+            return self.markSpecialWinner(candidates[0], 'holika_lunar_eclipse_perform_on_first_night')
+        return None
+
+    def resolveJanmashtamiTruthTable(
+        self, candidates: List[Dict[str, Any]], today: Dict[str, Any], targetInterval: Dict[str, Any]
+    ) -> Optional[Dict[str, Any]]:
+        day1, day2 = candidates[0], candidates[1]
+        if day1['target_at_karmakala'] and day1['nakshatra_matches'] and day1['preferred_weekday_matches']:
+            return self.markSpecialWinner(day1, 'janmashtami_jayanti_yoga_day1')
+        if day2['target_at_karmakala'] and day2['nakshatra_matches'] and day2['preferred_weekday_matches']:
+            return self.markSpecialWinner(day2, 'janmashtami_jayanti_yoga_day2')
+        if self.previousTithiActiveAtPoint(today, targetInterval, 'sunset'):
+            return self.markSpecialWinner(day2, 'janmashtami_saptami_viddha_choose_day2')
+        if day1['nakshatra_matches'] and not day2['nakshatra_matches']:
+            return self.markSpecialWinner(day1, 'janmashtami_shuddha_rohini_day1')
+        if not day1['nakshatra_matches'] and day2['nakshatra_matches']:
+            return self.markSpecialWinner(day2, 'janmashtami_shuddha_rohini_day2')
+        if day1['nakshatra_matches']:
+            return self.markSpecialWinner(day2, 'janmashtami_rohini_both_days_choose_day2')
+        if day1['target_at_karmakala'] and not day2['target_at_karmakala']:
+            return self.markSpecialWinner(day1, 'janmashtami_nishitha_only_day1')
+        if day2['target_during_observance']:
+            return self.markSpecialWinner(day2, 'janmashtami_nishitha_day2_or_both' if day2['target_at_karmakala'] else 'janmashtami_no_rohini_default_day2')
+        return self.markSpecialWinner(day1, 'janmashtami_no_rohini_fallback_day1') if day1['target_during_observance'] else None
+
+    def resolveVijayadashamiTruthTable(self, candidates: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+        day1, day2 = candidates[0], candidates[1]
+        if day1['target_at_karmakala'] and not day2['target_at_karmakala']:
+            return self.markSpecialWinner(day1, 'vijayadashami_vijaya_kaal_only_day1')
+        if not day1['target_at_karmakala'] and day2['target_at_karmakala']:
+            return self.markSpecialWinner(day2, 'vijayadashami_vijaya_kaal_only_day2')
+        if day1['target_at_karmakala']:
+            if day1['nakshatra_matches']:
+                return self.markSpecialWinner(day1, 'vijayadashami_both_vijaya_kaal_shravana_day1')
+            if day2['nakshatra_matches']:
+                return self.markSpecialWinner(day2, 'vijayadashami_both_vijaya_kaal_shravana_day2')
+            return self.markSpecialWinner(day1, 'vijayadashami_both_vijaya_kaal_table_day1')
+        if day1['target_during_observance'] and day1['target_interval_end_jd'] <= day1['target_window_start_jd']:
+            return None
+        if day1['target_during_observance'] and day1['nakshatra_matches']:
+            return self.markSpecialWinner(day1, 'vijayadashami_kshaya_shravana_day1')
+        if day2['target_during_observance'] and day2['nakshatra_matches']:
+            return self.markSpecialWinner(day2, 'vijayadashami_kshaya_shravana_day2')
+        if day2['target_during_observance']:
+            return self.markSpecialWinner(day2, 'vijayadashami_kshaya_default_day2')
+        return self.markSpecialWinner(day1, 'vijayadashami_kshaya_fallback_day1') if day1['target_during_observance'] else None
+
+    def resolveGovatsaTruthTable(self, candidates: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+        day1, day2 = candidates[0], candidates[1]
+        if day1['target_at_karmakala'] and not day2['target_at_karmakala']:
+            return self.markSpecialWinner(day1, 'govatsa_pradosha_only_day1')
+        if not day1['target_at_karmakala'] and day2['target_at_karmakala']:
+            return self.markSpecialWinner(day2, 'govatsa_pradosha_only_day2')
+        if day1['target_at_karmakala']:
+            return self.markSpecialWinner(day2, 'govatsa_equal_pradosha_choose_day2')
+        return None
+
+    def resolveMahashivaratriTruthTable(self, candidates: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+        day1, day2 = candidates[0], candidates[1]
+        if day1['target_at_karmakala'] and not day2['target_at_karmakala']:
+            return self.markSpecialWinner(day1, 'mahashivaratri_nishitha_only_day1')
+        if not day1['target_at_karmakala'] and day2['target_at_karmakala']:
+            return self.markSpecialWinner(day2, 'mahashivaratri_nishitha_only_day2')
+        day1Full = day1['target_window_coverage_ratio'] >= 0.999
+        day2Full = day2['target_window_coverage_ratio'] >= 0.999
+        day1Partial = day1['target_window_coverage_ratio'] >= 0.5
+        day2Partial = day2['target_window_coverage_ratio'] >= 0.5
+        day1Ekadesha = day1['target_window_overlap_seconds'] > 0.0
+        day2Ekadesha = day2['target_window_overlap_seconds'] > 0.0
+        if day1Full and day2Full:
+            return self.markSpecialWinner(day2, 'mahashivaratri_both_full_nishitha_choose_day2')
+        if day1Full and day2Ekadesha:
+            return self.markSpecialWinner(day1, 'mahashivaratri_day1_full_over_day2_ekadesha')
+        if day1Ekadesha and day2Full:
+            return self.markSpecialWinner(day2, 'mahashivaratri_day2_full_over_day1_ekadesha')
+        if day2Ekadesha:
+            return self.markSpecialWinner(day2, 'mahashivaratri_day2_more_than_one_yama_or_ekadesha')
+        if day1Partial and day2Partial:
+            return self.markSpecialWinner(day2, 'mahashivaratri_both_partial_choose_day2')
+        return None
+
+    def markSpecialWinner(self, candidate: Dict[str, Any], reason: str) -> Dict[str, Any]:
+        winner = dict(candidate)
+        winner['reason'] = reason
+        winner['score'] = max(int(winner.get('score', 0)), 20000)
+        return winner
+
+    def previousTithiActiveAtPoint(self, details: Dict[str, Any], targetInterval: Dict[str, Any], pointType: str) -> bool:
+        ctx = details.get('Resolution_Context', {})
+        if not ctx:
+            return False
+        pointJd = self.karmakalaPointJd(pointType, ctx)
+        return float(targetInterval['start_jd']) > pointJd
+
+    def karmakalaPointJd(self, type_str: str, ctx: Dict[str, Any]) -> float:
+        if type_str == 'sunrise':
+            return float(ctx.get('sunrise_jd', 0.0))
+        if type_str == 'sunset':
+            return float(ctx.get('sunset_jd', 0.0))
+        return self.karmakalaJd(type_str, ctx)
+
+    def ruleRejectionReason(self, date: datetime.date, details: Dict[str, Any], rule: Dict[str, Any]) -> Optional[str]:
+        reject = rule.get('reject_weekday_nakshatra') or {}
+        if isinstance(reject, dict) and reject:
+            weekday = reject.get('weekday')
+            nakshatra = str(reject.get('nakshatra', ''))
+            current = str(details.get('Nakshatra', {}).get('name', ''))
+            if weekday is not None and int(weekday) == ((date.weekday() + 1) % 7) and nakshatra.lower() == current.lower():
+                return 'rejected_by_weekday_nakshatra_exception'
+
+        if bool(rule.get('chandradarshan_nishedh', False)) and str(rule.get('chandradarshan_nishedh_mode', 'strict')) == 'strict':
+            if self.moonVisibleAfterSunset(details):
+                return 'rejected_by_chandradarshan_nishedh'
+        return None
+
+    def bhadraDecision(self, details: Dict[str, Any], karmakalaWindow: Dict[str, float], rule: Dict[str, Any]) -> Dict[str, Any]:
+        if not bool(rule.get('avoid_bhadra_mukha', False)):
+            return {'applicable': False, 'rejected': False, 'preferred': False, 'reason': None}
+        bhadraPeriods = [p for p in details.get('Bhadra', []) if isinstance(p, dict)]
+        if not bhadraPeriods:
+            return {'applicable': True, 'rejected': False, 'preferred': True, 'reason': 'no_bhadra_in_window'}
+        puchhaOverlap = False
+        for period in bhadraPeriods:
+            parts = period.get('parts') or {}
+            for blocked in ('mukha', 'madhya'):
+                if self.bhadraPartOverlapsWindow(parts.get(blocked) or {}, period, karmakalaWindow):
+                    return {'applicable': True, 'rejected': True, 'preferred': False, 'reason': 'rejected_by_bhadra_' + blocked}
+            if self.bhadraPartOverlapsWindow(parts.get('puchha') or {}, period, karmakalaWindow):
+                puchhaOverlap = True
+        return {
+            'applicable': True,
+            'rejected': False,
+            'preferred': puchhaOverlap or bool(rule.get('prefer_bhadra_puchha', False)),
+            'reason': 'preferred_bhadra_puchha' if puchhaOverlap else (
+                'no_bhadra_in_window' if bool(rule.get('prefer_bhadra_puchha', False)) else 'bhadra_clear_for_karmakala'
+            ),
+        }
+
+    def bhadraPartOverlapsWindow(self, part: Dict[str, Any], period: Dict[str, Any], karmakalaWindow: Dict[str, float]) -> bool:
+        periodStart = float(period.get('start_jd', 0.0))
+        partStart = self.extractBhadraPartBoundary(part.get('start_jd'), part.get('start_time'), periodStart)
+        partEnd = self.extractBhadraPartBoundary(part.get('end_jd'), part.get('end_time'), periodStart)
+        if partStart is None or partEnd is None or partEnd <= partStart:
+            return False
+        return min(partEnd, karmakalaWindow['end_jd']) > max(partStart, karmakalaWindow['start_jd'])
+
+    def extractBhadraPartBoundary(self, jd: Any, relativeTime: Any, periodStartJd: float) -> Optional[float]:
+        if isinstance(jd, (int, float)):
+            return float(jd)
+        seconds = self.bhadraRelativeSeconds(relativeTime)
+        if seconds is None:
+            return None
+        return periodStartJd + seconds / 86400.0
+
+    def bhadraRelativeSeconds(self, relativeTime: Any) -> Optional[float]:
+        if not isinstance(relativeTime, str) or not re.match(r'^-?\d{2}:\d{2}:\d{2}$', relativeTime):
+            return None
+        sign = -1.0 if relativeTime.startswith('-') else 1.0
+        h, m, s = [int(x) for x in relativeTime.lstrip('-').split(':')]
+        return sign * ((h * 3600) + (m * 60) + s)
+
+    def moonVisibleAfterSunset(self, details: Dict[str, Any]) -> bool:
+        ctx = details.get('Resolution_Context', {})
+        sunsetJd = float(ctx.get('sunset_jd', 0.0))
+        nextSunriseJd = float(ctx.get('next_sunrise_jd', 0.0))
+        if sunsetJd <= 0.0 or nextSunriseJd <= sunsetJd:
+            return False
+        moonriseJd = self.extractJd(details.get('Moonrise_JD', details.get('Moonrise')))
+        moonsetJd = self.extractJd(details.get('Moonset_JD', details.get('Moonset')))
+        if moonriseJd is None:
+            return False
+        return moonriseJd < nextSunriseJd and (moonsetJd is None or moonsetJd > sunsetJd)
+
+    def lunarEclipseOnDay(self, details: Dict[str, Any]) -> bool:
+        if bool(details.get('Lunar_Eclipse', details.get('lunar_eclipse', False))):
+            return True
+        for key in ('Eclipse', 'Eclipses', 'eclipse', 'eclipses'):
+            for event in list(details.get(key, []) or []):
+                if not isinstance(event, dict):
+                    continue
+                typ = str(event.get('type', event.get('grahan_type', event.get('eclipse_type', '')))).lower()
+                visible = bool(event.get('visible', event.get('meets_ritual_minimum', event.get('sutak', True))))
+                if 'lunar' in typ and visible:
+                    return True
+        return False
+
+    def extractJd(self, value: Any) -> Optional[float]:
+        if isinstance(value, dict):
+            value = value.get('jd')
+        if isinstance(value, (int, float)):
+            return float(value)
+        return None
 
     def normalizeMonthName(self, month: str) -> str:
         month = month.strip()
@@ -468,13 +835,20 @@ class FestivalRuleEngine:
 
     def localizedPaksha(self, paksha: str) -> str:
         if str(paksha).lower() == 'krishna':
-            return 'Krishna Paksha (waning)'
+            return 'Dark Half (waning)'
         if str(paksha).lower() == 'shukla':
-            return 'Shukla Paksha (waxing)'
-        return f"{paksha} Paksha"
+            return 'Bright Half (waxing)'
+        return str(paksha)
 
     def localizedKarmakala(self, karmakalaType: str) -> str:
-        return karmakalaType
+        return {
+            'madhyahna': 'noon',
+            'aparahna': 'afternoon',
+            'pradosha': 'pradosha',
+            'nishitha': 'nishitha',
+            'sunset': 'Sunset',
+            'vijaya_kaal': 'Vijaya Kaal',
+        }.get(str(karmakalaType), str(karmakalaType))
 
     def annotateMonthAnomalies(self, dateToDetails: Dict[str, Any]) -> Dict[str, Any]:
         dates = sorted(dateToDetails.keys())

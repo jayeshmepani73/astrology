@@ -1,4 +1,5 @@
 from typing import Dict, Any, List, Optional, Tuple
+import datetime
 from astronomy.interval_tracker import IntervalTracker
 
 class PanchakCalculator:
@@ -14,6 +15,10 @@ class PanchakCalculator:
         windows = self.interval_tracker.collect_moon_longitude_range_windows(jd_start, jd_end, 300.0, 360.0, tz)
 
         for window in windows:
+            for key in ('start', 'end'):
+                value = window.get(key)
+                if isinstance(value, str) and 'T' in value:
+                    window[key] = datetime.datetime.fromisoformat(value).strftime('%d/%m/%Y %I:%M:%S %p')
             window['range'] = 'Dhanishta Pada 3 through Revati'
             window['range_key'] = 'dhanishta_pada_3_to_revati'
 

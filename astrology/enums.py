@@ -51,16 +51,36 @@ class Tithi(IntEnum):
 
     def get_name(self) -> str:
         names = [
-            "Shukla Pratipada", "Shukla Dwitiya", "Shukla Tritiya",
-            "Shukla Chaturthi", "Shukla Panchami", "Shukla Shashthi",
-            "Shukla Saptami", "Shukla Ashtami", "Shukla Navami",
-            "Shukla Dashami", "Shukla Ekadashi", "Shukla Dwadashi",
-            "Shukla Trayodashi", "Shukla Chaturdashi", "Purnima",
-            "Krishna Pratipada", "Krishna Dwitiya", "Krishna Tritiya",
-            "Krishna Chaturthi", "Krishna Panchami", "Krishna Shashthi",
-            "Krishna Saptami", "Krishna Ashtami", "Krishna Navami",
-            "Krishna Dashami", "Krishna Ekadashi", "Krishna Dwadashi",
-            "Krishna Trayodashi", "Krishna Chaturdashi", "Amavasya"
+            "First Lunar Day of Bright Half",
+            "Second Lunar Day of Bright Half",
+            "Third Lunar Day of Bright Half",
+            "Fourth Lunar Day of Bright Half",
+            "Fifth Lunar Day of Bright Half",
+            "Sixth Lunar Day of Bright Half",
+            "Seventh Lunar Day of Bright Half",
+            "Eighth Lunar Day of Bright Half",
+            "Ninth Lunar Day of Bright Half",
+            "Tenth Lunar Day of Bright Half",
+            "Eleventh Lunar Day of Bright Half",
+            "Twelfth Lunar Day of Bright Half",
+            "Thirteenth Lunar Day of Bright Half",
+            "Fourteenth Lunar Day of Bright Half",
+            "Full Moon",
+            "First Lunar Day of Dark Half",
+            "Second Lunar Day of Dark Half",
+            "Third Lunar Day of Dark Half",
+            "Fourth Lunar Day of Dark Half",
+            "Fifth Lunar Day of Dark Half",
+            "Sixth Lunar Day of Dark Half",
+            "Seventh Lunar Day of Dark Half",
+            "Eighth Lunar Day of Dark Half",
+            "Ninth Lunar Day of Dark Half",
+            "Tenth Lunar Day of Dark Half",
+            "Eleventh Lunar Day of Dark Half",
+            "Twelfth Lunar Day of Dark Half",
+            "Thirteenth Lunar Day of Dark Half",
+            "Fourteenth Lunar Day of Dark Half",
+            "New Moon",
         ]
         return names[self.value - 1]
 
@@ -86,7 +106,7 @@ class Paksha(IntEnum):
     Krishna = 1
 
     def get_name(self) -> str:
-        return "Shukla Paksha (waxing)" if self == Paksha.Shukla else "Krishna Paksha (waning)"
+        return "Bright Half (waxing)" if self == Paksha.Shukla else "Dark Half (waning)"
 
     def get_description(self) -> str:
         return "Waxing moon fortnight (bright half)" if self == Paksha.Shukla else "Waning moon fortnight (dark half)"
@@ -434,7 +454,7 @@ class Rasi(IntEnum):
 
     def get_name(self) -> str:
         names = [
-            "Mesha", "Vrishabha", "Mithuna", "Karka", "Simha", "Kanya",
-            "Tula", "Vrischika", "Dhanu", "Makara", "Kumbha", "Meena",
+            "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+            "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces",
         ]
         return names[self.value]

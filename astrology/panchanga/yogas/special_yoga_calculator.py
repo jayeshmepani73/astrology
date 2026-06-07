@@ -234,7 +234,7 @@ class SpecialYogaCalculator:
                             'end': self.sun_service._jd_to_datetime(e_jd, tz).strftime('%d/%m/%Y %I:%M:%S %p'),
                             'nakshatra': m['name'],
                             'sun_nakshatra': s['name'],
-                            'distance': dist
+                            'distance_from_sun_nakshatra': dist
                         })
         return windows
 

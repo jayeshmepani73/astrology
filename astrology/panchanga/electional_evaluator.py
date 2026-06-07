@@ -161,7 +161,7 @@ class ElectionalEvaluator:
             "tithi_name": Tithi(cls._normalize_tithi(tithi_num)).get_name(),
             "tithi_number_base": 1,
             "is_krishna_paksha": bool(is_krishna),
-            "paksha_name": "Krishna Paksha (waning)" if is_krishna else "Shukla Paksha (waxing)",
+            "paksha_name": "Dark Half (waning)" if is_krishna else "Bright Half (waxing)",
             "is_rikta": is_rikta,
             "is_special_avoid": False,
             "has_dosha": is_rikta,

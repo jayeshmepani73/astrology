@@ -30,7 +30,7 @@ class OutputGeneratorService:
         calendar_type = self._calendar_type(calendar_type)
         fest_cal = self.panchang_service.get_festival_year_calendar(
             year=year, lat=lat, lon=lon, tz=tz, elevation=elevation,
-            calculation_at=None, calendar_type=calendar_type
+            calculation_at=None, calendar_type=calendar_type, selection='all'
         )
         
         meta = {
@@ -56,10 +56,129 @@ class OutputGeneratorService:
                 'calendar_type': calendar_type.lower(),
                 'festival_day_count': fest_cal['festival_day_count'],
                 'festival_entry_count': fest_cal['festival_entry_count'],
-                'total_festivals': self.panchang_service.festival_service.get_festival_count(),
+                'total_festivals': self._count_unique_identities(fest_cal['by_date'], False),
+                'total_vrats': self._count_unique_identities(fest_cal['by_date'], True),
                 'by_date': fest_cal['by_date'],
-                'flat': fest_cal['flat'],
             }
+        }
+
+    def generate_festivals_only(
+        self, year: int, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calendar_type: Optional[str] = None
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        fest_cal = self.panchang_service.get_festival_year_calendar(
+            year=year, lat=lat, lon=lon, tz=tz, elevation=elevation,
+            calculation_at=None, calendar_type=calendar_type, selection='festivals'
+        )
+        by_date = fest_cal['by_date']
+        return {
+            'meta': self._festival_meta('festivals_only', year, calendar_type, lat, lon, tz, elevation),
+            'festivals': {
+                'title': f'Festivals {year} - Named festivals excluding vrat observances',
+                'year': year,
+                'calendar_type': calendar_type.lower(),
+                'festival_day_count': len(by_date),
+                'festival_entry_count': sum(len(entries) for entries in by_date.values()),
+                'total_festivals': self._count_unique_identities(by_date),
+                'by_date': by_date,
+            }
+        }
+
+    def generate_vrats(
+        self, year: int, lat: float, lon: float, tz: str,
+        elevation: float = 0.0, calendar_type: Optional[str] = None
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        fest_cal = self.panchang_service.get_festival_year_calendar(
+            year=year, lat=lat, lon=lon, tz=tz, elevation=elevation,
+            calculation_at=None, calendar_type=calendar_type, selection='vrats'
+        )
+        compacted = self._extract_recurring_weekday_vrats(fest_cal['by_date'])
+        by_date = compacted['by_date']
+        return {
+            'meta': self._festival_meta('vrats', year, calendar_type, lat, lon, tz, elevation),
+            'vrats': {
+                'title': f'Vrats {year} - All vrat observances for the entire year',
+                'year': year,
+                'calendar_type': calendar_type.lower(),
+                'vrat_day_count': compacted['dated_day_count'],
+                'vrat_entry_count': compacted['dated_entry_count'],
+                'total_vrats': self._count_unique_identities(by_date, recurring_entries=compacted['recurring_weekday_vrats']),
+                'recurring_weekday_vrats': compacted['recurring_weekday_vrats'],
+                'by_date': by_date,
+            }
+        }
+
+    def _festival_meta(self, type_name: str, year: int, calendar_type: str, lat: float, lon: float, tz: str, elevation: float) -> Dict[str, Any]:
+        return {
+            'generated_at': datetime.datetime.now(pytz.UTC).isoformat(),
+            'type': type_name,
+            'year': year,
+            'calendar_type': calendar_type.lower(),
+            'location': {
+                'city': 'Bhuj',
+                'country': 'IN',
+                'latitude': lat,
+                'longitude': lon,
+                'timezone': tz,
+                'elevation': int(elevation) if elevation == int(elevation) else elevation,
+            },
+        }
+
+    def _filter_by_fasting(self, by_date: Dict[str, Any], fasting: bool) -> Dict[str, Any]:
+        filtered = {}
+        for date, entries in by_date.items():
+            kept = [entry for entry in entries if entry.get('fasting') is fasting]
+            if kept:
+                filtered[date] = kept
+        return filtered
+
+    def _count_unique_identities(self, by_date: Dict[str, Any], fasting: Optional[bool] = None, recurring_entries: Optional[List[Dict[str, Any]]] = None) -> int:
+        identities = set()
+        for entries in by_date.values():
+            for entry in entries:
+                if fasting is not None and entry.get('fasting') is not fasting:
+                    continue
+                name = str(entry.get('name_key') or entry.get('name') or '').strip()
+                if name:
+                    identities.add(name)
+        for entry in recurring_entries or []:
+            if fasting is not None and entry.get('fasting') is not fasting:
+                continue
+            name = str(entry.get('name_key') or entry.get('name') or '').strip()
+            if name:
+                identities.add(name)
+        return len(identities)
+
+    def _extract_recurring_weekday_vrats(self, by_date: Dict[str, Any]) -> Dict[str, Any]:
+        recurring = {}
+        compacted = {}
+        dated_entry_count = 0
+        for date, entries in by_date.items():
+            dated_entries = []
+            for index, entry in enumerate(entries):
+                basis = entry.get('calculation_basis')
+                if isinstance(basis, dict) and basis.get('type') == 'weekday':
+                    key = str(entry.get('name') or f'weekday_{index}')
+                    recurring.setdefault(key, entry)
+                    continue
+                dated_entries.append(entry)
+            if dated_entries:
+                compacted[date] = dated_entries
+                dated_entry_count += len(dated_entries)
+        recurring_values = sorted(
+            recurring.values(),
+            key=lambda entry: (
+                int(entry.get('calculation_basis', {}).get('weekday', {}).get('number', 10**9)),
+                str(entry.get('name') or ''),
+            ),
+        )
+        return {
+            'recurring_weekday_vrats': recurring_values,
+            'by_date': compacted,
+            'dated_day_count': len(compacted),
+            'dated_entry_count': dated_entry_count,
         }
 
     def generate_eclipses(self, start_year: int, end_year: int, lat: float, lon: float, tz: str) -> Dict[str, Any]:
@@ -240,6 +359,7 @@ class OutputGeneratorService:
             'Karana_Windows',
             'Moon_Sign',
             'Moon_Sign_Index',
+            'Moon_Phase',
             'Moonrise',
             'Moonrise_Date',
             'Moonrise_ISO',

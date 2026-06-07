@@ -1,5 +1,6 @@
 import datetime
 import re
+import math
 from typing import Dict, Any, List, Optional, Tuple, Callable
 from astrology.enums import Masa, Paksha, Nakshatra, Tithi, Vara, Rasi
 from astrology.panchanga.festival_rules import TITHI_VRATAS, FESTIVALS
@@ -19,7 +20,7 @@ class FestivalService:
     def resolve_festivals_for_date(
         self, date: datetime.date, today: Dict[str, Any], tomorrow: Dict[str, Any],
         yesterday: Optional[Dict[str, Any]] = None, fetch_historical: Optional[Callable] = None,
-        include_extra_winners: bool = False
+        include_extra_winners: bool = False, selection: str = 'all'
     ) -> List[Dict[str, Any]]:
         festivals = []
         added_keys = {}
@@ -31,6 +32,8 @@ class FestivalService:
         self.calendar_type = str(today.get('Hindu_Calendar', {}).get('Calendar_Type', self.calendar_type)).lower()
 
         for name, rules in self.FESTIVALS.items():
+            if not self._should_include_festival_rules(rules, selection):
+                continue
             calendar = today.get('Hindu_Calendar', {})
             is_adhika = bool(calendar.get('Is_Adhika', False))
             f_type = str(rules.get('type', 'tithi'))
@@ -47,17 +50,21 @@ class FestivalService:
             is_nakshatra = bool(rules.get('nakshatra_only', False))
 
             # Month match
-            if ('month_amanta' in rules or 'month_purnimanta' in rules) and not self.month_rule_matches(rules, calendar):
+            if (
+                ('month_amanta' in rules or 'month_purnimanta' in rules)
+                and not self.month_rule_matches(rules, calendar, name)
+                and not self.can_resolve_across_month_boundary(rules, tomorrow.get('Hindu_Calendar', {}), is_classical, name)
+            ):
                 continue
 
             if is_classical:
                 resolved = self.rule_engine.resolveMajorFestival(name, rules, date, today, tomorrow)
-                if resolved and resolved['observance_date'] == date.isoformat() and name not in added_keys:
+                if resolved and resolved['observance_date'] == date.isoformat() and not self.reject_resolved_festival_for_day(rules, today) and name not in added_keys:
                     festivals.append(self.build_festival_payload(name, rules, resolved))
                     added_keys[name] = True
-                elif yesterday and name not in added_keys:
+                elif yesterday and not bool(rules.get('prefer_growth_before_score', False)) and name not in added_keys:
                     res_yest = self.rule_engine.resolveMajorFestival(name, rules, date - datetime.timedelta(days=1), yesterday, today)
-                    if res_yest and res_yest['observance_date'] == date.isoformat():
+                    if res_yest and res_yest['observance_date'] == date.isoformat() and not self.reject_resolved_festival_for_day(rules, today):
                         festivals.append(self.build_festival_payload(name, rules, res_yest))
                         added_keys[name] = True
             elif is_nakshatra:
@@ -104,7 +111,8 @@ class FestivalService:
             rules['aliases'] = ['Pradosh Vrat'] + (['Shani Trayodashi'] if day_of_week == 6 else [])
         out = {
             'name': name,
-            'description': rules.get('description'),
+            'name_key': name,
+            'description': self._normalized_description(rules.get('description')),
             'deity': rules.get('deity'),
             'fasting': rules.get('fasting', False),
             'regions': rules.get('regions', ['Pan-India']),
@@ -118,10 +126,27 @@ class FestivalService:
                 out['rules_applied'] = self._localize_decision_metadata(resolved['decision'])
         return out
 
+    def _should_include_festival_rules(self, rules: Dict[str, Any], selection: str) -> bool:
+        normalized = str(selection).lower()
+        is_vrat = bool(rules.get('fasting', False))
+        if normalized == 'all':
+            return True
+        if normalized == 'vrats':
+            return is_vrat
+        if normalized == 'festivals':
+            return not is_vrat
+        raise ValueError(f'Unknown festival selection: {selection}')
+
+    def reject_resolved_festival_for_day(self, rules: Dict[str, Any], today: Dict[str, Any]) -> bool:
+        if bool(rules.get('require_vaishnava_ekadashi_today', False)):
+            vaishnava = ((today.get('Ekadashi_Observance') or {}).get('ekadashi_vaishnava') or {})
+            return str(vaishnava.get('fasting_day') or '') != 'Today'
+        return False
+
     def _alias_overrides(self, name: str, aliases: List[str]) -> List[str]:
         overrides = {
-            'Goga Navami': ['गुग्गा नवमी', 'Shri Goga Navami'],
-            'Subrahmanya Shashti (Champa Shashthi)': ['चंपा षष्ठी'],
+            'Goga Navami': ['Gugga Naumi', 'Shri Goga Navami'],
+            'Subrahmanya Shashti (Champa Shashthi)': ['Champa Shashthi'],
         }
         return overrides.get(name, aliases)
 
@@ -158,7 +183,23 @@ class FestivalService:
             'strict_karmakala': rules.get('strict_karmakala'),
             'vriddhi_preference': rules.get('vriddhi_preference'),
             'prefer_first_karmakala': rules.get('prefer_first_karmakala'),
+            'prefer_full_karmakala_coverage': rules.get('prefer_full_karmakala_coverage'),
             'prefer_nakshatra': rules.get('prefer_nakshatra'),
+            'prefer_nakshatra_window': rules.get('prefer_nakshatra_window'),
+            'avoid_bhadra_mukha': rules.get('avoid_bhadra_mukha'),
+            'prefer_bhadra_puchha': rules.get('prefer_bhadra_puchha'),
+            'chandradarshan_nishedh': rules.get('chandradarshan_nishedh'),
+            'ekadesha_coverage_allowed': rules.get('ekadesha_coverage_allowed'),
+            'deepotsav_sequence': rules.get('deepotsav_sequence'),
+            'location_sensitive': rules.get('location_sensitive'),
+            'sect_specific': rules.get('sect_specific'),
+            'tradition_profile': self._localized_string(rules.get('tradition_profile')),
+            'tradition_profile_key': rules.get('tradition_profile'),
+            'rule_convention': self._localized_string(rules.get('rule_convention')),
+            'rule_convention_key': rules.get('rule_convention'),
+            'govatsa_equal_pradosha_preference': rules.get('govatsa_equal_pradosha_preference'),
+            'vijaya_kaal_primary': rules.get('vijaya_kaal_primary'),
+            'gujarati_special_case': rules.get('gujarati_special_case'),
             'preferred_nakshatra': self._localized_nakshatra_name(nak) if isinstance(nak, str) and nak else None,
             'preferred_nakshatra_key': rules.get('nakshatra'),
             'nakshatra_only': rules.get('nakshatra_only'),
@@ -195,6 +236,7 @@ class FestivalService:
         allowed = [
             'festival_name', 'required_tithi', 'required_nakshatra', 'paksha', 'karmakala_type',
             'tithi_at_karmakala_today', 'tithi_at_karmakala_tomorrow',
+            'tithi_coverage_seconds_today', 'tithi_coverage_seconds_tomorrow',
             'tithi_at_sunrise_today', 'tithi_at_sunrise_tomorrow',
             'is_tithi_vriddhi', 'is_tithi_kshaya', 'target_tithi_start_jd',
             'target_tithi_end_jd', 'standard_date', 'observance_date',
@@ -259,7 +301,24 @@ class FestivalService:
             decision['preferred_nakshatra_key'] = raw
             decision['preferred_nakshatra'] = self._localized_nakshatra_name(raw)
             decision['preferred_nakshatra_name'] = decision['preferred_nakshatra']
-        return decision
+        if isinstance(decision.get('bhadra_decision'), dict):
+            bhadra = dict(decision['bhadra_decision'])
+            if bhadra.get('reason') is not None:
+                raw = str(bhadra['reason'])
+                bhadra['reason_key'] = raw
+                bhadra['reason'] = self._localized_string(raw)
+                bhadra['reason_name'] = bhadra['reason']
+            decision['bhadra_decision'] = bhadra
+        return self._normalize_whole_floats(decision)
+
+    def _normalize_whole_floats(self, data: Any) -> Any:
+        if isinstance(data, float) and data.is_integer():
+            return int(data)
+        if isinstance(data, dict):
+            return {k: self._normalize_whole_floats(v) for k, v in data.items()}
+        if isinstance(data, list):
+            return [self._normalize_whole_floats(v) for v in data]
+        return data
 
     def _localized_paksha_name(self, paksha: Any) -> Optional[str]:
         if not isinstance(paksha, str) or not paksha:
@@ -280,6 +339,7 @@ class FestivalService:
             'target_at_karmakala': 'target tithi at karmakala',
             'target_during_observance': 'target tithi during observance day',
             'nakshatra_match': 'nakshatra match',
+            'nakshatra_overlaps_karmakala_window': 'nakshatra_overlaps_karmakala_window',
             'nakshatra_and_purnima_match': 'nakshatra and Purnima match',
             'target_at_sunrise': 'target tithi at sunrise',
             'kshaya_next_day': 'kshaya tithi shifted to next day',
@@ -289,18 +349,122 @@ class FestivalService:
             'gregorian_fixed_date': 'Gregorian fixed date',
             'fixed_date': 'fixed date',
             'solar_sankranti': 'solar sankranti',
+            'derived_vaishnava_ekadashi': 'derived Vaishnava observance',
+            'derived_mahadvadashi': 'derived Mahadwadashi observance',
+            'derived_adhika_month_boundary': 'derived intercalary month boundary',
+            'derived_observance': 'derived observance',
+            'weekday': 'weekday recurrence',
+            'weekday_recurrence': 'weekday recurrence',
             'weekday_in_lunar_month': 'weekday in lunar month',
             'weekday_in_month': 'weekday in lunar month',
+            'nth_weekday_in_month': 'nth weekday in lunar month',
             'weekday_and_tithi': 'weekday and tithi',
             'weekday_tithi': 'weekday and tithi',
             'moonrise': 'Moonrise',
             'midnight': 'Midnight',
+            'arunodaya': 'arunodaya',
+            'sangava': 'sangava',
+            'madhyahna': 'noon',
+            'aparahna': 'afternoon',
+            'pradosha': 'pradosha',
+            'nishitha': 'nishitha',
+            'sunset': 'Sunset',
+            'vijaya_kaal': 'Vijaya Kaal',
+            'target_covers_full_karmakala': 'target covers full karmakala',
+            'bhadra_puchha_or_clear_pradosha': 'Bhadra Puchha or clear Pradosha',
+            'no_bhadra_in_window': 'No Bhadra in window',
+            'preferred_bhadra_puchha': 'preferred Bhadra Puchha',
+            'bhadra_clear_for_karmakala': 'Bhadra clear for karmakala',
+            'rejected_by_bhadra_mukha': 'rejected by Bhadra Mukha',
+            'rejected_by_bhadra_madhya': 'rejected by Bhadra Madhya',
+            'rejected_by_weekday_nakshatra_exception': 'rejected by weekday-nakshatra exception',
+            'rejected_by_chandradarshan_nishedh': 'rejected by Chandradarshan prohibition',
+            'janmashtami_jayanti_yoga_day1': 'Janmashtami Jayanti Yoga on day 1',
+            'janmashtami_jayanti_yoga_day2': 'Janmashtami Jayanti Yoga on day 2',
+            'janmashtami_saptami_viddha_choose_day2': 'Janmashtami Saptami Viddha choose day 2',
+            'janmashtami_shuddha_rohini_day1': 'janmashtami_shuddha_rohini_day1',
+            'janmashtami_shuddha_rohini_day2': 'Janmashtami Shuddha Rohini day 2',
+            'janmashtami_rohini_both_days_choose_day2': 'Janmashtami Rohini both days choose day 2',
+            'janmashtami_nishitha_only_day1': 'Janmashtami Nishitha only day 1',
+            'janmashtami_nishitha_day2_or_both': 'Janmashtami Nishitha day 2 or both',
+            'janmashtami_no_rohini_default_day2': 'Janmashtami no Rohini default day 2',
+            'janmashtami_no_rohini_fallback_day1': 'Janmashtami no Rohini fallback day 1',
+            'vijayadashami_vijaya_kaal_only_day1': 'Vijayadashami with Vijaya Kaal only on day 1',
+            'vijayadashami_vijaya_kaal_only_day2': 'Vijayadashami with Vijaya Kaal only on day 2',
+            'vijayadashami_both_vijaya_kaal_shravana_day1': 'Vijayadashami both Vijaya Kaal Shravana day 1',
+            'vijayadashami_both_vijaya_kaal_shravana_day2': 'Vijayadashami both Vijaya Kaal Shravana day 2',
+            'vijayadashami_both_vijaya_kaal_table_day1': 'Vijayadashami both Vijaya Kaal table day 1',
+            'vijayadashami_kshaya_shravana_day1': 'Vijayadashami Kshaya Shravana day 1',
+            'vijayadashami_kshaya_shravana_day2': 'Vijayadashami Kshaya Shravana day 2',
+            'vijayadashami_kshaya_default_day2': 'Vijayadashami Kshaya default day 2',
+            'vijayadashami_kshaya_fallback_day1': 'Vijayadashami Kshaya fallback day 1',
+            'govatsa_pradosha_only_day1': 'Govatsa Dwadashi Pradosha only on day 1',
+            'govatsa_pradosha_only_day2': 'Govatsa Dwadashi Pradosha only on day 2',
+            'govatsa_equal_pradosha_choose_day2': 'Govatsa equal Pradosha choose day 2',
+            'mahashivaratri_nishitha_only_day1': 'Mahashivaratri Nishitha only on day 1',
+            'mahashivaratri_nishitha_only_day2': 'Mahashivaratri Nishitha only on day 2',
+            'mahashivaratri_both_full_nishitha_choose_day2': 'Maha Shivaratri both full Nishitha choose day 2',
+            'mahashivaratri_day1_full_over_day2_ekadesha': 'Maha Shivaratri day 1 full over day 2 Ekadesha',
+            'mahashivaratri_day2_full_over_day1_ekadesha': 'Maha Shivaratri day 2 full over day 1 Ekadesha',
+            'mahashivaratri_day2_more_than_one_yama_or_ekadesha': 'Maha Shivaratri day 2 more than one Yama or Ekadesha',
+            'mahashivaratri_both_partial_choose_day2': 'Maha Shivaratri both partial choose day 2',
+            'holika_lunar_eclipse_shift_to_second_pradosha': 'Holika lunar eclipse shift to second Pradosha',
+            'holika_lunar_eclipse_perform_on_first_night': 'Holika lunar eclipse perform on first night',
+            'vaishnava_ekadashi_today': 'Vaishnava Ekadashi resolved for today',
+            'Viddha_Ekadashi': 'Viddha Ekadashi',
+            'adhika_month_begin': 'intercalary month begins today',
+            'adhika_month_end': 'intercalary month ends today',
         }.get(value, value)
+
+    def _normalized_description(self, description: Any) -> Any:
+        if not isinstance(description, str):
+            return description
+        mapped = {
+            'Sankashti Chaturthi falling during an Adhika Maas (intercalary month)': 'Sankashti Chaturthi falling during the intercalary month',
+            'Monthly Janmashtami occurring in Adhika Maas': 'Monthly Janmashtami occurring in the intercalary month',
+            'Kalashtami occurring in Adhika Maas': 'Kalashtami occurring in the intercalary month',
+            'Special Ekadashi occurring ONLY during Adhik Maas': 'Special Ekadashi occurring only during the intercalary month',
+            'Special Ekadashi occurring ONLY during Adhik Maas Krishna Paksha': "Special Ekadashi occurring only during the intercalary month's Dark Half",
+            'Krishna Ramalakshmana Dwadashi occurring in Adhika Maas': 'Krishna Ramalakshmana Dwadashi occurring in the intercalary month',
+            'Masik Shivaratri occurring in Adhika Maas': 'Masik Shivaratri occurring in the intercalary month',
+            'Sun enters Mithuna': 'Sun enters Gemini',
+            'Sun enters Kumbha': 'Sun enters Aquarius',
+            'Chandra Darshana occurring in Adhika Maas': 'Chandra Darshana occurring in the intercalary month',
+            'Darsha Amavasya occurring in Adhika Maas': 'Darsha Amavasya occurring in the intercalary month',
+            'Purnima Vrat occurring in Adhika Maas': 'Purnima Vrat occurring in the intercalary month',
+            'Conclusion of Purushottam Maas, the intercalary lunar month dedicated to Lord Vishnu': 'Conclusion of the intercalary lunar month dedicated to Lord Vishnu',
+            'Beginning of Purushottam Maas, the intercalary lunar month dedicated to Lord Vishnu': 'Beginning of the intercalary lunar month dedicated to Lord Vishnu',
+            'Harvest festival, Sun enters Makara': 'Harvest festival, Sun enters Capricorn',
+            'Pilgrimage fair at Gangasagar during Makara Sankranti': 'Pilgrimage fair at Gangasagar during Capricorn ingress',
+            'Krishna Paksha appearance day of Kurma avatar': 'Dark Half appearance day of Kurma avatar',
+            'Krishna Paksha appearance day of Narasimha avatar': 'Dark Half appearance day of Narasimha avatar',
+            'Krishna Paksha day dedicated to Bhishma Pitamaha': 'Dark Half day dedicated to Bhishma Pitamaha',
+            'Purnima occurring in Jyeshtha Adhika Maas': 'Purnima occurring in intercalary Jyeshtha',
+        }.get(description, description)
+        replacements = {
+            'Sun enters Meena': 'Sun enters Pisces',
+            'Sun enters Vrishabha': 'Sun enters Taurus',
+            'Sun enters Karka': 'Sun enters Cancer',
+            'Sun enters Simha': 'Sun enters Leo',
+            'Sun enters Kanya': 'Sun enters Virgo',
+            'Sun enters Tula': 'Sun enters Libra',
+            'Sun enters Vrischika': 'Sun enters Scorpio',
+            'Sun enters Dhanu': 'Sun enters Sagittarius',
+            'Chaitra (Vasant) Navaratri': 'Chaitra (Spring) Navaratri',
+            'before Madhyahna': 'before midday',
+            'Krishna Paksha': 'Dark Half',
+            'occurring in Adhika Maas': 'occurring in the intercalary month',
+        }
+        for old, new in replacements.items():
+            mapped = mapped.replace(old, new)
+        return mapped
 
     def _rasi_symbol(self, idx: int) -> str:
         return ['♈', '♉', '♊', '♋', '♌', '♍', '♎', '♏', '♐', '♑', '♒', '♓'][idx]
 
     def _filter_empty_metadata(self, data: Any) -> Any:
+        if isinstance(data, float) and data.is_integer():
+            return int(data)
         if isinstance(data, dict):
             out = {}
             for key, value in data.items():
@@ -319,6 +483,10 @@ class FestivalService:
             'solar_sankranti': 'solar',
             'solar': 'solar',
             'fixed_date': 'gregorian_fixed_date',
+            'derived_vaishnava_ekadashi': 'derived_observance',
+            'derived_mahadvadashi': 'derived_observance',
+            'derived_adhika_month_boundary': 'derived_observance',
+            'weekday': 'weekday_recurrence',
             'weekday_in_month': 'weekday_in_lunar_month',
             'weekday_tithi': 'weekday_and_tithi',
             'day_after': 'relative_day_after_parent_festival',
@@ -379,6 +547,16 @@ class FestivalService:
         if ('month_amanta' in rules or 'month_purnimanta' in rules) and not self.month_rule_matches(rules, details.get('Hindu_Calendar', {})):
             return False
 
+        if f_type == 'weekday_in_month' and 'weekday' in rules:
+            return self.month_rule_matches(rules, details.get('Hindu_Calendar', {}))
+
+        if f_type == 'nth_weekday_in_month' and 'weekday' in rules and 'nth' in rules:
+            if (date.weekday() + 1) % 7 != int(rules['weekday']):
+                return False
+            if math.ceil(date.day / 7) != int(rules['nth']):
+                return False
+            return self.month_rule_matches(rules, details.get('Hindu_Calendar', {}))
+
         # Fixed Date
         if f_type in ['fixed_date', 'solar'] and 'month' in rules and 'day' in rules:
             if rules['month'] != date.month or rules['day'] != date.day: return False
@@ -403,7 +581,7 @@ class FestivalService:
         for k, v in m.items(): month = month.replace(k, v)
         return re.sub(r'[^A-Za-z]', '', month).lower()
 
-    def month_rule_matches(self, rules: Dict[str, Any], calendar: Dict[str, Any]) -> bool:
+    def month_rule_matches(self, rules: Dict[str, Any], calendar: Dict[str, Any], name: str = '') -> bool:
         amanta = self.normalize_month_name(calendar.get('Month_Amanta_En', calendar.get('Month_Amanta', '')))
         dyn_p = self.get_dynamic_purnimanta(rules, calendar)
         purnimanta = self.normalize_month_name(dyn_p)
@@ -412,12 +590,22 @@ class FestivalService:
         cal_type = calendar.get('Calendar_Type', 'amanta').lower()
 
         if cal_type == 'purnimanta':
-            if r_pm: return r_pm == purnimanta
+            if r_pm:
+                return r_pm == purnimanta
             if r_am: return r_am == amanta
             return True
-        if r_am: return r_am == amanta
+        if r_am:
+            return r_am == amanta
         if r_pm: return r_pm == purnimanta
         return True
+
+    def can_resolve_across_month_boundary(self, rules: Dict[str, Any], tomorrow_calendar: Dict[str, Any], is_classical: bool, name: str = '') -> bool:
+        if not is_classical or not tomorrow_calendar:
+            return False
+        karmakala_type = str(rules.get('karmakala_type', 'sunrise'))
+        if karmakala_type in {'sunrise', 'arunodaya'}:
+            return False
+        return self.month_rule_matches(rules, tomorrow_calendar, name)
 
     def get_dynamic_purnimanta(self, rules: Dict[str, Any], calendar: Dict[str, Any]) -> str:
         base = calendar.get('Month_Purnimanta_En', calendar.get('Month_Purnimanta', ''))
@@ -428,7 +616,7 @@ class FestivalService:
                 r_paksha = rps[0]
                 am_idx = int(calendar['Amanta_Index'])
                 p_dyn = Masa(am_idx).name if r_paksha == 'Shukla' else Masa((am_idx + 1) % 12).name
-                if bool(calendar.get('Is_Adhika', False)) and r_paksha == 'Shukla': p_dyn += ' (Adhika)'
+                if bool(calendar.get('Is_Adhika', False)) and r_paksha == 'Shukla': p_dyn += ' (Intercalary)'
                 return p_dyn
         return base
 

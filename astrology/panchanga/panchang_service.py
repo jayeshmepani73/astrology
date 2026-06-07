@@ -34,7 +34,7 @@ class PanchangService:
     Ported 1:1 from PHP panchang-core.
     """
     
-    YEARLY_SINGLE_OBSERVANCE_FESTIVALS = ['Ganga Dussehra']
+    YEARLY_SINGLE_OBSERVANCE_FESTIVALS = ['Ganga Dussehra', 'Samaveda Upakarma']
 
     @staticmethod
     def default_calendar_type() -> str:
@@ -126,7 +126,7 @@ class PanchangService:
         nsr, _ = self.sun_service.get_sunrise_sunset(next_b)
         jd_nsr = self.sun_service._to_julian_day(nsr.replace(microsecond=0))
         prev_for_sunset = self._build_birth(rel_sr - datetime.timedelta(days=1), lat, lon, tz, elevation)
-        _, prev_sunset = self.sun_service.get_sunrise_sunset(prev_for_sunset)
+        previous_sunrise, prev_sunset = self.sun_service.get_sunrise_sunset(prev_for_sunset)
         moonrise, moonset = self.sun_service.get_moonrise_moonset(birth_base)
         sankranti_info = self._check_sankranti_detailed(date, tz, jd_sr, self.sun_service._to_julian_day(ss), lat, lon)
 
@@ -170,6 +170,9 @@ class PanchangService:
             'Sun_Sign_Index': int(sun_sr // 30.0) % 12,
             'Moon_Sign': Rasi(int(moon_sr // 30.0)).get_name(),
             'Moon_Sign_Index': int(moon_sr // 30.0) % 12,
+            'Moon_Phase': self._build_moon_phase(sun_sr, moon_sr),
+            'Moon_Phase_At_Sunrise': self._build_moon_phase(sun_sr, moon_sr),
+            'Current_Moon_Phase_At_Input_Now': self._build_moon_phase(curr_p['Sun'], curr_p['Moon']),
             'Is_Vishti_Karana': self.panchanga.is_vishti_karana(sun_sr, moon_sr),
             'Sunrise': format_time(rel_sr), 'Sunset': format_time(ss),
             'Moonrise': format_time(moonrise) if moonrise else None,
@@ -226,6 +229,7 @@ class PanchangService:
             'Transitions': transitions,
             'Resolution_Context': {
                 'sunrise_jd': jd_sr,
+                'previous_sunrise_jd': self.sun_service._to_julian_day(previous_sunrise.replace(microsecond=0)),
                 'sunset_jd': self.sun_service._to_julian_day(ss_jd_dt),
                 'next_sunrise_jd': jd_nsr,
                 'next_sunrise_iso': format_date_time(nsr),
@@ -233,6 +237,7 @@ class PanchangService:
                 'tithi_index_phase': tithi['index'] - 15 if tithi['index'] > 15 else tithi['index'],
                 'paksha': tithi['paksha'],
                 'sunrise_iso': format_date_time(rel_sr),
+                'previous_sunrise_iso': format_date_time(previous_sunrise),
                 'sunset_iso': format_date_time(ss),
                 'prev_tithi_end_jd': t_start_jd,
                 'tithi_start_jd': t_start_jd,
@@ -394,8 +399,8 @@ class PanchangService:
             'window_count': 0,
             'windows': [],
             'rules': [
-                {'weekday_index': 2, 'nakshatra_index': 0, 'lagna_sign_index': 0, 'combination': 'Tuesday + Ashwini + Mesha Lagna'},
-                {'weekday_index': 2, 'nakshatra_index': 16, 'lagna_sign_index': 7, 'combination': 'Tuesday + Anuradha + Vrischika Lagna'},
+                {'weekday_index': 2, 'nakshatra_index': 0, 'lagna_sign_index': 0, 'combination': 'Tuesday + Ashwini + Aries Lagna'},
+                {'weekday_index': 2, 'nakshatra_index': 16, 'lagna_sign_index': 7, 'combination': 'Tuesday + Anuradha + Scorpio Lagna'},
             ],
         }
         gaja_variants = {
@@ -457,12 +462,15 @@ class PanchangService:
         self.snapshot_cache[key] = snap
         return snap
 
-    def get_festival_year_calendar(self, year: int, lat: float, lon: float, tz: str, elevation: float = 0.0, calculation_at: Optional[datetime.datetime] = None, calendar_type: Optional[str] = None) -> Dict[str, Any]:
+    def get_festival_year_calendar(self, year: int, lat: float, lon: float, tz: str, elevation: float = 0.0, calculation_at: Optional[datetime.datetime] = None, calendar_type: Optional[str] = None, selection: str = 'all') -> Dict[str, Any]:
         calendar_type = calendar_type or self.default_calendar_type()
         self.festival_service.calendar_type = str(calendar_type).lower()
         festivals_by_date = {}
         flat = []
         start = datetime.date(year, 1, 1)
+        end = datetime.date(year, 12, 31)
+        range_start = start - datetime.timedelta(days=3)
+        range_end = end + datetime.timedelta(days=3)
         
         # Pre-cache snapshots for the whole year plus buffers
         snaps = {}
@@ -472,46 +480,33 @@ class PanchangService:
                 snaps[ds] = self.get_festival_snapshot(d, lat, lon, tz, elevation, calculation_at, calendar_type)
             return snaps[ds]
 
-        for i in range(-1, 367): # Start from Dec 31 previous year to Jan 1 next year
-            d = start + datetime.timedelta(days=i)
-            if i > 0 and d.year > year: break
+        day_count = (range_end - range_start).days + 1
+        for i in range(day_count):
+            d = range_start + datetime.timedelta(days=i)
             get_snap(d)
 
-        for i in range(366):
-            d = start + datetime.timedelta(days=i)
-            if d.year != year: break
+        for i in range(day_count):
+            d = range_start + datetime.timedelta(days=i)
             
             yesterday = get_snap(d - datetime.timedelta(days=1))
             today = get_snap(d)
             tomorrow = get_snap(d + datetime.timedelta(days=1))
             
-            res = self.festival_service.resolve_festivals_for_date(d, today, tomorrow, yesterday)
+            res = self.festival_service.resolve_festivals_for_date(d, today, tomorrow, yesterday, selection=selection)
+            self._append_derived_vaishnava_observances(d, today, tomorrow, yesterday, res, selection)
             if res:
                 for f in res:
                     date_key = self._festival_observance_date(f, d.isoformat())
                     festivals_by_date.setdefault(date_key, []).append(f)
                     flat.append({'date': date_key, 'festival': f})
-        self._append_relative_day_festivals(year, tz, festivals_by_date, flat, get_snap)
+        self._append_relative_day_festivals(start, end, tz, festivals_by_date, flat, get_snap, selection)
         flat = self._consolidate_adjacent_festivals_by_winning_score(flat, tz)
         flat = self._consolidate_yearly_single_observance_festivals(flat)
-        for idx, entry in enumerate(flat):
-            entry['_sort_idx'] = idx
+        flat = self._suppress_adjacent_masik_shivaratri(flat)
 
-        def flat_sort_key(entry):
-            decision = entry['festival'].get('resolution', {}).get('decision', {})
-            days_after = int(decision.get('days_after', 0))
-            is_dependent = 'days_after' in decision
-            if is_dependent and days_after < 0:
-                bucket = 2
-            elif is_dependent and days_after != 1:
-                bucket = 1
-            else:
-                bucket = 0
-            return (bucket, entry['date'] if bucket == 0 else entry['_sort_idx'])
-
-        flat.sort(key=flat_sort_key)
-        for entry in flat:
-            entry.pop('_sort_idx', None)
+        start_key = start.isoformat()
+        end_key = end.isoformat()
+        flat = [entry for entry in flat if start_key <= str(entry['date']) <= end_key]
         festivals_by_date = {}
         for entry in flat:
             festivals_by_date.setdefault(entry['date'], []).append(entry['festival'])
@@ -522,42 +517,159 @@ class PanchangService:
     def _festival_observance_date(self, festival, fallback):
         return str(festival.get('resolution', {}).get('observance_date') or fallback)
 
-    def _append_relative_day_festivals(self, year, tz, festivals_by_date, flat, get_snap):
+    def _append_derived_vaishnava_observances(self, date, today, tomorrow, yesterday, festivals, selection='all'):
+        today_vaishnava = (today.get('Ekadashi_Observance') or {}).get('ekadashi_vaishnava') or {}
+        yesterday_vaishnava = (yesterday.get('Ekadashi_Observance') or {}).get('ekadashi_vaishnava') or {}
+
+        special_adhika_ekadashi_present = any(str(f.get('name') or '') in {'Padmini Ekadashi', 'Parama Ekadashi'} for f in festivals)
+        if today_vaishnava.get('fasting_day') == 'Today' and yesterday_vaishnava.get('fasting_day') != 'Tomorrow_Mahadvadashi' and not special_adhika_ekadashi_present:
+            self._append_derived_festival(
+                festivals,
+                'ISKCON Ekadashi',
+                {
+                    'type': 'derived_vaishnava_ekadashi',
+                    'description': 'Vaishnava / ISKCON Ekadashi fasting day resolved from sunrise and Arunodaya rules',
+                    'deity': 'Vishnu',
+                    'fasting': True,
+                    'regions': ['Pan-India'],
+                    'aliases': ['Vaishnava Ekadashi'],
+                },
+                date.isoformat(),
+                'vaishnava_ekadashi_today',
+                selection,
+            )
+
+        if yesterday_vaishnava.get('fasting_day') == 'Tomorrow_Mahadvadashi':
+            reason = str(yesterday_vaishnava.get('status') or 'Mahadvadashi')
+            if reason == 'Viddha':
+                reason = 'Viddha_Ekadashi'
+            self._append_derived_festival(
+                festivals,
+                'Mahadwadashi',
+                {
+                    'type': 'derived_mahadvadashi',
+                    'description': 'Mahadwadashi fasting day derived from Vaishnava Ekadashi observance rules when fast shifts to Dwadashi',
+                    'deity': 'Vishnu',
+                    'fasting': True,
+                    'regions': ['Pan-India'],
+                    'aliases': ['Vaishnava Mahadwadashi'],
+                },
+                date.isoformat(),
+                reason,
+                selection,
+            )
+
+        is_adhika_today = bool(today.get('Hindu_Calendar', {}).get('Is_Adhika', False))
+        is_adhika_yesterday = bool(yesterday.get('Hindu_Calendar', {}).get('Is_Adhika', False))
+        is_adhika_tomorrow = bool(tomorrow.get('Hindu_Calendar', {}).get('Is_Adhika', False))
+
+        if is_adhika_today and not is_adhika_yesterday:
+            self._append_derived_festival(
+                festivals,
+                'Purushottam Maas Begins',
+                {
+                    'type': 'derived_adhika_month_boundary',
+                    'description': 'Beginning of Purushottam Maas, the intercalary lunar month dedicated to Lord Vishnu',
+                    'deity': 'Vishnu',
+                    'regions': ['Pan-India'],
+                },
+                date.isoformat(),
+                'adhika_month_begin',
+                selection,
+            )
+
+        if is_adhika_today and not is_adhika_tomorrow:
+            self._append_derived_festival(
+                festivals,
+                'Purushottam Maas Ends',
+                {
+                    'type': 'derived_adhika_month_boundary',
+                    'description': 'Conclusion of Purushottam Maas, the intercalary lunar month dedicated to Lord Vishnu',
+                    'deity': 'Vishnu',
+                    'regions': ['Pan-India'],
+                },
+                date.isoformat(),
+                'adhika_month_end',
+                selection,
+            )
+
+    def _append_derived_festival(self, festivals, name, rules, observance_date, reason, selection='all'):
+        if not self.festival_service._should_include_festival_rules(rules, selection):
+            return
+        if any(str(f.get('name') or '') == name for f in festivals):
+            return
+        festival = self.festival_service.build_festival_payload(name, rules, {
+            'festival_name': name,
+            'standard_date': observance_date,
+            'observance_date': observance_date,
+            'observance_note': None,
+            'decision': {
+                'winning_reason': reason,
+                'winning_score': 1000,
+            },
+        })
+        festivals.append(festival)
+
+    def _append_relative_day_festivals(self, start, end, tz, festivals_by_date, flat, get_snap=None, selection='all'):
         for fest_name, rules in self.festival_service.FESTIVALS.items():
             if str(rules.get('type', '')) != 'day_after':
+                continue
+            if not self.festival_service._should_include_festival_rules(rules, selection):
                 continue
             parent = str(rules.get('parent_festival', ''))
             days_after = int(rules.get('days_after', 1))
             if not parent:
                 continue
-            for observed_date, observed_festivals in list(festivals_by_date.items()):
-                for observed in list(observed_festivals):
-                    raw_observed = str(observed.get('resolution', {}).get('festival_name') or '')
-                    display_observed = str(observed.get('name') or '')
-                    if raw_observed != parent and display_observed != parent:
-                        continue
-                    parent_date = str(observed.get('resolution', {}).get('standard_date') or observed_date)
-                    relative_date = datetime.date.fromisoformat(parent_date) + datetime.timedelta(days=days_after)
-                    if relative_date.year != year:
-                        continue
-                    key = relative_date.isoformat()
-                    note = f'Observed {days_after} day(s) after {parent}'
-                    festival = self.festival_service.build_festival_payload(fest_name, rules, {
-                        'festival_name': fest_name,
-                        'standard_date': key,
-                        'observance_date': key,
-                        'observance_note': note,
-                        'decision': {
-                            'winning_reason': 'day_after_parent_festival',
-                            'parent_festival': parent,
-                            'parent_observance_date': parent_date,
-                            'days_after': days_after,
-                            'winning_score': 1000,
-                        },
-                    })
-                    festivals_by_date.setdefault(key, []).append(festival)
-                    flat.append({'date': key, 'festival': festival})
+            scan_start = start
+            scan_end = end
+            for offset in range((scan_end - scan_start).days + 1):
+                relative_date = scan_start + datetime.timedelta(days=offset)
+                parent_date = relative_date - datetime.timedelta(days=days_after)
+                parent_found = False
+                if get_snap is not None:
+                    parent_found = self._day_after_parent_matches(parent, parent_date, get_snap(parent_date))
+                if not parent_found:
+                    observed_festivals = festivals_by_date.get(parent_date.isoformat(), [])
+                    for observed in list(observed_festivals):
+                        raw_observed = str(observed.get('resolution', {}).get('festival_name') or '')
+                        display_observed = str(observed.get('name') or '')
+                        if raw_observed == parent or display_observed == parent:
+                            parent_found = True
+                            break
+                if not parent_found:
                     continue
+                key = relative_date.isoformat()
+                if any(str(item.get('name_key') or item.get('name') or '') == fest_name for item in festivals_by_date.get(key, [])):
+                    continue
+                note = f'Observed {days_after} day(s) after {parent}'
+                festival = self.festival_service.build_festival_payload(fest_name, rules, {
+                    'festival_name': fest_name,
+                    'standard_date': key,
+                    'observance_date': key,
+                    'observance_note': note,
+                    'decision': {
+                        'winning_reason': 'day_after_parent_festival',
+                        'parent_festival': parent,
+                        'parent_observance_date': parent_date.isoformat(),
+                        'days_after': days_after,
+                        'winning_score': 1000,
+                    },
+                })
+                festivals_by_date.setdefault(key, []).append(festival)
+                flat.append({'date': key, 'festival': festival})
+
+    def _day_after_parent_matches(self, parent_name, parent_date, snapshot):
+        parent_rules = self.festival_service.FESTIVALS.get(parent_name)
+        if not parent_rules or not snapshot:
+            return False
+        tithi = snapshot.get('Tithi') or {}
+        absolute_tithi = int(tithi.get('index') or 0)
+        if absolute_tithi <= 0:
+            return False
+        paksha = str(tithi.get('paksha') or 'Shukla')
+        relative_tithi = absolute_tithi - 15 if absolute_tithi > 15 else absolute_tithi
+        tithi_for_matching = relative_tithi if parent_rules.get('paksha') is not None else absolute_tithi
+        return self.festival_service.matches_festival_rules(parent_date, parent_rules, tithi_for_matching, paksha, snapshot)
 
     def _consolidate_adjacent_festivals_by_winning_score(self, flat, tz):
         grouped = {}
@@ -591,9 +703,19 @@ class PanchangService:
                     reason = str(rules.get('winning_reason', decision.get('winning_reason', '')))
                     date = cand['entry']['date']
                     pref = str(rules.get('vriddhi_preference', decision.get('vriddhi_preference', '')))
+                    raw_name = str(festival.get('name_key') or festival.get('name') or '')
+                    raw_rule = self.festival_service.FESTIVALS.get(raw_name, {})
+                    prefer_growth = bool(raw_rule.get('prefer_growth_before_score', False))
                     if score < 0:
                         continue
-                    candidate = {'idx': cand['idx'], 'score': score, 'reason': reason, 'date': date, 'vriddhi_preference': pref}
+                    candidate = {
+                        'idx': cand['idx'],
+                        'score': score,
+                        'reason': reason,
+                        'date': date,
+                        'vriddhi_preference': pref,
+                        'prefer_growth_before_score': prefer_growth,
+                    }
                     if best is None or self._is_stronger_festival_decision(candidate, best):
                         best = candidate
                 if best is None:
@@ -627,9 +749,36 @@ class PanchangService:
                     remove.add(item['idx'])
         return [entry for idx, entry in enumerate(flat) if idx not in remove]
 
+    def _suppress_adjacent_masik_shivaratri(self, flat):
+        maha_dates = {
+            datetime.date.fromisoformat(entry['date'])
+            for entry in flat
+            if str(entry['festival'].get('name_key') or entry['festival'].get('name') or '') == 'Maha Shivaratri'
+        }
+        if not maha_dates:
+            return flat
+        filtered = []
+        for entry in flat:
+            name = str(entry['festival'].get('name_key') or entry['festival'].get('name') or '')
+            date = datetime.date.fromisoformat(entry['date'])
+            if name == 'Masik Shivaratri' and any(abs((date - maha).days) <= 1 for maha in maha_dates):
+                continue
+            filtered.append(entry)
+        return filtered
+
     def _is_stronger_festival_decision(self, candidate, best):
         def rank(reason):
             return 2 if reason == 'target_at_karmakala' else 1 if reason == 'target_during_observance' else 0
+        if (
+            candidate.get('prefer_growth_before_score')
+            and best.get('prefer_growth_before_score')
+            and candidate['vriddhi_preference']
+            and candidate['vriddhi_preference'] == best['vriddhi_preference']
+        ):
+            if candidate['vriddhi_preference'] == 'first' and candidate['date'] != best['date']:
+                return candidate['date'] < best['date']
+            if candidate['vriddhi_preference'] == 'last' and candidate['date'] != best['date']:
+                return candidate['date'] > best['date']
         if candidate['score'] != best['score']:
             return candidate['score'] > best['score']
         if rank(candidate['reason']) != rank(best['reason']):
@@ -657,12 +806,15 @@ class PanchangService:
                 sankranti = f"{Rasi(int(snap['Resolution_Context']['sankranti_rashi'])).get_name()} Sankranti"
             cal[key] = {
                 'date': key, 'day': d,
-                'tithi': snap['Tithi'], 'tithi_windows': snap['Tithi_Windows'],
+                'tithi': snap['Tithi'],
+                'tithi_display': self._build_month_calendar_tithi_display(snap),
+                'tithi_windows': snap['Tithi_Windows'],
                 'nakshatra': snap['Nakshatra'], 'nakshatra_windows': snap['Nakshatra_Windows'], 'nakshatra_padas': snap['Nakshatra_Padas'],
                 'yoga': snap['Yoga'], 'yoga_windows': snap['Yoga_Windows'],
                 'karana': snap['Karana'], 'karana_windows': snap['Karana_Windows'],
                 'vara': snap['Vara'],
                 'sun_sign': snap['Sun_Sign'], 'moon_sign': snap['Moon_Sign'],
+                'moon_phase': snap.get('Moon_Phase'),
                 'sunrise': snap['Sunrise'], 'sunset': snap['Sunset'],
                 'moonrise': snap['Moonrise'], 'moonset': snap['Moonset'],
                 'moonrise_date': snap['Moonrise_Date'], 'moonset_date': snap['Moonset_Date'],
@@ -705,13 +857,131 @@ class PanchangService:
         cross = (e_sig - s_sig + 12) % 12
         is_a, is_k = cross == 0, cross >= 2
         am_idx = e_sig if not is_a else (s_sig + 1) % 12
-        name = Masa(am_idx).name + (" (Adhika)" if is_a else (" (Kshaya)" if is_k else ""))
+        name = Masa(am_idx).name + (" (Intercalary)" if is_a else (" (Omitted)" if is_k else ""))
         paksha = "Shukla" if self.transit_engine.get_moon_sun_angle(jd) < 180.0 else "Krishna"
         p_idx = am_idx if paksha == "Shukla" else (am_idx + 1) % 12
-        p_name = Masa(p_idx).name + (" (Adhika)" if is_a and paksha == "Shukla" else "")
-        am_en = Masa(am_idx).name + (" (Adhika)" if is_a else (" (Kshaya)" if is_k else ""))
-        p_en = Masa(p_idx).name + (" (Adhika)" if is_a and paksha == "Shukla" else "")
+        p_name = Masa(p_idx).name + (" (Intercalary)" if is_a and paksha == "Shukla" else "")
+        am_en = Masa(am_idx).name + (" (Intercalary)" if is_a else (" (Omitted)" if is_k else ""))
+        p_en = Masa(p_idx).name + (" (Intercalary)" if is_a and paksha == "Shukla" else "")
         return {'Month_Amanta': name, 'Month_Amanta_En': am_en, 'Month_Purnimanta': p_name, 'Month_Purnimanta_En': p_en, 'Amanta_Index': am_idx, 'Purnimanta_Index': p_idx, 'Is_Adhika': is_a, 'Is_Kshaya': is_k}
+
+    def _build_moon_phase(self, sun_longitude: float, moon_longitude: float) -> Dict[str, Any]:
+        synodic_month_days = 29.530588861
+        phase_angle = ((moon_longitude - sun_longitude) + 360.0) % 360.0
+        illumination_fraction = (1.0 - math.cos(math.radians(phase_angle))) / 2.0
+        illumination_percent = illumination_fraction * 100.0
+        synodic_age_days = (phase_angle / 360.0) * synodic_month_days
+
+        phase_key = 'new_moon'
+        visibility_key = 'invisible_except_eclipse'
+        illumination_band = '0%'
+        if 22.5 <= phase_angle < 67.5:
+            phase_key = 'waxing_crescent'
+            visibility_key = 'late_morning_to_post_dusk'
+            illumination_band = '1%-49%'
+        elif 67.5 <= phase_angle < 112.5:
+            phase_key = 'first_quarter'
+            visibility_key = 'afternoon_and_early_night'
+            illumination_band = '50%'
+        elif 112.5 <= phase_angle < 157.5:
+            phase_key = 'waxing_gibbous'
+            visibility_key = 'late_afternoon_and_most_of_night'
+            illumination_band = '51%-99%'
+        elif 157.5 <= phase_angle < 202.5:
+            phase_key = 'full_moon'
+            visibility_key = 'sunset_to_sunrise'
+            illumination_band = '100%'
+        elif 202.5 <= phase_angle < 247.5:
+            phase_key = 'waning_gibbous'
+            visibility_key = 'most_of_night_and_early_morning'
+            illumination_band = '99%-51%'
+        elif 247.5 <= phase_angle < 292.5:
+            phase_key = 'last_quarter'
+            visibility_key = 'late_night_and_morning'
+            illumination_band = '50%'
+        elif 292.5 <= phase_angle < 337.5:
+            phase_key = 'waning_crescent'
+            visibility_key = 'pre_dawn_to_early_afternoon'
+            illumination_band = '49%-1%'
+
+        phase_names = {
+            'new_moon': 'New Moon',
+            'waxing_crescent': 'Waxing Crescent',
+            'first_quarter': 'First Quarter',
+            'waxing_gibbous': 'Waxing Gibbous',
+            'full_moon': 'Full Moon',
+            'waning_gibbous': 'Waning Gibbous',
+            'last_quarter': 'Last Quarter',
+            'waning_crescent': 'Waning Crescent',
+        }
+        visibility_names = {
+            'invisible_except_eclipse': 'Invisible (too close to Sun), except during a solar eclipse',
+            'late_morning_to_post_dusk': 'Late morning to post-dusk',
+            'afternoon_and_early_night': 'Afternoon and early night',
+            'late_afternoon_and_most_of_night': 'Late afternoon and most of night',
+            'sunset_to_sunrise': 'Sunset to sunrise',
+            'most_of_night_and_early_morning': 'Most of night and early morning',
+            'late_night_and_morning': 'Late night and morning',
+            'pre_dawn_to_early_afternoon': 'Pre-dawn to early afternoon',
+        }
+
+        return {
+            'key': phase_key,
+            'name': phase_names[phase_key],
+            'visibility_key': visibility_key,
+            'visibility': visibility_names[visibility_key],
+            'illumination_band': illumination_band,
+            'illumination_fraction': illumination_fraction,
+            'illumination_percent': illumination_percent,
+            'phase_angle_degrees': phase_angle,
+            'synodic_age_days': synodic_age_days,
+        }
+
+    def _build_month_calendar_tithi_display(self, snapshot: Dict[str, Any]) -> Dict[str, Any]:
+        sunrise_jd = float(snapshot.get('Resolution_Context', {}).get('sunrise_jd', 0.0))
+        next_sunrise_jd = float(snapshot.get('Resolution_Context', {}).get('next_sunrise_jd', 0.0))
+        current = snapshot.get('Tithi', {})
+        current_index = int(current.get('index', 0) or 0)
+        indexes = [current_index] if current_index else []
+        phase_indexes = [current_index - 15 if current_index > 15 else current_index] if current_index else []
+        names = [str(current.get('name', ''))] if current_index else []
+        kshaya_tithi = None
+
+        for window in snapshot.get('Tithi_Windows', []) or []:
+            window_index = int(window.get('index') or 0)
+            if not window_index or window_index in indexes:
+                continue
+            start_jd = float(window.get('start_jd') or 0.0)
+            end_jd = float(window.get('end_jd') or 0.0)
+            if start_jd <= sunrise_jd:
+                continue
+            if end_jd < next_sunrise_jd:
+                paksha = 'Krishna' if window_index > 15 else 'Shukla'
+                phase_index = int(window.get('phase_index') or (((window_index - 1) % 15) + 1))
+                indexes.append(window_index)
+                phase_indexes.append(phase_index)
+                names.append(str(window.get('name', '')))
+                kshaya_tithi = {
+                    'index': window_index,
+                    'phase_index': phase_index,
+                    'name': str(window.get('name', '')),
+                    'paksha': paksha,
+                    'paksha_name': 'Dark Half (waning)' if paksha == 'Krishna' else 'Bright Half (waxing)',
+                    'start_jd': start_jd,
+                    'end_jd': end_jd,
+                    'start_iso': window.get('start_iso'),
+                    'end_iso': window.get('end_iso'),
+                }
+
+        return {
+            'display': '/'.join(str(index) for index in indexes),
+            'indexes': indexes,
+            'phase_indexes': phase_indexes,
+            'names': names,
+            'has_multiple_tithis': len(indexes) > 1,
+            'has_kshaya_tithi': kshaya_tithi is not None,
+            'kshaya_tithi': kshaya_tithi,
+        }
 
     def get_daily_muhurta_evaluation(self, date, lat, lon, tz, current_at, elevation=0.0) -> Dict[str, Any]:
         snap = self.get_day_details(date, lat, lon, tz, elevation, current_at)
@@ -1127,6 +1397,7 @@ class PanchangService:
                         try:
                             parsed = datetime.datetime.strptime(v, '%I:%M:%S %p')
                             dt = sr.replace(hour=parsed.hour, minute=parsed.minute, second=parsed.second)
+                            if dt < sr - datetime.timedelta(minutes=1): dt += datetime.timedelta(days=1)
                             node[f"{k}_iso"] = format_date_time(dt)
                         except: pass
             elif isinstance(node, list):
@@ -1137,7 +1408,37 @@ class PanchangService:
     def _fmt_win(self, i, t, tz):
         name = i.get('name', '')
         if t == 'pada': name = f"{i['nakshatra']} Pada {i['pada']}"
-        return {'name': name, 'type': t, 'start_jd': i['start_jd'], 'end_jd': i['end_jd'], 'start_iso': format_date_time(self.sun_service._jd_to_datetime(i['start_jd'], tz)), 'end_iso': format_date_time(self.sun_service._jd_to_datetime(i['end_jd'], tz))}
+        index = None
+        phase_index = None
+        def first_present(*keys):
+            for key in keys:
+                if key in i and i.get(key) is not None:
+                    return i.get(key)
+            return None
+        if t == 'tithi':
+            value = first_present('index', 'tithi')
+            index = int(value) if value is not None else None
+            if index is not None:
+                phase_index = int(i.get('phase_index') or (((index - 1) % 15) + 1))
+        elif t == 'nakshatra':
+            value = first_present('index', 'nakshatra_index')
+            index = int(value) if value is not None else None
+        elif t == 'yoga':
+            value = first_present('index', 'yoga_index')
+            index = int(value) if value is not None else None
+        elif t == 'karana':
+            value = first_present('index', 'karana_index')
+            index = int(value) if value is not None else None
+        return {
+            'name': name,
+            'type': t,
+            'index': index,
+            'phase_index': phase_index,
+            'start_jd': i['start_jd'],
+            'end_jd': i['end_jd'],
+            'start_iso': format_date_time(self.sun_service._jd_to_datetime(i['start_jd'], tz)),
+            'end_iso': format_date_time(self.sun_service._jd_to_datetime(i['end_jd'], tz)),
+        }
 
     def _check_sankranti_detailed(self, date, tz, sr_jd, ss_jd, lat, lon):
         c_s = pytz.timezone(tz).localize(datetime.datetime.combine(date, datetime.time.min))

@@ -73,13 +73,13 @@ def calculate_vara(birth_data):
 
 
 def get_ayana(sun_lon):
-    return "Dakshinayana" if 90 <= sun_lon < 270 else "Uttarayana"
+    return "Southward Course" if 90 <= sun_lon < 270 else "Northward Course"
 
 
 def get_ritu(sun_lon):
     s_idx = int(sun_lon / 30)
-    m = RITU_MONTH_MAPPING
-    return RITU_NAMES[m.get(s_idx, 0)].split(" (", 1)[0]
+    names = ["Spring", "Summer", "Monsoon", "Autumn", "Pre-winter", "Winter"]
+    return names[RITU_MONTH_MAPPING.get(s_idx, 0)]
 
 
 def get_samvat(year, month):
@@ -188,7 +188,7 @@ def is_vishti_karana(sun_lon, moon_lon):
     # It occurs in half of certain tithis.
     # Total karanas = 60.
     _, idx = get_karana(sun_lon, moon_lon)
-    return idx == 7 or idx == 8  # In some systems 7 and 8 are both Vishti variants
+    return idx in [8, 15, 22, 29, 36, 43, 50, 57]
 
 
 # ==============================================================================

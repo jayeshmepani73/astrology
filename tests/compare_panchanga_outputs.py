@@ -74,6 +74,8 @@ def main() -> int:
         "today.json",
         "month_2026_06.json",
         "festivals_2026.json",
+        "festivals_only_2026.json",
+        "vrats_2026.json",
         "eclipses_2026_2032.json",
     ]
 

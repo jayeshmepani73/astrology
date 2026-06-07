@@ -19,6 +19,9 @@ class EclipseService:
     Ported 1:1 from PHP panchang-core.
     """
 
+    NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE = 1.0 / 16.0
+    NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE = 1.0 / 12.0
+
     def __init__(self, jme_lib=None, sun_service: Optional[SunService] = None):
         self.jme = jme_lib if jme_lib else __import__('astronomy.jme_compat', fromlist=[''])
         self.sun_service = sun_service if sun_service else SunService(self.jme)
@@ -69,23 +72,43 @@ class EclipseService:
         has_native_visibility = visibility_start_jd is not None and visibility_end_jd is not None and visibility_end_jd > visibility_start_jd
         has_local_contacts = has_native_visibility or has_ritual_phase
         astro_visible = int(attr_loc[8]) == ECLIPSE_VISIBLE or has_ritual_phase
-        is_visible = same and astro_visible and has_ritual_phase and has_local_contacts
+        meets_ritual_magnitude = float(attr[0]) >= self.NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE
+        is_visible = same and astro_visible and has_ritual_phase and has_local_contacts and meets_ritual_magnitude
         ritual_start = self._max_jd(visibility_start_jd, local_contacts['partial_begin_jd'])
         ritual_end = self._min_jd(visibility_end_jd, local_contacts['partial_end_jd'])
         if ritual_start is None or ritual_end is None or ritual_end <= ritual_start:
             ritual_start = local_contacts['partial_begin_jd']
             ritual_end = local_contacts['partial_end_jd']
+        ritual_boundary = self._build_ritual_boundary_payload(ritual_start, ritual_end, lat, lon, tz, is_visible)
         
         return {
             'type': 'Lunar', 'eclipse_type': self._lunar_type_from_code(ret_flag),
             'global_eclipse_type': self._lunar_type_from_code(ret_flag),
             'local_eclipse_type': 'Total' if has_lt else ('Partial' if has_lp else 'Penumbral') if same else None,
             'date': dt.date().isoformat(), 'datetime': dt.strftime('%d/%m/%Y %I:%M:%S %p'), 'jd': jd_max,
-            'magnitudes': {'umbral': self._zero_int(attr[0]), 'penumbral': self._zero_int(attr[1])},
+            'magnitudes': {
+                'umbral': self._zero_int(attr[0]),
+                'penumbral': self._zero_int(attr[1]),
+                'ritual_minimum': self.NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE,
+                'meets_ritual_minimum': meets_ritual_magnitude,
+            },
             'contacts': self._format_contacts(global_contacts, tz),
             'durations': {'penumbral_seconds': self._duration_seconds(global_contacts['penumbral_begin_jd'], global_contacts['penumbral_end_jd']), 'partial_seconds': self._duration_seconds(global_contacts['partial_begin_jd'], global_contacts['partial_end_jd']), 'total_seconds': self._duration_seconds(global_contacts['total_begin_jd'], global_contacts['total_end_jd'])},
-            'visibility': {'visible': is_visible, 'astronomical_visible': astro_visible, 'local_eclipse_type': 'Total' if has_lt else ('Partial' if has_lp else ('Penumbral' if same and visibility_start_jd is not None and visibility_end_jd is not None else None)), 'retflag': ret_how, 'window': self._format_visibility_window(ritual_start if is_visible else None, ritual_end if is_visible else None, tz), 'penumbral_window': self._format_visibility_window(visibility_start_jd if is_visible else None, visibility_end_jd if is_visible else None, tz)},
+            'visibility': {
+                'visible': is_visible,
+                'astronomical_visible': astro_visible,
+                'unaided_eye_ritual_visible': is_visible,
+                'telescope_only': astro_visible and not is_visible,
+                'meets_ritual_magnitude': meets_ritual_magnitude,
+                'ritual_magnitude_minimum': self.NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE,
+                'local_eclipse_type': 'Total' if has_lt else ('Partial' if has_lp else ('Penumbral' if same and visibility_start_jd is not None and visibility_end_jd is not None else None)),
+                'retflag': ret_how,
+                'window': self._format_visibility_window(ritual_start if is_visible else None, ritual_end if is_visible else None, tz),
+                'penumbral_window': self._format_visibility_window(visibility_start_jd if is_visible else None, visibility_end_jd if is_visible else None, tz),
+            },
             'sutak': self._sutak(ritual_start, ritual_end, 3, lat, lon, tz, is_visible),
+            'ritual_boundary': ritual_boundary,
+            'post_eclipse_ritual': self._build_post_eclipse_ritual_payload(ritual_end, tz, is_visible),
             'retflag': ret_flag,
         }
 
@@ -100,23 +123,48 @@ class EclipseService:
         global_contacts = {'first_contact_jd': self._positive_or_none(global_tret[2]), 'second_contact_jd': self._positive_or_none(global_tret[4]), 'maximum_jd': jd_max, 'third_contact_jd': self._positive_or_none(global_tret[5]), 'fourth_contact_jd': self._positive_or_none(global_tret[3]), 'sunrise_jd': None, 'sunset_jd': None}
         local_contacts = {'first_contact_jd': self._positive_or_none(tret_loc[2]) if same else None, 'second_contact_jd': self._positive_or_none(tret_loc[4]) if same else None, 'maximum_jd': local_max_jd if same else None, 'third_contact_jd': self._positive_or_none(tret_loc[5]) if same else None, 'fourth_contact_jd': self._positive_or_none(tret_loc[3]) if same else None, 'sunrise_jd': None, 'sunset_jd': None}
         astro_visible = int(attr_loc[8]) == ECLIPSE_VISIBLE
-        has_visible_disk = max(float(attr[0]), float(attr_loc[0])) > 0.0
+        disk_magnitude = max(float(attr[0]), float(attr_loc[0]))
+        has_visible_disk = disk_magnitude > 0.0
+        meets_ritual_magnitude = disk_magnitude >= self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE
         visibility_start = local_contacts['first_contact_jd'] or local_contacts['sunrise_jd']
         visibility_end = local_contacts['fourth_contact_jd'] or local_contacts['sunset_jd']
         has_visible_window = visibility_start is not None and visibility_end is not None and visibility_end > visibility_start
-        is_visible = same and astro_visible and has_visible_disk and has_visible_window
+        is_visible = same and astro_visible and has_visible_disk and has_visible_window and meets_ritual_magnitude
+        sep = float(attr[2])
+        sun_r = float(attr[3]) / 7200.0
+        moon_r = float(attr[4]) / 7200.0
+        obscuration = self._calculate_solar_obscuration(sep, sun_r, moon_r)
+        ritual_boundary = self._build_ritual_boundary_payload(visibility_start, visibility_end, lat, lon, tz, is_visible)
         
         return {
             'type': 'Solar', 'eclipse_type': self._solar_type_from_code(ret_flag),
             'global_eclipse_type': self._solar_type_from_code(ret_flag),
             'local_eclipse_type': self._solar_type_from_code(ret_loc) if same else None,
             'date': dt.date().isoformat(), 'datetime': dt.strftime('%d/%m/%Y %I:%M:%S %p'), 'jd': local_max_jd,
-            'magnitudes': {'eclipse': self._zero_int(attr[0]), 'obscuration': self._zero_int(attr[2])},
+            'magnitudes': {
+                'eclipse': self._zero_int(attr[0]),
+                'local_eclipse': self._zero_int(attr_loc[0]),
+                'obscuration': self._zero_int(obscuration),
+                'ritual_minimum': self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE,
+                'meets_ritual_minimum': meets_ritual_magnitude,
+            },
             'contacts': self._format_contacts(local_contacts, tz),
             'global_contacts': self._format_contacts(global_contacts, tz),
             'durations': {'partial_seconds': self._duration_seconds(visibility_start, visibility_end), 'total_seconds': self._duration_seconds(local_contacts['second_contact_jd'], local_contacts['third_contact_jd'])},
-            'visibility': {'visible': is_visible, 'astronomical_visible': astro_visible, 'local_eclipse_type': self._solar_type_from_code(ret_loc) if same else None, 'retflag': ret_how, 'window': self._format_visibility_window(visibility_start if is_visible else None, visibility_end if is_visible else None, tz)},
+            'visibility': {
+                'visible': is_visible,
+                'astronomical_visible': astro_visible,
+                'unaided_eye_ritual_visible': is_visible,
+                'telescope_only': astro_visible and not is_visible,
+                'meets_ritual_magnitude': meets_ritual_magnitude,
+                'ritual_magnitude_minimum': self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE,
+                'local_eclipse_type': self._solar_type_from_code(ret_loc) if same else None,
+                'retflag': ret_how,
+                'window': self._format_visibility_window(visibility_start if is_visible else None, visibility_end if is_visible else None, tz),
+            },
             'sutak': self._sutak(visibility_start, visibility_end, 4, lat, lon, tz, is_visible),
+            'ritual_boundary': ritual_boundary,
+            'post_eclipse_ritual': self._build_post_eclipse_ritual_payload(visibility_end, tz, is_visible),
             'retflag': ret_flag,
         }
 
@@ -184,6 +232,64 @@ class EclipseService:
             'relaxed_start': format_date_time(self.sun_service._jd_to_datetime(relaxed_start, tz)),
             'relaxed_end': format_date_time(self.sun_service._jd_to_datetime(end_jd, tz)),
             'duration_hours': int(prahars_before * 3.0) if float(prahars_before * 3.0).is_integer() else prahars_before * 3.0,
+        }
+
+    def _build_ritual_boundary_payload(self, visible_start_jd, visible_end_jd, lat, lon, tz, is_visible):
+        if not is_visible or visible_start_jd is None or visible_end_jd is None:
+            return {
+                'type': 'not_applicable',
+                'grast_uday': False,
+                'grast_ast': False,
+                'rule': 'no_ritual_boundary_rule_without_local_ritual_visibility',
+            }
+
+        start = self.sun_service._jd_to_datetime(visible_start_jd, tz)
+        end = self.sun_service._jd_to_datetime(visible_end_jd, tz)
+        tzinfo = pytz.timezone(tz)
+        start_day = tzinfo.localize(datetime.datetime(start.year, start.month, start.day))
+        end_day = tzinfo.localize(datetime.datetime(end.year, end.month, end.day))
+        start_sunrise, start_sunset = self._sunrise_sunset_for_date(start_day, lat, lon, tz)
+        end_sunrise, end_sunset = self._sunrise_sunset_for_date(end_day, lat, lon, tz)
+
+        grast_uday = abs(int(start.timestamp()) - int(start_sunrise.timestamp())) <= 300
+        grast_ast = abs(int(end.timestamp()) - int(end_sunset.timestamp())) <= 300
+
+        if grast_uday and grast_ast:
+            boundary_type = 'grast_uday_and_grast_ast'
+        elif grast_uday:
+            boundary_type = 'grast_uday'
+        elif grast_ast:
+            boundary_type = 'grast_ast'
+        else:
+            boundary_type = 'ordinary_visible_eclipse'
+
+        return {
+            'type': boundary_type,
+            'grast_uday': grast_uday,
+            'grast_ast': grast_ast,
+            'visible_start_jd': visible_start_jd,
+            'visible_start': format_date_time(start),
+            'visible_end_jd': visible_end_jd,
+            'visible_end': format_date_time(end),
+            'sunrise_jd': self._datetime_to_jd(start_sunrise if grast_uday else end_sunrise),
+            'sunset_jd': self._datetime_to_jd(end_sunset if grast_ast else start_sunset),
+            'rule': 'visible_at_sunrise_or_sunset_boundary',
+        }
+
+    def _build_post_eclipse_ritual_payload(self, visible_end_jd, tz, is_visible):
+        if not is_visible or visible_end_jd is None:
+            return {
+                'applicable': False,
+                'snana_required': False,
+                'fresh_food_after_eclipse': False,
+            }
+
+        return {
+            'applicable': True,
+            'snana_required': True,
+            'fresh_food_after_eclipse': True,
+            'starts_after_jd': visible_end_jd,
+            'starts_after': format_date_time(self.sun_service._jd_to_datetime(visible_end_jd, tz)),
         }
 
     def _resolve_sutak_anchors(self, eclipse_start_jd, lat, lon, tz, prahars_before):
@@ -287,3 +393,34 @@ class EclipseService:
         if b is None:
             return a
         return min(a, b)
+
+    def _calculate_solar_obscuration(self, sep, sun_r, moon_r):
+        if sun_r <= 0.0 or moon_r <= 0.0:
+            return 0.0
+
+        if sep >= (sun_r + moon_r):
+            return 0.0
+
+        if sep <= abs(sun_r - moon_r):
+            if moon_r >= sun_r:
+                return 1.0
+            return min(1.0, (moon_r * moon_r) / (sun_r * sun_r))
+
+        x1 = ((sep * sep) + (sun_r * sun_r) - (moon_r * moon_r)) / (2.0 * sep * sun_r)
+        x2 = ((sep * sep) + (moon_r * moon_r) - (sun_r * sun_r)) / (2.0 * sep * moon_r)
+        x1 = max(-1.0, min(1.0, x1))
+        x2 = max(-1.0, min(1.0, x2))
+
+        part1 = sun_r * sun_r * math.acos(x1)
+        part2 = moon_r * moon_r * math.acos(x2)
+        radicand = (
+            (-sep + sun_r + moon_r)
+            * (sep + sun_r - moon_r)
+            * (sep - sun_r + moon_r)
+            * (sep + sun_r + moon_r)
+        )
+        part3 = 0.5 * math.sqrt(max(0.0, radicand))
+        overlap_area = part1 + part2 - part3
+        sun_area = math.pi * sun_r * sun_r
+
+        return max(0.0, min(1.0, overlap_area / sun_area))
