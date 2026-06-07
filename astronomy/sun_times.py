@@ -3,10 +3,15 @@ import datetime
 import pytz
 
 from astronomy import jme_compat as jme
+from astronomy.ephemeris import get_tzinfo
 
 
 def _local_midnight_jd(date, tz):
-    local_midnight = tz.localize(datetime.datetime(date.year, date.month, date.day))
+    local_midnight = datetime.datetime(date.year, date.month, date.day)
+    try:
+        local_midnight = tz.localize(local_midnight)
+    except AttributeError:
+        local_midnight = local_midnight.replace(tzinfo=tz)
     utc_dt = local_midnight.astimezone(pytz.UTC)
     hour_decimal = utc_dt.hour + utc_dt.minute / 60.0 + utc_dt.second / 3600.0
     return jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal)
@@ -36,8 +41,8 @@ def _jd_ut_to_datetime(jd_ut, tz):
     return utc_dt.astimezone(tz)
 
 
-def _sun_event_for_date(date, tz, latitude, longitude, event_flag):
-    geopos = (longitude, latitude, 0.0)
+def _sun_event_for_date(date, tz, latitude, longitude, event_flag, altitude=0.0):
+    geopos = (longitude, latitude, altitude)
     local_start_jd = _local_midnight_jd(date, tz)
     candidates = []
 
@@ -71,8 +76,9 @@ def get_sunrise_sunset(birth):
     Calculate sunrise and sunset times for the birth date and location.
     Returns (sunrise, sunset) as timezone-aware datetime objects.
     """
-    tz = pytz.timezone(birth["timezone"])
+    tz = get_tzinfo(birth)
     date = datetime.date(birth["year"], birth["month"], birth["day"])
+    altitude = float(birth.get("altitude", birth.get("elevation", 0.0)))
 
     sunrise = _sun_event_for_date(
         date,
@@ -80,6 +86,7 @@ def get_sunrise_sunset(birth):
         float(birth["latitude"]),
         float(birth["longitude"]),
         jme.CALC_RISE,
+        altitude,
     )
     sunset = _sun_event_for_date(
         date,
@@ -87,6 +94,7 @@ def get_sunrise_sunset(birth):
         float(birth["latitude"]),
         float(birth["longitude"]),
         jme.CALC_SET,
+        altitude,
     )
     return sunrise, sunset
 
@@ -95,17 +103,19 @@ def get_birth_datetime(birth):
     """
     Get birth time as a timezone-aware datetime.
     """
-    tz = pytz.timezone(birth["timezone"])
-    return tz.localize(
-        datetime.datetime(
-            birth["year"],
-            birth["month"],
-            birth["day"],
-            birth["hour"],
-            birth["minute"],
-            birth["second"],
-        )
+    tz = get_tzinfo(birth)
+    dt = datetime.datetime(
+        birth["year"],
+        birth["month"],
+        birth["day"],
+        birth["hour"],
+        birth["minute"],
+        birth["second"],
     )
+    try:
+        return tz.localize(dt)
+    except AttributeError:
+        return dt.replace(tzinfo=tz)
 
 
 def is_day_birth(birth):
@@ -135,13 +145,14 @@ def get_interval_and_start(birth):
         next_day = datetime.date(
             birth["year"], birth["month"], birth["day"]
         ) + datetime.timedelta(days=1)
-        tz = pytz.timezone(birth["timezone"])
+        tz = get_tzinfo(birth)
         next_sunrise = _sun_event_for_date(
             next_day,
             tz,
             float(birth["latitude"]),
             float(birth["longitude"]),
             jme.CALC_RISE,
+            float(birth.get("altitude", birth.get("elevation", 0.0))),
         )
 
         interval = (next_sunrise - sunset).total_seconds()

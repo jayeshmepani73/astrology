@@ -23,14 +23,14 @@
       ]
     },
     "retrograde_status": {
-      "Sun": false,
-      "Rahu": true,
-      "Ketu": true,
-      "Saturn": false,
       "Mars": false,
-      "Venus": false,
       "Moon": false,
-      "Mercury": true
+      "Saturn": false,
+      "Mercury": true,
+      "Rahu": true,
+      "Venus": false,
+      "Ketu": true,
+      "Sun": false
     },
     "ordered_candidates": [
       "Ketu",
@@ -43,6 +43,12 @@
       "Mercury",
       "Moon"
     ]
+  },
+  "Ayanamsa": {
+    "Name": "KP New (Balachandran 2003)",
+    "Mode": "USER",
+    "Degree": 23.804662588125844,
+    "Formula": "22d22m30s + (T*50.2388475 + T^2*0.000111)/3600"
   },
   "Planetary_Details": {
     "Sun": {

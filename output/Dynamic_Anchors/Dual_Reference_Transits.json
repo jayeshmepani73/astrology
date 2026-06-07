@@ -9,11 +9,11 @@
   },
   "Moon": {
     "planet": "Moon",
-    "house_from_moon": 11,
-    "house_from_lagna": 7,
-    "is_moon_auspicious": true,
+    "house_from_moon": 2,
+    "house_from_lagna": 10,
+    "is_moon_auspicious": false,
     "is_lagna_auspicious": true,
-    "synthesis": "Strong"
+    "synthesis": "Moderate"
   },
   "Mars": {
     "planet": "Mars",
@@ -33,11 +33,11 @@
   },
   "Jupiter": {
     "planet": "Jupiter",
-    "house_from_moon": 6,
-    "house_from_lagna": 2,
-    "is_moon_auspicious": true,
+    "house_from_moon": 7,
+    "house_from_lagna": 3,
+    "is_moon_auspicious": false,
     "is_lagna_auspicious": false,
-    "synthesis": "Moderate"
+    "synthesis": "Weak"
   },
   "Venus": {
     "planet": "Venus",

@@ -26,7 +26,7 @@ class SunService:
         cache_key = self._date_location_cache_key(birth)
         if cache_key in self.sunrise_sunset_cache: return self.sunrise_sunset_cache[cache_key]
         jd = self._local_date_start_julian_day(birth)
-        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('altitude', birth.get('elevation', 0.0)))]
         tz = birth['timezone']
         res = (self._run_rise_transit(jd, geo, SUN, CALC_RISE, tz), self._run_rise_transit(jd, geo, SUN, CALC_SET, tz))
         self.sunrise_sunset_cache[cache_key] = res
@@ -37,7 +37,7 @@ class SunService:
         if cache_key in self.moonrise_moonset_cache: return self.moonrise_moonset_cache[cache_key]
         day_start = self._local_date_start(birth)
         jd = self._to_julian_day(day_start)
-        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('altitude', birth.get('elevation', 0.0)))]
         moonrise = self._run_rise_transit(jd, geo, MOON, CALC_RISE, birth['timezone'], strict=False)
         if not moonrise or moonrise >= day_start + datetime.timedelta(days=1): return (None, None)
         moonset = self._run_rise_transit(self._to_julian_day(moonrise + datetime.timedelta(seconds=1)), geo, MOON, CALC_SET, birth['timezone'], strict=False)
@@ -47,7 +47,7 @@ class SunService:
 
     def get_solar_transits(self, birth: Dict[str, Any]) -> Dict[str, datetime.datetime]:
         jd = self._local_date_start_julian_day(birth)
-        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('altitude', birth.get('elevation', 0.0)))]
         return {
             'solar_noon': self._run_rise_transit(jd, geo, SUN, CALC_MTRANSIT, birth['timezone']),
             'solar_midnight': self._run_rise_transit(jd, geo, SUN, CALC_ITRANSIT, birth['timezone']),
@@ -55,7 +55,7 @@ class SunService:
 
     def get_twilight_times(self, birth: Dict[str, Any]) -> Dict[str, Dict[str, datetime.datetime]]:
         jd = self._local_date_start_julian_day(birth)
-        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('elevation', 0.0))]
+        geo = [float(birth['longitude']), float(birth['latitude']), float(birth.get('altitude', birth.get('elevation', 0.0)))]
         return {
             'civil': {
                 'dawn': self._run_rise_transit(jd, geo, SUN, CALC_RISE | BIT_CIVIL_TWILIGHT, birth['timezone']),

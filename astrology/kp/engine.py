@@ -24,7 +24,6 @@ from astrology.panchanga.panchanga import get_nakshatra_info
 from astronomy import jme_compat as jme
 from astronomy.ephemeris import normalize
 from astronomy.sun_times import get_sunrise_sunset
-from config import AYANAMSA
 
 # ==============================================================================
 # CORE KP (STAR/SUB)
@@ -426,11 +425,22 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         for p, pid in JME_PLANET_IDS.items():
             planets[p] = normalize(jme.calc_ut(jd_dt, pid, flags)[0][0])
         planets["Ketu"] = normalize(planets["Rahu"] + 180.0)
-        return {"seed": seed, "asc": target, "planets": planets}
+        return {
+            "seed": seed,
+            "asc": target,
+            "ayanamsa": {
+                "name": "KP New (Balachandran 2003)",
+                "mode": "USER",
+                "degree": float(jme.get_ayanamsa_ut(jd_dt)),
+            },
+            "planets": planets,
+        }
 
     finally:
         # Restore configured default mode (typically Lahiri).
-        jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
+        from config import AYANAMSA as CONFIG_AYANAMSA
+
+        jme.set_sid_mode(SIDM_MAP.get(str(CONFIG_AYANAMSA).upper(), jme.SIDM_LAHIRI))
 
 
 def get_house_significators(h_num, h_map, planets, cusps):

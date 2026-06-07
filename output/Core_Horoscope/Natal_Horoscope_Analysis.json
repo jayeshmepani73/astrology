@@ -10,8 +10,8 @@
     "Julian_Day": "2452534.25"
   },
   "Hindu_Calendar": {
-    "Ayana": "Dakshinayana",
-    "Ritu": "Varsha",
+    "Ayana": "Southward Course",
+    "Ritu": "Monsoon",
     "Vikram_Samvat": 2059,
     "Gujarati_Samvat": 2058,
     "Saka_Samvat": 1924,
@@ -23,7 +23,7 @@
     "Calendar_Type": "Purnimanta / Amavasyant (Calculated)"
   },
   "Chart_Auxiliary": {
-    "Dasha_Balance": "Sun 1 Y 11 M 7 D",
+    "Dasha_Balance": "Sun 1 Y 11 M 4 D",
     "Sun_Sign": "Leo",
     "Moon_Sign": "Capricorn"
   },
@@ -57,10 +57,10 @@
   "Panchanga": {
     "Tithi": {
       "index": 11,
-      "name": "Shukla Ekadashi",
+      "name": "Eleventh Lunar Day of Bright Half",
       "paksha": "Shukla",
-      "paksha_name": "Shukla Paksha (waxing)",
-      "fraction_left": 0.5086846334543864
+      "paksha_name": "Bright Half (waxing)",
+      "fraction_left": 0.508684633454384
     },
     "Vara": {
       "index": 1,
@@ -82,8 +82,8 @@
     "Sunrise": "06:37:57",
     "Sunset": "18:54:15",
     "Ishtkaal": "42:27:36",
-    "sun_sunrise_lon": 149.11036331448173,
-    "moon_sunrise_lon": 266.7593525439071,
+    "sun_sunrise_lon": 149.1303604665872,
+    "moon_sunrise_lon": 266.77934969601256,
     "sunrise_hm": [
       6,
       37
@@ -164,15 +164,15 @@
   },
   "Birth_Details": {
     "Date": "16-09-2002",
-    "Time": "23:37",
-    "Place": "Bhuj (Lat: 23.25, Lon: 69.67)",
+    "Time": "23:37:00",
+    "Place": "Bhuj, Gujarat, India",
     "Latitude": 23.25,
     "Longitude": 69.666667,
     "Timezone": "Asia/Kolkata"
   },
   "Configuration": {
     "Ayanamsa": "Lahiri (Chitrapaksha)",
-    "Ayanamsa_Degree": "23.894836",
+    "Ayanamsa_Degree": "23.874846",
     "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)"
   }
 }

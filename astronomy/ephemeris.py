@@ -14,6 +14,14 @@ from astrology.core import normalize, to_dms
 from astronomy import jme_compat as jme
 
 
+def get_tzinfo(birth):
+    """Return fixed-offset tzinfo when a historical LMT offset is configured."""
+    if "utc_offset_seconds" in birth:
+        offset = datetime.timedelta(seconds=float(birth["utc_offset_seconds"]))
+        return datetime.timezone(offset, birth.get("time_system", "LMT"))
+    return pytz.timezone(birth["timezone"])
+
+
 def to_jd_utc(birth):
     """
     Convert birth time dictionary to Julian Day in UTC.
@@ -26,9 +34,11 @@ def to_jd_utc(birth):
         birth["minute"],
         birth["second"],
     )
-    tz = pytz.timezone(birth["timezone"])
+    tz = get_tzinfo(birth)
     try:
         local_dt = tz.localize(local_dt)
+    except AttributeError:
+        local_dt = local_dt.replace(tzinfo=tz)
     except ValueError:
         pass
     utc_dt = local_dt.astimezone(pytz.UTC)

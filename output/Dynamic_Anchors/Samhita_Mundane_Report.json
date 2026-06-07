@@ -1,10 +1,10 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-06-01 08:03:14.177369",
+  "timestamp": "2026-06-07 14:37:46.077377",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
-    "total_active_planetary_wars": 0
+    "total_active_planetary_wars": 1
   },
   "geopolitical_kurma_vibhaga": [
     {
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "Central (Madhyade\u015ba)",
-      "nakshatra_idx": 17,
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 23,
       "hierarchical_affected_regions": {
-        "global_regions": "Central parts of continents, Middle East, Central Africa",
-        "national_regions": "Central Asia, Egypt, Iraq, Saudi Arabia",
-        "local_regions": "Central India, Madhya Pradesh, Uttar Pradesh (partial), Delhi-NCR"
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -66,12 +66,12 @@
     },
     {
       "planet": "Mercury",
-      "kurma_direction": "South-West (Nair\u1e5btha)",
-      "nakshatra_idx": 4,
+      "kurma_direction": "West (Pa\u015bchima)",
+      "nakshatra_idx": 5,
       "hierarchical_affected_regions": {
-        "global_regions": "South-Western borders, South-West Africa",
-        "national_regions": "Brazil, Argentina, West African nations",
-        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
+        "global_regions": "Western Hemisphere, North America, Western Europe",
+        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
+        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -185,11 +185,10 @@
     "mandala_omens": "Thunder without rain, rainbow at night",
     "mandala_effect": "Destruction of elitist structures, harm to leaders",
     "planetary_triggers": [
-      "Rahu in Airy Sign",
-      "Jupiter in Airy Sign"
+      "Rahu in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
-    "planetary_pressure_score": 1.0
+    "planetary_pressure_score": 0.5
   },
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
@@ -226,7 +225,20 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [],
+  "active_planetary_wars": [
+    {
+      "is_yuddha": true,
+      "type": "Amsumardana",
+      "planets": [
+        "Jupiter",
+        "Venus"
+      ],
+      "victor": "Venus",
+      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 2.3897
+    }
+  ],
   "eclipse_potential_analysis": {
     "status": "No active solar eclipse configuration"
   },

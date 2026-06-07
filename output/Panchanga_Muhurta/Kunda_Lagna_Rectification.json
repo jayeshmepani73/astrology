@@ -1,7 +1,7 @@
 {
-  "kunda_longitude": 96.045326438,
+  "kunda_longitude": 97.664566601,
   "nakshatra": "Pushya",
-  "pada": 1,
+  "pada": 2,
   "lord": "Saturn",
   "formula": "(Asc * 81) % 360"
 }

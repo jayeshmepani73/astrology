@@ -2,88 +2,88 @@
   "Birth_Star_Determination": {
     "method": "Satyacharya Strength Comparison",
     "winner": "Moon",
-    "description": "Moon (504.83) > Lagna Lord Venus (484.67)",
+    "description": "Moon (504.83) > Lagna Lord Venus (484.68)",
     "seed_nakshatra": "Uttara Ashadha",
     "seed_pada": 3,
     "seed_lord": "Sun",
-    "seed_longitude": 275.6960075043756,
-    "moon_shadbala": 504.82674105750766,
+    "seed_longitude": 275.7159981236733,
+    "moon_shadbala": 504.8334045972736,
     "lagna_lord": "Venus",
-    "lagna_lord_shadbala": 484.67076163372764
+    "lagna_lord_shadbala": 484.67742517349353
   },
   "Planetary_Rays": {
     "rays": {
-      "Sun": 2.233320939,
-      "Moon": 3.134800375,
+      "Sun": 2.232210349,
+      "Moon": 3.135799906,
       "Mars": 0.0,
-      "Mercury": 9.769915155,
-      "Jupiter": 6.584086047,
-      "Venus": 0.689794736,
-      "Saturn": 1.239712608
+      "Mercury": 9.768804565,
+      "Jupiter": 6.583308634,
+      "Venus": 0.690683208,
+      "Saturn": 1.240267903
     },
-    "total_rays": 23.65162986,
+    "total_rays": 23.651074565,
     "interpretation": "Average"
   },
   "Satyacharya_Longevity_Gross": {
     "contributions": {
       "Sun": {
-        "longitude": 149.8002,
-        "base_years": 44.9401,
+        "longitude": 149.8202,
+        "base_years": 44.9461,
         "multiplier": 2,
         "details": "Own Sign (x2)",
-        "final_years": 89.8801
+        "final_years": 89.8921
       },
       "Moon": {
-        "longitude": 275.696,
-        "base_years": 82.7088,
+        "longitude": 275.716,
+        "base_years": 82.7148,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 82.7088
+        "final_years": 82.7148
       },
       "Mars": {
-        "longitude": 137.6444,
-        "base_years": 41.2933,
+        "longitude": 137.6644,
+        "base_years": 41.2993,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 41.2933
+        "final_years": 41.2993
       },
       "Mercury": {
-        "longitude": 169.1415,
-        "base_years": 50.7425,
+        "longitude": 169.1615,
+        "base_years": 50.7485,
         "multiplier": 3,
         "details": "Exalted (x3)",
-        "final_years": 152.2274
+        "final_years": 152.2454
       },
       "Jupiter": {
-        "longitude": 105.6949,
-        "base_years": 31.7085,
+        "longitude": 105.7149,
+        "base_years": 31.7145,
         "multiplier": 3,
         "details": "Exalted (x3)",
-        "final_years": 95.1254
+        "final_years": 95.1434
       },
       "Venus": {
-        "longitude": 192.5204,
-        "base_years": 57.7561,
+        "longitude": 192.5404,
+        "base_years": 57.7621,
         "multiplier": 2,
         "details": "Own Sign (x2)",
-        "final_years": 115.5122
+        "final_years": 115.5242
       },
       "Saturn": {
-        "longitude": 64.6297,
-        "base_years": 19.3889,
+        "longitude": 64.6496,
+        "base_years": 19.3949,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 19.3889
+        "final_years": 19.3949
       },
       "Ascendant": {
-        "longitude": 54.5191,
-        "base_years": 16.3557,
+        "longitude": 54.5391,
+        "base_years": 16.3617,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 16.3557
+        "final_years": 16.3617
       }
     },
-    "total_gross_years": 612.4919,
+    "total_gross_years": 612.5759,
     "note": "Gross years before Harana (Reductions). Satyacharya Method (Lon/200)."
   }
 }

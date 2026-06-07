@@ -570,6 +570,12 @@ def main():
         "KP/KP_System",
         {
             "Ruling_Planets": kp_ruling_planets,
+            "Ayanamsa": {
+                "Name": "KP New (Balachandran 2003)",
+                "Mode": "USER",
+                "Degree": kp_ayan,
+                "Formula": "22d22m30s + (T*50.2388475 + T^2*0.000111)/3600",
+            },
             "Planetary_Details": kp_sub_lords,
             "House_Significators": kp_house_significators,
             "Planetary_Significators": kp_planetary_sigs,
@@ -1336,11 +1342,11 @@ def main():
             "Favourable_Points": favourable,
             "Birth_Details": {
                 "Date": f"{BIRTH['day']:02d}-{BIRTH['month']:02d}-{BIRTH['year']}",
-                "Time": f"{BIRTH['hour']:02d}:{BIRTH['minute']:02d}",
-                "Place": "Bhuj (Lat: 23.25, Lon: 69.67)",  # Hardcoded/Derived from config
+                "Time": f"{BIRTH['hour']:02d}:{BIRTH['minute']:02d}:{BIRTH['second']:02d}",
+                "Place": BIRTH.get("place", "Configured birth location"),
                 "Latitude": BIRTH["latitude"],
                 "Longitude": BIRTH["longitude"],
-                "Timezone": BIRTH["timezone"],
+                "Timezone": BIRTH.get("time_system", BIRTH["timezone"]),
             },
             "Configuration": {
                 "Ayanamsa": "Lahiri (Chitrapaksha)",
@@ -1927,8 +1933,9 @@ def main():
     # KP Cusp Sub Lord Explicit Export
 
     detailed_kp_cusps = []
-    # Use 'midpoints' from previous bhava calculation (Block 5) which represents House Cusps
-    for i, c_lon in enumerate(midpoints):
+    # KP cusps must remain based on KP New (Balachandran), never on the global
+    # Vedic ayanamsa or general bhava midpoints.
+    for i, c_lon in enumerate(kp_cusps):
         details = kp_sub_and_sublord(c_lon)
         details["cusp_number"] = i + 1
         detailed_kp_cusps.append(details)
@@ -2824,11 +2831,12 @@ def main():
     cur_month = now.month
     
     # today.json
-    today_json = og.generate_today_panchang(BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], BIRTH.get('elevation', 0.0), CALENDAR_TYPE)
+    altitude = BIRTH.get('altitude', 0.0)
+    today_json = og.generate_today_panchang(BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
     og.save_output(today_json, "today.json")
     
     # festivals.json
-    fest_json = og.generate_festivals(cur_year, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], BIRTH.get('elevation', 0.0), CALENDAR_TYPE)
+    fest_json = og.generate_festivals(cur_year, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
     og.save_output(fest_json, f"festivals_{cur_year}.json")
     
     # eclipses.json
@@ -2836,7 +2844,7 @@ def main():
     og.save_output(ecl_json, f"eclipses_{cur_year}_{cur_year + 6}.json")
     
     # month.json
-    month_json = og.generate_month_calendar(cur_year, cur_month, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], BIRTH.get('elevation', 0.0), CALENDAR_TYPE)
+    month_json = og.generate_month_calendar(cur_year, cur_month, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
     og.save_output(month_json, f"month_{cur_year}_{cur_month:02d}.json")
 
 if __name__ == "__main__":
