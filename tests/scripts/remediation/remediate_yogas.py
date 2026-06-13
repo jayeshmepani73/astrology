@@ -1,10 +1,13 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import re
 
 INPUT_FILE = (
-    "/home/shreesoftech/projects/astrology/yogas_parashara_jaimini_nadi_deduped.json"
+    ROOT / "yogas_parashara_jaimini_nadi_deduped.json"
 )
-OUTPUT_FILE = "/home/shreesoftech/projects/astrology/all_yogas_remediated.json"
+OUTPUT_FILE = ROOT / "all_yogas_remediated.json"
 
 
 def normalize_name(name):

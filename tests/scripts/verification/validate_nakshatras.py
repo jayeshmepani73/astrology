@@ -1,8 +1,11 @@
+from pathlib import Path
 import sys
+
+ROOT = Path(__file__).resolve().parents[3]
 
 # Add the project root to sys.path to ensure imports work if needed,
 # though we are just importing the file directly.
-sys.path.append("/home/shreesoftech/projects/astrology")
+sys.path.append(str(ROOT))
 
 try:
     from astrology.knowledge.nakshatras import NAKSHATRAS

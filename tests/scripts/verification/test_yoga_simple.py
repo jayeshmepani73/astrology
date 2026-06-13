@@ -24,7 +24,7 @@ def main():
     asc = get_ascendant(BIRTH)
 
     # Initialize Engine
-    db_path = "/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json"
+    db_path = ROOT / "tests" / "data" / "yogas_merged_comprehensive.json"
     engine = YogaVerifier(db_path)
 
     # 1. Verify D1 Yogas

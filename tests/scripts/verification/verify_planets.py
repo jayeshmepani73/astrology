@@ -1,7 +1,10 @@
+from pathlib import Path
 import sys
 
+ROOT = Path(__file__).resolve().parents[3]
+
 # Add the project root to the python path
-sys.path.append("/home/shreesoftech/projects/astrology")
+sys.path.append(str(ROOT))
 
 try:
     from astrology.knowledge.planets import PLANETS

@@ -36,38 +36,38 @@
     ]
   },
   "Moon": {
-    "transit_sign": "Aquarius",
+    "transit_sign": "Taurus",
     "transit_type": "fast",
     "links": [
       {
-        "type": "Opposition (7)",
-        "natal_planet": "Sun",
-        "sign": "Leo",
-        "desc": "Transit Moon aspects Natal Sun."
-      },
-      {
-        "type": "12th House (Prev)",
+        "type": "Trine (5/9)",
         "natal_planet": "Moon",
         "sign": "Capricorn",
-        "desc": "Transit Moon is supported by/leaving Natal Moon."
+        "desc": "Transit Moon connects to Natal Moon."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Moon connects to Natal Mercury."
+      },
+      {
+        "type": "2nd House (Next)",
+        "natal_planet": "Saturn",
+        "sign": "Gemini",
+        "desc": "Transit Moon is moving towards Natal Saturn."
+      },
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Moon is with Natal Rahu."
       },
       {
         "type": "Opposition (7)",
-        "natal_planet": "Mars",
-        "sign": "Leo",
-        "desc": "Transit Moon aspects Natal Mars."
-      },
-      {
-        "type": "Trine (5/9)",
-        "natal_planet": "Venus",
-        "sign": "Libra",
-        "desc": "Transit Moon connects to Natal Venus."
-      },
-      {
-        "type": "Trine (5/9)",
-        "natal_planet": "Saturn",
-        "sign": "Gemini",
-        "desc": "Transit Moon connects to Natal Saturn."
+        "natal_planet": "Ketu",
+        "sign": "Scorpio",
+        "desc": "Transit Moon aspects Natal Ketu."
       }
     ]
   },
@@ -174,32 +174,44 @@
     ]
   },
   "Venus": {
-    "transit_sign": "Gemini",
+    "transit_sign": "Cancer",
     "transit_type": "fast",
     "links": [
       {
         "type": "2nd House (Next)",
-        "natal_planet": "Jupiter",
-        "sign": "Cancer",
-        "desc": "Transit Venus is moving towards Natal Jupiter."
+        "natal_planet": "Sun",
+        "sign": "Leo",
+        "desc": "Transit Venus is moving towards Natal Sun."
       },
       {
-        "type": "Trine (5/9)",
-        "natal_planet": "Venus",
-        "sign": "Libra",
-        "desc": "Transit Venus connects to Natal Venus."
+        "type": "Opposition (7)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Venus aspects Natal Moon."
+      },
+      {
+        "type": "2nd House (Next)",
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Venus is moving towards Natal Mars."
       },
       {
         "type": "Conjunction (1)",
-        "natal_planet": "Saturn",
-        "sign": "Gemini",
-        "desc": "Transit Venus is with Natal Saturn."
+        "natal_planet": "Jupiter",
+        "sign": "Cancer",
+        "desc": "Transit Venus is with Natal Jupiter."
       },
       {
         "type": "12th House (Prev)",
-        "natal_planet": "Rahu",
-        "sign": "Taurus",
-        "desc": "Transit Venus is supported by/leaving Natal Rahu."
+        "natal_planet": "Saturn",
+        "sign": "Gemini",
+        "desc": "Transit Venus is supported by/leaving Natal Saturn."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Ketu",
+        "sign": "Scorpio",
+        "desc": "Transit Venus connects to Natal Ketu."
       }
     ]
   },

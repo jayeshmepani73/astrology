@@ -1,10 +1,13 @@
+from pathlib import Path
 import math
+
+ROOT = Path(__file__).resolve().parents[3]
 
 
 # Load kb_signs.py
 def load_kb_data():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/researchs/chatgpt/kb_signs.py"
+        ROOT / "astrology" / "knowledge" / "researchs" / "chatgpt" / "kb_signs.py"
     ) as f:
         content = f.read()
         g_vars = {"math": math}
@@ -15,7 +18,7 @@ def load_kb_data():
 # Load signs.py
 def load_existing_data():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/signs.py"
+        ROOT / "astrology" / "knowledge" / "signs.py"
     ) as f:
         content = f.read()
         g_vars = {}
@@ -62,6 +65,6 @@ if __name__ == "__main__":
     output += "}\n"
 
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/signs.py", "w"
+        ROOT / "astrology" / "knowledge" / "signs.py", "w"
     ) as f:
         f.write(output)

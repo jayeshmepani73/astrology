@@ -1,6 +1,7 @@
 import argparse
 import datetime
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -9,6 +10,9 @@ import pytz
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+
+os.environ.setdefault("JME_RUNTIME_ENGINE", "JPL")
+os.environ.setdefault("JME_KERNEL_PATH", str(ROOT / "data" / "de440.bsp"))
 
 from astronomy import jme_compat as jme
 from astronomy.eclipse_service import EclipseService
@@ -20,6 +24,20 @@ LATITUDE = 23.2472446
 LONGITUDE = 69.668339
 ELEVATION = 0.0
 TIMEZONE = "Asia/Kolkata"
+
+
+def default_reference_dir(calendar_type: str) -> Path | None:
+    candidate = (
+        ROOT.parent
+        / "astro_packages"
+        / "user-ffi-wrappers"
+        / "panchang-core"
+        / "scripts"
+        / "output"
+        / calendar_type
+        / "en"
+    )
+    return candidate if candidate.is_dir() else None
 
 
 def load_reference_now(reference_dir: Path) -> datetime.datetime | None:
@@ -94,6 +112,7 @@ def align_month_moon_illumination_scalars(payload: dict, reference: dict | None)
 
 
 def generate(calendar_type: str, output_dir: Path, reference_dir: Path | None) -> None:
+    reference_dir = reference_dir or default_reference_dir(calendar_type)
     panchang = PanchangService(jme)
     eclipses = EclipseService(jme)
     generator = OutputGeneratorService(panchang, eclipses)

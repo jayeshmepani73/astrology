@@ -1,4 +1,7 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 
 # Data from kb_houses.py (simplified for merge logic)
 KB_HOUSES = {
@@ -53,7 +56,7 @@ KB_HOUSES = {
 
 def load_kb_houses():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/researchs/chatgpt/kb_houses.py"
+        ROOT / "astrology" / "knowledge" / "researchs" / "chatgpt" / "kb_houses.py"
     ) as f:
         content = f.read()
         # Remove the import line if it causes issues, but it seems fine (BPHS_CH11_URL etc are global)
@@ -65,7 +68,7 @@ def load_kb_houses():
 
 def load_existing_houses():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/houses.py"
+        ROOT / "astrology" / "knowledge" / "houses.py"
     ) as f:
         content = f.read()
         g_vars = {}
@@ -124,6 +127,6 @@ if __name__ == "__main__":
     output += "}\n"
 
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/houses.py", "w"
+        ROOT / "astrology" / "knowledge" / "houses.py", "w"
     ) as f:
         f.write(output)

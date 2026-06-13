@@ -1,4 +1,7 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 
 file_path = "tests/data/yogas_merged_comprehensive.json"
 

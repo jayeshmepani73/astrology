@@ -1,7 +1,10 @@
+from pathlib import Path
 import json
 
-INPUT_FILE = "/home/shreesoftech/projects/astrology/all_yogas_remediated.json"
-OUTPUT_FILE = "/home/shreesoftech/projects/astrology/all_yogas_v2.json"
+ROOT = Path(__file__).resolve().parents[3]
+
+INPUT_FILE = ROOT / "all_yogas_remediated.json"
+OUTPUT_FILE = ROOT / "all_yogas_v2.json"
 
 
 def remediate_v2():

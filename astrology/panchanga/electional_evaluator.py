@@ -141,6 +141,75 @@ class ElectionalEvaluator:
         }
 
     @classmethod
+    def calculate_vara_tithi_doshas(cls, vara_num: int, tithi_num: int) -> Dict[str, Any]:
+        normalized_tithi = cls._normalize_tithi(tithi_num)
+        definitions = {
+            "mrityu": {"label": "Mrityu", "english": "Death", "severity": "critical"},
+            "dagdha": {"label": "Burnt", "english": "Burnt", "severity": "high"},
+            "visha": {"label": "Poison", "english": "Poison", "severity": "high"},
+            "hutashana": {"label": "Fire", "english": "Fire", "severity": "high"},
+            "krakacha": {"label": "Saw", "english": "Saw", "severity": "critical"},
+            "samvarta": {"label": "Dissolution", "english": "Dissolution", "severity": "critical"},
+        }
+        results: Dict[str, Any] = {}
+        active: list[Dict[str, Any]] = []
+        for key, definition in definitions.items():
+            rule_tithis = cls.VARA_TITHI_YOGAS.get(key, {}).get(int(vara_num), [])
+            is_present = normalized_tithi in rule_tithis
+            payload = {
+                "dosha_key": key,
+                "dosha_name": definition["label"],
+                "dosha_english": definition["english"],
+                "vara_number": int(vara_num),
+                "vara_name": Vara(vara_num).get_name(),
+                "tithi_number": normalized_tithi,
+                "tithi_name": Tithi(normalized_tithi).get_name(),
+                "matching_tithis_for_vara": rule_tithis,
+                "is_present": is_present,
+                "has_dosha": is_present,
+                "severity": definition["severity"] if is_present else "none",
+                "source": "Muhurta Chintamani",
+                "description": f"{definition['label']} - {'Inauspicious' if is_present else 'Not applicable'}",
+            }
+            results[key] = payload
+            if is_present:
+                active.append(payload)
+        return {
+            "tithi_number": normalized_tithi,
+            "tithi_name": Tithi(normalized_tithi).get_name(),
+            "vara_number": int(vara_num),
+            "vara_name": Vara(vara_num).get_name(),
+            "active_count": len(active),
+            "active_keys": [item["dosha_key"] for item in active],
+            "has_any_dosha": bool(active),
+            "active": active,
+            "all": results,
+        }
+
+    @staticmethod
+    def calculate_nitya_yoga_observations(yoga_index: int, yoga_name: str) -> Dict[str, Any]:
+        prohibited_for_marriage = [1, 6, 9, 10, 13, 15, 17, 19, 27]
+        kranti_dosha = [17, 27]
+        is_prohibited = yoga_index in prohibited_for_marriage
+        is_kranti_dosha = yoga_index in kranti_dosha
+        if is_kranti_dosha:
+            description = "Kranti Dosha (Vyatipata/Vaidhriti)"
+        elif is_prohibited:
+            description = "Traditionally prohibited Nitya Yoga"
+        else:
+            description = "No special Nitya Yoga dosha"
+        return {
+            "yoga_index": int(yoga_index),
+            "yoga_name": str(yoga_name),
+            "is_marriage_prohibited": is_prohibited,
+            "is_kranti_dosha": is_kranti_dosha,
+            "avoidance_scope": "entire_yoga" if is_kranti_dosha else ("marriage_and_major_rites" if is_prohibited else "none"),
+            "severity": "critical" if is_kranti_dosha else ("high" if is_prohibited else "none"),
+            "source": "Muhurta Chintamani / Drik Panchang prohibited Nitya Yoga list",
+            "description": description,
+        }
+
+    @classmethod
     def calculate_bhadra(cls, moon_sign_idx: int) -> Dict[str, Any]:
         abode_type = "unknown"
         if moon_sign_idx in cls.BHADRA_ABODES["earth"]:
@@ -264,3 +333,29 @@ class ElectionalEvaluator:
     def _normalize_tithi(n: int) -> int:
         r = n % 30
         return 30 if r == 0 else r
+    VARA_TITHI_YOGAS = {
+        "mrityu": {
+            0: [1, 6, 11],
+            2: [1, 6, 11],
+            1: [2, 7, 12],
+            5: [2, 7, 12],
+            3: [3, 8, 13],
+            4: [4, 9, 14],
+            6: [5, 10, 15],
+        },
+        "dagdha": {
+            0: [12], 1: [11], 2: [5], 3: [3], 4: [6], 5: [8], 6: [9],
+        },
+        "visha": {
+            0: [4], 1: [6], 2: [7], 3: [2], 4: [8], 5: [9],
+        },
+        "hutashana": {
+            0: [12], 1: [6], 2: [7], 3: [8], 4: [9], 5: [10], 6: [11],
+        },
+        "krakacha": {
+            0: [12], 1: [11], 2: [10], 3: [9], 4: [8], 5: [7], 6: [6],
+        },
+        "samvarta": {
+            0: [7], 3: [1],
+        },
+    }

@@ -13,11 +13,17 @@
     "result": "Vedha present from Sun, Mars in houses [8, 8]. Transit results obstructed."
   },
   "Moon": {
-    "has_vedha": false,
-    "vedha_planets": [],
-    "vedha_houses": [],
+    "has_vedha": true,
+    "vedha_planets": [
+      "Sun",
+      "Mars"
+    ],
+    "vedha_houses": [
+      8,
+      8
+    ],
     "is_vipreet": false,
-    "result": "No Vedha - Transit results will manifest fully"
+    "result": "Vedha present from Sun, Mars in houses [8, 8]. Transit results obstructed."
   },
   "Mars": {
     "has_vedha": true,
@@ -55,13 +61,13 @@
   "Venus": {
     "has_vedha": true,
     "vedha_planets": [
-      "Jupiter"
+      "Saturn"
     ],
     "vedha_houses": [
-      7
+      6
     ],
     "is_vipreet": false,
-    "result": "Vedha present from Jupiter in houses [7]. Transit results obstructed."
+    "result": "Vedha present from Saturn in houses [6]. Transit results obstructed."
   },
   "Saturn": {
     "has_vedha": true,

@@ -108,10 +108,9 @@ class SunService:
         return self._jd_to_datetime(tret[0], tz)
 
     def _jd_to_datetime(self, jd, tz) -> datetime.datetime:
-        y, m, d, h_dec = self.jme.revjul(jd)
-        h, mi = int(h_dec), int((h_dec - int(h_dec)) * 60)
-        s_dec = (h_dec - h - mi / 60.0) * 3600.0
-        s, micro = int(s_dec), int((s_dec - int(s_dec)) * 1e6)
+        y, m, d, h, mi, s_dec = self.jme.jd_to_utc(jd)
+        s = int(s_dec)
+        micro = int((s_dec - int(s_dec)) * 1e6)
         return datetime.datetime(y, m, d, h, mi, s, micro, tzinfo=pytz.UTC).astimezone(pytz.timezone(tz))
 
     def _date_location_cache_key(self, b: Dict[str, Any]) -> str:

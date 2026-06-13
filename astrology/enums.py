@@ -241,6 +241,20 @@ class Karana(IntEnum):
     def get_name(self) -> str:
         return self.name
 
+    @classmethod
+    def from_tithi(cls, tithi_index: int, fraction: float) -> 'Karana':
+        k_idx = (tithi_index - 1) * 2 + (0 if fraction < 0.5 else 1) + 1
+
+        if k_idx == 1:
+            return cls.Kintughna
+        if 2 <= k_idx <= 57:
+            return cls((k_idx - 2) % 7 + 1)
+        if k_idx == 58:
+            return cls.Shakuni
+        if k_idx == 59:
+            return cls.Chatushpada
+        return cls.Naga
+
 class Masa(IntEnum):
     Chaitra = 0
     Vaishakha = 1

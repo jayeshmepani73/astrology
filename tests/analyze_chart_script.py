@@ -1,11 +1,11 @@
 import json
-import os
 import sys
+from pathlib import Path
 
 # Add project root and debug config path to sys.path
-root = os.path.abspath("/home/shreesoftech/projects/astrology")
-sys.path.append(root)
-sys.path.append(os.path.join(root, "tests/scripts/debug"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT))
+sys.path.append(str(ROOT / "tests" / "scripts" / "debug"))
 
 from astrology.yogas.engine import YogaVerifier
 
@@ -20,8 +20,8 @@ def sexagesimal_to_decimal(s):
 
 
 def analyze():
-    json_path = "/home/shreesoftech/projects/astrology/output/D1.json"
-    db_path = "/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json"
+    json_path = ROOT / "output" / "D1.json"
+    db_path = ROOT / "tests" / "data" / "yogas_merged_comprehensive.json"
 
     with open(json_path) as f:
         data = json.load(f)

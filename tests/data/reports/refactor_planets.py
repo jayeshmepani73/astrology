@@ -1,4 +1,7 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import os
 
 # Encyclopedia-grade content for Sun (kept inline as it was the first one)
@@ -331,8 +334,8 @@ Sources:
 This file contains an extremely detailed, comprehensive, in-depth, descriptive, and encyclopedic knowledge base for the 9 Navagrahas and the 11 Primary Upagrahas (Sub-planets). Every aspect is covered from physical forms, qualities, karakas, relationships, placements, effects, yogas, dashas, remedies, myths, spiritual significances, karmic patterns, nadi insights, and more, drawn from all allowed sources without compromise.
 \"\"\""""
 
-TEMP_DIR = "/home/shreesoftech/projects/astrology/astrology/knowledge/temp_planets"
-TARGET_FILE = "/home/shreesoftech/projects/astrology/astrology/knowledge/planets.py"
+TEMP_DIR = ROOT / "astrology" / "knowledge" / "temp_planets"
+TARGET_FILE = ROOT / "astrology" / "knowledge" / "planets.py"
 
 
 def merge_batches():

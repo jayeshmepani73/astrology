@@ -120,6 +120,8 @@ class DailyPeriodsCalculator:
             'nishita_end': format_time(end),
             'nishita_start_iso': format_date_time(start),
             'nishita_end_iso': format_date_time(end),
+            'nishita_start_jd': self._to_jd(start),
+            'nishita_end_jd': self._to_jd(end),
             'night_midpoint': format_time(mid),
             'night_midpoint_iso': format_date_time(mid),
             'muhurta_duration_minutes': format_duration(muhurta_dur / 60.0),
@@ -207,10 +209,29 @@ class DailyPeriodsCalculator:
             'end': format_time(end),
             'start_iso': format_date_time(start),
             'end_iso': format_date_time(end),
-            'duration_seconds': duration,
+            'duration_seconds': int(round(duration)) if abs(duration - round(duration)) < 1e-9 else duration,
         }
 
     def _add_float_seconds(self, dt: datetime.datetime, seconds: float) -> datetime.datetime:
         whole = math.floor(seconds)
         fraction = seconds - whole
         return dt + datetime.timedelta(seconds=whole, microseconds=int(fraction * 1_000_000))
+
+    def _to_jd(self, dt: datetime.datetime) -> float:
+        if dt.tzinfo is not None:
+            dt = dt.astimezone(datetime.timezone.utc)
+        year = dt.year
+        month = dt.month
+        day = dt.day
+        hour = dt.hour + dt.minute / 60.0 + dt.second / 3600.0 + dt.microsecond / 3_600_000_000.0
+        if month <= 2:
+            year -= 1
+            month += 12
+        a = year // 100
+        b = 2 - a + (a // 4)
+        return (
+            int(365.25 * (year + 4716))
+            + int(30.6001 * (month + 1))
+            + day + b - 1524.5
+            + hour / 24.0
+        )

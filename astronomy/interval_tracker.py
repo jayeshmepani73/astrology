@@ -77,7 +77,10 @@ class IntervalTracker:
             start_jd = self.transit_engine.find_angle_crossing(cursor, start_angle, -1, self.transit_engine.get_moon_longitude)
             end_jd = self.transit_engine.find_angle_crossing(cursor, target_angle, 1, self.transit_engine.get_moon_longitude)
             intervals.append({'nakshatra_index': nak_idx, 'nakshatra': Nakshatra(nak_idx).get_name(), 'pada': pada, 'start_jd': start_jd, 'end_jd': end_jd})
-            cursor = max(cursor + 0.05, end_jd + 1e-6)
+            if end_jd <= cursor:
+                cursor += 0.1
+            else:
+                cursor = end_jd + 1e-6
         return intervals
 
     def collect_sun_nakshatra_intervals(self, jd_start: float, jd_end: float) -> List[Dict[str, Any]]:
@@ -116,13 +119,14 @@ class IntervalTracker:
             start_jd = self.transit_engine.find_angle_crossing(cursor, kar_idx * 6.0, -1, self.transit_engine.get_moon_sun_angle)
             end_jd = self.transit_engine.find_angle_crossing(cursor, (kar_idx + 1) * 6.0, 1, self.transit_engine.get_moon_sun_angle)
             num = kar_idx + 1
-            if num == 1: name = "Kintughna"
-            elif 2 <= num <= 57: name = ["Bava", "Balava", "Kaulava", "Taitila", "Gara", "Vanija", "Vishti"][(num - 2) % 7]
-            elif num == 58: name = "Shakuni"
-            elif num == 59: name = "Chatushpada"
-            else: name = "Naga"
+            tithi_idx = int(diff // 12.0) + 1
+            fraction = math.fmod(diff, 12.0) / 12.0
+            name = Karana.from_tithi(tithi_idx, fraction).get_name()
             intervals.append({'index': num, 'name': name, 'start_jd': start_jd, 'end_jd': end_jd})
-            cursor = max(cursor + 0.05, end_jd + 1e-6)
+            if end_jd <= cursor:
+                cursor += 0.1
+            else:
+                cursor = end_jd + 1e-6
         return intervals
 
     def collect_moon_sign_transitions(self, jd_start: float, jd_end: float, tz: str) -> List[Dict[str, Any]]:
@@ -161,15 +165,37 @@ class IntervalTracker:
             if cursor >= jd_end: break
             moon_lon = normalize(self.transit_engine.get_moon_longitude(cursor + 1e-6))
             if range_start <= moon_lon < range_end:
+                true_start_jd = self.transit_engine.find_angle_crossing(cursor, range_start, -1, self.transit_engine.get_moon_longitude)
                 end_jd = self.transit_engine.find_angle_crossing(cursor, range_end, 1, self.transit_engine.get_moon_longitude)
                 seg_end = min(end_jd, jd_end)
-                windows.append({'start_jd': cursor, 'end_jd': seg_end, 'start': self.sun_service._jd_to_datetime(cursor, tz).isoformat(), 'end': self.sun_service._jd_to_datetime(seg_end, tz).isoformat()})
+                windows.append({
+                    'start_jd': true_start_jd,
+                    'end_jd': end_jd,
+                    'start': self.sun_service._jd_to_datetime(true_start_jd, tz).isoformat(),
+                    'end': self.sun_service._jd_to_datetime(end_jd, tz).isoformat(),
+                    'visible_start_jd': cursor,
+                    'visible_end_jd': seg_end,
+                    'visible_start': self.sun_service._jd_to_datetime(cursor, tz).isoformat(),
+                    'visible_end': self.sun_service._jd_to_datetime(seg_end, tz).isoformat(),
+                })
                 cursor = seg_end + 1e-6
                 continue
             target = range_start if moon_lon < range_start else 360.0
             next_jd = self.transit_engine.find_angle_crossing(cursor, target, 1, self.transit_engine.get_moon_longitude)
             if next_jd <= cursor or next_jd >= jd_end: break
-            cursor = next_jd + 1e-6
+            end_jd = self.transit_engine.find_angle_crossing(next_jd, range_end, 1, self.transit_engine.get_moon_longitude)
+            seg_end = min(end_jd, jd_end)
+            windows.append({
+                'start_jd': next_jd,
+                'end_jd': end_jd,
+                'start': self.sun_service._jd_to_datetime(next_jd, tz).isoformat(),
+                'end': self.sun_service._jd_to_datetime(end_jd, tz).isoformat(),
+                'visible_start_jd': max(next_jd, jd_start),
+                'visible_end_jd': seg_end,
+                'visible_start': self.sun_service._jd_to_datetime(max(next_jd, jd_start), tz).isoformat(),
+                'visible_end': self.sun_service._jd_to_datetime(seg_end, tz).isoformat(),
+            })
+            cursor = seg_end + 1e-6
         return windows
 
     def _nakshatra_28_index_from_longitude(self, lon: float) -> int:

@@ -1,8 +1,11 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import os
 
-TEMP_DIR = "/home/shreesoftech/projects/astrology/astrology/knowledge/temp_signs"
-TARGET_FILE = "/home/shreesoftech/projects/astrology/astrology/knowledge/signs.py"
+TEMP_DIR = ROOT / "astrology" / "knowledge" / "temp_signs"
+TARGET_FILE = ROOT / "astrology" / "knowledge" / "signs.py"
 
 HEADER = """\"\"\"
 Astrological Knowledge Base - Zodiac Signs (Rashis)

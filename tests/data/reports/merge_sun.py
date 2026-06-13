@@ -1,8 +1,11 @@
+from pathlib import Path
 import pprint
+
+ROOT = Path(__file__).resolve().parents[3]
 import sys
 
 # Add project to path
-sys.path.append("/home/shreesoftech/projects/astrology")
+sys.path.append(str(ROOT))
 from astrology.knowledge.planets import PLANETS
 
 USER_SUN = {

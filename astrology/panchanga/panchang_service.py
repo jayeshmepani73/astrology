@@ -118,6 +118,9 @@ class PanchangService:
         curr_tithi_end_jd = self.transit_engine.find_angle_crossing(
             jd_at, curr_tithi['index'] * 12.0, 1, self.transit_engine.get_moon_sun_angle
         )
+        curr_tithi_start_jd = self.transit_engine.find_angle_crossing(
+            jd_at, (curr_tithi['index'] - 1) * 12.0, -1, self.transit_engine.get_moon_sun_angle
+        )
 
         hindu_m = self.get_true_hindu_month(jd_sr)
         samvat = self.panchanga.get_samvat(date.year, date.month)
@@ -254,7 +257,20 @@ class PanchangService:
             'Bhadra': self.bhadra_calculator.find_bhadra_periods(jd_sr, jd_nsr, tithi['index'], tithi['paksha']),
         }
         
-        ek_obs = self.ekadashi_parana_calculator.build_ekadashi_observance(tithi['index'], t_start_jd, t_end_jd, jd_sr, payload['Panchanga']['Sunset']['jd'], jd_nsr, tz, lat, lon)
+        ek_obs = self.ekadashi_parana_calculator.build_ekadashi_observance(
+            tithi['index'],
+            t_start_jd,
+            t_end_jd,
+            jd_sr,
+            payload['Panchanga']['Sunset']['jd'],
+            jd_nsr,
+            tz,
+            lat,
+            lon,
+            self.sun_service._to_julian_day(previous_sunrise.replace(microsecond=0)),
+            hindu_m['Month_Amanta_En'],
+            tithi['paksha'],
+        )
         payload['Dharma_Sindhu'] = {
             key: value for key, value in {
                 'Punya_Kaal': sankranti_info['punya_kaal'] if sankranti_info else None,
@@ -348,9 +364,12 @@ class PanchangService:
         )
         payload['Varjyam'] = self._build_period_payload(varjyam_windows)
         payload['Amrita_Kaal'] = self._build_period_payload(amrita_windows)
+        payload['Nakshatra_Tyajya'] = self._build_nakshatra_tyajya_payload(payload['Varjyam'])
         payload['Pradosha_Kaal'] = self._calculate_pradosha_kaal(ss, nsr, payload['Panchanga']['Sunset']['jd'], jd_nsr, tz)
         payload['Lagna'] = self.muhurta.calculate_lagna(calculation_at, self.astronomy.get_ayanamsa(jd_at), lat, lon)
+        sunrise_lagna = self.muhurta.calculate_lagna(rel_sr, self.astronomy.get_ayanamsa(jd_sr), lat, lon)
         payload['Lagna_Full_Day'] = self.muhurta.calculate_lagna_table(rel_sr, ss, nsr, self.astronomy.get_ayanamsa(jd_at), lat, lon)
+        kala_engine = KalaNirnayaEngine(lat, lon)
         asc_lagna_num = int(payload['Lagna']['sign_index']) + 1
         panchaka_at_sunrise = {
             **self.panchanga.calculate_panchaka_rahita(tithi['index'], v_idx + 1, n_idx + 1, asc_lagna_num),
@@ -372,6 +391,94 @@ class PanchangService:
             'calculated_for': 'input_now',
             'input_now_iso': format_date_time(calculation_at),
             'at_sunrise': panchaka_at_sunrise,
+        }
+        payload['Vara_Tithi_Doshas'] = ElectionalEvaluator.calculate_vara_tithi_doshas(int(v_idx), int(curr_tithi['index']))
+        payload['Nitya_Yoga_Observations'] = ElectionalEvaluator.calculate_nitya_yoga_observations(int(curr_yoga['index']), str(curr_yoga['name']))
+        payload['Day_Night_Measures'] = self._build_day_night_measures(rel_sr, ss, nsr)
+        payload['Yatra_Screening'] = {
+            'current_at_input_now': {
+                **self.shoola_calculator.calculate_yatra_screening(
+                    int(curr_tithi['index']),
+                    int(v_idx),
+                    int(curr_p['Moon'] // (360.0 / 27.0)),
+                    int(payload['Lagna']['sign_index']),
+                ),
+                'calculated_for': 'input_now',
+                'input_now_iso': format_date_time(calculation_at),
+            },
+            'at_sunrise': {
+                **self.shoola_calculator.calculate_yatra_screening(
+                    int(tithi['index']),
+                    int(v_idx),
+                    int(n_idx),
+                    int(sunrise_lagna['sign_index']),
+                ),
+                'calculated_for': 'sunrise',
+                'sunrise_iso': format_date_time(rel_sr),
+            },
+        }
+        current_tithi_analysis = self._build_tithi_observance_analysis(
+            kala_engine,
+            int(curr_tithi['index']),
+            curr_tithi_start_jd,
+            curr_tithi_end_jd,
+            jd_sr,
+            jd_nsr,
+            curr_tithi_start_jd,
+            tz,
+        )
+        current_tithi_analysis['calculated_for'] = 'input_now'
+        current_tithi_analysis['input_now_iso'] = format_date_time(calculation_at)
+        sunrise_tithi_analysis = self._build_tithi_observance_analysis(
+            kala_engine,
+            int(tithi['index']),
+            t_start_jd,
+            t_end_jd,
+            jd_sr,
+            jd_nsr,
+            t_start_jd,
+            tz,
+        )
+        sunrise_tithi_analysis['calculated_for'] = 'sunrise'
+        sunrise_tithi_analysis['sunrise_iso'] = format_date_time(rel_sr)
+        payload['Tithi_Observance_Analysis'] = {
+            'rule_system': 'smarta_udaya_tithi_structural_analysis',
+            'is_festival_specific_engine': False,
+            'festival_specific_override_required': True,
+            'current_at_input_now': current_tithi_analysis,
+            'at_sunrise': sunrise_tithi_analysis,
+        }
+        payload['Dharma_Sindhu']['Tithi_Observance_Analysis'] = payload['Tithi_Observance_Analysis']
+        payload['Vrata_Parana'] = {
+            'rule_system': 'supported_non_ekadashi_vrata_parana_profiles',
+            'is_complete_system': False,
+            'supported_families': self._supported_vrata_parana_families(),
+            'current_at_input_now': self._build_vrata_parana_profile(
+                int(curr_tithi['index']),
+                str(curr_tithi.get('paksha') or ''),
+                curr_tithi_start_jd,
+                curr_tithi_end_jd,
+                jd_sr,
+                payload['Panchanga']['Sunset']['jd'],
+                jd_nsr,
+                self.sun_service._to_julian_day(moonrise) if moonrise else None,
+                payload['Pradosha_Kaal'],
+                payload['Nishita_Muhurta'],
+                tz,
+            ),
+            'at_sunrise': self._build_vrata_parana_profile(
+                int(tithi['index']),
+                str(tithi['paksha']),
+                t_start_jd,
+                t_end_jd,
+                jd_sr,
+                payload['Panchanga']['Sunset']['jd'],
+                jd_nsr,
+                self.sun_service._to_julian_day(moonrise) if moonrise else None,
+                payload['Pradosha_Kaal'],
+                payload['Nishita_Muhurta'],
+                tz,
+            ),
         }
         fivefold_by_key = {
             'pratah': payload['Daylight_Fivefold'][0],
@@ -798,7 +905,6 @@ class PanchangService:
         cal = {}
         for d in range(1, days + 1):
             dt = datetime.date(year, month, d)
-            print(f"  Processing day: {dt.isoformat()}")
             snap = self.get_festival_snapshot(dt, lat, lon, tz, elev, cal_type=cal_type)
             key = dt.isoformat()
             sankranti = None
@@ -836,6 +942,90 @@ class PanchangService:
             }
         return cal
 
+    def get_calendar_period_windows_range(
+        self,
+        from_year: int,
+        from_month: int,
+        to_year: int,
+        to_month: int,
+        lat: float,
+        lon: float,
+        tz: str,
+        fields: Optional[List[str]] = None,
+        elevation: float = 0.0,
+        cal_type: Optional[str] = None,
+    ) -> Dict[str, List[Dict[str, Any]]]:
+        del lat, lon, elevation, cal_type
+        import calendar as py_cal
+
+        start = pytz.timezone(tz).localize(datetime.datetime(from_year, from_month, 1, 0, 0, 0))
+        last_day = py_cal.monthrange(to_year, to_month)[1]
+        end_day = pytz.timezone(tz).localize(datetime.datetime(to_year, to_month, last_day, 0, 0, 0))
+        if end_day < start:
+            raise ValueError("Month range end must not precede start.")
+
+        end_exclusive = end_day + datetime.timedelta(days=1)
+        start_jd = self.sun_service._to_julian_day(start)
+        end_jd = self.sun_service._to_julian_day(end_exclusive)
+        requested = self._normalize_calendar_period_fields(fields or [])
+
+        amanta_windows = None
+        result: Dict[str, List[Dict[str, Any]]] = {}
+        for field in requested:
+            if field == "ayana":
+                windows = self._build_solar_longitude_period_windows(
+                    start_jd, end_jd, tz, [90.0, 270.0], self.panchanga.get_ayana
+                )
+            elif field == "ritu":
+                windows = self._build_solar_longitude_period_windows(
+                    start_jd, end_jd, tz, [30.0, 90.0, 150.0, 210.0, 270.0, 330.0], self.panchanga.get_ritu
+                )
+            elif field == "amanta_month":
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(start_jd, end_jd, tz, 0.0, "Month_Amanta")
+                windows = amanta_windows
+            elif field == "purnimanta_month":
+                windows = self._build_lunar_month_period_windows(start_jd, end_jd, tz, 180.0, "Month_Purnimanta")
+            elif field == "vikram_samvat":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(), end_day.date(), lambda current: self.panchanga.get_samvat(current.year, current.month)["Vikram_Samvat"], tz
+                )
+            elif field == "saka_samvat":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(), end_day.date(), lambda current: self.panchanga.get_samvat(current.year, current.month)["Saka_Samvat"], tz
+                )
+            elif field == "kali_samvat":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(),
+                    end_day.date(),
+                    lambda current: self.panchanga.get_kali_samvat(self.panchanga.get_samvat(current.year, current.month)["Vikram_Samvat"]),
+                    tz,
+                )
+            elif field == "samvatsara":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(),
+                    end_day.date(),
+                    lambda current: self.panchanga.get_samvatsara(self.panchanga.get_samvat(current.year, current.month)["Vikram_Samvat"]),
+                    tz,
+                )
+            elif field == "samvatsara_north":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(),
+                    end_day.date(),
+                    lambda current: self.panchanga.get_samvatsara_north(self.panchanga.get_samvat(current.year, current.month)["Vikram_Samvat"]),
+                    tz,
+                )
+            elif field == "gujarati_samvat":
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(start_jd, end_jd, tz, 0.0, "Month_Amanta")
+                windows = self._build_gujarati_samvat_windows(start_jd, end_jd, tz, amanta_windows)
+            else:
+                raise ValueError(f"Unknown calendar period field: {field}")
+
+            result[f"{field}_windows"] = self._public_calendar_period_windows(windows)
+
+        return result
+
     def _month_hindu_calendar_payload(self, calendar: Dict[str, Any]) -> Dict[str, Any]:
         keys = [
             'Month_Amanta',
@@ -849,6 +1039,274 @@ class PanchangService:
             'Calendar_Type',
         ]
         return {key: calendar.get(key) for key in keys}
+
+    def _normalize_calendar_period_fields(self, fields: List[str]) -> List[str]:
+        if not fields:
+            fields = [
+                "ayana",
+                "ritu",
+                "vikram_samvat",
+                "gujarati_samvat",
+                "saka_samvat",
+                "kali_samvat",
+                "samvatsara",
+                "samvatsara_north",
+                "amanta_month",
+                "purnimanta_month",
+            ]
+        normalized: List[str] = []
+        seen = set()
+        for field in fields:
+            key = str(field).strip().lower()
+            if key not in {
+                "ayana",
+                "ritu",
+                "vikram_samvat",
+                "gujarati_samvat",
+                "saka_samvat",
+                "kali_samvat",
+                "samvatsara",
+                "samvatsara_north",
+                "amanta_month",
+                "purnimanta_month",
+            }:
+                raise ValueError(f"Unknown calendar period field: {field}")
+            if key not in seen:
+                seen.add(key)
+                normalized.append(key)
+        return normalized
+
+    def _build_solar_longitude_period_windows(
+        self,
+        start_jd: float,
+        end_jd: float,
+        tz: str,
+        boundaries: List[float],
+        name_resolver: Callable[[float], str],
+    ) -> List[Dict[str, Any]]:
+        boundaries = sorted(boundaries)
+        sample_jd = start_jd + 1e-7
+        sun_lon = self.transit_engine.get_sun_longitude(sample_jd)
+        cursor = self.transit_engine.find_angle_crossing(
+            start_jd,
+            self._previous_solar_boundary(sun_lon, boundaries),
+            -1,
+            self.transit_engine.get_sun_longitude,
+        )
+        windows: List[Dict[str, Any]] = []
+        while cursor < end_jd - 1e-8:
+            sun_lon = self.transit_engine.get_sun_longitude(cursor + 1e-7)
+            target = self._next_solar_boundary(sun_lon, boundaries)
+            next_jd = self.transit_engine.find_angle_crossing(
+                cursor + 1e-5,
+                target,
+                1,
+                self.transit_engine.get_sun_longitude,
+            )
+            if next_jd > start_jd + 1e-8:
+                windows.append(self._period_window(name_resolver(sun_lon), cursor, next_jd, tz))
+            cursor = next_jd
+        return self._merge_adjacent_period_windows(windows)
+
+    def _next_solar_boundary(self, sun_lon: float, boundaries: List[float]) -> float:
+        for boundary in boundaries:
+            if boundary > sun_lon + 1e-8:
+                return boundary
+        return boundaries[0]
+
+    def _previous_solar_boundary(self, sun_lon: float, boundaries: List[float]) -> float:
+        for boundary in reversed(boundaries):
+            if boundary < sun_lon - 1e-8:
+                return boundary
+        return boundaries[-1]
+
+    def _build_lunar_month_period_windows(
+        self,
+        start_jd: float,
+        end_jd: float,
+        tz: str,
+        boundary_angle: float,
+        month_key: str,
+    ) -> List[Dict[str, Any]]:
+        period_start = self.transit_engine.find_angle_crossing(
+            start_jd,
+            boundary_angle,
+            -1,
+            self.transit_engine.get_moon_sun_angle,
+        )
+        windows: List[Dict[str, Any]] = []
+        while period_start < end_jd - 1e-8:
+            period_end = self.transit_engine.find_angle_crossing(
+                period_start + 1.0,
+                boundary_angle,
+                1,
+                self.transit_engine.get_moon_sun_angle,
+            )
+            if period_end <= start_jd:
+                period_start = period_end
+                continue
+            sample_jd = period_end - 1e-5 if month_key == "Month_Purnimanta" else (period_start + period_end) / 2.0
+            month = self.get_true_hindu_month(sample_jd)
+            windows.append(
+                {
+                    **self._period_window(str(month[month_key]), period_start, period_end, tz),
+                    "index": month["Amanta_Index"] if month_key == "Month_Amanta" else month["Purnimanta_Index"],
+                }
+            )
+            period_start = period_end
+        return windows
+
+    def _build_civil_calendar_value_windows(
+        self,
+        start_date: datetime.date,
+        end_day: datetime.date,
+        value_resolver: Callable[[datetime.date], Any],
+        tz: str,
+    ) -> List[Dict[str, Any]]:
+        window_start = start_date
+        active_value = value_resolver(window_start)
+        while True:
+            previous_date = window_start - datetime.timedelta(days=1)
+            if value_resolver(previous_date) != active_value:
+                break
+            window_start = previous_date
+        windows: List[Dict[str, Any]] = []
+        current = window_start
+        while True:
+            next_date = current + datetime.timedelta(days=1)
+            next_value = value_resolver(next_date)
+            if next_value == active_value:
+                current = next_date
+                continue
+            windows.append(self._civil_window(str(active_value), active_value, window_start, current, tz))
+            if current >= end_day:
+                break
+            window_start = next_date
+            current = next_date
+            active_value = next_value
+        return windows
+
+    def _build_gujarati_samvat_windows(
+        self,
+        start_jd: float,
+        end_jd: float,
+        tz: str,
+        amanta_windows: List[Dict[str, Any]],
+    ) -> List[Dict[str, Any]]:
+        windows = [self._gujarati_samvat_window_from_amanta_window(window, tz) for window in amanta_windows]
+        windows = self._merge_adjacent_period_windows(windows)
+        if not windows:
+            return []
+        while True:
+            first = windows[0]
+            previous_window = self._build_adjacent_amanta_month_window(float(first["start_jd"]), -1, tz)
+            previous_gujarati = self._gujarati_samvat_window_from_amanta_window(previous_window, tz)
+            if previous_gujarati["value"] != first["value"]:
+                break
+            first["start_jd"] = previous_gujarati["start_jd"]
+            first["start_iso"] = previous_gujarati["start_iso"]
+        while True:
+            last = windows[-1]
+            next_window = self._build_adjacent_amanta_month_window(float(last["end_jd"]), 1, tz)
+            next_gujarati = self._gujarati_samvat_window_from_amanta_window(next_window, tz)
+            if next_gujarati["value"] != last["value"]:
+                break
+            last["end_jd"] = next_gujarati["end_jd"]
+            last["end_iso"] = next_gujarati["end_iso"]
+        return windows
+
+    def _gujarati_samvat_window_from_amanta_window(self, window: Dict[str, Any], tz: str) -> Dict[str, Any]:
+        start = self._parse_display_datetime(str(window["start_iso"]), tz)
+        vikram = self.panchanga.get_samvat(start.year, start.month)["Vikram_Samvat"]
+        value = self.panchanga.get_gujarati_samvat(vikram, int(window["index"]))
+        return {
+            "name": str(value),
+            "value": value,
+            "start_jd": float(window["start_jd"]),
+            "end_jd": float(window["end_jd"]),
+            "start_iso": window["start_iso"],
+            "end_iso": window["end_iso"],
+        }
+
+    def _build_adjacent_amanta_month_window(self, boundary_jd: float, direction: int, tz: str) -> Dict[str, Any]:
+        if direction not in (-1, 1):
+            raise ValueError("Adjacent amanta month direction must be -1 or 1.")
+        if direction == -1:
+            start_jd = self.transit_engine.find_angle_crossing(
+                boundary_jd - 1.0,
+                0.0,
+                -1,
+                self.transit_engine.get_moon_sun_angle,
+            )
+            sample_jd = (start_jd + boundary_jd) / 2.0
+            month = self.get_true_hindu_month(sample_jd)
+            return {
+                **self._period_window(str(month["Month_Amanta"]), start_jd, boundary_jd, tz),
+                "index": month["Amanta_Index"],
+            }
+        end_jd = self.transit_engine.find_angle_crossing(
+            boundary_jd + 1.0,
+            0.0,
+            1,
+            self.transit_engine.get_moon_sun_angle,
+        )
+        sample_jd = (boundary_jd + end_jd) / 2.0
+        month = self.get_true_hindu_month(sample_jd)
+        return {
+            **self._period_window(str(month["Month_Amanta"]), boundary_jd, end_jd, tz),
+            "index": month["Amanta_Index"],
+        }
+
+    def _period_window(self, name: str, start_jd: float, end_jd: float, tz: str) -> Dict[str, Any]:
+        return {
+            "name": name,
+            "value": name,
+            "start_jd": start_jd,
+            "end_jd": end_jd,
+            "start_iso": format_date_time(self.sun_service._jd_to_datetime(start_jd, tz)),
+            "end_iso": format_date_time(self.sun_service._jd_to_datetime(end_jd, tz)),
+        }
+
+    def _civil_window(
+        self,
+        name: str,
+        value: Any,
+        start: datetime.date,
+        end: datetime.date,
+        tz: str,
+    ) -> Dict[str, Any]:
+        tzinfo = pytz.timezone(tz)
+        return {
+            "name": name,
+            "value": value,
+            "start_date": start.isoformat(),
+            "end_date": end.isoformat(),
+            "start_iso": format_date_time(tzinfo.localize(datetime.datetime.combine(start, datetime.time.min))),
+            "end_iso": format_date_time(tzinfo.localize(datetime.datetime.combine(end, datetime.time.max.replace(microsecond=0)))),
+        }
+
+    def _public_calendar_period_windows(self, windows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        public: List[Dict[str, Any]] = []
+        for window in windows:
+            item = {
+                "name": str(window["name"]),
+                "start_iso": str(window["start_iso"]),
+                "end_iso": str(window["end_iso"]),
+            }
+            if "index" in window:
+                item["index"] = int(window["index"])
+            public.append(item)
+        return public
+
+    def _merge_adjacent_period_windows(self, windows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        merged: List[Dict[str, Any]] = []
+        for window in windows:
+            if merged and merged[-1].get("value") == window.get("value"):
+                merged[-1]["end_jd"] = window.get("end_jd", merged[-1].get("end_jd"))
+                merged[-1]["end_iso"] = window["end_iso"]
+                continue
+            merged.append(dict(window))
+        return merged
 
     def get_true_hindu_month(self, jd: float) -> Dict[str, Any]:
         s_am = self.transit_engine.find_angle_crossing(jd, 0.0, -1, self.transit_engine.get_moon_sun_angle)
@@ -1134,7 +1592,7 @@ class PanchangService:
             'description': (
                 'Bhadra (Vishti Karana) is not active at the evaluation time.'
                 if active is None else
-                ('Bhadra (Vishti Karana) is active and blocks the muhurta.' if has_dosha else 'Bhadra Puchha is active; generally acceptable with caution.')
+                ('Bhadra is active in a blocked portion now.' if has_dosha else 'Only Bhadra Puchha is active now; this portion is relatively safe.')
             ),
         }
 
@@ -1256,7 +1714,7 @@ class PanchangService:
         base_end = self.sun_service._jd_to_datetime(pradosha_end_jd, tz)
         effective_start = self.sun_service._jd_to_datetime(effective_start_jd, tz)
         effective_end = self.sun_service._jd_to_datetime(effective_end_jd, tz)
-        sunset_display_iso = sunset.strftime('%I/%d/%Y %I:%M:%S %p')
+        sunset_display_iso = format_date_time(sunset)
 
         return {
             'pradosha_start': format_time(effective_start),
@@ -1372,6 +1830,242 @@ class PanchangService:
                 break
         return sorted(windows, key=lambda item: item['window_start_jd'])
 
+    def _build_day_night_measures(
+        self,
+        sunrise: datetime.datetime,
+        sunset: datetime.datetime,
+        next_sunrise: datetime.datetime,
+    ) -> Dict[str, Any]:
+        day_seconds = int(sunset.timestamp()) - int(sunrise.timestamp())
+        night_seconds = int(next_sunrise.timestamp()) - int(sunset.timestamp())
+        return {
+            "dinamana": self._build_traditional_duration_payload(day_seconds),
+            "ratrimana": self._build_traditional_duration_payload(night_seconds),
+        }
+
+    def _build_tithi_observance_analysis(
+        self,
+        kala_engine: KalaNirnayaEngine,
+        tithi_number: int,
+        tithi_start_jd: float,
+        tithi_end_jd: float,
+        sunrise_jd: float,
+        next_sunrise_jd: float,
+        prev_tithi_end_jd: float,
+        tz: str,
+    ) -> Dict[str, Any]:
+        analysis = kala_engine.generate_kala_nirnaya_report(
+            tithi_number,
+            tithi_start_jd,
+            tithi_end_jd,
+            prev_tithi_end_jd,
+            sunrise_jd,
+            sunrise_jd,
+            next_sunrise_jd,
+        )["viddha_tithi_analysis"]
+        phase_tithi_number = ((tithi_number - 1) % 15) + 1
+        phase_tithi_name = self._phase_tithi_display_name(phase_tithi_number)
+        tithi_at_sunrise_today = tithi_start_jd <= sunrise_jd < tithi_end_jd
+        tithi_at_sunrise_tomorrow = tithi_start_jd <= next_sunrise_jd < tithi_end_jd
+        previous_tithi_pierces_today_sunrise = prev_tithi_end_jd > sunrise_jd
+        return {
+            "tithi_number": tithi_number,
+            "tithi_name": phase_tithi_name,
+            "tithi_start_jd": tithi_start_jd,
+            "tithi_end_jd": tithi_end_jd,
+            "status": analysis.get("status"),
+            "observance_day_jd": float(analysis["observance_jd"]),
+            "analysis_scope": "structural_sunrise_tithi_state",
+            "festival_specific_override_required": True,
+            "status_label": analysis.get("status"),
+            "phase_tithi_number": phase_tithi_number,
+            "phase_tithi_name": phase_tithi_name,
+            "full_tithi_name": Tithi(tithi_number).get_name(),
+            "tithi_start_iso": format_date_time(self.sun_service._jd_to_datetime(tithi_start_jd, tz)),
+            "tithi_end_iso": format_date_time(self.sun_service._jd_to_datetime(tithi_end_jd, tz)),
+            "previous_tithi_end_jd": prev_tithi_end_jd,
+            "previous_tithi_end_iso": format_date_time(self.sun_service._jd_to_datetime(prev_tithi_end_jd, tz)),
+            "observance_day_iso": format_date_time(self.sun_service._jd_to_datetime(float(analysis["observance_jd"]), tz)),
+            "tithi_at_sunrise_today": tithi_at_sunrise_today,
+            "tithi_at_sunrise_tomorrow": tithi_at_sunrise_tomorrow,
+            "previous_tithi_pierces_today_sunrise": previous_tithi_pierces_today_sunrise,
+            "is_tithi_vriddhi": tithi_at_sunrise_today and tithi_at_sunrise_tomorrow,
+            "is_tithi_kshaya": (not tithi_at_sunrise_today) and (not tithi_at_sunrise_tomorrow),
+        }
+
+    def _build_nakshatra_tyajya_payload(self, varjyam: Dict[str, Any]) -> Dict[str, Any]:
+        return {
+            **varjyam,
+            "rule_system": "nakshatra_thyajyam_equals_varjyam",
+            "is_equivalent_to_varjyam": True,
+            "source": "Varjyam (Tyajyam) window from Panchang day calculation",
+        }
+
+    def _supported_vrata_parana_families(self) -> List[Dict[str, Any]]:
+        return [
+            {
+                "family_key": "sankashti_chaturthi",
+                "family_name": "Sankashti Chaturthi",
+                "phase_tithi_number": 4,
+                "paksha": "Krishna",
+                "paksha_label": Paksha.Krishna.get_name(),
+                "observance_rule": "moonrise_with_krishna_chaturthi",
+                "parana_policy": "break_after_moonrise",
+            },
+            {
+                "family_key": "pradosha_vrata",
+                "family_name": "Pradosh Vrat",
+                "phase_tithi_number": 13,
+                "paksha": "Any",
+                "paksha_label": "Any",
+                "observance_rule": "trayodashi_during_pradosha",
+                "parana_policy": "break_after_pradosha_puja",
+            },
+            {
+                "family_key": "masik_shivaratri",
+                "family_name": "Masik Shivaratri",
+                "phase_tithi_number": 14,
+                "paksha": "Krishna",
+                "paksha_label": Paksha.Krishna.get_name(),
+                "observance_rule": "krishna_chaturdashi_during_nishita",
+                "parana_policy": "break_after_next_sunrise_before_tithi_end",
+            },
+            {
+                "family_key": "skanda_shashthi",
+                "family_name": "Skanda Sashti",
+                "phase_tithi_number": 6,
+                "paksha": "Shukla",
+                "paksha_label": Paksha.Shukla.get_name(),
+                "observance_rule": "shashthi_at_sunrise_or_panchami_shashthi_conjugation_before_sunset",
+                "parana_policy": "break_after_sunset_puja",
+            },
+        ]
+
+    def _build_vrata_parana_profile(
+        self,
+        tithi_number: int,
+        paksha: str,
+        tithi_start_jd: float,
+        tithi_end_jd: float,
+        sunrise_jd: float,
+        sunset_jd: float,
+        next_sunrise_jd: float,
+        moonrise_jd: Optional[float],
+        pradosha_kaal: Dict[str, Any],
+        nishita_muhurta: Dict[str, Any],
+        tz: str,
+    ) -> Optional[Dict[str, Any]]:
+        phase_tithi_number = ((tithi_number - 1) % 15) + 1
+        effective_paksha = paksha or "Any"
+        pradosha_start_jd = self._to_julian_day_from_iso(pradosha_kaal.get("pradosha_start_iso"), tz) if pradosha_kaal.get("pradosha_start_iso") else None
+        pradosha_end_jd = self._to_julian_day_from_iso(pradosha_kaal.get("pradosha_end_iso"), tz) if pradosha_kaal.get("pradosha_end_iso") else None
+        nishita_start_jd = self._to_julian_day_from_iso(nishita_muhurta.get("nishita_start_iso"), tz) if nishita_muhurta.get("nishita_start_iso") else None
+        nishita_end_jd = self._to_julian_day_from_iso(nishita_muhurta.get("nishita_end_iso"), tz) if nishita_muhurta.get("nishita_end_iso") else None
+
+        for family in self._supported_vrata_parana_families():
+            if family["phase_tithi_number"] != phase_tithi_number:
+                continue
+            if family["paksha"] != "Any" and family["paksha"] != effective_paksha:
+                continue
+            profile = {
+                **family,
+                "tithi_name": Tithi(tithi_number).get_name(),
+                "tithi_start_iso": format_date_time(self.sun_service._jd_to_datetime(tithi_start_jd, tz)),
+                "tithi_end_iso": format_date_time(self.sun_service._jd_to_datetime(tithi_end_jd, tz)),
+                "sunrise_iso": format_date_time(self.sun_service._jd_to_datetime(sunrise_jd, tz)),
+                "sunset_iso": format_date_time(self.sun_service._jd_to_datetime(sunset_jd, tz)),
+                "next_sunrise_iso": format_date_time(self.sun_service._jd_to_datetime(next_sunrise_jd, tz)),
+            }
+            if family["family_key"] == "sankashti_chaturthi":
+                if moonrise_jd is None or not (tithi_start_jd <= moonrise_jd < tithi_end_jd):
+                    continue
+                profile["observance_checkpoint_iso"] = format_date_time(self.sun_service._jd_to_datetime(moonrise_jd, tz))
+                profile["parana_after_jd"] = moonrise_jd
+                profile["parana_after_iso"] = format_date_time(self.sun_service._jd_to_datetime(moonrise_jd, tz))
+                profile["parana_basis"] = "moonrise"
+                profile["parana_basis_label"] = "moonrise"
+                return profile
+            if family["family_key"] == "pradosha_vrata":
+                if pradosha_start_jd is None or pradosha_end_jd is None:
+                    continue
+                overlap_start_jd = max(tithi_start_jd, pradosha_start_jd)
+                overlap_end_jd = min(tithi_end_jd, pradosha_end_jd)
+                if overlap_end_jd <= overlap_start_jd:
+                    continue
+                profile["observance_window"] = {
+                    "start_iso": format_date_time(self.sun_service._jd_to_datetime(overlap_start_jd, tz)),
+                    "end_iso": format_date_time(self.sun_service._jd_to_datetime(overlap_end_jd, tz)),
+                }
+                profile["parana_after_jd"] = overlap_end_jd
+                profile["parana_after_iso"] = format_date_time(self.sun_service._jd_to_datetime(overlap_end_jd, tz))
+                profile["parana_basis"] = "pradosha_end"
+                profile["parana_basis_label"] = "pradosha_end"
+                return profile
+            if family["family_key"] == "masik_shivaratri":
+                if nishita_start_jd is None or nishita_end_jd is None:
+                    continue
+                overlap_start_jd = max(tithi_start_jd, nishita_start_jd)
+                overlap_end_jd = min(tithi_end_jd, nishita_end_jd)
+                if overlap_end_jd <= overlap_start_jd:
+                    continue
+                profile["observance_window"] = {
+                    "start_iso": format_date_time(self.sun_service._jd_to_datetime(overlap_start_jd, tz)),
+                    "end_iso": format_date_time(self.sun_service._jd_to_datetime(overlap_end_jd, tz)),
+                }
+                profile["parana_after_jd"] = next_sunrise_jd
+                profile["parana_after_iso"] = format_date_time(self.sun_service._jd_to_datetime(next_sunrise_jd, tz))
+                profile["parana_window_end_jd"] = tithi_end_jd if tithi_end_jd > next_sunrise_jd else None
+                profile["parana_window_end_iso"] = format_date_time(self.sun_service._jd_to_datetime(tithi_end_jd, tz)) if tithi_end_jd > next_sunrise_jd else None
+                profile["parana_basis"] = "next_sunrise_before_tithi_end"
+                profile["parana_basis_label"] = "next_sunrise_before_tithi_end"
+                return profile
+            if family["family_key"] == "skanda_shashthi":
+                tithi_at_sunrise = tithi_start_jd <= sunrise_jd < tithi_end_jd
+                tithi_begins_before_sunset = tithi_start_jd > sunrise_jd and tithi_start_jd < sunset_jd
+                if not tithi_at_sunrise and not tithi_begins_before_sunset:
+                    continue
+                checkpoint_jd = sunrise_jd if tithi_at_sunrise else tithi_start_jd
+                profile["observance_checkpoint_iso"] = format_date_time(self.sun_service._jd_to_datetime(checkpoint_jd, tz))
+                profile["parana_after_jd"] = sunset_jd
+                profile["parana_after_iso"] = format_date_time(self.sun_service._jd_to_datetime(sunset_jd, tz))
+                profile["parana_basis"] = "sunset_after_shashthi_observance"
+                profile["parana_basis_label"] = "sunset"
+                return profile
+        return None
+
+    def _build_traditional_duration_payload(self, seconds: float) -> Dict[str, Any]:
+        minutes = seconds / 60.0
+        ghati = int(minutes // KalaNirnayaEngine.GHATI_IN_MINUTES)
+        remaining_minutes = minutes - (ghati * KalaNirnayaEngine.GHATI_IN_MINUTES)
+        pala = remaining_minutes * (60.0 / KalaNirnayaEngine.PALA_IN_SECONDS)
+        return {
+            "seconds": int(seconds),
+            "minutes": minutes,
+            "hours": seconds / 3600.0,
+            "ghati": ghati,
+            "pala": pala,
+        }
+
+    def _phase_tithi_display_name(self, phase_tithi_number: int) -> str:
+        names = {
+            1: "First Lunar Day",
+            2: "Second Lunar Day",
+            3: "Third Lunar Day",
+            4: "Fourth Lunar Day",
+            5: "Fifth Lunar Day",
+            6: "Sixth Lunar Day",
+            7: "Seventh Lunar Day",
+            8: "Eighth Lunar Day",
+            9: "Ninth Lunar Day",
+            10: "Tenth Lunar Day",
+            11: "Eleventh Lunar Day",
+            12: "Twelfth Lunar Day",
+            13: "Thirteenth Lunar Day",
+            14: "Fourteenth Lunar Day",
+            15: "Purnima/Amavasya",
+        }
+        return names[phase_tithi_number]
+
     def _build_period_payload(self, windows: List[Dict[str, Any]]) -> Dict[str, Any]:
         if not windows:
             return {'is_available': False, 'window_count': 0, 'windows': []}
@@ -1450,6 +2144,11 @@ class PanchangService:
             pk = calculate_punya_kaal(['Mesha', 'Vrishabha', 'Mithuna', 'Karka', 'Simha', 'Kanya', 'Tula', 'Vrischika', 'Dhanu', 'Makara', 'Kumbha', 'Meena'][s2], s_jd, sr_jd, ss_jd)
             return {'rashi': s2, 'punya_kaal': pk}
         return None
+
+    def _to_julian_day_from_iso(self, value: str, tz: str) -> float:
+        dt = datetime.datetime.strptime(value, "%d/%m/%Y %I:%M:%S %p")
+        localized = pytz.timezone(tz).localize(dt)
+        return self.sun_service._to_julian_day(localized)
 
     def _moonset_day_relation(self, date, moonset):
         if moonset is None:

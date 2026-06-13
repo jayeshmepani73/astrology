@@ -1,4 +1,7 @@
+from pathlib import Path
 import math
+
+ROOT = Path(__file__).resolve().parents[3]
 
 # We need to load kb_nakshatras.py and nakshatras.py
 # kb_nakshatras.py depends on 'math'
@@ -6,7 +9,7 @@ import math
 
 def load_kb_nakshatras():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/researchs/chatgpt/kb_nakshatras.py"
+        ROOT / "astrology" / "knowledge" / "researchs" / "chatgpt" / "kb_nakshatras.py"
     ) as f:
         content = f.read()
         g_vars = {"math": math}
@@ -16,7 +19,7 @@ def load_kb_nakshatras():
 
 def load_existing_nakshatras():
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/nakshatras.py"
+        ROOT / "astrology" / "knowledge" / "nakshatras.py"
     ) as f:
         content = f.read()
         g_vars = {}
@@ -59,6 +62,6 @@ if __name__ == "__main__":
     output += "}\n"
 
     with open(
-        "/home/shreesoftech/projects/astrology/astrology/knowledge/nakshatras.py", "w"
+        ROOT / "astrology" / "knowledge" / "nakshatras.py", "w"
     ) as f:
         f.write(output)

@@ -35,7 +35,7 @@ class HoraCalculator:
             'hora_number': base_off + hora_idx + 1,
             'is_day_hora': is_day,
             'ruler': current_hora.get_name(),
-            'hora_duration_seconds': hora_dur,
+            'hora_duration_seconds': int(round(hora_dur)) if abs(hora_dur - round(hora_dur)) < 1e-9 else hora_dur,
             'hora_duration_minutes': format_duration(hora_dur / 60.0),
         }
 
@@ -67,5 +67,5 @@ class HoraCalculator:
             'end': format_time(end),
             'start_iso': format_date_time(start),
             'end_iso': format_date_time(end),
-            'duration_seconds': duration,
+            'duration_seconds': int(round(duration)) if abs(duration - round(duration)) < 1e-9 else duration,
         }

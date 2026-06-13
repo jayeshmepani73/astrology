@@ -1,8 +1,11 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def expand_garga_yogas_phase2():
-    filepath = "/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json"
+    filepath = ROOT / "tests" / "data" / "yogas_merged_comprehensive.json"
 
     with open(filepath) as f:
         data = json.load(f)

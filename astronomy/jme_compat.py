@@ -61,7 +61,7 @@ SATURN = ffi.JME_BODY_SATURN_BARYCENTER
 MEAN_NODE = ffi.JME_BODY_MEAN_NODE
 TRUE_NODE = ffi.JME_BODY_TRUE_NODE
 
-FLG_JME = ffi.JME_CALC_NONE
+FLG_JME = ffi.JME_CALC_HIGH_PRECISION
 FLG_SIDEREAL = ffi.JME_CALC_SIDEREAL
 FLG_SPEED = ffi.JME_CALC_SPEED
 FLG_TRUE_POSITION = ffi.JME_CALC_TRUE_POSITION
@@ -226,6 +226,35 @@ def revjul(jd: float, gregflag: int = GREG_CAL) -> tuple[int, int, int, float]:
         byref(hour),
     )
     return year.value, month.value, day.value, hour.value
+
+
+def jd_to_utc(
+    jd: float, gregflag: int = GREG_CAL
+) -> tuple[int, int, int, int, int, float]:
+    year = c_int()
+    month = c_int()
+    day = c_int()
+    hour = c_int()
+    minute = c_int()
+    second = c_double()
+    _jme.jme_jd_to_utc(
+        float(jd),
+        gregflag,
+        byref(year),
+        byref(month),
+        byref(day),
+        byref(hour),
+        byref(minute),
+        byref(second),
+    )
+    return (
+        year.value,
+        month.value,
+        day.value,
+        hour.value,
+        minute.value,
+        float(second.value),
+    )
 
 
 def set_ephe_path(path: str | bytes) -> None:

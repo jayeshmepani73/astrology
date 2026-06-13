@@ -308,6 +308,51 @@ class OutputGeneratorService:
             'calendar': cal
         }
 
+    def generate_calendar_period_windows_range(
+        self,
+        from_year: int,
+        from_month: int,
+        to_year: int,
+        to_month: int,
+        lat: float,
+        lon: float,
+        tz: str,
+        fields: Optional[List[str]] = None,
+        elevation: float = 0.0,
+        calendar_type: Optional[str] = None,
+    ) -> Dict[str, Any]:
+        calendar_type = self._calendar_type(calendar_type)
+        windows = self.panchang_service.get_calendar_period_windows_range(
+            from_year,
+            from_month,
+            to_year,
+            to_month,
+            lat,
+            lon,
+            tz,
+            fields or [],
+            elevation,
+            calendar_type,
+        )
+        return {
+            "meta": {
+                "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+                "type": "calendar_period_windows",
+                "from_year": from_year,
+                "from_month": from_month,
+                "to_year": to_year,
+                "to_month": to_month,
+                "calendar_type": calendar_type.lower(),
+                "location": {
+                    "latitude": lat,
+                    "longitude": lon,
+                    "timezone": tz,
+                    "elevation": int(elevation) if elevation == int(elevation) else elevation,
+                },
+            },
+            "periods": windows,
+        }
+
     def generate_all(
         self, festival_year: int, eclipse_start_year: int, eclipse_end_year: int,
         lat: float, lon: float, tz: str, elevation: float = 0.0, calendar_type: Optional[str] = None

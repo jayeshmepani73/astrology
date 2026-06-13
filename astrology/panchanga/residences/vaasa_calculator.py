@@ -94,14 +94,14 @@ class VaasaCalculator:
             'valid_until_jd': tithi_end_jd,
             'method_1': {
                 'index': m1_idx,
-                'state': self.SHIVA_VAASA_LABELS[m1_idx],
+                'state': 'Mounted on the Bull (Nandi)' if m1_idx == 6 else self.SHIVA_VAASA_LABELS[m1_idx],
                 'state_key': self.SHIVA_VAASA_LABELS[m1_idx],
                 'effect': self.SHIVA_VAASA_EFFECTS[m1_idx],
                 'effect_key': self.SHIVA_VAASA_EFFECTS[m1_idx],
             },
             'method_2': {
                 'index': m2_idx,
-                'state': self.SHIVA_VAASA_LABELS[m2_idx],
+                'state': 'Mounted on the Bull (Nandi)' if m2_idx == 6 else self.SHIVA_VAASA_LABELS[m2_idx],
                 'state_key': self.SHIVA_VAASA_LABELS[m2_idx],
                 'effect': self.SHIVA_VAASA_EFFECTS[m2_idx],
                 'effect_key': self.SHIVA_VAASA_EFFECTS[m2_idx],

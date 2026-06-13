@@ -512,10 +512,14 @@ class FestivalRuleEngine:
 
         if type_str == 'arunodaya':
             return {'start_jd': sunrise - (4.0 * ghati), 'end_jd': sunrise}
+        if type_str == 'pratah_kal':
+            return {'start_jd': sunrise, 'end_jd': sunrise + (dayDuration / 5.0)}
         if type_str == 'sangava':
             return {'start_jd': sunrise + (dayDuration / 5.0), 'end_jd': sunrise + (dayDuration * 2.0 / 5.0)}
         if type_str == 'madhyahna':
             return {'start_jd': sunrise + (dayDuration * 2.0 / 5.0), 'end_jd': sunrise + (dayDuration * 3.0 / 5.0)}
+        if type_str == 'abhijit':
+            return {'start_jd': sunrise + (dayDuration * 7.0 / 15.0), 'end_jd': sunrise + (dayDuration * 8.0 / 15.0)}
         if type_str == 'aparahna':
             return {'start_jd': sunrise + (dayDuration * 3.0 / 5.0), 'end_jd': sunrise + (dayDuration * 4.0 / 5.0)}
         if type_str == 'vijaya_kaal':
@@ -561,6 +565,8 @@ class FestivalRuleEngine:
             return self.resolveGovatsaTruthTable(candidates)
         if bool(rule.get('mahashivaratri_truth_table', False)):
             return self.resolveMahashivaratriTruthTable(candidates)
+        if bool(rule.get('ashtami_viddha_rejection', False)):
+            return self.resolveRamNavamiTruthTable(candidates, today, targetInterval)
         return None
 
     def usesExclusiveTruthTable(self, rule: Dict[str, Any]) -> bool:
@@ -569,6 +575,7 @@ class FestivalRuleEngine:
             'vijayadashami_truth_table',
             'govatsa_truth_table',
             'mahashivaratri_truth_table',
+            'ashtami_viddha_rejection',
         ))
 
     def resolveHolikaLunarEclipseException(self, candidates: List[Dict[str, Any]], today: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -636,27 +643,40 @@ class FestivalRuleEngine:
 
     def resolveMahashivaratriTruthTable(self, candidates: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
         day1, day2 = candidates[0], candidates[1]
+        day1Full = day1['target_window_coverage_ratio'] >= 0.999
+        day2Full = day2['target_window_coverage_ratio'] >= 0.999
+        if day1Full and not day2Full:
+            return self.markSpecialWinner(day1, 'mahashivaratri_day1_full_over_day2_partial')
+        if not day1Full and day2Full:
+            return self.markSpecialWinner(day2, 'mahashivaratri_day2_full_over_day1_partial')
+        if day1Full:
+            return self.markSpecialWinner(day2, 'mahashivaratri_both_full_nishitha_choose_day2')
+        if day1['target_window_overlap_seconds'] > day2['target_window_overlap_seconds'] and day1['target_window_overlap_seconds'] > 0:
+            return self.markSpecialWinner(day1, 'mahashivaratri_day1_longer_overlap')
+        if day2['target_window_overlap_seconds'] > day1['target_window_overlap_seconds'] and day2['target_window_overlap_seconds'] > 0:
+            return self.markSpecialWinner(day2, 'mahashivaratri_day2_longer_overlap')
         if day1['target_at_karmakala'] and not day2['target_at_karmakala']:
             return self.markSpecialWinner(day1, 'mahashivaratri_nishitha_only_day1')
         if not day1['target_at_karmakala'] and day2['target_at_karmakala']:
             return self.markSpecialWinner(day2, 'mahashivaratri_nishitha_only_day2')
-        day1Full = day1['target_window_coverage_ratio'] >= 0.999
-        day2Full = day2['target_window_coverage_ratio'] >= 0.999
-        day1Partial = day1['target_window_coverage_ratio'] >= 0.5
-        day2Partial = day2['target_window_coverage_ratio'] >= 0.5
-        day1Ekadesha = day1['target_window_overlap_seconds'] > 0.0
-        day2Ekadesha = day2['target_window_overlap_seconds'] > 0.0
-        if day1Full and day2Full:
-            return self.markSpecialWinner(day2, 'mahashivaratri_both_full_nishitha_choose_day2')
-        if day1Full and day2Ekadesha:
-            return self.markSpecialWinner(day1, 'mahashivaratri_day1_full_over_day2_ekadesha')
-        if day1Ekadesha and day2Full:
-            return self.markSpecialWinner(day2, 'mahashivaratri_day2_full_over_day1_ekadesha')
-        if day2Ekadesha:
-            return self.markSpecialWinner(day2, 'mahashivaratri_day2_more_than_one_yama_or_ekadesha')
-        if day1Partial and day2Partial:
-            return self.markSpecialWinner(day2, 'mahashivaratri_both_partial_choose_day2')
         return None
+
+    def resolveRamNavamiTruthTable(
+        self, candidates: List[Dict[str, Any]], today: Dict[str, Any], targetInterval: Dict[str, Any]
+    ) -> Dict[str, Any]:
+        day1, day2 = candidates[0], candidates[1]
+        day1Vyapti = day1['target_window_overlap_seconds'] > 0
+        day2Vyapti = day2['target_window_overlap_seconds'] > 0
+
+        if day1Vyapti and day2Vyapti:
+            if self.previousTithiActiveAtPoint(today, targetInterval, 'sunrise'):
+                return self.markSpecialWinner(day2, 'ram_navami_vriddhi_ashtami_viddha_reject_day1')
+            return self.markSpecialWinner(day1, 'ram_navami_vriddhi_choose_day1')
+
+        if not day1Vyapti and not day2Vyapti:
+            return self.markSpecialWinner(day1, 'ram_navami_kshaya_choose_combined_day')
+
+        return self.markSpecialWinner(day1, 'ram_navami_shuddha_day1') if day1Vyapti else self.markSpecialWinner(day2, 'ram_navami_shuddha_day2')
 
     def markSpecialWinner(self, candidate: Dict[str, Any], reason: str) -> Dict[str, Any]:
         winner = dict(candidate)
@@ -846,7 +866,7 @@ class FestivalRuleEngine:
             'aparahna': 'afternoon',
             'pradosha': 'pradosha',
             'nishitha': 'nishitha',
-            'sunset': 'Sunset',
+            'sunset': 'sunset',
             'vijaya_kaal': 'Vijaya Kaal',
         }.get(str(karmakalaType), str(karmakalaType))
 

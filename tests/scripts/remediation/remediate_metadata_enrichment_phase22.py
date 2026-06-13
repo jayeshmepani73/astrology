@@ -1,9 +1,12 @@
+from pathlib import Path
 import datetime
+
+ROOT = Path(__file__).resolve().parents[3]
 import json
 
 
 def remediate_metadata_enrichment_phase22():
-    filepath = "/home/shreesoftech/projects/astrology/tests/data/yogas_merged_comprehensive.json"
+    filepath = ROOT / "tests" / "data" / "yogas_merged_comprehensive.json"
 
     with open(filepath) as f:
         data = json.load(f)

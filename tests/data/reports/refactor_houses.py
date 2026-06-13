@@ -1,8 +1,11 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import os
 
-TEMP_DIR = "/home/shreesoftech/projects/astrology/astrology/knowledge/temp_houses"
-TARGET_FILE = "/home/shreesoftech/projects/astrology/astrology/knowledge/houses.py"
+TEMP_DIR = ROOT / "astrology" / "knowledge" / "temp_houses"
+TARGET_FILE = ROOT / "astrology" / "knowledge" / "houses.py"
 
 HEADER = """\"\"\"
 Astrological Knowledge Base - Houses (Bhavas)

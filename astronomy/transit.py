@@ -1,6 +1,7 @@
 import math
 from typing import Callable, Optional
 from astrology.core import normalize, signed_diff
+from astronomy.jme_compat import SIDM_LAHIRI
 
 class TransitEngine:
     """
@@ -41,6 +42,7 @@ class TransitEngine:
     def calc_body_at_jd(self, jd: float, planet: int, flags: int) -> float:
         cache_key = f"{jd:.17g}|{planet}|{flags}"
         if cache_key in self.body_longitude_cache: return self.body_longitude_cache[cache_key]
+        self.jme.set_sid_mode(SIDM_LAHIRI)
         res, _ = self.jme.calc_ut(jd, planet, flags)
         value = normalize(res[0])
         if len(self.body_longitude_cache) >= self.cache_max:

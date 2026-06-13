@@ -1,8 +1,11 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import re
 
-ORIGINAL_FILE = "/home/shreesoftech/projects/astrology/all_yogas_cleaned.json"
-REMEDIATED_FILE = "/home/shreesoftech/projects/astrology/all_yogas_remediated.json"
+ORIGINAL_FILE = ROOT / "all_yogas_cleaned.json"
+REMEDIATED_FILE = ROOT / "all_yogas_remediated.json"
 
 
 def normalize(name):

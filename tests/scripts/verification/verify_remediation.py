@@ -1,7 +1,10 @@
+from pathlib import Path
 import json
+
+ROOT = Path(__file__).resolve().parents[3]
 import sys
 
-OUTPUT_FILE = "/home/shreesoftech/projects/astrology/all_yogas_remediated.json"
+OUTPUT_FILE = ROOT / "all_yogas_remediated.json"
 
 
 def verify():

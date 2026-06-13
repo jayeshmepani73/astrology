@@ -857,24 +857,88 @@ def determine_viddha_tithi(t_num: int, start_jd: float, end_jd: float, sr1: floa
     else: status, obs_jd = 'Kshaya', sr2
     return {'status': status, 'observance_jd': obs_jd}
 
-def determine_ekadashi(e_start: float, e_end: float, d_end: float, dv_start: float, sr: float, nsr: float, tradition: str = 'Vaishnava') -> Dict[str, Any]:
+def determine_ekadashi(
+    e_start: float,
+    e_end: float,
+    d_end: float,
+    dv_start: float,
+    sr: float,
+    nsr: float,
+    tradition: str = 'Vaishnava',
+    previous_sunrise_jd: float | None = None,
+) -> Dict[str, Any]:
     """Resolves Ekadashi fasting day based on tradition and Vedha."""
-    from astrology.constants import ARUNODAYA_MINUTES
-    arun = sr - (ARUNODAYA_MINUTES / 1440.0)
-    at_sr, at_nsr = (e_start <= sr < e_end), (e_start <= nsr < e_end)
-    res = {'status': '', 'fasting_day': ''}
-    if tradition == 'Vaishnava':
-        dash_at_arun = d_end > arun
-        if at_sr and not dash_at_arun: res.update({'status': 'Shuddha', 'fasting_day': 'Today'})
-        elif dash_at_arun: res.update({'status': 'Viddha', 'fasting_day': 'Tomorrow_Mahadvadashi'})
-        elif at_nsr: res.update({'status': 'Next_Day', 'fasting_day': 'Tomorrow'})
-        else: res.update({'status': 'Unmillani', 'fasting_day': 'Tomorrow_Mahadvadashi'})
-    else: # Smarta
-        dash_at_sr = d_end > sr
-        if at_sr and not dash_at_sr: res.update({'status': 'Shuddha', 'fasting_day': 'Today'})
-        elif at_sr: res.update({'status': 'Viddha', 'fasting_day': 'Today_With_Vedha'})
-        else: res.update({'status': 'Next_Day', 'fasting_day': 'Tomorrow'})
-    return res
+    from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+
+    arunodaya_ghatikas = KalaNirnayaEngine.ARUNODAYA_GHATIKAS
+    arunodaya_minutes = arunodaya_ghatikas * KalaNirnayaEngine.GHATI_IN_MINUTES
+    arun = sr - (arunodaya_minutes / 1440.0)
+    previous_sunrise = previous_sunrise_jd if previous_sunrise_jd is not None else sr - 1.0
+    dashami_vedha_threshold_jd = previous_sunrise + (
+        KalaNirnayaEngine.DASHAMI_VEDHA_THRESHOLD_MINUTES_FROM_PREVIOUS_SUNRISE / 1440.0
+    )
+
+    at_sr = e_start <= sr < e_end
+    at_nsr = e_start <= nsr < e_end
+    dash_at_sr = d_end > sr
+    dash_at_arun = d_end > arun
+    ekadashi_vriddhi = at_sr and at_nsr
+    ekadashi_kshaya = (not at_sr) and (not at_nsr)
+    result = {
+        "tradition": tradition,
+        "ekadashi_start_jd": e_start,
+        "ekadashi_end_jd": e_end,
+        "dashami_end_jd": d_end,
+        "sunrise_jd": sr,
+        "arunodaya_jd": arun,
+        "arunodaya_ghatikas": arunodaya_ghatikas,
+        "arunodaya_minutes": arunodaya_minutes,
+        "dashami_vedha_threshold_jd": dashami_vedha_threshold_jd,
+        "dashami_vedha_threshold_ghatikas_from_previous_sunrise": KalaNirnayaEngine.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE,
+        "status": "",
+        "fasting_day": "",
+        "ekadashi_at_sunrise": at_sr,
+        "ekadashi_at_next_sunrise": at_nsr,
+        "dashami_at_sunrise": dash_at_sr,
+        "dashami_at_arunodaya": dash_at_arun,
+        "is_ekadashi_vriddhi": ekadashi_vriddhi,
+        "is_ekadashi_kshaya": ekadashi_kshaya,
+    }
+
+    if tradition == "Vaishnava":
+        dashami_pierces_nirnay_vedha = d_end > dashami_vedha_threshold_jd
+        result["dashami_pierces_nirnay_vedha"] = dashami_pierces_nirnay_vedha
+        if ekadashi_vriddhi and not dashami_pierces_nirnay_vedha:
+            result.update({"status": "Vriddhi_Ekadashi", "case_key": "vaishnava_vriddhi_clean_first_day", "fasting_day": "Today"})
+        elif at_sr and not dashami_pierces_nirnay_vedha:
+            result.update({"status": "Shuddha_Ekadashi", "case_key": "vaishnava_shuddha_clean", "fasting_day": "Today"})
+        elif dashami_pierces_nirnay_vedha:
+            result.update({"status": "Viddha_Ekadashi", "case_key": "vaishnava_dashami_55_ghati_vedha", "fasting_day": "Tomorrow_Mahadvadashi"})
+        elif at_nsr:
+            result.update({"status": "Ekadashi_Next_Day", "case_key": "vaishnava_ekadashi_next_sunrise", "fasting_day": "Tomorrow"})
+        elif ekadashi_kshaya:
+            result.update({"status": "Kshaya_Ekadashi", "case_key": "vaishnava_kshaya_mahadvadashi", "fasting_day": "Tomorrow_Mahadvadashi"})
+        else:
+            result.update({"status": "Unmillani_Mahadvadashi", "case_key": "vaishnava_unmillani_mahadvadashi", "fasting_day": "Tomorrow_Mahadvadashi"})
+        return result
+
+    if ekadashi_vriddhi and not dash_at_sr:
+        result.update({"status": "Vriddhi_Ekadashi", "case_key": "smarta_vriddhi_first_day", "fasting_day": "Today"})
+    elif at_sr and not dash_at_sr:
+        result.update({
+            "status": "Shuddha_Ekadashi",
+            "case_key": "smarta_shuddha_arunodaya_dashami_tolerated" if dash_at_arun else "smarta_shuddha_clean",
+            "fasting_day": "Today",
+        })
+    elif at_sr:
+        result.update({"status": "Viddha_Ekadashi", "case_key": "smarta_dashami_at_sunrise_rejected", "fasting_day": "Tomorrow"})
+    else:
+        result.update({
+            "status": "Ekadashi_Next_Day",
+            "case_key": "smarta_kshaya_next_day" if ekadashi_kshaya else "smarta_ekadashi_next_sunrise",
+            "fasting_day": "Tomorrow",
+        })
+    return result
 
 def calculate_punya_kaal(name: str, s_jd: float, sr: float, ss: float) -> Dict[str, Any]:
     """Sankranti Punya Kaal windows."""

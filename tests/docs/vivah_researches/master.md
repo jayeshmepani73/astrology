@@ -1215,5 +1215,5 @@ The zodiac sign of the 7th house indicates the broader environment of the marria
 *This master compendium is dedicated to Maharṣi Parāśara, Maharṣi Jaimini, Maharṣi Bhṛgu, Maharṣi Agastya, and all the ancient Ṛṣis who preserved this divine knowledge for humanity.*
 
 **Compiled:** March 2026  
-**Location:** /home/shreesoftech/projects/astrology/vivah_researches/master.md  
+**Location:** `tests/docs/vivah_researches/master.md`  
 **Based on:** chatgpt.md, grok.md, qwen.md synthesis
