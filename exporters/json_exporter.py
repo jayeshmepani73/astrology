@@ -28,11 +28,12 @@ def export_chart(
 
     for p, lon in all_bodies.items():
         s, d = divisional(lon, division)
-        nak_name, pada, nak_lord = get_nakshatra_info(lon)
+        chart_lon = (s * 30.0) + d
+        nak_name, pada, nak_lord = get_nakshatra_info(chart_lon)
 
         planet_entry = {
             "planet": p,
-            "longitude": to_dms(lon),
+            "longitude": to_dms(chart_lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,
             "pada": pada,
@@ -66,11 +67,12 @@ def export_chart(
 
     # Determine Ascendant Sign for the chosen division
     asc_sign, d = divisional(asc, division)
-    nak_name, pada, nak_lord = get_nakshatra_info(asc)
+    asc_chart_lon = (asc_sign * 30.0) + d
+    nak_name, pada, nak_lord = get_nakshatra_info(asc_chart_lon)
     houses_data[asc_sign].append(
         {
             "planet": "Asc",
-            "longitude": to_dms(asc),
+            "longitude": to_dms(asc_chart_lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,
             "pada": pada,

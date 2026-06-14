@@ -159,9 +159,9 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 733.313267583,
-      "current_hour_block": 13,
-      "minutes_in_current_tattva": 13.313267583
+      "minutes_since_sunrise": 979.38090415,
+      "current_hour_block": 17,
+      "minutes_in_current_tattva": 19.38090415
     },
     "system_1_nadi_dominance": {
       "initial_at_sunrise": "Right (Pingala)",
@@ -270,10 +270,10 @@
     },
     "current_state": {
       "mode": "Day",
-      "yama_number": 4,
-      "activity": "Die",
-      "minutes_into_yama": 92.593267583,
-      "yama_duration_min": 213.573333333
+      "yama_number": 5,
+      "activity": "Sleep",
+      "minutes_into_yama": 125.18090415,
+      "yama_duration_min": 213.55
     }
   },
   "Hindu_Calendar_Ritu": "Monsoon"

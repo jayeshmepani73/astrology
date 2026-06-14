@@ -11,34 +11,34 @@
         {
           "planet": "Asc",
           "longitude": [
-            54,
-            32,
-            20.647404472849757
+            356,
+            48,
+            46.613122045182536
           ],
           "degree": [
             26,
             48,
             46.613122045182536
           ],
-          "nakshatra": "Mrigashira",
-          "pada": 1,
-          "nakshalord": "Mars"
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Mercury",
           "longitude": [
-            169,
-            9,
-            41.464194845420934
+            359,
+            37,
+            45.42202887030726
           ],
           "degree": [
             29,
             37,
             45.42202887030726
           ],
-          "nakshatra": "Hasta",
-          "pada": 3,
-          "nakshalord": "Moon",
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury",
           "synonyms": [
             "Saumya",
             "Rauhineya",
@@ -61,17 +61,17 @@
         {
           "planet": "Upaketu",
           "longitude": [
-            119,
-            49,
-            12.769410453174714
+            347,
+            3,
+            19.397552628579433
           ],
           "degree": [
             17,
             3,
             19.397552628579433
           ],
-          "nakshatra": "Ashlesha",
-          "pada": 4,
+          "nakshatra": "Revati",
+          "pada": 1,
           "nakshalord": "Mercury",
           "aliases": [
             "Sikhi"
@@ -80,34 +80,34 @@
         {
           "planet": "Artha Prahara",
           "longitude": [
-            99,
-            51,
-            12.368730250371982
+            349,
+            26,
+            50.54857802678271
           ],
           "degree": [
             19,
             26,
             50.54857802678271
           ],
-          "nakshatra": "Pushya",
-          "pada": 2,
-          "nakshalord": "Saturn"
+          "nakshatra": "Revati",
+          "pada": 1,
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Bhava Lagna",
           "longitude": [
-            44,
-            34,
-            52.84527045306277
+            359,
+            51,
+            24.859472620519227
           ],
           "degree": [
             29,
             51,
             24.859472620519227
           ],
-          "nakshatra": "Rohini",
-          "pada": 2,
-          "nakshalord": "Moon"
+          "nakshatra": "Revati",
+          "pada": 4,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -118,18 +118,18 @@
         {
           "planet": "Sun",
           "longitude": [
-            149,
-            49,
-            12.769410453174714
+            17,
+            3,
+            19.397552628579433
           ],
           "degree": [
             17,
             3,
             19.397552628579433
           ],
-          "nakshatra": "Uttara Phalguni",
-          "pada": 1,
-          "nakshalord": "Sun",
+          "nakshatra": "Bharani",
+          "pada": 2,
+          "nakshalord": "Venus",
           "synonyms": [
             "Aditya",
             "Ravi",
@@ -167,9 +167,9 @@
         {
           "planet": "Gulika",
           "longitude": [
-            0,
             2,
-            1.3751177437501383
+            25,
+            39.00847755000996
           ],
           "degree": [
             2,
@@ -192,18 +192,18 @@
         {
           "planet": "Moon",
           "longitude": [
-            275,
-            42,
-            57.593245223783924
+            51,
+            33,
+            6.71365611244255
           ],
           "degree": [
             21,
             33,
             6.71365611244255
           ],
-          "nakshatra": "Uttara Ashadha",
-          "pada": 3,
-          "nakshalord": "Sun",
+          "nakshatra": "Rohini",
+          "pada": 4,
+          "nakshalord": "Moon",
           "synonyms": [
             "Soma",
             "Indu",
@@ -235,18 +235,18 @@
         {
           "planet": "Jupiter",
           "longitude": [
-            105,
-            42,
-            53.71498823301863
+            51,
+            28,
+            27.47915277734137
           ],
           "degree": [
             21,
             28,
             27.47915277734137
           ],
-          "nakshatra": "Pushya",
+          "nakshatra": "Rohini",
           "pada": 4,
-          "nakshalord": "Saturn",
+          "nakshalord": "Moon",
           "synonyms": [
             "Brihaspati",
             "Jiva",
@@ -270,18 +270,18 @@
         {
           "planet": "Saturn",
           "longitude": [
-            64,
-            38,
-            58.72026030200004
+            34,
+            46,
+            27.858741744003055
           ],
           "degree": [
             4,
             46,
             27.858741744003055
           ],
-          "nakshatra": "Mrigashira",
-          "pada": 4,
-          "nakshalord": "Mars",
+          "nakshatra": "Krittika",
+          "pada": 3,
+          "nakshalord": "Sun",
           "synonyms": [
             "Manda",
             "Sauri",
@@ -308,7 +308,7 @@
         {
           "planet": "Varnada Lagna",
           "longitude": [
-            300,
+            30,
             0,
             0.0
           ],
@@ -317,9 +317,9 @@
             0,
             0.0
           ],
-          "nakshatra": "Dhanishta",
-          "pada": 3,
-          "nakshalord": "Mars"
+          "nakshatra": "Krittika",
+          "pada": 2,
+          "nakshalord": "Sun"
         }
       ]
     },
@@ -330,34 +330,34 @@
         {
           "planet": "Pranapada",
           "longitude": [
-            85,
-            2,
-            34.28661045298213
+            63,
+            5,
+            8.63595261471346
           ],
           "degree": [
             3,
             5,
             8.63595261471346
           ],
-          "nakshatra": "Punarvasu",
-          "pada": 2,
-          "nakshalord": "Jupiter"
+          "nakshatra": "Mrigashira",
+          "pada": 3,
+          "nakshalord": "Mars"
         },
         {
           "planet": "Pranapada Lagna",
           "longitude": [
-            85,
-            2,
-            34.28661045298213
+            63,
+            5,
+            8.63595261471346
           ],
           "degree": [
             3,
             5,
             8.63595261471346
           ],
-          "nakshatra": "Punarvasu",
-          "pada": 2,
-          "nakshalord": "Jupiter"
+          "nakshatra": "Mrigashira",
+          "pada": 3,
+          "nakshalord": "Mars"
         }
       ]
     },
@@ -368,34 +368,34 @@
         {
           "planet": "Mrityu",
           "longitude": [
-            80,
-            32,
-            31.56246990991349
+            99,
+            1,
+            52.497833513771184
           ],
           "degree": [
             9,
             1,
             52.497833513771184
           ],
-          "nakshatra": "Punarvasu",
-          "pada": 1,
-          "nakshalord": "Jupiter"
+          "nakshatra": "Pushya",
+          "pada": 2,
+          "nakshalord": "Saturn"
         },
         {
           "planet": "Mandi",
           "longitude": [
-            16,
-            27,
-            29.619341073344003
+            104,
+            59,
+            32.59255728076823
           ],
           "degree": [
             14,
             59,
             32.59255728076823
           ],
-          "nakshatra": "Bharani",
-          "pada": 1,
-          "nakshalord": "Venus",
+          "nakshatra": "Pushya",
+          "pada": 4,
+          "nakshalord": "Saturn",
           "aliases": [
             "Manda",
             "Yamaputra"
@@ -404,18 +404,18 @@
         {
           "planet": "Indu Lagna",
           "longitude": [
-            155,
-            42,
-            57.593245223783924
+            111,
+            33,
+            6.71365611244255
           ],
           "degree": [
             21,
             33,
             6.71365611244255
           ],
-          "nakshatra": "Uttara Phalguni",
-          "pada": 3,
-          "nakshalord": "Sun"
+          "nakshatra": "Ashlesha",
+          "pada": 2,
+          "nakshalord": "Mercury"
         }
       ]
     },
@@ -436,18 +436,18 @@
         {
           "planet": "Venus",
           "longitude": [
-            192,
-            32,
-            25.339814466115058
+            182,
+            54,
+            24.466641560284188
           ],
           "degree": [
             2,
             54,
             24.466641560284188
           ],
-          "nakshatra": "Swati",
-          "pada": 2,
-          "nakshalord": "Rahu",
+          "nakshatra": "Chitra",
+          "pada": 3,
+          "nakshalord": "Mars",
           "synonyms": [
             "Bhargava",
             "Bhrigusuta",
@@ -470,17 +470,17 @@
         {
           "planet": "Vyatipata",
           "longitude": [
-            76,
-            50,
-            47.230589666810374
+            192,
+            56,
+            40.60245601034694
           ],
           "degree": [
             12,
             56,
             40.60245601034694
           ],
-          "nakshatra": "Ardra",
-          "pada": 4,
+          "nakshatra": "Swati",
+          "pada": 2,
           "nakshalord": "Rahu",
           "aliases": [
             "Pata"
@@ -489,18 +489,18 @@
         {
           "planet": "Parivesha",
           "longitude": [
-            256,
-            50,
-            47.230589666810374
+            192,
+            56,
+            40.60245601034694
           ],
           "degree": [
             12,
             56,
             40.60245601034694
           ],
-          "nakshatra": "Purva Ashadha",
+          "nakshatra": "Swati",
           "pada": 2,
-          "nakshalord": "Venus",
+          "nakshalord": "Rahu",
           "aliases": [
             "Upaketu"
           ],
@@ -515,18 +515,18 @@
         {
           "planet": "Mars",
           "longitude": [
-            137,
-            39,
-            51.81201274519708
+            221,
+            50,
+            10.464917654189776
           ],
           "degree": [
             11,
             50,
             10.464917654189776
           ],
-          "nakshatra": "Purva Phalguni",
-          "pada": 2,
-          "nakshalord": "Venus",
+          "nakshatra": "Anuradha",
+          "pada": 3,
+          "nakshalord": "Saturn",
           "synonyms": [
             "Kuja",
             "Bhauma",
@@ -553,34 +553,34 @@
         {
           "planet": "Dhuma",
           "longitude": [
-            283,
-            9,
-            12.769410333189626
+            227,
+            3,
+            19.39754398965306
           ],
           "degree": [
             17,
             3,
             19.39754398965306
           ],
-          "nakshatra": "Shravana",
+          "nakshatra": "Jyeshtha",
           "pada": 1,
-          "nakshalord": "Moon"
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Indrachapa",
           "longitude": [
-            103,
-            9,
-            12.769410333189626
+            227,
+            3,
+            19.39754398965306
           ],
           "degree": [
             17,
             3,
             19.39754398965306
           ],
-          "nakshatra": "Pushya",
-          "pada": 3,
-          "nakshalord": "Saturn",
+          "nakshatra": "Jyeshtha",
+          "pada": 1,
+          "nakshalord": "Mercury",
           "aliases": [
             "Kodanda",
             "Rainbow"
@@ -601,50 +601,50 @@
         {
           "planet": "Kaala",
           "longitude": [
-            38,
-            43,
-            22.95830524014491
+            298,
+            3,
+            32.99797729043348
           ],
           "degree": [
             28,
             3,
             32.99797729043348
           ],
-          "nakshatra": "Krittika",
-          "pada": 4,
-          "nakshalord": "Sun"
+          "nakshatra": "Dhanishta",
+          "pada": 2,
+          "nakshalord": "Mars"
         },
         {
           "planet": "Vighati Lagna",
           "longitude": [
-            258,
-            9,
-            35.527410447830334
+            287,
+            30,
+            37.97355224378407
           ],
           "degree": [
             17,
             30,
             37.97355224378407
           ],
-          "nakshatra": "Purva Ashadha",
-          "pada": 2,
-          "nakshalord": "Venus"
+          "nakshatra": "Shravana",
+          "pada": 3,
+          "nakshalord": "Moon"
         },
         {
           "planet": "Sree Lagna",
           "longitude": [
-            298,
-            52,
-            15.665092512840602
+            278,
+            42,
+            47.88666092452331
           ],
           "degree": [
             8,
             42,
             47.88666092452331
           ],
-          "nakshatra": "Dhanishta",
-          "pada": 2,
-          "nakshalord": "Mars"
+          "nakshatra": "Uttara Ashadha",
+          "pada": 4,
+          "nakshalord": "Sun"
         }
       ]
     },
@@ -655,18 +655,18 @@
         {
           "planet": "Rahu",
           "longitude": [
-            48,
-            47,
-            5.6193005084981
+            302,
+            30,
+            44.5896366114539
           ],
           "degree": [
             2,
             30,
             44.5896366114539
           ],
-          "nakshatra": "Rohini",
+          "nakshatra": "Dhanishta",
           "pada": 3,
-          "nakshalord": "Moon",
+          "nakshalord": "Mars",
           "synonyms": [
             "Tamas",
             "Svarbhanu",
@@ -692,18 +692,18 @@
         {
           "planet": "Ketu",
           "longitude": [
-            228,
-            47,
-            5.6193005084469405
+            302,
+            30,
+            44.58963660817972
           ],
           "degree": [
             2,
             30,
             44.58963660817972
           ],
-          "nakshatra": "Jyeshtha",
-          "pada": 1,
-          "nakshalord": "Mercury",
+          "nakshatra": "Dhanishta",
+          "pada": 3,
+          "nakshalord": "Mars",
           "synonyms": [
             "Shikhi",
             "Dhvaja",
@@ -726,50 +726,50 @@
         {
           "planet": "Yama Ghantaka",
           "longitude": [
-            119,
-            17,
-            6.910540871540434
+            308,
+            32,
+            17.55894275091123
           ],
           "degree": [
             8,
             32,
             17.55894275091123
           ],
-          "nakshatra": "Ashlesha",
-          "pada": 4,
-          "nakshalord": "Mercury"
+          "nakshatra": "Shatabhisha",
+          "pada": 1,
+          "nakshalord": "Rahu"
         },
         {
           "planet": "Hora Lagna",
           "longitude": [
-            299,
-            20,
-            32.92113045336009
+            312,
+            39,
+            30.32139264192665
           ],
           "degree": [
             12,
             39,
             30.32139264192665
           ],
-          "nakshatra": "Dhanishta",
+          "nakshatra": "Shatabhisha",
           "pada": 2,
-          "nakshalord": "Mars"
+          "nakshalord": "Rahu"
         },
         {
           "planet": "Ghati Lagna",
           "longitude": [
-            343,
-            37,
-            33.14871045302425
+            321,
+            3,
+            46.70715261774603
           ],
           "degree": [
             21,
             3,
             46.70715261774603
           ],
-          "nakshatra": "Uttara Bhadrapada",
-          "pada": 4,
-          "nakshalord": "Saturn"
+          "nakshatra": "Purva Bhadrapada",
+          "pada": 1,
+          "nakshalord": "Jupiter"
         }
       ]
     }

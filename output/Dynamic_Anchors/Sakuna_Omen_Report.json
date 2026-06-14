@@ -5,13 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 29,
-    "nakshatra": "Krittika",
-    "hora_lord": "Venus",
-    "malefic_count": 2
+    "tithi": 30,
+    "nakshatra": "Rohini",
+    "hora_lord": "Saturn",
+    "malefic_count": 1
   },
   "details": [
-    "Tithi (29) is harsh/rikta.",
-    "Nakshatra (Krittika) is of fierce/dreadful nature."
+    "Hora Lord (Saturn) is a natural malefic."
   ]
 }
