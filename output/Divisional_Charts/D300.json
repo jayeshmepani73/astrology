@@ -27,17 +27,17 @@
         {
           "planet": "Vyatipata",
           "longitude": [
-            193,
-            56,
-            9.177360000048793
+            192,
+            14,
+            14.450640000015937
           ],
           "degree": [
-            13,
-            56,
-            9.177359999997634
+            12,
+            14,
+            14.450640000003148
           ],
           "nakshatra": "Swati",
-          "pada": 3,
+          "pada": 2,
           "nakshalord": "Rahu",
           "aliases": [
             "Pata"
@@ -46,17 +46,17 @@
         {
           "planet": "Parivesha",
           "longitude": [
-            193,
-            56,
-            9.177360000048793
+            192,
+            14,
+            14.450640000015937
           ],
           "degree": [
-            13,
-            56,
-            9.177359999997634
+            12,
+            14,
+            14.450640000003148
           ],
           "nakshatra": "Swati",
-          "pada": 3,
+          "pada": 2,
           "nakshalord": "Rahu",
           "aliases": [
             "Upaketu"
@@ -88,14 +88,14 @@
         {
           "planet": "Vighati Lagna",
           "longitude": [
-            227,
-            57,
-            38.22300000004361
+            229,
+            39,
+            32.94864000003827
           ],
           "degree": [
-            17,
-            57,
-            38.22300000000524
+            19,
+            39,
+            32.9486399999999
           ],
           "nakshatra": "Jyeshtha",
           "pada": 1,
@@ -152,14 +152,14 @@
         {
           "planet": "Moon",
           "longitude": [
-            274,
-            47,
-            57.97391999999945
+            273,
+            49,
+            24.481199999977434
           ],
           "degree": [
-            4,
-            47,
-            57.97391999999945
+            3,
+            49,
+            24.481199999999603
           ],
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
@@ -201,18 +201,18 @@
         {
           "planet": "Upaketu",
           "longitude": [
-            306,
-            3,
-            50.82300000003215
+            307,
+            45,
+            45.54863999992449
           ],
           "degree": [
-            6,
-            3,
-            50.82300000000018
+            7,
+            45,
+            45.54864000000123
           ],
-          "nakshatra": "Dhanishta",
-          "pada": 4,
-          "nakshalord": "Mars",
+          "nakshatra": "Shatabhisha",
+          "pada": 1,
+          "nakshalord": "Rahu",
           "aliases": [
             "Sikhi"
           ]
@@ -220,14 +220,14 @@
         {
           "planet": "Ghati Lagna",
           "longitude": [
-            307,
-            45,
-            44.61335999999392
+            309,
+            27,
+            39.33900000009089
           ],
           "degree": [
-            7,
-            45,
-            44.61336000000031
+            9,
+            27,
+            39.33900000000136
           ],
           "nakshatra": "Shatabhisha",
           "pada": 1,
@@ -236,14 +236,14 @@
         {
           "planet": "Bhava Lagna",
           "longitude": [
-            324,
-            24,
-            13.58063999992737
+            326,
+            6,
+            8.307360000062545
           ],
           "degree": [
-            24,
-            24,
-            13.58064000000411
+            26,
+            6,
+            8.307359999998596
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 2,
@@ -258,39 +258,55 @@
         {
           "planet": "Dhuma",
           "longitude": [
-            346,
-            3,
-            50.82263999995121
+            347,
+            45,
+            45.54936000008638
           ],
           "degree": [
-            16,
-            3,
-            50.822640000002366
+            17,
+            45,
+            45.54935999999685
           ],
-          "nakshatra": "Uttara Bhadrapada",
-          "pada": 4,
-          "nakshalord": "Saturn"
+          "nakshatra": "Revati",
+          "pada": 1,
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Indrachapa",
           "longitude": [
-            346,
-            3,
-            50.82263999995121
+            347,
+            45,
+            45.54936000008638
           ],
           "degree": [
-            16,
-            3,
-            50.822640000002366
+            17,
+            45,
+            45.54935999999685
           ],
-          "nakshatra": "Uttara Bhadrapada",
-          "pada": 4,
-          "nakshalord": "Saturn",
+          "nakshatra": "Revati",
+          "pada": 1,
+          "nakshalord": "Mercury",
           "aliases": [
             "Kodanda",
             "Rainbow"
           ],
           "alias": "Kodanda"
+        },
+        {
+          "planet": "Sree Lagna",
+          "longitude": [
+            354,
+            57,
+            15.24564000006194
+          ],
+          "degree": [
+            24,
+            57,
+            15.24563999999799
+          ],
+          "nakshatra": "Revati",
+          "pada": 3,
+          "nakshalord": "Mercury"
         },
         {
           "planet": "Varnada Lagna",
@@ -332,22 +348,6 @@
           "aliases": [
             "Kshana"
           ]
-        },
-        {
-          "planet": "Sree Lagna",
-          "longitude": [
-            21,
-            18,
-            19.52747999999474
-          ],
-          "degree": [
-            21,
-            18,
-            19.52747999999474
-          ],
-          "nakshatra": "Bharani",
-          "pada": 3,
-          "nakshalord": "Venus"
         }
       ]
     },
@@ -358,17 +358,17 @@
         {
           "planet": "Sun",
           "longitude": [
-            36,
-            3,
-            50.82300000000657
+            37,
+            45,
+            45.54864000000123
           ],
           "degree": [
-            6,
-            3,
-            50.82300000000018
+            7,
+            45,
+            45.54864000000123
           ],
           "nakshatra": "Krittika",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Sun",
           "synonyms": [
             "Aditya",
@@ -407,14 +407,14 @@
         {
           "planet": "Jupiter",
           "longitude": [
-            34,
-            28,
-            34.49640000001011
+            35,
+            40,
+            37.835760000010055
           ],
           "degree": [
-            4,
-            28,
-            34.49640000000052
+            5,
+            40,
+            37.835760000000676
           ],
           "nakshatra": "Krittika",
           "pada": 3,
@@ -470,17 +470,17 @@
         {
           "planet": "Mars",
           "longitude": [
-            109,
-            19,
-            3.604079999983014
+            110,
+            58,
+            21.97488000002295
           ],
           "degree": [
-            19,
-            19,
-            3.604079999995804
+            20,
+            58,
+            21.97487999999737
           ],
           "nakshatra": "Ashlesha",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Mercury",
           "synonyms": [
             "Kuja",
@@ -508,14 +508,14 @@
         {
           "planet": "Indu Lagna",
           "longitude": [
-            94,
-            47,
-            57.97391999999945
+            93,
+            49,
+            24.481199999977434
           ],
           "degree": [
-            4,
-            47,
-            57.97391999999945
+            3,
+            49,
+            24.481199999999603
           ],
           "nakshatra": "Pushya",
           "pada": 1,
@@ -530,14 +530,14 @@
         {
           "planet": "Saturn",
           "longitude": [
-            134,
-            53,
-            36.078360000028624
+            135,
+            0,
+            34.1064000000415
           ],
           "degree": [
-            14,
-            53,
-            36.078360000003045
+            15,
+            0,
+            34.106400000003134
           ],
           "nakshatra": "Purva Phalguni",
           "pada": 1,
@@ -655,34 +655,34 @@
         {
           "planet": "Pranapada",
           "longitude": [
-            132,
-            51,
-            25.98336000004565
+            134,
+            33,
+            20.709000000040305
           ],
           "degree": [
-            12,
-            51,
-            25.983360000000886
+            14,
+            33,
+            20.709000000001936
           ],
-          "nakshatra": "Magha",
-          "pada": 4,
-          "nakshalord": "Ketu"
+          "nakshatra": "Purva Phalguni",
+          "pada": 1,
+          "nakshalord": "Venus"
         },
         {
           "planet": "Pranapada Lagna",
           "longitude": [
-            132,
-            51,
-            25.98336000004565
+            134,
+            33,
+            20.709000000040305
           ],
           "degree": [
-            12,
-            51,
-            25.983360000000886
+            14,
+            33,
+            20.709000000001936
           ],
-          "nakshatra": "Magha",
-          "pada": 4,
-          "nakshalord": "Ketu"
+          "nakshatra": "Purva Phalguni",
+          "pada": 1,
+          "nakshalord": "Venus"
         }
       ]
     },
@@ -693,17 +693,17 @@
         {
           "planet": "Mercury",
           "longitude": [
-            168,
-            27,
-            19.25856000001886
+            170,
+            4,
+            15.432240000027377
           ],
           "degree": [
-            18,
-            27,
-            19.25856000000607
+            20,
+            4,
+            15.432240000001798
           ],
           "nakshatra": "Hasta",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Moon",
           "synonyms": [
             "Saumya",
@@ -727,17 +727,17 @@
         {
           "planet": "Venus",
           "longitude": [
-            162,
-            6,
-            41.944680000019616
+            163,
+            22,
+            55.86996000004547
           ],
           "degree": [
-            12,
-            6,
-            41.94468000000043
+            13,
+            22,
+            55.8699600000007
           ],
           "nakshatra": "Hasta",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Moon",
           "synonyms": [
             "Bhargava",
@@ -761,17 +761,17 @@
         {
           "planet": "Hora Lagna",
           "longitude": [
-            162,
-            44,
-            36.33935999996311
+            164,
+            26,
+            31.064999999957763
           ],
           "degree": [
-            12,
-            44,
-            36.33936000000148
+            14,
+            26,
+            31.065000000002527
           ],
           "nakshatra": "Hasta",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Moon"
         }
       ]
@@ -948,6 +948,15 @@
       "strength_conditions": []
     },
     {
+      "name": "Jaimini Daridra Yoga",
+      "description": "Jaimini Daridra Yoga ('Poverty') is the reversal of Raja Yoga conditions per JUS 1.2.34. **Formation Logic (Viparita)**: The Sutra states 'Daridro viparite' - when the conditions for Raja Yoga are REVERSED, poverty results. **Specific Conditions**: (1) Lords of Kendras from Karakamsa are debilitated or in Dusthanas (6/8/12). (2) Sun, Venus, OR Rahu in the **12th house from Arudha Lagna** = losses through government action, taxes, fines, royal confiscation. (3) Mercury in 12th from AL = losses through litigation or relatives. (4) Saturn in 12th from AL = losses through servants/employees. **Effects per JUS**: Extreme poverty; reversal of fortune; wealth drained through the specific signification of the planet in 12th from AL; government penalties; legal troubles; betrayal by family. **Context**: The 12th from Arudha represents 'expenditure of image' - planets there show HOW the public reputation is diminished.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Jaimini Rajayoga",
       "description": "Jaimini Rajayoga encompasses multiple powerful combinations in the Jaimini system. **Supreme Raja Yoga (JUS 1.3.24-27)**: One planet simultaneously aspects **Janma Lagna (JL)**, **Hora Lagna (HL)**, and **Ghatika Lagna (GL)**. This planet is called the Yogada or Drashta. This is the HIGHEST Jaimini Raja Yoga - the native becomes a ruler or equivalent. **Secondary Raja Yogas (Chara Karaka connections)**: (1) **Atmakaraka (AK)** conjoined or in mutual Jaimini aspect with **Amatyakaraka (AmK)** - the King (soul) and Minister (career) align perfectly. (2) AK with Putrakaraka (PK) - soul purpose connects with creativity/progeny. (3) AK with Darakaraka (DK) - soul purpose aligns with partnerships. **Jaimini Aspect Rules**: Cardinal signs aspect Fixed signs (except adjacent); Fixed signs aspect Cardinal signs (except adjacent); Dual signs aspect other Dual signs. **Effects per JUS**: Leadership qualities; wealth and prosperity; public recognition; charisma; intellectual growth; career advancement; support from benefactors. **Context**: The HL represents wealth/resources, GL represents power/authority, JL represents physical self. Their triple connection = complete manifestation.",
       "status": "Active",
@@ -962,15 +971,6 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-DK)",
-      "description": "Jaimini Rajayoga (Atmakaraka-Darakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Darakaraka (DK, planet with lowest degree among Sun-Saturn - spouse significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's journey with partnership destiny. **Formation Logic**: Identify AK (highest degree) and DK (lowest degree among 7 planets). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Marriage or partnership becomes central to life purpose; spouse plays crucial role in soul evolution; success through partnerships; karmic lessons learned through marriage; partner may be of high status or bring elevation; marriage aligned with destiny; deep soul connection with spouse. **Context**: AK represents the soul, DK represents the spouse - their union indicates a karmically significant marriage where the partner is integral to the soul's journey.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Jaimini Rajayoga (AK-PK)",
@@ -1154,6 +1154,26 @@
       }
     },
     {
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 8 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Sun",
+            "beneficial_vargas": 8
+          }
+        ],
+        "required_vargas": 8,
+        "is_formed": true,
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+      }
+    },
+    {
       "name": "Paravata Yoga",
       "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
       "status": "Active",
@@ -1165,7 +1185,15 @@
         "qualifying_planets": [
           {
             "planet": "Sun",
-            "beneficial_vargas": 6
+            "beneficial_vargas": 8
+          },
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 7
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 7
           }
         ],
         "required_vargas": 6,
@@ -1185,7 +1213,7 @@
         "qualifying_planets": [
           {
             "planet": "Sun",
-            "beneficial_vargas": 6
+            "beneficial_vargas": 8
           },
           {
             "planet": "Moon",
@@ -1193,19 +1221,23 @@
           },
           {
             "planet": "Mars",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 7
           },
           {
             "planet": "Mercury",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 7
           },
           {
             "planet": "Jupiter",
-            "beneficial_vargas": 2
+            "beneficial_vargas": 4
           },
           {
             "planet": "Venus",
             "beneficial_vargas": 5
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 3
           }
         ],
         "required_vargas": 2,
@@ -1253,22 +1285,6 @@
       "strength_conditions": []
     },
     {
-      "name": "Ikkabala Yoga",
-      "description": "Ikkabala Yoga is one of the core Tajika yogas used in annual (Varshaphala) judgment to measure whether two planets are in a condition of 'mutual operative strength' that can carry an event to completion. It is typically judged between (a) the lord/significator of the matter (Karyesha) and (b) the planet representing the agent or the year (e.g., Varsha Lagna lord / Muntha lord / Saham lord). When Ikkabala exists, results become more concrete, practical, and timely.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord and 10th Lord (or Moon) are in a mutually strengthening condition (Mutual Kendra/Trikona or Panapara) without affliction. **Mutual operative strength indicator.**",
-      "cancellation_rules": [
-        "If the same planets are simultaneously involved in heavy obstruction yogas (e.g., Rudda), Ikkabala\u2019s enabling power is reduced.",
-        "If the planets are extremely weak (severe combustion, extreme debility without relief), the yoga becomes theoretical rather than effective."
-      ],
-      "strength_conditions": [
-        "Stronger when both planets are dignified (own/exaltation/moolatrikona) or supported by reception.",
-        "Stronger when both are unafflicted and not hemmed by malefics.",
-        "More event-producing when supported by Ithasala or Kamboola type links."
-      ]
-    },
-    {
       "name": "Induvara Yoga",
       "description": "Induvara Yoga is a Tajika operational yoga that refines the working power of a planetary interaction \u2014 specifically whether the planets involved can produce results cleanly and with favorable outcome quality. Interpretation: Often judged when Moon (Indu) is strongly involved in annual chart dynamics; the yoga is used to decide whether the lunar-driven event pipeline is functioning in a healthy manner.",
       "status": "Active",
@@ -1281,67 +1297,6 @@
       "strength_conditions": [
         "Stronger when Moon is waxing/strong and supported by benefics.",
         "Stronger when the yoga planets have good strength indicators in the annual chart."
-      ]
-    },
-    {
-      "name": "Ithasala Yoga",
-      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
-      "cancellation_rules": [
-        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
-        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
-        "If Durpaha dominates, completion becomes difficult even if application exists."
-      ],
-      "strength_conditions": [
-        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
-        "Stronger if Moon supports (by aspect or Kamboola linkage).",
-        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
-      ],
-      "strength_analysis": {
-        "pair": [
-          "Venus",
-          "Moon"
-        ],
-        "aspect": "Friendly",
-        "degrees": [
-          "12.11\u00b0",
-          "4.80\u00b0"
-        ],
-        "is_formed": true,
-        "strength_level": "Medium"
-      }
-    },
-    {
-      "name": "Kamboola Yoga",
-      "description": "Kamboola Yoga is the Tajika yoga of supporting confirmation \u2014 it indicates that a matter is not only promised but also receives backing from an enabling chain, often involving the Moon as a transmitter of light or confirmation factor. Effects: increased certainty, practical realization, better public/social visibility of the event, and reduced ambiguity.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "**Ithasala** exists between two planets, and the **Moon** aspects one or both, confirming the result. **Strong confirmation.**",
-      "cancellation_rules": [
-        "If Moon is heavily afflicted or weak, Kamboola becomes unreliable.",
-        "If Rudda blocks the chain, confirmation does not lead to completion."
-      ],
-      "strength_conditions": [
-        "Strong Moon, benefic support, and dignified promise planets increase event certainty."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "note": "Moon is a direct significator, increasing certainty."
-      }
-    },
-    {
-      "name": "Khallasara Yoga",
-      "description": "Khallasara Yoga indicates purification or a clear channel between promise and outcome, where the event can manifest without distortion, ambiguity, or interference. In practical prediction, it is treated as an indicator that the matter becomes straightforward and is not entangled in unnecessary complications.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord or Significator is in a void (no aspect) but then moves to a **Benefic aspect**. **Purification of outcome.**",
-      "cancellation_rules": [
-        "If malefics dominate or strong Rudda exists, clarity becomes disturbed."
-      ],
-      "strength_conditions": [
-        "Stronger if benefics dominate and year lords are strong."
       ]
     },
     {

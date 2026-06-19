@@ -13,6 +13,8 @@ os.environ.setdefault(
 
 from astronomy import jme_compat as jme
 from astronomy.eclipse_service import EclipseService
+from astrology.enums import Muhurta
+from astrology.panchanga.muhurta.daily_periods_calculator import DailyPeriodsCalculator
 from astrology.panchanga.output_generator import OutputGeneratorService
 from astrology.panchanga.panchang_service import PanchangService
 
@@ -31,6 +33,14 @@ class PanchangModuleSyncTest(unittest.TestCase):
         cls.panchang = PanchangService(jme)
         cls.eclipses = EclipseService(jme)
         cls.generator = OutputGeneratorService(cls.panchang, cls.eclipses)
+
+    def test_jpl_apparent_position_calls_apply_no_aberration_compensation(self):
+        base_flags = jme.FLG_JME | jme.FLG_SIDEREAL
+        compensated = jme._compensate_flags_for_jpl_apparent_position(base_flags)
+        self.assertTrue(compensated & jme.FLG_NO_ABERRATION)
+
+        true_flags = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_TRUE_POSITION
+        self.assertEqual(true_flags, jme._compensate_flags_for_jpl_apparent_position(true_flags))
 
     def test_panchak_uses_entry_weekday_lock(self):
         snapshot = self.panchang.get_festival_snapshot(
@@ -87,6 +97,28 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertIn("preferred_parana_windows", parana)
         self.assertIn("daytime_preference_rule", parana)
         self.assertIn("nirnay_restricted_nakshatra_padas", parana)
+
+    def test_chandra_darshana_uses_visibility_window_and_audit_basis(self):
+        date = datetime.date(2026, 1, 20)
+        yesterday = self.panchang.get_day_details(date - datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
+        today = self.panchang.get_day_details(date, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
+        tomorrow = self.panchang.get_day_details(date + datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
+
+        festivals = self.panchang.festival_service.resolve_festivals_for_date(date, today, tomorrow, yesterday)
+        event = next(item for item in festivals if item["name"] == "Chandra Darshana")
+        basis = event["calculation_basis"]
+        decision = event["resolution"]["decision"]
+
+        self.assertEqual("chandra_darshana_visibility", basis["karmakala_type"])
+        self.assertEqual("simplified_modern_crescent_visibility", basis["chandra_darshana_visibility_model"])
+        self.assertEqual("modern_astronomical_heuristic_not_classical", basis["chandra_darshana_visibility_basis"])
+        self.assertEqual("chandra_darshana_dwitiya_visible_after_sunset", decision["winning_reason_key"])
+        self.assertEqual("Dwitiya visible after sunset before moonset", decision["winning_reason"])
+        self.assertEqual("20/01/2026 06:30:58 PM", decision["visibility_window"]["start_iso"])
+        self.assertEqual("20/01/2026 08:00:04 PM", decision["visibility_window"]["end_iso"])
+        self.assertTrue(decision["visibility_assessment"]["visible"])
+        self.assertTrue(decision["visibility_assessment"]["passes_lag"])
+        self.assertTrue(decision["visibility_assessment"]["passes_hard_elongation_floor"])
 
     def test_visible_eclipse_has_dynamic_sutak_and_scriptural_boundary(self):
         event = None
@@ -152,6 +184,55 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual(
             ["name", "start_iso", "end_iso", "index"],
             list(windows["purnimanta_month_windows"][0].keys()),
+        )
+
+    def test_muhurta_base_quality_matches_classical_correction(self):
+        self.assertFalse(Muhurta.Indragni.is_base_auspicious())
+        self.assertFalse(Muhurta.Isha.is_base_auspicious())
+        self.assertTrue(Muhurta.Arka.is_base_auspicious())
+        self.assertTrue(Muhurta.Vayu.is_base_auspicious())
+
+        self.assertEqual(
+            [13, 11, 8, 3, 21, 7, 11, 5, 8, 3, 1, 15],
+            [
+                idx
+                for vara_idx in range(7)
+                for idx in Muhurta.get_weekday_dur_muhurta_indexes(vara_idx)
+            ],
+        )
+
+    def test_muhurta_table_and_weekday_dur_use_absolute_indexes(self):
+        calc = DailyPeriodsCalculator()
+        tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+        sunrise = datetime.datetime(2026, 6, 14, 6, 0, tzinfo=tz)
+        sunset = datetime.datetime(2026, 6, 14, 18, 0, tzinfo=tz)
+        next_sunrise = datetime.datetime(2026, 6, 15, 6, 0, tzinfo=tz)
+
+        table = calc.calculate_muhurta_table(sunrise, sunset, next_sunrise)
+        by_index = {row["index"]: row for row in table}
+
+        self.assertEqual("Indragni", by_index[10]["name"])
+        self.assertEqual("Inauspicious", by_index[10]["quality"])
+        self.assertEqual("Isha", by_index[15]["name"])
+        self.assertEqual("Inauspicious", by_index[15]["quality"])
+        self.assertEqual("Arka", by_index[27]["name"])
+        self.assertTrue(by_index[27]["is_auspicious"])
+        self.assertEqual("Vayu", by_index[29]["name"])
+        self.assertTrue(by_index[29]["is_auspicious"])
+
+        self.assertEqual(
+            [("Day", 14, 13, "Aryaman")],
+            [
+                (row["period"], row["muhurta_number"], row["index"], row["name"])
+                for row in calc.calculate_dur_muhurta(sunrise, sunset, next_sunrise, 0)
+            ],
+        )
+        self.assertEqual(
+            [("Day", 2, 1, "Ahi"), ("Night", 1, 15, "Isha")],
+            [
+                (row["period"], row["muhurta_number"], row["index"], row["name"])
+                for row in calc.calculate_dur_muhurta(sunrise, sunset, next_sunrise, 6)
+            ],
         )
 
     def test_today_payload_matches_php_post_94_shape_for_nishita_yatra_and_vrata_parana(self):

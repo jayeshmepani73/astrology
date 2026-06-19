@@ -1,8 +1,8 @@
 {
   "Part_1_Ayurdaya_Calculated_Longevity_Ages": {
     "Pindayu_Years": 80.07,
-    "Amsayu_Years": 92.18,
-    "Nisargayu_Years": 81.61,
+    "Amsayu_Years": 92.2,
+    "Nisargayu_Years": 81.6,
     "Jaimini_Brahma": {
       "planet": "Mars",
       "reasoning": "Mars won the Brahma calculation: The strongest eligible lord of the 6th/8th/12th house evaluated from the stronger of either the Ascendant or the 7th house."
@@ -140,7 +140,7 @@
       "from_Moon": {
         "navamsha_sign": "Taurus",
         "lord": "Venus",
-        "exact_activation_degree": 125.71599812367327,
+        "exact_activation_degree": 125.71274489041969,
         "significance": "Venus is the 64th Navamsha Lord from Moon. Per BPHS, this primarily affects mind, health crises, and mother."
       },
       "from_Lagna": {
@@ -169,207 +169,207 @@
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2016-07-20 04:36:57.462570+05:30 to 2016-09-15 04:36:57.462570+05:30"
+          "Date_Range": "2016-07-20 17:15:52.317774+05:30 to 2016-09-15 17:15:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2016-09-15 04:36:57.462570+05:30 to 2016-10-01 23:48:57.462570+05:30"
+          "Date_Range": "2016-09-15 17:15:52.317774+05:30 to 2016-10-02 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2019-07-12 23:48:57.462570+05:30 to 2019-09-22 23:48:57.462570+05:30"
+          "Date_Range": "2019-07-13 12:27:52.317774+05:30 to 2019-09-23 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2019-09-22 23:48:57.462570+05:30 to 2019-10-13 23:48:57.462570+05:30"
+          "Date_Range": "2019-09-23 12:27:52.317774+05:30 to 2019-10-14 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2021-06-29 11:48:57.462570+05:30 to 2021-08-03 11:48:57.462570+05:30"
+          "Date_Range": "2021-06-30 00:27:52.317774+05:30 to 2021-08-04 00:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2021-08-03 11:48:57.462570+05:30 to 2021-08-13 23:48:57.462570+05:30"
+          "Date_Range": "2021-08-04 00:27:52.317774+05:30 to 2021-08-14 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2062-06-12 23:48:57.462570+05:30 to 2062-12-22 23:48:57.462570+05:30"
+          "Date_Range": "2062-06-13 12:27:52.317774+05:30 to 2062-12-23 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2062-12-22 23:48:57.462570+05:30 to 2063-02-18 23:48:57.462570+05:30"
+          "Date_Range": "2062-12-23 12:27:52.317774+05:30 to 2063-02-19 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2067-10-17 11:48:57.462570+05:30 to 2068-01-22 11:48:57.462570+05:30"
+          "Date_Range": "2067-10-18 00:27:52.317774+05:30 to 2068-01-23 00:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2068-01-22 11:48:57.462570+05:30 to 2068-02-19 23:48:57.462570+05:30"
+          "Date_Range": "2068-01-23 00:27:52.317774+05:30 to 2068-02-20 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2073-05-04 09:24:57.462570+05:30 to 2073-10-06 09:24:57.462570+05:30"
+          "Date_Range": "2073-05-04 22:03:52.317774+05:30 to 2073-10-06 22:03:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2073-10-06 09:24:57.462570+05:30 to 2073-11-21 23:48:57.462570+05:30"
+          "Date_Range": "2073-10-06 22:03:52.317774+05:30 to 2073-11-22 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2078-01-13 23:48:57.462570+05:30 to 2078-07-03 23:48:57.462570+05:30"
+          "Date_Range": "2078-01-14 12:27:52.317774+05:30 to 2078-07-04 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2078-07-03 23:48:57.462570+05:30 to 2078-08-24 23:48:57.462570+05:30"
+          "Date_Range": "2078-07-04 12:27:52.317774+05:30 to 2078-08-25 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2082-10-26 11:48:57.462570+05:30 to 2083-01-20 11:48:57.462570+05:30"
+          "Date_Range": "2082-10-27 00:27:52.317774+05:30 to 2083-01-21 00:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2083-01-20 11:48:57.462570+05:30 to 2083-02-14 23:48:57.462570+05:30"
+          "Date_Range": "2083-01-21 00:27:52.317774+05:30 to 2083-02-15 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2087-10-11 04:36:57.462570+05:30 to 2088-02-27 04:36:57.462570+05:30"
+          "Date_Range": "2087-10-11 17:15:52.317774+05:30 to 2088-02-27 17:15:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2088-02-27 04:36:57.462570+05:30 to 2088-04-06 23:48:57.462570+05:30"
+          "Date_Range": "2088-02-27 17:15:52.317774+05:30 to 2088-04-07 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2092-01-17 23:48:57.462570+05:30 to 2092-03-27 23:48:57.462570+05:30"
+          "Date_Range": "2092-01-18 12:27:52.317774+05:30 to 2092-03-28 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Venus",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2092-03-27 23:48:57.462570+05:30 to 2092-04-17 23:48:57.462570+05:30"
+          "Date_Range": "2092-03-28 12:27:52.317774+05:30 to 2092-04-18 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2094-01-08 11:48:57.462570+05:30 to 2094-02-13 11:48:57.462570+05:30"
+          "Date_Range": "2094-01-09 00:27:52.317774+05:30 to 2094-02-14 00:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Moon",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2094-02-13 11:48:57.462570+05:30 to 2094-02-23 23:48:57.462570+05:30"
+          "Date_Range": "2094-02-14 00:27:52.317774+05:30 to 2094-02-24 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Venus",
-          "Date_Range": "2096-01-22 04:36:57.462570+05:30 to 2096-03-19 04:36:57.462570+05:30"
+          "Date_Range": "2096-01-22 17:15:52.317774+05:30 to 2096-03-19 17:15:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Jupiter",
           "Pratyantardasha_Trigger": "Sun",
-          "Date_Range": "2096-03-19 04:36:57.462570+05:30 to 2096-04-04 23:48:57.462570+05:30"
+          "Date_Range": "2096-03-19 17:15:52.317774+05:30 to 2096-04-05 12:27:52.317774+05:30"
         }
       ],
       "Vimshottari_Secondary_Triggers": [
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Jupiter",
-          "Date_Range": "2016-02-04 23:48:57.462570+05:30 to 2017-01-10 23:48:57.462570+05:30"
+          "Date_Range": "2016-02-05 12:27:52.317774+05:30 to 2017-01-11 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Venus",
-          "Date_Range": "2019-07-12 23:48:57.462570+05:30 to 2020-09-11 23:48:57.462570+05:30"
+          "Date_Range": "2019-07-13 12:27:52.317774+05:30 to 2020-09-12 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mars",
           "Antardasha_Trisadaya": "Moon",
-          "Date_Range": "2021-01-17 23:48:57.462570+05:30 to 2021-08-16 23:48:57.462570+05:30"
+          "Date_Range": "2021-01-18 12:27:52.317774+05:30 to 2021-08-17 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Venus",
-          "Date_Range": "2062-06-12 23:48:57.462570+05:30 to 2065-08-11 23:48:57.462570+05:30"
+          "Date_Range": "2062-06-13 12:27:52.317774+05:30 to 2065-08-12 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Moon",
-          "Date_Range": "2066-07-23 23:48:57.462570+05:30 to 2068-02-22 23:48:57.462570+05:30"
+          "Date_Range": "2066-07-24 12:27:52.317774+05:30 to 2068-02-23 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Saturn",
           "Antardasha_Trisadaya": "Jupiter",
-          "Date_Range": "2072-02-06 23:48:57.462570+05:30 to 2074-08-18 23:48:57.462570+05:30"
+          "Date_Range": "2072-02-07 12:27:52.317774+05:30 to 2074-08-19 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Venus",
-          "Date_Range": "2078-01-13 23:48:57.462570+05:30 to 2080-11-12 23:48:57.462570+05:30"
+          "Date_Range": "2078-01-14 12:27:52.317774+05:30 to 2080-11-13 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Moon",
-          "Date_Range": "2081-09-18 23:48:57.462570+05:30 to 2083-02-17 23:48:57.462570+05:30"
+          "Date_Range": "2081-09-19 12:27:52.317774+05:30 to 2083-02-18 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Mercury",
           "Antardasha_Trisadaya": "Jupiter",
-          "Date_Range": "2086-08-31 23:48:57.462570+05:30 to 2088-12-06 23:48:57.462570+05:30"
+          "Date_Range": "2086-09-01 12:27:52.317774+05:30 to 2088-12-07 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Venus",
-          "Date_Range": "2092-01-17 23:48:57.462570+05:30 to 2093-03-19 23:48:57.462570+05:30"
+          "Date_Range": "2092-01-18 12:27:52.317774+05:30 to 2093-03-20 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Moon",
-          "Date_Range": "2093-07-25 23:48:57.462570+05:30 to 2094-02-24 23:48:57.462570+05:30"
+          "Date_Range": "2093-07-26 12:27:52.317774+05:30 to 2094-02-25 12:27:52.317774+05:30"
         },
         {
           "Mahadasha_Maraka": "Ketu",
           "Antardasha_Trisadaya": "Jupiter",
-          "Date_Range": "2095-08-08 23:48:57.462570+05:30 to 2096-07-14 23:48:57.462570+05:30"
+          "Date_Range": "2095-08-09 12:27:52.317774+05:30 to 2096-07-15 12:27:52.317774+05:30"
         }
       ],
       "Yogini_Maraka_Alignments": [],
@@ -467,8 +467,8 @@
   "Part_8_Final_Synthesis": {
     "Longevity_Assessment": {
       "Pindayu": 80.07,
-      "Amsayu": 92.18,
-      "Nisargayu": 81.61,
+      "Amsayu": 92.2,
+      "Nisargayu": 81.6,
       "Calculated_Average": 84.62,
       "Longevity_Class": "Purnayu (Full Life)",
       "Danger_Zone_Ages": "81 to 88"
@@ -489,7 +489,7 @@
       },
       {
         "date_start": "2088-02-27",
-        "date_end": "2088-04-06",
+        "date_end": "2088-04-07",
         "mahadasha": "Mercury",
         "antardasha": "Jupiter",
         "pratyantardasha": "Sun",
@@ -497,8 +497,8 @@
         "maraka_score": 20
       },
       {
-        "date_start": "2086-08-31",
-        "date_end": "2088-12-06",
+        "date_start": "2086-09-01",
+        "date_end": "2088-12-07",
         "mahadasha": "Mercury",
         "antardasha": "Jupiter",
         "pratyantardasha": "N/A",

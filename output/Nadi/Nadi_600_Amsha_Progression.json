@@ -1,56 +1,56 @@
 {
   "Sun": {
-    "longitude": 142.017338982,
+    "longitude": 142.433678383,
     "sign": "Leo",
-    "nadiamsa_600_index": 441,
-    "degree_in_sign": 22.017338982
+    "nadiamsa_600_index": 449,
+    "degree_in_sign": 22.433678383
   },
   "Moon": {
-    "longitude": 267.91312338,
+    "longitude": 268.320547765,
     "sign": "Sagittarius",
-    "nadiamsa_600_index": 559,
-    "degree_in_sign": 27.91312338
+    "nadiamsa_600_index": 567,
+    "degree_in_sign": 28.320547765
   },
   "Mars": {
-    "longitude": 129.861517482,
+    "longitude": 130.277712111,
     "sign": "Leo",
-    "nadiamsa_600_index": 198,
-    "degree_in_sign": 9.861517482
+    "nadiamsa_600_index": 206,
+    "degree_in_sign": 10.277712111
   },
   "Mercury": {
-    "longitude": 161.358643089,
+    "longitude": 161.774706053,
     "sign": "Virgo",
-    "nadiamsa_600_index": 228,
-    "degree_in_sign": 11.358643089
+    "nadiamsa_600_index": 236,
+    "degree_in_sign": 11.774706053
   },
   "Jupiter": {
-    "longitude": 97.912046087,
+    "longitude": 98.326726797,
     "sign": "Cancer",
-    "nadiamsa_600_index": 159,
-    "degree_in_sign": 7.912046087
+    "nadiamsa_600_index": 167,
+    "degree_in_sign": 8.326726797
   },
   "Venus": {
-    "longitude": 184.737497427,
+    "longitude": 185.152410162,
     "sign": "Libra",
-    "nadiamsa_600_index": 95,
-    "degree_in_sign": 4.737497427
+    "nadiamsa_600_index": 104,
+    "degree_in_sign": 5.152410162
   },
   "Saturn": {
-    "longitude": 56.846769773,
+    "longitude": 57.257834455,
     "sign": "Taurus",
-    "nadiamsa_600_index": 537,
-    "degree_in_sign": 26.846769773
+    "nadiamsa_600_index": 546,
+    "degree_in_sign": 27.257834455
   },
   "Rahu": {
-    "longitude": 40.982019507,
+    "longitude": 41.392697125,
     "sign": "Taurus",
-    "nadiamsa_600_index": 220,
-    "degree_in_sign": 10.982019507
+    "nadiamsa_600_index": 228,
+    "degree_in_sign": 11.392697125
   },
   "Ketu": {
-    "longitude": 220.982019507,
+    "longitude": 221.392697125,
     "sign": "Scorpio",
-    "nadiamsa_600_index": 220,
-    "degree_in_sign": 10.982019507
+    "nadiamsa_600_index": 228,
+    "degree_in_sign": 11.392697125
   }
 }

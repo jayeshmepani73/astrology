@@ -1,63 +1,63 @@
 {
   "Moon": {
-    "lon": 275.7159981236733,
-    "speed_deg_per_day": 12.549224286313866,
+    "lon": 275.7127448904197,
+    "speed_deg_per_day": 12.54925033116609,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 125.89578439854739,
+    "separation_from_sun": 125.88686938206598,
     "orb_used": 12.0,
-    "notes": "sep=125.896\u00b0 > orb(12.0\u00b0)"
+    "notes": "sep=125.887\u00b0 > orb(12.0\u00b0)"
   },
   "Mars": {
-    "lon": 137.66439222576255,
-    "speed_deg_per_day": 0.6360309945380499,
+    "lon": 137.66990923648584,
+    "speed_deg_per_day": 0.6360356380682646,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": true,
-    "separation_from_sun": 12.155821499363327,
+    "separation_from_sun": 12.155966271867868,
     "orb_used": 17.0,
     "notes": "sep=12.156\u00b0 \u2264 orb(17.0\u00b0)"
   },
   "Mercury": {
-    "lon": 169.1615178319015,
-    "speed_deg_per_day": -0.21200734899619564,
+    "lon": 169.16690317790884,
+    "speed_deg_per_day": -0.21191353788313297,
     "is_retrograde": true,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 19.341304106775624,
+    "separation_from_sun": 19.34102766955513,
     "orb_used": 12.0,
     "notes": "sep=19.341\u00b0 > orb(12.0\u00b0)"
   },
   "Jupiter": {
-    "lon": 105.71492083006473,
-    "speed_deg_per_day": 0.18737325646701802,
+    "lon": 105.71892392242202,
+    "speed_deg_per_day": 0.18738050912427248,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 44.105292895061154,
+    "separation_from_sun": 44.10695158593168,
     "orb_used": 11.0,
-    "notes": "sep=44.105\u00b0 > orb(11.0\u00b0)"
+    "notes": "sep=44.107\u00b0 > orb(11.0\u00b0)"
   },
   "Venus": {
-    "lon": 192.54037217068503,
-    "speed_deg_per_day": 0.6756632191296372,
+    "lon": 192.54460728707943,
+    "speed_deg_per_day": 0.6757275168216814,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 42.72015844555915,
+    "separation_from_sun": 42.718731778725726,
     "orb_used": 10.0,
-    "notes": "sep=42.720\u00b0 > orb(10.0\u00b0)"
+    "notes": "sep=42.719\u00b0 > orb(10.0\u00b0)"
   },
   "Saturn": {
-    "lon": 64.64964451675056,
-    "speed_deg_per_day": 0.04438730288336209,
+    "lon": 64.65003157984741,
+    "speed_deg_per_day": 0.04438800843741931,
     "is_retrograde": false,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 85.17056920837533,
+    "separation_from_sun": 85.1758439285063,
     "orb_used": 15.0,
-    "notes": "sep=85.171\u00b0 > orb(15.0\u00b0)"
+    "notes": "sep=85.176\u00b0 > orb(15.0\u00b0)"
   },
   "Ketu": {
     "lon": 228.78489425014124,
@@ -65,7 +65,7 @@
     "is_retrograde": true,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 78.96468052501535,
+    "separation_from_sun": 78.95901874178753,
     "orb_used": null,
     "notes": "Ketu (opposite of Rahu); nodes not typically combust"
   },
@@ -75,7 +75,7 @@
     "is_retrograde": true,
     "is_stationary": false,
     "is_combust": false,
-    "separation_from_sun": 101.03531947498463,
+    "separation_from_sun": 101.04098125821245,
     "orb_used": null,
     "notes": "no orb defined"
   }

@@ -1,95 +1,95 @@
 {
   "Pindayu": {
-    "Total_Years": 80.07408002108335,
+    "Total_Years": 80.07380154058333,
     "Contributions": {
-      "Sun": 11.620599831,
-      "Moon": 9.832245294083334,
-      "Mars": 8.319349676,
-      "Mercury": 11.861282739,
-      "Jupiter": 14.553544965,
-      "Venus": 11.40652171,
-      "Saturn": 12.480535806
+      "Sun": 11.620301015,
+      "Moon": 9.832113508583332,
+      "Mars": 8.319579552,
+      "Mercury": 11.861103227,
+      "Jupiter": 14.55337817,
+      "Venus": 11.406768758,
+      "Saturn": 12.48055731
     }
   },
   "Amsayu": {
-    "Total_Years": 92.18095783106446,
+    "Total_Years": 92.19527693677432,
     "Contributions": {
-      "Sun": 17.892128235075518,
-      "Moon": 6.250299671642818,
-      "Mars": 5.299317667728765,
-      "Mercury": 8.245366048711347,
-      "Jupiter": 23.14342874705825,
-      "Venus": 9.762111651205508,
-      "Saturn": 7.394893355025168,
+      "Sun": 17.895525305012214,
+      "Moon": 6.249730355823445,
+      "Mars": 5.300972770945755,
+      "Mercury": 8.250212860117948,
+      "Jupiter": 23.147031530179824,
+      "Venus": 9.763382186123827,
+      "Saturn": 7.395009473954222,
       "Rahu": 2.635468275042374,
       "Ketu": 7.196223562535309,
       "Ascendant": 4.361720617039406
     }
   },
   "Nisargayu": {
-    "Total_Years": 81.60503301,
+    "Total_Years": 81.604682776,
     "Contributions": {
-      "Sun": 12.232210349,
-      "Moon": 0.393289812,
-      "Mars": 0.554623312,
-      "Mercury": 8.895962054,
-      "Jupiter": 17.464253958,
-      "Venus": 10.863354009,
-      "Saturn": 31.201339516
+      "Sun": 12.231895805,
+      "Moon": 0.39328454,
+      "Mars": 0.554638637,
+      "Mercury": 8.895827421,
+      "Jupiter": 17.464053804,
+      "Venus": 10.863589294,
+      "Saturn": 31.201393275
     },
     "Harana_Details": {
       "Sun": {
-        "initial": 12.232210349,
+        "initial": 12.231895805,
         "reductions": [],
-        "final": 12.232210349
+        "final": 12.231895805
       },
       "Moon": {
-        "initial": 0.674211106,
+        "initial": 0.674202069,
         "reductions": [
           {
             "type": "Shatrukshetra",
             "dignity": "Enemy",
-            "reduction": 0.224737035
+            "reduction": 0.224734023
           },
           {
             "type": "Chakrapata",
             "house": 9,
             "loss_fraction": 0.125,
-            "reduction": 0.056184259
+            "reduction": 0.056183506
           }
         ],
-        "final": 0.393289812
+        "final": 0.39328454
       },
       "Mars": {
-        "initial": 1.109246623,
+        "initial": 1.109277274,
         "reductions": [
           {
             "type": "Astangata",
-            "orb": 12.155821499,
-            "reduction": 0.554623311
+            "orb": 12.155966272,
+            "reduction": 0.554638637
           }
         ],
-        "final": 0.554623312
+        "final": 0.554638637
       },
       "Mercury": {
-        "initial": 8.895962054,
+        "initial": 8.895827421,
         "reductions": [],
-        "final": 8.895962054
+        "final": 8.895827421
       },
       "Jupiter": {
-        "initial": 17.464253958,
+        "initial": 17.464053804,
         "reductions": [],
-        "final": 17.464253958
+        "final": 17.464053804
       },
       "Venus": {
-        "initial": 10.863354009,
+        "initial": 10.863589294,
         "reductions": [],
-        "final": 10.863354009
+        "final": 10.863589294
       },
       "Saturn": {
-        "initial": 31.201339516,
+        "initial": 31.201393275,
         "reductions": [],
-        "final": 31.201339516
+        "final": 31.201393275
       }
     }
   },

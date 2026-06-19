@@ -29,12 +29,12 @@
           "longitude": [
             287,
             8,
-            52.77973567135177
+            17.644816532601908
           ],
           "degree": [
             17,
             8,
-            52.77973567135177
+            17.644816532601908
           ],
           "nakshatra": "Shravana",
           "pada": 3,
@@ -71,13 +71,13 @@
           "planet": "Mercury",
           "longitude": [
             297,
-            29,
-            4.392584536262802
+            30,
+            2.5543214155277383
           ],
           "degree": [
             27,
-            29,
-            4.392584536262802
+            30,
+            2.55432141542542
           ],
           "nakshatra": "Dhanishta",
           "pada": 2,
@@ -111,13 +111,13 @@
           "planet": "Venus",
           "longitude": [
             307,
-            37,
-            16.019443398345175
+            38,
+            1.75870045783995
           ],
           "degree": [
             7,
-            37,
-            16.019443398345175
+            38,
+            1.75870045783995
           ],
           "nakshatra": "Shatabhisha",
           "pada": 1,
@@ -161,13 +161,13 @@
           "planet": "Pranapada",
           "longitude": [
             315,
-            7,
-            42.859831358946394
+            8,
+            44.00709022003866
           ],
           "degree": [
             15,
-            7,
-            42.859831358946394
+            8,
+            44.00709022003866
           ],
           "nakshatra": "Shatabhisha",
           "pada": 3,
@@ -177,13 +177,13 @@
           "planet": "Pranapada Lagna",
           "longitude": [
             315,
-            7,
-            42.859831358946394
+            8,
+            44.00709022003866
           ],
           "degree": [
             15,
-            7,
-            42.859831358946394
+            8,
+            44.00709022003866
           ],
           "nakshatra": "Shatabhisha",
           "pada": 3,
@@ -249,13 +249,13 @@
           "planet": "Upaketu",
           "longitude": [
             359,
-            27,
-            38.30823135952414
+            28,
+            39.4554902200025
           ],
           "degree": [
             29,
-            27,
-            38.30823135952414
+            28,
+            39.4554902200025
           ],
           "nakshatra": "Revati",
           "pada": 4,
@@ -290,13 +290,13 @@
           "planet": "Sun",
           "longitude": [
             29,
-            27,
-            38.30823135952414
+            28,
+            39.4554902200025
           ],
           "degree": [
             29,
-            27,
-            38.30823135952414
+            28,
+            39.4554902200025
           ],
           "nakshatra": "Krittika",
           "pada": 1,
@@ -339,13 +339,13 @@
           "planet": "Parivesha",
           "longitude": [
             20,
-            32,
-            21.691769000431123
+            31,
+            20.544510139952763
           ],
           "degree": [
             20,
-            32,
-            21.691769000431123
+            31,
+            20.544510139952763
           ],
           "nakshatra": "Bharani",
           "pada": 3,
@@ -378,13 +378,13 @@
           "planet": "Vighati Lagna",
           "longitude": [
             24,
-            28,
-            46.582231343491
+            29,
+            47.7294902340509
           ],
           "degree": [
             24,
-            28,
-            46.582231343491
+            29,
+            47.7294902340509
           ],
           "nakshatra": "Bharani",
           "pada": 4,
@@ -400,13 +400,13 @@
           "planet": "Dhuma",
           "longitude": [
             39,
-            27,
-            38.30823099956888
+            28,
+            39.45548986004724
           ],
           "degree": [
             9,
-            27,
-            38.30823099956888
+            28,
+            39.45548986004724
           ],
           "nakshatra": "Krittika",
           "pada": 4,
@@ -438,13 +438,13 @@
           "planet": "Saturn",
           "longitude": [
             73,
-            56,
-            56.16078090600013
+            57,
+            0.34106235200283663
           ],
           "degree": [
             13,
-            56,
-            56.16078090600013
+            57,
+            0.34106235200283663
           ],
           "nakshatra": "Ardra",
           "pada": 3,
@@ -498,13 +498,13 @@
           "planet": "Ghati Lagna",
           "longitude": [
             100,
-            52,
-            39.44613135907275
+            53,
+            40.59339022016502
           ],
           "degree": [
             10,
-            52,
-            39.44613135907275
+            53,
+            40.59339022016502
           ],
           "nakshatra": "Pushya",
           "pada": 3,
@@ -583,13 +583,13 @@
           "planet": "Hora Lagna",
           "longitude": [
             178,
-            1,
-            38.76339136008028
+            2,
+            39.91065021994473
           ],
           "degree": [
             28,
-            1,
-            38.76339136008028
+            2,
+            39.91065021994473
           ],
           "nakshatra": "Chitra",
           "pada": 2,
@@ -599,13 +599,13 @@
           "planet": "Bhava Lagna",
           "longitude": [
             163,
-            44,
-            38.5358113591883
+            45,
+            39.68307022028057
           ],
           "degree": [
             13,
-            44,
-            38.5358113591883
+            45,
+            39.68307022028057
           ],
           "nakshatra": "Hasta",
           "pada": 2,
@@ -616,12 +616,12 @@
           "longitude": [
             167,
             8,
-            52.77973567135177
+            17.644816532601908
           ],
           "degree": [
             17,
             8,
-            52.77973567135177
+            17.644816532601908
           ],
           "nakshatra": "Hasta",
           "pada": 3,
@@ -631,13 +631,13 @@
           "planet": "Sree Lagna",
           "longitude": [
             176,
-            36,
-            46.995277538521805
+            20,
+            58.352460789819816
           ],
           "degree": [
             26,
-            36,
-            46.995277538521805
+            20,
+            58.352460789819816
           ],
           "nakshatra": "Chitra",
           "pada": 1,
@@ -653,13 +653,13 @@
           "planet": "Vyatipata",
           "longitude": [
             200,
-            32,
-            21.691769000431123
+            31,
+            20.544510139952763
           ],
           "degree": [
             20,
-            32,
-            21.691769000431123
+            31,
+            20.544510139952763
           ],
           "nakshatra": "Vishakha",
           "pada": 1,
@@ -678,13 +678,13 @@
           "planet": "Jupiter",
           "longitude": [
             227,
-            8,
-            41.14496469905589
+            9,
+            24.378362157833635
           ],
           "degree": [
             17,
-            8,
-            41.14496469905589
+            9,
+            24.378362157833635
           ],
           "nakshatra": "Jyeshtha",
           "pada": 1,
@@ -713,13 +713,13 @@
           "planet": "Indrachapa",
           "longitude": [
             219,
-            27,
-            38.30823099956888
+            28,
+            39.45548986004724
           ],
           "degree": [
             9,
-            27,
-            38.30823099956888
+            28,
+            39.45548986004724
           ],
           "nakshatra": "Anuradha",
           "pada": 2,
@@ -739,14 +739,14 @@
         {
           "planet": "Mars",
           "longitude": [
-            262,
-            59,
-            35.43603823569356
+            263,
+            0,
+            35.0197540469253
           ],
           "degree": [
-            22,
-            59,
-            35.43603823559124
+            23,
+            0,
+            35.01975404702762
           ],
           "nakshatra": "Purva Ashadha",
           "pada": 3,
@@ -942,15 +942,6 @@
       "status": "Active",
       "system": "Jaimini",
       "rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-PK)",
-      "description": "Jaimini Rajayoga (Atmakaraka-Putrakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Putrakaraka (PK, planet with fifth-highest degree - children/creativity significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites soul purpose with creative expression and progeny. **Formation Logic**: Identify AK (highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Children become central to soul evolution; creative expression aligned with life purpose; rise to positions of power through creative/intellectual gifts; intelligence and wisdom manifest strongly; success through progeny or creative works; children bring fortune and elevation; creative legacy. **Context**: AK is the soul, PK represents children and creativity - their union indicates destiny fulfilled through creative expression, children, or intellectual achievements.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Atmakaraka (highest degree) and Putrakaraka (5th highest) connected. Creativity and children central to life purpose. Jaimini system - creative fulfillment.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
@@ -1176,6 +1167,21 @@
       "strength_conditions": []
     },
     {
+      "name": "Induvara Yoga",
+      "description": "Induvara Yoga is a Tajika operational yoga that refines the working power of a planetary interaction \u2014 specifically whether the planets involved can produce results cleanly and with favorable outcome quality. Interpretation: Often judged when Moon (Indu) is strongly involved in annual chart dynamics; the yoga is used to decide whether the lunar-driven event pipeline is functioning in a healthy manner.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Moon is in **Ithasala** (Applying Aspect) with Benefics, or Lagna Lord is in Ithasala with Moon. **Outcome quality indicator.**",
+      "cancellation_rules": [
+        "Severe lunar affliction (dark Moon, heavy malefic impact) reduces practical benefit.",
+        "If Rudda or Durpaha dominates, outcome quality declines even if yoga exists."
+      ],
+      "strength_conditions": [
+        "Stronger when Moon is waxing/strong and supported by benefics.",
+        "Stronger when the yoga planets have good strength indicators in the annual chart."
+      ]
+    },
+    {
       "name": "Ithasala Yoga",
       "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
       "status": "Active",
@@ -1199,7 +1205,7 @@
         "aspect": "Friendly",
         "degrees": [
           "13.95\u00b0",
-          "7.62\u00b0"
+          "7.63\u00b0"
         ],
         "is_formed": true,
         "strength_level": "Medium"

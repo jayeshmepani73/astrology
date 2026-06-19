@@ -51,7 +51,7 @@
     "Planet": "Ketu",
     "Type": "Square",
     "Target": "Mars",
-    "Orb": 1.12
+    "Orb": 1.11
   },
   {
     "Planet": "Ketu",
@@ -81,7 +81,7 @@
     "Planet": "Mars",
     "Type": "Square",
     "Target": "Ketu",
-    "Orb": 1.12
+    "Orb": 1.11
   },
   {
     "Planet": "Mars",
@@ -93,25 +93,25 @@
     "Planet": "Mars",
     "Type": "Sesquiquadrate",
     "Target": "Moon",
-    "Orb": 3.05
+    "Orb": 3.04
   },
   {
     "Planet": "Mars",
     "Type": "Square",
     "Target": "Rahu",
-    "Orb": 1.12
+    "Orb": 1.11
   },
   {
     "Planet": "Mars",
     "Type": "Quintile",
     "Target": "Saturn",
-    "Orb": 1.01
+    "Orb": 1.02
   },
   {
     "Planet": "Mars",
     "Type": "Sextile",
     "Target": "Venus",
-    "Orb": 5.12
+    "Orb": 5.13
   },
   {
     "Planet": "Mercury",
@@ -147,7 +147,7 @@
     "Planet": "Moon",
     "Type": "Sesquiquadrate",
     "Target": "Mars",
-    "Orb": 3.05
+    "Orb": 3.04
   },
   {
     "Planet": "Moon",
@@ -159,13 +159,13 @@
     "Planet": "Moon",
     "Type": "Quincunx",
     "Target": "Saturn",
-    "Orb": 1.07
+    "Orb": 1.06
   },
   {
     "Planet": "Moon",
     "Type": "Trine",
     "Target": "Sun",
-    "Orb": 5.9
+    "Orb": 5.89
   },
   {
     "Planet": "Rahu",
@@ -183,7 +183,7 @@
     "Planet": "Rahu",
     "Type": "Square",
     "Target": "Mars",
-    "Orb": 1.12
+    "Orb": 1.11
   },
   {
     "Planet": "Rahu",
@@ -213,19 +213,19 @@
     "Planet": "Saturn",
     "Type": "Quintile",
     "Target": "Mars",
-    "Orb": 1.01
+    "Orb": 1.02
   },
   {
     "Planet": "Saturn",
     "Type": "Quincunx",
     "Target": "Moon",
-    "Orb": 1.07
+    "Orb": 1.06
   },
   {
     "Planet": "Saturn",
     "Type": "Square",
     "Target": "Sun",
-    "Orb": 4.83
+    "Orb": 4.82
   },
   {
     "Planet": "Sun",
@@ -237,13 +237,13 @@
     "Planet": "Sun",
     "Type": "Trine",
     "Target": "Moon",
-    "Orb": 5.9
+    "Orb": 5.89
   },
   {
     "Planet": "Sun",
     "Type": "Square",
     "Target": "Saturn",
-    "Orb": 4.83
+    "Orb": 4.82
   },
   {
     "Planet": "Sun",
@@ -261,7 +261,7 @@
     "Planet": "Venus",
     "Type": "Sextile",
     "Target": "Mars",
-    "Orb": 5.12
+    "Orb": 5.13
   },
   {
     "Planet": "Venus",

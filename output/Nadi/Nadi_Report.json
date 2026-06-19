@@ -6,7 +6,7 @@
         "longitude": [
           149,
           49,
-          12.769410453174714
+          33.15183007333417
         ],
         "nakshatra_lord": "Sun",
         "sub_lord": "Rahu",
@@ -16,7 +16,7 @@
         "longitude": [
           275,
           42,
-          57.593245223783924
+          45.8816055108673
         ],
         "nakshatra_lord": "Sun",
         "sub_lord": "Mercury",
@@ -25,8 +25,8 @@
       "Mars": {
         "longitude": [
           137,
-          39,
-          51.81201274519708
+          40,
+          11.673251349009206
         ],
         "nakshatra_lord": "Venus",
         "sub_lord": "Mars",
@@ -35,8 +35,8 @@
       "Mercury": {
         "longitude": [
           169,
-          9,
-          41.464194845420934
+          10,
+          0.8514404718084734
         ],
         "nakshatra_lord": "Moon",
         "sub_lord": "Mercury",
@@ -45,8 +45,8 @@
       "Jupiter": {
         "longitude": [
           105,
-          42,
-          53.71498823301863
+          43,
+          8.126120719277878
         ],
         "nakshatra_lord": "Saturn",
         "sub_lord": "Jupiter",
@@ -56,7 +56,7 @@
         "longitude": [
           192,
           32,
-          25.339814466115058
+          40.58623348594665
         ],
         "nakshatra_lord": "Rahu",
         "sub_lord": "Saturn",
@@ -65,8 +65,8 @@
       "Saturn": {
         "longitude": [
           64,
-          38,
-          58.72026030200004
+          39,
+          0.11368745066761221
         ],
         "nakshatra_lord": "Mars",
         "sub_lord": "Venus",
@@ -107,31 +107,31 @@
     "navamsa_chart": {
       "Sun": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 268.38192352613294
+        "navamsa_longitude": 268.43287957518334
       },
       "Moon": {
         "sign": "Aquarius",
-        "navamsa_longitude": 321.44398311305946
+        "navamsa_longitude": 321.41470401377717
       },
       "Mars": {
         "sign": "Virgo",
-        "navamsa_longitude": 158.979530031863
+        "navamsa_longitude": 159.02918312837252
       },
       "Mercury": {
         "sign": "Gemini",
-        "navamsa_longitude": 82.45366048711355
+        "navamsa_longitude": 82.50212860117952
       },
       "Jupiter": {
         "sign": "Scorpio",
-        "navamsa_longitude": 231.43428747058255
+        "navamsa_longitude": 231.4703153017982
       },
       "Venus": {
         "sign": "Capricorn",
-        "navamsa_longitude": 292.8633495361653
+        "navamsa_longitude": 292.90146558371487
       },
       "Saturn": {
         "sign": "Scorpio",
-        "navamsa_longitude": 221.846800650755
+        "navamsa_longitude": 221.85028421862665
       },
       "Rahu": {
         "sign": "Gemini",
@@ -150,38 +150,38 @@
     "sayana_planets": {
       "Sun": [
         173,
-        41,
-        42.21377037880757
+        42,
+        2.59618999896702
       ],
       "Moon": [
         299,
         35,
-        27.037605149416777
+        15.325965436500155
       ],
       "Mars": [
         161,
         32,
-        21.256372670829933
+        41.11761127464206
       ],
       "Mercury": [
         193,
         2,
-        10.908554771053787
+        30.295800397441326
       ],
       "Jupiter": [
         129,
         35,
-        23.159348158651483
+        37.57048064491073
       ],
       "Venus": [
         216,
-        24,
-        54.78417439174791
+        25,
+        10.030593411579503
       ],
       "Saturn": [
         88,
         31,
-        28.164620227632895
+        29.558047376300465
       ],
       "Rahu": [
         72,
@@ -210,7 +210,7 @@
       "pivot_longitude": [
         149,
         49,
-        12.769410453174714
+        33.15183007333417
       ],
       "rotated_chart": [
         {
@@ -299,7 +299,7 @@
       "pivot_longitude": [
         275,
         42,
-        57.593245223783924
+        45.8816055108673
       ],
       "rotated_chart": [
         {
@@ -387,8 +387,8 @@
       "pivot_planet": "Mars",
       "pivot_longitude": [
         137,
-        39,
-        51.81201274519708
+        40,
+        11.673251349009206
       ],
       "rotated_chart": [
         {
@@ -476,8 +476,8 @@
       "pivot_planet": "Mercury",
       "pivot_longitude": [
         169,
-        9,
-        41.464194845420934
+        10,
+        0.8514404718084734
       ],
       "rotated_chart": [
         {
@@ -565,8 +565,8 @@
       "pivot_planet": "Jupiter",
       "pivot_longitude": [
         105,
-        42,
-        53.71498823301863
+        43,
+        8.126120719277878
       ],
       "rotated_chart": [
         {
@@ -655,7 +655,7 @@
       "pivot_longitude": [
         192,
         32,
-        25.339814466115058
+        40.58623348594665
       ],
       "rotated_chart": [
         {
@@ -743,8 +743,8 @@
       "pivot_planet": "Saturn",
       "pivot_longitude": [
         64,
-        38,
-        58.72026030200004
+        39,
+        0.11368745066761221
       ],
       "rotated_chart": [
         {

@@ -23,18 +23,18 @@
       ]
     },
     "retrograde_status": {
+      "Ketu": true,
+      "Sun": false,
+      "Mercury": true,
       "Saturn": false,
       "Mars": false,
-      "Mercury": true,
-      "Sun": false,
-      "Rahu": true,
+      "Venus": false,
       "Moon": false,
-      "Ketu": true,
-      "Venus": false
+      "Rahu": true
     },
     "ordered_candidates": [
-      "Rahu",
       "Ketu",
+      "Rahu",
       "Mars",
       "Venus",
       "Rahu",
@@ -58,10 +58,10 @@
       "nakshatra_lord": "Sun",
       "sub_lord": "Rahu",
       "sub_sub_lord": "Saturn",
-      "degrees_in_nak": 3.223730125868258,
-      "minutes_in_nak": 193.42380755209547,
+      "degrees_in_nak": 3.22939190909608,
+      "minutes_in_nak": 193.7635145457648,
       "sub_index": 3,
-      "minutes_into_sub": 40.090474218762154
+      "minutes_into_sub": 40.43018121243148
     },
     "Moon": {
       "sign_lord": "Saturn",
@@ -70,10 +70,10 @@
       "nakshatra_lord": "Sun",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Venus",
-      "degrees_in_nak": 9.11951452441565,
-      "minutes_in_nak": 547.170871464939,
+      "degrees_in_nak": 9.116261291162061,
+      "minutes_in_nak": 546.9756774697237,
       "sub_index": 6,
-      "minutes_into_sub": 40.504204798272326
+      "minutes_into_sub": 40.30901080305705
     },
     "Mars": {
       "sign_lord": "Sun",
@@ -82,10 +82,10 @@
       "nakshatra_lord": "Venus",
       "sub_lord": "Mars",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 4.4012419598382735,
-      "minutes_in_nak": 264.0745175902964,
+      "degrees_in_nak": 4.406758970561555,
+      "minutes_in_nak": 264.4055382336933,
       "sub_index": 3,
-      "minutes_into_sub": 24.074517590296438
+      "minutes_into_sub": 24.405538233693306
     },
     "Mercury": {
       "sign_lord": "Mercury",
@@ -94,10 +94,10 @@
       "nakshatra_lord": "Moon",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Jupiter",
-      "degrees_in_nak": 9.231700899310567,
-      "minutes_in_nak": 553.902053958634,
+      "degrees_in_nak": 9.237086245317897,
+      "minutes_in_nak": 554.2251747190738,
       "sub_index": 5,
-      "minutes_into_sub": 87.23538729196741
+      "minutes_into_sub": 87.5585080524072
     },
     "Jupiter": {
       "sign_lord": "Moon",
@@ -106,10 +106,10 @@
       "nakshatra_lord": "Saturn",
       "sub_lord": "Jupiter",
       "sub_sub_lord": "Venus",
-      "degrees_in_nak": 12.451770564140446,
-      "minutes_in_nak": 747.1062338484268,
+      "degrees_in_nak": 12.45577365649774,
+      "minutes_in_nak": 747.3464193898644,
       "sub_index": 8,
-      "minutes_into_sub": 53.77290051509351
+      "minutes_into_sub": 54.013086056531165
     },
     "Venus": {
       "sign_lord": "Venus",
@@ -118,10 +118,10 @@
       "nakshatra_lord": "Rahu",
       "sub_lord": "Mercury",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 5.943888571427408,
-      "minutes_in_nak": 356.6333142856445,
+      "degrees_in_nak": 5.948123687821806,
+      "minutes_in_nak": 356.88742126930833,
       "sub_index": 3,
-      "minutes_into_sub": 3.2999809523111026
+      "minutes_into_sub": 3.5540879359749624
     },
     "Saturn": {
       "sign_lord": "Mercury",
@@ -130,10 +130,10 @@
       "nakshatra_lord": "Mars",
       "sub_lord": "Venus",
       "sub_sub_lord": "Mercury",
-      "degrees_in_nak": 11.386494250826281,
-      "minutes_in_nak": 683.1896550495769,
+      "degrees_in_nak": 11.38688131392312,
+      "minutes_in_nak": 683.2128788353872,
       "sub_index": 6,
-      "minutes_into_sub": 123.18965504957691
+      "minutes_into_sub": 123.21287883538719
     },
     "Rahu": {
       "sign_lord": "Venus",
@@ -493,7 +493,7 @@
       "Planet": "Ketu",
       "Type": "Square",
       "Target": "Mars",
-      "Orb": 1.12
+      "Orb": 1.11
     },
     {
       "Planet": "Ketu",
@@ -523,7 +523,7 @@
       "Planet": "Mars",
       "Type": "Square",
       "Target": "Ketu",
-      "Orb": 1.12
+      "Orb": 1.11
     },
     {
       "Planet": "Mars",
@@ -535,25 +535,25 @@
       "Planet": "Mars",
       "Type": "Sesquiquadrate",
       "Target": "Moon",
-      "Orb": 3.05
+      "Orb": 3.04
     },
     {
       "Planet": "Mars",
       "Type": "Square",
       "Target": "Rahu",
-      "Orb": 1.12
+      "Orb": 1.11
     },
     {
       "Planet": "Mars",
       "Type": "Quintile",
       "Target": "Saturn",
-      "Orb": 1.01
+      "Orb": 1.02
     },
     {
       "Planet": "Mars",
       "Type": "Sextile",
       "Target": "Venus",
-      "Orb": 5.12
+      "Orb": 5.13
     },
     {
       "Planet": "Mercury",
@@ -589,7 +589,7 @@
       "Planet": "Moon",
       "Type": "Sesquiquadrate",
       "Target": "Mars",
-      "Orb": 3.05
+      "Orb": 3.04
     },
     {
       "Planet": "Moon",
@@ -601,13 +601,13 @@
       "Planet": "Moon",
       "Type": "Quincunx",
       "Target": "Saturn",
-      "Orb": 1.07
+      "Orb": 1.06
     },
     {
       "Planet": "Moon",
       "Type": "Trine",
       "Target": "Sun",
-      "Orb": 5.9
+      "Orb": 5.89
     },
     {
       "Planet": "Rahu",
@@ -625,7 +625,7 @@
       "Planet": "Rahu",
       "Type": "Square",
       "Target": "Mars",
-      "Orb": 1.12
+      "Orb": 1.11
     },
     {
       "Planet": "Rahu",
@@ -655,19 +655,19 @@
       "Planet": "Saturn",
       "Type": "Quintile",
       "Target": "Mars",
-      "Orb": 1.01
+      "Orb": 1.02
     },
     {
       "Planet": "Saturn",
       "Type": "Quincunx",
       "Target": "Moon",
-      "Orb": 1.07
+      "Orb": 1.06
     },
     {
       "Planet": "Saturn",
       "Type": "Square",
       "Target": "Sun",
-      "Orb": 4.83
+      "Orb": 4.82
     },
     {
       "Planet": "Sun",
@@ -679,13 +679,13 @@
       "Planet": "Sun",
       "Type": "Trine",
       "Target": "Moon",
-      "Orb": 5.9
+      "Orb": 5.89
     },
     {
       "Planet": "Sun",
       "Type": "Square",
       "Target": "Saturn",
-      "Orb": 4.83
+      "Orb": 4.82
     },
     {
       "Planet": "Sun",
@@ -703,7 +703,7 @@
       "Planet": "Venus",
       "Type": "Sextile",
       "Target": "Mars",
-      "Orb": 5.12
+      "Orb": 5.13
     },
     {
       "Planet": "Venus",
@@ -735,7 +735,7 @@
       "Planet": "Jupiter",
       "Type": "Semi Sextile",
       "House": 4,
-      "Orb": 4.49
+      "Orb": 4.5
     },
     {
       "Planet": "Jupiter",
@@ -765,7 +765,7 @@
       "Planet": "Jupiter",
       "Type": "Quincunx",
       "House": 10,
-      "Orb": 4.49
+      "Orb": 4.5
     },
     {
       "Planet": "Jupiter",
@@ -891,49 +891,49 @@
       "Planet": "Mercury",
       "Type": "Trine",
       "House": 1,
-      "Orb": 5.38
+      "Orb": 5.37
     },
     {
       "Planet": "Mercury",
       "Type": "Semi Sextile",
       "House": 2,
-      "Orb": 1.1
+      "Orb": 1.09
     },
     {
       "Planet": "Mercury",
       "Type": "Conjunction",
       "House": 3,
-      "Orb": 4.99
+      "Orb": 5.0
     },
     {
       "Planet": "Mercury",
       "Type": "Conjunction",
       "House": 5,
-      "Orb": 4.99
+      "Orb": 5.0
     },
     {
       "Planet": "Mercury",
       "Type": "Semi Sextile",
       "House": 6,
-      "Orb": 1.1
+      "Orb": 1.09
     },
     {
       "Planet": "Mercury",
       "Type": "Sextile",
       "House": 7,
-      "Orb": 5.38
+      "Orb": 5.37
     },
     {
       "Planet": "Mercury",
       "Type": "Quincunx",
       "House": 8,
-      "Orb": 1.1
+      "Orb": 1.09
     },
     {
       "Planet": "Mercury",
       "Type": "Opposition",
       "House": 9,
-      "Orb": 4.99
+      "Orb": 5.0
     },
     {
       "Planet": "Mercury",
@@ -945,19 +945,19 @@
       "Planet": "Mercury",
       "Type": "Opposition",
       "House": 11,
-      "Orb": 4.99
+      "Orb": 5.0
     },
     {
       "Planet": "Mercury",
       "Type": "Quincunx",
       "House": 12,
-      "Orb": 1.1
+      "Orb": 1.09
     },
     {
       "Planet": "Moon",
       "Type": "Sesquiquadrate",
       "House": 1,
-      "Orb": 3.82
+      "Orb": 3.83
     },
     {
       "Planet": "Moon",
@@ -981,13 +981,13 @@
       "Planet": "Moon",
       "Type": "Semi Square",
       "House": 7,
-      "Orb": 3.82
+      "Orb": 3.83
     },
     {
       "Planet": "Moon",
       "Type": "Quintile",
       "House": 9,
-      "Orb": 3.55
+      "Orb": 3.54
     },
     {
       "Planet": "Moon",
@@ -999,7 +999,7 @@
       "Planet": "Moon",
       "Type": "Quintile",
       "House": 11,
-      "Orb": 3.55
+      "Orb": 3.54
     },
     {
       "Planet": "Rahu",
@@ -1095,49 +1095,49 @@
       "Planet": "Sun",
       "Type": "Square",
       "House": 1,
-      "Orb": 5.28
+      "Orb": 5.29
     },
     {
       "Planet": "Sun",
       "Type": "Semi Square",
       "House": 2,
-      "Orb": 5.44
+      "Orb": 5.43
     },
     {
       "Planet": "Sun",
       "Type": "Semi Square",
       "House": 6,
-      "Orb": 5.44
+      "Orb": 5.43
     },
     {
       "Planet": "Sun",
       "Type": "Square",
       "House": 7,
-      "Orb": 5.28
+      "Orb": 5.29
     },
     {
       "Planet": "Sun",
       "Type": "Sesquiquadrate",
       "House": 8,
-      "Orb": 5.44
+      "Orb": 5.43
     },
     {
       "Planet": "Sun",
       "Type": "Sesquiquadrate",
       "House": 12,
-      "Orb": 5.44
+      "Orb": 5.43
     },
     {
       "Planet": "Venus",
       "Type": "Sesquiquadrate",
       "House": 1,
-      "Orb": 3.0
+      "Orb": 3.01
     },
     {
       "Planet": "Venus",
       "Type": "Semi Sextile",
       "House": 3,
-      "Orb": 1.63
+      "Orb": 1.62
     },
     {
       "Planet": "Venus",
@@ -1149,19 +1149,19 @@
       "Planet": "Venus",
       "Type": "Semi Sextile",
       "House": 5,
-      "Orb": 1.63
+      "Orb": 1.62
     },
     {
       "Planet": "Venus",
       "Type": "Semi Square",
       "House": 7,
-      "Orb": 3.0
+      "Orb": 3.01
     },
     {
       "Planet": "Venus",
       "Type": "Quincunx",
       "House": 9,
-      "Orb": 1.63
+      "Orb": 1.62
     },
     {
       "Planet": "Venus",
@@ -1173,8 +1173,8 @@
       "Planet": "Venus",
       "Type": "Quincunx",
       "House": 11,
-      "Orb": 1.63
+      "Orb": 1.62
     }
   ],
-  "Fortuna": 180.5050361894211
+  "Fortuna": 180.4961211729397
 }

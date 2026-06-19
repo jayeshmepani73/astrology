@@ -2,15 +2,15 @@
   "Method_Selected": "Pindayu",
   "Reason": "Sun Strength (5) vs Lagna Strength (1)",
   "Result": {
-    "Total_Years": 80.07408002108335,
+    "Total_Years": 80.07380154058333,
     "Contributions": {
-      "Sun": 11.620599831,
-      "Moon": 9.832245294083334,
-      "Mars": 8.319349676,
-      "Mercury": 11.861282739,
-      "Jupiter": 14.553544965,
-      "Venus": 11.40652171,
-      "Saturn": 12.480535806
+      "Sun": 11.620301015,
+      "Moon": 9.832113508583332,
+      "Mars": 8.319579552,
+      "Mercury": 11.861103227,
+      "Jupiter": 14.55337817,
+      "Venus": 11.406768758,
+      "Saturn": 12.48055731
     }
   }
 }

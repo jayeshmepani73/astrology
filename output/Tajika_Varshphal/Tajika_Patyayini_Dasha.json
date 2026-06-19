@@ -2,41 +2,41 @@
   {
     "lord": "Ascendant",
     "krishnamsha_deg": 6.9607,
-    "duration_days": 18.0410828657544
+    "duration_days": 18.03859003231495
   },
   {
     "lord": "Sun",
-    "krishnamsha_deg": 29.8202,
-    "duration_days": 77.28978125491547
+    "krishnamsha_deg": 29.8259,
+    "duration_days": 77.29377911440812
   },
   {
     "lord": "Moon",
-    "krishnamsha_deg": 8.313,
-    "duration_days": 21.54601850350574
+    "krishnamsha_deg": 8.3151,
+    "duration_days": 21.54866373191856
   },
   {
     "lord": "Mars",
-    "krishnamsha_deg": 29.067,
-    "duration_days": 75.33757696931039
+    "krishnamsha_deg": 29.0697,
+    "duration_days": 75.33413442161365
   },
   {
     "lord": "Mercury",
-    "krishnamsha_deg": 15.9486,
-    "duration_days": 41.336426616529025
+    "krishnamsha_deg": 15.954,
+    "duration_days": 41.344879634834065
   },
   {
     "lord": "Jupiter",
-    "krishnamsha_deg": 22.7189,
-    "duration_days": 58.88423414701675
+    "krishnamsha_deg": 22.7234,
+    "duration_days": 58.88766345862426
   },
   {
     "lord": "Venus",
-    "krishnamsha_deg": 9.6589,
-    "duration_days": 25.03453354481802
+    "krishnamsha_deg": 9.6633,
+    "duration_days": 25.04254634564942
   },
   {
     "lord": "Saturn",
-    "krishnamsha_deg": 18.4371,
-    "duration_days": 47.78634609815018
+    "krishnamsha_deg": 18.4317,
+    "duration_days": 47.76574326063695
   }
 ]

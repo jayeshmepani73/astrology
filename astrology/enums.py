@@ -349,47 +349,100 @@ class Samvatsara(IntEnum):
         return self.name
 
 class Muhurta(IntEnum):
-    Rudra = 1
-    Ahi = 2
-    Mitra = 3
-    Pitri = 4
-    Vasu = 5
-    Vara = 6
-    Vishwedeva = 7
-    Vidhi = 8
-    Shatamukhi = 9
-    Puruhuta = 10
-    Vahni = 11
-    Naktanchara = 12
-    Varuna = 13
-    Aryaman = 14
-    Bhaga = 15
-    Girish = 16
-    Ajapad = 17
-    Ahirbudhnya = 18
-    Pushan = 19
-    Ashwini = 20
-    Yama = 21
-    Agni = 22
-    Vidhatr = 23
-    Chanda = 24
-    Aditi = 25
-    Jiva = 26
-    Vishnu = 27
-    Yumigadyuti = 28
-    Tyashtr = 29
-    Samudram = 30
+    Rudra = 0
+    Ahi = 1
+    Mitra = 2
+    Pitri = 3
+    Vasu = 4
+    Udaka = 5
+    Vishvedeva = 6
+    Vidhatr = 7
+    Brahma = 8
+    Indra = 9
+    Indragni = 10
+    Nirriti = 11
+    Toyapa = 12
+    Aryaman = 13
+    Bhaga = 14
+    Isha = 15
+    Ajapada = 16
+    Ahirbudhnya = 17
+    Pusha = 18
+    Ashvini = 19
+    Yama = 20
+    Vahni = 21
+    Dhatr = 22
+    Chandra = 23
+    Aditi = 24
+    Ijya = 25
+    Vishnu = 26
+    Arka = 27
+    Tvashtr = 28
+    Vayu = 29
 
     def get_name(self) -> str:
         return self.name
 
+    def get_base_quality(self) -> str:
+        return self.get_muhurta_base_quality_map()[int(self)]
+
+    def is_base_auspicious(self) -> bool:
+        return self.get_base_quality() == "Auspicious"
+
+    @staticmethod
+    def get_muhurta_base_quality_map() -> dict:
+        return {
+            0: "Inauspicious",   # Rudra
+            1: "Inauspicious",   # Ahi
+            2: "Auspicious",     # Mitra
+            3: "Inauspicious",   # Pitri
+            4: "Auspicious",     # Vasu
+            5: "Auspicious",     # Udaka
+            6: "Auspicious",     # Vishvedeva
+            7: "Auspicious",     # Vidhatr
+            8: "Auspicious",     # Brahma
+            9: "Auspicious",     # Indra
+            10: "Inauspicious",  # Indragni
+            11: "Inauspicious",  # Nirriti
+            12: "Auspicious",    # Toyapa
+            13: "Auspicious",    # Aryaman
+            14: "Inauspicious",  # Bhaga
+            15: "Inauspicious",  # Isha
+            16: "Inauspicious",  # Ajapada
+            17: "Auspicious",    # Ahirbudhnya
+            18: "Auspicious",    # Pusha
+            19: "Auspicious",    # Ashvini
+            20: "Inauspicious",  # Yama
+            21: "Inauspicious",  # Vahni
+            22: "Auspicious",    # Dhatr
+            23: "Auspicious",    # Chandra
+            24: "Auspicious",    # Aditi
+            25: "Auspicious",    # Ijya
+            26: "Auspicious",    # Vishnu
+            27: "Auspicious",    # Arka
+            28: "Auspicious",    # Tvashtr
+            29: "Auspicious",    # Vayu
+        }
+
+    @staticmethod
+    def get_weekday_dur_muhurta_indexes(vara_index: int) -> List[int]:
+        return {
+            0: [13],
+            1: [11, 8],
+            2: [3, 21],
+            3: [7],
+            4: [11, 5],
+            5: [8, 3],
+            6: [1, 15],
+        }.get(vara_index, [])
+
     @staticmethod
     def get_day_sequence() -> List['Muhurta']:
-        return [Muhurta(i) for i in range(1, 16)]
+        return [Muhurta(i) for i in range(0, 15)]
 
     @staticmethod
     def get_night_sequence() -> List['Muhurta']:
-        return [Muhurta(i) for i in range(16, 31)]
+        return [Muhurta(i) for i in range(15, 30)]
 
 class Hora(IntEnum):
     Sun = 0

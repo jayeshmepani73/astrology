@@ -74,35 +74,40 @@ class DailyPeriodsCalculator:
         day_dur = (int(sunset.timestamp()) - int(sunrise.timestamp())) / 15.0
         night_dur = (int(next_sunrise.timestamp()) - int(sunset.timestamp())) / 15.0
         
-        # Muhurta Enum in Python should have these names or we use hardcoded ones
-        day_names = ["Rudra", "Sarpa", "Mitra", "Pitri", "Vasu", "Vara", "Vishvedeva", "Vidhi", "Brahma", "Indra", "Indragni", "Daitya", "Varuna", "Aryaman", "Bhaga"]
-        night_names = ["Ishvara", "Ajapada", "Ahirbudhnya", "Pushya", "Nasatya", "Yama", "Vahni", "Dhala", "Shashi", "Aditya", "Guru", "Acyuta", "Arka", "Tvashta", "Vayu"]
+        day_sequence = Muhurta.get_day_sequence()
+        night_sequence = Muhurta.get_night_sequence()
 
         for i in range(15):
             s = sunrise + datetime.timedelta(seconds=i * day_dur)
-            rows.append(self._build_row(s, day_dur, {'period': 'Day', 'muhurta_number': i + 1, 'name': day_names[i]}))
+            muhurta = day_sequence[i]
+            rows.append(self._build_row(s, day_dur, {
+                'period': 'Day',
+                'muhurta_number': i + 1,
+                'index': int(muhurta),
+                'name': muhurta.get_name(),
+                'quality': muhurta.get_base_quality(),
+                'is_auspicious': muhurta.is_base_auspicious(),
+            }))
 
         for i in range(15):
             s = sunset + datetime.timedelta(seconds=i * night_dur)
-            rows.append(self._build_row(s, night_dur, {'period': 'Night', 'muhurta_number': i + 1, 'name': night_names[i]}))
+            muhurta = night_sequence[i]
+            rows.append(self._build_row(s, night_dur, {
+                'period': 'Night',
+                'muhurta_number': i + 1,
+                'index': int(muhurta),
+                'name': muhurta.get_name(),
+                'quality': muhurta.get_base_quality(),
+                'is_auspicious': muhurta.is_base_auspicious(),
+            }))
         return rows
 
     def calculate_dur_muhurta(self, sunrise: datetime.datetime, sunset: datetime.datetime, next_sunrise: datetime.datetime, vara_idx: int) -> List[Dict[str, Any]]:
-        rules = {
-            0: {'day': [14, 15], 'night': []},
-            1: {'day': [9, 11], 'night': []},
-            2: {'day': [1, 5], 'night': []},
-            3: {'day': [12], 'night': []},
-            4: {'day': [1, 2, 4, 11, 12, 15], 'night': [1, 2, 6, 7]},
-            5: {'day': [4, 9], 'night': []},
-            6: {'day': [1], 'night': []},
-        }
-        current_rules = rules.get(vara_idx, rules[0])
+        bad_indexes = set(Muhurta.get_weekday_dur_muhurta_indexes(vara_idx))
         full = self.calculate_muhurta_table(sunrise, sunset, next_sunrise)
         dur = []
         for row in full:
-            target = current_rules['night'] if row['period'] == 'Night' else current_rules['day']
-            if row['muhurta_number'] in target:
+            if row.get('index') in bad_indexes:
                 row['is_auspicious'] = False
                 dur.append(row)
         return dur

@@ -132,6 +132,9 @@ class PanchangService:
         previous_sunrise, prev_sunset = self.sun_service.get_sunrise_sunset(prev_for_sunset)
         moonrise, moonset = self.sun_service.get_moonrise_moonset(birth_base)
         sankranti_info = self._check_sankranti_detailed(date, tz, jd_sr, self.sun_service._to_julian_day(ss), lat, lon)
+        sunset_p = self.astronomy.get_planets(self._build_birth(ss, lat, lon, tz, elevation))
+        sunset_phase_angle = minimal_angular_separation(sunset_p['Moon'], sunset_p['Sun'])
+        sunset_illumination_percent = ((1.0 - math.cos(math.radians(sunset_phase_angle))) / 2.0) * 100.0
 
         v_idx = vara['index']
 
@@ -250,6 +253,8 @@ class PanchangService:
                 'nakshatra_end_jd': n_end_jd,
                 'moonrise_jd': self.sun_service._to_julian_day(moonrise) if moonrise else None,
                 'moonset_jd': self.sun_service._to_julian_day(moonset) if moonset else None,
+                'moon_sun_elongation_at_sunset_degrees': sunset_phase_angle,
+                'moon_illumination_at_sunset_percent': sunset_illumination_percent,
                 'sankranti_rashi': sankranti_info['rashi'] if sankranti_info else None,
                 'tithi_intervals': self.interval_tracker.collect_tithi_intervals(jd_sr, jd_nsr),
             },
@@ -617,9 +622,45 @@ class PanchangService:
         festivals_by_date = {}
         for entry in flat:
             festivals_by_date.setdefault(entry['date'], []).append(entry['festival'])
+        for date_key, festivals in list(festivals_by_date.items()):
+            festivals_by_date[date_key] = self._sort_festival_entries_like_core(festivals)
         festivals_by_date = dict(sorted(festivals_by_date.items()))
         
         return {'festival_day_count': len(festivals_by_date), 'festival_entry_count': len(flat), 'by_date': festivals_by_date, 'flat': flat}
+
+    def _sort_festival_entries_like_core(self, festivals):
+        precedence_pairs = [
+            ('Swaminarayan Kurma Jayanti', 'Chandra Darshana'),
+            ('Swaminarayan Rathyatra', 'Chandra Darshana'),
+            ('Swaminarayan Rathyatra', 'Darsha Amavasya'),
+            ('Hindola Festival Begins', 'Ishti'),
+            ('Ramanand Swami Appearance Festival', 'Kalashtami'),
+            ('Ramanand Swami Appearance Festival', 'Masik Krishna Janmashtami'),
+            ('Nara-Narayan Arjun Janmotsav', 'Samaveda Upakarma'),
+            ('Nara-Narayan Arjun Janmotsav', 'Chandra Darshana'),
+            ('Samaveda Upakarma', 'Chandra Darshana'),
+        ]
+        ordered = list(festivals)
+
+        def name_of(item):
+            return str(item.get('name_key') or item.get('name') or item.get('festival_name') or '')
+
+        changed = True
+        while changed:
+            changed = False
+            names = [name_of(item) for item in ordered]
+            for before, after in precedence_pairs:
+                if before not in names or after not in names:
+                    continue
+                before_index = names.index(before)
+                after_index = names.index(after)
+                if before_index < after_index:
+                    continue
+                item = ordered.pop(before_index)
+                ordered.insert(after_index, item)
+                changed = True
+                break
+        return ordered
 
     def _festival_observance_date(self, festival, fallback):
         return str(festival.get('resolution', {}).get('observance_date') or fallback)

@@ -2,6 +2,7 @@ import datetime
 import math
 import re
 from typing import Dict, Any, List, Optional, Tuple, Callable
+from astrology.core import format_duration
 from astrology.enums import Nakshatra, Rasi, Tithi, Vara, Paksha
 
 class FestivalRuleEngine:
@@ -32,6 +33,9 @@ class FestivalRuleEngine:
         # Check if this is a nakshatra-only based festival (no tithi requirement)
         if rule.get('nakshatra_only'):
             return self.resolveNakshatraFestival(festivalName, rule, date, today, tomorrow)
+
+        if bool(rule.get('chandra_darshana_visibility', False)):
+            return self.resolveChandraDarshanaFestival(festivalName, rule, date, today, tomorrow)
 
         rulePaksha = rule.get('paksha', 'Shukla')
         currentPaksha = today.get('Tithi', {}).get('paksha', 'Shukla')
@@ -248,6 +252,7 @@ class FestivalRuleEngine:
         tomorrowNakshatraNumber = self.resolveSnapshotNakshatraNumber(tomorrow.get('Nakshatra', {}))
         todayNakshatraWindow = self.nakshatraWindowOverlapSeconds(today, requiredNakshatra, karmakalaType)
         tomorrowNakshatraWindow = self.nakshatraWindowOverlapSeconds(tomorrow, requiredNakshatra, karmakalaType)
+        requireNakshatraWindow = bool(rule.get('require_nakshatra_window', False))
 
         if requiredNakshatraNumber is not None and todayNakshatraNumber is not None and tomorrowNakshatraNumber is not None:
             nakshatraTodayMatch = todayNakshatraNumber == requiredNakshatraNumber
@@ -258,8 +263,12 @@ class FestivalRuleEngine:
             nakshatraTodayMatch = (requiredNakshatra.lower() == nakshatraToday.lower())
             nakshatraTomorrowMatch = (requiredNakshatra.lower() == nakshatraTomorrow.lower())
 
-        nakshatraTodayMatch = nakshatraTodayMatch or todayNakshatraWindow > 0.0
-        nakshatraTomorrowMatch = nakshatraTomorrowMatch or tomorrowNakshatraWindow > 0.0
+        if requireNakshatraWindow:
+            nakshatraTodayMatch = todayNakshatraWindow > 0.0
+            nakshatraTomorrowMatch = tomorrowNakshatraWindow > 0.0
+        else:
+            nakshatraTodayMatch = nakshatraTodayMatch or todayNakshatraWindow > 0.0
+            nakshatraTomorrowMatch = nakshatraTomorrowMatch or tomorrowNakshatraWindow > 0.0
 
         if not nakshatraTodayMatch and not nakshatraTomorrowMatch:
             return None
@@ -391,6 +400,217 @@ class FestivalRuleEngine:
                 'end_jd': targetEnd,
             }
         return None
+
+    def resolveChandraDarshanaFestival(
+        self, festivalName: str, rule: Dict[str, Any], date: datetime.date,
+        today: Dict[str, Any], tomorrow: Dict[str, Any]
+    ) -> Optional[Dict[str, Any]]:
+        todayCandidate = self.buildChandraDarshanaCandidate(date, today, tomorrow, 0, rule)
+        if todayCandidate is not None:
+            return self.buildChandraDarshanaResult(festivalName, rule, todayCandidate)
+
+        tomorrowCandidate = self.buildChandraDarshanaCandidate(date + datetime.timedelta(days=1), tomorrow, None, 1, rule)
+        if tomorrowCandidate is not None:
+            return self.buildChandraDarshanaResult(festivalName, rule, tomorrowCandidate)
+
+        return None
+
+    def buildChandraDarshanaCandidate(
+        self, date: datetime.date, details: Dict[str, Any], nextDetails: Optional[Dict[str, Any]],
+        dayOffset: int, rule: Dict[str, Any]
+    ) -> Optional[Dict[str, Any]]:
+        visibilityWindow = self.chandraDarshanaVisibilityWindow(details)
+        if visibilityWindow is None:
+            return None
+
+        moonVisibilitySeconds = max(0.0, (visibilityWindow['end_jd'] - visibilityWindow['start_jd']) * 86400.0)
+        visibilityAssessment = self.assessChandraDarshanaVisibility(details, moonVisibilitySeconds, rule)
+        if not bool(visibilityAssessment['visible']):
+            return None
+
+        for targetTithi in (1, 2):
+            targetInterval = self.deriveSnapshotTithiInterval(targetTithi, 'Shukla', details, nextDetails)
+            if targetInterval is None:
+                continue
+
+            overlapSeconds = self.intervalOverlapSeconds(targetInterval, visibilityWindow)
+            ctx = details.get('Resolution_Context', {})
+            sunriseJd = float(ctx.get('sunrise_jd', 0.0))
+            sunsetJd = float(ctx.get('sunset_jd', 0.0))
+            targetAtSunrise = sunriseJd > 0.0 and self.isTargetAtPoint(sunriseJd, targetInterval)
+            targetDaylightOverlapSeconds = (
+                self.intervalOverlapSeconds(targetInterval, {'start_jd': sunriseJd, 'end_jd': sunsetJd})
+                if sunriseJd > 0.0 and sunsetJd > sunriseJd else 0.0
+            )
+
+            if overlapSeconds <= 0.0 and targetDaylightOverlapSeconds <= 0.0:
+                continue
+
+            return {
+                'date': date.isoformat(),
+                'day_offset': dayOffset,
+                'required_tithi': targetTithi,
+                'target_interval': targetInterval,
+                'visibility_window': visibilityWindow,
+                'target_at_sunrise': targetAtSunrise,
+                'target_at_karmakala': overlapSeconds > 0.0,
+                'target_window_overlap_seconds': overlapSeconds,
+                'target_daylight_overlap_seconds': targetDaylightOverlapSeconds,
+                'moon_visibility_seconds': moonVisibilitySeconds,
+                'visibility_assessment': visibilityAssessment,
+                'reason': (
+                    'chandra_darshana_pratipada_visible_after_sunset'
+                    if targetTithi == 1 else 'chandra_darshana_dwitiya_visible_after_sunset'
+                ),
+            }
+
+        return None
+
+    def buildChandraDarshanaResult(self, festivalName: str, rule: Dict[str, Any], winner: Dict[str, Any]) -> Dict[str, Any]:
+        targetInterval = winner['target_interval']
+        visibilityWindow = winner['visibility_window']
+        overlapSeconds = float(winner['target_window_overlap_seconds'])
+        daylightOverlapSeconds = float(winner.get('target_daylight_overlap_seconds', 0.0))
+        moonVisibilitySeconds = float(winner['moon_visibility_seconds'])
+        durationMinutes = moonVisibilitySeconds / 60.0
+
+        return {
+            'festival_name': festivalName,
+            'required_tithi': int(winner['required_tithi']),
+            'paksha': 'Shukla',
+            'karmakala_type': str(rule.get('karmakala_type', 'chandra_darshana_visibility')),
+            'tithi_at_karmakala_today': winner['day_offset'] == 0 and overlapSeconds > 0.0,
+            'tithi_at_karmakala_tomorrow': winner['day_offset'] == 1 and overlapSeconds > 0.0,
+            'tithi_coverage_seconds_today': overlapSeconds if winner['day_offset'] == 0 else 0.0,
+            'tithi_coverage_seconds_tomorrow': overlapSeconds if winner['day_offset'] == 1 else 0.0,
+            'tithi_at_sunrise_today': winner['day_offset'] == 0 and bool(winner['target_at_sunrise']),
+            'tithi_at_sunrise_tomorrow': winner['day_offset'] == 1 and bool(winner['target_at_sunrise']),
+            'is_tithi_vriddhi': False,
+            'is_tithi_kshaya': False,
+            'target_tithi_start_jd': float(targetInterval['start_jd']),
+            'target_tithi_end_jd': float(targetInterval['end_jd']),
+            'standard_date': str(winner['date']),
+            'observance_date': str(winner['date']),
+            'observance_note': None,
+            'decision': {
+                'strict_karmakala': True,
+                'require_karmakala_match': True,
+                'vriddhi_preference': None,
+                'kshaya_preference': None,
+                'preferred_nakshatra': None,
+                'winning_reason': str(winner['reason']),
+                'winning_score': 1500 + min(240, int(math.floor(overlapSeconds / 60.0))),
+                'winning_window_overlap_seconds': overlapSeconds,
+                'winning_window_coverage_ratio': min(1.0, overlapSeconds / moonVisibilitySeconds) if moonVisibilitySeconds > 0.0 else 0.0,
+                'target_tithi_daylight_overlap_seconds': daylightOverlapSeconds,
+                'moon_visibility_start_jd': float(visibilityWindow['start_jd']),
+                'moon_visibility_end_jd': float(visibilityWindow['end_jd']),
+                'moon_visibility_seconds': moonVisibilitySeconds,
+                'visibility_window': {
+                    'start': visibilityWindow.get('start'),
+                    'end': visibilityWindow.get('end'),
+                    'start_iso': visibilityWindow.get('start_iso'),
+                    'end_iso': visibilityWindow.get('end_iso'),
+                    'duration_minutes': durationMinutes,
+                    'duration_min': format_duration(durationMinutes),
+                },
+                'visibility_assessment': winner.get('visibility_assessment', {}),
+                'bhadra_decision': {
+                    'applicable': False,
+                    'rejected': False,
+                    'preferred': False,
+                    'reason': None,
+                },
+                'rule_rejection_reason': None,
+            },
+        }
+
+    def chandraDarshanaVisibilityWindow(self, details: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        ctx = details.get('Resolution_Context', {})
+        sunsetJd = float(ctx.get('sunset_jd', 0.0))
+        nextSunriseJd = float(ctx.get('next_sunrise_jd', 0.0))
+        moonsetJd = self.extractJd(details.get('Moonset_JD', details.get('Moonset'))) or self.extractJd(ctx.get('moonset_jd'))
+
+        if sunsetJd <= 0.0 or nextSunriseJd <= sunsetJd or moonsetJd is None or moonsetJd <= sunsetJd:
+            return None
+
+        endJd = min(moonsetJd, nextSunriseJd)
+        if endJd <= sunsetJd:
+            return None
+
+        return {
+            'start_jd': sunsetJd,
+            'end_jd': endJd,
+            'start': ctx.get('sunset_iso'),
+            'end': details.get('Moonset_ISO'),
+            'start_iso': ctx.get('sunset_iso'),
+            'end_iso': details.get('Moonset_ISO'),
+        }
+
+    def deriveSnapshotTithiInterval(
+        self, targetTithi: int, paksha: str, details: Dict[str, Any], nextDetails: Optional[Dict[str, Any]]
+    ) -> Optional[Dict[str, float]]:
+        targetAbs = 15 + targetTithi if paksha == 'Krishna' else targetTithi
+        ctx = details.get('Resolution_Context', {})
+        if not ctx:
+            return None
+
+        currentAbs = int(ctx.get('tithi_index_abs', 0))
+        if currentAbs == targetAbs:
+            return {'start_jd': float(ctx.get('tithi_start_jd', 0.0)), 'end_jd': float(ctx.get('tithi_end_jd', 0.0))}
+
+        nextAbs = (currentAbs % 30) + 1
+        if nextAbs != targetAbs:
+            return None
+
+        startJd = float(ctx.get('tithi_end_jd', 0.0))
+        if startJd <= 0.0:
+            return None
+
+        nextCtx = nextDetails.get('Resolution_Context', {}) if isinstance(nextDetails, dict) else {}
+        endJd = (
+            float(nextCtx.get('tithi_end_jd', 0.0))
+            if nextCtx and int(nextCtx.get('tithi_index_abs', 0)) == targetAbs
+            else float(ctx.get('next_sunrise_jd', 0.0))
+        )
+        if endJd <= startJd:
+            return None
+        return {'start_jd': startJd, 'end_jd': endJd}
+
+    def assessChandraDarshanaVisibility(
+        self, details: Dict[str, Any], moonVisibilitySeconds: float, rule: Dict[str, Any]
+    ) -> Dict[str, Any]:
+        ctx = details.get('Resolution_Context', {})
+        elongation = float(ctx.get('moon_sun_elongation_at_sunset_degrees', 0.0))
+        illuminationPercent = float(ctx.get('moon_illumination_at_sunset_percent', 0.0))
+        lagMinutes = moonVisibilitySeconds / 60.0
+
+        minLagMinutes = float(rule.get('chandra_darshana_visibility_min_lag_minutes', 38.0))
+        minElongationDegrees = float(rule.get('chandra_darshana_visibility_min_elongation_degrees', 9.0))
+        hardElongationFloorDegrees = float(rule.get('chandra_darshana_visibility_hard_elongation_floor_degrees', 7.0))
+        minIlluminationPercent = float(rule.get('chandra_darshana_visibility_min_illumination_percent', 0.8))
+
+        passesHardElongationFloor = elongation >= hardElongationFloorDegrees
+        passesLag = lagMinutes >= minLagMinutes
+        passesElongation = elongation >= minElongationDegrees
+        passesIllumination = illuminationPercent >= minIlluminationPercent
+
+        return {
+            'model': 'simplified_modern_crescent_visibility',
+            'visible': passesHardElongationFloor and passesLag and (passesElongation or passesIllumination),
+            'lag_minutes': lagMinutes,
+            'elongation_degrees': elongation,
+            'illumination_percent': illuminationPercent,
+            'min_lag_minutes': minLagMinutes,
+            'min_elongation_degrees': minElongationDegrees,
+            'hard_elongation_floor_degrees': hardElongationFloorDegrees,
+            'min_illumination_percent': minIlluminationPercent,
+            'passes_lag': passesLag,
+            'passes_elongation': passesElongation,
+            'passes_hard_elongation_floor': passesHardElongationFloor,
+            'passes_illumination': passesIllumination,
+            'basis': 'modern_astronomical_heuristic_not_classical',
+        }
 
     def buildCandidate(
         self, date: datetime.date, details: Dict[str, Any], targetInterval: Dict[str, Any],
