@@ -7,7 +7,7 @@
     "Nakshatra": "Uttara Ashadha",
     "Nakshatra_Lord": "Sun",
     "Charan": 3,
-    "Julian_Day": "2452534.25"
+    "Julian_Day": "2452534.27"
   },
   "Hindu_Calendar": {
     "Ayana": "Southward Course",
@@ -23,7 +23,7 @@
     "Calendar_Type": "Purnimanta / Amavasyant (Calculated)"
   },
   "Chart_Auxiliary": {
-    "Dasha_Balance": "Sun 1 Y 11 M 4 D",
+    "Dasha_Balance": "Sun 1 Y 10 M 8 D",
     "Sun_Sign": "Leo",
     "Moon_Sign": "Capricorn"
   },
@@ -60,7 +60,7 @@
       "name": "Eleventh Lunar Day of Bright Half",
       "paksha": "Shukla",
       "paksha_name": "Bright Half (waxing)",
-      "fraction_left": 0.5094275514945015
+      "fraction_left": 0.49692595217170543
     },
     "Vara": {
       "index": 1,
@@ -76,12 +76,12 @@
       "name": "Shobhana"
     },
     "Karana": {
-      "name": "Vanija",
-      "index": 21
+      "name": "Vishti",
+      "index": 22
     },
     "Sunrise": "06:37:57",
     "Sunset": "18:54:15",
-    "Ishtkaal": "42:27:36",
+    "Ishtkaal": "43:14:16",
     "sun_sunrise_lon": 149.13602149564431,
     "moon_sunrise_lon": 266.7767986090386,
     "sunrise_hm": [
@@ -164,7 +164,7 @@
   },
   "Birth_Details": {
     "Date": "16-09-2002",
-    "Time": "23:37:00",
+    "Time": "23:55:40",
     "Place": "Bhuj, Gujarat, India",
     "Latitude": 23.25,
     "Longitude": 69.666667,

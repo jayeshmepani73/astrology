@@ -2,65 +2,65 @@
   "Pancha_Vergiya_Bala": {
     "Sun": {
       "Kshetra": 30.0,
-      "Uchcha": 4.463791610182922,
+      "Uchcha": 4.4623873110018275,
       "Hadda": 3.75,
       "Drekkana": 2.5,
       "Navamsa": 3.75,
-      "Total": 44.46379161018292,
+      "Total": 44.46238731100183,
       "Class": "Extraordinary"
     },
     "Moon": {
       "Kshetra": 7.5,
-      "Uchcha": 6.968082765602187,
+      "Uchcha": 6.986155863880343,
       "Hadda": 3.75,
       "Drekkana": 10.0,
       "Navamsa": 1.25,
-      "Total": 29.468082765602187,
+      "Total": 29.48615586388034,
       "Class": "Extraordinary"
     },
     "Mars": {
       "Kshetra": 7.5,
-      "Uchcha": 2.1855454707206485,
+      "Uchcha": 2.186461583205711,
       "Hadda": 11.25,
       "Drekkana": 2.5,
       "Navamsa": 3.75,
-      "Total": 27.185545470720648,
+      "Total": 27.186461583205713,
       "Class": "Extraordinary"
     },
     "Mercury": {
       "Kshetra": 30.0,
-      "Uchcha": 19.53701075801013,
+      "Uchcha": 19.537317063267277,
       "Hadda": 11.25,
       "Drekkana": 7.5,
       "Navamsa": 5.0,
-      "Total": 73.28701075801013,
+      "Total": 73.28731706326728,
       "Class": "Extraordinary"
     },
     "Jupiter": {
       "Kshetra": 7.5,
-      "Uchcha": 18.80900845306422,
+      "Uchcha": 18.80873855850244,
       "Hadda": 11.25,
       "Drekkana": 7.5,
       "Navamsa": 3.75,
-      "Total": 48.80900845306422,
+      "Total": 48.80873855850244,
       "Class": "Extraordinary"
     },
     "Venus": {
       "Kshetra": 30.0,
-      "Uchcha": 1.72717858745327,
+      "Uchcha": 1.7281517333790741,
       "Hadda": 11.25,
       "Drekkana": 7.5,
       "Navamsa": 1.25,
-      "Total": 51.72717858745327,
+      "Total": 51.72815173337908,
       "Class": "Extraordinary"
     },
     "Saturn": {
       "Kshetra": 22.5,
-      "Uchcha": 4.961114619983046,
+      "Uchcha": 4.9611785438636264,
       "Hadda": 11.25,
       "Drekkana": 2.5,
       "Navamsa": 3.75,
-      "Total": 44.96111461998305,
+      "Total": 44.961178543863625,
       "Class": "Extraordinary"
     }
   },

@@ -1,77 +1,77 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 398.834240583,
-    "current_hour_block": 7,
-    "minutes_in_current_tattva": 2.834240583
+    "minutes_since_sunrise": 1252.590646883,
+    "current_hour_block": 21,
+    "minutes_in_current_tattva": 4.590646883
   },
   "system_1_nadi_dominance": {
-    "initial_at_sunrise": "Right (Pingala)",
-    "current_dominance": "Right (Pingala)",
-    "nadi_type": "Solar/Surya"
+    "initial_at_sunrise": "Left (Ida)",
+    "current_dominance": "Left (Ida)",
+    "nadi_type": "Lunar/Chandra"
   },
   "system_2_tattva_cycle": {
-    "active_tattva": "Tejas (Fire)",
-    "description": "Mixed, Conflict/Action/Digestion (12 mins)",
+    "active_tattva": "Vayu (Air)",
+    "description": "Inauspicious, Movement/Instability (8 mins)",
     "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
   },
   "system_3_breath_length": {
-    "tattva": "Tejas (Fire)",
-    "exhalation_length_fingers": 4,
-    "exhalation_length_inches": 3,
-    "identification_quality": "Pungent/Hot taste, Red, Triangular shape on mirror"
+    "tattva": "Vayu (Air)",
+    "exhalation_length_fingers": 8,
+    "exhalation_length_inches": 6,
+    "identification_quality": "Acidic/Sour taste, Blue/Grey, Circular shape on mirror"
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
-      "East",
-      "North"
-    ],
-    "inauspicious_travel_directions": [
       "South",
       "West"
     ],
-    "travel_guidance": "Short-distance travel and assertive journeys are auspicious during Pingala flow (Verse 123)."
+    "inauspicious_travel_directions": [
+      "North",
+      "East"
+    ],
+    "travel_guidance": "Long-distance travel is auspicious during Ida flow (Verse 113)."
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
-      "nature": "Mixed \u2014 sharp/destructive work",
+      "nature": "Inauspicious for material work",
       "suitable_activities": [
-        "Warfare & competition",
-        "Difficult tasks requiring aggression",
-        "Fire oblations (specific Homas)",
-        "Metallurgy & forge work",
-        "Debate & confrontation",
-        "Administration of poison/medicine"
+        "Uchatan (driving away/separation)",
+        "Physical exercise & training",
+        "Movement & short travel",
+        "Mantra for protection"
       ],
-      "unsuitable_for": "Peaceful work, charity, marriage, new ventures",
-      "general_outcome": "Loss or damage likely for peaceful activities; success for sharp work",
-      "special_rule": "If Fire flows in Ida (Left) Nadi, it is auspicious; otherwise destructive"
+      "unsuitable_for": "Stable endeavors, new beginnings, financial transactions",
+      "general_outcome": "More negative than positive results expected",
+      "special_rule": "If Air flows in Ida Nadi, it becomes auspicious"
     },
     "by_nadi": {
-      "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
+      "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
       "suitable_activities": [
-        "Warfare & combat",
-        "Physical exercise & sports",
-        "Studying scriptures (intensive study)",
-        "Hunting & controlling animals",
-        "Debate & argumentation",
-        "Short-distance travel",
-        "Eating & drinking",
-        "Harsh or difficult tasks",
-        "Gambling & competitive ventures",
-        "Administrative & governmental work"
+        "Meditation & spiritual pursuits",
+        "Charity & acts of service",
+        "Healing & administering medicine",
+        "Learning, study & teaching",
+        "Long-distance travel",
+        "Wearing new ornaments/clothes",
+        "Treaty signing & peace-making",
+        "Marriage & auspicious rites",
+        "Building temples & religious works",
+        "Cultivating land & agriculture",
+        "Singing, music & art",
+        "Emotional conversations"
       ],
-      "unsuitable_for": "Gentle activities, healing, peace-making, spiritual rites",
-      "verse_ref": "Verse 123: Cruel, harsh, and dynamic works succeed during solar swara"
+      "unsuitable_for": "Warfare, confrontation, harsh or cruel tasks",
+      "verse_ref": "Verse 113: All works performed during lunar swara are successful"
     }
   },
   "system_6_prashna_svara": {
-    "answer": "Ask from direction East/North for YES; other directions = NO",
-    "active_nadi": "Right (Pingala)"
+    "answer": "Ask from direction South/West for YES; other directions = NO",
+    "active_nadi": "Left (Ida)"
   },
   "overall_auspiciousness": {
-    "is_auspicious": false,
-    "reason": "Tejas (Fire) is inauspicious in Pingala Nadi for material work"
+    "is_auspicious": true,
+    "reason": "Vayu (Air) is auspicious in Ida Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

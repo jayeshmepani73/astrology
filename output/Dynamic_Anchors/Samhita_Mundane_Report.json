@@ -1,10 +1,10 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-06-19 12:21:53.309103",
+  "timestamp": "2026-06-22 02:36:03.106712",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
-    "total_active_planetary_wars": 0
+    "total_active_planetary_wars": 1
   },
   "geopolitical_kurma_vibhaga": [
     {
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 9,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 11,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,14 +181,15 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "Agni",
+    "mandala_omens": "Fiery skies, meteors, glowing horizons",
+    "mandala_effect": "Fires, drought, military conflict, royal unrest",
     "planetary_triggers": [
+      "Mars in Earthy Sign",
       "Rahu in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
-    "planetary_pressure_score": 0.5
+    "planetary_pressure_score": 1.5
   },
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
@@ -225,7 +226,20 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [],
+  "active_planetary_wars": [
+    {
+      "is_yuddha": true,
+      "type": "Amsumardana",
+      "planets": [
+        "Mercury",
+        "Jupiter"
+      ],
+      "victor": "Jupiter",
+      "victory_reason": "Higher Northern Latitude",
+      "mundane_effect": "War, disease outbreaks, general suffering.",
+      "separation_deg": 4.3063
+    }
+  ],
   "eclipse_potential_analysis": {
     "status": "No active solar eclipse configuration"
   },

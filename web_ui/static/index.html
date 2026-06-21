@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vedic Astrology Chart UI</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Vedic Astrology Charts</h1>
+        <p id="birthMeta">Loading chart data...</p>
+      </div>
+      <div class="status" id="status">Loading</div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <label for="chartSelect">Chart</label>
+          <select id="chartSelect"></select>
+          <div class="segmented" role="group" aria-label="Chart type filter">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="divisional">Divisional</button>
+            <button data-filter="non_divisional">Other</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-title">Birth Time Switcher</div>
+          <div class="offset-readout">
+            <span>Offset</span>
+            <strong id="offsetLabel">0m</strong>
+          </div>
+          <div class="time-readout">
+            <span>Adjusted time</span>
+            <strong id="adjustedTimeLabel">7:37 AM</strong>
+          </div>
+          <div class="step-grid">
+            <button data-step="-60">-1h</button>
+            <button data-step="-15">-15m</button>
+            <button data-step="-5">-5m</button>
+            <button data-step="-1">-1m</button>
+            <button data-step="1">+1m</button>
+            <button data-step="5">+5m</button>
+            <button data-step="15">+15m</button>
+            <button data-step="60">+1h</button>
+          </div>
+          <div class="step-grid two">
+            <button data-step="-180">-3h</button>
+            <button data-step="180">+3h</button>
+          </div>
+          <button class="wide" id="resetTime">Reset Time</button>
+        </section>
+
+        <section class="panel">
+          <label for="bodySearch">Search Body</label>
+          <input id="bodySearch" type="search" placeholder="Sun, Moon, Asc, Rahu...">
+          <div class="summary" id="chartSummary"></div>
+        </section>
+      </aside>
+
+      <section class="content">
+        <div class="chart-header">
+          <div>
+            <h2 id="chartTitle">Chart</h2>
+            <p id="chartSubTitle"></p>
+          </div>
+          <div class="chart-count" id="chartCount"></div>
+        </div>
+
+        <div class="chart-grid" id="chartGrid" aria-label="Twelve house chart"></div>
+
+        <section class="table-wrap">
+          <div class="table-title">Planetary Positions</div>
+          <table>
+            <thead>
+              <tr>
+                <th>Body</th>
+                <th>House</th>
+                <th>Rashi</th>
+                <th>Longitude</th>
+                <th>Degree</th>
+                <th>Nakshatra</th>
+                <th>Pada</th>
+                <th>Lord</th>
+              </tr>
+            </thead>
+            <tbody id="positionsTable"></tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

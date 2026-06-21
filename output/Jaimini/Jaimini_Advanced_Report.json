@@ -15,9 +15,9 @@
     "indications": {
       "LL_8L": "Long",
       "Moon_Saturn": "Short",
-      "Lagna_HL": "Middle"
+      "Lagna_HL": "Short"
     },
-    "final_longevity": "Middle"
+    "final_longevity": "Short"
   },
   "Karakamsha_Info": {
     "Atmakaraka": "Sun",
@@ -33,10 +33,6 @@
     {
       "planet": "Jupiter",
       "type": "Lagna(D1) + Lagna (D3)"
-    },
-    {
-      "planet": "Venus",
-      "type": "Lagna(D1) + Lagna (D9)"
     },
     {
       "planet": "Rahu",

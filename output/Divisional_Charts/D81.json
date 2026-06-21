@@ -11,14 +11,14 @@
         {
           "planet": "Asc",
           "longitude": [
-            97,
-            39,
-            52.43976230083035
+            99,
+            16,
+            46.48193562453798
           ],
           "degree": [
-            7,
-            39,
-            52.43976230083035
+            9,
+            16,
+            46.48193562453798
           ],
           "nakshatra": "Pushya",
           "pada": 2,
@@ -28,16 +28,16 @@
           "planet": "Venus",
           "longitude": [
             116,
-            6,
-            47.48491236167865
+            49,
+            21.409080041948982
           ],
           "degree": [
             26,
-            6,
-            47.48491236167865
+            49,
+            21.409080041948982
           ],
           "nakshatra": "Ashlesha",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Mercury",
           "synonyms": [
             "Bhargava",
@@ -61,61 +61,28 @@
         {
           "planet": "Vyatipata",
           "longitude": [
-            104,
-            6,
-            14.7017737787246
+            103,
+            4,
+            49.25900292292681
           ],
           "degree": [
-            14,
-            6,
-            14.7017737787246
+            13,
+            4,
+            49.25900292292681
           ],
           "nakshatra": "Pushya",
-          "pada": 4,
+          "pada": 3,
           "nakshalord": "Saturn",
           "aliases": [
             "Pata"
           ]
-        },
-        {
-          "planet": "Ghati Lagna",
-          "longitude": [
-            114,
-            9,
-            16.021535944455536
-          ],
-          "degree": [
-            24,
-            9,
-            16.021535944455536
-          ],
-          "nakshatra": "Ashlesha",
-          "pada": 3,
-          "nakshalord": "Mercury"
         }
       ]
     },
     {
       "house": 2,
       "rashi": "Leo",
-      "planetary_positions": [
-        {
-          "planet": "Hora Lagna",
-          "longitude": [
-            127,
-            11,
-            57.58755593850765
-          ],
-          "degree": [
-            7,
-            11,
-            57.58755593850765
-          ],
-          "nakshatra": "Magha",
-          "pada": 3,
-          "nakshalord": "Ketu"
-        }
-      ]
+      "planetary_positions": []
     },
     {
       "house": 3,
@@ -125,13 +92,13 @@
           "planet": "Ketu",
           "longitude": [
             171,
-            34,
-            35.16334118420218
+            31,
+            14.8332935195549
           ],
           "degree": [
             21,
-            34,
-            35.16334118420218
+            31,
+            14.8332935195549
           ],
           "nakshatra": "Hasta",
           "pada": 4,
@@ -170,6 +137,22 @@
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon"
+        },
+        {
+          "planet": "Hora Lagna",
+          "longitude": [
+            164,
+            13,
+            23.0303268053558
+          ],
+          "degree": [
+            14,
+            13,
+            23.0303268053558
+          ],
+          "nakshatra": "Hasta",
+          "pada": 2,
+          "nakshalord": "Moon"
         }
       ]
     },
@@ -181,16 +164,16 @@
           "planet": "Saturn",
           "longitude": [
             196,
-            39,
-            9.208683503616157
+            41,
+            56.9705157007229
           ],
           "degree": [
             16,
-            39,
-            9.208683503616157
+            41,
+            56.9705157007229
           ],
           "nakshatra": "Swati",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Rahu",
           "synonyms": [
             "Manda",
@@ -216,20 +199,20 @@
           "is_combust": false
         },
         {
-          "planet": "Varnada Lagna",
+          "planet": "Ghati Lagna",
           "longitude": [
-            180,
-            0,
-            0.0
+            205,
+            10,
+            41.464306811303686
           ],
           "degree": [
-            0,
-            0,
-            0.0
+            25,
+            10,
+            41.464306811303686
           ],
-          "nakshatra": "Chitra",
-          "pada": 3,
-          "nakshalord": "Mars"
+          "nakshatra": "Vishakha",
+          "pada": 2,
+          "nakshalord": "Jupiter"
         }
       ]
     },
@@ -245,17 +228,17 @@
         {
           "planet": "Sun",
           "longitude": [
-            255,
-            53,
-            45.29823594006757
+            256,
+            55,
+            10.741006805073994
           ],
           "degree": [
-            15,
-            53,
-            45.29823594006757
+            16,
+            55,
+            10.741006805073994
           ],
           "nakshatra": "Purva Ashadha",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Venus",
           "synonyms": [
             "Aditya",
@@ -294,17 +277,17 @@
         {
           "planet": "Dhuma",
           "longitude": [
-            255,
-            53,
-            45.2982262212754
+            256,
+            55,
+            10.740997077073189
           ],
           "degree": [
-            15,
-            53,
-            45.2982262212754
+            16,
+            55,
+            10.740997077073189
           ],
           "nakshatra": "Purva Ashadha",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Venus"
         },
         {
@@ -353,16 +336,16 @@
           "planet": "Jupiter",
           "longitude": [
             283,
-            13,
-            58.21577826161047
+            25,
+            46.527066190492405
           ],
           "degree": [
             13,
-            13,
-            58.21577826150815
+            25,
+            46.527066190492405
           ],
           "nakshatra": "Shravana",
-          "pada": 1,
+          "pada": 2,
           "nakshalord": "Moon",
           "synonyms": [
             "Brihaspati",
@@ -387,17 +370,17 @@
         {
           "planet": "Parivesha",
           "longitude": [
-            284,
-            6,
-            14.7017737787246
+            283,
+            4,
+            49.25900292292681
           ],
           "degree": [
-            14,
-            6,
-            14.7017737787246
+            13,
+            4,
+            49.25900292292681
           ],
           "nakshatra": "Shravana",
-          "pada": 2,
+          "pada": 1,
           "nakshalord": "Moon",
           "aliases": [
             "Upaketu"
@@ -436,13 +419,13 @@
           "planet": "Mars",
           "longitude": [
             351,
-            15,
-            45.533359269848006
+            55,
+            49.778965068003345
           ],
           "degree": [
             21,
-            15,
-            45.53335926974569
+            55,
+            49.778965068003345
           ],
           "nakshatra": "Revati",
           "pada": 2,
@@ -474,13 +457,13 @@
           "planet": "Rahu",
           "longitude": [
             351,
-            34,
-            35.163341187885635
+            31,
+            14.833293523238353
           ],
           "degree": [
             21,
-            34,
-            35.163341187885635
+            31,
+            14.833293523238353
           ],
           "nakshatra": "Revati",
           "pada": 2,
@@ -510,18 +493,18 @@
         {
           "planet": "Upaketu",
           "longitude": [
-            345,
-            53,
-            45.29823594006757
+            346,
+            55,
+            10.74100679586536
           ],
           "degree": [
-            15,
-            53,
-            45.29823594006757
+            16,
+            55,
+            10.74100679586536
           ],
-          "nakshatra": "Uttara Bhadrapada",
-          "pada": 4,
-          "nakshalord": "Saturn",
+          "nakshatra": "Revati",
+          "pada": 1,
+          "nakshalord": "Mercury",
           "aliases": [
             "Sikhi"
           ]
@@ -535,18 +518,18 @@
         {
           "planet": "Moon",
           "longitude": [
-            12,
-            43,
-            56.410046380251515
+            25,
+            54,
+            27.449167572635815
           ],
           "degree": [
-            12,
-            43,
-            56.410046380251515
+            25,
+            54,
+            27.449167572635815
           ],
-          "nakshatra": "Ashwini",
+          "nakshatra": "Bharani",
           "pada": 4,
-          "nakshalord": "Ketu",
+          "nakshalord": "Venus",
           "synonyms": [
             "Soma",
             "Indu",
@@ -579,13 +562,13 @@
           "planet": "Mercury",
           "longitude": [
             22,
-            31,
-            8.966678216486343
+            17,
+            45.099161360137714
           ],
           "degree": [
             22,
-            31,
-            8.966678216486343
+            17,
+            45.099161360137714
           ],
           "nakshatra": "Bharani",
           "pada": 3,
@@ -629,35 +612,35 @@
           ]
         },
         {
-          "planet": "Bhava Lagna",
-          "longitude": [
-            11,
-            32,
-            51.44289594757538
-          ],
-          "degree": [
-            11,
-            32,
-            51.44289594757538
-          ],
-          "nakshatra": "Ashwini",
-          "pada": 4,
-          "nakshalord": "Ketu"
-        },
-        {
           "planet": "Indu Lagna",
           "longitude": [
-            12,
-            43,
-            56.410046380251515
+            25,
+            54,
+            27.449167572635815
           ],
           "degree": [
-            12,
-            43,
-            56.410046380251515
+            25,
+            54,
+            27.449167572635815
+          ],
+          "nakshatra": "Bharani",
+          "pada": 4,
+          "nakshalord": "Venus"
+        },
+        {
+          "planet": "Varnada Lagna",
+          "longitude": [
+            0,
+            0,
+            0.0
+          ],
+          "degree": [
+            0,
+            0,
+            0.0
           ],
           "nakshatra": "Ashwini",
-          "pada": 4,
+          "pada": 1,
           "nakshalord": "Ketu"
         }
       ]
@@ -685,14 +668,14 @@
         {
           "planet": "Pranapada",
           "longitude": [
-            48,
-            55,
-            48.19143594104389
+            49,
+            57,
+            13.634206874194206
           ],
           "degree": [
-            18,
-            55,
-            48.19143594104389
+            19,
+            57,
+            13.634206874194206
           ],
           "nakshatra": "Rohini",
           "pada": 3,
@@ -701,14 +684,30 @@
         {
           "planet": "Vighati Lagna",
           "longitude": [
-            31,
-            24,
-            28.696236319374293
+            32,
+            25,
+            54.13900654530153
           ],
           "degree": [
-            1,
-            24,
-            28.696236319374293
+            2,
+            25,
+            54.13900654530153
+          ],
+          "nakshatra": "Krittika",
+          "pada": 2,
+          "nakshalord": "Sun"
+        },
+        {
+          "planet": "Bhava Lagna",
+          "longitude": [
+            30,
+            34,
+            16.88566679232281
+          ],
+          "degree": [
+            0,
+            34,
+            16.88566679232281
           ],
           "nakshatra": "Krittika",
           "pada": 2,
@@ -717,14 +716,14 @@
         {
           "planet": "Pranapada Lagna",
           "longitude": [
-            48,
-            55,
-            48.19143594104389
+            49,
+            57,
+            13.634206874194206
           ],
           "degree": [
-            18,
-            55,
-            48.19143594104389
+            19,
+            57,
+            13.634206874194206
           ],
           "nakshatra": "Rohini",
           "pada": 3,
@@ -739,17 +738,17 @@
         {
           "planet": "Indrachapa",
           "longitude": [
-            75,
-            53,
-            45.2982262212754
+            76,
+            55,
+            10.740997077073189
           ],
           "degree": [
-            15,
-            53,
-            45.2982262212754
+            16,
+            55,
+            10.740997077073189
           ],
           "nakshatra": "Ardra",
-          "pada": 3,
+          "pada": 4,
           "nakshalord": "Rahu",
           "aliases": [
             "Kodanda",
@@ -760,18 +759,18 @@
         {
           "planet": "Sree Lagna",
           "longitude": [
-            81,
-            26,
-            15.51644132513502
+            78,
+            47,
+            7.614890050585927
           ],
           "degree": [
-            21,
-            26,
-            15.51644132513502
+            18,
+            47,
+            7.614890050585927
           ],
-          "nakshatra": "Punarvasu",
-          "pada": 1,
-          "nakshalord": "Jupiter"
+          "nakshatra": "Ardra",
+          "pada": 4,
+          "nakshalord": "Rahu"
         }
       ]
     }
@@ -817,6 +816,15 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Bhadra Dosha",
+      "description": "Bhadra Dosha is an inauspicious yoga arising from the Vishti Karana, described in BPHS Ch 88 (Gun Dosha Adhyaya). **Formation Logic**: Birth occurs during the **Vishti Karana** (one of the 11 Karanas). This period is known as Bhadra. **Condition**: Its effects are heightened if supported by other malefic factors (Malefic Tithi/Nakshatra). **Effects**: Obstacles in good work; health issues; misfortune; tendency towards harsh speech; possible toxicity. **Cancellation**: If **Jupiter** is in the Lagna or strongly aspects the Moon/Lagna, the dosha is mitigated. **Context**: Vishti is the 'poisonous tail' time period, unsuitable for auspicious beginnings but good for aggressive acts.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Birth in Vishti Karana (Bhadra).",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Dharma-Karmadhipati",
@@ -956,20 +964,13 @@
       "strength_conditions": []
     },
     {
-      "name": "Jaimini Rajayoga",
-      "description": "Jaimini Rajayoga encompasses multiple powerful combinations in the Jaimini system. **Supreme Raja Yoga (JUS 1.3.24-27)**: One planet simultaneously aspects **Janma Lagna (JL)**, **Hora Lagna (HL)**, and **Ghatika Lagna (GL)**. This planet is called the Yogada or Drashta. This is the HIGHEST Jaimini Raja Yoga - the native becomes a ruler or equivalent. **Secondary Raja Yogas (Chara Karaka connections)**: (1) **Atmakaraka (AK)** conjoined or in mutual Jaimini aspect with **Amatyakaraka (AmK)** - the King (soul) and Minister (career) align perfectly. (2) AK with Putrakaraka (PK) - soul purpose connects with creativity/progeny. (3) AK with Darakaraka (DK) - soul purpose aligns with partnerships. **Jaimini Aspect Rules**: Cardinal signs aspect Fixed signs (except adjacent); Fixed signs aspect Cardinal signs (except adjacent); Dual signs aspect other Dual signs. **Effects per JUS**: Leadership qualities; wealth and prosperity; public recognition; charisma; intellectual growth; career advancement; support from benefactors. **Context**: The HL represents wealth/resources, GL represents power/authority, JL represents physical self. Their triple connection = complete manifestation.",
+      "name": "Jaimini Daridra Yoga",
+      "description": "Jaimini Daridra Yoga ('Poverty') is the reversal of Raja Yoga conditions per JUS 1.2.34. **Formation Logic (Viparita)**: The Sutra states 'Daridro viparite' - when the conditions for Raja Yoga are REVERSED, poverty results. **Specific Conditions**: (1) Lords of Kendras from Karakamsa are debilitated or in Dusthanas (6/8/12). (2) Sun, Venus, OR Rahu in the **12th house from Arudha Lagna** = losses through government action, taxes, fines, royal confiscation. (3) Mercury in 12th from AL = losses through litigation or relatives. (4) Saturn in 12th from AL = losses through servants/employees. **Effects per JUS**: Extreme poverty; reversal of fortune; wealth drained through the specific signification of the planet in 12th from AL; government penalties; legal troubles; betrayal by family. **Context**: The 12th from Arudha represents 'expenditure of image' - planets there show HOW the public reputation is diminished.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "PRIMARY: One planet aspects Janma Lagna + Hora Lagna + Ghatika Lagna (Supreme Raja Yoga). SECONDARY: AK conjoined/aspecting AmK, PK, or DK. JUS 1.3.24-27.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Padargala",
@@ -986,6 +987,15 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Parajata Yoga",
+      "description": "Parajata Yoga indicates illegitimacy or scandalous birth circumstances per JUS 1.4.44-49. **Formation Logic**: The **Karakamsa** (the Navamsa sign occupied by the Atmakaraka) is occupied ONLY by **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun). No benefic planet should be conjoined or aspecting the Karakamsa. **Critical Exception**: If the **Atmakaraka itself is a natural malefic** (Mars, Saturn, Sun), the native is NOT considered illegitimate based on this yoga alone - the malefic nature is inherent to the soul, not indicative of birth circumstances. **Effects per JUS**: Birth under questionable circumstances; illegitimacy; scandal surrounding parentage; social stigma regarding birth; if the yoga is not fully present but partially indicated (mixed planets), the result is 'Apavada-matra' - mere rumor/scandal rather than actual illegitimacy. **Cancellation/Reduction**: Benefic Shadvarga strength reduces effects to rumors only. Strong Jupiter anywhere in chart provides protection. **Context**: Karakamsa is the soul's 'seat' - malefic occupation indicates karmic burden from past life regarding birth.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Senadhipa Yoga",
@@ -1090,10 +1100,6 @@
           {
             "planet": "Sun",
             "beneficial_vargas": 9
-          },
-          {
-            "planet": "Mars",
-            "beneficial_vargas": 8
           }
         ],
         "required_vargas": 8,
@@ -1116,16 +1122,8 @@
             "beneficial_vargas": 9
           },
           {
-            "planet": "Moon",
-            "beneficial_vargas": 7
-          },
-          {
             "planet": "Mars",
-            "beneficial_vargas": 8
-          },
-          {
-            "planet": "Mercury",
-            "beneficial_vargas": 6
+            "beneficial_vargas": 7
           }
         ],
         "required_vargas": 6,
@@ -1149,19 +1147,19 @@
           },
           {
             "planet": "Moon",
-            "beneficial_vargas": 7
+            "beneficial_vargas": 5
           },
           {
             "planet": "Mars",
-            "beneficial_vargas": 8
+            "beneficial_vargas": 7
           },
           {
             "planet": "Mercury",
-            "beneficial_vargas": 6
+            "beneficial_vargas": 5
           },
           {
             "planet": "Jupiter",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 4
           },
           {
             "planet": "Venus",
@@ -1169,7 +1167,7 @@
           },
           {
             "planet": "Saturn",
-            "beneficial_vargas": 4
+            "beneficial_vargas": 3
           }
         ],
         "required_vargas": 2,

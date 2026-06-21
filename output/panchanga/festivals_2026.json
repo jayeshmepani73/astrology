@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-19T06:52:33.305182+00:00",
+        "generated_at": "2026-06-21T21:06:52.046757+00:00",
         "type": "festivals",
         "year": 2026,
         "calendar_type": "amanta",
@@ -48722,7 +48722,7 @@
                                 "visible": true,
                                 "lag_minutes": 53.20679917931557,
                                 "elongation_degrees": 22.19948175180835,
-                                "illumination_percent": 3.706299880304542,
+                                "illumination_percent": 3.7062998803045364,
                                 "min_lag_minutes": 38,
                                 "min_elongation_degrees": 9,
                                 "hard_elongation_floor_degrees": 7,
@@ -48773,7 +48773,7 @@
                             "visible": true,
                             "lag_minutes": 53.20679917931557,
                             "elongation_degrees": 22.19948175180835,
-                            "illumination_percent": 3.706299880304542,
+                            "illumination_percent": 3.7062998803045364,
                             "min_lag_minutes": 38,
                             "min_elongation_degrees": 9,
                             "hard_elongation_floor_degrees": 7,

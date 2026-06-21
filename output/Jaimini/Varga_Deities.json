@@ -156,17 +156,17 @@
     "D2": "Deva",
     "D3": "Durvasa",
     "D4": "Yama",
-    "D7": "Ksheera",
-    "D9": "Manushya",
-    "D10": "Agni",
-    "D12": "Ashvini Kumar",
-    "D16": "Shiva",
-    "D20": "Kali",
-    "D24": "Bhaga",
-    "D27": "Chandra",
-    "D30": "Vayu",
+    "D7": "Kshara",
+    "D9": "Rakshasa",
+    "D10": "Indra",
+    "D12": "Sarpa",
+    "D16": "Brahma",
+    "D20": "Lakshmi",
+    "D24": "Skanda",
+    "D27": "Dasra",
+    "D30": "Agni",
     "D40": "Chandra",
-    "D45": "Shiva",
-    "D60": "Maya"
+    "D45": "Vishnu",
+    "D60": "Rakshasa"
   }
 }

@@ -6,61 +6,35 @@
   "houses": [
     {
       "house": 1,
-      "rashi": "Leo",
+      "rashi": "Virgo",
       "planetary_positions": [
         {
           "planet": "Asc",
           "longitude": [
-            130,
-            51,
-            5.826640255647817
+            171,
+            1,
+            51.83132618050422
           ],
           "degree": [
-            10,
-            51,
-            5.826640255647817
+            21,
+            1,
+            51.83132618050422
           ],
-          "nakshatra": "Magha",
+          "nakshatra": "Hasta",
           "pada": 4,
-          "nakshalord": "Ketu"
+          "nakshalord": "Moon"
         },
-        {
-          "planet": "Mandi",
-          "longitude": [
-            148,
-            7,
-            26.57406966009603
-          ],
-          "degree": [
-            28,
-            7,
-            26.57406966009603
-          ],
-          "nakshatra": "Uttara Phalguni",
-          "pada": 1,
-          "nakshalord": "Sun",
-          "aliases": [
-            "Manda",
-            "Yamaputra"
-          ]
-        }
-      ]
-    },
-    {
-      "house": 2,
-      "rashi": "Virgo",
-      "planetary_positions": [
         {
           "planet": "Mars",
           "longitude": [
             159,
-            1,
-            45.059262141082854
+            6,
+            12.197662785333705
           ],
           "degree": [
             9,
-            1,
-            45.059262141082854
+            6,
+            12.197662785333705
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 4,
@@ -92,13 +66,13 @@
           "planet": "Parivesha",
           "longitude": [
             151,
-            34,
-            1.633530419858289
+            27,
+            12.139889213658535
           ],
           "degree": [
             1,
-            34,
-            1.633530419858289
+            27,
+            12.139889213658535
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 2,
@@ -125,70 +99,70 @@
           "nakshalord": "Mars"
         },
         {
-          "planet": "Hora Lagna",
+          "planet": "Pranapada",
           "longitude": [
-            174,
-            7,
-            59.73195065983418
+            165,
+            33,
+            1.5149118749104673
           ],
           "degree": [
-            24,
-            7,
-            59.73195065983418
-          ],
-          "nakshatra": "Chitra",
-          "pada": 1,
-          "nakshalord": "Mars"
-        },
-        {
-          "planet": "Vighati Lagna",
-          "longitude": [
-            163,
-            29,
-            23.1884707021527
-          ],
-          "degree": [
-            13,
-            29,
-            23.1884707021527
+            15,
+            33,
+            1.5149118749104673
           ],
           "nakshatra": "Hasta",
           "pada": 2,
           "nakshalord": "Moon"
         },
         {
-          "planet": "Sree Lagna",
+          "planet": "Vighati Lagna",
           "longitude": [
-            169,
-            2,
-            55.05738236945945
+            163,
+            36,
+            12.682111838366836
           ],
           "degree": [
-            19,
-            2,
-            55.05738236945945
+            13,
+            36,
+            12.682111838366836
           ],
           "nakshatra": "Hasta",
-          "pada": 3,
+          "pada": 2,
+          "nakshalord": "Moon"
+        },
+        {
+          "planet": "Pranapada Lagna",
+          "longitude": [
+            165,
+            33,
+            1.5149118749104673
+          ],
+          "degree": [
+            15,
+            33,
+            1.5149118749104673
+          ],
+          "nakshatra": "Hasta",
+          "pada": 2,
           "nakshalord": "Moon"
         }
       ]
     },
     {
-      "house": 3,
+      "house": 2,
       "rashi": "Libra",
       "planetary_positions": [
         {
           "planet": "Indrachapa",
           "longitude": [
             208,
-            25,
-            58.36646958014171
+            32,
+            47.860110786341465
           ],
           "degree": [
             28,
-            25,
-            58.36646958014171
+            32,
+            47.860110786341465
           ],
           "nakshatra": "Vishakha",
           "pada": 3,
@@ -198,40 +172,24 @@
             "Rainbow"
           ],
           "alias": "Kodanda"
-        },
-        {
-          "planet": "Varnada Lagna",
-          "longitude": [
-            180,
-            0,
-            0.0
-          ],
-          "degree": [
-            0,
-            0,
-            0.0
-          ],
-          "nakshatra": "Chitra",
-          "pada": 3,
-          "nakshalord": "Mars"
         }
       ]
     },
     {
-      "house": 4,
+      "house": 3,
       "rashi": "Scorpio",
       "planetary_positions": [
         {
           "planet": "Jupiter",
           "longitude": [
             231,
-            28,
-            13.135086473500905
+            29,
+            31.83634068783249
           ],
           "degree": [
             21,
-            28,
-            13.135086473500905
+            29,
+            31.83634068783249
           ],
           "nakshatra": "Jyeshtha",
           "pada": 2,
@@ -261,12 +219,12 @@
           "longitude": [
             221,
             51,
-            1.0231870559573508
+            19.663390633413655
           ],
           "degree": [
             11,
             51,
-            1.02318705600851
+            19.663390633413655
           ],
           "nakshatra": "Anuradha",
           "pada": 3,
@@ -293,40 +251,24 @@
           ],
           "is_retrograde": false,
           "is_combust": false
-        },
-        {
-          "planet": "Ghati Lagna",
-          "longitude": [
-            212,
-            41,
-            1.7801706604950596
-          ],
-          "degree": [
-            2,
-            41,
-            1.7801706604950596
-          ],
-          "nakshatra": "Vishakha",
-          "pada": 4,
-          "nakshalord": "Jupiter"
         }
       ]
     },
     {
-      "house": 5,
+      "house": 4,
       "rashi": "Sagittarius",
       "planetary_positions": [
         {
           "planet": "Sun",
           "longitude": [
             268,
-            25,
-            58.36647066000751
+            32,
+            47.860111867230444
           ],
           "degree": [
             28,
-            25,
-            58.36647066000751
+            32,
+            47.860111867230444
           ],
           "nakshatra": "Uttara Ashadha",
           "pada": 1,
@@ -370,12 +312,12 @@
           "longitude": [
             259,
             3,
-            50.573704576022465
+            28.314810391061656
           ],
           "degree": [
             19,
             3,
-            50.573704576022465
+            28.314810391061656
           ],
           "nakshatra": "Purva Ashadha",
           "pada": 2,
@@ -398,24 +340,56 @@
           ],
           "is_retrograde": true,
           "is_combust": false
+        },
+        {
+          "planet": "Hora Lagna",
+          "longitude": [
+            258,
+            14,
+            49.225591867261755
+          ],
+          "degree": [
+            18,
+            14,
+            49.225591867261755
+          ],
+          "nakshatra": "Purva Ashadha",
+          "pada": 2,
+          "nakshalord": "Venus"
+        },
+        {
+          "planet": "Sree Lagna",
+          "longitude": [
+            248,
+            45,
+            14.17943222784288
+          ],
+          "degree": [
+            8,
+            45,
+            14.17943222784288
+          ],
+          "nakshatra": "Mula",
+          "pada": 3,
+          "nakshalord": "Ketu"
         }
       ]
     },
     {
-      "house": 6,
+      "house": 5,
       "rashi": "Capricorn",
       "planetary_positions": [
         {
           "planet": "Venus",
           "longitude": [
             292,
-            54,
-            5.27610137351985
+            58,
+            49.04545333799433
           ],
           "degree": [
             22,
-            54,
-            5.27610137351985
+            58,
+            49.04545333799433
           ],
           "nakshatra": "Shravana",
           "pada": 4,
@@ -442,20 +416,20 @@
       ]
     },
     {
-      "house": 7,
+      "house": 6,
       "rashi": "Aquarius",
       "planetary_positions": [
         {
           "planet": "Moon",
           "longitude": [
-            321,
-            24,
-            52.934449597805724
+            322,
+            52,
+            43.049907508070646
           ],
           "degree": [
-            21,
-            24,
-            52.934449597805724
+            22,
+            52,
+            43.049907508070646
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 1,
@@ -491,14 +465,14 @@
         {
           "planet": "Indu Lagna",
           "longitude": [
-            321,
-            24,
-            52.934449597805724
+            322,
+            52,
+            43.049907508070646
           ],
           "degree": [
-            21,
-            24,
-            52.934449597805724
+            22,
+            52,
+            43.049907508070646
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 1,
@@ -507,20 +481,20 @@
       ]
     },
     {
-      "house": 8,
+      "house": 7,
       "rashi": "Pisces",
       "planetary_positions": [
         {
           "planet": "Vyatipata",
           "longitude": [
             331,
-            34,
-            1.633530419858289
+            27,
+            12.139889213658535
           ],
           "degree": [
             1,
-            34,
-            1.633530419858289
+            27,
+            12.139889213658535
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 4,
@@ -533,13 +507,13 @@
           "planet": "Upaketu",
           "longitude": [
             358,
-            25,
-            58.36647066000751
+            32,
+            47.86011186620726
           ],
           "degree": [
             28,
-            25,
-            58.36647066000751
+            32,
+            47.86011186620726
           ],
           "nakshatra": "Revati",
           "pada": 4,
@@ -583,20 +557,20 @@
       ]
     },
     {
-      "house": 9,
+      "house": 8,
       "rashi": "Aries",
       "planetary_positions": [
         {
           "planet": "Dhuma",
           "longitude": [
             28,
-            25,
-            58.36646958014171
+            32,
+            47.860110786341465
           ],
           "degree": [
             28,
-            25,
-            58.36646958014171
+            32,
+            47.860110786341465
           ],
           "nakshatra": "Krittika",
           "pada": 1,
@@ -636,78 +610,45 @@
           "nakshatra": "Ashwini",
           "pada": 2,
           "nakshalord": "Ketu"
+        },
+        {
+          "planet": "Varnada Lagna",
+          "longitude": [
+            0,
+            0,
+            0.0
+          ],
+          "degree": [
+            0,
+            0,
+            0.0
+          ],
+          "nakshatra": "Ashwini",
+          "pada": 1,
+          "nakshalord": "Ketu"
         }
       ]
+    },
+    {
+      "house": 9,
+      "rashi": "Taurus",
+      "planetary_positions": []
     },
     {
       "house": 10,
-      "rashi": "Taurus",
-      "planetary_positions": [
-        {
-          "planet": "Pranapada",
-          "longitude": [
-            45,
-            26,
-            12.021270660115988
-          ],
-          "degree": [
-            15,
-            26,
-            12.021270660115988
-          ],
-          "nakshatra": "Rohini",
-          "pada": 2,
-          "nakshalord": "Moon"
-        },
-        {
-          "planet": "Bhava Lagna",
-          "longitude": [
-            41,
-            16,
-            59.04921066084171
-          ],
-          "degree": [
-            11,
-            16,
-            59.04921066084171
-          ],
-          "nakshatra": "Rohini",
-          "pada": 1,
-          "nakshalord": "Moon"
-        },
-        {
-          "planet": "Pranapada Lagna",
-          "longitude": [
-            45,
-            26,
-            12.021270660115988
-          ],
-          "degree": [
-            15,
-            26,
-            12.021270660115988
-          ],
-          "nakshatra": "Rohini",
-          "pada": 2,
-          "nakshalord": "Moon"
-        }
-      ]
-    },
-    {
-      "house": 11,
       "rashi": "Gemini",
       "planetary_positions": [
         {
           "planet": "Mercury",
           "longitude": [
             82,
-            30,
-            7.66296424627626
+            28,
+            38.344351262237524
           ],
           "degree": [
             22,
-            30,
-            7.66296424627626
+            28,
+            38.344351262237524
           ],
           "nakshatra": "Punarvasu",
           "pada": 1,
@@ -736,12 +677,12 @@
           "longitude": [
             79,
             3,
-            50.57370457643174
+            28.314810391470928
           ],
           "degree": [
             19,
             3,
-            50.57370457643174
+            28.314810391470928
           ],
           "nakshatra": "Ardra",
           "pada": 4,
@@ -767,13 +708,71 @@
           ],
           "is_retrograde": true,
           "is_combust": false
+        },
+        {
+          "planet": "Ghati Lagna",
+          "longitude": [
+            62,
+            47,
+            51.27381186792263
+          ],
+          "degree": [
+            2,
+            47,
+            51.27381186792263
+          ],
+          "nakshatra": "Mrigashira",
+          "pada": 3,
+          "nakshalord": "Mars"
+        },
+        {
+          "planet": "Bhava Lagna",
+          "longitude": [
+            83,
+            23,
+            48.542851865813645
+          ],
+          "degree": [
+            23,
+            23,
+            48.542851865813645
+          ],
+          "nakshatra": "Punarvasu",
+          "pada": 2,
+          "nakshalord": "Jupiter"
         }
       ]
     },
     {
-      "house": 12,
+      "house": 11,
       "rashi": "Cancer",
       "planetary_positions": []
+    },
+    {
+      "house": 12,
+      "rashi": "Leo",
+      "planetary_positions": [
+        {
+          "planet": "Mandi",
+          "longitude": [
+            148,
+            7,
+            26.57406966009603
+          ],
+          "degree": [
+            28,
+            7,
+            26.57406966009603
+          ],
+          "nakshatra": "Uttara Phalguni",
+          "pada": 1,
+          "nakshalord": "Sun",
+          "aliases": [
+            "Manda",
+            "Yamaputra"
+          ]
+        }
+      ]
     }
   ],
   "yogas": [
@@ -783,6 +782,54 @@
       "status": "Active",
       "system": "Parashara",
       "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 12th house from Moon. Sun, Rahu, Ketu excluded. Grants king-like qualities and inner strength.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Bhadra Yoga",
+      "description": "Bhadra Yoga is one of the 5 Pancha Mahapurusha Yogas from BPHS, formed when MERCURY occupies a Kendra house (1st, 4th, 7th, or 10th) in its OWN sign (Gemini or Virgo) or EXALTATION sign (Virgo). Named 'Bhadra' meaning 'auspicious/blessed,' it indicates intellectual excellence. **Formation Logic**: Mercury must be in Kendra AND in Gemini or Virgo. Not valid if Mercury is combust (too close to Sun), severely afflicted, or retrograde with weakness. **Effects per BPHS**: The native possesses high intelligence and sharp analytical mind; exceptional communication and writing skills; rational, logical thinking ability; articulate and persuasive in speech; success in business, law, teaching, journalism, IT, or commerce; accumulated wealth through intellectual pursuits; luxurious, comfortable life; compassionate and helpful nature; self-dependent attitude. **Cautions**: Most effective when Mercury is 7-14 degrees from Sun. Results strongest during Mercury Dasha.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "MERCURY in Kendra (1/4/7/10) in own sign (Gemini/Virgo) or exaltation (Virgo). Must not be combust (<7\u00b0 from Sun). One of 5 Pancha Mahapurusha yogas - intellectual excellence.",
+      "cancellation_rules": [
+        "Combustion, heavy malefic affliction, or weakness of the yoga-forming planet can reduce the yoga from 'great person' status to ordinary competence.",
+        "If the planet is in Kendra but not in own/exaltation (or otherwise lacks strength), results become partial/conditional."
+      ],
+      "strength_conditions": [
+        "Strong when the planet is in a Kendra (1/4/7/10) and in own or exaltation sign, with good Shadbala and minimal affliction.",
+        "Stronger if it also forms from the Moon (the planet is in Kendra from Moon as well), and if Sun and Moon are not weak (classics caution that weak luminaries can reduce 'kingly' outcomes).",
+        "Gives peak results in the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planet and its dispositors."
+      ]
+    },
+    {
+      "name": "Daridra Yoga",
+      "description": "Daridra Yoga ('Poverty') constitutes a set of planetary misfortunes described in BPHS (Chapter 42). **Formation Logic**: The planets responsible for Self (Lagna), Wealth (2nd), and Gains (11th) are destroyed by occupying evil houses (Dusthanas) or being besieged by death-inflicting planets (Marakas). **Effects**: The native faces constant financial struggles, debts, and potential penury; suffers from auditory or visual defects (if 2nd/11th afflicted); and may commit sinful or desperate acts. **Context**: Represents the destruction of the 'Artha' (Wealth) trine.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Lagna Lord in Dusthana (6/8/12) with Maraka/Malefic influence OR 2nd/11th Lords Debilitated/Combust/In Dusthana.",
+      "cancellation_rules": [
+        "Affliction/dosha tends to be mitigated when strong benefics aspect/conjoin the afflicted factors, when the Lagna/Lagna lord and Moon are strong, and when strong auspicious yogas coexist and dominate the chart.",
+        "Even when present, timing and intensity depend on da\u015b\u0101 activation; outside the relevant da\u015b\u0101s, the indications may remain latent or mild."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Dharma-Karmadhipati",
+      "description": "Dharma-Karmadhipati Yoga is considered one of the MOST eminent Raja Yogas in BPHS, formed by the relationship between 9th lord (Dharma/Fortune) and 10th lord (Karma/Profession). The 9th is the strongest Trikona, 10th is the strongest Kendra - their union creates extraordinary results. **Formation Options**: (1) CONJUNCTION of 9th and 10th lords (best in 10th house); (2) MUTUAL ASPECT between 9th and 10th lords; (3) EXCHANGE (Parivartana) between 9th and 10th lords (strongest effect); (4) Placement in mutual Kendras or Trikonas. **Caution**: Effects reduced if 9th lord also owns 8th, or 10th lord also owns 12th. **Effects per BPHS**: Highly auspicious for success, financial prosperity, and fame; inclination towards righteous actions; clear sense of purpose and destiny; ability to fulfill duties even in challenges; recognition for work; potential for high government positions (Mudradhikari Yoga); clear life direction; professional success; capacity for positive world impact; profound wisdom; spiritual growth; harmonious relationships. **Context**: This yoga unites Bhagya (fortune/luck) with Karma (action/work) - the perfect alignment of destiny and effort.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th lord and 10th lord connected through: Conjunction (best in 10th), mutual aspect, house exchange, or mutual Kendra/Trikona placement. Strongest Raja Yoga - unites fortune with action.",
       "cancellation_rules": [
         "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
         "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
@@ -810,6 +857,22 @@
       ]
     },
     {
+      "name": "Kalpadruma Yoga",
+      "description": "Kalpadruma Yoga ('Tree of Wishes') is a powerful dispositor chain yoga described in BPHS Ch 36. **Formation Logic (Step-by-Step Chain)**: (1) Identify the **Lagna Lord (Planet A)**. (2) Identify the Dispositor of Planet A, i.e., the lord of the sign occupied by Planet A (**Planet B**). (3) Identify the Dispositor of Planet B (**Planet C**). (4) Identify the Navamsa Lord of Planet C (**Planet D**). **Condition**: All four planets (A, B, C, D) must be placed in either a Kendra (1, 4, 7, 10), a Trikona (1, 5, 9), or be in their Own or Exaltation sign. The strength must be unbroken across the chain. **Effects per BPHS**: The native becomes a king or equal; possesses vast influence and wealth; is righteous, merciful, and strong-minded; engages in successful battles (literal or metaphorical). **Context**: This yoga tests the 'genetic' strength of the chart's foundation (Lagna) deep into the Navamsa (D9) level, ensuring the root support is unshakeable.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Dispositor Chain: Lagna Lord (A) -> Dispositor (B) -> Dispositor (C) -> Navamsa Lord (D). ALL 4 planets must be in Kendra/Trikona or Exaltation/Own Sign.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
       "name": "Kendra/Kona Rajayoga",
       "description": "Kendra/Kona Rajayoga is the fundamental building block of most Raja yogas in BPHS. It forms when KENDRA lords (1/4/7/10 - Vishnu Sthanas) combine with KONA lords (1/5/9 - Lakshmi Sthanas) through conjunction, mutual aspect, or exchange. The union of Vishnu (preservation/action) and Lakshmi (fortune/grace) creates royal status. **Formation Logic**: Any connection between Kendra and Kona lords: (1) Conjunction in same house; (2) Mutual aspect; (3) House exchange (Parivartana). The 1st lord can participate as both Kendra and Kona lord. **Effects per BPHS**: Creates potential for royal status (Raja Yoga); success and recognition in chosen field; authority and power; wealth accumulation; fame and reputation; respect from society; ability to influence others; protection from major obstacles. **Strength factors**: Stronger when both planets are well-dignified; strongest when occurring in Kendras or Konas themselves; results manifest primarily during related Dasha periods. **Context**: This is the theoretical foundation - most named Raja yogas are specific applications of this principle.",
       "status": "Active",
@@ -826,11 +889,11 @@
       ]
     },
     {
-      "name": "Lagnadhi Yoga",
-      "description": "Lagnadhi Yoga ('Adhi from Lagna') is a Raja Yoga formed when benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna), without aspect or conjunction of malefics. **Formation Logic**: Benefics (Mercury, Jupiter, Venus) must be in the 6th, 7th, and 8th houses from the Lagna. No malefics should aspect or conjoin these benefics. **Effects per BPHS**: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister; learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house). **Difference from Chandradhi**: Forms from Lagna. **Note**: Distinct from Adhi Yoga (Lunar).",
+      "name": "Mridanga",
+      "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Benefics (Mercury, Jupiter, Venus) in 6th, 7th, 8th from Lagna, without malefic aspect/conjunction.",
+      "rule": "Lagna Lord STRONG (own/exalted) AND other planets in Kendras/Konas or own/exalted signs. Named after royal drum - announces kingly status and recognition.",
       "cancellation_rules": [
         "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
         "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
@@ -840,6 +903,31 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Parijata Yoga",
+      "description": "Parijata Yoga ('Coral Tree') is formed when the Lord of the sign where the Lagna Lord is placed, is in a Kendra or Trikona from the Lagna. Named after the divine Parijata tree, it indicates a life of comfort, luxury, and fulfillment. **Formation Logic**: (1) Identify the Lagna Lord. (2) Identify the Lord of the sign where the Lagna Lord is placed (this is the dispositor of the Lagna Lord). (3) This dispositor must be in a Kendra (1/4/7/10) or Trikona (1/5/9) from the Lagna. **Effects per BPHS**: The native is a king or equal; enjoys all material comforts and luxuries; possesses a strong and healthy physique; lives a long life; respected and honored by society; charitable and generous; achieves success in all endeavors. **Context**: The Parijata tree is a wish-fulfilling tree in Hindu mythology, granting beauty and abundance. This yoga grants similar blessings through a strong connection between the self (Lagna) and its foundational support (Lagna Lord's dispositor).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Dispositor of Lagna Lord in Kendra or Trikona from Lagna.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "lagna_lord": "Mercury",
+        "ll_house": 10,
+        "dispositor": "Mercury",
+        "dispositor_dignity": "Own",
+        "dispositor_house": 10,
+        "is_formed": true,
+        "note": "Wealth, success, spiritual growth per BPHS."
+      }
     },
     {
       "name": "Parvata Yoga",
@@ -858,13 +946,20 @@
       ]
     },
     {
-      "name": "Srikantha Yoga",
-      "description": "Srikantha Yoga is one of the three 'Trimurti Yogas' dedicated to Shiva. **Formation Logic**: The Lagna Lord, the Sun, and the Moon must ALL be placed in Kendra (1/4/7/10) or Trikona (5/9) houses, AND simultaneously be in their Own, Exalted, or Friendly signs. **Effects**: The native is a devotee of Shiva; virtuous; radiates power and authority; endowed with Shiva-like qualities (benevolence mixed with power); wealthy; spiritually inclined; wears sacred symbols (Rudraksha). **Context**: Strengthening the three anchors of the chart (Lagna, Sun, Moon) creates an unshakable personality.",
+      "name": "Shankha Yoga",
+      "description": "Shankha Yoga ('Conch Shell') is formed when the 5th and 6th lords are in mutual Kendras from each other, while the Lagna lord is strong. Named after the sacred conch shell blown in temples and ceremonies, it indicates dharmic and auspicious life. **Formation Logic**: (1) 5th lord and 6th lord in Kendra positions from each other (e.g., one in 1st, other in 4th/7th/10th from first), (2) Lagna lord is strong. **Effects per BPHS**: The native is fond of righteousness and dharmic living; soft-hearted and compassionate; blessed by spouse with children; possesses good intellect; lives until old age; prosperous with good fortune; strong moral character. **Context**: The Shankha (conch) is sacred in Hindu tradition, representing the primordial sound. This yoga grants a life of dharmic significance and auspicious actions, with the unique combination of 5th (purva punya) and 6th (service/obstacles) lords creating both fortune and the ability to overcome challenges.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Lagna Lord + Sun + Moon all in Kendra/Trikona AND in good dignity (Own/Exalted/Friendly).",
-      "cancellation_rules": [],
-      "strength_conditions": []
+      "rule": "5th lord and 6th lord in mutual Kendras from each other + Lagna lord strong. Named 'Conch Shell' - dharmic life and auspicious fortune.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
     },
     {
       "name": "Ubhayachari",
@@ -915,20 +1010,20 @@
       ]
     },
     {
-      "name": "Virinchi Yoga",
-      "description": "Virinchi Yoga is a supreme spiritual yoga defined in BPHS (Chapter 36), named after Lord Brahma (Virinchi). **Formation Logic**: It requires three specific factors to be in strong positions (Kendra or Trikona): (1) Jupiter (Wisdom), (2) Saturn (Discipline/Tradition), and (3) The 5th Lord (Creative Intelligence/Poorvapunya). **Effects**: The native becomes fully absorbed in the knowledge of the Ultimate (Brahma Gnyana); possesses exceptional intelligence; commands respect; has control over senses; lives a long life; and typically becomes a revered teacher or Guru. **Context**: Distinct from the 12th Lord variation found in some lesser texts; this is the authentic Parashari definition for the Creator aspect of the Trinity.",
+      "name": "Daridra Yoga (Phaladeepika)",
+      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
       "status": "Active",
-      "system": "Parashara",
-      "rule": "Jupiter, Saturn, and 5th Lord in Kendra (1/4/7/10) or Trikona (1/5/9) houses.",
-      "cancellation_rules": [
-        "If any of the three key planets (Jupiter, Saturn, 5th Lord) are combust, debilitated (without cancellation), or heavily afflicted by nodes (Rahu/Ketu), the yoga's full spiritual potency is reduced.",
-        "Placement in Dusthanas (6, 8, 12) for any of the three participants breaks the primary formation (since rule requires Kendra/Trikona)."
-      ],
-      "strength_conditions": [
-        "Strongest if planets are in their own, exalted, or Moolatrikona signs while being in Kendra/Trikona.",
-        "Connection (conjunction/aspect) between the involved planets enhances the coherence of the effects (e.g., Jupiter conjunct 5th Lord).",
-        "Participation of the Lagna Lord strengthens the personal applicability of the yoga."
-      ]
+      "system": "Parashara/Phaladeepika",
+      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "11th_lord": "Moon",
+        "placed_in": 6,
+        "is_formed": true,
+        "status": "Arishta",
+        "note": "Lord of gains in dusthana. Financial struggles."
+      }
     },
     {
       "name": "Ardhargala",
@@ -952,6 +1047,15 @@
       "status": "Active",
       "system": "Jaimini",
       "rule": "Pair analysis of (Lagna Lord + 8th Lord), (Lagna + Moon), (Lagna + Hora Lagna). Modality: Movable-Fixed = Long; Both Movable/Fixed = Middle; Fixed-Dual = Short. JUS 2.1.1-6.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
+      "name": "Jaimini Daridra Yoga",
+      "description": "Jaimini Daridra Yoga ('Poverty') is the reversal of Raja Yoga conditions per JUS 1.2.34. **Formation Logic (Viparita)**: The Sutra states 'Daridro viparite' - when the conditions for Raja Yoga are REVERSED, poverty results. **Specific Conditions**: (1) Lords of Kendras from Karakamsa are debilitated or in Dusthanas (6/8/12). (2) Sun, Venus, OR Rahu in the **12th house from Arudha Lagna** = losses through government action, taxes, fines, royal confiscation. (3) Mercury in 12th from AL = losses through litigation or relatives. (4) Saturn in 12th from AL = losses through servants/employees. **Effects per JUS**: Extreme poverty; reversal of fortune; wealth drained through the specific signification of the planet in 12th from AL; government penalties; legal troubles; betrayal by family. **Context**: The 12th from Arudha represents 'expenditure of image' - planets there show HOW the public reputation is diminished.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
@@ -981,6 +1085,15 @@
       "strength_conditions": []
     },
     {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "description": "Jaimini Rajayoga (Amatyakaraka-Putrakaraka) is formed in the Jaimini system when the Amatyakaraka (AmK, second-highest degree - career/minister significator) and Putrakaraka (PK, fifth-highest degree - children/creativity significator) are connected. This yoga links career success with creative/intellectual pursuits. **Formation Logic**: Identify AmK (2nd highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Career in creative or intellectual fields; success through children-related professions (education, pediatrics); creative works bring professional recognition; intelligence applied to career advancement; children facilitate career success; advisory roles in creative/educational fields. **Context**: AmK (minister/career) connected to PK (creativity/children) indicates professional success through creative, intellectual, or children-related pursuits.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Padargala",
       "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
       "status": "Active",
@@ -997,33 +1110,18 @@
       ]
     },
     {
-      "name": "Senadhipa Yoga",
-      "description": "Senadhipa Yoga ('Commander-in-Chief') is a specific Jaimini yoga for military/executive leadership from JUS 1.3.36. **Formation Logic**: **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun) occupy the 3rd AND/OR 6th houses **from the Arudha Lagna (AL)**. **Precise Condition**: The Sutra states 'malefics in 3rd and/or 6th from AL' - even one of these positions with malefics grants martial tendencies; both positions create the full Commander yoga. **Effects per JUS 1.3.36**: The native joins armed forces (police, army, security personnel); becomes a military commander or leader of armies; possesses courage and valor (3rd house signification); ability to defeat enemies and competitors (6th house signification); strategic mind; executive authority. **Why Arudha Lagna**: In Jaimini, the AL represents public image and status - malefics here indicate a 'warrior' public persona. **Context**: This is distinct from Parashari analysis which uses Lagna Lord.",
+      "name": "Sreemanta Yoga",
+      "description": "Sreemanta Yoga (Srimanta, 'The Wealthy') is a prosperity yoga from Jaimini Upadesha Sutras 1.3.15: 'Chandra Guru Shukreshu Srimantah'. **Formation Logic**: The **Moon**, **Jupiter**, OR **Venus** (any one or more of these Natural Benefics) occupies the **2nd House from the Arudha Lagna (AL)**. The 2nd from AL is also called the **Koshapada** (treasury of the image). **Singularity/Plurality**: Even ONE of these planets creates Srimanta; multiple planets amplify wealth. **Alternative per JUS**: If the Koshapada (2nd from AL or Patni Lagna) falls in signs ruled by Moon, Jupiter, or Venus, it also indicates prosperity. **Exaltation Enhancement**: If the planet is exalted (Moon in Taurus, Venus in Pisces, Jupiter in Cancer), the wealth is dynastic/institutional level. **Effects per JUS 1.3.15**: The native is exceptionally wealthy ('Srimanta'); resources flow to sustain reputation; prosperity through public-facing activities (since AL = public image); wealth sustains the native's status in society. **Context**: This is the TRUE Jaimini definition - NOT the Indu Lagna/Tara Lagna version from later commentaries like Phalaratnamala.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Natural Malefics (Mars/Saturn/Rahu/Ketu/Sun) in 3rd AND/OR 6th houses from Arudha Lagna (AL). JUS 1.3.36.",
+      "rule": "Moon OR Jupiter OR Venus in the 2nd house from Arudha Lagna (Koshapada). JUS 1.3.15.",
       "cancellation_rules": [
-        "If the same positions are dominated by malefics or the relevant lords are weak/afflicted, the yoga\u2019s promise becomes mixed or reverses (status without stability, wealth with disputes, etc.)."
+        "Malefics in 2nd from AL diminish or negate the yoga.",
+        "If the benefic is combust or debilitated without cancellation, results are reduced."
       ],
       "strength_conditions": [
-        "Stronger when the relevant pada/Argala positions are occupied/aspected by strong benefics and when the concerned houses (especially 10th/11th significations) are themselves strong.",
-        "Da\u015b\u0101 timing is judged via Jaimini da\u015b\u0101s (e.g., Chara) and the periods of the influencing planets/signs."
-      ]
-    },
-    {
-      "name": "Subhargala",
-      "description": "Subhargala (Benefic Argala) is formed in Jaimini system when benefic planets occupy or aspect the 2nd, 4th, or 11th houses from a reference point (Lagna, Moon, or any house being analyzed). Argala means 'bolt' or 'intervention' - Subhargala is benefic intervention. **Formation Logic**: Natural benefics (Jupiter, Venus, Mercury, waxing Moon) in 2nd, 4th, or 11th from reference point. Multiple benefics = stronger Argala. 3rd, 10th, and 12th houses can cause Virodha (obstruction) Argala. **Effects per Jaimini Sutras**: Positive intervention in the matters of the reference house; support and resources flow toward that area of life; 2nd position = wealth/family support; 4th position = emotional/property support; 11th position = gains/fulfillment support; benefic influences protect and enhance the house's significations. **Context**: Argala is a key Jaimini concept - Subhargala specifically refers to positive, supportive intervention from benefic planets.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Benefics in 2nd, 4th, or 11th from reference point (Lagna/Moon/house). Jaimini Argala concept - benefic 'intervention' supporting that life area. Obstructable from 3rd/10th/12th.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+        "Exalted benefic in 2nd from AL = dynastic wealth.",
+        "Multiple benefics (Moon + Jupiter + Venus) = extreme prosperity."
       ]
     },
     {
@@ -1043,15 +1141,6 @@
       ]
     },
     {
-      "name": "Satkalatra Yoga",
-      "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
-      "status": "Active",
-      "system": "Bhrigu Samhita",
-      "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
       "name": "Subharya Yoga",
       "description": "Indicates a beautiful, intelligent, and loyal spouse with strong moral character.",
       "status": "Active",
@@ -1060,39 +1149,12 @@
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
-        "lagna_lord_strength": "Friend",
+        "lagna_lord_strength": "Exalted",
         "second_house_benefics": [],
-        "second_lord_strength": "Exalted",
+        "second_lord_strength": "Friend",
         "is_formed": true,
         "note": "Auspicious combination of self-strength and domestic support."
       }
-    },
-    {
-      "name": "Kantaka Yoga (Nadi)",
-      "description": "Kantaka (Mullu) Yoga ('Thorn Yoga') is a Bhrigu Nadi combination indicating piercing/cutting experiences. **Formation Logic**: **Mars** (Sharp action/Body) + **Ketu** (Piercing/Separation) in **conjunction**. **Planetary Mechanics**: Mars represents the body, blood, and sharp instruments; Ketu represents piercing, separation, and precision. Together they create 'thorn' energy - sharp incisive action. **Effects per Bhrigu Nandi Nadi**: Physical injury potential (especially cuts, surgery); success in surgical fields; skill with needles (acupuncture, injection medicine, tattooing); precision in technical work; may indicate scars or wounds; ability to 'cut through' problems directly; separation from siblings or landed property. **House Placement**: Check the house for life area affected. **Strength Conditions**: Well-placed Mars+Ketu (in Upachaya houses 3/6/10/11) can give technical/surgical success rather than injury. **Context**: 'Kantaka (Mullu)' literally means thorn in Tamil - something that pricks and causes momentary pain.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Mars + Ketu in Conjunction. Bhrigu Nandi Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "jupiter_house": 4,
-        "afflictors": [
-          "Saturn"
-        ],
-        "is_formed": true,
-        "status": "Arishta",
-        "note": "Obstacles to prosperity despite Jupiter in kendra."
-      }
-    },
-    {
-      "name": "Arishta Bhanga (Kendra-Shubha)",
-      "description": "Arishta Bhanga ('Cancellation of Misfortune') occurs when an Arishta (misfortune) yoga in the chart is cancelled by the presence of strong benefic planets in Kendra houses (1st, 4th, 7th, 10th). Benefics in angles protect the chart from malefic effects. **Formation Logic**: When an Arishta yoga exists (malefic combinations indicating hardship), check if natural benefics (Jupiter, Venus, Mercury, waxing Moon) occupy Kendras. Strong Kendra benefics can cancel or significantly reduce Arishta effects. **Effects per BPHS**: Protection from the harshest effects of malefic combinations; recovery from setbacks; divine protection through benefic influence; obstacles overcome; health recovery despite challenging indications; financial recovery; relationship harmony restored. **Strength factors**: Multiple benefics in Kendras = stronger protection; dignified benefics (exalted, own sign) = more effective cancellation. **Context**: The Kendras are Vishnu Sthanas (protective houses) - benefics here provide divine shielding against chart weaknesses.",
-      "status": "Active",
-      "system": "Garga Hora",
-      "rule": "Arishta (misfortune) yoga CANCELLED by strong natural benefics (Jupiter/Venus/Mercury/Moon) in Kendras (1/4/7/10). Protection from malefic effects.",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Dharma-Karma Yoga (Kashyapa)",
@@ -1143,6 +1205,10 @@
           {
             "planet": "Sun",
             "beneficial_vargas": 9
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 6
           }
         ],
         "required_vargas": 6,
@@ -1174,7 +1240,7 @@
           },
           {
             "planet": "Mercury",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 6
           },
           {
             "planet": "Jupiter",
@@ -1215,70 +1281,115 @@
       }
     },
     {
-      "name": "Induvara Yoga",
-      "description": "Induvara Yoga is a Tajika operational yoga that refines the working power of a planetary interaction \u2014 specifically whether the planets involved can produce results cleanly and with favorable outcome quality. Interpretation: Often judged when Moon (Indu) is strongly involved in annual chart dynamics; the yoga is used to decide whether the lunar-driven event pipeline is functioning in a healthy manner.",
+      "name": "Karmadhipati Yoga",
+      "description": "Karmadhipati Yoga forms when the 10th Lord (Karmesha) is strongly placed in a Kendra, specifically the Lagna, 4th, 7th, or 10th. **Formation Logic**: The planet ruling the profession (10th) takes a commanding position (Kendra) in the chart. **Effects**: The native becomes a leader in their field; commands respect and authority; achieves high professional success; is action-oriented and dutiful. **Context**: A specific form of 'Kendra-Adhipati' strength applied to the 10th Lord.",
       "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Moon is in **Ithasala** (Applying Aspect) with Benefics, or Lagna Lord is in Ithasala with Moon. **Outcome quality indicator.**",
+      "system": "Parashara",
+      "rule": "10th Lord placed in a Kendra house (1, 4, 7, 10).",
       "cancellation_rules": [
-        "Severe lunar affliction (dark Moon, heavy malefic impact) reduces practical benefit.",
-        "If Rudda or Durpaha dominates, outcome quality declines even if yoga exists."
+        "Weakened if the 10th Lord is Debilitated or Combust.",
+        "Weakened if aspected by hostile malefics."
       ],
       "strength_conditions": [
-        "Stronger when Moon is waxing/strong and supported by benefics.",
-        "Stronger when the yoga planets have good strength indicators in the annual chart."
+        "Stronger if the 10th Lord is Exalted or in Own Sign.",
+        "Stronger if aspected by benefics (Jupiter/Venus)."
       ]
     },
     {
-      "name": "Ithasala Yoga",
-      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
+      "name": "Isharafa Yoga",
+      "description": "Isharafa Yoga represents separation rather than application \u2014 i.e., the planets are moving away from the exactitude of an aspect instead of toward it. In Tajika logic, separation often indicates that the matter has already occurred, is slipping away, or cannot be perfected in the coming period unless repeated by new applying links.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
+      "rule": "Faster planet is **Separating** from a Slower planet. **Past event or failure indicator.**",
       "cancellation_rules": [
-        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
-        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
-        "If Durpaha dominates, completion becomes difficult even if application exists."
+        "If another stronger Ithasala forms with key significators, Isharafa becomes a past phase and not final outcome.",
+        "If supportive Kamboola links exist, separation can sometimes mean partial completion already achieved."
       ],
       "strength_conditions": [
-        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
-        "Stronger if Moon supports (by aspect or Kamboola linkage).",
-        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
+        "More harmful when malefics dominate the separating pair.",
+        "Less harmful when separation is between benefics and benefic reception exists."
       ],
       "strength_analysis": {
         "pair": [
-          "Sun",
+          "Mercury",
           "Moon"
         ],
         "aspect": "Friendly",
         "degrees": [
-          "28.43\u00b0",
-          "21.41\u00b0"
+          "22.48\u00b0",
+          "22.88\u00b0"
         ],
         "is_formed": true,
-        "strength_level": "Medium"
+        "note": "Separating aspect - event past or failing."
       }
     },
     {
-      "name": "Saurya Yoga",
-      "description": "Saurya Yoga emphasizes courage, authority, dignity, and leadership potential. Saurya means solar valor. Mechanism: formed by configurations that make command-capacity operative\u2014strong authority factors produce initiative, resilience, and readiness to take responsibility.",
+      "name": "Duphali-Kuttha Yoga",
+      "description": "Duphali-Kuttha Yoga is a Tajika yoga indicating dual-fruit outcome: either (a) the matter gives two-phase results, or (b) the event produces both immediate and secondary benefits. It often indicates a result that manifests with additional gain or parallel outcome.",
       "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **3rd House** AND Strong 3rd Lord; OR 3rd Lord is Strong and House has no Malefics. **Leadership and valor.**",
+      "system": "Tajika Neelakanthi",
+      "rule": "A planet is **Strong** (Exalted/Own) and transmits strength to another. **Dual results or secondary benefits.**",
       "cancellation_rules": [
-        "If authority factors are heavily afflicted, valor can manifest as conflict, rashness, or ego troubles rather than stable status."
+        "If malefics dominate, the second fruit becomes burden/extra responsibility rather than benefit."
       ],
       "strength_conditions": [
-        "Strong Sun and strong kendra support (especially 1st/10th axis) increases leadership manifestation."
+        "Stronger if benefics dominate and support the chain planets."
+      ]
+    },
+    {
+      "name": "Kuttha Yoga",
+      "description": "Kuttha Yoga is a judgment yoga about how planets deliver results: it emphasizes that when Kuttha is present, planets deliver outcomes strictly according to their strength (bala), dignity, and operational capacity. Effects: strong planets give clearly; weak planets fail; mixed planets give mixed outcomes.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is **Strong** (Own/Exalted/Moolatrikona), ensuring results based on strength. **Direct outcome indicator.**",
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "The stronger the key significator planet, the more literal and direct the outcome."
+      ]
+    },
+    {
+      "name": "Dhenu Yoga",
+      "description": "Dhenu Yoga is a house-based prosperity yoga describing sustained resources, nourishment, and comfort. The cow (Dhenu) symbolizes continuous support and replenishing wealth. Mechanism: it forms through a strong wealth/accumulation channel and benefic reinforcement, producing steady replenishment rather than fragile gains.",
+      "status": "Active",
+      "system": "Phaladeepika",
+      "rule": "Benefic in **2nd House** AND Strong 2nd Lord; OR 2nd Lord is Strong and House has no Malefics. **Steady wealth replenishment.**",
+      "cancellation_rules": [
+        "If the wealth channel and its lords are heavily afflicted, results reduce into earning with struggle and poor retention."
+      ],
+      "strength_conditions": [
+        "Stronger when Jupiter/Venus influence wealth houses and the relevant lord(s) are dignified and protected."
       ],
       "strength_analysis": {
-        "house": 3,
+        "house": 2,
         "house_lord": "Venus",
         "lord_dignity": "Friend",
         "benefics_in_house": [],
         "malefics_in_house": [],
         "is_formed": true,
-        "formation_note": "Lord Venus is strong (Friend) and house 3 is vacant (no malefics).",
+        "formation_note": "Lord Venus is strong (Friend) and house 2 is vacant (no malefics).",
+        "strength_level": "Medium"
+      }
+    },
+    {
+      "name": "Kama Yoga",
+      "description": "Kama Yoga is a yoga of pleasure, refined enjoyment, and satisfaction of worldly desires (k\u0101ma). Effects: strong romantic/pleasure capacity, enjoyment of arts, luxuries, social delight, and comfort with sensual life. It can also indicate capacity to fulfill ambitions and desires.",
+      "status": "Active",
+      "system": "Phaladeepika",
+      "rule": "Benefic in **7th House** AND Strong 7th Lord. **Worldly pleasures and fulfilled desire.**",
+      "cancellation_rules": [
+        "If pleasure significators are heavily afflicted, kama becomes dissatisfaction, scandal, or compulsive excess rather than happiness."
+      ],
+      "strength_conditions": [
+        "Stronger and healthier when Venus is dignified and supported by Jupiter and a strong Moon."
+      ],
+      "strength_analysis": {
+        "house": 7,
+        "house_lord": "Jupiter",
+        "lord_dignity": "Friend",
+        "benefics_in_house": [],
+        "malefics_in_house": [],
+        "is_formed": true,
+        "formation_note": "Lord Jupiter is strong (Friend) and house 7 is vacant (no malefics).",
         "strength_level": "Medium"
       }
     },
@@ -1296,13 +1407,17 @@
       ],
       "strength_analysis": {
         "house": 10,
-        "house_lord": "Venus",
-        "lord_dignity": "Friend",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
+        "house_lord": "Mercury",
+        "lord_dignity": "Exalted",
+        "benefics_in_house": [
+          "Mercury"
+        ],
+        "malefics_in_house": [
+          "Rahu"
+        ],
         "is_formed": true,
-        "formation_note": "Lord Venus is strong (Friend) and house 10 is vacant (no malefics).",
-        "strength_level": "Medium"
+        "formation_note": "Benefic (Mercury) in house 10 and Lord Mercury is strong (Exalted).",
+        "strength_level": "Weakened by malefic presence"
       }
     }
   ]

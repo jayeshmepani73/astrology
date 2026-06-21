@@ -30,62 +30,80 @@
     ]
   },
   "Moon": {
-    "transit_sign": "Leo",
+    "transit_sign": "Virgo",
     "transit_type": "fast",
     "links": [
       {
-        "type": "Conjunction (1)",
+        "type": "12th House (Prev)",
         "natal_planet": "Sun",
         "sign": "Leo",
-        "desc": "Transit Moon is with Natal Sun."
+        "desc": "Transit Moon is supported by/leaving Natal Sun."
       },
       {
-        "type": "Conjunction (1)",
-        "natal_planet": "Mars",
-        "sign": "Leo",
-        "desc": "Transit Moon is with Natal Mars."
-      },
-      {
-        "type": "2nd House (Next)",
-        "natal_planet": "Mercury",
-        "sign": "Virgo",
-        "desc": "Transit Moon is moving towards Natal Mercury."
+        "type": "Trine (5/9)",
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Moon connects to Natal Moon."
       },
       {
         "type": "12th House (Prev)",
-        "natal_planet": "Jupiter",
-        "sign": "Cancer",
-        "desc": "Transit Moon is supported by/leaving Natal Jupiter."
+        "natal_planet": "Mars",
+        "sign": "Leo",
+        "desc": "Transit Moon is supported by/leaving Natal Mars."
+      },
+      {
+        "type": "Conjunction (1)",
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Moon is with Natal Mercury."
+      },
+      {
+        "type": "2nd House (Next)",
+        "natal_planet": "Venus",
+        "sign": "Libra",
+        "desc": "Transit Moon is moving towards Natal Venus."
+      },
+      {
+        "type": "Trine (5/9)",
+        "natal_planet": "Rahu",
+        "sign": "Taurus",
+        "desc": "Transit Moon connects to Natal Rahu."
       }
     ]
   },
   "Mars": {
-    "transit_sign": "Aries",
+    "transit_sign": "Taurus",
     "transit_type": "fast",
     "links": [
       {
         "type": "Trine (5/9)",
-        "natal_planet": "Sun",
-        "sign": "Leo",
-        "desc": "Transit Mars connects to Natal Sun."
+        "natal_planet": "Moon",
+        "sign": "Capricorn",
+        "desc": "Transit Mars connects to Natal Moon."
       },
       {
         "type": "Trine (5/9)",
-        "natal_planet": "Mars",
-        "sign": "Leo",
-        "desc": "Transit Mars connects to Natal Mars."
-      },
-      {
-        "type": "Opposition (7)",
-        "natal_planet": "Venus",
-        "sign": "Libra",
-        "desc": "Transit Mars aspects Natal Venus."
+        "natal_planet": "Mercury",
+        "sign": "Virgo",
+        "desc": "Transit Mars connects to Natal Mercury."
       },
       {
         "type": "2nd House (Next)",
+        "natal_planet": "Saturn",
+        "sign": "Gemini",
+        "desc": "Transit Mars is moving towards Natal Saturn."
+      },
+      {
+        "type": "Conjunction (1)",
         "natal_planet": "Rahu",
         "sign": "Taurus",
-        "desc": "Transit Mars is moving towards Natal Rahu."
+        "desc": "Transit Mars is with Natal Rahu."
+      },
+      {
+        "type": "Opposition (7)",
+        "natal_planet": "Ketu",
+        "sign": "Scorpio",
+        "desc": "Transit Mars aspects Natal Ketu."
       }
     ]
   },

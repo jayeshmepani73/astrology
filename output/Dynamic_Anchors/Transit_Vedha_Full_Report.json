@@ -20,13 +20,15 @@
   "Mars": {
     "has_vedha": true,
     "vedha_planets": [
-      "Mercury"
+      "Sun",
+      "Mars"
     ],
     "vedha_houses": [
-      9
+      8,
+      8
     ],
     "is_vipreet": false,
-    "result": "Vedha present from Mercury in houses [9]. Transit results obstructed."
+    "result": "Vedha present from Sun, Mars in houses [8, 8]. Transit results obstructed."
   },
   "Mercury": {
     "has_vedha": true,

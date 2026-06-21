@@ -8,8 +8,8 @@
     "reason": "LagnaLord in 7th or 7thLord in Lagna"
   },
   "Dwadashottari": {
-    "applicable": true,
-    "reason": "Lagna Navamsa is Leo. (Not Venus Owned)"
+    "applicable": false,
+    "reason": "Lagna Navamsa is Virgo. (Not Venus Owned)"
   },
   "Shat_Trimshat_Sama": {
     "applicable": false,

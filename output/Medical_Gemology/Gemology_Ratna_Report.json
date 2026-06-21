@@ -189,12 +189,12 @@
     }
   },
   "antagonistic_warnings": [
-    "CRITICAL WARNING: The gems Emerald (Panna) (for Mercury) and Red Coral (Moonga) (for Mars) are astrologically hostile. NEVER wear them simultaneously!",
-    "CRITICAL WARNING: The gems Ruby (Manikya) (for Sun) and Blue Sapphire (Neelam) (for Saturn) are astrologically hostile. NEVER wear them simultaneously!",
+    "CRITICAL WARNING: The gems Blue Sapphire (Neelam) (for Saturn) and Ruby (Manikya) (for Sun) are astrologically hostile. NEVER wear them simultaneously!",
     "CRITICAL WARNING: The gems Red Coral (Moonga) (for Mars) and Blue Sapphire (Neelam) (for Saturn) are astrologically hostile. NEVER wear them simultaneously!",
     "CRITICAL WARNING: The gems Blue Sapphire (Neelam) (for Saturn) and Red Coral (Moonga) (for Mars) are astrologically hostile. NEVER wear them simultaneously!",
+    "CRITICAL WARNING: The gems Emerald (Panna) (for Mercury) and Red Coral (Moonga) (for Mars) are astrologically hostile. NEVER wear them simultaneously!",
     "CRITICAL WARNING: The gems Red Coral (Moonga) (for Mars) and Emerald (Panna) (for Mercury) are astrologically hostile. NEVER wear them simultaneously!",
-    "CRITICAL WARNING: The gems Blue Sapphire (Neelam) (for Saturn) and Ruby (Manikya) (for Sun) are astrologically hostile. NEVER wear them simultaneously!"
+    "CRITICAL WARNING: The gems Ruby (Manikya) (for Sun) and Blue Sapphire (Neelam) (for Saturn) are astrologically hostile. NEVER wear them simultaneously!"
   ],
   "classical_rules_applied": [
     "Complete 9-Planet Profiling: Analyzed Life Stone, Benefics, Neutrals, and Malefics in depth.",

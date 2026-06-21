@@ -1,0 +1,271 @@
+{
+  "ascendant_changes": [
+    {
+      "Time": "11:00:29 PM",
+      "D9 Asc": "Taurus",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Cancer",
+      "D60 Asc": "Scorpio"
+    },
+    {
+      "Time": "11:02:27 PM",
+      "D9 Asc": "Taurus",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Cancer",
+      "D60 Asc": "Sagittarius"
+    },
+    {
+      "Time": "11:03:26 PM",
+      "D9 Asc": "Taurus",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Leo",
+      "D60 Asc": "Sagittarius"
+    },
+    {
+      "Time": "11:04:26 PM",
+      "D9 Asc": "Taurus",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Leo",
+      "D60 Asc": "Capricorn"
+    },
+    {
+      "Time": "11:05:05 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Leo",
+      "D60 Asc": "Capricorn"
+    },
+    {
+      "Time": "11:06:25 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Leo",
+      "D60 Asc": "Aquarius"
+    },
+    {
+      "Time": "11:08:24 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Gemini",
+      "D24 Asc": "Virgo",
+      "D60 Asc": "Pisces"
+    },
+    {
+      "Time": "11:10:24 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Virgo",
+      "D60 Asc": "Aries"
+    },
+    {
+      "Time": "11:12:24 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Virgo",
+      "D60 Asc": "Taurus"
+    },
+    {
+      "Time": "11:13:25 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Libra",
+      "D60 Asc": "Taurus"
+    },
+    {
+      "Time": "11:14:25 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Libra",
+      "D60 Asc": "Gemini"
+    },
+    {
+      "Time": "11:16:26 PM",
+      "D9 Asc": "Gemini",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Libra",
+      "D60 Asc": "Cancer"
+    },
+    {
+      "Time": "11:18:27 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Scorpio",
+      "D60 Asc": "Leo"
+    },
+    {
+      "Time": "11:20:28 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Cancer",
+      "D24 Asc": "Scorpio",
+      "D60 Asc": "Virgo"
+    },
+    {
+      "Time": "11:22:30 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Scorpio",
+      "D60 Asc": "Libra"
+    },
+    {
+      "Time": "11:23:31 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Sagittarius",
+      "D60 Asc": "Libra"
+    },
+    {
+      "Time": "11:24:32 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Sagittarius",
+      "D60 Asc": "Scorpio"
+    },
+    {
+      "Time": "11:26:34 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Sagittarius",
+      "D60 Asc": "Sagittarius"
+    },
+    {
+      "Time": "11:28:37 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Capricorn",
+      "D60 Asc": "Capricorn"
+    },
+    {
+      "Time": "11:30:40 PM",
+      "D9 Asc": "Cancer",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Capricorn",
+      "D60 Asc": "Aquarius"
+    },
+    {
+      "Time": "11:32:02 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Capricorn",
+      "D60 Asc": "Aquarius"
+    },
+    {
+      "Time": "11:32:43 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Capricorn",
+      "D60 Asc": "Pisces"
+    },
+    {
+      "Time": "11:33:45 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Leo",
+      "D24 Asc": "Aquarius",
+      "D60 Asc": "Pisces"
+    },
+    {
+      "Time": "11:34:47 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Aquarius",
+      "D60 Asc": "Aries"
+    },
+    {
+      "Time": "11:36:51 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Aquarius",
+      "D60 Asc": "Taurus"
+    },
+    {
+      "Time": "11:38:55 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Pisces",
+      "D60 Asc": "Gemini"
+    },
+    {
+      "Time": "11:41:00 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Pisces",
+      "D60 Asc": "Cancer"
+    },
+    {
+      "Time": "11:43:04 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Pisces",
+      "D60 Asc": "Leo"
+    },
+    {
+      "Time": "11:44:07 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Aries",
+      "D60 Asc": "Leo"
+    },
+    {
+      "Time": "11:45:10 PM",
+      "D9 Asc": "Leo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Aries",
+      "D60 Asc": "Virgo"
+    },
+    {
+      "Time": "11:45:51 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Virgo",
+      "D24 Asc": "Aries",
+      "D60 Asc": "Virgo"
+    },
+    {
+      "Time": "11:47:15 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Aries",
+      "D60 Asc": "Libra"
+    },
+    {
+      "Time": "11:49:21 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Taurus",
+      "D60 Asc": "Scorpio"
+    },
+    {
+      "Time": "11:51:27 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Taurus",
+      "D60 Asc": "Sagittarius"
+    },
+    {
+      "Time": "11:53:33 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Taurus",
+      "D60 Asc": "Capricorn"
+    },
+    {
+      "Time": "11:54:36 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Gemini",
+      "D60 Asc": "Capricorn"
+    },
+    {
+      "Time": "11:55:40 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Gemini",
+      "D60 Asc": "Aquarius"
+    },
+    {
+      "Time": "11:57:46 PM",
+      "D9 Asc": "Virgo",
+      "D10 Asc": "Libra",
+      "D24 Asc": "Gemini",
+      "D60 Asc": "Pisces"
+    }
+  ],
+  "jaimini_changes": []
+}

@@ -1,12 +1,12 @@
 {
   "Nadi_Amsa_D150_Chart_Projection": {
-    "nadi_name": "Daamakaa",
-    "nadi_index": 28,
-    "d150_varga_sign": "Cancer",
-    "d150_varga_degree": 20.86030845
+    "nadi_name": "Shaankari",
+    "nadi_index": 5,
+    "d150_varga_sign": "Leo",
+    "d150_varga_degree": 0.5177376
   },
   "Ardha_Nadi_Amsa_D300_Chart_Projection": {
-    "d300_varga_sign": "Libra",
-    "d300_varga_degree": 11.7206169
+    "d300_varga_sign": "Capricorn",
+    "d300_varga_degree": 1.0354752
   }
 }

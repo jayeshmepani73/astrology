@@ -8,8 +8,8 @@ BIRTH = {
     "month": 9,
     "day": 16,
     "hour": 23,
-    "minute": 37,
-    "second": 0,
+    "minute": 55,
+    "second": 40,
     # Time input modes:
     # - Modern recorded birth time: use a normal IANA timezone only, e.g. "Asia/Kolkata".
     # - Historical Local Mean Time: keep timezone as a fallback label, set
