@@ -356,11 +356,13 @@ class EclipseService:
             return {'start_jd': None, 'relaxed_start_jd': None}
 
         start_boundary_index = containing_index - prahars_before
-        relaxed_boundary_index = containing_index - 1
+        containing_prahara_duration_jd = (
+            boundaries[containing_index + 1] - boundaries[containing_index]
+        ).total_seconds() / 86400.0
 
         return {
             'start_jd': self._datetime_to_jd(boundaries[start_boundary_index]) if start_boundary_index >= 0 else None,
-            'relaxed_start_jd': self._datetime_to_jd(boundaries[relaxed_boundary_index]) if relaxed_boundary_index >= 0 else None,
+            'relaxed_start_jd': eclipse_start_jd - containing_prahara_duration_jd,
         }
 
     def _build_prahar_boundaries(self, event_start, lat, lon, tz):

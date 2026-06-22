@@ -25,11 +25,11 @@
   },
   "Mercury": {
     "planet": "Mercury",
-    "house_from_moon": 6,
-    "house_from_lagna": 2,
-    "is_moon_auspicious": true,
+    "house_from_moon": 7,
+    "house_from_lagna": 3,
+    "is_moon_auspicious": false,
     "is_lagna_auspicious": false,
-    "synthesis": "Moderate"
+    "synthesis": "Weak"
   },
   "Jupiter": {
     "planet": "Jupiter",

@@ -131,6 +131,16 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertTrue(event["visibility"]["visible"])
         self.assertIn("scriptural_instructions", event["ritual_boundary"])
         self.assertTrue(event["sutak"]["duration_hours"] > 12.0)
+        day_prahara = (
+            event["ritual_boundary"]["sunset_jd"]
+            - event["ritual_boundary"]["sunrise_jd"]
+        ) / 4.0
+        expected_relaxed_start = event["visibility"]["window"]["start_jd"] - day_prahara
+        self.assertAlmostEqual(
+            expected_relaxed_start,
+            event["sutak"]["relaxed_start_jd"],
+            places=8,
+        )
 
     def test_non_visible_eclipse_uses_user_facing_sutak_reason(self):
         event = None

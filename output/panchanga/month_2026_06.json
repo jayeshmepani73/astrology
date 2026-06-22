@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-21T21:06:57.703009+00:00",
+        "generated_at": "2026-06-22T11:39:43.854737+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -3590,8 +3590,8 @@
                 "visibility_key": "pre_dawn_to_early_afternoon",
                 "visibility": "Pre-dawn to early afternoon",
                 "illumination_band": "49%-1%",
-                "illumination_fraction": 0.138989286338841,
-                "illumination_percent": 13.8989286338841,
+                "illumination_fraction": 0.13898928633884106,
+                "illumination_percent": 13.898928633884106,
                 "phase_angle_degrees": 316.22162639162013,
                 "synodic_age_days": 25.93947454979911
             },

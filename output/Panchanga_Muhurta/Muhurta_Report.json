@@ -1,65 +1,65 @@
 {
   "Hora": {
-    "hora_number": 18,
-    "is_day_hora": false,
+    "hora_number": 8,
+    "is_day_hora": true,
     "ruler": "Moon",
-    "hora_duration_seconds": 1867.25,
-    "hora_duration_minutes": "31m 7.25s"
+    "hora_duration_seconds": 5331.666666666667,
+    "hora_duration_minutes": "1h 28m 51.666666666667s"
   },
   "Chogadiya": {
-    "mode": "Night",
-    "division": 4,
-    "name": "Rog",
+    "mode": "Day",
+    "division": 6,
+    "name": "Chal",
     "is_auspicious": false,
-    "division_duration_minutes": "46m 40.875s"
+    "division_duration_minutes": "2h 13m 17.499999999999s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "03:46:41 PM",
-      "end": "06:00:00 PM",
-      "duration_min": "2h 13m 19.125s",
-      "start_iso": "21/06/2026 03:46:41 PM",
-      "end_iso": "21/06/2026 06:00:00 PM"
+      "start": "02:26:58 AM",
+      "end": "04:40:15 AM",
+      "duration_min": "2h 13m 17.499999999999s",
+      "start_iso": "22/06/2026 02:26:58 AM",
+      "end_iso": "22/06/2026 04:40:15 AM"
     },
     "Gulika": {
-      "start": "01:33:22 PM",
-      "end": "03:46:41 PM",
-      "duration_min": "2h 13m 19.125s",
-      "start_iso": "21/06/2026 01:33:22 PM",
-      "end_iso": "21/06/2026 03:46:41 PM"
+      "start": "11:20:08 AM",
+      "end": "01:33:25 PM",
+      "duration_min": "2h 13m 17.499999999999s",
+      "start_iso": "22/06/2026 11:20:08 AM",
+      "end_iso": "22/06/2026 01:33:25 PM"
     },
     "Yamaganda": {
-      "start": "09:06:44 AM",
-      "end": "11:20:03 AM",
-      "duration_min": "2h 13m 19.125s",
-      "start_iso": "21/06/2026 09:06:44 AM",
-      "end_iso": "21/06/2026 11:20:03 AM"
+      "start": "06:53:33 AM",
+      "end": "09:06:50 AM",
+      "duration_min": "2h 13m 17.499999999999s",
+      "start_iso": "22/06/2026 06:53:33 AM",
+      "end_iso": "22/06/2026 09:06:50 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 22,
-    "remainder": 4,
-    "panchaka_name": "Raja Panchaka",
-    "description": "Inauspicious - Administrative/State Troubles",
-    "is_auspicious": false
+    "sum": 32,
+    "remainder": 5,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
   "Mahadoshas": [
     {
-      "name": "Karthari Dosha",
-      "desc": "Lagna is hemmed between malefics in 2nd and 12th.",
-      "severity": "High"
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Mars in Ascendant or 7th house.",
+      "severity": "Medium"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 12,
-    "count": 19,
-    "tara_number": 1,
-    "tara_name": "Janma",
-    "tara_english": "Birth Star",
-    "tara_nature": "Neutral",
-    "is_tarabala_good": false,
+    "transit_nakshatra_idx": 13,
+    "count": 20,
+    "tara_number": 2,
+    "tara_name": "Sampat",
+    "tara_english": "Wealth Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
     "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
@@ -92,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:31:10 AM",
-    "abhijit_end": "09:42:17 AM",
-    "solar_noon": "09:06:44 AM",
-    "muhurta_duration_minutes": "1h 11m 6.1999999999998s",
+    "abhijit_start": "08:31:18 AM",
+    "abhijit_end": "09:42:23 AM",
+    "solar_noon": "09:06:50 AM",
+    "muhurta_duration_minutes": "1h 11m 5.333333333333s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
