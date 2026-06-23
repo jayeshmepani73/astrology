@@ -409,7 +409,6 @@ SIDM_MAP = {
     "LAHIRI": jme.SIDM_LAHIRI,
     "KP": jme.SIDM_KRISHNAMURTI,
     "RAMAN": jme.SIDM_RAMAN,
-    "FAGAN": jme.SIDM_FAGAN_BRADLEY,
     "SS_CITRA": jme.SIDM_SS_CITRA,
     "SS_REVATI": jme.SIDM_SS_REVATI,
     "SURYASIDDHANTA": jme.SIDM_SURYASIDDHANTA,
@@ -6620,19 +6619,34 @@ SECONDS_PER_HOUR = 3600.0
 PRADOSHA_MINUTES = 144  # 2.4 hours (1/5th of 12 hour night)
 ARUNODAYA_MINUTES = 96  # 1 hour 36 minutes before sunrise
 
-UNIVERSAL_BAD_TITHIS = [4, 9, 14] # Rikta
+UNIVERSAL_BAD_TITHIS = [4, 9, 14]  # Rikta
 
 VARA_TITHI_YOGAS = {
     "Mrityu": {
-        "Sunday": 1, "Monday": 6, "Tuesday": 11,
-        "Wednesday": 2, "Thursday": 7, "Friday": 12, "Saturday": 3
+        "Sunday": 1,
+        "Monday": 6,
+        "Tuesday": 11,
+        "Wednesday": 2,
+        "Thursday": 7,
+        "Friday": 12,
+        "Saturday": 3,
     },
     "Dagdha": {
-        "Sunday": 12, "Monday": 11, "Tuesday": 5,
-        "Wednesday": 3, "Thursday": 6, "Friday": 8, "Saturday": 9
+        "Sunday": 12,
+        "Monday": 11,
+        "Tuesday": 5,
+        "Wednesday": 3,
+        "Thursday": 6,
+        "Friday": 8,
+        "Saturday": 9,
     },
     "Visha": {
-        "Sunday": 4, "Monday": 6, "Tuesday": 7,
-        "Wednesday": 2, "Thursday": 8, "Friday": 9, "Saturday": 7
-    }
+        "Sunday": 4,
+        "Monday": 6,
+        "Tuesday": 7,
+        "Wednesday": 2,
+        "Thursday": 8,
+        "Friday": 9,
+        "Saturday": 7,
+    },
 }

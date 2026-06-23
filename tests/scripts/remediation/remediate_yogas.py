@@ -1,12 +1,10 @@
-from pathlib import Path
 import json
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 import re
 
-INPUT_FILE = (
-    ROOT / "yogas_parashara_jaimini_nadi_deduped.json"
-)
+INPUT_FILE = ROOT / "yogas_parashara_jaimini_nadi_deduped.json"
 OUTPUT_FILE = ROOT / "all_yogas_remediated.json"
 
 

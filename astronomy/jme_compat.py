@@ -71,7 +71,6 @@ FLG_EQUATORIAL = ffi.JME_CALC_EQUATORIAL
 HELIO = ffi.JME_CALC_HELIOCENTRIC
 _FLG_BARYCENTRIC = ffi.JME_CALC_BARYCENTRIC
 
-SIDM_FAGAN_BRADLEY = ffi.JME_SIDEREAL_FAGAN_BRADLEY
 SIDM_LAHIRI = ffi.JME_SIDEREAL_LAHIRI
 SIDM_RAMAN = ffi.JME_SIDEREAL_RAMAN
 SIDM_KRISHNAMURTI = ffi.JME_SIDEREAL_KRISHNAMURTI
@@ -355,6 +354,7 @@ def day_of_week(jd: float) -> int:
 def sidtime(jd: float) -> float:
     return float(_jme.jme_sidereal_time(float(jd)))
 
+
 CALC_HIGH_PRECISION = ffi.JME_CALC_HIGH_PRECISION
 OK = ffi.JME_OK
 ECLIPSE_VISIBLE = ffi.JME_ECLIPSE_VISIBLE
@@ -364,40 +364,90 @@ ECLIPSE_SOLAR_TOTAL = ffi.JME_ECLIPSE_SOLAR_TOTAL
 ECLIPSE_SOLAR_ANNULAR = ffi.JME_ECLIPSE_SOLAR_ANNULAR
 ECLIPSE_SOLAR_HYBRID = ffi.JME_ECLIPSE_SOLAR_HYBRID
 
-def lun_eclipse_when(jd: float, flags: int, backward: bool) -> tuple[int, tuple[float, ...], str]:
+
+def lun_eclipse_when(
+    jd: float, flags: int, backward: bool
+) -> tuple[int, tuple[float, ...], str]:
     tret = (c_double * 10)()
     serr = _serr()
-    ret = _jme.jme_lun_eclipse_when(float(jd), int(flags), int(0), tret, int(backward), serr)
-    return int(ret), tuple(float(tret[i]) for i in range(10)), serr.value.decode("utf-8")
+    ret = _jme.jme_lun_eclipse_when(float(jd), int(flags), 0, tret, int(backward), serr)
+    return (
+        int(ret),
+        tuple(float(tret[i]) for i in range(10)),
+        serr.value.decode("utf-8"),
+    )
 
-def lun_eclipse_how(jd: float, flags: int, geopos: Sequence[float]) -> tuple[int, tuple[float, ...], str]:
+
+def lun_eclipse_how(
+    jd: float, flags: int, geopos: Sequence[float]
+) -> tuple[int, tuple[float, ...], str]:
     attr = (c_double * 20)()
     serr = _serr()
     ret = _jme.jme_lun_eclipse_how(float(jd), int(flags), _geopos(geopos), attr, serr)
-    return int(ret), tuple(float(attr[i]) for i in range(20)), serr.value.decode("utf-8")
+    return (
+        int(ret),
+        tuple(float(attr[i]) for i in range(20)),
+        serr.value.decode("utf-8"),
+    )
 
-def lun_eclipse_when_loc(jd: float, flags: int, geopos: Sequence[float], backward: bool) -> tuple[int, tuple[float, ...], tuple[float, ...], str]:
+
+def lun_eclipse_when_loc(
+    jd: float, flags: int, geopos: Sequence[float], backward: bool
+) -> tuple[int, tuple[float, ...], tuple[float, ...], str]:
     tret = (c_double * 10)()
     attr = (c_double * 20)()
     serr = _serr()
-    ret = _jme.jme_lun_eclipse_when_loc(float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr)
-    return int(ret), tuple(float(tret[i]) for i in range(10)), tuple(float(attr[i]) for i in range(20)), serr.value.decode("utf-8")
+    ret = _jme.jme_lun_eclipse_when_loc(
+        float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr
+    )
+    return (
+        int(ret),
+        tuple(float(tret[i]) for i in range(10)),
+        tuple(float(attr[i]) for i in range(20)),
+        serr.value.decode("utf-8"),
+    )
 
-def sol_eclipse_when_glob(jd: float, flags: int, body: int, backward: bool) -> tuple[int, tuple[float, ...], str]:
+
+def sol_eclipse_when_glob(
+    jd: float, flags: int, body: int, backward: bool
+) -> tuple[int, tuple[float, ...], str]:
     tret = (c_double * 10)()
     serr = _serr()
-    ret = _jme.jme_sol_eclipse_when_glob(float(jd), int(flags), int(body), tret, int(backward), serr)
-    return int(ret), tuple(float(tret[i]) for i in range(10)), serr.value.decode("utf-8")
+    ret = _jme.jme_sol_eclipse_when_glob(
+        float(jd), int(flags), int(body), tret, int(backward), serr
+    )
+    return (
+        int(ret),
+        tuple(float(tret[i]) for i in range(10)),
+        serr.value.decode("utf-8"),
+    )
 
-def sol_eclipse_how(jd: float, flags: int, geopos: Sequence[float]) -> tuple[int, tuple[float, ...], str]:
+
+def sol_eclipse_how(
+    jd: float, flags: int, geopos: Sequence[float]
+) -> tuple[int, tuple[float, ...], str]:
     attr = (c_double * 20)()
     serr = _serr()
     ret = _jme.jme_sol_eclipse_how(float(jd), int(flags), _geopos(geopos), attr, serr)
-    return int(ret), tuple(float(attr[i]) for i in range(20)), serr.value.decode("utf-8")
+    return (
+        int(ret),
+        tuple(float(attr[i]) for i in range(20)),
+        serr.value.decode("utf-8"),
+    )
 
-def sol_eclipse_when_loc(jd: float, flags: int, geopos: Sequence[float], backward: bool) -> tuple[int, tuple[float, ...], tuple[float, ...], str]:
+
+def sol_eclipse_when_loc(
+    jd: float, flags: int, geopos: Sequence[float], backward: bool
+) -> tuple[int, tuple[float, ...], tuple[float, ...], str]:
     tret = (c_double * 10)()
     attr = (c_double * 20)()
     serr = _serr()
-    ret = _jme.jme_sol_eclipse_when_loc(float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr)
-    return int(ret), tuple(float(tret[i]) for i in range(10)), tuple(float(attr[i]) for i in range(20)), serr.value.decode("utf-8")
+    ret = _jme.jme_sol_eclipse_when_loc(
+        float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr
+    )
+    return (
+        int(ret),
+        tuple(float(tret[i]) for i in range(10)),
+        tuple(float(attr[i]) for i in range(20)),
+        serr.value.decode("utf-8"),
+    )

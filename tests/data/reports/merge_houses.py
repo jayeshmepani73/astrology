@@ -1,5 +1,5 @@
-from pathlib import Path
 import json
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 
@@ -67,9 +67,7 @@ def load_kb_houses():
 
 
 def load_existing_houses():
-    with open(
-        ROOT / "astrology" / "knowledge" / "houses.py"
-    ) as f:
+    with open(ROOT / "astrology" / "knowledge" / "houses.py") as f:
         content = f.read()
         g_vars = {}
         exec(content, g_vars)
@@ -126,7 +124,5 @@ if __name__ == "__main__":
         output += f"    {i}: " + repr(merged[i]) + ",\n"
     output += "}\n"
 
-    with open(
-        ROOT / "astrology" / "knowledge" / "houses.py", "w"
-    ) as f:
+    with open(ROOT / "astrology" / "knowledge" / "houses.py", "w") as f:
         f.write(output)

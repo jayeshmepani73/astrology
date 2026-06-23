@@ -1,12 +1,15 @@
+import importlib
 import json
-import mimetypes
 import os
 import sys
 import traceback
 from datetime import datetime, timedelta
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC_ROOT = Path(__file__).resolve().parent / "static"
@@ -15,8 +18,9 @@ OUTPUT_ROOT = ROOT / "output"
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+# Eagerly import config so that it's in sys.modules
+import config
 from astrology.chart_generation import generate_main_equivalent_charts
-from config import BIRTH, DIVISIONS
 
 CHART_DIR = OUTPUT_ROOT / "Divisional_Charts"
 NON_DIVISIONAL_FILES = {
@@ -25,46 +29,28 @@ NON_DIVISIONAL_FILES = {
     "Bhava_Chalit": OUTPUT_ROOT / "Core_Horoscope" / "Bhava_Chalit_Chart.json",
 }
 
+app = FastAPI(title="Vedic Astrology UI Server")
 
-def _json_response(handler, payload, status=200):
-    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    handler.send_response(status)
-    handler.send_header("Content-Type", "application/json; charset=utf-8")
-    handler.send_header("Content-Length", str(len(body)))
-    handler.end_headers()
-    handler.wfile.write(body)
+# Mount static directory for serving CSS, JS, etc.
+app.mount("/static", StaticFiles(directory=str(STATIC_ROOT)), name="static")
+
+
+class ConfigPayload(BaseModel):
+    birth: dict
+    name: str
+    ayanamsa: str
+    calendar_type: str
+
+
+class RecalculateRequest(BaseModel):
+    birth: dict
+    ayanamsa: str
+    offset_minutes: int = 0
 
 
 def _read_json(path):
     with path.open(encoding="utf-8") as f:
         return json.load(f)
-
-
-def _birth_datetime():
-    return datetime(
-        BIRTH["year"],
-        BIRTH["month"],
-        BIRTH["day"],
-        BIRTH["hour"],
-        BIRTH["minute"],
-        BIRTH.get("second", 0),
-    )
-
-
-def _birth_for_offset(offset_minutes):
-    shifted = _birth_datetime() + timedelta(minutes=offset_minutes)
-    birth = dict(BIRTH)
-    birth.update(
-        {
-            "year": shifted.year,
-            "month": shifted.month,
-            "day": shifted.day,
-            "hour": shifted.hour,
-            "minute": shifted.minute,
-            "second": shifted.second,
-        }
-    )
-    return birth, shifted
 
 
 def _chart_sort_key(item):
@@ -76,82 +62,226 @@ def _chart_sort_key(item):
 
 def load_static_charts():
     charts = []
-    for path in CHART_DIR.glob("D*.json"):
-        if path.stem[1:].isdigit():
-            charts.append({"key": path.stem, "type": "divisional", "data": _read_json(path)})
+    if CHART_DIR.exists():
+        for path in CHART_DIR.glob("D*.json"):
+            if path.stem[1:].isdigit():
+                try:
+                    charts.append(
+                        {
+                            "key": path.stem,
+                            "type": "divisional",
+                            "data": _read_json(path),
+                        }
+                    )
+                except Exception:
+                    pass
 
     for key, path in NON_DIVISIONAL_FILES.items():
         if path.exists():
-            charts.append({"key": key, "type": "non_divisional", "data": _read_json(path)})
+            try:
+                charts.append(
+                    {"key": key, "type": "non_divisional", "data": _read_json(path)}
+                )
+            except Exception:
+                pass
 
     return sorted(charts, key=_chart_sort_key)
 
 
-def calculate_shifted_charts(offset_minutes):
-    birth, shifted = _birth_for_offset(offset_minutes)
+def save_config_file(birth: dict, name: str, ayanamsa: str, calendar_type: str):
+    config_path = ROOT / "config.py"
 
-    return {
-        "base_birth": BIRTH,
-        "offset_minutes": offset_minutes,
-        "calculated_datetime": shifted.isoformat(),
-        "charts": generate_main_equivalent_charts(birth, DIVISIONS),
-    }
+    # Extract values and format them cleanly
+    year = int(birth.get("year", 2002))
+    month = int(birth.get("month", 9))
+    day = int(birth.get("day", 16))
+    hour = int(birth.get("hour", 23))
+    minute = int(birth.get("minute", 55))
+    second = int(birth.get("second", 0))
+    timezone = str(birth.get("timezone", "Asia/Kolkata"))
+    latitude = float(birth.get("latitude", 23.250000))
+    longitude = float(birth.get("longitude", 69.666667))
+    altitude = float(birth.get("altitude", 110.0))
+    place = str(birth.get("place", "Bhuj, Gujarat, India")).replace('"', '\\"')
+
+    name_clean = name.replace('"', '\\"')
+    ayanamsa_clean = ayanamsa.upper()
+    calendar_type_clean = calendar_type
+
+    content = f"""# config.py
+from astronomy import jme_compat as jme
+from astronomy.ephemeris import to_jd_utc
+from astrology.constants import SIDM_MAP
+
+BIRTH = {{
+    "year": {year},
+    "month": {month},
+    "day": {day},
+    "hour": {hour},
+    "minute": {minute},
+    "second": {second},
+    "timezone": "{timezone}",
+    "latitude": {latitude},
+    "longitude": {longitude},
+    "altitude": {altitude},
+    "place": "{place}",
+}}
+
+NAME = "{name_clean}"
+AYANAMSA = "{ayanamsa_clean}"
+
+# Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
+# Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
+jd_birth, _ = to_jd_utc(BIRTH)
+jme.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI))
+AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
+
+# Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".
+PANCHANGA_CALENDAR_TYPE = "{calendar_type_clean}"
+
+print(f"AYANAMSA_DEG: {{AYANAMSA_DEG}}")
+print(f"AYANAMSA: {{AYANAMSA}}")
+
+DIVISIONS = [
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 20, 24, 27, 30, 40, 45, 60, 72, 81, 108, 144, 150, 300,
+]
+"""
+    with config_path.open("w", encoding="utf-8") as f:
+        f.write(content)
 
 
-class ChartUiHandler(BaseHTTPRequestHandler):
-    server_version = "VedicChartUI/1.0"
+@app.get("/", response_class=HTMLResponse)
+async def read_index():
+    index_file = STATIC_ROOT / "index.html"
+    return index_file.read_text(encoding="utf-8")
 
-    def log_message(self, fmt, *args):
-        print("%s - - [%s] %s" % (self.address_string(), self.log_date_time_string(), fmt % args))
 
-    def do_GET(self):
-        parsed = urlparse(self.path)
-        path = parsed.path
+@app.get("/api/config")
+def get_config():
+    try:
+        importlib.reload(config)
+        return {
+            "birth": config.BIRTH,
+            "name": config.NAME,
+            "ayanamsa": config.AYANAMSA,
+            "calendar_type": config.PANCHANGA_CALENDAR_TYPE,
+            "divisions": config.DIVISIONS,
+        }
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
 
-        try:
-            if path == "/":
-                return self._serve_file(STATIC_ROOT / "index.html")
-            if path == "/api/charts":
-                return _json_response(
-                    self,
-                    {
-                        "base_birth": BIRTH,
-                        "offset_minutes": 0,
-                        "calculated_datetime": _birth_datetime().isoformat(),
-                        "charts": load_static_charts(),
-                    },
-                )
-            if path == "/api/recalculate":
-                params = parse_qs(parsed.query)
-                offset = int(params.get("offset_minutes", ["0"])[0])
-                return _json_response(self, calculate_shifted_charts(offset))
-            if path.startswith("/static/"):
-                rel = path.removeprefix("/static/").replace("/", os.sep)
-                return self._serve_file((STATIC_ROOT / rel).resolve())
-            return _json_response(self, {"error": "Not found"}, status=404)
-        except Exception as exc:
-            traceback.print_exc()
-            return _json_response(self, {"error": str(exc)}, status=500)
 
-    def _serve_file(self, path):
-        path = path.resolve()
-        if not str(path).startswith(str(STATIC_ROOT.resolve())) or not path.exists():
-            return _json_response(self, {"error": "Not found"}, status=404)
-        content_type = mimetypes.guess_type(str(path))[0] or "application/octet-stream"
-        body = path.read_bytes()
-        self.send_response(200)
-        self.send_header("Content-Type", content_type)
-        self.send_header("Content-Length", str(len(body)))
-        self.end_headers()
-        self.wfile.write(body)
+@app.post("/api/config")
+def update_config(payload: ConfigPayload):
+    try:
+        save_config_file(
+            payload.birth, payload.name, payload.ayanamsa, payload.calendar_type
+        )
+        importlib.reload(config)
+        return {"status": "success"}
+    except Exception as exc:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+
+
+@app.get("/api/charts")
+def get_charts():
+    try:
+        importlib.reload(config)
+        charts = load_static_charts()
+
+        # If no static files exist, run dynamic calculation on the fly
+        if not charts:
+            from astrology.constants import SIDM_MAP
+            from astronomy import jme_compat as jme
+
+            jme.set_sid_mode(SIDM_MAP.get(config.AYANAMSA.upper(), jme.SIDM_LAHIRI))
+            charts = generate_main_equivalent_charts(config.BIRTH, config.DIVISIONS)
+
+        b = config.BIRTH
+        dt = datetime(
+            int(b["year"]),
+            int(b["month"]),
+            int(b["day"]),
+            int(b["hour"]),
+            int(b["minute"]),
+            int(b.get("second", 0)),
+        )
+
+        return {
+            "base_birth": config.BIRTH,
+            "name": config.NAME,
+            "ayanamsa": config.AYANAMSA,
+            "calendar_type": config.PANCHANGA_CALENDAR_TYPE,
+            "offset_minutes": 0,
+            "calculated_datetime": dt.isoformat(),
+            "charts": charts,
+        }
+    except Exception as exc:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+
+
+@app.post("/api/recalculate")
+def recalculate(req: RecalculateRequest):
+    try:
+        birth_info = dict(req.birth)
+
+        # Parse and shift datetime
+        dt = datetime(
+            int(birth_info["year"]),
+            int(birth_info["month"]),
+            int(birth_info["day"]),
+            int(birth_info["hour"]),
+            int(birth_info["minute"]),
+            int(birth_info.get("second", 0)),
+        )
+        if req.offset_minutes != 0:
+            dt = dt + timedelta(minutes=req.offset_minutes)
+            birth_info.update(
+                {
+                    "year": dt.year,
+                    "month": dt.month,
+                    "day": dt.day,
+                    "hour": dt.hour,
+                    "minute": dt.minute,
+                    "second": dt.second,
+                }
+            )
+
+        # Dynamically set ayanamsa mode in Swiss Ephemeris
+        from astrology.constants import SIDM_MAP
+        from astronomy import jme_compat as jme
+
+        jme.set_sid_mode(SIDM_MAP.get(req.ayanamsa.upper(), jme.SIDM_LAHIRI))
+
+        # We reload config to get standard divisions
+        importlib.reload(config)
+        charts = generate_main_equivalent_charts(birth_info, config.DIVISIONS)
+
+        return {
+            "base_birth": req.birth,
+            "offset_minutes": req.offset_minutes,
+            "calculated_datetime": dt.isoformat(),
+            "charts": charts,
+        }
+    except Exception as exc:
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
 
 
 def main():
+    import uvicorn
+
     port = int(os.environ.get("VEDIC_UI_PORT", "8765"))
-    server = ThreadingHTTPServer(("127.0.0.1", port), ChartUiHandler)
-    print(f"Vedic astrology chart UI: http://127.0.0.1:{port}")
-    print("Press Ctrl+C to stop.")
-    server.serve_forever()
+    print(f"Vedic astrology chart UI running at: http://127.0.0.1:{port}")
+    uvicorn.run(
+        "server:app",
+        host="127.0.0.1",
+        port=port,
+        reload=True,
+        reload_dirs=[str(Path(__file__).parent)],
+    )
 
 
 if __name__ == "__main__":

@@ -6,6 +6,10 @@ project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../..
 sys.path.append(project_root)
 sys.path.append(os.path.join(project_root, "tests/scripts/debug"))
 
+import pathlib
+
+ROOT = pathlib.Path(project_root)
+
 from astrology.divisional import divisional
 
 # -----------------------------------------------------------------------------

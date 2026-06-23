@@ -353,27 +353,42 @@ def calculate_abhijit_muhurta(
 class MuhurtaService:
     def __init__(self, jme=None):
         self.jme = jme
+
     @staticmethod
-    def calculate_hora(sr, ss, nsr, cur, v): return calculate_hora(sr, ss, nsr, cur, v)
+    def calculate_hora(sr, ss, nsr, cur, v):
+        return calculate_hora(sr, ss, nsr, cur, v)
+
     @staticmethod
-    def calculate_chogadiya(sr, ss, nsr, cur, v): return calculate_chogadiya(sr, ss, nsr, cur, v)
+    def calculate_chogadiya(sr, ss, nsr, cur, v):
+        return calculate_chogadiya(sr, ss, nsr, cur, v)
+
     @staticmethod
     def calculate_hora_table(sr, ss, nsr, v):
         # Implementation of hora table using calculate_hora across the day
-        return [] # Placeholder
+        return []  # Placeholder
+
     @staticmethod
     def calculate_chogadiya_table(sr, ss, nsr, v):
-        return [] # Placeholder
+        return []  # Placeholder
+
     @staticmethod
     def calculate_brahma_muhurta(pss, sr):
         dur = (sr - pss).total_seconds() / 30.0
         start = sr - datetime.timedelta(seconds=2 * dur)
-        return {'start': start.strftime('%H:%M:%S'), 'end': sr.strftime('%H:%M:%S')}
+        return {"start": start.strftime("%H:%M:%S"), "end": sr.strftime("%H:%M:%S")}
+
     @staticmethod
-    def calculate_daylight_fivefold_division(sr, ss): return []
+    def calculate_daylight_fivefold_division(sr, ss):
+        return []
+
     @staticmethod
-    def calculate_nishita_muhurta(ss, nsr): return {}
+    def calculate_nishita_muhurta(ss, nsr):
+        return {}
+
     @staticmethod
-    def calculate_vijaya_muhurta(sr, ss): return {}
+    def calculate_vijaya_muhurta(sr, ss):
+        return {}
+
     @staticmethod
-    def calculate_godhuli_muhurta(ss, nsr): return {}
+    def calculate_godhuli_muhurta(ss, nsr):
+        return {}

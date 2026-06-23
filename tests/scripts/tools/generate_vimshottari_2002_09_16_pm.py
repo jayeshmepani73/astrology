@@ -52,7 +52,9 @@ def fmt(dt):
 
 
 def anchor_label(hour, minute, second):
-    return datetime(2002, 9, 16, hour, minute, second).strftime("%I:%M:%S %p").lstrip("0")
+    return (
+        datetime(2002, 9, 16, hour, minute, second).strftime("%I:%M:%S %p").lstrip("0")
+    )
 
 
 def rows_for_anchor(hour, minute, second):
@@ -115,7 +117,10 @@ def markdown_table(rows):
         "Pratyantar Start",
         "Pratyantar End",
     ]
-    lines = ["| " + " | ".join(columns) + " |", "| " + " | ".join(["---"] * len(columns)) + " |"]
+    lines = [
+        "| " + " | ".join(columns) + " |",
+        "| " + " | ".join(["---"] * len(columns)) + " |",
+    ]
     for row in rows:
         lines.append("| " + " | ".join(str(row[col]) for col in columns) + " |")
     return "\n".join(lines)
@@ -147,7 +152,9 @@ def main():
         json.dumps(focus_rows, indent=2), encoding="utf-8"
     )
     (OUTPUT_DIR / "vimshottari_focus_2018_2026.md").write_text(
-        "# Vimshottari MD/AD/PD Focus: 2018-2026\n\n" + markdown_table(focus_rows) + "\n",
+        "# Vimshottari MD/AD/PD Focus: 2018-2026\n\n"
+        + markdown_table(focus_rows)
+        + "\n",
         encoding="utf-8",
     )
 

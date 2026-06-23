@@ -1,7 +1,7 @@
 # config.py
+from astrology.constants import SIDM_MAP
 from astronomy import jme_compat as jme
 from astronomy.ephemeris import to_jd_utc
-from astrology.constants import SIDM_MAP
 
 BIRTH = {
     "year": 2002,

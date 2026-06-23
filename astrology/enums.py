@@ -1,9 +1,10 @@
 from enum import Enum, IntEnum
-from typing import Optional, List, Tuple
+
 
 class CalendarType(Enum):
     Amanta = "Amanta"
     Purnimanta = "Purnimanta"
+
 
 class Vara(IntEnum):
     Sunday = 0
@@ -16,6 +17,7 @@ class Vara(IntEnum):
 
     def get_name(self) -> str:
         return self.name
+
 
 class Tithi(IntEnum):
     ShuklaPratipada = 1
@@ -84,14 +86,14 @@ class Tithi(IntEnum):
         ]
         return names[self.value - 1]
 
-    def get_paksha(self) -> 'Paksha':
+    def get_paksha(self) -> "Paksha":
         return Paksha.Shukla if self.value <= 15 else Paksha.Krishna
 
     def get_normalized_index(self) -> int:
         return self.value if self.value <= 15 else self.value - 15
 
     @classmethod
-    def from_angle(cls, angle: float) -> 'Tithi':
+    def from_angle(cls, angle: float) -> "Tithi":
         normalized = angle % 360.0
         index = int(normalized // 12.0) + 1
         return cls(index)
@@ -101,6 +103,7 @@ class Tithi(IntEnum):
         normalized = angle % 360.0
         return 1.0 - ((normalized % 12.0) / 12.0)
 
+
 class Paksha(IntEnum):
     Shukla = 0
     Krishna = 1
@@ -109,7 +112,12 @@ class Paksha(IntEnum):
         return "Bright Half (waxing)" if self == Paksha.Shukla else "Dark Half (waning)"
 
     def get_description(self) -> str:
-        return "Waxing moon fortnight (bright half)" if self == Paksha.Shukla else "Waning moon fortnight (dark half)"
+        return (
+            "Waxing moon fortnight (bright half)"
+            if self == Paksha.Shukla
+            else "Waning moon fortnight (dark half)"
+        )
+
 
 class Nakshatra(IntEnum):
     Ashwini = 0
@@ -142,42 +150,117 @@ class Nakshatra(IntEnum):
 
     def get_name(self) -> str:
         names = [
-            "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira",
-            "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha",
-            "Purva Phalguni", "Uttara Phalguni", "Hasta", "Chitra",
-            "Swati", "Vishakha", "Anuradha", "Jyeshtha", "Mula",
-            "Purva Ashadha", "Uttara Ashadha", "Shravana", "Dhanishta",
-            "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati",
+            "Ashwini",
+            "Bharani",
+            "Krittika",
+            "Rohini",
+            "Mrigashira",
+            "Ardra",
+            "Punarvasu",
+            "Pushya",
+            "Ashlesha",
+            "Magha",
+            "Purva Phalguni",
+            "Uttara Phalguni",
+            "Hasta",
+            "Chitra",
+            "Swati",
+            "Vishakha",
+            "Anuradha",
+            "Jyeshtha",
+            "Mula",
+            "Purva Ashadha",
+            "Uttara Ashadha",
+            "Shravana",
+            "Dhanishta",
+            "Shatabhisha",
+            "Purva Bhadrapada",
+            "Uttara Bhadrapada",
+            "Revati",
         ]
         return names[self.value]
 
     def get_deity(self) -> str:
         deities = [
-            "Ashwini Kumars", "Yama", "Agni", "Brahma", "Soma", "Rudra", "Aditi",
-            "Brihaspati", "Nagas", "Pitris", "Bhaga", "Aryaman", "Savitar",
-            "Vishvakarma", "Vayu", "Indra-Agni", "Mitra", "Indra", "Nirriti",
-            "Apas", "Vishvadevas", "Vishnu", "Vasus", "Varuna", "Aja Ekapada",
-            "Ahir Budhnya", "Pushan"
+            "Ashwini Kumars",
+            "Yama",
+            "Agni",
+            "Brahma",
+            "Soma",
+            "Rudra",
+            "Aditi",
+            "Brihaspati",
+            "Nagas",
+            "Pitris",
+            "Bhaga",
+            "Aryaman",
+            "Savitar",
+            "Vishvakarma",
+            "Vayu",
+            "Indra-Agni",
+            "Mitra",
+            "Indra",
+            "Nirriti",
+            "Apas",
+            "Vishvadevas",
+            "Vishnu",
+            "Vasus",
+            "Varuna",
+            "Aja Ekapada",
+            "Ahir Budhnya",
+            "Pushan",
         ]
         return deities[self.value]
 
     def get_symbol(self) -> str:
         symbols = [
-            "Horse Head", "Yoni", "Knife", "Cart", "Deer Head", "Teardrop", "Bow",
-            "Cow Udder", "Serpent", "Royal Throne", "Bed", "Bed", "Hand", "Pearl",
-            "Coral", "Triumphal Gateway", "Lotus", "Earring", "Bunch of Roots",
-            "Winnowing Basket", "Elephant Tusk", "Three Footprints", "Drum",
-            "Thousand Stars", "Sword", "Back Legs of Bed", "Fish"
+            "Horse Head",
+            "Yoni",
+            "Knife",
+            "Cart",
+            "Deer Head",
+            "Teardrop",
+            "Bow",
+            "Cow Udder",
+            "Serpent",
+            "Royal Throne",
+            "Bed",
+            "Bed",
+            "Hand",
+            "Pearl",
+            "Coral",
+            "Triumphal Gateway",
+            "Lotus",
+            "Earring",
+            "Bunch of Roots",
+            "Winnowing Basket",
+            "Elephant Tusk",
+            "Three Footprints",
+            "Drum",
+            "Thousand Stars",
+            "Sword",
+            "Back Legs of Bed",
+            "Fish",
         ]
         return symbols[self.value]
 
     def get_ruling_planet(self) -> str:
         # Using Vimshottari order: Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury
-        planets = ["Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"]
+        planets = [
+            "Ketu",
+            "Venus",
+            "Sun",
+            "Moon",
+            "Mars",
+            "Rahu",
+            "Jupiter",
+            "Saturn",
+            "Mercury",
+        ]
         return planets[self.value % 9]
 
     @classmethod
-    def from_longitude(cls, longitude: float) -> 'Nakshatra':
+    def from_longitude(cls, longitude: float) -> "Nakshatra":
         index = int((longitude % 360.0) // (360.0 / 27.0))
         return cls(index)
 
@@ -187,6 +270,7 @@ class Nakshatra(IntEnum):
         span = 360.0 / 27.0
         progress = normalized % span
         return int(progress // (span / 4.0)) + 1
+
 
 class Yoga(IntEnum):
     Vishkumbha = 0
@@ -221,9 +305,10 @@ class Yoga(IntEnum):
         return self.name
 
     @classmethod
-    def from_angle(cls, angle: float) -> 'Yoga':
+    def from_angle(cls, angle: float) -> "Yoga":
         index = int((angle % 360.0) // (360.0 / 27.0))
         return cls(index)
+
 
 class Karana(IntEnum):
     Bava = 1
@@ -242,7 +327,7 @@ class Karana(IntEnum):
         return self.name
 
     @classmethod
-    def from_tithi(cls, tithi_index: int, fraction: float) -> 'Karana':
+    def from_tithi(cls, tithi_index: int, fraction: float) -> "Karana":
         k_idx = (tithi_index - 1) * 2 + (0 if fraction < 0.5 else 1) + 1
 
         if k_idx == 1:
@@ -254,6 +339,7 @@ class Karana(IntEnum):
         if k_idx == 59:
             return cls.Chatushpada
         return cls.Naga
+
 
 class Masa(IntEnum):
     Chaitra = 0
@@ -272,6 +358,7 @@ class Masa(IntEnum):
     def get_name(self) -> str:
         return self.name
 
+
 class Ritu(IntEnum):
     Vasanta = 0
     Grishma = 1
@@ -282,6 +369,7 @@ class Ritu(IntEnum):
 
     def get_name(self) -> str:
         return self.name
+
 
 class Samvatsara(IntEnum):
     Prabhava = 0
@@ -348,6 +436,7 @@ class Samvatsara(IntEnum):
     def get_name(self) -> str:
         return self.name
 
+
 class Muhurta(IntEnum):
     Rudra = 0
     Ahi = 1
@@ -392,40 +481,40 @@ class Muhurta(IntEnum):
     @staticmethod
     def get_muhurta_base_quality_map() -> dict:
         return {
-            0: "Inauspicious",   # Rudra
-            1: "Inauspicious",   # Ahi
-            2: "Auspicious",     # Mitra
-            3: "Inauspicious",   # Pitri
-            4: "Auspicious",     # Vasu
-            5: "Auspicious",     # Udaka
-            6: "Auspicious",     # Vishvedeva
-            7: "Auspicious",     # Vidhatr
-            8: "Auspicious",     # Brahma
-            9: "Auspicious",     # Indra
+            0: "Inauspicious",  # Rudra
+            1: "Inauspicious",  # Ahi
+            2: "Auspicious",  # Mitra
+            3: "Inauspicious",  # Pitri
+            4: "Auspicious",  # Vasu
+            5: "Auspicious",  # Udaka
+            6: "Auspicious",  # Vishvedeva
+            7: "Auspicious",  # Vidhatr
+            8: "Auspicious",  # Brahma
+            9: "Auspicious",  # Indra
             10: "Inauspicious",  # Indragni
             11: "Inauspicious",  # Nirriti
-            12: "Auspicious",    # Toyapa
-            13: "Auspicious",    # Aryaman
+            12: "Auspicious",  # Toyapa
+            13: "Auspicious",  # Aryaman
             14: "Inauspicious",  # Bhaga
             15: "Inauspicious",  # Isha
             16: "Inauspicious",  # Ajapada
-            17: "Auspicious",    # Ahirbudhnya
-            18: "Auspicious",    # Pusha
-            19: "Auspicious",    # Ashvini
+            17: "Auspicious",  # Ahirbudhnya
+            18: "Auspicious",  # Pusha
+            19: "Auspicious",  # Ashvini
             20: "Inauspicious",  # Yama
             21: "Inauspicious",  # Vahni
-            22: "Auspicious",    # Dhatr
-            23: "Auspicious",    # Chandra
-            24: "Auspicious",    # Aditi
-            25: "Auspicious",    # Ijya
-            26: "Auspicious",    # Vishnu
-            27: "Auspicious",    # Arka
-            28: "Auspicious",    # Tvashtr
-            29: "Auspicious",    # Vayu
+            22: "Auspicious",  # Dhatr
+            23: "Auspicious",  # Chandra
+            24: "Auspicious",  # Aditi
+            25: "Auspicious",  # Ijya
+            26: "Auspicious",  # Vishnu
+            27: "Auspicious",  # Arka
+            28: "Auspicious",  # Tvashtr
+            29: "Auspicious",  # Vayu
         }
 
     @staticmethod
-    def get_weekday_dur_muhurta_indexes(vara_index: int) -> List[int]:
+    def get_weekday_dur_muhurta_indexes(vara_index: int) -> list[int]:
         return {
             0: [13],
             1: [11, 8],
@@ -437,12 +526,13 @@ class Muhurta(IntEnum):
         }.get(vara_index, [])
 
     @staticmethod
-    def get_day_sequence() -> List['Muhurta']:
+    def get_day_sequence() -> list["Muhurta"]:
         return [Muhurta(i) for i in range(0, 15)]
 
     @staticmethod
-    def get_night_sequence() -> List['Muhurta']:
+    def get_night_sequence() -> list["Muhurta"]:
         return [Muhurta(i) for i in range(15, 30)]
+
 
 class Hora(IntEnum):
     Sun = 0
@@ -457,11 +547,20 @@ class Hora(IntEnum):
         return self.name
 
     @staticmethod
-    def get_sequence(vara: Vara) -> List['Hora']:
-        order = [Hora.Sun, Hora.Venus, Hora.Mercury, Hora.Moon, Hora.Saturn, Hora.Jupiter, Hora.Mars]
+    def get_sequence(vara: Vara) -> list["Hora"]:
+        order = [
+            Hora.Sun,
+            Hora.Venus,
+            Hora.Mercury,
+            Hora.Moon,
+            Hora.Saturn,
+            Hora.Jupiter,
+            Hora.Mars,
+        ]
         vara_to_order_start = {0: 0, 1: 3, 2: 6, 3: 2, 4: 5, 5: 1, 6: 4}
         start = vara_to_order_start[int(vara)]
         return [order[(start + i) % 7] for i in range(24)]
+
 
 class Choghadiya(IntEnum):
     Udveg = 0
@@ -473,37 +572,172 @@ class Choghadiya(IntEnum):
     Rog = 6
 
     def get_nature(self) -> str:
-        nature = ["Inauspicious", "Neutral", "Auspicious", "Very Auspicious", "Inauspicious", "Auspicious", "Inauspicious"]
+        nature = [
+            "Inauspicious",
+            "Neutral",
+            "Auspicious",
+            "Very Auspicious",
+            "Inauspicious",
+            "Auspicious",
+            "Inauspicious",
+        ]
         return nature[self.value]
 
     def is_auspicious(self) -> bool:
         return self in [Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Shubh]
 
     @staticmethod
-    def get_day_sequence(vara: Vara) -> List['Choghadiya']:
+    def get_day_sequence(vara: Vara) -> list["Choghadiya"]:
         patterns = {
-            0: [Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg],
-            1: [Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit],
-            2: [Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog],
-            3: [Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh],
-            4: [Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh],
-            5: [Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal],
-            6: [Choghadiya.Kaal, Choghadiya.Shubh, Choghadiya.Rog, Choghadiya.Udveg, Choghadiya.Chal, Choghadiya.Labh, Choghadiya.Amrit, Choghadiya.Kaal],
+            0: [
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+            ],
+            1: [
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+            ],
+            2: [
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+            ],
+            3: [
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+            ],
+            4: [
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+            ],
+            5: [
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+            ],
+            6: [
+                Choghadiya.Kaal,
+                Choghadiya.Shubh,
+                Choghadiya.Rog,
+                Choghadiya.Udveg,
+                Choghadiya.Chal,
+                Choghadiya.Labh,
+                Choghadiya.Amrit,
+                Choghadiya.Kaal,
+            ],
         }
         return patterns[int(vara)]
 
     @staticmethod
-    def get_night_sequence(vara: Vara) -> List['Choghadiya']:
+    def get_night_sequence(vara: Vara) -> list["Choghadiya"]:
         patterns = {
-            0: [Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh],
-            1: [Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal],
-            2: [Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal],
-            3: [Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg],
-            4: [Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit],
-            5: [Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog],
-            6: [Choghadiya.Labh, Choghadiya.Udveg, Choghadiya.Shubh, Choghadiya.Amrit, Choghadiya.Chal, Choghadiya.Rog, Choghadiya.Kaal, Choghadiya.Labh],
+            0: [
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+            ],
+            1: [
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+            ],
+            2: [
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+            ],
+            3: [
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+            ],
+            4: [
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+            ],
+            5: [
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+            ],
+            6: [
+                Choghadiya.Labh,
+                Choghadiya.Udveg,
+                Choghadiya.Shubh,
+                Choghadiya.Amrit,
+                Choghadiya.Chal,
+                Choghadiya.Rog,
+                Choghadiya.Kaal,
+                Choghadiya.Labh,
+            ],
         }
         return patterns[int(vara)]
+
 
 class Rasi(IntEnum):
     Aries = 0
@@ -521,7 +755,17 @@ class Rasi(IntEnum):
 
     def get_name(self) -> str:
         names = [
-            "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
-            "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces",
+            "Aries",
+            "Taurus",
+            "Gemini",
+            "Cancer",
+            "Leo",
+            "Virgo",
+            "Libra",
+            "Scorpio",
+            "Sagittarius",
+            "Capricorn",
+            "Aquarius",
+            "Pisces",
         ]
         return names[self.value]

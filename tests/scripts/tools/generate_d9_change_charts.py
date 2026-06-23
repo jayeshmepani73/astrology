@@ -151,8 +151,7 @@ def main():
     print(f"Generated {len(events)} D9 files in {OUTPUT_DIR}")
     for item in generated:
         print(
-            f"{item['file']}: {item['time']} "
-            f"changed={','.join(item['changed_bodies'])}"
+            f"{item['file']}: {item['time']} changed={','.join(item['changed_bodies'])}"
         )
 
 

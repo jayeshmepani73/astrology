@@ -1,10 +1,10 @@
-from typing import Any, Dict, List, Optional
+from typing import Any, Optional
 
-from astronomy.interval_tracker import IntervalTracker
-from astronomy.transit import TransitEngine
-from astronomy.sun_service import SunService
 from astrology.core import format_date_time
 from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+from astronomy.interval_tracker import IntervalTracker
+from astronomy.sun_service import SunService
+from astronomy.transit import TransitEngine
 
 
 class EkadashiParanaCalculator:
@@ -35,10 +35,10 @@ class EkadashiParanaCalculator:
         tz: str,
         lat: float,
         lon: float,
-        previous_sunrise_jd: Optional[float] = None,
-        month_amanta: Optional[str] = None,
-        paksha: Optional[str] = None,
-    ) -> Optional[Dict[str, Any]]:
+        previous_sunrise_jd: float | None = None,
+        month_amanta: str | None = None,
+        paksha: str | None = None,
+    ) -> dict[str, Any] | None:
         phase_tithi = ((tithi_number - 1) % 15) + 1
         if phase_tithi not in (11, 12):
             return None
@@ -55,7 +55,7 @@ class EkadashiParanaCalculator:
             previous_sunrise_jd,
         )
 
-        payload: Dict[str, Any] = {
+        payload: dict[str, Any] = {
             "phase_tithi_number": phase_tithi,
             "phase_tithi_name": "Ekadashi" if phase_tithi == 11 else "Dwadashi",
             "phase_tithi_name_key": "Ekadashi" if phase_tithi == 11 else "Dwadashi",
@@ -101,16 +101,29 @@ class EkadashiParanaCalculator:
         sunrise_jd: float,
         tz: str,
         starts_tomorrow: bool,
-        month_amanta: Optional[str] = None,
-        paksha: Optional[str] = None,
-    ) -> Dict[str, Any]:
-        hari_vasara_end_jd = dvadashi_start_jd + ((dvadashi_end_jd - dvadashi_start_jd) / 4.0)
+        month_amanta: str | None = None,
+        paksha: str | None = None,
+    ) -> dict[str, Any]:
+        hari_vasara_end_jd = dvadashi_start_jd + (
+            (dvadashi_end_jd - dvadashi_start_jd) / 4.0
+        )
         raw_parana_start_jd = max(sunrise_jd, hari_vasara_end_jd)
-        dvadashi_duration_ghatikas = ((dvadashi_end_jd - dvadashi_start_jd) * 1440.0) / KalaNirnayaEngine.GHATI_IN_MINUTES
-        short_dvadashi_rule = self._short_dvadashi_rule(dvadashi_duration_ghatikas, sunrise_jd, dvadashi_end_jd)
-        restricted_windows = self._collect_parana_restricted_windows(raw_parana_start_jd, dvadashi_end_jd, tz, month_amanta, paksha)
-        allowed_windows = self._subtract_restricted_windows(raw_parana_start_jd, dvadashi_end_jd, restricted_windows, tz)
-        parana_basis = self._classify_parana_basis(self._active_restricted_nakshatra_padas(month_amanta, paksha), restricted_windows)
+        dvadashi_duration_ghatikas = (
+            (dvadashi_end_jd - dvadashi_start_jd) * 1440.0
+        ) / KalaNirnayaEngine.GHATI_IN_MINUTES
+        short_dvadashi_rule = self._short_dvadashi_rule(
+            dvadashi_duration_ghatikas, sunrise_jd, dvadashi_end_jd
+        )
+        restricted_windows = self._collect_parana_restricted_windows(
+            raw_parana_start_jd, dvadashi_end_jd, tz, month_amanta, paksha
+        )
+        allowed_windows = self._subtract_restricted_windows(
+            raw_parana_start_jd, dvadashi_end_jd, restricted_windows, tz
+        )
+        parana_basis = self._classify_parana_basis(
+            self._active_restricted_nakshatra_padas(month_amanta, paksha),
+            restricted_windows,
+        )
         daytime_preference_rule = self._build_daytime_preference_rule(
             sunrise_jd,
             dvadashi_end_jd,
@@ -138,22 +151,38 @@ class EkadashiParanaCalculator:
             "parana_day": "Next Day" if starts_tomorrow else "Today",
             "parana_day_key": "next_day" if starts_tomorrow else "today",
             "parana_available": bool(allowed_windows),
-            "parana_start": self._format_dt(first_allowed["start_jd"], tz) if first_allowed else None,
-            "parana_end": self._format_dt(last_allowed["end_jd"], tz) if last_allowed else None,
+            "parana_start": self._format_dt(first_allowed["start_jd"], tz)
+            if first_allowed
+            else None,
+            "parana_end": self._format_dt(last_allowed["end_jd"], tz)
+            if last_allowed
+            else None,
             "parana_start_jd": first_allowed["start_jd"] if first_allowed else None,
             "parana_end_jd": last_allowed["end_jd"] if last_allowed else None,
             "raw_parana_start_jd": raw_parana_start_jd,
             "raw_parana_end_jd": dvadashi_end_jd,
             "dvadashi_duration_ghatikas": dvadashi_duration_ghatikas,
             "short_dvadashi_rule": short_dvadashi_rule,
-            "symbolic_water_parana_allowed": short_dvadashi_rule["symbolic_water_parana_allowed"],
+            "symbolic_water_parana_allowed": short_dvadashi_rule[
+                "symbolic_water_parana_allowed"
+            ],
             "daytime_preference_rule": daytime_preference_rule,
-            "preferred_parana_start": self._format_dt(first_preferred["start_jd"], tz) if first_preferred else None,
-            "preferred_parana_end": self._format_dt(last_preferred["end_jd"], tz) if last_preferred else None,
-            "preferred_parana_start_jd": first_preferred["start_jd"] if first_preferred else None,
-            "preferred_parana_end_jd": last_preferred["end_jd"] if last_preferred else None,
+            "preferred_parana_start": self._format_dt(first_preferred["start_jd"], tz)
+            if first_preferred
+            else None,
+            "preferred_parana_end": self._format_dt(last_preferred["end_jd"], tz)
+            if last_preferred
+            else None,
+            "preferred_parana_start_jd": first_preferred["start_jd"]
+            if first_preferred
+            else None,
+            "preferred_parana_end_jd": last_preferred["end_jd"]
+            if last_preferred
+            else None,
             "nirnay_restricted_nakshatra_padas": self.NIRNAY_PARANA_RESTRICTED_NAKSHATRA_PADAS,
-            "nirnay_restricted_nakshatra_scope": self._restricted_nakshatra_scope(month_amanta, paksha),
+            "nirnay_restricted_nakshatra_scope": self._restricted_nakshatra_scope(
+                month_amanta, paksha
+            ),
             "restricted_windows": restricted_windows,
             "parana_windows": allowed_windows,
             "preferred_parana_windows": preferred_windows,
@@ -164,9 +193,9 @@ class EkadashiParanaCalculator:
         start_jd: float,
         end_jd: float,
         tz: str,
-        month_amanta: Optional[str],
-        paksha: Optional[str],
-    ) -> List[Dict[str, Any]]:
+        month_amanta: str | None,
+        paksha: str | None,
+    ) -> list[dict[str, Any]]:
         if end_jd <= start_jd:
             return []
 
@@ -174,8 +203,10 @@ class EkadashiParanaCalculator:
         if not active:
             return []
 
-        blocked: List[Dict[str, Any]] = []
-        for interval in self.interval_tracker.collect_nakshatra_pada_intervals(start_jd, end_jd):
+        blocked: list[dict[str, Any]] = []
+        for interval in self.interval_tracker.collect_nakshatra_pada_intervals(
+            start_jd, end_jd
+        ):
             nakshatra = str(interval.get("nakshatra") or "")
             pada = int(interval.get("pada") or 0)
             if pada not in active.get(nakshatra, []):
@@ -196,7 +227,9 @@ class EkadashiParanaCalculator:
             )
         return blocked
 
-    def _active_restricted_nakshatra_padas(self, month_amanta: Optional[str], paksha: Optional[str]) -> Dict[str, List[int]]:
+    def _active_restricted_nakshatra_padas(
+        self, month_amanta: str | None, paksha: str | None
+    ) -> dict[str, list[int]]:
         if month_amanta is None or paksha is None:
             return self.NIRNAY_PARANA_RESTRICTED_NAKSHATRA_PADAS
         if paksha != "Shukla":
@@ -211,26 +244,37 @@ class EkadashiParanaCalculator:
             return {"Revati": [4]}
         return {}
 
-    def _restricted_nakshatra_scope(self, month_amanta: Optional[str], paksha: Optional[str]) -> Dict[str, Any]:
+    def _restricted_nakshatra_scope(
+        self, month_amanta: str | None, paksha: str | None
+    ) -> dict[str, Any]:
         return {
-            "profile": "global_nirnay_fallback" if month_amanta is None or paksha is None else "gujarati_month_paksha_specific",
+            "profile": "global_nirnay_fallback"
+            if month_amanta is None or paksha is None
+            else "gujarati_month_paksha_specific",
             "month_amanta": month_amanta,
             "paksha": paksha,
         }
 
     def _classify_parana_basis(
         self,
-        active_restrictions: Dict[str, List[int]],
-        restricted_windows: List[Dict[str, Any]],
-    ) -> Dict[str, Any]:
+        active_restrictions: dict[str, list[int]],
+        restricted_windows: list[dict[str, Any]],
+    ) -> dict[str, Any]:
         has_restrictions = bool(active_restrictions) and bool(restricted_windows)
         return {
-            "basis_key": "harivasara_nakshatra_restricted" if has_restrictions else "tithyavasara",
+            "basis_key": "harivasara_nakshatra_restricted"
+            if has_restrictions
+            else "tithyavasara",
             "basis_label": "Harivasara" if has_restrictions else "Tithyavasara",
             "has_nakshatra_restrictions": has_restrictions,
         }
 
-    def _short_dvadashi_rule(self, dvadashi_duration_ghatikas: float, sunrise_jd: float, dvadashi_end_jd: float) -> Dict[str, Any]:
+    def _short_dvadashi_rule(
+        self,
+        dvadashi_duration_ghatikas: float,
+        sunrise_jd: float,
+        dvadashi_end_jd: float,
+    ) -> dict[str, Any]:
         if dvadashi_duration_ghatikas <= 1.0:
             category = "ati_alpa_dvadashi"
         elif dvadashi_duration_ghatikas < 6.0:
@@ -248,15 +292,21 @@ class EkadashiParanaCalculator:
         sunrise_jd: float,
         dvadashi_end_jd: float,
         raw_parana_start_jd: float,
-        first_allowed_end_jd: Optional[float],
-    ) -> Dict[str, Any]:
+        first_allowed_end_jd: float | None,
+    ) -> dict[str, Any]:
         madhyahna_jd = sunrise_jd + (15.0 * KalaNirnayaEngine.GHATI_IN_MINUTES / 1440.0)
-        preferred_end_jd = sunrise_jd + (6.0 * KalaNirnayaEngine.GHATI_IN_MINUTES / 1440.0)
-        applies = dvadashi_end_jd > madhyahna_jd and preferred_end_jd > raw_parana_start_jd
+        preferred_end_jd = sunrise_jd + (
+            6.0 * KalaNirnayaEngine.GHATI_IN_MINUTES / 1440.0
+        )
+        applies = (
+            dvadashi_end_jd > madhyahna_jd and preferred_end_jd > raw_parana_start_jd
+        )
         if first_allowed_end_jd is not None:
             applies = applies and first_allowed_end_jd > raw_parana_start_jd
         return {
-            "rule_key": "pratah_kala_first_six_ghatis" if applies else "standard_dvadashi_parana",
+            "rule_key": "pratah_kala_first_six_ghatis"
+            if applies
+            else "standard_dvadashi_parana",
             "applies": applies,
             "preferred_end_jd": preferred_end_jd if applies else None,
             "preferred_duration_ghatikas": 6.0 if applies else None,
@@ -268,13 +318,27 @@ class EkadashiParanaCalculator:
             if char in "()":
                 continue
             clean.append(char)
-        normalized = "".join(clean).replace("Ā", "A").replace("ā", "a").replace("Ś", "Sh").replace("ś", "sh").replace("Ṣ", "Sh").replace("ṣ", "sh")
+        normalized = (
+            "".join(clean)
+            .replace("Ā", "A")
+            .replace("ā", "a")
+            .replace("Ś", "Sh")
+            .replace("ś", "sh")
+            .replace("Ṣ", "Sh")
+            .replace("ṣ", "sh")
+        )
         return "".join(ch for ch in normalized if ch.isalpha()).lower()
 
-    def _subtract_restricted_windows(self, start_jd: float, end_jd: float, restricted_windows: List[Dict[str, Any]], tz: str) -> List[Dict[str, Any]]:
+    def _subtract_restricted_windows(
+        self,
+        start_jd: float,
+        end_jd: float,
+        restricted_windows: list[dict[str, Any]],
+        tz: str,
+    ) -> list[dict[str, Any]]:
         if end_jd <= start_jd:
             return []
-        allowed: List[Dict[str, Any]] = []
+        allowed: list[dict[str, Any]] = []
         cursor = start_jd
         for window in restricted_windows:
             blocked_start = max(start_jd, float(window["start_jd"]))
@@ -286,7 +350,9 @@ class EkadashiParanaCalculator:
             allowed.append(self._build_parana_window(cursor, end_jd, tz))
         return allowed
 
-    def _build_parana_window(self, start_jd: float, end_jd: float, tz: str) -> Dict[str, Any]:
+    def _build_parana_window(
+        self, start_jd: float, end_jd: float, tz: str
+    ) -> dict[str, Any]:
         return {
             "start_jd": start_jd,
             "end_jd": end_jd,
@@ -296,13 +362,13 @@ class EkadashiParanaCalculator:
 
     def _apply_preferred_window_cap(
         self,
-        allowed_windows: List[Dict[str, Any]],
-        preferred_end_jd: Optional[float],
+        allowed_windows: list[dict[str, Any]],
+        preferred_end_jd: float | None,
         tz: str,
-    ) -> List[Dict[str, Any]]:
+    ) -> list[dict[str, Any]]:
         if preferred_end_jd is None:
             return []
-        preferred: List[Dict[str, Any]] = []
+        preferred: list[dict[str, Any]] = []
         for window in allowed_windows:
             start_jd = float(window["start_jd"])
             end_jd = min(float(window["end_jd"]), preferred_end_jd)
@@ -311,7 +377,9 @@ class EkadashiParanaCalculator:
             preferred.append(self._build_parana_window(start_jd, end_jd, tz))
         return preferred
 
-    def _localize_ekadashi_observance_payload(self, payload: Dict[str, Any]) -> Dict[str, Any]:
+    def _localize_ekadashi_observance_payload(
+        self, payload: dict[str, Any]
+    ) -> dict[str, Any]:
         analysis = payload.get("viddha_tithi_analysis")
         if isinstance(analysis, dict):
             analysis["status_label"] = analysis.get("status")
@@ -327,7 +395,9 @@ class EkadashiParanaCalculator:
 
         parana = payload.get("parana")
         if isinstance(parana, dict):
-            parana["hari_vasara_classification_label"] = parana.get("hari_vasara_classification")
+            parana["hari_vasara_classification_label"] = parana.get(
+                "hari_vasara_classification"
+            )
             daytime_rule = parana.get("daytime_preference_rule")
             if isinstance(daytime_rule, dict):
                 daytime_rule["rule_label"] = daytime_rule.get("rule_key")

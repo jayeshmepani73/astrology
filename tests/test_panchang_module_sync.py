@@ -1,30 +1,39 @@
 import datetime
+import json
 import os
 import unittest
 from pathlib import Path
-import json
-
 
 os.environ.setdefault("JME_RUNTIME_ENGINE", "JPL")
 os.environ.setdefault(
     "JME_KERNEL_PATH",
-    str((__import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "de440.bsp")),
+    str(
+        __import__("pathlib").Path(__file__).resolve().parents[1] / "data" / "de440.bsp"
+    ),
 )
 
-from astronomy import jme_compat as jme
-from astronomy.eclipse_service import EclipseService
 from astrology.enums import Muhurta
 from astrology.panchanga.muhurta.daily_periods_calculator import DailyPeriodsCalculator
 from astrology.panchanga.output_generator import OutputGeneratorService
 from astrology.panchanga.panchang_service import PanchangService
-
+from astronomy import jme_compat as jme
+from astronomy.eclipse_service import EclipseService
 
 LATITUDE = 23.2472446
 LONGITUDE = 69.668339
 TIMEZONE = "Asia/Kolkata"
 ELEVATION = 0.0
 ROOT = Path(__file__).resolve().parents[1]
-PHP_REFERENCE_DIR = ROOT.parent / "astro_packages" / "user-ffi-wrappers" / "panchang-core" / "scripts" / "output" / "amanta" / "en"
+PHP_REFERENCE_DIR = (
+    ROOT.parent
+    / "astro_packages"
+    / "user-ffi-wrappers"
+    / "panchang-core"
+    / "scripts"
+    / "output"
+    / "amanta"
+    / "en"
+)
 
 
 class PanchangModuleSyncTest(unittest.TestCase):
@@ -40,7 +49,9 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertTrue(compensated & jme.FLG_NO_ABERRATION)
 
         true_flags = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_TRUE_POSITION
-        self.assertEqual(true_flags, jme._compensate_flags_for_jpl_apparent_position(true_flags))
+        self.assertEqual(
+            true_flags, jme._compensate_flags_for_jpl_apparent_position(true_flags)
+        )
 
     def test_panchak_uses_entry_weekday_lock(self):
         snapshot = self.panchang.get_festival_snapshot(
@@ -92,7 +103,9 @@ class PanchangModuleSyncTest(unittest.TestCase):
         parana = observance["parana"]
 
         self.assertEqual(vaishnava["case_key"], "vaishnava_shuddha_clean")
-        self.assertIn("dashami_vedha_threshold_ghatikas_from_previous_sunrise", vaishnava)
+        self.assertIn(
+            "dashami_vedha_threshold_ghatikas_from_previous_sunrise", vaishnava
+        )
         self.assertEqual(parana["hari_vasara_classification_key"], "tithyavasara")
         self.assertIn("preferred_parana_windows", parana)
         self.assertIn("daytime_preference_rule", parana)
@@ -100,29 +113,172 @@ class PanchangModuleSyncTest(unittest.TestCase):
 
     def test_chandra_darshana_uses_visibility_window_and_audit_basis(self):
         date = datetime.date(2026, 1, 20)
-        yesterday = self.panchang.get_day_details(date - datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
-        today = self.panchang.get_day_details(date, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
-        tomorrow = self.panchang.get_day_details(date + datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION)
+        yesterday = self.panchang.get_day_details(
+            date - datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )
+        today = self.panchang.get_day_details(
+            date, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )
+        tomorrow = self.panchang.get_day_details(
+            date + datetime.timedelta(days=1), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )
 
-        festivals = self.panchang.festival_service.resolve_festivals_for_date(date, today, tomorrow, yesterday)
+        festivals = self.panchang.festival_service.resolve_festivals_for_date(
+            date, today, tomorrow, yesterday
+        )
         event = next(item for item in festivals if item["name"] == "Chandra Darshana")
         basis = event["calculation_basis"]
         decision = event["resolution"]["decision"]
 
         self.assertEqual("chandra_darshana_visibility", basis["karmakala_type"])
-        self.assertEqual("simplified_modern_crescent_visibility", basis["chandra_darshana_visibility_model"])
-        self.assertEqual("modern_astronomical_heuristic_not_classical", basis["chandra_darshana_visibility_basis"])
-        self.assertEqual("chandra_darshana_dwitiya_visible_after_sunset", decision["winning_reason_key"])
-        self.assertEqual("Dwitiya visible after sunset before moonset", decision["winning_reason"])
-        self.assertEqual("20/01/2026 06:30:58 PM", decision["visibility_window"]["start_iso"])
-        self.assertEqual("20/01/2026 08:00:04 PM", decision["visibility_window"]["end_iso"])
+        self.assertEqual(
+            "simplified_modern_crescent_visibility",
+            basis["chandra_darshana_visibility_model"],
+        )
+        self.assertEqual(
+            "modern_astronomical_heuristic_not_classical",
+            basis["chandra_darshana_visibility_basis"],
+        )
+        self.assertEqual(
+            "chandra_darshana_dwitiya_visible_after_sunset",
+            decision["winning_reason_key"],
+        )
+        self.assertEqual(
+            "Dwitiya visible after sunset before moonset", decision["winning_reason"]
+        )
         self.assertTrue(decision["visibility_assessment"]["visible"])
         self.assertTrue(decision["visibility_assessment"]["passes_lag"])
-        self.assertTrue(decision["visibility_assessment"]["passes_hard_elongation_floor"])
+        self.assertTrue(
+            decision["visibility_assessment"]["passes_hard_elongation_floor"]
+        )
+        self.assertEqual(
+            "20/01/2026 06:30:57 PM", event["visibility_window"]["start_iso"]
+        )
+        self.assertEqual(
+            "20/01/2026 08:00:04 PM", event["visibility_window"]["end_iso"]
+        )
+        self.assertAlmostEqual(
+            2461061.042337963, event["visibility_window"]["start_jd"], places=9
+        )
+        self.assertAlmostEqual(
+            2461061.104212963, event["visibility_window"]["end_jd"], places=9
+        )
+        self.assertAlmostEqual(
+            5346.000011265278,
+            event["visibility_window"]["duration_seconds"],
+            places=6,
+        )
+        self.assertEqual("06:30 PM", event["visibility_window"]["start"])
+        self.assertEqual("08:00 PM", event["visibility_window"]["end"])
+        self.assertEqual(event["visibility_window"], event["observance_window"])
+
+    def test_festival_payload_includes_release_era_basis_metadata(self):
+        snapshot = self.panchang.get_festival_year_calendar(
+            2026,
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            selection="all",
+        )
+
+        snanyatra = next(
+            festival
+            for festival in snapshot["by_date"]["2026-06-28"]
+            if festival["name"] == "Snanyatra"
+        )
+        basis = snanyatra["calculation_basis"]
+
+        self.assertEqual("snanyatra_satsangi", basis["ritual_profile_key"])
+        self.assertEqual("Satsangi Snanyatra ritual profile", basis["ritual_profile"])
+        self.assertEqual(["Satsangi Jeevan 4.61"], basis["source_refs"])
+
+        pavitra = next(
+            festival
+            for festival in snapshot["by_date"]["2026-08-23"]
+            if festival["name"] == "Pavitra Festival"
+        )
+        self.assertEqual([11, 12], pavitra["calculation_basis"]["tithi_options"])
+
+        janmashtami = next(
+            festival
+            for festival in snapshot["by_date"]["2026-09-04"]
+            if festival["name"] == "Krishna Janmashtami"
+        )
+        self.assertEqual(
+            "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
+            janmashtami["calculation_basis"]["tradition_profile"],
+        )
+        self.assertEqual(
+            ["Satsangi Jeevan 4.11", "Satsangi Jeevan 4.55"],
+            janmashtami["calculation_basis"]["source_refs"],
+        )
+
+    def test_raksha_bandhan_resolution_keeps_php_style_reason_and_float_metadata(self):
+        snapshot = self.panchang.get_festival_year_calendar(
+            2026,
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            selection="vrats",
+        )
+
+        raksha = next(
+            festival
+            for festival in snapshot["by_date"]["2026-08-28"]
+            if festival["name"] == "Shravana Purnima"
+        )
+        decision = raksha["resolution"]["decision"]
+        selection = decision["raksha_bandhan_selection"]
+
+        self.assertEqual(
+            "Raksha Bandhan previous-day fallback", decision["winning_reason"]
+        )
+        self.assertEqual(
+            "Raksha Bandhan previous-day fallback", decision["winning_reason_name"]
+        )
+        self.assertGreater(selection["minimum_post_sunrise_purnima_seconds"], 9000.0)
+        self.assertGreater(selection["day_muhurta_seconds"], 3000.0)
+        self.assertGreater(selection["dinamana_seconds"], 45000.0)
+        self.assertIsInstance(selection["day_muhurta_minutes"], float)
+        self.assertIsInstance(selection["day_muhurta_seconds"], float)
+        self.assertIsInstance(selection["dinamana_seconds"], float)
+        self.assertIsInstance(selection["minimum_post_sunrise_purnima_minutes"], float)
+        self.assertIsInstance(selection["minimum_post_sunrise_purnima_seconds"], float)
+
+    def test_today_output_strips_internal_visibility_context_and_keeps_sandhya_durations(
+        self,
+    ):
+        payload = self.generator.generate_today_panchang(
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            current_at=datetime.datetime(
+                2026,
+                6,
+                20,
+                12,
+                0,
+                tzinfo=datetime.timezone(datetime.timedelta(hours=5, minutes=30)),
+            ),
+            calendar_type="amanta",
+        )
+
+        details = payload["today"]["details"]
+        resolution_context = details["Resolution_Context"]
+        self.assertNotIn("moon_sun_elongation_at_sunset_degrees", resolution_context)
+        self.assertNotIn("moon_illumination_at_sunset_percent", resolution_context)
+        self.assertIn("duration_human", details["Sandhya"]["pratah_sandhya"])
+        self.assertIn("duration_human", details["Sandhya"]["madhyahna_sandhya"])
+        self.assertIn("duration_human", details["Sandhya"]["sayahna_sandhya"])
 
     def test_visible_eclipse_has_dynamic_sutak_and_scriptural_boundary(self):
         event = None
-        for item in self.eclipses.get_eclipses_for_year(2027, LATITUDE, LONGITUDE, TIMEZONE):
+        for item in self.eclipses.get_eclipses_for_year(
+            2027, LATITUDE, LONGITUDE, TIMEZONE
+        ):
             if item["date"] == "2027-08-02":
                 event = item
                 break
@@ -144,14 +300,18 @@ class PanchangModuleSyncTest(unittest.TestCase):
 
     def test_non_visible_eclipse_uses_user_facing_sutak_reason(self):
         event = None
-        for item in self.eclipses.get_eclipses_for_year(2026, LATITUDE, LONGITUDE, TIMEZONE):
+        for item in self.eclipses.get_eclipses_for_year(
+            2026, LATITUDE, LONGITUDE, TIMEZONE
+        ):
             if item["date"] == "2026-02-17":
                 event = item
                 break
 
         self.assertIsNotNone(event)
         self.assertFalse(event["sutak"]["applicable"])
-        self.assertEqual(event["sutak"]["reason_key"], "eclipse_not_visible_at_location")
+        self.assertEqual(
+            event["sutak"]["reason_key"], "eclipse_not_visible_at_location"
+        )
         self.assertEqual(event["sutak"]["reason"], "Eclipse not visible at location")
 
     def test_calendar_period_windows_range_matches_post_910_surface(self):
@@ -245,11 +405,15 @@ class PanchangModuleSyncTest(unittest.TestCase):
             ],
         )
 
-    def test_today_payload_matches_php_post_94_shape_for_nishita_yatra_and_vrata_parana(self):
-        reference = json.loads((PHP_REFERENCE_DIR / "today.json").read_text(encoding="utf-8"))
-        current_at = datetime.datetime.fromisoformat(reference["today"]["input_now"]).astimezone(
-            datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    def test_today_payload_matches_php_post_94_shape_for_nishita_yatra_and_vrata_parana(
+        self,
+    ):
+        reference = json.loads(
+            (PHP_REFERENCE_DIR / "today.json").read_text(encoding="utf-8")
         )
+        current_at = datetime.datetime.fromisoformat(
+            reference["today"]["input_now"]
+        ).astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
 
         payload = self.generator.generate_today_panchang(
             LATITUDE,
@@ -291,7 +455,9 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertIn("at_sunrise", details["Yatra_Screening"])
         self.assertNotIn("blocked_directions", details["Yatra_Screening"])
         self.assertEqual(
-            php_details["Yatra_Screening"]["current_at_input_now"]["blocked_directions"],
+            php_details["Yatra_Screening"]["current_at_input_now"][
+                "blocked_directions"
+            ],
             details["Yatra_Screening"]["current_at_input_now"]["blocked_directions"],
         )
         self.assertEqual(

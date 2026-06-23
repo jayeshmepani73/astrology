@@ -1,17 +1,19 @@
 import datetime
-from typing import List, Dict, Any, Optional
+from typing import Any, Optional
 
 from astrology.constants import CHANDRABALA_HOUSES, NAVATARA_NAMES
-from .hora_calculator import HoraCalculator
+
 from .chogadiya_calculator import ChogadiyaCalculator
 from .daily_periods_calculator import DailyPeriodsCalculator
-from .inauspicious_periods_calculator import InauspiciousPeriodsCalculator
 from .gowri_panchangam_calculator import GowriPanchangamCalculator
+from .hora_calculator import HoraCalculator
+from .inauspicious_periods_calculator import InauspiciousPeriodsCalculator
 from .lagna_table_calculator import LagnaTableCalculator
 
 # ==============================================================================
 # LEGACY WRAPPERS FOR ASTROLOGY MODULE COMPATIBILITY
 # ==============================================================================
+
 
 def calculate_hora(
     sunrise_dt: datetime.datetime,
@@ -21,7 +23,9 @@ def calculate_hora(
     vara_idx: int,
 ) -> dict:
     calc = HoraCalculator()
-    return calc.calculate_hora(sunrise_dt, sunset_dt, next_sunrise_dt, current_dt, vara_idx)
+    return calc.calculate_hora(
+        sunrise_dt, sunset_dt, next_sunrise_dt, current_dt, vara_idx
+    )
 
 
 def calculate_chogadiya(
@@ -32,7 +36,9 @@ def calculate_chogadiya(
     vara_idx: int,
 ) -> dict:
     calc = ChogadiyaCalculator()
-    return calc.calculate_chogadiya(sunrise_dt, sunset_dt, next_sunrise_dt, current_dt, vara_idx)
+    return calc.calculate_chogadiya(
+        sunrise_dt, sunset_dt, next_sunrise_dt, current_dt, vara_idx
+    )
 
 
 def calculate_bad_times(

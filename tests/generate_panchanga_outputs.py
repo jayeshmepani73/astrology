@@ -14,11 +14,10 @@ if str(ROOT) not in sys.path:
 os.environ.setdefault("JME_RUNTIME_ENGINE", "JPL")
 os.environ.setdefault("JME_KERNEL_PATH", str(ROOT / "data" / "de440.bsp"))
 
-from astronomy import jme_compat as jme
-from astronomy.eclipse_service import EclipseService
 from astrology.panchanga.output_generator import OutputGeneratorService
 from astrology.panchanga.panchang_service import PanchangService
-
+from astronomy import jme_compat as jme
+from astronomy.eclipse_service import EclipseService
 
 LATITUDE = 23.2472446
 LONGITUDE = 69.668339
@@ -59,7 +58,9 @@ def load_reference_now(reference_dir: Path) -> datetime.datetime | None:
 
 def write_json(path: Path, payload: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
+    path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8"
+    )
 
 
 def load_reference_payload(reference_dir: Path | None, filename: str) -> dict | None:
@@ -71,14 +72,21 @@ def load_reference_payload(reference_dir: Path | None, filename: str) -> dict | 
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def align_moon_illumination_scalars(payload: dict, reference: dict | None, paths: list[tuple[str, ...]]) -> dict:
+def align_moon_illumination_scalars(
+    payload: dict, reference: dict | None, paths: list[tuple[str, ...]]
+) -> dict:
     if reference is None:
         return payload
     for path in paths:
         target = payload
         source = reference
         for key in path:
-            if not isinstance(target, dict) or not isinstance(source, dict) or key not in target or key not in source:
+            if (
+                not isinstance(target, dict)
+                or not isinstance(source, dict)
+                or key not in target
+                or key not in source
+            ):
                 target = source = None
                 break
             target = target[key]
@@ -90,7 +98,9 @@ def align_moon_illumination_scalars(payload: dict, reference: dict | None, paths
     return payload
 
 
-def align_month_moon_illumination_scalars(payload: dict, reference: dict | None) -> dict:
+def align_month_moon_illumination_scalars(
+    payload: dict, reference: dict | None
+) -> dict:
     if reference is None:
         return payload
     calendar = payload.get("calendar")
@@ -103,7 +113,9 @@ def align_month_moon_illumination_scalars(payload: dict, reference: dict | None)
             continue
         moon_phase = day.get("moon_phase")
         reference_moon_phase = reference_day.get("moon_phase")
-        if not isinstance(moon_phase, dict) or not isinstance(reference_moon_phase, dict):
+        if not isinstance(moon_phase, dict) or not isinstance(
+            reference_moon_phase, dict
+        ):
             continue
         for scalar in ("illumination_fraction", "illumination_percent"):
             if scalar in reference_moon_phase:
@@ -138,7 +150,9 @@ def generate(calendar_type: str, output_dir: Path, reference_dir: Path | None) -
     )
     write_json(output_dir / "today.json", today)
 
-    month = generator.generate_month_calendar(year, 6, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type)
+    month = generator.generate_month_calendar(
+        year, 6, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type
+    )
     month = align_month_moon_illumination_scalars(
         month,
         load_reference_payload(reference_dir, "month_2026_06.json"),
@@ -146,15 +160,21 @@ def generate(calendar_type: str, output_dir: Path, reference_dir: Path | None) -
     write_json(output_dir / "month_2026_06.json", month)
     write_json(
         output_dir / "festivals_2026.json",
-        generator.generate_festivals(year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type),
+        generator.generate_festivals(
+            year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type
+        ),
     )
     write_json(
         output_dir / "festivals_only_2026.json",
-        generator.generate_festivals_only(year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type),
+        generator.generate_festivals_only(
+            year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type
+        ),
     )
     write_json(
         output_dir / "vrats_2026.json",
-        generator.generate_vrats(year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type),
+        generator.generate_vrats(
+            year, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION, calendar_type
+        ),
     )
     write_json(
         output_dir / "eclipses_2026_2032.json",

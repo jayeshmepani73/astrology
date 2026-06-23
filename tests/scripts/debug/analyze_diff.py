@@ -1,12 +1,10 @@
-from pathlib import Path
 import json
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 import re
 
-DEDUPED_FILE = (
-    ROOT / "yogas_parashara_jaimini_nadi_deduped.json"
-)
+DEDUPED_FILE = ROOT / "yogas_parashara_jaimini_nadi_deduped.json"
 REMEDIATED_FILE = ROOT / "all_yogas_remediated.json"
 
 

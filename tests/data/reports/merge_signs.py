@@ -1,5 +1,5 @@
-from pathlib import Path
 import math
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 
@@ -17,9 +17,7 @@ def load_kb_data():
 
 # Load signs.py
 def load_existing_data():
-    with open(
-        ROOT / "astrology" / "knowledge" / "signs.py"
-    ) as f:
+    with open(ROOT / "astrology" / "knowledge" / "signs.py") as f:
         content = f.read()
         g_vars = {}
         exec(content, g_vars)
@@ -64,7 +62,5 @@ if __name__ == "__main__":
         output += f"    {i}: " + repr(merged_signs[i]) + ",\n"
     output += "}\n"
 
-    with open(
-        ROOT / "astrology" / "knowledge" / "signs.py", "w"
-    ) as f:
+    with open(ROOT / "astrology" / "knowledge" / "signs.py", "w") as f:
         f.write(output)

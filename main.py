@@ -2815,37 +2815,61 @@ def main():
 
     # 1:1 Panchanga Output Parity (Matching PHP panchang-core)
     print("\n[Phase 18] Generating PHP panchang-core compatible JSON files...")
-    from astrology.panchanga.panchang_service import PanchangService
     from astrology.panchanga.output_generator import OutputGeneratorService
+    from astrology.panchanga.panchang_service import PanchangService
     from astronomy.eclipse_service import EclipseService
-    
     from config import PANCHANGA_CALENDAR_TYPE
+
     CALENDAR_TYPE = PANCHANGA_CALENDAR_TYPE
-    
+
     ps = PanchangService(jme)
     es = EclipseService(jme)
     og = OutputGeneratorService(ps, es)
-    
+
     now = datetime.datetime.now()
     cur_year = now.year
     cur_month = now.month
-    
+
     # today.json
-    altitude = BIRTH.get('altitude', 0.0)
-    today_json = og.generate_today_panchang(BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
+    altitude = BIRTH.get("altitude", 0.0)
+    today_json = og.generate_today_panchang(
+        BIRTH["latitude"],
+        BIRTH["longitude"],
+        BIRTH["timezone"],
+        altitude,
+        CALENDAR_TYPE,
+    )
     og.save_output(today_json, "today.json")
-    
+
     # festivals.json
-    fest_json = og.generate_festivals(cur_year, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
+    fest_json = og.generate_festivals(
+        cur_year,
+        BIRTH["latitude"],
+        BIRTH["longitude"],
+        BIRTH["timezone"],
+        altitude,
+        CALENDAR_TYPE,
+    )
     og.save_output(fest_json, f"festivals_{cur_year}.json")
-    
+
     # eclipses.json
-    ecl_json = og.generate_eclipses(cur_year, cur_year + 6, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'])
+    ecl_json = og.generate_eclipses(
+        cur_year, cur_year + 6, BIRTH["latitude"], BIRTH["longitude"], BIRTH["timezone"]
+    )
     og.save_output(ecl_json, f"eclipses_{cur_year}_{cur_year + 6}.json")
-    
+
     # month.json
-    month_json = og.generate_month_calendar(cur_year, cur_month, BIRTH['latitude'], BIRTH['longitude'], BIRTH['timezone'], altitude, CALENDAR_TYPE)
+    month_json = og.generate_month_calendar(
+        cur_year,
+        cur_month,
+        BIRTH["latitude"],
+        BIRTH["longitude"],
+        BIRTH["timezone"],
+        altitude,
+        CALENDAR_TYPE,
+    )
     og.save_output(month_json, f"month_{cur_year}_{cur_month:02d}.json")
+
 
 if __name__ == "__main__":
     main()

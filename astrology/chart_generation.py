@@ -2,7 +2,10 @@ import json
 import tempfile
 from pathlib import Path
 
-from astrology.horoscope.bhava_chalit import bhava_chalit_cusps, get_house_planet_mapping
+from astrology.horoscope.bhava_chalit import (
+    bhava_chalit_cusps,
+    get_house_planet_mapping,
+)
 from astrology.horoscope.divisional import divisional
 from astrology.horoscope.points import (
     compute_all_upagrahas,
@@ -29,7 +32,10 @@ def _load_yoga_rules():
         yoga_list = yoga_data
     else:
         yoga_list = []
-    return {yoga.get("name", ""): yoga.get("rule", "No specific rule defined") for yoga in yoga_list}
+    return {
+        yoga.get("name", ""): yoga.get("rule", "No specific rule defined")
+        for yoga in yoga_list
+    }
 
 
 def _attach_yoga_rules(yogas, yoga_rules):
@@ -112,11 +118,15 @@ def generate_main_equivalent_charts(birth, divisions):
                 {
                     "key": f"D{division}",
                     "type": "divisional",
-                    "data": _read_json(out_dir / "Divisional_Charts" / f"D{division}.json"),
+                    "data": _read_json(
+                        out_dir / "Divisional_Charts" / f"D{division}.json"
+                    ),
                 }
             )
 
-        sun_yogas = verifier.verify_chart(planets, planets["Sun"], all_bodies=all_bodies_d1)
+        sun_yogas = verifier.verify_chart(
+            planets, planets["Sun"], all_bodies=all_bodies_d1
+        )
         _attach_yoga_rules(sun_yogas, yoga_rules)
         export_chart(
             1,
@@ -136,7 +146,9 @@ def generate_main_equivalent_charts(birth, divisions):
             }
         )
 
-        moon_yogas = verifier.verify_chart(planets, planets["Moon"], all_bodies=all_bodies_d1)
+        moon_yogas = verifier.verify_chart(
+            planets, planets["Moon"], all_bodies=all_bodies_d1
+        )
         _attach_yoga_rules(moon_yogas, yoga_rules)
         export_chart(
             1,
@@ -156,14 +168,20 @@ def generate_main_equivalent_charts(birth, divisions):
             }
         )
 
-        sandhis, midpoints = bhava_chalit_cusps(jd, birth["latitude"], birth["longitude"])
+        sandhis, midpoints = bhava_chalit_cusps(
+            jd, birth["latitude"], birth["longitude"]
+        )
         mapping = get_house_planet_mapping(planets, (sandhis, midpoints))
-        export_bhava_chart(sandhis, mapping, planets, midpoints=midpoints, out_dir=str(out_dir))
+        export_bhava_chart(
+            sandhis, mapping, planets, midpoints=midpoints, out_dir=str(out_dir)
+        )
         charts.append(
             {
                 "key": "Bhava_Chalit",
                 "type": "non_divisional",
-                "data": _read_json(out_dir / "Core_Horoscope" / "Bhava_Chalit_Chart.json"),
+                "data": _read_json(
+                    out_dir / "Core_Horoscope" / "Bhava_Chalit_Chart.json"
+                ),
             }
         )
 

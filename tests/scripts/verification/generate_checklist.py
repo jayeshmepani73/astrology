@@ -1,5 +1,5 @@
-from pathlib import Path
 import json
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 import os
@@ -8,9 +8,7 @@ import os
 def generate_checklist():
     input_file = ROOT / "tests" / "data" / "yogas_merged_comprehensive.json"
     # Use absolute artifact path or project path. Using project path for visibility.
-    output_file = (
-        ROOT / "tests" / "docs" / "verification_checklist.md"
-    )
+    output_file = ROOT / "tests" / "docs" / "verification_checklist.md"
 
     # Ensure dir exists
     os.makedirs(os.path.dirname(output_file), exist_ok=True)

@@ -19,7 +19,17 @@ START_TIME = (22, 3, 0)
 END_TIME = (23, 59, 0)
 OUTPUT_DIR = ROOT / "output" / "rectification" / "2002_09_16_22_03_to_23_59"
 
-PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+PLANETS = [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+]
 DIVISIONS = [9, 10, 20, 24, 60]
 KARAKA_MAP = {
     "AK": "Atmakaraka",
@@ -50,7 +60,18 @@ DISPLAY_COLUMNS = [
     "Changes",
     "Exact Trigger",
 ]
-PRIORITY_TERMS = ["D9", "D10", "D20", "D24", "D60", "DK", "Karakamsha", "UL", "A7", "AL"]
+PRIORITY_TERMS = [
+    "D9",
+    "D10",
+    "D20",
+    "D24",
+    "D60",
+    "DK",
+    "Karakamsha",
+    "UL",
+    "A7",
+    "AL",
+]
 
 
 def birth_for_dt(dt):
@@ -160,7 +181,9 @@ def row_from_change(trigger_time, previous_time, next_time, trigger_state, chang
         "Time": time_label(trigger_time),
         "Previous Time": time_label(previous_time),
         "Next Time": time_label(next_time),
-        "Changes": "\n".join(f"{c['field']}: {c['old']} -> {c['new']}" for c in changes),
+        "Changes": "\n".join(
+            f"{c['field']}: {c['old']} -> {c['new']}" for c in changes
+        ),
         "Exact Trigger": exact_trigger(changes),
         "_trigger_dt": trigger_time,
         "_previous_dt": previous_time,
@@ -170,7 +193,20 @@ def row_from_change(trigger_time, previous_time, next_time, trigger_state, chang
     }
     for division in DIVISIONS:
         row[f"D{division} Asc"] = trigger_state[f"D{division} Asc"]
-    for key in ["AK", "AmK", "BK", "MK", "PK", "GK", "DK", "Karakamsha", "Swamsha", "UL", "A7", "AL"]:
+    for key in [
+        "AK",
+        "AmK",
+        "BK",
+        "MK",
+        "PK",
+        "GK",
+        "DK",
+        "Karakamsha",
+        "Swamsha",
+        "UL",
+        "A7",
+        "AL",
+    ]:
         row[key] = trigger_state[key]
     for planet in PLANETS:
         row[f"D60 {planet}"] = trigger_state[f"D60 {planet}"]
@@ -192,7 +228,11 @@ def build_rows(sample_seconds):
             trigger_time = first_change_second(prev_sample, current, prev_state)
             trigger_state = state_at(trigger_time)
             changes = diff_state(prev_state, trigger_state)
-            rows.append(row_from_change(trigger_time, prev_sample, current, trigger_state, changes))
+            rows.append(
+                row_from_change(
+                    trigger_time, prev_sample, current, trigger_state, changes
+                )
+            )
             prev_sample = trigger_time
             prev_state = trigger_state
             current = trigger_time + step
@@ -235,7 +275,7 @@ def stable_zones(rows):
     end = datetime(*DATE, *END_TIME)
     points = [start] + [row["_trigger_dt"] for row in rows] + [end]
     zones = []
-    for left, right in zip(points, points[1:]):
+    for left, right in zip(points, points[1:], strict=True):
         if left < right:
             zones.append(
                 {
@@ -296,12 +336,16 @@ def write_markdown(path, datasets):
         lines.extend(["", f"## {label}", "", markdown_table(rows)])
         lines.extend(["", "### Stable Zones", ""])
         for zone in stable_zones(rows):
-            lines.append(f"- {zone['start']} to {zone['end']} ({zone['duration_seconds']}s)")
+            lines.append(
+                f"- {zone['start']} to {zone['end']} ({zone['duration_seconds']}s)"
+            )
         lines.extend(["", "### Sensitive Zones", ""])
         sensitive = sensitive_zones(rows)
         if sensitive:
             for zone in sensitive:
-                lines.append(f"- {zone['time']} ({zone['change_count']} changes): {zone['changes']}")
+                lines.append(
+                    f"- {zone['time']} ({zone['change_count']} changes): {zone['changes']}"
+                )
         else:
             lines.append("- None")
         lines.extend(["", "### Rectification Priority Zones", ""])
@@ -335,7 +379,9 @@ def main():
         }
         for label, rows in datasets.items()
     }
-    (OUTPUT_DIR / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (OUTPUT_DIR / "summary.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8"
+    )
     write_markdown(OUTPUT_DIR / "rectification_change_points.md", datasets)
 
     for label, rows in datasets.items():

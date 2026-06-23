@@ -109,7 +109,12 @@ def build_events():
     end = datetime(*DATE, *END_TIME)
     step = timedelta(seconds=5)
     events = [
-        {"time": start, "reason": "range_start", "changes": [], "state": state_at(start)}
+        {
+            "time": start,
+            "reason": "range_start",
+            "changes": [],
+            "state": state_at(start),
+        }
     ]
 
     prev_sample = start

@@ -1,5 +1,5 @@
-from pathlib import Path
 import pprint
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 import sys

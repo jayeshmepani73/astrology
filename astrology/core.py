@@ -5,6 +5,7 @@ from typing import Any
 
 SECONDS_PER_HOUR = 3600.0
 
+
 def to_dms(deg):
     """Converts decimal degrees to (Degrees, Minutes, Seconds) tuple."""
     d = int(deg)
@@ -109,6 +110,7 @@ def add_period(start_dt, y, m, d_float):
 
 # ===== NEW MATH HELPERS (Ported from panchang-core) =====
 
+
 def signed_diff(angle: float, target: float) -> float:
     """Calculates signed angular difference within (-180, 180]."""
     diff = normalize(angle - target)
@@ -125,7 +127,9 @@ def minimal_angular_separation(a: float, b: float) -> float:
 
 def to_decimal_hours(dt: datetime.datetime) -> float:
     """Converts datetime to decimal hours (0-24)."""
-    return dt.hour + dt.minute / 60.0 + (dt.second + dt.microsecond / 1_000_000) / 3600.0
+    return (
+        dt.hour + dt.minute / 60.0 + (dt.second + dt.microsecond / 1_000_000) / 3600.0
+    )
 
 
 def to_decimal_hours_from_base(dt: datetime.datetime, base: datetime.datetime) -> float:
@@ -137,18 +141,18 @@ def to_decimal_hours_from_base(dt: datetime.datetime, base: datetime.datetime) -
 def format_time(dt: datetime.datetime, notation: str = "12h") -> str:
     """Formats time according to 12h or 24h notation."""
     if notation == "24h":
-        return dt.strftime('%H:%M:%S')
-    return dt.strftime('%I:%M:%S %p')
+        return dt.strftime("%H:%M:%S")
+    return dt.strftime("%I:%M:%S %p")
 
 
 def format_date_time(dt: datetime.datetime, fmt: str = "indian_12h") -> str:
     """Formats date and time according to Indian or ISO standards."""
     if fmt == "indian_24h":
-        return dt.strftime('%d/%m/%Y %H:%M:%S')
+        return dt.strftime("%d/%m/%Y %H:%M:%S")
     if fmt == "iso8601":
         return dt.isoformat()
     # Default indian_12h
-    return dt.strftime('%d/%m/%Y %I:%M:%S %p')
+    return dt.strftime("%d/%m/%Y %I:%M:%S %p")
 
 
 def format_angle(angle: float, unit: str = "degree") -> Any:

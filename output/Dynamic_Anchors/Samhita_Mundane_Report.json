@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-06-22 17:08:48.776438",
+  "timestamp": "2026-06-23 17:16:50.504184",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -29,7 +29,7 @@
     {
       "planet": "Moon",
       "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 12,
+      "nakshatra_idx": 13,
       "hierarchical_affected_regions": {
         "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
         "national_regions": "Russia (North), Northern China, Mongolia",
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "West (Pa\u015bchima)",
-      "nakshatra_idx": 7,
+      "kurma_direction": "North-West (V\u0101yavya)",
+      "nakshatra_idx": 8,
       "hierarchical_affected_regions": {
-        "global_regions": "Western Hemisphere, North America, Western Europe",
-        "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
-        "local_regions": "Gujarat (West), Rajasthan (West), Punjab (West)"
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -237,7 +237,7 @@
       "victor": "Jupiter",
       "victory_reason": "Higher Northern Latitude",
       "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 4.093
+      "separation_deg": 3.7961
     }
   ],
   "eclipse_potential_analysis": {

@@ -4,7 +4,6 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-
 VOLATILE_PATHS = {
     "meta.generated_at",
     "today.input_now",
@@ -23,7 +22,9 @@ def is_volatile(path: str) -> bool:
     return path in VOLATILE_PATHS
 
 
-def compare(expected: Any, actual: Any, path: str, diffs: list[tuple[str, str, Any, Any]]) -> None:
+def compare(
+    expected: Any, actual: Any, path: str, diffs: list[tuple[str, str, Any, Any]]
+) -> None:
     if is_volatile(path):
         return
 
@@ -59,7 +60,11 @@ def compare(expected: Any, actual: Any, path: str, diffs: list[tuple[str, str, A
 
 
 def compact(value: Any, limit: int = 180) -> str:
-    text = json.dumps(value, ensure_ascii=False, sort_keys=True) if isinstance(value, (dict, list)) else repr(value)
+    text = (
+        json.dumps(value, ensure_ascii=False, sort_keys=True)
+        if isinstance(value, (dict, list))
+        else repr(value)
+    )
     return text if len(text) <= limit else text[: limit - 3] + "..."
 
 

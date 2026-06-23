@@ -1,98 +1,333 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Vedic Astrology Chart UI</title>
+    <title>Vedic Cosmos Chart Hub</title>
+    <!-- Modern Premium Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/static/styles.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <div>
-        <h1>Vedic Astrology Charts</h1>
-        <p id="birthMeta">Loading chart data...</p>
-      </div>
-      <div class="status" id="status">Loading</div>
-    </header>
+</head>
 
-    <main class="layout">
-      <aside class="sidebar">
-        <section class="panel">
-          <label for="chartSelect">Chart</label>
-          <select id="chartSelect"></select>
-          <div class="segmented" role="group" aria-label="Chart type filter">
-            <button class="active" data-filter="all">All</button>
-            <button data-filter="divisional">Divisional</button>
-            <button data-filter="non_divisional">Other</button>
-          </div>
-        </section>
-
-        <section class="panel">
-          <div class="panel-title">Birth Time Switcher</div>
-          <div class="offset-readout">
-            <span>Offset</span>
-            <strong id="offsetLabel">0m</strong>
-          </div>
-          <div class="time-readout">
-            <span>Adjusted time</span>
-            <strong id="adjustedTimeLabel">7:37 AM</strong>
-          </div>
-          <div class="step-grid">
-            <button data-step="-60">-1h</button>
-            <button data-step="-15">-15m</button>
-            <button data-step="-5">-5m</button>
-            <button data-step="-1">-1m</button>
-            <button data-step="1">+1m</button>
-            <button data-step="5">+5m</button>
-            <button data-step="15">+15m</button>
-            <button data-step="60">+1h</button>
-          </div>
-          <div class="step-grid two">
-            <button data-step="-180">-3h</button>
-            <button data-step="180">+3h</button>
-          </div>
-          <button class="wide" id="resetTime">Reset Time</button>
-        </section>
-
-        <section class="panel">
-          <label for="bodySearch">Search Body</label>
-          <input id="bodySearch" type="search" placeholder="Sun, Moon, Asc, Rahu...">
-          <div class="summary" id="chartSummary"></div>
-        </section>
-      </aside>
-
-      <section class="content">
-        <div class="chart-header">
-          <div>
-            <h2 id="chartTitle">Chart</h2>
-            <p id="chartSubTitle"></p>
-          </div>
-          <div class="chart-count" id="chartCount"></div>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="topbar" id="appHeader">
+        <div class="brand">
+            <div class="logo-orb"></div>
+            <div>
+                <h1>Vedic Cosmos</h1>
+                <p class="subtitle">High-Precision Astro-Math Engine & Chart Viewer</p>
+            </div>
         </div>
 
-        <div class="chart-grid" id="chartGrid" aria-label="Twelve house chart"></div>
+        <div class="header-center">
+            <div class="profile-badge">
+                <span class="profile-icon">✨</span>
+                <span id="currentProfileName">Loading Profile...</span>
+            </div>
+            <div class="sync-status" id="syncStatusBadge">Synced with config.py</div>
+        </div>
 
-        <section class="table-wrap">
-          <div class="table-title">Planetary Positions</div>
-          <table>
-            <thead>
-              <tr>
-                <th>Body</th>
-                <th>House</th>
-                <th>Rashi</th>
-                <th>Longitude</th>
-                <th>Degree</th>
-                <th>Nakshatra</th>
-                <th>Pada</th>
-                <th>Lord</th>
-              </tr>
-            </thead>
-            <tbody id="positionsTable"></tbody>
-          </table>
+        <div class="header-right">
+            <div class="status" id="status">Connecting</div>
+        </div>
+    </header>
+
+    <!-- Main Layout Container -->
+    <main class="layout">
+        <!-- Sidebar Control Panel -->
+        <aside class="sidebar">
+
+            <!-- Tab: Natal Profile Editor -->
+            <section class="panel" id="natalProfilePanel">
+                <div class="panel-header">
+                    <h3>Natal Profile Settings</h3>
+                    <span class="panel-icon">👤</span>
+                </div>
+
+                <form id="configForm" class="config-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="inputName">Full Name</label>
+                        <input type="text" id="inputName" required placeholder="E.g. Jayesh Mepani">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="inputDate">Birth Date</label>
+                            <input type="date" id="inputDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="inputTime">Birth Time</label>
+                            <input type="time" id="inputTime" step="1" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="inputLatitude">Latitude (°N)</label>
+                            <input type="number" id="inputLatitude" step="0.000001" required min="-90" max="90"
+                                placeholder="E.g. 23.250000">
+                        </div>
+                        <div class="form-group">
+                            <label for="inputLongitude">Longitude (°E)</label>
+                            <input type="number" id="inputLongitude" step="0.000001" required min="-180" max="180"
+                                placeholder="E.g. 69.666667">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="inputAltitude">Altitude (m)</label>
+                            <input type="number" id="inputAltitude" step="0.1" required placeholder="E.g. 110">
+                        </div>
+                        <div class="form-group">
+                            <label for="inputPlace">Place Name</label>
+                            <input type="text" id="inputPlace" required placeholder="E.g. Bhuj, Gujarat">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inputTimezone">Timezone (IANA)</label>
+                        <input type="text" id="inputTimezone" list="timezoneList" required
+                            placeholder="E.g. Asia/Kolkata">
+                        <datalist id="timezoneList">
+                            <option value="Asia/Kolkata">
+                            <option value="UTC">
+                            <option value="Europe/London">
+                            <option value="America/New_York">
+                            <option value="America/Los_Angeles">
+                            <option value="Asia/Dubai">
+                            <option value="Asia/Singapore">
+                            <option value="Australia/Sydney">
+                        </datalist>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="inputAyanamsa">Ayanamsa System</label>
+                            <select id="inputAyanamsa">
+                                <button>
+                                    <selectedcontent></selectedcontent>
+                                    <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </button>
+                                <option value="TRUE_LAHIRI">True Lahiri (Chitrapaksha)</option>
+                                <option value="LAHIRI">Lahiri (Traditional)</option>
+                                <option value="KP">Krishnamurti (KP)</option>
+                                <option value="RAMAN">Raman</option>
+                                <option value="FAGAN">Fagan-Bradley</option>
+                                <option value="TRUE_REVATI">True Revati</option>
+                                <option value="SURYASIDDHANTA">Surya Siddhanta</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inputCalendarType">Calendar Type</label>
+                            <select id="inputCalendarType">
+                                <button>
+                                    <selectedcontent></selectedcontent>
+                                    <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </button>
+                                <option value="Amanta">Amanta (S. India/Gujarat)</option>
+                                <option value="Purnimanta">Purnimanta (N. India)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" id="btnRecalculate">Recalculate</button>
+                        <button type="button" class="btn btn-secondary" id="btnSaveConfig"
+                            title="Save these settings permanently to config.py">Save to config.py</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Tab: Birth Time Fine Tuner -->
+            <section class="panel" id="timeFineTunerPanel">
+                <div class="panel-header">
+                    <h3>Time Fine Tuner</h3>
+                    <span class="panel-icon">⏲️</span>
+                </div>
+
+                <div class="offset-readout">
+                    <span>Current Offset</span>
+                    <strong id="offsetLabel">0m</strong>
+                </div>
+                <div class="time-readout">
+                    <span>Adjusted Birth Time</span>
+                    <strong id="adjustedTimeLabel">--:--:--</strong>
+                </div>
+
+                <div class="step-grid">
+                    <button class="step-btn" data-step="-60">-1h</button>
+                    <button class="step-btn" data-step="-15">-15m</button>
+                    <button class="step-btn" data-step="-5">-5m</button>
+                    <button class="step-btn" data-step="-1">-1m</button>
+                    <button class="step-btn" data-step="1">+1m</button>
+                    <button class="step-btn" data-step="5">+5m</button>
+                    <button class="step-btn" data-step="15">+15m</button>
+                    <button class="step-btn" data-step="60">+1h</button>
+                </div>
+
+                <div class="step-grid two">
+                    <button class="step-btn" data-step="-180">-3h</button>
+                    <button class="step-btn" data-step="180">+3h</button>
+                </div>
+                <button class="wide-btn reset-btn" id="resetTime">Reset to Base Birth</button>
+            </section>
+
+            <!-- Tab: Filter & Quick Info -->
+            <section class="panel" id="filterPanel">
+                <div class="panel-header">
+                    <h3>Inspect & Filter</h3>
+                    <span class="panel-icon">🔍</span>
+                </div>
+                <label for="bodySearch">Search Planet / Special point</label>
+                <div class="search-container">
+                    <input id="bodySearch" type="search" placeholder="E.g. Sun, Moon, Asc, AL, GL...">
+                    <span class="search-icon">🔎</span>
+                </div>
+                <div class="summary" id="chartSummary"></div>
+            </section>
+        </aside>
+
+        <!-- Main Visualizer Content Area -->
+        <section class="content">
+            <!-- Visualizer Toolbar -->
+            <div class="content-toolbar">
+                <div class="selector-wrap">
+                    <label for="chartSelect" class="sr-only">Select Chart</label>
+                    <select id="chartSelect" class="fancy-select">
+                        <button>
+                            <selectedcontent></selectedcontent>
+                            <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true" focusable="false">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                    </select>
+
+                    <div class="segmented-control" role="group" aria-label="Chart filter">
+                        <button class="active" data-filter="all">All</button>
+                        <button data-filter="divisional">Divisional</button>
+                        <button data-filter="non_divisional">Special</button>
+                    </div>
+                </div>
+
+                <!-- View Style Selector Tabs -->
+                <div class="view-tabs" role="tablist" aria-label="Chart visualization format">
+                    <button class="tab-btn active" data-tab="north-indian" role="tab" aria-selected="true"
+                        id="tabNorthIndian">North Indian</button>
+                    <button class="tab-btn" data-tab="cards-grid" role="tab" aria-selected="false"
+                        id="tabCardsGrid">House Grid</button>
+                    <button class="tab-btn" data-tab="positions-table" role="tab" aria-selected="false"
+                        id="tabPositionsTable">Planetary Table</button>
+                    <button class="tab-btn" data-tab="yogas-list" role="tab" aria-selected="false"
+                        id="tabYogasList">Yogas</button>
+                </div>
+            </div>
+
+            <!-- Chart Identity Banner -->
+            <div class="chart-header">
+                <div>
+                    <h2 id="chartTitle">Loading Chart...</h2>
+                    <p id="chartSubTitle"></p>
+                </div>
+                <div class="chart-count-badge" id="chartCount">0 charts available</div>
+            </div>
+
+            <!-- Main Chart Display Viewport -->
+            <div class="viewport-box">
+
+                <!-- Tab Panel: North Indian SVG Chart -->
+                <div class="tab-panel active" id="panelNorthIndian" role="tabpanel">
+                    <div class="svg-container">
+                        <div id="northIndianChartContainer" class="chart-svg-wrap"></div>
+                    </div>
+                </div>
+
+                <!-- Tab Panel: House Cards Grid -->
+                <div class="tab-panel" id="panelCardsGrid" role="tabpanel">
+                    <div class="chart-grid" id="chartGrid" aria-label="Twelve house grid representation"></div>
+                </div>
+
+                <!-- Tab Panel: Planetary Positions Table -->
+                <div class="tab-panel" id="panelPositionsTable" role="tabpanel">
+                    <section class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Planet / Point</th>
+                                    <th>House</th>
+                                    <th>Zodiac Rashi</th>
+                                    <th>Absolute Longitude</th>
+                                    <th>Longitude in Sign</th>
+                                    <th>Nakshatra</th>
+                                    <th>Pada</th>
+                                    <th>Nakshatra Lord</th>
+                                </tr>
+                            </thead>
+                            <tbody id="positionsTable">
+                                <!-- JS populated rows -->
+                            </tbody>
+                        </table>
+                    </section>
+                </div>
+
+                <!-- Tab Panel: Vedic Yogas List -->
+                <div class="tab-panel" id="panelYogasList" role="tabpanel">
+                    <div class="yogas-container">
+                        <div class="yogas-filters">
+                            <input type="search" id="yogaSearch" placeholder="Search Yogas by name, rule or system...">
+                            <select id="yogaSystemFilter" appearance="base-select">
+                                <button type="button">
+                                    <selectedcontent></selectedcontent>
+                                    <svg class="select-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                        <polyline points="6 9 12 15 18 9" />
+                                    </svg>
+                                </button>
+                                <option value="all">All Systems</option>
+                                <option value="Parashari">Parashari</option>
+                                <option value="Jaimini">Jaimini</option>
+                                <option value="Nadi">Nadi / Bhrigu</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="yogas-grid" id="yogasGrid">
+                            <!-- JS populated yoga cards -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Live Birth Info Text -->
+            <div class="birth-meta-footer">
+                <span class="meta-icon">🗺️</span>
+                <span id="birthMeta">Initializing astronomical coordinates...</span>
+            </div>
+
         </section>
-      </section>
     </main>
 
+    <!-- Tooltip element for interactive SVG charts -->
+    <div id="chartTooltip" class="chart-tooltip" style="opacity: 0;"></div>
+
     <script src="/static/app.js"></script>
-  </body>
+</body>
+
 </html>

@@ -63,7 +63,10 @@ def write_division_csv(division):
         writer.writerow(["House", *labels])
         for house_num in range(1, 13):
             writer.writerow(
-                [f"House {house_num}", *[cells.get(house_num, "") for cells in per_time]]
+                [
+                    f"House {house_num}",
+                    *[cells.get(house_num, "") for cells in per_time],
+                ]
             )
     return out_path, len(files)
 

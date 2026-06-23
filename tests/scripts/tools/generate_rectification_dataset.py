@@ -18,7 +18,17 @@ START_TIME = (7, 52, 0)
 END_TIME = (8, 15, 0)
 OUTPUT_DIR = ROOT / "output" / "rectification" / "07_52_to_08_15"
 
-PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+PLANETS = [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+]
 DIVISIONS = [9, 10, 24, 30, 60]
 KARAKA_MAP = {
     "AK": "Atmakaraka",
@@ -205,9 +215,15 @@ def stable_zones(rows):
     end = datetime(BIRTH["year"], BIRTH["month"], BIRTH["day"], *END_TIME)
     points = [start] + [row["_trigger_dt"] for row in rows] + [end]
     zones = []
-    for a, b in zip(points, points[1:]):
+    for a, b in zip(points, points[1:], strict=True):
         if a < b:
-            zones.append({"start": minute_label(a), "end": minute_label(b), "duration_seconds": int((b - a).total_seconds())})
+            zones.append(
+                {
+                    "start": minute_label(a),
+                    "end": minute_label(b),
+                    "duration_seconds": int((b - a).total_seconds()),
+                }
+            )
     return zones
 
 
@@ -283,7 +299,10 @@ def markdown_table(rows):
         "Changes",
         "Exact Trigger",
     ]
-    lines = ["| " + " | ".join(columns) + " |", "| " + " | ".join(["---"] * len(columns)) + " |"]
+    lines = [
+        "| " + " | ".join(columns) + " |",
+        "| " + " | ".join(["---"] * len(columns)) + " |",
+    ]
     for row in rows:
         values = []
         for column in columns:
@@ -305,12 +324,16 @@ def write_markdown(path, datasets):
         lines.extend(["", f"## {label}", "", markdown_table(public_rows(rows))])
         lines.extend(["", "### Stable Zones", ""])
         for zone in stable_zones(rows):
-            lines.append(f"- {zone['start']} to {zone['end']} ({zone['duration_seconds']}s)")
+            lines.append(
+                f"- {zone['start']} to {zone['end']} ({zone['duration_seconds']}s)"
+            )
         lines.extend(["", "### Sensitive Zones", ""])
         sensitive = sensitive_zones(rows)
         if sensitive:
             for zone in sensitive:
-                lines.append(f"- {zone['time']} ({zone['change_count']} changes): {zone['changes']}")
+                lines.append(
+                    f"- {zone['time']} ({zone['change_count']} changes): {zone['changes']}"
+                )
         else:
             lines.append("- None")
         lines.extend(["", "### Rectification Priority Zones", ""])
@@ -350,7 +373,9 @@ def main():
         }
         for label, rows in datasets.items()
     }
-    (OUTPUT_DIR / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (OUTPUT_DIR / "summary.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8"
+    )
     write_markdown(OUTPUT_DIR / "rectification_dataset.md", datasets)
 
     for label, rows in datasets.items():
