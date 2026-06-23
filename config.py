@@ -37,8 +37,10 @@ AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 # Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".
 PANCHANGA_CALENDAR_TYPE = "Amanta"
 
-print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")
-print(f"AYANAMSA: {AYANAMSA}")
+import logging
+
+logging.getLogger("config").debug("AYANAMSA_DEG: %s", AYANAMSA_DEG)
+logging.getLogger("config").debug("AYANAMSA: %s", AYANAMSA)
 
 DIVISIONS = [
     1,

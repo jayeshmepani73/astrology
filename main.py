@@ -1,10 +1,26 @@
 import datetime
 import json
+import logging
 import os
 import sys
 from pathlib import Path
 
-# Add debug config path
+# -----------------------------------------------------------------------------
+# Logging Setup - MUST be first thing so all imports respect it
+# -----------------------------------------------------------------------------
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s: %(message)s",
+    handlers=[logging.StreamHandler(sys.stdout)],
+)
+logger = logging.getLogger("main")
+logger.setLevel(logging.INFO)  # Change to DEBUG for verbose dev runs
+
+# Suppress noisy per-file export logs unless DEBUG is explicitly wanted for exporter
+logging.getLogger("exporters.json_exporter").setLevel(logging.WARNING)
+logging.getLogger("astrology.panchanga.output_generator").setLevel(logging.WARNING)
+
+# Add debug config path (after logging is configured)
 sys.path.append(
     os.path.abspath(os.path.join(os.path.dirname(__file__), "tests/scripts/debug"))
 )
@@ -135,7 +151,7 @@ from astronomy.ephemeris import (
 )
 from astronomy.retro_combust import compute_retrograde_and_combust
 from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
-from config import BIRTH, DIVISIONS
+from config import AYANAMSA, BIRTH, DIVISIONS
 from exporters.json_exporter import (
     export_argala,
     export_bhava_chart,
@@ -162,8 +178,11 @@ def main():
     print("    12 TEMPORAL PARADIGMS OCCULT ENGINE - FULL INTEGRATION RUN")
     print("======================================================================\n")
 
+    logger.info("Using configured AYANAMSA: %s", AYANAMSA)
+    # (Tip: set logger.setLevel(logging.DEBUG) above for full sub-step details)
+
     # 0. Core Calculations
-    print("[1/10] Core Ephemeris Calculations...")
+    logger.info("[1/14] Core Ephemeris Calculations...")
     planets = get_planets(BIRTH)
     for p, lon in planets.items():
         print(f"  {p}: {lon:.4f}")
@@ -215,7 +234,7 @@ def main():
     # 1. Yogas
     # -------------------------------------------------------------------------
     # Load Verifier Early
-    print("[2/10] Yoga Verification (All Charts)...")
+    logger.info("[2/14] Yoga Verification (All Charts)...")
     yoga_db_path = os.path.abspath("tests/data/yogas_merged_comprehensive.json")
     import json
 
@@ -239,7 +258,7 @@ def main():
     # -------------------------------------------------------------------------
     # 2. Charts (Divisional & Recast)
     # -------------------------------------------------------------------------
-    print(f"[3/10] Generating Divisional Charts ({len(DIVISIONS)})...")
+    logger.info("[3/14] Generating Divisional Charts (%d)...", len(DIVISIONS))
     from astrology.horoscope.divisional import divisional
 
     birth_dt = get_birth_datetime(BIRTH)  # Moved up for use in new blocks
@@ -333,14 +352,14 @@ def main():
     )
 
     # -------------------------------------------------------------------------
-    print("[4/10] Calculating Panchanga...")
+    logger.info("[4/14] Calculating Panchanga...")
     panchanga_data = get_panchanga(planets["Sun"], planets["Moon"], BIRTH)
     # export_generic_data("Panchanga", panchanga_data) # Merged into Horoscope_Details
 
     # -------------------------------------------------------------------------
     # 4. Dashas (Vimsottari, Chara, Yogini)
     # -------------------------------------------------------------------------
-    print("[5/10] Calculating Dashas...")
+    logger.info("[5/14] Calculating Dashas...")
 
     # Vimsottari
     v_seq = generate_vimsottari_sequence(
@@ -377,7 +396,7 @@ def main():
     export_dasha_timeline(mandooka_seq, filename="Jaimini_Mandooka_Dasha")
 
     # NEW: BPHS Conditional and Special Dashas
-    print("  Calculating Special BPHS Dashas...")
+    logger.debug("  Calculating Special BPHS Dashas...")
 
     # Shishu Dasha
     shishu_seq = calculate_shishu_dasha({"planets": planets, "date": birth_dt})
@@ -446,7 +465,7 @@ def main():
     export_generic_data("Dashas/BPHS_Trikona_Dasha", trikona_bphs_seq)
 
     # NEW: Jaimini Special Dashas
-    print("  Calculating Special Jaimini Dashas...")
+    logger.debug("  Calculating Special Jaimini Dashas...")
 
     # Chara Paryaya
     chara_paryaya = calculate_jaimini_chara_paryaya(asc, planets)
@@ -472,7 +491,7 @@ def main():
 
     # Ashtakavarga Dasha
     # Need BAVs
-    print("  Calculating Ashtakavarga Dasha...")
+    logger.debug("  Calculating Ashtakavarga Dasha...")
     all_bavs = {p: calculate_bav(p, planets, asc) for p in SHADBALA_GRAHAS}
     ashtakavarga_dasha = calculate_ashtakavarga_dasha(
         {"planets": planets, "ascendant": asc, "date": birth_dt}, all_bavs
@@ -482,7 +501,7 @@ def main():
     # -------------------------------------------------------------------------
     # 5. KP System (Full) - Uses KP Ayanamsa
     # -------------------------------------------------------------------------
-    print("[6/10] Calculating KP System (Significators)...")
+    logger.info("[6/14] Calculating KP System (Significators)...")
     from astrology.constants import JME_PLANET_IDS
     from astrology.core import normalize
     from astronomy import jme_compat as jme
@@ -520,10 +539,11 @@ def main():
     kp_cusps_trop = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b"P")[0]
     kp_ayan = float(jme.get_ayanamsa_ut(jd))
 
-    print(
-        f"  > KP New Ayanamsa (Balachandran 2003 Formula): {to_dms(kp_ayan)} ({kp_ayan})"
+    logger.info(
+        "  KP New Ayanamsa used for this section (Balachandran 2003): %s (%.6f)",
+        to_dms(kp_ayan),
+        kp_ayan,
     )
-    print("    (Global Standard for KP New)")
 
     kp_cusps = [normalize(c - kp_ayan) for c in kp_cusps_trop]
     kp_asc = kp_cusps[0]  # Cusp 1
@@ -594,12 +614,10 @@ def main():
     export_generic_data("KP/KP_Cusps_Detailed", kp_cusps_detailed)
 
     # Restore configured default sidereal mode (typically Lahiri).
+    # This switch was temporary for high-precision KP New (Balachandran) calculations only.
     from astrology.constants import SIDM_MAP
-    from config import AYANAMSA
 
     jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
-
-    export_generic_data("KP/KP_Cusps_Detailed", kp_cusps_detailed)
 
     # Bhava Chalit Export (Sripati)
     # Calculate Sripati for Bhava Chalit Chart (Standard Vedic)
@@ -611,7 +629,7 @@ def main():
     # -------------------------------------------------------------------------
     # 6. Ashtakavarga
     # -------------------------------------------------------------------------
-    print("[7/10] Calculating Ashtakavarga...")
+    logger.info("[7/14] Calculating Ashtakavarga...")
     sav, all_bavs = calculate_sav(planets, asc)
 
     # NEW: Calculate Shodhya Pinda for all 7 planets
@@ -625,7 +643,7 @@ def main():
         shodhya_pindas[p] = sp_data["shodhya_pinda"]
 
     # Prastara Ashtakavarga
-    print("  > Generating Prastara Ashtakavarga Matrices (8x12 precise binds)...")
+    logger.debug("  Generating Prastara Ashtakavarga Matrices...")
     from astrology.ashtakavarga.engine import calculate_prastara_ashtakavarga
 
     prasthara_tables = {}
@@ -650,7 +668,7 @@ def main():
     # -------------------------------------------------------------------------
     # 7. Tajika / Varshaphal (Basic Elements)
     # -------------------------------------------------------------------------
-    print("[8/10] Calculating Tajika Elements...")
+    logger.info("[8/14] Calculating Tajika Elements...")
     pancha_bala = calculate_panchavargiya_bala(planets, asc)
 
     # Calculate Muntha for the current year relative to birth
@@ -687,7 +705,7 @@ def main():
 
     # Year Lord (Varsheswara) for Current Year
     current_year = datetime.datetime.now().year
-    print(f"[8b/10] Calculating Varshphal Year Lord for {current_year}...")
+    logger.info("  [sub] Calculating Varshphal Year Lord for %s...", current_year)
 
     # 1. Calculate Varsha Pravesh
     # Ensure BIRTH has planets (calculated earlier)
@@ -776,7 +794,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Shadbala & Friendships & Extended Tables
     # -------------------------------------------------------------------------
-    print("[8a/10] Calculating Shadbala & Shodashvarga...")
+    logger.info("[9/14] Calculating Shadbala & Shodashvarga...")
     from astrology.strengths.shadbala import ShadbalaCalculator
 
     # Initialize Calculator
@@ -844,7 +862,7 @@ def main():
     # -------------------------------------------------------------------------
     # 8. Lal Kitab
     # -------------------------------------------------------------------------
-    print("[9/10] Calculating Lal Kitab...")
+    logger.info("[10/14] Calculating Lal Kitab...")
     lk_chart = calculate_lk_chart(planets, int(asc / 30))
     lk_blind = check_blind_horoscope(lk_chart)
     lk_dharmi = check_dharmi_teva(lk_chart)
@@ -865,7 +883,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Enhanced Strength & Avasthas
     # -------------------------------------------------------------------------
-    print("  Calculating Enhanced Strengths (Vimshopaka, Ishta/Kashta)...")
+    logger.debug("  Calculating Enhanced Strengths (Vimshopaka, Ishta/Kashta)...")
 
     # 1. Vimshopaka Bala
     from astrology.strengths.shadbala import (
@@ -889,7 +907,7 @@ def main():
     export_generic_data("Shadbala_Avasthas/Ishta_Kashta_Phala", ishta_kashta)
 
     # 3. Lajjitadi & Deeptadi Avasthas
-    print("  Calculating Enhanced Avasthas (Lajjitadi, Deeptadi, Sayanaadi)...")
+    logger.debug("  Calculating Enhanced Avasthas (Lajjitadi, Deeptadi, Sayanaadi)...")
     from astrology.strengths.avasthas import (
         get_deeptadi_avastha,
         get_lajjitadi_avasthas,
@@ -919,7 +937,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Conditional Dashas
     # -------------------------------------------------------------------------
-    print("  Calculating Conditional Dashas...")
+    logger.debug("  Calculating Conditional Dashas...")
     from astrology.dasha.engine import (
         calculate_ashtottari_dasha,
         calculate_chaturashiti_dasha,
@@ -956,7 +974,7 @@ def main():
     export_dasha_timeline(sthira_seq, filename="Jaimini_Sthira_Dasha")
 
     # NEW: Mudda Dasha (Tajika)
-    print("  Calculating Mudda Dasha for Current Year...")
+    logger.debug("  Calculating Mudda Dasha for Current Year...")
     from astrology.dasha import calculate_mudda_dasha
 
     # Need Moon Longitude in Varsha Chart
@@ -965,7 +983,7 @@ def main():
     export_dasha_timeline(mudda_seq, filename="Tajika_Mudda_Dasha")
 
     # NEW: Patyayini Dasha (Tajika)
-    print("  Calculating Patyayini Dasha...")
+    logger.debug("  Calculating Patyayini Dasha...")
     from astrology.tajika.patyayini import calculate_patyayini_dasha
 
     # Patyayini uses Varsha Chart planets
@@ -977,7 +995,7 @@ def main():
     # -------------------------------------------------------------------------
     # PARADIGM 3: Dynamic Query Anchor (Prashna / KP Horary)
     # -------------------------------------------------------------------------
-    print("  [Paradigm 3] Computing KP Horary (Dynamic Query Seed)...")
+    logger.info("  [sub] Computing KP Horary (Dynamic Query Seed)...")
     from astrology.kp.engine import calculate_kp_horary_chart
 
     try:
@@ -985,8 +1003,10 @@ def main():
         # To avoid mocks, we calculate the query seed from the transiting Moon precisely at query time
         c_moon_now = get_full_orbital_data(current_mundane)[0]["Moon"]
         dynamic_kp_seed = (int(c_moon_now * 1000000) % 249) + 1
-        print(
-            f"  > Deriving Horary Seed from Current Transit Moon ({c_moon_now:.4f}°): {dynamic_kp_seed}"
+        logger.debug(
+            "Deriving Horary Seed from Current Transit Moon (%.4f°): %s",
+            c_moon_now,
+            dynamic_kp_seed,
         )
         horary_chart = calculate_kp_horary_chart(
             dynamic_kp_seed,
@@ -1001,7 +1021,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Varga Deities
     # -------------------------------------------------------------------------
-    print("  Calculating Varga Deities (Shodashavarga)...")
+    logger.debug("  Calculating Varga Deities (Shodashavarga)...")
     from astrology.horoscope.varga_deities import calculate_all_varga_deities
 
     varga_deities = calculate_all_varga_deities(planets, asc)
@@ -1010,7 +1030,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Longevity (Ayurdaya) - ENHANCED
     # -------------------------------------------------------------------------
-    print("  Calculating Longevity (Pindayu, Amsayu, Nisargayu, Jaimini)...")
+    logger.debug("  Calculating Longevity (Pindayu, Amsayu, Nisargayu, Jaimini)...")
     from astrology.jaimini.longevity import (
         calculate_brahma,
         calculate_maheshwara,
@@ -1046,7 +1066,7 @@ def main():
     }
 
     # NEW: Ayur Dasha (Pindayu/Amshayu)
-    print("  Calculating Ayur Dashas...")
+    logger.debug("  Calculating Ayur Dashas...")
     pindayu_dasha = calculate_ayur_dasha(
         {"planets": planets, "ascendant": asc, "date": birth_dt},
         longevity_report["Pindayu"]["Contributions"],
@@ -1065,7 +1085,7 @@ def main():
     # -------------------------------------------------------------------------
     # 9. Other (Bhrigu, Jaimini, Sphutas)
     # -------------------------------------------------------------------------
-    print("[10/10] Calculating Miscellaneous...")
+    logger.info("[11/14] Calculating Miscellaneous (Special Points, Sphutas, etc.)...")
     # Bhrigu Bindu
     bb_val = calculate_bhrigu_bindu(planets["Moon"], planets["Rahu"])
     bb_info = get_bhrigu_bindu_info(bb_val, asc)
@@ -1077,17 +1097,14 @@ def main():
     export_generic_data("Jaimini/Chara_Karakas", chara_karakas(planets))
     export_generic_data("Jaimini/Jaimini_Sthira_Karakas", sthira_karakas(planets))
     export_generic_data("Jaimini/Arudha_Padas", get_formatted_arudhas(asc, planets))
-    export_generic_data(
-        "Core_Horoscope/Special_Lagnas",
-        get_all_special_lagnas(BIRTH, planets["Sun"], planets["Moon"], asc, pp_lon),
-    )
+    # Special Lagnas exported later in enhanced form (near end of run) to avoid duplicates.
     export_generic_data(
         "Core_Horoscope/Sphutas",
         get_formatted_sphutas(planets, asc, upagrahas.get("Gulika", 0.0)),
     )
 
     # NEW: Nadi Timing (Transit Search)
-    print("  Calculating Nadi Transit Timings (Next 5 Years)...")
+    logger.debug("  Calculating Nadi Transit Timings (Next 5 Years)...")
     from astrology.nadi.timing import calculate_nadi_timings
 
     nadi_timings = calculate_nadi_timings(planets, datetime.datetime.now())
@@ -1096,7 +1113,7 @@ def main():
     # -------------------------------------------------------------------------
     # 15. Advanced Death & Longevity Prediction Engine (Synthesized)
     # -------------------------------------------------------------------------
-    print("  Synthesizing Death Prediction Matrix...")
+    logger.debug("  Synthesizing Death Prediction Matrix...")
     death_engine = DeathPredictionEngine(
         d1_planets=planets,
         asc_lon=asc,
@@ -1112,7 +1129,7 @@ def main():
     export_generic_data("Medical_Gemology/Death_and_Longevity_Prediction", death_report)
 
     # --- 10b. Dispositor Chains ---
-    print("  Calculating Dispositor Chains...")
+    logger.debug("  Calculating Dispositor Chains...")
     from astrology.utils import get_dispositor
 
     dispositor_chains = {}
@@ -1183,7 +1200,7 @@ def main():
     # -------------------------------------------------------------------------
     # 10. Enhanced Horoscope Details (Avkahada, Ghatak, Favourable)
     # -------------------------------------------------------------------------
-    print("[11/11] Calculating Horoscope Details...")
+    logger.info("[12/14] Calculating Horoscope Details...")
     from astrology.horoscope.horoscope import (
         calculate_avkahada_chakra,
         get_favourable_points,
@@ -1307,7 +1324,7 @@ def main():
         else:
             dasha_balance_str = "Unknown"
     except Exception as e:
-        print(f"DEBUG ERROR in get_dasha_balance: {e}")
+        logger.debug("Error in get_dasha_balance: %s", e)
         dasha_balance_str = "Error"
 
     chart_aux = {
@@ -1349,7 +1366,7 @@ def main():
                 "Timezone": BIRTH.get("time_system", BIRTH["timezone"]),
             },
             "Configuration": {
-                "Ayanamsa": "Lahiri (Chitrapaksha)",
+                "Ayanamsa": AYANAMSA,
                 "Ayanamsa_Degree": f"{ayanamsa_val:.6f}",
                 "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)",
             },
@@ -1383,7 +1400,7 @@ def main():
     export_generic_data("Nadi/Bhrigu_Nandi_Nadi", bnn_data)
 
     # NEW: Advanced Nadi Transit & Progression
-    print("  Calculating Advanced Nadi Systems...")
+    logger.debug("  Calculating Advanced Nadi Systems...")
     nadi_directional = check_directional_transit(current_transits, planets)
 
     # Safety fallback if D9 not in DIVISIONS
@@ -1420,7 +1437,7 @@ def main():
     export_generic_data("Nadi/Nadi_600_Amsha_Progression", nadi_600_prog)
 
     # NEW: Jaimini Transits
-    print("  Calculating Jaimini Transits...")
+    logger.debug("  Calculating Jaimini Transits...")
     jaimini_al_transit = check_arudha_lagna_transit(current_transits, planets, asc)
     jaimini_kl_transit = check_karakamsha_transit(current_transits, planets, d9_planets)
     jaimini_ul_transit = check_upapada_transit(current_transits, planets, asc)
@@ -1440,7 +1457,7 @@ def main():
     export_generic_data("Jaimini/Jaimini_Trinity_Transits", jaimini_trinity_transit)
 
     # NEW: Transit Vedha & Advanced Gochara
-    print("  Calculating Advanced Transit Vedha...")
+    logger.debug("  Calculating Advanced Transit Vedha...")
     moon_sign_idx = int(planets["Moon"] / 30)
     transit_vedha_report = {}
     for p, lon in current_transits.items():
@@ -1465,7 +1482,7 @@ def main():
     export_generic_data("Dynamic_Anchors/Prasna_Gochara_Transits", prasna_gochara)
 
     # NEW: Annual Yogini Dasha (Tajika)
-    print("  Calculating Annual Yogini Dasha...")
+    logger.debug("  Calculating Annual Yogini Dasha...")
     annual_yogini = calculate_yogini_annual_dasha(planets["Moon"])
     export_generic_data("Tajika_Varshphal/Tajika_Annual_Yogini_Dasha", annual_yogini)
 
@@ -1506,7 +1523,7 @@ def main():
     export_generic_data("Dashas/Conditional_Dasha_Status", cond_dasha_report)
 
     # NEW 2026: Deep BPHS Features
-    print("  Calculating Deep BPHS Features (Mrityu Bhaga, Pushkara, Samaya)...")
+    logger.debug("  Calculating Deep BPHS Features (Mrityu Bhaga, Pushkara, Samaya)...")
     from astrology.constants import DASHA_YEARS
     from astrology.horoscope.points import check_mrityu_bhaga, check_pushkara_status
     from astrology.strengths.avasthas import calculate_graha_samaya
@@ -1536,9 +1553,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Planetary Analysis (Dignity, House Classification, Functional Nature, Vargottama)
     # -------------------------------------------------------------------------
-    print(
-        "  Exporting Planetary Analysis (Dignity, Classifications, Functional Nature)..."
-    )
+    logger.debug("  Exporting Planetary Analysis...")
     from astrology.utils import (
         check_apoklima,
         check_badhaka,
@@ -1657,7 +1672,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: House Lords Table
     # -------------------------------------------------------------------------
-    print("  Exporting House Lords Table...")
+    logger.debug("  Exporting House Lords Table...")
     from astrology.utils import get_house_lord
 
     house_lords_table = {}
@@ -1683,7 +1698,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Aspect Tables (Graha Drishti, Rashi Drishti, Western)
     # -------------------------------------------------------------------------
-    print("  Exporting Aspect Tables (Graha Drishti, Rashi Drishti, Western)...")
+    logger.debug("  Exporting Aspect Tables...")
     from astrology.horoscope.aspects import (
         calculate_western_aspects,
         get_aspects_to_house,
@@ -1755,7 +1770,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Classic Avasthas (Baaladi & Jagradadi)
     # -------------------------------------------------------------------------
-    print("  Exporting Classic Avasthas (Baaladi, Jagradadi)...")
+    logger.debug("  Exporting Classic Avasthas...")
     from astrology.strengths.avasthas import get_baaladi_avastha, get_jagradadi_avastha
 
     classic_avasthas = {}
@@ -1774,7 +1789,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Combustion Details
     # -------------------------------------------------------------------------
-    print("  Exporting Combustion Details...")
+    logger.debug("  Exporting Combustion Details...")
     from astrology.strengths.combustion import get_all_combust_planets
 
     retro_states = {}
@@ -1791,7 +1806,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Panchanga Predictions & Vishti Karana
     # -------------------------------------------------------------------------
-    print("  Exporting Panchanga Predictions...")
+    logger.debug("  Exporting Panchanga Predictions...")
     from astrology.horoscope.horoscope import get_panchanga_predictions
     from astrology.panchanga.panchanga import is_vishti_karana
 
@@ -1806,7 +1821,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Varahamihira Ayurdaya (Longevity Selector)
     # -------------------------------------------------------------------------
-    print("  Exporting Varahamihira Longevity...")
+    logger.debug("  Exporting Varahamihira Longevity...")
     from astrology.medical.longevity import calculate_varahamihira_ayurdaya
 
     varahamihira = calculate_varahamihira_ayurdaya(
@@ -1817,7 +1832,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Nadi Connections (Trine & Opposition Pairs)
     # -------------------------------------------------------------------------
-    print("  Exporting Nadi Connections...")
+    logger.debug("  Exporting Nadi Connections...")
     from astrology.utils import check_nadi_opposition, check_nadi_trine_connection
 
     nadi_trines = []
@@ -1841,7 +1856,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Tajika Aspect Pairs (Ithasala & Eshapha)
     # -------------------------------------------------------------------------
-    print("  Exporting Tajika Aspect Pairs...")
+    logger.debug("  Exporting Tajika Aspect Pairs...")
     from astrology.utils import check_eshapha, check_ithasala, get_tajika_aspect
 
     tajika_pairs = {}
@@ -1867,7 +1882,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Nakshatra Attributes (Gana, Yoni, Nadi, Symbol per planet)
     # -------------------------------------------------------------------------
-    print("  Exporting Nakshatra Attributes...")
+    logger.debug("  Exporting Nakshatra Attributes...")
     from astrology.constants import NAKSHATRA_ATTRS, NAKSHATRA_NAMES
 
     nakshatra_report = {}
@@ -1893,7 +1908,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW: Sign Attributes (Element, Modality, Polarity, Lord per planet)
     # -------------------------------------------------------------------------
-    print("  Exporting Sign Attributes...")
+    logger.debug("  Exporting Sign Attributes...")
     from astrology.constants import (
         DUAL_SIGNS,
         FIXED_SIGNS,
@@ -1939,7 +1954,8 @@ def main():
         details = kp_sub_and_sublord(c_lon)
         details["cusp_number"] = i + 1
         detailed_kp_cusps.append(details)
-    export_generic_data("KP/KP_Cusps_Detailed", detailed_kp_cusps)
+    # KP cusps already exported earlier in the KP section (using the KP-specific ayanamsa).
+    # Removed duplicate export here.
 
     # A. Jaimini Special Lagnas
 
@@ -2019,7 +2035,7 @@ def main():
     export_generic_data("Jaimini/Jaimini_Shoola_Dasha", shoola_data)
 
     # --- 12. Lal Kitab 35-Year Cycle (Final Gap) ---
-    print("[12/12] Calculating Lal Kitab 35-Year Cycle...")
+    logger.info("[13/14] Calculating Lal Kitab 35-Year Cycle...")
 
     # Calculate for current age (approx)
     # Calculate for current age (approx)
@@ -2037,7 +2053,9 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Jaimini Advanced (Brahma, Rudra, Maheshwara, Yogada)
     # -------------------------------------------------------------------------
-    print("  Calculating Jaimini Advanced (Brahma, Rudra, Maheshwara, Longevity)...")
+    logger.debug(
+        "  Calculating Jaimini Advanced (Brahma, Rudra, Maheshwara, Longevity)..."
+    )
     from astrology.jaimini.engine import get_karakamsha_info
     from astrology.jaimini.longevity import (
         calculate_brahma,
@@ -2099,7 +2117,7 @@ def main():
     # -------------------------------------------------------------------------
     # NEW 2026: Satyacharya & Bhrigu
     # -------------------------------------------------------------------------
-    print("  Calculating Satyacharya & Bhrigu Systems...")
+    logger.debug("  Calculating Satyacharya & Bhrigu Systems...")
     from astrology.bhrigu.engine import get_bhrigu_permutation_keys
     from astrology.satyacharya.engine import (
         calculate_rashmi,
@@ -2156,7 +2174,7 @@ def main():
     )
 
     # Comprehensive Nadi Systems (Sage & Non-Sage)
-    print("  Calculating Comprehensive Nadi Systems...")
+    logger.debug("  Calculating Comprehensive Nadi Systems...")
     from astrology.nadi_systems import calculate_all_nadi_systems
 
     nadi_report = calculate_all_nadi_systems(
@@ -2171,7 +2189,9 @@ def main():
     # -------------------------------------------------------------------------
     # 13. Occult Mathematical Systems (Final Refinements)
     # -------------------------------------------------------------------------
-    print("[13/13] Calculating Occult Mathematical Systems...")
+    logger.info(
+        "[14/14] Calculating Occult Mathematical Systems + Final Panchanga Parity..."
+    )
     from astrology.astronomy.surya_siddhanta import generate_ancient_ephemeris
     from astrology.divination.anka_yantra import AnkaYantraEngine
     from astrology.divination.numerology import get_katapayadi_number
@@ -2448,7 +2468,7 @@ def main():
     # -------------------------------------------------------------------------
     # 14. Final Individual Natalia (Ayurveda & Gemology)
     # -------------------------------------------------------------------------
-    print("[14/14] Calculating Medical Astrology & Gemology (Ratna Shastra)...")
+    logger.debug("  Calculating Medical Astrology & Gemology (Ratna Shastra)...")
     from astrology.medical.ayurveda import calculate_ayurvedic_profile
     from astrology.medical.gemology import calculate_comprehensive_gemstones
 
@@ -2528,9 +2548,7 @@ def main():
     export_generic_data("Dynamic_Anchors/Katapayadi_Numerology_Report", katapayadi_val)
 
     # 16. FINAL PARADIGMS (9 & 10)
-    print(
-        "  [Final Paradigms] Generating Sakuna (Omens) and Samudrika (Physiognomy) Reports..."
-    )
+    logger.debug("  Generating Sakuna (Omens) and Samudrika (Physiognomy) Reports...")
 
     # Sakuna (Paradigm 10 - Spontaneous) - Uses Current Mundane context dynamically
     # Example scenario: Client sees a Black Cat passing on the Right Side at this exact moment
@@ -2551,7 +2569,7 @@ def main():
         "Dynamic_Anchors/Samudrika_Physiognomy_Report", samudrika_report
     )
 
-    print("\n[Phase 5] Generating Classical Text Calculative Reports...")
+    logger.debug("\nGenerating Classical Text Calculative Reports...")
 
     # Phase 5.1: Surya Siddhanta & Vedanga Jyotisha Ephemeris
     current_dt = datetime.datetime.now()
@@ -2639,7 +2657,7 @@ def main():
     # -------------------------------------------------------------------------
     # 17. MASTER MARRIAGE PREDICTION ENGINE (100% master.md coverage)
     # -------------------------------------------------------------------------
-    print("\n[17/17] Calculating Master Marriage Prediction (1209 lines master.md)...")
+    logger.info("  Calculating Master Marriage Prediction...")
 
     # D9 calculations computed instantly as var 'div_charts' may not persist in memory from Phase 3 loop
     from astrology.horoscope.divisional import divisional
@@ -2804,17 +2822,16 @@ def main():
             json.dump(marriage_analysis, f, indent=4, default=str)
 
     except Exception as e:
-        print(f"CRITICAL: Error calculating Master Marriage Engine: {e}")
+        logger.error("CRITICAL: Error calculating Master Marriage Engine: %s", e)
         import traceback
 
         traceback.print_exc()
 
-    print(
+    logger.info(
         "\n[SUCCESS] All astrological systems computed and exported to 'output/' directory."
     )
 
-    # 1:1 Panchanga Output Parity (Matching PHP panchang-core)
-    print("\n[Phase 18] Generating PHP panchang-core compatible JSON files...")
+    # Final 1:1 Panchanga Output Parity (Matching PHP panchang-core) - already counted in [14/14]
     from astrology.panchanga.output_generator import OutputGeneratorService
     from astrology.panchanga.panchang_service import PanchangService
     from astronomy.eclipse_service import EclipseService

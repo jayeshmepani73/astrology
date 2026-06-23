@@ -25,8 +25,10 @@ jme.set_sid_mode(jme.SIDM_LAHIRI)  # Standard Lahiri (matches AstroSage)
 AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 AYANAMSA = "LAHIRI"
 
-print(f"AYANAMSA_DEG: {AYANAMSA_DEG}")
-print(f"AYANAMSA: {AYANAMSA}")
+# Prints moved to debug only to avoid noise in normal runs
+# import logging
+# logging.getLogger(__name__).debug("AYANAMSA_DEG: %s", AYANAMSA_DEG)
+# logging.getLogger(__name__).debug("AYANAMSA: %s", AYANAMSA)
 
 DIVISIONS = [
     1,

@@ -1,8 +1,11 @@
 import datetime
 import json
+import logging
 import os
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS
+
+logger = logging.getLogger(__name__)
 from astrology.horoscope.divisional import divisional
 from astrology.knowledge.planets import PLANETS
 from astrology.panchanga.panchanga import get_nakshatra_info
@@ -317,7 +320,8 @@ def export_generic_data(filename, data, out_dir="output"):
     else:
         out_path = base / f"{sanitize_filename(filename)}.json"
 
-    print(f"DEBUG: Exporting Generic Data to {out_path}")
+    logger = logging.getLogger("exporter")
+    logger.debug("Exporting Generic Data to %s", out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, default=default_serializer)

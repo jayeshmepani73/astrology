@@ -1,8 +1,8 @@
 {
   "Hora": {
-    "hora_number": 8,
+    "hora_number": 9,
     "is_day_hora": true,
-    "ruler": "Mars",
+    "ruler": "Sun",
     "hora_duration_seconds": 5330.5,
     "hora_duration_minutes": "1h 28m 50.5s"
   },

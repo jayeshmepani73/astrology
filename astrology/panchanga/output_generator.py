@@ -1,5 +1,6 @@
 import datetime
 import json
+import logging
 import os
 from typing import Any, Optional
 
@@ -570,4 +571,5 @@ class OutputGeneratorService:
         path = os.path.join(folder, filename)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=4, ensure_ascii=False)
-        print(f"Saved: {path}")
+        logger = logging.getLogger(__name__)
+        logger.debug("Saved panchanga output: %s", path)

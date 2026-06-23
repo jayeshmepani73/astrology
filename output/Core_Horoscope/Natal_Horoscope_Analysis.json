@@ -171,7 +171,7 @@
     "Timezone": "Asia/Kolkata"
   },
   "Configuration": {
-    "Ayanamsa": "Lahiri (Chitrapaksha)",
+    "Ayanamsa": "TRUE_LAHIRI",
     "Ayanamsa_Degree": "23.874846",
     "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)"
   }

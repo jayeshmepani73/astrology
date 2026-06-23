@@ -1,78 +1,87 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 692.930503067,
-    "current_hour_block": 12,
-    "minutes_in_current_tattva": 12.930503067
+    "minutes_since_sunrise": 722.478071033,
+    "current_hour_block": 13,
+    "minutes_in_current_tattva": 2.478071033
   },
   "system_1_nadi_dominance": {
     "initial_at_sunrise": "Left (Ida)",
-    "current_dominance": "Right (Pingala)",
-    "nadi_type": "Solar/Surya"
+    "current_dominance": "Left (Ida)",
+    "nadi_type": "Lunar/Chandra"
   },
   "system_2_tattva_cycle": {
-    "active_tattva": "Aap (Water)",
-    "description": "Auspicious, Growth/Nourishment (16 mins)",
+    "active_tattva": "Prithvi (Earth)",
+    "description": "Auspicious, Stable/Grounding (20 mins)",
     "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
   },
   "system_3_breath_length": {
-    "tattva": "Aap (Water)",
-    "exhalation_length_fingers": 16,
-    "exhalation_length_inches": 12,
-    "identification_quality": "Salty taste, White, Half-moon shape on mirror"
+    "tattva": "Prithvi (Earth)",
+    "exhalation_length_fingers": 12,
+    "exhalation_length_inches": 9,
+    "identification_quality": "Sweet taste, Yellow, Square shape on mirror"
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
-      "East",
-      "North"
-    ],
-    "inauspicious_travel_directions": [
       "South",
       "West"
     ],
-    "travel_guidance": "Short-distance travel and assertive journeys are auspicious during Pingala flow (Verse 123)."
+    "inauspicious_travel_directions": [
+      "North",
+      "East"
+    ],
+    "travel_guidance": "Long-distance travel is auspicious during Ida flow (Verse 113)."
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
-      "nature": "Auspicious \u2014 growth & movement",
+      "nature": "Most Auspicious \u2014 stable & grounding",
       "suitable_activities": [
-        "Short-term activities yielding quick results",
-        "Mental work & creative projects",
-        "Healing & cleansing rituals",
-        "Peaceful negotiations",
-        "Water-related ceremonies",
-        "Administering medicine & treatment",
-        "Planting & nurturing growth"
+        "Long-distance travel",
+        "Charity & donations",
+        "Marriage & auspicious ceremonies",
+        "Installing deities (Murti Pratishtha)",
+        "Starting education & study",
+        "Entering new homes/cities/villages",
+        "Agriculture (sowing seeds, land purchase)",
+        "Trade & business dealings",
+        "Treaty agreements & friendships",
+        "Wearing new clothes/ornaments",
+        "Coronation & meeting officials",
+        "Singing, dancing, music",
+        "Collecting wealth & grains",
+        "Starting construction (wells, tanks, buildings)"
       ],
-      "unsuitable_for": "May yield mediocre results for long-term material ventures",
-      "general_outcome": "Auspicious; traveler will return safely",
-      "special_rule": "If Water flows in Ida Nadi \u2192 abundant rains & good crops predicted"
+      "unsuitable_for": "Nothing \u2014 all work undertaken is fruitful",
+      "general_outcome": "All works expected to succeed",
+      "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis"
     },
     "by_nadi": {
-      "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
+      "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
       "suitable_activities": [
-        "Warfare & combat",
-        "Physical exercise & sports",
-        "Studying scriptures (intensive study)",
-        "Hunting & controlling animals",
-        "Debate & argumentation",
-        "Short-distance travel",
-        "Eating & drinking",
-        "Harsh or difficult tasks",
-        "Gambling & competitive ventures",
-        "Administrative & governmental work"
+        "Meditation & spiritual pursuits",
+        "Charity & acts of service",
+        "Healing & administering medicine",
+        "Learning, study & teaching",
+        "Long-distance travel",
+        "Wearing new ornaments/clothes",
+        "Treaty signing & peace-making",
+        "Marriage & auspicious rites",
+        "Building temples & religious works",
+        "Cultivating land & agriculture",
+        "Singing, music & art",
+        "Emotional conversations"
       ],
-      "unsuitable_for": "Gentle activities, healing, peace-making, spiritual rites",
-      "verse_ref": "Verse 123: Cruel, harsh, and dynamic works succeed during solar swara"
+      "unsuitable_for": "Warfare, confrontation, harsh or cruel tasks",
+      "verse_ref": "Verse 113: All works performed during lunar swara are successful"
     }
   },
   "system_6_prashna_svara": {
-    "answer": "Ask from direction East/North for YES; other directions = NO",
-    "active_nadi": "Right (Pingala)"
+    "answer": "Ask from direction South/West for YES; other directions = NO",
+    "active_nadi": "Left (Ida)"
   },
   "overall_auspiciousness": {
     "is_auspicious": true,
-    "reason": "Aap (Water) is auspicious in Pingala Nadi"
+    "reason": "Prithvi (Earth) is auspicious in Ida Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

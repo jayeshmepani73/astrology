@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-06-23 17:16:50.504184",
+  "timestamp": "2026-06-23 17:46:23.353233",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -237,7 +237,7 @@
       "victor": "Jupiter",
       "victory_reason": "Higher Northern Latitude",
       "mundane_effect": "War, disease outbreaks, general suffering.",
-      "separation_deg": 3.7961
+      "separation_deg": 3.7908
     }
   ],
   "eclipse_potential_analysis": {
