@@ -18,6 +18,7 @@ const state = {
 // DOM Selectors
 const els = {
     status: document.getElementById("status"),
+    statusLabel: document.getElementById("statusLabel"),
     birthMeta: document.getElementById("birthMeta"),
     chartSelect: document.getElementById("chartSelect"),
     chartTitle: document.getElementById("chartTitle"),
@@ -66,25 +67,23 @@ const els = {
 
 // Setup Event Listeners
 function initEvents() {
-    // Tab Switcher
-    els.tabButtons.forEach(button => {
-        button.addEventListener("click", () => {
-            els.tabButtons.forEach(btn => {
-                btn.classList.remove("active");
-                btn.setAttribute("aria-selected", "false");
-            });
-            button.classList.add("active");
-            button.setAttribute("aria-selected", "true");
+    // Accessible tab switcher with roving tabindex and arrow-key navigation.
+    els.tabButtons.forEach((button, index) => {
+        button.tabIndex = button.classList.contains("active") ? 0 : -1;
 
-            const targetTab = button.dataset.tab;
-            state.activeTab = targetTab;
+        button.addEventListener("click", () => activateChartTab(button));
+        button.addEventListener("keydown", event => {
+            const keys = ["ArrowLeft", "ArrowRight", "Home", "End"];
+            if (!keys.includes(event.key)) return;
 
-            els.tabPanels.forEach(panel => {
-                panel.classList.remove("active");
-            });
-            document.getElementById(`panel${capitalizeTab(targetTab)}`).classList.add("active");
+            event.preventDefault();
+            let nextIndex = index;
+            if (event.key === "ArrowLeft") nextIndex = (index - 1 + els.tabButtons.length) % els.tabButtons.length;
+            if (event.key === "ArrowRight") nextIndex = (index + 1) % els.tabButtons.length;
+            if (event.key === "Home") nextIndex = 0;
+            if (event.key === "End") nextIndex = els.tabButtons.length - 1;
 
-            renderActiveChart();
+            activateChartTab(els.tabButtons[nextIndex], true);
         });
     });
 
@@ -153,16 +152,46 @@ function initEvents() {
     els.yogaSystemFilter.addEventListener("change", renderYogas);
 }
 
+
+function activateChartTab(button, focusTab = false) {
+    const targetTab = button.dataset.tab;
+    state.activeTab = targetTab;
+
+    els.tabButtons.forEach(tabButton => {
+        const isActive = tabButton === button;
+        tabButton.classList.toggle("active", isActive);
+        tabButton.setAttribute("aria-selected", String(isActive));
+        tabButton.tabIndex = isActive ? 0 : -1;
+    });
+
+    els.tabPanels.forEach(panel => {
+        const isActive = panel.id === `panel${capitalizeTab(targetTab)}`;
+        panel.classList.toggle("active", isActive);
+        panel.hidden = !isActive;
+    });
+
+    if (focusTab) button.focus();
+    renderActiveChart();
+}
+
 // Helper: Capitalize tab name for panel ID mapping
 function capitalizeTab(name) {
     return name.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join('');
 }
 
-// Set Status Text
+// Set application status without replacing the semantic status indicator markup.
 function setStatus(text, ready = false) {
-    els.status.textContent = text;
-    els.status.className = "status";
-    if (ready) els.status.classList.add("ready");
+    const normalized = String(text || "").trim().toLowerCase();
+    const statusState = ready ? "ready" : normalized.includes("error") ? "error" : "busy";
+
+    els.status.dataset.state = statusState;
+    els.status.classList.toggle("ready", statusState === "ready");
+    els.status.classList.toggle("error", statusState === "error");
+    els.status.setAttribute("aria-busy", statusState === "busy" ? "true" : "false");
+
+    if (els.statusLabel) {
+        els.statusLabel.textContent = text;
+    }
 }
 
 // Mark config form as dirty (unsaved changes)
@@ -207,28 +236,101 @@ function rashiNameToNumber(name) {
     return map[String(name).trim().toLowerCase()] || 1;
 }
 
-function getDignitySymbol(planet, rashi) {
-    if (!rashi || !planet) return "";
-    const rNum = typeof rashi === 'string' ? rashiNameToNumber(rashi) : rashi;
-    const name = planet.trim().toLowerCase();
-    
-    const rules = {
-        'sun': [1, 7],
-        'moon': [2, 8],
-        'mars': [10, 4],
-        'mercury': [6, 12],
-        'jupiter': [4, 10],
-        'venus': [12, 6],
-        'saturn': [7, 1],
-        'rahu': [2, 8],
-        'ketu': [8, 2]
+function canonicalBodyName(value) {
+    return String(value || "").trim().toLowerCase();
+}
+
+const COMBUST_SYMBOL = "✹";
+const COMBUSTIBLE_BODIES = new Set(["moon", "mars", "mercury", "jupiter", "venus", "saturn"]);
+const RETROGRADE_BODIES = new Set(["mars", "mercury", "jupiter", "venus", "saturn", "rahu", "ketu"]);
+
+function isAscendantBody(name) {
+    return ["asc", "ascendant"].includes(canonicalBodyName(name));
+}
+
+function isCombustBody(position) {
+    const name = canonicalBodyName(position?.planet);
+    // The Sun is the source of combustion and is never itself marked combust.
+    return Boolean(position?.is_combust) && COMBUSTIBLE_BODIES.has(name);
+}
+
+function isRetrogradeBody(position) {
+    const name = canonicalBodyName(position?.planet);
+    return Boolean(position?.is_retrograde) && RETROGRADE_BODIES.has(name);
+}
+
+function escapeHtml(value) {
+    const entities = {
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
     };
-    
-    if (rules[name]) {
-        if (rules[name][0] === rNum) return "↑";
-        if (rules[name][1] === rNum) return "↓";
+    return String(value ?? "").replace(/[&<>"']/g, character => entities[character]);
+}
+
+function getDignityState(planet, rashi) {
+    if (!rashi || !planet) return null;
+    const rNum = typeof rashi === "string" ? rashiNameToNumber(rashi) : Number(rashi);
+    const name = canonicalBodyName(planet);
+
+    const rules = {
+        sun: [1, 7],
+        moon: [2, 8],
+        mars: [10, 4],
+        mercury: [6, 12],
+        jupiter: [4, 10],
+        venus: [12, 6],
+        saturn: [7, 1],
+        rahu: [2, 8],
+        ketu: [8, 2]
+    };
+
+    if (!rules[name]) return null;
+    if (rules[name][0] === rNum) {
+        return { type: "exalted", symbol: "↑", label: "Exalted" };
     }
-    return "";
+    if (rules[name][1] === rNum) {
+        return { type: "debilitated", symbol: "↓", label: "Debilitated" };
+    }
+    return null;
+}
+
+function getDignitySymbol(planet, rashi) {
+    return getDignityState(planet, rashi)?.symbol || "";
+}
+
+function renderDignityHtml(planet, rashi) {
+    const dignity = getDignityState(planet, rashi);
+    if (!dignity) return "";
+
+    const tag = dignity.type === "exalted" ? "sup" : "sub";
+    return `<${tag} class="dignity-mark ${dignity.type}" title="${dignity.label}" aria-label="${dignity.label}">${dignity.symbol}</${tag}>`;
+}
+
+function renderSvgPlanetToken(position, rashi, isMatched = false) {
+    const bodyName = position?.planet || "";
+    const classes = ["planet-token"];
+    if (isAscendantBody(bodyName)) classes.push("ascendant");
+    if (isMatched) classes.push("search-match");
+
+    const dignity = getDignityState(bodyName, rashi);
+    const parts = [
+        `<tspan class="${classes.join(" ")}">${escapeHtml(getPlanetAbbreviation(bodyName))}</tspan>`
+    ];
+
+    if (dignity) {
+        parts.push(`<tspan class="dignity-symbol ${dignity.type}" baseline-shift="${dignity.type === "exalted" ? "super" : "sub"}">${dignity.symbol}</tspan>`);
+    }
+    if (isRetrogradeBody(position)) {
+        parts.push('<tspan class="state-marker retrograde">℞</tspan>');
+    }
+    if (isCombustBody(position)) {
+        parts.push(`<tspan class="state-marker combust">${COMBUST_SYMBOL}</tspan>`);
+    }
+
+    return parts.join("");
 }
 
 function getPlanetAbbreviation(name) {
@@ -581,18 +683,18 @@ function renderNorthIndianSVG(data) {
     // rx, ry = inward corner for Rashi sign number
     // hx, hy = outer base for House label (e.g. H1)
     const housesMeta = [
-        { house: 1,  pts: "250,10 130,130 250,250 370,130",   cx: 250, cy: 125, rx: 250, ry: 228, hx: 250, hy: 25  },
-        { house: 2,  pts: "10,10 130,130 250,10",            cx: 130, cy: 60,  rx: 130, ry: 110, hx: 130, hy: 25  },
-        { house: 3,  pts: "10,10 130,130 10,250",            cx: 60,  cy: 130, rx: 110, ry: 130, hx: 25,  hy: 130 },
-        { house: 4,  pts: "10,250 130,130 250,250 130,370",   cx: 125, cy: 250, rx: 228, ry: 250, hx: 25,  hy: 250 },
-        { house: 5,  pts: "10,490 130,370 10,250",            cx: 60,  cy: 370, rx: 110, ry: 370, hx: 25,  hy: 370 },
-        { house: 6,  pts: "10,490 130,370 250,490",           cx: 130, cy: 440, rx: 130, ry: 390, hx: 130, hy: 475 },
-        { house: 7,  pts: "250,490 130,370 250,250 370,370",  cx: 250, cy: 375, rx: 250, ry: 272, hx: 250, hy: 475 },
-        { house: 8,  pts: "490,490 370,370 250,490",          cx: 370, cy: 440, rx: 370, ry: 390, hx: 370, hy: 475 },
-        { house: 9,  pts: "490,490 370,370 490,250",          cx: 440, cy: 370, rx: 390, ry: 370, hx: 475, hy: 370 },
-        { house: 10, pts: "490,250 370,130 250,250 370,370",  cx: 375, cy: 250, rx: 272, ry: 250, hx: 475, hy: 250 },
-        { house: 11, pts: "490,10 370,130 490,250",           cx: 440, cy: 130, rx: 390, ry: 130, hx: 475, hy: 130 },
-        { house: 12, pts: "490,10 370,130 250,10",            cx: 370, cy: 60,  rx: 370, ry: 110, hx: 370, hy: 25  }
+        { house: 1, pts: "250,10 130,130 250,250 370,130", cx: 250, cy: 125, rx: 250, ry: 228, hx: 250, hy: 25 },
+        { house: 2, pts: "10,10 130,130 250,10", cx: 130, cy: 60, rx: 130, ry: 110, hx: 130, hy: 25 },
+        { house: 3, pts: "10,10 130,130 10,250", cx: 60, cy: 130, rx: 110, ry: 130, hx: 25, hy: 130 },
+        { house: 4, pts: "10,250 130,130 250,250 130,370", cx: 125, cy: 250, rx: 228, ry: 250, hx: 25, hy: 250 },
+        { house: 5, pts: "10,490 130,370 10,250", cx: 60, cy: 370, rx: 110, ry: 370, hx: 25, hy: 370 },
+        { house: 6, pts: "10,490 130,370 250,490", cx: 130, cy: 440, rx: 130, ry: 390, hx: 130, hy: 475 },
+        { house: 7, pts: "250,490 130,370 250,250 370,370", cx: 250, cy: 375, rx: 250, ry: 272, hx: 250, hy: 475 },
+        { house: 8, pts: "490,490 370,370 250,490", cx: 370, cy: 440, rx: 370, ry: 390, hx: 370, hy: 475 },
+        { house: 9, pts: "490,490 370,370 490,250", cx: 440, cy: 370, rx: 390, ry: 370, hx: 475, hy: 370 },
+        { house: 10, pts: "490,250 370,130 250,250 370,370", cx: 375, cy: 250, rx: 272, ry: 250, hx: 475, hy: 250 },
+        { house: 11, pts: "490,10 370,130 490,250", cx: 440, cy: 130, rx: 390, ry: 130, hx: 475, hy: 130 },
+        { house: 12, pts: "490,10 370,130 250,10", cx: 370, cy: 60, rx: 370, ry: 110, hx: 370, hy: 25 }
     ];
 
     // Render compartments
@@ -610,16 +712,20 @@ function renderNorthIndianSVG(data) {
                 deg: formatDms(p.degree || p.longitude),
                 nak: p.nakshatra || "",
                 pada: p.pada || "",
-                lord: p.nakshalord || ""
+                lord: p.nakshalord || "",
+                retrograde: isRetrogradeBody(p),
+                combust: isCombustBody(p),
+                dignity: getDignityState(p.planet, hData.rashi || "")
             }))
         }));
 
         svgContent += `
       <!-- House ${meta.house} Compartment -->
-      <polygon class="inner-compartment" points="${meta.pts}" 
-               data-tooltip="${tooltipText}" 
-               onmouseover="showSvgTooltip(event)" 
-               onmouseout="hideSvgTooltip()"/>`;
+      <polygon class="inner-compartment" points="${meta.pts}"
+               data-tooltip="${tooltipText}"
+               tabindex="0"
+               role="button"
+               aria-label="House ${meta.house}, ${escapeHtml(hData.rashi || "Unknown")} Rashi"/>`;
     });
 
     // Render Grid Lines
@@ -646,92 +752,132 @@ function renderNorthIndianSVG(data) {
         if (planets.length > 0) {
             const isSearchActive = state.search !== "";
 
-            const abbreviatedLabels = planets.map(p => {
-                const abbr = getPlanetAbbreviation(p.planet);
-                const dignity = getDignitySymbol(p.planet, hData.rashi || "");
-                return {
-                    text: abbr + dignity + (p.is_retrograde ? "℞" : "") + (p.is_combust ? "☼" : ""),
-                    isAsc: p.planet === "Asc",
-                    isRetro: p.is_retrograde,
-                    isComb: p.is_combust,
-                    original: p.planet
-                };
-            });
-
-            // Group into rows of max 2 planets
+            // Keep every body independently styled. This prevents a row containing
+            // the Ascendant from incorrectly turning Rahu or another planet green.
             const rows = [];
-            for (let i = 0; i < abbreviatedLabels.length; i += 2) {
-                rows.push(abbreviatedLabels.slice(i, i + 2));
+            for (let i = 0; i < planets.length; i += 2) {
+                rows.push(planets.slice(i, i + 2));
             }
 
             let planetRows = "";
             const rowHeight = 14;
             const numRows = rows.length;
 
-            // Calculate startY to vertically center the stack exactly at the centroid cy
+            // Calculate startY to vertically center the stack exactly at the centroid cy.
             const startY = meta.cy - ((numRows - 1) * rowHeight) / 2;
 
             rows.forEach((row, rowIdx) => {
-                const labelText = row.map(r => r.text).join("\u00A0\u00A0\u00A0\u00A0\u00A0");
-                const isMatched = isSearchActive && row.some(r => String(r.original).toLowerCase().includes(state.search));
-                const fontStyle = isMatched ? 'font-weight="800" text-decoration="underline" fill="#fff" stroke="#d4af37" stroke-width="0.3"' : '';
+                const rowMarkup = row.map(position => {
+                    const isMatched = isSearchActive && canonicalBodyName(position.planet).includes(state.search);
+                    return renderSvgPlanetToken(position, hData.rashi || "", isMatched);
+                }).join('<tspan class="planet-gap">&#160;&#160;&#160;&#160;</tspan>');
 
-                let pClass = "planet-text";
-                if (row.some(r => r.isAsc)) pClass += " ascendant";
-                else if (row.some(r => r.isRetro)) pClass += " retrograde";
-                else if (row.some(r => r.isComb)) pClass += " combust";
-
-                planetRows += `<tspan x="${meta.cx}" dy="${rowIdx === 0 ? 0 : rowHeight}" class="${pClass}" ${fontStyle}>${labelText}</tspan>`;
+                planetRows += `<tspan x="${meta.cx}" dy="${rowIdx === 0 ? 0 : rowHeight}" class="planet-row">${rowMarkup}</tspan>`;
             });
 
-            svgContent += `<text x="${meta.cx}" y="${startY}" text-anchor="middle" dominant-baseline="central">${planetRows}</text>`;
+            svgContent += `<text class="planet-text" x="${meta.cx}" y="${startY}" text-anchor="middle" dominant-baseline="central">${planetRows}</text>`;
         }
     });
 
     svgContent += `</svg>`;
     els.northIndianContainer.innerHTML = svgContent;
+    bindNorthIndianChartInteractions();
 }
 
 
 // -----------------------------------------------------------------------------
 // Interactive Tooltip for SVGs
 // -----------------------------------------------------------------------------
-window.showSvgTooltip = function (evt) {
-    const tooltipRaw = evt.target.getAttribute("data-tooltip");
+function positionSvgTooltip(clientX, clientY) {
+    const offset = 14;
+    const viewportPadding = 12;
+    const tooltipRect = els.tooltip.getBoundingClientRect();
+
+    let x = clientX + offset;
+    let y = clientY + offset;
+
+    if (x + tooltipRect.width > window.innerWidth - viewportPadding) {
+        x = Math.max(viewportPadding, clientX - tooltipRect.width - offset);
+    }
+    if (y + tooltipRect.height > window.innerHeight - viewportPadding) {
+        y = Math.max(viewportPadding, clientY - tooltipRect.height - offset);
+    }
+
+    els.tooltip.style.setProperty("--tooltip-x", `${x}px`);
+    els.tooltip.style.setProperty("--tooltip-y", `${y}px`);
+}
+
+function showSvgTooltip(evt) {
+    const target = evt.target;
+    const tooltipRaw = target?.getAttribute("data-tooltip");
     if (!tooltipRaw) return;
 
     const data = JSON.parse(decodeURIComponent(tooltipRaw));
-    let html = `<strong>House ${data.house} · ${data.rashi} Rashi</strong><br>`;
+    let html = `<strong>House ${escapeHtml(data.house)} · ${escapeHtml(data.rashi)} Rashi</strong>`;
 
     if (data.planets.length === 0) {
-        html += "<span style='color:#646b93; font-style:italic;'>No planetary bodies</span>";
+        html += '<span class="tooltip-empty">No planetary bodies</span>';
     } else {
-        data.planets.forEach(p => {
-            html += `<div style='margin-top: 4px;'>`;
-            html += `<span style='color:#d4af37; font-weight:600;'>${p.name}</span>: `;
-            html += `${p.deg} in ${p.nak} P${p.pada} (Lord: ${p.lord})`;
-            html += `</div>`;
+        html += '<div class="tooltip-planets">';
+        data.planets.forEach(planet => {
+            const dignity = planet.dignity;
+            const dignityMarkup = dignity
+                ? `<${dignity.type === "exalted" ? "sup" : "sub"} class="dignity-mark ${dignity.type}" title="${dignity.label}">${dignity.symbol}</${dignity.type === "exalted" ? "sup" : "sub"}>`
+                : "";
+            const retrogradeMarkup = planet.retrograde ? '<span class="tooltip-state retrograde">℞</span>' : "";
+            const combustMarkup = planet.combust ? `<span class="tooltip-state combust">${COMBUST_SYMBOL}</span>` : "";
+
+            html += '<div class="tooltip-planet">';
+            html += `<span class="tooltip-planet-name">${escapeHtml(planet.name)}${dignityMarkup}${retrogradeMarkup}${combustMarkup}</span>`;
+            html += `<span>${escapeHtml(planet.deg)} in ${escapeHtml(planet.nak)} P${escapeHtml(planet.pada)} (Lord: ${escapeHtml(planet.lord)})</span>`;
+            html += '</div>';
         });
+        html += '</div>';
     }
 
     els.tooltip.innerHTML = html;
-    els.tooltip.style.opacity = "1";
+    els.tooltip.classList.add("is-visible");
+    els.tooltip.setAttribute("aria-hidden", "false");
+    target.classList.add("active-select");
+    positionSvgTooltip(evt.clientX, evt.clientY);
+}
 
-    // Set position
-    const x = evt.pageX + 15;
-    const y = evt.pageY + 15;
-    els.tooltip.style.left = `${x}px`;
-    els.tooltip.style.top = `${y}px`;
+function moveSvgTooltip(evt) {
+    if (els.tooltip.classList.contains("is-visible")) {
+        positionSvgTooltip(evt.clientX, evt.clientY);
+    }
+}
 
-    evt.target.classList.add("active-select");
-};
-
-window.hideSvgTooltip = function () {
-    els.tooltip.style.opacity = "0";
-    document.querySelectorAll(".inner-compartment").forEach(el => {
-        el.classList.remove("active-select");
+function hideSvgTooltip() {
+    els.tooltip.classList.remove("is-visible");
+    els.tooltip.setAttribute("aria-hidden", "true");
+    els.northIndianContainer.querySelectorAll(".inner-compartment.active-select").forEach(element => {
+        element.classList.remove("active-select");
     });
-};
+}
+
+function bindNorthIndianChartInteractions() {
+    els.northIndianContainer.querySelectorAll(".inner-compartment").forEach(compartment => {
+        compartment.addEventListener("pointerenter", showSvgTooltip);
+        compartment.addEventListener("pointermove", moveSvgTooltip);
+        compartment.addEventListener("pointerleave", hideSvgTooltip);
+        compartment.addEventListener("focus", event => {
+            const rect = event.target.getBoundingClientRect();
+            showSvgTooltip({
+                target: event.target,
+                clientX: rect.left + rect.width / 2,
+                clientY: rect.top + rect.height / 2
+            });
+        });
+        compartment.addEventListener("blur", hideSvgTooltip);
+        compartment.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                hideSvgTooltip();
+                event.target.blur();
+            }
+        });
+    });
+}
 
 // -----------------------------------------------------------------------------
 // Cards Grid View Renderer
@@ -768,23 +914,25 @@ function renderGrid(data) {
             const isMatched = matchesSearch(pos);
             item.className = `planet${isMatched ? " match" : ""}`;
 
-            const dignity = getDignitySymbol(pos.planet, house.rashi || house.cusp_sign || "");
-            const rxBadge = pos.is_retrograde ? `<span class="badge rx" title="Retrograde">℞</span>` : "";
-            const combustBadge = pos.is_combust ? `<span class="badge combust" title="Combust">☼</span>` : "";
-            const dignityBadge = dignity ? `<span class="badge" title="Dignity" style="color: #ccc; border: 1px solid #555;">${dignity}</span>` : "";
+            const rashi = house.rashi || house.cusp_sign || "";
+            const rxBadge = isRetrogradeBody(pos)
+                ? '<span class="badge rx" title="Retrograde"><span class="state-glyph">℞</span> Retrograde</span>'
+                : "";
+            const combustBadge = isCombustBody(pos)
+                ? `<span class="badge combust" title="Combust"><span class="state-glyph combust-glyph">${COMBUST_SYMBOL}</span> Combust</span>`
+                : "";
             const degreeStr = formatDms(pos.degree || pos.longitude);
+            const ascendantClass = isAscendantBody(pos.planet) ? " ascendant" : "";
 
             item.innerHTML = `
-        <div class="planet-name">
-          <span>${pos.planet || ""}</span>
-          <span>${degreeStr}</span>
+        <div class="planet-name${ascendantClass}">
+          <span class="planet-identity">${escapeHtml(pos.planet || "")}${renderDignityHtml(pos.planet, rashi)}</span>
+          <span>${escapeHtml(degreeStr)}</span>
         </div>
         <div class="planet-meta">
-          ${pos.nakshatra || ""}${pos.pada ? ` · Pada ${pos.pada}` : ""}${pos.nakshalord ? ` · ${pos.nakshalord}` : ""}
+          ${escapeHtml(pos.nakshatra || "")}${pos.pada ? ` · Pada ${escapeHtml(pos.pada)}` : ""}${pos.nakshalord ? ` · ${escapeHtml(pos.nakshalord)}` : ""}
         </div>
-        <div class="planet-badges">
-          ${dignityBadge}${rxBadge}${combustBadge}
-        </div>
+        ${(rxBadge || combustBadge) ? `<div class="planet-badges">${rxBadge}${combustBadge}</div>` : ""}
       `;
             list.append(item);
         }
@@ -804,20 +952,24 @@ function renderTable(rows) {
         const isMatched = matchesSearch(pos);
         tr.className = isMatched ? "match-row" : "";
 
-        const dignity = getDignitySymbol(pos.planet, pos.rashi);
-        const planetLabel = pos.planet + dignity +
-            (pos.is_retrograde ? " <span style='color:#3498db;' title='Retrograde'>℞</span>" : "") +
-            (pos.is_combust ? " <span style='color:#f39c12;' title='Combust'>☼</span>" : "");
+        const retrogradeMarkup = isRetrogradeBody(pos)
+            ? '<span class="table-state retrograde" title="Retrograde">℞</span>'
+            : "";
+        const combustMarkup = isCombustBody(pos)
+            ? `<span class="table-state combust" title="Combust">${COMBUST_SYMBOL}</span>`
+            : "";
+        const ascendantClass = isAscendantBody(pos.planet) ? " ascendant" : "";
+        const planetLabel = `${escapeHtml(pos.planet)}${renderDignityHtml(pos.planet, pos.rashi)}${retrogradeMarkup}${combustMarkup}`;
 
         tr.innerHTML = `
-      <td><strong>${planetLabel}</strong></td>
-      <td>House ${pos.house || ""}</td>
-      <td>${pos.rashi || ""}</td>
-      <td>${formatDms(pos.longitude)}</td>
-      <td>${formatDms(pos.degree)}</td>
-      <td>${pos.nakshatra || ""}</td>
-      <td>Pada ${pos.pada || ""}</td>
-      <td>${pos.nakshalord || ""}</td>
+      <td><strong class="table-planet${ascendantClass}">${planetLabel}</strong></td>
+      <td>House ${escapeHtml(pos.house || "")}</td>
+      <td>${escapeHtml(pos.rashi || "")}</td>
+      <td>${escapeHtml(formatDms(pos.longitude))}</td>
+      <td>${escapeHtml(formatDms(pos.degree))}</td>
+      <td>${escapeHtml(pos.nakshatra || "")}</td>
+      <td>Pada ${escapeHtml(pos.pada || "")}</td>
+      <td>${escapeHtml(pos.nakshalord || "")}</td>
     `;
         els.positionsTable.append(tr);
     }
@@ -861,17 +1013,17 @@ function renderYogas() {
         let cancellationsHtml = "";
         if (yoga.cancellation_rules && yoga.cancellation_rules.length > 0) {
             cancellationsHtml = `<div class="yoga-cancellations">
-        <strong>⚠️ Cancellation Warning:</strong> ${yoga.cancellation_rules.join(" ")}
+        <strong>Cancellation warning:</strong> ${escapeHtml(yoga.cancellation_rules.join(" "))}
       </div>`;
         }
 
         card.innerHTML = `
       <div class="yoga-title">
-        <h4>${yoga.name}</h4>
-        <span class="system-tag">${yoga.system || "General"}</span>
+        <h4>${escapeHtml(yoga.name)}</h4>
+        <span class="system-tag">${escapeHtml(yoga.system || "General")}</span>
       </div>
-      <div class="yoga-rule">Rule: ${yoga.rule || "No specific rule formula listed."}</div>
-      <p class="yoga-description">${yoga.description || ""}</p>
+      <div class="yoga-rule">Rule: ${escapeHtml(yoga.rule || "No specific rule formula listed.")}</div>
+      <p class="yoga-description">${escapeHtml(yoga.description || "")}</p>
       ${cancellationsHtml}
     `;
         els.yogasGrid.append(card);
@@ -890,10 +1042,10 @@ function renderSummary(chart) {
     const moon = rows.find((row) => row.planet === "Moon");
 
     els.chartSummary.innerHTML = `
-    <div><span>Total Planets:</span> <strong>${rows.length}</strong></div>
-    <div><span>Occupied Houses:</span> <strong>${occupied} / 12</strong></div>
-    <div><span>Lagna (Asc):</span> <strong>${asc ? `${asc.rashi} (${formatDms(asc.degree)})` : "N/A"}</strong></div>
-    <div><span>Moon (Chandra):</span> <strong>${moon ? `${moon.rashi} (${formatDms(moon.degree)})` : "N/A"}</strong></div>
+    <div><span>Bodies &amp; points:</span> <strong>${rows.length}</strong></div>
+    <div><span>Occupied houses:</span> <strong>${occupied} / 12</strong></div>
+    <div><span>Lagna (Asc):</span> <strong>${asc ? `${escapeHtml(asc.rashi)} (${escapeHtml(formatDms(asc.degree))})` : "N/A"}</strong></div>
+    <div><span>Moon (Chandra):</span> <strong>${moon ? `${escapeHtml(moon.rashi)} (${escapeHtml(formatDms(moon.degree))})` : "N/A"}</strong></div>
   `;
 }
 
