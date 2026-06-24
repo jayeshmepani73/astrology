@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-23T12:17:14.650628+00:00",
+        "generated_at": "2026-06-24T04:22:02.511302+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -1625,8 +1625,8 @@
                 "visibility_key": "most_of_night_and_early_morning",
                 "visibility": "Most of night and early morning",
                 "illumination_band": "99%-51%",
-                "illumination_fraction": 0.7330718042373526,
-                "illumination_percent": 73.30718042373526,
+                "illumination_fraction": 0.7330718042373531,
+                "illumination_percent": 73.3071804237353,
                 "phase_angle_degrees": 242.2157404379485,
                 "synodic_age_days": 19.86881512926597
             },
@@ -4246,8 +4246,8 @@
                 "visibility_key": "invisible_except_eclipse",
                 "visibility": "Invisible (too close to Sun), except during a solar eclipse",
                 "illumination_band": "0%",
-                "illumination_fraction": 0.0187396302498255,
-                "illumination_percent": 1.87396302498255,
+                "illumination_fraction": 0.018739630249825612,
+                "illumination_percent": 1.8739630249825612,
                 "phase_angle_degrees": 344.2638323347561,
                 "synodic_age_days": 28.239760256638665
             },
@@ -5636,8 +5636,8 @@
                 "visibility_key": "late_morning_to_post_dusk",
                 "visibility": "Late morning to post-dusk",
                 "illumination_band": "1%-49%",
-                "illumination_fraction": 0.05460854290202338,
-                "illumination_percent": 5.460854290202338,
+                "illumination_fraction": 0.05460854290202333,
+                "illumination_percent": 5.460854290202333,
                 "phase_angle_degrees": 27.028207028289955,
                 "synodic_age_days": 2.217107970562281
             },
@@ -8057,8 +8057,8 @@
                 "visibility_key": "afternoon_and_early_night",
                 "visibility": "Afternoon and early night",
                 "illumination_band": "50%",
-                "illumination_fraction": 0.6121379291029011,
-                "illumination_percent": 61.21379291029011,
+                "illumination_fraction": 0.6121379291029012,
+                "illumination_percent": 61.213792910290124,
                 "phase_angle_degrees": 102.9602996853796,
                 "synodic_age_days": 8.445772997261924
             },
@@ -8420,8 +8420,8 @@
                 "visibility_key": "late_afternoon_and_most_of_night",
                 "visibility": "Late afternoon and most of night",
                 "illumination_band": "51%-99%",
-                "illumination_fraction": 0.7060608412108249,
-                "illumination_percent": 70.60608412108249,
+                "illumination_fraction": 0.706059804445592,
+                "illumination_percent": 70.60598044455921,
                 "phase_angle_degrees": 114.3381854348059,
                 "synodic_age_days": 9.379094292188976
             },
@@ -8692,8 +8692,8 @@
                 "visibility_key": "late_afternoon_and_most_of_night",
                 "visibility": "Late afternoon and most of night",
                 "illumination_band": "51%-99%",
-                "illumination_fraction": 0.7904824696759696,
-                "illumination_percent": 79.04824696759695,
+                "illumination_fraction": 0.7904824696759694,
+                "illumination_percent": 79.04824696759694,
                 "phase_angle_degrees": 125.51843998793754,
                 "synodic_age_days": 10.296204015994125
             },
@@ -9095,8 +9095,8 @@
                 "visibility_key": "late_afternoon_and_most_of_night",
                 "visibility": "Late afternoon and most of night",
                 "illumination_band": "51%-99%",
-                "illumination_fraction": 0.8630701421254212,
-                "illumination_percent": 86.30701421254213,
+                "illumination_fraction": 0.8630693786542634,
+                "illumination_percent": 86.30693786542633,
                 "phase_angle_degrees": 136.56378887263554,
                 "synodic_age_days": 11.202247506939463
             },
@@ -9367,8 +9367,8 @@
                 "visibility_key": "late_afternoon_and_most_of_night",
                 "visibility": "Late afternoon and most of night",
                 "illumination_band": "51%-99%",
-                "illumination_fraction": 0.921821615150503,
-                "illumination_percent": 92.1821615150503,
+                "illumination_fraction": 0.9218216151505031,
+                "illumination_percent": 92.18216151505031,
                 "phase_angle_degrees": 147.5268593136426,
                 "synodic_age_days": 12.101541745404912
             },
@@ -9728,8 +9728,8 @@
                 "visibility_key": "sunset_to_sunrise",
                 "visibility": "Sunset to sunrise",
                 "illumination_band": "100%",
-                "illumination_fraction": 0.9650508559527777,
-                "illumination_percent": 96.50508559527778,
+                "illumination_fraction": 0.9650508559527775,
+                "illumination_percent": 96.50508559527775,
                 "phase_angle_degrees": 158.45067555774108,
                 "synodic_age_days": 12.997615985120426
             },

@@ -1,14 +1,14 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 722.478071033,
-    "current_hour_block": 13,
-    "minutes_in_current_tattva": 2.478071033
+    "minutes_since_sunrise": 247.1912796,
+    "current_hour_block": 5,
+    "minutes_in_current_tattva": 7.1912796
   },
   "system_1_nadi_dominance": {
-    "initial_at_sunrise": "Left (Ida)",
-    "current_dominance": "Left (Ida)",
-    "nadi_type": "Lunar/Chandra"
+    "initial_at_sunrise": "Right (Pingala)",
+    "current_dominance": "Right (Pingala)",
+    "nadi_type": "Solar/Surya"
   },
   "system_2_tattva_cycle": {
     "active_tattva": "Prithvi (Earth)",
@@ -23,14 +23,14 @@
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
+      "East",
+      "North"
+    ],
+    "inauspicious_travel_directions": [
       "South",
       "West"
     ],
-    "inauspicious_travel_directions": [
-      "North",
-      "East"
-    ],
-    "travel_guidance": "Long-distance travel is auspicious during Ida flow (Verse 113)."
+    "travel_guidance": "Short-distance travel and assertive journeys are auspicious during Pingala flow (Verse 123)."
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
@@ -56,32 +56,30 @@
       "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis"
     },
     "by_nadi": {
-      "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
+      "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
       "suitable_activities": [
-        "Meditation & spiritual pursuits",
-        "Charity & acts of service",
-        "Healing & administering medicine",
-        "Learning, study & teaching",
-        "Long-distance travel",
-        "Wearing new ornaments/clothes",
-        "Treaty signing & peace-making",
-        "Marriage & auspicious rites",
-        "Building temples & religious works",
-        "Cultivating land & agriculture",
-        "Singing, music & art",
-        "Emotional conversations"
+        "Warfare & combat",
+        "Physical exercise & sports",
+        "Studying scriptures (intensive study)",
+        "Hunting & controlling animals",
+        "Debate & argumentation",
+        "Short-distance travel",
+        "Eating & drinking",
+        "Harsh or difficult tasks",
+        "Gambling & competitive ventures",
+        "Administrative & governmental work"
       ],
-      "unsuitable_for": "Warfare, confrontation, harsh or cruel tasks",
-      "verse_ref": "Verse 113: All works performed during lunar swara are successful"
+      "unsuitable_for": "Gentle activities, healing, peace-making, spiritual rites",
+      "verse_ref": "Verse 123: Cruel, harsh, and dynamic works succeed during solar swara"
     }
   },
   "system_6_prashna_svara": {
-    "answer": "Ask from direction South/West for YES; other directions = NO",
-    "active_nadi": "Left (Ida)"
+    "answer": "Ask from direction East/North for YES; other directions = NO",
+    "active_nadi": "Right (Pingala)"
   },
   "overall_auspiciousness": {
     "is_auspicious": true,
-    "reason": "Prithvi (Earth) is auspicious in Ida Nadi"
+    "reason": "Prithvi (Earth) is auspicious in Pingala Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

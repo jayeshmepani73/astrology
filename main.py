@@ -119,6 +119,8 @@ from astrology.nadi import (
     check_navamsa_tulya_rasi_transit,
 )
 from astrology.panchanga.panchanga import get_panchanga
+from astrology.panchanga.parity_outputs import generate_panchanga_parity_outputs
+from astrology.planetary_status import build_chart_planetary_states, get_planet_status
 
 # 2. New Systems
 from astrology.relationship.master_engine import MasterMarriageEngine
@@ -301,7 +303,7 @@ def main():
             planets_d,
             asc_d,
             all_bodies=planets_d,
-            planetary_states=planetary_states,
+            planetary_states=build_chart_planetary_states(planets_d, planetary_states),
             chart_type=f"D{d}",
         )
 
@@ -313,12 +315,23 @@ def main():
 
         # Export
         export_chart(
-            d, all_bodies_d1, asc, planetary_states=planetary_states, yogas=chart_yogas
+            d,
+            all_bodies_d1,
+            asc,
+            planetary_states=planetary_states,
+            d1_planets=all_bodies_d1,
+            d9_planets=d9_planets,
+            yogas=chart_yogas,
         )
 
     # RESTORED: Chart Name and Planetary States (Sun/Moon Charts)
     # Sun Chart: Lagna = Sun
-    sun_yogas = verifier.verify_chart(planets, planets["Sun"], all_bodies=all_bodies_d1)
+    sun_yogas = verifier.verify_chart(
+        planets,
+        planets["Sun"],
+        all_bodies=all_bodies_d1,
+        planetary_states=build_chart_planetary_states(planets, planetary_states),
+    )
     for yoga in sun_yogas:
         if yoga["name"] in yoga_rules:
             yoga["rule"] = yoga_rules[yoga["name"]]
@@ -328,6 +341,8 @@ def main():
         all_bodies_d1,
         planets["Sun"],
         planetary_states=planetary_states,
+        d1_planets=all_bodies_d1,
+        d9_planets=d9_planets,
         yogas=sun_yogas,
         filename="Divisional_Charts/Sun_Chart",
         chart_name="Surya Lagna (Sun Chart)",
@@ -335,7 +350,10 @@ def main():
 
     # Moon Chart: Lagna = Moon
     moon_yogas = verifier.verify_chart(
-        planets, planets["Moon"], all_bodies=all_bodies_d1
+        planets,
+        planets["Moon"],
+        all_bodies=all_bodies_d1,
+        planetary_states=build_chart_planetary_states(planets, planetary_states),
     )
     for yoga in moon_yogas:
         if yoga["name"] in yoga_rules:
@@ -346,6 +364,8 @@ def main():
         all_bodies_d1,
         planets["Moon"],
         planetary_states=planetary_states,
+        d1_planets=all_bodies_d1,
+        d9_planets=d9_planets,
         yogas=moon_yogas,
         filename="Divisional_Charts/Moon_Chart",
         chart_name="Chandra Lagna (Moon Chart)",
@@ -1566,11 +1586,7 @@ def main():
         check_trishadaya,
         check_upachaya,
         get_functional_nature,
-        get_moolatrikona_status,
         get_navamsa_sign,
-        get_planet_dignity,
-        get_sign_relationship_for_planet,
-        is_vargottama,
     )
 
     asc_sign_idx = int(asc / 30)
@@ -1600,24 +1616,13 @@ def main():
         p_sign = int(p_lon / 30)
         p_house = ((p_sign - asc_sign_idx) % 12) + 1
 
-        # Retrograde status for dignity
-        is_retro = (
-            planetary_states.get(p, {}).get("is_retrograde", False)
-            if planetary_states
-            else False
+        status = get_planet_status(
+            p,
+            p_lon,
+            planetary_states=planetary_states,
+            d1_planets=planets,
+            d9_planets=d9_planets_for_varg,
         )
-
-        # Dignity
-        dignity = get_planet_dignity(p, p_lon, is_retro=is_retro)
-
-        # Sign relationship
-        sign_rel = get_sign_relationship_for_planet(p, p_sign)
-
-        # Moolatrikona
-        is_mt = get_moolatrikona_status(p, p_lon)
-
-        # Vargottama
-        is_varg = is_vargottama(p, planets, d9_planets_for_varg)
 
         # Functional nature
         func_nature = get_functional_nature(p, asc_sign_idx)
@@ -1651,20 +1656,20 @@ def main():
         planetary_analysis[p] = {
             "sign": ZODIAC_SIGNS[p_sign],
             "house": p_house,
-            "dignity": dignity,
-            "sign_relationship": sign_rel,
-            "is_moolatrikona": is_mt,
-            "is_vargottama": is_varg,
+            "dignity": status["dignity"],
+            "strength_dignity": status["strength_dignity"],
+            "sign_relationship": status["sign_relationship"],
+            "is_moolatrikona": status["is_moolatrikona"],
+            "is_vargottama": status["is_vargottama"],
+            "is_exalted": status["is_exalted"],
+            "is_debilitated": status["is_debilitated"],
+            "is_own_sign": status["is_own_sign"],
             "navamsa_sign": ZODIAC_SIGNS[nav_sign],
             "functional_nature": func_nature,
             "house_classifications": classifications,
             "purushartha": purushartha,
-            "is_retrograde": is_retro,
-            "is_combust": (
-                planetary_states.get(p, {}).get("is_combust", False)
-                if planetary_states
-                else False
-            ),
+            "is_retrograde": status["is_retrograde"],
+            "is_combust": status["is_combust"],
         }
 
     export_generic_data("Core_Horoscope/Planetary_Analysis", planetary_analysis)
@@ -2843,49 +2848,21 @@ def main():
     es = EclipseService(jme)
     og = OutputGeneratorService(ps, es)
 
-    now = datetime.datetime.now()
-    cur_year = now.year
-    cur_month = now.month
-
-    # today.json
     altitude = BIRTH.get("altitude", 0.0)
-    today_json = og.generate_today_panchang(
-        BIRTH["latitude"],
-        BIRTH["longitude"],
-        BIRTH["timezone"],
-        altitude,
-        CALENDAR_TYPE,
+    parity_outputs = generate_panchanga_parity_outputs(
+        og,
+        Path(__file__).resolve().parent / "output" / "panchanga",
+        root=Path(__file__).resolve().parent,
+        calendar_type=CALENDAR_TYPE.lower(),
+        latitude=BIRTH["latitude"],
+        longitude=BIRTH["longitude"],
+        timezone=BIRTH["timezone"],
+        elevation=altitude,
     )
-    og.save_output(today_json, "today.json")
-
-    # festivals.json
-    fest_json = og.generate_festivals(
-        cur_year,
-        BIRTH["latitude"],
-        BIRTH["longitude"],
-        BIRTH["timezone"],
-        altitude,
-        CALENDAR_TYPE,
+    logger.info(
+        "Generated Panchanga parity outputs: %s",
+        ", ".join(path.name for path in parity_outputs),
     )
-    og.save_output(fest_json, f"festivals_{cur_year}.json")
-
-    # eclipses.json
-    ecl_json = og.generate_eclipses(
-        cur_year, cur_year + 6, BIRTH["latitude"], BIRTH["longitude"], BIRTH["timezone"]
-    )
-    og.save_output(ecl_json, f"eclipses_{cur_year}_{cur_year + 6}.json")
-
-    # month.json
-    month_json = og.generate_month_calendar(
-        cur_year,
-        cur_month,
-        BIRTH["latitude"],
-        BIRTH["longitude"],
-        BIRTH["timezone"],
-        altitude,
-        CALENDAR_TYPE,
-    )
-    og.save_output(month_json, f"month_{cur_year}_{cur_month:02d}.json")
 
 
 if __name__ == "__main__":

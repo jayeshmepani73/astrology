@@ -271,6 +271,16 @@ function escapeHtml(value) {
 }
 
 function getDignityState(planet, rashi) {
+    if (typeof planet === "object" && planet !== null) {
+        if (planet.is_exalted) {
+            return { type: "exalted", symbol: "↑", label: "Exalted" };
+        }
+        if (planet.is_debilitated) {
+            return { type: "debilitated", symbol: "↓", label: "Debilitated" };
+        }
+        return null;
+    }
+
     if (!rashi || !planet) return null;
     const rNum = typeof rashi === "string" ? rashiNameToNumber(rashi) : Number(rashi);
     const name = canonicalBodyName(planet);
@@ -302,7 +312,9 @@ function getDignitySymbol(planet, rashi) {
 }
 
 function renderDignityHtml(planet, rashi) {
-    const dignity = getDignityState(planet, rashi);
+    const dignity = typeof planet === "object"
+        ? getDignityState(planet)
+        : getDignityState(planet, rashi);
     if (!dignity) return "";
 
     const tag = dignity.type === "exalted" ? "sup" : "sub";
@@ -315,7 +327,7 @@ function renderSvgPlanetToken(position, rashi, isMatched = false) {
     if (isAscendantBody(bodyName)) classes.push("ascendant");
     if (isMatched) classes.push("search-match");
 
-    const dignity = getDignityState(bodyName, rashi);
+    const dignity = getDignityState(position) || getDignityState(bodyName, rashi);
     const parts = [
         `<tspan class="${classes.join(" ")}">${escapeHtml(getPlanetAbbreviation(bodyName))}</tspan>`
     ];
@@ -715,7 +727,7 @@ function renderNorthIndianSVG(data) {
                 lord: p.nakshalord || "",
                 retrograde: isRetrogradeBody(p),
                 combust: isCombustBody(p),
-                dignity: getDignityState(p.planet, hData.rashi || "")
+                dignity: getDignityState(p)
             }))
         }));
 
@@ -926,7 +938,7 @@ function renderGrid(data) {
 
             item.innerHTML = `
         <div class="planet-name${ascendantClass}">
-          <span class="planet-identity">${escapeHtml(pos.planet || "")}${renderDignityHtml(pos.planet, rashi)}</span>
+          <span class="planet-identity">${escapeHtml(pos.planet || "")}${renderDignityHtml(pos, rashi)}</span>
           <span>${escapeHtml(degreeStr)}</span>
         </div>
         <div class="planet-meta">
@@ -959,7 +971,7 @@ function renderTable(rows) {
             ? `<span class="table-state combust" title="Combust">${COMBUST_SYMBOL}</span>`
             : "";
         const ascendantClass = isAscendantBody(pos.planet) ? " ascendant" : "";
-        const planetLabel = `${escapeHtml(pos.planet)}${renderDignityHtml(pos.planet, pos.rashi)}${retrogradeMarkup}${combustMarkup}`;
+        const planetLabel = `${escapeHtml(pos.planet)}${renderDignityHtml(pos, pos.rashi)}${retrogradeMarkup}${combustMarkup}`;
 
         tr.innerHTML = `
       <td><strong class="table-planet${ascendantClass}">${planetLabel}</strong></td>

@@ -4,6 +4,7 @@ import logging
 import os
 
 from astrology.constants import ZODIAC_SIGNS as SIGNS
+from astrology.planetary_status import build_chart_planetary_states, get_planet_status
 
 logger = logging.getLogger(__name__)
 from astrology.horoscope.divisional import divisional
@@ -18,6 +19,8 @@ def export_chart(
     planets,
     asc,
     planetary_states=None,
+    d1_planets=None,
+    d9_planets=None,
     yogas=None,
     out_dir="output",
     filename=None,
@@ -28,14 +31,24 @@ def export_chart(
     # Use passed planets dictionary directly
     # Assumes caller has merged Upagrahas if needed (like in D1)
     all_bodies = planets
+    chart_bodies = {}
+    divisional_parts = {}
 
     for p, lon in all_bodies.items():
         s, d = divisional(lon, division)
         chart_lon = (s * 30.0) + d
+        chart_bodies[p] = chart_lon
+        divisional_parts[p] = (s, d)
+
+    chart_states = build_chart_planetary_states(chart_bodies, planetary_states)
+
+    for p, chart_lon in chart_bodies.items():
+        s, d = divisional_parts[p]
         nak_name, pada, nak_lord = get_nakshatra_info(chart_lon)
 
         planet_entry = {
             "planet": p,
+            # "rashi": SIGNS[s],  # Redundant: house-level `rashi` is the schema source.
             "longitude": to_dms(chart_lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,
@@ -61,10 +74,15 @@ def export_chart(
         elif p == "Indrachapa":
             planet_entry["alias"] = "Kodanda"
 
-        # Add planetary states if available (retrograde/combust)
-        if planetary_states and p in planetary_states:
-            planet_entry["is_retrograde"] = planetary_states[p]["is_retrograde"]
-            planet_entry["is_combust"] = planetary_states[p]["is_combust"]
+        planet_entry.update(
+            get_planet_status(
+                p,
+                chart_lon,
+                planetary_states=chart_states,
+                d1_planets=d1_planets,
+                d9_planets=d9_planets,
+            )
+        )
 
         houses_data[s].append(planet_entry)
 
@@ -75,6 +93,7 @@ def export_chart(
     houses_data[asc_sign].append(
         {
             "planet": "Asc",
+            # "rashi": SIGNS[asc_sign],
             "longitude": to_dms(asc_chart_lon),
             "degree": to_dms(d),
             "nakshatra": nak_name,

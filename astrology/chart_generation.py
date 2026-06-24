@@ -12,6 +12,7 @@ from astrology.horoscope.points import (
     compute_pranapada,
     get_all_special_lagnas_raw,
 )
+from astrology.planetary_status import build_chart_planetary_states
 from astrology.yogas.engine import YogaVerifier
 from astronomy.ephemeris import get_ascendant, get_julian_day, get_planets
 from astronomy.retro_combust import compute_retrograde_and_combust
@@ -83,6 +84,11 @@ def generate_main_equivalent_charts(birth, divisions):
 
     yoga_rules = _load_yoga_rules()
     verifier = YogaVerifier(str(YOGA_DB_PATH))
+    d9_planets = {}
+
+    for planet_name, planet_lon in all_bodies_d1.items():
+        sign_idx, degree = divisional(planet_lon, 9)
+        d9_planets[planet_name] = sign_idx * 30.0 + degree
 
     charts = []
     with tempfile.TemporaryDirectory(prefix="vedic_chart_ui_") as tmp:
@@ -96,12 +102,13 @@ def generate_main_equivalent_charts(birth, divisions):
 
             asc_sign, asc_degree = divisional(asc, division)
             asc_d = asc_sign * 30.0 + asc_degree
+            chart_states = build_chart_planetary_states(planets_d, planetary_states)
 
             chart_yogas = verifier.verify_chart(
                 planets_d,
                 asc_d,
                 all_bodies=planets_d,
-                planetary_states=planetary_states,
+                planetary_states=chart_states,
                 chart_type=f"D{division}",
             )
             _attach_yoga_rules(chart_yogas, yoga_rules)
@@ -111,6 +118,8 @@ def generate_main_equivalent_charts(birth, divisions):
                 all_bodies_d1,
                 asc,
                 planetary_states=planetary_states,
+                d1_planets=all_bodies_d1,
+                d9_planets=d9_planets,
                 yogas=chart_yogas,
                 out_dir=str(out_dir),
             )
@@ -125,7 +134,10 @@ def generate_main_equivalent_charts(birth, divisions):
             )
 
         sun_yogas = verifier.verify_chart(
-            planets, planets["Sun"], all_bodies=all_bodies_d1
+            planets,
+            planets["Sun"],
+            all_bodies=all_bodies_d1,
+            planetary_states=build_chart_planetary_states(planets, planetary_states),
         )
         _attach_yoga_rules(sun_yogas, yoga_rules)
         export_chart(
@@ -133,6 +145,8 @@ def generate_main_equivalent_charts(birth, divisions):
             all_bodies_d1,
             planets["Sun"],
             planetary_states=planetary_states,
+            d1_planets=all_bodies_d1,
+            d9_planets=d9_planets,
             yogas=sun_yogas,
             out_dir=str(out_dir),
             filename="Divisional_Charts/Sun_Chart",
@@ -147,7 +161,10 @@ def generate_main_equivalent_charts(birth, divisions):
         )
 
         moon_yogas = verifier.verify_chart(
-            planets, planets["Moon"], all_bodies=all_bodies_d1
+            planets,
+            planets["Moon"],
+            all_bodies=all_bodies_d1,
+            planetary_states=build_chart_planetary_states(planets, planetary_states),
         )
         _attach_yoga_rules(moon_yogas, yoga_rules)
         export_chart(
@@ -155,6 +172,8 @@ def generate_main_equivalent_charts(birth, divisions):
             all_bodies_d1,
             planets["Moon"],
             planetary_states=planetary_states,
+            d1_planets=all_bodies_d1,
+            d9_planets=d9_planets,
             yogas=moon_yogas,
             out_dir=str(out_dir),
             filename="Divisional_Charts/Moon_Chart",
