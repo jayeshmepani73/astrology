@@ -191,7 +191,27 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual([], restricted)
         self.assertEqual(1, len(allowed))
         self.assertAlmostEqual(100.025, allowed[0]["start_jd"], places=12)
-        self.assertAlmostEqual(100.1, allowed[0]["end_jd"], places=12)
+        self.assertAlmostEqual(100.12, allowed[0]["end_jd"], places=12)
+
+    def test_ekadashi_daytime_preference_rule_uses_dynamic_daytime_ghati(self):
+        calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
+
+        preferred = calculator._build_daytime_preference_rule(
+            100.0,
+            100.7,
+            100.0,
+            100.25,
+            0.6,
+        )
+
+        self.assertEqual("pratah_kala_first_six_ghatis", preferred["rule_key"])
+        self.assertTrue(preferred["applies"])
+        self.assertAlmostEqual(100.12, preferred["preferred_end_jd"], places=12)
+        self.assertAlmostEqual(28.8, preferred["dynamic_ghati_minutes"], places=12)
+        self.assertEqual(
+            "dynamic_dinamana_30_ghati_day",
+            preferred["preferred_duration_basis"],
+        )
 
     def test_ekadashi_parana_resolution_ignores_future_restriction(self):
         calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)

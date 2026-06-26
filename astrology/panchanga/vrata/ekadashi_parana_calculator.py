@@ -72,6 +72,9 @@ class EkadashiParanaCalculator:
                 1,
                 self.transit_engine.get_moon_sun_angle,
             )
+            parana_day_sunset_jd = self._calculate_sunset_for_jd_date(
+                next_sunrise_jd, tz, lat, lon
+            )
             payload["parana"] = self.build_parana_payload(
                 tithi_end_jd,
                 dvadashi_end_jd,
@@ -80,6 +83,7 @@ class EkadashiParanaCalculator:
                 True,
                 month_amanta,
                 paksha,
+                parana_day_sunset_jd,
             )
         else:
             payload["parana"] = self.build_parana_payload(
@@ -90,6 +94,7 @@ class EkadashiParanaCalculator:
                 False,
                 month_amanta,
                 paksha,
+                sunset_jd,
             )
 
         return self._localize_ekadashi_observance_payload(payload)
@@ -103,11 +108,17 @@ class EkadashiParanaCalculator:
         starts_tomorrow: bool,
         month_amanta: str | None = None,
         paksha: str | None = None,
+        parana_day_sunset_jd: float | None = None,
     ) -> dict[str, Any]:
         hari_vasara_end_jd = dvadashi_start_jd + (
             (dvadashi_end_jd - dvadashi_start_jd) / 4.0
         )
         raw_parana_start_jd = max(sunrise_jd, hari_vasara_end_jd)
+        day_duration_jd = (
+            parana_day_sunset_jd - sunrise_jd
+            if parana_day_sunset_jd is not None and parana_day_sunset_jd > sunrise_jd
+            else 0.5
+        )
         dvadashi_duration_ghatikas = (
             (dvadashi_end_jd - dvadashi_start_jd) * 1440.0
         ) / KalaNirnayaEngine.GHATI_IN_MINUTES
@@ -122,6 +133,7 @@ class EkadashiParanaCalculator:
             dvadashi_end_jd,
             raw_parana_start_jd,
             dvadashi_end_jd,
+            day_duration_jd,
         )
         restricted_windows, allowed_windows = self._resolve_parana_windows(
             raw_parana_start_jd,
@@ -166,6 +178,9 @@ class EkadashiParanaCalculator:
             "raw_parana_start_jd": raw_parana_start_jd,
             "raw_parana_end_jd": dvadashi_end_jd,
             "dvadashi_duration_ghatikas": dvadashi_duration_ghatikas,
+            "fixed_ghati_minutes": KalaNirnayaEngine.GHATI_IN_MINUTES,
+            "ghati_basis": "fixed_elapsed_time_unit",
+            "parana_day_dinamana_minutes": day_duration_jd * 1440.0,
             "short_dvadashi_rule": short_dvadashi_rule,
             "symbolic_water_parana_allowed": short_dvadashi_rule[
                 "symbolic_water_parana_allowed"
@@ -346,11 +361,11 @@ class EkadashiParanaCalculator:
         dvadashi_end_jd: float,
         raw_parana_start_jd: float,
         first_allowed_end_jd: float | None,
+        day_duration_jd: float,
     ) -> dict[str, Any]:
-        madhyahna_jd = sunrise_jd + (15.0 * KalaNirnayaEngine.GHATI_IN_MINUTES / 1440.0)
-        preferred_end_jd = sunrise_jd + (
-            6.0 * KalaNirnayaEngine.GHATI_IN_MINUTES / 1440.0
-        )
+        madhyahna_jd = sunrise_jd + (day_duration_jd / 2.0)
+        dynamic_ghati_minutes = (day_duration_jd * 1440.0) / 30.0
+        preferred_end_jd = sunrise_jd + (day_duration_jd / 5.0)
         applies = (
             dvadashi_end_jd > madhyahna_jd and preferred_end_jd > raw_parana_start_jd
         )
@@ -363,7 +378,30 @@ class EkadashiParanaCalculator:
             "applies": applies,
             "preferred_end_jd": preferred_end_jd if applies else None,
             "preferred_duration_ghatikas": 6.0 if applies else None,
+            "dynamic_ghati_minutes": dynamic_ghati_minutes if applies else None,
+            "madhyahna_basis": "dynamic_dinamana_midpoint",
+            "preferred_duration_basis": "dynamic_dinamana_30_ghati_day",
         }
+
+    def _calculate_sunset_for_jd_date(
+        self, jd: float, tz: str, lat: float, lon: float
+    ) -> float:
+        date = self.sun_service._jd_to_datetime(jd, tz)
+        _, sunset = self.sun_service.get_sunrise_sunset(
+            {
+                "year": date.year,
+                "month": date.month,
+                "day": date.day,
+                "hour": 12,
+                "minute": 0,
+                "second": 0,
+                "latitude": lat,
+                "longitude": lon,
+                "timezone": tz,
+                "elevation": 0.0,
+            }
+        )
+        return self.sun_service.to_julian_day(sunset)
 
     def _normalize_month_name(self, month: str) -> str:
         clean = []
