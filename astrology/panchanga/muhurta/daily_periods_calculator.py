@@ -208,13 +208,15 @@ class DailyPeriodsCalculator:
     ) -> dict[str, Any]:
         if sunset <= sunrise:
             raise ValueError("Sunset must be after sunrise for Sandhya calculation.")
+        if next_sunrise <= sunset:
+            raise ValueError("Next sunrise must be after sunset for Sandhya calculation.")
 
         ghati_seconds = 24.0 * 60.0
-        pratah_before = 2.0 * ghati_seconds
-        pratah_after = 1.0 * ghati_seconds
+        night_seconds = int(next_sunrise.timestamp()) - int(sunset.timestamp())
+        dynamic_night_ghati_seconds = night_seconds / 30.0
+        sandhya_ghatikas = 3.0
+        sandhya_duration = sandhya_ghatikas * dynamic_night_ghati_seconds
         madhyahna_half = 1.5 * ghati_seconds
-        sayam_before = 1.0 * ghati_seconds
-        sayam_after = 2.0 * ghati_seconds
 
         def build_p(s, e):
             duration_seconds = int(e.timestamp()) - int(s.timestamp())
@@ -228,17 +230,22 @@ class DailyPeriodsCalculator:
             }
 
         return {
+            "source": "Published Panchang dynamic night-ghati Sandhya convention",
+            "calculation_basis": "dynamic_ratrimana_30_ghati_sandhya",
+            "fixed_ghati_minutes": 24.0,
+            "dynamic_night_ghati_seconds": dynamic_night_ghati_seconds,
+            "sandhya_ghatikas": sandhya_ghatikas,
             "pratah_sandhya": build_p(
-                self._add_float_seconds(sunrise, -pratah_before),
-                self._add_float_seconds(sunrise, pratah_after),
+                self._add_float_seconds(sunrise, -sandhya_duration),
+                sunrise,
             ),
             "madhyahna_sandhya": build_p(
                 solar_noon - datetime.timedelta(seconds=madhyahna_half),
                 solar_noon + datetime.timedelta(seconds=madhyahna_half),
             ),
             "sayahna_sandhya": build_p(
-                self._add_float_seconds(sunset, -sayam_before),
-                self._add_float_seconds(sunset, sayam_after),
+                sunset,
+                self._add_float_seconds(sunset, sandhya_duration),
             ),
         }
 

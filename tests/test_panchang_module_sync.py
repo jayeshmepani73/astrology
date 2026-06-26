@@ -355,6 +355,18 @@ class PanchangModuleSyncTest(unittest.TestCase):
         resolution_context = details["Resolution_Context"]
         self.assertNotIn("moon_sun_elongation_at_sunset_degrees", resolution_context)
         self.assertNotIn("moon_illumination_at_sunset_percent", resolution_context)
+        self.assertEqual(
+            "dynamic_ratrimana_30_ghati_sandhya",
+            details["Sandhya"]["calculation_basis"],
+        )
+        self.assertEqual(
+            details["Sunrise_iso"],
+            details["Sandhya"]["pratah_sandhya"]["end_iso"],
+        )
+        self.assertEqual(
+            details["Sunset_iso"],
+            details["Sandhya"]["sayahna_sandhya"]["start_iso"],
+        )
         self.assertIn("duration_human", details["Sandhya"]["pratah_sandhya"])
         self.assertIn("duration_human", details["Sandhya"]["madhyahna_sandhya"])
         self.assertIn("duration_human", details["Sandhya"]["sayahna_sandhya"])
