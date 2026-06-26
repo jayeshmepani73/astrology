@@ -16,6 +16,9 @@ from astrology.enums import Muhurta
 from astrology.panchanga.muhurta.daily_periods_calculator import DailyPeriodsCalculator
 from astrology.panchanga.output_generator import OutputGeneratorService
 from astrology.panchanga.panchang_service import PanchangService
+from astrology.panchanga.vrata.ekadashi_parana_calculator import (
+    EkadashiParanaCalculator,
+)
 from astronomy import jme_compat as jme
 from astronomy.eclipse_service import EclipseService
 
@@ -171,6 +174,68 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual("06:30 PM", event["visibility_window"]["start"])
         self.assertEqual("08:00 PM", event["visibility_window"]["end"])
         self.assertEqual(event["visibility_window"], event["observance_window"])
+
+    def test_ekadashi_parana_resolution_enforces_first_six_ghatis_window(self):
+        calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
+        calculator._build_parana_window = lambda start_jd, end_jd, tz: {
+            "start_jd": start_jd,
+            "end_jd": end_jd,
+            "start": start_jd,
+            "end": end_jd,
+        }
+
+        restricted, allowed = calculator._resolve_parana_windows(
+            100.025, 100.7, [], 100.1, TIMEZONE
+        )
+
+        self.assertEqual([], restricted)
+        self.assertEqual(1, len(allowed))
+        self.assertAlmostEqual(100.025, allowed[0]["start_jd"], places=12)
+        self.assertAlmostEqual(100.1, allowed[0]["end_jd"], places=12)
+
+    def test_ekadashi_parana_resolution_ignores_future_restriction(self):
+        calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
+        calculator._build_parana_window = lambda start_jd, end_jd, tz: {
+            "start_jd": start_jd,
+            "end_jd": end_jd,
+            "start": start_jd,
+            "end": end_jd,
+        }
+
+        restricted, allowed = calculator._resolve_parana_windows(
+            100.025,
+            100.2,
+            [{"nakshatra": "Revati", "pada": 4, "start_jd": 100.15, "end_jd": 100.18}],
+            None,
+            TIMEZONE,
+        )
+
+        self.assertEqual([], restricted)
+        self.assertEqual(1, len(allowed))
+        self.assertAlmostEqual(100.025, allowed[0]["start_jd"], places=12)
+        self.assertAlmostEqual(100.2, allowed[0]["end_jd"], places=12)
+
+    def test_ekadashi_parana_resolution_reopens_dvadashi_after_active_block(self):
+        calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
+        calculator._build_parana_window = lambda start_jd, end_jd, tz: {
+            "start_jd": start_jd,
+            "end_jd": end_jd,
+            "start": start_jd,
+            "end": end_jd,
+        }
+
+        restricted, allowed = calculator._resolve_parana_windows(
+            100.025,
+            100.3,
+            [{"nakshatra": "Revati", "pada": 4, "start_jd": 100.0, "end_jd": 100.2}],
+            100.1,
+            TIMEZONE,
+        )
+
+        self.assertEqual(1, len(restricted))
+        self.assertEqual(1, len(allowed))
+        self.assertAlmostEqual(100.2, allowed[0]["start_jd"], places=12)
+        self.assertAlmostEqual(100.3, allowed[0]["end_jd"], places=12)
 
     def test_festival_payload_includes_release_era_basis_metadata(self):
         snapshot = self.panchang.get_festival_year_calendar(

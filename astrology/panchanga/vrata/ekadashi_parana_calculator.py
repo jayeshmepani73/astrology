@@ -117,18 +117,22 @@ class EkadashiParanaCalculator:
         restricted_windows = self._collect_parana_restricted_windows(
             raw_parana_start_jd, dvadashi_end_jd, tz, month_amanta, paksha
         )
-        allowed_windows = self._subtract_restricted_windows(
-            raw_parana_start_jd, dvadashi_end_jd, restricted_windows, tz
-        )
-        parana_basis = self._classify_parana_basis(
-            self._active_restricted_nakshatra_padas(month_amanta, paksha),
-            restricted_windows,
-        )
         daytime_preference_rule = self._build_daytime_preference_rule(
             sunrise_jd,
             dvadashi_end_jd,
             raw_parana_start_jd,
-            allowed_windows[0]["end_jd"] if allowed_windows else None,
+            dvadashi_end_jd,
+        )
+        restricted_windows, allowed_windows = self._resolve_parana_windows(
+            raw_parana_start_jd,
+            dvadashi_end_jd,
+            restricted_windows,
+            daytime_preference_rule["preferred_end_jd"],
+            tz,
+        )
+        parana_basis = self._classify_parana_basis(
+            self._active_restricted_nakshatra_padas(month_amanta, paksha),
+            restricted_windows,
         )
         preferred_windows = self._apply_preferred_window_cap(
             allowed_windows,
@@ -226,6 +230,55 @@ class EkadashiParanaCalculator:
                 }
             )
         return blocked
+
+    def _filter_restricted_windows_at_parana_start(
+        self,
+        parana_start_jd: float,
+        restricted_windows: list[dict[str, Any]],
+    ) -> list[dict[str, Any]]:
+        for window in restricted_windows:
+            if (
+                float(window["start_jd"]) <= parana_start_jd
+                and float(window["end_jd"]) > parana_start_jd
+            ):
+                return [window]
+        return []
+
+    def _resolve_parana_windows(
+        self,
+        raw_parana_start_jd: float,
+        raw_parana_end_jd: float,
+        restricted_windows: list[dict[str, Any]],
+        preferred_end_jd: float | None,
+        tz: str,
+    ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+        active_windows = self._filter_restricted_windows_at_parana_start(
+            raw_parana_start_jd, restricted_windows
+        )
+        window_start_jd = raw_parana_start_jd
+        if active_windows:
+            window_start_jd = max(window_start_jd, float(active_windows[0]["end_jd"]))
+
+        window_end_jd = (
+            min(raw_parana_end_jd, preferred_end_jd)
+            if preferred_end_jd is not None
+            else raw_parana_end_jd
+        )
+
+        if window_start_jd >= window_end_jd:
+            if window_start_jd < raw_parana_end_jd:
+                window_end_jd = raw_parana_end_jd
+            else:
+                window_start_jd = raw_parana_start_jd
+                window_end_jd = raw_parana_end_jd
+                active_windows = []
+
+        allowed_windows = (
+            [self._build_parana_window(window_start_jd, window_end_jd, tz)]
+            if window_end_jd > window_start_jd
+            else []
+        )
+        return active_windows, allowed_windows
 
     def _active_restricted_nakshatra_padas(
         self, month_amanta: str | None, paksha: str | None
