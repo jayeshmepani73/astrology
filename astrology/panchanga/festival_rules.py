@@ -472,6 +472,8 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 4,
+        "month_amanta": "Bhadrapada",
+        "month_purnimanta": "Bhadrapada",
         "aliases": ["Ganesha Jayanti", "Ganesh Chaturthi", "Siddhivinayaka Chaturthi"],
         "description": "Monthly fast dedicated to Lord Ganesha during the waxing moon",
         "deity": "Ganesha",
