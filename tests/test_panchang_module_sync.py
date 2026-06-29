@@ -453,6 +453,84 @@ class PanchangModuleSyncTest(unittest.TestCase):
             list(windows["purnimanta_month_windows"][0].keys()),
         )
 
+    def test_kshaya_maas_2123_2124_boundaries_match_expected_month_sequence(self):
+        start = self.panchang.get_day_details(
+            datetime.date(2123, 12, 18), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        self.assertEqual("Margashirsha", start["Month_Amanta_En"])
+        self.assertEqual("Margashirsha", start["Month_Purnimanta_En"])
+        self.assertTrue(start["Is_Kshaya"])
+
+        amavasya_day = self.panchang.get_day_details(
+            datetime.date(2124, 2, 15), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        next_amanta = self.panchang.get_day_details(
+            datetime.date(2124, 2, 16), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        self.assertEqual("Magha", amavasya_day["Month_Amanta_En"])
+        self.assertEqual("Phalguna", amavasya_day["Month_Purnimanta_En"])
+        self.assertFalse(amavasya_day["Is_Kshaya"])
+        self.assertEqual("Phalguna", next_amanta["Month_Amanta_En"])
+        self.assertFalse(next_amanta["Is_Kshaya"])
+
+        purnima_day = self.panchang.get_day_details(
+            datetime.date(2124, 1, 31),
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            calendar_type="purnimanta",
+        )["Hindu_Calendar"]
+        next_purni = self.panchang.get_day_details(
+            datetime.date(2124, 2, 1),
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            calendar_type="purnimanta",
+        )["Hindu_Calendar"]
+        self.assertEqual("Magha", purnima_day["Month_Purnimanta_En"])
+        self.assertEqual("Phalguna", next_purni["Month_Purnimanta_En"])
+        self.assertEqual("Magha", next_purni["Month_Amanta_En"])
+        self.assertFalse(next_purni["Is_Kshaya"])
+
+    def test_adhika_jyeshtha_2026_boundaries_match_expected_month_sequence(self):
+        before = self.panchang.get_day_details(
+            datetime.date(2026, 5, 16), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        start = self.panchang.get_day_details(
+            datetime.date(2026, 5, 17), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        purnima = self.panchang.get_day_details(
+            datetime.date(2026, 5, 31), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        end = self.panchang.get_day_details(
+            datetime.date(2026, 6, 15), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+        next_day = self.panchang.get_day_details(
+            datetime.date(2026, 6, 16), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+        )["Hindu_Calendar"]
+
+        self.assertEqual("Vaishakha", before["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha", before["Month_Purnimanta_En"])
+        self.assertFalse(before["Is_Adhika"])
+
+        self.assertEqual("Jyeshtha (Intercalary)", start["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Intercalary)", start["Month_Purnimanta_En"])
+        self.assertTrue(start["Is_Adhika"])
+
+        self.assertEqual("Jyeshtha (Intercalary)", purnima["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Intercalary)", purnima["Month_Purnimanta_En"])
+        self.assertTrue(purnima["Is_Adhika"])
+
+        self.assertEqual("Jyeshtha (Intercalary)", end["Month_Amanta_En"])
+        self.assertEqual("Ashadha", end["Month_Purnimanta_En"])
+        self.assertTrue(end["Is_Adhika"])
+
+        self.assertEqual("Jyeshtha", next_day["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha", next_day["Month_Purnimanta_En"])
+        self.assertFalse(next_day["Is_Adhika"])
+
     def test_muhurta_base_quality_matches_classical_correction(self):
         self.assertFalse(Muhurta.Indragni.is_base_auspicious())
         self.assertFalse(Muhurta.Isha.is_base_auspicious())

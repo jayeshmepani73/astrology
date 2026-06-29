@@ -2053,10 +2053,12 @@ class PanchangService:
         )
         cross = (e_sig - s_sig + 12) % 12
         is_a, is_k = cross == 0, cross >= 2
-        am_idx = e_sig if not is_a else (s_sig + 1) % 12
-        name = Masa(am_idx).name + (
-            " (Intercalary)" if is_a else (" (Omitted)" if is_k else "")
-        )
+        am_idx = e_sig
+        if is_a:
+            am_idx = (s_sig + 1) % 12
+        elif is_k:
+            am_idx = (s_sig + 1) % 12
+        name = Masa(am_idx).name + (" (Intercalary)" if is_a else "")
         paksha = (
             "Shukla"
             if self.transit_engine.get_moon_sun_angle(jd) < 180.0
@@ -2066,9 +2068,7 @@ class PanchangService:
         p_name = Masa(p_idx).name + (
             " (Intercalary)" if is_a and paksha == "Shukla" else ""
         )
-        am_en = Masa(am_idx).name + (
-            " (Intercalary)" if is_a else (" (Omitted)" if is_k else "")
-        )
+        am_en = Masa(am_idx).name + (" (Intercalary)" if is_a else "")
         p_en = Masa(p_idx).name + (
             " (Intercalary)" if is_a and paksha == "Shukla" else ""
         )
