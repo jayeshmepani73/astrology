@@ -1,67 +1,78 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 718.687300717,
-    "current_hour_block": 12,
-    "minutes_in_current_tattva": 2.687300717
+    "minutes_since_sunrise": 743.453333533,
+    "current_hour_block": 13,
+    "minutes_in_current_tattva": 3.453333533
   },
   "system_1_nadi_dominance": {
     "initial_at_sunrise": "Right (Pingala)",
-    "current_dominance": "Sushumna (Both)",
-    "nadi_type": "Transition/Void"
+    "current_dominance": "Right (Pingala)",
+    "nadi_type": "Solar/Surya"
   },
   "system_2_tattva_cycle": {
-    "active_tattva": "Akasha (Ether)",
-    "description": "Inauspicious, Spiritual/Void (4 mins)",
+    "active_tattva": "Aap (Water)",
+    "description": "Auspicious, Growth/Nourishment (16 mins)",
     "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
   },
   "system_3_breath_length": {
-    "tattva": "Akasha (Ether)",
-    "exhalation_length_fingers": 0,
-    "exhalation_length_inches": 0,
-    "identification_quality": "Bitter taste, Black/Indistinct, Scattered dots on mirror"
+    "tattva": "Aap (Water)",
+    "exhalation_length_fingers": 16,
+    "exhalation_length_inches": 12,
+    "identification_quality": "Salty taste, White, Half-moon shape on mirror"
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
+      "East",
+      "North"
+    ],
+    "inauspicious_travel_directions": [
       "South",
       "West"
     ],
-    "inauspicious_travel_directions": [
-      "North",
-      "East"
-    ],
-    "travel_guidance": "Long-distance travel is auspicious during Ida flow (Verse 113)."
+    "travel_guidance": "Short-distance travel and assertive journeys are auspicious during Pingala flow (Verse 123)."
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
-      "nature": "Inauspicious for all material work",
+      "nature": "Auspicious \u2014 growth & movement",
       "suitable_activities": [
-        "Meditation & spiritual practice",
-        "Worship & devotion",
-        "Yoga & Pranayama",
-        "Contemplation of Brahman"
+        "Short-term activities yielding quick results",
+        "Mental work & creative projects",
+        "Healing & cleansing rituals",
+        "Peaceful negotiations",
+        "Water-related ceremonies",
+        "Administering medicine & treatment",
+        "Planting & nurturing growth"
       ],
-      "unsuitable_for": "ALL material ventures \u2014 will not bring any material gain",
-      "general_outcome": "Ordinary or nil results for worldly activities",
-      "special_rule": "In Prashna (questioning): if Akasha flows, 'there is NO question at all'"
+      "unsuitable_for": "May yield mediocre results for long-term material ventures",
+      "general_outcome": "Auspicious; traveler will return safely",
+      "special_rule": "If Water flows in Ida Nadi \u2192 abundant rains & good crops predicted"
     },
     "by_nadi": {
-      "nature": "Transition/Void \u2014 highly spiritual, worldly-inactive",
+      "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
       "suitable_activities": [
-        "Worship & devotion only",
-        "Meditation & Yoga"
+        "Warfare & combat",
+        "Physical exercise & sports",
+        "Studying scriptures (intensive study)",
+        "Hunting & controlling animals",
+        "Debate & argumentation",
+        "Short-distance travel",
+        "Eating & drinking",
+        "Harsh or difficult tasks",
+        "Gambling & competitive ventures",
+        "Administrative & governmental work"
       ],
-      "unsuitable_for": "ALL worldly activities \u2014 will not succeed",
-      "verse_ref": "Sushumna flow occurs briefly during Nadi transitions; avoid all mundane work"
+      "unsuitable_for": "Gentle activities, healing, peace-making, spiritual rites",
+      "verse_ref": "Verse 123: Cruel, harsh, and dynamic works succeed during solar swara"
     }
   },
   "system_6_prashna_svara": {
-    "answer": "VOID",
-    "explanation": "VOID \u2014 There is no valid question; the query itself is empty"
+    "answer": "Ask from direction East/North for YES; other directions = NO",
+    "active_nadi": "Right (Pingala)"
   },
   "overall_auspiciousness": {
-    "is_auspicious": false,
-    "reason": "Sushumna active \u2014 avoid all worldly activities"
+    "is_auspicious": true,
+    "reason": "Aap (Water) is auspicious in Pingala Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

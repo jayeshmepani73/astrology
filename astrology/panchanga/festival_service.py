@@ -44,7 +44,7 @@ class FestivalService:
             today.get("Hindu_Calendar", {}).get("Calendar_Type", self.calendar_type)
         ).lower()
 
-        for name, rules in self.FESTIVALS.items():
+        for name, rules in self.expand_festival_rules().items():
             if not self._should_include_festival_rules(rules, selection):
                 continue
             calendar = today.get("Hindu_Calendar", {})
@@ -1196,5 +1196,46 @@ class FestivalService:
                 return p_dyn
         return base
 
+    def expand_festival_rules(self) -> dict[str, dict[str, Any]]:
+        expanded = {}
+        for name, rules in self.FESTIVALS.items():
+            traditions = rules.get("traditions")
+            if not isinstance(traditions, dict):
+                expanded[name] = rules
+                continue
+
+            base_rules = dict(rules)
+            if "traditions" in base_rules:
+                del base_rules["traditions"]
+
+            for tradition_key, tradition_rules in traditions.items():
+                if not isinstance(tradition_rules, dict):
+                    continue
+
+                variant_name = tradition_rules["variant_name"]
+                variant_aliases = [
+                    str(alias) for alias in tradition_rules.get("aliases", [])
+                ]
+
+                effective_tradition_rules = dict(tradition_rules)
+                if "variant_name" in effective_tradition_rules:
+                    del effective_tradition_rules["variant_name"]
+                if "aliases" in effective_tradition_rules:
+                    del effective_tradition_rules["aliases"]
+
+                effective_rules = dict(base_rules)
+                effective_rules.update(effective_tradition_rules)
+
+                if variant_aliases:
+                    seen = set()
+                    effective_rules["aliases"] = [
+                        x for x in variant_aliases if not (x in seen or seen.add(x))
+                    ]
+
+                effective_rules["merged_tradition_key"] = str(tradition_key)
+                expanded[variant_name] = effective_rules
+
+        return expanded
+
     def get_festival_count(self) -> int:
-        return len(self.FESTIVALS)
+        return len(self.expand_festival_rules())

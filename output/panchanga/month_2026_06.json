@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-30T12:15:14.774324+00:00",
+        "generated_at": "2026-06-30T12:40:08.636621+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -2247,7 +2247,7 @@
                         "festival_name": "Adhik Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2507.333332300186,
@@ -2279,7 +2279,7 @@
                         "festival_name_key": "Adhik Masik Krishna Janmashtami",
                         "festival_name_localized": "Adhik Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -4041,7 +4041,7 @@
                         "festival_name": "Adhika Masik Shivaratri",
                         "required_tithi": 14,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2501.5333235263824,
@@ -4074,7 +4074,7 @@
                         "festival_name_key": "Adhika Masik Shivaratri",
                         "festival_name_localized": "Adhika Masik Shivaratri",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,

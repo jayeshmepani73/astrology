@@ -37,16 +37,16 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 47,
-    "remainder": 2,
-    "panchaka_name": "Agni Panchaka",
-    "description": "Inauspicious - Risk of Fire/Loss",
-    "is_auspicious": false
+    "sum": 48,
+    "remainder": 3,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
   "Mahadoshas": [
     {
       "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Mars in Ascendant or 7th house.",
+      "desc": "Malefics Sun in Ascendant or 7th house.",
       "severity": "Medium"
     }
   ],

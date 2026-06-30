@@ -14,6 +14,27 @@ class FestivalRuleEngine:
     Ported 1:1 from PHP panchang-core.
     """
 
+    SUPPORTED_KARMAKALA_TYPES = [
+        "abhijit",
+        "aparahna",
+        "arunodaya",
+        "chandra_darshana_visibility",
+        "daytime",
+        "madhyahna",
+        "moonrise",
+        "nishitha",
+        "pradosha",
+        "prathama_ratri",
+        "pratah_first_third",
+        "pratah_kal",
+        "purvahna",
+        "sangava",
+        "sayankala",
+        "sunrise",
+        "sunset",
+        "vijaya_kaal",
+    ]
+
     NAKSHATRA_NUMBERS = {
         "Ashwini": 1,
         "Bharani": 2,
@@ -53,6 +74,10 @@ class FestivalRuleEngine:
         today: dict[str, Any],
         tomorrow: dict[str, Any],
     ) -> dict[str, Any] | None:
+        self.assert_valid_festival_rule(festival_name, rule)
+        if not self.is_executable_resolver_profile(rule):
+            return None
+
         ctx_today = today.get("Resolution_Context", {})
         ctx_tomorrow = tomorrow.get("Resolution_Context", {})
         if not ctx_today or not ctx_tomorrow:
@@ -85,21 +110,43 @@ class FestivalRuleEngine:
         else:
             paksha = str(rule_paksha)
 
-        required_tithi = int(rule.get("tithi", 0))
-        if required_tithi <= 0:
+        configured_tithi = int(rule.get("tithi", 0))
+        tithi_opts = rule.get("tithi_options") or []
+        rule_tithi_options = []
+        for v in tithi_opts:
+            try:
+                val = int(v)
+                if val > 0:
+                    rule_tithi_options.append(val)
+            except (ValueError, TypeError):
+                continue
+
+        required_tithis = []
+        candidates_tithis = (
+            [configured_tithi] if configured_tithi > 0 else []
+        ) + rule_tithi_options
+        for t in candidates_tithis:
+            if t > 0 and t not in required_tithis:
+                required_tithis.append(t)
+
+        if not required_tithis:
             return None
 
-        target_abs = (15 + required_tithi) if paksha == "Krishna" else required_tithi
+        required_tithi = (
+            configured_tithi if configured_tithi > 0 else required_tithis[0]
+        )
         today_abs = int(ctx_today.get("tithi_index_abs", 0))
         tomorrow_abs = int(ctx_tomorrow.get("tithi_index_abs", 0))
 
-        target_interval = self.derive_target_interval(
-            target_abs, today_abs, tomorrow_abs, ctx_today, ctx_tomorrow
+        target_intervals = self.derive_target_intervals(
+            required_tithis, paksha, today_abs, tomorrow_abs, ctx_today, ctx_tomorrow
         )
-        if target_interval is None:
+        if not target_intervals:
             return None
 
-        karmakala_type = str(rule.get("karmakala_type", "sunrise"))
+        karmakala_type = self.normalize_karmakala_type(
+            str(rule.get("karmakala_type", "sunrise"))
+        )
         vriddhi_preference = str(
             rule.get(
                 "vriddhi_preference", "first" if karmakala_type == "sunrise" else "last"
@@ -114,148 +161,191 @@ class FestivalRuleEngine:
         prefer_nakshatra = bool(rule.get("prefer_nakshatra", False))
         required_weekday = rule.get("weekday")
 
-        tithi_at_sunrise_today = self.is_target_at_point(
-            float(ctx_today.get("sunrise_jd", 0.0)), target_interval
-        )
-        tithi_at_sunrise_tomorrow = self.is_target_at_point(
-            float(ctx_tomorrow.get("sunrise_jd", 0.0)), target_interval
-        )
-        vriddhi = tithi_at_sunrise_today and tithi_at_sunrise_tomorrow
-        kshaya = not tithi_at_sunrise_today and not tithi_at_sunrise_tomorrow
+        best_resolution = None
 
-        candidates = [
-            self.build_candidate(date, today, target_interval, karmakala_type, 0, rule),
-            self.build_candidate(
-                date + datetime.timedelta(days=1),
-                tomorrow,
-                target_interval,
-                karmakala_type,
-                1,
-                rule,
-            ),
-        ]
-        special_winner = self.resolve_special_festival_candidate(
-            rule, candidates, today, target_interval
-        )
-        exclusive_truth_table = self.uses_exclusive_truth_table(rule)
-        if special_winner is None and exclusive_truth_table:
-            return None
-        force_ekadashi_kshaya_next_day = kshaya and kshaya_preference == "last"
+        for interval_spec in target_intervals:
+            target_interval = interval_spec["interval"]
+            candidate_required_tithi = interval_spec["tithi"]
 
-        if special_winner is not None:
-            winner = special_winner
-        elif force_ekadashi_kshaya_next_day:
-            winner = candidates[1]
-            winner["reason"] = "kshaya_next_day"
-            winner["score"] = max(int(winner.get("score", 0)), 1100)
-        else:
-            eligible = [c for c in candidates if c["target_during_observance"]]
-            if not eligible:
-                return None
+            tithi_at_sunrise_today = self.is_target_at_point(
+                float(ctx_today.get("sunrise_jd", 0.0)), target_interval
+            )
+            tithi_at_sunrise_tomorrow = self.is_target_at_point(
+                float(ctx_tomorrow.get("sunrise_jd", 0.0)), target_interval
+            )
+            vriddhi = tithi_at_sunrise_today and tithi_at_sunrise_tomorrow
+            kshaya = not tithi_at_sunrise_today and not tithi_at_sunrise_tomorrow
 
-            filtered = eligible
-            if strict_karmakala:
-                at_karmakala = [c for c in filtered if c["target_at_karmakala"]]
-                if not at_karmakala and bool(
-                    rule.get("require_karmakala_match", False)
-                ):
-                    return None
-                if at_karmakala:
-                    filtered = at_karmakala
+            candidates = [
+                self.build_candidate(
+                    date, today, target_interval, karmakala_type, 0, rule
+                ),
+                self.build_candidate(
+                    date + datetime.timedelta(days=1),
+                    tomorrow,
+                    target_interval,
+                    karmakala_type,
+                    1,
+                    rule,
+                ),
+            ]
+            special_winner = self.resolve_special_festival_candidate(
+                rule, candidates, today, target_interval
+            )
+            exclusive_truth_table = self.uses_exclusive_truth_table(rule)
+            if special_winner is None and exclusive_truth_table:
+                continue
 
-            forbidden_prev_tithi_karmakala = rule.get("forbid_previous_tithi_at")
-            if (
-                isinstance(forbidden_prev_tithi_karmakala, str)
-                and forbidden_prev_tithi_karmakala
-            ):
-                without_forbidden_carry = [
-                    c for c in filtered if not c["prev_tithi_at_forbidden_karmakala"]
-                ]
-                if without_forbidden_carry:
-                    filtered = without_forbidden_carry
+            force_ekadashi_kshaya_next_day = kshaya and kshaya_preference == "last"
 
-            matching_weekday = [c for c in filtered if c["weekday_matches"]]
-            if matching_weekday:
-                filtered = matching_weekday
-            elif required_weekday is not None:
-                return None
+            if special_winner is not None:
+                winner = special_winner
+            elif force_ekadashi_kshaya_next_day:
+                winner = candidates[1]
+                winner["reason"] = "kshaya_next_day"
+                winner["score"] = max(int(winner.get("score", 0)), 1100)
+            else:
+                eligible = [c for c in candidates if c["target_during_observance"]]
+                if not eligible:
+                    continue
 
-            if prefer_nakshatra:
-                matching_nakshatra = [c for c in filtered if c["nakshatra_matches"]]
-                if matching_nakshatra:
-                    filtered = matching_nakshatra
+                filtered = eligible
+                if strict_karmakala:
+                    at_karmakala = [c for c in filtered if c["target_at_karmakala"]]
+                    if not at_karmakala and bool(
+                        rule.get("require_karmakala_match", False)
+                    ):
+                        continue
+                    if at_karmakala:
+                        filtered = at_karmakala
 
-            filtered = [c for c in filtered if not c["rule_rejected"]]
-            if not filtered:
-                return None
-
-            # Sort by score desc, then fallback logic
-            def sort_key(c):
-                # Python sort is stable and ascending, so we return a tuple
-                # We want score desc, so -score. Day offset logic depends on vriddhi/kshaya
-                score = c["score"]
-                day_offset = c["day_offset"]
-                at_karmakala = 1 if c["target_at_karmakala"] else 0
-                at_sunrise = 1 if c["target_at_sunrise"] else 0
-
-                # We resolve comparison exactly matching PHP's compareCandidates
-                # But since Python sorting needs a single key, we can write a custom comparison helper or a rich key
-                return (score, at_karmakala, at_sunrise, day_offset)
-
-            # Let's sort candidates using the logic from compareCandidates
-            from functools import cmp_to_key
-
-            def compare_candidates_func(left, right):
-                if prefer_growth_before_score:
-                    growth = self.compare_growth_preference(
-                        left,
-                        right,
-                        vriddhi,
-                        kshaya,
-                        vriddhi_preference,
-                        kshaya_preference,
-                    )
-                    if growth != 0:
-                        return growth
-
-                if left["score"] != right["score"]:
-                    return -1 if left["score"] > right["score"] else 1
-
+                forbidden_prev_tithi_karmakala = rule.get("forbid_previous_tithi_at")
                 if (
-                    prefer_first_karmakala
-                    and left["target_at_karmakala"]
-                    and right["target_at_karmakala"]
+                    isinstance(forbidden_prev_tithi_karmakala, str)
+                    and forbidden_prev_tithi_karmakala
                 ):
+                    without_forbidden_carry = [
+                        c
+                        for c in filtered
+                        if not c["prev_tithi_at_forbidden_karmakala"]
+                    ]
+                    if without_forbidden_carry:
+                        filtered = without_forbidden_carry
+
+                required_prev_tithi_karmakala = rule.get("require_previous_tithi_at")
+                if (
+                    isinstance(required_prev_tithi_karmakala, str)
+                    and required_prev_tithi_karmakala
+                ):
+                    with_required_carry = [
+                        c for c in filtered if c["prev_tithi_at_required_point"]
+                    ]
+                    if not with_required_carry:
+                        continue
+                    filtered = with_required_carry
+
+                matching_weekday = [c for c in filtered if c["weekday_matches"]]
+                if matching_weekday:
+                    filtered = matching_weekday
+                elif required_weekday is not None:
+                    continue
+
+                if prefer_nakshatra:
+                    matching_nakshatra = [c for c in filtered if c["nakshatra_matches"]]
+                    if matching_nakshatra:
+                        filtered = matching_nakshatra
+
+                filtered = [c for c in filtered if not c["rule_rejected"]]
+                if not filtered:
+                    continue
+
+                # Sort candidates using the logic from compareCandidates
+                from functools import cmp_to_key
+
+                def compare_candidates_func(left, right, vriddhi=vriddhi, kshaya=kshaya):
+                    if prefer_growth_before_score:
+                        growth = self.compare_growth_preference(
+                            left,
+                            right,
+                            vriddhi,
+                            kshaya,
+                            vriddhi_preference,
+                            kshaya_preference,
+                        )
+                        if growth != 0:
+                            return growth
+
+                    if left["score"] != right["score"]:
+                        return -1 if left["score"] > right["score"] else 1
+
+                    if (
+                        prefer_first_karmakala
+                        and left["target_at_karmakala"]
+                        and right["target_at_karmakala"]
+                    ):
+                        return -1 if left["day_offset"] < right["day_offset"] else 1
+
+                    if vriddhi:
+                        if vriddhi_preference == "last":
+                            return -1 if left["day_offset"] > right["day_offset"] else 1
+                        return -1 if left["day_offset"] < right["day_offset"] else 1
+
+                    if kshaya:
+                        if kshaya_preference == "last":
+                            return -1 if left["day_offset"] > right["day_offset"] else 1
+                        return -1 if left["day_offset"] < right["day_offset"] else 1
+
+                    if left["target_at_karmakala"] != right["target_at_karmakala"]:
+                        return (
+                            -1
+                            if left["target_at_karmakala"]
+                            > right["target_at_karmakala"]
+                            else 1
+                        )
+
+                    if left["target_at_sunrise"] != right["target_at_sunrise"]:
+                        return (
+                            -1
+                            if left["target_at_sunrise"] > right["target_at_sunrise"]
+                            else 1
+                        )
+
                     return -1 if left["day_offset"] < right["day_offset"] else 1
 
-                if vriddhi:
-                    if vriddhi_preference == "last":
-                        return -1 if left["day_offset"] > right["day_offset"] else 1
-                    return -1 if left["day_offset"] < right["day_offset"] else 1
+                filtered.sort(key=cmp_to_key(compare_candidates_func))
+                winner = filtered[0]
 
-                if kshaya:
-                    if kshaya_preference == "last":
-                        return -1 if left["day_offset"] > right["day_offset"] else 1
-                    return -1 if left["day_offset"] < right["day_offset"] else 1
+            resolution = {
+                "winner": winner,
+                "candidates": candidates,
+                "target_interval": target_interval,
+                "required_tithi": candidate_required_tithi,
+                "tithi_at_sunrise_today": tithi_at_sunrise_today,
+                "tithi_at_sunrise_tomorrow": tithi_at_sunrise_tomorrow,
+                "vriddhi": vriddhi,
+                "kshaya": kshaya,
+                "score": int(winner.get("score", 0)),
+            }
 
-                if left["target_at_karmakala"] != right["target_at_karmakala"]:
-                    return (
-                        -1
-                        if left["target_at_karmakala"] > right["target_at_karmakala"]
-                        else 1
-                    )
+            if (
+                best_resolution is None
+                or self.compare_resolved_festival_outcome(resolution, best_resolution)
+                < 0
+            ):
+                best_resolution = resolution
 
-                if left["target_at_sunrise"] != right["target_at_sunrise"]:
-                    return (
-                        -1
-                        if left["target_at_sunrise"] > right["target_at_sunrise"]
-                        else 1
-                    )
+        if best_resolution is None:
+            return None
 
-                return -1 if left["day_offset"] < right["day_offset"] else 1
-
-            filtered.sort(key=cmp_to_key(compare_candidates_func))
-            winner = filtered[0]
+        winner = best_resolution["winner"]
+        candidates = best_resolution["candidates"]
+        target_interval = best_resolution["target_interval"]
+        required_tithi = best_resolution["required_tithi"]
+        tithi_at_sunrise_today = best_resolution["tithi_at_sunrise_today"]
+        tithi_at_sunrise_tomorrow = best_resolution["tithi_at_sunrise_tomorrow"]
+        vriddhi = best_resolution["vriddhi"]
+        kshaya = best_resolution["kshaya"]
+        score = best_resolution["score"]
 
         observance_note = None
         today_str = date.isoformat()
@@ -616,6 +706,64 @@ class FestivalRuleEngine:
             }
         return None
 
+    def derive_target_intervals(
+        self,
+        required_tithis: list[int],
+        paksha: str,
+        today_abs: int,
+        tomorrow_abs: int,
+        ctx_today: dict[str, Any],
+        ctx_tomorrow: dict[str, Any],
+    ) -> list[dict[str, Any]]:
+        intervals = []
+        for tithi in required_tithis:
+            target_abs = (15 + tithi) if paksha == "Krishna" else tithi
+            interval = self.derive_target_interval(
+                target_abs, today_abs, tomorrow_abs, ctx_today, ctx_tomorrow
+            )
+            if interval is None:
+                continue
+            intervals.append(
+                {
+                    "tithi": tithi,
+                    "interval": interval,
+                }
+            )
+        return intervals
+
+    def assert_valid_festival_rule(self, name: str, rule: dict[str, Any]) -> None:
+        kala = self.normalize_karmakala_type(str(rule.get("karmakala_type", "sunrise")))
+        if kala not in self.SUPPORTED_KARMAKALA_TYPES:
+            raise ValueError(f"Unknown karmakala_type '{kala}' for {name}")
+
+        for field in ["vriddhi_preference", "kshaya_preference"]:
+            if field in rule and rule[field] not in ["first", "last"]:
+                raise ValueError(f"Invalid {field} for {name}")
+
+    def is_executable_resolver_profile(self, rule: dict[str, Any]) -> bool:
+        resolver_compatibility = str(rule.get("resolver_compatibility", "full"))
+        if resolver_compatibility in ("", "full"):
+            return True
+        return bool(rule.get("allow_partial_resolver_execution", False))
+
+    def normalize_karmakala_type(self, type_str: str) -> str:
+        if type_str in ("nishita", "midnight"):
+            return "nishitha"
+        if type_str == "sayahna":
+            return "sayankala"
+        if type_str == "pratah":
+            return "pratah_kal"
+        return type_str
+
+    def compare_resolved_festival_outcome(
+        self, left: dict[str, Any], right: dict[str, Any]
+    ) -> int:
+        if left["score"] != right["score"]:
+            return -1 if left["score"] > right["score"] else 1
+        if left["required_tithi"] != right["required_tithi"]:
+            return -1 if left["required_tithi"] < right["required_tithi"] else 1
+        return -1 if left["winner"]["day_offset"] < right["winner"]["day_offset"] else 1
+
     def resolve_rule_paksha(
         self,
         rule: dict[str, Any],
@@ -941,6 +1089,12 @@ class FestivalRuleEngine:
         rule: dict[str, Any],
     ) -> dict[str, Any]:
         ctx = details.get("Resolution_Context", {})
+        moonrise_jd = self.extract_jd(
+            details.get("Moonrise_JD") or details.get("Moonrise")
+        )
+        if moonrise_jd is not None:
+            ctx = dict(ctx)
+            ctx["moonrise_jd"] = moonrise_jd
         karmakala_jd = self.karmakala_jd(karmakala_type, ctx)
         karmakala_window = self.karmakala_window_jd(karmakala_type, ctx)
         sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
@@ -986,6 +1140,16 @@ class FestivalRuleEngine:
         prev_tithi_at_forbidden_point = (
             isinstance(forbidden_prev_tithi_jd, float)
             and prev_tithi_end_jd > forbidden_prev_tithi_jd
+        )
+        required_prev_tithi_at = rule.get("require_previous_tithi_at")
+        required_prev_tithi_jd = (
+            self.karmakala_jd(required_prev_tithi_at, ctx)
+            if isinstance(required_prev_tithi_at, str) and required_prev_tithi_at
+            else None
+        )
+        prev_tithi_at_required_point = (
+            isinstance(required_prev_tithi_jd, float)
+            and prev_tithi_end_jd > required_prev_tithi_jd
         )
 
         score = 0
@@ -1068,7 +1232,9 @@ class FestivalRuleEngine:
             "nakshatra_matches": required_nakshatra != ""
             and required_nakshatra.lower() == nakshatra_name.lower(),
             "prev_tithi_at_karmakala": prev_tithi_end_jd > karmakala_jd,
+            "prev_tithi_at_sunrise": prev_tithi_end_jd > sunrise_jd,
             "prev_tithi_at_forbidden_karmakala": prev_tithi_at_forbidden_point,
+            "prev_tithi_at_required_point": prev_tithi_at_required_point,
             "target_window_start_jd": karmakala_window["start_jd"],
             "target_window_end_jd": karmakala_window["end_jd"],
             "sunrise_jd": sunrise_jd,
@@ -1102,9 +1268,15 @@ class FestivalRuleEngine:
     def karmakala_window_jd(
         self, type_str: str, ctx: dict[str, Any]
     ) -> dict[str, float]:
+        type_str = self.normalize_karmakala_type(type_str)
         sunrise = float(ctx.get("sunrise_jd", 0.0))
         sunset = float(ctx.get("sunset_jd", 0.0))
         nextSunrise = float(ctx.get("next_sunrise_jd", 0.0))
+        moonrise = (
+            float(ctx.get("moonrise_jd"))
+            if ctx.get("moonrise_jd") is not None
+            else None
+        )
         dayDuration = sunset - sunrise
         nightDuration = nextSunrise - sunset
         dayMuhurta = dayDuration / 15.0
@@ -1115,8 +1287,12 @@ class FestivalRuleEngine:
             return {"start_jd": sunrise, "end_jd": sunrise}
         if type_str == "arunodaya":
             return {"start_jd": sunrise - (4.0 * fixedGhati), "end_jd": sunrise}
+        if type_str == "purvahna":
+            return {"start_jd": sunrise, "end_jd": sunrise + (dayDuration / 2.0)}
         if type_str == "pratah_kal":
             return {"start_jd": sunrise, "end_jd": sunrise + (dayDuration / 5.0)}
+        if type_str == "pratah_first_third":
+            return {"start_jd": sunrise, "end_jd": sunrise + (dayDuration / 15.0)}
         if type_str == "sangava":
             return {
                 "start_jd": sunrise + (dayDuration / 5.0),
@@ -1127,6 +1303,8 @@ class FestivalRuleEngine:
                 "start_jd": sunrise + (dayDuration * 2.0 / 5.0),
                 "end_jd": sunrise + (dayDuration * 3.0 / 5.0),
             }
+        if type_str == "daytime":
+            return {"start_jd": sunrise, "end_jd": sunset}
         if type_str == "abhijit":
             return {
                 "start_jd": sunrise + (7.0 * dayMuhurta),
@@ -1149,19 +1327,22 @@ class FestivalRuleEngine:
                 "start_jd": sunset - (1.0 * fixedGhati),
                 "end_jd": sunset + (2.0 * fixedGhati),
             }
+        if type_str == "prathama_ratri":
+            return {"start_jd": sunset, "end_jd": sunset + (nightDuration / 2.0)}
         if type_str == "nishitha":
             return {
                 "start_jd": sunset + (nightDuration / 2.0) - (nightMuhurta / 2.0),
                 "end_jd": sunset + (nightDuration / 2.0) + (nightMuhurta / 2.0),
             }
-        if type_str == "midnight":
-            return {
-                "start_jd": sunset + (nightDuration / 2.0) - (nightMuhurta / 2.0),
-                "end_jd": sunset + (nightDuration / 2.0) + (nightMuhurta / 2.0),
-            }
+        if type_str == "moonrise":
+            if moonrise is not None:
+                return {"start_jd": moonrise, "end_jd": moonrise}
+            raise ValueError(
+                "Moonrise karmakala requested but moonrise_jd is unavailable in festival context."
+            )
         if type_str == "pradosha":
             return {"start_jd": sunset, "end_jd": sunset + (6.0 * fixedGhati)}
-        return {"start_jd": sunrise, "end_jd": sunrise + (dayDuration / 5.0)}
+        raise ValueError(f"Unknown karmakala_type '{type_str}' in festival resolver.")
 
     def interval_overlap_seconds(
         self, target_interval: dict[str, float], window: dict[str, float]

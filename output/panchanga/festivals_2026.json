@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-30T12:15:19.370388+00:00",
+        "generated_at": "2026-06-30T12:40:14.669360+00:00",
         "type": "festivals",
         "year": 2026,
         "calendar_type": "amanta",
@@ -18,9 +18,9 @@
         "year": 2026,
         "calendar_type": "amanta",
         "festival_day_count": 365,
-        "festival_entry_count": 950,
-        "total_festivals": 323,
-        "total_vrats": 95,
+        "festival_entry_count": 954,
+        "total_festivals": 324,
+        "total_vrats": 98,
         "by_date": {
             "2026-01-01": [
                 {
@@ -1465,7 +1465,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 3160.600036382675,
@@ -1498,7 +1498,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -3800,7 +3800,8 @@
                         "Saraswati Jayanti",
                         "Saraswati Puja",
                         "Shree Panchami",
-                        "Shikshapatri Jayanti"
+                        "Shikshapatri Jayanti",
+                        "Vasant Panchami (Saraswati Puja)"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -4307,7 +4308,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Ratha Saptami (Surya Jayanti)"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -4317,8 +4320,9 @@
                         "resolver": "classical",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
+                        "karmakala_type": "arunodaya",
+                        "karmakala_type_name": "arunodaya",
+                        "strict_karmakala": true,
                         "tithi": {
                             "numbers": [
                                 7
@@ -4343,10 +4347,10 @@
                         "festival_name": "Ratha Saptami",
                         "required_tithi": 7,
                         "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
+                        "karmakala_type": "arunodaya",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 5760.000018775463,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -4357,13 +4361,14 @@
                         "standard_date": "2026-01-25",
                         "observance_date": "2026-01-25",
                         "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
+                            "strict_karmakala": true,
+                            "require_karmakala_match": true,
+                            "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
+                            "winning_score": 1096,
+                            "winning_window_overlap_seconds": 5760.000018775463,
+                            "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
@@ -4375,18 +4380,18 @@
                         "festival_name_key": "Ratha Saptami",
                         "festival_name_localized": "Ratha Saptami",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
+                        "karmakala_type_name": "arunodaya"
                     },
                     "rules_applied": {
-                        "strict_karmakala": false,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
+                        "strict_karmakala": true,
+                        "require_karmakala_match": true,
+                        "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
+                        "winning_score": 1096,
+                        "winning_window_overlap_seconds": 5760.000018775463,
+                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -6016,6 +6021,71 @@
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
                     }
+                },
+                {
+                    "name": "Thai Pusam",
+                    "name_key": "Thai Pusam",
+                    "description": "Murugan festival in the solar month Thai under Pushya Nakshatra",
+                    "deity": "Skanda-Murugan",
+                    "fasting": true,
+                    "regions": [
+                        "Tamil Nadu"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "solar_nakshatra",
+                        "type_name": "solar_nakshatra",
+                        "basis": "nakshatra",
+                        "basis_name": "nakshatra",
+                        "resolver": "classical",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "preferred_nakshatra": "Pushya",
+                        "preferred_nakshatra_key": "Pushya",
+                        "nakshatra_only": true,
+                        "solar_rashi": {
+                            "index": 9,
+                            "number": 10,
+                            "name": "Capricorn",
+                            "english_name": "Capricorn",
+                            "symbol": "♑"
+                        },
+                        "nakshatra": "Pushya",
+                        "nakshatra_key": "Pushya"
+                    },
+                    "resolution": {
+                        "festival_name": "Thai Pusam",
+                        "required_nakshatra": "Pushya",
+                        "karmakala_type": "sunrise",
+                        "standard_date": "2026-02-01",
+                        "observance_date": "2026-02-01",
+                        "decision": {
+                            "nakshatra_based": true,
+                            "nakshatra_name": "Pushya",
+                            "winning_reason": "nakshatra match",
+                            "winning_nakshatra_window_overlap_seconds": 0,
+                            "winning_reason_key": "nakshatra_match",
+                            "winning_reason_name": "nakshatra match",
+                            "nakshatra_name_key": "Pushya",
+                            "nakshatra_name_localized": "Pushya"
+                        },
+                        "festival_name_key": "Thai Pusam",
+                        "festival_name_localized": "Thai Pusam",
+                        "karmakala_type_name": "sunrise",
+                        "required_nakshatra_key": "Pushya",
+                        "required_nakshatra_name": "Pushya"
+                    },
+                    "rules_applied": {
+                        "nakshatra_based": true,
+                        "nakshatra_name": "Pushya",
+                        "winning_reason": "nakshatra match",
+                        "winning_nakshatra_window_overlap_seconds": 0,
+                        "winning_reason_key": "nakshatra_match",
+                        "winning_reason_name": "nakshatra match",
+                        "nakshatra_name_key": "Pushya",
+                        "nakshatra_name_localized": "Pushya"
+                    }
                 }
             ],
             "2026-02-02": [
@@ -6671,7 +6741,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 3047.8000044822693,
@@ -6703,7 +6773,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -10394,8 +10464,7 @@
                     "deity": "Nar-Narayan",
                     "fasting": false,
                     "regions": [
-                        "Swaminarayan",
-                        "Gujarat"
+                        "Pan-India"
                     ],
                     "aliases": [
                         "Pushpadolotsav",
@@ -10684,17 +10753,16 @@
                     }
                 },
                 {
-                    "name": "Holi",
-                    "name_key": "Holi",
-                    "description": "Festival of colors",
+                    "name": "Dhuleti",
+                    "name_key": "Dhuleti",
+                    "description": "Mainstream festival of colors played on the day following the Holika Dahan bonfire.",
                     "deity": "Krishna",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Dhuleti",
-                        "Pushpadolotsav"
+                        "Dhulandi"
                     ],
                     "observance_note": "Observed 1 day(s) after Holika Dahan",
                     "calculation_basis": {
@@ -10712,7 +10780,7 @@
                         }
                     },
                     "resolution": {
-                        "festival_name": "Holi",
+                        "festival_name": "Dhuleti",
                         "standard_date": "2026-03-04",
                         "observance_date": "2026-03-04",
                         "observance_note": "Observed 1 day(s) after Holika Dahan",
@@ -10727,8 +10795,8 @@
                             "parent_festival_key": "Holika Dahan",
                             "parent_festival_name": "Holika Dahan"
                         },
-                        "festival_name_key": "Holi",
-                        "festival_name_localized": "Holi"
+                        "festival_name_key": "Dhuleti",
+                        "festival_name_localized": "Dhuleti"
                     },
                     "rules_applied": {
                         "winning_reason": "day after parent festival",
@@ -11581,7 +11649,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2892.5333350896835,
@@ -11613,7 +11681,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -12927,7 +12995,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Chaitra Navratri Ghatasthapana"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -13781,6 +13851,7 @@
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
                         "ritual_profile": "matsya_jayanti_satsangi",
                         "ritual_profile_key": "matsya_jayanti_satsangi",
@@ -15499,7 +15570,9 @@
                         "karmakala_type": "madhyahna",
                         "karmakala_type_name": "noon",
                         "strict_karmakala": true,
+                        "vriddhi_preference": "last",
                         "prefer_nakshatra": true,
+                        "prefer_nakshatra_window": true,
                         "ritual_profile": "Satsangi Ramnavami ritual profile",
                         "ritual_profile_key": "ramnavami_satsangi",
                         "preferred_nakshatra": "Punarvasu",
@@ -15548,6 +15621,7 @@
                         "observance_date": "2026-03-27",
                         "decision": {
                             "strict_karmakala": true,
+                            "require_karmakala_match": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "preferred_nakshatra": "Punarvasu",
@@ -15572,7 +15646,7 @@
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
-                        "require_karmakala_match": null,
+                        "require_karmakala_match": true,
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": "Punarvasu",
@@ -15619,6 +15693,8 @@
                         "vriddhi_preference": "first",
                         "tradition_profile": "Swaminarayan/Satsangi Jeevan sunrise-vyapini Navami",
                         "tradition_profile_key": "Swaminarayan/Satsangi Jeevan sunrise-vyapini Navami",
+                        "ritual_profile": "swaminarayan_jayanti_night",
+                        "ritual_profile_key": "swaminarayan_jayanti_night",
                         "tithi": {
                             "numbers": [
                                 9
@@ -16676,7 +16752,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Hanuman Jayanti"
+                        "Hanuman Jayanti",
+                        "Hanuman Jayanti (North Indian)"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -17534,7 +17611,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2736.3333374261856,
@@ -17567,7 +17644,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -19213,6 +19290,142 @@
                     }
                 },
                 {
+                    "name": "Kurma Jayanti",
+                    "name_key": "Kurma Jayanti",
+                    "description": "Commemorates Kurma avatar appearance during Samudra Manthana",
+                    "deity": "Vishnu (Kurma)",
+                    "fasting": false,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Swaminarayan Kurma Jayanti",
+                        "Kurma Jayanti (Swaminarayan/Satsangi)"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "strict_karmakala": true,
+                        "require_sunrise_vyapini": true,
+                        "vriddhi_preference": "last",
+                        "sect_specific": true,
+                        "tradition_profile": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
+                        "tradition_profile_key": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
+                        "ritual_profile": "Satsangi Kurma Jayanti ritual profile",
+                        "ritual_profile_key": "kurma_jayanti_satsangi",
+                        "source_refs": [
+                            "Satsangi Jeevan 4.60.37-43"
+                        ],
+                        "source_evidence": [
+                            {
+                                "kind": "narrative_date",
+                                "source": "Satsangi Jeevan",
+                                "locator": "4.60.37",
+                                "supports": "Kurma manifestation on Vaishakha Shukla Pratipada in the morning"
+                            },
+                            {
+                                "kind": "date_rule",
+                                "source": "Satsangi Jeevan",
+                                "locator": "4.60.38",
+                                "supports": "Select sunrise-vyapini Pratipada; when sunrise-vyapini on both days, choose the later Dvitiya-associated Pratipada"
+                            },
+                            {
+                                "kind": "ritual_rule",
+                                "source": "Satsangi Jeevan",
+                                "locator": "4.60.39-43",
+                                "supports": "Kurma-form worship, iconography, Sarvatobhadra mandala, laddoo offering and meal after worship"
+                            }
+                        ],
+                        "tithi": {
+                            "numbers": [
+                                1
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                1
+                            ],
+                            "names": [
+                                "First Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Vaishakha",
+                            "value_key": "Vaishakha",
+                            "name": "Vaishakha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Kurma Jayanti",
+                        "required_tithi": 1,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461147.9942380227,
+                        "target_tithi_end_jd": 2461148.861778616,
+                        "standard_date": "2026-04-18",
+                        "observance_date": "2026-04-18",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "require_karmakala_match": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Kurma Jayanti",
+                        "festival_name_localized": "Kurma Jayanti",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": true,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
                     "name": "Chandra Darshana",
                     "name_key": "Chandra Darshana",
                     "description": "First sighting of the moon after Amavasya",
@@ -19383,122 +19596,6 @@
                     }
                 },
                 {
-                    "name": "Kurma Jayanti",
-                    "name_key": "Kurma Jayanti",
-                    "description": "Commemorates Kurma avatar appearance during Samudra Manthana",
-                    "deity": "Vishnu (Kurma)",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Swaminarayan Kurma Jayanti",
-                        "Kurma Jayanti (Swaminarayan/Satsangi)"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "strict_karmakala": true,
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "last",
-                        "sect_specific": true,
-                        "tradition_profile": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
-                        "tradition_profile_key": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
-                        "ritual_profile": "Satsangi Kurma Jayanti ritual profile",
-                        "ritual_profile_key": "kurma_jayanti_satsangi",
-                        "source_refs": [
-                            "Satsangi Jeevan 4.60.37-43"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                1
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                1
-                            ],
-                            "names": [
-                                "First Lunar Day of Bright Half"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Vaishakha",
-                            "value_key": "Vaishakha",
-                            "name": "Vaishakha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Kurma Jayanti",
-                        "required_tithi": 1,
-                        "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461147.9942380227,
-                        "target_tithi_end_jd": 2461148.861778616,
-                        "standard_date": "2026-04-18",
-                        "observance_date": "2026-04-18",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "require_karmakala_match": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Kurma Jayanti",
-                        "festival_name_localized": "Kurma Jayanti",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": true,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
                     "name": "Rongali Bihu Day 5",
                     "name_key": "Rongali Bihu Day 5",
                     "description": "Fifth day of Rongali/Bohag Bihu; day of affection, music, dance, and social bonding",
@@ -19562,13 +19659,15 @@
                 {
                     "name": "Parashurama Jayanti",
                     "name_key": "Parashurama Jayanti",
-                    "description": "Birth of Lord Parashurama",
+                    "description": "Birth celebration of Lord Parashurama with tradition-aware observance routing",
                     "deity": "Parashurama",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Parashurama Jayanti (Swaminarayan/Satsangi)"
+                    ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring noon presence, it is celebrated on 2026-04-19.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -19668,6 +19767,110 @@
                     }
                 },
                 {
+                    "name": "Parashurama Jayanti (Pradosha Tradition)",
+                    "name_key": "Parashurama Jayanti (Pradosha Tradition)",
+                    "description": "Birth celebration of Lord Parashurama with tradition-aware observance routing",
+                    "deity": "Parashurama",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "pradosha",
+                        "karmakala_type_name": "pradosha",
+                        "strict_karmakala": true,
+                        "vriddhi_preference": "last",
+                        "tithi": {
+                            "numbers": [
+                                3
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                3
+                            ],
+                            "names": [
+                                "Third Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Vaishakha",
+                            "value_key": "Vaishakha",
+                            "name": "Vaishakha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Parashurama Jayanti (Pradosha Tradition)",
+                        "required_tithi": 3,
+                        "paksha": "Shukla",
+                        "karmakala_type": "pradosha",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 8640.000008046627,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461149.7219889043,
+                        "target_tithi_end_jd": 2461150.5818800544,
+                        "standard_date": "2026-04-20",
+                        "observance_date": "2026-04-19",
+                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1144,
+                            "winning_window_overlap_seconds": 8640.000008046627,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Parashurama Jayanti (Pradosha Tradition)",
+                        "festival_name_localized": "Parashurama Jayanti (Pradosha Tradition)",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "pradosha"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1144,
+                        "winning_window_overlap_seconds": 8640.000008046627,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
                     "name": "Akshaya Tritiya",
                     "name_key": "Akshaya Tritiya",
                     "description": "Most auspicious for new beginnings",
@@ -19676,7 +19879,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Akshaya Tritiya (Lakshmi-Narayana)"
+                    ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring noon presence, it is celebrated on 2026-04-19.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -19793,110 +19998,6 @@
                             "name": "Sunday",
                             "english_name": "Sunday"
                         }
-                    }
-                },
-                {
-                    "name": "Parashurama Jayanti (Pradosha Tradition)",
-                    "name_key": "Parashurama Jayanti (Pradosha Tradition)",
-                    "description": "Birth celebration of Lord Parashurama with tradition-aware observance routing",
-                    "deity": "Parashurama",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "pradosha",
-                        "karmakala_type_name": "pradosha",
-                        "strict_karmakala": true,
-                        "vriddhi_preference": "last",
-                        "tithi": {
-                            "numbers": [
-                                3
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                3
-                            ],
-                            "names": [
-                                "Third Lunar Day of Bright Half"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Vaishakha",
-                            "value_key": "Vaishakha",
-                            "name": "Vaishakha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Parashurama Jayanti (Pradosha Tradition)",
-                        "required_tithi": 3,
-                        "paksha": "Shukla",
-                        "karmakala_type": "pradosha",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 8640.000008046627,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": false,
-                        "tithi_at_sunrise_tomorrow": true,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461149.7219889043,
-                        "target_tithi_end_jd": 2461150.5818800544,
-                        "standard_date": "2026-04-20",
-                        "observance_date": "2026-04-19",
-                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1144,
-                            "winning_window_overlap_seconds": 8640.000008046627,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Parashurama Jayanti (Pradosha Tradition)",
-                        "festival_name_localized": "Parashurama Jayanti (Pradosha Tradition)",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "pradosha"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1144,
-                        "winning_window_overlap_seconds": 8640.000008046627,
-                        "winning_window_coverage_ratio": 1,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
                     }
                 },
                 {
@@ -20785,8 +20886,9 @@
                         "resolver": "classical",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
+                        "karmakala_type": "madhyahna",
+                        "karmakala_type_name": "noon",
+                        "strict_karmakala": true,
                         "tithi": {
                             "numbers": [
                                 7
@@ -20811,10 +20913,10 @@
                         "festival_name": "Ganga Saptami",
                         "required_tithi": 7,
                         "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
+                        "karmakala_type": "madhyahna",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 9273.79999011755,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -20825,13 +20927,13 @@
                         "standard_date": "2026-04-23",
                         "observance_date": "2026-04-23",
                         "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
+                            "winning_score": 1154,
+                            "winning_window_overlap_seconds": 9273.79999011755,
+                            "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
@@ -20843,18 +20945,18 @@
                         "festival_name_key": "Ganga Saptami",
                         "festival_name_localized": "Ganga Saptami",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
+                        "karmakala_type_name": "noon"
                     },
                     "rules_applied": {
-                        "strict_karmakala": false,
+                        "strict_karmakala": true,
                         "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
+                        "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
+                        "winning_score": 1154,
+                        "winning_window_overlap_seconds": 9273.79999011755,
+                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -21137,8 +21239,9 @@
                         "resolver": "classical",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
+                        "karmakala_type": "madhyahna",
+                        "karmakala_type_name": "noon",
+                        "strict_karmakala": true,
                         "tithi": {
                             "numbers": [
                                 9
@@ -21163,10 +21266,10 @@
                         "festival_name": "Sita Navami",
                         "required_tithi": 9,
                         "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
+                        "karmakala_type": "madhyahna",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 9302.999992668629,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -21177,13 +21280,13 @@
                         "standard_date": "2026-04-25",
                         "observance_date": "2026-04-25",
                         "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
+                            "winning_score": 1155,
+                            "winning_window_overlap_seconds": 9302.999992668629,
+                            "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
@@ -21195,18 +21298,18 @@
                         "festival_name_key": "Sita Navami",
                         "festival_name_localized": "Sita Navami",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
+                        "karmakala_type_name": "noon"
                     },
                     "rules_applied": {
-                        "strict_karmakala": false,
+                        "strict_karmakala": true,
                         "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
+                        "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
+                        "winning_score": 1155,
+                        "winning_window_overlap_seconds": 9302.999992668629,
+                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -22337,6 +22440,149 @@
                     }
                 },
                 {
+                    "name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                    "name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                    "description": "Vaishakha Purnima convention associating Kurma Jayanti with a later calendrical observance",
+                    "deity": "Vishnu (Kurma)",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Shri Koorma Jayanti",
+                        "Kurma Avatara Appearance"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "aparahna",
+                        "karmakala_type_name": "afternoon",
+                        "strict_karmakala": true,
+                        "tradition_profile": "Vaishakha Purnima Kurma Jayanti convention",
+                        "tradition_profile_key": "Vaishakha Purnima Kurma Jayanti convention",
+                        "source_refs": [
+                            "Siddhanta Darpana",
+                            "Drik Panchang Kurma Jayanti convention"
+                        ],
+                        "source_evidence": [
+                            {
+                                "kind": "calendar_rule",
+                                "source": "Siddhanta Darpana",
+                                "locator": "Shukla Panchadashi/Purnima festival table",
+                                "supports": "Vaishakha Purnima associated with Kurma Jayanti in a later calendrical convention"
+                            },
+                            {
+                                "kind": "living_calendar_rule",
+                                "source": "Drik Panchang",
+                                "supports": "Kurma Jayanti observed on Vaishakha Shukla Purnima in current published practice"
+                            },
+                            {
+                                "kind": "narrative",
+                                "source": "Kurma Purana",
+                                "locator": "1.1.27-30",
+                                "supports": "Vishnu assumes Kurma form and supports Mount Mandara"
+                            },
+                            {
+                                "kind": "narrative",
+                                "source": "Padma Purana",
+                                "locator": "Uttara Khanda 232.1-4",
+                                "supports": "Narrative circumstances associated with Samudra Manthana"
+                            },
+                            {
+                                "kind": "narrative",
+                                "source": "Srimad Bhagavata Purana",
+                                "locator": "8.7.8-10",
+                                "supports": "Vishnu assumes the tortoise form and supports Mandara"
+                            }
+                        ],
+                        "tithi": {
+                            "numbers": [
+                                15
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                15
+                            ],
+                            "names": [
+                                "Full Moon"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Vaishakha",
+                            "value_key": "Vaishakha",
+                            "name": "Vaishakha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "required_tithi": 15,
+                        "paksha": "Shukla",
+                        "karmakala_type": "aparahna",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 9387.399977445602,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461161.1548578236,
+                        "target_tithi_end_jd": 2461162.2243585223,
+                        "standard_date": "2026-05-01",
+                        "observance_date": "2026-05-01",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "require_karmakala_match": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1156,
+                            "winning_window_overlap_seconds": 9387.399977445602,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "festival_name_localized": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "afternoon"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": true,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1156,
+                        "winning_window_overlap_seconds": 9387.399977445602,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
                     "name": "Anvadhan",
                     "name_key": "Anvadhan",
                     "description": "Fasting observed on Purnima/Amavasya; typically the day before Ishti",
@@ -22419,118 +22665,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
-                    "name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
-                    "description": "Vaishakha Purnima convention associating Kurma Jayanti with a later calendrical observance",
-                    "deity": "Vishnu (Kurma)",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Shri Koorma Jayanti",
-                        "Kurma Avatara Appearance"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "aparahna",
-                        "karmakala_type_name": "afternoon",
-                        "strict_karmakala": true,
-                        "tradition_profile": "Vaishakha Purnima Kurma Jayanti convention",
-                        "tradition_profile_key": "Vaishakha Purnima Kurma Jayanti convention",
-                        "source_refs": [
-                            "Siddhanta Darpana",
-                            "Drik Panchang Kurma Jayanti convention"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                15
-                            ],
-                            "names": [
-                                "Full Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Vaishakha",
-                            "value_key": "Vaishakha",
-                            "name": "Vaishakha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
-                        "required_tithi": 15,
-                        "paksha": "Shukla",
-                        "karmakala_type": "aparahna",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9387.399977445602,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461161.1548578236,
-                        "target_tithi_end_jd": 2461162.2243585223,
-                        "standard_date": "2026-05-01",
-                        "observance_date": "2026-05-01",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "require_karmakala_match": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1156,
-                            "winning_window_overlap_seconds": 9387.399977445602,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
-                        "festival_name_localized": "Kurma Jayanti (Vaishakha Purnima Tradition)",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "afternoon"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": true,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1156,
-                        "winning_window_overlap_seconds": 9387.399977445602,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -23000,7 +23134,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2593.7333464622498,
@@ -23033,7 +23167,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -23220,7 +23354,10 @@
                         "Andhra Pradesh",
                         "Telangana"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Telugu Hanuman Vratam",
+                        "Telugu Hanuman Jayanthi"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -23232,6 +23369,7 @@
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
                         "tithi": {
                             "numbers": [
                                 10
@@ -24960,6 +25098,7 @@
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
                         "ritual_profile": "Satsangi Gangavatar Dasahara ritual profile",
                         "ritual_profile_key": "gangavatar_dasahara_satsangi",
                         "adhika": {
@@ -25645,6 +25784,71 @@
                             "english_name": "Saturday"
                         }
                     }
+                },
+                {
+                    "name": "Vaikasi Visakam",
+                    "name_key": "Vaikasi Visakam",
+                    "description": "Murugan festival in the solar month Vaikasi under Vishakha Nakshatra",
+                    "deity": "Skanda-Murugan",
+                    "fasting": true,
+                    "regions": [
+                        "Tamil Nadu"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "solar_nakshatra",
+                        "type_name": "solar_nakshatra",
+                        "basis": "nakshatra",
+                        "basis_name": "nakshatra",
+                        "resolver": "classical",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "preferred_nakshatra": "Vishakha",
+                        "preferred_nakshatra_key": "Vishakha",
+                        "nakshatra_only": true,
+                        "solar_rashi": {
+                            "index": 1,
+                            "number": 2,
+                            "name": "Taurus",
+                            "english_name": "Taurus",
+                            "symbol": "♉"
+                        },
+                        "nakshatra": "Vishakha",
+                        "nakshatra_key": "Vishakha"
+                    },
+                    "resolution": {
+                        "festival_name": "Vaikasi Visakam",
+                        "required_nakshatra": "Vishakha",
+                        "karmakala_type": "sunrise",
+                        "standard_date": "2026-05-30",
+                        "observance_date": "2026-05-30",
+                        "decision": {
+                            "nakshatra_based": true,
+                            "nakshatra_name": "Vishakha",
+                            "winning_reason": "nakshatra match",
+                            "winning_nakshatra_window_overlap_seconds": 0,
+                            "winning_reason_key": "nakshatra_match",
+                            "winning_reason_name": "nakshatra match",
+                            "nakshatra_name_key": "Vishakha",
+                            "nakshatra_name_localized": "Vishakha"
+                        },
+                        "festival_name_key": "Vaikasi Visakam",
+                        "festival_name_localized": "Vaikasi Visakam",
+                        "karmakala_type_name": "sunrise",
+                        "required_nakshatra_key": "Vishakha",
+                        "required_nakshatra_name": "Vishakha"
+                    },
+                    "rules_applied": {
+                        "nakshatra_based": true,
+                        "nakshatra_name": "Vishakha",
+                        "winning_reason": "nakshatra match",
+                        "winning_nakshatra_window_overlap_seconds": 0,
+                        "winning_reason_key": "nakshatra_match",
+                        "winning_reason_name": "nakshatra match",
+                        "nakshatra_name_key": "Vishakha",
+                        "nakshatra_name_localized": "Vishakha"
+                    }
                 }
             ],
             "2026-05-31": [
@@ -26116,7 +26320,7 @@
                         "festival_name": "Adhik Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2507.333332300186,
@@ -26148,7 +26352,7 @@
                         "festival_name_key": "Adhik Masik Krishna Janmashtami",
                         "festival_name_localized": "Adhik Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -26645,7 +26849,7 @@
                         "festival_name": "Adhika Masik Shivaratri",
                         "required_tithi": 14,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2501.5333235263824,
@@ -26678,7 +26882,7 @@
                         "festival_name_key": "Adhika Masik Shivaratri",
                         "festival_name_localized": "Adhika Masik Shivaratri",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -29331,7 +29535,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2513.666671514511,
@@ -29364,7 +29568,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -31188,6 +31392,136 @@
                     }
                 },
                 {
+                    "name": "Jagannath Rath Yatra",
+                    "name_key": "Jagannath Rath Yatra",
+                    "description": "Chariot festival of Lord Jagannath",
+                    "deity": "Jagannath",
+                    "fasting": false,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "source_refs": [
+                            "Satsangi Jeevan 4.60"
+                        ],
+                        "tithi": {
+                            "numbers": [
+                                2
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                2
+                            ],
+                            "names": [
+                                "Second Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Ashadha",
+                            "value_key": "Ashadha",
+                            "name": "Ashadha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Jagannath Rath Yatra",
+                        "required_tithi": 2,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461236.764870608,
+                        "target_tithi_end_jd": 2461237.6412273804,
+                        "standard_date": "2026-07-16",
+                        "observance_date": "2026-07-16",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Jagannath Rath Yatra",
+                        "festival_name_localized": "Jagannath Rath Yatra",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
+                    "name": "Guruvar Vrat",
+                    "name_key": "Guruvar Vrat",
+                    "description": "Weekly Thursday fast dedicated to Brihaspati and Lord Vishnu",
+                    "deity": "Vishnu",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Brihaspativar Vrat",
+                        "Thursday Vrat"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "weekday",
+                        "type_name": "weekday recurrence",
+                        "basis": "weekday_recurrence",
+                        "basis_name": "weekday recurrence",
+                        "weekday": {
+                            "number": 4,
+                            "name": "Thursday",
+                            "english_name": "Thursday"
+                        }
+                    }
+                },
+                {
                     "name": "Jagannath Ratha Yatra",
                     "name_key": "Jagannath Ratha Yatra",
                     "description": "Chariot festival of Jagannath, Balabhadra and Subhadra",
@@ -31196,9 +31530,7 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [
-                        "Jagannath Rath Yatra"
-                    ],
+                    "aliases": [],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -31211,9 +31543,6 @@
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
                         "require_sunrise_vyapini": true,
-                        "source_refs": [
-                            "Satsangi Jeevan 4.60"
-                        ],
                         "tithi": {
                             "numbers": [
                                 2
@@ -31292,32 +31621,6 @@
                         "raksha_bandhan_selection": null,
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Guruvar Vrat",
-                    "name_key": "Guruvar Vrat",
-                    "description": "Weekly Thursday fast dedicated to Brihaspati and Lord Vishnu",
-                    "deity": "Vishnu",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Brihaspativar Vrat",
-                        "Thursday Vrat"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "weekday",
-                        "type_name": "weekday recurrence",
-                        "basis": "weekday_recurrence",
-                        "basis_name": "weekday recurrence",
-                        "weekday": {
-                            "number": 4,
-                            "name": "Thursday",
-                            "english_name": "Thursday"
-                        }
                     }
                 }
             ],
@@ -34698,7 +35001,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2604.6667009592056,
@@ -34731,7 +35034,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -38142,7 +38445,7 @@
                 {
                     "name": "Shravana Purnima",
                     "name_key": "Shravana Purnima",
-                    "description": "Full moon of Shravana month",
+                    "description": "Full moon of Shravana month, including Raksha Bandhan and related regional observances",
                     "deity": "Vishnu/Gayatri",
                     "fasting": true,
                     "regions": [
@@ -38169,6 +38472,8 @@
                         "karmakala_type": "aparahna",
                         "karmakala_type_name": "afternoon",
                         "strict_karmakala": true,
+                        "avoid_bhadra_mukha": true,
+                        "prefer_bhadra_puchha": true,
                         "tithi": {
                             "numbers": [
                                 15
@@ -38215,9 +38520,12 @@
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
-                                "applicable": false,
+                                "applicable": true,
                                 "rejected": false,
-                                "preferred": false
+                                "preferred": true,
+                                "reason": "No Bhadra in window",
+                                "reason_key": "no_bhadra_in_window",
+                                "reason_name": "No Bhadra in window"
                             },
                             "raksha_bandhan_selection": {
                                 "selection_rule": "PREVIOUS_DAY_FALLBACK",
@@ -38259,10 +38567,12 @@
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
-                            "applicable": false,
+                            "applicable": true,
                             "rejected": false,
-                            "preferred": false,
-                            "reason": null
+                            "preferred": true,
+                            "reason": "No Bhadra in window",
+                            "reason_key": "no_bhadra_in_window",
+                            "reason_name": "No Bhadra in window"
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": {
@@ -39804,7 +40114,10 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Krishna Janmashtami (Swaminarayan-Uddhav)",
+                        "Gokulashtami"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -39817,9 +40130,19 @@
                         "karmakala_type": "nishitha",
                         "karmakala_type_name": "nishitha",
                         "strict_karmakala": true,
+                        "vriddhi_preference": "last",
                         "prefer_nakshatra": true,
+                        "prefer_nakshatra_window": false,
+                        "tradition_profile": "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
+                        "tradition_profile_key": "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
+                        "ritual_profile": "Uddhav/Swaminarayan Janmashtami ritual profile",
+                        "ritual_profile_key": "janmashtami_uddhav",
                         "preferred_nakshatra": "Rohini",
                         "preferred_nakshatra_key": "Rohini",
+                        "source_refs": [
+                            "Satsangi Jeevan 4.11",
+                            "Satsangi Jeevan 4.55"
+                        ],
                         "tithi": {
                             "numbers": [
                                 8
@@ -40266,7 +40589,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": false,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 0,
@@ -40298,7 +40621,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -43050,7 +43373,7 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Balarama Jayanti",
+                        "Balarama Jayanti (Hala Shashthi)",
                         "Hal Shashthi (Balarama Jayanti)",
                         "Baladeva Chhath",
                         "Baldev Chhath",
@@ -43505,7 +43828,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Radhashtami"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -44666,6 +44991,7 @@
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
                         "tithi": {
                             "numbers": [
                                 14
@@ -46060,7 +46386,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 2902.2666960954666,
@@ -46092,7 +46418,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -47146,7 +47472,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Diwali Lakshmi Puja"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -47482,7 +47810,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Diwali"
+                        "Diwali",
+                        "Kali Puja (Shyama Puja)"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -47891,7 +48220,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Sharad Navratri Ghatasthapana"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -49638,7 +49969,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Durga Ashtami"
+                    ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 8 falls on 2026-10-19 at sunrise, but due to tradition/ritual requiring afternoon presence, it is celebrated on 2026-10-18.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -49911,7 +50244,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Maha Navami"
+                    ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 9 falls on 2026-10-20 at sunrise, but due to tradition/ritual requiring afternoon presence, it is celebrated on 2026-10-19.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -50029,6 +50364,9 @@
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "strict_karmakala": true,
+                        "ritual_profile": "ashtami_navami_sandhi_interval",
+                        "ritual_profile_key": "ashtami_navami_sandhi_interval",
                         "tithi": {
                             "numbers": [
                                 8
@@ -50067,7 +50405,7 @@
                         "standard_date": "2026-10-19",
                         "observance_date": "2026-10-19",
                         "decision": {
-                            "strict_karmakala": false,
+                            "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
@@ -50088,7 +50426,7 @@
                         "karmakala_type_name": "sunrise"
                     },
                     "rules_applied": {
-                        "strict_karmakala": false,
+                        "strict_karmakala": true,
                         "require_karmakala_match": null,
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
@@ -50475,7 +50813,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Vijayadashami"
+                        "Vijayadashami",
+                        "Vijayadashami (Aparajita Puja)"
                     ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 10 falls on 2026-10-21 at sunrise, but due to tradition/ritual requiring Vijaya Kaal presence, it is celebrated on 2026-10-20.",
                     "calculation_basis": {
@@ -51487,7 +51826,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Sharad Purnima"
+                        "Sharad Purnima",
+                        "Kojagara Lakshmi Puja"
                     ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 15 falls on 2026-10-26 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-10-25.",
                     "calculation_basis": {
@@ -52559,7 +52899,7 @@
                         "karmakala_type": "moonrise",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 8179.800009727478,
+                        "tithi_coverage_seconds_today": 0,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -52574,9 +52914,9 @@
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1136,
-                            "winning_window_overlap_seconds": 8179.800009727478,
-                            "winning_window_coverage_ratio": 1,
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
@@ -52597,9 +52937,9 @@
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1136,
-                        "winning_window_overlap_seconds": 8179.800009727478,
-                        "winning_window_coverage_ratio": 1,
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -52835,7 +53175,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 3049.733367562294,
@@ -52868,7 +53208,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -53586,7 +53926,8 @@
                     ],
                     "aliases": [
                         "Dhanatrayodashi",
-                        "Alankar Marjan"
+                        "Alankar Marjan",
+                        "Dhanvantari Jayanti (Dhantrayodashi)"
                     ],
                     "observance_note": "Exception: Standard Dark Half (waning) tithi 13 falls on 2026-11-07 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-11-06.",
                     "calculation_basis": {
@@ -54026,7 +54367,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Diwali Lakshmi Puja"
+                    ],
                     "observance_note": "Exception: Standard Dark Half (waning) tithi 15 falls on 2026-11-09 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-11-08.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -54477,7 +54820,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Diwali"
+                        "Diwali",
+                        "Kali Puja (Shyama Puja)"
                     ],
                     "observance_note": "Exception: Standard Dark Half (waning) tithi 15 falls on 2026-11-09 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-11-08.",
                     "calculation_basis": {
@@ -56308,7 +56652,9 @@
                         "Eastern UP",
                         "Nepal"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Chhath Puja (Surya Shashthi)"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -59479,7 +59825,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 3158.4666341543198,
@@ -59512,7 +59858,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
@@ -62275,6 +62621,108 @@
                         "nakshatra_name_key": "Krittika",
                         "nakshatra_name_localized": "Krittika"
                     }
+                },
+                {
+                    "name": "Kannada Hanuman Vratam",
+                    "name_key": "Kannada Hanuman Vratam",
+                    "description": "Karnataka Hanuman Vratam on Margashirsha Shukla Trayodashi",
+                    "deity": "Hanuman",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
+                        "tithi": {
+                            "numbers": [
+                                13
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                13
+                            ],
+                            "names": [
+                                "Thirteenth Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Margashirsha",
+                            "value_key": "Margashirsha",
+                            "name": "Margashirsha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Kannada Hanuman Vratam",
+                        "required_tithi": 13,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461396.0046953904,
+                        "target_tithi_end_jd": 2461396.8709070124,
+                        "standard_date": "2026-12-22",
+                        "observance_date": "2026-12-22",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Kannada Hanuman Vratam",
+                        "festival_name_localized": "Kannada Hanuman Vratam",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
                 }
             ],
             "2026-12-23": [
@@ -63273,7 +63721,7 @@
                         "festival_name": "Masik Krishna Janmashtami",
                         "required_tithi": 8,
                         "paksha": "Krishna",
-                        "karmakala_type": "midnight",
+                        "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
                         "tithi_coverage_seconds_today": 3181.000006198883,
@@ -63306,7 +63754,7 @@
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
                         "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
+                        "karmakala_type_name": "nishitha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
