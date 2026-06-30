@@ -11,11 +11,15 @@
     "result": "Vedha present from Jupiter in houses [7]. Transit results obstructed."
   },
   "Moon": {
-    "has_vedha": false,
-    "vedha_planets": [],
-    "vedha_houses": [],
+    "has_vedha": true,
+    "vedha_planets": [
+      "Moon"
+    ],
+    "vedha_houses": [
+      1
+    ],
     "is_vipreet": false,
-    "result": "No Vedha - Transit results will manifest fully"
+    "result": "Vedha present from Moon in houses [1]. Transit results obstructed."
   },
   "Mars": {
     "has_vedha": true,

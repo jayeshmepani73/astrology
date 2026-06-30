@@ -209,7 +209,9 @@ class DailyPeriodsCalculator:
         if sunset <= sunrise:
             raise ValueError("Sunset must be after sunrise for Sandhya calculation.")
         if next_sunrise <= sunset:
-            raise ValueError("Next sunrise must be after sunset for Sandhya calculation.")
+            raise ValueError(
+                "Next sunrise must be after sunset for Sandhya calculation."
+            )
 
         ghati_seconds = 24.0 * 60.0
         night_seconds = int(next_sunrise.timestamp()) - int(sunset.timestamp())

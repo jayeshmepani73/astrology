@@ -76,7 +76,27 @@ class FestivalService:
             ):
                 continue
 
-            if is_classical:
+            if is_nakshatra:
+                resolved = self.rule_engine.resolve_nakshatra_based_festival(
+                    name, rules, date, today, tomorrow
+                )
+                if (
+                    resolved
+                    and resolved["observance_date"] == date.isoformat()
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules, resolved))
+                    added_keys[name] = True
+                elif yesterday and name not in added_keys:
+                    res_yest = self.rule_engine.resolve_nakshatra_based_festival(
+                        name, rules, date - datetime.timedelta(days=1), yesterday, today
+                    )
+                    if res_yest and res_yest["observance_date"] == date.isoformat():
+                        festivals.append(
+                            self.build_festival_payload(name, rules, res_yest)
+                        )
+                        added_keys[name] = True
+            elif is_classical:
                 resolved = self.rule_engine.resolve_major_festival(
                     name, rules, date, today, tomorrow
                 )
@@ -101,26 +121,6 @@ class FestivalService:
                         and res_yest["observance_date"] == date.isoformat()
                         and not self.reject_resolved_festival_for_day(rules, today)
                     ):
-                        festivals.append(
-                            self.build_festival_payload(name, rules, res_yest)
-                        )
-                        added_keys[name] = True
-            elif is_nakshatra:
-                resolved = self.rule_engine.resolve_nakshatra_based_festival(
-                    name, rules, date, today, tomorrow
-                )
-                if (
-                    resolved
-                    and resolved["observance_date"] == date.isoformat()
-                    and name not in added_keys
-                ):
-                    festivals.append(self.build_festival_payload(name, rules, resolved))
-                    added_keys[name] = True
-                elif yesterday and name not in added_keys:
-                    res_yest = self.rule_engine.resolve_nakshatra_based_festival(
-                        name, rules, date - datetime.timedelta(days=1), yesterday, today
-                    )
-                    if res_yest and res_yest["observance_date"] == date.isoformat():
                         festivals.append(
                             self.build_festival_payload(name, rules, res_yest)
                         )
@@ -250,6 +250,14 @@ class FestivalService:
             "resolver": rules.get("resolver"),
             "paksha": paksha,
             "paksha_name": self._localized_paksha_name(paksha),
+            "paksha_amanta": rules.get("paksha_amanta"),
+            "paksha_amanta_name": self._localized_paksha_name(
+                rules.get("paksha_amanta")
+            ),
+            "paksha_purnimanta": rules.get("paksha_purnimanta"),
+            "paksha_purnimanta_name": self._localized_paksha_name(
+                rules.get("paksha_purnimanta")
+            ),
             "karmakala_type": rules.get(
                 "karmakala_type", resolved.get("karmakala_type")
             ),
@@ -331,7 +339,20 @@ class FestivalService:
             "adhika": self._format_adhika_rule(rules),
             "parent_festival": rules.get("parent_festival"),
             "parent_festival_key": rules.get("parent_festival"),
+            "calendar_rule": self._format_calendar_rule_metadata(
+                rules.get("calendar_rule")
+            ),
+            "astronomy_rule": self._format_astronomy_rule_metadata(
+                rules.get("astronomy_rule")
+            ),
+            "resolution_policy": self._format_resolution_policy_metadata(
+                rules.get("resolution_policy")
+            ),
+            "ritual_layers": self._format_ritual_layers_metadata(
+                rules.get("ritual_layers")
+            ),
             "source_refs": rules.get("source_refs"),
+            "source_evidence": rules.get("source_evidence"),
         }
         tithi = rules.get("tithi", resolved.get("required_tithi"))
         if tithi is not None:
@@ -387,6 +408,83 @@ class FestivalService:
                 "parent_festival_name": rules.get("parent_festival"),
             }
         return self._filter_empty_metadata(basis)
+
+    def _format_calendar_rule_metadata(
+        self, rule: dict[str, Any] | None
+    ) -> dict[str, Any] | None:
+        if not isinstance(rule, dict) or not rule:
+            return None
+        paksha = rule.get("paksha")
+        paksha_amanta = rule.get("paksha_amanta")
+        paksha_purnimanta = rule.get("paksha_purnimanta")
+        return self._filter_empty_metadata(
+            {
+                "tithi": self._format_tithi_rule(rule.get("tithi"), paksha),
+                "paksha": paksha,
+                "paksha_name": self._localized_paksha_name(paksha),
+                "paksha_amanta": paksha_amanta,
+                "paksha_amanta_name": self._localized_paksha_name(paksha_amanta),
+                "paksha_purnimanta": paksha_purnimanta,
+                "paksha_purnimanta_name": self._localized_paksha_name(
+                    paksha_purnimanta
+                ),
+                "month_amanta": rule.get("month_amanta"),
+                "month_amanta_name": rule.get("month_amanta"),
+                "month_purnimanta": rule.get("month_purnimanta"),
+                "month_purnimanta_name": rule.get("month_purnimanta"),
+            }
+        )
+
+    def _format_astronomy_rule_metadata(
+        self, rule: dict[str, Any] | None
+    ) -> dict[str, Any] | None:
+        if not isinstance(rule, dict) or not rule:
+            return None
+        nak = rule.get("nakshatra")
+        return self._filter_empty_metadata(
+            {
+                "nakshatra": self._localized_nakshatra_name(nak)
+                if isinstance(nak, str) and nak
+                else nak,
+                "nakshatra_key": nak,
+                "require_sunrise_vyapini": rule.get("require_sunrise_vyapini"),
+                "sunrise_reference": rule.get("sunrise_reference"),
+                "sunrise_reference_name": self._localized_string(
+                    rule.get("sunrise_reference")
+                ),
+            }
+        )
+
+    def _format_resolution_policy_metadata(
+        self, policy: dict[str, Any] | None
+    ) -> dict[str, Any] | None:
+        if not isinstance(policy, dict) or not policy:
+            return None
+        return self._filter_empty_metadata(
+            {
+                "vriddhi_preference": policy.get("vriddhi_preference"),
+                "kshaya_policy": policy.get("kshaya_policy"),
+                "kshaya_policy_name": self._localized_string(
+                    policy.get("kshaya_policy")
+                ),
+                "dual_day_rule": policy.get("dual_day_rule"),
+                "dual_day_rule_name": self._localized_string(
+                    policy.get("dual_day_rule")
+                ),
+            }
+        )
+
+    def _format_ritual_layers_metadata(
+        self, layers: list[Any] | None
+    ) -> list[dict[str, Any]] | None:
+        if not isinstance(layers, list) or not layers:
+            return None
+        formatted: list[dict[str, Any]] = []
+        for layer in layers:
+            if not isinstance(layer, str) or not layer:
+                continue
+            formatted.append({"key": layer, "name": self._localized_string(layer)})
+        return formatted or None
 
     def _build_resolution_metadata(self, resolved: dict[str, Any]) -> dict[str, Any]:
         allowed = [
@@ -704,6 +802,18 @@ class FestivalService:
             "chandra_darshana_dwitiya_visible_after_sunset": "Dwitiya visible after sunset before moonset",
             "raksha_bandhan_udaya_purnima_3_muhurta": "Raksha Bandhan on Udaya Purnima with at least three muhurtas after sunrise",
             "raksha_bandhan_previous_day_fallback": "Raksha Bandhan previous-day fallback",
+            "skanda_sashti_panchami_viddha_evening_match": "Skanda Sashti with Panchami-viddha evening match on day 1",
+            "skanda_sashti_shuddha_sunrise_match": "Skanda Sashti with Shashthi at sunrise on day 2",
+            "skanda_sashti_evening_day2_match": "Skanda Sashti evening match on day 2",
+            "skanda_sashti_fallback_day1": "Skanda Sashti fallback to day 1",
+            "generic_shuddha_day1": "Shuddha observance on day 1",
+            "generic_shuddha_day2": "Shuddha observance on day 2",
+            "generic_vriddhi_viddha_first": "Vriddhi case with first viddha observance",
+            "generic_vriddhi_viddha_last": "Vriddhi case with last viddha observance",
+            "generic_accept_viddha_day1": "Accepted viddha observance on day 1",
+            "generic_accept_viddha_day2": "Accepted viddha observance on day 2",
+            "generic_kshaya_fallback_first": "Kshaya fallback to the first day",
+            "generic_kshaya_fallback_last": "Kshaya fallback to the last day",
             "vaishnava_ekadashi_today": "Vaishnava Ekadashi resolved for today",
             "Viddha_Ekadashi": "Viddha Ekadashi",
             "adhika_month_begin": "intercalary month begins today",
@@ -730,6 +840,8 @@ class FestivalService:
             "sharad_purnima_rasa": "Sharad Purnima Rasa ritual profile",
             "alankar_marjan_satsangi": "Satsangi Alankar Marjan ritual profile",
             "pushpa_dolotsav_satsangi": "Satsangi Pushpa-Dolotsav ritual profile",
+            "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
+            "Vaishakha Purnima Kurma Jayanti convention": "Vaishakha Purnima Kurma Jayanti convention",
         }.get(value, value)
 
     def _normalized_description(self, description: Any) -> Any:
@@ -756,6 +868,13 @@ class FestivalService:
             "Krishna Paksha appearance day of Narasimha avatar": "Dark Half appearance day of Narasimha avatar",
             "Krishna Paksha day dedicated to Bhishma Pitamaha": "Dark Half day dedicated to Bhishma Pitamaha",
             "Purnima occurring in Jyeshtha Adhika Maas": "Purnima occurring in intercalary Jyeshtha",
+            "Vaishakha Purnima vrata associated with Buddha Purnima and related lunar observances": "Vaishakha Purnima vrata associated with Buddha Purnima and related lunar observances",
+            "Commemorates Kurma avatar appearance during Samudra Manthana": "Commemorates Kurma avatar appearance during Samudra Manthana",
+            "Vaishakha Purnima convention associating Kurma Jayanti with a later calendrical observance": "Vaishakha Purnima convention associating Kurma Jayanti with a later calendrical observance",
+            "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna": "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna",
+            "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna": "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna",
+            "Birth celebration of Lord Krishna with tradition-aware observance routing": "Birth celebration of Lord Krishna with tradition-aware observance routing",
+            "Lord Murugan triumph over Surapadman, calculated through Panchami-viddha evening overlap rules": "Lord Murugan triumph over Surapadman, calculated through Panchami-viddha evening overlap rules",
         }.get(description, description)
         replacements = {
             "Sun enters Meena": "Sun enters Pisces",
@@ -853,6 +972,26 @@ class FestivalService:
             )
         return obs
 
+    def resolve_rule_paksha_for_calendar(
+        self,
+        rules: dict[str, Any],
+        calendar: dict[str, Any],
+        fallback_paksha: str = "Shukla",
+    ) -> Any:
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+
+            cal_val = str(PANCHANGA_CALENDAR_TYPE)
+        except Exception:
+            cal_val = "Amanta"
+
+        calendar_type = str(calendar.get("Calendar_Type", cal_val)).lower()
+        if calendar_type == "purnimanta" and "paksha_purnimanta" in rules:
+            return rules["paksha_purnimanta"]
+        if calendar_type != "purnimanta" and "paksha_amanta" in rules:
+            return rules["paksha_amanta"]
+        return rules.get("paksha", fallback_paksha)
+
     def matches_festival_rules(
         self,
         date: datetime.date,
@@ -882,19 +1021,28 @@ class FestivalService:
             target = rules["tithi"]
             targets = target if isinstance(target, list) else [target]
             matched = False
+            rule_paksha = self.resolve_rule_paksha_for_calendar(
+                rules, details.get("Hindu_Calendar", {}), "Shukla"
+            )
             for t in targets:
                 if tithi_num == t:
                     matched = True
                     break
-                if rules.get("paksha") == "Both" and tithi_num == (t + 15):
+                if rule_paksha == "Both" and tithi_num == (t + 15):
                     matched = True
                     break
             if not matched:
                 return False
 
         # Paksha check
-        if "paksha" in rules:
-            rp = rules["paksha"]
+        if (
+            "paksha" in rules
+            or "paksha_amanta" in rules
+            or "paksha_purnimanta" in rules
+        ):
+            rp = self.resolve_rule_paksha_for_calendar(
+                rules, details.get("Hindu_Calendar", {}), "Shukla"
+            )
             rps = (
                 ["Shukla", "Krishna"]
                 if rp == "Both"
@@ -1031,8 +1179,9 @@ class FestivalService:
         self, rules: dict[str, Any], calendar: dict[str, Any]
     ) -> str:
         base = calendar.get("Month_Purnimanta_En", calendar.get("Month_Purnimanta", ""))
-        if "paksha" in rules and "Amanta_Index" in calendar:
-            rp = rules["paksha"]
+        resolved_paksha = self.resolve_rule_paksha_for_calendar(rules, calendar, "")
+        if resolved_paksha != "" and "Amanta_Index" in calendar:
+            rp = resolved_paksha
             rps = [rp] if not isinstance(rp, list) else rp
             if len(rps) == 1:
                 r_paksha = rps[0]

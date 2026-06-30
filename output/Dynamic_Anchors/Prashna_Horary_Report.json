@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 4,
-    "prashna_lagna_name": "Simha (Leo)",
-    "chhatra_rashi_idx": 10,
-    "chhatra_rashi_name": "Kumbha (Aquarius)",
+    "prashna_lagna_idx": 7,
+    "prashna_lagna_name": "Vrischika (Scorpio)",
+    "chhatra_rashi_idx": 1,
+    "chhatra_rashi_name": "Vrishabha (Taurus)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -15,31 +15,31 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Right (Pingala)",
-    "answer_tendency": "YES with effort \u2014 outcome requires action",
-    "querent_condition": "Querent is agitated, question relates to conflict/competition",
-    "success_probability": "High for aggressive/assertive queries"
+    "active_nadi": "Sushumna (Both)",
+    "answer_tendency": "VOID \u2014 question dismissed",
+    "querent_condition": "Question is invalid or the querent is not serious",
+    "success_probability": "None \u2014 rephrase or re-time the question"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Simha (Leo)",
-    "moon_sign": "Tula (Libra)",
+    "prashna_lagna": "Vrischika (Scorpio)",
+    "moon_sign": "Dhanu (Sagittarius)",
     "benefics_in_kendra": [],
-    "benefics_in_trikona": [],
-    "malefics_in_dusthana": [
-      "Saturn"
+    "benefics_in_trikona": [
+      "Jupiter",
+      "Venus",
+      "Mercury"
     ],
+    "malefics_in_dusthana": [],
     "lagna_lord_dignity": "Unknown",
-    "is_lagna_strong": false,
-    "are_malefics_contained": true
+    "is_lagna_strong": true,
+    "are_malefics_contained": false
   },
   "system_6_prashna_verdict": {
     "score": 2,
     "max_score": 6,
     "verdict": "MODERATELY FAVORABLE \u2014 outcome possible with effort",
     "factors": [
-      "No benefics in Kendra/Trikona \u2014 weak support",
-      "Malefics contained in Dusthana \u2014 obstacles controlled",
-      "Pingala active \u2014 favorable for assertive queries"
+      "Benefics in Kendra/Trikona \u2014 supportive"
     ]
   },
   "reference_house_meanings": {

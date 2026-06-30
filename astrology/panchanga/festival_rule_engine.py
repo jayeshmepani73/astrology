@@ -69,8 +69,10 @@ class FestivalRuleEngine:
                 festival_name, rule, date, today, tomorrow
             )
 
-        rule_paksha = rule.get("paksha", "Shukla")
         current_paksha = today.get("Tithi", {}).get("paksha", "Shukla")
+        rule_paksha = self.resolve_rule_paksha(
+            rule, today.get("Hindu_Calendar", {}), current_paksha
+        )
 
         if rule_paksha == "Both":
             paksha = current_paksha
@@ -614,6 +616,28 @@ class FestivalRuleEngine:
             }
         return None
 
+    def resolve_rule_paksha(
+        self,
+        rule: dict[str, Any],
+        calendar: dict[str, Any],
+        fallback_paksha: str = "Shukla",
+    ) -> Any:
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+
+            cal_val = str(PANCHANGA_CALENDAR_TYPE)
+        except Exception:
+            cal_val = "Amanta"
+
+        calendar_type = str(calendar.get("Calendar_Type", cal_val)).lower()
+        if calendar_type == "purnimanta" and "paksha_purnimanta" in rule:
+            return rule["paksha_purnimanta"]
+
+        if calendar_type != "purnimanta" and "paksha_amanta" in rule:
+            return rule["paksha_amanta"]
+
+        return rule.get("paksha", fallback_paksha)
+
     def resolve_chandra_darshana_festival(
         self,
         festival_name: str,
@@ -1130,6 +1154,11 @@ class FestivalRuleEngine:
                 "start_jd": sunset + (nightDuration / 2.0) - (nightMuhurta / 2.0),
                 "end_jd": sunset + (nightDuration / 2.0) + (nightMuhurta / 2.0),
             }
+        if type_str == "midnight":
+            return {
+                "start_jd": sunset + (nightDuration / 2.0) - (nightMuhurta / 2.0),
+                "end_jd": sunset + (nightDuration / 2.0) + (nightMuhurta / 2.0),
+            }
         if type_str == "pradosha":
             return {"start_jd": sunset, "end_jd": sunset + (6.0 * fixedGhati)}
         return {"start_jd": sunrise, "end_jd": sunrise + (dayDuration / 5.0)}
@@ -1197,11 +1226,22 @@ class FestivalRuleEngine:
             return self.resolve_mahashivaratri_truth_table(candidates)
         if bool(rule.get("diwali_truth_table", False)):
             return self.resolve_diwali_truth_table(candidates)
+        if bool(rule.get("panchami_viddha_allowed", False)):
+            return self.resolve_skanda_sashti_truth_table(candidates)
         if bool(rule.get("raksha_bandhan_truth_table", False)):
             return self.resolve_raksha_bandhan_truth_table(candidates, target_interval)
         if bool(rule.get("ashtami_viddha_rejection", False)):
             return self.resolve_ram_navami_truth_table(
                 candidates, today, target_interval
+            )
+        if bool(rule.get("trayodashi_viddha_rejection", False)) or bool(
+            rule.get("previous_tithi_viddha_rejection", False)
+        ):
+            return self.resolve_generic_viddha_rejection_table(
+                candidates,
+                bool(rule.get("kshaya_accept_previous_tithi_vedha", False)),
+                str(rule.get("vriddhi_preference", "last")),
+                str(rule.get("kshaya_preference", "first")),
             )
         return None
 
@@ -1214,10 +1254,84 @@ class FestivalRuleEngine:
                 "govatsa_truth_table",
                 "mahashivaratri_truth_table",
                 "diwali_truth_table",
+                "panchami_viddha_allowed",
                 "raksha_bandhan_truth_table",
                 "ashtami_viddha_rejection",
+                "trayodashi_viddha_rejection",
+                "previous_tithi_viddha_rejection",
             )
         )
+
+    def resolve_skanda_sashti_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0]
+        day2 = candidates[1]
+
+        day1_starts_before_sunset = day1["target_interval_start_jd"] < day1["sunset_jd"]
+        day1_is_panchami_at_sunrise_day = not day1["target_at_sunrise"]
+
+        if (
+            day1["target_during_observance"]
+            and day1["target_at_karmakala"]
+            and not day1["rule_rejected"]
+            and day1_is_panchami_at_sunrise_day
+            and day1_starts_before_sunset
+        ):
+            return self.mark_special_winner(
+                day1, "skanda_sashti_panchami_viddha_evening_match"
+            )
+        if (
+            day2["target_at_sunrise"]
+            and day2["target_during_observance"]
+            and not day2["rule_rejected"]
+        ):
+            return self.mark_special_winner(day2, "skanda_sashti_shuddha_sunrise_match")
+        if day2["target_at_karmakala"] and not day2["rule_rejected"]:
+            return self.mark_special_winner(day2, "skanda_sashti_evening_day2_match")
+        return (
+            self.mark_special_winner(day1, "skanda_sashti_fallback_day1")
+            if day1["target_during_observance"] and not day1["rule_rejected"]
+            else None
+        )
+
+    def resolve_generic_viddha_rejection_table(
+        self,
+        candidates: list[dict[str, Any]],
+        kshaya_accept_viddha: bool,
+        vriddhi_preference: str,
+        kshaya_preference: str,
+    ) -> dict[str, Any]:
+        day1 = candidates[0]
+        day2 = candidates[1]
+
+        day1_vyapti = day1["target_window_overlap_seconds"] > 0
+        day2_vyapti = day2["target_window_overlap_seconds"] > 0
+
+        day1_viddha = bool(day1.get("prev_tithi_at_sunrise", False))
+        day2_viddha = bool(day2.get("prev_tithi_at_sunrise", False))
+
+        if day1_vyapti and not day1_viddha:
+            return self.mark_special_winner(day1, "generic_shuddha_day1")
+
+        if day2_vyapti and not day2_viddha:
+            return self.mark_special_winner(day2, "generic_shuddha_day2")
+
+        if day1_vyapti and day2_vyapti:
+            if vriddhi_preference == "first":
+                return self.mark_special_winner(day1, "generic_vriddhi_viddha_first")
+            return self.mark_special_winner(day2, "generic_vriddhi_viddha_last")
+
+        if day1_vyapti:
+            if kshaya_accept_viddha:
+                return self.mark_special_winner(day1, "generic_accept_viddha_day1")
+        elif day2_vyapti and kshaya_accept_viddha:
+            return self.mark_special_winner(day2, "generic_accept_viddha_day2")
+
+        if kshaya_preference == "first":
+            return self.mark_special_winner(day1, "generic_kshaya_fallback_first")
+
+        return self.mark_special_winner(day2, "generic_kshaya_fallback_last")
 
     def resolve_holika_lunar_eclipse_exception(
         self, candidates: list[dict[str, Any]], today: dict[str, Any]
@@ -1754,6 +1868,7 @@ class FestivalRuleEngine:
             "aparahna": "afternoon",
             "pradosha": "pradosha",
             "nishitha": "nishitha",
+            "midnight": "nishitha",
             "sunset": "sunset",
             "vijaya_kaal": "Vijaya Kaal",
         }.get(str(karmakala_type), str(karmakala_type))

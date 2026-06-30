@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-06-24T04:22:09.711807+00:00",
+        "generated_at": "2026-06-30T12:15:23.344134+00:00",
         "type": "vrats",
         "year": 2026,
         "calendar_type": "amanta",
@@ -17,9 +17,9 @@
         "title": "Vrats 2026 - All vrat observances for the entire year",
         "year": 2026,
         "calendar_type": "amanta",
-        "vrat_day_count": 143,
-        "vrat_entry_count": 214,
-        "total_vrats": 90,
+        "vrat_day_count": 152,
+        "vrat_entry_count": 219,
+        "total_vrats": 95,
         "recurring_weekday_vrats": [
             {
                 "name": "Ravivar Vrat",
@@ -675,6 +675,104 @@
                     }
                 }
             ],
+            "2026-01-10": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-01-11 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-01-10.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 3160.600036382675,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461050.620941988,
+                        "target_tithi_end_jd": 2461051.7017921684,
+                        "standard_date": "2026-01-11",
+                        "observance_date": "2026-01-10",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-01-11 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-01-10.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1052,
+                            "winning_window_overlap_seconds": 3160.600036382675,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1052,
+                        "winning_window_overlap_seconds": 3160.600036382675,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-01-11": [
                 {
                     "name": "Kalashtami",
@@ -759,101 +857,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 7806.599982082844,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461050.620941988,
-                        "target_tithi_end_jd": 2461051.7017921684,
-                        "standard_date": "2026-01-11",
-                        "observance_date": "2026-01-11",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1130,
-                            "winning_window_overlap_seconds": 7806.599982082844,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1130,
-                        "winning_window_overlap_seconds": 7806.599982082844,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -2262,9 +2265,9 @@
                         "paksha": "Krishna",
                         "karmakala_type": "midnight",
                         "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": true,
-                        "tithi_coverage_seconds_today": 8129.999998211861,
-                        "tithi_coverage_seconds_tomorrow": 75.74479132890701,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 3047.8000044822693,
+                        "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": true,
                         "is_tithi_vriddhi": true,
@@ -2278,8 +2281,8 @@
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1135,
-                            "winning_window_overlap_seconds": 8129.999998211861,
+                            "winning_score": 1050,
+                            "winning_window_overlap_seconds": 3047.8000044822693,
                             "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
@@ -2301,8 +2304,8 @@
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1135,
-                        "winning_window_overlap_seconds": 8129.999998211861,
+                        "winning_score": 1050,
+                        "winning_window_overlap_seconds": 3047.8000044822693,
                         "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
@@ -3748,7 +3751,7 @@
                         "karmakala_type": "midnight",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 8591.199991106987,
+                        "tithi_coverage_seconds_today": 2892.5333350896835,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -3763,8 +3766,8 @@
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1143,
-                            "winning_window_overlap_seconds": 8591.199991106987,
+                            "winning_score": 1048,
+                            "winning_window_overlap_seconds": 2892.5333350896835,
                             "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
@@ -3786,8 +3789,8 @@
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1143,
-                        "winning_window_overlap_seconds": 8591.199991106987,
+                        "winning_score": 1048,
+                        "winning_window_overlap_seconds": 2892.5333350896835,
                         "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
@@ -4582,6 +4585,109 @@
                 }
             ],
             "2026-03-24": [
+                {
+                    "name": "Yamuna Chhath",
+                    "name_key": "Yamuna Chhath",
+                    "description": "Descent of Goddess Yamuna",
+                    "deity": "Yamuna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "require_sunrise_vyapini": true,
+                        "location_sensitive": true,
+                        "tithi": {
+                            "numbers": [
+                                6
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                6
+                            ],
+                            "names": [
+                                "Sixth Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Chaitra",
+                            "value_key": "Chaitra",
+                            "name": "Chaitra"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Yamuna Chhath",
+                        "required_tithi": 6,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461123.047748358,
+                        "target_tithi_end_jd": 2461123.9432258923,
+                        "standard_date": "2026-03-24",
+                        "observance_date": "2026-03-24",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Yamuna Chhath",
+                        "festival_name_localized": "Yamuna Chhath",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
                 {
                     "name": "Rohini Vrat",
                     "name_key": "Rohini Vrat",
@@ -5510,6 +5616,104 @@
                     }
                 }
             ],
+            "2026-04-09": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-04-10 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-04-09.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 2736.3333374261856,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461140.1597563364,
+                        "target_tithi_end_jd": 2461141.240247607,
+                        "standard_date": "2026-04-10",
+                        "observance_date": "2026-04-09",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-04-10 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-04-09.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1045,
+                            "winning_window_overlap_seconds": 2736.3333374261856,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1045,
+                        "winning_window_overlap_seconds": 2736.3333374261856,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-04-10": [
                 {
                     "name": "Kalashtami",
@@ -5594,101 +5798,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9075.600019097328,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461140.1597563364,
-                        "target_tithi_end_jd": 2461141.240247607,
-                        "standard_date": "2026-04-10",
-                        "observance_date": "2026-04-10",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1151,
-                            "winning_window_overlap_seconds": 9075.600019097328,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1151,
-                        "winning_window_overlap_seconds": 9075.600019097328,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -6310,6 +6419,112 @@
                     }
                 }
             ],
+            "2026-04-19": [
+                {
+                    "name": "Parashurama Jayanti (Pradosha Tradition)",
+                    "name_key": "Parashurama Jayanti (Pradosha Tradition)",
+                    "description": "Birth celebration of Lord Parashurama with tradition-aware observance routing",
+                    "deity": "Parashurama",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "pradosha",
+                        "karmakala_type_name": "pradosha",
+                        "strict_karmakala": true,
+                        "vriddhi_preference": "last",
+                        "tithi": {
+                            "numbers": [
+                                3
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                3
+                            ],
+                            "names": [
+                                "Third Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Vaishakha",
+                            "value_key": "Vaishakha",
+                            "name": "Vaishakha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Parashurama Jayanti (Pradosha Tradition)",
+                        "required_tithi": 3,
+                        "paksha": "Shukla",
+                        "karmakala_type": "pradosha",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 8640.000008046627,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461149.7219889043,
+                        "target_tithi_end_jd": 2461150.5818800544,
+                        "standard_date": "2026-04-20",
+                        "observance_date": "2026-04-19",
+                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-19.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1144,
+                            "winning_window_overlap_seconds": 8640.000008046627,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Parashurama Jayanti (Pradosha Tradition)",
+                        "festival_name_localized": "Parashurama Jayanti (Pradosha Tradition)",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "pradosha"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1144,
+                        "winning_window_overlap_seconds": 8640.000008046627,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-04-20": [
                 {
                     "name": "Rohini Vrat",
@@ -6709,7 +6924,7 @@
                     }
                 }
             ],
-            "2026-04-30": [
+            "2026-04-29": [
                 {
                     "name": "Narasimha Jayanti",
                     "name_key": "Narasimha Jayanti",
@@ -6720,7 +6935,7 @@
                         "Pan-India"
                     ],
                     "aliases": [],
-                    "observance_note": null,
+                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 14 falls on 2026-04-30 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-29.",
                     "calculation_basis": {
                         "type": "tithi",
                         "type_name": "tithi",
@@ -6729,16 +6944,20 @@
                         "resolver": "classical",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunset",
-                        "karmakala_type_name": "sunset",
-                        "ritual_kala_type": "pradosha",
-                        "ritual_kala_type_name": "pradosha",
+                        "karmakala_type": "pradosha",
+                        "karmakala_type_name": "pradosha",
                         "strict_karmakala": true,
-                        "vriddhi_preference": "last",
-                        "ritual_profile": "Satsangi Narasimha Jayanti ritual profile",
-                        "ritual_profile_key": "narasimha_jayanti_satsangi",
+                        "vriddhi_preference": "first",
+                        "prefer_nakshatra": true,
+                        "ritual_profile": "narasimha_jayanti",
+                        "ritual_profile_key": "narasimha_jayanti",
+                        "fasting_guidance": "capable_full_fast_incapable_falahar_no_grains",
+                        "fasting_guidance_key": "capable_full_fast_incapable_falahar_no_grains",
+                        "preferred_nakshatra": "Swati",
+                        "preferred_nakshatra_key": "Swati",
                         "source_refs": [
-                            "Satsangi Jeevan 4.60"
+                            "Satsangi Jeevan 4.60.53-60",
+                            "Dharma Sindhu / Nirnaya Sindhu Narasimha Chaturdashi"
                         ],
                         "tithi": {
                             "numbers": [
@@ -6758,56 +6977,63 @@
                             "value": "Vaishakha",
                             "value_key": "Vaishakha",
                             "name": "Vaishakha"
-                        }
+                        },
+                        "nakshatra": "Swati",
+                        "nakshatra_key": "Swati"
                     },
                     "resolution": {
                         "festival_name": "Narasimha Jayanti",
                         "required_tithi": 14,
                         "paksha": "Shukla",
-                        "karmakala_type": "sunset",
+                        "karmakala_type": "pradosha",
                         "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 4319.999983906746,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
+                        "tithi_at_karmakala_tomorrow": true,
+                        "tithi_coverage_seconds_today": 6650.0239580869675,
+                        "tithi_coverage_seconds_tomorrow": 6820.715971291065,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
                         "target_tithi_start_jd": 2461160.0986339822,
                         "target_tithi_end_jd": 2461161.1548578236,
                         "standard_date": "2026-04-30",
-                        "observance_date": "2026-04-30",
+                        "observance_date": "2026-04-29",
+                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 14 falls on 2026-04-30 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-29.",
                         "decision": {
                             "strict_karmakala": true,
-                            "vriddhi_preference": "last",
+                            "require_karmakala_match": true,
+                            "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1071,
-                            "winning_window_overlap_seconds": 4319.999983906746,
-                            "winning_window_coverage_ratio": 1,
+                            "preferred_nakshatra": "Swati",
+                            "winning_reason": "Shuddha observance on day 1",
+                            "winning_score": 20000,
+                            "winning_window_overlap_seconds": 6650.0239580869675,
+                            "winning_window_coverage_ratio": 0.7696786981358391,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "winning_reason_key": "generic_shuddha_day1",
+                            "winning_reason_name": "Shuddha observance on day 1",
+                            "preferred_nakshatra_key": "Swati",
+                            "preferred_nakshatra_name": "Swati"
                         },
                         "festival_name_key": "Narasimha Jayanti",
                         "festival_name_localized": "Narasimha Jayanti",
                         "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunset"
+                        "karmakala_type_name": "pradosha"
                     },
                     "rules_applied": {
                         "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
+                        "require_karmakala_match": true,
+                        "vriddhi_preference": "first",
                         "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1071,
-                        "winning_window_overlap_seconds": 4319.999983906746,
-                        "winning_window_coverage_ratio": 1,
+                        "preferred_nakshatra": "Swati",
+                        "winning_reason": "Shuddha observance on day 1",
+                        "winning_score": 20000,
+                        "winning_window_overlap_seconds": 6650.0239580869675,
+                        "winning_window_coverage_ratio": 0.7696786981358391,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -6816,8 +7042,10 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "generic_shuddha_day1",
+                        "winning_reason_name": "Shuddha observance on day 1",
+                        "preferred_nakshatra_key": "Swati",
+                        "preferred_nakshatra_name": "Swati"
                     }
                 }
             ],
@@ -6924,7 +7152,7 @@
                 {
                     "name": "Vaishakha Purnima",
                     "name_key": "Vaishakha Purnima",
-                    "description": "Birth of Buddha and Kurma Avatar",
+                    "description": "Vaishakha Purnima vrata associated with Buddha Purnima and related lunar observances",
                     "deity": "Vishnu/Buddha",
                     "fasting": true,
                     "regions": [
@@ -6932,7 +7160,6 @@
                     ],
                     "aliases": [
                         "Buddha Purnima",
-                        "Kurma Jayanti",
                         "Chitra Pournami",
                         "Vaishakha Purnima Vrat"
                     ],
@@ -7015,6 +7242,216 @@
                         "winning_reason": "target tithi at karmakala",
                         "winning_score": 1071,
                         "winning_window_overlap_seconds": 4319.999983906746,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
+                    "name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                    "name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                    "description": "Vaishakha Purnima convention associating Kurma Jayanti with a later calendrical observance",
+                    "deity": "Vishnu (Kurma)",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Shri Koorma Jayanti",
+                        "Kurma Avatara Appearance"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "aparahna",
+                        "karmakala_type_name": "afternoon",
+                        "strict_karmakala": true,
+                        "tradition_profile": "Vaishakha Purnima Kurma Jayanti convention",
+                        "tradition_profile_key": "Vaishakha Purnima Kurma Jayanti convention",
+                        "source_refs": [
+                            "Siddhanta Darpana",
+                            "Drik Panchang Kurma Jayanti convention"
+                        ],
+                        "tithi": {
+                            "numbers": [
+                                15
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                15
+                            ],
+                            "names": [
+                                "Full Moon"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Vaishakha",
+                            "value_key": "Vaishakha",
+                            "name": "Vaishakha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "required_tithi": 15,
+                        "paksha": "Shukla",
+                        "karmakala_type": "aparahna",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 9387.399977445602,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461161.1548578236,
+                        "target_tithi_end_jd": 2461162.2243585223,
+                        "standard_date": "2026-05-01",
+                        "observance_date": "2026-05-01",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "require_karmakala_match": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1156,
+                            "winning_window_overlap_seconds": 9387.399977445602,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "festival_name_localized": "Kurma Jayanti (Vaishakha Purnima Tradition)",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "afternoon"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": true,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1156,
+                        "winning_window_overlap_seconds": 9387.399977445602,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
+            "2026-05-09": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-05-10 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-05-09.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 2593.7333464622498,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461169.8564151963,
+                        "target_tithi_end_jd": 2461170.900654315,
+                        "standard_date": "2026-05-10",
+                        "observance_date": "2026-05-09",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-05-10 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-05-09.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1043,
+                            "winning_window_overlap_seconds": 2593.7333464622498,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1043,
+                        "winning_window_overlap_seconds": 2593.7333464622498,
                         "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
@@ -7113,101 +7550,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9504.399986565113,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461169.8564151963,
-                        "target_tithi_end_jd": 2461170.900654315,
-                        "standard_date": "2026-05-10",
-                        "observance_date": "2026-05-10",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1158,
-                            "winning_window_overlap_seconds": 9504.399986565113,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1158,
-                        "winning_window_overlap_seconds": 9504.399986565113,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -8858,6 +9200,104 @@
                     }
                 }
             ],
+            "2026-07-07": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-07-08 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-07-07.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 2513.666671514511,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461228.8300981633,
+                        "target_tithi_end_jd": 2461229.786186537,
+                        "standard_date": "2026-07-08",
+                        "observance_date": "2026-07-07",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-07-08 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-07-07.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1041,
+                            "winning_window_overlap_seconds": 2513.666671514511,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1041,
+                        "winning_window_overlap_seconds": 2513.666671514511,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-07-08": [
                 {
                     "name": "Kalashtami",
@@ -8942,101 +9382,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9738.000006973743,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461228.8300981633,
-                        "target_tithi_end_jd": 2461229.786186537,
-                        "standard_date": "2026-07-08",
-                        "observance_date": "2026-07-08",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1162,
-                            "winning_window_overlap_seconds": 9738.000006973743,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1162,
-                        "winning_window_overlap_seconds": 9738.000006973743,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -10384,6 +10729,104 @@
                     }
                 }
             ],
+            "2026-08-05": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-08-06 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-08-05.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 2604.6667009592056,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461258.13385309,
+                        "target_tithi_end_jd": 2461259.0577095402,
+                        "standard_date": "2026-08-06",
+                        "observance_date": "2026-08-05",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-08-06 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-08-05.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1043,
+                            "winning_window_overlap_seconds": 2604.6667009592056,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1043,
+                        "winning_window_overlap_seconds": 2604.6667009592056,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-08-06": [
                 {
                     "name": "Kalashtami",
@@ -10468,101 +10911,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9458.399994671345,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461258.13385309,
-                        "target_tithi_end_jd": 2461259.0577095402,
-                        "standard_date": "2026-08-06",
-                        "observance_date": "2026-08-06",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1157,
-                            "winning_window_overlap_seconds": 9458.399994671345,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1157,
-                        "winning_window_overlap_seconds": 9458.399994671345,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -12570,7 +12918,7 @@
                 {
                     "name": "Krishna Janmashtami",
                     "name_key": "Krishna Janmashtami",
-                    "description": "Birth celebration of Lord Krishna",
+                    "description": "Birth celebration of Lord Krishna with tradition-aware observance routing",
                     "deity": "Krishna",
                     "fasting": true,
                     "regions": [
@@ -12589,18 +12937,9 @@
                         "karmakala_type": "nishitha",
                         "karmakala_type_name": "nishitha",
                         "strict_karmakala": true,
-                        "vriddhi_preference": "last",
                         "prefer_nakshatra": true,
-                        "tradition_profile": "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
-                        "tradition_profile_key": "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
-                        "ritual_profile": "Uddhav/Swaminarayan Janmashtami ritual profile",
-                        "ritual_profile_key": "janmashtami_uddhav",
                         "preferred_nakshatra": "Rohini",
                         "preferred_nakshatra_key": "Rohini",
-                        "source_refs": [
-                            "Satsangi Jeevan 4.11",
-                            "Satsangi Jeevan 4.55"
-                        ],
                         "tithi": {
                             "numbers": [
                                 8
@@ -12668,6 +13007,120 @@
                         "strict_karmakala": true,
                         "require_karmakala_match": null,
                         "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": "Rohini",
+                        "winning_reason": "janmashtami_shuddha_rohini_day1",
+                        "winning_score": 20000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "janmashtami_shuddha_rohini_day1",
+                        "winning_reason_name": "janmashtami_shuddha_rohini_day1",
+                        "preferred_nakshatra_key": "Rohini",
+                        "preferred_nakshatra_name": "Rohini"
+                    }
+                },
+                {
+                    "name": "Krishna Janmashtami (Smarta)",
+                    "name_key": "Krishna Janmashtami (Smarta)",
+                    "description": "Birth celebration of Lord Krishna with tradition-aware observance routing",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "nishitha",
+                        "karmakala_type_name": "nishitha",
+                        "strict_karmakala": true,
+                        "vriddhi_preference": "first",
+                        "prefer_nakshatra": true,
+                        "prefer_nakshatra_window": true,
+                        "preferred_nakshatra": "Rohini",
+                        "preferred_nakshatra_key": "Rohini",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Shravana",
+                            "value_key": "Shravana",
+                            "name": "Shravana"
+                        },
+                        "nakshatra": "Rohini",
+                        "nakshatra_key": "Rohini"
+                    },
+                    "resolution": {
+                        "festival_name": "Krishna Janmashtami (Smarta)",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "nishitha",
+                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461287.3721125238,
+                        "target_tithi_end_jd": 2461288.280548431,
+                        "standard_date": "2026-09-04",
+                        "observance_date": "2026-09-04",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "preferred_nakshatra": "Rohini",
+                            "winning_reason": "janmashtami_shuddha_rohini_day1",
+                            "winning_score": 20000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "janmashtami_shuddha_rohini_day1",
+                            "winning_reason_name": "janmashtami_shuddha_rohini_day1",
+                            "preferred_nakshatra_key": "Rohini",
+                            "preferred_nakshatra_name": "Rohini"
+                        },
+                        "festival_name_key": "Krishna Janmashtami (Smarta)",
+                        "festival_name_localized": "Krishna Janmashtami (Smarta)",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "nishitha"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": "Rohini",
                         "winning_reason": "janmashtami_shuddha_rohini_day1",
@@ -12934,9 +13387,9 @@
                         "required_tithi": 8,
                         "paksha": "Krishna",
                         "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_today": false,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 9039.200015366077,
+                        "tithi_coverage_seconds_today": 0,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -12950,17 +13403,17 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1150,
-                            "winning_window_overlap_seconds": 9039.200015366077,
-                            "winning_window_coverage_ratio": 1,
+                            "winning_reason": "target tithi at sunrise",
+                            "winning_score": 700,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "winning_reason_key": "target_at_sunrise",
+                            "winning_reason_name": "target tithi at sunrise"
                         },
                         "festival_name_key": "Masik Krishna Janmashtami",
                         "festival_name_localized": "Masik Krishna Janmashtami",
@@ -12973,10 +13426,10 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1150,
-                        "winning_window_overlap_seconds": 9039.200015366077,
-                        "winning_window_coverage_ratio": 1,
+                        "winning_reason": "target tithi at sunrise",
+                        "winning_score": 700,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -12985,8 +13438,8 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "target_at_sunrise",
+                        "winning_reason_name": "target tithi at sunrise"
                     }
                 }
             ],
@@ -13762,6 +14215,131 @@
                         "raksha_bandhan_selection": null,
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
+            "2026-09-16": [
+                {
+                    "name": "Balarama Jayanti",
+                    "name_key": "Balarama Jayanti",
+                    "description": "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna",
+                    "deity": "Balarama",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Balarama Jayanti",
+                        "Hal Shashthi (Balarama Jayanti)",
+                        "Baladeva Chhath",
+                        "Baldev Chhath",
+                        "Balbhadra Jayanti"
+                    ],
+                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 6 falls on 2026-09-17 at sunrise, but due to tradition/ritual requiring noon presence, it is celebrated on 2026-09-16.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "madhyahna",
+                        "karmakala_type_name": "noon",
+                        "strict_karmakala": true,
+                        "prefer_nakshatra": true,
+                        "preferred_nakshatra": "Swati",
+                        "preferred_nakshatra_key": "Swati",
+                        "source_refs": [
+                            "Garga Samhita 1.11",
+                            "Satsangi Jeevan 4.60"
+                        ],
+                        "tithi": {
+                            "numbers": [
+                                6
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                6
+                            ],
+                            "names": [
+                                "Sixth Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Bhadrapada",
+                            "value_key": "Bhadrapada",
+                            "name": "Bhadrapada"
+                        },
+                        "nakshatra": "Swati",
+                        "nakshatra_key": "Swati"
+                    },
+                    "resolution": {
+                        "festival_name": "Balarama Jayanti",
+                        "required_tithi": 6,
+                        "paksha": "Shukla",
+                        "karmakala_type": "madhyahna",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 8849.19999986887,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461299.6456891997,
+                        "target_tithi_end_jd": 2461300.7210244983,
+                        "standard_date": "2026-09-17",
+                        "observance_date": "2026-09-16",
+                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 6 falls on 2026-09-17 at sunrise, but due to tradition/ritual requiring noon presence, it is celebrated on 2026-09-16.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "preferred_nakshatra": "Swati",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1147,
+                            "winning_window_overlap_seconds": 8849.19999986887,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala",
+                            "preferred_nakshatra_key": "Swati",
+                            "preferred_nakshatra_name": "Swati"
+                        },
+                        "festival_name_key": "Balarama Jayanti",
+                        "festival_name_localized": "Balarama Jayanti",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "noon"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": "Swati",
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1147,
+                        "winning_window_overlap_seconds": 8849.19999986887,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala",
+                        "preferred_nakshatra_key": "Swati",
+                        "preferred_nakshatra_name": "Swati"
                     }
                 }
             ],
@@ -14622,7 +15200,7 @@
                         "karmakala_type": "midnight",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 3948.354685306549,
+                        "tithi_coverage_seconds_today": 2902.2666960954666,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
@@ -14637,9 +15215,9 @@
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1065,
-                            "winning_window_overlap_seconds": 3948.354685306549,
-                            "winning_window_coverage_ratio": 0.4603206906504041,
+                            "winning_score": 1048,
+                            "winning_window_overlap_seconds": 2902.2666960954666,
+                            "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
@@ -14660,9 +15238,9 @@
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1065,
-                        "winning_window_overlap_seconds": 3948.354685306549,
-                        "winning_window_coverage_ratio": 0.4603206906504041,
+                        "winning_score": 1048,
+                        "winning_window_overlap_seconds": 2902.2666960954666,
+                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -16194,6 +16772,102 @@
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
                     }
+                },
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-11-02 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-11-01.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 3049.733367562294,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461345.8903280105,
+                        "target_tithi_end_jd": 2461346.8200666225,
+                        "standard_date": "2026-11-02",
+                        "observance_date": "2026-11-01",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-11-02 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-11-01.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1050,
+                            "winning_window_overlap_seconds": 3049.733367562294,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1050,
+                        "winning_window_overlap_seconds": 3049.733367562294,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
                 }
             ],
             "2026-11-02": [
@@ -16280,101 +16954,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 8123.599992692471,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461345.8903280105,
-                        "target_tithi_end_jd": 2461346.8200666225,
-                        "standard_date": "2026-11-02",
-                        "observance_date": "2026-11-02",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1135,
-                            "winning_window_overlap_seconds": 8123.599992692471,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1135,
-                        "winning_window_overlap_seconds": 8123.599992692471,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -18065,6 +18644,104 @@
                     }
                 }
             ],
+            "2026-11-30": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-12-01 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-11-30.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 3158.4666341543198,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461375.279231108,
+                        "target_tithi_end_jd": 2461376.239059885,
+                        "standard_date": "2026-12-01",
+                        "observance_date": "2026-11-30",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-12-01 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-11-30.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1052,
+                            "winning_window_overlap_seconds": 3158.4666341543198,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1052,
+                        "winning_window_overlap_seconds": 3158.4666341543198,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-12-01": [
                 {
                     "name": "Kalashtami",
@@ -18149,101 +18826,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 7805.1999896764755,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461375.279231108,
-                        "target_tithi_end_jd": 2461376.239059885,
-                        "standard_date": "2026-12-01",
-                        "observance_date": "2026-12-01",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1130,
-                            "winning_window_overlap_seconds": 7805.1999896764755,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1130,
-                        "winning_window_overlap_seconds": 7805.1999896764755,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -19530,6 +20112,104 @@
                     }
                 }
             ],
+            "2026-12-30": [
+                {
+                    "name": "Masik Krishna Janmashtami",
+                    "name_key": "Masik Krishna Janmashtami",
+                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
+                    "deity": "Krishna",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [],
+                    "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-12-31 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-12-30.",
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "tithi": {
+                            "numbers": [
+                                8
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                23
+                            ],
+                            "names": [
+                                "Eighth Lunar Day of Dark Half"
+                            ]
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Masik Krishna Janmashtami",
+                        "required_tithi": 8,
+                        "paksha": "Krishna",
+                        "karmakala_type": "midnight",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 3181.000006198883,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": false,
+                        "tithi_at_sunrise_tomorrow": true,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461404.7964037927,
+                        "target_tithi_end_jd": 2461405.7936332943,
+                        "standard_date": "2026-12-31",
+                        "observance_date": "2026-12-30",
+                        "observance_note": "Exception: Standard Dark Half (waning) tithi 8 falls on 2026-12-31 at sunrise, but due to tradition/ritual requiring nishitha presence, it is celebrated on 2026-12-30.",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "last",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1053,
+                            "winning_window_overlap_seconds": 3181.000006198883,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Masik Krishna Janmashtami",
+                        "festival_name_localized": "Masik Krishna Janmashtami",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "Midnight"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "last",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1053,
+                        "winning_window_overlap_seconds": 3181.000006198883,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                }
+            ],
             "2026-12-31": [
                 {
                     "name": "Kalashtami",
@@ -19614,101 +20294,6 @@
                         "winning_score": 1000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Masik Krishna Janmashtami",
-                    "name_key": "Masik Krishna Janmashtami",
-                    "description": "Monthly fasting marking the birth tithi of Lord Krishna",
-                    "deity": "Krishna",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "tithi": {
-                            "numbers": [
-                                8
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                23
-                            ],
-                            "names": [
-                                "Eighth Lunar Day of Dark Half"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Masik Krishna Janmashtami",
-                        "required_tithi": 8,
-                        "paksha": "Krishna",
-                        "karmakala_type": "midnight",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 7744.399997591972,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461404.7964037927,
-                        "target_tithi_end_jd": 2461405.7936332943,
-                        "standard_date": "2026-12-31",
-                        "observance_date": "2026-12-31",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1129,
-                            "winning_window_overlap_seconds": 7744.399997591972,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Masik Krishna Janmashtami",
-                        "festival_name_localized": "Masik Krishna Janmashtami",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "Midnight"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1129,
-                        "winning_window_overlap_seconds": 7744.399997591972,
-                        "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
