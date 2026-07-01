@@ -1,12 +1,12 @@
 {
     "meta": {
-        "generated_at": "2026-06-30T12:40:08.636621+00:00",
+        "generated_at": "2026-07-01T04:34:47+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
         "location": {
-            "latitude": 23.25,
-            "longitude": 69.666667,
+            "latitude": 23.2472446,
+            "longitude": 69.668339,
             "timezone": "Asia/Kolkata"
         }
     },
@@ -207,18 +207,18 @@
                 "synodic_age_days": 15.35601877108348
             },
             "sunrise": "06:04:19 AM",
-            "sunset": "07:34:11 PM",
-            "moonrise": "08:40:30 PM",
+            "sunset": "07:34:10 PM",
+            "moonrise": "08:40:29 PM",
             "moonset": "07:18:06 AM",
             "moonrise_date": "2026-06-01",
             "moonset_date": "2026-06-02",
-            "moonrise_iso": "01/06/2026 08:40:30 PM",
+            "moonrise_iso": "01/06/2026 08:40:29 PM",
             "moonset_iso": "02/06/2026 07:18:06 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "08:40:30 PM",
+                "starts_at": "08:40:29 PM",
                 "starts_on": "2026-06-01",
-                "starts_iso": "01/06/2026 08:40:30 PM",
+                "starts_iso": "01/06/2026 08:40:29 PM",
                 "ends_at": "07:18:06 AM",
                 "ends_on": "2026-06-02",
                 "ends_iso": "02/06/2026 07:18:06 AM",
@@ -471,17 +471,17 @@
             },
             "sunrise": "06:04:11 AM",
             "sunset": "07:34:36 PM",
-            "moonrise": "09:30:23 PM",
+            "moonrise": "09:30:22 PM",
             "moonset": "08:11:48 AM",
             "moonrise_date": "2026-06-02",
             "moonset_date": "2026-06-03",
-            "moonrise_iso": "02/06/2026 09:30:23 PM",
+            "moonrise_iso": "02/06/2026 09:30:22 PM",
             "moonset_iso": "03/06/2026 08:11:48 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "09:30:23 PM",
+                "starts_at": "09:30:22 PM",
                 "starts_on": "2026-06-02",
-                "starts_iso": "02/06/2026 09:30:23 PM",
+                "starts_iso": "02/06/2026 09:30:22 PM",
                 "ends_at": "08:11:48 AM",
                 "ends_on": "2026-06-03",
                 "ends_iso": "03/06/2026 08:11:48 AM",
@@ -732,18 +732,18 @@
                 "synodic_age_days": 17.14622658246568
             },
             "sunrise": "06:04:05 AM",
-            "sunset": "07:35:02 PM",
-            "moonrise": "10:16:12 PM",
+            "sunset": "07:35:01 PM",
+            "moonrise": "10:16:11 PM",
             "moonset": "09:06:48 AM",
             "moonrise_date": "2026-06-03",
             "moonset_date": "2026-06-04",
-            "moonrise_iso": "03/06/2026 10:16:12 PM",
+            "moonrise_iso": "03/06/2026 10:16:11 PM",
             "moonset_iso": "04/06/2026 09:06:48 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "10:16:12 PM",
+                "starts_at": "10:16:11 PM",
                 "starts_on": "2026-06-03",
-                "starts_iso": "03/06/2026 10:16:12 PM",
+                "starts_iso": "03/06/2026 10:16:11 PM",
                 "ends_at": "09:06:48 AM",
                 "ends_on": "2026-06-04",
                 "ends_iso": "04/06/2026 09:06:48 AM",
@@ -1005,17 +1005,17 @@
             },
             "sunrise": "06:04:00 AM",
             "sunset": "07:35:26 PM",
-            "moonrise": "10:57:44 PM",
+            "moonrise": "10:57:43 PM",
             "moonset": "10:01:53 AM",
             "moonrise_date": "2026-06-04",
             "moonset_date": "2026-06-05",
-            "moonrise_iso": "04/06/2026 10:57:44 PM",
+            "moonrise_iso": "04/06/2026 10:57:43 PM",
             "moonset_iso": "05/06/2026 10:01:53 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "10:57:44 PM",
+                "starts_at": "10:57:43 PM",
                 "starts_on": "2026-06-04",
-                "starts_iso": "04/06/2026 10:57:44 PM",
+                "starts_iso": "04/06/2026 10:57:43 PM",
                 "ends_at": "10:01:53 AM",
                 "ends_on": "2026-06-05",
                 "ends_iso": "05/06/2026 10:01:53 AM",
@@ -1053,14 +1053,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "adhika": {
-                            "allow_adhika": true,
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 4
@@ -1073,6 +1065,14 @@
                             "names": [
                                 "Fourth Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "adhika": {
+                            "allow_adhika": true,
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -1379,7 +1379,7 @@
                 "synodic_age_days": 18.95098554316358
             },
             "sunrise": "06:03:56 AM",
-            "sunset": "07:35:51 PM",
+            "sunset": "07:35:50 PM",
             "moonrise": "11:35:25 PM",
             "moonset": "10:56:23 AM",
             "moonrise_date": "2026-06-05",
@@ -1631,7 +1631,7 @@
                 "synodic_age_days": 19.86881512926597
             },
             "sunrise": "06:03:53 AM",
-            "sunset": "07:36:15 PM",
+            "sunset": "07:36:14 PM",
             "moonrise": null,
             "moonset": null,
             "moonrise_date": null,
@@ -1903,21 +1903,21 @@
                 "synodic_age_days": 20.804061708734274
             },
             "sunrise": "06:03:51 AM",
-            "sunset": "07:36:38 PM",
-            "moonrise": "12:10:12 AM",
-            "moonset": "11:50:22 AM",
+            "sunset": "07:36:37 PM",
+            "moonrise": "12:10:11 AM",
+            "moonset": "11:50:21 AM",
             "moonrise_date": "2026-06-07",
             "moonset_date": "2026-06-07",
-            "moonrise_iso": "07/06/2026 12:10:12 AM",
-            "moonset_iso": "07/06/2026 11:50:22 AM",
+            "moonrise_iso": "07/06/2026 12:10:11 AM",
+            "moonset_iso": "07/06/2026 11:50:21 AM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
-                "starts_at": "12:10:12 AM",
+                "starts_at": "12:10:11 AM",
                 "starts_on": "2026-06-07",
-                "starts_iso": "07/06/2026 12:10:12 AM",
-                "ends_at": "11:50:22 AM",
+                "starts_iso": "07/06/2026 12:10:11 AM",
+                "ends_at": "11:50:21 AM",
                 "ends_on": "2026-06-07",
-                "ends_iso": "07/06/2026 11:50:22 AM",
+                "ends_iso": "07/06/2026 11:50:21 AM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -2176,18 +2176,18 @@
                 "synodic_age_days": 21.76287208564574
             },
             "sunrise": "06:03:51 AM",
-            "sunset": "07:37:01 PM",
-            "moonrise": "12:43:12 AM",
+            "sunset": "07:37:00 PM",
+            "moonrise": "12:43:11 AM",
             "moonset": "12:44:26 PM",
             "moonrise_date": "2026-06-08",
             "moonset_date": "2026-06-08",
-            "moonrise_iso": "08/06/2026 12:43:12 AM",
+            "moonrise_iso": "08/06/2026 12:43:11 AM",
             "moonset_iso": "08/06/2026 12:44:26 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
-                "starts_at": "12:43:12 AM",
+                "starts_at": "12:43:11 AM",
                 "starts_on": "2026-06-08",
-                "starts_iso": "08/06/2026 12:43:12 AM",
+                "starts_iso": "08/06/2026 12:43:11 AM",
                 "ends_at": "12:44:26 PM",
                 "ends_on": "2026-06-08",
                 "ends_iso": "08/06/2026 12:44:26 PM",
@@ -2222,13 +2222,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 8
@@ -2241,6 +2234,13 @@
                             "names": [
                                 "Eighth Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -2250,7 +2250,7 @@
                         "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 2507.333332300186,
+                        "tithi_coverage_seconds_today": 2507.4000388383865,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": true,
                         "tithi_at_sunrise_tomorrow": false,
@@ -2266,7 +2266,7 @@
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
                             "winning_score": 1041,
-                            "winning_window_overlap_seconds": 2507.333332300186,
+                            "winning_window_overlap_seconds": 2507.4000388383865,
                             "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
@@ -2289,7 +2289,7 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
                         "winning_score": 1041,
-                        "winning_window_overlap_seconds": 2507.333332300186,
+                        "winning_window_overlap_seconds": 2507.4000388383865,
                         "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
@@ -2320,13 +2320,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 8
@@ -2339,6 +2332,13 @@
                             "names": [
                                 "Eighth Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -2646,17 +2646,17 @@
             },
             "sunrise": "06:03:51 AM",
             "sunset": "07:37:23 PM",
-            "moonrise": "01:15:43 AM",
+            "moonrise": "01:15:42 AM",
             "moonset": "01:39:39 PM",
             "moonrise_date": "2026-06-09",
             "moonset_date": "2026-06-09",
-            "moonrise_iso": "09/06/2026 01:15:43 AM",
+            "moonrise_iso": "09/06/2026 01:15:42 AM",
             "moonset_iso": "09/06/2026 01:39:39 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
-                "starts_at": "01:15:43 AM",
+                "starts_at": "01:15:42 AM",
                 "starts_on": "2026-06-09",
-                "starts_iso": "09/06/2026 01:15:43 AM",
+                "starts_iso": "09/06/2026 01:15:42 AM",
                 "ends_at": "01:39:39 PM",
                 "ends_on": "2026-06-09",
                 "ends_iso": "09/06/2026 01:39:39 PM",
@@ -2927,21 +2927,21 @@
                 "synodic_age_days": 23.77518808102069
             },
             "sunrise": "06:03:53 AM",
-            "sunset": "07:37:45 PM",
+            "sunset": "07:37:44 PM",
             "moonrise": "01:49:10 AM",
-            "moonset": "02:37:19 PM",
+            "moonset": "02:37:18 PM",
             "moonrise_date": "2026-06-10",
             "moonset_date": "2026-06-10",
             "moonrise_iso": "10/06/2026 01:49:10 AM",
-            "moonset_iso": "10/06/2026 02:37:19 PM",
+            "moonset_iso": "10/06/2026 02:37:18 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "01:49:10 AM",
                 "starts_on": "2026-06-10",
                 "starts_iso": "10/06/2026 01:49:10 AM",
-                "ends_at": "02:37:19 PM",
+                "ends_at": "02:37:18 PM",
                 "ends_on": "2026-06-10",
-                "ends_iso": "10/06/2026 02:37:19 PM",
+                "ends_iso": "10/06/2026 02:37:18 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -3201,19 +3201,19 @@
             "sunrise": "06:03:56 AM",
             "sunset": "07:38:06 PM",
             "moonrise": "02:25:11 AM",
-            "moonset": "03:38:43 PM",
+            "moonset": "03:38:42 PM",
             "moonrise_date": "2026-06-11",
             "moonset_date": "2026-06-11",
             "moonrise_iso": "11/06/2026 02:25:11 AM",
-            "moonset_iso": "11/06/2026 03:38:43 PM",
+            "moonset_iso": "11/06/2026 03:38:42 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "02:25:11 AM",
                 "starts_on": "2026-06-11",
                 "starts_iso": "11/06/2026 02:25:11 AM",
-                "ends_at": "03:38:43 PM",
+                "ends_at": "03:38:42 PM",
                 "ends_on": "2026-06-11",
-                "ends_iso": "11/06/2026 03:38:43 PM",
+                "ends_iso": "11/06/2026 03:38:42 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -3271,13 +3271,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 11
@@ -3290,6 +3283,13 @@
                             "names": [
                                 "Eleventh Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -3600,21 +3600,21 @@
                 "synodic_age_days": 25.93947454979911
             },
             "sunrise": "06:03:59 AM",
-            "sunset": "07:38:27 PM",
+            "sunset": "07:38:26 PM",
             "moonrise": "03:05:39 AM",
-            "moonset": "04:44:41 PM",
+            "moonset": "04:44:40 PM",
             "moonrise_date": "2026-06-12",
             "moonset_date": "2026-06-12",
             "moonrise_iso": "12/06/2026 03:05:39 AM",
-            "moonset_iso": "12/06/2026 04:44:41 PM",
+            "moonset_iso": "12/06/2026 04:44:40 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "03:05:39 AM",
                 "starts_on": "2026-06-12",
                 "starts_iso": "12/06/2026 03:05:39 AM",
-                "ends_at": "04:44:41 PM",
+                "ends_at": "04:44:40 PM",
                 "ends_on": "2026-06-12",
-                "ends_iso": "12/06/2026 04:44:41 PM",
+                "ends_iso": "12/06/2026 04:44:40 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -3646,13 +3646,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 12
@@ -3665,6 +3658,13 @@
                             "names": [
                                 "Twelfth Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -3970,21 +3970,21 @@
                 "synodic_age_days": 27.07644733086783
             },
             "sunrise": "06:04:04 AM",
-            "sunset": "07:38:47 PM",
+            "sunset": "07:38:46 PM",
             "moonrise": "03:52:37 AM",
-            "moonset": "05:54:48 PM",
+            "moonset": "05:54:47 PM",
             "moonrise_date": "2026-06-13",
             "moonset_date": "2026-06-13",
             "moonrise_iso": "13/06/2026 03:52:37 AM",
-            "moonset_iso": "13/06/2026 05:54:48 PM",
+            "moonset_iso": "13/06/2026 05:54:47 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "03:52:37 AM",
                 "starts_on": "2026-06-13",
                 "starts_iso": "13/06/2026 03:52:37 AM",
-                "ends_at": "05:54:48 PM",
+                "ends_at": "05:54:47 PM",
                 "ends_on": "2026-06-13",
-                "ends_iso": "13/06/2026 05:54:48 PM",
+                "ends_iso": "13/06/2026 05:54:47 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -4016,13 +4016,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "midnight",
-                        "karmakala_type_name": "Midnight",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 14
@@ -4035,6 +4028,13 @@
                             "names": [
                                 "Fourteenth Lunar Day of Dark Half"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "midnight",
+                        "karmakala_type_name": "Midnight",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -4044,7 +4044,7 @@
                         "karmakala_type": "nishitha",
                         "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 2501.5333235263824,
+                        "tithi_coverage_seconds_today": 2501.600030064583,
                         "tithi_coverage_seconds_tomorrow": 0,
                         "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": true,
@@ -4061,7 +4061,7 @@
                             "kshaya_preference": "first",
                             "winning_reason": "target tithi at karmakala",
                             "winning_score": 1041,
-                            "winning_window_overlap_seconds": 2501.5333235263824,
+                            "winning_window_overlap_seconds": 2501.600030064583,
                             "winning_window_coverage_ratio": 1,
                             "bhadra_decision": {
                                 "applicable": false,
@@ -4084,7 +4084,7 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "target tithi at karmakala",
                         "winning_score": 1041,
-                        "winning_window_overlap_seconds": 2501.5333235263824,
+                        "winning_window_overlap_seconds": 2501.600030064583,
                         "winning_window_coverage_ratio": 1,
                         "bhadra_decision": {
                             "applicable": false,
@@ -4351,21 +4351,21 @@
                 "synodic_age_days": 28.239760256638665
             },
             "sunrise": "06:04:10 AM",
-            "sunset": "07:39:06 PM",
+            "sunset": "07:39:05 PM",
             "moonrise": "04:47:46 AM",
-            "moonset": "07:06:28 PM",
+            "moonset": "07:06:27 PM",
             "moonrise_date": "2026-06-14",
             "moonset_date": "2026-06-14",
             "moonrise_iso": "14/06/2026 04:47:46 AM",
-            "moonset_iso": "14/06/2026 07:06:28 PM",
+            "moonset_iso": "14/06/2026 07:06:27 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "04:47:46 AM",
                 "starts_on": "2026-06-14",
                 "starts_iso": "14/06/2026 04:47:46 AM",
-                "ends_at": "07:06:28 PM",
+                "ends_at": "07:06:27 PM",
                 "ends_on": "2026-06-14",
-                "ends_iso": "14/06/2026 07:06:28 PM",
+                "ends_iso": "14/06/2026 07:06:27 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -4773,13 +4773,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "adhika": {
-                            "adhika_only": true
-                        },
                         "tithi": {
                             "numbers": [
                                 15
@@ -4792,6 +4785,13 @@
                             "names": [
                                 "New Moon"
                             ]
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "adhika": {
+                            "adhika_only": true
                         }
                     },
                     "resolution": {
@@ -5135,21 +5135,21 @@
                 "synodic_age_days": 1.0599449687279536
             },
             "sunrise": "06:04:25 AM",
-            "sunset": "07:39:42 PM",
+            "sunset": "07:39:41 PM",
             "moonrise": "07:00:50 AM",
-            "moonset": "09:17:05 PM",
+            "moonset": "09:17:04 PM",
             "moonrise_date": "2026-06-16",
             "moonset_date": "2026-06-16",
             "moonrise_iso": "16/06/2026 07:00:50 AM",
-            "moonset_iso": "16/06/2026 09:17:05 PM",
+            "moonset_iso": "16/06/2026 09:17:04 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "07:00:50 AM",
                 "starts_on": "2026-06-16",
                 "starts_iso": "16/06/2026 07:00:50 AM",
-                "ends_at": "09:17:05 PM",
+                "ends_at": "09:17:04 PM",
                 "ends_on": "2026-06-16",
-                "ends_iso": "16/06/2026 09:17:05 PM",
+                "ends_iso": "16/06/2026 09:17:04 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -5206,19 +5206,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "chandra_darshana_visibility",
-                        "karmakala_type_name": "sunset to moonset visibility",
-                        "chandra_darshana_visibility_model": "simplified_modern_crescent_visibility",
-                        "chandra_darshana_visibility_model_name": "simplified modern crescent visibility model",
-                        "chandra_darshana_visibility_min_lag_minutes": 38,
-                        "chandra_darshana_visibility_min_elongation_degrees": 9,
-                        "chandra_darshana_visibility_hard_elongation_floor_degrees": 7,
-                        "chandra_darshana_visibility_min_illumination_percent": 0.8,
-                        "chandra_darshana_visibility_basis": "modern_astronomical_heuristic_not_classical",
-                        "chandra_darshana_visibility_basis_name": "modern astronomical visibility heuristic; not a classical textual rule",
-                        "location_sensitive": true,
                         "tithi": {
                             "numbers": [
                                 1
@@ -5231,7 +5218,20 @@
                             "names": [
                                 "First Lunar Day of Bright Half"
                             ]
-                        }
+                        },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "chandra_darshana_visibility",
+                        "karmakala_type_name": "sunset to moonset visibility",
+                        "chandra_darshana_visibility_model": "simplified_modern_crescent_visibility",
+                        "chandra_darshana_visibility_model_name": "simplified modern crescent visibility model",
+                        "chandra_darshana_visibility_min_lag_minutes": 38,
+                        "chandra_darshana_visibility_min_elongation_degrees": 9,
+                        "chandra_darshana_visibility_hard_elongation_floor_degrees": 7,
+                        "chandra_darshana_visibility_min_illumination_percent": 0.8,
+                        "chandra_darshana_visibility_basis": "modern_astronomical_heuristic_not_classical",
+                        "chandra_darshana_visibility_basis_name": "modern astronomical visibility heuristic; not a classical textual rule",
+                        "location_sensitive": true
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
@@ -5257,16 +5257,16 @@
                             "winning_score": 1597,
                             "winning_window_overlap_seconds": 5843.000011146069,
                             "winning_window_coverage_ratio": 1,
-                            "target_tithi_daylight_overlap_seconds": 48917.00001060963,
-                            "moon_visibility_start_jd": 2461208.0900694444,
-                            "moon_visibility_end_jd": 2461208.1576967593,
+                            "target_tithi_daylight_overlap_seconds": 48916.00001603365,
+                            "moon_visibility_start_jd": 2461208.0900578704,
+                            "moon_visibility_end_jd": 2461208.1576851853,
                             "moon_visibility_seconds": 5843.000011146069,
                             "visibility_assessment": {
                                 "model": "simplified_modern_crescent_visibility",
                                 "visible": true,
                                 "lag_minutes": 97.38333351910114,
-                                "elongation_degrees": 20.943459220204147,
-                                "illumination_percent": 3.3033191238549975,
+                                "elongation_degrees": 20.9432961223636,
+                                "illumination_percent": 3.3032682487858125,
                                 "min_lag_minutes": 38,
                                 "min_elongation_degrees": 9,
                                 "hard_elongation_floor_degrees": 7,
@@ -5300,16 +5300,16 @@
                         "winning_score": 1597,
                         "winning_window_overlap_seconds": 5843.000011146069,
                         "winning_window_coverage_ratio": 1,
-                        "target_tithi_daylight_overlap_seconds": 48917.00001060963,
-                        "moon_visibility_start_jd": 2461208.0900694444,
-                        "moon_visibility_end_jd": 2461208.1576967593,
+                        "target_tithi_daylight_overlap_seconds": 48916.00001603365,
+                        "moon_visibility_start_jd": 2461208.0900578704,
+                        "moon_visibility_end_jd": 2461208.1576851853,
                         "moon_visibility_seconds": 5843.000011146069,
                         "visibility_assessment": {
                             "model": "simplified_modern_crescent_visibility",
                             "visible": true,
                             "lag_minutes": 97.38333351910114,
-                            "elongation_degrees": 20.943459220204147,
-                            "illumination_percent": 3.3033191238549975,
+                            "elongation_degrees": 20.9432961223636,
+                            "illumination_percent": 3.3032682487858125,
                             "min_lag_minutes": 38,
                             "min_elongation_degrees": 9,
                             "hard_elongation_floor_degrees": 7,
@@ -5337,9 +5337,9 @@
                         "start": "07:39 PM",
                         "end": "09:17 PM",
                         "start_iso": "16/06/2026 07:39:41 PM",
-                        "end_iso": "16/06/2026 09:17:05 PM",
-                        "start_jd": 2461208.0900694444,
-                        "end_jd": 2461208.1576967593,
+                        "end_iso": "16/06/2026 09:17:04 PM",
+                        "start_jd": 2461208.0900578704,
+                        "end_jd": 2461208.1576851853,
                         "duration_seconds": 5843.000011146069,
                         "duration_minutes": 97.38333351910114,
                         "duration_min": "1h 37m 23s"
@@ -5351,9 +5351,9 @@
                         "start": "07:39 PM",
                         "end": "09:17 PM",
                         "start_iso": "16/06/2026 07:39:41 PM",
-                        "end_iso": "16/06/2026 09:17:05 PM",
-                        "start_jd": 2461208.0900694444,
-                        "end_jd": 2461208.1576967593,
+                        "end_iso": "16/06/2026 09:17:04 PM",
+                        "start_jd": 2461208.0900578704,
+                        "end_jd": 2461208.1576851853,
                         "duration_seconds": 5843.000011146069,
                         "duration_minutes": 97.38333351910114,
                         "duration_min": "1h 37m 23s"
@@ -5375,14 +5375,14 @@
                         "type_name": "day after parent festival",
                         "basis": "relative_day_after_parent_festival",
                         "basis_name": "relative day after parent festival",
-                        "parent_festival": "Raja Parba Day 1",
-                        "parent_festival_key": "Raja Parba Day 1",
                         "relative_day": {
-                            "days_after": 1,
                             "parent_festival": "Raja Parba Day 1",
                             "parent_festival_key": "Raja Parba Day 1",
-                            "parent_festival_name": "Raja Parba Day 1"
-                        }
+                            "parent_festival_name": "Raja Parba Day 1",
+                            "days_after": 1
+                        },
+                        "parent_festival": "Raja Parba Day 1",
+                        "parent_festival_key": "Raja Parba Day 1"
                     },
                     "resolution": {
                         "festival_name": "Raja Parba Day 2",
@@ -5643,21 +5643,21 @@
                 "synodic_age_days": 2.217107970562281
             },
             "sunrise": "06:04:34 AM",
-            "sunset": "07:39:59 PM",
+            "sunset": "07:39:58 PM",
             "moonrise": "08:11:55 AM",
-            "moonset": "10:10:10 PM",
+            "moonset": "10:10:09 PM",
             "moonrise_date": "2026-06-17",
             "moonset_date": "2026-06-17",
             "moonrise_iso": "17/06/2026 08:11:55 AM",
-            "moonset_iso": "17/06/2026 10:10:10 PM",
+            "moonset_iso": "17/06/2026 10:10:09 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "08:11:55 AM",
                 "starts_on": "2026-06-17",
                 "starts_iso": "17/06/2026 08:11:55 AM",
-                "ends_at": "10:10:10 PM",
+                "ends_at": "10:10:09 PM",
                 "ends_on": "2026-06-17",
-                "ends_iso": "17/06/2026 10:10:10 PM",
+                "ends_iso": "17/06/2026 10:10:09 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -5713,14 +5713,14 @@
                         "type_name": "day after parent festival",
                         "basis": "relative_day_after_parent_festival",
                         "basis_name": "relative day after parent festival",
-                        "parent_festival": "Raja Parba Day 1",
-                        "parent_festival_key": "Raja Parba Day 1",
                         "relative_day": {
-                            "days_after": 2,
                             "parent_festival": "Raja Parba Day 1",
                             "parent_festival_key": "Raja Parba Day 1",
-                            "parent_festival_name": "Raja Parba Day 1"
-                        }
+                            "parent_festival_name": "Raja Parba Day 1",
+                            "days_after": 2
+                        },
+                        "parent_festival": "Raja Parba Day 1",
+                        "parent_festival_key": "Raja Parba Day 1"
                     },
                     "resolution": {
                         "festival_name": "Raja Parba Day 3",
@@ -5981,7 +5981,7 @@
                 "synodic_age_days": 3.3453857566193417
             },
             "sunrise": "06:04:44 AM",
-            "sunset": "07:40:15 PM",
+            "sunset": "07:40:14 PM",
             "moonrise": "09:20:30 AM",
             "moonset": "10:55:14 PM",
             "moonrise_date": "2026-06-18",
@@ -6027,10 +6027,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 4
@@ -6044,12 +6040,16 @@
                                 "Fourth Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Pramukh Varni Din",
@@ -6154,10 +6154,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 4
@@ -6171,12 +6167,16 @@
                                 "Fourth Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Pradyumna Chaturthi",
@@ -6255,10 +6255,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 4
@@ -6272,12 +6268,16 @@
                                 "Fourth Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Varada Chaturthi",
@@ -6557,21 +6557,21 @@
                 "synodic_age_days": 4.437556844798781
             },
             "sunrise": "06:04:54 AM",
-            "sunset": "07:40:30 PM",
+            "sunset": "07:40:29 PM",
             "moonrise": "10:24:35 AM",
-            "moonset": "11:34:10 PM",
+            "moonset": "11:34:09 PM",
             "moonrise_date": "2026-06-19",
             "moonset_date": "2026-06-19",
             "moonrise_iso": "19/06/2026 10:24:35 AM",
-            "moonset_iso": "19/06/2026 11:34:10 PM",
+            "moonset_iso": "19/06/2026 11:34:09 PM",
             "moonset_day_relation": "same_day",
             "moon_visibility": {
                 "starts_at": "10:24:35 AM",
                 "starts_on": "2026-06-19",
                 "starts_iso": "19/06/2026 10:24:35 AM",
-                "ends_at": "11:34:10 PM",
+                "ends_at": "11:34:09 PM",
                 "ends_on": "2026-06-19",
-                "ends_iso": "19/06/2026 11:34:10 PM",
+                "ends_iso": "19/06/2026 11:34:09 PM",
                 "ends_day_relation": "same_day"
             },
             "hindu_calendar": {
@@ -6829,7 +6829,7 @@
                 "synodic_age_days": 5.491135925258025
             },
             "sunrise": "06:05:06 AM",
-            "sunset": "07:40:44 PM",
+            "sunset": "07:40:43 PM",
             "moonrise": "11:24:08 AM",
             "moonset": "12:08:58 AM",
             "moonrise_date": "2026-06-20",
@@ -6875,10 +6875,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 6
@@ -6892,12 +6888,16 @@
                                 "Sixth Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Jamai Shashti",
@@ -7202,21 +7202,21 @@
                 "synodic_age_days": 6.507455704608724
             },
             "sunrise": "06:05:18 AM",
-            "sunset": "07:40:58 PM",
-            "moonrise": "12:20:10 PM",
-            "moonset": "12:41:29 AM",
+            "sunset": "07:40:57 PM",
+            "moonrise": "12:20:09 PM",
+            "moonset": "12:41:28 AM",
             "moonrise_date": "2026-06-21",
             "moonset_date": "2026-06-22",
-            "moonrise_iso": "21/06/2026 12:20:10 PM",
-            "moonset_iso": "22/06/2026 12:41:29 AM",
+            "moonrise_iso": "21/06/2026 12:20:09 PM",
+            "moonset_iso": "22/06/2026 12:41:28 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "12:20:10 PM",
+                "starts_at": "12:20:09 PM",
                 "starts_on": "2026-06-21",
-                "starts_iso": "21/06/2026 12:20:10 PM",
-                "ends_at": "12:41:29 AM",
+                "starts_iso": "21/06/2026 12:20:09 PM",
+                "ends_at": "12:41:28 AM",
                 "ends_on": "2026-06-22",
-                "ends_iso": "22/06/2026 12:41:29 AM",
+                "ends_iso": "22/06/2026 12:41:28 AM",
                 "ends_day_relation": "next_day"
             },
             "hindu_calendar": {
@@ -7247,8 +7247,6 @@
                         "type_name": "tithi",
                         "basis": "tithi",
                         "basis_name": "tithi",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
                         "tithi": {
                             "numbers": [
                                 7
@@ -7262,6 +7260,8 @@
                                 "Seventh Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "weekday": {
                             "number": 0,
                             "name": "Sunday",
@@ -7513,18 +7513,18 @@
                 "synodic_age_days": 7.490532803142838
             },
             "sunrise": "06:05:32 AM",
-            "sunset": "07:41:10 PM",
-            "moonrise": "01:13:59 PM",
+            "sunset": "07:41:09 PM",
+            "moonrise": "01:13:58 PM",
             "moonset": "01:13:14 AM",
             "moonrise_date": "2026-06-22",
             "moonset_date": "2026-06-23",
-            "moonrise_iso": "22/06/2026 01:13:59 PM",
+            "moonrise_iso": "22/06/2026 01:13:58 PM",
             "moonset_iso": "23/06/2026 01:13:14 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "01:13:59 PM",
+                "starts_at": "01:13:58 PM",
                 "starts_on": "2026-06-22",
-                "starts_iso": "22/06/2026 01:13:59 PM",
+                "starts_iso": "22/06/2026 01:13:58 PM",
                 "ends_at": "01:13:14 AM",
                 "ends_on": "2026-06-23",
                 "ends_iso": "23/06/2026 01:13:14 AM",
@@ -7585,10 +7585,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 8
@@ -7601,7 +7597,11 @@
                             "names": [
                                 "Eighth Lunar Day of Bright Half"
                             ]
-                        }
+                        },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Masik Durgashtami",
@@ -7872,17 +7872,17 @@
             },
             "sunrise": "06:05:46 AM",
             "sunset": "07:41:21 PM",
-            "moonrise": "02:06:53 PM",
+            "moonrise": "02:06:52 PM",
             "moonset": "01:45:37 AM",
             "moonrise_date": "2026-06-23",
             "moonset_date": "2026-06-24",
-            "moonrise_iso": "23/06/2026 02:06:53 PM",
+            "moonrise_iso": "23/06/2026 02:06:52 PM",
             "moonset_iso": "24/06/2026 01:45:37 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "02:06:53 PM",
+                "starts_at": "02:06:52 PM",
                 "starts_on": "2026-06-23",
-                "starts_iso": "23/06/2026 02:06:53 PM",
+                "starts_iso": "23/06/2026 02:06:52 PM",
                 "ends_at": "01:45:37 AM",
                 "ends_on": "2026-06-24",
                 "ends_iso": "24/06/2026 01:45:37 AM",
@@ -7917,10 +7917,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 9
@@ -7934,12 +7930,16 @@
                                 "Ninth Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Mahesh Navami",
@@ -8046,7 +8046,7 @@
                 "name": "Tenth Lunar Day of Bright Half",
                 "paksha": "Shukla",
                 "paksha_name": "Bright Half (waxing)",
-                "fraction_left": 0.47181788043284334
+                "fraction_left": 0.4718287464854024
             },
             "tithi_display": {
                 "display": "10",
@@ -8230,22 +8230,22 @@
                 "illumination_band": "51%-99%",
                 "illumination_fraction": 0.706059804445592,
                 "illumination_percent": 70.60598044455921,
-                "phase_angle_degrees": 114.3381854348059,
-                "synodic_age_days": 9.379094292188976
+                "phase_angle_degrees": 114.33805504217514,
+                "synodic_age_days": 9.379083596157951
             },
-            "sunrise": "06:06:01 AM",
-            "sunset": "07:41:32 PM",
-            "moonrise": "02:59:52 PM",
+            "sunrise": "06:06:00 AM",
+            "sunset": "07:41:31 PM",
+            "moonrise": "02:59:51 PM",
             "moonset": "02:19:52 AM",
             "moonrise_date": "2026-06-24",
             "moonset_date": "2026-06-25",
-            "moonrise_iso": "24/06/2026 02:59:52 PM",
+            "moonrise_iso": "24/06/2026 02:59:51 PM",
             "moonset_iso": "25/06/2026 02:19:52 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "02:59:52 PM",
+                "starts_at": "02:59:51 PM",
                 "starts_on": "2026-06-24",
-                "starts_iso": "24/06/2026 02:59:52 PM",
+                "starts_iso": "24/06/2026 02:59:51 PM",
                 "ends_at": "02:19:52 AM",
                 "ends_on": "2026-06-25",
                 "ends_iso": "25/06/2026 02:19:52 AM",
@@ -8507,17 +8507,17 @@
             },
             "sunrise": "06:06:16 AM",
             "sunset": "07:41:41 PM",
-            "moonrise": "03:53:33 PM",
+            "moonrise": "03:53:32 PM",
             "moonset": "02:57:08 AM",
             "moonrise_date": "2026-06-25",
             "moonset_date": "2026-06-26",
-            "moonrise_iso": "25/06/2026 03:53:33 PM",
+            "moonrise_iso": "25/06/2026 03:53:32 PM",
             "moonset_iso": "26/06/2026 02:57:08 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "03:53:33 PM",
+                "starts_at": "03:53:32 PM",
                 "starts_on": "2026-06-25",
-                "starts_iso": "25/06/2026 03:53:33 PM",
+                "starts_iso": "25/06/2026 03:53:32 PM",
                 "ends_at": "02:57:08 AM",
                 "ends_on": "2026-06-26",
                 "ends_iso": "26/06/2026 02:57:08 AM",
@@ -8552,10 +8552,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 11
@@ -8569,12 +8565,16 @@
                                 "Eleventh Lunar Day of Bright Half"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Nirjala Ekadashi",
@@ -8721,7 +8721,7 @@
                 "name": "Twelfth Lunar Day of Bright Half",
                 "paksha": "Shukla",
                 "paksha_name": "Bright Half (waxing)",
-                "fraction_left": 0.6196842606137025
+                "fraction_left": 0.619694864410268
             },
             "tithi_display": {
                 "display": "12",
@@ -8905,11 +8905,11 @@
                 "illumination_band": "51%-99%",
                 "illumination_fraction": 0.8630693786542634,
                 "illumination_percent": 86.30693786542633,
-                "phase_angle_degrees": 136.56378887263554,
-                "synodic_age_days": 11.202247506939463
+                "phase_angle_degrees": 136.56366162707678,
+                "synodic_age_days": 11.202237069060907
             },
-            "sunrise": "06:06:33 AM",
-            "sunset": "07:41:50 PM",
+            "sunrise": "06:06:32 AM",
+            "sunset": "07:41:49 PM",
             "moonrise": "04:48:00 PM",
             "moonset": "03:38:19 AM",
             "moonrise_date": "2026-06-26",
@@ -9181,18 +9181,18 @@
                 "synodic_age_days": 12.101541745404912
             },
             "sunrise": "06:06:50 AM",
-            "sunset": "07:41:57 PM",
-            "moonrise": "05:42:37 PM",
+            "sunset": "07:41:56 PM",
+            "moonrise": "05:42:36 PM",
             "moonset": "04:23:55 AM",
             "moonrise_date": "2026-06-27",
             "moonset_date": "2026-06-28",
-            "moonrise_iso": "27/06/2026 05:42:37 PM",
+            "moonrise_iso": "27/06/2026 05:42:36 PM",
             "moonset_iso": "28/06/2026 04:23:55 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "05:42:37 PM",
+                "starts_at": "05:42:36 PM",
                 "starts_on": "2026-06-27",
-                "starts_iso": "27/06/2026 05:42:37 PM",
+                "starts_iso": "27/06/2026 05:42:36 PM",
                 "ends_at": "04:23:55 AM",
                 "ends_on": "2026-06-28",
                 "ends_iso": "28/06/2026 04:23:55 AM",
@@ -9230,11 +9230,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Both",
-                        "paksha_name": "Both",
-                        "karmakala_type": "pradosha",
-                        "karmakala_type_name": "pradosha",
-                        "strict_karmakala": true,
                         "tithi": {
                             "numbers": [
                                 13
@@ -9247,7 +9242,12 @@
                             "names": [
                                 "Thirteenth Lunar Day of Bright Half"
                             ]
-                        }
+                        },
+                        "paksha": "Both",
+                        "paksha_name": "Both",
+                        "karmakala_type": "pradosha",
+                        "karmakala_type_name": "pradosha",
+                        "strict_karmakala": true
                     },
                     "resolution": {
                         "festival_name": "Pradosh Vrat",
@@ -9542,18 +9542,18 @@
                 "synodic_age_days": 12.997615985120426
             },
             "sunrise": "06:07:07 AM",
-            "sunset": "07:42:04 PM",
-            "moonrise": "06:36:10 PM",
+            "sunset": "07:42:03 PM",
+            "moonrise": "06:36:09 PM",
             "moonset": "05:13:47 AM",
             "moonrise_date": "2026-06-28",
             "moonset_date": "2026-06-29",
-            "moonrise_iso": "28/06/2026 06:36:10 PM",
+            "moonrise_iso": "28/06/2026 06:36:09 PM",
             "moonset_iso": "29/06/2026 05:13:47 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "06:36:10 PM",
+                "starts_at": "06:36:09 PM",
                 "starts_on": "2026-06-28",
-                "starts_iso": "28/06/2026 06:36:10 PM",
+                "starts_iso": "28/06/2026 06:36:09 PM",
                 "ends_at": "05:13:47 AM",
                 "ends_on": "2026-06-29",
                 "ends_iso": "29/06/2026 05:13:47 AM",
@@ -9614,6 +9614,9 @@
                         "basis": "nakshatra",
                         "basis_name": "nakshatra",
                         "resolver": "classical",
+                        "nakshatra": "Jyeshtha",
+                        "nakshatra_key": "Jyeshtha",
+                        "nakshatra_only": true,
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
                         "strict_karmakala": true,
@@ -9622,12 +9625,9 @@
                         "ritual_profile_key": "snanyatra_satsangi",
                         "preferred_nakshatra": "Jyeshtha",
                         "preferred_nakshatra_key": "Jyeshtha",
-                        "nakshatra_only": true,
                         "source_refs": [
                             "Satsangi Jeevan 4.61"
-                        ],
-                        "nakshatra": "Jyeshtha",
-                        "nakshatra_key": "Jyeshtha"
+                        ]
                     },
                     "resolution": {
                         "festival_name": "Snanyatra",
@@ -9880,18 +9880,18 @@
                 "synodic_age_days": 13.893323461124972
             },
             "sunrise": "06:07:26 AM",
-            "sunset": "07:42:09 PM",
-            "moonrise": "07:27:09 PM",
+            "sunset": "07:42:08 PM",
+            "moonrise": "07:27:08 PM",
             "moonset": "06:06:56 AM",
             "moonrise_date": "2026-06-29",
             "moonset_date": "2026-06-30",
-            "moonrise_iso": "29/06/2026 07:27:09 PM",
+            "moonrise_iso": "29/06/2026 07:27:08 PM",
             "moonset_iso": "30/06/2026 06:06:56 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "07:27:09 PM",
+                "starts_at": "07:27:08 PM",
                 "starts_on": "2026-06-29",
-                "starts_iso": "29/06/2026 07:27:09 PM",
+                "starts_iso": "29/06/2026 07:27:08 PM",
                 "ends_at": "06:06:56 AM",
                 "ends_on": "2026-06-30",
                 "ends_iso": "30/06/2026 06:06:56 AM",
@@ -9926,14 +9926,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunset",
-                        "karmakala_type_name": "sunset",
-                        "strict_karmakala": true,
-                        "adhika": {
-                            "allow_adhika": true
-                        },
                         "tithi": {
                             "numbers": [
                                 15
@@ -9946,6 +9938,14 @@
                             "names": [
                                 "Full Moon"
                             ]
+                        },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunset",
+                        "karmakala_type_name": "sunset",
+                        "strict_karmakala": true,
+                        "adhika": {
+                            "allow_adhika": true
                         }
                     },
                     "resolution": {
@@ -10027,11 +10027,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunset",
-                        "karmakala_type_name": "sunset",
-                        "strict_karmakala": true,
                         "tithi": {
                             "numbers": [
                                 15
@@ -10045,12 +10040,17 @@
                                 "Full Moon"
                             ]
                         },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
                         "month": {
                             "calendar_type": "amanta",
                             "value": "Jyeshtha",
                             "value_key": "Jyeshtha",
                             "name": "Jyeshtha"
-                        }
+                        },
+                        "karmakala_type": "sunset",
+                        "karmakala_type_name": "sunset",
+                        "strict_karmakala": true
                     },
                     "resolution": {
                         "festival_name": "Jyeshtha Purnima",
@@ -10155,10 +10155,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 15
@@ -10171,7 +10167,11 @@
                             "names": [
                                 "Full Moon"
                             ]
-                        }
+                        },
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Anvadhan",
@@ -10411,18 +10411,18 @@
                 "synodic_age_days": 14.790998564413698
             },
             "sunrise": "06:07:45 AM",
-            "sunset": "07:42:13 PM",
-            "moonrise": "08:14:22 PM",
+            "sunset": "07:42:12 PM",
+            "moonrise": "08:14:21 PM",
             "moonset": "07:01:57 AM",
             "moonrise_date": "2026-06-30",
             "moonset_date": "2026-07-01",
-            "moonrise_iso": "30/06/2026 08:14:22 PM",
+            "moonrise_iso": "30/06/2026 08:14:21 PM",
             "moonset_iso": "01/07/2026 07:01:57 AM",
             "moonset_day_relation": "next_day",
             "moon_visibility": {
-                "starts_at": "08:14:22 PM",
+                "starts_at": "08:14:21 PM",
                 "starts_on": "2026-06-30",
-                "starts_iso": "30/06/2026 08:14:22 PM",
+                "starts_iso": "30/06/2026 08:14:21 PM",
                 "ends_at": "07:01:57 AM",
                 "ends_on": "2026-07-01",
                 "ends_iso": "01/07/2026 07:01:57 AM",
@@ -10482,10 +10482,6 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
                         "tithi": {
                             "numbers": [
                                 1
@@ -10498,7 +10494,11 @@
                             "names": [
                                 "First Lunar Day of Dark Half"
                             ]
-                        }
+                        },
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise"
                     },
                     "resolution": {
                         "festival_name": "Ishti",

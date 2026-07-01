@@ -4003,7 +4003,7 @@ FESTIVALS = {
             "month_amanta": "Phalguna",
             "month_purnimanta": "Chaitra",
             "paksha_amanta": "Krishna",
-            "paksha_purnimanta": "Krishna",
+            "paksha_purnimanta": "Shukla",
         },
         "astronomy_rule": {
             "nakshatra": "Uttara Phalguni",
@@ -4019,7 +4019,7 @@ FESTIVALS = {
         "month_amanta": "Phalguna",
         "month_purnimanta": "Chaitra",
         "paksha_amanta": "Krishna",
-        "paksha_purnimanta": "Krishna",
+        "paksha_purnimanta": "Shukla",
         "nakshatra": "Uttara Phalguni",
         "require_sunrise_vyapini": True,
         "vriddhi_preference": "first",

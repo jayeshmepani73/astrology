@@ -1,12 +1,12 @@
 {
     "meta": {
-        "generated_at": "2026-06-30T12:40:19.795555+00:00",
+        "generated_at": "2026-07-01T04:35:20+00:00",
         "type": "eclipses",
         "from_year": 2026,
         "to_year": 2032,
         "location": {
-            "latitude": 23.25,
-            "longitude": 69.666667,
+            "latitude": 23.2472446,
+            "longitude": 69.668339,
             "timezone": "Asia/Kolkata"
         }
     },
@@ -151,9 +151,9 @@
                     },
                     "visibility": {
                         "visible": false,
-                        "astronomical_visible": true,
+                        "astronomical_visible": false,
                         "unaided_eye_ritual_visible": false,
-                        "telescope_only": true,
+                        "telescope_only": false,
                         "meets_ritual_magnitude": true,
                         "ritual_magnitude_minimum": 0.0625,
                         "local_eclipse_type": "Penumbral",
@@ -642,28 +642,28 @@
                     "global_eclipse_type": "Total",
                     "local_eclipse_type": "Partial",
                     "date": "2027-08-02",
-                    "datetime": "02/08/2027 04:33:20 PM",
-                    "jd": 2461619.960657537,
+                    "datetime": "02/08/2027 04:33:21 PM",
+                    "jd": 2461619.9606617414,
                     "magnitudes": {
-                        "eclipse": 0.3844895924201273,
-                        "local_eclipse": 0.3844895924201273,
-                        "obscuration": 0.2742851427187417,
+                        "eclipse": 0.3845186954431124,
+                        "local_eclipse": 0.3845186954431124,
+                        "obscuration": 0.2743148987850926,
                         "ritual_minimum": 0.08333333333333333,
                         "meets_ritual_minimum": true
                     },
                     "contacts": {
                         "first_contact_jd": {
-                            "jd": 2461619.923600195,
+                            "jd": 2461619.923603789,
                             "time": "02/08/2027 03:39:59 PM"
                         },
                         "second_contact_jd": null,
                         "maximum_jd": {
-                            "jd": 2461619.960657537,
-                            "time": "02/08/2027 04:33:20 PM"
+                            "jd": 2461619.9606617414,
+                            "time": "02/08/2027 04:33:21 PM"
                         },
                         "third_contact_jd": null,
                         "fourth_contact_jd": {
-                            "jd": 2461619.9949231315,
+                            "jd": 2461619.994927641,
                             "time": "02/08/2027 05:22:41 PM"
                         },
                         "sunrise_jd": null,
@@ -688,7 +688,7 @@
                         "sunset_jd": null
                     },
                     "durations": {
-                        "partial_seconds": 6162.30171918869,
+                        "partial_seconds": 6162.380817532539,
                         "total_seconds": 0
                     },
                     "visibility": {
@@ -701,42 +701,42 @@
                         "local_eclipse_type": "Partial",
                         "retflag": 308,
                         "window": {
-                            "start_jd": 2461619.923600195,
+                            "start_jd": 2461619.923603789,
                             "start": "02/08/2027 03:39:59 PM",
-                            "end_jd": 2461619.9949231315,
+                            "end_jd": 2461619.994927641,
                             "end": "02/08/2027 05:22:41 PM"
                         }
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2461619.3109960537,
-                        "end_jd": 2461619.9949231315,
-                        "start": "02/08/2027 12:57:50 AM",
+                        "start_jd": 2461619.3109916034,
+                        "end_jd": 2461619.994927641,
+                        "start": "02/08/2027 12:57:49 AM",
                         "end": "02/08/2027 05:22:41 PM",
-                        "relaxed_start_jd": 2461619.7860012045,
-                        "relaxed_end_jd": 2461619.9949231315,
+                        "relaxed_start_jd": 2461619.786006388,
+                        "relaxed_end_jd": 2461619.994927641,
                         "relaxed_start": "02/08/2027 12:21:50 PM",
                         "relaxed_end": "02/08/2027 05:22:41 PM",
-                        "duration_hours": 14.702499389648438
+                        "duration_hours": 14.702692452818155
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
                         "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                         "grast_uday": false,
                         "grast_ast": false,
-                        "visible_start_jd": 2461619.923600195,
+                        "visible_start_jd": 2461619.923603789,
                         "visible_start": "02/08/2027 03:39:59 PM",
-                        "visible_end_jd": 2461619.9949231315,
+                        "visible_end_jd": 2461619.994927641,
                         "visible_end": "02/08/2027 05:22:41 PM",
-                        "sunrise_jd": 2461619.5356028867,
-                        "sunset_jd": 2461620.08599885,
+                        "sunrise_jd": 2461619.535601615,
+                        "sunset_jd": 2461620.0859912205,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
                         "applicable": true,
                         "snana_required": true,
                         "fresh_food_after_eclipse": true,
-                        "starts_after_jd": 2461619.9949231315,
+                        "starts_after_jd": 2461619.994927641,
                         "starts_after": "02/08/2027 05:22:41 PM"
                     },
                     "retflag": 309
@@ -1077,15 +1077,15 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2461958.809832253,
+                        "start_jd": 2461958.8098278027,
                         "end_jd": 2461959.313521783,
                         "start": "06/07/2028 12:56:09 PM",
                         "end": "07/07/2028 01:01:28 AM",
-                        "relaxed_start_jd": 2461959.1055995054,
+                        "relaxed_start_jd": 2461959.105597598,
                         "relaxed_end_jd": 2461959.313521783,
                         "relaxed_start": "06/07/2028 08:02:03 PM",
                         "relaxed_end": "07/07/2028 01:01:28 AM",
-                        "duration_hours": 9.715979229658842
+                        "duration_hours": 9.71608603745699
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
@@ -1096,8 +1096,8 @@
                         "visible_start": "06/07/2028 10:39:07 PM",
                         "visible_end_jd": 2461959.313521783,
                         "visible_end": "07/07/2028 01:01:28 AM",
-                        "sunrise_jd": 2461959.5280955625,
-                        "sunset_jd": 2461959.091834701,
+                        "sunrise_jd": 2461959.528094927,
+                        "sunset_jd": 2461959.091826436,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -1265,15 +1265,15 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2462136.6966452585,
+                        "start_jd": 2462136.6966387415,
                         "end_jd": 2462137.275874217,
-                        "start": "31/12/2028 10:13:10 AM",
+                        "start": "31/12/2028 10:13:09 AM",
                         "end": "01/01/2029 12:07:15 AM",
-                        "relaxed_start_jd": 2462136.9925380005,
+                        "relaxed_start_jd": 2462136.992539908,
                         "relaxed_end_jd": 2462137.275874217,
                         "relaxed_start": "31/12/2028 05:19:15 PM",
                         "relaxed_end": "01/01/2029 12:07:15 AM",
-                        "duration_hours": 10.41298358514905
+                        "duration_hours": 10.41313999146223
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
@@ -1284,8 +1284,8 @@
                         "visible_start": "31/12/2028 08:37:56 PM",
                         "visible_end_jd": 2462137.275874217,
                         "visible_end": "01/01/2029 12:07:15 AM",
-                        "sunrise_jd": 2462137.584788957,
-                        "sunset_jd": 2462137.0328626605,
+                        "sunrise_jd": 2462137.584780056,
+                        "sunset_jd": 2462137.032861389,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -1802,15 +1802,15 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2462490.916652995,
+                        "start_jd": 2462490.916650293,
                         "end_jd": 2462491.5204625605,
                         "start": "20/12/2029 03:29:58 PM",
                         "end": "21/12/2029 05:59:27 AM",
-                        "relaxed_start_jd": 2462491.233776499,
+                        "relaxed_start_jd": 2462491.233778565,
                         "relaxed_end_jd": 2462491.5204625605,
                         "relaxed_start": "20/12/2029 11:06:38 PM",
                         "relaxed_end": "21/12/2029 05:59:27 AM",
-                        "duration_hours": 10.929758347570896
+                        "duration_hours": 10.929823201149702
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
@@ -1821,8 +1821,8 @@
                         "visible_start": "21/12/2029 02:25:45 AM",
                         "visible_end_jd": 2462491.5204625605,
                         "visible_end": "21/12/2029 05:59:27 AM",
-                        "sunrise_jd": 2462491.581590969,
-                        "sunset_jd": 2462492.028796193,
+                        "sunrise_jd": 2462491.5815820685,
+                        "sunset_jd": 2462492.0287955576,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -1843,28 +1843,28 @@
                     "local_eclipse_type": "Partial",
                     "date": "2030-06-01",
                     "datetime": "01/06/2030 10:58:57 AM",
-                    "jd": 2462653.72844622,
+                    "jd": 2462653.728446573,
                     "magnitudes": {
-                        "eclipse": 0.11500732495492327,
-                        "local_eclipse": 0.11500732495492327,
-                        "obscuration": 0.04533704820283609,
+                        "eclipse": 0.11491423153806558,
+                        "local_eclipse": 0.11491423153806558,
+                        "obscuration": 0.04528269259871744,
                         "ritual_minimum": 0.08333333333333333,
                         "meets_ritual_minimum": true
                     },
                     "contacts": {
                         "first_contact_jd": {
-                            "jd": 2462653.69202227,
-                            "time": "01/06/2030 10:06:30 AM"
+                            "jd": 2462653.6920342194,
+                            "time": "01/06/2030 10:06:31 AM"
                         },
                         "second_contact_jd": null,
                         "maximum_jd": {
-                            "jd": 2462653.72844622,
+                            "jd": 2462653.728446573,
                             "time": "01/06/2030 10:58:57 AM"
                         },
                         "third_contact_jd": null,
                         "fourth_contact_jd": {
-                            "jd": 2462653.7693580855,
-                            "time": "01/06/2030 11:57:52 AM"
+                            "jd": 2462653.7693437897,
+                            "time": "01/06/2030 11:57:51 AM"
                         },
                         "sunrise_jd": null,
                         "sunset_jd": null
@@ -1888,7 +1888,7 @@
                         "sunset_jd": null
                     },
                     "durations": {
-                        "partial_seconds": 6681.814451515675,
+                        "partial_seconds": 6679.546871781349,
                         "total_seconds": 0
                     },
                     "visibility": {
@@ -1901,43 +1901,43 @@
                         "local_eclipse_type": "Partial",
                         "retflag": 308,
                         "window": {
-                            "start_jd": 2462653.69202227,
-                            "start": "01/06/2030 10:06:30 AM",
-                            "end_jd": 2462653.7693580855,
-                            "end": "01/06/2030 11:57:52 AM"
+                            "start_jd": 2462653.6920342194,
+                            "start": "01/06/2030 10:06:31 AM",
+                            "end_jd": 2462653.7693437897,
+                            "end": "01/06/2030 11:57:51 AM"
                         }
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2462653.1954480787,
-                        "end_jd": 2462653.7693580855,
+                        "start_jd": 2462653.19544172,
+                        "end_jd": 2462653.7693437897,
                         "start": "31/05/2030 10:11:26 PM",
-                        "end": "01/06/2030 11:57:52 AM",
-                        "relaxed_start_jd": 2462653.551417934,
-                        "relaxed_end_jd": 2462653.7693580855,
-                        "relaxed_start": "01/06/2030 06:44:02 AM",
-                        "relaxed_end": "01/06/2030 11:57:52 AM",
-                        "duration_hours": 11.917780593037605
+                        "end": "01/06/2030 11:57:51 AM",
+                        "relaxed_start_jd": 2462653.55143179,
+                        "relaxed_end_jd": 2462653.7693437897,
+                        "relaxed_start": "01/06/2030 06:44:03 AM",
+                        "relaxed_end": "01/06/2030 11:57:51 AM",
+                        "duration_hours": 11.918219983577728
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
                         "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                         "grast_uday": false,
                         "grast_ast": false,
-                        "visible_start_jd": 2462653.69202227,
-                        "visible_start": "01/06/2030 10:06:30 AM",
-                        "visible_end_jd": 2462653.7693580855,
-                        "visible_end": "01/06/2030 11:57:52 AM",
-                        "sunrise_jd": 2462653.52386252,
-                        "sunset_jd": 2462654.0862798663,
+                        "visible_start_jd": 2462653.6920342194,
+                        "visible_start": "01/06/2030 10:06:31 AM",
+                        "visible_end_jd": 2462653.7693437897,
+                        "visible_end": "01/06/2030 11:57:51 AM",
+                        "sunrise_jd": 2462653.523861884,
+                        "sunset_jd": 2462654.086271601,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
                         "applicable": true,
                         "snana_required": true,
                         "fresh_food_after_eclipse": true,
-                        "starts_after_jd": 2462653.7693580855,
-                        "starts_after": "01/06/2030 11:57:52 AM"
+                        "starts_after_jd": 2462653.7693437897,
+                        "starts_after": "01/06/2030 11:57:51 AM"
                     },
                     "retflag": 304
                 },
@@ -2008,15 +2008,15 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2462667.8068761807,
+                        "start_jd": 2462667.8068714123,
                         "end_jd": 2462668.3237435045,
-                        "start": "15/06/2030 12:51:54 PM",
+                        "start": "15/06/2030 12:51:53 PM",
                         "end": "16/06/2030 01:16:11 AM",
-                        "relaxed_start_jd": 2462668.1146731675,
+                        "relaxed_start_jd": 2462668.114671101,
                         "relaxed_end_jd": 2462668.3237435045,
                         "relaxed_start": "15/06/2030 08:15:07 PM",
                         "relaxed_end": "16/06/2030 01:16:11 AM",
-                        "duration_hours": 9.991371922194958
+                        "duration_hours": 9.991486363112926
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
@@ -2027,8 +2027,8 @@
                         "visible_start": "15/06/2030 10:51:23 PM",
                         "visible_end_jd": 2462668.3237435045,
                         "visible_end": "16/06/2030 01:16:11 AM",
-                        "sunrise_jd": 2462668.523941357,
-                        "sunset_jd": 2462668.0899006496,
+                        "sunrise_jd": 2462668.5239407215,
+                        "sunset_jd": 2462668.0898917485,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -2047,7 +2047,7 @@
                     "local_eclipse_type": null,
                     "date": "2030-11-25",
                     "datetime": "25/11/2030 12:20:52 PM",
-                    "jd": 2462830.7853249423,
+                    "jd": 2462830.7853249004,
                     "magnitudes": {
                         "eclipse": 0,
                         "local_eclipse": 0,
@@ -2066,17 +2066,17 @@
                     },
                     "global_contacts": {
                         "first_contact_jd": {
-                            "jd": 2462830.758467642,
+                            "jd": 2462830.7584676,
                             "time": "25/11/2030 11:42:11 AM"
                         },
                         "second_contact_jd": null,
                         "maximum_jd": {
-                            "jd": 2462830.7853249423,
+                            "jd": 2462830.7853249004,
                             "time": "25/11/2030 12:20:52 PM"
                         },
                         "third_contact_jd": null,
                         "fourth_contact_jd": {
-                            "jd": 2462830.8121770546,
+                            "jd": 2462830.8121771654,
                             "time": "25/11/2030 12:59:32 PM"
                         },
                         "sunrise_jd": null,
@@ -2310,28 +2310,28 @@
                     "local_eclipse_type": "Partial",
                     "date": "2031-05-21",
                     "datetime": "21/05/2031 12:50:43 PM",
-                    "jd": 2463007.806059389,
+                    "jd": 2463007.8060617177,
                     "magnitudes": {
-                        "eclipse": 0.5442022494892232,
-                        "local_eclipse": 0.5442022494892232,
-                        "obscuration": 0.43488193673575426,
+                        "eclipse": 0.5442939102123742,
+                        "local_eclipse": 0.5442939102123742,
+                        "obscuration": 0.4349842736608601,
                         "ritual_minimum": 0.08333333333333333,
                         "meets_ritual_minimum": true
                     },
                     "contacts": {
                         "first_contact_jd": {
-                            "jd": 2463007.7355991844,
+                            "jd": 2463007.73559602,
                             "time": "21/05/2031 11:09:15 AM"
                         },
                         "second_contact_jd": null,
                         "maximum_jd": {
-                            "jd": 2463007.806059389,
+                            "jd": 2463007.8060617177,
                             "time": "21/05/2031 12:50:43 PM"
                         },
                         "third_contact_jd": null,
                         "fourth_contact_jd": {
-                            "jd": 2463007.8774516,
-                            "time": "21/05/2031 02:33:31 PM"
+                            "jd": 2463007.8774582017,
+                            "time": "21/05/2031 02:33:32 PM"
                         },
                         "sunrise_jd": null,
                         "sunset_jd": null
@@ -2355,7 +2355,7 @@
                         "sunset_jd": null
                     },
                     "durations": {
-                        "partial_seconds": 12256.048710644245,
+                        "partial_seconds": 12256.892520189285,
                         "total_seconds": 0
                     },
                     "visibility": {
@@ -2368,43 +2368,43 @@
                         "local_eclipse_type": "Partial",
                         "retflag": 308,
                         "window": {
-                            "start_jd": 2463007.7355991844,
+                            "start_jd": 2463007.73559602,
                             "start": "21/05/2031 11:09:15 AM",
-                            "end_jd": 2463007.8774516,
-                            "end": "21/05/2031 02:33:31 PM"
+                            "end_jd": 2463007.8774582017,
+                            "end": "21/05/2031 02:33:32 PM"
                         }
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2463007.1932190233,
-                        "end_jd": 2463007.8774516,
-                        "start": "20/05/2031 10:08:14 PM",
-                        "end": "21/05/2031 02:33:31 PM",
-                        "relaxed_start_jd": 2463007.596356854,
-                        "relaxed_end_jd": 2463007.8774516,
+                        "start_jd": 2463007.193212507,
+                        "end_jd": 2463007.8774582017,
+                        "start": "20/05/2031 10:08:13 PM",
+                        "end": "21/05/2031 02:33:32 PM",
+                        "relaxed_start_jd": 2463007.5963554373,
+                        "relaxed_end_jd": 2463007.8774582017,
                         "relaxed_start": "21/05/2031 07:48:45 AM",
-                        "relaxed_end": "21/05/2031 02:33:31 PM",
-                        "duration_hours": 13.017123866826296
+                        "relaxed_end": "21/05/2031 02:33:32 PM",
+                        "duration_hours": 13.017204310745
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
                         "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                         "grast_uday": false,
                         "grast_ast": false,
-                        "visible_start_jd": 2463007.7355991844,
+                        "visible_start_jd": 2463007.73559602,
                         "visible_start": "21/05/2031 11:09:15 AM",
-                        "visible_end_jd": 2463007.8774516,
-                        "visible_end": "21/05/2031 02:33:31 PM",
-                        "sunrise_jd": 2463007.525739987,
-                        "sunset_jd": 2463008.0827093096,
+                        "visible_end_jd": 2463007.8774582017,
+                        "visible_end": "21/05/2031 02:33:32 PM",
+                        "sunrise_jd": 2463007.525738715,
+                        "sunset_jd": 2463008.082701044,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
                         "applicable": true,
                         "snana_required": true,
                         "fresh_food_after_eclipse": true,
-                        "starts_after_jd": 2463007.8774516,
-                        "starts_after": "21/05/2031 02:33:31 PM"
+                        "starts_after_jd": 2463007.8774582017,
+                        "starts_after": "21/05/2031 02:33:32 PM"
                     },
                     "retflag": 304
                 },
@@ -2587,7 +2587,7 @@
                     "local_eclipse_type": null,
                     "date": "2031-11-15",
                     "datetime": "15/11/2031 02:36:47 AM",
-                    "jd": 2463185.3797182683,
+                    "jd": 2463185.3797182967,
                     "magnitudes": {
                         "eclipse": 0,
                         "local_eclipse": 0,
@@ -2606,17 +2606,17 @@
                     },
                     "global_contacts": {
                         "first_contact_jd": {
-                            "jd": 2463185.345928747,
+                            "jd": 2463185.345928776,
                             "time": "15/11/2031 01:48:08 AM"
                         },
                         "second_contact_jd": null,
                         "maximum_jd": {
-                            "jd": 2463185.3797182683,
+                            "jd": 2463185.3797182967,
                             "time": "15/11/2031 02:36:47 AM"
                         },
                         "third_contact_jd": null,
                         "fourth_contact_jd": {
-                            "jd": 2463185.413483833,
+                            "jd": 2463185.413483861,
                             "time": "15/11/2031 03:25:25 AM"
                         },
                         "sunrise_jd": null,
@@ -2730,13 +2730,13 @@
                         "local_eclipse_type": "Total",
                         "retflag": 299,
                         "window": {
-                            "start_jd": 2463348.072276486,
+                            "start_jd": 2463348.0722692944,
                             "start": "25/04/2032 07:14:04 PM",
                             "end_jd": 2463348.2083472386,
                             "end": "25/04/2032 10:30:01 PM"
                         },
                         "penumbral_window": {
-                            "start_jd": 2463348.072276486,
+                            "start_jd": 2463348.0722692944,
                             "start": "25/04/2032 07:14:04 PM",
                             "end_jd": 2463348.253903956,
                             "end": "25/04/2032 11:35:37 PM"
@@ -2744,27 +2744,27 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2463347.535763104,
+                        "start_jd": 2463347.535760561,
                         "end_jd": 2463348.2083472386,
                         "start": "25/04/2032 06:21:29 AM",
                         "end": "25/04/2032 10:30:01 PM",
-                        "relaxed_start_jd": 2463347.937570625,
+                        "relaxed_start_jd": 2463347.9375645462,
                         "relaxed_end_jd": 2463348.2083472386,
-                        "relaxed_start": "25/04/2032 04:00:06 PM",
+                        "relaxed_start": "25/04/2032 04:00:05 PM",
                         "relaxed_end": "25/04/2032 10:30:01 PM",
-                        "duration_hours": 12.87632117047906
+                        "duration_hours": 12.87620960175991
                     },
                     "ritual_boundary": {
                         "type": "grast_ast",
                         "scriptural_instructions": "Lunar Grastasta: Eat only when moon rises again in the evening.",
                         "grast_uday": false,
                         "grast_ast": true,
-                        "visible_start_jd": 2463348.072276486,
+                        "visible_start_jd": 2463348.0722692944,
                         "visible_start": "25/04/2032 07:14:04 PM",
                         "visible_end_jd": 2463348.2083472386,
                         "visible_end": "25/04/2032 10:30:01 PM",
-                        "sunrise_jd": 2463347.535763104,
-                        "sunset_jd": 2463348.0745865474,
+                        "sunrise_jd": 2463347.535760561,
+                        "sunset_jd": 2463348.0745795537,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -2932,15 +2932,15 @@
                     },
                     "sutak": {
                         "applicable": true,
-                        "start_jd": 2463523.7960230494,
+                        "start_jd": 2463523.7960185986,
                         "end_jd": 2463524.361893315,
                         "start": "18/10/2032 12:36:16 PM",
                         "end": "19/10/2032 02:11:07 AM",
-                        "relaxed_start_jd": 2463524.0959898634,
+                        "relaxed_start_jd": 2463524.0959906583,
                         "relaxed_end_jd": 2463524.361893315,
                         "relaxed_start": "18/10/2032 07:48:13 PM",
                         "relaxed_end": "19/10/2032 02:11:07 AM",
-                        "duration_hours": 10.307170920073986
+                        "duration_hours": 10.307277739048004
                     },
                     "ritual_boundary": {
                         "type": "ordinary_visible_eclipse",
@@ -2951,8 +2951,8 @@
                         "visible_start": "18/10/2032 10:54:42 PM",
                         "visible_end_jd": 2463524.361893315,
                         "visible_end": "19/10/2032 02:11:07 AM",
-                        "sunrise_jd": 2463524.5551760984,
-                        "sunset_jd": 2463524.037181534,
+                        "sunrise_jd": 2463524.5551697407,
+                        "sunset_jd": 2463524.037178355,
                         "rule": "visible_at_sunrise_or_sunset_boundary"
                     },
                     "post_eclipse_ritual": {
@@ -3184,9 +3184,9 @@
                 },
                 "visibility": {
                     "visible": false,
-                    "astronomical_visible": true,
+                    "astronomical_visible": false,
                     "unaided_eye_ritual_visible": false,
-                    "telescope_only": true,
+                    "telescope_only": false,
                     "meets_ritual_magnitude": true,
                     "ritual_magnitude_minimum": 0.0625,
                     "local_eclipse_type": "Penumbral",
@@ -3673,28 +3673,28 @@
                 "global_eclipse_type": "Total",
                 "local_eclipse_type": "Partial",
                 "date": "2027-08-02",
-                "datetime": "02/08/2027 04:33:20 PM",
-                "jd": 2461619.960657537,
+                "datetime": "02/08/2027 04:33:21 PM",
+                "jd": 2461619.9606617414,
                 "magnitudes": {
-                    "eclipse": 0.3844895924201273,
-                    "local_eclipse": 0.3844895924201273,
-                    "obscuration": 0.2742851427187417,
+                    "eclipse": 0.3845186954431124,
+                    "local_eclipse": 0.3845186954431124,
+                    "obscuration": 0.2743148987850926,
                     "ritual_minimum": 0.08333333333333333,
                     "meets_ritual_minimum": true
                 },
                 "contacts": {
                     "first_contact_jd": {
-                        "jd": 2461619.923600195,
+                        "jd": 2461619.923603789,
                         "time": "02/08/2027 03:39:59 PM"
                     },
                     "second_contact_jd": null,
                     "maximum_jd": {
-                        "jd": 2461619.960657537,
-                        "time": "02/08/2027 04:33:20 PM"
+                        "jd": 2461619.9606617414,
+                        "time": "02/08/2027 04:33:21 PM"
                     },
                     "third_contact_jd": null,
                     "fourth_contact_jd": {
-                        "jd": 2461619.9949231315,
+                        "jd": 2461619.994927641,
                         "time": "02/08/2027 05:22:41 PM"
                     },
                     "sunrise_jd": null,
@@ -3719,7 +3719,7 @@
                     "sunset_jd": null
                 },
                 "durations": {
-                    "partial_seconds": 6162.30171918869,
+                    "partial_seconds": 6162.380817532539,
                     "total_seconds": 0
                 },
                 "visibility": {
@@ -3732,42 +3732,42 @@
                     "local_eclipse_type": "Partial",
                     "retflag": 308,
                     "window": {
-                        "start_jd": 2461619.923600195,
+                        "start_jd": 2461619.923603789,
                         "start": "02/08/2027 03:39:59 PM",
-                        "end_jd": 2461619.9949231315,
+                        "end_jd": 2461619.994927641,
                         "end": "02/08/2027 05:22:41 PM"
                     }
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2461619.3109960537,
-                    "end_jd": 2461619.9949231315,
-                    "start": "02/08/2027 12:57:50 AM",
+                    "start_jd": 2461619.3109916034,
+                    "end_jd": 2461619.994927641,
+                    "start": "02/08/2027 12:57:49 AM",
                     "end": "02/08/2027 05:22:41 PM",
-                    "relaxed_start_jd": 2461619.7860012045,
-                    "relaxed_end_jd": 2461619.9949231315,
+                    "relaxed_start_jd": 2461619.786006388,
+                    "relaxed_end_jd": 2461619.994927641,
                     "relaxed_start": "02/08/2027 12:21:50 PM",
                     "relaxed_end": "02/08/2027 05:22:41 PM",
-                    "duration_hours": 14.702499389648438
+                    "duration_hours": 14.702692452818155
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
                     "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                     "grast_uday": false,
                     "grast_ast": false,
-                    "visible_start_jd": 2461619.923600195,
+                    "visible_start_jd": 2461619.923603789,
                     "visible_start": "02/08/2027 03:39:59 PM",
-                    "visible_end_jd": 2461619.9949231315,
+                    "visible_end_jd": 2461619.994927641,
                     "visible_end": "02/08/2027 05:22:41 PM",
-                    "sunrise_jd": 2461619.5356028867,
-                    "sunset_jd": 2461620.08599885,
+                    "sunrise_jd": 2461619.535601615,
+                    "sunset_jd": 2461620.0859912205,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
                     "applicable": true,
                     "snana_required": true,
                     "fresh_food_after_eclipse": true,
-                    "starts_after_jd": 2461619.9949231315,
+                    "starts_after_jd": 2461619.994927641,
                     "starts_after": "02/08/2027 05:22:41 PM"
                 },
                 "retflag": 309
@@ -4106,15 +4106,15 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2461958.809832253,
+                    "start_jd": 2461958.8098278027,
                     "end_jd": 2461959.313521783,
                     "start": "06/07/2028 12:56:09 PM",
                     "end": "07/07/2028 01:01:28 AM",
-                    "relaxed_start_jd": 2461959.1055995054,
+                    "relaxed_start_jd": 2461959.105597598,
                     "relaxed_end_jd": 2461959.313521783,
                     "relaxed_start": "06/07/2028 08:02:03 PM",
                     "relaxed_end": "07/07/2028 01:01:28 AM",
-                    "duration_hours": 9.715979229658842
+                    "duration_hours": 9.71608603745699
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
@@ -4125,8 +4125,8 @@
                     "visible_start": "06/07/2028 10:39:07 PM",
                     "visible_end_jd": 2461959.313521783,
                     "visible_end": "07/07/2028 01:01:28 AM",
-                    "sunrise_jd": 2461959.5280955625,
-                    "sunset_jd": 2461959.091834701,
+                    "sunrise_jd": 2461959.528094927,
+                    "sunset_jd": 2461959.091826436,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
@@ -4294,15 +4294,15 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2462136.6966452585,
+                    "start_jd": 2462136.6966387415,
                     "end_jd": 2462137.275874217,
-                    "start": "31/12/2028 10:13:10 AM",
+                    "start": "31/12/2028 10:13:09 AM",
                     "end": "01/01/2029 12:07:15 AM",
-                    "relaxed_start_jd": 2462136.9925380005,
+                    "relaxed_start_jd": 2462136.992539908,
                     "relaxed_end_jd": 2462137.275874217,
                     "relaxed_start": "31/12/2028 05:19:15 PM",
                     "relaxed_end": "01/01/2029 12:07:15 AM",
-                    "duration_hours": 10.41298358514905
+                    "duration_hours": 10.41313999146223
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
@@ -4313,8 +4313,8 @@
                     "visible_start": "31/12/2028 08:37:56 PM",
                     "visible_end_jd": 2462137.275874217,
                     "visible_end": "01/01/2029 12:07:15 AM",
-                    "sunrise_jd": 2462137.584788957,
-                    "sunset_jd": 2462137.0328626605,
+                    "sunrise_jd": 2462137.584780056,
+                    "sunset_jd": 2462137.032861389,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
@@ -4829,15 +4829,15 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2462490.916652995,
+                    "start_jd": 2462490.916650293,
                     "end_jd": 2462491.5204625605,
                     "start": "20/12/2029 03:29:58 PM",
                     "end": "21/12/2029 05:59:27 AM",
-                    "relaxed_start_jd": 2462491.233776499,
+                    "relaxed_start_jd": 2462491.233778565,
                     "relaxed_end_jd": 2462491.5204625605,
                     "relaxed_start": "20/12/2029 11:06:38 PM",
                     "relaxed_end": "21/12/2029 05:59:27 AM",
-                    "duration_hours": 10.929758347570896
+                    "duration_hours": 10.929823201149702
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
@@ -4848,8 +4848,8 @@
                     "visible_start": "21/12/2029 02:25:45 AM",
                     "visible_end_jd": 2462491.5204625605,
                     "visible_end": "21/12/2029 05:59:27 AM",
-                    "sunrise_jd": 2462491.581590969,
-                    "sunset_jd": 2462492.028796193,
+                    "sunrise_jd": 2462491.5815820685,
+                    "sunset_jd": 2462492.0287955576,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
@@ -4868,28 +4868,28 @@
                 "local_eclipse_type": "Partial",
                 "date": "2030-06-01",
                 "datetime": "01/06/2030 10:58:57 AM",
-                "jd": 2462653.72844622,
+                "jd": 2462653.728446573,
                 "magnitudes": {
-                    "eclipse": 0.11500732495492327,
-                    "local_eclipse": 0.11500732495492327,
-                    "obscuration": 0.04533704820283609,
+                    "eclipse": 0.11491423153806558,
+                    "local_eclipse": 0.11491423153806558,
+                    "obscuration": 0.04528269259871744,
                     "ritual_minimum": 0.08333333333333333,
                     "meets_ritual_minimum": true
                 },
                 "contacts": {
                     "first_contact_jd": {
-                        "jd": 2462653.69202227,
-                        "time": "01/06/2030 10:06:30 AM"
+                        "jd": 2462653.6920342194,
+                        "time": "01/06/2030 10:06:31 AM"
                     },
                     "second_contact_jd": null,
                     "maximum_jd": {
-                        "jd": 2462653.72844622,
+                        "jd": 2462653.728446573,
                         "time": "01/06/2030 10:58:57 AM"
                     },
                     "third_contact_jd": null,
                     "fourth_contact_jd": {
-                        "jd": 2462653.7693580855,
-                        "time": "01/06/2030 11:57:52 AM"
+                        "jd": 2462653.7693437897,
+                        "time": "01/06/2030 11:57:51 AM"
                     },
                     "sunrise_jd": null,
                     "sunset_jd": null
@@ -4913,7 +4913,7 @@
                     "sunset_jd": null
                 },
                 "durations": {
-                    "partial_seconds": 6681.814451515675,
+                    "partial_seconds": 6679.546871781349,
                     "total_seconds": 0
                 },
                 "visibility": {
@@ -4926,43 +4926,43 @@
                     "local_eclipse_type": "Partial",
                     "retflag": 308,
                     "window": {
-                        "start_jd": 2462653.69202227,
-                        "start": "01/06/2030 10:06:30 AM",
-                        "end_jd": 2462653.7693580855,
-                        "end": "01/06/2030 11:57:52 AM"
+                        "start_jd": 2462653.6920342194,
+                        "start": "01/06/2030 10:06:31 AM",
+                        "end_jd": 2462653.7693437897,
+                        "end": "01/06/2030 11:57:51 AM"
                     }
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2462653.1954480787,
-                    "end_jd": 2462653.7693580855,
+                    "start_jd": 2462653.19544172,
+                    "end_jd": 2462653.7693437897,
                     "start": "31/05/2030 10:11:26 PM",
-                    "end": "01/06/2030 11:57:52 AM",
-                    "relaxed_start_jd": 2462653.551417934,
-                    "relaxed_end_jd": 2462653.7693580855,
-                    "relaxed_start": "01/06/2030 06:44:02 AM",
-                    "relaxed_end": "01/06/2030 11:57:52 AM",
-                    "duration_hours": 11.917780593037605
+                    "end": "01/06/2030 11:57:51 AM",
+                    "relaxed_start_jd": 2462653.55143179,
+                    "relaxed_end_jd": 2462653.7693437897,
+                    "relaxed_start": "01/06/2030 06:44:03 AM",
+                    "relaxed_end": "01/06/2030 11:57:51 AM",
+                    "duration_hours": 11.918219983577728
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
                     "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                     "grast_uday": false,
                     "grast_ast": false,
-                    "visible_start_jd": 2462653.69202227,
-                    "visible_start": "01/06/2030 10:06:30 AM",
-                    "visible_end_jd": 2462653.7693580855,
-                    "visible_end": "01/06/2030 11:57:52 AM",
-                    "sunrise_jd": 2462653.52386252,
-                    "sunset_jd": 2462654.0862798663,
+                    "visible_start_jd": 2462653.6920342194,
+                    "visible_start": "01/06/2030 10:06:31 AM",
+                    "visible_end_jd": 2462653.7693437897,
+                    "visible_end": "01/06/2030 11:57:51 AM",
+                    "sunrise_jd": 2462653.523861884,
+                    "sunset_jd": 2462654.086271601,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
                     "applicable": true,
                     "snana_required": true,
                     "fresh_food_after_eclipse": true,
-                    "starts_after_jd": 2462653.7693580855,
-                    "starts_after": "01/06/2030 11:57:52 AM"
+                    "starts_after_jd": 2462653.7693437897,
+                    "starts_after": "01/06/2030 11:57:51 AM"
                 },
                 "retflag": 304
             },
@@ -5033,15 +5033,15 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2462667.8068761807,
+                    "start_jd": 2462667.8068714123,
                     "end_jd": 2462668.3237435045,
-                    "start": "15/06/2030 12:51:54 PM",
+                    "start": "15/06/2030 12:51:53 PM",
                     "end": "16/06/2030 01:16:11 AM",
-                    "relaxed_start_jd": 2462668.1146731675,
+                    "relaxed_start_jd": 2462668.114671101,
                     "relaxed_end_jd": 2462668.3237435045,
                     "relaxed_start": "15/06/2030 08:15:07 PM",
                     "relaxed_end": "16/06/2030 01:16:11 AM",
-                    "duration_hours": 9.991371922194958
+                    "duration_hours": 9.991486363112926
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
@@ -5052,8 +5052,8 @@
                     "visible_start": "15/06/2030 10:51:23 PM",
                     "visible_end_jd": 2462668.3237435045,
                     "visible_end": "16/06/2030 01:16:11 AM",
-                    "sunrise_jd": 2462668.523941357,
-                    "sunset_jd": 2462668.0899006496,
+                    "sunrise_jd": 2462668.5239407215,
+                    "sunset_jd": 2462668.0898917485,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
@@ -5072,7 +5072,7 @@
                 "local_eclipse_type": null,
                 "date": "2030-11-25",
                 "datetime": "25/11/2030 12:20:52 PM",
-                "jd": 2462830.7853249423,
+                "jd": 2462830.7853249004,
                 "magnitudes": {
                     "eclipse": 0,
                     "local_eclipse": 0,
@@ -5091,17 +5091,17 @@
                 },
                 "global_contacts": {
                     "first_contact_jd": {
-                        "jd": 2462830.758467642,
+                        "jd": 2462830.7584676,
                         "time": "25/11/2030 11:42:11 AM"
                     },
                     "second_contact_jd": null,
                     "maximum_jd": {
-                        "jd": 2462830.7853249423,
+                        "jd": 2462830.7853249004,
                         "time": "25/11/2030 12:20:52 PM"
                     },
                     "third_contact_jd": null,
                     "fourth_contact_jd": {
-                        "jd": 2462830.8121770546,
+                        "jd": 2462830.8121771654,
                         "time": "25/11/2030 12:59:32 PM"
                     },
                     "sunrise_jd": null,
@@ -5333,28 +5333,28 @@
                 "local_eclipse_type": "Partial",
                 "date": "2031-05-21",
                 "datetime": "21/05/2031 12:50:43 PM",
-                "jd": 2463007.806059389,
+                "jd": 2463007.8060617177,
                 "magnitudes": {
-                    "eclipse": 0.5442022494892232,
-                    "local_eclipse": 0.5442022494892232,
-                    "obscuration": 0.43488193673575426,
+                    "eclipse": 0.5442939102123742,
+                    "local_eclipse": 0.5442939102123742,
+                    "obscuration": 0.4349842736608601,
                     "ritual_minimum": 0.08333333333333333,
                     "meets_ritual_minimum": true
                 },
                 "contacts": {
                     "first_contact_jd": {
-                        "jd": 2463007.7355991844,
+                        "jd": 2463007.73559602,
                         "time": "21/05/2031 11:09:15 AM"
                     },
                     "second_contact_jd": null,
                     "maximum_jd": {
-                        "jd": 2463007.806059389,
+                        "jd": 2463007.8060617177,
                         "time": "21/05/2031 12:50:43 PM"
                     },
                     "third_contact_jd": null,
                     "fourth_contact_jd": {
-                        "jd": 2463007.8774516,
-                        "time": "21/05/2031 02:33:31 PM"
+                        "jd": 2463007.8774582017,
+                        "time": "21/05/2031 02:33:32 PM"
                     },
                     "sunrise_jd": null,
                     "sunset_jd": null
@@ -5378,7 +5378,7 @@
                     "sunset_jd": null
                 },
                 "durations": {
-                    "partial_seconds": 12256.048710644245,
+                    "partial_seconds": 12256.892520189285,
                     "total_seconds": 0
                 },
                 "visibility": {
@@ -5391,43 +5391,43 @@
                     "local_eclipse_type": "Partial",
                     "retflag": 308,
                     "window": {
-                        "start_jd": 2463007.7355991844,
+                        "start_jd": 2463007.73559602,
                         "start": "21/05/2031 11:09:15 AM",
-                        "end_jd": 2463007.8774516,
-                        "end": "21/05/2031 02:33:31 PM"
+                        "end_jd": 2463007.8774582017,
+                        "end": "21/05/2031 02:33:32 PM"
                     }
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2463007.1932190233,
-                    "end_jd": 2463007.8774516,
-                    "start": "20/05/2031 10:08:14 PM",
-                    "end": "21/05/2031 02:33:31 PM",
-                    "relaxed_start_jd": 2463007.596356854,
-                    "relaxed_end_jd": 2463007.8774516,
+                    "start_jd": 2463007.193212507,
+                    "end_jd": 2463007.8774582017,
+                    "start": "20/05/2031 10:08:13 PM",
+                    "end": "21/05/2031 02:33:32 PM",
+                    "relaxed_start_jd": 2463007.5963554373,
+                    "relaxed_end_jd": 2463007.8774582017,
                     "relaxed_start": "21/05/2031 07:48:45 AM",
-                    "relaxed_end": "21/05/2031 02:33:31 PM",
-                    "duration_hours": 13.017123866826296
+                    "relaxed_end": "21/05/2031 02:33:32 PM",
+                    "duration_hours": 13.017204310745
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
                     "scriptural_instructions": "Ordinary Solar Eclipse: Observe standard 4-prahara Sutak.",
                     "grast_uday": false,
                     "grast_ast": false,
-                    "visible_start_jd": 2463007.7355991844,
+                    "visible_start_jd": 2463007.73559602,
                     "visible_start": "21/05/2031 11:09:15 AM",
-                    "visible_end_jd": 2463007.8774516,
-                    "visible_end": "21/05/2031 02:33:31 PM",
-                    "sunrise_jd": 2463007.525739987,
-                    "sunset_jd": 2463008.0827093096,
+                    "visible_end_jd": 2463007.8774582017,
+                    "visible_end": "21/05/2031 02:33:32 PM",
+                    "sunrise_jd": 2463007.525738715,
+                    "sunset_jd": 2463008.082701044,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
                     "applicable": true,
                     "snana_required": true,
                     "fresh_food_after_eclipse": true,
-                    "starts_after_jd": 2463007.8774516,
-                    "starts_after": "21/05/2031 02:33:31 PM"
+                    "starts_after_jd": 2463007.8774582017,
+                    "starts_after": "21/05/2031 02:33:32 PM"
                 },
                 "retflag": 304
             },
@@ -5610,7 +5610,7 @@
                 "local_eclipse_type": null,
                 "date": "2031-11-15",
                 "datetime": "15/11/2031 02:36:47 AM",
-                "jd": 2463185.3797182683,
+                "jd": 2463185.3797182967,
                 "magnitudes": {
                     "eclipse": 0,
                     "local_eclipse": 0,
@@ -5629,17 +5629,17 @@
                 },
                 "global_contacts": {
                     "first_contact_jd": {
-                        "jd": 2463185.345928747,
+                        "jd": 2463185.345928776,
                         "time": "15/11/2031 01:48:08 AM"
                     },
                     "second_contact_jd": null,
                     "maximum_jd": {
-                        "jd": 2463185.3797182683,
+                        "jd": 2463185.3797182967,
                         "time": "15/11/2031 02:36:47 AM"
                     },
                     "third_contact_jd": null,
                     "fourth_contact_jd": {
-                        "jd": 2463185.413483833,
+                        "jd": 2463185.413483861,
                         "time": "15/11/2031 03:25:25 AM"
                     },
                     "sunrise_jd": null,
@@ -5751,13 +5751,13 @@
                     "local_eclipse_type": "Total",
                     "retflag": 299,
                     "window": {
-                        "start_jd": 2463348.072276486,
+                        "start_jd": 2463348.0722692944,
                         "start": "25/04/2032 07:14:04 PM",
                         "end_jd": 2463348.2083472386,
                         "end": "25/04/2032 10:30:01 PM"
                     },
                     "penumbral_window": {
-                        "start_jd": 2463348.072276486,
+                        "start_jd": 2463348.0722692944,
                         "start": "25/04/2032 07:14:04 PM",
                         "end_jd": 2463348.253903956,
                         "end": "25/04/2032 11:35:37 PM"
@@ -5765,27 +5765,27 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2463347.535763104,
+                    "start_jd": 2463347.535760561,
                     "end_jd": 2463348.2083472386,
                     "start": "25/04/2032 06:21:29 AM",
                     "end": "25/04/2032 10:30:01 PM",
-                    "relaxed_start_jd": 2463347.937570625,
+                    "relaxed_start_jd": 2463347.9375645462,
                     "relaxed_end_jd": 2463348.2083472386,
-                    "relaxed_start": "25/04/2032 04:00:06 PM",
+                    "relaxed_start": "25/04/2032 04:00:05 PM",
                     "relaxed_end": "25/04/2032 10:30:01 PM",
-                    "duration_hours": 12.87632117047906
+                    "duration_hours": 12.87620960175991
                 },
                 "ritual_boundary": {
                     "type": "grast_ast",
                     "scriptural_instructions": "Lunar Grastasta: Eat only when moon rises again in the evening.",
                     "grast_uday": false,
                     "grast_ast": true,
-                    "visible_start_jd": 2463348.072276486,
+                    "visible_start_jd": 2463348.0722692944,
                     "visible_start": "25/04/2032 07:14:04 PM",
                     "visible_end_jd": 2463348.2083472386,
                     "visible_end": "25/04/2032 10:30:01 PM",
-                    "sunrise_jd": 2463347.535763104,
-                    "sunset_jd": 2463348.0745865474,
+                    "sunrise_jd": 2463347.535760561,
+                    "sunset_jd": 2463348.0745795537,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
@@ -5953,15 +5953,15 @@
                 },
                 "sutak": {
                     "applicable": true,
-                    "start_jd": 2463523.7960230494,
+                    "start_jd": 2463523.7960185986,
                     "end_jd": 2463524.361893315,
                     "start": "18/10/2032 12:36:16 PM",
                     "end": "19/10/2032 02:11:07 AM",
-                    "relaxed_start_jd": 2463524.0959898634,
+                    "relaxed_start_jd": 2463524.0959906583,
                     "relaxed_end_jd": 2463524.361893315,
                     "relaxed_start": "18/10/2032 07:48:13 PM",
                     "relaxed_end": "19/10/2032 02:11:07 AM",
-                    "duration_hours": 10.307170920073986
+                    "duration_hours": 10.307277739048004
                 },
                 "ritual_boundary": {
                     "type": "ordinary_visible_eclipse",
@@ -5972,8 +5972,8 @@
                     "visible_start": "18/10/2032 10:54:42 PM",
                     "visible_end_jd": 2463524.361893315,
                     "visible_end": "19/10/2032 02:11:07 AM",
-                    "sunrise_jd": 2463524.5551760984,
-                    "sunset_jd": 2463524.037181534,
+                    "sunrise_jd": 2463524.5551697407,
+                    "sunset_jd": 2463524.037178355,
                     "rule": "visible_at_sunrise_or_sunset_boundary"
                 },
                 "post_eclipse_ritual": {
