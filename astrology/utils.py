@@ -934,8 +934,17 @@ def determine_ekadashi(
         "arunodaya_jd": arun,
         "arunodaya_ghatikas": arunodaya_ghatikas,
         "arunodaya_minutes": arunodaya_minutes,
+        "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+        "fixed_ghati_minutes": KalaNirnayaEngine.GHATI_IN_MINUTES,
         "dashami_vedha_threshold_jd": dashami_vedha_threshold_jd,
-        "dashami_vedha_threshold_ghatikas_from_previous_sunrise": KalaNirnayaEngine.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE,
+        "dashami_vedha_threshold_ghatikas_from_previous_sunrise": (
+            KalaNirnayaEngine.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE
+        ),
+        "dashami_vedha_threshold_basis": (
+            "fixed_ghati_elapsed_from_previous_sunrise"
+            if previous_sunrise_jd is not None
+            else "fixed_ghati_elapsed_before_sunrise"
+        ),
         "status": "",
         "fasting_day": "",
         "ekadashi_at_sunrise": at_sr,

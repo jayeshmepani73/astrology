@@ -16,7 +16,12 @@ class BhadraCalculator:
         self.bhadra_engine = bhadra_engine
 
     def find_bhadra_periods(
-        self, jd_start: float, jd_end: float, sunrise_tithi: int, paksha: str
+        self,
+        jd_start: float,
+        jd_end: float,
+        sunrise_tithi: int,
+        paksha: str,
+        jd_to_iso=None,
     ) -> list[dict[str, Any]]:
         vishti_karanas = [8, 15, 22, 29, 36, 43, 50, 57]
         bhadra_periods = []
@@ -58,6 +63,7 @@ class BhadraCalculator:
                             moon_rasi,
                             sunrise_tithi,
                             paksha,
+                            jd_to_iso=jd_to_iso,
                         )
                     )
 

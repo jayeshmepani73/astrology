@@ -32,6 +32,7 @@ class FestivalRuleEngine:
         "sayankala",
         "sunrise",
         "sunset",
+        "tithi_boundary",
         "vijaya_kaal",
     ]
 
@@ -65,6 +66,14 @@ class FestivalRuleEngine:
         "Revati": 27,
     }
     RAKSHA_BANDHAN_UDAYA_PURNIMA_THRESHOLD_MUHURTAS = 3.0
+    GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS = 9.0
+    NAG_PANCHAMI_SHASHTHI_VEDHA_GHADI = 6.0
+    DURGASHTAMI_PARAVIDDHA_MUHURTAS = 3.0
+    AKSHAYA_TRITIYA_PURVAHNA_MUHURTAS = 3.0
+    ANANT_CHATURDASHI_PARAVIDDHA_MUHURTAS = 2.0
+    NAVRATRI_PRATIPADA_MIN_MUHURTAS = 1.0
+    DURVA_ASHTAMI_PURVAVIDDHA_MUHURTAS = 3.0
+    PURNIMA_VRAT_CHATURDASHI_THRESHOLD_GHADIS = 18.0
 
     def resolve_major_festival(
         self,
@@ -86,6 +95,12 @@ class FestivalRuleEngine:
         # Check if this is a nakshatra-only based festival (no tithi requirement)
         if rule.get("nakshatra_only"):
             return self.resolve_nakshatra_festival(
+                festival_name, rule, date, today, tomorrow
+            )
+
+        # Satsangi Jeevan 4.60 Phuldolotsava: sunrise Uttara Phalguni across Purnima/Pratipada.
+        if self.is_phuldolotsava_rule(rule):
+            return self.resolve_phuldolotsava_festival(
                 festival_name, rule, date, today, tomorrow
             )
 
@@ -190,7 +205,7 @@ class FestivalRuleEngine:
                 ),
             ]
             special_winner = self.resolve_special_festival_candidate(
-                rule, candidates, today, target_interval
+                date, rule, candidates, today, target_interval
             )
             exclusive_truth_table = self.uses_exclusive_truth_table(rule)
             if special_winner is None and exclusive_truth_table:
@@ -415,6 +430,8 @@ class FestivalRuleEngine:
                 "bhadra_decision": winner["bhadra_decision"],
                 "rule_rejection_reason": winner["rule_rejection_reason"],
                 "raksha_bandhan_selection": winner.get("raksha_bandhan_selection"),
+                "ekadashi_selection": winner.get("ekadashi_selection"),
+                "sankashti_selection": winner.get("sankashti_selection"),
             },
         }
 
@@ -548,6 +565,17 @@ class FestivalRuleEngine:
             if nakshatra_tomorrow_match and not sun_tomorrow_match:
                 nakshatra_tomorrow_match = False
 
+            if not nakshatra_today_match and not nakshatra_tomorrow_match:
+                return None
+
+        required_pakshas = self.required_pakshas_for_nakshatra_rule(rule)
+        if required_pakshas:
+            paksha_today = str(today.get("Tithi", {}).get("paksha", ""))
+            paksha_tomorrow = str(tomorrow.get("Tithi", {}).get("paksha", ""))
+            if nakshatra_today_match and paksha_today not in required_pakshas:
+                nakshatra_today_match = False
+            if nakshatra_tomorrow_match and paksha_tomorrow not in required_pakshas:
+                nakshatra_tomorrow_match = False
             if not nakshatra_today_match and not nakshatra_tomorrow_match:
                 return None
 
@@ -692,19 +720,71 @@ class FestivalRuleEngine:
         # Transition e.g., 30 -> 1
         today_plus_one = (today_abs % 30) + 1
         if today_plus_one == target_abs:
-            target_end = float(
-                ctx_tomorrow.get(
-                    "prev_tithi_end_jd",
-                    ctx_tomorrow.get(
-                        "tithi_start_jd", ctx_tomorrow.get("tithi_end_jd", 0.0)
-                    ),
-                )
+            target_start = float(ctx_today.get("tithi_end_jd", 0.0))
+            target_end = self.first_boundary_after(
+                target_start,
+                [
+                    ctx_tomorrow.get("prev_tithi_end_jd"),
+                    ctx_tomorrow.get("tithi_start_jd"),
+                    ctx_tomorrow.get("tithi_end_jd"),
+                ],
             )
+            if target_end is None:
+                return None
             return {
-                "start_jd": float(ctx_today.get("tithi_end_jd", 0.0)),
+                "start_jd": target_start,
                 "end_jd": target_end,
             }
         return None
+
+    def first_boundary_after(
+        self, start_jd: float, boundaries: list[Any]
+    ) -> float | None:
+        valid: list[float] = []
+        for boundary in boundaries:
+            if not isinstance(boundary, (int, float)) and not (
+                isinstance(boundary, str) and boundary.replace(".", "", 1).isdigit()
+            ):
+                try:
+                    if boundary is None:
+                        continue
+                    boundary_jd = float(boundary)
+                except (TypeError, ValueError):
+                    continue
+            else:
+                try:
+                    boundary_jd = float(boundary)
+                except (TypeError, ValueError):
+                    continue
+            if boundary_jd > start_jd:
+                valid.append(boundary_jd)
+        if not valid:
+            return None
+        return min(valid)
+
+    def required_pakshas_for_nakshatra_rule(self, rule: dict[str, Any]) -> list[str]:
+        pakshas: list[str] = []
+        for key in ("paksha", "paksha_amanta", "paksha_purnimanta"):
+            if key not in rule:
+                continue
+            raw = rule.get(key)
+            values = raw if isinstance(raw, list) else [raw]
+            for value in values:
+                value_s = str(value or "")
+                if value_s and value_s != "Both":
+                    pakshas.append(value_s)
+        for value in rule.get("allowed_pakshas") or []:
+            value_s = str(value or "")
+            if value_s and value_s != "Both":
+                pakshas.append(value_s)
+        # preserve order, unique
+        seen: set[str] = set()
+        out: list[str] = []
+        for p in pakshas:
+            if p not in seen:
+                seen.add(p)
+                out.append(p)
+        return out
 
     def derive_target_intervals(
         self,
@@ -794,6 +874,10 @@ class FestivalRuleEngine:
         today: dict[str, Any],
         tomorrow: dict[str, Any],
     ) -> dict[str, Any] | None:
+        # Classical rule is anchored on the processed civil day itself (sunrise tithi
+        # plus preceding/following sunrise). Evaluate once per date with the real next-day
+        # snapshot. A next-day fallback with a null next snapshot truncates the Pratipada
+        # interval at the next sunrise and spuriously triggers the kshaya branch.
         today_candidate = self.build_chandra_darshana_candidate(
             date, today, tomorrow, 0, rule
         )
@@ -801,15 +885,6 @@ class FestivalRuleEngine:
             return self.build_chandra_darshana_result(
                 festival_name, rule, today_candidate
             )
-
-        tomorrow_candidate = self.build_chandra_darshana_candidate(
-            date + datetime.timedelta(days=1), tomorrow, None, 1, rule
-        )
-        if tomorrow_candidate is not None:
-            return self.build_chandra_darshana_result(
-                festival_name, rule, tomorrow_candidate
-            )
-
         return None
 
     def build_chandra_darshana_candidate(
@@ -820,6 +895,14 @@ class FestivalRuleEngine:
         day_offset: int,
         rule: dict[str, Any],
     ) -> dict[str, Any] | None:
+        """Classical Sud 1 / Sud 2 via Sthula Chandra Darshana 9-muhurta rule.
+
+        Gross first crescent is on Shukla Pratipada (Sud 1) when Pratipada is short
+        (< 9 muhurtas past sunrise), and on Shukla Dwitiya (Sud 2) when Pratipada is
+        long (>= 9 muhurtas, no Sthula darshana on Sud 1). The sunset->moonset window
+        is retained only as a lunar-visibility gate.
+        """
+        _ = rule  # classical threshold is fixed; rule retained for call-site parity
         visibility_window = self.chandra_darshana_visibility_window(details)
         if visibility_window is None:
             return None
@@ -827,59 +910,144 @@ class FestivalRuleEngine:
         moon_visibility_seconds = max(
             0.0, (visibility_window["end_jd"] - visibility_window["start_jd"]) * 86400.0
         )
-        visibility_assessment = self.assess_chandra_darshana_visibility(
-            details, moon_visibility_seconds, rule
-        )
-        if not bool(visibility_assessment["visible"]):
+
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
+        sunset_jd = float(ctx.get("sunset_jd", 0.0))
+        prev_sunrise_jd = float(ctx.get("previous_sunrise_jd", 0.0))
+        next_sunrise_jd = float(ctx.get("next_sunrise_jd", 0.0))
+        current_abs = int(ctx.get("tithi_index_abs", 0))
+        if sunrise_jd <= 0.0 or sunset_jd <= sunrise_jd:
             return None
 
-        for target_tithi in (1, 2):
-            target_interval = self.derive_snapshot_tithi_interval(
-                target_tithi, "Shukla", details, next_details
-            )
-            if target_interval is None:
-                continue
+        muhurta_seconds = ((sunset_jd - sunrise_jd) * 86400.0) / 15.0
+        threshold_seconds = (
+            self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS * muhurta_seconds
+        )
+        if threshold_seconds <= 0.0:
+            return None
 
-            overlap_seconds = self.interval_overlap_seconds(
-                target_interval, visibility_window
+        target_tithi: int | None = None
+        assessment: dict[str, Any] | None = None
+
+        if current_abs == 1:
+            # Pratipada udaya-vyapini. Sthula darshana on Sud 1 only when short.
+            pratipada_interval = self.derive_snapshot_tithi_interval(
+                1, "Shukla", details, next_details
             )
-            ctx = details.get("Resolution_Context", {})
-            sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
-            sunset_jd = float(ctx.get("sunset_jd", 0.0))
-            target_at_sunrise = sunrise_jd > 0.0 and self.is_target_at_point(
-                sunrise_jd, target_interval
-            )
-            target_daylight_overlap_seconds = (
-                self.interval_overlap_seconds(
-                    target_interval, {"start_jd": sunrise_jd, "end_jd": sunset_jd}
+            if pratipada_interval is not None:
+                post_sunrise_seconds = max(
+                    0.0, (pratipada_interval["end_jd"] - sunrise_jd) * 86400.0
                 )
-                if sunrise_jd > 0.0 and sunset_jd > sunrise_jd
-                else 0.0
+                if post_sunrise_seconds < threshold_seconds:
+                    target_tithi = 1
+                    assessment = self.chandra_darshana_sthula_assessment(
+                        1,
+                        post_sunrise_seconds,
+                        muhurta_seconds,
+                        "chandra_darshana_sud1_short_pratipada_sthula_present",
+                    )
+        elif current_abs == 2:
+            # Dwitiya udaya-vyapini. CD on Sud 2 only when prior Pratipada was long.
+            prev_pratipada_end_jd = float(ctx.get("tithi_start_jd", 0.0))
+            if prev_sunrise_jd > 0.0 and prev_pratipada_end_jd > prev_sunrise_jd:
+                post_sunrise_seconds = max(
+                    0.0, (prev_pratipada_end_jd - prev_sunrise_jd) * 86400.0
+                )
+                if post_sunrise_seconds >= threshold_seconds:
+                    target_tithi = 2
+                    assessment = self.chandra_darshana_sthula_assessment(
+                        2,
+                        post_sunrise_seconds,
+                        muhurta_seconds,
+                        "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
+                    )
+        elif current_abs == 30:
+            # Kshaya Pratipada: Amavasya udaya-vyapini, Pratipada wholly in the day.
+            pratipada_interval = self.derive_snapshot_tithi_interval(
+                1, "Shukla", details, next_details
             )
+            if (
+                pratipada_interval is not None
+                and next_sunrise_jd > 0.0
+                and pratipada_interval["start_jd"] < next_sunrise_jd
+                and pratipada_interval["end_jd"] <= next_sunrise_jd
+            ):
+                post_sunrise_seconds = max(
+                    0.0, (pratipada_interval["end_jd"] - sunrise_jd) * 86400.0
+                )
+                target_tithi = 1
+                assessment = self.chandra_darshana_sthula_assessment(
+                    1,
+                    post_sunrise_seconds,
+                    muhurta_seconds,
+                    "chandra_darshana_sud1_kshaya_pratipada_sthula_present",
+                )
 
-            if overlap_seconds <= 0.0 and target_daylight_overlap_seconds <= 0.0:
-                continue
+        if target_tithi is None or assessment is None:
+            return None
 
-            return {
-                "date": date.isoformat(),
-                "day_offset": day_offset,
-                "required_tithi": target_tithi,
-                "target_interval": target_interval,
-                "visibility_window": visibility_window,
-                "target_at_sunrise": target_at_sunrise,
-                "target_at_karmakala": overlap_seconds > 0.0,
-                "target_window_overlap_seconds": overlap_seconds,
-                "target_daylight_overlap_seconds": target_daylight_overlap_seconds,
-                "moon_visibility_seconds": moon_visibility_seconds,
-                "visibility_assessment": visibility_assessment,
-                "reason": (
-                    "chandra_darshana_pratipada_visible_after_sunset"
-                    if target_tithi == 1
-                    else "chandra_darshana_dwitiya_visible_after_sunset"
-                ),
-            }
+        target_interval = self.derive_snapshot_tithi_interval(
+            target_tithi, "Shukla", details, next_details
+        )
+        if target_interval is None:
+            return None
 
-        return None
+        overlap_seconds = self.interval_overlap_seconds(
+            target_interval, visibility_window
+        )
+        target_at_sunrise = self.is_target_at_point(sunrise_jd, target_interval)
+        target_daylight_overlap_seconds = (
+            self.interval_overlap_seconds(
+                target_interval, {"start_jd": sunrise_jd, "end_jd": sunset_jd}
+            )
+            if sunset_jd > sunrise_jd
+            else 0.0
+        )
+
+        return {
+            "date": date.isoformat(),
+            "day_offset": day_offset,
+            "required_tithi": target_tithi,
+            "target_interval": target_interval,
+            "visibility_window": visibility_window,
+            "target_at_sunrise": target_at_sunrise,
+            "target_at_karmakala": overlap_seconds > 0.0,
+            "target_window_overlap_seconds": overlap_seconds,
+            "target_daylight_overlap_seconds": target_daylight_overlap_seconds,
+            "moon_visibility_seconds": moon_visibility_seconds,
+            "visibility_assessment": assessment,
+            "reason": str(assessment["reason"]),
+        }
+
+    def chandra_darshana_sthula_assessment(
+        self,
+        target_tithi: int,
+        pratipada_post_sunrise_seconds: float,
+        muhurta_seconds: float,
+        reason: str,
+    ) -> dict[str, Any]:
+        return {
+            "model": "classical_sthula_chandra_darshana_9_muhurta",
+            "visible": True,
+            "evening_tithi": (
+                "shukla_pratipada" if target_tithi == 1 else "shukla_dwitiya"
+            ),
+            "pratipada_post_sunrise_seconds": pratipada_post_sunrise_seconds,
+            "pratipada_post_sunrise_minutes": pratipada_post_sunrise_seconds / 60.0,
+            "pratipada_post_sunrise_muhurtas": (
+                pratipada_post_sunrise_seconds / muhurta_seconds
+                if muhurta_seconds > 0.0
+                else 0.0
+            ),
+            "sthula_threshold_muhurtas": self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS,
+            "sthula_threshold_seconds": (
+                self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS * muhurta_seconds
+            ),
+            "day_muhurta_seconds": muhurta_seconds,
+            "reason": reason,
+            "basis": "classical_textual_rule_sthula_chandra_darshana",
+        }
 
     def build_chandra_darshana_result(
         self, festival_name: str, rule: dict[str, Any], winner: dict[str, Any]
@@ -896,9 +1064,7 @@ class FestivalRuleEngine:
             "festival_name": festival_name,
             "required_tithi": int(winner["required_tithi"]),
             "paksha": "Shukla",
-            "karmakala_type": str(
-                rule.get("karmakala_type", "chandra_darshana_visibility")
-            ),
+            "karmakala_type": str(rule.get("karmakala_type", "moonrise")),
             "tithi_at_karmakala_today": winner["day_offset"] == 0
             and overlap_seconds > 0.0,
             "tithi_at_karmakala_tomorrow": winner["day_offset"] == 1
@@ -923,8 +1089,8 @@ class FestivalRuleEngine:
             "visibility_window": {
                 "start_jd": float(visibility_window["start_jd"]),
                 "end_jd": float(visibility_window["end_jd"]),
-                "start_iso": str(visibility_window["start_iso"]),
-                "end_iso": str(visibility_window["end_iso"]),
+                "start_iso": str(visibility_window.get("start_iso")),
+                "end_iso": str(visibility_window.get("end_iso")),
             },
             "decision": {
                 "strict_karmakala": True,
@@ -1029,56 +1195,6 @@ class FestivalRuleEngine:
             return None
         return {"start_jd": start_jd, "end_jd": end_jd}
 
-    def assess_chandra_darshana_visibility(
-        self,
-        details: dict[str, Any],
-        moon_visibility_seconds: float,
-        rule: dict[str, Any],
-    ) -> dict[str, Any]:
-        ctx = details.get("Resolution_Context", {})
-        elongation = float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
-        illumination_percent = float(
-            ctx.get("moon_illumination_at_sunset_percent", 0.0)
-        )
-        lag_minutes = moon_visibility_seconds / 60.0
-
-        min_lag_minutes = float(
-            rule.get("chandra_darshana_visibility_min_lag_minutes", 38.0)
-        )
-        min_elongation_degrees = float(
-            rule.get("chandra_darshana_visibility_min_elongation_degrees", 9.0)
-        )
-        hard_elongation_floor_degrees = float(
-            rule.get("chandra_darshana_visibility_hard_elongation_floor_degrees", 7.0)
-        )
-        min_illumination_percent = float(
-            rule.get("chandra_darshana_visibility_min_illumination_percent", 0.8)
-        )
-
-        passes_hard_elongation_floor = elongation >= hard_elongation_floor_degrees
-        passes_lag = lag_minutes >= min_lag_minutes
-        passes_elongation = elongation >= min_elongation_degrees
-        passes_illumination = illumination_percent >= min_illumination_percent
-
-        return {
-            "model": "simplified_modern_crescent_visibility",
-            "visible": passes_hard_elongation_floor
-            and passes_lag
-            and (passes_elongation or passes_illumination),
-            "lag_minutes": lag_minutes,
-            "elongation_degrees": elongation,
-            "illumination_percent": illumination_percent,
-            "min_lag_minutes": min_lag_minutes,
-            "min_elongation_degrees": min_elongation_degrees,
-            "hard_elongation_floor_degrees": hard_elongation_floor_degrees,
-            "min_illumination_percent": min_illumination_percent,
-            "passes_lag": passes_lag,
-            "passes_elongation": passes_elongation,
-            "passes_hard_elongation_floor": passes_hard_elongation_floor,
-            "passes_illumination": passes_illumination,
-            "basis": "modern_astronomical_heuristic_not_classical",
-        }
-
     def build_candidate(
         self,
         date: datetime.date,
@@ -1089,14 +1205,26 @@ class FestivalRuleEngine:
         rule: dict[str, Any],
     ) -> dict[str, Any]:
         ctx = details.get("Resolution_Context", {})
+        # Prefer explicit JD fields. String "Moonrise" times are not Julian days.
         moonrise_jd = self.extract_jd(
-            details.get("Moonrise_JD") or details.get("Moonrise")
+            details.get("Moonrise_JD")
+            if details.get("Moonrise_JD") is not None
+            else ctx.get("moonrise_jd")
         )
+        if moonrise_jd is None:
+            moonrise_jd = self.extract_jd(
+                (details.get("Panchanga") or {}).get("Moonrise_JD")
+            )
         if moonrise_jd is not None:
             ctx = dict(ctx)
             ctx["moonrise_jd"] = moonrise_jd
-        karmakala_jd = self.karmakala_jd(karmakala_type, ctx)
-        karmakala_window = self.karmakala_window_jd(karmakala_type, ctx)
+        karmakala_available = karmakala_type != "moonrise" or moonrise_jd is not None
+        if karmakala_available:
+            karmakala_jd = self.karmakala_jd(karmakala_type, ctx)
+            karmakala_window = self.karmakala_window_jd(karmakala_type, ctx)
+        else:
+            karmakala_jd = -1.0
+            karmakala_window = {"start_jd": -1.0, "end_jd": -1.0}
         sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
         sunset_jd = float(ctx.get("sunset_jd", 0.0))
         next_sunrise_jd = float(ctx.get("next_sunrise_jd", 0.0))
@@ -1122,14 +1250,20 @@ class FestivalRuleEngine:
         target_at_karmakala_point = (
             target_at_sunrise
             if bool(rule.get("require_sunrise_vyapini", False))
-            else self.is_target_at_point(karmakala_jd, target_interval)
+            else (
+                karmakala_available
+                and self.is_target_at_point(karmakala_jd, target_interval)
+            )
         )
-        target_at_karmakala = target_at_karmakala_point or (
-            target_window_overlap_seconds > 0.0
+        target_at_karmakala = bool(target_at_karmakala_point) or (
+            karmakala_available
+            and target_window_overlap_seconds > 0.0
             and not bool(rule.get("require_sunrise_vyapini", False))
         )
-        target_during_observance = (target_interval["start_jd"] < next_sunrise_jd) and (
-            target_interval["end_jd"] > sunrise_jd
+        target_during_observance = (
+            karmakala_available
+            and (target_interval["start_jd"] < next_sunrise_jd)
+            and (target_interval["end_jd"] > sunrise_jd)
         )
         forbidden_prev_tithi_at = rule.get("forbid_previous_tithi_at")
         forbidden_prev_tithi_jd = (
@@ -1240,6 +1374,12 @@ class FestivalRuleEngine:
             "sunrise_jd": sunrise_jd,
             "sunset_jd": sunset_jd,
             "next_sunrise_jd": next_sunrise_jd,
+            "previous_sunrise_jd": float(
+                ctx.get(
+                    "previous_sunrise_jd",
+                    sunrise_jd - max(0.0, next_sunrise_jd - sunrise_jd),
+                )
+            ),
             "dinamana_seconds": dinamana_seconds,
             "ratrimana_seconds": ratrimana_seconds,
             "day_muhurta_seconds": dinamana_seconds / 15.0,
@@ -1342,6 +1482,11 @@ class FestivalRuleEngine:
             )
         if type_str == "pradosha":
             return {"start_jd": sunset, "end_jd": sunset + (6.0 * fixedGhati)}
+        if type_str == "tithi_boundary":
+            return {"start_jd": sunrise, "end_jd": nextSunrise}
+        if type_str == "chandra_darshana_visibility":
+            # Visibility window is evaluated separately; use sunset anchor for candidate build.
+            return {"start_jd": sunset, "end_jd": sunset + (6.0 * fixedGhati)}
         raise ValueError(f"Unknown karmakala_type '{type_str}' in festival resolver.")
 
     def interval_overlap_seconds(
@@ -1388,33 +1533,121 @@ class FestivalRuleEngine:
 
     def resolve_special_festival_candidate(
         self,
+        date: datetime.date,
         rule: dict[str, Any],
         candidates: list[dict[str, Any]],
         today: dict[str, Any],
         target_interval: dict[str, Any],
     ) -> dict[str, Any] | None:
+        if rule.get("tithi_boundary_rule") is not None:
+            return self.resolve_tithi_boundary_truth_table(
+                date, rule, candidates, target_interval
+            )
+
         if bool(rule.get("holika_lunar_eclipse_exception", False)):
             return self.resolve_holika_lunar_eclipse_exception(candidates, today)
+
         if bool(rule.get("janmashtami_truth_table", False)):
             return self.resolve_janmashtami_truth_table(
                 candidates, today, target_interval
             )
+
+        if bool(rule.get("masik_janmashtami_truth_table", False)):
+            return self.resolve_masik_janmashtami_truth_table(candidates)
+
         if bool(rule.get("vijayadashami_truth_table", False)):
             return self.resolve_vijayadashami_truth_table(candidates)
+
         if bool(rule.get("govatsa_truth_table", False)):
             return self.resolve_govatsa_truth_table(candidates)
+
         if bool(rule.get("mahashivaratri_truth_table", False)):
             return self.resolve_mahashivaratri_truth_table(candidates)
+
         if bool(rule.get("diwali_truth_table", False)):
             return self.resolve_diwali_truth_table(candidates)
-        if bool(rule.get("panchami_viddha_allowed", False)):
-            return self.resolve_skanda_sashti_truth_table(candidates)
+
+        if bool(rule.get("ekadashi_nirnay_table", False)) or bool(
+            rule.get("require_vaishnava_ekadashi_today", False)
+        ):
+            return self.resolve_ekadashi_nirnay_truth_table(candidates, target_interval)
+
+        if bool(rule.get("purnima_vrat_18_ghadi_rule", False)):
+            return self.resolve_purnima_vrat_truth_table(candidates)
+
+        if bool(rule.get("pradosh_truth_table", False)) or self.is_pradosh_rule(rule):
+            return self.resolve_pradosh_truth_table(candidates)
+
+        if bool(rule.get("sankashti_truth_table", False)) or self.is_sankashti_rule(
+            rule
+        ):
+            return self.resolve_sankashti_truth_table(candidates)
+
+        if bool(rule.get("vinayaki_chaturthi_truth_table", False)):
+            return self.resolve_vinayaki_chaturthi_truth_table(candidates)
+
         if bool(rule.get("raksha_bandhan_truth_table", False)):
             return self.resolve_raksha_bandhan_truth_table(candidates, target_interval)
+
+        if bool(rule.get("govardhan_annakut_truth_table", False)):
+            return self.resolve_govardhan_annakut_truth_table(
+                candidates, target_interval
+            )
+
+        if bool(rule.get("nag_panchami_paraviddha_table", False)):
+            return self.resolve_nag_panchami_truth_table(candidates, target_interval)
+
+        if bool(rule.get("durgashtami_paraviddha_table", False)):
+            return self.resolve_durgashtami_truth_table(candidates, target_interval)
+
+        if bool(rule.get("akshaya_tritiya_purvahna_table", False)):
+            return self.resolve_akshaya_tritiya_truth_table(candidates, target_interval)
+
+        if bool(rule.get("anant_chaturdashi_paraviddha_table", False)):
+            return self.resolve_anant_chaturdashi_truth_table(
+                candidates, target_interval
+            )
+
+        if bool(rule.get("navratri_pratipada_table", False)):
+            return self.resolve_navratri_pratipada_truth_table(
+                candidates, target_interval
+            )
+
+        if bool(rule.get("durva_ashtami_purvaviddha_table", False)):
+            return self.resolve_durva_ashtami_truth_table(candidates, target_interval)
+
+        if bool(rule.get("lalita_panchami_aparahna_table", False)):
+            return self.resolve_first_fallback_karmakala_truth_table(
+                candidates, "lalita_panchami_aparahna"
+            )
+
+        if bool(rule.get("akshaya_navami_purvahna_table", False)):
+            return self.resolve_first_fallback_karmakala_truth_table(
+                candidates, "akshaya_navami_purvahna"
+            )
+
+        if bool(rule.get("naraka_chaturdashi_abhyanga_table", False)):
+            return self.resolve_naraka_chaturdashi_abhyanga_truth_table(candidates)
+
+        if bool(rule.get("darsha_amavasya_aparahna_table", False)):
+            return self.resolve_darsha_amavasya_truth_table(candidates)
+
+        if bool(rule.get("gauri_tritiya_parayuta_table", False)):
+            return self.resolve_gauri_tritiya_truth_table(candidates)
+
+        if bool(rule.get("madhyahna_purvatithi_vedha_rejection", False)):
+            return self.resolve_madhyahna_purva_tithi_vedha_table(
+                candidates, str(rule.get("vriddhi_preference", "first"))
+            )
+
+        if bool(rule.get("panchami_viddha_allowed", False)):
+            return self.resolve_skanda_sashti_truth_table(candidates)
+
         if bool(rule.get("ashtami_viddha_rejection", False)):
             return self.resolve_ram_navami_truth_table(
                 candidates, today, target_interval
             )
+
         if bool(rule.get("trayodashi_viddha_rejection", False)) or bool(
             rule.get("previous_tithi_viddha_rejection", False)
         ):
@@ -1424,23 +1657,71 @@ class FestivalRuleEngine:
                 str(rule.get("vriddhi_preference", "last")),
                 str(rule.get("kshaya_preference", "first")),
             )
+
         return None
 
     def uses_exclusive_truth_table(self, rule: dict[str, Any]) -> bool:
-        return any(
-            bool(rule.get(flag, False))
-            for flag in (
-                "janmashtami_truth_table",
-                "vijayadashami_truth_table",
-                "govatsa_truth_table",
-                "mahashivaratri_truth_table",
-                "diwali_truth_table",
-                "panchami_viddha_allowed",
-                "raksha_bandhan_truth_table",
-                "ashtami_viddha_rejection",
-                "trayodashi_viddha_rejection",
-                "previous_tithi_viddha_rejection",
-            )
+        for flag in (
+            "janmashtami_truth_table",
+            "masik_janmashtami_truth_table",
+            "vijayadashami_truth_table",
+            "govatsa_truth_table",
+            "mahashivaratri_truth_table",
+            "diwali_truth_table",
+            "ekadashi_nirnay_table",
+            "purnima_vrat_18_ghadi_rule",
+            "pradosh_truth_table",
+            "sankashti_truth_table",
+            "vinayaki_chaturthi_truth_table",
+            "raksha_bandhan_truth_table",
+            "govardhan_annakut_truth_table",
+            "nag_panchami_paraviddha_table",
+            "durgashtami_paraviddha_table",
+            "akshaya_tritiya_purvahna_table",
+            "anant_chaturdashi_paraviddha_table",
+            "navratri_pratipada_table",
+            "durva_ashtami_purvaviddha_table",
+            "lalita_panchami_aparahna_table",
+            "akshaya_navami_purvahna_table",
+            "naraka_chaturdashi_abhyanga_table",
+            "darsha_amavasya_aparahna_table",
+            "gauri_tritiya_parayuta_table",
+            "madhyahna_purvatithi_vedha_rejection",
+            "panchami_viddha_allowed",
+            "ashtami_viddha_rejection",
+            "trayodashi_viddha_rejection",
+            "previous_tithi_viddha_rejection",
+            "tithi_boundary_rule",
+        ):
+            if bool(rule.get(flag, False)):
+                return True
+        return (
+            self.is_ekadashi_nirnay_rule(rule)
+            or self.is_pradosh_rule(rule)
+            or self.is_sankashti_rule(rule)
+        )
+
+    def is_ekadashi_nirnay_rule(self, rule: dict[str, Any]) -> bool:
+        return int(rule.get("tithi", 0) or 0) == 11 and (
+            bool(rule.get("ekadashi_nirnay_table", False))
+            or bool(rule.get("require_vaishnava_ekadashi_today", False))
+        )
+
+    def is_pradosh_rule(self, rule: dict[str, Any]) -> bool:
+        return (
+            int(rule.get("tithi", 0) or 0) == 13
+            and self.normalize_karmakala_type(str(rule.get("karmakala_type", "")))
+            == "pradosha"
+            and bool(rule.get("fasting", False))
+        )
+
+    def is_sankashti_rule(self, rule: dict[str, Any]) -> bool:
+        return (
+            int(rule.get("tithi", 0) or 0) == 4
+            and str(rule.get("paksha", "")) == "Krishna"
+            and self.normalize_karmakala_type(str(rule.get("karmakala_type", "")))
+            == "moonrise"
+            and "sankashti" in str(rule.get("description", "")).lower()
         )
 
     def resolve_skanda_sashti_truth_table(
@@ -1731,26 +2012,1319 @@ class FestivalRuleEngine:
         today: dict[str, Any],
         target_interval: dict[str, Any],
     ) -> dict[str, Any]:
+        """Satsangi Jeevan 4.60 Rama Navami madhyahna / ashtami-viddha table."""
         day1, day2 = candidates[0], candidates[1]
-        day1_vyapti = day1["target_window_overlap_seconds"] > 0
-        day2_vyapti = day2["target_window_overlap_seconds"] > 0
 
-        if day1_vyapti and day2_vyapti:
-            if self.previous_tithi_active_at_point(today, target_interval, "sunrise"):
-                return self.mark_special_winner(
-                    day2, "ram_navami_vriddhi_ashtami_viddha_reject_day1"
-                )
-            return self.mark_special_winner(day1, "ram_navami_vriddhi_choose_day1")
+        day1_vyapti = (
+            float(day1.get("target_window_overlap_seconds", 0.0)) > 0.0
+            or bool(day1.get("target_at_karmakala", False))
+        )
+        day2_vyapti = (
+            float(day2.get("target_window_overlap_seconds", 0.0)) > 0.0
+            or bool(day2.get("target_at_karmakala", False))
+        )
+        day1_viddha = bool(day1.get("prev_tithi_at_sunrise", False)) or (
+            self.previous_tithi_active_at_point(today, target_interval, "sunrise")
+        )
+        day2_viddha = bool(day2.get("prev_tithi_at_sunrise", False))
+        day1_during = bool(day1.get("target_during_observance", False))
+        day2_during = bool(day2.get("target_during_observance", False))
 
-        if not day1_vyapti and not day2_vyapti:
+        day1_shuddha_vyapti = day1_vyapti and not day1_viddha and day1_during
+        day2_shuddha_vyapti = day2_vyapti and not day2_viddha and day2_during
+
+        # Both pure and madhyahna-vyapini → para (second) Navami.
+        if day1_shuddha_vyapti and day2_shuddha_vyapti:
             return self.mark_special_winner(
-                day1, "ram_navami_kshaya_choose_combined_day"
+                day2, "ram_navami_both_madhyahna_choose_para_day2"
             )
 
+        if day1_shuddha_vyapti:
+            return self.mark_special_winner(day1, "ram_navami_shuddha_madhyahna_day1")
+
+        if day2_shuddha_vyapti:
+            return self.mark_special_winner(day2, "ram_navami_shuddha_madhyahna_day2")
+
+        # Ashtami-viddha first day rejected when a pure later day exists.
+        if day1_viddha and not day2_viddha and day2_during:
+            return self.mark_special_winner(
+                day2, "ram_navami_ashtami_viddha_reject_choose_para_day2"
+            )
+
+        # Neither clearly madhyahna-vyapini → later/pure Navami when available.
+        if not day1_vyapti and not day2_vyapti:
+            if not day2_viddha and day2_during:
+                return self.mark_special_winner(
+                    day2, "ram_navami_neither_madhyahna_choose_para_day2"
+                )
+            if day1_during:
+                return self.mark_special_winner(
+                    day1, "ram_navami_kshaya_accept_purva_yuk_day1"
+                )
+
+        if day1_vyapti and day1_during and not day2_vyapti:
+            return self.mark_special_winner(
+                day1,
+                "ram_navami_kshaya_accept_ashtami_viddha_day1"
+                if day1_viddha
+                else "ram_navami_shuddha_madhyahna_day1",
+            )
+
+        if day2_vyapti and day2_during:
+            return self.mark_special_winner(
+                day2,
+                "ram_navami_accept_day2_with_vedha"
+                if day2_viddha
+                else "ram_navami_shuddha_madhyahna_day2",
+            )
+
+        if day2_during:
+            return self.mark_special_winner(day2, "ram_navami_fallback_para_day2")
+
+        return self.mark_special_winner(day1, "ram_navami_fallback_purva_day1")
+
+    def is_phuldolotsava_rule(self, rule: dict[str, Any]) -> bool:
         return (
-            self.mark_special_winner(day1, "ram_navami_shuddha_day1")
-            if day1_vyapti
-            else self.mark_special_winner(day2, "ram_navami_shuddha_day2")
+            str(rule.get("resolver", "")) == "phuldolotsava"
+            or str(rule.get("family", "")) == "phuldolotsava"
+            or str(rule.get("dual_day_rule", ""))
+            == "if_purnima_and_pratipada_both_have_sunrise_uttara_phalguni_choose_purnima"
+        )
+
+    def resolve_phuldolotsava_festival(
+        self,
+        festival_name: str,
+        rule: dict[str, Any],
+        date: datetime.date,
+        today: dict[str, Any],
+        tomorrow: dict[str, Any],
+    ) -> dict[str, Any] | None:
+        """Satsangi Jeevan 4.60 Phuldolotsava dual-day sunrise-nakshatra selection."""
+        required_nakshatra = str(rule.get("nakshatra", "Uttara Phalguni"))
+        karmakala_type = self.normalize_karmakala_type(
+            str(rule.get("karmakala_type", "sunrise"))
+        )
+        require_sunrise_nakshatra = bool(rule.get("require_sunrise_nakshatra", True))
+
+        day_specs = [
+            {"details": today, "date": date, "offset": 0},
+            {
+                "details": tomorrow,
+                "date": date + datetime.timedelta(days=1),
+                "offset": 1,
+            },
+        ]
+
+        purnima_day = None
+        pratipada_day = None
+
+        for spec in day_specs:
+            role = self.phuldolotsava_candidate_role(spec["details"], rule)
+            if role is None:
+                continue
+
+            has_sunrise_nak = self.has_sunrise_nakshatra(
+                spec["details"], required_nakshatra
+            )
+            entry = {
+                "date": spec["date"].isoformat(),
+                "day_offset": spec["offset"],
+                "role": role,
+                "has_sunrise_nakshatra": has_sunrise_nak,
+                "paksha": "Shukla" if role == "purnima" else "Krishna",
+                "tithi": 15 if role == "purnima" else 1,
+            }
+            if role == "purnima":
+                purnima_day = entry
+            else:
+                pratipada_day = entry
+
+        if purnima_day is None and pratipada_day is None:
+            return None
+
+        purnima_match = isinstance(purnima_day, dict) and purnima_day[
+            "has_sunrise_nakshatra"
+        ]
+        pratipada_match = isinstance(pratipada_day, dict) and pratipada_day[
+            "has_sunrise_nakshatra"
+        ]
+
+        if purnima_match and pratipada_match:
+            winner = purnima_day
+            reason = "phuldolotsava_both_have_sunrise_uttara_phalguni_choose_purnima"
+        elif purnima_match:
+            winner = purnima_day
+            reason = "phuldolotsava_purnima_sunrise_uttara_phalguni"
+        elif pratipada_match:
+            winner = pratipada_day
+            reason = "phuldolotsava_pratipada_sunrise_uttara_phalguni"
+        elif isinstance(pratipada_day, dict):
+            winner = pratipada_day
+            reason = "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni"
+        else:
+            # Only Purnima in window without sunrise Uttara Phalguni — defer.
+            return None
+
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+
+            cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
+        except Exception:
+            cal_default = "amanta"
+
+        calendar_type = str(
+            today.get("Hindu_Calendar", {}).get("Calendar_Type", cal_default)
+        ).lower()
+
+        return {
+            "festival_name": festival_name,
+            "required_tithi": winner["tithi"],
+            "paksha": winner["paksha"],
+            "calendar_type": calendar_type,
+            "karmakala_type": karmakala_type,
+            "tithi_at_karmakala_today": purnima_match
+            or (
+                pratipada_day is not None
+                and pratipada_day["day_offset"] == 0
+                and pratipada_match
+            ),
+            "tithi_at_karmakala_tomorrow": (
+                purnima_day is not None
+                and purnima_day["day_offset"] == 1
+                and purnima_match
+            )
+            or (
+                pratipada_day is not None
+                and pratipada_day["day_offset"] == 1
+                and pratipada_match
+            ),
+            "tithi_coverage_seconds_today": 0.0,
+            "tithi_coverage_seconds_tomorrow": 0.0,
+            "tithi_at_sunrise_today": self.phuldolotsava_candidate_role(today, rule)
+            is not None,
+            "tithi_at_sunrise_tomorrow": self.phuldolotsava_candidate_role(
+                tomorrow, rule
+            )
+            is not None,
+            "is_tithi_vriddhi": False,
+            "is_tithi_kshaya": False,
+            "target_tithi_start_jd": None,
+            "target_tithi_end_jd": None,
+            "standard_date": winner["date"],
+            "observance_date": winner["date"],
+            "observance_note": None,
+            "decision": {
+                "strict_karmakala": bool(rule.get("strict_karmakala", True)),
+                "require_sunrise_nakshatra": require_sunrise_nakshatra,
+                "preferred_nakshatra": required_nakshatra,
+                "dual_day_rule": rule.get(
+                    "dual_day_rule",
+                    "if_purnima_and_pratipada_both_have_sunrise_uttara_phalguni_choose_purnima",
+                ),
+                "purnima_has_sunrise_nakshatra": purnima_match,
+                "pratipada_has_sunrise_nakshatra": pratipada_match,
+                "winning_role": winner["role"],
+                "winning_reason": reason,
+                "winning_score": 1100 if (purnima_match or pratipada_match) else 700,
+            },
+        }
+
+    def phuldolotsava_candidate_role(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> str | None:
+        if not self.phuldolotsava_month_allowed(details, rule):
+            return None
+
+        tithi = details.get("Tithi", {}) or {}
+        paksha = str(tithi.get("paksha", ""))
+        index = int(tithi.get("index", 0) or 0)
+        if index > 15:
+            index -= 15
+
+        sunrise_tithi = details.get("Tithi_At_Sunrise", {}) or {}
+        if sunrise_tithi:
+            sunrise_paksha = str(sunrise_tithi.get("paksha", paksha))
+            sunrise_index = int(sunrise_tithi.get("index", index) or index)
+            if sunrise_index > 15:
+                sunrise_index -= 15
+            paksha = sunrise_paksha
+            index = sunrise_index
+
+        if paksha == "Shukla" and index == 15:
+            return "purnima"
+        if paksha == "Krishna" and index == 1:
+            return "pratipada"
+        return None
+
+    def phuldolotsava_month_allowed(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> bool:
+        calendar = details.get("Hindu_Calendar", {}) or {}
+        amanta = self.normalize_month_name(
+            str(calendar.get("Month_Amanta_En", calendar.get("Month_Amanta", "")))
+        )
+        purnimanta = self.normalize_month_name(
+            str(
+                calendar.get(
+                    "Month_Purnimanta_En", calendar.get("Month_Purnimanta", "")
+                )
+            )
+        )
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+
+            cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
+        except Exception:
+            cal_default = "amanta"
+        calendar_type = str(calendar.get("Calendar_Type", cal_default)).lower()
+
+        allowed_amanta = [
+            self.normalize_month_name(str(m))
+            for m in (
+                rule.get("allowed_months_amanta")
+                if rule.get("allowed_months_amanta") is not None
+                else ([rule["month_amanta"]] if "month_amanta" in rule else [])
+            )
+        ]
+        allowed_purnimanta = [
+            self.normalize_month_name(str(m))
+            for m in (
+                rule.get("allowed_months_purnimanta")
+                if rule.get("allowed_months_purnimanta") is not None
+                else (
+                    [rule["month_purnimanta"]] if "month_purnimanta" in rule else []
+                )
+            )
+        ]
+
+        if str(rule.get("family", "")) == "phuldolotsava" and allowed_amanta:
+            return amanta != "" and amanta in allowed_amanta
+
+        if calendar_type == "purnimanta":
+            if allowed_purnimanta:
+                return purnimanta != "" and purnimanta in allowed_purnimanta
+            if allowed_amanta:
+                return amanta != "" and amanta in allowed_amanta
+            return True
+
+        if allowed_amanta:
+            return amanta != "" and amanta in allowed_amanta
+        if allowed_purnimanta:
+            return purnimanta != "" and purnimanta in allowed_purnimanta
+        return True
+
+    def has_sunrise_nakshatra(
+        self, details: dict[str, Any], required_nakshatra: str
+    ) -> bool:
+        required_number = self.resolve_nakshatra_number(required_nakshatra)
+
+        sunrise_nak = details.get("Nakshatra_At_Sunrise", {}) or {}
+        if sunrise_nak:
+            sunrise_number = self.resolve_snapshot_nakshatra_number(sunrise_nak)
+            if required_number is not None and sunrise_number is not None:
+                return required_number == sunrise_number
+            sunrise_name = str(sunrise_nak.get("name", ""))
+            if sunrise_name:
+                return required_nakshatra.lower() == sunrise_name.lower() or (
+                    required_number is not None
+                    and self.resolve_nakshatra_number(sunrise_name) == required_number
+                )
+
+        day_nak = details.get("Nakshatra", {}) or {}
+        day_number = self.resolve_snapshot_nakshatra_number(day_nak)
+        if required_number is not None and day_number is not None:
+            return required_number == day_number
+
+        day_name = str(day_nak.get("name", ""))
+        if day_name:
+            return required_nakshatra.lower() == day_name.lower() or (
+                required_number is not None
+                and self.resolve_nakshatra_number(day_name) == required_number
+            )
+
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunrise_jd = float(ctx.get("sunrise_jd", 0.0) or 0.0)
+        if sunrise_jd > 0.0:
+            for interval in details.get("Nakshatra_Windows", []) or []:
+                if not isinstance(interval, dict):
+                    continue
+                name = str(interval.get("name", interval.get("nakshatra", "")))
+                interval_number = self.resolve_nakshatra_number(name)
+                matches = (
+                    required_number is not None and interval_number is not None
+                    and required_number == interval_number
+                ) or (name.lower() == required_nakshatra.lower())
+                if not matches:
+                    continue
+                start = self.extract_jd(
+                    interval.get("start_jd", (interval.get("start") or {}).get("jd"))
+                )
+                end = self.extract_jd(
+                    interval.get("end_jd", (interval.get("end") or {}).get("jd"))
+                )
+                if (
+                    start is not None
+                    and end is not None
+                    and sunrise_jd >= start
+                    and sunrise_jd < end
+                ):
+                    return True
+        return False
+
+    def resolve_masik_janmashtami_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1, day2 = candidates[0], candidates[1]
+        if day1["target_at_karmakala"] and not day2["target_at_karmakala"]:
+            return self.mark_special_winner(
+                day1, "masik_janmashtami_nishitha_only_day1"
+            )
+        if not day1["target_at_karmakala"] and day2["target_at_karmakala"]:
+            return self.mark_special_winner(
+                day2, "masik_janmashtami_nishitha_only_day2"
+            )
+        if day1["target_at_karmakala"]:
+            return self.mark_special_winner(
+                day1, "masik_janmashtami_both_nishitha_choose_day1"
+            )
+        if day1["target_during_observance"]:
+            winner = self.mark_special_winner(
+                day1, "masik_janmashtami_no_nishitha_fallback_day1"
+            )
+            winner["score"] = min(int(winner.get("score", 0)), 19_000)
+            return winner
+        if day2["target_during_observance"]:
+            winner = self.mark_special_winner(
+                day2, "masik_janmashtami_no_nishitha_fallback_day2"
+            )
+            winner["score"] = min(int(winner.get("score", 0)), 19_000)
+            return winner
+        return None
+
+    def resolve_govardhan_annakut_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        target_end_jd = float(target_interval.get("end_jd", 0.0))
+
+        if self.is_target_at_point(day2_sunrise, target_interval):
+            threshold_seconds = (
+                self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS
+                * float(day2.get("day_muhurta_seconds", 0.0))
+            )
+            post_sunrise = max(0.0, (target_end_jd - day2_sunrise) * 86400.0)
+            no_sthula = threshold_seconds > 0.0 and post_sunrise >= threshold_seconds
+            if no_sthula:
+                return (
+                    self.mark_special_winner(
+                        day2,
+                        "govardhan_pratipada_9_muhurta_no_sthula_chandra_darshana_same_day",
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            return (
+                self.mark_special_winner(
+                    day1,
+                    "govardhan_below_9_muhurta_sthula_chandra_darshana_amavasya_viddha_prev_day",
+                )
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if bool(day1.get("target_at_sunrise", False)):
+            threshold_seconds = (
+                self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS
+                * float(day1.get("day_muhurta_seconds", 0.0))
+            )
+            post_sunrise = max(0.0, (target_end_jd - day1_sunrise) * 86400.0)
+            no_sthula = threshold_seconds > 0.0 and post_sunrise >= threshold_seconds
+            if no_sthula and day1.get("target_during_observance"):
+                return self.mark_special_winner(
+                    day1,
+                    "govardhan_pratipada_9_muhurta_no_sthula_chandra_darshana_same_day",
+                )
+            return None
+
+        if day1.get("target_during_observance"):
+            return self.mark_special_winner(
+                day1,
+                "govardhan_kshaya_pratipada_sthula_chandra_darshana_amavasya_viddha_day",
+            )
+        return None
+
+    def resolve_nag_panchami_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        six_ghadi_jd = self.NAG_PANCHAMI_SHASHTHI_VEDHA_GHADI * 24.0 / 1440.0
+        start_jd = float(target_interval.get("start_jd", 0.0))
+        end_jd = float(target_interval.get("end_jd", 0.0))
+        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "nag_panchami_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            panchami_span_day2 = max(0.0, end_jd - day2_sunrise)
+            if panchami_span_day2 >= six_ghadi_jd:
+                return (
+                    self.mark_special_winner(
+                        day2, "nag_panchami_shashthi_viddha_6_ghadi_day2"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            chaturthi_span_day1 = max(0.0, start_jd - day1_sunrise)
+            if chaturthi_span_day1 <= six_ghadi_jd:
+                if day1.get("target_during_observance"):
+                    return self.mark_special_winner(
+                        day1, "nag_panchami_chaturthi_vedha_under_6_ghadi_day1"
+                    )
+                return (
+                    self.mark_special_winner(
+                        day2, "nag_panchami_short_pair_fallback_day2"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            return (
+                self.mark_special_winner(
+                    day2, "nag_panchami_chaturthi_vedha_over_6_ghadi_day2"
+                )
+                if day2.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise:
+            panchami_span_day1 = max(0.0, end_jd - day1_sunrise)
+            if panchami_span_day1 >= six_ghadi_jd and day1.get(
+                "target_during_observance"
+            ):
+                return self.mark_special_winner(
+                    day1, "nag_panchami_shashthi_viddha_6_ghadi_day1"
+                )
+            return None
+
+        if day1.get("target_during_observance"):
+            return self.mark_special_winner(
+                day1, "nag_panchami_kshaya_chaturthi_viddha_day1"
+            )
+        return None
+
+    def resolve_durgashtami_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        end_jd = float(target_interval.get("end_jd", 0.0))
+        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "durgashtami_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            threshold = self.DURGASHTAMI_PARAVIDDHA_MUHURTAS * float(
+                day2.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day2_sunrise) * 86400.0)
+            if threshold > 0.0 and span >= threshold:
+                return (
+                    self.mark_special_winner(
+                        day2, "durgashtami_navami_viddha_3_muhurta_day2"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            if day1.get("target_during_observance"):
+                return self.mark_special_winner(
+                    day1, "durgashtami_below_3_muhurta_saptami_viddha_day1"
+                )
+            return (
+                self.mark_special_winner(day2, "durgashtami_short_pair_fallback_day2")
+                if day2.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise:
+            threshold = self.DURGASHTAMI_PARAVIDDHA_MUHURTAS * float(
+                day1.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day1_sunrise) * 86400.0)
+            if (
+                threshold > 0.0
+                and span >= threshold
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "durgashtami_navami_viddha_3_muhurta_day1"
+                )
+            return None
+
+        if day1.get("target_during_observance"):
+            return self.mark_special_winner(
+                day1, "durgashtami_kshaya_saptami_yuta_day1"
+            )
+        return None
+
+    def resolve_akshaya_tritiya_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        end_jd = float(target_interval.get("end_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "akshaya_tritiya_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            day1_purvahna = float(day1.get("target_window_overlap_seconds", 0.0)) > 0.0
+            if day1_purvahna:
+                threshold = self.AKSHAYA_TRITIYA_PURVAHNA_MUHURTAS * float(
+                    day2.get("day_muhurta_seconds", 0.0)
+                )
+                span = max(0.0, (end_jd - day2_sunrise) * 86400.0)
+                if threshold > 0.0 and span >= threshold:
+                    return (
+                        self.mark_special_winner(
+                            day2, "akshaya_tritiya_both_purvahna_day2_3_muhurta"
+                        )
+                        if day2.get("target_during_observance")
+                        else None
+                    )
+                return (
+                    self.mark_special_winner(
+                        day1,
+                        "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
+                    )
+                    if day1.get("target_during_observance")
+                    else None
+                )
+            return (
+                self.mark_special_winner(
+                    day2, "akshaya_tritiya_purvahna_vyapini_day2"
+                )
+                if day2.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise:
+            return None
+
+        return (
+            self.mark_special_winner(day1, "akshaya_tritiya_kshaya_first_day")
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_anant_chaturdashi_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        end_jd = float(target_interval.get("end_jd", 0.0))
+        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "anant_chaturdashi_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            threshold = self.ANANT_CHATURDASHI_PARAVIDDHA_MUHURTAS * float(
+                day2.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day2_sunrise) * 86400.0)
+            if threshold > 0.0 and span >= threshold:
+                return (
+                    self.mark_special_winner(
+                        day2, "anant_chaturdashi_2_muhurta_day2"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            if day1.get("target_during_observance"):
+                return self.mark_special_winner(
+                    day1, "anant_chaturdashi_below_2_muhurta_prev_day1"
+                )
+            return (
+                self.mark_special_winner(
+                    day2, "anant_chaturdashi_short_pair_fallback_day2"
+                )
+                if day2.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise:
+            threshold = self.ANANT_CHATURDASHI_PARAVIDDHA_MUHURTAS * float(
+                day1.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day1_sunrise) * 86400.0)
+            if (
+                threshold > 0.0
+                and span >= threshold
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "anant_chaturdashi_2_muhurta_day1"
+                )
+            return None
+
+        return (
+            self.mark_special_winner(day1, "anant_chaturdashi_kshaya_day1")
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_navratri_pratipada_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        end_jd = float(target_interval.get("end_jd", 0.0))
+        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
+        day2_sunrise = float(day2.get("sunrise_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "navratri_pratipada_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            threshold = self.NAVRATRI_PRATIPADA_MIN_MUHURTAS * float(
+                day2.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day2_sunrise) * 86400.0)
+            if threshold > 0.0 and span >= threshold:
+                return (
+                    self.mark_special_winner(
+                        day2, "navratri_pratipada_one_muhurta_day2"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            return (
+                self.mark_special_winner(
+                    day1, "navratri_pratipada_below_one_muhurta_amavasya_viddha_day1"
+                )
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise:
+            threshold = self.NAVRATRI_PRATIPADA_MIN_MUHURTAS * float(
+                day1.get("day_muhurta_seconds", 0.0)
+            )
+            span = max(0.0, (end_jd - day1_sunrise) * 86400.0)
+            if (
+                threshold > 0.0
+                and span >= threshold
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "navratri_pratipada_one_muhurta_day1"
+                )
+            return None
+
+        return (
+            self.mark_special_winner(
+                day1, "navratri_pratipada_kshaya_amavasya_viddha_day1"
+            )
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_durva_ashtami_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        start_jd = float(target_interval.get("start_jd", 0.0))
+        day1_sunset = float(day1.get("sunset_jd", 0.0))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+
+        if day1_at_sunrise and day2_at_sunrise:
+            return (
+                self.mark_special_winner(day1, "durva_ashtami_vriddhi_first_day")
+                if day1.get("target_during_observance")
+                else None
+            )
+
+        if day2_at_sunrise:
+            threshold = self.DURVA_ASHTAMI_PURVAVIDDHA_MUHURTAS * float(
+                day1.get("day_muhurta_seconds", 0.0)
+            )
+            lead = max(0.0, (day1_sunset - start_jd) * 86400.0)
+            if (
+                threshold > 0.0
+                and lead >= threshold
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "durva_ashtami_purvaviddha_three_muhurta_before_sunset_day1"
+                )
+            return (
+                self.mark_special_winner(
+                    day2, "durva_ashtami_day2_when_no_three_muhurta_purvaviddha"
+                )
+                if day2.get("target_during_observance")
+                else None
+            )
+
+        if day1_at_sunrise and day1.get("target_during_observance"):
+            return self.mark_special_winner(day1, "durva_ashtami_first_sunrise_day")
+
+        return (
+            self.mark_special_winner(day1, "durva_ashtami_kshaya_first_day")
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_first_fallback_karmakala_truth_table(
+        self, candidates: list[dict[str, Any]], reason_prefix: str
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
+        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
+
+        if (
+            day1_overlap > 0.0
+            and day2_overlap <= 0.0
+            and day1.get("target_during_observance")
+        ):
+            return self.mark_special_winner(
+                day1, f"{reason_prefix}_only_first_karmakala"
+            )
+        if (
+            day2_overlap > 0.0
+            and day1_overlap <= 0.0
+            and day2.get("target_during_observance")
+        ):
+            return self.mark_special_winner(
+                day2, f"{reason_prefix}_only_second_karmakala"
+            )
+        return (
+            self.mark_special_winner(
+                day1, f"{reason_prefix}_both_or_neither_keep_first"
+            )
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_naraka_chaturdashi_abhyanga_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_at_moonrise = bool(day1.get("target_at_karmakala", False))
+        day2_at_moonrise = bool(day2.get("target_at_karmakala", False))
+
+        if day1_at_moonrise and not day2_at_moonrise:
+            return self.mark_special_winner(
+                day1, "naraka_chaturdashi_abhyanga_chandrodaya_day1"
+            )
+        if not day1_at_moonrise and day2_at_moonrise:
+            return self.mark_special_winner(
+                day2, "naraka_chaturdashi_abhyanga_chandrodaya_day2"
+            )
+        if day1_at_moonrise:
+            return self.mark_special_winner(
+                day1, "naraka_chaturdashi_abhyanga_both_chandrodaya_keep_first"
+            )
+        if day1.get("target_at_sunrise"):
+            return self.mark_special_winner(
+                day1, "naraka_chaturdashi_abhyanga_ushah_sunrise_fallback_day1"
+            )
+        if day2.get("target_at_sunrise"):
+            return self.mark_special_winner(
+                day2, "naraka_chaturdashi_abhyanga_ushah_sunrise_fallback_day2"
+            )
+        if day1.get("target_during_observance"):
+            return self.mark_special_winner(
+                day1, "naraka_chaturdashi_abhyanga_observance_fallback_day1"
+            )
+        return (
+            self.mark_special_winner(
+                day2, "naraka_chaturdashi_abhyanga_observance_fallback_day2"
+            )
+            if day2.get("target_during_observance")
+            else None
+        )
+
+    def resolve_tithi_boundary_truth_table(
+        self,
+        date: datetime.date,
+        rule: dict[str, Any],
+        candidates: list[dict[str, Any]],
+        target_interval: dict[str, Any],
+    ) -> dict[str, Any] | None:
+        boundary_rule = str(rule.get("tithi_boundary_rule", ""))
+        if boundary_rule == "start":
+            boundary_jd = target_interval.get("start_jd")
+        elif boundary_rule == "end":
+            boundary_jd = target_interval.get("end_jd")
+        else:
+            boundary_jd = None
+        if not isinstance(boundary_jd, (int, float)):
+            return None
+
+        day_start_jd = self._date_start_jd(date)
+        day_end_jd = self._date_start_jd(date + datetime.timedelta(days=1))
+        tomorrow_end_jd = self._date_start_jd(date + datetime.timedelta(days=2))
+
+        if day_start_jd <= boundary_jd < day_end_jd and len(candidates) > 0:
+            return self.mark_special_winner(
+                candidates[0], f"tithi_boundary_{boundary_rule}_same_civil_day"
+            )
+        if day_end_jd <= boundary_jd < tomorrow_end_jd and len(candidates) > 1:
+            return self.mark_special_winner(
+                candidates[1], f"tithi_boundary_{boundary_rule}_next_civil_day"
+            )
+        return None
+
+    def _date_start_jd(self, date: datetime.date) -> float:
+        """Julian Day at 00:00 (gregorian) for civil-date boundary comparisons."""
+        try:
+            from astronomy.jme_compat import julday
+
+            return float(julday(date.year, date.month, date.day, 0.0))
+        except Exception:
+            y, m, d = date.year, date.month, date.day
+            if m <= 2:
+                y -= 1
+                m += 12
+            a = y // 100
+            b = 2 - a + a // 4
+            return (
+                int(365.25 * (y + 4716))
+                + int(30.6001 * (m + 1))
+                + d
+                + b
+                - 1524.5
+            )
+
+    def resolve_gauri_tritiya_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict):
+            return None
+        if (
+            isinstance(day2, dict)
+            and day2.get("target_during_observance")
+            and not day2.get("rule_rejected")
+        ):
+            return self.mark_special_winner(
+                day2, "gauri_tritiya_parayuta_chaturthi_yukta_day2"
+            )
+        if day1.get("target_during_observance") and not day1.get("rule_rejected"):
+            return self.mark_special_winner(
+                day1, "gauri_tritiya_kshaya_dvitiya_yukta_day1"
+            )
+        return None
+
+    def resolve_darsha_amavasya_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+        if day1_at_sunrise and day2_at_sunrise and day1.get("target_during_observance"):
+            return self.mark_special_winner(day1, "darsha_amavasya_vriddhi_first_day")
+
+        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
+        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
+        if day1_overlap > 0.0 and day2_overlap > 0.0:
+            if abs(day1_overlap - day2_overlap) < 1.0:
+                return (
+                    self.mark_special_winner(
+                        day2, "darsha_amavasya_equal_aparahna_second_day"
+                    )
+                    if day2.get("target_during_observance")
+                    else None
+                )
+            winner = day1 if day1_overlap > day2_overlap else day2
+            return (
+                self.mark_special_winner(
+                    winner, "darsha_amavasya_longer_aparahna_overlap"
+                )
+                if winner.get("target_during_observance")
+                else None
+            )
+
+        if day1_overlap > 0.0 and day1.get("target_during_observance"):
+            return self.mark_special_winner(day1, "darsha_amavasya_only_first_aparahna")
+        if day2_overlap > 0.0 and day2.get("target_during_observance"):
+            return self.mark_special_winner(
+                day2, "darsha_amavasya_only_second_aparahna"
+            )
+        if (
+            not day1_at_sunrise
+            and not day2_at_sunrise
+            and day1.get("target_during_observance")
+        ):
+            return self.mark_special_winner(day1, "darsha_amavasya_kshaya_first_day")
+        return (
+            self.mark_special_winner(day2, "darsha_amavasya_no_aparahna_second_day")
+            if day2.get("target_during_observance")
+            else None
+        )
+
+    def resolve_ekadashi_nirnay_truth_table(
+        self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        from astrology.utils import determine_ekadashi
+
+        ekadashi_decision = determine_ekadashi(
+            float(target_interval.get("start_jd", 0.0)),
+            float(target_interval.get("end_jd", 0.0)),
+            float(target_interval.get("start_jd", 0.0)),
+            float(target_interval.get("end_jd", 0.0)),
+            float(day1.get("sunrise_jd", 0.0)),
+            float(day2.get("sunrise_jd", day1.get("next_sunrise_jd", 0.0))),
+            "Vaishnava",
+            float(day1.get("previous_sunrise_jd", 0.0)),
+        )
+
+        fasting_day = str(ekadashi_decision.get("fasting_day", ""))
+        case_key = str(ekadashi_decision.get("case_key", "ekadashi_nirnay"))
+        if fasting_day.startswith("Tomorrow"):
+            winner = self.mark_special_winner(day2, f"ekadashi_{case_key}")
+            winner["ekadashi_selection"] = ekadashi_decision
+            return winner
+        if fasting_day == "Today" and day1.get("target_during_observance"):
+            winner = self.mark_special_winner(day1, f"ekadashi_{case_key}")
+            winner["ekadashi_selection"] = ekadashi_decision
+            return winner
+        return None
+
+    def resolve_pradosh_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
+        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
+        day1_coverage = float(day1.get("target_window_coverage_ratio", 0.0))
+
+        if day1_overlap > 0.0 and day2_overlap > 0.0:
+            if day1_coverage >= 0.999 and day1.get("target_during_observance"):
+                return self.mark_special_winner(
+                    day1, "pradosh_first_day_full_pradosha_coverage"
+                )
+            return (
+                self.mark_special_winner(day2, "pradosh_both_partial_choose_day2")
+                if day2.get("target_during_observance")
+                else None
+            )
+        if day1_overlap > 0.0 and day1.get("target_during_observance"):
+            return self.mark_special_winner(
+                day1, "pradosh_only_day1_pradosha_vyapini"
+            )
+        if day2_overlap > 0.0 and day2.get("target_during_observance"):
+            return self.mark_special_winner(
+                day2, "pradosh_only_day2_pradosha_vyapini"
+            )
+        return None
+
+    def resolve_sankashti_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_moonrise = bool(day1.get("target_at_karmakala", False))
+        day2_moonrise = bool(day2.get("target_at_karmakala", False))
+        if day1_moonrise and day2_moonrise and day1.get("target_during_observance"):
+            return self.mark_sankashti_winner(
+                day1, "sankashti_both_moonrise_vyapini_tritiya_yuta_day1"
+            )
+        if day1_moonrise and day1.get("target_during_observance"):
+            return self.mark_sankashti_winner(
+                day1, "sankashti_only_day1_moonrise_vyapini"
+            )
+        if day2_moonrise and day2.get("target_during_observance"):
+            return self.mark_sankashti_winner(
+                day2, "sankashti_only_day2_moonrise_vyapini"
+            )
+        if not day1.get("target_during_observance") and day2.get(
+            "target_during_observance"
+        ):
+            return self.mark_sankashti_winner(
+                day2, "sankashti_neither_moonrise_vyapini_choose_day2"
+            )
+        return None
+
+    def mark_sankashti_winner(
+        self, candidate: dict[str, Any], reason: str
+    ) -> dict[str, Any]:
+        winner = self.mark_special_winner(candidate, reason)
+        try:
+            is_angarak = datetime.date.fromisoformat(str(winner["date"])).weekday() == 1
+        except Exception:
+            is_angarak = False
+        winner["sankashti_selection"] = {
+            "is_angarak_sankashti": is_angarak,
+            "special_name": "Angarak Sankashti Chaturthi" if is_angarak else None,
+        }
+        return winner
+
+    def resolve_vinayaki_chaturthi_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_full = float(day1.get("target_window_coverage_ratio", 0.0)) >= 0.999
+        day2_full = float(day2.get("target_window_coverage_ratio", 0.0)) >= 0.999
+        if day1_full and day1.get("target_during_observance"):
+            return self.mark_special_winner(day1, "vinayaki_full_madhyahna_day1")
+        if day2_full and day2.get("target_during_observance"):
+            return self.mark_special_winner(day2, "vinayaki_full_madhyahna_day2")
+
+        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
+        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
+        if day1_overlap > 0.0 and day2_overlap > 0.0:
+            winner = day1 if day1_overlap >= day2_overlap else day2
+            return self.mark_special_winner(
+                winner,
+                "vinayaki_longer_or_equal_madhyahna_day1"
+                if winner is day1
+                else "vinayaki_longer_madhyahna_day2",
+            )
+        if day1_overlap > 0.0 and day1.get("target_during_observance"):
+            return self.mark_special_winner(day1, "vinayaki_only_day1_madhyahna")
+        if day2_overlap > 0.0 and day2.get("target_during_observance"):
+            return self.mark_special_winner(day2, "vinayaki_only_day2_madhyahna")
+        return (
+            self.mark_special_winner(day1, "vinayaki_fallback_day1")
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_madhyahna_purva_tithi_vedha_table(
+        self,
+        candidates: list[dict[str, Any]],
+        vriddhi_preference: str = "first",
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict) or not isinstance(day2, dict):
+            return None
+
+        day1_vyapti = float(day1.get("target_window_overlap_seconds", 0.0)) > 0.0
+        day2_vyapti = float(day2.get("target_window_overlap_seconds", 0.0)) > 0.0
+        day1_viddha = bool(day1.get("prev_tithi_at_sunrise", False))
+        day2_viddha = bool(day2.get("prev_tithi_at_sunrise", False))
+        day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
+        day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+        day1_shuddha = (
+            day1_vyapti
+            and not day1_viddha
+            and bool(day1.get("target_during_observance", False))
+        )
+        day2_shuddha = (
+            day2_vyapti
+            and not day2_viddha
+            and bool(day2.get("target_during_observance", False))
+        )
+        prefer_last = vriddhi_preference == "last"
+
+        if day1_shuddha and day2_shuddha:
+            return (
+                self.mark_special_winner(
+                    day2, "madhyahna_shuddha_para_vedha_free_day2"
+                )
+                if prefer_last
+                else self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_vedha_free_day1"
+                )
+            )
+
+        if prefer_last:
+            if day2_shuddha:
+                return self.mark_special_winner(
+                    day2, "madhyahna_shuddha_para_vedha_free_day2"
+                )
+            if day1_shuddha:
+                return self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_vedha_free_day1"
+                )
+        else:
+            if day1_shuddha:
+                return self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_vedha_free_day1"
+                )
+            if day2_shuddha:
+                return self.mark_special_winner(
+                    day2, "madhyahna_shuddha_para_vedha_free_day2"
+                )
+
+        if prefer_last:
+            if (
+                day2_at_sunrise
+                and not day2_viddha
+                and day2.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day2, "madhyahna_shuddha_para_yuta_day2"
+                )
+            if (
+                day1_at_sunrise
+                and not day1_viddha
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_yuta_day1"
+                )
+        else:
+            if (
+                day2_at_sunrise
+                and not day2_viddha
+                and day2.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day2, "madhyahna_shuddha_para_yuta_day2"
+                )
+            if (
+                day1_at_sunrise
+                and not day1_viddha
+                and day1.get("target_during_observance")
+            ):
+                return self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_yuta_day1"
+                )
+
+        return (
+            self.mark_special_winner(day1, "madhyahna_kshaya_accept_prev_vedha_day1")
+            if day1.get("target_during_observance")
+            else None
+        )
+
+    def resolve_purnima_vrat_truth_table(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        day1 = candidates[0] if len(candidates) > 0 else None
+        day2 = candidates[1] if len(candidates) > 1 else None
+        if not isinstance(day1, dict):
+            return None
+
+        if not day1.get("target_during_observance"):
+            return (
+                self.mark_special_winner(day2, "purnima_vrat_only_day2_available")
+                if isinstance(day2, dict)
+                and day2.get("target_during_observance")
+                and not day2.get("rule_rejected")
+                else None
+            )
+
+        from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+
+        sunrise_jd = float(day1.get("sunrise_jd", 0.0))
+        contamination_jd = max(
+            0.0,
+            float(day1.get("target_interval_start_jd", sunrise_jd)) - sunrise_jd,
+        )
+        threshold_jd = (
+            self.PURNIMA_VRAT_CHATURDASHI_THRESHOLD_GHADIS
+            * KalaNirnayaEngine.GHATI_IN_MINUTES
+            / 1440.0
+        )
+
+        if contamination_jd < threshold_jd:
+            return self.mark_special_winner(
+                day1, "purnima_vrat_chaturdashi_below_18_ghadi_keep_day1"
+            )
+        if (
+            isinstance(day2, dict)
+            and day2.get("target_during_observance")
+            and not day2.get("rule_rejected")
+        ):
+            return self.mark_special_winner(
+                day2, "purnima_vrat_chaturdashi_at_or_above_18_ghadi_shift_day2"
+            )
+        return self.mark_special_winner(
+            day1, "purnima_vrat_no_day2_fallback_day1"
         )
 
     def mark_special_winner(

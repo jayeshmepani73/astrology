@@ -86,6 +86,14 @@ class TransitEngine:
             jd, jme_lib.SUN, jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL
         )
 
+    def get_tropical_sun_longitude(self, jd: float) -> float:
+        """Tropical (non-sidereal) sun longitude — PHP getTropicalSunLongitude."""
+        import astronomy.jme_compat as jme_lib
+
+        return self.calc_body_at_jd(
+            jd, jme_lib.SUN, jme_lib.FLG_JME | jme_lib.FLG_NO_ABERRATION
+        )
+
     def get_moon_longitude(self, jd: float) -> float:
         import astronomy.jme_compat as jme_lib
 

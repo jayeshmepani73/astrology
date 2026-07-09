@@ -22,6 +22,8 @@ class BhadraEngine:
         moon_rasi_index: int,
         tithi_index: int,
         paksha: str,
+        tz: str | None = None,
+        jd_to_iso=None,
     ) -> dict[str, Any]:
         duration_jd = vishti_end_jd - vishti_start_jd
         duration_ghatis = duration_jd * 60.0
@@ -45,6 +47,11 @@ class BhadraEngine:
             rounded = round(value, 2)
             return int(rounded) if float(rounded).is_integer() else rounded
 
+        def iso(jd: float) -> str | None:
+            if jd_to_iso is None:
+                return None
+            return jd_to_iso(jd)
+
         lok = self._get_bhadra_lok(moon_rasi_index)
         parts = {
             "mukha": {
@@ -54,6 +61,12 @@ class BhadraEngine:
                 "status": "Extremely Inauspicious",
             }
         }
+        mukha_start_iso = iso(vishti_start_jd)
+        mukha_end_iso = iso(mukha_end_jd)
+        if mukha_start_iso:
+            parts["mukha"]["start_time_iso"] = mukha_start_iso
+        if mukha_end_iso:
+            parts["mukha"]["end_time_iso"] = mukha_end_iso
         if has_puchha:
             parts["madhya"] = {
                 "start_time": jd_to_time(mukha_end_jd),
@@ -67,8 +80,17 @@ class BhadraEngine:
                 "ghatis": normalize_ghatis(self.PUCHHA_GHATIS),
                 "status": "Auspicious/Safe",
             }
+            if mukha_end_iso:
+                parts["madhya"]["start_time_iso"] = mukha_end_iso
+            madhya_end_iso = iso(puchha_start_jd)
+            if madhya_end_iso:
+                parts["madhya"]["end_time_iso"] = madhya_end_iso
+                parts["puchha"]["start_time_iso"] = madhya_end_iso
+            puchha_end_iso = iso(vishti_end_jd)
+            if puchha_end_iso:
+                parts["puchha"]["end_time_iso"] = puchha_end_iso
 
-        return {
+        result = {
             "has_bhadra": True,
             "lok": lok["name"],
             "lok_description": lok["description"],
@@ -82,6 +104,13 @@ class BhadraEngine:
             "paksha": paksha,
             "parts": parts,
         }
+        start_iso = iso(vishti_start_jd)
+        end_iso = iso(vishti_end_jd)
+        if start_iso:
+            result["start_time_iso"] = start_iso
+        if end_iso:
+            result["end_time_iso"] = end_iso
+        return result
 
     def _get_bhadra_lok(self, rasi: int) -> dict[str, str]:
         if rasi in [0, 1, 2, 7]:

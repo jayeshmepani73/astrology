@@ -24,6 +24,7 @@ from astrology.enums import (
     Nakshatra,
     Paksha,
     Rasi,
+    Ritu,
     Samvatsara,
     Tithi,
     Vara,
@@ -36,6 +37,7 @@ from astrology.panchanga.electional_evaluator import ElectionalEvaluator
 from astrology.panchanga.festival_engine import FestivalRuleEngine
 from astrology.panchanga.festival_service import FestivalService
 from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
+from astrology.panchanga.mahadiksha_guidance import MahadikshaGuidance
 from astrology.panchanga.muhurta.muhurta_service import MuhurtaService
 from astrology.panchanga.panchanga import PanchangaEngine
 from astrology.panchanga.residences.shoola_calculator import ShoolaCalculator
@@ -146,6 +148,8 @@ class PanchangService:
             self._build_birth(rel_sr, lat, lon, tz, elevation)
         )
         sun_sr, moon_sr = sr_p["Sun"], sr_p["Moon"]
+        ayanamsa_deg = self.astronomy.get_ayanamsa(jd_at)
+        sayana_sun_sr = normalize(sun_sr + ayanamsa_deg)
 
         # Core crossings
         t_num = Tithi.from_angle(normalize(moon_sr - sun_sr)).value
@@ -331,6 +335,16 @@ class PanchangService:
             "Sunset": format_time(ss),
             "Moonrise": format_time(moonrise) if moonrise else None,
             "Moonset": format_time(moonset) if moonset else None,
+            "Moonrise_JD": self.sun_service._to_julian_day(
+                moonrise.replace(microsecond=0)
+            )
+            if moonrise
+            else None,
+            "Moonset_JD": self.sun_service._to_julian_day(
+                moonset.replace(microsecond=0)
+            )
+            if moonset
+            else None,
             "Moonrise_Date": moonrise.date().isoformat() if moonrise else None,
             "Moonset_Date": moonset.date().isoformat() if moonset else None,
             "Moonrise_ISO": format_date_time(moonrise) if moonrise else None,
@@ -343,7 +357,7 @@ class PanchangService:
             "sunrise_hm": [rel_sr.hour, rel_sr.minute],
             "sunrise_dt": format_date_time(rel_sr),
             "Ayanamsa": "LAHIRI (Chitra Paksha)",
-            "Ayanamsa_Degree": format_angle(self.astronomy.get_ayanamsa(jd_at)),
+            "Ayanamsa_Degree": format_angle(ayanamsa_deg),
             "Ayanamsa_JD": jd_at,
             "Hindu_Calendar": {
                 **hindu_m,
@@ -359,6 +373,8 @@ class PanchangService:
                 ),
                 "Ritu": self.panchanga.get_ritu(sun_sr),
                 "Ayana": self.panchanga.get_ayana(sun_sr),
+                "Sayana_Ritu": self.panchanga.get_ritu(sayana_sun_sr),
+                "Sayana_Ayana": self.panchanga.get_ayana(sayana_sun_sr),
                 "Calendar_Type": calendar_type.lower(),
             },
             "Panchanga": {
@@ -924,8 +940,72 @@ class PanchangService:
             "Sun_Sign": Rasi(int(curr_p["Sun"] // 30.0)).get_name(),
             "Moon_Sign": Rasi(int(curr_p["Moon"] // 30.0)).get_name(),
         }
+        payload["Mahadiksha_Guidance"] = self._build_mahadiksha_guidance(
+            hindu_m, sun_sr
+        )
 
         return self._annotate(payload, rel_sr, tz)
+
+    def _build_mahadiksha_guidance(
+        self, hindu_month: dict[str, Any], sun_longitude: float
+    ) -> dict[str, Any]:
+        is_adhika_masa = bool(hindu_month.get("Is_Adhika", False))
+        normalized = normalize(sun_longitude)
+        ritu_index = int(math.floor(((normalized + 30.0) % 360.0) / 60.0))
+        is_varsha_ritu = ritu_index == int(Ritu.Varsha)
+        guidance = MahadikshaGuidance.evaluate(
+            {
+                "adhika_masa": is_adhika_masa,
+                "varsha_ritu": is_varsha_ritu,
+            }
+        )
+        name_map = {
+            "ritual_guidance": "ritual guidance",
+            "mahadiksha": "Mahadiksha",
+            "guru_asta": "Jupiter combust",
+            "shukra_asta": "Venus combust",
+            "adhika_masa": "Adhika Masa",
+            "varsha_ritu": "monsoon season",
+            "eclipse_exception_for_eclipse_related_diksha": (
+                "eclipse exception for eclipse-related diksha"
+            ),
+        }
+        prohibitions = [
+            {
+                "key": key,
+                "name": name_map.get(key, key),
+                "active": key in guidance["blocking_conditions"],
+            }
+            for key in guidance["prohibitions"]
+        ]
+        exceptions = [
+            {
+                "key": key,
+                "name": name_map.get(key, key),
+            }
+            for key in guidance["exceptions"]
+        ]
+        return {
+            "type": guidance["type"],
+            "type_name": name_map.get(str(guidance["type"]), str(guidance["type"])),
+            "calendar_event": guidance["calendar_event"],
+            "guidance_key": guidance["guidance_key"],
+            "guidance_name": name_map.get(
+                str(guidance["guidance_key"]), str(guidance["guidance_key"])
+            ),
+            "eligible": guidance["eligible"],
+            "blocking_conditions": guidance["blocking_conditions"],
+            "blocking_condition_names": [
+                name_map.get(key, key) for key in guidance["blocking_conditions"]
+            ],
+            "prohibitions": prohibitions,
+            "exceptions": exceptions,
+            "exception_applied": guidance["exception_applied"],
+            "context": {
+                "adhika_masa": is_adhika_masa,
+                "varsha_ritu": is_varsha_ritu,
+            },
+        }
 
     def _build_transitions(
         self,
@@ -1264,26 +1344,43 @@ class PanchangService:
                 continue
             scan_start = start
             scan_end = end
+            parent_names = set(
+                self.festival_service.parent_festival_name_set(parent)
+            )
             for offset in range((scan_end - scan_start).days + 1):
                 relative_date = scan_start + datetime.timedelta(days=offset)
                 parent_date = relative_date - datetime.timedelta(days=days_after)
                 parent_found = False
-                if get_snap is not None:
-                    parent_found = self._day_after_parent_matches(
-                        parent, parent_date, get_snap(parent_date)
+
+                # Prefer already-resolved festival names (required for days_after==0
+                # same-day linked parents such as Chandan Yatra Begins).
+                observed_festivals = festivals_by_date.get(parent_date.isoformat(), [])
+                for observed in list(observed_festivals):
+                    raw_observed = str(
+                        observed.get("resolution", {}).get("festival_name")
+                        or observed.get("name_key")
+                        or ""
                     )
-                if not parent_found:
-                    observed_festivals = festivals_by_date.get(
-                        parent_date.isoformat(), []
-                    )
-                    for observed in list(observed_festivals):
-                        raw_observed = str(
-                            observed.get("resolution", {}).get("festival_name") or ""
-                        )
-                        display_observed = str(observed.get("name") or "")
-                        if raw_observed == parent or display_observed == parent:
-                            parent_found = True
-                            break
+                    display_observed = str(observed.get("name") or "")
+                    aliases = {
+                        str(a)
+                        for a in (observed.get("aliases") or [])
+                        if a is not None
+                    }
+                    if (
+                        raw_observed in parent_names
+                        or display_observed in parent_names
+                        or aliases.intersection(parent_names)
+                    ):
+                        parent_found = True
+                        break
+
+                if not parent_found and get_snap is not None:
+                    snap = get_snap(parent_date)
+                    parent_found = self.festival_service.snapshot_contains_festival_name(
+                        snap, parent
+                    ) or self._day_after_parent_matches(parent, parent_date, snap)
+
                 if not parent_found:
                     continue
                 key = relative_date.isoformat()
@@ -1292,7 +1389,12 @@ class PanchangService:
                     for item in festivals_by_date.get(key, [])
                 ):
                     continue
-                note = f"Observed {days_after} day(s) after {parent}"
+                if days_after == 0:
+                    note = f"Linked to {parent} on the same observance day."
+                    winning_reason = "same_day_linked_parent_festival"
+                else:
+                    note = f"Observed {days_after} day(s) after {parent}"
+                    winning_reason = "day_after_parent_festival"
                 festival = self.festival_service.build_festival_payload(
                     fest_name,
                     rules,
@@ -1302,7 +1404,7 @@ class PanchangService:
                         "observance_date": key,
                         "observance_note": note,
                         "decision": {
-                            "winning_reason": "day_after_parent_festival",
+                            "winning_reason": winning_reason,
                             "parent_festival": parent,
                             "parent_observance_date": parent_date.isoformat(),
                             "days_after": days_after,
@@ -1633,6 +1735,24 @@ class PanchangService:
                     [30.0, 90.0, 150.0, 210.0, 270.0, 330.0],
                     self.panchanga.get_ritu,
                 )
+            elif field == "sayana_ayana":
+                windows = self._build_solar_longitude_period_windows(
+                    start_jd,
+                    end_jd,
+                    tz,
+                    [90.0, 270.0],
+                    self.panchanga.get_ayana,
+                    tropical=True,
+                )
+            elif field == "sayana_ritu":
+                windows = self._build_solar_longitude_period_windows(
+                    start_jd,
+                    end_jd,
+                    tz,
+                    [30.0, 90.0, 150.0, 210.0, 270.0, 330.0],
+                    self.panchanga.get_ritu,
+                    tropical=True,
+                )
             elif field == "amanta_month":
                 if amanta_windows is None:
                     amanta_windows = self._build_lunar_month_period_windows(
@@ -1720,6 +1840,10 @@ class PanchangService:
             "Amanta_Index",
             "Purnimanta_Index",
             "Calendar_Type",
+            "Ayana",
+            "Ritu",
+            "Sayana_Ayana",
+            "Sayana_Ritu",
         ]
         return {key: calendar.get(key) for key in keys}
 
@@ -1728,6 +1852,8 @@ class PanchangService:
             fields = [
                 "ayana",
                 "ritu",
+                "sayana_ayana",
+                "sayana_ritu",
                 "vikram_samvat",
                 "gujarati_samvat",
                 "saka_samvat",
@@ -1739,11 +1865,21 @@ class PanchangService:
             ]
         normalized: list[str] = []
         seen = set()
+        aliases = {
+            "sayana_ayana_windows": "sayana_ayana",
+            "tropical_ayana": "sayana_ayana",
+            "tropical_ayana_windows": "sayana_ayana",
+            "sayana_ritu_windows": "sayana_ritu",
+            "tropical_ritu": "sayana_ritu",
+            "tropical_ritu_windows": "sayana_ritu",
+        }
         for field in fields:
-            key = str(field).strip().lower()
+            key = aliases.get(str(field).strip().lower(), str(field).strip().lower())
             if key not in {
                 "ayana",
                 "ritu",
+                "sayana_ayana",
+                "sayana_ritu",
                 "vikram_samvat",
                 "gujarati_samvat",
                 "saka_samvat",
@@ -1766,25 +1902,31 @@ class PanchangService:
         tz: str,
         boundaries: list[float],
         name_resolver: Callable[[float], str],
+        tropical: bool = False,
     ) -> list[dict[str, Any]]:
         boundaries = sorted(boundaries)
+        lon_fn = (
+            self.transit_engine.get_tropical_sun_longitude
+            if tropical
+            else self.transit_engine.get_sun_longitude
+        )
         sample_jd = start_jd + 1e-7
-        sun_lon = self.transit_engine.get_sun_longitude(sample_jd)
+        sun_lon = lon_fn(sample_jd)
         cursor = self.transit_engine.find_angle_crossing(
             start_jd,
             self._previous_solar_boundary(sun_lon, boundaries),
             -1,
-            self.transit_engine.get_sun_longitude,
+            lon_fn,
         )
         windows: list[dict[str, Any]] = []
         while cursor < end_jd - 1e-8:
-            sun_lon = self.transit_engine.get_sun_longitude(cursor + 1e-7)
+            sun_lon = lon_fn(cursor + 1e-7)
             target = self._next_solar_boundary(sun_lon, boundaries)
             next_jd = self.transit_engine.find_angle_crossing(
                 cursor + 1e-5,
                 target,
                 1,
-                self.transit_engine.get_sun_longitude,
+                lon_fn,
             )
             if next_jd > start_jd + 1e-8:
                 windows.append(
@@ -3056,41 +3198,89 @@ class PanchangService:
         return f"{int(sec // 1440):02d}:{int((sec % 1440) // 24):02d}:{int(((sec % 1440) % 24) / 0.4):02d}"
 
     def _annotate(self, payload, sr, tz):
+        """Mirror PHP annotateTimeOnlyFieldsWithDateTime / resolveTimeStringToDateTime."""
+
+        def resolve_time_string(value: str, last_resolved):
+            raw = value.strip().rstrip("*")
+            # 12h clock
+            m12 = re.match(
+                r"^(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)$", raw, re.I
+            )
+            if m12:
+                h = int(m12.group(1)) % 12
+                if m12.group(4).upper() == "PM":
+                    h += 12
+                minute = int(m12.group(2))
+                second = int(m12.group(3) or 0)
+                hour_part = h
+                total_seconds = None
+            else:
+                m24 = re.match(r"^(\d{1,2}):(\d{2})(?::(\d{2}))?$", raw)
+                if not m24:
+                    return None
+                hour_part = int(m24.group(1))
+                minute = int(m24.group(2))
+                second = int(m24.group(3) or 0)
+                # Hours can exceed 23 for Bhadra offsets (e.g. 26:05:44).
+                if hour_part >= 24:
+                    total_seconds = hour_part * 3600 + minute * 60 + second
+                else:
+                    total_seconds = None
+
+            # PHP nests start fresh lastResolvedDt=null per object, then bases on sunrise.
+            reference = last_resolved if last_resolved is not None else sr
+            if total_seconds is not None:
+                base_midnight = sr.replace(hour=0, minute=0, second=0, microsecond=0)
+                dt = base_midnight + datetime.timedelta(seconds=total_seconds)
+            else:
+                dt = sr.replace(
+                    hour=hour_part, minute=minute, second=second, microsecond=0
+                )
+
+            if last_resolved is not None:
+                if dt < last_resolved:
+                    dt += datetime.timedelta(days=1)
+            else:
+                if dt < sr - datetime.timedelta(minutes=1):
+                    dt += datetime.timedelta(days=1)
+            return dt
+
         def walk(node):
             if isinstance(node, dict):
+                # Each object resets lastResolvedDt (PHP annotate behavior).
+                local_last = None
                 for k, v in list(node.items()):
-                    if isinstance(v, (dict, list)):
+                    if isinstance(v, dict):
                         walk(v)
-                    elif (
-                        isinstance(v, str)
-                        and re.match(r"^\d{2}:\d{2}:\d{2}$", v)
-                        and f"{k}_iso" not in node
-                    ):
+                        continue
+                    if isinstance(v, list):
+                        for item in v:
+                            walk(item)
+                        continue
+                    if not isinstance(v, str):
+                        continue
+                    iso_key = f"{k}_iso"
+                    if iso_key in node and isinstance(node[iso_key], str):
                         try:
-                            h, m, s = map(int, v.split(":"))
-                            dt = sr.replace(hour=h, minute=m, second=s)
-                            if dt < sr - datetime.timedelta(minutes=1):
-                                dt += datetime.timedelta(days=1)
-                            node[f"{k}_iso"] = format_date_time(dt)
-                        except:
-                            pass
-                    elif (
-                        isinstance(v, str)
-                        and re.match(r"^\d{2}:\d{2}:\d{2} [AP]M$", v)
-                        and f"{k}_iso" not in node
-                    ):
-                        try:
-                            parsed = datetime.datetime.strptime(v, "%I:%M:%S %p")
-                            dt = sr.replace(
-                                hour=parsed.hour,
-                                minute=parsed.minute,
-                                second=parsed.second,
+                            parsed = datetime.datetime.strptime(
+                                node[iso_key], "%d/%m/%Y %I:%M:%S %p"
                             )
-                            if dt < sr - datetime.timedelta(minutes=1):
-                                dt += datetime.timedelta(days=1)
-                            node[f"{k}_iso"] = format_date_time(dt)
-                        except:
+                            if sr.tzinfo is not None and parsed.tzinfo is None:
+                                parsed = sr.tzinfo.localize(parsed)
+                            local_last = parsed
+                        except Exception:
                             pass
+                        continue
+                    if "/" in v or "-" in v or "," in v:
+                        continue
+                    if not re.match(
+                        r"^\d{1,2}:\d{2}(:\d{2})?(\s?(AM|PM))?$", v.strip(), re.I
+                    ):
+                        continue
+                    dt = resolve_time_string(v, local_last)
+                    if dt is not None:
+                        node[iso_key] = format_date_time(dt)
+                        local_last = dt
             elif isinstance(node, list):
                 for i in node:
                     walk(i)

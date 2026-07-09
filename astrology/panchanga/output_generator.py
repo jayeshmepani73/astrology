@@ -55,6 +55,7 @@ class OutputGeneratorService:
             "type": "festivals",
             "year": year,
             "calendar_type": calendar_type.lower(),
+            "locale": "en",
             "location": {
                 "city": "Bhuj",
                 "country": "IN",
@@ -73,6 +74,7 @@ class OutputGeneratorService:
                 "title": f"Festivals {year} - All festivals for the entire year",
                 "year": year,
                 "calendar_type": calendar_type.lower(),
+                "locale": "en",
                 "festival_day_count": fest_cal["festival_day_count"],
                 "festival_entry_count": fest_cal["festival_entry_count"],
                 "total_festivals": self._count_unique_identities(
@@ -112,6 +114,7 @@ class OutputGeneratorService:
                 "title": f"Festivals {year} - Named festivals excluding vrat observances",
                 "year": year,
                 "calendar_type": calendar_type.lower(),
+                "locale": "en",
                 "festival_day_count": len(by_date),
                 "festival_entry_count": sum(
                     len(entries) for entries in by_date.values()
@@ -176,6 +179,7 @@ class OutputGeneratorService:
             "type": type_name,
             "year": year,
             "calendar_type": calendar_type.lower(),
+            "locale": "en",
             "location": {
                 "city": "Bhuj",
                 "country": "IN",
@@ -272,6 +276,8 @@ class OutputGeneratorService:
                 "type": "eclipses",
                 "from_year": start_year,
                 "to_year": end_year,
+                "calendar_type": self._calendar_type(None).lower(),
+                "locale": "en",
                 "location": {
                     "latitude": lat,
                     "longitude": lon,
@@ -282,6 +288,8 @@ class OutputGeneratorService:
                 "title": f"Eclipses {start_year}-{end_year} - All eclipses for {end_year - start_year + 1} years",
                 "from_year": start_year,
                 "to_year": end_year,
+                "calendar_type": self._calendar_type(None).lower(),
+                "locale": "en",
                 "total_eclipse_count": len(flat),
                 "by_year": by_year,
                 "flat": flat,
@@ -359,12 +367,26 @@ class OutputGeneratorService:
             current_at=now,
             elevation=elevation,
         )
+        period_windows = self.panchang_service.get_calendar_period_windows_range(
+            from_year=today_date.year,
+            from_month=today_date.month,
+            to_year=today_date.year,
+            to_month=today_date.month,
+            lat=lat,
+            lon=lon,
+            tz=tz,
+            elevation=elevation,
+            cal_type=calendar_type,
+            fields=[],
+        )
+        today_details = self._normalize_today_details(today_details)
 
         return {
             "meta": {
                 "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
                 "type": "today_panchang",
                 "calendar_type": calendar_type.lower(),
+                "locale": "en",
                 "location": {
                     "city": "Bhuj",
                     "country": "IN",
@@ -390,6 +412,7 @@ class OutputGeneratorService:
                 ],
                 **muhurta_eval,
             },
+            "calendar_period_windows": period_windows,
         }
 
     def generate_month_calendar(
@@ -406,6 +429,18 @@ class OutputGeneratorService:
         cal = self.panchang_service.get_month_calendar(
             year, month, lat, lon, tz, elevation, cal_type=calendar_type
         )
+        period_windows = self.panchang_service.get_calendar_period_windows_range(
+            from_year=year,
+            from_month=month,
+            to_year=year,
+            to_month=month,
+            lat=lat,
+            lon=lon,
+            tz=tz,
+            elevation=elevation,
+            cal_type=calendar_type,
+            fields=[],
+        )
 
         return {
             "meta": {
@@ -413,6 +448,7 @@ class OutputGeneratorService:
                 "year": year,
                 "month": month,
                 "calendar_type": calendar_type.lower(),
+                "locale": "en",
                 "location": {
                     "latitude": lat,
                     "longitude": lon,
@@ -420,7 +456,24 @@ class OutputGeneratorService:
                 },
             },
             "calendar": cal,
+            "calendar_period_windows": period_windows,
         }
+
+    def _normalize_today_details(self, details: dict[str, Any]) -> dict[str, Any]:
+        """Shape today details closer to panchang-core public today.json."""
+        details = dict(details)
+        for key in ("Moonrise_JD", "Moonset_JD"):
+            details.pop(key, None)
+
+        sandhya = details.get("Sandhya")
+        if isinstance(sandhya, dict):
+            details["Sandhya"] = {
+                k: sandhya[k]
+                for k in ("pratah_sandhya", "madhyahna_sandhya", "sayahna_sandhya")
+                if k in sandhya
+            }
+
+        return details
 
     def generate_calendar_period_windows_range(
         self,
@@ -536,11 +589,13 @@ class OutputGeneratorService:
             "Moonrise_Date",
             "Moonrise_ISO",
             "Moonrise_iso",
+            "Moonrise_JD",
             "Moonset",
             "Moonset_Date",
             "Moonset_Day_Relation",
             "Moonset_ISO",
             "Moonset_iso",
+            "Moonset_JD",
             "Nakshatra_Padas",
             "Nakshatra_Windows",
             "Sun_Sign",

@@ -132,27 +132,32 @@ class PanchangModuleSyncTest(unittest.TestCase):
         event = next(item for item in festivals if item["name"] == "Chandra Darshana")
         basis = event["calculation_basis"]
         decision = event["resolution"]["decision"]
+        assessment = decision["visibility_assessment"]
 
         self.assertEqual("chandra_darshana_visibility", basis["karmakala_type"])
         self.assertEqual(
-            "simplified_modern_crescent_visibility",
+            "classical_sthula_chandra_darshana_9_muhurta",
             basis["chandra_darshana_visibility_model"],
         )
         self.assertEqual(
-            "modern_astronomical_heuristic_not_classical",
+            "classical_textual_rule_sthula_chandra_darshana",
             basis["chandra_darshana_visibility_basis"],
         )
         self.assertEqual(
-            "chandra_darshana_dwitiya_visible_after_sunset",
+            "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
             decision["winning_reason_key"],
         )
         self.assertEqual(
-            "Dwitiya visible after sunset before moonset", decision["winning_reason"]
+            "classical_sthula_chandra_darshana_9_muhurta", assessment["model"]
         )
-        self.assertTrue(decision["visibility_assessment"]["visible"])
-        self.assertTrue(decision["visibility_assessment"]["passes_lag"])
-        self.assertTrue(
-            decision["visibility_assessment"]["passes_hard_elongation_floor"]
+        self.assertEqual(
+            "classical_textual_rule_sthula_chandra_darshana", assessment["basis"]
+        )
+        self.assertTrue(assessment["visible"])
+        self.assertEqual("shukla_dwitiya", assessment["evening_tithi"])
+        self.assertEqual(9.0, assessment["sthula_threshold_muhurtas"])
+        self.assertGreaterEqual(
+            assessment["pratipada_post_sunrise_muhurtas"], 9.0
         )
         self.assertEqual(
             "20/01/2026 06:30:57 PM", event["visibility_window"]["start_iso"]
