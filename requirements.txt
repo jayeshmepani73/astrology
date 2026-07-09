@@ -1,3 +1,4 @@
 jmeph-ffi
 pytz
 python-dateutil
+fastapi
