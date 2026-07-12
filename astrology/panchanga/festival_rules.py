@@ -5665,6 +5665,7 @@ FESTIVALS = {
         'paksha': 'Krishna',
         'tithi': 1,
         'tithi_options': [1, 2],
+        'prefer_higher_tithi_option': True,
         'month_amanta': 'Ashadha',
         'month_purnimanta': 'Shravana',
         'description': 'Hindola Festival Begins marks the start of the Swaminarayan hindola season, when Shri Balakrishna is lovingly seated and swung in decorated swings.',

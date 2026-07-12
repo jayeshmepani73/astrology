@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-07-09 16:54:33.933141",
+  "timestamp": "2026-07-12 11:07:13.195811",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 1,
+      "kurma_direction": "South-West (Nair\u1e5btha)",
+      "nakshatra_idx": 4,
       "hierarchical_affected_regions": {
-        "global_regions": "Southern Hemisphere, South America, Southern Africa",
-        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
-        "local_regions": "Tamil Nadu, Kerala, Karnataka"
+        "global_regions": "South-Western borders, South-West Africa",
+        "national_regions": "Brazil, Argentina, West African nations",
+        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Agni",
-    "mandala_omens": "Fiery skies, meteors, glowing horizons",
-    "mandala_effect": "Fires, drought, military conflict, royal unrest",
+    "current_mandala": "None",
+    "mandala_omens": "None",
+    "mandala_effect": "None",
     "planetary_triggers": [
       "Mars in Earthy Sign",
       "Rahu in Airy Sign"

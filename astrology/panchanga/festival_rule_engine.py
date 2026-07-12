@@ -67,6 +67,10 @@ class FestivalRuleEngine:
     }
     RAKSHA_BANDHAN_UDAYA_PURNIMA_THRESHOLD_MUHURTAS = 3.0
     GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS = 9.0
+    CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES = 38.0
+    CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES = 9.0
+    CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES = 7.0
+    CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT = 0.8
     NAG_PANCHAMI_SHASHTHI_VEDHA_GHADI = 6.0
     DURGASHTAMI_PARAVIDDHA_MUHURTAS = 3.0
     AKSHAYA_TRITIYA_PURVAHNA_MUHURTAS = 3.0
@@ -158,6 +162,10 @@ class FestivalRuleEngine:
         )
         if not target_intervals:
             return None
+
+        prefer_higher_tithi = bool(rule.get("prefer_higher_tithi_option", False))
+        if prefer_higher_tithi:
+            target_intervals.sort(key=lambda interval: interval["tithi"], reverse=True)
 
         karmakala_type = self.normalize_karmakala_type(
             str(rule.get("karmakala_type", "sunrise"))
@@ -342,9 +350,16 @@ class FestivalRuleEngine:
                 "score": int(winner.get("score", 0)),
             }
 
+            prefer_higher_tithi = bool(rule.get("prefer_higher_tithi_option", False))
+            if prefer_higher_tithi:
+                best_resolution = resolution
+                break
+
             if (
                 best_resolution is None
-                or self.compare_resolved_festival_outcome(resolution, best_resolution)
+                or self.compare_resolved_festival_outcome(
+                    resolution, best_resolution, prefer_higher_tithi
+                )
                 < 0
             ):
                 best_resolution = resolution
@@ -836,11 +851,20 @@ class FestivalRuleEngine:
         return type_str
 
     def compare_resolved_festival_outcome(
-        self, left: dict[str, Any], right: dict[str, Any]
+        self,
+        left: dict[str, Any],
+        right: dict[str, Any],
+        prefer_higher_tithi: bool = False,
     ) -> int:
         if left["score"] != right["score"]:
             return -1 if left["score"] > right["score"] else 1
         if left["required_tithi"] != right["required_tithi"]:
+            if prefer_higher_tithi:
+                return (
+                    -1
+                    if left["required_tithi"] > right["required_tithi"]
+                    else 1
+                )
             return -1 if left["required_tithi"] < right["required_tithi"] else 1
         return -1 if left["winner"]["day_offset"] < right["winner"]["day_offset"] else 1
 
@@ -902,7 +926,6 @@ class FestivalRuleEngine:
         long (>= 9 muhurtas, no Sthula darshana on Sud 1). The sunset->moonset window
         is retained only as a lunar-visibility gate.
         """
-        _ = rule  # classical threshold is fixed; rule retained for call-site parity
         visibility_window = self.chandra_darshana_visibility_window(details)
         if visibility_window is None:
             return None
@@ -930,8 +953,12 @@ class FestivalRuleEngine:
         target_tithi: int | None = None
         assessment: dict[str, Any] | None = None
 
+        visibility_affects_selection = bool(
+            rule.get("chandra_darshana_visibility_affects_selection", False)
+        )
+        crescent_visible_today = self.is_young_crescent_visible_at_sunset(details, rule)
+
         if current_abs == 1:
-            # Pratipada udaya-vyapini. Sthula darshana on Sud 1 only when short.
             pratipada_interval = self.derive_snapshot_tithi_interval(
                 1, "Shukla", details, next_details
             )
@@ -939,31 +966,98 @@ class FestivalRuleEngine:
                 post_sunrise_seconds = max(
                     0.0, (pratipada_interval["end_jd"] - sunrise_jd) * 86400.0
                 )
-                if post_sunrise_seconds < threshold_seconds:
+                dwitiya_active_at_sunset = pratipada_interval["end_jd"] < sunset_jd
+                classical_passed = (
+                    post_sunrise_seconds < threshold_seconds or dwitiya_active_at_sunset
+                )
+
+                if visibility_affects_selection:
+                    if crescent_visible_today:
+                        target_tithi = 2 if dwitiya_active_at_sunset else 1
+                        reason = (
+                            "chandra_darshana_dwitiya_fallback_at_local_sunset"
+                            if dwitiya_active_at_sunset
+                            else (
+                                "chandra_darshana_sud1_short_pratipada_sthula_present"
+                                if classical_passed
+                                else "chandra_darshana_sud1_crescent_visible_at_sunset"
+                            )
+                        )
+                        assessment = self.chandra_darshana_sthula_assessment(
+                            target_tithi,
+                            post_sunrise_seconds,
+                            muhurta_seconds,
+                            reason,
+                            details,
+                            rule,
+                        )
+                elif classical_passed:
+                    target_tithi = 2 if dwitiya_active_at_sunset else 1
+                    reason = (
+                        "chandra_darshana_dwitiya_fallback_at_local_sunset"
+                        if dwitiya_active_at_sunset
+                        else "chandra_darshana_sud1_short_pratipada_sthula_present"
+                    )
+                    assessment = self.chandra_darshana_sthula_assessment(
+                        target_tithi,
+                        post_sunrise_seconds,
+                        muhurta_seconds,
+                        reason,
+                        details,
+                        rule,
+                    )
+                elif crescent_visible_today:
                     target_tithi = 1
                     assessment = self.chandra_darshana_sthula_assessment(
                         1,
                         post_sunrise_seconds,
                         muhurta_seconds,
-                        "chandra_darshana_sud1_short_pratipada_sthula_present",
+                        "chandra_darshana_sud1_crescent_visible_at_sunset",
+                        details,
+                        rule,
                     )
         elif current_abs == 2:
-            # Dwitiya udaya-vyapini. CD on Sud 2 only when prior Pratipada was long.
             prev_pratipada_end_jd = float(ctx.get("tithi_start_jd", 0.0))
             if prev_sunrise_jd > 0.0 and prev_pratipada_end_jd > prev_sunrise_jd:
                 post_sunrise_seconds = max(
                     0.0, (prev_pratipada_end_jd - prev_sunrise_jd) * 86400.0
                 )
-                if post_sunrise_seconds >= threshold_seconds:
+                prev_sunset_jd = prev_sunrise_jd + (sunset_jd - sunrise_jd)
+                dwitiya_started_before_prev_sunset = (
+                    prev_sunset_jd > 0.0 and prev_pratipada_end_jd < prev_sunset_jd
+                )
+
+                if visibility_affects_selection:
+                    if crescent_visible_today:
+                        crescent_visible_yesterday = (
+                            self.is_young_crescent_visible_at_yesterday_sunset(
+                                details, rule
+                            )
+                        )
+                        if not crescent_visible_yesterday:
+                            target_tithi = 2
+                            assessment = self.chandra_darshana_sthula_assessment(
+                                2,
+                                post_sunrise_seconds,
+                                muhurta_seconds,
+                                "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
+                                details,
+                                rule,
+                            )
+                elif (
+                    post_sunrise_seconds >= threshold_seconds
+                    and not dwitiya_started_before_prev_sunset
+                ):
                     target_tithi = 2
                     assessment = self.chandra_darshana_sthula_assessment(
                         2,
                         post_sunrise_seconds,
                         muhurta_seconds,
                         "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
+                        details,
+                        rule,
                     )
-        elif current_abs == 30:
-            # Kshaya Pratipada: Amavasya udaya-vyapini, Pratipada wholly in the day.
+        elif current_abs == 30 and not bool(rule.get("adhika_only", False)):
             pratipada_interval = self.derive_snapshot_tithi_interval(
                 1, "Shukla", details, next_details
             )
@@ -976,13 +1070,27 @@ class FestivalRuleEngine:
                 post_sunrise_seconds = max(
                     0.0, (pratipada_interval["end_jd"] - sunrise_jd) * 86400.0
                 )
-                target_tithi = 1
-                assessment = self.chandra_darshana_sthula_assessment(
-                    1,
-                    post_sunrise_seconds,
-                    muhurta_seconds,
-                    "chandra_darshana_sud1_kshaya_pratipada_sthula_present",
-                )
+                if visibility_affects_selection:
+                    if crescent_visible_today:
+                        target_tithi = 1
+                        assessment = self.chandra_darshana_sthula_assessment(
+                            1,
+                            post_sunrise_seconds,
+                            muhurta_seconds,
+                            "chandra_darshana_sud1_kshaya_pratipada_sthula_present",
+                            details,
+                            rule,
+                        )
+                else:
+                    target_tithi = 1
+                    assessment = self.chandra_darshana_sthula_assessment(
+                        1,
+                        post_sunrise_seconds,
+                        muhurta_seconds,
+                        "chandra_darshana_sud1_kshaya_pratipada_sthula_present",
+                        details,
+                        rule,
+                    )
 
         if target_tithi is None or assessment is None:
             return None
@@ -1026,6 +1134,8 @@ class FestivalRuleEngine:
         pratipada_post_sunrise_seconds: float,
         muhurta_seconds: float,
         reason: str,
+        details: dict[str, Any],
+        rule: dict[str, Any],
     ) -> dict[str, Any]:
         return {
             "model": "classical_sthula_chandra_darshana_9_muhurta",
@@ -1047,7 +1157,148 @@ class FestivalRuleEngine:
             "day_muhurta_seconds": muhurta_seconds,
             "reason": reason,
             "basis": "classical_textual_rule_sthula_chandra_darshana",
+            "modern_visibility": self.build_modern_crescent_visibility_assessment(
+                details, rule
+            ),
         }
+
+    def build_modern_crescent_visibility_assessment(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> dict[str, Any]:
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunset_jd = float(ctx.get("sunset_jd", 0.0))
+        moonset_jd = self.extract_jd(
+            details.get("Moonset_JD", details.get("Moonset"))
+        )
+
+        min_lag = float(
+            rule.get(
+                "chandra_darshana_visibility_min_lag_minutes",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
+            )
+        )
+        min_elongation = float(
+            rule.get(
+                "chandra_darshana_visibility_min_elongation_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
+            )
+        )
+        hard_floor = float(
+            rule.get(
+                "chandra_darshana_visibility_hard_elongation_floor_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
+            )
+        )
+        min_illumination = float(
+            rule.get(
+                "chandra_darshana_visibility_min_illumination_percent",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
+            )
+        )
+
+        if sunset_jd <= 0.0 or moonset_jd is None or moonset_jd <= sunset_jd:
+            return {
+                "model": "simplified_modern_crescent_visibility",
+                "visible": False,
+                "lag_minutes": 0.0,
+                "elongation_degrees": 0.0,
+                "illumination_percent": 0.0,
+                "min_lag_minutes": min_lag,
+                "min_elongation_degrees": min_elongation,
+                "hard_elongation_floor_degrees": hard_floor,
+                "min_illumination_percent": min_illumination,
+                "passes_lag": False,
+                "passes_elongation": False,
+                "passes_hard_elongation_floor": False,
+                "passes_illumination": False,
+                "basis": "modern_astronomical_heuristic_not_classical",
+            }
+
+        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
+        elongation = float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
+        illumination = float(ctx.get("moon_illumination_at_sunset_percent", 0.0))
+
+        passes_lag = lag_minutes >= min_lag
+        passes_hard_elongation_floor = elongation >= hard_floor
+        passes_elongation = elongation >= min_elongation
+        passes_illumination = illumination >= min_illumination
+        visible = (
+            passes_lag
+            and passes_hard_elongation_floor
+            and (passes_elongation or passes_illumination)
+        )
+
+        return {
+            "model": "simplified_modern_crescent_visibility",
+            "visible": visible,
+            "lag_minutes": lag_minutes,
+            "elongation_degrees": elongation,
+            "illumination_percent": illumination,
+            "min_lag_minutes": min_lag,
+            "min_elongation_degrees": min_elongation,
+            "hard_elongation_floor_degrees": hard_floor,
+            "min_illumination_percent": min_illumination,
+            "passes_lag": passes_lag,
+            "passes_elongation": passes_elongation,
+            "passes_hard_elongation_floor": passes_hard_elongation_floor,
+            "passes_illumination": passes_illumination,
+            "basis": "modern_astronomical_heuristic_not_classical",
+        }
+
+    def is_young_crescent_visible_at_yesterday_sunset(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> bool:
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunset_jd = float(ctx.get("prev_sunset_jd", 0.0))
+        moonset_jd = float(ctx.get("prev_moonset_jd", 0.0))
+
+        min_lag = float(
+            rule.get(
+                "chandra_darshana_visibility_min_lag_minutes",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
+            )
+        )
+        min_elongation = float(
+            rule.get(
+                "chandra_darshana_visibility_min_elongation_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
+            )
+        )
+        hard_floor = float(
+            rule.get(
+                "chandra_darshana_visibility_hard_elongation_floor_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
+            )
+        )
+        min_illumination = float(
+            rule.get(
+                "chandra_darshana_visibility_min_illumination_percent",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
+            )
+        )
+
+        if sunset_jd <= 0.0 or moonset_jd <= sunset_jd:
+            return False
+
+        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
+        elongation = float(ctx.get("prev_moon_sun_elongation_at_sunset_degrees", 0.0))
+        illumination = float(ctx.get("prev_moon_illumination_at_sunset_percent", 0.0))
+
+        passes_lag = lag_minutes >= min_lag
+        passes_hard_elongation_floor = elongation >= hard_floor
+        passes_elongation = elongation >= min_elongation
+        passes_illumination = illumination >= min_illumination
+
+        return (
+            passes_lag
+            and passes_hard_elongation_floor
+            and (passes_elongation or passes_illumination)
+        )
+
+    def is_young_crescent_visible_at_sunset(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> bool:
+        return self.build_modern_crescent_visibility_assessment(details, rule)["visible"]
 
     def build_chandra_darshana_result(
         self, festival_name: str, rule: dict[str, Any], winner: dict[str, Any]
@@ -1636,8 +1887,11 @@ class FestivalRuleEngine:
             return self.resolve_gauri_tritiya_truth_table(candidates)
 
         if bool(rule.get("madhyahna_purvatithi_vedha_rejection", False)):
+            resolution_policy = rule.get("resolution_policy", {}) or {}
             return self.resolve_madhyahna_purva_tithi_vedha_table(
-                candidates, str(rule.get("vriddhi_preference", "first"))
+                candidates,
+                str(rule.get("vriddhi_preference", "first")),
+                bool(resolution_policy.get("both_days_prefer_navami_yuta", False)),
             )
 
         if bool(rule.get("panchami_viddha_allowed", False)):
@@ -3186,6 +3440,7 @@ class FestivalRuleEngine:
         self,
         candidates: list[dict[str, Any]],
         vriddhi_preference: str = "first",
+        both_days_prefer_navami_yuta: bool = False,
     ) -> dict[str, Any] | None:
         day1 = candidates[0] if len(candidates) > 0 else None
         day2 = candidates[1] if len(candidates) > 1 else None
@@ -3211,6 +3466,10 @@ class FestivalRuleEngine:
         prefer_last = vriddhi_preference == "last"
 
         if day1_shuddha and day2_shuddha:
+            if both_days_prefer_navami_yuta:
+                return self.mark_special_winner(
+                    day2, "madhyahna_shuddha_navami_yuta_day2"
+                )
             return (
                 self.mark_special_winner(
                     day2, "madhyahna_shuddha_para_vedha_free_day2"
@@ -3220,6 +3479,24 @@ class FestivalRuleEngine:
                     day1, "madhyahna_shuddha_purva_vedha_free_day1"
                 )
             )
+
+        day1_present = bool(day1.get("target_during_observance", False))
+        day2_present = bool(day2.get("target_during_observance", False))
+        if both_days_prefer_navami_yuta and day1_present and day2_present:
+            if day1_shuddha and not day2_shuddha:
+                return self.mark_special_winner(
+                    day1, "madhyahna_shuddha_purva_vedha_free_day1"
+                )
+            return self.mark_special_winner(day2, "madhyahna_shuddha_navami_yuta_day2")
+
+        if (
+            both_days_prefer_navami_yuta
+            and day1_at_sunrise
+            and not day2_at_sunrise
+            and day1_shuddha
+            and not day1_viddha
+        ):
+            return self.mark_special_winner(day1, "madhyahna_shuddha_navami_yuta_day2")
 
         if prefer_last:
             if day2_shuddha:

@@ -5,12 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 25,
-    "nakshatra": "Bharani",
-    "hora_lord": "Venus",
+    "tithi": 28,
+    "nakshatra": "Mrigashira",
+    "hora_lord": "Saturn",
     "malefic_count": 1
   },
   "details": [
-    "Nakshatra (Bharani) is of fierce/dreadful nature."
+    "Hora Lord (Saturn) is a natural malefic."
   ]
 }

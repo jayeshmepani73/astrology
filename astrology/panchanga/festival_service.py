@@ -433,6 +433,7 @@ class FestivalService:
             ),
             "fasting_guidance_key": rules.get("fasting_guidance_key"),
             "tithi_options": rules.get("tithi_options"),
+            "prefer_higher_tithi_option": rules.get("prefer_higher_tithi_option"),
             "rule_convention": self._localized_string(rules.get("rule_convention")),
             "rule_convention_key": rules.get("rule_convention"),
             "tithi_boundary_rule": tithi_boundary_rule,

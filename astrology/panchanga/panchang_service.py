@@ -223,6 +223,7 @@ class PanchangService:
         previous_sunrise, prev_sunset = self.sun_service.get_sunrise_sunset(
             prev_for_sunset
         )
+        _, prev_moonset = self.sun_service.get_moonrise_moonset(prev_for_sunset)
         moonrise, moonset = self.sun_service.get_moonrise_moonset(birth_base)
         sankranti_info = self._check_sankranti_detailed(
             date, tz, jd_sr, self.sun_service._to_julian_day(ss), lat, lon
@@ -236,6 +237,29 @@ class PanchangService:
         sunset_illumination_percent = (
             (1.0 - math.cos(math.radians(sunset_phase_angle))) / 2.0
         ) * 100.0
+        jd_prev_sunset = (
+            self.sun_service._to_julian_day(prev_sunset.replace(microsecond=0))
+            if prev_sunset
+            else 0.0
+        )
+        jd_prev_moonset = (
+            self.sun_service._to_julian_day(prev_moonset.replace(microsecond=0))
+            if prev_moonset
+            else None
+        )
+        if prev_sunset:
+            prev_sunset_p = self.astronomy.get_planets(
+                self._build_birth(prev_sunset, lat, lon, tz, elevation)
+            )
+            prev_sunset_phase_angle = minimal_angular_separation(
+                prev_sunset_p["Moon"], prev_sunset_p["Sun"]
+            )
+            prev_sunset_illumination_percent = (
+                (1.0 - math.cos(math.radians(prev_sunset_phase_angle))) / 2.0
+            ) * 100.0
+        else:
+            prev_sunset_phase_angle = 0.0
+            prev_sunset_illumination_percent = 0.0
 
         v_idx = vara["index"]
 
@@ -463,6 +487,10 @@ class PanchangService:
                 ),
                 "sunset_jd": self.sun_service._to_julian_day(ss_jd_dt),
                 "next_sunrise_jd": jd_nsr,
+                "prev_sunset_jd": jd_prev_sunset,
+                "prev_moonset_jd": jd_prev_moonset,
+                "prev_moon_sun_elongation_at_sunset_degrees": prev_sunset_phase_angle,
+                "prev_moon_illumination_at_sunset_percent": prev_sunset_illumination_percent,
                 "next_sunrise_iso": format_date_time(nsr),
                 "tithi_index_abs": tithi["index"],
                 "tithi_index_phase": tithi["index"] - 15
@@ -1464,6 +1492,7 @@ class PanchangService:
                 for cand in cluster:
                     festival = cand["entry"]["festival"]
                     rules = festival.get("rules_applied", {})
+                    basis = festival.get("calculation_basis", {}) or {}
                     decision = festival.get("resolution", {}).get("decision", {})
                     score = int(
                         rules.get("winning_score", decision.get("winning_score", -1))
@@ -1471,11 +1500,20 @@ class PanchangService:
                     reason = str(
                         rules.get("winning_reason", decision.get("winning_reason", ""))
                     )
+                    reason_key = str(
+                        rules.get("winning_reason_key", decision.get("winning_reason_key", reason))
+                    )
                     date = cand["entry"]["date"]
                     pref = str(
                         rules.get(
                             "vriddhi_preference", decision.get("vriddhi_preference", "")
                         )
+                    )
+                    prefer_higher_tithi = bool(
+                        basis.get("prefer_higher_tithi_option", False)
+                    )
+                    required_tithi = int(
+                        festival.get("resolution", {}).get("required_tithi", 0) or 0
                     )
                     raw_name = str(
                         festival.get("name_key") or festival.get("name") or ""
@@ -1490,9 +1528,12 @@ class PanchangService:
                         "idx": cand["idx"],
                         "score": score,
                         "reason": reason,
+                        "reason_key": reason_key,
                         "date": date,
                         "vriddhi_preference": pref,
                         "prefer_growth_before_score": prefer_growth,
+                        "prefer_higher_tithi_option": prefer_higher_tithi,
+                        "required_tithi": required_tithi,
                     }
                     if best is None or self._is_stronger_festival_decision(
                         candidate, best
@@ -1579,14 +1620,41 @@ class PanchangService:
         return filtered
 
     def _is_stronger_festival_decision(self, candidate, best):
-        def rank(reason):
-            return (
-                2
-                if reason == "target_at_karmakala"
-                else 1
-                if reason == "target_during_observance"
-                else 0
-            )
+        def reason_rank(reason: str) -> int:
+            if reason.startswith("masik_janmashtami_") and "_no_nishitha_" not in reason:
+                return 3
+            if reason.startswith("masik_janmashtami_no_nishitha_"):
+                return 1
+            if reason == "target_at_karmakala":
+                return 2
+            if reason == "target_during_observance":
+                return 1
+            return 0
+
+        prefer_higher_tithi = bool(candidate.get("prefer_higher_tithi_option", False))
+        best_prefers_higher_tithi = bool(best.get("prefer_higher_tithi_option", False))
+        if prefer_higher_tithi or best_prefers_higher_tithi:
+            required_tithi = int(candidate.get("required_tithi", 0) or 0)
+            best_required_tithi = int(best.get("required_tithi", 0) or 0)
+            if (
+                required_tithi > 0
+                and best_required_tithi > 0
+                and required_tithi != best_required_tithi
+            ):
+                return required_tithi > best_required_tithi
+            if (
+                required_tithi > 0
+                and best_required_tithi > 0
+                and required_tithi == best_required_tithi
+            ):
+                return candidate["date"] > best["date"]
+
+        reason_key = str(candidate.get("reason_key", candidate["reason"]))
+        best_reason_key = str(best.get("reason_key", best["reason"]))
+        if reason_key.startswith("chandra_darshana_") and best_reason_key.startswith(
+            "chandra_darshana_"
+        ):
+            return candidate["date"] < best["date"]
 
         if (
             candidate.get("prefer_growth_before_score")
@@ -1604,20 +1672,31 @@ class PanchangService:
                 and candidate["date"] != best["date"]
             ):
                 return candidate["date"] > best["date"]
-        if candidate["score"] != best["score"]:
-            return candidate["score"] > best["score"]
-        if rank(candidate["reason"]) != rank(best["reason"]):
-            return rank(candidate["reason"]) > rank(best["reason"])
-        if (
-            candidate["vriddhi_preference"]
+
+        same_score = candidate["score"] == best["score"]
+        same_reason = reason_rank(candidate["reason"]) == reason_rank(best["reason"])
+        same_vriddhi_preference = (
+            candidate["vriddhi_preference"] != ""
             and candidate["vriddhi_preference"] == best["vriddhi_preference"]
-        ):
+        )
+        if same_score and same_reason and same_vriddhi_preference:
             if candidate["vriddhi_preference"] == "first":
                 return candidate["date"] < best["date"]
             if candidate["vriddhi_preference"] == "last":
                 return candidate["date"] > best["date"]
+
         return (
-            candidate["vriddhi_preference"] == "" and candidate["date"] > best["date"]
+            candidate["score"] > best["score"]
+            or (
+                same_score
+                and reason_rank(candidate["reason"]) > reason_rank(best["reason"])
+            )
+            or (
+                same_score
+                and same_reason
+                and candidate["vriddhi_preference"] == ""
+                and candidate["date"] > best["date"]
+            )
         )
 
     def get_month_calendar(

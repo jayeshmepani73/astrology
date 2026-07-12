@@ -1,39 +1,39 @@
 {
   "Hora": {
-    "hora_number": 8,
+    "hora_number": 4,
     "is_day_hora": true,
-    "ruler": "Jupiter",
-    "hora_duration_seconds": 5306,
-    "hora_duration_minutes": "1h 28m 26s"
+    "ruler": "Moon",
+    "hora_duration_seconds": 5300.5,
+    "hora_duration_minutes": "1h 28m 20.5s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 6,
-    "name": "Amrit",
+    "division": 3,
+    "name": "Labh",
     "is_auspicious": true,
-    "division_duration_minutes": "2h 12m 39s"
+    "division_duration_minutes": "2h 12m 30.749999999999s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "11:22:03 AM",
-      "end": "01:34:42 PM",
-      "duration_min": "2h 12m 39s",
-      "start_iso": "09/07/2026 11:22:03 AM",
-      "end_iso": "09/07/2026 01:34:42 PM"
+      "start": "03:47:29 PM",
+      "end": "06:00:00 PM",
+      "duration_min": "2h 12m 30.749999999999s",
+      "start_iso": "12/07/2026 03:47:29 PM",
+      "end_iso": "12/07/2026 06:00:00 PM"
     },
     "Gulika": {
-      "start": "04:44:06 AM",
-      "end": "06:56:45 AM",
-      "duration_min": "2h 12m 39s",
-      "start_iso": "09/07/2026 04:44:06 AM",
-      "end_iso": "09/07/2026 06:56:45 AM"
+      "start": "01:34:59 PM",
+      "end": "03:47:29 PM",
+      "duration_min": "2h 12m 30.749999999999s",
+      "start_iso": "12/07/2026 01:34:59 PM",
+      "end_iso": "12/07/2026 03:47:29 PM"
     },
     "Yamaganda": {
-      "start": "12:18:48 AM",
-      "end": "02:31:27 AM",
-      "duration_min": "2h 12m 39s",
-      "start_iso": "09/07/2026 12:18:48 AM",
-      "end_iso": "09/07/2026 02:31:27 AM"
+      "start": "09:09:57 AM",
+      "end": "11:22:28 AM",
+      "duration_min": "2h 12m 30.749999999999s",
+      "start_iso": "12/07/2026 09:09:57 AM",
+      "end_iso": "12/07/2026 11:22:28 AM"
     }
   },
   "Panchaka_Rahita": {
@@ -45,32 +45,37 @@
   },
   "Mahadoshas": [
     {
+      "name": "Sagraha Chandra",
+      "desc": "Moon conjunct Mars. Mental stress/instability.",
+      "severity": "Medium"
+    },
+    {
       "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Mars in Ascendant or 7th house.",
+      "desc": "Malefics Saturn in Ascendant or 7th house.",
       "severity": "Medium"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 2,
-    "count": 9,
-    "tara_number": 9,
-    "tara_name": "Parama Mitra",
-    "tara_english": "Best Friend Star",
-    "tara_nature": "Most Auspicious",
-    "is_tarabala_good": true,
-    "paryaya": 1,
-    "paryaya_rejected": false,
-    "rejection_reason": ""
+    "transit_nakshatra_idx": 5,
+    "count": 12,
+    "tara_number": 3,
+    "tara_name": "Vipat",
+    "tara_english": "Danger Star",
+    "tara_nature": "Inauspicious",
+    "is_tarabala_good": false,
+    "paryaya": 2,
+    "paryaya_rejected": true,
+    "rejection_reason": "Vipat Tara in 2nd Paryaya (Nakshatras 10-18) \u2014 reject"
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 0,
-    "house_from_moon": 4,
+    "transit_moon_sign_idx": 1,
+    "house_from_moon": 5,
     "nature": "Inauspicious",
-    "effect": "Fear & anxiety",
+    "effect": "Loss of position",
     "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
@@ -92,10 +97,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:34:02 AM",
-    "abhijit_end": "09:44:47 AM",
-    "solar_noon": "09:09:24 AM",
-    "muhurta_duration_minutes": "1h 10m 44.8s",
+    "abhijit_start": "08:34:37 AM",
+    "abhijit_end": "09:45:17 AM",
+    "solar_noon": "09:09:57 AM",
+    "muhurta_duration_minutes": "1h 10m 40.4s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
