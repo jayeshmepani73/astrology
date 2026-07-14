@@ -132,16 +132,35 @@ class InauspiciousPeriodsCalculator:
         return windows
 
     def calculate_pradosha_kaal(
-        self, sunset: datetime.datetime, tithi_num: int
+        self,
+        sunset: datetime.datetime,
+        next_sunrise: datetime.datetime,
+        tithi_num: int,
     ) -> dict[str, Any]:
-        dur = 90.0 * 60.0
-        s = sunset - datetime.timedelta(seconds=dur)
-        e = sunset + datetime.timedelta(seconds=dur)
+        is_trayodashi = tithi_num == 13
+        night_duration_seconds = int(next_sunrise.timestamp()) - int(sunset.timestamp())
+        if night_duration_seconds <= 0:
+            raise ValueError(
+                "Next sunrise must be after sunset for Pradosha calculation."
+            )
+
+        night_muhurta_seconds = night_duration_seconds / 15.0
+        duration = 3.0 * night_muhurta_seconds
+        start = sunset
+        end = self._add_float_seconds(sunset, duration)
+
         return {
             "name": "Pradosha Kaal",
-            "pradosha_start": s.strftime("%H:%M:%S"),
-            "pradosha_end": e.strftime("%H:%M:%S"),
-            "is_auspicious": tithi_num == 13,
+            "pradosha_start": format_time(start),
+            "pradosha_end": format_time(end),
+            "pradosha_start_iso": format_date_time(start),
+            "pradosha_end_iso": format_date_time(end),
+            "duration_seconds": duration,
+            "duration_muhurtas": 3.0,
+            "night_muhurta_seconds": night_muhurta_seconds,
+            "night_duration_seconds": night_duration_seconds,
+            "calculation_basis": "dynamic_ratrimana_3_muhurta_from_local_sunset",
+            "is_auspicious": is_trayodashi,
         }
 
     def _build_window(

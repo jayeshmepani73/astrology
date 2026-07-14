@@ -57,6 +57,12 @@ class MuhurtaService:
     def calculate_daylight_fivefold_division(self, sunrise, sunset):
         return self.daily.calculate_daylight_fivefold_division(sunrise, sunset)
 
+    def calculate_nighttime_fivefold_division(self, sunset, next_sunrise):
+        return self.daily.calculate_nighttime_fivefold_division(sunset, next_sunrise)
+
+    def calculate_ten_kala_division(self, sunrise, sunset, next_sunrise):
+        return self.daily.calculate_ten_kala_division(sunrise, sunset, next_sunrise)
+
     def calculate_nishita_muhurta(self, sunset, next_sunrise):
         return self.daily.calculate_nishita_muhurta(sunset, next_sunrise)
 
@@ -94,6 +100,11 @@ class MuhurtaService:
     ):
         return self.inauspicious.calculate_nakshatra_period_windows(
             type_str, nak_idx, start_jd, end_jd, tz, s_jd, e_jd
+        )
+
+    def calculate_pradosha_kaal(self, sunset, next_sunrise, tithi_num):
+        return self.inauspicious.calculate_pradosha_kaal(
+            sunset, next_sunrise, tithi_num
         )
 
     def calculate_lagna(self, current, ayan, lat, lon):

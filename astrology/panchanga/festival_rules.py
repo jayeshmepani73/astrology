@@ -5918,7 +5918,22 @@ FESTIVALS = {
         'aliases': ['Annakut'],
         'description': 'Worship of King Bali and Govardhan Hill',
         'deity': 'Bali/Krishna',
-        'karmakala_type': 'sunrise',
+        # Align with Govardhan/Annakut (SJ 4.58 / Bhuj Mandir): may shift to
+        # Amavasya-viddha day; Bestu Varas remains sunrise Pratipada.
+        'karmakala_type': 'sayankala',
+        'strict_karmakala': True,
+        'govardhan_annakut_truth_table': True,
+        'chandradarshan_nishedh': True,
+        'chandradarshan_nishedh_mode': 'metadata',
+        'deepotsav_sequence': 'govardhan_annakut',
+        'location_sensitive': True,
+        'resolution_policy': {
+            'sayahna_vyapini_pratipada': True,
+            'amavasya_viddha_pratipada_preferred': True,
+            'dwitiya_viddha_pratipada_rejected': True,
+            'sthula_chandra_darshana_muhurta_threshold': 9,
+        },
+        'source_refs': ['Satsangi Jeevan 4.58'],
     },
     'Sata Yuga Diwas': {
         'type': 'tithi',

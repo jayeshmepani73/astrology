@@ -254,15 +254,33 @@ class DailyPeriodsCalculator:
     def calculate_daylight_fivefold_division(
         self, sunrise: datetime.datetime, sunset: datetime.datetime
     ) -> list[dict[str, Any]]:
-        dur = (int(sunset.timestamp()) - int(sunrise.timestamp())) / 5.0
-        names = ["Morning", "Forenoon", "Midday", "Afternoon", "Evening"]
-        rows = []
-        for i, name in enumerate(names):
-            s = sunrise + datetime.timedelta(seconds=i * dur)
-            rows.append(
-                self._build_row(s, dur, {"name": name, "division_number": i + 1})
-            )
-        return rows
+        return self._build_fivefold_division(
+            sunrise,
+            sunset,
+            "day",
+            ["Pratah", "Sangava", "Madhyahna", "Aparahna", "Sayahna"],
+        )
+
+    def calculate_nighttime_fivefold_division(
+        self, sunset: datetime.datetime, next_sunrise: datetime.datetime
+    ) -> list[dict[str, Any]]:
+        return self._build_fivefold_division(
+            sunset,
+            next_sunrise,
+            "night",
+            ["Pradosha", "Ratri", "Nishitha", "Usha", "Arunodaya"],
+        )
+
+    def calculate_ten_kala_division(
+        self,
+        sunrise: datetime.datetime,
+        sunset: datetime.datetime,
+        next_sunrise: datetime.datetime,
+    ) -> list[dict[str, Any]]:
+        return [
+            *self.calculate_daylight_fivefold_division(sunrise, sunset),
+            *self.calculate_nighttime_fivefold_division(sunset, next_sunrise),
+        ]
 
     def calculate_prahara(
         self,
@@ -304,6 +322,32 @@ class DailyPeriodsCalculator:
                 )
             )
         return praharas
+
+    def _build_fivefold_division(
+        self,
+        start: datetime.datetime,
+        end: datetime.datetime,
+        period: str,
+        names: list[str],
+    ) -> list[dict[str, Any]]:
+        duration = (int(end.timestamp()) - int(start.timestamp())) / 5.0
+        rows = []
+        for index, name in enumerate(names):
+            division_start = self._add_float_seconds(start, index * duration)
+            rows.append(
+                self._build_row(
+                    division_start,
+                    duration,
+                    {
+                        "period": "Day" if period == "day" else "Night",
+                        "period_key": period,
+                        "name": name,
+                        "name_key": name,
+                        "division_number": index + 1,
+                    },
+                )
+            )
+        return rows
 
     def _build_row(
         self, start: datetime.datetime, duration: float, payload: dict[str, Any]

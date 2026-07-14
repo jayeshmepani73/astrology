@@ -467,11 +467,29 @@ class OutputGeneratorService:
 
         sandhya = details.get("Sandhya")
         if isinstance(sandhya, dict):
-            details["Sandhya"] = {
+            normalized_sandhya = {
                 k: sandhya[k]
-                for k in ("pratah_sandhya", "madhyahna_sandhya", "sayahna_sandhya")
+                for k in (
+                    "source",
+                    "calculation_basis",
+                    "fixed_ghati_minutes",
+                    "dynamic_night_ghati_seconds",
+                    "sandhya_ghatikas",
+                )
                 if k in sandhya
             }
+            normalized_sandhya.update(
+                {
+                    k: sandhya[k]
+                    for k in (
+                        "pratah_sandhya",
+                        "madhyahna_sandhya",
+                        "sayahna_sandhya",
+                    )
+                    if k in sandhya
+                }
+            )
+            details["Sandhya"] = normalized_sandhya
 
         return details
 

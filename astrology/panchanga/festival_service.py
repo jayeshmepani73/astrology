@@ -22,6 +22,21 @@ class FestivalService:
         self.calendar_type = "amanta"
         self.timezone = "Asia/Kolkata"
 
+    CORE_EN_MONTH_NAMES = [
+        "Chaitra",
+        "Vaishakha",
+        "Jyeshtha",
+        "Ashadha",
+        "Shravana",
+        "Bhadrapada",
+        "Ashwin",
+        "Kartika",
+        "Margashirsha",
+        "Pausha",
+        "Magha",
+        "Phalguna",
+    ]
+
     def resolve_festivals_for_date(
         self,
         date: datetime.date,
@@ -1333,7 +1348,11 @@ class FestivalService:
         }
         for k, v in m.items():
             month = month.replace(k, v)
-        return re.sub(r"[^A-Za-z]", "", month).lower()
+        normalized = re.sub(r"[^A-Za-z]", "", month).lower()
+        return {
+            "ashwin": "ashvina",
+            "ashwina": "ashvina",
+        }.get(normalized, normalized)
 
     def month_rule_excluded(
         self, rules: dict[str, Any], calendar: dict[str, Any]
@@ -1452,13 +1471,14 @@ class FestivalService:
             if len(rps) == 1:
                 r_paksha = rps[0]
                 am_idx = int(calendar["Amanta_Index"])
+                p_idx = am_idx if r_paksha == "Shukla" else (am_idx + 1) % 12
                 p_dyn = (
-                    Masa(am_idx).name
-                    if r_paksha == "Shukla"
-                    else Masa((am_idx + 1) % 12).name
+                    self.CORE_EN_MONTH_NAMES[p_idx]
+                    if 0 <= p_idx < len(self.CORE_EN_MONTH_NAMES)
+                    else str(base)
                 )
                 if bool(calendar.get("Is_Adhika", False)) and r_paksha == "Shukla":
-                    p_dyn += " (Intercalary)"
+                    p_dyn += " (Adhika)"
                 return p_dyn
         return base
 

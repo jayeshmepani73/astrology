@@ -119,9 +119,12 @@ class EkadashiParanaCalculator:
             if parana_day_sunset_jd is not None and parana_day_sunset_jd > sunrise_jd
             else 0.5
         )
+        dynamic_ghati_minutes = (day_duration_jd * 1440.0) / 30.0
         dvadashi_duration_ghatikas = (
-            (dvadashi_end_jd - dvadashi_start_jd) * 1440.0
-        ) / KalaNirnayaEngine.GHATI_IN_MINUTES
+            ((dvadashi_end_jd - dvadashi_start_jd) * 1440.0) / dynamic_ghati_minutes
+            if dynamic_ghati_minutes > 0.0
+            else 0.0
+        )
         short_dvadashi_rule = self._short_dvadashi_rule(
             dvadashi_duration_ghatikas, sunrise_jd, dvadashi_end_jd
         )
@@ -178,8 +181,8 @@ class EkadashiParanaCalculator:
             "raw_parana_start_jd": raw_parana_start_jd,
             "raw_parana_end_jd": dvadashi_end_jd,
             "dvadashi_duration_ghatikas": dvadashi_duration_ghatikas,
-            "fixed_ghati_minutes": KalaNirnayaEngine.GHATI_IN_MINUTES,
-            "ghati_basis": "fixed_elapsed_time_unit",
+            "dynamic_ghati_minutes": dynamic_ghati_minutes,
+            "ghati_basis": "dynamic_dinamana_30_ghati_day",
             "parana_day_dinamana_minutes": day_duration_jd * 1440.0,
             "short_dvadashi_rule": short_dvadashi_rule,
             "symbolic_water_parana_allowed": short_dvadashi_rule[

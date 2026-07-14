@@ -180,6 +180,138 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual("08:00 PM", event["visibility_window"]["end"])
         self.assertEqual(event["visibility_window"], event["observance_window"])
 
+    def test_chandra_darshana_and_hindola_match_core_reference_dates(self):
+        checks = {
+            "2026-02-18": {"Chandra Darshana"},
+            "2026-04-18": {"Chandra Darshana"},
+            "2026-05-17": {"Adhika Chandra Darshana"},
+            "2026-07-31": {"Hindola Festival Begins"},
+            "2026-11-09": {"Govardhan Puja", "Bali Pratipada"},
+            "2026-11-10": {"Bestu Varas"},
+        }
+
+        for iso_date, expected_names in checks.items():
+            current = datetime.date.fromisoformat(iso_date)
+            yesterday = self.panchang.get_day_details(
+                current - datetime.timedelta(days=1),
+                LATITUDE,
+                LONGITUDE,
+                TIMEZONE,
+                ELEVATION,
+            )
+            today = self.panchang.get_day_details(
+                current, LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+            )
+            tomorrow = self.panchang.get_day_details(
+                current + datetime.timedelta(days=1),
+                LATITUDE,
+                LONGITUDE,
+                TIMEZONE,
+                ELEVATION,
+            )
+
+            festivals = self.panchang.festival_service.resolve_festivals_for_date(
+                current, today, tomorrow, yesterday
+            )
+            names = {item["name"] for item in festivals}
+            for expected_name in expected_names:
+                self.assertIn(expected_name, names, f"{iso_date} -> {expected_name}")
+
+    def test_month_name_and_calendar_regressions_match_core(self):
+        day = self.panchang.get_day_details(
+            datetime.date(2026, 10, 22),
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+        )["Hindu_Calendar"]
+        self.assertEqual("Ashwin", day["Month_Amanta_En"])
+        self.assertEqual("Ashwin", day["Month_Purnimanta_En"])
+
+        adhika = self.panchang.get_day_details(
+            datetime.date(2026, 5, 17),
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+        )["Hindu_Calendar"]
+        self.assertEqual("Jyeshtha (Adhika)", adhika["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", adhika["Month_Purnimanta_En"])
+
+        snapshot = self.panchang.get_festival_year_calendar(
+            2026,
+            LATITUDE,
+            LONGITUDE,
+            TIMEZONE,
+            ELEVATION,
+            selection="all",
+        )["by_date"]
+
+        self.assertEqual(
+            [
+                "Shanivar Vrat",
+                "Nara-Narayan Arjun Janmotsav",
+                "Samaveda Upakarma",
+                "Chandra Darshana",
+            ],
+            [festival["name"] for festival in snapshot["2026-09-12"]],
+        )
+        self.assertEqual(
+            ["Shukravar Vrat"],
+            [festival["name"] for festival in snapshot["2026-09-18"]],
+        )
+        self.assertEqual(
+            [
+                "Ravechi Mata Fair",
+                "Shanivar Vrat",
+                "Radha Ashtami",
+                "Indra Savarni Manvadi",
+                "Masik Durgashtami",
+            ],
+            [festival["name"] for festival in snapshot["2026-09-19"]],
+        )
+        self.assertEqual(
+            [
+                "Lakshmi Puja (Deepavali)",
+                "Bhadrapada Amavasya",
+                "Ashwina Amavasya",
+                "Shanivar Vrat",
+                "Kali Puja",
+                "Chopda Pujan",
+                "Darsha Amavasya",
+                "Amavasya",
+                "Kedar Gauri Vrat",
+            ],
+            [festival["name"] for festival in snapshot["2026-10-10"]],
+        )
+        self.assertEqual(
+            [
+                "Dwidala Vrata Begins",
+                "Guruvar Vrat",
+                "Papankusha Ekadashi",
+                "ISKCON Ekadashi",
+            ],
+            [festival["name"] for festival in snapshot["2026-10-22"]],
+        )
+        self.assertEqual(
+            [
+                "Vakratunda Sankashti Chaturthi",
+                "Rohini Vrat",
+                "Guruvar Vrat",
+                "Karva Chauth",
+                "Karwa Chauth",
+            ],
+            [festival["name"] for festival in snapshot["2026-10-29"]],
+        )
+        self.assertEqual(
+            ["Ravivar Vrat", "Ahoi Ashtami", "Masik Krishna Janmashtami"],
+            [festival["name"] for festival in snapshot["2026-11-01"]],
+        )
+        self.assertEqual(
+            ["Guruvar Vrat", "Rama Ekadashi", "Vagh Baras", "ISKCON Ekadashi"],
+            [festival["name"] for festival in snapshot["2026-11-05"]],
+        )
+
     def test_ekadashi_parana_resolution_enforces_first_six_ghatis_window(self):
         calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
         calculator._build_parana_window = lambda start_jd, end_jd, tz: {
@@ -520,15 +652,15 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual("Jyeshtha", before["Month_Purnimanta_En"])
         self.assertFalse(before["Is_Adhika"])
 
-        self.assertEqual("Jyeshtha (Intercalary)", start["Month_Amanta_En"])
-        self.assertEqual("Jyeshtha (Intercalary)", start["Month_Purnimanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", start["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", start["Month_Purnimanta_En"])
         self.assertTrue(start["Is_Adhika"])
 
-        self.assertEqual("Jyeshtha (Intercalary)", purnima["Month_Amanta_En"])
-        self.assertEqual("Jyeshtha (Intercalary)", purnima["Month_Purnimanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", purnima["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", purnima["Month_Purnimanta_En"])
         self.assertTrue(purnima["Is_Adhika"])
 
-        self.assertEqual("Jyeshtha (Intercalary)", end["Month_Amanta_En"])
+        self.assertEqual("Jyeshtha (Adhika)", end["Month_Amanta_En"])
         self.assertEqual("Ashadha", end["Month_Purnimanta_En"])
         self.assertTrue(end["Is_Adhika"])
 

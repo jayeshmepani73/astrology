@@ -165,7 +165,9 @@ class FestivalRuleEngine:
 
         prefer_higher_tithi = bool(rule.get("prefer_higher_tithi_option", False))
         if prefer_higher_tithi:
-            target_intervals.sort(key=lambda interval: interval["tithi"], reverse=True)
+            target_intervals = sorted(
+                target_intervals, key=lambda item: int(item["tithi"]), reverse=True
+            )
 
         karmakala_type = self.normalize_karmakala_type(
             str(rule.get("karmakala_type", "sunrise"))
@@ -350,7 +352,6 @@ class FestivalRuleEngine:
                 "score": int(winner.get("score", 0)),
             }
 
-            prefer_higher_tithi = bool(rule.get("prefer_higher_tithi_option", False))
             if prefer_higher_tithi:
                 best_resolution = resolution
                 break
@@ -860,11 +861,7 @@ class FestivalRuleEngine:
             return -1 if left["score"] > right["score"] else 1
         if left["required_tithi"] != right["required_tithi"]:
             if prefer_higher_tithi:
-                return (
-                    -1
-                    if left["required_tithi"] > right["required_tithi"]
-                    else 1
-                )
+                return -1 if left["required_tithi"] > right["required_tithi"] else 1
             return -1 if left["required_tithi"] < right["required_tithi"] else 1
         return -1 if left["winner"]["day_offset"] < right["winner"]["day_offset"] else 1
 
@@ -952,13 +949,14 @@ class FestivalRuleEngine:
 
         target_tithi: int | None = None
         assessment: dict[str, Any] | None = None
-
         visibility_affects_selection = bool(
             rule.get("chandra_darshana_visibility_affects_selection", False)
         )
         crescent_visible_today = self.is_young_crescent_visible_at_sunset(details, rule)
 
         if current_abs == 1:
+            # Pratipada is udaya-vyapini (day P). Sthula darshana is present (CD today, Sud 1)
+            # only when Pratipada is short: it does not persist 9 muhurtas past sunrise.
             pratipada_interval = self.derive_snapshot_tithi_interval(
                 1, "Shukla", details, next_details
             )
@@ -968,7 +966,8 @@ class FestivalRuleEngine:
                 )
                 dwitiya_active_at_sunset = pratipada_interval["end_jd"] < sunset_jd
                 classical_passed = (
-                    post_sunrise_seconds < threshold_seconds or dwitiya_active_at_sunset
+                    post_sunrise_seconds < threshold_seconds
+                    or dwitiya_active_at_sunset
                 )
 
                 if visibility_affects_selection:
@@ -1017,6 +1016,8 @@ class FestivalRuleEngine:
                         rule,
                     )
         elif current_abs == 2:
+            # Dwitiya is udaya-vyapini. CD is here (Sud 2) only when the preceding Pratipada was
+            # long (>= 9 muhurtas past its sunrise) AND did not start before the preceding sunset.
             prev_pratipada_end_jd = float(ctx.get("tithi_start_jd", 0.0))
             if prev_sunrise_jd > 0.0 and prev_pratipada_end_jd > prev_sunrise_jd:
                 post_sunrise_seconds = max(
@@ -1058,6 +1059,7 @@ class FestivalRuleEngine:
                         rule,
                     )
         elif current_abs == 30 and not bool(rule.get("adhika_only", False)):
+            # Kshaya Pratipada: Amavasya udaya-vyapini, Pratipada wholly in the day.
             pratipada_interval = self.derive_snapshot_tithi_interval(
                 1, "Shukla", details, next_details
             )
@@ -1161,144 +1163,6 @@ class FestivalRuleEngine:
                 details, rule
             ),
         }
-
-    def build_modern_crescent_visibility_assessment(
-        self, details: dict[str, Any], rule: dict[str, Any]
-    ) -> dict[str, Any]:
-        ctx = details.get("Resolution_Context", {}) or {}
-        sunset_jd = float(ctx.get("sunset_jd", 0.0))
-        moonset_jd = self.extract_jd(
-            details.get("Moonset_JD", details.get("Moonset"))
-        )
-
-        min_lag = float(
-            rule.get(
-                "chandra_darshana_visibility_min_lag_minutes",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
-            )
-        )
-        min_elongation = float(
-            rule.get(
-                "chandra_darshana_visibility_min_elongation_degrees",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
-            )
-        )
-        hard_floor = float(
-            rule.get(
-                "chandra_darshana_visibility_hard_elongation_floor_degrees",
-                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
-            )
-        )
-        min_illumination = float(
-            rule.get(
-                "chandra_darshana_visibility_min_illumination_percent",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
-            )
-        )
-
-        if sunset_jd <= 0.0 or moonset_jd is None or moonset_jd <= sunset_jd:
-            return {
-                "model": "simplified_modern_crescent_visibility",
-                "visible": False,
-                "lag_minutes": 0.0,
-                "elongation_degrees": 0.0,
-                "illumination_percent": 0.0,
-                "min_lag_minutes": min_lag,
-                "min_elongation_degrees": min_elongation,
-                "hard_elongation_floor_degrees": hard_floor,
-                "min_illumination_percent": min_illumination,
-                "passes_lag": False,
-                "passes_elongation": False,
-                "passes_hard_elongation_floor": False,
-                "passes_illumination": False,
-                "basis": "modern_astronomical_heuristic_not_classical",
-            }
-
-        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
-        elongation = float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
-        illumination = float(ctx.get("moon_illumination_at_sunset_percent", 0.0))
-
-        passes_lag = lag_minutes >= min_lag
-        passes_hard_elongation_floor = elongation >= hard_floor
-        passes_elongation = elongation >= min_elongation
-        passes_illumination = illumination >= min_illumination
-        visible = (
-            passes_lag
-            and passes_hard_elongation_floor
-            and (passes_elongation or passes_illumination)
-        )
-
-        return {
-            "model": "simplified_modern_crescent_visibility",
-            "visible": visible,
-            "lag_minutes": lag_minutes,
-            "elongation_degrees": elongation,
-            "illumination_percent": illumination,
-            "min_lag_minutes": min_lag,
-            "min_elongation_degrees": min_elongation,
-            "hard_elongation_floor_degrees": hard_floor,
-            "min_illumination_percent": min_illumination,
-            "passes_lag": passes_lag,
-            "passes_elongation": passes_elongation,
-            "passes_hard_elongation_floor": passes_hard_elongation_floor,
-            "passes_illumination": passes_illumination,
-            "basis": "modern_astronomical_heuristic_not_classical",
-        }
-
-    def is_young_crescent_visible_at_yesterday_sunset(
-        self, details: dict[str, Any], rule: dict[str, Any]
-    ) -> bool:
-        ctx = details.get("Resolution_Context", {}) or {}
-        sunset_jd = float(ctx.get("prev_sunset_jd", 0.0))
-        moonset_jd = float(ctx.get("prev_moonset_jd", 0.0))
-
-        min_lag = float(
-            rule.get(
-                "chandra_darshana_visibility_min_lag_minutes",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
-            )
-        )
-        min_elongation = float(
-            rule.get(
-                "chandra_darshana_visibility_min_elongation_degrees",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
-            )
-        )
-        hard_floor = float(
-            rule.get(
-                "chandra_darshana_visibility_hard_elongation_floor_degrees",
-                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
-            )
-        )
-        min_illumination = float(
-            rule.get(
-                "chandra_darshana_visibility_min_illumination_percent",
-                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
-            )
-        )
-
-        if sunset_jd <= 0.0 or moonset_jd <= sunset_jd:
-            return False
-
-        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
-        elongation = float(ctx.get("prev_moon_sun_elongation_at_sunset_degrees", 0.0))
-        illumination = float(ctx.get("prev_moon_illumination_at_sunset_percent", 0.0))
-
-        passes_lag = lag_minutes >= min_lag
-        passes_hard_elongation_floor = elongation >= hard_floor
-        passes_elongation = elongation >= min_elongation
-        passes_illumination = illumination >= min_illumination
-
-        return (
-            passes_lag
-            and passes_hard_elongation_floor
-            and (passes_elongation or passes_illumination)
-        )
-
-    def is_young_crescent_visible_at_sunset(
-        self, details: dict[str, Any], rule: dict[str, Any]
-    ) -> bool:
-        return self.build_modern_crescent_visibility_assessment(details, rule)["visible"]
 
     def build_chandra_darshana_result(
         self, festival_name: str, rule: dict[str, Any], winner: dict[str, Any]
@@ -1445,6 +1309,144 @@ class FestivalRuleEngine:
         if end_jd <= start_jd:
             return None
         return {"start_jd": start_jd, "end_jd": end_jd}
+
+    def build_modern_crescent_visibility_assessment(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> dict[str, Any]:
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunset_jd = float(ctx.get("sunset_jd", 0.0))
+        moonset_jd = self.extract_jd(details.get("Moonset_JD", details.get("Moonset")))
+
+        min_lag = float(
+            rule.get(
+                "chandra_darshana_visibility_min_lag_minutes",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
+            )
+        )
+        min_elongation = float(
+            rule.get(
+                "chandra_darshana_visibility_min_elongation_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
+            )
+        )
+        hard_floor = float(
+            rule.get(
+                "chandra_darshana_visibility_hard_elongation_floor_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
+            )
+        )
+        min_illumination = float(
+            rule.get(
+                "chandra_darshana_visibility_min_illumination_percent",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
+            )
+        )
+
+        if sunset_jd <= 0.0 or moonset_jd is None or moonset_jd <= sunset_jd:
+            return {
+                "model": "simplified_modern_crescent_visibility",
+                "visible": False,
+                "lag_minutes": 0.0,
+                "elongation_degrees": 0.0,
+                "illumination_percent": 0.0,
+                "min_lag_minutes": min_lag,
+                "min_elongation_degrees": min_elongation,
+                "hard_elongation_floor_degrees": hard_floor,
+                "min_illumination_percent": min_illumination,
+                "passes_lag": False,
+                "passes_elongation": False,
+                "passes_hard_elongation_floor": False,
+                "passes_illumination": False,
+                "basis": "modern_astronomical_heuristic_not_classical",
+            }
+
+        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
+        elongation = float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
+        illumination = float(ctx.get("moon_illumination_at_sunset_percent", 0.0))
+
+        passes_lag = lag_minutes >= min_lag
+        passes_hard_floor = elongation >= hard_floor
+        passes_elongation = elongation >= min_elongation
+        passes_illumination = illumination >= min_illumination
+        visible = (
+            passes_lag
+            and passes_hard_floor
+            and (passes_elongation or passes_illumination)
+        )
+
+        return {
+            "model": "simplified_modern_crescent_visibility",
+            "visible": visible,
+            "lag_minutes": lag_minutes,
+            "elongation_degrees": elongation,
+            "illumination_percent": illumination,
+            "min_lag_minutes": min_lag,
+            "min_elongation_degrees": min_elongation,
+            "hard_elongation_floor_degrees": hard_floor,
+            "min_illumination_percent": min_illumination,
+            "passes_lag": passes_lag,
+            "passes_elongation": passes_elongation,
+            "passes_hard_elongation_floor": passes_hard_floor,
+            "passes_illumination": passes_illumination,
+            "basis": "modern_astronomical_heuristic_not_classical",
+        }
+
+    def is_young_crescent_visible_at_yesterday_sunset(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> bool:
+        ctx = details.get("Resolution_Context", {}) or {}
+        sunset_jd = float(ctx.get("prev_sunset_jd", 0.0))
+        moonset_jd = float(ctx.get("prev_moonset_jd", 0.0))
+
+        min_lag = float(
+            rule.get(
+                "chandra_darshana_visibility_min_lag_minutes",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_LAG_MINUTES,
+            )
+        )
+        min_elongation = float(
+            rule.get(
+                "chandra_darshana_visibility_min_elongation_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ELONGATION_DEGREES,
+            )
+        )
+        hard_floor = float(
+            rule.get(
+                "chandra_darshana_visibility_hard_elongation_floor_degrees",
+                self.CHANDRA_DARSHANA_CRESCENT_HARD_ELONGATION_FLOOR_DEGREES,
+            )
+        )
+        min_illumination = float(
+            rule.get(
+                "chandra_darshana_visibility_min_illumination_percent",
+                self.CHANDRA_DARSHANA_CRESCENT_MIN_ILLUMINATION_PERCENT,
+            )
+        )
+
+        if sunset_jd <= 0.0 or moonset_jd <= sunset_jd:
+            return False
+
+        lag_minutes = (moonset_jd - sunset_jd) * 1440.0
+        elongation = float(ctx.get("prev_moon_sun_elongation_at_sunset_degrees", 0.0))
+        illumination = float(ctx.get("prev_moon_illumination_at_sunset_percent", 0.0))
+
+        passes_lag = lag_minutes >= min_lag
+        passes_hard_floor = elongation >= hard_floor
+        passes_elongation = elongation >= min_elongation
+        passes_illumination = illumination >= min_illumination
+
+        return (
+            passes_lag
+            and passes_hard_floor
+            and (passes_elongation or passes_illumination)
+        )
+
+    def is_young_crescent_visible_at_sunset(
+        self, details: dict[str, Any], rule: dict[str, Any]
+    ) -> bool:
+        return self.build_modern_crescent_visibility_assessment(details, rule)[
+            "visible"
+        ]
 
     def build_candidate(
         self,
@@ -1887,11 +1889,14 @@ class FestivalRuleEngine:
             return self.resolve_gauri_tritiya_truth_table(candidates)
 
         if bool(rule.get("madhyahna_purvatithi_vedha_rejection", False)):
-            resolution_policy = rule.get("resolution_policy", {}) or {}
             return self.resolve_madhyahna_purva_tithi_vedha_table(
                 candidates,
                 str(rule.get("vriddhi_preference", "first")),
-                bool(resolution_policy.get("both_days_prefer_navami_yuta", False)),
+                bool(
+                    (rule.get("resolution_policy") or {}).get(
+                        "both_days_prefer_navami_yuta", False
+                    )
+                ),
             )
 
         if bool(rule.get("panchami_viddha_allowed", False)):
@@ -2658,52 +2663,32 @@ class FestivalRuleEngine:
     def resolve_govardhan_annakut_truth_table(
         self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
     ) -> dict[str, Any] | None:
+        """SJ 4.58: sayahna-vyapini + ≥9 muhurtas; else Amavasya-viddha prev day (Bhuj Mandir)."""
         day1 = candidates[0] if len(candidates) > 0 else None
         day2 = candidates[1] if len(candidates) > 1 else None
         if not isinstance(day1, dict) or not isinstance(day2, dict):
             return None
 
-        day1_sunrise = float(day1.get("sunrise_jd", 0.0))
         day2_sunrise = float(day2.get("sunrise_jd", 0.0))
-        target_end_jd = float(target_interval.get("end_jd", 0.0))
 
         if self.is_target_at_point(day2_sunrise, target_interval):
-            threshold_seconds = (
-                self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS
-                * float(day2.get("day_muhurta_seconds", 0.0))
-            )
-            post_sunrise = max(0.0, (target_end_jd - day2_sunrise) * 86400.0)
-            no_sthula = threshold_seconds > 0.0 and post_sunrise >= threshold_seconds
-            if no_sthula:
+            safe = self._is_govardhan_safe_udaya_pratipada_day(day2, target_interval)
+            if safe["safe"]:
                 return (
-                    self.mark_special_winner(
-                        day2,
-                        "govardhan_pratipada_9_muhurta_no_sthula_chandra_darshana_same_day",
-                    )
+                    self.mark_special_winner(day2, safe["reason"])
                     if day2.get("target_during_observance")
                     else None
                 )
             return (
-                self.mark_special_winner(
-                    day1,
-                    "govardhan_below_9_muhurta_sthula_chandra_darshana_amavasya_viddha_prev_day",
-                )
+                self.mark_special_winner(day1, safe["reason"])
                 if day1.get("target_during_observance")
                 else None
             )
 
         if bool(day1.get("target_at_sunrise", False)):
-            threshold_seconds = (
-                self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS
-                * float(day1.get("day_muhurta_seconds", 0.0))
-            )
-            post_sunrise = max(0.0, (target_end_jd - day1_sunrise) * 86400.0)
-            no_sthula = threshold_seconds > 0.0 and post_sunrise >= threshold_seconds
-            if no_sthula and day1.get("target_during_observance"):
-                return self.mark_special_winner(
-                    day1,
-                    "govardhan_pratipada_9_muhurta_no_sthula_chandra_darshana_same_day",
-                )
+            safe = self._is_govardhan_safe_udaya_pratipada_day(day1, target_interval)
+            if safe["safe"] and day1.get("target_during_observance"):
+                return self.mark_special_winner(day1, safe["reason"])
             return None
 
         if day1.get("target_during_observance"):
@@ -2712,6 +2697,48 @@ class FestivalRuleEngine:
                 "govardhan_kshaya_pratipada_sthula_chandra_darshana_amavasya_viddha_day",
             )
         return None
+
+    def _is_govardhan_safe_udaya_pratipada_day(
+        self, day: dict[str, Any], target_interval: dict[str, Any]
+    ) -> dict[str, Any]:
+        sunrise_jd = float(day.get("sunrise_jd", 0.0))
+        sunset_jd = float(day.get("sunset_jd", 0.0))
+        target_start_jd = float(target_interval.get("start_jd", 0.0))
+        target_end_jd = float(target_interval.get("end_jd", 0.0))
+        day_muhurta_seconds = float(day.get("day_muhurta_seconds", 0.0))
+        threshold_seconds = (
+            self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS * day_muhurta_seconds
+        )
+        post_sunrise_seconds = max(0.0, (target_end_jd - sunrise_jd) * 86400.0)
+
+        # SJ 4.58: must be sayahna-vyapini (still present at sunset).
+        sayahna_vyapini = (
+            sunset_jd > 0.0
+            and target_start_jd < sunset_jd
+            and target_end_jd > sunset_jd
+        )
+        if not sayahna_vyapini:
+            return {
+                "safe": False,
+                "reason": (
+                    "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
+                ),
+            }
+
+        if threshold_seconds <= 0.0 or post_sunrise_seconds < threshold_seconds:
+            return {
+                "safe": False,
+                "reason": (
+                    "govardhan_below_9_muhurta_sthula_chandra_darshana_amavasya_viddha_prev_day"
+                ),
+            }
+
+        return {
+            "safe": True,
+            "reason": (
+                "govardhan_pratipada_9_muhurta_sayahna_no_sthula_chandra_darshana_same_day"
+            ),
+        }
 
     def resolve_nag_panchami_truth_table(
         self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
@@ -3487,7 +3514,10 @@ class FestivalRuleEngine:
                 return self.mark_special_winner(
                     day1, "madhyahna_shuddha_purva_vedha_free_day1"
                 )
-            return self.mark_special_winner(day2, "madhyahna_shuddha_navami_yuta_day2")
+
+            return self.mark_special_winner(
+                day2, "madhyahna_shuddha_navami_yuta_day2"
+            )
 
         if (
             both_days_prefer_navami_yuta
@@ -3496,7 +3526,9 @@ class FestivalRuleEngine:
             and day1_shuddha
             and not day1_viddha
         ):
-            return self.mark_special_winner(day1, "madhyahna_shuddha_navami_yuta_day2")
+            return self.mark_special_winner(
+                day1, "madhyahna_shuddha_navami_yuta_day2"
+            )
 
         if prefer_last:
             if day2_shuddha:
@@ -3843,7 +3875,11 @@ class FestivalRuleEngine:
             res.append(trans.get(char, char))
         transliterated = "".join(res)
         ascii_only = re.sub(r"[^A-Za-z]", "", transliterated)
-        return ascii_only.lower()
+        normalized = ascii_only.lower()
+        return {
+            "ashwin": "ashvina",
+            "ashwina": "ashvina",
+        }.get(normalized, normalized)
 
     def resolve_nakshatra_number(self, label: str) -> int | None:
         label_norm = self.normalize_label(label)

@@ -1,13 +1,5 @@
 from typing import Any, Optional
 
-from astrology.constants import ARUNODAYA_MINUTES, GHATIKA_IN_MINUTES, PALA_IN_SECONDS
-from astrology.utils import (
-    calculate_punya_kaal,
-    determine_ekadashi,
-    determine_viddha_tithi,
-)
-
-
 class KalaNirnayaEngine:
     """
     Kala Nirnaya Engine - Time Determination for Hindu Festivals.
@@ -72,7 +64,7 @@ class KalaNirnayaEngine:
         next_sunrise_jd: float,
         previous_sunrise_jd: float | None = None,
     ) -> dict[str, Any]:
-        viddha = determine_viddha_tithi(
+        viddha = self.determine_viddha_tithi(
             tithi_number,
             tithi_start_jd,
             tithi_end_jd,
@@ -83,25 +75,31 @@ class KalaNirnayaEngine:
 
         ek_sm, ek_va = None, None
         if ((tithi_number - 1) % 15) + 1 == 11:
-            ek_sm = determine_ekadashi(
+            dashami_end_jd = prev_tithi_end_jd
+            dvadashi_start_jd = tithi_end_jd
+            ek_sm = self.determine_ekadashi(
                 tithi_start_jd,
                 tithi_end_jd,
-                prev_tithi_end_jd,
-                tithi_end_jd,
+                dashami_end_jd,
+                dvadashi_start_jd,
                 sunrise_jd,
                 next_sunrise_jd,
                 "Smarta",
                 previous_sunrise_jd,
+                self.ARUNODAYA_GHATIKAS,
+                sunset_jd,
             )
-            ek_va = determine_ekadashi(
+            ek_va = self.determine_ekadashi(
                 tithi_start_jd,
                 tithi_end_jd,
-                prev_tithi_end_jd,
-                tithi_end_jd,
+                dashami_end_jd,
+                dvadashi_start_jd,
                 sunrise_jd,
                 next_sunrise_jd,
                 "Vaishnava",
                 previous_sunrise_jd,
+                self.ARUNODAYA_GHATIKAS,
+                sunset_jd,
             )
 
         return {
@@ -114,7 +112,273 @@ class KalaNirnayaEngine:
             },
         }
 
-    def _minutes_to_ghati_pala(self, minutes: float) -> dict[str, Any]:
-        ghati = int(minutes // self.GHATI_IN_MINUTES)
-        pala = (minutes % self.GHATI_IN_MINUTES) * (60.0 / self.PALA_IN_SECONDS)
-        return {"ghati": ghati, "pala": pala, "total_minutes": minutes}
+    def determine_viddha_tithi(
+        self,
+        tithi_number: int,
+        tithi_start_jd: float,
+        tithi_end_jd: float,
+        sunrise_day1_jd: float,
+        sunrise_day2_jd: float,
+        prev_tithi_end_jd: float,
+    ) -> dict[str, Any]:
+        result = {
+            "tithi_number": tithi_number,
+            "tithi_name": self.TITHI_NAMES[(tithi_number - 1) % 15],
+            "tithi_start_jd": tithi_start_jd,
+            "tithi_end_jd": tithi_end_jd,
+            "status": "",
+            "observance_day_jd": 0.0,
+            "observance_jd": 0.0,
+        }
+
+        tithi_at_sunrise_day1 = (tithi_start_jd <= sunrise_day1_jd) and (
+            tithi_end_jd > sunrise_day1_jd
+        )
+        tithi_at_sunrise_day2 = (tithi_start_jd <= sunrise_day2_jd) and (
+            tithi_end_jd > sunrise_day2_jd
+        )
+        prev_tithi_pierces_day1 = prev_tithi_end_jd > sunrise_day1_jd
+
+        if tithi_at_sunrise_day1 and not prev_tithi_pierces_day1:
+            result["status"] = "Shuddha"
+            result["observance_day_jd"] = sunrise_day1_jd
+            result["observance_jd"] = sunrise_day1_jd
+        elif tithi_at_sunrise_day1:
+            result["status"] = "Viddha"
+            result["observance_day_jd"] = sunrise_day2_jd if tithi_at_sunrise_day2 else sunrise_day1_jd
+            result["observance_jd"] = result["observance_day_jd"]
+        elif tithi_at_sunrise_day2:
+            result["status"] = "Shuddha"
+            result["observance_day_jd"] = sunrise_day2_jd
+            result["observance_jd"] = sunrise_day2_jd
+        else:
+            result["status"] = "Kshaya"
+            result["observance_day_jd"] = sunrise_day2_jd
+            result["observance_jd"] = sunrise_day2_jd
+
+        return result
+
+    def determine_ekadashi(
+        self,
+        ekadashi_start_jd: float,
+        ekadashi_end_jd: float,
+        dashami_end_jd: float,
+        dvadashi_start_jd: float,
+        sunrise_jd: float,
+        next_sunrise_jd: float,
+        tradition: str = "Vaishnava",
+        previous_sunrise_jd: float | None = None,
+        arunodaya_ghatikas: float = ARUNODAYA_GHATIKAS,
+        sunset_jd: float | None = None,
+    ) -> dict[str, Any]:
+        arunodaya_ghatikas = max(
+            self.ARUNODAYA_MIN_GHATIKAS,
+            min(self.ARUNODAYA_MAX_GHATIKAS, arunodaya_ghatikas),
+        )
+        night_ghati_jd = self._night_ghati_jd(sunrise_jd, next_sunrise_jd, sunset_jd)
+        arunodaya_jd = sunrise_jd - (arunodaya_ghatikas * night_ghati_jd)
+        arunodaya_minutes = (sunrise_jd - arunodaya_jd) * 1440.0
+        dashami_vedha_threshold_jd = sunrise_jd - (
+            (self.GHATIKA_PER_DAY - self.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE)
+            * night_ghati_jd
+        )
+
+        result = {
+            "tradition": tradition,
+            "ekadashi_start_jd": ekadashi_start_jd,
+            "ekadashi_end_jd": ekadashi_end_jd,
+            "dashami_end_jd": dashami_end_jd,
+            "sunrise_jd": sunrise_jd,
+            "arunodaya_jd": arunodaya_jd,
+            "arunodaya_ghatikas": arunodaya_ghatikas,
+            "arunodaya_minutes": arunodaya_minutes,
+            "arunodaya_basis": "dynamic_ratrimana_ghati_before_local_sunrise",
+            "night_ghati_minutes": night_ghati_jd * 1440.0,
+            "dashami_vedha_threshold_jd": dashami_vedha_threshold_jd,
+            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": self.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE,
+            "dashami_vedha_threshold_basis": "dynamic_ratrimana_5_ghati_before_local_sunrise",
+            "status": "",
+            "fasting_day": "",
+        }
+
+        ekadashi_at_sunrise = (ekadashi_start_jd <= sunrise_jd) and (
+            ekadashi_end_jd > sunrise_jd
+        )
+        ekadashi_at_next_sunrise = (ekadashi_start_jd <= next_sunrise_jd) and (
+            ekadashi_end_jd > next_sunrise_jd
+        )
+        dashami_at_sunrise = dashami_end_jd > sunrise_jd
+        dashami_at_arunodaya = dashami_end_jd > arunodaya_jd
+        ekadashi_vriddhi = ekadashi_at_sunrise and ekadashi_at_next_sunrise
+        ekadashi_kshaya = (not ekadashi_at_sunrise) and (
+            not ekadashi_at_next_sunrise
+        )
+
+        result["ekadashi_at_sunrise"] = ekadashi_at_sunrise
+        result["ekadashi_at_next_sunrise"] = ekadashi_at_next_sunrise
+        result["dashami_at_sunrise"] = dashami_at_sunrise
+        result["dashami_at_arunodaya"] = dashami_at_arunodaya
+        result["is_ekadashi_vriddhi"] = ekadashi_vriddhi
+        result["is_ekadashi_kshaya"] = ekadashi_kshaya
+
+        if tradition == "Vaishnava":
+            dashami_pierces_nirnay_vedha = dashami_end_jd > dashami_vedha_threshold_jd
+            result["dashami_pierces_nirnay_vedha"] = dashami_pierces_nirnay_vedha
+            if ekadashi_vriddhi and not dashami_pierces_nirnay_vedha:
+                result["status"] = "Vriddhi_Ekadashi"
+                result["case_key"] = "vaishnava_vriddhi_clean_first_day"
+                result["fasting_day"] = "Today"
+            elif ekadashi_at_sunrise and not dashami_pierces_nirnay_vedha:
+                result["status"] = "Shuddha_Ekadashi"
+                result["case_key"] = "vaishnava_shuddha_clean"
+                result["fasting_day"] = "Today"
+            elif dashami_pierces_nirnay_vedha:
+                result["status"] = "Viddha_Ekadashi"
+                result["case_key"] = "vaishnava_dashami_55_ghati_vedha"
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+            elif ekadashi_at_next_sunrise:
+                result["status"] = "Ekadashi_Next_Day"
+                result["case_key"] = "vaishnava_ekadashi_next_sunrise"
+                result["fasting_day"] = "Tomorrow"
+            elif ekadashi_kshaya:
+                result["status"] = "Kshaya_Ekadashi"
+                result["case_key"] = "vaishnava_kshaya_mahadvadashi"
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+            else:
+                result["status"] = "Unmillani_Mahadvadashi"
+                result["case_key"] = "vaishnava_unmillani_mahadvadashi"
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+        elif tradition == "Smarta":
+            if ekadashi_vriddhi and not dashami_at_sunrise:
+                result["status"] = "Vriddhi_Ekadashi"
+                result["case_key"] = "smarta_vriddhi_first_day"
+                result["fasting_day"] = "Today"
+            elif ekadashi_at_sunrise and not dashami_at_sunrise:
+                result["status"] = "Shuddha_Ekadashi"
+                result["case_key"] = (
+                    "smarta_shuddha_arunodaya_dashami_tolerated"
+                    if dashami_at_arunodaya
+                    else "smarta_shuddha_clean"
+                )
+                result["fasting_day"] = "Today"
+            elif ekadashi_at_sunrise:
+                result["status"] = "Viddha_Ekadashi"
+                result["case_key"] = "smarta_dashami_at_sunrise_rejected"
+                result["fasting_day"] = "Tomorrow"
+            else:
+                result["status"] = "Ekadashi_Next_Day"
+                result["case_key"] = (
+                    "smarta_kshaya_next_day"
+                    if ekadashi_kshaya
+                    else "smarta_ekadashi_next_sunrise"
+                )
+                result["fasting_day"] = "Tomorrow"
+
+        return result
+
+    def calculate_punya_kaal(
+        self,
+        sankranti_name: str,
+        sankranti_jd: float,
+        sunrise_jd: float,
+        sunset_jd: float,
+        next_sunrise_jd: float,
+        previous_sunset_jd: float | None = None,
+    ) -> dict[str, Any]:
+        if sankranti_name not in self.SANKRANTI_PUNYA_KAAL:
+            return {"error": f"Unknown Sankranti: {sankranti_name}"}
+
+        config = self.SANKRANTI_PUNYA_KAAL[sankranti_name]
+        ghati_before = config["before"]
+        ghati_after = config["after"]
+        is_daytime = (sankranti_jd >= sunrise_jd) and (sankranti_jd <= sunset_jd)
+        day_ghati_jd = max(0.0, sunset_jd - sunrise_jd) / 30.0
+        previous_night_ghati_jd = (
+            (sunrise_jd - previous_sunset_jd) / 30.0
+            if previous_sunset_jd is not None and sunrise_jd > previous_sunset_jd
+            else max(0.0, next_sunrise_jd - sunset_jd) / 30.0
+        )
+        current_night_ghati_jd = max(0.0, next_sunrise_jd - sunset_jd) / 30.0
+        before_ghati_jd = (
+            day_ghati_jd
+            if is_daytime
+            else (
+                previous_night_ghati_jd
+                if sankranti_jd < sunrise_jd
+                else current_night_ghati_jd
+            )
+        )
+        after_ghati_jd = (
+            day_ghati_jd
+            if is_daytime
+            else (day_ghati_jd if sankranti_jd < sunrise_jd else current_night_ghati_jd)
+        )
+
+        punya_start = sankranti_jd - (ghati_before * before_ghati_jd)
+        punya_end = sankranti_jd + (ghati_after * after_ghati_jd)
+
+        if not is_daytime:
+            if sankranti_jd < sunrise_jd:
+                punya_end = sunrise_jd + (ghati_after * after_ghati_jd)
+            else:
+                punya_end = next_sunrise_jd + (ghati_after * day_ghati_jd)
+
+        total_minutes = (punya_end - punya_start) * 1440.0
+        duration_ghatis = (
+            ghati_before + (ghati_after * (after_ghati_jd / before_ghati_jd))
+            if before_ghati_jd > 0.0
+            else 0.0
+        )
+
+        return {
+            "sankranti_name": sankranti_name,
+            "sankranti_jd": sankranti_jd,
+            "punya_kaal_type": config["type"],
+            "punya_kaal_start_jd": punya_start,
+            "punya_kaal_end_jd": punya_end,
+            "duration_ghatikas": duration_ghatis,
+            "duration_minutes": total_minutes,
+            "dynamic_before_ghati_minutes": before_ghati_jd * 1440.0,
+            "dynamic_after_ghati_minutes": after_ghati_jd * 1440.0,
+            "ghati_basis": (
+                "dynamic_dinamana_30_ghati_day"
+                if is_daytime
+                else "dynamic_segmental_ghati_by_day_night"
+            ),
+            "is_daytime_sankranti": is_daytime,
+            "ghati_pala_duration": self._minutes_to_ghati_pala(
+                total_minutes, before_ghati_jd * 1440.0
+            ),
+        }
+
+    def _minutes_to_ghati_pala(
+        self, minutes: float, ghati_minutes: float = GHATI_IN_MINUTES
+    ) -> dict[str, Any]:
+        normalized_ghati_minutes = (
+            ghati_minutes if ghati_minutes > 0.0 else self.GHATI_IN_MINUTES
+        )
+        ghati = int(minutes // normalized_ghati_minutes)
+        remaining = minutes - (ghati * normalized_ghati_minutes)
+        pala = remaining * (60.0 / normalized_ghati_minutes)
+        return {
+            "ghati": ghati,
+            "pala": pala,
+            "total_minutes": minutes,
+            "ghati_minutes": normalized_ghati_minutes,
+            "basis": (
+                "dynamic_segmental_ghati"
+                if ghati_minutes > 0.0
+                and abs(ghati_minutes - self.GHATI_IN_MINUTES) > 1e-9
+                else "fixed_elapsed_time_unit"
+            ),
+        }
+
+    def _night_ghati_jd(
+        self, sunrise_jd: float, next_sunrise_jd: float, sunset_jd: float | None
+    ) -> float:
+        night_duration_jd = (
+            next_sunrise_jd - sunset_jd
+            if sunset_jd is not None and next_sunrise_jd > sunset_jd
+            else max(0.0, next_sunrise_jd - sunrise_jd)
+        )
+        return night_duration_jd / 30.0
