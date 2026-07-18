@@ -34,7 +34,7 @@ from astrology.panchanga.doshas.bhadra_calculator import BhadraCalculator
 from astrology.panchanga.doshas.bhadra_engine import BhadraEngine
 from astrology.panchanga.doshas.panchak_calculator import PanchakCalculator
 from astrology.panchanga.electional_evaluator import ElectionalEvaluator
-from astrology.panchanga.festival_engine import FestivalRuleEngine
+from astrology.panchanga.festival_rule_engine import FestivalRuleEngine
 from astrology.panchanga.festival_service import FestivalService
 from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
 from astrology.panchanga.mahadiksha_guidance import MahadikshaGuidance
@@ -96,8 +96,8 @@ class PanchangService:
         self.interval_tracker = IntervalTracker(self.transit_engine, self.sun_service)
         self.panchanga = PanchangaEngine()
         self.muhurta = MuhurtaService(jme_lib)
-        self.festival_rule_engine = FestivalRuleEngine()
-        self.festival_service = FestivalService()
+        self.festival_rule_engine = FestivalRuleEngine(self.transit_engine)
+        self.festival_service = FestivalService(self.festival_rule_engine)
         self.bhadra_engine = BhadraEngine()
         self.bhadra_calculator = BhadraCalculator(
             self.transit_engine, self.bhadra_engine
@@ -1597,6 +1597,7 @@ class PanchangService:
                 candidate_date,
                 parent_snapshot,
                 parent_tomorrow,
+                get_snap,
             )
             previous = self.festival_service.rule_engine.resolve_major_festival(
                 parent_name,
@@ -1604,6 +1605,7 @@ class PanchangService:
                 parent_yesterday_date,
                 parent_yesterday,
                 parent_snapshot,
+                get_snap,
             )
         else:
             resolved = self.festival_service.rule_engine.resolve_nakshatra_festival(

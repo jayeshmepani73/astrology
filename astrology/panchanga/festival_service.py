@@ -134,7 +134,7 @@ class FestivalService:
                         added_keys[name] = True
             elif is_classical:
                 resolved = self.rule_engine.resolve_major_festival(
-                    name, rules, date, today, tomorrow
+                    name, rules, date, today, tomorrow, fetch_historical
                 )
                 if (
                     resolved
@@ -153,7 +153,12 @@ class FestivalService:
                     and name not in added_keys
                 ):
                     res_yest = self.rule_engine.resolve_major_festival(
-                        name, rules, date - datetime.timedelta(days=1), yesterday, today
+                        name,
+                        rules,
+                        date - datetime.timedelta(days=1),
+                        yesterday,
+                        today,
+                        fetch_historical,
                     )
                     if (
                         res_yest
@@ -523,18 +528,6 @@ class FestivalService:
             ),
             "chandra_darshana_visibility_model_name": self._localized_string(
                 rules.get("chandra_darshana_visibility_model")
-            ),
-            "chandra_darshana_visibility_min_lag_minutes": rules.get(
-                "chandra_darshana_visibility_min_lag_minutes"
-            ),
-            "chandra_darshana_visibility_min_elongation_degrees": rules.get(
-                "chandra_darshana_visibility_min_elongation_degrees"
-            ),
-            "chandra_darshana_visibility_hard_elongation_floor_degrees": rules.get(
-                "chandra_darshana_visibility_hard_elongation_floor_degrees"
-            ),
-            "chandra_darshana_visibility_min_illumination_percent": rules.get(
-                "chandra_darshana_visibility_min_illumination_percent"
             ),
             "chandra_darshana_visibility_basis": rules.get(
                 "chandra_darshana_visibility_basis"

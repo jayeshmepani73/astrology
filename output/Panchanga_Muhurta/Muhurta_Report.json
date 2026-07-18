@@ -1,15 +1,15 @@
 {
   "Hora": {
-    "hora_number": 8,
+    "hora_number": 10,
     "is_day_hora": true,
-    "ruler": "Saturn",
+    "ruler": "Mars",
     "hora_duration_seconds": 5289.166666666667,
     "hora_duration_minutes": "1h 28m 9.166666666667s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 6,
-    "name": "Labh",
+    "division": 7,
+    "name": "Amrit",
     "is_auspicious": true,
     "division_duration_minutes": "2h 12m 13.749999999999s"
   },
@@ -37,30 +37,35 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 32,
-    "remainder": 5,
-    "panchaka_name": "Shubha Panchaka",
-    "description": "Auspicious",
-    "is_auspicious": true
+    "sum": 34,
+    "remainder": 7,
+    "panchaka_name": "Roga Panchaka",
+    "description": "Inauspicious - Disease/Illness",
+    "is_auspicious": false
   },
   "Mahadoshas": [
     {
       "name": "Sagraha Chandra",
       "desc": "Moon conjunct Venus. Mental stress/instability.",
       "severity": "Medium"
+    },
+    {
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Sun in Ascendant or 7th house.",
+      "severity": "Medium"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 11,
-    "count": 18,
-    "tara_number": 9,
-    "tara_name": "Parama Mitra",
-    "tara_english": "Best Friend Star",
-    "tara_nature": "Most Auspicious",
-    "is_tarabala_good": true,
-    "paryaya": 2,
+    "transit_nakshatra_idx": 12,
+    "count": 19,
+    "tara_number": 1,
+    "tara_name": "Janma",
+    "tara_english": "Birth Star",
+    "tara_nature": "Neutral",
+    "is_tarabala_good": false,
+    "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
   },

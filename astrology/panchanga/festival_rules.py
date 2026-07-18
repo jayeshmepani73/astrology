@@ -3474,8 +3474,8 @@ FESTIVALS = {
         "adhika_only": True,
         "karmakala_type": "chandra_darshana_visibility",
         "chandra_darshana_visibility": True,
-        "chandra_darshana_visibility_model": "classical_sthula_chandra_darshana_9_muhurta",
-        "chandra_darshana_visibility_basis": "classical_textual_rule_sthula_chandra_darshana",
+        "chandra_darshana_visibility_model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+        "chandra_darshana_visibility_basis": "application_definition_first_visible_crescent",
         "location_sensitive": True,
     },
     "Adhika Darsha Amavasya": {
@@ -7028,9 +7028,8 @@ FESTIVALS = {
         "fasting": True,
         "karmakala_type": "chandra_darshana_visibility",
         "chandra_darshana_visibility": True,
-        "chandra_darshana_visibility_model": "classical_sthula_chandra_darshana_9_muhurta",
-        "chandra_darshana_visibility_basis": "classical_textual_rule_sthula_chandra_darshana",
-        "chandra_darshana_sthula_muhurta_threshold": 9,
+        "chandra_darshana_visibility_model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+        "chandra_darshana_visibility_basis": "application_definition_first_visible_crescent",
         "location_sensitive": True,
     },
     "Bhogi Pandigai": {

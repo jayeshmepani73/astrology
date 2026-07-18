@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-07-18 16:58:26.081473",
+  "timestamp": "2026-07-18 19:25:40.835571",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 10,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 11,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [

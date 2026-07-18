@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-07-18T11:29:18.101385+00:00",
+        "generated_at": "2026-07-18T13:57:44.984250+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -6131,10 +6131,10 @@
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type": "chandra_darshana_visibility",
                         "karmakala_type_name": "sunset to moonset visibility",
-                        "chandra_darshana_visibility_model": "classical_sthula_chandra_darshana_9_muhurta",
-                        "chandra_darshana_visibility_model_name": "classical Sthula Chandra Darshana 9-muhurta rule",
-                        "chandra_darshana_visibility_basis": "classical_textual_rule_sthula_chandra_darshana",
-                        "chandra_darshana_visibility_basis_name": "classical textual rule (Sthula Chandra Darshana Sud 1 or Sud 2)",
+                        "chandra_darshana_visibility_model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+                        "chandra_darshana_visibility_model_name": "source-sensitive monthly Chandra Darshana first-crescent model",
+                        "chandra_darshana_visibility_basis": "application_definition_first_visible_crescent",
+                        "chandra_darshana_visibility_basis_name": "application-defined earliest classical first-crescent date",
                         "location_sensitive": true,
                         "tithi": {
                             "numbers": [
@@ -6170,7 +6170,7 @@
                         "decision": {
                             "strict_karmakala": true,
                             "require_karmakala_match": true,
-                            "winning_reason": "Long Shukla Pratipada (no Sthula darshana on Sud 1, deferred to Sud 2)",
+                            "winning_reason": "Application first-crescent candidate by the 12-degree proxy",
                             "winning_score": 1597,
                             "winning_window_overlap_seconds": 5843.000011146069,
                             "winning_window_coverage_ratio": 1,
@@ -6179,41 +6179,85 @@
                             "moon_visibility_end_jd": 2461208.1576967593,
                             "moon_visibility_seconds": 5843.000011146069,
                             "visibility_assessment": {
-                                "model": "classical_sthula_chandra_darshana_9_muhurta",
-                                "visible": true,
-                                "evening_tithi": "shukla_dwitiya",
-                                "pratipada_post_sunrise_seconds": 80818.40895116329,
-                                "pratipada_post_sunrise_minutes": 1346.9734825193882,
-                                "pratipada_post_sunrise_muhurtas": 24.78230745966675,
-                                "sthula_threshold_muhurtas": 9,
-                                "sthula_threshold_seconds": 29350.200006365776,
-                                "day_muhurta_seconds": 3261.133334040642,
-                                "reason": "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
-                                "basis": "classical_textual_rule_sthula_chandra_darshana",
-                                "modern_visibility": {
-                                    "model": "simplified_modern_crescent_visibility",
-                                    "visible": true,
-                                    "lag_minutes": 97.38333351910114,
-                                    "elongation_degrees": 20.943459220204147,
-                                    "illumination_percent": 3.3033191238549975,
-                                    "min_lag_minutes": 38,
-                                    "min_elongation_degrees": 9,
-                                    "hard_elongation_floor_degrees": 7,
-                                    "min_illumination_percent": 0.8,
-                                    "passes_lag": true,
-                                    "passes_elongation": true,
-                                    "passes_hard_elongation_floor": true,
-                                    "passes_illumination": true,
-                                    "basis": "modern_astronomical_heuristic_not_classical"
-                                }
+                                "model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+                                "operational_candidate": true,
+                                "geometrically_supported_by_engine_proxy": true,
+                                "actual_observation": "UNKNOWN",
+                                "classification": "APPLICATION_CRESCENT_CANDIDATE",
+                                "summary_classification": "APPLICATION_CRESCENT_CANDIDATE",
+                                "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
+                                "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
+                                "date_selection_basis": "application_definition_first_visible_crescent",
+                                "date_selection_is_explicit_monthly_scriptural_rule": false,
+                                "astronomical_basis": "modern_proxy_for_surya_siddhanta_12_bhaga_rule",
+                                "astronomical_computation_basis": "engine_longitudinal_separation_at_application_epoch_checked_against_12_degree_proxy_threshold",
+                                "application_evaluation_epoch": "local_sunset",
+                                "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": false,
+                                "modern_proxy_for_surya_siddhanta_12_bhaga_rule": true,
+                                "claims_full_surya_siddhanta_chapter_10_recomputation": false,
+                                "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
+                                "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
+                                "tithi_indication_monthly_use": "application_level_analogy",
+                                "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
+                                "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
+                                "modern_longitudinal_separation_degrees": 20.943459220204147,
+                                "modern_longitudinal_separation_at_local_sunset_degrees": 20.943459220204147,
+                                "proxy_threshold_degrees": 12,
+                                "moonset_lag_seconds": 5843.000011146069,
+                                "moonset_lag_minutes": 97.38333351910114,
+                                "illumination_percent": 3.3033191238549975,
+                                "horizon": {
+                                    "status": "POST_SUNSET_HORIZON_WINDOW",
+                                    "method": "rise_set_window_proxy",
+                                    "requires_moonrise_before_sunset": true,
+                                    "requires_moonset_after_sunset": true,
+                                    "note": "Rise/set proxy; not an apparent upper-limb altitude and next-set search."
+                                },
+                                "surya_siddhanta_visibility": {
+                                    "status": "TWELVE_BHAGA_PROXY_PASSED",
+                                    "method": "modern_longitudinal_separation_proxy",
+                                    "threshold_degrees": 12,
+                                    "claims_exact_siddhantic_recomputation": false
+                                },
+                                "nibandha_tithi_indication": {
+                                    "status": "FULL_APARAHNA_INDICATION_NOT_ESTABLISHED",
+                                    "applicable": false,
+                                    "original_context": "darsa_anvadhana_and_govardhana_adjudication",
+                                    "monthly_use": "application_level_analogy"
+                                },
+                                "stronger_six_muhurta_indication": {
+                                    "status": "SIX_MUHURTA_INTERVAL_NOT_COVERED",
+                                    "requires_dvitiya_start_at_or_before_aparahna_start": true,
+                                    "requires_dvitiya_end_at_or_after_sunset": true
+                                },
+                                "pradosha": {
+                                    "status": "PRADOSHA_OVERLAP_PRESENT",
+                                    "basis": "satsangijivan_childhood_samskara_analogy_only",
+                                    "muhurta_basis": "dynamic_ratrimana_muhurta",
+                                    "used_as_rejection_rule": false
+                                },
+                                "monthly_observance": {
+                                    "strict_source_only_status": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
+                                    "application_status": "APPLICATION_FIRST_CRESCENT_CANDIDATE",
+                                    "date_selection_basis": "application_definition_first_visible_crescent",
+                                    "date_selection_is_explicit_monthly_scriptural_rule": false
+                                },
+                                "has_post_sunset_horizon_window": true,
+                                "tithi_proxy_applicable": false,
+                                "dvitiya_covers_full_aparahna_3_muhurtas": false,
+                                "dvitiya_covers_aparahna_through_sunset_6_muhurtas": false,
+                                "visibility_during_pradosha": true,
+                                "forbidden_modern_thresholds_applied": false,
+                                "reason": "chandra_darshana_application_crescent_candidate",
+                                "basis": "application_definition_first_visible_crescent"
                             },
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
-                            "winning_reason_name": "Long Shukla Pratipada (no Sthula darshana on Sud 1, deferred to Sud 2)"
+                            "winning_reason_key": "chandra_darshana_application_crescent_candidate",
+                            "winning_reason_name": "Application first-crescent candidate by the 12-degree proxy"
                         },
                         "festival_name_key": "Chandra Darshana",
                         "festival_name_localized": "Chandra Darshana",
@@ -6226,7 +6270,7 @@
                         "vriddhi_preference": null,
                         "kshaya_preference": null,
                         "preferred_nakshatra": null,
-                        "winning_reason": "Long Shukla Pratipada (no Sthula darshana on Sud 1, deferred to Sud 2)",
+                        "winning_reason": "Application first-crescent candidate by the 12-degree proxy",
                         "winning_score": 1597,
                         "winning_window_overlap_seconds": 5843.000011146069,
                         "winning_window_coverage_ratio": 1,
@@ -6235,33 +6279,81 @@
                         "moon_visibility_end_jd": 2461208.1576967593,
                         "moon_visibility_seconds": 5843.000011146069,
                         "visibility_assessment": {
-                            "model": "classical_sthula_chandra_darshana_9_muhurta",
-                            "visible": true,
-                            "evening_tithi": "shukla_dwitiya",
-                            "pratipada_post_sunrise_seconds": 80818.40895116329,
-                            "pratipada_post_sunrise_minutes": 1346.9734825193882,
-                            "pratipada_post_sunrise_muhurtas": 24.78230745966675,
-                            "sthula_threshold_muhurtas": 9,
-                            "sthula_threshold_seconds": 29350.200006365776,
-                            "day_muhurta_seconds": 3261.133334040642,
-                            "reason": "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
-                            "basis": "classical_textual_rule_sthula_chandra_darshana",
-                            "modern_visibility": {
-                                "model": "simplified_modern_crescent_visibility",
-                                "visible": true,
-                                "lag_minutes": 97.38333351910114,
-                                "elongation_degrees": 20.943459220204147,
-                                "illumination_percent": 3.3033191238549975,
-                                "min_lag_minutes": 38,
-                                "min_elongation_degrees": 9,
-                                "hard_elongation_floor_degrees": 7,
-                                "min_illumination_percent": 0.8,
-                                "passes_lag": true,
-                                "passes_elongation": true,
-                                "passes_hard_elongation_floor": true,
-                                "passes_illumination": true,
-                                "basis": "modern_astronomical_heuristic_not_classical"
-                            }
+                            "model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+                            "operational_candidate": true,
+                            "geometrically_supported_by_engine_proxy": true,
+                            "actual_observation": "UNKNOWN",
+                            "classification": "APPLICATION_CRESCENT_CANDIDATE",
+                            "summary_classification": "APPLICATION_CRESCENT_CANDIDATE",
+                            "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
+                            "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
+                            "date_selection_basis": "application_definition_first_visible_crescent",
+                            "date_selection_is_explicit_monthly_scriptural_rule": false,
+                            "astronomical_basis": "modern_proxy_for_surya_siddhanta_12_bhaga_rule",
+                            "astronomical_computation_basis": "engine_longitudinal_separation_at_application_epoch_checked_against_12_degree_proxy_threshold",
+                            "application_evaluation_epoch": "local_sunset",
+                            "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": false,
+                            "modern_proxy_for_surya_siddhanta_12_bhaga_rule": true,
+                            "claims_full_surya_siddhanta_chapter_10_recomputation": false,
+                            "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
+                            "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
+                            "tithi_indication_monthly_use": "application_level_analogy",
+                            "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
+                            "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
+                            "modern_longitudinal_separation_degrees": 20.943459220204147,
+                            "modern_longitudinal_separation_at_local_sunset_degrees": 20.943459220204147,
+                            "surya_siddhanta_longitudinal_separation_degrees": null,
+                            "proxy_threshold_degrees": 12,
+                            "moonset_lag_seconds": 5843.000011146069,
+                            "moonset_lag_minutes": 97.38333351910114,
+                            "illumination_percent": 3.3033191238549975,
+                            "horizon": {
+                                "status": "POST_SUNSET_HORIZON_WINDOW",
+                                "method": "rise_set_window_proxy",
+                                "requires_moonrise_before_sunset": true,
+                                "requires_moonset_after_sunset": true,
+                                "note": "Rise/set proxy; not an apparent upper-limb altitude and next-set search."
+                            },
+                            "surya_siddhanta_visibility": {
+                                "status": "TWELVE_BHAGA_PROXY_PASSED",
+                                "method": "modern_longitudinal_separation_proxy",
+                                "threshold_degrees": 12,
+                                "claims_exact_siddhantic_recomputation": false
+                            },
+                            "nibandha_tithi_indication": {
+                                "status": "FULL_APARAHNA_INDICATION_NOT_ESTABLISHED",
+                                "applicable": false,
+                                "original_context": "darsa_anvadhana_and_govardhana_adjudication",
+                                "monthly_use": "application_level_analogy"
+                            },
+                            "stronger_six_muhurta_indication": {
+                                "status": "SIX_MUHURTA_INTERVAL_NOT_COVERED",
+                                "requires_dvitiya_start_at_or_before_aparahna_start": true,
+                                "requires_dvitiya_end_at_or_after_sunset": true
+                            },
+                            "pradosha": {
+                                "status": "PRADOSHA_OVERLAP_PRESENT",
+                                "basis": "satsangijivan_childhood_samskara_analogy_only",
+                                "muhurta_basis": "dynamic_ratrimana_muhurta",
+                                "used_as_rejection_rule": false
+                            },
+                            "monthly_observance": {
+                                "strict_source_only_status": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
+                                "application_status": "APPLICATION_FIRST_CRESCENT_CANDIDATE",
+                                "date_selection_basis": "application_definition_first_visible_crescent",
+                                "date_selection_is_explicit_monthly_scriptural_rule": false
+                            },
+                            "has_post_sunset_horizon_window": true,
+                            "tithi_proxy_applicable": false,
+                            "dvitiya_covers_full_aparahna_3_muhurtas": false,
+                            "dvitiya_covers_aparahna_through_sunset_6_muhurtas": false,
+                            "pratipada_post_sunrise_muhurtas": null,
+                            "dvitiya_start_jd": null,
+                            "dvitiya_end_jd": null,
+                            "visibility_during_pradosha": true,
+                            "forbidden_modern_thresholds_applied": false,
+                            "reason": "chandra_darshana_application_crescent_candidate",
+                            "basis": "application_definition_first_visible_crescent"
                         },
                         "bhadra_decision": {
                             "applicable": false,
@@ -6270,8 +6362,8 @@
                             "reason": null
                         },
                         "rule_rejection_reason": null,
-                        "winning_reason_key": "chandra_darshana_sud2_long_pratipada_no_sthula_on_sud1",
-                        "winning_reason_name": "Long Shukla Pratipada (no Sthula darshana on Sud 1, deferred to Sud 2)"
+                        "winning_reason_key": "chandra_darshana_application_crescent_candidate",
+                        "winning_reason_name": "Application first-crescent candidate by the 12-degree proxy"
                     },
                     "visibility_window": {
                         "type": "moon_visibility",

@@ -311,8 +311,8 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Purva Phalguni",
-        "region": "Madhya (Inner-Middle)",
+        "nakshatra": "Uttara Phalguni",
+        "region": "Prakaara (Boundary)",
         "path": "Egress",
         "danger_level": "Low"
       },
@@ -363,14 +363,14 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 11,
-    "count": 18,
-    "tara_number": 9,
-    "tara_name": "Parama Mitra",
-    "tara_english": "Best Friend Star",
-    "tara_nature": "Most Auspicious",
-    "is_tarabala_good": true,
-    "paryaya": 2,
+    "transit_nakshatra_idx": 12,
+    "count": 19,
+    "tara_number": 1,
+    "tara_name": "Janma",
+    "tara_english": "Birth Star",
+    "tara_nature": "Neutral",
+    "is_tarabala_good": false,
+    "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
   },
