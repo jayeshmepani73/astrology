@@ -421,7 +421,11 @@ class EkadashiParanaCalculator:
             .replace("Ṣ", "Sh")
             .replace("ṣ", "sh")
         )
-        return "".join(ch for ch in normalized if ch.isalpha()).lower()
+        normalized_month = "".join(ch for ch in normalized if ch.isalpha()).lower()
+        return {
+            "ashwin": "ashvina",
+            "ashwina": "ashvina",
+        }.get(normalized_month, normalized_month)
 
     def _subtract_restricted_windows(
         self,

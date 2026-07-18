@@ -1,5 +1,6 @@
 from typing import Any, Optional
 
+
 class KalaNirnayaEngine:
     """
     Kala Nirnaya Engine - Time Determination for Hindu Festivals.
@@ -145,7 +146,9 @@ class KalaNirnayaEngine:
             result["observance_jd"] = sunrise_day1_jd
         elif tithi_at_sunrise_day1:
             result["status"] = "Viddha"
-            result["observance_day_jd"] = sunrise_day2_jd if tithi_at_sunrise_day2 else sunrise_day1_jd
+            result["observance_day_jd"] = (
+                sunrise_day2_jd if tithi_at_sunrise_day2 else sunrise_day1_jd
+            )
             result["observance_jd"] = result["observance_day_jd"]
         elif tithi_at_sunrise_day2:
             result["status"] = "Shuddha"
@@ -179,7 +182,10 @@ class KalaNirnayaEngine:
         arunodaya_jd = sunrise_jd - (arunodaya_ghatikas * night_ghati_jd)
         arunodaya_minutes = (sunrise_jd - arunodaya_jd) * 1440.0
         dashami_vedha_threshold_jd = sunrise_jd - (
-            (self.GHATIKA_PER_DAY - self.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE)
+            (
+                self.GHATIKA_PER_DAY
+                - self.DASHAMI_VEDHA_THRESHOLD_GHATIKAS_FROM_PREVIOUS_SUNRISE
+            )
             * night_ghati_jd
         )
 
@@ -210,9 +216,7 @@ class KalaNirnayaEngine:
         dashami_at_sunrise = dashami_end_jd > sunrise_jd
         dashami_at_arunodaya = dashami_end_jd > arunodaya_jd
         ekadashi_vriddhi = ekadashi_at_sunrise and ekadashi_at_next_sunrise
-        ekadashi_kshaya = (not ekadashi_at_sunrise) and (
-            not ekadashi_at_next_sunrise
-        )
+        ekadashi_kshaya = (not ekadashi_at_sunrise) and (not ekadashi_at_next_sunrise)
 
         result["ekadashi_at_sunrise"] = ekadashi_at_sunrise
         result["ekadashi_at_next_sunrise"] = ekadashi_at_next_sunrise

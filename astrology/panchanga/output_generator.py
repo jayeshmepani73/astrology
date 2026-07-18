@@ -8,6 +8,7 @@ import pytz
 
 from astrology.core import format_date_time
 from astrology.enums import CalendarType
+from astrology.panchanga.festival_rules import FESTIVALS
 from astrology.panchanga.panchang_service import PanchangService
 from astronomy.eclipse_service import EclipseService
 
@@ -77,10 +78,8 @@ class OutputGeneratorService:
                 "locale": "en",
                 "festival_day_count": fest_cal["festival_day_count"],
                 "festival_entry_count": fest_cal["festival_entry_count"],
-                "total_festivals": self._count_unique_identities(
-                    fest_cal["by_date"], False
-                ),
-                "total_vrats": self._count_unique_identities(fest_cal["by_date"], True),
+                "total_festivals": self._catalog_festival_count(),
+                "total_vrats": self._catalog_vrat_count(),
                 "by_date": fest_cal["by_date"],
             },
         }
@@ -119,7 +118,7 @@ class OutputGeneratorService:
                 "festival_entry_count": sum(
                     len(entries) for entries in by_date.values()
                 ),
-                "total_festivals": self._count_unique_identities(by_date),
+                "total_festivals": self._catalog_festival_count(),
                 "by_date": by_date,
             },
         }
@@ -156,9 +155,7 @@ class OutputGeneratorService:
                 "calendar_type": calendar_type.lower(),
                 "vrat_day_count": compacted["dated_day_count"],
                 "vrat_entry_count": compacted["dated_entry_count"],
-                "total_vrats": self._count_unique_identities(
-                    by_date, recurring_entries=compacted["recurring_weekday_vrats"]
-                ),
+                "total_vrats": self._catalog_vrat_count(),
                 "recurring_weekday_vrats": compacted["recurring_weekday_vrats"],
                 "by_date": by_date,
             },
@@ -222,6 +219,34 @@ class OutputGeneratorService:
             name = str(entry.get("name_key") or entry.get("name") or "").strip()
             if name:
                 identities.add(name)
+        return len(identities)
+
+    def _catalog_festival_count(self) -> int:
+        return sum(
+            1
+            for definition in FESTIVALS.values()
+            if not definition.get("fasting", False)
+        )
+
+    def _catalog_vrat_count(self) -> int:
+        identities = set()
+        for key, definition in FESTIVALS.items():
+            if not definition.get("fasting", False):
+                continue
+            if key == "Pradosh Vrat":
+                identities.update(
+                    [
+                        "Ravi Pradosh Vrat",
+                        "Soma Pradosh Vrat",
+                        "Bhauma Pradosh Vrat",
+                        "Budha Pradosh Vrat",
+                        "Guru Pradosh Vrat",
+                        "Shukra Pradosh Vrat",
+                        "Shani Pradosh Vrat",
+                    ]
+                )
+                continue
+            identities.add(str(definition.get("identity_key") or key))
         return len(identities)
 
     def _extract_recurring_weekday_vrats(

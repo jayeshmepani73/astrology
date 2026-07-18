@@ -144,27 +144,52 @@ class EclipseService:
         meets_ritual_magnitude = (
             float(attr[0]) >= self.NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE
         )
+        sun_horizon = self._resolve_lunar_horizon_events_near(
+            global_contacts["partial_begin_jd"] or jd_max,
+            global_contacts["partial_end_jd"] or jd_max,
+            lat,
+            lon,
+            tz,
+        )
+        sun_horizon_wide = self._resolve_lunar_horizon_events_near(
+            (global_contacts["partial_begin_jd"] or jd_max) - 0.5,
+            (global_contacts["partial_end_jd"] or jd_max) + 0.5,
+            lat,
+            lon,
+            tz,
+        )
+        ritual_moonrise_jd = self._resolve_ritual_lunar_horizon_jd(
+            global_contacts["partial_begin_jd"],
+            global_contacts["partial_end_jd"],
+            visibility_start_jd,
+            sun_horizon["moonrise_jd"] or sun_horizon_wide["moonrise_jd"],
+        )
+        ritual_moonset_jd = self._resolve_ritual_lunar_horizon_jd(
+            global_contacts["partial_begin_jd"],
+            global_contacts["partial_end_jd"],
+            visibility_end_jd,
+            sun_horizon["moonset_jd"] or sun_horizon_wide["moonset_jd"],
+        )
         ritual_start = self._max_jd(
-            visibility_start_jd, local_contacts["partial_begin_jd"]
+            global_contacts["partial_begin_jd"],
+            ritual_moonrise_jd or visibility_start_jd,
         )
-        ritual_end = self._min_jd(visibility_end_jd, local_contacts["partial_end_jd"])
-        if ritual_start is None or ritual_end is None or ritual_end <= ritual_start:
-            ritual_start = local_contacts["partial_begin_jd"]
-            ritual_end = local_contacts["partial_end_jd"]
-        is_grastodaya = visibility_start_jd is not None
-        is_grastasta = visibility_end_jd is not None
+        ritual_end = self._min_jd(
+            global_contacts["partial_end_jd"],
+            ritual_moonset_jd or visibility_end_jd,
+        )
+        has_valid_ritual_intersection = (
+            ritual_start is not None
+            and ritual_end is not None
+            and ritual_end > ritual_start
+        )
+        if not has_valid_ritual_intersection:
+            ritual_start = None
+            ritual_end = None
         visible_duration = (
-            (ritual_end - ritual_start)
-            if ritual_start is not None and ritual_end is not None
-            else 0.0
+            (ritual_end - ritual_start) if has_valid_ritual_intersection else 0.0
         )
-        # Grastodaya/Grastasta remain ritual-visible even when the local visible
-        # window is shorter than the ordinary 12-minute threshold.
-        meets_duration_threshold = (
-            is_grastodaya
-            or is_grastasta
-            or (visible_duration > (12.0 / 1440.0))
-        )
+        meets_duration_threshold = visible_duration >= (12.0 / 1440.0)
         is_penumbral_only = (
             same
             and not has_lp
@@ -176,15 +201,52 @@ class EclipseService:
             same
             and astro_visible
             and has_ritual_phase
-            and has_local_contacts
+            and has_valid_ritual_intersection
             and meets_ritual_magnitude
             and meets_duration_threshold
             and not is_penumbral_only
         )
         ritual_boundary = self._build_ritual_boundary_payload(
-            "Lunar", ritual_start, ritual_end, lat, lon, tz, is_visible
+            "Lunar",
+            ritual_start,
+            ritual_end,
+            lat,
+            lon,
+            tz,
+            is_visible,
+            global_contacts["partial_begin_jd"],
+            global_contacts["partial_end_jd"],
+            ritual_moonrise_jd,
+            ritual_moonset_jd,
         )
         sutak_prahar_count = self._resolve_sutak_prahar_count("Lunar", ritual_boundary)
+        sutak_start_anchor = global_contacts["partial_begin_jd"] or ritual_start
+        sutak_end_anchor = global_contacts["partial_end_jd"] or ritual_end
+        sutak_payload = self._sutak(
+            sutak_start_anchor,
+            sutak_end_anchor,
+            sutak_prahar_count,
+            lat,
+            lon,
+            tz,
+            is_visible,
+            "lunar" if ritual_boundary.get("grast_ast") else None,
+        )
+        horizon_events = self._build_horizon_events_payload(
+            "Lunar",
+            is_visible,
+            bool(ritual_boundary.get("grast_uday")),
+            bool(ritual_boundary.get("grast_ast")),
+            global_contacts["partial_begin_jd"],
+            global_contacts["partial_end_jd"],
+            ritual_start,
+            ritual_end,
+            ritual_moonrise_jd,
+            ritual_moonset_jd,
+            None,
+            None,
+            tz,
+        )
 
         return {
             "type": "Lunar",
@@ -218,8 +280,22 @@ class EclipseService:
                     global_contacts["total_begin_jd"], global_contacts["total_end_jd"]
                 ),
             },
+            "literally_visible": self._build_literally_visible_payload(
+                is_visible, ritual_start, ritual_end, tz, horizon_events
+            ),
+            "horizon_events": horizon_events,
             "visibility": {
                 "visible": is_visible,
+                "above_local_horizon": is_visible,
+                "literally_visible_in_sky": is_visible,
+                "potentially_visible_to_unaided_eye": is_visible,
+                "astronomically_visible": astro_visible,
+                "ritually_applicable": is_visible,
+                "ritually_visible_by_horizon_and_magnitude_rules": is_visible,
+                "below_ritual_magnitude": astro_visible and not meets_ritual_magnitude,
+                "below_ritual_duration": astro_visible
+                and has_valid_ritual_intersection
+                and not meets_duration_threshold,
                 "astronomical_visible": astro_visible,
                 "unaided_eye_ritual_visible": is_visible,
                 "telescope_only": astro_visible and not is_visible,
@@ -250,12 +326,32 @@ class EclipseService:
                     tz,
                 ),
             },
-            "sutak": self._sutak(
-                ritual_start, ritual_end, sutak_prahar_count, lat, lon, tz, is_visible
+            "ritual": self._build_ritual_timeline_payload(
+                is_visible,
+                global_contacts["partial_begin_jd"],
+                jd_max,
+                global_contacts["partial_end_jd"],
+                sutak_payload,
+                tz,
             ),
+            "sutak": sutak_payload,
             "ritual_boundary": ritual_boundary,
+            "punya_kaal": self._build_punya_kaal_payload(
+                is_visible,
+                ritual_start,
+                ritual_end,
+                bool(ritual_boundary.get("grast_uday")),
+                tz,
+            ),
             "post_eclipse_ritual": self._build_post_eclipse_ritual_payload(
-                ritual_end, "Lunar", lat, lon, tz, is_visible, ritual_boundary
+                ritual_end,
+                "Lunar",
+                lat,
+                lon,
+                tz,
+                is_visible,
+                ritual_boundary,
+                global_contacts["partial_end_jd"],
             ),
             "retflag": ret_flag,
         }
@@ -333,7 +429,49 @@ class EclipseService:
         moon_r = float(attr[4]) / 7200.0
         obscuration = self._calculate_solar_obscuration(sep, sun_r, moon_r)
         ritual_boundary = self._build_ritual_boundary_payload(
-            "Solar", visibility_start, visibility_end, lat, lon, tz, is_visible
+            "Solar",
+            visibility_start,
+            visibility_end,
+            lat,
+            lon,
+            tz,
+            is_visible,
+            local_contacts["first_contact_jd"],
+            local_contacts["fourth_contact_jd"],
+        )
+        sutak_start_anchor = local_contacts["first_contact_jd"] or visibility_start
+        sutak_end_anchor = local_contacts["fourth_contact_jd"] or visibility_end
+        sutak_payload = self._sutak(
+            sutak_start_anchor,
+            sutak_end_anchor,
+            4,
+            lat,
+            lon,
+            tz,
+            is_visible,
+            "solar" if ritual_boundary.get("grast_ast") else None,
+        )
+        solar_horizon = self._resolve_solar_horizon_events_near(
+            local_contacts["first_contact_jd"] or local_max_jd,
+            local_contacts["fourth_contact_jd"] or local_max_jd,
+            lat,
+            lon,
+            tz,
+        )
+        horizon_events = self._build_horizon_events_payload(
+            "Solar",
+            is_visible,
+            bool(ritual_boundary.get("grast_uday")),
+            bool(ritual_boundary.get("grast_ast")),
+            local_contacts["first_contact_jd"],
+            local_contacts["fourth_contact_jd"],
+            visibility_start,
+            visibility_end,
+            None,
+            None,
+            solar_horizon["sunrise_jd"],
+            solar_horizon["sunset_jd"],
+            tz,
         )
 
         return {
@@ -362,8 +500,22 @@ class EclipseService:
                     local_contacts["third_contact_jd"],
                 ),
             },
+            "literally_visible": self._build_literally_visible_payload(
+                is_visible, visibility_start, visibility_end, tz, horizon_events
+            ),
+            "horizon_events": horizon_events,
             "visibility": {
                 "visible": is_visible,
+                "above_local_horizon": is_visible,
+                "literally_visible_in_sky": is_visible,
+                "potentially_visible_to_unaided_eye": is_visible,
+                "astronomically_visible": astro_visible,
+                "ritually_applicable": is_visible,
+                "ritually_visible_by_horizon_and_magnitude_rules": is_visible,
+                "below_ritual_magnitude": astro_visible and not meets_ritual_magnitude,
+                "below_ritual_duration": astro_visible
+                and has_visible_window
+                and not meets_duration_threshold,
                 "astronomical_visible": astro_visible,
                 "unaided_eye_ritual_visible": is_visible,
                 "telescope_only": astro_visible and not is_visible,
@@ -379,12 +531,32 @@ class EclipseService:
                     tz,
                 ),
             },
-            "sutak": self._sutak(
-                visibility_start, visibility_end, 4, lat, lon, tz, is_visible
+            "ritual": self._build_ritual_timeline_payload(
+                is_visible,
+                local_contacts["first_contact_jd"],
+                local_max_jd,
+                local_contacts["fourth_contact_jd"],
+                sutak_payload,
+                tz,
             ),
+            "sutak": sutak_payload,
             "ritual_boundary": ritual_boundary,
+            "punya_kaal": self._build_punya_kaal_payload(
+                is_visible,
+                visibility_start,
+                visibility_end,
+                bool(ritual_boundary.get("grast_uday")),
+                tz,
+            ),
             "post_eclipse_ritual": self._build_post_eclipse_ritual_payload(
-                visibility_end, "Solar", lat, lon, tz, is_visible, ritual_boundary
+                visibility_end,
+                "Solar",
+                lat,
+                lon,
+                tz,
+                is_visible,
+                ritual_boundary,
+                local_contacts["fourth_contact_jd"],
             ),
             "retflag": ret_flag,
         }
@@ -437,8 +609,173 @@ class EclipseService:
         value = (to_jd - from_jd) * 86400.0
         return 0 if value == 0 else value
 
+    def _build_literally_visible_payload(
+        self, in_sky, start_jd, end_jd, tz, horizon_events=None
+    ) -> dict[str, Any]:
+        has_window = (
+            in_sky and start_jd is not None and end_jd is not None and end_jd > start_jd
+        )
+        payload = {
+            "in_sky": has_window,
+            "above_local_horizon": has_window,
+            "potentially_visible_to_unaided_eye": has_window,
+            "meaning_key": "literally_visible_geometric_above_horizon",
+            "meaning": (
+                "Local umbral phase while the body is geometrically above the local horizon "
+                "(potential unaided-eye visibility; weather/twilight not modelled). "
+                "Separate from sparsha/madhya/moksha."
+            ),
+            "window": self._format_visibility_window(
+                start_jd if has_window else None,
+                end_jd if has_window else None,
+                tz,
+            ),
+            "duration_seconds": self._duration_seconds(start_jd, end_jd)
+            if has_window
+            else 0.0,
+        }
+        if horizon_events and horizon_events.get("has_rise_or_set_through_eclipse"):
+            payload["bounded_by_horizon_events"] = horizon_events.get("events", [])
+        return payload
+
+    def _build_horizon_events_payload(
+        self,
+        eclipse_kind,
+        is_visible,
+        grast_uday,
+        grast_ast,
+        sparsha_jd,
+        moksha_jd,
+        literal_start_jd,
+        literal_end_jd,
+        moonrise_jd,
+        moonset_jd,
+        sunrise_jd,
+        sunset_jd,
+        tz,
+    ) -> dict[str, Any]:
+        events: list[dict[str, Any]] = []
+
+        def add(event_type, jd, role):
+            if jd is None:
+                return
+            instant = self._format_instant(jd, tz)
+            if instant is None:
+                return
+            instant.update(
+                {
+                    "type": event_type,
+                    "role": role,
+                    "during_eclipse": True,
+                    "clips_literal_visibility_start": literal_start_jd is not None
+                    and abs(jd - literal_start_jd) < (30.0 / 86400.0),
+                    "clips_literal_visibility_end": literal_end_jd is not None
+                    and abs(jd - literal_end_jd) < (30.0 / 86400.0),
+                }
+            )
+            events.append(instant)
+
+        if is_visible and eclipse_kind == "Lunar":
+            if grast_uday:
+                add("moonrise", moonrise_jd, "grast_uday")
+            if grast_ast:
+                add("moonset", moonset_jd, "grast_ast")
+            if (
+                not grast_uday
+                and moonrise_jd is not None
+                and sparsha_jd is not None
+                and moksha_jd is not None
+                and sparsha_jd < moonrise_jd < moksha_jd
+            ):
+                add("moonrise", moonrise_jd, "during_eclipse")
+            if (
+                not grast_ast
+                and moonset_jd is not None
+                and sparsha_jd is not None
+                and moksha_jd is not None
+                and sparsha_jd < moonset_jd < moksha_jd
+            ):
+                add("moonset", moonset_jd, "during_eclipse")
+        elif is_visible:
+            if grast_uday:
+                add("sunrise", sunrise_jd, "grast_uday")
+            if grast_ast:
+                add("sunset", sunset_jd, "grast_ast")
+            if (
+                not grast_uday
+                and sunrise_jd is not None
+                and sparsha_jd is not None
+                and moksha_jd is not None
+                and sparsha_jd < sunrise_jd < moksha_jd
+            ):
+                add("sunrise", sunrise_jd, "during_eclipse")
+            if (
+                not grast_ast
+                and sunset_jd is not None
+                and sparsha_jd is not None
+                and moksha_jd is not None
+                and sparsha_jd < sunset_jd < moksha_jd
+            ):
+                add("sunset", sunset_jd, "during_eclipse")
+
+        def by_type(event_type):
+            return next(
+                (event for event in events if event.get("type") == event_type), None
+            )
+
+        return {
+            "has_rise_or_set_through_eclipse": len(events) > 0,
+            "grast_uday": grast_uday,
+            "grast_ast": grast_ast,
+            "eclipse_kind": eclipse_kind,
+            "moonrise": by_type("moonrise"),
+            "moonset": by_type("moonset"),
+            "sunrise": by_type("sunrise"),
+            "sunset": by_type("sunset"),
+            "events": events,
+        }
+
+    def _build_punya_kaal_payload(
+        self, is_visible, visible_start_jd, visible_end_jd, is_grast_uday, tz
+    ) -> dict[str, Any]:
+        if not is_visible or visible_start_jd is None or visible_end_jd is None:
+            return {
+                "applicable": False,
+                "start_jd": None,
+                "end_jd": None,
+                "start": None,
+                "end": None,
+                "rule_key": "no_punya_without_local_ritual_visibility",
+            }
+
+        return {
+            "applicable": True,
+            "start_jd": visible_start_jd,
+            "end_jd": visible_end_jd,
+            "start": format_date_time(
+                self.sun_service._jd_to_datetime(visible_start_jd, tz)
+            ),
+            "end": format_date_time(
+                self.sun_service._jd_to_datetime(visible_end_jd, tz)
+            ),
+            "rule_key": "punya_from_grast_udaya_to_visible_end"
+            if is_grast_uday
+            else "punya_while_locally_visible",
+            "note": "Punya kaal begins from grast udaya and lasts until local visible end."
+            if is_grast_uday
+            else "Punya kaal lasts while the eclipse is locally visible.",
+        }
+
     def _sutak(
-        self, start_jd, end_jd, prahars_before, lat, lon, tz, is_visible
+        self,
+        start_jd,
+        end_jd,
+        prahars_before,
+        lat,
+        lon,
+        tz,
+        is_visible,
+        grast_ast_kind=None,
     ) -> dict[str, Any]:
         if not is_visible or start_jd is None or end_jd is None:
             return {
@@ -473,14 +810,30 @@ class EclipseService:
                 "relaxed_end": None,
                 "duration_hours": 0,
             }
+        if grast_ast_kind == "lunar":
+            end_scope_key = "snana_homa_after_moksha_food_after_next_moonrise"
+            end_scope = "Sutak end is moksha for snana/homa; food resumes after the next moonrise."
+        elif grast_ast_kind == "solar":
+            end_scope_key = "snana_homa_after_next_sunrise_food_after_pure_sun"
+            end_scope = "Sutak end for snana/homa and food is after the next sunrise and pure sun darshan."
+        else:
+            end_scope_key = "snana_homa_and_food_after_moksha"
+            end_scope = "Sutak end is moksha: snana/homa and food resume after moksha."
+
         return {
             "applicable": True,
+            "standard_prahars_before": prahars_before,
+            "relaxed_prahars_before": 1,
+            "sparsha_jd": start_jd,
+            "sparsha": format_date_time(self.sun_service._jd_to_datetime(start_jd, tz)),
             "start_jd": sutak_start,
             "end_jd": end_jd,
             "start": format_date_time(
                 self.sun_service._jd_to_datetime(sutak_start, tz)
             ),
             "end": format_date_time(self.sun_service._jd_to_datetime(end_jd, tz)),
+            "end_scope_key": end_scope_key,
+            "end_scope": end_scope,
             "profile_key": "standard_sutak",
             "profile_name": "standard Sutak",
             "relaxed_start_jd": relaxed_start,
@@ -496,12 +849,89 @@ class EclipseService:
             "duration_hours": (start_jd - sutak_start) * 24.0,
         }
 
+    def _format_instant(self, jd, tz) -> dict[str, Any] | None:
+        if jd is None:
+            return None
+        return {
+            "jd": jd,
+            "time": format_date_time(self.sun_service._jd_to_datetime(jd, tz)),
+        }
+
+    def _build_ritual_timeline_payload(
+        self,
+        applicable,
+        sparsha_jd,
+        madhya_jd,
+        moksha_jd,
+        sutak_payload,
+        tz,
+    ) -> dict[str, Any]:
+        if not applicable or sparsha_jd is None or moksha_jd is None:
+            return {
+                "applicable": False,
+                "sparsha": None,
+                "madhya": None,
+                "moksha": None,
+                "sutak": None,
+                "relaxed_sutak": None,
+            }
+
+        sparsha = self._format_instant(sparsha_jd, tz) or {}
+        sparsha.update(
+            {"meaning_key": "ritual_sparsha", "meaning": "Eclipse contact begins"}
+        )
+        madhya = self._format_instant(madhya_jd, tz) or {}
+        madhya.update(
+            {"meaning_key": "ritual_madhya", "meaning": "Middle of the eclipse"}
+        )
+        moksha = self._format_instant(moksha_jd, tz) or {}
+        moksha.update({"meaning_key": "ritual_moksha", "meaning": "Eclipse release"})
+
+        return {
+            "applicable": True,
+            "sparsha": sparsha,
+            "madhya": madhya,
+            "moksha": moksha,
+            "sutak": {
+                "start_jd": sutak_payload.get("start_jd"),
+                "start": sutak_payload.get("start"),
+                "end_jd": sutak_payload.get("end_jd", moksha_jd),
+                "end": sutak_payload.get("end"),
+                "prahars_before": sutak_payload.get("standard_prahars_before"),
+                "meaning_key": "ritual_standard_sutak",
+                "meaning": "Standard Sutak",
+                "end_scope_key": sutak_payload.get("end_scope_key"),
+                "end_scope": sutak_payload.get("end_scope"),
+            },
+            "relaxed_sutak": {
+                "start_jd": sutak_payload.get("relaxed_start_jd"),
+                "start": sutak_payload.get("relaxed_start"),
+                "end_jd": sutak_payload.get("relaxed_end_jd", moksha_jd),
+                "end": sutak_payload.get("relaxed_end"),
+                "prahars_before": sutak_payload.get("relaxed_prahars_before", 1),
+                "meaning_key": "ritual_relaxed_sutak",
+                "meaning": "Relaxed Sutak",
+            },
+        }
+
     def _build_ritual_boundary_payload(
-        self, eclipse_kind, visible_start_jd, visible_end_jd, lat, lon, tz, is_visible
+        self,
+        eclipse_kind,
+        visible_start_jd,
+        visible_end_jd,
+        lat,
+        lon,
+        tz,
+        is_visible,
+        phase_begin_jd=None,
+        phase_end_jd=None,
+        moonrise_jd=None,
+        moonset_jd=None,
     ):
         if not is_visible or visible_start_jd is None or visible_end_jd is None:
             return {
                 "type": "not_applicable",
+                "type_key": "not_applicable",
                 "grast_uday": False,
                 "grast_ast": False,
                 "rule": "no_ritual_boundary_rule_without_local_ritual_visibility",
@@ -523,10 +953,18 @@ class EclipseService:
         end_sunrise_jd = self._datetime_to_jd(end_sunrise)
         start_sunset_jd = self._datetime_to_jd(start_sunset)
         end_sunset_jd = self._datetime_to_jd(end_sunset)
-        grast_uday = (
-            visible_start_jd < start_sunrise_jd and visible_end_jd > start_sunrise_jd
-        )
-        grast_ast = visible_start_jd < end_sunset_jd and visible_end_jd > end_sunset_jd
+        sparsha_jd = phase_begin_jd or visible_start_jd
+        moksha_jd = phase_end_jd or visible_end_jd
+        if eclipse_kind == "Lunar":
+            grast_uday = (
+                moonrise_jd is not None and sparsha_jd < moonrise_jd < moksha_jd
+            )
+            grast_ast = moonset_jd is not None and sparsha_jd < moonset_jd < moksha_jd
+            rule = "lunar_grast_uses_moonrise_moonset_vs_partial_phase"
+        else:
+            grast_uday = sparsha_jd < start_sunrise_jd and start_sunrise_jd < moksha_jd
+            grast_ast = sparsha_jd < end_sunset_jd and end_sunset_jd < moksha_jd
+            rule = "solar_grast_uses_sunrise_sunset_vs_eclipse_phase"
 
         if grast_uday and grast_ast:
             boundary_type = "grast_uday_and_grast_ast"
@@ -572,6 +1010,13 @@ class EclipseService:
 
         return {
             "type": boundary_type,
+            "type_key": boundary_type,
+            "type_name": {
+                "grast_uday": "Grast Uday",
+                "grast_ast": "Grast Ast",
+                "grast_uday_and_grast_ast": "Grast Uday and Grast Ast",
+                "ordinary_visible_eclipse": "Ordinary Visible Eclipse",
+            }.get(boundary_type, "Not Applicable"),
             "instruction_key": instruction_key,
             "scriptural_instructions": instruction_text,
             "grast_uday": grast_uday,
@@ -582,8 +1027,45 @@ class EclipseService:
             "visible_end_jd": visible_end_jd,
             "visible_end": format_date_time(end),
             "sunrise_jd": start_sunrise_jd if grast_uday else end_sunrise_jd,
+            "sunrise": format_date_time(start_sunrise if grast_uday else end_sunrise),
             "sunset_jd": end_sunset_jd if grast_ast else start_sunset_jd,
-            "rule": "visible_at_sunrise_or_sunset_boundary",
+            "sunset": format_date_time(end_sunset if grast_ast else start_sunset),
+            "rule": rule,
+            **(
+                {
+                    "moonrise_jd": moonrise_jd,
+                    "moonrise": format_date_time(
+                        self.sun_service._jd_to_datetime(moonrise_jd, tz)
+                    )
+                    if moonrise_jd is not None
+                    else None,
+                    "moonset_jd": moonset_jd,
+                    "moonset": format_date_time(
+                        self.sun_service._jd_to_datetime(moonset_jd, tz)
+                    )
+                    if moonset_jd is not None
+                    else None,
+                    "astronomical_sparsha_jd": sparsha_jd,
+                    "astronomical_sparsha": format_date_time(
+                        self.sun_service._jd_to_datetime(sparsha_jd, tz)
+                    ),
+                    "astronomical_moksha_jd": moksha_jd,
+                    "astronomical_moksha": format_date_time(
+                        self.sun_service._jd_to_datetime(moksha_jd, tz)
+                    ),
+                }
+                if eclipse_kind == "Lunar"
+                else {
+                    "astronomical_sparsha_jd": sparsha_jd,
+                    "astronomical_sparsha": format_date_time(
+                        self.sun_service._jd_to_datetime(sparsha_jd, tz)
+                    ),
+                    "astronomical_moksha_jd": moksha_jd,
+                    "astronomical_moksha": format_date_time(
+                        self.sun_service._jd_to_datetime(moksha_jd, tz)
+                    ),
+                }
+            ),
         }
 
     def _build_post_eclipse_ritual_payload(
@@ -595,6 +1077,7 @@ class EclipseService:
         tz,
         is_visible,
         ritual_boundary=None,
+        astronomical_moksha_jd=None,
     ):
         if ritual_boundary is None:
             ritual_boundary = {}
@@ -603,27 +1086,33 @@ class EclipseService:
                 "applicable": False,
                 "snana_required": False,
                 "fresh_food_after_eclipse": False,
+                "boundary_type": None,
                 "ritual_completion_requirement_key": None,
                 "ritual_completion_requirement": None,
             }
 
-        starts_after_jd = visible_end_jd
+        moksha_jd = astronomical_moksha_jd or visible_end_jd
+        boundary_type = ritual_boundary.get("type", "ordinary_visible_eclipse")
+        snana_after_jd = moksha_jd
+        food_after_jd = moksha_jd
         completion_requirement_key = "snana_after_moksha_then_fresh_food"
+        food_allowed_after_key = "astronomical_moksha"
 
         if bool(ritual_boundary.get("grast_ast")):
             if eclipse_kind == "Solar":
-                starts_after_jd = self._next_sunrise_after(
-                    visible_end_jd, lat, lon, tz
-                )
+                next_sunrise_jd = self._next_sunrise_after(visible_end_jd, lat, lon, tz)
+                snana_after_jd = next_sunrise_jd
+                food_after_jd = next_sunrise_jd
                 completion_requirement_key = (
                     "after_next_sunrise_bathe_see_pure_sun_disc_then_eat"
                 )
+                food_allowed_after_key = "next_local_sunrise"
             else:
-                starts_after_jd = (
-                    self._next_moonrise_after(visible_end_jd, lat, lon, tz)
-                    or visible_end_jd
+                food_after_jd = (
+                    self._next_moonrise_after(visible_end_jd, lat, lon, tz) or moksha_jd
                 )
                 completion_requirement_key = "after_moonrise_again_then_eat"
+                food_allowed_after_key = "next_local_moonrise"
         elif bool(ritual_boundary.get("grast_uday")) and eclipse_kind == "Solar":
             completion_requirement_key = "see_pure_sun_disc_after_moksha_then_eat"
 
@@ -637,19 +1126,31 @@ class EclipseService:
             "after_next_sunrise_bathe_see_pure_sun_disc_then_eat": (
                 "After next sunrise, bathe and eat only after seeing the pure sun disc."
             ),
-            "after_moonrise_again_then_eat": (
-                "Eat only after the moon rises again."
-            ),
+            "after_moonrise_again_then_eat": ("Eat only after the moon rises again."),
         }[completion_requirement_key]
 
         return {
             "applicable": True,
             "snana_required": True,
             "fresh_food_after_eclipse": True,
-            "starts_after_jd": starts_after_jd,
-            "starts_after": format_date_time(
-                self.sun_service._jd_to_datetime(starts_after_jd, tz)
+            "boundary_type": boundary_type,
+            "local_visible_end_jd": visible_end_jd,
+            "local_visible_end": format_date_time(
+                self.sun_service._jd_to_datetime(visible_end_jd, tz)
             ),
+            "astronomical_moksha_jd": moksha_jd,
+            "astronomical_moksha": format_date_time(
+                self.sun_service._jd_to_datetime(moksha_jd, tz)
+            ),
+            "snana_homa_after_jd": snana_after_jd,
+            "snana_homa_after": format_date_time(
+                self.sun_service._jd_to_datetime(snana_after_jd, tz)
+            ),
+            "food_allowed_after_jd": food_after_jd,
+            "food_allowed_after": format_date_time(
+                self.sun_service._jd_to_datetime(food_after_jd, tz)
+            ),
+            "food_allowed_after_key": food_allowed_after_key,
             "ritual_completion_requirement_key": completion_requirement_key,
             "ritual_completion_requirement": completion_text,
         }
@@ -671,9 +1172,7 @@ class EclipseService:
     def _next_sunrise_after(self, jd, lat, lon, tz) -> float:
         time = self.sun_service._jd_to_datetime(jd, tz)
         tzinfo = pytz.timezone(tz)
-        day_start = tzinfo.localize(
-            datetime.datetime(time.year, time.month, time.day)
-        )
+        day_start = tzinfo.localize(datetime.datetime(time.year, time.month, time.day))
         today_sunrise, _ = self._sunrise_sunset_for_date(day_start, lat, lon, tz)
         if today_sunrise > time:
             return self._datetime_to_jd(today_sunrise)
@@ -701,6 +1200,86 @@ class EclipseService:
             )
             if moonrise is not None and moonrise > time:
                 return self._datetime_to_jd(moonrise)
+        return None
+
+    def _resolve_solar_horizon_events_near(
+        self, phase_begin_jd, phase_end_jd, lat, lon, tz
+    ) -> dict[str, float | None]:
+        center = self.sun_service._jd_to_datetime(
+            (phase_begin_jd + phase_end_jd) / 2.0, tz
+        )
+        tzinfo = pytz.timezone(tz)
+        center_day = tzinfo.localize(
+            datetime.datetime(center.year, center.month, center.day)
+        )
+        sunrise_jd = None
+        sunset_jd = None
+        for offset_days in (-1, 0, 1):
+            day = center_day + datetime.timedelta(days=offset_days)
+            sunrise, sunset = self._sunrise_sunset_for_date(day, lat, lon, tz)
+            sr = self._datetime_to_jd(sunrise)
+            ss = self._datetime_to_jd(sunset)
+            if phase_begin_jd < sr < phase_end_jd:
+                sunrise_jd = sr
+            if phase_begin_jd < ss < phase_end_jd:
+                sunset_jd = ss
+        return {"sunrise_jd": sunrise_jd, "sunset_jd": sunset_jd}
+
+    def _resolve_lunar_horizon_events_near(
+        self, phase_begin_jd, phase_end_jd, lat, lon, tz
+    ) -> dict[str, float | None]:
+        center = self.sun_service._jd_to_datetime(
+            (phase_begin_jd + phase_end_jd) / 2.0, tz
+        )
+        tzinfo = pytz.timezone(tz)
+        center_day = tzinfo.localize(
+            datetime.datetime(center.year, center.month, center.day)
+        )
+        moonrise_jd = None
+        moonset_jd = None
+        for offset_days in (-1, 0, 1):
+            day = center_day + datetime.timedelta(days=offset_days)
+            moonrise, moonset = self.sun_service.get_moonrise_moonset(
+                {
+                    "year": day.year,
+                    "month": day.month,
+                    "day": day.day,
+                    "hour": 0,
+                    "minute": 0,
+                    "second": 0,
+                    "timezone": tz,
+                    "latitude": lat,
+                    "longitude": lon,
+                    "elevation": 0.0,
+                }
+            )
+            if moonrise is not None:
+                moonrise_candidate = self._datetime_to_jd(moonrise)
+                if phase_begin_jd < moonrise_candidate < phase_end_jd:
+                    moonrise_jd = moonrise_candidate
+            if moonset is not None:
+                moonset_candidate = self._datetime_to_jd(moonset)
+                if phase_begin_jd < moonset_candidate < phase_end_jd:
+                    moonset_jd = moonset_candidate
+        return {"moonrise_jd": moonrise_jd, "moonset_jd": moonset_jd}
+
+    def _resolve_ritual_lunar_horizon_jd(
+        self, partial_begin_jd, partial_end_jd, jme_visibility_bound_jd, horizon_jd
+    ) -> float | None:
+        if partial_begin_jd is None or partial_end_jd is None:
+            return horizon_jd or jme_visibility_bound_jd
+        if (
+            horizon_jd is not None
+            and partial_begin_jd < horizon_jd
+            and horizon_jd < partial_end_jd
+        ):
+            return horizon_jd
+        if (
+            jme_visibility_bound_jd is not None
+            and partial_begin_jd < jme_visibility_bound_jd
+            and jme_visibility_bound_jd < partial_end_jd
+        ):
+            return jme_visibility_bound_jd
         return None
 
     def _resolve_sutak_anchors(self, eclipse_start_jd, lat, lon, tz, prahars_before):

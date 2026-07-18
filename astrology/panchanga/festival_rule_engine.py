@@ -287,7 +287,9 @@ class FestivalRuleEngine:
                 # Sort candidates using the logic from compareCandidates
                 from functools import cmp_to_key
 
-                def compare_candidates_func(left, right, vriddhi=vriddhi, kshaya=kshaya):
+                def compare_candidates_func(
+                    left, right, vriddhi=vriddhi, kshaya=kshaya
+                ):
                     if prefer_growth_before_score:
                         growth = self.compare_growth_preference(
                             left,
@@ -495,6 +497,43 @@ class FestivalRuleEngine:
             tomorrow, required_nakshatra, karmakala_type
         )
         require_nakshatra_window = bool(rule.get("require_nakshatra_window", False))
+        observe_entry_civil_date = bool(
+            rule.get("observe_nakshatra_entry_civil_date", False)
+        )
+        observe_start_civil_day = bool(
+            rule.get("observe_nakshatra_start_civil_day", False)
+        )
+        observe_kshaya_entry_day = bool(
+            rule.get("observe_kshaya_nakshatra_entry_day", False)
+        )
+        today_start_match = (
+            observe_start_civil_day
+            and self.nakshatra_start_in_festival_day_jd(today, required_nakshatra)
+            is not None
+        )
+        tomorrow_start_match = (
+            observe_start_civil_day
+            and self.nakshatra_start_in_festival_day_jd(tomorrow, required_nakshatra)
+            is not None
+        )
+        today_entry_match = (
+            observe_entry_civil_date
+            and self.nakshatra_start_in_festival_day_jd(today, required_nakshatra)
+            is not None
+        )
+        tomorrow_entry_match = (
+            observe_entry_civil_date
+            and self.nakshatra_start_in_festival_day_jd(tomorrow, required_nakshatra)
+            is not None
+        )
+        today_kshaya_match = (
+            observe_kshaya_entry_day
+            and self.nakshatra_is_kshaya_in_festival_day(today, required_nakshatra)
+        )
+        tomorrow_kshaya_match = (
+            observe_kshaya_entry_day
+            and self.nakshatra_is_kshaya_in_festival_day(tomorrow, required_nakshatra)
+        )
 
         if (
             required_nakshatra_number is not None
@@ -525,6 +564,19 @@ class FestivalRuleEngine:
             nakshatra_tomorrow_match = (
                 nakshatra_tomorrow_match or tomorrow_nakshatra_window > 0.0
             )
+
+        nakshatra_today_match = (
+            nakshatra_today_match
+            or today_start_match
+            or today_entry_match
+            or today_kshaya_match
+        )
+        nakshatra_tomorrow_match = (
+            nakshatra_tomorrow_match
+            or tomorrow_start_match
+            or tomorrow_entry_match
+            or tomorrow_kshaya_match
+        )
 
         if not nakshatra_today_match and not nakshatra_tomorrow_match:
             return None
@@ -583,6 +635,77 @@ class FestivalRuleEngine:
 
             if not nakshatra_today_match and not nakshatra_tomorrow_match:
                 return None
+
+        if observe_start_civil_day:
+            if nakshatra_today_match and today_start_match:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    date,
+                    karmakala_type,
+                    required_nakshatra,
+                    "nakshatra_start_civil_day",
+                )
+            if nakshatra_tomorrow_match and tomorrow_start_match:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    date + datetime.timedelta(days=1),
+                    karmakala_type,
+                    required_nakshatra,
+                    "nakshatra_start_civil_day",
+                )
+            return None
+
+        if observe_entry_civil_date:
+            today_entry_date = self.nakshatra_entry_civil_date(
+                today, required_nakshatra, date, rule
+            )
+            if nakshatra_today_match and today_entry_date is not None:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    today_entry_date,
+                    karmakala_type,
+                    required_nakshatra,
+                    "nakshatra_entry_civil_date",
+                )
+            tomorrow_entry_date = self.nakshatra_entry_civil_date(
+                tomorrow,
+                required_nakshatra,
+                date + datetime.timedelta(days=1),
+                rule,
+            )
+            if nakshatra_tomorrow_match and tomorrow_entry_date is not None:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    tomorrow_entry_date,
+                    karmakala_type,
+                    required_nakshatra,
+                    "nakshatra_entry_civil_date",
+                )
+            return None
+
+        if observe_kshaya_entry_day:
+            if today_kshaya_match:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    date,
+                    karmakala_type,
+                    required_nakshatra,
+                    "kshaya_nakshatra_entry_day",
+                )
+            if tomorrow_kshaya_match:
+                return self.build_nakshatra_result(
+                    festival_name,
+                    rule,
+                    date + datetime.timedelta(days=1),
+                    karmakala_type,
+                    required_nakshatra,
+                    "kshaya_nakshatra_entry_day",
+                )
 
         required_pakshas = self.required_pakshas_for_nakshatra_rule(rule)
         if required_pakshas:
@@ -679,6 +802,113 @@ class FestivalRuleEngine:
                 "winning_nakshatra_window_overlap_seconds": nakshatra_window_overlap_seconds,
             },
         }
+
+    def nakshatra_entry_civil_date(
+        self,
+        details: dict[str, Any],
+        required_nakshatra: str,
+        festival_day: datetime.date,
+        rule: dict[str, Any],
+    ) -> datetime.date | None:
+        ctx = details.get("Resolution_Context", {}) or {}
+        if "sunrise_jd" not in ctx or "sunset_jd" not in ctx:
+            return None
+        start = self.nakshatra_start_in_festival_day_jd(details, required_nakshatra)
+        if start is None:
+            return None
+        sunrise = float(ctx["sunrise_jd"])
+        sunset = float(ctx["sunset_jd"])
+        min_before_sunset_muhurtas = max(
+            0.0, float(rule.get("nakshatra_entry_min_before_sunset_muhurtas", 0.0))
+        )
+        day_muhurta_jd = (sunset - sunrise) / 15.0
+        same_day_cutoff = sunset - (day_muhurta_jd * min_before_sunset_muhurtas)
+        return (
+            festival_day
+            if start < same_day_cutoff - 1e-9
+            else festival_day + datetime.timedelta(days=1)
+        )
+
+    def nakshatra_is_kshaya_in_festival_day(
+        self, details: dict[str, Any], required_nakshatra: str
+    ) -> bool:
+        ctx = details.get("Resolution_Context", {}) or {}
+        if "sunrise_jd" not in ctx or "next_sunrise_jd" not in ctx:
+            return False
+        sunrise = float(ctx["sunrise_jd"])
+        next_sunrise = float(ctx["next_sunrise_jd"])
+        required_number = self.resolve_nakshatra_number(required_nakshatra)
+        for interval in details.get("Nakshatra_Windows", []) or []:
+            if not isinstance(interval, dict):
+                continue
+            name = str(interval.get("name") or interval.get("nakshatra") or "")
+            interval_number = self.resolve_nakshatra_number(name)
+            if not self.nakshatra_label_matches(
+                name, interval_number, required_nakshatra, required_number
+            ):
+                continue
+            start = self.extract_jd(
+                interval.get("start_jd")
+                if "start_jd" in interval
+                else (interval.get("start") or {}).get("jd")
+            )
+            end = self.extract_jd(
+                interval.get("end_jd")
+                if "end_jd" in interval
+                else (interval.get("end") or {}).get("jd")
+            )
+            if (
+                start is not None
+                and end is not None
+                and start >= sunrise - 1e-9
+                and end < next_sunrise - 1e-9
+            ):
+                return True
+        return False
+
+    def nakshatra_start_in_festival_day_jd(
+        self, details: dict[str, Any], required_nakshatra: str
+    ) -> float | None:
+        ctx = details.get("Resolution_Context", {}) or {}
+        if "sunrise_jd" not in ctx or "next_sunrise_jd" not in ctx:
+            return None
+        sunrise = float(ctx["sunrise_jd"])
+        next_sunrise = float(ctx["next_sunrise_jd"])
+        required_number = self.resolve_nakshatra_number(required_nakshatra)
+        for interval in details.get("Nakshatra_Windows", []) or []:
+            if not isinstance(interval, dict):
+                continue
+            name = str(interval.get("name") or interval.get("nakshatra") or "")
+            interval_number = self.resolve_nakshatra_number(name)
+            if not self.nakshatra_label_matches(
+                name, interval_number, required_nakshatra, required_number
+            ):
+                continue
+            start = self.extract_jd(
+                interval.get("start_jd")
+                if "start_jd" in interval
+                else (interval.get("start") or {}).get("jd")
+            )
+            if (
+                start is not None
+                and start >= sunrise - 1e-9
+                and start < next_sunrise - 1e-9
+            ):
+                return start
+        return None
+
+    def nakshatra_label_matches(
+        self,
+        name: str,
+        actual_number: int | None,
+        required_nakshatra: str,
+        required_number: int | None,
+    ) -> bool:
+        if not name:
+            return False
+        if required_number is not None and actual_number is not None:
+            return required_number == actual_number
+        return name.lower() == required_nakshatra.lower()
 
     def nakshatra_window_overlap_seconds(
         self, details: dict[str, Any], required_nakshatra: str, karmakala_type: str
@@ -949,10 +1179,8 @@ class FestivalRuleEngine:
 
         target_tithi: int | None = None
         assessment: dict[str, Any] | None = None
-        visibility_affects_selection = bool(
-            rule.get("chandra_darshana_visibility_affects_selection", False)
-        )
-        crescent_visible_today = self.is_young_crescent_visible_at_sunset(details, rule)
+        visibility_affects_selection = False
+        crescent_visible_today = False
 
         if current_abs == 1:
             # Pratipada is udaya-vyapini (day P). Sthula darshana is present (CD today, Sud 1)
@@ -966,8 +1194,7 @@ class FestivalRuleEngine:
                 )
                 dwitiya_active_at_sunset = pratipada_interval["end_jd"] < sunset_jd
                 classical_passed = (
-                    post_sunrise_seconds < threshold_seconds
-                    or dwitiya_active_at_sunset
+                    post_sunrise_seconds < threshold_seconds or dwitiya_active_at_sunset
                 )
 
                 if visibility_affects_selection:
@@ -1023,11 +1250,6 @@ class FestivalRuleEngine:
                 post_sunrise_seconds = max(
                     0.0, (prev_pratipada_end_jd - prev_sunrise_jd) * 86400.0
                 )
-                prev_sunset_jd = prev_sunrise_jd + (sunset_jd - sunrise_jd)
-                dwitiya_started_before_prev_sunset = (
-                    prev_sunset_jd > 0.0 and prev_pratipada_end_jd < prev_sunset_jd
-                )
-
                 if visibility_affects_selection:
                     if crescent_visible_today:
                         crescent_visible_yesterday = (
@@ -1045,10 +1267,7 @@ class FestivalRuleEngine:
                                 details,
                                 rule,
                             )
-                elif (
-                    post_sunrise_seconds >= threshold_seconds
-                    and not dwitiya_started_before_prev_sunset
-                ):
+                elif post_sunrise_seconds >= threshold_seconds:
                     target_tithi = 2
                     assessment = self.chandra_darshana_sthula_assessment(
                         2,
@@ -2274,14 +2493,12 @@ class FestivalRuleEngine:
         """Satsangi Jeevan 4.60 Rama Navami madhyahna / ashtami-viddha table."""
         day1, day2 = candidates[0], candidates[1]
 
-        day1_vyapti = (
-            float(day1.get("target_window_overlap_seconds", 0.0)) > 0.0
-            or bool(day1.get("target_at_karmakala", False))
-        )
-        day2_vyapti = (
-            float(day2.get("target_window_overlap_seconds", 0.0)) > 0.0
-            or bool(day2.get("target_at_karmakala", False))
-        )
+        day1_vyapti = float(
+            day1.get("target_window_overlap_seconds", 0.0)
+        ) > 0.0 or bool(day1.get("target_at_karmakala", False))
+        day2_vyapti = float(
+            day2.get("target_window_overlap_seconds", 0.0)
+        ) > 0.0 or bool(day2.get("target_at_karmakala", False))
         day1_viddha = bool(day1.get("prev_tithi_at_sunrise", False)) or (
             self.previous_tithi_active_at_point(today, target_interval, "sunrise")
         )
@@ -2401,12 +2618,12 @@ class FestivalRuleEngine:
         if purnima_day is None and pratipada_day is None:
             return None
 
-        purnima_match = isinstance(purnima_day, dict) and purnima_day[
-            "has_sunrise_nakshatra"
-        ]
-        pratipada_match = isinstance(pratipada_day, dict) and pratipada_day[
-            "has_sunrise_nakshatra"
-        ]
+        purnima_match = (
+            isinstance(purnima_day, dict) and purnima_day["has_sunrise_nakshatra"]
+        )
+        pratipada_match = (
+            isinstance(pratipada_day, dict) and pratipada_day["has_sunrise_nakshatra"]
+        )
 
         if purnima_match and pratipada_match:
             winner = purnima_day
@@ -2550,9 +2767,7 @@ class FestivalRuleEngine:
             for m in (
                 rule.get("allowed_months_purnimanta")
                 if rule.get("allowed_months_purnimanta") is not None
-                else (
-                    [rule["month_purnimanta"]] if "month_purnimanta" in rule else []
-                )
+                else ([rule["month_purnimanta"]] if "month_purnimanta" in rule else [])
             )
         ]
 
@@ -2610,7 +2825,8 @@ class FestivalRuleEngine:
                 name = str(interval.get("name", interval.get("nakshatra", "")))
                 interval_number = self.resolve_nakshatra_number(name)
                 matches = (
-                    required_number is not None and interval_number is not None
+                    required_number is not None
+                    and interval_number is not None
                     and required_number == interval_number
                 ) or (name.lower() == required_nakshatra.lower())
                 if not matches:
@@ -2919,9 +3135,7 @@ class FestivalRuleEngine:
                     else None
                 )
             return (
-                self.mark_special_winner(
-                    day2, "akshaya_tritiya_purvahna_vyapini_day2"
-                )
+                self.mark_special_winner(day2, "akshaya_tritiya_purvahna_vyapini_day2")
                 if day2.get("target_during_observance")
                 else None
             )
@@ -2963,9 +3177,7 @@ class FestivalRuleEngine:
             span = max(0.0, (end_jd - day2_sunrise) * 86400.0)
             if threshold > 0.0 and span >= threshold:
                 return (
-                    self.mark_special_winner(
-                        day2, "anant_chaturdashi_2_muhurta_day2"
-                    )
+                    self.mark_special_winner(day2, "anant_chaturdashi_2_muhurta_day2")
                     if day2.get("target_during_observance")
                     else None
                 )
@@ -3239,13 +3451,7 @@ class FestivalRuleEngine:
                 m += 12
             a = y // 100
             b = 2 - a + a // 4
-            return (
-                int(365.25 * (y + 4716))
-                + int(30.6001 * (m + 1))
-                + d
-                + b
-                - 1524.5
-            )
+            return int(365.25 * (y + 4716)) + int(30.6001 * (m + 1)) + d + b - 1524.5
 
     def resolve_gauri_tritiya_truth_table(
         self, candidates: list[dict[str, Any]]
@@ -3375,13 +3581,9 @@ class FestivalRuleEngine:
                 else None
             )
         if day1_overlap > 0.0 and day1.get("target_during_observance"):
-            return self.mark_special_winner(
-                day1, "pradosh_only_day1_pradosha_vyapini"
-            )
+            return self.mark_special_winner(day1, "pradosh_only_day1_pradosha_vyapini")
         if day2_overlap > 0.0 and day2.get("target_during_observance"):
-            return self.mark_special_winner(
-                day2, "pradosh_only_day2_pradosha_vyapini"
-            )
+            return self.mark_special_winner(day2, "pradosh_only_day2_pradosha_vyapini")
         return None
 
     def resolve_sankashti_truth_table(
@@ -3457,10 +3659,25 @@ class FestivalRuleEngine:
             return self.mark_special_winner(day1, "vinayaki_only_day1_madhyahna")
         if day2_overlap > 0.0 and day2.get("target_during_observance"):
             return self.mark_special_winner(day2, "vinayaki_only_day2_madhyahna")
+
+        if bool(day2.get("target_at_sunrise", False)):
+            return self.mark_special_winner(
+                day2, "vinayaki_neither_madhyahna_sunrise_day2"
+            )
+
+        if bool(day1.get("target_at_sunrise", False)):
+            return self.mark_special_winner(
+                day1, "vinayaki_neither_madhyahna_sunrise_day1"
+            )
+
         return (
             self.mark_special_winner(day1, "vinayaki_fallback_day1")
             if day1.get("target_during_observance")
-            else None
+            else (
+                self.mark_special_winner(day2, "vinayaki_fallback_day2")
+                if day2.get("target_during_observance")
+                else None
+            )
         )
 
     def resolve_madhyahna_purva_tithi_vedha_table(
@@ -3498,9 +3715,7 @@ class FestivalRuleEngine:
                     day2, "madhyahna_shuddha_navami_yuta_day2"
                 )
             return (
-                self.mark_special_winner(
-                    day2, "madhyahna_shuddha_para_vedha_free_day2"
-                )
+                self.mark_special_winner(day2, "madhyahna_shuddha_para_vedha_free_day2")
                 if prefer_last
                 else self.mark_special_winner(
                     day1, "madhyahna_shuddha_purva_vedha_free_day1"
@@ -3515,9 +3730,7 @@ class FestivalRuleEngine:
                     day1, "madhyahna_shuddha_purva_vedha_free_day1"
                 )
 
-            return self.mark_special_winner(
-                day2, "madhyahna_shuddha_navami_yuta_day2"
-            )
+            return self.mark_special_winner(day2, "madhyahna_shuddha_navami_yuta_day2")
 
         if (
             both_days_prefer_navami_yuta
@@ -3526,9 +3739,7 @@ class FestivalRuleEngine:
             and day1_shuddha
             and not day1_viddha
         ):
-            return self.mark_special_winner(
-                day1, "madhyahna_shuddha_navami_yuta_day2"
-            )
+            return self.mark_special_winner(day1, "madhyahna_shuddha_navami_yuta_day2")
 
         if prefer_last:
             if day2_shuddha:
@@ -3632,9 +3843,7 @@ class FestivalRuleEngine:
             return self.mark_special_winner(
                 day2, "purnima_vrat_chaturdashi_at_or_above_18_ghadi_shift_day2"
             )
-        return self.mark_special_winner(
-            day1, "purnima_vrat_no_day2_fallback_day1"
-        )
+        return self.mark_special_winner(day1, "purnima_vrat_no_day2_fallback_day1")
 
     def mark_special_winner(
         self, candidate: dict[str, Any], reason: str
@@ -3663,6 +3872,31 @@ class FestivalRuleEngine:
     def rule_rejection_reason(
         self, date: datetime.date, details: dict[str, Any], rule: dict[str, Any]
     ) -> str | None:
+        if "sun_sign" in rule:
+            sun_sign = details.get("Sun_Sign_Index")
+            try:
+                if int(sun_sign) != int(rule["sun_sign"]):
+                    return "rejected_by_sun_sign_constraint"
+            except (TypeError, ValueError):
+                return "rejected_by_sun_sign_constraint"
+
+        required_sayana_ritu = str(rule.get("require_sayana_ritu", ""))
+        if required_sayana_ritu:
+            calendar = details.get("Hindu_Calendar") or {}
+            ritu = {
+                "Spring": "Vasanta",
+                "Summer": "Grishma",
+                "Monsoon": "Varsha",
+                "Autumn": "Sharad",
+                "Pre-winter": "Hemanta",
+                "Winter": "Shishira",
+            }.get(
+                str(calendar.get("Sayana_Ritu", "")),
+                str(calendar.get("Sayana_Ritu", "")),
+            )
+            if ritu != required_sayana_ritu:
+                return "rejected_by_sayana_ritu_constraint"
+
         reject = rule.get("reject_weekday_nakshatra") or {}
         if isinstance(reject, dict) and reject:
             weekday = reject.get("weekday")

@@ -159,9 +159,9 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 317.30937665,
-      "current_hour_block": 6,
-      "minutes_in_current_tattva": 17.30937665
+      "minutes_since_sunrise": 666.265448067,
+      "current_hour_block": 12,
+      "minutes_in_current_tattva": 6.265448067
     },
     "system_1_nadi_dominance": {
       "initial_at_sunrise": "Right (Pingala)",
@@ -267,15 +267,15 @@
   },
   "Panchapakshi_Biorhythms": {
     "birth_details": {
-      "janma_pakshi": "Owl",
-      "paksha": "Krishna"
+      "janma_pakshi": "Cock",
+      "paksha": "Shukla"
     },
     "current_state": {
       "mode": "Day",
-      "yama_number": 2,
-      "activity": "Eat",
-      "minutes_into_yama": 105.28937665,
-      "yama_duration_min": 212.02
+      "yama_number": 4,
+      "activity": "Die",
+      "minutes_into_yama": 31.565448067,
+      "yama_duration_min": 211.566666667
     }
   },
   "Hindu_Calendar_Ritu": "Monsoon"

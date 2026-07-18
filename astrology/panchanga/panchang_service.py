@@ -582,9 +582,7 @@ class PanchangService:
         daylight_fivefold = self.muhurta.calculate_daylight_fivefold_division(
             rel_sr, ss
         )
-        nighttime_fivefold = self.muhurta.calculate_nighttime_fivefold_division(
-            ss, nsr
-        )
+        nighttime_fivefold = self.muhurta.calculate_nighttime_fivefold_division(ss, nsr)
         ten_kala_division = self.muhurta.calculate_ten_kala_division(rel_sr, ss, nsr)
         payload["Daylight_Fivefold"] = daylight_fivefold
         payload["Nishita_Muhurta"] = self.muhurta.calculate_nishita_muhurta(ss, nsr)
@@ -714,9 +712,7 @@ class PanchangService:
             "source": sandhya.get("source"),
             "calculation_basis": sandhya.get("calculation_basis"),
             "fixed_ghati_minutes": sandhya.get("fixed_ghati_minutes"),
-            "dynamic_night_ghati_seconds": sandhya.get(
-                "dynamic_night_ghati_seconds"
-            ),
+            "dynamic_night_ghati_seconds": sandhya.get("dynamic_night_ghati_seconds"),
             "sandhya_ghatikas": sandhya.get("sandhya_ghatikas"),
             "pratah_sandhya": {
                 **sandhya["pratah_sandhya"],
@@ -1183,7 +1179,12 @@ class PanchangService:
             tomorrow = get_snap(d + datetime.timedelta(days=1))
 
             res = self.festival_service.resolve_festivals_for_date(
-                d, today, tomorrow, yesterday, selection=selection
+                d,
+                today,
+                tomorrow,
+                yesterday,
+                fetch_historical=get_snap,
+                selection=selection,
             )
             self._append_derived_vaishnava_observances(
                 d, today, tomorrow, yesterday, res, selection
@@ -1196,9 +1197,11 @@ class PanchangService:
         self._append_relative_day_festivals(
             start, end, tz, festivals_by_date, flat, get_snap, selection
         )
+        flat = self._suppress_weak_relative_day_children(flat, get_snap)
         flat = self._consolidate_adjacent_festivals_by_winning_score(flat, tz)
         flat = self._consolidate_yearly_single_observance_festivals(flat)
-        flat = self._suppress_adjacent_masik_shivaratri(flat)
+        if selection != "vrats":
+            flat = self._suppress_adjacent_masik_shivaratri(flat)
 
         start_key = start.isoformat()
         end_key = end.isoformat()
@@ -1271,14 +1274,9 @@ class PanchangService:
             "ekadashi_vaishnava"
         ) or {}
 
-        special_adhika_ekadashi_present = any(
-            str(f.get("name") or "") in {"Padmini Ekadashi", "Parama Ekadashi"}
-            for f in festivals
-        )
         if (
             today_vaishnava.get("fasting_day") == "Today"
             and yesterday_vaishnava.get("fasting_day") != "Tomorrow_Mahadvadashi"
-            and not special_adhika_ekadashi_present
         ):
             self._append_derived_festival(
                 festivals,
@@ -1302,6 +1300,21 @@ class PanchangService:
                 reason = "Viddha_Ekadashi"
             self._append_derived_festival(
                 festivals,
+                "ISKCON Ekadashi",
+                {
+                    "type": "derived_vaishnava_ekadashi",
+                    "description": "Vaishnava / ISKCON Ekadashi fasting day resolved from sunrise and Arunodaya rules",
+                    "deity": "Vishnu",
+                    "fasting": True,
+                    "regions": ["Pan-India"],
+                    "aliases": ["Vaishnava Ekadashi"],
+                },
+                date.isoformat(),
+                reason,
+                selection,
+            )
+            self._append_derived_festival(
+                festivals,
                 "Mahadwadashi",
                 {
                     "type": "derived_mahadvadashi",
@@ -1315,6 +1328,60 @@ class PanchangService:
                 reason,
                 selection,
             )
+
+        if not any(
+            str(f.get("name") or f.get("name_key") or "") == "ISKCON Ekadashi"
+            for f in festivals
+        ):
+            for festival in festivals:
+                raw_name = str(festival.get("name_key") or festival.get("name") or "")
+                if raw_name in {"", "ISKCON Ekadashi", "Mahadwadashi"}:
+                    continue
+                if "Ekadashi" not in raw_name:
+                    continue
+
+                resolution = festival.get("resolution") or {}
+                if str(resolution.get("observance_date") or "") != date.isoformat():
+                    continue
+
+                decision = resolution.get("decision") or {}
+                ekadashi_selection = decision.get("ekadashi_selection") or {}
+                fasting_day = str(ekadashi_selection.get("fasting_day") or "")
+                winning_reason = str(
+                    (festival.get("rules_applied") or {}).get("winning_reason_key")
+                    or (festival.get("rules_applied") or {}).get("winning_reason")
+                    or decision.get("winning_reason")
+                    or ""
+                )
+                if fasting_day and not (
+                    fasting_day == "Today" or fasting_day.startswith("Tomorrow")
+                ):
+                    continue
+
+                observance_date = date.isoformat()
+                reason = "vaishnava_ekadashi_from_named_ekadashi_selection"
+                if winning_reason == "target_tithi_entry_before_madhyahna":
+                    observance_date = (date + datetime.timedelta(days=1)).isoformat()
+                    reason = "vaishnava_ekadashi_from_entry_day_named_ekadashi"
+                elif not fasting_day:
+                    reason = "vaishnava_ekadashi_from_named_ekadashi"
+
+                self._append_derived_festival(
+                    festivals,
+                    "ISKCON Ekadashi",
+                    {
+                        "type": "derived_vaishnava_ekadashi",
+                        "description": "Vaishnava / ISKCON Ekadashi fasting day resolved from sunrise and Arunodaya rules",
+                        "deity": "Vishnu",
+                        "fasting": True,
+                        "regions": ["Pan-India"],
+                        "aliases": ["Vaishnava Ekadashi"],
+                    },
+                    observance_date,
+                    reason,
+                    selection,
+                )
+                break
 
         is_adhika_today = bool(today.get("Hindu_Calendar", {}).get("Is_Adhika", False))
         is_adhika_yesterday = bool(
@@ -1393,9 +1460,7 @@ class PanchangService:
                 continue
             scan_start = start
             scan_end = end
-            parent_names = set(
-                self.festival_service.parent_festival_name_set(parent)
-            )
+            parent_names = set(self.festival_service.parent_festival_name_set(parent))
             for offset in range((scan_end - scan_start).days + 1):
                 relative_date = scan_start + datetime.timedelta(days=offset)
                 parent_date = relative_date - datetime.timedelta(days=days_after)
@@ -1412,25 +1477,48 @@ class PanchangService:
                     )
                     display_observed = str(observed.get("name") or "")
                     aliases = {
-                        str(a)
-                        for a in (observed.get("aliases") or [])
-                        if a is not None
+                        str(a) for a in (observed.get("aliases") or []) if a is not None
                     }
                     if (
                         raw_observed in parent_names
                         or display_observed in parent_names
                         or aliases.intersection(parent_names)
                     ):
+                        parent_date = datetime.date.fromisoformat(
+                            str(
+                                observed.get("resolution", {}).get("observance_date")
+                                or observed.get("date")
+                                or parent_date.isoformat()
+                            )
+                        )
                         parent_found = True
                         break
 
+                if (
+                    parent_found
+                    and get_snap is not None
+                    and self._previous_day_has_stronger_parent_resolution(
+                        parent, parent_date, get_snap
+                    )
+                ):
+                    parent_found = False
+
                 if not parent_found and get_snap is not None:
                     snap = get_snap(parent_date)
-                    parent_found = self.festival_service.snapshot_contains_festival_name(
-                        snap, parent
-                    ) or self._day_after_parent_matches(parent, parent_date, snap)
+                    parent_found = (
+                        self.festival_service.snapshot_contains_festival_name(
+                            snap, parent
+                        )
+                        or self._day_after_parent_matches(parent, parent_date, snap)
+                    ) and not self._previous_day_has_stronger_parent_resolution(
+                        parent, parent_date, get_snap
+                    )
 
                 if not parent_found:
+                    continue
+                if self._previous_day_has_stronger_parent_resolution(
+                    parent, parent_date, get_snap
+                ):
                     continue
                 key = relative_date.isoformat()
                 if any(
@@ -1466,6 +1554,10 @@ class PanchangService:
 
     def _day_after_parent_matches(self, parent_name, parent_date, snapshot):
         parent_rules = self.festival_service.FESTIVALS.get(parent_name)
+        if not parent_rules:
+            parent_rules = self.festival_service.expand_festival_rules().get(
+                parent_name
+            )
         if not parent_rules or not snapshot:
             return False
         tithi = snapshot.get("Tithi") or {}
@@ -1480,6 +1572,109 @@ class PanchangService:
         return self.festival_service.matches_festival_rules(
             parent_date, parent_rules, tithi_for_matching, paksha, snapshot
         )
+
+    def _previous_day_has_stronger_parent_resolution(
+        self, parent_name, candidate_date, get_snap
+    ):
+        parent_rules = self.festival_service.expand_festival_rules().get(parent_name)
+        if not parent_rules or get_snap is None:
+            return False
+        if not (
+            parent_rules.get("resolver") == "classical"
+            or parent_rules.get("nakshatra_only")
+        ):
+            return False
+
+        parent_snapshot = get_snap(candidate_date)
+        parent_tomorrow = get_snap(candidate_date + datetime.timedelta(days=1))
+        parent_yesterday_date = candidate_date - datetime.timedelta(days=1)
+        parent_yesterday = get_snap(parent_yesterday_date)
+
+        if parent_rules.get("resolver") == "classical":
+            resolved = self.festival_service.rule_engine.resolve_major_festival(
+                parent_name,
+                parent_rules,
+                candidate_date,
+                parent_snapshot,
+                parent_tomorrow,
+            )
+            previous = self.festival_service.rule_engine.resolve_major_festival(
+                parent_name,
+                parent_rules,
+                parent_yesterday_date,
+                parent_yesterday,
+                parent_snapshot,
+            )
+        else:
+            resolved = self.festival_service.rule_engine.resolve_nakshatra_festival(
+                parent_name,
+                parent_rules,
+                candidate_date,
+                parent_snapshot,
+                parent_tomorrow,
+            )
+            previous = self.festival_service.rule_engine.resolve_nakshatra_festival(
+                parent_name,
+                parent_rules,
+                parent_yesterday_date,
+                parent_yesterday,
+                parent_snapshot,
+            )
+
+        if (
+            not isinstance(previous, dict)
+            or previous.get("observance_date") != parent_yesterday_date.isoformat()
+        ):
+            return False
+
+        current_reason = str(
+            (resolved or {}).get("decision", {}).get("winning_reason_key")
+            or (resolved or {}).get("decision", {}).get("winning_reason")
+            or ""
+        )
+        previous_reason = str(
+            previous.get("decision", {}).get("winning_reason_key")
+            or previous.get("decision", {}).get("winning_reason")
+            or ""
+        )
+        current_score = int(
+            (resolved or {}).get("decision", {}).get("winning_score", -1)
+        )
+        previous_score = int(previous.get("decision", {}).get("winning_score", -1))
+
+        if previous_score > current_score and previous_score >= 0:
+            return True
+
+        return current_reason in {
+            "target_at_sunrise",
+            "target tithi at sunrise",
+        } and previous_reason in {
+            "target_at_karmakala",
+            "target tithi at karmakala",
+            "target_covers_full_karmakala",
+        }
+
+    def _suppress_weak_relative_day_children(self, flat, get_snap):
+        filtered = []
+        for entry in flat:
+            festival = entry.get("festival") or {}
+            decision = (festival.get("resolution") or {}).get("decision") or {}
+            parent = str(decision.get("parent_festival") or "")
+            parent_observance = str(decision.get("parent_observance_date") or "")
+            if parent and parent_observance:
+                try:
+                    parent_date = datetime.date.fromisoformat(parent_observance)
+                except ValueError:
+                    parent_date = None
+                if (
+                    parent_date is not None
+                    and self._previous_day_has_stronger_parent_resolution(
+                        parent, parent_date, get_snap
+                    )
+                ):
+                    continue
+            filtered.append(entry)
+        return filtered
 
     def _consolidate_adjacent_festivals_by_winning_score(self, flat, tz):
         grouped = {}
@@ -1653,17 +1848,9 @@ class PanchangService:
         ):
             candidate_tithi = int(candidate.get("required_tithi", 0))
             best_tithi = int(best.get("required_tithi", 0))
-            if (
-                candidate_tithi > 0
-                and best_tithi > 0
-                and candidate_tithi != best_tithi
-            ):
+            if candidate_tithi > 0 and best_tithi > 0 and candidate_tithi != best_tithi:
                 return candidate_tithi > best_tithi
-            if (
-                candidate_tithi > 0
-                and best_tithi > 0
-                and candidate_tithi == best_tithi
-            ):
+            if candidate_tithi > 0 and best_tithi > 0 and candidate_tithi == best_tithi:
                 return candidate["date"] > best["date"]
 
         candidate_reason_key = str(candidate.get("reason_key", candidate["reason"]))
@@ -1671,6 +1858,12 @@ class PanchangService:
         if candidate_reason_key.startswith(
             "chandra_darshana_"
         ) and best_reason_key.startswith("chandra_darshana_"):
+            return candidate["date"] < best["date"]
+
+        if (
+            candidate_reason_key == "same_day_linked_parent_festival"
+            and best_reason_key == "same_day_linked_parent_festival"
+        ):
             return candidate["date"] < best["date"]
 
         if candidate["score"] != best["score"]:
@@ -1685,7 +1878,9 @@ class PanchangService:
                 return candidate["date"] < best["date"]
             if candidate["vriddhi_preference"] == "last":
                 return candidate["date"] > best["date"]
-        return candidate["vriddhi_preference"] == "" and candidate["date"] > best["date"]
+        return (
+            candidate["vriddhi_preference"] == "" and candidate["date"] > best["date"]
+        )
 
     def get_month_calendar(
         self,
@@ -3274,9 +3469,7 @@ class PanchangService:
         def resolve_time_string(value: str, last_resolved):
             raw = value.strip().rstrip("*")
             # 12h clock
-            m12 = re.match(
-                r"^(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)$", raw, re.I
-            )
+            m12 = re.match(r"^(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)$", raw, re.I)
             if m12:
                 h = int(m12.group(1)) % 12
                 if m12.group(4).upper() == "PM":

@@ -62,6 +62,8 @@ class FestivalService:
         for name, rules in self.expand_festival_rules().items():
             if not self._should_include_festival_rules(rules, selection):
                 continue
+            if rules.get("resolution_alias_of"):
+                continue
             calendar = today.get("Hindu_Calendar", {})
             is_adhika = bool(calendar.get("Is_Adhika", False))
             f_type = str(rules.get("type", "tithi"))
@@ -87,18 +89,28 @@ class FestivalService:
 
             # Month match
             if (
-                (
-                    "month_amanta" in rules
-                    or "month_purnimanta" in rules
-                    or rules.get("allowed_months_amanta")
-                    or rules.get("allowed_months_purnimanta")
-                )
-                and not self.month_rule_matches(rules, calendar, name)
-                and not self.can_resolve_across_month_boundary(
-                    rules, tomorrow.get("Hindu_Calendar", {}), is_classical, name
-                )
+                "month_amanta" in rules
+                or "month_purnimanta" in rules
+                or rules.get("allowed_months_amanta")
+                or rules.get("allowed_months_purnimanta")
             ):
-                continue
+                month_ok = (
+                    self.named_amavasya_attributed_month_matches(
+                        rules, today, tomorrow, name
+                    )
+                    if self.is_krishna_amavasya_rule(rules)
+                    else (
+                        self.month_rule_matches(rules, calendar, name)
+                        or self.can_resolve_across_month_boundary(
+                            rules,
+                            tomorrow.get("Hindu_Calendar", {}),
+                            is_classical,
+                            name,
+                        )
+                    )
+                )
+                if not month_ok:
+                    continue
 
             if is_nakshatra:
                 resolved = self.rule_engine.resolve_nakshatra_based_festival(
@@ -152,6 +164,101 @@ class FestivalService:
                             self.build_festival_payload(name, rules, res_yest)
                         )
                         added_keys[name] = True
+            elif f_type in {"nth_weekday_in_month", "weekday_in_month"}:
+                if (
+                    self.matches_weekday_in_lunar_month(
+                        date, rules, today, fetch_historical
+                    )
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "anvadhan":
+                if (
+                    self.matches_anvadhan_rule(
+                        date, today, tomorrow, yesterday, fetch_historical
+                    )
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "day_after_anvadhan":
+                day_before_yesterday = (
+                    fetch_historical(date - datetime.timedelta(days=2))
+                    if fetch_historical is not None
+                    else None
+                )
+                day_after_today = (
+                    fetch_historical(date + datetime.timedelta(days=1))
+                    if fetch_historical is not None
+                    else None
+                )
+                if (
+                    yesterday is not None
+                    and self.matches_anvadhan_rule(
+                        date - datetime.timedelta(days=1),
+                        yesterday,
+                        today,
+                        day_before_yesterday
+                        if isinstance(day_before_yesterday, dict)
+                        else None,
+                        (
+                            lambda lookup_date, cached_day_after_today=day_after_today: (
+                                cached_day_after_today
+                                if lookup_date == date + datetime.timedelta(days=1)
+                                and isinstance(cached_day_after_today, dict)
+                                else None
+                            )
+                        ),
+                    )
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "brahma_savarni_manvadi":
+                if (
+                    self.matches_brahma_savarni_manvadi_rule(today)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "sheetala_ashtami":
+                if (
+                    self.matches_sheetala_ashtami_rule(
+                        today, tomorrow, yesterday, rules
+                    )
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "attukal_pongal":
+                if (
+                    self.matches_attukal_pongal_rule(today, tomorrow)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "chapchar_kut":
+                if (
+                    self.matches_chapchar_kut_rule(date, today, fetch_historical)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "bhanu_saptami":
+                if (
+                    self.matches_bhanu_saptami_rule(date, today, tomorrow)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "kalashtami":
+                if (
+                    self.matches_kalashtami_rule(today, tomorrow, yesterday)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
             elif self.matches_festival_rules(date, rules, tithi_num, paksha, today):
                 festivals.append(self.build_festival_payload(name, rules))
                 added_keys[name] = True
@@ -255,12 +362,22 @@ class FestivalService:
         yesterday: dict[str, Any] | None,
         resolved: dict[str, Any],
     ) -> bool:
-        """Suppress second-day Pradosh when previous civil day already won the same tithi interval."""
+        """Suppress adjacent duplicate when yesterday already won the same target tithi interval."""
+        if yesterday is None:
+            return False
+
         is_pradosh = bool(rules.get("pradosh_truth_table", False)) or (
             hasattr(self.rule_engine, "is_pradosh_rule")
             and self.rule_engine.is_pradosh_rule(rules)
         )
-        if yesterday is None or not is_pradosh:
+        prefer_first = bool(rules.get("prefer_first_karmakala", False)) or (
+            str(rules.get("vriddhi_preference", "")) == "first"
+            and bool(rules.get("prefer_growth_before_score", False))
+        )
+        is_diwali = bool(rules.get("diwali_truth_table", False)) or bool(
+            rules.get("darsha_amavasya_aparahna_table", False)
+        )
+        if not is_pradosh and not prefer_first and not is_diwali:
             return False
 
         previous_resolved = self.rule_engine.resolve_major_festival(
@@ -281,9 +398,10 @@ class FestivalService:
             return False
 
         try:
-            return abs(float(current_start) - float(previous_start)) < 1e-7 and abs(
-                float(current_end) - float(previous_end)
-            ) < 1e-7
+            return (
+                abs(float(current_start) - float(previous_start)) < 1e-7
+                and abs(float(current_end) - float(previous_end)) < 1e-7
+            )
         except (TypeError, ValueError):
             return False
 
@@ -332,6 +450,7 @@ class FestivalService:
         inherit_from = rules.get("inherit_decision_from")
         document_status = rules.get("document_status")
         tithi_boundary_rule = rules.get("tithi_boundary_rule")
+
         def _safe_rule_flag(method_name: str) -> bool:
             method = getattr(self.rule_engine, method_name, None)
             if not callable(method):
@@ -347,9 +466,9 @@ class FestivalService:
         is_pradosh_table = bool(rules.get("pradosh_truth_table")) or _safe_rule_flag(
             "is_pradosh_rule"
         )
-        is_sankashti_table = bool(rules.get("sankashti_truth_table")) or _safe_rule_flag(
-            "is_sankashti_rule"
-        )
+        is_sankashti_table = bool(
+            rules.get("sankashti_truth_table")
+        ) or _safe_rule_flag("is_sankashti_rule")
         basis = {
             "type": rules.get("type", "tithi"),
             "type_name": self._localized_string(rules.get("type", "tithi")),
@@ -453,9 +572,7 @@ class FestivalService:
             "rule_convention_key": rules.get("rule_convention"),
             "tithi_boundary_rule": tithi_boundary_rule,
             "tithi_boundary_rule_name": self._localized_string(
-                f"tithi_boundary_{tithi_boundary_rule}"
-                if tithi_boundary_rule
-                else None
+                f"tithi_boundary_{tithi_boundary_rule}" if tithi_boundary_rule else None
             ),
             "dual_day_rule": self._localized_string(rules.get("dual_day_rule")),
             "dual_day_rule_key": rules.get("dual_day_rule"),
@@ -1032,7 +1149,17 @@ class FestivalService:
         details: dict[str, Any],
     ) -> bool:
         f_type = rules.get("type", "tithi")
-        if f_type == "day_after":
+        if f_type in {
+            "day_after",
+            "anvadhan",
+            "day_after_anvadhan",
+            "brahma_savarni_manvadi",
+            "sheetala_ashtami",
+            "attukal_pongal",
+            "chapchar_kut",
+            "bhanu_saptami",
+            "kalashtami",
+        }:
             return False
 
         # Adhika check
@@ -1092,16 +1219,6 @@ class FestivalService:
         ) and not self.month_rule_matches(rules, details.get("Hindu_Calendar", {})):
             return False
 
-        if f_type == "weekday_in_month" and "weekday" in rules:
-            return self.month_rule_matches(rules, details.get("Hindu_Calendar", {}))
-
-        if f_type == "nth_weekday_in_month" and "weekday" in rules and "nth" in rules:
-            if (date.weekday() + 1) % 7 != int(rules["weekday"]):
-                return False
-            if math.ceil(date.day / 7) != int(rules["nth"]):
-                return False
-            return self.month_rule_matches(rules, details.get("Hindu_Calendar", {}))
-
         # Fixed Date
         if f_type in ["fixed_date", "solar"] and "month" in rules and "day" in rules:
             if rules["month"] != date.month or rules["day"] != date.day:
@@ -1149,9 +1266,7 @@ class FestivalService:
                 continue
 
             parent_date = (
-                date
-                if days_after == 0
-                else date - datetime.timedelta(days=days_after)
+                date if days_after == 0 else date - datetime.timedelta(days=days_after)
             )
             parent_found = False
 
@@ -1194,14 +1309,10 @@ class FestivalService:
                 continue
 
             if days_after == 0:
-                observance_note = (
-                    f"Linked to {parent_name} on the same observance day."
-                )
+                observance_note = f"Linked to {parent_name} on the same observance day."
                 winning_reason = "same_day_linked_parent_festival"
             else:
-                observance_note = (
-                    f"Observed {days_after} day(s) after {parent_name}"
-                )
+                observance_note = f"Observed {days_after} day(s) after {parent_name}"
                 winning_reason = "day_after_parent_festival"
 
             resolved = {
@@ -1424,7 +1535,9 @@ class FestivalService:
         if str(rules.get("family", "")) == "phuldolotsava" and allowed_amanta:
             return amanta != "" and amanta in allowed_amanta
 
-        if cal_type == "purnimanta":
+        if cal_type == "purnimanta" and not bool(
+            rules.get("force_amanta_month", False)
+        ):
             if allowed_purnimanta:
                 return purnimanta != "" and purnimanta in allowed_purnimanta
             if r_pm:
@@ -1458,7 +1571,493 @@ class FestivalService:
         karmakala_type = str(rules.get("karmakala_type", "sunrise"))
         if karmakala_type in {"sunrise", "arunodaya"}:
             return False
+        if self.is_krishna_amavasya_rule(rules):
+            return False
         return self.month_rule_matches(rules, tomorrow_calendar, name)
+
+    def is_krishna_amavasya_rule(self, rules: dict[str, Any]) -> bool:
+        paksha = str(rules.get("paksha", "")).lower()
+        tithi_value = rules.get("tithi", 0)
+        if isinstance(tithi_value, list):
+            tithi_value = tithi_value[0] if tithi_value else 0
+        try:
+            tithi = int(tithi_value)
+        except (TypeError, ValueError):
+            return False
+        return paksha == "krishna" and tithi == 15
+
+    def is_amavasya_at_sunrise(self, details: dict[str, Any]) -> bool:
+        tithi = details.get("Tithi") or {}
+        try:
+            idx = int(tithi.get("index", tithi.get("Number", 0)))
+        except (TypeError, ValueError):
+            idx = 0
+        paksha = str(tithi.get("paksha", tithi.get("Paksha", ""))).lower()
+        return idx == 30 or (idx == 15 and paksha == "krishna")
+
+    def day_carries_amavasya(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if self.is_amavasya_at_sunrise(today) or self.is_amavasya_at_sunrise(tomorrow):
+            return True
+        tom_tithi = tomorrow.get("Tithi") or {}
+        try:
+            idx = int(tom_tithi.get("index", tom_tithi.get("Number", 0)))
+        except (TypeError, ValueError):
+            idx = 0
+        paksha = str(tom_tithi.get("paksha", tom_tithi.get("Paksha", ""))).lower()
+        return idx == 1 and paksha == "shukla"
+
+    def named_amavasya_attributed_month_matches(
+        self,
+        rules: dict[str, Any],
+        today: dict[str, Any],
+        tomorrow: dict[str, Any],
+        name: str = "",
+    ) -> bool:
+        if not self.is_krishna_amavasya_rule(rules):
+            return False
+        if not self.day_carries_amavasya(today, tomorrow):
+            return False
+        return self.month_rule_matches(rules, today.get("Hindu_Calendar", {}), name)
+
+    def matches_anvadhan_rule(
+        self,
+        date: datetime.date,
+        today: dict[str, Any],
+        tomorrow: dict[str, Any],
+        yesterday: dict[str, Any] | None,
+        fetch_historical: Callable | None,
+    ) -> bool:
+        if self.is_anvadhan_late_purnima_transition_day(today, tomorrow):
+            return True
+
+        if self.matches_anvadhan_purnima_anchor(date, today, tomorrow):
+            is_adhika = bool(
+                (today.get("Hindu_Calendar") or {}).get("Is_Adhika", False)
+            )
+            previous_also_purnima = yesterday is not None and (
+                self.matches_anvadhan_purnima_anchor(
+                    date - datetime.timedelta(days=1), yesterday, today
+                )
+                or self.is_anvadhan_late_purnima_transition_day(yesterday, today)
+            )
+            after_tomorrow = (
+                fetch_historical(date + datetime.timedelta(days=2))
+                if fetch_historical is not None
+                else None
+            )
+            next_also_purnima = isinstance(
+                after_tomorrow, dict
+            ) and self.matches_anvadhan_purnima_anchor(
+                date + datetime.timedelta(days=1), tomorrow, after_tomorrow
+            )
+            return (not next_also_purnima) if is_adhika else (not previous_also_purnima)
+
+        if self.is_anvadhan_darsha_sunrise_day(today) and yesterday is not None:
+            if self.should_move_anvadhan_darsha_to_sunrise_day(yesterday, today):
+                return True
+            if self.should_prefer_anvadhan_darsha_transition_day(yesterday, today):
+                return False
+
+        if not self.matches_anvadhan_darsha_anchor(date, today, tomorrow):
+            return False
+
+        if self.should_move_anvadhan_darsha_to_sunrise_day(today, tomorrow):
+            return False
+
+        if self.should_prefer_anvadhan_darsha_transition_day(today, tomorrow):
+            return True
+
+        after_tomorrow = (
+            fetch_historical(date + datetime.timedelta(days=2))
+            if fetch_historical is not None
+            else None
+        )
+        next_also_darsha = (
+            isinstance(after_tomorrow, dict)
+            and self.matches_anvadhan_darsha_anchor(
+                date + datetime.timedelta(days=1), tomorrow, after_tomorrow
+            )
+            and not self.should_move_anvadhan_darsha_to_sunrise_day(
+                tomorrow, after_tomorrow
+            )
+        )
+        return not next_also_darsha
+
+    def matches_brahma_savarni_manvadi_rule(self, today: dict[str, Any]) -> bool:
+        if self.tithi_paksha(today) != "Shukla":
+            return False
+        calendar = today.get("Hindu_Calendar") or {}
+        samvatsara = str(calendar.get("Samvatsara", ""))
+        month = self.normalize_month_name(
+            str(calendar.get("Month_Amanta_En", calendar.get("Month_Amanta", "")))
+        )
+        if samvatsara == "Parabhava":
+            return self.tithi_phase(today) == 7 and month == "magha"
+        return self.tithi_phase(today) == 10 and month == "pausha"
+
+    def matches_weekday_in_lunar_month(
+        self,
+        date: datetime.date,
+        rules: dict[str, Any],
+        today: dict[str, Any],
+        fetch_historical: Callable | None,
+    ) -> bool:
+        if "weekday" not in rules or (date.weekday() + 1) % 7 != int(rules["weekday"]):
+            return False
+        if not self.month_rule_matches(rules, today.get("Hindu_Calendar") or {}):
+            return False
+        if rules.get("type") == "weekday_in_month":
+            return True
+        if "nth" not in rules or fetch_historical is None:
+            return False
+        target_nth = int(rules["nth"])
+        weekday = int(rules["weekday"])
+        count = 0
+        for offset in range(45):
+            scan_date = date - datetime.timedelta(days=offset)
+            snapshot = today if offset == 0 else fetch_historical(scan_date)
+            if not isinstance(snapshot, dict):
+                return False
+            if not self.month_rule_matches(rules, snapshot.get("Hindu_Calendar") or {}):
+                break
+            if (scan_date.weekday() + 1) % 7 == weekday:
+                count += 1
+        return count == target_nth
+
+    def matches_sheetala_ashtami_rule(
+        self,
+        today: dict[str, Any],
+        tomorrow: dict[str, Any],
+        yesterday: dict[str, Any] | None,
+        rules: dict[str, Any],
+    ) -> bool:
+        if not self.month_rule_matches(rules, today.get("Hindu_Calendar") or {}):
+            return False
+        if self.is_sheetala_saptami_viddha_day(today, tomorrow):
+            return True
+        if self.tithi_paksha(today) != "Krishna" or self.tithi_phase(today) != 8:
+            return False
+        return yesterday is None or not self.is_sheetala_saptami_viddha_day(
+            yesterday, today
+        )
+
+    def is_sheetala_saptami_viddha_day(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if (
+            self.tithi_paksha(today) != "Krishna"
+            or self.tithi_phase(today) != 7
+            or self.tithi_paksha(tomorrow) != "Krishna"
+            or self.tithi_phase(tomorrow) != 8
+        ):
+            return False
+        ashtami_start_jd = self.tithi_end_jd(today)
+        today_aparahna = self.karmakala_window_jd_from_details(today, "aparahna")
+        sunset_jd = (today.get("Resolution_Context") or {}).get("sunset_jd")
+        if (
+            ashtami_start_jd is None
+            or today_aparahna is None
+            or not isinstance(sunset_jd, (int, float))
+        ):
+            return False
+        return ashtami_start_jd > today_aparahna["end_jd"] and ashtami_start_jd < float(
+            sunset_jd
+        )
+
+    def matches_kalashtami_rule(
+        self,
+        today: dict[str, Any],
+        tomorrow: dict[str, Any],
+        yesterday: dict[str, Any] | None,
+    ) -> bool:
+        if self.is_adhika_day(today):
+            return False
+        if self.is_kalashtami_transition_day(today, tomorrow):
+            return True
+        if self.tithi_paksha(today) != "Krishna" or self.tithi_phase(today) != 8:
+            return False
+        return yesterday is None or (
+            self.tithi_phase(yesterday) != 8
+            and not self.is_kalashtami_transition_day(yesterday, today)
+        )
+
+    def is_kalashtami_transition_day(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if (
+            self.tithi_paksha(today) != "Krishna"
+            or self.tithi_phase(today) != 7
+            or self.tithi_paksha(tomorrow) != "Krishna"
+        ):
+            return False
+        if self.tithi_phase(tomorrow) == 8:
+            return self.is_sheetala_saptami_viddha_day(today, tomorrow)
+        if self.tithi_phase(tomorrow) != 9:
+            return False
+        ashtami_start_jd = self.tithi_end_jd(today)
+        navami_start_jd = (tomorrow.get("Resolution_Context") or {}).get(
+            "tithi_start_jd"
+        )
+        next_sunrise_jd = (today.get("Resolution_Context") or {}).get("next_sunrise_jd")
+        return (
+            ashtami_start_jd is not None
+            and isinstance(navami_start_jd, (int, float))
+            and isinstance(next_sunrise_jd, (int, float))
+            and ashtami_start_jd < float(next_sunrise_jd)
+            and float(navami_start_jd) <= float(next_sunrise_jd)
+        )
+
+    def matches_attukal_pongal_rule(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if not self.sun_sign_rule_matches(10, today):
+            return False
+        if str((today.get("Nakshatra") or {}).get("name", "")) == "Purva Phalguni":
+            if self.tithi_paksha(today) != "Krishna":
+                return True
+            return self.tithi_phase(today) != 1
+        return (
+            self.tithi_paksha(today) == "Shukla"
+            and self.tithi_phase(today) == 15
+            and str((tomorrow.get("Nakshatra") or {}).get("name", ""))
+            == "Purva Phalguni"
+            and self.tithi_paksha(tomorrow) == "Krishna"
+            and self.tithi_phase(tomorrow) == 1
+            and self.sun_sign_rule_matches(10, tomorrow)
+        )
+
+    def matches_chapchar_kut_rule(
+        self,
+        date: datetime.date,
+        today: dict[str, Any],
+        fetch_historical: Callable | None,
+    ) -> bool:
+        if date.month != 3 or date.weekday() != 4:
+            return False
+        first_friday = date.replace(day=1)
+        while first_friday.weekday() != 4:
+            first_friday += datetime.timedelta(days=1)
+        first_details = (
+            today
+            if date == first_friday
+            else fetch_historical(first_friday)
+            if fetch_historical is not None
+            else None
+        )
+        if not isinstance(first_details, dict):
+            return False
+        first_month = self.normalize_month_name(
+            str(
+                (first_details.get("Hindu_Calendar") or {}).get(
+                    "Month_Amanta_En",
+                    (first_details.get("Hindu_Calendar") or {}).get("Month_Amanta", ""),
+                )
+            )
+        )
+        first_is_phalguna = first_month == "phalguna"
+        if date == first_friday:
+            return not first_is_phalguna
+        return date == first_friday + datetime.timedelta(days=7) and first_is_phalguna
+
+    def matches_bhanu_saptami_rule(
+        self, date: datetime.date, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if (date.weekday() + 1) % 7 != 0 or self.tithi_paksha(today) != "Shukla":
+            return False
+        if self.tithi_phase(today) == 7:
+            return True
+        if self.tithi_phase(today) != 6 or self.tithi_phase(tomorrow) != 7:
+            return False
+        saptami_start_jd = self.tithi_end_jd(today)
+        sunset_jd = (today.get("Resolution_Context") or {}).get("sunset_jd")
+        return (
+            saptami_start_jd is not None
+            and isinstance(sunset_jd, (int, float))
+            and saptami_start_jd < float(sunset_jd)
+        )
+
+    def matches_anvadhan_purnima_anchor(
+        self, date: datetime.date, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        rules = {
+            "type": "tithi",
+            "resolver": "classical",
+            "paksha": "Shukla",
+            "tithi": 15,
+            "allow_adhika": True,
+            "karmakala_type": "sunrise",
+            "strict_karmakala": True,
+            "purnima_vrat_18_ghadi_rule": True,
+        }
+        resolved = self.rule_engine.resolve_major_festival(
+            "Anvadhan Purnima Anchor", rules, date, today, tomorrow
+        )
+        return (
+            resolved is not None and resolved.get("observance_date") == date.isoformat()
+        )
+
+    def matches_anvadhan_darsha_anchor(
+        self, date: datetime.date, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        rules = {
+            "type": "tithi",
+            "resolver": "classical",
+            "paksha": "Krishna",
+            "tithi": 15,
+            "allow_adhika": True,
+            "karmakala_type": "aparahna",
+            "darsha_amavasya_aparahna_table": True,
+            "vriddhi_preference": "first",
+            "kshaya_preference": "first",
+        }
+        resolved = self.rule_engine.resolve_major_festival(
+            "Anvadhan Darsha Anchor", rules, date, today, tomorrow
+        )
+        return (
+            resolved is not None and resolved.get("observance_date") == date.isoformat()
+        )
+
+    def is_anvadhan_late_purnima_transition_day(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        if (
+            self.tithi_paksha(today) != "Shukla"
+            or self.tithi_phase(today) != 14
+            or not self.is_anvadhan_purnima_sunrise_day(tomorrow)
+        ):
+            return False
+
+        purnima_start_jd = self.tithi_end_jd(today)
+        purnima_end_jd = self.tithi_end_jd(tomorrow)
+        today_ctx = today.get("Resolution_Context") or {}
+        sunset_jd = today_ctx.get("sunset_jd")
+        if (
+            purnima_start_jd is None
+            or purnima_end_jd is None
+            or not isinstance(sunset_jd, (int, float))
+        ):
+            return False
+        if bool((today.get("Hindu_Calendar") or {}).get("Is_Adhika", False)):
+            return False
+        if purnima_start_jd >= float(sunset_jd):
+            return False
+        return not self.interval_covers_full_karmakala(
+            purnima_start_jd, purnima_end_jd, tomorrow, "aparahna"
+        )
+
+    def is_anvadhan_purnima_sunrise_day(self, details: dict[str, Any]) -> bool:
+        return (
+            self.tithi_paksha(details) == "Shukla" and self.tithi_phase(details) == 15
+        )
+
+    def should_move_anvadhan_darsha_to_sunrise_day(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        amavasya_end_jd = self.tithi_end_jd(tomorrow)
+        if (
+            not self.is_anvadhan_darsha_transition_pair(today, tomorrow)
+            or amavasya_end_jd is None
+        ):
+            return False
+
+        tomorrow_madhyahna = self.karmakala_window_jd_from_details(
+            tomorrow, "madhyahna"
+        )
+        tomorrow_aparahna = self.karmakala_window_jd_from_details(tomorrow, "aparahna")
+        if tomorrow_madhyahna is None or tomorrow_aparahna is None:
+            return False
+
+        return (
+            amavasya_end_jd >= tomorrow_madhyahna["start_jd"]
+            and amavasya_end_jd < tomorrow_aparahna["start_jd"]
+        )
+
+    def should_prefer_anvadhan_darsha_transition_day(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        amavasya_start_jd = self.tithi_end_jd(today)
+        amavasya_end_jd = self.tithi_end_jd(tomorrow)
+        if (
+            not self.is_anvadhan_darsha_transition_pair(today, tomorrow)
+            or amavasya_start_jd is None
+            or amavasya_end_jd is None
+        ):
+            return False
+
+        today_aparahna = self.karmakala_window_jd_from_details(today, "aparahna")
+        tomorrow_aparahna = self.karmakala_window_jd_from_details(tomorrow, "aparahna")
+        if today_aparahna is None or tomorrow_aparahna is None:
+            return False
+
+        return (
+            amavasya_start_jd < today_aparahna["start_jd"]
+            and amavasya_end_jd > tomorrow_aparahna["start_jd"]
+        )
+
+    def is_anvadhan_darsha_transition_pair(
+        self, today: dict[str, Any], tomorrow: dict[str, Any]
+    ) -> bool:
+        return (
+            self.tithi_paksha(today) == "Krishna"
+            and self.tithi_phase(today) == 14
+            and self.is_anvadhan_darsha_sunrise_day(tomorrow)
+        )
+
+    def is_anvadhan_darsha_sunrise_day(self, details: dict[str, Any]) -> bool:
+        return (
+            self.tithi_paksha(details) == "Krishna" and self.tithi_phase(details) == 15
+        )
+
+    def tithi_paksha(self, details: dict[str, Any]) -> str:
+        return str((details.get("Tithi") or {}).get("paksha", ""))
+
+    def tithi_phase(self, details: dict[str, Any]) -> int:
+        tithi = details.get("Tithi") or {}
+        try:
+            value = int(tithi.get("phase_index", tithi.get("index", 0)))
+        except (TypeError, ValueError):
+            return 0
+        return ((value - 1) % 15) + 1 if value > 0 else 0
+
+    def tithi_end_jd(self, details: dict[str, Any]) -> float | None:
+        ctx = details.get("Resolution_Context") or {}
+        value = ctx.get("tithi_end_jd")
+        if value is None:
+            value = (details.get("Tithi") or {}).get("end_jd")
+        return float(value) if isinstance(value, (int, float)) else None
+
+    def is_adhika_day(self, details: dict[str, Any]) -> bool:
+        return bool((details.get("Hindu_Calendar") or {}).get("Is_Adhika", False))
+
+    def sun_sign_rule_matches(self, expected: int, details: dict[str, Any]) -> bool:
+        try:
+            return int(details.get("Sun_Sign_Index")) == expected
+        except (TypeError, ValueError):
+            return False
+
+    def karmakala_window_jd_from_details(
+        self, details: dict[str, Any], karmakala_type: str
+    ) -> dict[str, float] | None:
+        try:
+            return self.rule_engine.karmakala_window_jd(
+                karmakala_type, details.get("Resolution_Context") or {}
+            )
+        except Exception:
+            return None
+
+    def interval_covers_full_karmakala(
+        self,
+        start_jd: float,
+        end_jd: float,
+        details: dict[str, Any],
+        karmakala_type: str,
+    ) -> bool:
+        window = self.karmakala_window_jd_from_details(details, karmakala_type)
+        if window is None:
+            return False
+        return start_jd <= window["start_jd"] and end_jd >= window["end_jd"]
 
     def get_dynamic_purnimanta(
         self, rules: dict[str, Any], calendar: dict[str, Any]

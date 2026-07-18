@@ -5,12 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 28,
-    "nakshatra": "Mrigashira",
-    "hora_lord": "Saturn",
+    "tithi": 5,
+    "nakshatra": "Purva Phalguni",
+    "hora_lord": "Sun",
     "malefic_count": 1
   },
   "details": [
-    "Hora Lord (Saturn) is a natural malefic."
+    "Hora Lord (Sun) is a natural malefic."
   ]
 }

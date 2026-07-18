@@ -269,6 +269,7 @@ class DailyPeriodsCalculator:
             next_sunrise,
             "night",
             ["Pradosha", "Ratri", "Nishitha", "Usha", "Arunodaya"],
+            [3, 4, 1, 5, 2],
         )
 
     def calculate_ten_kala_division(
@@ -329,11 +330,19 @@ class DailyPeriodsCalculator:
         end: datetime.datetime,
         period: str,
         names: list[str],
+        muhurta_parts: list[int] | None = None,
     ) -> list[dict[str, Any]]:
-        duration = (int(end.timestamp()) - int(start.timestamp())) / 5.0
+        total_seconds = int(end.timestamp()) - int(start.timestamp())
+        if muhurta_parts is None:
+            muhurta_parts = [1] * len(names)
+        if len(muhurta_parts) != len(names):
+            raise ValueError("Muhurta part count must match fivefold names.")
+        unit_duration = total_seconds / float(sum(muhurta_parts))
         rows = []
+        offset = 0.0
         for index, name in enumerate(names):
-            division_start = self._add_float_seconds(start, index * duration)
+            duration = unit_duration * muhurta_parts[index]
+            division_start = self._add_float_seconds(start, offset)
             rows.append(
                 self._build_row(
                     division_start,
@@ -347,6 +356,7 @@ class DailyPeriodsCalculator:
                     },
                 )
             )
+            offset += duration
         return rows
 
     def _build_row(

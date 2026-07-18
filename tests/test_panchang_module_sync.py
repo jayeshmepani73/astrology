@@ -156,9 +156,7 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertTrue(assessment["visible"])
         self.assertEqual("shukla_dwitiya", assessment["evening_tithi"])
         self.assertEqual(9.0, assessment["sthula_threshold_muhurtas"])
-        self.assertGreaterEqual(
-            assessment["pratipada_post_sunrise_muhurtas"], 9.0
-        )
+        self.assertGreaterEqual(assessment["pratipada_post_sunrise_muhurtas"], 9.0)
         self.assertEqual(
             "20/01/2026 06:30:57 PM", event["visibility_window"]["start_iso"]
         )
@@ -184,7 +182,6 @@ class PanchangModuleSyncTest(unittest.TestCase):
         checks = {
             "2026-02-18": {"Chandra Darshana"},
             "2026-04-18": {"Chandra Darshana"},
-            "2026-05-17": {"Adhika Chandra Darshana"},
             "2026-07-31": {"Hindola Festival Begins"},
             "2026-11-09": {"Govardhan Puja", "Bali Pratipada"},
             "2026-11-10": {"Bestu Varas"},
@@ -272,15 +269,11 @@ class PanchangModuleSyncTest(unittest.TestCase):
         )
         self.assertEqual(
             [
-                "Lakshmi Puja (Deepavali)",
                 "Bhadrapada Amavasya",
-                "Ashwina Amavasya",
                 "Shanivar Vrat",
-                "Kali Puja",
-                "Chopda Pujan",
+                "Anvadhan",
                 "Darsha Amavasya",
                 "Amavasya",
-                "Kedar Gauri Vrat",
             ],
             [festival["name"] for festival in snapshot["2026-10-10"]],
         )
@@ -715,6 +708,67 @@ class PanchangModuleSyncTest(unittest.TestCase):
                 (row["period"], row["muhurta_number"], row["index"], row["name"])
                 for row in calc.calculate_dur_muhurta(sunrise, sunset, next_sunrise, 6)
             ],
+        )
+
+    def test_nighttime_fivefold_uses_classical_night_muhurta_parts(self):
+        calc = DailyPeriodsCalculator()
+        sunset = datetime.datetime(2026, 1, 1, 18, 0, tzinfo=datetime.UTC)
+        next_sunrise = datetime.datetime(2026, 1, 2, 9, 0, tzinfo=datetime.UTC)
+
+        nighttime = calc.calculate_nighttime_fivefold_division(sunset, next_sunrise)
+
+        self.assertEqual(
+            ["Pradosha", "Ratri", "Nishitha", "Usha", "Arunodaya"],
+            [row["name"] for row in nighttime],
+        )
+        self.assertEqual(
+            [3 * 3600, 4 * 3600, 1 * 3600, 5 * 3600, 2 * 3600],
+            [row["duration_seconds"] for row in nighttime],
+        )
+        self.assertEqual("02/01/2026 01:00:00 AM", nighttime[2]["start_iso"])
+        self.assertEqual("02/01/2026 02:00:00 AM", nighttime[2]["end_iso"])
+
+    def test_ekadashi_parana_normalizes_ashwin_spellings_to_ashvina(self):
+        calculator = EkadashiParanaCalculator.__new__(EkadashiParanaCalculator)
+
+        self.assertEqual("ashvina", calculator._normalize_month_name("Ashwin"))
+        self.assertEqual("ashvina", calculator._normalize_month_name("Ashwina"))
+        self.assertEqual("ashvina", calculator._normalize_month_name("Ashvina"))
+
+    def test_festival_service_named_amavasya_uses_today_month_attribution(self):
+        service = self.panchang.festival_service
+        rules = {
+            "paksha": "Krishna",
+            "tithi": 15,
+            "month_amanta": "Phalguna",
+            "karmakala_type": "aparahna",
+        }
+        today = {
+            "Tithi": {"index": 15, "paksha": "Krishna"},
+            "Hindu_Calendar": {
+                "Calendar_Type": "amanta",
+                "Month_Amanta_En": "Phalguna",
+                "Month_Purnimanta_En": "Chaitra",
+            },
+        }
+        tomorrow = {
+            "Tithi": {"index": 1, "paksha": "Shukla"},
+            "Hindu_Calendar": {
+                "Calendar_Type": "amanta",
+                "Month_Amanta_En": "Chaitra",
+                "Month_Purnimanta_En": "Chaitra",
+            },
+        }
+
+        self.assertTrue(
+            service.named_amavasya_attributed_month_matches(rules, today, tomorrow)
+        )
+        self.assertFalse(
+            service.can_resolve_across_month_boundary(
+                rules,
+                tomorrow["Hindu_Calendar"],
+                True,
+            )
         )
 
     def test_today_payload_matches_php_post_94_shape_for_nishita_yatra_and_vrata_parana(
