@@ -2,3 +2,4 @@ jmeph-ffi
 pytz
 python-dateutil
 fastapi
+uvicorn[standard]

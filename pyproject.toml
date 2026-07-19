@@ -7,6 +7,8 @@ dependencies = [
     "jpl-moshier-ephemeris-python",
     "pytz",
     "python-dateutil",
+    "fastapi",
+    "uvicorn[standard]",
 ]
 
 [tool.ruff]

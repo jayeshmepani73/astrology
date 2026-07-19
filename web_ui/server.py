@@ -249,7 +249,7 @@ def recalculate(req: RecalculateRequest):
                 }
             )
 
-        # Dynamically set ayanamsa mode in Swiss Ephemeris
+        # Dynamically set ayanamsa mode in JPL Ephemeris
         from astrology.constants import SIDM_MAP
         from astronomy import jme_compat as jme
 
@@ -282,14 +282,17 @@ def main():
         "yes",
     }
     print(f"Vedic astrology chart UI running at: http://{host}:{port}")
+    # Pass the app object when launched as `python web_ui/server.py`
+    # (string import "server:app" fails off the web_ui package path).
     run_kwargs = {
-        "app": "server:app",
+        "app": app if not reload else "server:app",
         "host": host,
         "port": port,
         "reload": reload,
     }
     if reload:
         run_kwargs["reload_dirs"] = [str(Path(__file__).parent)]
+        run_kwargs["app_dir"] = str(Path(__file__).parent)
     uvicorn.run(**run_kwargs)
 
 
