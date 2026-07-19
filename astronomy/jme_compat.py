@@ -9,6 +9,9 @@ from __future__ import annotations
 
 import os
 import sys
+import tempfile
+import urllib.error
+import urllib.request
 from collections.abc import Sequence
 from ctypes import byref, c_double, c_int, create_string_buffer
 from pathlib import Path
@@ -45,6 +48,12 @@ _sid_mode = (ffi.JME_SIDEREAL_FAGAN_BRADLEY, 0.0, 0.0)
 
 _DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "data" / "de440.bsp"
 _JPL_PROBE_JD = 2451545.0
+# de440.bsp is ~114 MiB; reject tiny/corrupt placeholders.
+_JPL_KERNEL_MIN_BYTES = 100_000_000
+_JPL_KERNEL_URLS = (
+    "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440.bsp",
+    "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440.bsp",
+)
 
 GREG_CAL = ffi.JME_CALENDAR_GREGORIAN
 JUL_CAL = ffi.JME_CALENDAR_JULIAN
@@ -138,8 +147,70 @@ def _house_system(value: bytes | str | int = b"P") -> int:
     return _HOUSE_SYSTEMS.get(key, ffi.JME_HOUSE_PLACIDUS)
 
 
+def _kernel_looks_complete(kernel_path: Path) -> bool:
+    try:
+        return (
+            kernel_path.is_file() and kernel_path.stat().st_size >= _JPL_KERNEL_MIN_BYTES
+        )
+    except OSError:
+        return False
+
+
+def _download_jpl_kernel(kernel_path: Path) -> None:
+    """Fetch de440.bsp when missing (e.g. Render deploy; *.bsp is gitignored)."""
+    kernel_path.parent.mkdir(parents=True, exist_ok=True)
+    last_error: Exception | None = None
+
+    for url in _JPL_KERNEL_URLS:
+        tmp_path: Path | None = None
+        try:
+            print(
+                f"JPL kernel missing or incomplete; downloading from {url} ...",
+                flush=True,
+            )
+            with tempfile.NamedTemporaryFile(
+                delete=False,
+                dir=str(kernel_path.parent),
+                prefix=f"{kernel_path.stem}.",
+                suffix=".partial",
+            ) as tmp:
+                tmp_path = Path(tmp.name)
+                with urllib.request.urlopen(url, timeout=300) as response:
+                    while True:
+                        chunk = response.read(1024 * 1024)
+                        if not chunk:
+                            break
+                        tmp.write(chunk)
+            if not _kernel_looks_complete(tmp_path):
+                raise RuntimeError(
+                    f"Downloaded kernel is too small "
+                    f"({tmp_path.stat().st_size} bytes): {url}"
+                )
+            os.replace(tmp_path, kernel_path)
+            tmp_path = None
+            print(f"JPL kernel ready: {kernel_path}", flush=True)
+            return
+        except (urllib.error.URLError, OSError, RuntimeError) as exc:
+            last_error = exc
+            if tmp_path is not None:
+                try:
+                    tmp_path.unlink(missing_ok=True)
+                except OSError:
+                    pass
+
+    raise RuntimeError(
+        f"Unable to download JPL kernel to {kernel_path}: {last_error}"
+    )
+
+
+def _ensure_jpl_kernel(kernel_path: Path) -> Path:
+    if not _kernel_looks_complete(kernel_path):
+        _download_jpl_kernel(kernel_path)
+    return kernel_path
+
+
 def _activate_jpl_if_usable(kernel_path: Path) -> bool:
-    if not kernel_path.exists():
+    if not _kernel_looks_complete(kernel_path):
         return False
 
     error = _serr()
@@ -191,6 +262,14 @@ def _configure_runtime() -> None:
         return
 
     if requested == "JPL":
+        # Keep engine=JPL only. Provision the gitignored kernel when absent
+        # (local clone without data/, Render deploys, etc.).
+        try:
+            kernel_path = _ensure_jpl_kernel(kernel_path)
+        except RuntimeError as exc:
+            raise RuntimeError(
+                f"ENGINE=JPL requested but kernel is unusable: {kernel_path}"
+            ) from exc
         if _activate_jpl_if_usable(kernel_path):
             return
         raise RuntimeError(

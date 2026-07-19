@@ -273,15 +273,24 @@ def recalculate(req: RecalculateRequest):
 def main():
     import uvicorn
 
-    port = int(os.environ.get("VEDIC_UI_PORT", "8765"))
-    print(f"Vedic astrology chart UI running at: http://127.0.0.1:{port}")
-    uvicorn.run(
-        "server:app",
-        host="127.0.0.1",
-        port=port,
-        reload=True,
-        reload_dirs=[str(Path(__file__).parent)],
-    )
+    # Render sets PORT; local defaults stay compatible.
+    port = int(os.environ.get("PORT") or os.environ.get("VEDIC_UI_PORT", "8765"))
+    host = os.environ.get("VEDIC_UI_HOST", "0.0.0.0")
+    reload = os.environ.get("VEDIC_UI_RELOAD", "").strip().lower() in {
+        "1",
+        "true",
+        "yes",
+    }
+    print(f"Vedic astrology chart UI running at: http://{host}:{port}")
+    run_kwargs = {
+        "app": "server:app",
+        "host": host,
+        "port": port,
+        "reload": reload,
+    }
+    if reload:
+        run_kwargs["reload_dirs"] = [str(Path(__file__).parent)]
+    uvicorn.run(**run_kwargs)
 
 
 if __name__ == "__main__":
