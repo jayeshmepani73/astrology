@@ -68,6 +68,7 @@ class FestivalRuleEngine:
     RAKSHA_BANDHAN_UDAYA_PURNIMA_THRESHOLD_MUHURTAS = 3.0
     GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS = 9.0
     CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES = 12.0
+    CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS = (1, 2)
     CHANDRA_DARSHANA_MAX_POST_AMAVASYA_EVENINGS = 8
     NAG_PANCHAMI_SHASHTHI_VEDHA_GHADI = 6.0
     DURGASHTAMI_PARAVIDDHA_MUHURTAS = 3.0
@@ -1218,6 +1219,10 @@ class FestivalRuleEngine:
             ):
                 continue
 
+            abs_tithi = int(ctx.get("tithi_index_abs", 0))
+            if abs_tithi not in self.CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS:
+                continue
+
             candidate = self.evaluate_chandra_darshana_evening(date, details)
             if candidate is None:
                 continue
@@ -1233,6 +1238,10 @@ class FestivalRuleEngine:
         sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
         sunset_jd = float(ctx.get("sunset_jd", 0.0))
         next_sunrise_jd = float(ctx.get("next_sunrise_jd", 0.0))
+        abs_tithi = int(ctx.get("tithi_index_abs", 0))
+        if abs_tithi not in self.CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS:
+            return None
+
         moonrise_jd = self.extract_jd(
             details.get("Moonrise_JD", details.get("Moonrise"))
         )
@@ -1257,11 +1266,13 @@ class FestivalRuleEngine:
             else None
         )
 
-        elongation = self.smallest_arc_degrees(
+        directed_separation = self.normalize_degrees(
             float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
         )
+        waxing_half = 0.0 < directed_separation < 180.0
         twelve_bhaga_proxy_passed = (
-            elongation >= self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES
+            waxing_half
+            and directed_separation >= self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES
         )
         proxy = self.compute_chandra_darshana_tithi_proxy(details)
         classification = self.classify_chandra_darshana_evening(
@@ -1345,20 +1356,29 @@ class FestivalRuleEngine:
                 "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
                 "date_selection_basis": "application_definition_first_visible_crescent",
                 "date_selection_is_explicit_monthly_scriptural_rule": False,
-                "astronomical_basis": "modern_proxy_for_surya_siddhanta_12_bhaga_rule",
-                "astronomical_computation_basis": "engine_longitudinal_separation_at_application_epoch_checked_against_12_degree_proxy_threshold",
+                "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
+                "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
+                "search_beyond_dvitiya": False,
+                "astronomical_basis": "modern_ecliptic_longitude_proxy_for_surya_siddhanta_12_bhaga_indication",
+                "astronomical_computation_basis": "directed_moon_minus_sun_ecliptic_longitude_separation_at_local_sunset_checked_against_12_degree_proxy_threshold",
                 "application_evaluation_epoch": "local_sunset",
                 "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": False,
                 "modern_proxy_for_surya_siddhanta_12_bhaga_rule": True,
+                "modern_proxy_for_surya_siddhanta_12_bhaga_indication": True,
                 "claims_full_surya_siddhanta_chapter_10_recomputation": False,
+                "claims_modern_great_circle_elongation": False,
                 "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
                 "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
                 "tithi_indication_monthly_use": "application_level_analogy",
                 "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
                 "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
-                "modern_longitudinal_separation_degrees": elongation,
-                "modern_longitudinal_separation_at_local_sunset_degrees": elongation,
-                "surya_siddhanta_longitudinal_separation_degrees": None,
+                "modern_directed_moon_sun_longitude_separation_at_local_sunset_degrees": directed_separation,
+                "modern_longitude_separation_normalization": "zero_to_360_directed_moon_minus_sun",
+                "visibility_proxy_requires_waxing_half": True,
+                "visibility_proxy_waxing_half_passed": waxing_half,
+                "surya_siddhanta_oblique_ascensional_interval": None,
+                "surya_siddhanta_oblique_ascensional_interval_unit": None,
+                "surya_siddhanta_oblique_ascensional_interval_computed": False,
                 "proxy_threshold_degrees": self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES,
                 "moonset_lag_seconds": moon_visibility_seconds,
                 "moonset_lag_minutes": moon_visibility_seconds / 60.0,
@@ -1378,9 +1398,12 @@ class FestivalRuleEngine:
                     "status": "TWELVE_BHAGA_PROXY_PASSED"
                     if twelve_bhaga_proxy_passed
                     else "TWELVE_BHAGA_PROXY_NOT_PASSED",
-                    "method": "modern_longitudinal_separation_proxy",
+                    "method": "modern_directed_ecliptic_longitude_separation_proxy",
                     "threshold_degrees": self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES,
+                    "requires_waxing_half": True,
+                    "waxing_half_passed": waxing_half,
                     "claims_exact_siddhantic_recomputation": False,
+                    "claims_modern_great_circle_elongation": False,
                 },
                 "nibandha_tithi_indication": {
                     "status": "FULL_APARAHNA_INDICATION_PRESENT"
@@ -1412,6 +1435,9 @@ class FestivalRuleEngine:
                     else "NOT_SELECTED_BY_APPLICATION_MODEL",
                     "date_selection_basis": "application_definition_first_visible_crescent",
                     "date_selection_is_explicit_monthly_scriptural_rule": False,
+                    "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
+                    "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
+                    "search_beyond_dvitiya": False,
                 },
                 "has_post_sunset_horizon_window": has_window,
                 "tithi_proxy_applicable": proxy["applicable"],
@@ -1600,11 +1626,11 @@ class FestivalRuleEngine:
             ),
         }.get(classification, "chandra_darshana_twelve_bhaga_proxy_not_passed")
 
-    def smallest_arc_degrees(self, degrees: float) -> float:
+    def normalize_degrees(self, degrees: float) -> float:
         normalized = math.fmod(degrees, 360.0)
         if normalized < 0.0:
             normalized += 360.0
-        return min(normalized, 360.0 - normalized)
+        return normalized
 
     def derive_snapshot_tithi_interval(
         self,
