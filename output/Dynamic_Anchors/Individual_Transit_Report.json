@@ -43,32 +43,32 @@
       ]
     },
     "Moon": {
-      "transit_sign": "Leo",
+      "transit_sign": "Libra",
       "transit_type": "fast",
       "links": [
         {
-          "type": "Conjunction (1)",
-          "natal_planet": "Sun",
-          "sign": "Leo",
-          "desc": "Transit Moon is with Natal Sun."
+          "type": "12th House (Prev)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Moon is supported by/leaving Natal Mercury."
         },
         {
           "type": "Conjunction (1)",
-          "natal_planet": "Mars",
-          "sign": "Leo",
-          "desc": "Transit Moon is with Natal Mars."
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Moon is with Natal Venus."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Saturn",
+          "sign": "Gemini",
+          "desc": "Transit Moon connects to Natal Saturn."
         },
         {
           "type": "2nd House (Next)",
-          "natal_planet": "Mercury",
-          "sign": "Virgo",
-          "desc": "Transit Moon is moving towards Natal Mercury."
-        },
-        {
-          "type": "12th House (Prev)",
-          "natal_planet": "Jupiter",
-          "sign": "Cancer",
-          "desc": "Transit Moon is supported by/leaving Natal Jupiter."
+          "natal_planet": "Ketu",
+          "sign": "Scorpio",
+          "desc": "Transit Moon is moving towards Natal Ketu."
         }
       ]
     },
@@ -305,15 +305,15 @@
     "janma_nakshatra": "Uttarashadha",
     "transits": {
       "Sun": {
-        "nakshatra": "Punarvasu",
-        "region": "Bahya (Exterior)",
+        "nakshatra": "Pushya",
+        "region": "Prakaara (Boundary)",
         "path": "Ingress",
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Uttara Phalguni",
-        "region": "Prakaara (Boundary)",
-        "path": "Egress",
+        "nakshatra": "Chitra",
+        "region": "Bahya (Exterior)",
+        "path": "Ingress",
         "danger_level": "Low"
       },
       "Mars": {
@@ -363,12 +363,12 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 12,
-    "count": 19,
-    "tara_number": 1,
-    "tara_name": "Janma",
-    "tara_english": "Birth Star",
-    "tara_nature": "Neutral",
+    "transit_nakshatra_idx": 14,
+    "count": 21,
+    "tara_number": 3,
+    "tara_name": "Vipat",
+    "tara_english": "Danger Star",
+    "tara_nature": "Inauspicious",
     "is_tarabala_good": false,
     "paryaya": 3,
     "paryaya_rejected": false,
@@ -377,12 +377,12 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 4,
-    "house_from_moon": 8,
-    "nature": "Very Inauspicious",
-    "effect": "Ashtama Chandra \u2014 danger, illness, emotional instability",
-    "is_chandrabala_good": false,
-    "is_ashtama_chandra": true,
+    "transit_moon_sign_idx": 6,
+    "house_from_moon": 10,
+    "nature": "Auspicious",
+    "effect": "Success in career & endeavors",
+    "is_chandrabala_good": true,
+    "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
       3,

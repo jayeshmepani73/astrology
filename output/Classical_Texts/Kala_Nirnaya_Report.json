@@ -12,7 +12,21 @@
       "dashami_at_sunrise = (dashami_end > sunrise) = False",
       "ekadashi_at_sunrise = True",
       "DECISION: Shuddha Ekadashi (Smarta)"
-    ]
+    ],
+    "ekadashi_at_sunrise": true,
+    "ekadashi_at_next_sunrise": false,
+    "ekadashi_at_previous_sunrise": false,
+    "dashami_start_jd": null,
+    "dashami_at_sunrise": false,
+    "dashami_at_previous_sunrise": false,
+    "is_dashami_kshaya": false,
+    "dvadashi_end_jd": null,
+    "third_sunrise_jd": 2461100.75,
+    "dvadashi_at_next_sunrise": false,
+    "dvadashi_at_third_sunrise": false,
+    "is_dvadashi_vriddhi": false,
+    "is_dvadashi_kshaya": false,
+    "is_following_paksha_end_vriddhi": false
   },
   "Ekadashi_Vaishnava": {
     "tradition": "Vaishnava",
@@ -27,7 +41,25 @@
       "dashami_at_arunodaya = (dashami_end > arunodaya) = False",
       "ekadashi_at_sunrise = True",
       "DECISION: Pure Ekadashi (no Dashami vedha at Arunodaya)"
-    ]
+    ],
+    "ekadashi_at_sunrise": true,
+    "ekadashi_at_next_sunrise": false,
+    "ekadashi_at_previous_sunrise": false,
+    "dashami_start_jd": null,
+    "dashami_at_sunrise": false,
+    "dashami_at_previous_sunrise": false,
+    "is_dashami_kshaya": false,
+    "dvadashi_end_jd": null,
+    "third_sunrise_jd": 2461100.75,
+    "dvadashi_at_next_sunrise": false,
+    "dvadashi_at_third_sunrise": false,
+    "is_dvadashi_vriddhi": false,
+    "is_dvadashi_kshaya": false,
+    "is_following_paksha_end_vriddhi": false,
+    "dashami_at_arunodaya": false,
+    "is_ekadashi_vriddhi": false,
+    "is_ekadashi_kshaya": false,
+    "case_key": "vaishnava_shuddha_clean"
   },
   "Punya_Kaal_Makara": {
     "sankranti_name": "Makara",

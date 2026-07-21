@@ -161,7 +161,9 @@ class PanchangModuleSyncTest(unittest.TestCase):
             "application_definition_first_visible_crescent", assessment["basis"]
         )
         self.assertTrue(assessment["operational_candidate"])
-        self.assertFalse(assessment["date_selection_is_explicit_monthly_scriptural_rule"])
+        self.assertFalse(
+            assessment["date_selection_is_explicit_monthly_scriptural_rule"]
+        )
         self.assertEqual(
             "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
             assessment["source_attested_tithi_scope"],
@@ -218,13 +220,11 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual(event["visibility_window"], event["observance_window"])
 
         wrong_side = json.loads(json.dumps(today))
-        wrong_side["Resolution_Context"][
-            "moon_sun_elongation_at_sunset_degrees"
-        ] = 350.0
-        wrong_side_candidate = (
-            self.panchang.festival_service.rule_engine.evaluate_chandra_darshana_evening(
-                date, wrong_side
-            )
+        wrong_side["Resolution_Context"]["moon_sun_elongation_at_sunset_degrees"] = (
+            350.0
+        )
+        wrong_side_candidate = self.panchang.festival_service.rule_engine.evaluate_chandra_darshana_evening(
+            date, wrong_side
         )
         self.assertIsNotNone(wrong_side_candidate)
         self.assertFalse(wrong_side_candidate["operational_candidate"])

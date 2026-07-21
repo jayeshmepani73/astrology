@@ -8,6 +8,13 @@
       ],
       "Is_Favorable": true
     },
+    "Moon": {
+      "House_From_AL": 8,
+      "Effects": [
+        "Challenging Moon (Transit in 8H from AL): Sudden damage to image or emotional turmoil."
+      ],
+      "Is_Favorable": false
+    },
     "Saturn": {
       "House_From_AL": 1,
       "Effects": [

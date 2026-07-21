@@ -43,6 +43,32 @@ class EkadashiParanaCalculator:
         if phase_tithi not in (11, 12):
             return None
 
+        dvadashi_end_jd = None
+        third_sunrise_jd = None
+        dashami_start_jd = None
+        following_paksha_end_vriddhi = None
+        if phase_tithi == 11:
+            dashami_start_angle = (tithi_number - 2) * 12.0
+            dashami_start_jd = self.transit_engine.find_angle_crossing(
+                tithi_start_jd - 1.2,
+                dashami_start_angle,
+                1,
+                self.transit_engine.get_moon_sun_angle,
+            )
+            dvadashi_end_angle = (tithi_number + 1) * 12.0
+            dvadashi_end_jd = self.transit_engine.find_angle_crossing(
+                tithi_end_jd + 0.000001,
+                dvadashi_end_angle,
+                1,
+                self.transit_engine.get_moon_sun_angle,
+            )
+            third_sunrise_jd = self._calculate_sunrise_for_jd_date(
+                next_sunrise_jd + 1.0, tz, lat, lon
+            )
+            following_paksha_end_vriddhi = self._following_paksha_end_tithi_has_vriddhi(
+                tithi_number, tithi_end_jd, sunrise_jd, tz, lat, lon
+            )
+
         kala_engine = KalaNirnayaEngine(lat, lon)
         report = kala_engine.generate_kala_nirnaya_report(
             tithi_number,
@@ -53,6 +79,10 @@ class EkadashiParanaCalculator:
             sunset_jd,
             next_sunrise_jd,
             previous_sunrise_jd,
+            dvadashi_end_jd,
+            third_sunrise_jd,
+            dashami_start_jd,
+            following_paksha_end_vriddhi,
         )
 
         payload: dict[str, Any] = {
@@ -65,13 +95,6 @@ class EkadashiParanaCalculator:
         }
 
         if phase_tithi == 11:
-            dvadashi_end_angle = (tithi_number + 1) * 12.0
-            dvadashi_end_jd = self.transit_engine.find_angle_crossing(
-                tithi_end_jd + 0.000001,
-                dvadashi_end_angle,
-                1,
-                self.transit_engine.get_moon_sun_angle,
-            )
             parana_day_sunset_jd = self._calculate_sunset_for_jd_date(
                 next_sunrise_jd, tz, lat, lon
             )
@@ -405,6 +428,62 @@ class EkadashiParanaCalculator:
             }
         )
         return self.sun_service.to_julian_day(sunset)
+
+    def _calculate_sunrise_for_jd_date(
+        self, jd: float, tz: str, lat: float, lon: float
+    ) -> float:
+        date = self.sun_service._jd_to_datetime(jd, tz)
+        sunrise, _ = self.sun_service.get_sunrise_sunset(
+            {
+                "year": date.year,
+                "month": date.month,
+                "day": date.day,
+                "hour": 12,
+                "minute": 0,
+                "second": 0,
+                "latitude": lat,
+                "longitude": lon,
+                "timezone": tz,
+                "elevation": 0.0,
+            }
+        )
+        return self.sun_service.to_julian_day(sunrise)
+
+    def _following_paksha_end_tithi_has_vriddhi(
+        self,
+        ekadashi_tithi_number: int,
+        search_from_jd: float,
+        sunrise_jd: float,
+        tz: str,
+        lat: float,
+        lon: float,
+    ) -> bool:
+        paksha_end_tithi_number = 15 if ekadashi_tithi_number <= 15 else 30
+        paksha_end_start_angle = (paksha_end_tithi_number - 1) * 12.0
+        paksha_end_end_angle = paksha_end_tithi_number * 12.0
+
+        paksha_end_start_jd = self.transit_engine.find_angle_crossing(
+            search_from_jd + 0.000001,
+            paksha_end_start_angle,
+            1,
+            self.transit_engine.get_moon_sun_angle,
+        )
+        paksha_end_end_jd = self.transit_engine.find_angle_crossing(
+            paksha_end_start_jd + 0.000001,
+            paksha_end_end_angle,
+            1,
+            self.transit_engine.get_moon_sun_angle,
+        )
+
+        sunrises_in_paksha_end = 0
+        for day_offset in range(1, 8):
+            future_sunrise_jd = self._calculate_sunrise_for_jd_date(
+                sunrise_jd + day_offset, tz, lat, lon
+            )
+            if paksha_end_start_jd <= future_sunrise_jd < paksha_end_end_jd:
+                sunrises_in_paksha_end += 1
+
+        return sunrises_in_paksha_end >= 2
 
     def _normalize_month_name(self, month: str) -> str:
         clean = []

@@ -268,6 +268,42 @@ class FestivalService:
                 festivals.append(self.build_festival_payload(name, rules))
                 added_keys[name] = True
 
+            if (
+                yesterday is not None
+                and name not in added_keys
+                and self.matches_shifted_vaishnava_ekadashi_name(
+                    rules, today, yesterday
+                )
+            ):
+                resolved_shifted = {
+                    "festival_name": name,
+                    "required_tithi": 11,
+                    "paksha": str(
+                        rules.get("paksha")
+                        or yesterday.get("Tithi", {}).get("paksha", "Shukla")
+                    ),
+                    "calendar_type": str(
+                        today.get("Hindu_Calendar", {}).get("Calendar_Type", "amanta")
+                    ),
+                    "karmakala_type": str(rules.get("karmakala_type", "arunodaya")),
+                    "standard_date": (date - datetime.timedelta(days=1)).isoformat(),
+                    "observance_date": date.isoformat(),
+                    "observance_note": "Shifted to Dwadashi by Satsangijivan Ekadashi nirnay",
+                    "decision": {
+                        "winning_reason": "vaishnava_satsangijivan_shifted_named_ekadashi",
+                        "ekadashi_selection": (
+                            (yesterday.get("Ekadashi_Observance") or {}).get(
+                                "ekadashi_vaishnava", {}
+                            )
+                            or {}
+                        ),
+                    },
+                }
+                festivals.append(
+                    self.build_festival_payload(name, rules, resolved_shifted)
+                )
+                added_keys[name] = True
+
         # Resolve day_after festivals (e.g. Holi after Holika Dahan, Chandan Yatra Begins).
         for item in self.resolve_day_after_festivals(
             date, today, tomorrow, yesterday, fetch_historical, added_keys, selection
@@ -357,6 +393,81 @@ class FestivalService:
             ) or {}
             return str(vaishnava.get("fasting_day") or "") != "Today"
         return False
+
+    def matches_shifted_vaishnava_ekadashi_name(
+        self,
+        rules: dict[str, Any],
+        today: dict[str, Any],
+        yesterday: dict[str, Any] | None,
+    ) -> bool:
+        if yesterday is None:
+            return False
+
+        rule_tithi = rules.get("tithi", 0)
+        rule_tithis = rule_tithi if isinstance(rule_tithi, list) else [rule_tithi]
+        if 11 not in [int(t) for t in rule_tithis if t is not None] or not bool(
+            rules.get("require_vaishnava_ekadashi_today", False)
+        ):
+            return False
+
+        yesterday_vaishnava = (
+            (yesterday.get("Ekadashi_Observance") or {}).get("ekadashi_vaishnava", {}) or {}
+        )
+        if str(yesterday_vaishnava.get("fasting_day") or "") != "Tomorrow_Mahadvadashi":
+            return False
+
+        today_phase_tithi = int(
+            (today.get("Ekadashi_Observance") or {}).get(
+                "phase_tithi_number", today.get("Tithi", {}).get("index", 0)
+            )
+            or 0
+        )
+        yesterday_phase_tithi = int(
+            (yesterday.get("Ekadashi_Observance") or {}).get(
+                "phase_tithi_number", yesterday.get("Tithi", {}).get("index", 0)
+            )
+            or 0
+        )
+        if today_phase_tithi != 12 or yesterday_phase_tithi != 11:
+            return False
+
+        yesterday_paksha = str(yesterday.get("Tithi", {}).get("paksha", ""))
+        if (
+            "paksha" in rules
+            or "paksha_amanta" in rules
+            or "paksha_purnimanta" in rules
+        ):
+            rule_paksha = self.resolve_rule_paksha_for_calendar(
+                rules, yesterday.get("Hindu_Calendar", {}), "Shukla"
+            )
+            if rule_paksha == "Both":
+                rule_pakshas = ["Shukla", "Krishna"]
+            elif isinstance(rule_paksha, list):
+                rule_pakshas = rule_paksha
+            else:
+                rule_pakshas = [rule_paksha]
+            if yesterday_paksha not in rule_pakshas:
+                return False
+
+        has_month_rule = (
+            "month_amanta" in rules
+            or "month_purnimanta" in rules
+            or bool(rules.get("allowed_months_amanta"))
+            or bool(rules.get("allowed_months_purnimanta"))
+        )
+        if (
+            has_month_rule
+            and not self.month_rule_matches(rules, yesterday.get("Hindu_Calendar", {}))
+            and not self.month_rule_matches(rules, today.get("Hindu_Calendar", {}))
+        ):
+            return False
+
+        if bool(rules.get("adhika_only", False)):
+            return bool(
+                today.get("Hindu_Calendar", {}).get("Is_Adhika", False)
+            ) or bool(yesterday.get("Hindu_Calendar", {}).get("Is_Adhika", False))
+
+        return True
 
     def previous_day_already_won_same_pradosh_interval(
         self,

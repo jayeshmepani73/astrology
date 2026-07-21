@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 9,
-    "prashna_lagna_name": "Makara (Capricorn)",
-    "chhatra_rashi_idx": 3,
-    "chhatra_rashi_name": "Karka (Cancer)",
+    "prashna_lagna_idx": 8,
+    "prashna_lagna_name": "Dhanu (Sagittarius)",
+    "chhatra_rashi_idx": 2,
+    "chhatra_rashi_name": "Mithuna (Gemini)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -21,14 +21,16 @@
     "success_probability": "High for constructive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Makara (Capricorn)",
-    "moon_sign": "Simha (Leo)",
+    "prashna_lagna": "Dhanu (Sagittarius)",
+    "moon_sign": "Tula (Libra)",
     "benefics_in_kendra": [
-      "Jupiter"
+      "Mercury"
     ],
-    "benefics_in_trikona": [],
+    "benefics_in_trikona": [
+      "Venus"
+    ],
     "malefics_in_dusthana": [
-      "Ketu"
+      "Mars"
     ],
     "lagna_lord_dignity": "Unknown",
     "is_lagna_strong": true,

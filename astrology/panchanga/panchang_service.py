@@ -1267,6 +1267,7 @@ class PanchangService:
     def _append_derived_vaishnava_observances(
         self, date, today, tomorrow, yesterday, festivals, selection="all"
     ):
+        yesterday = yesterday or {}
         today_vaishnava = (today.get("Ekadashi_Observance") or {}).get(
             "ekadashi_vaishnava"
         ) or {}
@@ -1298,6 +1299,9 @@ class PanchangService:
             reason = str(yesterday_vaishnava.get("status") or "Mahadvadashi")
             if reason == "Viddha":
                 reason = "Viddha_Ekadashi"
+            mahadwadashi = self._mahadwadashi_subtype_for_vaishnava_decision(
+                yesterday_vaishnava
+            )
             self._append_derived_festival(
                 festivals,
                 "ISKCON Ekadashi",
@@ -1318,14 +1322,73 @@ class PanchangService:
                 "Mahadwadashi",
                 {
                     "type": "derived_mahadvadashi",
-                    "description": "Mahadwadashi fasting day derived from Vaishnava Ekadashi observance rules when fast shifts to Dwadashi",
+                    "description": mahadwadashi["description"],
                     "deity": "Vishnu",
                     "fasting": True,
                     "regions": ["Pan-India"],
-                    "aliases": ["Vaishnava Mahadwadashi"],
+                    "aliases": mahadwadashi["aliases"],
                 },
                 date.isoformat(),
                 reason,
+                selection,
+            )
+
+        if (
+            yesterday_vaishnava.get("fasting_day") == "Tomorrow"
+            and yesterday_vaishnava.get("case_key")
+            == "vaishnava_satsangijivan_ekadashi_vriddhi_second_day"
+        ):
+            self._append_derived_festival(
+                festivals,
+                "Mahadwadashi",
+                {
+                    "type": "derived_mahadvadashi",
+                    "description": "Unmilini Mahadwadashi occurs when Ekadashi extends to a second sunrise and Dwadashi begins on the selected fasting day.",
+                    "deity": "Vishnu",
+                    "fasting": True,
+                    "regions": ["Pan-India"],
+                    "aliases": ["Unmilini Mahadwadashi", "Vaishnava Mahadwadashi"],
+                },
+                date.isoformat(),
+                "Unmilini_Mahadwadashi",
+                selection,
+            )
+
+        if (
+            today_vaishnava.get("fasting_day") == "Today"
+            and today_vaishnava.get("case_key")
+            == "vaishnava_trisparsha_dwadashi_kshaya"
+        ):
+            self._append_derived_festival(
+                festivals,
+                "Mahadwadashi",
+                {
+                    "type": "derived_mahadvadashi",
+                    "description": "Trisparsha Mahadwadashi occurs when Ekadashi, a lost Dwadashi and Trayodashi meet within the same sunrise-to-sunrise day.",
+                    "deity": "Vishnu",
+                    "fasting": True,
+                    "regions": ["Pan-India"],
+                    "aliases": ["Trisparsha Mahadwadashi", "Vaishnava Mahadwadashi"],
+                },
+                date.isoformat(),
+                "Trisparsha_Mahadvadashi",
+                selection,
+            )
+
+        if self._is_vijaya_mahadwadashi(today):
+            self._append_derived_festival(
+                festivals,
+                "Mahadwadashi",
+                {
+                    "type": "derived_mahadvadashi",
+                    "description": "Vijaya Mahadwadashi occurs when Shukla Dwadashi coincides with Shravana nakshatra.",
+                    "deity": "Vishnu",
+                    "fasting": True,
+                    "regions": ["Pan-India"],
+                    "aliases": ["Vijaya Mahadwadashi", "Vaishnava Mahadwadashi"],
+                },
+                date.isoformat(),
+                "Vijaya_Mahadvadashi",
                 selection,
             )
 
@@ -1420,6 +1483,56 @@ class PanchangService:
                 "adhika_month_end",
                 selection,
             )
+
+    def _mahadwadashi_subtype_for_vaishnava_decision(self, decision):
+        case_key = str(decision.get("case_key") or "")
+        status = str(decision.get("status") or "")
+        subtype_by_case = {
+            "vaishnava_satsangijivan_dwadashi_vriddhi_mahadvadashi": "Vanjuli Mahadwadashi",
+            "vaishnava_kshaya_mahadvadashi": "Unmilini Mahadwadashi",
+            "vaishnava_unmillani_mahadvadashi": "Unmilini Mahadwadashi",
+            "vaishnava_satsangijivan_ekadashi_vriddhi_dwadashi_kshaya": "Pakshavarddhini Mahadwadashi",
+            "vaishnava_pakshavarddhini_mahadvadashi": "Pakshavarddhini Mahadwadashi",
+            "vaishnava_satsangijivan_dashami_kshaya_mahadvadashi": "Vijaya Mahadwadashi",
+            "vaishnava_dashami_55_ghati_vedha": "Trisparsha Mahadwadashi",
+            "vaishnava_trisparsha_dwadashi_kshaya": "Trisparsha Mahadwadashi",
+        }
+        subtype_by_status = {
+            "Dvadashi_Vriddhi_Mahadvadashi": "Vanjuli Mahadwadashi",
+            "Kshaya_Ekadashi": "Unmilini Mahadwadashi",
+            "Unmillani_Mahadvadashi": "Unmilini Mahadwadashi",
+            "Vriddhi_Ekadashi_Dvadashi_Kshaya": "Pakshavarddhini Mahadwadashi",
+            "Pakshavarddhini_Mahadvadashi": "Pakshavarddhini Mahadwadashi",
+            "Dashami_Kshaya": "Vijaya Mahadwadashi",
+            "Viddha_Ekadashi": "Trisparsha Mahadwadashi",
+            "Trisparsha_Mahadvadashi": "Trisparsha Mahadwadashi",
+        }
+        subtype = subtype_by_case.get(case_key) or subtype_by_status.get(status)
+        aliases = ["Vaishnava Mahadwadashi"]
+        if subtype:
+            aliases.insert(0, subtype)
+
+        return {
+            "aliases": aliases,
+            "description": (
+                f"{subtype} fasting day observed in the Vaishnava Ekadashi tradition"
+                if subtype
+                else "Mahadwadashi fasting day observed in the Vaishnava Ekadashi tradition"
+            ),
+        }
+
+    def _is_vijaya_mahadwadashi(self, today):
+        tithi_index = int(
+            (today.get("Ekadashi_Observance") or {}).get(
+                "phase_tithi_number", (today.get("Tithi") or {}).get("index", 0)
+            )
+            or 0
+        )
+        phase_tithi = ((tithi_index - 1) % 15) + 1
+        paksha = str((today.get("Tithi") or {}).get("paksha") or "")
+        nakshatra = str((today.get("Nakshatra") or {}).get("name") or "")
+
+        return phase_tithi == 12 and paksha == "Shukla" and nakshatra == "Shravana"
 
     def _append_derived_festival(
         self, festivals, name, rules, observance_date, reason, selection="all"

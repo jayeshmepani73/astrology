@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-07-18 19:25:40.835571",
+  "timestamp": "2026-07-21 18:38:10.476835",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -10,7 +10,7 @@
     {
       "planet": "Sun",
       "kurma_direction": "West (Pa\u015bchima)",
-      "nakshatra_idx": 6,
+      "nakshatra_idx": 7,
       "hierarchical_affected_regions": {
         "global_regions": "Western Hemisphere, North America, Western Europe",
         "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
@@ -29,7 +29,7 @@
     {
       "planet": "Moon",
       "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 11,
+      "nakshatra_idx": 13,
       "hierarchical_affected_regions": {
         "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
         "national_regions": "Russia (North), Northern China, Mongolia",
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Agni",
-    "mandala_omens": "Fiery skies, meteors, glowing horizons",
-    "mandala_effect": "Fires, drought, military conflict, royal unrest",
+    "current_mandala": "V\u0101yu",
+    "mandala_omens": "Dust storms, violent winds, dim sun",
+    "mandala_effect": "Crop failure, breathing issues, famine",
     "planetary_triggers": [
       "Mars in Earthy Sign",
       "Rahu in Airy Sign"

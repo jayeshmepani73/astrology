@@ -905,6 +905,10 @@ def determine_ekadashi(
     nsr: float,
     tradition: str = "Vaishnava",
     previous_sunrise_jd: float | None = None,
+    dvadashi_end_jd: float | None = None,
+    third_sunrise_jd: float | None = None,
+    dashami_start_jd: float | None = None,
+    following_paksha_end_vriddhi: bool | None = None,
 ) -> dict[str, Any]:
     """Resolves Ekadashi fasting day based on tradition and Vedha."""
     from astrology.panchanga.kala_nirnaya import KalaNirnayaEngine
@@ -921,10 +925,38 @@ def determine_ekadashi(
 
     at_sr = e_start <= sr < e_end
     at_nsr = e_start <= nsr < e_end
+    at_previous_sr = (
+        previous_sunrise_jd is not None and e_start <= previous_sunrise_jd < e_end
+    )
     dash_at_sr = d_end > sr
     dash_at_arun = d_end > arun
+    dash_at_previous_sr = (
+        dashami_start_jd is not None
+        and previous_sunrise_jd is not None
+        and dashami_start_jd <= previous_sunrise_jd < d_end
+    )
+    dashami_kshaya = (
+        dashami_start_jd is not None
+        and previous_sunrise_jd is not None
+        and not dash_at_previous_sr
+        and not dash_at_sr
+    )
     ekadashi_vriddhi = at_sr and at_nsr
     ekadashi_kshaya = (not at_sr) and (not at_nsr)
+    if third_sunrise_jd is None:
+        third_sunrise_jd = nsr + max(0.0, nsr - sr)
+    dvadashi_at_next_sr = (
+        dvadashi_end_jd is not None and dv_start <= nsr < dvadashi_end_jd
+    )
+    dvadashi_at_third_sr = (
+        dvadashi_end_jd is not None and dv_start <= third_sunrise_jd < dvadashi_end_jd
+    )
+    dvadashi_vriddhi = dvadashi_at_next_sr and dvadashi_at_third_sr
+    dvadashi_kshaya = (
+        dvadashi_end_jd is not None
+        and not dvadashi_at_next_sr
+        and not dvadashi_at_third_sr
+    )
     result = {
         "tradition": tradition,
         "ekadashi_start_jd": e_start,
@@ -949,29 +981,56 @@ def determine_ekadashi(
         "fasting_day": "",
         "ekadashi_at_sunrise": at_sr,
         "ekadashi_at_next_sunrise": at_nsr,
+        "ekadashi_at_previous_sunrise": at_previous_sr,
         "dashami_at_sunrise": dash_at_sr,
         "dashami_at_arunodaya": dash_at_arun,
+        "dashami_start_jd": dashami_start_jd,
+        "dashami_at_previous_sunrise": dash_at_previous_sr,
+        "is_dashami_kshaya": dashami_kshaya,
         "is_ekadashi_vriddhi": ekadashi_vriddhi,
         "is_ekadashi_kshaya": ekadashi_kshaya,
+        "dvadashi_end_jd": dvadashi_end_jd,
+        "third_sunrise_jd": third_sunrise_jd,
+        "dvadashi_at_next_sunrise": dvadashi_at_next_sr,
+        "dvadashi_at_third_sunrise": dvadashi_at_third_sr,
+        "is_dvadashi_vriddhi": dvadashi_vriddhi,
+        "is_dvadashi_kshaya": dvadashi_kshaya,
+        "is_following_paksha_end_vriddhi": bool(following_paksha_end_vriddhi),
     }
 
     if tradition == "Vaishnava":
         dashami_pierces_nirnay_vedha = d_end > dashami_vedha_threshold_jd
         result["dashami_pierces_nirnay_vedha"] = dashami_pierces_nirnay_vedha
-        if ekadashi_vriddhi and not dashami_pierces_nirnay_vedha:
+        if at_previous_sr and at_sr:
             result.update(
                 {
                     "status": "Vriddhi_Ekadashi",
-                    "case_key": "vaishnava_vriddhi_clean_first_day",
+                    "case_key": "vaishnava_satsangijivan_ekadashi_vriddhi_second_day",
                     "fasting_day": "Today",
                 }
             )
-        elif at_sr and not dashami_pierces_nirnay_vedha:
+        elif ekadashi_vriddhi and dvadashi_kshaya:
             result.update(
                 {
-                    "status": "Shuddha_Ekadashi",
-                    "case_key": "vaishnava_shuddha_clean",
-                    "fasting_day": "Today",
+                    "status": "Vriddhi_Ekadashi_Dvadashi_Kshaya",
+                    "case_key": "vaishnava_satsangijivan_ekadashi_vriddhi_dwadashi_kshaya",
+                    "fasting_day": "Tomorrow",
+                }
+            )
+        elif ekadashi_vriddhi:
+            result.update(
+                {
+                    "status": "Vriddhi_Ekadashi",
+                    "case_key": "vaishnava_satsangijivan_ekadashi_vriddhi_second_day",
+                    "fasting_day": "Tomorrow",
+                }
+            )
+        elif following_paksha_end_vriddhi:
+            result.update(
+                {
+                    "status": "Pakshavarddhini_Mahadvadashi",
+                    "case_key": "vaishnava_pakshavarddhini_mahadvadashi",
+                    "fasting_day": "Tomorrow_Mahadvadashi",
                 }
             )
         elif dashami_pierces_nirnay_vedha:
@@ -982,12 +1041,20 @@ def determine_ekadashi(
                     "fasting_day": "Tomorrow_Mahadvadashi",
                 }
             )
-        elif at_nsr:
+        elif dvadashi_kshaya:
             result.update(
                 {
-                    "status": "Ekadashi_Next_Day",
-                    "case_key": "vaishnava_ekadashi_next_sunrise",
-                    "fasting_day": "Tomorrow",
+                    "status": "Trisparsha_Mahadvadashi",
+                    "case_key": "vaishnava_trisparsha_dwadashi_kshaya",
+                    "fasting_day": "Today",
+                }
+            )
+        elif dashami_kshaya:
+            result.update(
+                {
+                    "status": "Dashami_Kshaya",
+                    "case_key": "vaishnava_satsangijivan_dashami_kshaya_mahadvadashi",
+                    "fasting_day": "Tomorrow_Mahadvadashi",
                 }
             )
         elif ekadashi_kshaya:
@@ -996,6 +1063,32 @@ def determine_ekadashi(
                     "status": "Kshaya_Ekadashi",
                     "case_key": "vaishnava_kshaya_mahadvadashi",
                     "fasting_day": "Tomorrow_Mahadvadashi",
+                }
+            )
+        elif dvadashi_vriddhi:
+            result.update(
+                {
+                    "status": "Dvadashi_Vriddhi_Mahadvadashi",
+                    "case_key": "vaishnava_satsangijivan_dwadashi_vriddhi_mahadvadashi",
+                    "fasting_day": "Tomorrow_Mahadvadashi",
+                    "capable_devotee_fast_option": "Today_And_Tomorrow",
+                    "primary_fast_day": "Tomorrow_Mahadvadashi",
+                }
+            )
+        elif at_sr and not dashami_pierces_nirnay_vedha:
+            result.update(
+                {
+                    "status": "Shuddha_Ekadashi",
+                    "case_key": "vaishnava_shuddha_clean",
+                    "fasting_day": "Today",
+                }
+            )
+        elif at_nsr:
+            result.update(
+                {
+                    "status": "Ekadashi_Next_Day",
+                    "case_key": "vaishnava_ekadashi_next_sunrise",
+                    "fasting_day": "Tomorrow",
                 }
             )
         else:

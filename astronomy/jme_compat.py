@@ -150,7 +150,8 @@ def _house_system(value: bytes | str | int = b"P") -> int:
 def _kernel_looks_complete(kernel_path: Path) -> bool:
     try:
         return (
-            kernel_path.is_file() and kernel_path.stat().st_size >= _JPL_KERNEL_MIN_BYTES
+            kernel_path.is_file()
+            and kernel_path.stat().st_size >= _JPL_KERNEL_MIN_BYTES
         )
     except OSError:
         return False
@@ -198,9 +199,7 @@ def _download_jpl_kernel(kernel_path: Path) -> None:
                 except OSError:
                     pass
 
-    raise RuntimeError(
-        f"Unable to download JPL kernel to {kernel_path}: {last_error}"
-    )
+    raise RuntimeError(f"Unable to download JPL kernel to {kernel_path}: {last_error}")
 
 
 def _ensure_jpl_kernel(kernel_path: Path) -> Path:

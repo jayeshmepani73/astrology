@@ -239,6 +239,11 @@ class KalaNirnayaEngine:
         sunrise_jd: float,
         next_sunrise_jd: float,
         tradition: str = "Vaishnava",
+        previous_sunrise_jd: float | None = None,
+        dvadashi_end_jd: float | None = None,
+        third_sunrise_jd: float | None = None,
+        dashami_start_jd: float | None = None,
+        following_paksha_end_vriddhi: bool | None = None,
     ) -> dict:
         """
         Determines Ekadashi observance day using Smarta vs Vaishnava rules.
@@ -273,48 +278,173 @@ class KalaNirnayaEngine:
         ekadashi_at_next_sunrise = (ekadashi_start_jd <= next_sunrise_jd) and (
             ekadashi_end_jd > next_sunrise_jd
         )
+        ekadashi_at_previous_sunrise = (
+            previous_sunrise_jd is not None
+            and ekadashi_start_jd <= previous_sunrise_jd
+            and ekadashi_end_jd > previous_sunrise_jd
+        )
+        dashami_at_sunrise = dashami_end_jd > sunrise_jd
+        dashami_at_previous_sunrise = (
+            dashami_start_jd is not None
+            and previous_sunrise_jd is not None
+            and dashami_start_jd <= previous_sunrise_jd
+            and dashami_end_jd > previous_sunrise_jd
+        )
+        dashami_kshaya = (
+            dashami_start_jd is not None
+            and previous_sunrise_jd is not None
+            and not dashami_at_previous_sunrise
+            and not dashami_at_sunrise
+        )
+        if third_sunrise_jd is None:
+            third_sunrise_jd = next_sunrise_jd + max(0.0, next_sunrise_jd - sunrise_jd)
+        dvadashi_at_next_sunrise = (
+            dvadashi_end_jd is not None
+            and dvadashi_start_jd <= next_sunrise_jd
+            and dvadashi_end_jd > next_sunrise_jd
+        )
+        dvadashi_at_third_sunrise = (
+            dvadashi_end_jd is not None
+            and dvadashi_start_jd <= third_sunrise_jd
+            and dvadashi_end_jd > third_sunrise_jd
+        )
+        dvadashi_vriddhi = dvadashi_at_next_sunrise and dvadashi_at_third_sunrise
+        dvadashi_kshaya = (
+            dvadashi_end_jd is not None
+            and not dvadashi_at_next_sunrise
+            and not dvadashi_at_third_sunrise
+        )
+
+        result.update(
+            {
+                "ekadashi_at_sunrise": ekadashi_at_sunrise,
+                "ekadashi_at_next_sunrise": ekadashi_at_next_sunrise,
+                "ekadashi_at_previous_sunrise": ekadashi_at_previous_sunrise,
+                "dashami_start_jd": dashami_start_jd,
+                "dashami_at_sunrise": dashami_at_sunrise,
+                "dashami_at_previous_sunrise": dashami_at_previous_sunrise,
+                "is_dashami_kshaya": dashami_kshaya,
+                "dvadashi_end_jd": dvadashi_end_jd,
+                "third_sunrise_jd": third_sunrise_jd,
+                "dvadashi_at_next_sunrise": dvadashi_at_next_sunrise,
+                "dvadashi_at_third_sunrise": dvadashi_at_third_sunrise,
+                "is_dvadashi_vriddhi": dvadashi_vriddhi,
+                "is_dvadashi_kshaya": dvadashi_kshaya,
+                "is_following_paksha_end_vriddhi": bool(following_paksha_end_vriddhi),
+            }
+        )
 
         if tradition == "Vaishnava":
             # Vaishnava strict threshold: Dashami must NOT exist at Arunodaya
             dashami_at_arunodaya = dashami_end_jd > arunodaya_jd
+            ekadashi_vriddhi = ekadashi_at_sunrise and ekadashi_at_next_sunrise
+            ekadashi_kshaya = (not ekadashi_at_sunrise) and (
+                not ekadashi_at_next_sunrise
+            )
+            result["dashami_at_arunodaya"] = dashami_at_arunodaya
+            result["is_ekadashi_vriddhi"] = ekadashi_vriddhi
+            result["is_ekadashi_kshaya"] = ekadashi_kshaya
             result["logic_trace"].append(
                 f"dashami_at_arunodaya = (dashami_end > arunodaya) = {dashami_at_arunodaya}"
             )
             result["logic_trace"].append(f"ekadashi_at_sunrise = {ekadashi_at_sunrise}")
 
-            if ekadashi_at_sunrise and (not dashami_at_arunodaya):
-                result["status"] = "Shuddha_Ekadashi"
+            if ekadashi_at_previous_sunrise and ekadashi_at_sunrise:
+                result["status"] = "Vriddhi_Ekadashi"
+                result["case_key"] = (
+                    "vaishnava_satsangijivan_ekadashi_vriddhi_second_day"
+                )
                 result["fasting_day"] = "Today"
                 result["logic_trace"].append(
-                    "DECISION: Pure Ekadashi (no Dashami vedha at Arunodaya)"
+                    "DECISION: Ekadashi spans two sunrises -> Vaishnava fast on second Ekadashi day"
+                )
+            elif ekadashi_vriddhi and dvadashi_kshaya:
+                result["status"] = "Vriddhi_Ekadashi_Dvadashi_Kshaya"
+                result["case_key"] = (
+                    "vaishnava_satsangijivan_ekadashi_vriddhi_dwadashi_kshaya"
+                )
+                result["fasting_day"] = "Tomorrow"
+                result["logic_trace"].append(
+                    "DECISION: Ekadashi-vriddhi with Dwadashi-kshaya -> fast on second Ekadashi day"
+                )
+            elif ekadashi_vriddhi:
+                result["status"] = "Vriddhi_Ekadashi"
+                result["case_key"] = (
+                    "vaishnava_satsangijivan_ekadashi_vriddhi_second_day"
+                )
+                result["fasting_day"] = "Tomorrow"
+                result["logic_trace"].append(
+                    "DECISION: Ekadashi spans two sunrises -> Vaishnava fast tomorrow"
+                )
+            elif following_paksha_end_vriddhi:
+                result["status"] = "Pakshavarddhini_Mahadvadashi"
+                result["case_key"] = "vaishnava_pakshavarddhini_mahadvadashi"
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+                result["logic_trace"].append(
+                    "DECISION: Following Purnima/Amavasya spans two sunrises -> Pakshavarddhini Mahadwadashi"
                 )
             elif dashami_at_arunodaya:
                 result["status"] = "Viddha_Ekadashi"
+                result["case_key"] = "vaishnava_dashami_55_ghati_vedha"
                 result["fasting_day"] = "Tomorrow_Mahadvadashi"
                 result["logic_trace"].append(
                     "DECISION: Dashami pierces Arunodaya -> Viddha -> Fast on Dvadashi (Mahadvadashi)"
                 )
-            elif not ekadashi_at_sunrise:
-                # Unmillani Mahadwadashi: Ekadashi lost between two sunrises
-                if ekadashi_at_next_sunrise:
-                    result["status"] = "Ekadashi_Next_Day"
-                    result["fasting_day"] = "Tomorrow"
-                    result["logic_trace"].append(
-                        "DECISION: Ekadashi not at today's sunrise but at tomorrow's -> Fast tomorrow"
-                    )
-                else:
-                    result["status"] = "Unmillani_Mahadvadashi"
-                    result["fasting_day"] = "Tomorrow_Mahadvadashi"
-                    result["logic_trace"].append(
-                        "DECISION: Ekadashi lost (Kshaya) -> Unmillani Mahadvadashi"
-                    )
+            elif dvadashi_kshaya:
+                result["status"] = "Trisparsha_Mahadvadashi"
+                result["case_key"] = "vaishnava_trisparsha_dwadashi_kshaya"
+                result["fasting_day"] = "Today"
+                result["logic_trace"].append(
+                    "DECISION: Dwadashi lost between two sunrises -> Trisparsha Mahadwadashi"
+                )
+            elif dashami_kshaya:
+                result["status"] = "Dashami_Kshaya"
+                result["case_key"] = (
+                    "vaishnava_satsangijivan_dashami_kshaya_mahadvadashi"
+                )
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+                result["logic_trace"].append(
+                    "DECISION: Dashami-kshaya -> fast on Dwadashi"
+                )
+            elif ekadashi_kshaya:
+                result["status"] = "Kshaya_Ekadashi"
+                result["case_key"] = "vaishnava_kshaya_mahadvadashi"
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+                result["logic_trace"].append(
+                    "DECISION: Ekadashi lost (Kshaya) -> Unmillani Mahadvadashi"
+                )
+            elif dvadashi_vriddhi:
+                result["status"] = "Dvadashi_Vriddhi_Mahadvadashi"
+                result["case_key"] = (
+                    "vaishnava_satsangijivan_dwadashi_vriddhi_mahadvadashi"
+                )
+                result["fasting_day"] = "Tomorrow_Mahadvadashi"
+                result["capable_devotee_fast_option"] = "Today_And_Tomorrow"
+                result["primary_fast_day"] = "Tomorrow_Mahadvadashi"
+                result["logic_trace"].append(
+                    "DECISION: Dwadashi-vriddhi -> primary fast on Dwadashi"
+                )
+            elif ekadashi_at_sunrise and (not dashami_at_arunodaya):
+                result["status"] = "Shuddha_Ekadashi"
+                result["case_key"] = "vaishnava_shuddha_clean"
+                result["fasting_day"] = "Today"
+                result["logic_trace"].append(
+                    "DECISION: Pure Ekadashi (no Dashami vedha at Arunodaya)"
+                )
+            elif ekadashi_at_next_sunrise:
+                result["status"] = "Ekadashi_Next_Day"
+                result["case_key"] = "vaishnava_ekadashi_next_sunrise"
+                result["fasting_day"] = "Tomorrow"
+                result["logic_trace"].append(
+                    "DECISION: Ekadashi not at today's sunrise but at tomorrow's -> Fast tomorrow"
+                )
             else:
                 result["status"] = "Shuddha_Ekadashi"
+                result["case_key"] = "vaishnava_shuddha_clean"
                 result["fasting_day"] = "Today"
                 result["logic_trace"].append("DECISION: Default Shuddha Ekadashi")
 
         elif tradition == "Smarta":
-            dashami_at_sunrise = dashami_end_jd > sunrise_jd
             result["logic_trace"].append(
                 f"dashami_at_sunrise = (dashami_end > sunrise) = {dashami_at_sunrise}"
             )
@@ -413,6 +543,10 @@ class KalaNirnayaEngine:
         sunrise_jd: float,
         sunset_jd: float,
         next_sunrise_jd: float,
+        previous_sunrise_jd: float | None = None,
+        dvadashi_end_jd: float | None = None,
+        third_sunrise_jd: float | None = None,
+        dashami_start_jd: float | None = None,
     ) -> dict:
         """
         Resolves the exact observance date for a festival using the Karmakala rules
@@ -499,6 +633,11 @@ class KalaNirnayaEngine:
         sunrise_jd: float,
         sunset_jd: float,
         next_sunrise_jd: float,
+        previous_sunrise_jd: float | None = None,
+        dvadashi_end_jd: float | None = None,
+        third_sunrise_jd: float | None = None,
+        dashami_start_jd: float | None = None,
+        following_paksha_end_vriddhi: bool | None = None,
     ) -> dict:
         """
         Generates a comprehensive Kala Nirnaya report for a given tithi and day.
@@ -528,6 +667,11 @@ class KalaNirnayaEngine:
                 sunrise_jd=sunrise_jd,
                 next_sunrise_jd=next_sunrise_jd,
                 tradition="Smarta",
+                previous_sunrise_jd=previous_sunrise_jd,
+                dvadashi_end_jd=dvadashi_end_jd,
+                third_sunrise_jd=third_sunrise_jd,
+                dashami_start_jd=dashami_start_jd,
+                following_paksha_end_vriddhi=following_paksha_end_vriddhi,
             )
             ekadashi_vaishnava = self.determine_ekadashi(
                 ekadashi_start_jd=tithi_start_jd,
@@ -537,6 +681,11 @@ class KalaNirnayaEngine:
                 sunrise_jd=sunrise_jd,
                 next_sunrise_jd=next_sunrise_jd,
                 tradition="Vaishnava",
+                previous_sunrise_jd=previous_sunrise_jd,
+                dvadashi_end_jd=dvadashi_end_jd,
+                third_sunrise_jd=third_sunrise_jd,
+                dashami_start_jd=dashami_start_jd,
+                following_paksha_end_vriddhi=following_paksha_end_vriddhi,
             )
 
         return {
