@@ -1,9 +1,9 @@
 {
   "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
   "timing": {
-    "minutes_since_sunrise": 764.86736875,
-    "current_hour_block": 13,
-    "minutes_in_current_tattva": 8.86736875
+    "minutes_since_sunrise": 372.350371333,
+    "current_hour_block": 7,
+    "minutes_in_current_tattva": 12.350371333
   },
   "system_1_nadi_dominance": {
     "initial_at_sunrise": "Left (Ida)",
@@ -11,15 +11,15 @@
     "nadi_type": "Lunar/Chandra"
   },
   "system_2_tattva_cycle": {
-    "active_tattva": "Tejas (Fire)",
-    "description": "Mixed, Conflict/Action/Digestion (12 mins)",
+    "active_tattva": "Prithvi (Earth)",
+    "description": "Auspicious, Stable/Grounding (20 mins)",
     "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
   },
   "system_3_breath_length": {
-    "tattva": "Tejas (Fire)",
-    "exhalation_length_fingers": 4,
-    "exhalation_length_inches": 3,
-    "identification_quality": "Pungent/Hot taste, Red, Triangular shape on mirror"
+    "tattva": "Prithvi (Earth)",
+    "exhalation_length_fingers": 12,
+    "exhalation_length_inches": 9,
+    "identification_quality": "Sweet taste, Yellow, Square shape on mirror"
   },
   "system_4_directional_prediction": {
     "auspicious_travel_directions": [
@@ -34,18 +34,26 @@
   },
   "system_5_activity_compatibility": {
     "by_tattva": {
-      "nature": "Mixed \u2014 sharp/destructive work",
+      "nature": "Most Auspicious \u2014 stable & grounding",
       "suitable_activities": [
-        "Warfare & competition",
-        "Difficult tasks requiring aggression",
-        "Fire oblations (specific Homas)",
-        "Metallurgy & forge work",
-        "Debate & confrontation",
-        "Administration of poison/medicine"
+        "Long-distance travel",
+        "Charity & donations",
+        "Marriage & auspicious ceremonies",
+        "Installing deities (Murti Pratishtha)",
+        "Starting education & study",
+        "Entering new homes/cities/villages",
+        "Agriculture (sowing seeds, land purchase)",
+        "Trade & business dealings",
+        "Treaty agreements & friendships",
+        "Wearing new clothes/ornaments",
+        "Coronation & meeting officials",
+        "Singing, dancing, music",
+        "Collecting wealth & grains",
+        "Starting construction (wells, tanks, buildings)"
       ],
-      "unsuitable_for": "Peaceful work, charity, marriage, new ventures",
-      "general_outcome": "Loss or damage likely for peaceful activities; success for sharp work",
-      "special_rule": "If Fire flows in Ida (Left) Nadi, it is auspicious; otherwise destructive"
+      "unsuitable_for": "Nothing \u2014 all work undertaken is fruitful",
+      "general_outcome": "All works expected to succeed",
+      "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis"
     },
     "by_nadi": {
       "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
@@ -73,7 +81,7 @@
   },
   "overall_auspiciousness": {
     "is_auspicious": true,
-    "reason": "Tejas (Fire) is auspicious in Ida Nadi"
+    "reason": "Prithvi (Earth) is auspicious in Ida Nadi"
   },
   "reference_constants": {
     "system_7_longevity_rules": {

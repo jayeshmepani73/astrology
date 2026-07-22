@@ -13,6 +13,8 @@ os.environ.setdefault(
 )
 
 from astrology.enums import Muhurta
+from astrology.panchanga.festival_rule_engine import FestivalRuleEngine
+from astrology.panchanga.festival_rules import FESTIVALS
 from astrology.panchanga.muhurta.daily_periods_calculator import DailyPeriodsCalculator
 from astrology.panchanga.output_generator import OutputGeneratorService
 from astrology.panchanga.panchang_service import PanchangService
@@ -55,6 +57,12 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual(
             true_flags, jme._compensate_flags_for_jpl_apparent_position(true_flags)
         )
+
+    def test_shree_hari_antardhan_host_day_kshaya_preference_is_valid(self):
+        rule = FESTIVALS["Shree Hari Antardhan"]
+
+        FestivalRuleEngine().assert_valid_festival_rule("Shree Hari Antardhan", rule)
+        self.assertEqual(rule["kshaya_preference"], "merged_host_day")
 
     def test_panchak_uses_entry_weekday_lock(self):
         snapshot = self.panchang.get_festival_snapshot(

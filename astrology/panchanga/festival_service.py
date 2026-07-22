@@ -410,9 +410,9 @@ class FestivalService:
         ):
             return False
 
-        yesterday_vaishnava = (
-            (yesterday.get("Ekadashi_Observance") or {}).get("ekadashi_vaishnava", {}) or {}
-        )
+        yesterday_vaishnava = (yesterday.get("Ekadashi_Observance") or {}).get(
+            "ekadashi_vaishnava", {}
+        ) or {}
         if str(yesterday_vaishnava.get("fasting_day") or "") != "Tomorrow_Mahadvadashi":
             return False
 

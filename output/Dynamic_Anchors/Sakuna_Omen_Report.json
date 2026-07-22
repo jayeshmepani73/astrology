@@ -3,14 +3,15 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Highly Auspicious (Unobstructed)",
+  "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 8,
-    "nakshatra": "Chitra",
-    "hora_lord": "Moon",
-    "malefic_count": 0
+    "tithi": 9,
+    "nakshatra": "Swati",
+    "hora_lord": "Sun",
+    "malefic_count": 2
   },
   "details": [
-    "Astrological conditions are pure, securing the omen's blessing."
+    "Tithi (9) is harsh/rikta.",
+    "Hora Lord (Sun) is a natural malefic."
   ]
 }

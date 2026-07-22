@@ -311,8 +311,8 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Chitra",
-        "region": "Bahya (Exterior)",
+        "nakshatra": "Swati",
+        "region": "Prakaara (Boundary)",
         "path": "Ingress",
         "danger_level": "Low"
       },
@@ -363,13 +363,13 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 14,
-    "count": 21,
-    "tara_number": 3,
-    "tara_name": "Vipat",
-    "tara_english": "Danger Star",
-    "tara_nature": "Inauspicious",
-    "is_tarabala_good": false,
+    "transit_nakshatra_idx": 15,
+    "count": 22,
+    "tara_number": 4,
+    "tara_name": "Kshema",
+    "tara_english": "Well-being Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
     "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""

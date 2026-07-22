@@ -1071,9 +1071,22 @@ class FestivalRuleEngine:
         if kala not in self.SUPPORTED_KARMAKALA_TYPES:
             raise ValueError(f"Unknown karmakala_type '{kala}' for {name}")
 
-        for field in ["vriddhi_preference", "kshaya_preference"]:
-            if field in rule and rule[field] not in ["first", "last"]:
-                raise ValueError(f"Invalid {field} for {name}")
+        if "vriddhi_preference" in rule and rule["vriddhi_preference"] not in [
+            "first",
+            "last",
+        ]:
+            raise ValueError(f"Invalid vriddhi_preference for {name}")
+
+        allowed_kshaya = [
+            "first",
+            "last",
+            "merged_host_day",
+            "merged_day",
+            "host_day",
+            "merged",
+        ]
+        if "kshaya_preference" in rule and rule["kshaya_preference"] not in allowed_kshaya:
+            raise ValueError(f"Invalid kshaya_preference for {name}")
 
     def is_executable_resolver_profile(self, rule: dict[str, Any]) -> bool:
         resolver_compatibility = str(rule.get("resolver_compatibility", "full"))
@@ -1996,7 +2009,37 @@ class FestivalRuleEngine:
                 else (1 if left["day_offset"] > right["day_offset"] else 0)
             )
         if kshaya:
-            if kshaya_preference == "last":
+            preference = str(kshaya_preference).strip().lower()
+            if preference in ("merged_host_day", "merged_day", "host_day", "merged"):
+                left_host = bool(left.get("target_during_observance", False))
+                right_host = bool(right.get("target_during_observance", False))
+                if left_host != right_host:
+                    return -1 if left_host else 1
+
+                left_overlap = float(
+                    left.get(
+                        "target_window_overlap_seconds",
+                        left.get("winning_window_overlap_seconds", 0.0),
+                    )
+                    or 0.0
+                )
+                right_overlap = float(
+                    right.get(
+                        "target_window_overlap_seconds",
+                        right.get("winning_window_overlap_seconds", 0.0),
+                    )
+                    or 0.0
+                )
+                if left_overlap != right_overlap:
+                    return -1 if left_overlap > right_overlap else 1
+
+                return (
+                    -1
+                    if left["day_offset"] < right["day_offset"]
+                    else (1 if left["day_offset"] > right["day_offset"] else 0)
+                )
+
+            if preference == "last":
                 return (
                     -1
                     if right["day_offset"] > left["day_offset"]
@@ -2274,7 +2317,19 @@ class FestivalRuleEngine:
         elif day2_vyapti and kshaya_accept_viddha:
             return self.mark_special_winner(day2, "generic_accept_viddha_day2")
 
-        if kshaya_preference == "first":
+        preference = str(kshaya_preference).strip().lower()
+        if preference in ("merged_host_day", "merged_day", "host_day", "merged"):
+            day1_host = bool(day1.get("target_during_observance", False))
+            day2_host = bool(day2.get("target_during_observance", False))
+            if day1_host and not day2_host:
+                return self.mark_special_winner(day1, "generic_kshaya_merged_host_day1")
+            if day2_host and not day1_host:
+                return self.mark_special_winner(day2, "generic_kshaya_merged_host_day2")
+            return self.mark_special_winner(
+                day1, "generic_kshaya_merged_host_fallback_day1"
+            )
+
+        if preference == "first":
             return self.mark_special_winner(day1, "generic_kshaya_fallback_first")
 
         return self.mark_special_winner(day2, "generic_kshaya_fallback_last")

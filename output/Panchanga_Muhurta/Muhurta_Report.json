@@ -1,59 +1,65 @@
 {
   "Hora": {
-    "hora_number": 9,
+    "hora_number": 5,
     "is_day_hora": true,
-    "ruler": "Sun",
-    "hora_duration_seconds": 5283.5,
-    "hora_duration_minutes": "1h 28m 3.5s"
+    "ruler": "Mars",
+    "hora_duration_seconds": 5281.583333333333,
+    "hora_duration_minutes": "1h 28m 1.583333333333s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 6,
+    "division": 3,
     "name": "Kaal",
     "is_auspicious": false,
-    "division_duration_minutes": "2h 12m 5.25s"
+    "division_duration_minutes": "2h 12m 2.375s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "01:35:49 PM",
-      "end": "03:47:55 PM",
-      "duration_min": "2h 12m 5.25s",
-      "start_iso": "21/07/2026 01:35:49 PM",
-      "end_iso": "21/07/2026 03:47:55 PM"
+      "start": "09:11:50 AM",
+      "end": "11:23:52 AM",
+      "duration_min": "2h 12m 2.375s",
+      "start_iso": "22/07/2026 09:11:50 AM",
+      "end_iso": "22/07/2026 11:23:52 AM"
     },
     "Gulika": {
-      "start": "09:11:39 AM",
-      "end": "11:23:44 AM",
-      "duration_min": "2h 12m 5.25s",
-      "start_iso": "21/07/2026 09:11:39 AM",
-      "end_iso": "21/07/2026 11:23:44 AM"
+      "start": "06:59:48 AM",
+      "end": "09:11:50 AM",
+      "duration_min": "2h 12m 2.375s",
+      "start_iso": "22/07/2026 06:59:48 AM",
+      "end_iso": "22/07/2026 09:11:50 AM"
     },
     "Yamaganda": {
-      "start": "04:47:28 AM",
-      "end": "06:59:34 AM",
-      "duration_min": "2h 12m 5.25s",
-      "start_iso": "21/07/2026 04:47:28 AM",
-      "end_iso": "21/07/2026 06:59:34 AM"
+      "start": "02:35:43 AM",
+      "end": "04:47:45 AM",
+      "duration_min": "2h 12m 2.375s",
+      "start_iso": "22/07/2026 02:35:43 AM",
+      "end_iso": "22/07/2026 04:47:45 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 34,
-    "remainder": 7,
-    "panchaka_name": "Roga Panchaka",
-    "description": "Inauspicious - Disease/Illness",
-    "is_auspicious": false
+    "sum": 35,
+    "remainder": 8,
+    "panchaka_name": "Nish-Panchaka",
+    "description": "Extremely Auspicious - Flawless",
+    "is_auspicious": true
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Kujasthama",
+      "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
+      "severity": "High"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 14,
-    "count": 21,
-    "tara_number": 3,
-    "tara_name": "Vipat",
-    "tara_english": "Danger Star",
-    "tara_nature": "Inauspicious",
-    "is_tarabala_good": false,
+    "transit_nakshatra_idx": 15,
+    "count": 22,
+    "tara_number": 4,
+    "tara_name": "Kshema",
+    "tara_english": "Well-being Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
     "paryaya": 3,
     "paryaya_rejected": false,
     "rejection_reason": ""
@@ -86,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:36:26 AM",
-    "abhijit_end": "09:46:52 AM",
-    "solar_noon": "09:11:39 AM",
-    "muhurta_duration_minutes": "1h 10m 26.8s",
+    "abhijit_start": "08:36:37 AM",
+    "abhijit_end": "09:47:03 AM",
+    "solar_noon": "09:11:50 AM",
+    "muhurta_duration_minutes": "1h 10m 25.266666666666s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
