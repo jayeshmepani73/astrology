@@ -327,9 +327,9 @@ class FestivalRuleEngine:
                         return -1 if left["day_offset"] < right["day_offset"] else 1
 
                     if kshaya:
-                        if kshaya_preference == "last":
-                            return -1 if left["day_offset"] > right["day_offset"] else 1
-                        return -1 if left["day_offset"] < right["day_offset"] else 1
+                        return self.compare_kshaya_preference(
+                            left, right, kshaya_preference
+                        )
 
                     if left["target_at_karmakala"] != right["target_at_karmakala"]:
                         return (
@@ -1085,7 +1085,10 @@ class FestivalRuleEngine:
             "host_day",
             "merged",
         ]
-        if "kshaya_preference" in rule and rule["kshaya_preference"] not in allowed_kshaya:
+        if (
+            "kshaya_preference" in rule
+            and rule["kshaya_preference"] not in allowed_kshaya
+        ):
             raise ValueError(f"Invalid kshaya_preference for {name}")
 
     def is_executable_resolver_profile(self, rule: dict[str, Any]) -> bool:
@@ -1987,6 +1990,61 @@ class FestivalRuleEngine:
         end = min(float(target_interval["end_jd"]), float(window["end_jd"]))
         return max(0.0, (end - start) * 86400.0)
 
+    def compare_kshaya_preference(
+        self,
+        left: dict[str, Any],
+        right: dict[str, Any],
+        kshaya_preference: str,
+    ) -> int:
+        """Kshaya tithi touches neither sunrise. Prefer:
+        - merged_host_day / merged_day / host_day: civil day hosting the skipped tithi
+        - last: later candidate day
+        - first (default): earlier candidate day
+        """
+        preference = str(kshaya_preference).strip().lower()
+        if preference in ("merged_host_day", "merged_day", "host_day", "merged"):
+            left_host = bool(left.get("target_during_observance", False))
+            right_host = bool(right.get("target_during_observance", False))
+            if left_host != right_host:
+                # Prefer the day that hosts the skipped tithi interval.
+                return -1 if left_host else 1
+
+            left_overlap = float(
+                left.get(
+                    "target_window_overlap_seconds",
+                    left.get("winning_window_overlap_seconds", 0.0),
+                )
+                or 0.0
+            )
+            right_overlap = float(
+                right.get(
+                    "target_window_overlap_seconds",
+                    right.get("winning_window_overlap_seconds", 0.0),
+                )
+                or 0.0
+            )
+            if left_overlap != right_overlap:
+                return -1 if left_overlap > right_overlap else 1
+
+            # Stable fallback: earlier civil day of the host pair.
+            return (
+                -1
+                if left["day_offset"] < right["day_offset"]
+                else (1 if left["day_offset"] > right["day_offset"] else 0)
+            )
+
+        if preference == "last":
+            return (
+                -1
+                if right["day_offset"] > left["day_offset"]
+                else (1 if right["day_offset"] < left["day_offset"] else 0)
+            )
+        return (
+            -1
+            if left["day_offset"] < right["day_offset"]
+            else (1 if left["day_offset"] > right["day_offset"] else 0)
+        )
+
     def compare_growth_preference(
         self,
         left: dict[str, Any],
@@ -2009,47 +2067,7 @@ class FestivalRuleEngine:
                 else (1 if left["day_offset"] > right["day_offset"] else 0)
             )
         if kshaya:
-            preference = str(kshaya_preference).strip().lower()
-            if preference in ("merged_host_day", "merged_day", "host_day", "merged"):
-                left_host = bool(left.get("target_during_observance", False))
-                right_host = bool(right.get("target_during_observance", False))
-                if left_host != right_host:
-                    return -1 if left_host else 1
-
-                left_overlap = float(
-                    left.get(
-                        "target_window_overlap_seconds",
-                        left.get("winning_window_overlap_seconds", 0.0),
-                    )
-                    or 0.0
-                )
-                right_overlap = float(
-                    right.get(
-                        "target_window_overlap_seconds",
-                        right.get("winning_window_overlap_seconds", 0.0),
-                    )
-                    or 0.0
-                )
-                if left_overlap != right_overlap:
-                    return -1 if left_overlap > right_overlap else 1
-
-                return (
-                    -1
-                    if left["day_offset"] < right["day_offset"]
-                    else (1 if left["day_offset"] > right["day_offset"] else 0)
-                )
-
-            if preference == "last":
-                return (
-                    -1
-                    if right["day_offset"] > left["day_offset"]
-                    else (1 if right["day_offset"] < left["day_offset"] else 0)
-                )
-            return (
-                -1
-                if left["day_offset"] < right["day_offset"]
-                else (1 if left["day_offset"] > right["day_offset"] else 0)
-            )
+            return self.compare_kshaya_preference(left, right, kshaya_preference)
         return 0
 
     def resolve_special_festival_candidate(
