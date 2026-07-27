@@ -114,6 +114,18 @@ class PanchangService:
 
         self.month_cache = []
         self.snapshot_cache = {}
+        self.FESTIVAL_SNAPSHOT_CACHE_MAX = 500
+        self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO = 250
+
+    def clear_caches(self) -> None:
+        self.snapshot_cache = {}
+        self.month_cache = []
+        if hasattr(self.astronomy, "clear_caches"):
+            self.astronomy.clear_caches()
+        if hasattr(self.sun_service, "clear_caches"):
+            self.sun_service.clear_caches()
+        if hasattr(self.transit_engine, "clear_cache"):
+            self.transit_engine.clear_cache()
 
     def get_day_details(
         self,
@@ -501,6 +513,10 @@ class PanchangService:
                 else None,
                 "moon_sun_elongation_at_sunset_degrees": sunset_phase_angle,
                 "moon_illumination_at_sunset_percent": sunset_illumination_percent,
+                "observer_latitude": lat,
+                "observer_longitude": lon,
+                "observer_elevation_m": elevation,
+                "observer_timezone": tz,
                 "sankranti_rashi": sankranti_info["rashi"] if sankranti_info else None,
                 "tithi_intervals": self.interval_tracker.collect_tithi_intervals(
                     jd_sr, jd_nsr
@@ -1131,6 +1147,9 @@ class PanchangService:
         if key in self.snapshot_cache:
             return self.snapshot_cache[key]
         snap = self.get_day_details(date, lat, lon, tz, elev, calc_at, cal_type)
+        if len(self.snapshot_cache) >= self.FESTIVAL_SNAPSHOT_CACHE_MAX:
+            items = list(self.snapshot_cache.items())
+            self.snapshot_cache = dict(items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :])
         self.snapshot_cache[key] = snap
         return snap
 

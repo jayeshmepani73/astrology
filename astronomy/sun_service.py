@@ -30,12 +30,25 @@ class SunService:
 
     RISE_TRANS_FLAGS = FLG_TRUE_POSITION
 
+    CACHE_MAX = 2000
+    CACHE_TRIM_TO = 1000
+
     def __init__(self, jme_lib=None):
         self.jme = (
             jme_lib if jme_lib else __import__("astronomy.jme_compat", fromlist=[""])
         )
         self.sunrise_sunset_cache = {}
         self.moonrise_moonset_cache = {}
+
+    def clear_caches(self) -> None:
+        self.sunrise_sunset_cache = {}
+        self.moonrise_moonset_cache = {}
+
+    def _trim_cache(self, cache: dict) -> None:
+        if len(cache) >= self.CACHE_MAX:
+            items = list(cache.items())
+            cache.clear()
+            cache.update(items[-self.CACHE_TRIM_TO :])
 
     def get_sunrise_sunset(
         self, birth: dict[str, Any]
@@ -54,6 +67,7 @@ class SunService:
             self._run_rise_transit(jd, geo, SUN, CALC_RISE, tz),
             self._run_rise_transit(jd, geo, SUN, CALC_SET, tz),
         )
+        self._trim_cache(self.sunrise_sunset_cache)
         self.sunrise_sunset_cache[cache_key] = res
         return res
 
@@ -84,6 +98,7 @@ class SunService:
             strict=False,
         )
         res = (moonrise, moonset)
+        self._trim_cache(self.moonrise_moonset_cache)
         self.moonrise_moonset_cache[cache_key] = res
         return res
 

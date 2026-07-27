@@ -320,6 +320,11 @@ class FestivalService:
         resolved: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         rules = dict(rules)
+        raw_identity = rules.get("identity_key")
+        identity_key = (
+            raw_identity if isinstance(raw_identity, str) and raw_identity else name
+        )
+        display_name = name
         if name == "Pradosh Vrat" and resolved and resolved.get("observance_date"):
             day_of_week = (
                 datetime.date.fromisoformat(resolved["observance_date"]).weekday() + 1
@@ -342,23 +347,41 @@ class FestivalService:
                 5: "Pradosh Vrat falling on a Friday",
                 6: "Pradosh Vrat falling on a Saturday, highly auspicious for Lord Shiva and Shani",
             }
-            name = names.get(day_of_week, "Pradosh Vrat")
+            weekday_name = names.get(day_of_week)
             rules["description"] = descriptions.get(
                 day_of_week, rules.get("description", "")
             )
             rules["deity"] = "Shiva/Shani" if day_of_week == 6 else "Shiva"
-            rules["aliases"] = ["Pradosh Vrat"] + (
-                ["Shani Trayodashi"] if day_of_week == 6 else []
+            aliases = ["Pradosh Vrat"]
+            if weekday_name is not None:
+                identity_key = weekday_name
+                display_name = weekday_name
+                rules["weekday_classifier"] = weekday_name
+            if day_of_week == 6:
+                aliases.append("Shani Trayodashi")
+            rules["aliases"] = aliases
+
+        raw_display_name = rules.get("display_name")
+        if isinstance(raw_display_name, str) and raw_display_name:
+            aliases = list(
+                dict.fromkeys(
+                    [identity_key, name]
+                    + [str(a) for a in (rules.get("aliases") or [])]
+                )
             )
-        display_name = self._localized_festival_name(name)
+            rules["aliases"] = aliases
+            display_name = raw_display_name
+
         out = {
-            "name": display_name,
-            "name_key": name,
+            "name": self._localized_festival_name(display_name),
+            "name_key": identity_key,
             "description": self._normalized_description(rules.get("description")),
             "deity": rules.get("deity"),
-            "fasting": rules.get("fasting", False),
+            "fasting": bool(rules.get("fasting", False)),
             "regions": rules.get("regions", ["Pan-India"]),
-            "aliases": self._alias_overrides(name, rules.get("aliases", [])),
+            "aliases": self._alias_overrides(
+                identity_key, list(rules.get("aliases") or [])
+            ),
             "observance_note": resolved.get("observance_note") if resolved else None,
             "calculation_basis": self._build_calculation_basis(rules, resolved),
         }
@@ -369,7 +392,28 @@ class FestivalService:
                     resolved["decision"]
                 )
                 out = self._with_festival_timing_window(out, resolved)
-        return out
+        return self._strip_english_companion_fields(out)
+
+    def _current_locale(self) -> str:
+        try:
+            from config import PANCHANGA_LOCALE
+
+            return str(PANCHANGA_LOCALE or "en")
+        except Exception:
+            return "en"
+
+    def _strip_english_companion_fields(self, payload: Any) -> Any:
+        """Remove english_name companion fields from non-English localized payloads."""
+        if isinstance(payload, dict):
+            out: dict[str, Any] = {}
+            for key, value in payload.items():
+                if self._current_locale() != "en" and key == "english_name":
+                    continue
+                out[key] = self._strip_english_companion_fields(value)
+            return out
+        if isinstance(payload, list):
+            return [self._strip_english_companion_fields(v) for v in payload]
+        return payload
 
     def _should_include_festival_rules(
         self, rules: dict[str, Any], selection: str

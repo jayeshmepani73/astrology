@@ -32,6 +32,9 @@ class AstronomyService:
     Ported 1:1 from PHP panchang-core.
     """
 
+    CACHE_MAX = 2000
+    CACHE_TRIM_TO = 1000
+
     def __init__(self, jme_lib=None):
         self.jme = (
             jme_lib if jme_lib else __import__("astronomy.jme_compat", fromlist=[""])
@@ -41,6 +44,19 @@ class AstronomyService:
         self.planetary_state_cache = {}
         self.ascendant_cache = {}
         self.ayanamsa_cache = {}
+
+    def clear_caches(self) -> None:
+        self.julian_day_cache = {}
+        self.planet_longitude_cache = {}
+        self.planetary_state_cache = {}
+        self.ascendant_cache = {}
+        self.ayanamsa_cache = {}
+
+    def _trim_cache(self, cache: dict) -> None:
+        if len(cache) >= self.CACHE_MAX:
+            items = list(cache.items())
+            cache.clear()
+            cache.update(items[-self.CACHE_TRIM_TO :])
 
     def to_julian_day_utc(self, birth: dict[str, Any]) -> float:
         cache_key = self._birth_cache_key(birth)
@@ -66,6 +82,7 @@ class AstronomyService:
             + (utc_dt.second + utc_dt.microsecond / 1e6) / 3600.0
         )
         jd = self.jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, h)
+        self._trim_cache(self.julian_day_cache)
         self.julian_day_cache[cache_key] = jd
         return jd
 
@@ -94,6 +111,7 @@ class AstronomyService:
             for name, pid in m.items()
         }
         out["Ketu"] = normalize(out["Rahu"] + 180.0)
+        self._trim_cache(self.planet_longitude_cache)
         self.planet_longitude_cache[cache_key] = out
         return out
 
@@ -172,6 +190,7 @@ class AstronomyService:
             ),
             "orb_used": None,
         }
+        self._trim_cache(self.planetary_state_cache)
         self.planetary_state_cache[cache_key] = states
         return states
 
@@ -186,6 +205,7 @@ class AstronomyService:
             jd, float(birth["latitude"]), float(birth["longitude"])
         )
         asc = normalize(ascmc[0] - ayan)
+        self._trim_cache(self.ascendant_cache)
         self.ascendant_cache[cache_key] = asc
         return asc
 
@@ -195,6 +215,7 @@ class AstronomyService:
         if cache_key in self.ayanamsa_cache:
             return self.ayanamsa_cache[cache_key]
         ayan = self.jme.get_ayanamsa_ut(jd)
+        self._trim_cache(self.ayanamsa_cache)
         self.ayanamsa_cache[cache_key] = ayan
         return ayan
 

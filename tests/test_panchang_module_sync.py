@@ -158,53 +158,21 @@ class PanchangModuleSyncTest(unittest.TestCase):
             basis["chandra_darshana_visibility_basis"],
         )
         self.assertEqual(
-            "chandra_darshana_application_crescent_candidate",
+            "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration",
             decision["winning_reason_key"],
         )
+        self.assertEqual("chandra_darshana_hybrid_engine", assessment["model"])
         self.assertEqual(
-            "source_sensitive_monthly_chandra_darshana_first_crescent",
-            assessment["model"],
+            "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+            assessment["status_code"],
         )
         self.assertEqual(
-            "application_definition_first_visible_crescent", assessment["basis"]
+            "hybrid_scripture_modern_first_crescent",
+            assessment["date_selection_basis"],
         )
         self.assertTrue(assessment["operational_candidate"])
         self.assertFalse(
             assessment["date_selection_is_explicit_monthly_scriptural_rule"]
-        )
-        self.assertEqual(
-            "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-            assessment["source_attested_tithi_scope"],
-        )
-        self.assertEqual(
-            "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-            assessment["operational_candidate_scope"],
-        )
-        self.assertFalse(assessment["search_beyond_dvitiya"])
-        self.assertEqual(
-            "modern_ecliptic_longitude_proxy_for_surya_siddhanta_12_bhaga_indication",
-            assessment["astronomical_basis"],
-        )
-        self.assertEqual(
-            "directed_moon_minus_sun_ecliptic_longitude_separation_at_local_sunset_checked_against_12_degree_proxy_threshold",
-            assessment["astronomical_computation_basis"],
-        )
-        self.assertTrue(assessment["visibility_proxy_requires_waxing_half"])
-        self.assertTrue(assessment["visibility_proxy_waxing_half_passed"])
-        self.assertEqual(
-            "zero_to_360_directed_moon_minus_sun",
-            assessment["modern_longitude_separation_normalization"],
-        )
-        self.assertEqual(
-            "modern_directed_ecliptic_longitude_separation_proxy",
-            assessment["surya_siddhanta_visibility"]["method"],
-        )
-        self.assertAlmostEqual(
-            19.95780790068858,
-            assessment[
-                "modern_directed_moon_sun_longitude_separation_at_local_sunset_degrees"
-            ],
-            places=9,
         )
         self.assertEqual(
             "20/01/2026 06:30:57 PM", event["visibility_window"]["start_iso"]
@@ -227,20 +195,26 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual("08:00 PM", event["visibility_window"]["end"])
         self.assertEqual(event["visibility_window"], event["observance_window"])
 
+        # Waning-side elongation must not pass SS 10.1 / hybrid acceptance.
         wrong_side = json.loads(json.dumps(today))
         wrong_side["Resolution_Context"]["moon_sun_elongation_at_sunset_degrees"] = (
             350.0
         )
-        wrong_side_candidate = self.panchang.festival_service.rule_engine.evaluate_chandra_darshana_evening(
+        day = self.panchang.festival_service.rule_engine.chandra_darshana_day_bundle(
             date, wrong_side
+        )
+        prev = self.panchang.festival_service.rule_engine.chandra_darshana_day_bundle(
+            date - datetime.timedelta(days=1), yesterday
+        )
+        nxt = self.panchang.festival_service.rule_engine.chandra_darshana_day_bundle(
+            date + datetime.timedelta(days=1), tomorrow
+        )
+        amavasya_end = float(yesterday["Resolution_Context"]["tithi_end_jd"])
+        wrong_side_candidate = self.panchang.festival_service.rule_engine.evaluate_chandra_darshana_evening(
+            date, day, prev, nxt, amavasya_end, wrong_side
         )
         self.assertIsNotNone(wrong_side_candidate)
         self.assertFalse(wrong_side_candidate["operational_candidate"])
-        self.assertFalse(
-            wrong_side_candidate["visibility_assessment"][
-                "visibility_proxy_waxing_half_passed"
-            ]
-        )
 
         tritiya = json.loads(json.dumps(today))
         tritiya["Resolution_Context"]["tithi_index_abs"] = 3
@@ -348,6 +322,7 @@ class PanchangModuleSyncTest(unittest.TestCase):
         self.assertEqual(
             [
                 "Bhadrapada Amavasya",
+                "Mahalaya Amavasya",
                 "Shanivar Vrat",
                 "Anvadhan",
                 "Darsha Amavasya",
@@ -370,7 +345,6 @@ class PanchangModuleSyncTest(unittest.TestCase):
                 "Rohini Vrat",
                 "Guruvar Vrat",
                 "Karva Chauth",
-                "Karwa Chauth",
             ],
             [festival["name"] for festival in snapshot["2026-10-29"]],
         )

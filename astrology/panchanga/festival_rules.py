@@ -54,9 +54,7 @@ FESTIVALS = {
     "Dhanu Sankranti": {
         "type": "solar_sankranti",
         "rashi": 8,
-        "description": "Dhanu Sankranti marks the Sun's entry into "
-        "sidereal Sagittarius and the beginning of "
-        "Dhanurmasa observances.",
+        "description": "Dhanu Sankranti marks the Sun's entry into sidereal Sagittarius and the beginning of Dhanurmasa observances.",
         "regions": ["Pan-India"],
         "aliases": [
             "Dhanu Sankranti",
@@ -89,10 +87,7 @@ FESTIVALS = {
             "Maghi",
             "Sakraat",
         ],
-        "description": "Makara Sankranti marks the Sun's entry "
-        "into sidereal Capricorn and is observed "
-        "with holy bathing, worship, charity and "
-        "seasonal offerings.",
+        "description": "Makara Sankranti marks the Sun's entry into sidereal Capricorn and is observed with holy bathing, worship, charity and seasonal offerings.",
         "after_sunset_next_day_punya_rule": True,
         "source_refs": ["Satsangi Jeevan 4.59"],
         "regions": ["Pan-India"],
@@ -102,8 +97,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Makara Sankranti (Pongal)",
         "days_after": 1,
-        "description": "Day of Pongal dedicated to the worship and "
-        "thanksgiving of cattle",
+        "description": "Day of Pongal dedicated to the worship and thanksgiving of cattle",
         "deity": "Nandi/Cattle",
         "regions": ["Tamil Nadu"],
     },
@@ -130,8 +124,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Makara Sankranti (Pongal)",
         "days_after": -1,
-        "description": "Punjabi harvest festival; bonfire celebration on the eve of "
-        "Makara Sankranti",
+        "description": "Punjabi harvest festival; bonfire celebration on the eve of Makara Sankranti",
         "deity": "Agni/Surya",
         "regions": ["Punjab", "Haryana", "Delhi", "North India"],
     },
@@ -149,8 +142,7 @@ FESTIVALS = {
     "Vishu": {
         "type": "solar_sankranti",
         "rashi": 0,
-        "description": "Kerala Hindu New Year; first day of Medam month; Vishukkani "
-        "arrangement",
+        "description": "Kerala Hindu New Year; first day of Medam month; Vishukkani arrangement",
         "deity": "Krishna/Vishnu",
         "regions": ["Kerala", "Tamil Nadu", "Karnataka"],
     },
@@ -158,9 +150,7 @@ FESTIVALS = {
         "type": "solar_sankranti",
         "rashi": 0,
         "aliases": ["Pahela Baishakh"],
-        "description": "Bengali Solar New Year observed in Bengal "
-        "tradition; alternate naming tradition of Bengali "
-        "Solar New Year",
+        "description": "Bengali Solar New Year observed in Bengal tradition; alternate naming tradition of Bengali Solar New Year",
         "deity": "Surya",
         "regions": ["West Bengal", "Bangladesh", "Bengali"],
     },
@@ -168,9 +158,7 @@ FESTIVALS = {
         "type": "solar_sankranti",
         "rashi": 0,
         "aliases": ["Maha Vishuba Sankranti"],
-        "description": "Odia Solar New Year celebrated with pana "
-        "offerings; traditional naming for Solar New Year "
-        "Sankranti",
+        "description": "Odia Solar New Year celebrated with pana offerings; traditional naming for Solar New Year Sankranti",
         "deity": "Surya",
         "regions": ["Odisha"],
     },
@@ -353,10 +341,7 @@ FESTIVALS = {
         "family": "sankashti_chaturthi",
         "paksha": "Krishna",
         "tithi": 4,
-        "description": "Monthly Sankashti Chaturthi is a Krishna "
-        "Paksha Chaturthi vrata dedicated to Lord "
-        "Ganesha, traditionally associated with "
-        "moonrise worship.",
+        "description": "Monthly Sankashti Chaturthi is a Krishna Paksha Chaturthi vrata dedicated to Lord Ganesha, traditionally associated with moonrise worship.",
         "deity": "Ganesha",
         "aliases": ["Angarak Sankashti Chaturthi", "Angarki Sankashti Chaturthi"],
         "karmakala_type": "moonrise",
@@ -370,11 +355,8 @@ FESTIVALS = {
             {
                 "kind": "date_rule",
                 "locator": "Sankashti Chaturthi section",
-                "supports": "Generic Krishna Paksha "
-                "Chaturthi vrata is selected "
-                "by moonrise-vyapini "
-                "Chaturthi.",
-            }
+                "supports": "Generic Krishna Paksha Chaturthi vrata is selected by moonrise-vyapini Chaturthi.",
+            },
         ],
     },
     "Vinayaki Chaturthi": {
@@ -382,9 +364,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 4,
-        "description": "Monthly Vinayaki Chaturthi is a Shukla Paksha "
-        "Chaturthi vrata dedicated to Lord Ganesha and "
-        "auspicious beginnings.",
+        "description": "Monthly Vinayaki Chaturthi is a Shukla Paksha Chaturthi vrata dedicated to Lord Ganesha and auspicious beginnings.",
         "deity": "Ganesha",
         "fasting": True,
         "karmakala_type": "madhyahna",
@@ -424,15 +404,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti "
-                "identity inherits "
-                "the generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Dwijapriya Sankashti Chaturthi": {
@@ -456,17 +429,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named "
-                "monthly "
-                "Sankashti "
-                "identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Bhalachandra Sankashti Chaturthi": {
@@ -490,17 +454,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named "
-                "monthly "
-                "Sankashti "
-                "identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Vikata Sankashti Chaturthi": {
@@ -524,13 +479,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti identity "
-                "inherits the generic "
-                "moonrise-vyapini "
-                "Sankashti Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Ekadanta Sankashti Chaturthi": {
@@ -554,14 +504,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Krishnapingala Sankashti Chaturthi": {
@@ -585,17 +529,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named "
-                "monthly "
-                "Sankashti "
-                "identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Gajanana Sankashti Chaturthi": {
@@ -619,14 +554,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Heramba Sankashti Chaturthi": {
@@ -650,14 +579,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Vakratunda Sankashti Chaturthi": {
@@ -681,17 +604,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named "
-                "monthly "
-                "Sankashti "
-                "identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Ganadhipa Sankashti Chaturthi": {
@@ -715,15 +629,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti "
-                "identity inherits "
-                "the generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Akhuratha Sankashti Chaturthi": {
@@ -747,15 +654,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named monthly "
-                "Sankashti "
-                "identity inherits "
-                "the generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Vibhuvana Sankashti Chaturthi": {
@@ -771,8 +671,7 @@ FESTIVALS = {
         "allow_adhika": True,
         "adhika_only": True,
         "aliases": ["Vibhuvana Sankashti", "Sankashti Chaturthi"],
-        "description": "Sankashti Chaturthi falling during "
-        "an Adhika Maas (intercalary month)",
+        "description": "Sankashti Chaturthi falling during an Adhika Maas (intercalary month)",
         "deity": "Ganesha",
         "karmakala_type": "moonrise",
         "fasting": True,
@@ -782,15 +681,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The Adhika Maas "
-                "Sankashti "
-                "identity inherits "
-                "the generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The Adhika Maas Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Vinayaka Chaturthi": {
@@ -839,8 +731,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 15,
-        "description": "Monthly Purnima fast selected by the 18 "
-        "daytime-ghadi Chaturdashi condition",
+        "description": "Monthly Purnima fast selected by the 18 daytime-ghadi Chaturdashi condition",
         "deity": "Vishnu/Chandra",
         "regions": ["Pan-India"],
         "fasting": True,
@@ -852,11 +743,8 @@ FESTIVALS = {
             {
                 "kind": "date_rule",
                 "locator": "Monthly Purnima Vrat rule",
-                "supports": "Generic Vratni Purnima follows "
-                "the 18 daytime-ghadi Chaturdashi "
-                "condition rather than plain "
-                "sunrise-only Purnima.",
-            }
+                "supports": "Generic Vratni Purnima follows the 18 daytime-ghadi Chaturdashi condition rather than plain sunrise-only Purnima.",
+            },
         ],
     },
     "Masik Shivaratri": {
@@ -872,6 +760,7 @@ FESTIVALS = {
         "karmakala_type": "nishitha",
         "strict_karmakala": True,
         "mahashivaratri_truth_table": True,
+        "excluded_months_amanta": ["Magha"],
     },
     "Lakshmi Puja (Deepavali)": {
         "type": "tithi",
@@ -887,9 +776,7 @@ FESTIVALS = {
             "Deepavali",
             "Lakshmi Puja",
         ],
-        "description": "Deepavali / Ashwina Amavasya Lakshmi "
-        "Puja (follows Ashwina Amavasya under "
-        "each calendar)",
+        "description": "Deepavali / Ashwina Amavasya Lakshmi Puja (follows Ashwina Amavasya under each calendar)",
         "deity": "Lakshmi",
         "regions": ["Pan-India"],
         "karmakala_type": "aparahna",
@@ -910,9 +797,7 @@ FESTIVALS = {
     "Rongali Bihu Day 1": {
         "type": "solar_sankranti",
         "rashi": 0,
-        "description": "First day of Rongali/Bohag Bihu in Assam; "
-        "dedicated to cattle worship and agrarian "
-        "renewal",
+        "description": "First day of Rongali/Bohag Bihu in Assam; dedicated to cattle worship and agrarian renewal",
         "deity": "Gau Mata/Surya",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu", "Bohag Bihu Day 1", "Goru Bihu"],
@@ -921,9 +806,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Rongali Bihu Day 1",
         "days_after": 1,
-        "description": "Second day of Rongali/Bohag Bihu; Assamese New "
-        "Year observance with family blessings and new "
-        "clothes",
+        "description": "Second day of Rongali/Bohag Bihu; Assamese New Year observance with family blessings and new clothes",
         "deity": "Household Deities",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu Day 2", "Manuh Bihu"],
@@ -932,8 +815,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Rongali Bihu Day 1",
         "days_after": 2,
-        "description": "Third day of Rongali/Bohag Bihu; worship of "
-        "household and village deities",
+        "description": "Third day of Rongali/Bohag Bihu; worship of household and village deities",
         "deity": "Gosain/Household Deities",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu Day 3", "Gosai Bihu"],
@@ -942,8 +824,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Rongali Bihu Day 1",
         "days_after": 3,
-        "description": "Fourth day of Rongali/Bohag Bihu; visiting "
-        "relatives and strengthening family ties",
+        "description": "Fourth day of Rongali/Bohag Bihu; visiting relatives and strengthening family ties",
         "deity": "Family Ancestors",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu Day 4", "Kutum Bihu"],
@@ -952,8 +833,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Rongali Bihu Day 1",
         "days_after": 4,
-        "description": "Fifth day of Rongali/Bohag Bihu; day of "
-        "affection, music, dance, and social bonding",
+        "description": "Fifth day of Rongali/Bohag Bihu; day of affection, music, dance, and social bonding",
         "deity": "Kamadeva",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu Day 5", "Senehi Bihu"],
@@ -962,9 +842,7 @@ FESTIVALS = {
         "type": "day_after",
         "parent_festival": "Rongali Bihu Day 1",
         "days_after": 5,
-        "description": "Sixth day of Rongali/Bohag Bihu; fairs, "
-        "cultural performances, and community "
-        "gatherings",
+        "description": "Sixth day of Rongali/Bohag Bihu; fairs, cultural performances, and community gatherings",
         "deity": "Cultural Deities",
         "regions": ["Assam"],
         "aliases": ["Bohag Bihu Day 6", "Mela Bihu"],
@@ -985,9 +863,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Birth anniversary of Shastriji Maharaj, "
-        "founder of BAPS; coincides with Vasant "
-        "Panchami",
+        "description": "Birth anniversary of Shastriji Maharaj, founder of BAPS; coincides with Vasant Panchami",
         "deity": "Swaminarayan",
     },
     "Pramukh Varni Din": {
@@ -997,8 +873,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Jyeshtha",
         "month_purnimanta": "Jyeshtha",
-        "description": "Day when Pramukh Swami Maharaj was appointed "
-        "administrative president of BAPS (1950)",
+        "description": "Day when Pramukh Swami Maharaj was appointed administrative president of BAPS (1950)",
         "deity": "Swaminarayan",
     },
     "Ashadhi Bij": {
@@ -1008,10 +883,23 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Kutchi New Year; marks beginning of monsoon and "
-        "kharif crop season; traditional weather prediction",
+        "description": "Kutchi New Year; marks beginning of monsoon and kharif crop season; traditional weather prediction",
         "deity": "Varuna/Indra",
         "regions": ["Kutch", "Gujarat"],
+    },
+    "Kasumba Chhath": {
+        "type": "tithi",
+        "resolver": "classical",
+        "paksha": "Shukla",
+        "tithi": 6,
+        "month_amanta": "Ashadha",
+        "month_purnimanta": "Ashadha",
+        "aliases": ["Kasumbha Chhath"],
+        "description": "Pushtimarg Ashadha Shukla Shashthi festival welcoming Varsha Ritu with kasumba-colored seva and seasonal manoraths",
+        "deity": "Krishna",
+        "regions": ["Gujarat", "Rajasthan"],
+        "sampradaya": "Pushtimarg",
+        "karmakala_type": "sunrise",
     },
     "Ravechi Mata Fair": {
         "type": "tithi",
@@ -1020,9 +908,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Ancient fair at Ravechi Mata Temple (Rapar, "
-        "Kutch); thousands of Rabari and Ahir devotees "
-        "gather",
+        "description": "Ancient fair at Ravechi Mata Temple (Rapar, Kutch); thousands of Rabari and Ahir devotees gather",
         "deity": "Ravechi Mata",
         "regions": ["Kutch", "Gujarat"],
     },
@@ -1033,8 +919,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Saurashtra's famous matchmaking fair at "
-        "Trinetreshwar Mahadev Temple; Bhadarva Sud 4-6",
+        "description": "Saurashtra's famous matchmaking fair at Trinetreshwar Mahadev Temple; Bhadarva Sud 4-6",
         "deity": "Shiva",
         "regions": ["Saurashtra", "Gujarat"],
     },
@@ -1067,10 +952,7 @@ FESTIVALS = {
         "tithi": 12,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Ashvina",
-        "description": "Largest fair in Kutch at "
-        "Kakadbhit; honors 72 Yakshas who "
-        "protected locals; Bhadarva Vad "
-        "12-14",
+        "description": "Largest fair in Kutch at Kakadbhit; honors 72 Yakshas who protected locals; Bhadarva Vad 12-14",
         "deity": "72 Yakshas",
         "regions": ["Kutch", "Gujarat"],
     },
@@ -1097,9 +979,7 @@ FESTIVALS = {
         "tithi": 14,
         "month_amanta": "Magha",
         "month_purnimanta": "Phalguna",
-        "description": "Fair at Dhrang village honoring "
-        "saint Mekan Dada who saved lost "
-        "travelers in Rann of Kutch",
+        "description": "Fair at Dhrang village honoring saint Mekan Dada who saved lost travelers in Rann of Kutch",
         "deity": "Mekan Dada",
         "regions": ["Kutch", "Gujarat"],
     },
@@ -1111,9 +991,7 @@ FESTIVALS = {
         "month_amanta": "Phalguna",
         "month_purnimanta": "Chaitra",
         "aliases": ["Rangpanchami", "Dev Holi", "Dev Panchami", "Ranga Panchami"],
-        "description": "Rang Panchami is the joyful fifth-day continuation "
-        "of Holi, celebrated with colours and devotional "
-        "remembrance of Radha-Krishna.",
+        "description": "Rang Panchami is the joyful fifth-day continuation of Holi, celebrated with colours and devotional remembrance of Radha-Krishna.",
         "deity": "Krishna / Radha",
         "regions": [
             "North India",
@@ -1135,17 +1013,7 @@ FESTIVALS = {
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
         "aliases": ["Chaitra Navratri Ghatasthapana"],
-        "description": "The first day "
-        "of Chaitra "
-        "Navaratri "
-        "begins the "
-        "spring "
-        "worship of "
-        "Devi with "
-        "Ghatasthapana "
-        "and "
-        "Shailaputri "
-        "Puja.",
+        "description": "The first day of Chaitra Navaratri begins the spring worship of Devi with Ghatasthapana and Shailaputri Puja.",
         "deity": "Durga/Shailaputri",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -1166,13 +1034,7 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Brahmacharini "
-        "(The "
-        "Ascetic)",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Brahmacharini (The Ascetic)",
         "deity": "Durga/Brahmacharini",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1185,14 +1047,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Chandraghanta "
-        "(Bearer of "
-        "the "
-        "Moon-Bell)",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Chandraghanta (Bearer of the Moon-Bell)",
         "deity": "Durga/Chandraghanta",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1205,13 +1060,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Kushmanda "
-        "(Creator of the "
-        "Cosmic Egg)",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Kushmanda (Creator of the Cosmic Egg)",
         "deity": "Durga/Kushmanda",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1224,13 +1073,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Skandamata "
-        "(Mother of "
-        "Skanda)",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Skandamata (Mother of Skanda)",
         "deity": "Durga/Skandamata",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1243,13 +1086,7 @@ FESTIVALS = {
         "tithi": 6,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Katyayani (The "
-        "Warrior "
-        "Goddess)",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Katyayani (The Warrior Goddess)",
         "deity": "Durga/Katyayani",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1262,13 +1099,7 @@ FESTIVALS = {
         "tithi": 7,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Kalaratri (The "
-        "Fierce Night) / "
-        "Maha Saptami",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Kalaratri (The Fierce Night) / Maha Saptami",
         "deity": "Durga/Kalaratri",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1281,14 +1112,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Mahagauri (The "
-        "Great White "
-        "One) / Maha "
-        "Ashtami",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Mahagauri (The Great White One) / Maha Ashtami",
         "deity": "Durga/Mahagauri",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1301,15 +1125,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Chaitra "
-        "(Vasant) "
-        "Navaratri - "
-        "Worship of "
-        "Siddhidatri "
-        "(Giver of "
-        "Supernatural "
-        "Powers) / "
-        "Maha Navami",
+        "description": "Chaitra (Vasant) Navaratri - Worship of Siddhidatri (Giver of Supernatural Powers) / Maha Navami",
         "deity": "Durga/Siddhidatri",
         "karmakala_type": "sunrise",
         "navratri_type": "chaitra",
@@ -1323,15 +1139,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
         "aliases": ["Sharad Navratri Ghatasthapana"],
-        "description": "The first day "
-        "of Sharad "
-        "Navaratri "
-        "begins the "
-        "autumn worship "
-        "of Devi with "
-        "Ghatasthapana "
-        "and Shailaputri "
-        "Puja.",
+        "description": "The first day of Sharad Navaratri begins the autumn worship of Devi with Ghatasthapana and Shailaputri Puja.",
         "deity": "Durga/Shailaputri",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -1352,12 +1160,7 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina "
-        "Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Brahmacharini "
-        "(The Ascetic)",
+        "description": "Ashvina Sharad Navaratri - Worship of Brahmacharini (The Ascetic)",
         "deity": "Durga/Brahmacharini",
         "karmakala_type": "sunrise",
         "navratri_type": "sharad",
@@ -1370,14 +1173,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina "
-        "Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Chandraghanta "
-        "(Bearer of "
-        "the "
-        "Moon-Bell)",
+        "description": "Ashvina Sharad Navaratri - Worship of Chandraghanta (Bearer of the Moon-Bell)",
         "deity": "Durga/Chandraghanta",
         "karmakala_type": "sunrise",
         "navratri_type": "sharad",
@@ -1390,12 +1186,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Kushmanda "
-        "(Creator of the "
-        "Cosmic Egg)",
+        "description": "Ashvina Sharad Navaratri - Worship of Kushmanda (Creator of the Cosmic Egg)",
         "deity": "Durga/Kushmanda",
         "karmakala_type": "sunrise",
         "navratri_type": "sharad",
@@ -1408,12 +1199,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Skandamata "
-        "(Mother of "
-        "Skanda)",
+        "description": "Ashvina Sharad Navaratri - Worship of Skandamata (Mother of Skanda)",
         "deity": "Durga/Skandamata",
         "karmakala_type": "sunrise",
         "navratri_type": "sharad",
@@ -1426,11 +1212,7 @@ FESTIVALS = {
         "tithi": 6,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Katyayani (The "
-        "Warrior Goddess)",
+        "description": "Ashvina Sharad Navaratri - Worship of Katyayani (The Warrior Goddess)",
         "deity": "Durga/Katyayani",
         "karmakala_type": "sunrise",
         "navratri_type": "sharad",
@@ -1443,12 +1225,7 @@ FESTIVALS = {
         "tithi": 7,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Kalaratri (The "
-        "Fierce Night) / "
-        "Maha Saptami",
+        "description": "Ashvina Sharad Navaratri - Worship of Kalaratri (The Fierce Night) / Maha Saptami",
         "deity": "Durga/Kalaratri",
         "karmakala_type": "aparahna",
         "strict_karmakala": True,
@@ -1469,12 +1246,7 @@ FESTIVALS = {
             "Maha Ashtami",
             "Ashvina Sharad Navaratri Day 8",
         ],
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Mahagauri (The "
-        "Great White One) "
-        "/ Maha Ashtami",
+        "description": "Ashvina Sharad Navaratri - Worship of Mahagauri (The Great White One) / Maha Ashtami",
         "deity": "Durga/Mahagauri",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -1494,14 +1266,7 @@ FESTIVALS = {
             "Maha Navami (Siddhidatri Puja)",
             "Ashvina Sharad Navaratri Day 9",
         ],
-        "description": "Ashvina Sharad "
-        "Navaratri - "
-        "Worship of "
-        "Siddhidatri "
-        "(Giver of "
-        "Supernatural "
-        "Powers) / Maha "
-        "Navami",
+        "description": "Ashvina Sharad Navaratri - Worship of Siddhidatri (Giver of Supernatural Powers) / Maha Navami",
         "deity": "Durga/Siddhidatri",
         "karmakala_type": "aparahna",
         "strict_karmakala": True,
@@ -1516,15 +1281,7 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta "
-        "Navaratri Day 1 "
-        "(Ghatasthapana). "
-        "Tantric Mahavidya: "
-        "Maa Kali. Nava "
-        "Varahi: Swapna "
-        "Varahi. Standard "
-        "Navadurga: Maa "
-        "Shailputri.",
+        "description": "Ashadha Gupta Navaratri Day 1 (Ghatasthapana). Tantric Mahavidya: Maa Kali. Nava Varahi: Swapna Varahi. Standard Navadurga: Maa Shailputri.",
         "deity": "Kali / Shailputri / Swapna Varahi",
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
@@ -1541,10 +1298,7 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 2. "
-        "Tantric Mahavidya: Maa Tara. Nava "
-        "Varahi: Maha Varahi. Standard "
-        "Navadurga: Maa Brahmacharini.",
+        "description": "Ashadha Gupta Navaratri Day 2. Tantric Mahavidya: Maa Tara. Nava Varahi: Maha Varahi. Standard Navadurga: Maa Brahmacharini.",
         "deity": "Tara / Brahmacharini / Maha Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1558,10 +1312,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 3. "
-        "Tantric Mahavidya: Tripura Sundari. "
-        "Nava Varahi: Kroda Varahi. Standard "
-        "Navadurga: Maa Chandraghanta.",
+        "description": "Ashadha Gupta Navaratri Day 3. Tantric Mahavidya: Tripura Sundari. Nava Varahi: Kroda Varahi. Standard Navadurga: Maa Chandraghanta.",
         "deity": "Tripura Sundari / Chandraghanta / Kroda Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1575,11 +1326,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 4. "
-        "Tantric Mahavidya: Maa "
-        "Bhuvaneshwari. Nava Varahi: Vikrita "
-        "Varahi. Standard Navadurga: Maa "
-        "Kushmanda.",
+        "description": "Ashadha Gupta Navaratri Day 4. Tantric Mahavidya: Maa Bhuvaneshwari. Nava Varahi: Vikrita Varahi. Standard Navadurga: Maa Kushmanda.",
         "deity": "Bhuvaneshwari / Kushmanda / Vikrita Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1593,10 +1340,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 5. "
-        "Tantric Mahavidya: Maa Bhairavi. "
-        "Nava Varahi: Varahi Panchami. "
-        "Standard Navadurga: Maa Skandamata.",
+        "description": "Ashadha Gupta Navaratri Day 5. Tantric Mahavidya: Maa Bhairavi. Nava Varahi: Varahi Panchami. Standard Navadurga: Maa Skandamata.",
         "deity": "Bhairavi / Skandamata / Varahi Panchami",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1610,10 +1354,7 @@ FESTIVALS = {
         "tithi": 6,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 6. "
-        "Tantric Mahavidya: Maa Chinnamasta. "
-        "Nava Varahi: Ajna Varahi. Standard "
-        "Navadurga: Maa Katyayani.",
+        "description": "Ashadha Gupta Navaratri Day 6. Tantric Mahavidya: Maa Chinnamasta. Nava Varahi: Ajna Varahi. Standard Navadurga: Maa Katyayani.",
         "deity": "Chinnamasta / Katyayani / Ajna Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1627,10 +1368,7 @@ FESTIVALS = {
         "tithi": 7,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 7. "
-        "Tantric Mahavidya: Maa Dhumavati. "
-        "Nava Varahi: Dandini Varahi. "
-        "Standard Navadurga: Maa Kalaratri.",
+        "description": "Ashadha Gupta Navaratri Day 7. Tantric Mahavidya: Maa Dhumavati. Nava Varahi: Dandini Varahi. Standard Navadurga: Maa Kalaratri.",
         "deity": "Dhumavati / Kalaratri / Dandini Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1644,10 +1382,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 8. "
-        "Tantric Mahavidya: Maa Bagalamukhi. "
-        "Nava Varahi: Mrita Sanjivani Varahi. "
-        "Standard Navadurga: Maa Mahagauri.",
+        "description": "Ashadha Gupta Navaratri Day 8. Tantric Mahavidya: Maa Bagalamukhi. Nava Varahi: Mrita Sanjivani Varahi. Standard Navadurga: Maa Mahagauri.",
         "deity": "Bagalamukhi / Mahagauri / Mrita Sanjivani Varahi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1661,10 +1396,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Ashadha Gupta Navaratri Day 9. "
-        "Tantric Mahavidya: Maa Matangi. Nava "
-        "Varahi: Vaishnavi Varahi. Standard "
-        "Navadurga: Maa Siddhidatri.",
+        "description": "Ashadha Gupta Navaratri Day 9. Tantric Mahavidya: Maa Matangi. Nava Varahi: Vaishnavi Varahi. Standard Navadurga: Maa Siddhidatri.",
         "deity": "Matangi / Siddhidatri / Vaishnavi Varahi",
         "karmakala_type": "sunrise",
         "vriddhi_preference": "last",
@@ -1680,10 +1412,7 @@ FESTIVALS = {
         "tithi": 10,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Parana for Ashadha Gupta "
-        "Navaratri is performed "
-        "after the completion of "
-        "the Navami observance.",
+        "description": "Parana for Ashadha Gupta Navaratri is performed after the completion of the Navami observance.",
         "deity": "Devi",
         "karmakala_type": "sunrise",
         "navratri_type": "ashadha_gupta",
@@ -1696,12 +1425,7 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri "
-        "Day 1 (Ghatasthapana). "
-        "Tantric Mahavidya: Maa "
-        "Kali. Standard "
-        "Navadurga: Maa "
-        "Shailputri.",
+        "description": "Magha Gupta Navaratri Day 1 (Ghatasthapana). Tantric Mahavidya: Maa Kali. Standard Navadurga: Maa Shailputri.",
         "deity": "Kali / Shailputri",
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
@@ -1718,9 +1442,7 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 2. Tantric "
-        "Mahavidya: Maa Tara. Standard "
-        "Navadurga: Maa Brahmacharini.",
+        "description": "Magha Gupta Navaratri Day 2. Tantric Mahavidya: Maa Tara. Standard Navadurga: Maa Brahmacharini.",
         "deity": "Tara / Brahmacharini",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1734,9 +1456,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 3. Tantric "
-        "Mahavidya: Tripura Sundari. Standard "
-        "Navadurga: Maa Chandraghanta.",
+        "description": "Magha Gupta Navaratri Day 3. Tantric Mahavidya: Tripura Sundari. Standard Navadurga: Maa Chandraghanta.",
         "deity": "Tripura Sundari / Chandraghanta",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1750,9 +1470,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 4. Tantric "
-        "Mahavidya: Maa Bhuvaneshwari. Standard "
-        "Navadurga: Maa Kushmanda.",
+        "description": "Magha Gupta Navaratri Day 4. Tantric Mahavidya: Maa Bhuvaneshwari. Standard Navadurga: Maa Kushmanda.",
         "deity": "Bhuvaneshwari / Kushmanda",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1766,10 +1484,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 5. Tantric "
-        "Mahavidya: Maa Bhairavi (collides with "
-        "Vasant Panchami). Standard Navadurga: "
-        "Maa Skandamata.",
+        "description": "Magha Gupta Navaratri Day 5. Tantric Mahavidya: Maa Bhairavi (collides with Vasant Panchami). Standard Navadurga: Maa Skandamata.",
         "deity": "Bhairavi / Skandamata",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1783,9 +1498,7 @@ FESTIVALS = {
         "tithi": 6,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 6. Tantric "
-        "Mahavidya: Maa Chinnamasta. Standard "
-        "Navadurga: Maa Katyayani.",
+        "description": "Magha Gupta Navaratri Day 6. Tantric Mahavidya: Maa Chinnamasta. Standard Navadurga: Maa Katyayani.",
         "deity": "Chinnamasta / Katyayani",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1799,9 +1512,7 @@ FESTIVALS = {
         "tithi": 7,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 7. Tantric "
-        "Mahavidya: Maa Dhumavati. Standard "
-        "Navadurga: Maa Kalaratri.",
+        "description": "Magha Gupta Navaratri Day 7. Tantric Mahavidya: Maa Dhumavati. Standard Navadurga: Maa Kalaratri.",
         "deity": "Dhumavati / Kalaratri",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1815,9 +1526,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 8. Tantric "
-        "Mahavidya: Maa Bagalamukhi. Standard "
-        "Navadurga: Maa Mahagauri.",
+        "description": "Magha Gupta Navaratri Day 8. Tantric Mahavidya: Maa Bagalamukhi. Standard Navadurga: Maa Mahagauri.",
         "deity": "Bagalamukhi / Mahagauri",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1831,9 +1540,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Magha Gupta Navaratri Day 9. Tantric "
-        "Mahavidya: Maa Matangi. Standard "
-        "Navadurga: Maa Siddhidatri.",
+        "description": "Magha Gupta Navaratri Day 9. Tantric Mahavidya: Maa Matangi. Standard Navadurga: Maa Siddhidatri.",
         "deity": "Matangi / Siddhidatri",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1847,10 +1554,7 @@ FESTIVALS = {
         "tithi": 10,
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
-        "description": "Parana for Magha Gupta "
-        "Navaratri is performed "
-        "after the completion of the "
-        "Navami observance.",
+        "description": "Parana for Magha Gupta Navaratri is performed after the completion of the Navami observance.",
         "deity": "Devi",
         "karmakala_type": "sunrise",
         "navratri_type": "magha_gupta",
@@ -1885,9 +1589,7 @@ FESTIVALS = {
             "Samvatsara Prarambha",
             "Chaitra Samvatsara Prarambh",
         ],
-        "description": "Chaitra Samvatsara Prarambh marks the beginning of the "
-        "lunar year and is observed with Brahma worship, new-year "
-        "rites and auspicious household traditions.",
+        "description": "Chaitra Samvatsara Prarambh marks the beginning of the lunar year and is observed with Brahma worship, new-year rites and auspicious household traditions.",
         "deity": "Brahma",
         "karmakala_type": "sunrise",
         "allow_adhika": True,
@@ -1926,8 +1628,7 @@ FESTIVALS = {
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
         "aliases": ["Gauri Tritiya", "Gauri Teej", "Saubhagya Gauri Tritiya"],
-        "description": "Gauri Tritiya is a women's vrata dedicated to Gauri or "
-        "Parvati for marital auspiciousness and family wellbeing.",
+        "description": "Gauri Tritiya is a women's vrata dedicated to Gauri or Parvati for marital auspiciousness and family wellbeing.",
         "deity": "Gauri / Parvati",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -1945,10 +1646,8 @@ FESTIVALS = {
             {
                 "kind": "date_rule",
                 "locator": "Gauri Tritiya section",
-                "supports": "Gauri Tritiya is sunrise-vyapini, but "
-                "parayuta or Chaturthi-yukta Tritiya is "
-                "preferred when available.",
-            }
+                "supports": "Gauri Tritiya is sunrise-vyapini, but parayuta or Chaturthi-yukta Tritiya is preferred when available.",
+            },
         ],
     },
     "Yamuna Chhath": {
@@ -2022,13 +1721,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.24-27",
-                "supports": "Take Ashtami-vedha-free "
-                "madhyahna-vyapini Navami; if both "
-                "or neither day is "
-                "madhyahna-vyapini, take the later "
-                "Navami; kshaya accepts purva-yuk "
-                "Ashtami-joined day.",
-            }
+                "supports": "Take Ashtami-vedha-free madhyahna-vyapini Navami; if both or neither day is madhyahna-vyapini, take the later Navami; kshaya accepts purva-yuk Ashtami-joined day.",
+            },
         ],
     },
     "Swaminarayan Jayanti (Hari-Nom)": {
@@ -2038,10 +1732,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Swaminarayan Jayanti celebrates "
-        "the divine appearance of Bhagwan "
-        "Swaminarayan on Chaitra Shukla "
-        "Navami.",
+        "description": "Swaminarayan Jayanti celebrates the divine appearance of Bhagwan Swaminarayan on Chaitra Shukla Navami.",
         "deity": "Swaminarayan",
         "source_refs": ["Satsangi Jeevan 5.61"],
         "fasting": True,
@@ -2064,6 +1755,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Mahavir Jayanti": {
         "type": "tithi",
@@ -2072,8 +1764,7 @@ FESTIVALS = {
         "tithi": 13,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Birth anniversary of Lord Mahavira, 24th "
-        "Tirthankara; National Holiday",
+        "description": "Birth anniversary of Lord Mahavira, 24th Tirthankara; National Holiday",
         "deity": "Mahavira",
         "regions": ["Pan-India"],
         "karmakala_type": "sunrise",
@@ -2091,6 +1782,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Parashurama Jayanti": {
         "type": "tithi",
@@ -2099,8 +1791,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
-        "description": "Birth celebration of Lord Parashurama with "
-        "tradition-aware observance routing",
+        "description": "Birth celebration of Lord Parashurama with tradition-aware observance routing",
         "deity": "Parashurama",
         "strict_karmakala": True,
         "traditions": {
@@ -2123,38 +1814,13 @@ FESTIVALS = {
                         "kind": "date_rule",
                         "source": "Satsangi Jeevan",
                         "locator": "4.60.46",
-                        "supports": "Take "
-                        "purvahna-vyapini "
-                        "Vaishakha "
-                        "Shukla "
-                        "Tritiya; "
-                        "when "
-                        "both "
-                        "days "
-                        "have "
-                        "purvahna "
-                        "vyapti, "
-                        "take "
-                        "the "
-                        "later "
-                        "Tritiya.",
+                        "supports": "Take purvahna-vyapini Vaishakha Shukla Tritiya; when both days have purvahna vyapti, take the later Tritiya.",
                     },
                     {
                         "kind": "ritual_rule",
                         "source": "Satsangi Jeevan",
                         "locator": "4.60.47",
-                        "supports": "Mahapuja "
-                        "of "
-                        "Vasudeva "
-                        "as "
-                        "Parashurama "
-                        "is "
-                        "performed "
-                        "at "
-                        "madhyahna; "
-                        "meal "
-                        "follows "
-                        "worship.",
+                        "supports": "Mahapuja of Vasudeva as Parashurama is performed at madhyahna; meal follows worship.",
                     },
                 ],
             },
@@ -2171,10 +1837,7 @@ FESTIVALS = {
         "parent_festival": "Parashurama Jayanti",
         "days_after": 0,
         "aliases": ["Chandan Yatra", "Chandanotsav Begins"],
-        "description": "Chandan Yatra begins on the Parashurama "
-        "Jayanti / Akshaya Tritiya day and continues "
-        "with daily chandan-vastra and cooling "
-        "worship until Snanyatra.",
+        "description": "Chandan Yatra begins on the Parashurama Jayanti / Akshaya Tritiya day and continues with daily chandan-vastra and cooling worship until Snanyatra.",
         "deity": "Krishna / Vasudeva",
         "sect_specific": True,
         "ritual_profile": "chandan_yatra_satsangi",
@@ -2189,15 +1852,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.50-52",
-                "supports": "From this day (Akshaya "
-                "Tritiya / Parashurama "
-                "Jayanti) until Snanyatra, "
-                "daily chandan-scented "
-                "garments and cooling "
-                "services are offered; date "
-                "is not calculated "
-                "separately.",
-            }
+                "supports": "From this day (Akshaya Tritiya / Parashurama Jayanti) until Snanyatra, daily chandan-scented garments and cooling services are offered; date is not calculated separately.",
+            },
         ],
     },
     "Akshaya Tritiya": {
@@ -2214,10 +1870,7 @@ FESTIVALS = {
             "Akshaya Tritiya (Lakshmi-Narayana)",
             "Treta Yuga Diwas",
         ],
-        "description": "Akshaya Tritiya is an auspicious Vaishakha Shukla "
-        "Tritiya associated with imperishable merit, "
-        "charity, worship and the beginning of Chandan "
-        "Yatra.",
+        "description": "Akshaya Tritiya is an auspicious Vaishakha Shukla Tritiya associated with imperishable merit, charity, worship and the beginning of Chandan Yatra.",
         "deity": "Vishnu/Lakshmi",
         "karmakala_type": "purvahna",
         "akshaya_tritiya_purvahna_table": True,
@@ -2249,22 +1902,25 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
         "aliases": ["Gangotpatte", "Gangotpatti"],
-        "description": "Ganga Saptami, also called Gangotpatti, "
-        "commemorates the sacred appearance of Mother Ganga "
-        "and is observed with worship of the river goddess.",
+        "description": "Ganga Saptami, also called Gangotpatti, commemorates the sacred appearance of Mother Ganga and is observed with worship of the river goddess.",
         "deity": "Ganga",
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
         "vriddhi_preference": "first",
         "kshaya_preference": "first",
-        "resolution_policy": {"madhyahna_vyapini": True},
+        "resolution_policy": {
+            "madhyahna_vyapini": True,
+        },
         "calendar_rule": {
             "tithi": 7,
             "month_amanta": "Vaishakha",
             "month_purnimanta": "Vaishakha",
             "paksha": "Shukla",
         },
-        "astronomy_rule": {"vyapini": "madhyahna", "kala": "madhyahna"},
+        "astronomy_rule": {
+            "vyapini": "madhyahna",
+            "kala": "madhyahna",
+        },
         "ritual_layers": ["ganga_puja", "snan", "gangavataran_remembrance"],
         "source_refs": ["Nirnaya Sindhu / Dharma Sindhu"],
     },
@@ -2292,6 +1948,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Narasimha Jayanti": {
         "type": "tithi",
@@ -2308,6 +1965,7 @@ FESTIVALS = {
         "strict_karmakala": True,
         "require_karmakala_match": True,
         "narasimha_jayanti_truth_table": True,
+        "trayodashi_viddha_rejection": True,
         "kshaya_accept_previous_tithi_vedha": True,
         "vriddhi_preference": "first",
         "kshaya_preference": "first",
@@ -2323,21 +1981,13 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.53-54",
-                "supports": "Take Trayodashi-vedha-free "
-                "shuddha Vaishakha Shukla "
-                "Chaturdashi; if two pure "
-                "days, take the first; on "
-                "kshaya accept "
-                "Trayodashi-viddha.",
+                "supports": "Take Trayodashi-vedha-free shuddha Vaishakha Shukla Chaturdashi; if two pure days, take the first; on kshaya accept Trayodashi-viddha.",
             },
             {
                 "kind": "ritual_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.55",
-                "supports": "Worship of Krishna as "
-                "Narasimha is performed at "
-                "pradosha/evening; grain meal "
-                "is not taken that day.",
+                "supports": "Worship of Krishna as Narasimha is performed at pradosha/evening; grain meal is not taken that day.",
             },
         ],
     },
@@ -2363,6 +2013,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Yogi Maharaj Jayanti": {
         "type": "tithi",
@@ -2402,9 +2053,7 @@ FESTIVALS = {
         "tithi": 10,
         "month_amanta": "Jyeshtha",
         "month_purnimanta": "Jyeshtha",
-        "description": "Ganga Dussehra commemorates the descent of Mother "
-        "Ganga to earth and is observed for purification, "
-        "worship and sacred bathing.",
+        "description": "Ganga Dussehra commemorates the descent of Mother Ganga to earth and is observed for purification, worship and sacred bathing.",
         "deity": "Ganga",
         "karmakala_type": "sunrise",
         "ritual_kala_type": "madhyahna",
@@ -2424,20 +2073,13 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.1-3",
-                "supports": "Jyeshtha Shukla Dashami; when "
-                "two Dashami days are possible, "
-                "choose the day with Hasta "
-                "nakshatra; in adhika Jyeshtha "
-                "celebrate in the adhika month, "
-                "not the later nija month.",
+                "supports": "Jyeshtha Shukla Dashami; when two Dashami days are possible, choose the day with Hasta nakshatra; in adhika Jyeshtha celebrate in the adhika month, not the later nija month.",
             },
             {
                 "kind": "ritual_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.6-7",
-                "supports": "Ganga puja is performed in "
-                "madhyahna; meal follows after "
-                "the worship.",
+                "supports": "Ganga puja is performed in madhyahna; meal follows after the worship.",
             },
         ],
     },
@@ -2449,11 +2091,11 @@ FESTIVALS = {
         "month_amanta": "Jyeshtha",
         "month_purnimanta": "Jyeshtha",
         "aliases": ["Pandava Ekadashi", "Bhima Ekadashi", "Bhimseni Ekadashi"],
-        "description": "Toughest Ekadashi vrat (observed without water) "
-        "/ Gayatri Jayanti",
+        "description": "Toughest Ekadashi vrat (observed without water) / Gayatri Jayanti",
         "deity": "Vishnu/Gayatri",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Vat Purnima": {
         "type": "tithi",
@@ -2482,6 +2124,7 @@ FESTIVALS = {
         "fasting": True,
         "karmakala_type": "sunrise",
         "kshaya_preference": "last",
+        "ekadashi_nirnay_table": True,
     },
     "Jagannath Rath Yatra": {
         "type": "tithi",
@@ -2490,9 +2133,7 @@ FESTIVALS = {
         "tithi": 2,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Rath Yatra celebrates Lord Jagannath's "
-        "chariot procession with Balabhadra and "
-        "Subhadra.",
+        "description": "Rath Yatra celebrates Lord Jagannath's chariot procession with Balabhadra and Subhadra.",
         "deity": "Jagannath",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2531,6 +2172,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Kachchhi Halari Ashadhi Varsharambh": {
         "type": "tithi",
@@ -2544,37 +2186,22 @@ FESTIVALS = {
             "Halari Nutan Varsh",
             "Ashadhi Beej Varsharambh",
         ],
-        "description": "Kachchhi and Halari Ashadhi "
-        "Varsharambh marks the "
-        "traditional new-year "
-        "beginning for these regional "
-        "communities.",
+        "description": "Kachchhi and Halari Ashadhi Varsharambh marks the traditional new-year beginning for these regional communities.",
         "deity": "Lakshmi/Ganesha",
         "regions": ["Kutch", "Halar", "Gujarat"],
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
         "vriddhi_preference": "first",
         "kshaya_preference": "first",
-        "resolution_policy": {"new_year_ashadha": True},
+        "resolution_policy": {
+            "new_year_ashadha": True,
+        },
         "source_evidence": [
             {
                 "kind": "heading_only",
                 "locator": "Kachchhi and Halari Ashadhi Varsharambh heading",
-                "supports": "The "
-                "observance "
-                "identity "
-                "and tithi "
-                "are listed; "
-                "the "
-                "sunrise-vyapini "
-                "handling is "
-                "inherited "
-                "from the "
-                "general "
-                "Pratipada/new-year "
-                "style "
-                "resolver.",
-            }
+                "supports": "The observance identity and tithi are listed; the sunrise-vyapini handling is inherited from the general Pratipada/new-year style resolver.",
+            },
         ],
     },
     "Pandharpur Yatra": {
@@ -2585,9 +2212,7 @@ FESTIVALS = {
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
         "aliases": ["Pandharpur Wari", "Ashadhi Wari", "Ashadhi Ekadashi Yatra"],
-        "description": "Pandharpur Yatra, also known as Ashadhi Wari, is "
-        "the devotional pilgrimage to Lord Vithoba of "
-        "Pandharpur.",
+        "description": "Pandharpur Yatra, also known as Ashadhi Wari, is the devotional pilgrimage to Lord Vithoba of Pandharpur.",
         "deity": "Vitthala/Vishnu",
         "regions": ["Maharashtra", "Pandharpur"],
         "fasting": True,
@@ -2597,12 +2222,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Pandharpur Yatra heading and Ekadashi Vrat section",
-                "supports": "The heading identifies the "
-                "observance with Ashadha Shukla "
-                "Ekadashi; date selection "
-                "inherits Ekadashi vrata "
-                "logic.",
-            }
+                "supports": "The heading identifies the observance with Ashadha Shukla Ekadashi; date selection inherits Ekadashi vrata logic.",
+            },
         ],
     },
     "Shaka Vrata Begins": {
@@ -2612,8 +2233,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Shaka Vrata begins the Chaturmas discipline of "
-        "abstaining from leafy vegetables.",
+        "description": "Shaka Vrata begins the Chaturmas discipline of abstaining from leafy vegetables.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2630,12 +2250,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Shaka Vrata heading and Ekadashi Vrat section",
-                "supports": "The heading identifies the "
-                "observance with Ashadha "
-                "Shukla Ekadashi; date "
-                "selection inherits Ekadashi "
-                "vrata logic.",
-            }
+                "supports": "The heading identifies the observance with Ashadha Shukla Ekadashi; date selection inherits Ekadashi vrata logic.",
+            },
         ],
     },
     "Dahi Vrata Begins": {
@@ -2645,8 +2261,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
-        "description": "Dahi Vrata begins the Chaturmas discipline of "
-        "abstaining from curd or yogurt.",
+        "description": "Dahi Vrata begins the Chaturmas discipline of abstaining from curd or yogurt.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2657,12 +2272,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Dahi Vrat heading and Ekadashi Vrat section",
-                "supports": "The heading identifies the "
-                "observance with Shravana "
-                "Shukla Ekadashi; date "
-                "selection inherits Ekadashi "
-                "vrata logic.",
-            }
+                "supports": "The heading identifies the observance with Shravana Shukla Ekadashi; date selection inherits Ekadashi vrata logic.",
+            },
         ],
     },
     "Dudh Vrata Begins": {
@@ -2672,8 +2283,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Dudh Vrata begins the Chaturmas discipline of "
-        "abstaining from milk.",
+        "description": "Dudh Vrata begins the Chaturmas discipline of abstaining from milk.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2684,12 +2294,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Dudh Vrat heading and Ekadashi Vrat section",
-                "supports": "The heading identifies the "
-                "observance with Bhadrapada "
-                "Shukla Ekadashi; date "
-                "selection inherits Ekadashi "
-                "vrata logic.",
-            }
+                "supports": "The heading identifies the observance with Bhadrapada Shukla Ekadashi; date selection inherits Ekadashi vrata logic.",
+            },
         ],
     },
     "Dwidala Vrata Begins": {
@@ -2700,9 +2306,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
         "aliases": ["Dwidal Vrata Begins"],
-        "description": "Dwidala Vrata begins the Chaturmas "
-        "discipline of abstaining from pulses and "
-        "split legumes.",
+        "description": "Dwidala Vrata begins the Chaturmas discipline of abstaining from pulses and split legumes.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2713,12 +2317,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Dwidala Vrat heading and Ekadashi Vrat section",
-                "supports": "The heading identifies the "
-                "observance with Ashvina "
-                "Shukla Ekadashi; date "
-                "selection inherits "
-                "Ekadashi vrata logic.",
-            }
+                "supports": "The heading identifies the observance with Ashvina Shukla Ekadashi; date selection inherits Ekadashi vrata logic.",
+            },
         ],
     },
     "Gauri Vrat (Molakat) Begins": {
@@ -2823,8 +2423,7 @@ FESTIVALS = {
             "Vasanta Purnima",
             "Gaura Purnima",
         ],
-        "description": "Full moon of Phalguna month (plain sunrise "
-        "Purnima; Holika Dahan is separate)",
+        "description": "Full moon of Phalguna month (plain sunrise Purnima; Holika Dahan is separate)",
         "deity": "Vishnu/Lakshmi",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -2876,10 +2475,7 @@ FESTIVALS = {
             "Chaitri Hindola",
             "Vimala Ekadashi",
         ],
-        "description": "Chaitri Dolotsav is the Chaitra Shukla Vimala "
-        "Ekadashi swing festival; date follows the "
-        "Ekadashi-vrat rule, with two-ghadi hindola "
-        "worship as the special ritual.",
+        "description": "Chaitri Dolotsav is the Chaitra Shukla Vimala Ekadashi swing festival; date follows the Ekadashi-vrat rule, with two-ghadi hindola worship as the special ritual.",
         "deity": "Vishnu/Krishna/Radha",
         "fasting": True,
         "karmakala_type": "arunodaya",
@@ -2901,13 +2497,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.34-36",
-                "supports": "Chaitra Shukla Vimala "
-                "Ekadashi; speciality is "
-                "two-ghadi dola worship after "
-                "mahapuja; remaining method is "
-                "the general Ekadashi-vrat "
-                "rule.",
-            }
+                "supports": "Chaitra Shukla Vimala Ekadashi; speciality is two-ghadi dola worship after mahapuja; remaining method is the general Ekadashi-vrat rule.",
+            },
         ],
     },
     "Vaishakh Snan Prarambh": {
@@ -2918,9 +2509,7 @@ FESTIVALS = {
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
         "aliases": ["Vaishakh Snan Begins", "Chaitra Purnima Snan Start"],
-        "description": "Vaishakh Snan Prarambh begins the "
-        "month-long Vaishakha bathing observance "
-        "from Chaitra Purnima.",
+        "description": "Vaishakh Snan Prarambh begins the month-long Vaishakha bathing observance from Chaitra Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -2936,9 +2525,7 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
         "aliases": ["Vaishakh Snan Ends", "Vaishakh Purnima Snan Samapt"],
-        "description": "Vaishakh Snan Samapt marks the completion of "
-        "the Vaishakha bathing observance on "
-        "Vaishakha Purnima.",
+        "description": "Vaishakh Snan Samapt marks the completion of the Vaishakha bathing observance on Vaishakha Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -2954,9 +2541,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
         "aliases": ["Kartik Snan Begins"],
-        "description": "Kartika Snan Prarambh begins the sacred "
-        "Kartika bathing observance from Ashvina "
-        "Purnima.",
+        "description": "Kartika Snan Prarambh begins the sacred Kartika bathing observance from Ashvina Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2971,9 +2556,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Kartik Snan Ends"],
-        "description": "Kartika Snan Samapt marks the completion of "
-        "the Kartika bathing observance on Kartika "
-        "Purnima.",
+        "description": "Kartika Snan Samapt marks the completion of the Kartika bathing observance on Kartika Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -2988,8 +2571,7 @@ FESTIVALS = {
         "month_amanta": "Pausha",
         "month_purnimanta": "Pausha",
         "aliases": ["Magha Snan Begins"],
-        "description": "Magha Snan Prarambh begins the sacred Magha "
-        "bathing observance from Pausha Purnima.",
+        "description": "Magha Snan Prarambh begins the sacred Magha bathing observance from Pausha Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -3004,8 +2586,7 @@ FESTIVALS = {
         "month_amanta": "Magha",
         "month_purnimanta": "Magha",
         "aliases": ["Magha Snan Ends"],
-        "description": "Magha Snan Samapt marks the completion of the "
-        "Magha bathing observance on Magha Purnima.",
+        "description": "Magha Snan Samapt marks the completion of the Magha bathing observance on Magha Purnima.",
         "deity": "Vishnu",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -3020,8 +2601,7 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
         "aliases": ["Buddha Purnima", "Chitra Pournami", "Vaishakha Purnima Vrat"],
-        "description": "Vaishakha Purnima vrata associated with Buddha "
-        "Purnima and related lunar observances",
+        "description": "Vaishakha Purnima vrata associated with Buddha Purnima and related lunar observances",
         "deity": "Vishnu/Buddha",
         "fasting": True,
         "karmakala_type": "sunset",
@@ -3060,14 +2640,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Vratni Poonam section",
-                "supports": "This Purnima Vrat inherits "
-                "the generic Purnima-vrat "
-                "18 daytime-ghadi "
-                "Chaturdashi condition; the "
-                "sunrise field is only the "
-                "resolver anchor for that "
-                "table.",
-            }
+                "supports": "This Purnima Vrat inherits the generic Purnima-vrat 18 daytime-ghadi Chaturdashi condition; the sunrise field is only the resolver anchor for that table.",
+            },
         ],
     },
     "Ashadha Purnima": {
@@ -3100,13 +2674,9 @@ FESTIVALS = {
         "source_evidence": [
             {
                 "kind": "inherited_rule",
-                "locator": "Chaturmasa Prarambh heading "
-                "under Ashadha Shukla Ekadashi "
-                "Vrat",
-                "supports": "Chaturmasa begins with the "
-                "Ashadha Shukla Ekadashi vrat "
-                "observance.",
-            }
+                "locator": "Chaturmasa Prarambh heading under Ashadha Shukla Ekadashi Vrat",
+                "supports": "Chaturmasa begins with the Ashadha Shukla Ekadashi vrat observance.",
+            },
         ],
     },
     "Shravana Purnima": {
@@ -3125,8 +2695,7 @@ FESTIVALS = {
             "Hayagriva Jayanti",
             "Gayatri Jayanti",
         ],
-        "description": "Full moon of Shravana month, including Raksha "
-        "Bandhan and related regional observances",
+        "description": "Full moon of Shravana month, including Raksha Bandhan and related regional observances",
         "deity": "Vishnu/Gayatri",
         "fasting": True,
         "karmakala_type": "aparahna",
@@ -3158,8 +2727,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
         "aliases": ["Ashwina Purnima", "Ashwina Purnima Vrat"],
-        "description": "Full moon of Ashvina month (plain sunrise "
-        "Purnima; Kojagari is separate)",
+        "description": "Full moon of Ashvina month (plain sunrise Purnima; Kojagari is separate)",
         "deity": "Lakshmi",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -3189,8 +2757,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Devashayana Kala Ends", "Chaturmas Samapt"],
-        "description": "Conclusion of Chaturmasa on sunrise-vyapini "
-        "Kartika Shukla Dwadashi",
+        "description": "Conclusion of Chaturmasa on sunrise-vyapini Kartika Shukla Dwadashi",
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -3199,11 +2766,8 @@ FESTIVALS = {
             {
                 "kind": "date_rule",
                 "locator": "Chaturmasa Samapt section",
-                "supports": "Chaturmasa ends on "
-                "udaya-vyapini Kartika Shukla "
-                "Dwadashi, with completion after "
-                "Ekadashi parana.",
-            }
+                "supports": "Chaturmasa ends on udaya-vyapini Kartika Shukla Dwadashi, with completion after Ekadashi parana.",
+            },
         ],
     },
     "Margashirsha Purnima Vrat": {
@@ -3224,18 +2788,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Vratni Poonam section",
-                "supports": "This generic Purnima "
-                "Vrat inherits the "
-                "Purnima-vrat 18 "
-                "daytime-ghadi "
-                "Chaturdashi "
-                "condition. Dattatreya "
-                "Jayanti is handled "
-                "separately with "
-                "Pradosha-vyapini "
-                "Margashirsha "
-                "Purnima.",
-            }
+                "supports": "This generic Purnima Vrat inherits the Purnima-vrat 18 daytime-ghadi Chaturdashi condition. Dattatreya Jayanti is handled separately with Pradosha-vyapini Margashirsha Purnima.",
+            },
         ],
     },
     "Hari Jayanti": {
@@ -3243,34 +2797,30 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 9,
-        "description": "Monthly Shri Hari Jayanti is the Shukla Navami "
-        "remembrance of Bhagwan Swaminarayan outside the "
-        "annual Chaitra celebration.",
+        "description": "Monthly Shri Hari Jayanti is the Shukla Navami remembrance of Bhagwan Swaminarayan outside the annual Chaitra celebration.",
         "deity": "Swaminarayan/Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
         "vriddhi_preference": "first",
         "kshaya_preference": "first",
-        # Monthly Sud 9 continues in Adhika Masa (parity with panchang-core).
         "allow_adhika": True,
         "allows_adhika": True,
         "excluded_months_amanta": ["Chaitra"],
         "excluded_months_purnimanta": ["Chaitra"],
-        "aliases": [
-            "Shree Hari Jayanti",
-            "Shri Hari Jayanti",
-            "Shree Hari Navmi",
-        ],
+        "aliases": ["Shree Hari Jayanti", "Shri Hari Jayanti", "Shree Hari Navmi"],
         "resolution_policy": {
             "monthly_excluding_annual": True,
             "inherit_swaminarayan_navami": True,
         },
-        "calendar_rule": {"tithi": 9, "paksha": "Shukla"},
-        "astronomy_rule": {"vyapini": "sunrise"},
-        "tradition_profile": "Monthly Shri Hari Jayanti inheriting the "
-        "Swaminarayan Jayanti (Hari-Nom) "
-        "sunrise-vyapini Navami rule outside Chaitra",
+        "calendar_rule": {
+            "tithi": 9,
+            "paksha": "Shukla",
+        },
+        "astronomy_rule": {
+            "vyapini": "sunrise",
+        },
+        "tradition_profile": "Monthly Shri Hari Jayanti inheriting the Swaminarayan Jayanti (Hari-Nom) sunrise-vyapini Navami rule outside Chaitra",
         "ritual_profile": "hari_jayanti_monthly",
         "ritual_layers": ["hari_jayanti_puja", "swaminarayan_navami", "monthly_sud9"],
         "source_refs": ["Satsangi Jeevan 5.61"],
@@ -3282,17 +2832,12 @@ FESTIVALS = {
         "tithi": 10,
         "month_amanta": "Jyeshtha",
         "month_purnimanta": "Jyeshtha",
-        "description": "Swadhaam Gaman (Antardhan Leela) of Bhagwan "
-        "Swaminarayan at Gadhada, observed on Jyeshtha Shukla Dashami. "
-        "The original event occurred on Vikram Samvat 1886 Jyeshtha Sud 10, "
-        "corresponding to 1 June 1830.",
+        "description": "Swadhaam Gaman (Antardhan Leela) of Bhagwan Swaminarayan at Gadhada, observed on Jyeshtha Shukla Dashami. The original event occurred on Vikram Samvat 1886 Jyeshtha Sud 10, corresponding to 1 June 1830.",
         "deity": "Bhagwan Swaminarayan",
-        # Commemorative Antardhan Tithi, not a mandatory vrata.
         "fasting": False,
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
         "vriddhi_preference": "first",
-        # Kshaya has no sunrise occurrence → host civil day of skipped Dashami.
         "kshaya_preference": "merged_host_day",
         "aliases": [
             "Hari Antardhan",
@@ -3321,8 +2866,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Margashirsha",
         "month_purnimanta": "Margashirsha",
-        "description": "Worship of Nagas celebrated in Telugu and "
-        "South Indian traditions",
+        "description": "Worship of Nagas celebrated in Telugu and South Indian traditions",
         "deity": "Naga Devatas",
         "regions": ["Andhra Pradesh", "Telangana", "Karnataka"],
         "karmakala_type": "sunrise",
@@ -3334,9 +2878,7 @@ FESTIVALS = {
         "tithi": 7,
         "month_amanta": "Pausha",
         "month_purnimanta": "Magha",
-        "description": "Birth anniversary of Swami "
-        "Vivekananda according to the lunar "
-        "calendar",
+        "description": "Birth anniversary of Swami Vivekananda according to the lunar calendar",
         "deity": "Vivekananda",
         "karmakala_type": "sunrise",
     },
@@ -3375,11 +2917,41 @@ FESTIVALS = {
         "paksha": "Krishna",
         "tithi": 15,
         "month_amanta": "Vaishakha",
-        "month_purnimanta": "Vaishakha",
-        "aliases": ["Shani Jayanti", "Vat Savitri Vrat"],
-        "description": "Amavasya falling in the month of Vaishakha; "
-        "coincides with Shani Jayanti",
-        "deity": "Pitrus/Shani",
+        "month_purnimanta": "Jyeshtha",
+        "description": "Amavasya falling on Amanta Vaishakha / Purnimanta Jyeshtha",
+        "deity": "Pitrus",
+        "karmakala_type": "sunrise",
+        "require_sunrise_vyapini": True,
+        "vriddhi_preference": "first",
+        "kshaya_preference": "first",
+    },
+    "Vat Savitri Vrat": {
+        "type": "tithi",
+        "resolver": "classical",
+        "paksha": "Krishna",
+        "tithi": 15,
+        "month_amanta": "Vaishakha",
+        "month_purnimanta": "Jyeshtha",
+        "aliases": ["Vat Savitri Amavasya", "North Indian Vat Savitri Vrat"],
+        "description": "Vat Savitri Vrat observed on Jyeshtha Amavasya (Purnimanta) / Vaishakha Amavasya (Amanta) by married women in North India.",
+        "deity": "Savitri/Brahma/Satyavan",
+        "fasting": True,
+        "karmakala_type": "sunrise",
+        "require_sunrise_vyapini": True,
+        "vriddhi_preference": "first",
+        "kshaya_preference": "first",
+    },
+    "Shani Jayanti": {
+        "type": "tithi",
+        "resolver": "classical",
+        "paksha": "Krishna",
+        "tithi": 15,
+        "month_amanta": "Vaishakha",
+        "month_purnimanta": "Jyeshtha",
+        "aliases": ["Shani Dev Jayanti"],
+        "description": "Birth anniversary of Lord Shani (Saturn) observed on Jyeshtha Amavasya (Purnimanta) / Vaishakha Amavasya (Amanta).",
+        "deity": "Shani",
+        "fasting": True,
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
         "vriddhi_preference": "first",
@@ -3391,8 +2963,8 @@ FESTIVALS = {
         "paksha": "Krishna",
         "tithi": 15,
         "month_amanta": "Jyeshtha",
-        "month_purnimanta": "Jyeshtha",
-        "description": "Amavasya falling in the month of Jyeshtha",
+        "month_purnimanta": "Ashadha",
+        "description": "Amavasya falling in the month of Jyeshtha (Amanta) / Ashadha (Purnimanta)",
         "deity": "Pitrus",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -3407,8 +2979,7 @@ FESTIVALS = {
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
         "aliases": ["Deep Puja", "Divaso"],
-        "description": "Amavasya falling in the month of Ashadha; "
-        "observed as Deep Puja in some regions",
+        "description": "Amavasya falling in the month of Ashadha; observed as Deep Puja in some regions",
         "deity": "Pitrus",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -3423,8 +2994,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "aliases": ["Hariyali Amavasya", "Pithori Amavasya", "Aadi Amavasai"],
-        "description": "Amavasya falling in the month of Shravana; "
-        "celebrated as Hariyali Amavasya",
+        "description": "Amavasya falling in the month of Shravana; celebrated as Hariyali Amavasya",
         "deity": "Pitrus",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -3438,12 +3008,31 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "aliases": ["Mahalaya Amavasya", "Sarva Pitru Amavasya"],
-        "description": "Amavasya falling in the month of Bhadrapada; "
-        "conclusion of Pitru Paksha",
+        "aliases": ["Pithori Amavasya", "Kushagrahani Amavasya"],
+        "description": "Amavasya falling in the month of Bhadrapada (Pithori Amavasya / Kushagrahani Amavasya)",
         "deity": "Pitrus",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
+        "vriddhi_preference": "first",
+        "kshaya_preference": "first",
+    },
+    "Mahalaya Amavasya": {
+        "type": "tithi",
+        "resolver": "classical",
+        "paksha": "Krishna",
+        "tithi": 15,
+        "month_amanta": "Bhadrapada",
+        "month_purnimanta": "Ashvina",
+        "aliases": [
+            "Sarva Pitru Amavasya",
+            "Sarvapitra Moksha Amavasya",
+            "Pitru Amavasya",
+            "Peddala Amavasya",
+        ],
+        "description": "Mahalaya Amavasya (Sarva Pitru Amavasya) marks the conclusion of Pitru Paksha and the eve of Sharad Navratri.",
+        "deity": "Pitrus",
+        "karmakala_type": "aparahna",
+        "darsha_amavasya_aparahna_table": True,
         "vriddhi_preference": "first",
         "kshaya_preference": "first",
     },
@@ -3454,8 +3043,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Amavasya falling in the month of Ashvina "
-        "(Deepavali / Darsha day)",
+        "description": "Amavasya falling in the month of Ashvina (Deepavali / Darsha day)",
         "deity": "Lakshmi/Pitrus",
         "karmakala_type": "aparahna",
         "darsha_amavasya_aparahna_table": True,
@@ -3539,12 +3127,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Darsha Amavasya section",
-                "supports": "Adhika Darsha Amavasya "
-                "inherits the generic "
-                "Darsha Amavasya "
-                "aparahna-vyapini "
-                "rule.",
-            }
+                "supports": "Adhika Darsha Amavasya inherits the generic Darsha Amavasya aparahna-vyapini rule.",
+            },
         ],
     },
     "Adhika Kalashtami": {
@@ -3562,9 +3146,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 8,
-        "description": "Masik Durgashtami is a monthly Shukla "
-        "Ashtami observance dedicated to Devi and "
-        "her protective grace.",
+        "description": "Masik Durgashtami is a monthly Shukla Ashtami observance dedicated to Devi and her protective grace.",
         "deity": "Durga",
         "adhika_only": True,
         "karmakala_type": "sunrise",
@@ -3605,14 +3187,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Vratni Poonam section",
-                "supports": "Adhika Purnima Vrat "
-                "inherits the generic "
-                "Purnima-vrat 18 "
-                "daytime-ghadi Chaturdashi "
-                "condition; it is not a "
-                "standalone plain sunrise "
-                "rule.",
-            }
+                "supports": "Adhika Purnima Vrat inherits the generic Purnima-vrat 18 daytime-ghadi Chaturdashi condition; it is not a standalone plain sunrise rule.",
+            },
         ],
     },
     "Adhika Skanda Sashti": {
@@ -3726,8 +3302,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Most sacred window of Durga Puja at the junction of "
-        "Ashtami and Navami",
+        "description": "Most sacred window of Durga Puja at the junction of Ashtami and Navami",
         "deity": "Durga (Chamunda)",
         "regions": ["Bengal"],
         "karmakala_type": "sunrise",
@@ -3966,8 +3541,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Auspicious day for concluding Diwali holidays and "
-        "restarting business",
+        "description": "Auspicious day for concluding Diwali holidays and restarting business",
         "deity": "Ganesha/Lakshmi",
         "regions": ["Gujarat"],
         "karmakala_type": "sunrise",
@@ -4010,12 +3584,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.17",
-                "supports": "Take sunrise-vyapini Chaitra "
-                "Shukla Tritiya; when both days "
-                "have sunrise vyapti, the "
-                "purva-yuk / Dwitiya-joined "
-                "Tritiya is preferred.",
-            }
+                "supports": "Take sunrise-vyapini Chaitra Shukla Tritiya; when both days have sunrise vyapti, the purva-yuk / Dwitiya-joined Tritiya is preferred.",
+            },
         ],
     },
     "Shravana Maas Begins": {
@@ -4033,9 +3603,7 @@ FESTIVALS = {
             "Shiva Puja Begins",
             "Shravan Shivpujan",
         ],
-        "description": "Shravana Maas Begins marks the start of the "
-        "sacred Shravana month and the beginning of "
-        "the month-long Shiva worship period.",
+        "description": "Shravana Maas Begins marks the start of the sacred Shravana month and the beginning of the month-long Shiva worship period.",
         "deity": "Shiva",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -4050,12 +3618,12 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Birth anniversary of Varaha (Boar) avatar of Lord "
-        "Vishnu (Bhadrapada Tritiya)",
+        "description": "Birth anniversary of Varaha (Boar) avatar of Lord Vishnu (Bhadrapada Tritiya)",
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
+        "vriddhi_preference": "last",
     },
     "Kalki Jayanti": {
         "type": "tithi",
@@ -4137,8 +3705,7 @@ FESTIVALS = {
         "allowed_months_amanta": ["Margashirsha", "Pausha"],
         "purnima_required_months_amanta": ["Pausha"],
         "aliases": ["Thiruvadhirai", "Arudra Darshanam", "Ardra Utsav"],
-        "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated "
-        "during Margashirsha Ardra Nakshatra",
+        "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated during Margashirsha Ardra Nakshatra",
         "deity": "Shiva (Nataraja)",
         "regions": ["Tamil Nadu", "South India"],
         "karmakala_type": "sunrise",
@@ -4151,9 +3718,7 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Jyeshtha",
         "aliases": ["Telugu Hanuman Vratam", "Telugu Hanuman Jayanthi"],
-        "description": "41-day Hanuman Deeksha conclusion; "
-        "celebrated primarily in Andhra and "
-        "Telangana",
+        "description": "41-day Hanuman Deeksha conclusion; celebrated primarily in Andhra and Telangana",
         "deity": "Hanuman",
         "regions": ["Andhra Pradesh", "Telangana"],
         "karmakala_type": "sunrise",
@@ -4168,9 +3733,7 @@ FESTIVALS = {
         "allowed_months_amanta": ["Vaishakha"],
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
-        "description": "Ramanuja Jayanti commemorates the appearance of "
-        "Shri Ramanujacharya, the revered teacher of "
-        "Vishishtadvaita Vedanta.",
+        "description": "Ramanuja Jayanti commemorates the appearance of Shri Ramanujacharya, the revered teacher of Vishishtadvaita Vedanta.",
         "deity": "Ramanuja",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -4180,8 +3743,7 @@ FESTIVALS = {
     "Rohini Vrat": {
         "nakshatra_only": True,
         "nakshatra": "Rohini",
-        "description": "Fasting observed on the day when Rohini Nakshatra "
-        "prevails after sunrise",
+        "description": "Fasting observed on the day when Rohini Nakshatra prevails after sunrise",
         "deity": "Rohini",
         "fasting": True,
         "allow_adhika": True,
@@ -4196,9 +3758,7 @@ FESTIVALS = {
         "allowed_months_amanta": ["Magha", "Phalguna"],
         "allowed_months_purnimanta": ["Phalguna", "Chaitra"],
         "require_sayana_ritu": "Vasanta",
-        "description": "Birth anniversary of Maharishi "
-        "Dayanand Saraswati, founder of Arya "
-        "Samaj",
+        "description": "Birth anniversary of Maharishi Dayanand Saraswati, founder of Arya Samaj",
         "deity": "Dayanand Saraswati",
         "karmakala_type": "sunrise",
     },
@@ -4213,6 +3773,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Aadi Amavasya (Karkidaka Vavu)": {
         "type": "tithi",
@@ -4221,8 +3782,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Shravana",
-        "description": "Highly auspicious day for ancestor "
-        "worship (Tarpanam) in South India",
+        "description": "Highly auspicious day for ancestor worship (Tarpanam) in South India",
         "deity": "Pitrus",
         "regions": ["Tamil Nadu", "Kerala"],
         "karmakala_type": "aparahna",
@@ -4246,8 +3806,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "aliases": ["Nag Pancham"],
-        "description": "Nag Panchami is a traditional observance dedicated "
-        "to the worship of serpent deities.",
+        "description": "Nag Panchami is a traditional observance dedicated to the worship of serpent deities.",
         "deity": "Nagas",
         "karmakala_type": "sunrise",
         "nag_panchami_paraviddha_table": True,
@@ -4288,6 +3847,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Avani Avittam (Yajur Upakarma)": {
         "type": "tithi",
@@ -4296,9 +3856,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
-        "description": "Yajur Upakarma (Avani Avittam): "
-        "sacred thread renewal and Vedic "
-        "recommitment",
+        "description": "Yajur Upakarma (Avani Avittam): sacred thread renewal and Vedic recommitment",
         "deity": "Hayagriva",
         "karmakala_type": "aparahna",
         "strict_karmakala": True,
@@ -4336,6 +3894,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Goga Pancham": {
         "type": "tithi",
@@ -4345,8 +3904,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Goga Panchami (Nag Panchami - Gujarat)"],
-        "description": "Gujarati Nag Panchami honoring Goga Ji / Goga "
-        "Maharaj and serpent deities",
+        "description": "Gujarati Nag Panchami honoring Goga Ji / Goga Maharaj and serpent deities",
         "deity": "Goga Ji / Goga Bapa",
         "regions": ["Gujarat"],
         "karmakala_type": "sunrise",
@@ -4375,8 +3933,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "First Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "First Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -4387,8 +3944,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Second Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Second Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -4399,8 +3955,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Third Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Third Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -4411,8 +3966,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Fourth Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Fourth Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -4489,8 +4043,7 @@ FESTIVALS = {
         "tithi": 4,
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
-        "description": "Bol Choth is a Gujarati vrata connected with reverence "
-        "for cows and family wellbeing.",
+        "description": "Bol Choth is a Gujarati vrata connected with reverence for cows and family wellbeing.",
         "deity": "Krishna/Cows",
         "karmakala_type": "sayankala",
         "strict_karmakala": True,
@@ -4502,8 +4055,7 @@ FESTIVALS = {
         "tithi": 6,
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
-        "description": "Gujarati Randhan Chhath - cooking all food one day "
-        "in advance, offering cold food to Sheetala Mata",
+        "description": "Gujarati Randhan Chhath - cooking all food one day in advance, offering cold food to Sheetala Mata",
         "deity": "Sheetala Mata",
         "regions": ["Gujarat"],
     },
@@ -4521,9 +4073,7 @@ FESTIVALS = {
             "Baldev Chhath",
             "Balbhadra Jayanti",
         ],
-        "description": "Balarama birth celebration following the "
-        "classical Garga Samhita tradition observed "
-        "during Madhyahna",
+        "description": "Balarama birth celebration following the classical Garga Samhita tradition observed during Madhyahna",
         "deity": "Balarama",
         "fasting": True,
         "nakshatra": "Swati",
@@ -4540,9 +4090,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Sheetala Saptami"],
-        "description": "Sheetala Mata observance, known in Gujarat as "
-        "Sheetala Satam, marked by cold-food offerings and "
-        "prayers for health",
+        "description": "Sheetala Mata observance, known in Gujarat as Sheetala Satam, marked by cold-food offerings and prayers for health",
         "deity": "Sheetala Mata",
         "fasting": True,
     },
@@ -4553,9 +4101,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
-        "description": "Krishna Janmashtami celebrates the divine "
-        "appearance of Bhagwan Shri Krishna with "
-        "fasting, worship and midnight devotion.",
+        "description": "Krishna Janmashtami celebrates the divine appearance of Bhagwan Shri Krishna with fasting, worship and midnight devotion.",
         "deity": "Krishna",
         "fasting": True,
         "karmakala_type": "nishitha",
@@ -4571,15 +4117,9 @@ FESTIVALS = {
                     "Krishna Janmashtami (Swaminarayan-Uddhav)",
                     "Gokulashtami",
                 ],
-                "vriddhi_preference": "last",
+                "vriddhi_preference": "first",
                 "prefer_nakshatra_window": False,
-                "tradition_profile": "Uddhav/Swaminarayan "
-                "Janmashtami "
-                "with "
-                "Vitthalesh "
-                "Goswami "
-                "accepted "
-                "opinion",
+                "tradition_profile": "Uddhav/Swaminarayan Janmashtami with Vitthalesh Goswami accepted opinion",
                 "ritual_profile": "janmashtami_uddhav",
                 "source_refs": ["Satsangi Jeevan 4.11", "Satsangi Jeevan 4.55"],
             },
@@ -4599,21 +4139,14 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Ramanand Swami Pradurbhavotsav"],
-        "description": "Ramanand Swami Pradurbhavotsav "
-        "commemorates the morning "
-        "appearance of Shri Ramanand "
-        "Swami; after this, Janmashtami "
-        "is observed by the "
-        "already-given rule.",
+        "description": "Ramanand Swami Pradurbhavotsav commemorates the morning appearance of Shri Ramanand Swami; after this, Janmashtami is observed by the already-given rule.",
         "deity": "Ramanand Swami",
         "fasting": True,
         "karmakala_type": "pratah_kal",
         "strict_karmakala": True,
         "require_karmakala_match": True,
         "sect_specific": True,
-        "tradition_profile": "Satsangi Jeevan Shravana "
-        "Krishna Ashtami pratah "
-        "appearance",
+        "tradition_profile": "Satsangi Jeevan Shravana Krishna Ashtami pratah appearance",
         "ritual_profile": "ramanand_pradurbhav_satsangi",
         "source_refs": ["Satsangi Jeevan 4.61"],
         "context_refs": ["Satsangi Jeevan 4.12", "Satsangi Jeevan 4.55"],
@@ -4622,24 +4155,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.34-38",
-                "supports": "Shravana "
-                "Krishna "
-                "Ashtami "
-                "morning "
-                "(pratah) "
-                "appearance "
-                "of Ramanand "
-                "Swami; "
-                "mahapuja in "
-                "the morning; "
-                "Janmashtami "
-                "utsav "
-                "follows by "
-                "the "
-                "already-stated "
-                "Janmashtami "
-                "rule.",
-            }
+                "supports": "Shravana Krishna Ashtami morning (pratah) appearance of Ramanand Swami; mahapuja in the morning; Janmashtami utsav follows by the already-stated Janmashtami rule.",
+            },
         ],
     },
     "Nand Mahotsav": {
@@ -4647,9 +4164,7 @@ FESTIVALS = {
         "parent_festival": "Krishna Janmashtami",
         "days_after": 1,
         "aliases": ["Nanda Mahotsav"],
-        "description": "Nand Mahotsav celebrates the joyful festivities in "
-        "Nanda Baba's home following the appearance of Shri "
-        "Krishna.",
+        "description": "Nand Mahotsav celebrates the joyful festivities in Nanda Baba's home following the appearance of Shri Krishna.",
         "deity": "Nanda / Krishna family",
         "ritual_profile": "nand_mahotsav",
     },
@@ -4661,8 +4176,7 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Kevada Trij"],
-        "description": "Hartalika Teej, known in Gujarat as Kevada Trij, "
-        "observed by women in honor of Parvati and Shiva",
+        "description": "Hartalika Teej, known in Gujarat as Kevada Trij, observed by women in honor of Parvati and Shiva",
         "deity": "Parvati/Shiva",
     },
     "Gowri Habba (Swarna Gauri Vrata)": {
@@ -4672,9 +4186,7 @@ FESTIVALS = {
         "tithi": 3,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Major Karnataka festival "
-        "honoring Goddess Gauri, observed "
-        "a day before Ganesh Chaturthi",
+        "description": "Major Karnataka festival honoring Goddess Gauri, observed a day before Ganesh Chaturthi",
         "deity": "Gauri",
         "regions": ["Karnataka", "Andhra Pradesh", "Tamil Nadu"],
         "karmakala_type": "aparahna",
@@ -4709,9 +4221,7 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Nara-Narayan Janmotsav", "Arjun Janmotsav"],
-        "description": "Swaminarayan Nara-Narayan / Arjun "
-        "birth festival with midday Dwitiya "
-        "and Uttara Phalguni preference",
+        "description": "Swaminarayan Nara-Narayan / Arjun birth festival with midday Dwitiya and Uttara Phalguni preference",
         "deity": "Nara-Narayan/Arjun",
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
@@ -4741,9 +4251,7 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Radhashtami"],
-        "description": "Radha Ashtami celebrates the divine appearance of "
-        "Shri Radhika with worship and devotion to "
-        "Radha-Krishna.",
+        "description": "Radha Ashtami celebrates the divine appearance of Shri Radhika with worship and devotion to Radha-Krishna.",
         "deity": "Radha",
         "karmakala_type": "madhyahna",
         "strict_karmakala": True,
@@ -4769,28 +4277,21 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Bhagavat Saptaha Begins", "Bhagwat Saptah Begins"],
-        "description": "Bhagavat Saptah Prarambh marks the "
-        "beginning of the seven-day recitation or "
-        "listening of the Shrimad Bhagavatam.",
+        "description": "Bhagavat Saptah Prarambh marks the beginning of the seven-day recitation or listening of the Shrimad Bhagavatam.",
         "deity": "Vishnu/Krishna",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
         "ritual_profile": "bhagavat_saptah",
-        "resolution_policy": {"saptah_period": True, "period_end_tithi": 15},
+        "resolution_policy": {
+            "saptah_period": True,
+            "period_end_tithi": 15,
+        },
         "source_evidence": [
             {
                 "kind": "period_relation",
                 "locator": "Bhagavat Saptah section",
-                "supports": "The start is defined "
-                "in relation to the "
-                "Bhadrapada Shukla "
-                "Purnima completion "
-                "day; no independent "
-                "sunrise-vyapini "
-                "wording is stated in "
-                "the extracted rule "
-                "text.",
-            }
+                "supports": "The start is defined in relation to the Bhadrapada Shukla Purnima completion day; no independent sunrise-vyapini wording is stated in the extracted rule text.",
+            },
         ],
     },
     "Bhagavat Saptah Samapt": {
@@ -4801,9 +4302,7 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Bhagavat Saptaha Ends", "Bhagwat Saptah Ends"],
-        "description": "Bhagavat Saptah Samapt marks the "
-        "completion of the seven-day Shrimad "
-        "Bhagavatam observance.",
+        "description": "Bhagavat Saptah Samapt marks the completion of the seven-day Shrimad Bhagavatam observance.",
         "deity": "Vishnu/Krishna",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -4813,14 +4312,8 @@ FESTIVALS = {
             {
                 "kind": "period_relation",
                 "locator": "Bhagavat Saptah section",
-                "supports": "The completion is "
-                "assigned to Bhadrapada "
-                "Shukla Purnima; no "
-                "independent "
-                "sunrise-vyapini wording "
-                "is stated in the "
-                "extracted rule text.",
-            }
+                "supports": "The completion is assigned to Bhadrapada Shukla Purnima; no independent sunrise-vyapini wording is stated in the extracted rule text.",
+            },
         ],
     },
     "Jivitputrika Vrat (Jitiya)": {
@@ -4830,8 +4323,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Ashvina",
-        "description": "Rigorous fasting by mothers for the "
-        "long life of their children",
+        "description": "Rigorous fasting by mothers for the long life of their children",
         "deity": "Jimutavahana",
         "fasting": True,
         "regions": ["Bihar", "Jharkhand", "Uttar Pradesh", "Nepal"],
@@ -4853,14 +4345,13 @@ FESTIVALS = {
             "Danleela Mahotsav",
             "Padma Ekadashi",
         ],
-        "description": "Parivartini (Parsva) Ekadashi when Lord "
-        "Vishnu turns side during Chaturmas; also "
-        "known as Jal Jhilani Utsav (Swaminarayan)",
+        "description": "Parivartini (Parsva) Ekadashi when Lord Vishnu turns side during Chaturmas; also known as Jal Jhilani Utsav (Swaminarayan)",
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
         "fasting_guidance_key": "satsangi_ekadashi_standard_fast_guidance",
         "source_refs": ["Satsangi Jeevan 3.32.160-168", "Satsangi Jeevan 4.56.80-87"],
+        "ekadashi_nirnay_table": True,
     },
     "Mahant Swami Maharaj Janma Jayanti": {
         "type": "tithi",
@@ -4869,10 +4360,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Ashvina",
-        "description": "Physical birth anniversary of "
-        "Mahant Swami Maharaj (13 "
-        "September 1933, Bhadarva Vad "
-        "9)",
+        "description": "Physical birth anniversary of Mahant Swami Maharaj (13 September 1933, Bhadarva Vad 9)",
         "deity": "Swaminarayan",
     },
     "Goga Navami": {
@@ -4902,28 +4390,12 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Magha",
         "month_purnimanta": "Phalguna",
-        "description": "Official "
-        "BAPS "
-        "celebration "
-        "of "
-        "Mahant "
-        "Swami "
-        "Maharaj "
-        "Jayanti "
-        "on "
-        "Parshadi "
-        "Diksha "
-        "Din "
-        "(2 "
-        "February "
-        "1957, "
-        "Maha "
-        "Vad "
-        "1)",
+        "description": "Official BAPS celebration of Mahant Swami Maharaj Jayanti on Parshadi Diksha Din (2 February 1957, Maha Vad 1)",
         "deity": "Swaminarayan",
     },
     "Vamana Jayanti": {
         "type": "tithi",
+        "aliases": ["Vamana Dwadashi"],
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 12,
@@ -4945,9 +4417,7 @@ FESTIVALS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Ganesh Visarjan"],
-        "description": "Anant Chaturdashi is a Bhadrapada Shukla "
-        "Chaturdashi vrata dedicated to Bhagwan Anant "
-        "and auspicious protection.",
+        "description": "Anant Chaturdashi is a Bhadrapada Shukla Chaturdashi vrata dedicated to Bhagwan Anant and auspicious protection.",
         "deity": "Vishnu/Ganesha",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -4970,9 +4440,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
-        "description": "Shraddha rituals for those who passed away on "
-        "Purnima Tithi; start of the ancestor worship "
-        "period",
+        "description": "Shraddha rituals for those who passed away on Purnima Tithi; start of the ancestor worship period",
         "deity": "Pitrus",
         "karmakala_type": "aparahna",
     },
@@ -5004,10 +4472,7 @@ FESTIVALS = {
             "Adukha Navami",
             "Naumi Shraddha",
         ],
-        "description": "Pitru Paksha Avidhava (Saubhagyavati) Navami: "
-        "ancestral rites for married women (sumangali) who "
-        "died before their husbands; also the principal "
-        "Navami Shraddha / Matru Navami of the fortnight",
+        "description": "Pitru Paksha Avidhava (Saubhagyavati) Navami: ancestral rites for married women (sumangali) who died before their husbands; also the principal Navami Shraddha / Matru Navami of the fortnight",
         "deity": "Pitrus",
         "regions": [
             "North India",
@@ -5030,6 +4495,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Lalita Panchami": {
         "type": "tithi",
@@ -5038,8 +4504,7 @@ FESTIVALS = {
         "tithi": 5,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Lalita Panchami is an Ashvina Shukla Panchami "
-        "vrata dedicated to Upanga Lalita Devi.",
+        "description": "Lalita Panchami is an Ashvina Shukla Panchami vrata dedicated to Upanga Lalita Devi.",
         "deity": "Lalita Devi",
         "karmakala_type": "aparahna",
         "strict_karmakala": True,
@@ -5078,8 +4543,7 @@ FESTIVALS = {
         "tithi": 9,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Worship of instruments, tools, and "
-        "Goddess Saraswati during Navaratri",
+        "description": "Worship of instruments, tools, and Goddess Saraswati during Navaratri",
         "deity": "Saraswati",
         "regions": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh", "Telangana"],
         "karmakala_type": "sunrise",
@@ -5097,6 +4561,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Gunatitanand Swami Jayanti": {
         "type": "tithi",
@@ -5120,9 +4585,11 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Karva Chauth": {
         "type": "tithi",
+        "aliases": ["Karwa Chauth", "Karak Chaturthi"],
         "resolver": "classical",
         "paksha": "Krishna",
         "tithi": 4,
@@ -5200,10 +4667,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Kartika",
         "aliases": ["Alankar Marjan", "Alankar Marjanotsava"],
-        "description": "Alankar Marjanotsav is the ceremonial "
-        "cleaning and preparation of the Lord's "
-        "ornaments, worship vessels and temple "
-        "articles before Diwali.",
+        "description": "Alankar Marjanotsav is the ceremonial cleaning and preparation of the Lord's ornaments, worship vessels and temple articles before Diwali.",
         "deity": "Vishnu/Krishna",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -5224,9 +4688,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Kartika",
         "aliases": ["Kali Chaudas", "Hanuman Puja", "Deepavali Hanuman Puja"],
-        "description": "Kali Chaudas worship of Goddess "
-        "Kali and Hanuman during Sangava "
-        "or Arunodaya",
+        "description": "Kali Chaudas worship of Goddess Kali and Hanuman during Sangava or Arunodaya",
         "deity": "Kali/Hanuman",
         "karmakala_type": "sangava",
         "strict_karmakala": False,
@@ -5241,20 +4703,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.57",
-                "supports": "Hanuman "
-                "worship on "
-                "Kali Chaudas "
-                "takes the "
-                "Chaturdashi "
-                "that pervades "
-                "sangava-kala; "
-                "when both or "
-                "neither day "
-                "qualify, "
-                "prefer the "
-                "earlier "
-                "day.",
-            }
+                "supports": "Hanuman worship on Kali Chaudas takes the Chaturdashi that pervades sangava-kala; when both or neither day qualify, prefer the earlier day.",
+            },
         ],
     },
     "Naraka Chaturdashi Abhyanga Snan": {
@@ -5265,10 +4715,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Kartika",
         "aliases": ["Narak Chaturdashi", "Abhyanga Snan"],
-        "description": "Naraka Chaturdashi Abhyanga Snan "
-        "is the traditional oil bath "
-        "observed before Diwali for "
-        "purification and auspiciousness.",
+        "description": "Naraka Chaturdashi Abhyanga Snan is the traditional oil bath observed before Diwali for purification and auspiciousness.",
         "deity": "Krishna",
         "karmakala_type": "moonrise",
         "strict_karmakala": True,
@@ -5276,53 +4723,20 @@ FESTIVALS = {
         "naraka_chaturdashi_abhyanga_table": True,
         "deepotsav_sequence": "naraka_chaturdashi_abhyanga_snan",
         "location_sensitive": True,
-        "rule_convention": "Abhyanga Snan primarily "
-        "follows chandrodaya-vyapini "
-        "Chaturdashi, with sunrise or "
-        "ushah-side fallback handling "
-        "where the moonrise rule "
-        "alone does not settle the "
-        "observance.",
+        "rule_convention": "Abhyanga Snan primarily follows chandrodaya-vyapini Chaturdashi, with sunrise or ushah-side fallback handling where the moonrise rule alone does not settle the observance.",
         "source_refs": ["Satsangi Jeevan 4.57"],
         "source_evidence": [
             {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.57",
-                "supports": "Prefer the "
-                "Ashvina "
-                "Krishna "
-                "Chaturdashi "
-                "that pervades "
-                "moonrise; when "
-                "moonrise alone "
-                "does not "
-                "settle the "
-                "choice, "
-                "sunrise or "
-                "ushah-side "
-                "fallback "
-                "handling is "
-                "discussed.",
+                "supports": "Prefer the Ashvina Krishna Chaturdashi that pervades moonrise; when moonrise alone does not settle the choice, sunrise or ushah-side fallback handling is discussed.",
             },
             {
                 "kind": "textual_variant",
                 "source": "Satsangi Jeevan",
                 "locator": "4.57",
-                "supports": "Some "
-                "authorities "
-                "prefer the "
-                "earlier "
-                "arunodaya-side "
-                "bath, while "
-                "others still "
-                "allow the "
-                "later "
-                "chandrodaya-side "
-                "bath even if "
-                "Amavasya has "
-                "begun after "
-                "arunodaya.",
+                "supports": "Some authorities prefer the earlier arunodaya-side bath, while others still allow the later chandrodaya-side bath even if Amavasya has begun after arunodaya.",
             },
         ],
     },
@@ -5349,10 +4763,8 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "aliases": ["Annakut", "Govardhan Utsav", "Bali Puja"],
-        "description": "Govardhan Puja and Annakut celebrate Shri "
-        "Krishna's Govardhan lila with cow worship, "
-        "Govardhan worship and abundant food offerings.",
+        "aliases": ["Annakut", "Govardhan Utsav"],
+        "description": "Govardhan Puja and Annakut celebrate Shri Krishna's Govardhan lila with cow worship, Govardhan worship and abundant food offerings.",
         "deity": "Krishna",
         "karmakala_type": "sayankala",
         "strict_karmakala": True,
@@ -5365,13 +4777,17 @@ FESTIVALS = {
             "sayahna_vyapini_pratipada": True,
             "amavasya_viddha_pratipada_preferred": True,
             "dwitiya_viddha_pratipada_rejected": True,
-            "sthula_chandra_darshana_muhurta_threshold": 9,
+            "later_pratipada_full_rites_muhurta_threshold": 10,
+            "previous_viddha_fallback_below_muhurta_threshold": 9,
+            "gross_dwitiya_entry_chandra_warning_muhurta_threshold": 6,
             "annakut_solar_eclipse_fallback_navami": True,
         },
-        "rule_convention": "Govardhan Puja is resolved for the configured "
-        "location; city-specific public almanacs can "
-        "differ by one civil date.",
-        "source_refs": ["Satsangi Jeevan 4.58.19-21"],
+        "rule_convention": "Govardhan Puja is resolved for the configured location; city-specific public almanacs can differ by one civil date.",
+        "source_refs": [
+            "Satsangi Jeevan 4.58.1-14",
+            "Skanda Purana 2.4.10.59-64",
+            "Dharma Sindhu Bali Puja Nirnaya",
+        ],
     },
     "Bestu Varas": {
         "type": "tithi",
@@ -5380,11 +4796,12 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Bestu Varas is the Gujarati New Year observed on "
-        "Kartika Shukla Pratipada.",
+        "description": "Bestu Varas is the Gujarati New Year observed on Kartika Shukla Pratipada.",
         "deity": "Lakshmi/Ganesha",
         "regions": ["Gujarat"],
-        "resolution_policy": {"new_year_kartika": True},
+        "resolution_policy": {
+            "new_year_kartika": True,
+        },
         "calendar_rule": {
             "tithi": 1,
             "month_amanta": "Kartika",
@@ -5400,8 +4817,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Bhai Tika", "Bhau Beej", "Yama Dwitiya"],
-        "description": "Brother-sister relationship celebration (known as Bhai "
-        "Tika in Nepal)",
+        "description": "Brother-sister relationship celebration (known as Bhai Tika in Nepal)",
         "deity": "Yama/Yamuna",
         "regions": ["Pan-India", "Nepal"],
         "karmakala_type": "aparahna",
@@ -5415,9 +4831,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Chhath Puja (Surya Shashthi)"],
-        "description": "Major day (3rd of 4) of Chhath Puja "
-        "- evening arghya to Surya; festival "
-        "runs Kartika Shukla 4-7",
+        "description": "Major day (3rd of 4) of Chhath Puja - evening arghya to Surya; festival runs Kartika Shukla 4-7",
         "deity": "Surya/Chhathi Maiya",
         "fasting": True,
         "regions": ["Bihar", "Jharkhand", "Eastern UP", "Nepal"],
@@ -5463,10 +4877,7 @@ FESTIVALS = {
         "month_amanta": "Margashirsha",
         "month_purnimanta": "Margashirsha",
         "aliases": ["Champa Shashthi"],
-        "description": "Important festival "
-        "dedicated to Lord "
-        "Subrahmanya (Karthikeya) "
-        "and Shiva",
+        "description": "Important festival dedicated to Lord Subrahmanya (Karthikeya) and Shiva",
         "deity": "Subrahmanya / Shiva (Khandoba)",
         "regions": ["Karnataka", "Andhra Pradesh", "Maharashtra"],
         "karmakala_type": "sunrise",
@@ -5478,9 +4889,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Margashirsha",
         "month_purnimanta": "Margashirsha",
-        "description": "Birth anniversary of Pramukh Swami "
-        "Maharaj (7 December 1921, Magshar "
-        "Sud 8, VS 1978)",
+        "description": "Birth anniversary of Pramukh Swami Maharaj (7 December 1921, Magshar Sud 8, VS 1978)",
         "deity": "Swaminarayan",
     },
     "Devutthana (Prabodhini) Ekadashi": {
@@ -5522,8 +4931,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Swaminarayan Dharmadev birth festival "
-        "observed on Prabodhini Ekadashi",
+        "description": "Swaminarayan Dharmadev birth festival observed on Prabodhini Ekadashi",
         "deity": "Dharmadev/Bhaktidevi",
         "fasting": True,
         "karmakala_type": "madhyahna",
@@ -5544,8 +4952,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Swaminarayan Hatadi observance with Radha-Damodar "
-        "worship on Prabodhini evening",
+        "description": "Swaminarayan Hatadi observance with Radha-Damodar worship on Prabodhini evening",
         "deity": "Radha-Damodar",
         "fasting": True,
         "karmakala_type": "sayankala",
@@ -5576,9 +4983,7 @@ FESTIVALS = {
         "tithi": 14,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Vaikuntha Chaturdashi is a Kartika Shukla "
-        "Chaturdashi observance honouring both "
-        "Vishnu and Shiva.",
+        "description": "Vaikuntha Chaturdashi is a Kartika Shukla Chaturdashi observance honouring both Vishnu and Shiva.",
         "deity": "Vishnu/Shiva",
         "fasting": True,
         "karmakala_type": "arunodaya",
@@ -5592,10 +4997,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Dev Diwali is the Kartika Purnima "
-        "festival of lights, celebrated "
-        "with worship, lamps and devotional "
-        "joy.",
+        "description": "Dev Diwali is the Kartika Purnima festival of lights, celebrated with worship, lamps and devotional joy.",
         "deity": "Shiva",
         "regions": ["Varanasi", "Uttar Pradesh"],
         "karmakala_type": "sunrise",
@@ -5608,26 +5010,12 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.58.119-134",
-                "supports": "Mukutotsav/Dev "
-                "Diwali is "
-                "selected by "
-                "sunrise-vyapini "
-                "Kartika Purnima "
-                "in this source.",
+                "supports": "Mukutotsav/Dev Diwali is selected by sunrise-vyapini Kartika Purnima in this source.",
             },
             {
                 "kind": "alias_context",
                 "source": "Registry naming",
-                "supports": "Tripurari "
-                "Purnima is "
-                "retained as a "
-                "broader "
-                "alias/context "
-                "label, not as a "
-                "separate rule "
-                "proven by this "
-                "source "
-                "passage.",
+                "supports": "Tripurari Purnima is retained as a broader alias/context label, not as a separate rule proven by this source passage.",
             },
         ],
     },
@@ -5651,9 +5039,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "description": "Birth anniversary of the "
-        "first Sikh Guru; major "
-        "pan-India observance",
+        "description": "Birth anniversary of the first Sikh Guru; major pan-India observance",
         "deity": "Guru Nanak",
         "regions": ["Pan-India", "Punjab"],
         "karmakala_type": "sunrise",
@@ -5670,6 +5056,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Vachanamrut Jayanti": {
         "type": "tithi",
@@ -5714,13 +5101,11 @@ FESTIVALS = {
             "Mokshada Ekadashi",
             "Mauna Ekadashi",
         ],
-        "description": "Fasting for Mokshada Ekadashi "
-        "and celebration of Bhagavad "
-        "Gita (Geeta Jayanti); known as "
-        "the Gateway to Heaven",
+        "description": "Fasting for Mokshada Ekadashi and celebration of Bhagavad Gita (Geeta Jayanti); known as the Gateway to Heaven",
         "deity": "Krishna/Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Dattatreya Jayanti": {
         "type": "tithi",
@@ -5744,6 +5129,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Pausha Putrada Ekadashi": {
         "type": "tithi",
@@ -5762,6 +5148,7 @@ FESTIVALS = {
     },
     "Thai Poosam": {
         "type": "tithi",
+        "aliases": ["Thai Pusam", "Thaipusam"],
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 15,
@@ -5771,10 +5158,9 @@ FESTIVALS = {
         "sun_sign": 9,
         "nakshatra": "Pushya",
         "prefer_nakshatra": True,
-        "description": "Tamil festival dedicated to Lord Murugan; observed "
-        "when Pushya nakshatra coincides with Purnima in Tamil "
-        "month Thai (Jan-Feb)",
+        "description": "Tamil Murugan festival in solar month Thai when Pushya nakshatra coincides with Purnima (Jan-Feb); also known as Thai Pusam / Thaipusam",
         "deity": "Murugan",
+        "fasting": True,
         "regions": [
             "Tamil Nadu",
             "Kerala",
@@ -5792,9 +5178,7 @@ FESTIVALS = {
         "nakshatra": "Shravana",
         "allowed_months_amanta": ["Shravana", "Bhadrapada"],
         "sun_sign": 4,
-        "description": "Kerala harvest festival; Thiruvonam nakshatra "
-        "(Shravana) in Malayalam month Chingam "
-        "(Aug-Sep); marks King Mahabali's annual visit",
+        "description": "Kerala harvest festival; Thiruvonam nakshatra (Shravana) in Malayalam month Chingam (Aug-Sep); marks King Mahabali's annual visit",
         "deity": "Vishnu/Mahabali",
         "regions": ["Kerala", "Tamil Nadu", "Karnataka"],
         "karmakala_type": "madhyahna",
@@ -5821,6 +5205,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Vasant Panchami": {
         "type": "tithi",
@@ -5836,8 +5221,7 @@ FESTIVALS = {
             "Shikshapatri Jayanti",
             "Vasant Panchami (Saraswati Puja)",
         ],
-        "description": "Vasant Panchami welcomes spring and is observed "
-        "with worship of Saraswati and festive devotion.",
+        "description": "Vasant Panchami welcomes spring and is observed with worship of Saraswati and festive devotion.",
         "deity": "Saraswati",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -5855,9 +5239,7 @@ FESTIVALS = {
         "tithi": 14,
         "month_amanta": "Pausha",
         "month_purnimanta": "Pausha",
-        "description": "Chandrayan vrat beginning with Pausha Shukla "
-        "Chaturdashi in the Swaminarayan annual vrata "
-        "cycle",
+        "description": "Chandrayan vrat beginning with Pausha Shukla Chaturdashi in the Swaminarayan annual vrata cycle",
         "deity": "Vishnu/Chandra",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -5906,6 +5288,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Vijaya Ekadashi": {
         "type": "tithi",
@@ -5918,6 +5301,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Maha Shivaratri": {
         "type": "tithi",
@@ -5959,6 +5343,7 @@ FESTIVALS = {
         "deity": "Vishnu",
         "fasting": True,
         "karmakala_type": "sunrise",
+        "ekadashi_nirnay_table": True,
     },
     "Holashtak Prarambh": {
         "type": "tithi",
@@ -5968,8 +5353,7 @@ FESTIVALS = {
         "month_amanta": "Phalguna",
         "month_purnimanta": "Phalguna",
         "aliases": ["Holi Ashtak Begins"],
-        "description": "Holashtak Prarambh begins the eight-day period "
-        "leading up to Holi.",
+        "description": "Holashtak Prarambh begins the eight-day period leading up to Holi.",
         "deity": "Holi",
         "karmakala_type": "tithi_boundary",
         "tithi_boundary_rule": "start",
@@ -5982,8 +5366,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Phalguna",
         "month_purnimanta": "Phalguna",
-        "description": "Holika Dahan, also called Hutashani, is the sacred "
-        "fire ceremony performed on the eve of Dhulendi.",
+        "description": "Holika Dahan, also called Hutashani, is the sacred fire ceremony performed on the eve of Dhulendi.",
         "deity": "Vishnu/Hiranyakashipu",
         "karmakala_type": "pradosha",
         "strict_karmakala": True,
@@ -6002,9 +5385,7 @@ FESTIVALS = {
         "month_amanta": "Phalguna",
         "month_purnimanta": "Phalguna",
         "aliases": ["Holi Ashtak Ends", "Holashtak Samapt"],
-        "description": "Holashtak Samapt marks the close of the "
-        "eight-day Holi preparation period on Phalguna "
-        "Purnima.",
+        "description": "Holashtak Samapt marks the close of the eight-day Holi preparation period on Phalguna Purnima.",
         "deity": "Holi",
         "karmakala_type": "tithi_boundary",
         "tithi_boundary_rule": "end",
@@ -6025,8 +5406,7 @@ FESTIVALS = {
         "parent_festival": "Phuldolotsava",
         "days_after": 0,
         "aliases": ["Dhulandi"],
-        "description": "Mainstream festival of colors played on the day following "
-        "the Holika Dahan bonfire.",
+        "description": "Mainstream festival of colors played on the day following the Holika Dahan bonfire.",
         "deity": "Krishna",
         "regions": ["Pan-India"],
     },
@@ -6039,8 +5419,14 @@ FESTIVALS = {
         "allowed_months_amanta": ["Phalguna"],
         "allowed_months_purnimanta": ["Phalguna", "Chaitra"],
         "candidate_tithis": [
-            {"paksha": "Shukla", "tithi": 15},
-            {"paksha": "Krishna", "tithi": 1},
+            {
+                "paksha": "Shukla",
+                "tithi": 15,
+            },
+            {
+                "paksha": "Krishna",
+                "tithi": 1,
+            },
         ],
         "paksha": "Krishna",
         "tithi": 1,
@@ -6055,9 +5441,7 @@ FESTIVALS = {
             "Phalgun Dolotsav",
             "Phooldolotsav",
         ],
-        "description": "Phuldolotsava is a Phalguna festival of flowers, "
-        "colours and devotional swing worship connected with "
-        "Shri Krishna and Nar-Narayan devotion.",
+        "description": "Phuldolotsava is a Phalguna festival of flowers, colours and devotional swing worship connected with Shri Krishna and Nar-Narayan devotion.",
         "deity": "Nar-Narayan",
         "sect_specific": True,
         "tradition_profile": "Satsangi Jeevan Phalguna Uttaraphalguni Dolotsav",
@@ -6075,21 +5459,13 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.5",
-                "supports": "सूर्योदये ... आर्यम्णं ... पूर्वे "
-                "दिने तच्चेद्दिनद्वये — observe on "
-                "the sunrise-Uttara-Phalguni day; "
-                "if both Purnima and Padwa have "
-                "it, take the earlier Purnima day "
-                "because of longer vyapti.",
+                "supports": "सूर्योदये ... आर्यम्णं ... पूर्वे दिने तच्चेद्दिनद्वये — observe on the sunrise-Uttara-Phalguni day; if both Purnima and Padwa have it, take the earlier Purnima day because of longer vyapti.",
             },
             {
                 "kind": "seasonal_context",
                 "source": "Satsangi Jeevan",
                 "locator": "4.59",
-                "supports": "Falguni-lila singing continues "
-                "from Vasant Panchami until "
-                "Phuldolotsava; this is context, "
-                "not the date-selection rule.",
+                "supports": "Falguni-lila singing continues from Vasant Panchami until Phuldolotsava; this is context, not the date-selection rule.",
             },
         ],
     },
@@ -6101,12 +5477,7 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
         "aliases": ["Shri Koorma Jayanti", "Kurma Avatara Appearance", "Kurma Jayanti"],
-        "description": "This entry represents "
-        "a later calendrical "
-        "convention that "
-        "associates Kurma "
-        "Jayanti with "
-        "Vaishakha Purnima.",
+        "description": "This entry represents a later calendrical convention that associates Kurma Jayanti with Vaishakha Purnima.",
         "deity": "Vishnu (Kurma)",
         "fasting": True,
         "karmakala_type": "aparahna",
@@ -6128,8 +5499,7 @@ FESTIVALS = {
             "Kurma Jayanti (Swaminarayan/Satsangi)",
         ],
         "display_name": "Swaminarayan Kurma Jayanti",
-        "description": "Commemorates Kurma avatar appearance during Samudra "
-        "Manthana (Satsangi Pratipada)",
+        "description": "Commemorates Kurma avatar appearance during Samudra Manthana (Satsangi Pratipada)",
         "deity": "Vishnu (Kurma)",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -6138,22 +5508,19 @@ FESTIVALS = {
         "vriddhi_preference": "last",
         "dual_day_rule": "both_sunrise_vyapini_choose_para_yukta_pratipada",
         "sect_specific": True,
-        "tradition_profile": "Swaminarayan Kurma Jayanti rule on Vaishakha "
-        "Shukla Pratipada",
+        "tradition_profile": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
         "ritual_profile": "kurma_jayanti_satsangi",
-        "resolution_policy": {"vriddhi_preference": "last"},
+        "resolution_policy": {
+            "vriddhi_preference": "last",
+        },
         "source_refs": ["Satsangi Jeevan 4.60"],
         "source_evidence": [
             {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.60.37-38",
-                "supports": "Take sunrise-vyapini Vaishakha "
-                "Shukla Pratipada; when both days "
-                "are sunrise-vyapini, take the "
-                "later / Dwitiya-yukta "
-                "Pratipada.",
-            }
+                "supports": "Take sunrise-vyapini Vaishakha Shukla Pratipada; when both days are sunrise-vyapini, take the later / Dwitiya-yukta Pratipada.",
+            },
         ],
     },
     "Snanyatra": {
@@ -6162,9 +5529,7 @@ FESTIVALS = {
         "nakshatra_only": True,
         "nakshatra": "Jyeshtha",
         "allowed_months_amanta": ["Jyeshtha"],
-        "description": "Snanyatra is the ceremonial bathing festival of Shri "
-        "Krishna observed on the Jyeshtha-month day that has "
-        "Jyeshtha nakshatra at sunrise.",
+        "description": "Snanyatra is the ceremonial bathing festival of Shri Krishna observed on the Jyeshtha-month day that has Jyeshtha nakshatra at sunrise.",
         "deity": "Krishna",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -6177,11 +5542,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.8",
-                "supports": "In Jyeshtha month choose the civil "
-                "day that has Jyeshtha nakshatra "
-                "present at sunrise; not fixed by "
-                "tithi.",
-            }
+                "supports": "In Jyeshtha month choose the civil day that has Jyeshtha nakshatra present at sunrise; not fixed by tithi.",
+            },
         ],
     },
     "Swaminarayan Rathyatra": {
@@ -6192,8 +5554,7 @@ FESTIVALS = {
         "paksha": "Shukla",
         "allowed_pakshas": ["Shukla"],
         "allowed_months_amanta": ["Ashadha"],
-        "description": "Swaminarayan Rathyatra when Pushya "
-        "nakshatra is present at sunrise in Ashadha",
+        "description": "Swaminarayan Rathyatra when Pushya nakshatra is present at sunrise in Ashadha",
         "deity": "Balakrishna",
         "karmakala_type": "sunrise",
         "strict_karmakala": True,
@@ -6212,21 +5573,14 @@ FESTIVALS = {
         "prefer_higher_tithi_option": True,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Shravana",
-        "description": "Hindola Festival Begins marks the start "
-        "of the Swaminarayan hindola season, when "
-        "Shri Balakrishna is lovingly seated and "
-        "swung in decorated swings.",
+        "description": "Hindola Festival Begins marks the start of the Swaminarayan hindola season, when Shri Balakrishna is lovingly seated and swung in decorated swings.",
         "deity": "Balakrishna",
         "karmakala_type": "sayankala",
         "sect_specific": True,
         "ritual_profile": "hindola_satsangi",
         "moon_sign_strength": "Taurus",
         "unresolved_conditions": [
-            "Moon strength in Taurus "
-            "(वृषराशि चन्द्रबल) is stated "
-            "in SJ 4.61.17 but not yet "
-            "enforced as a hard executable "
-            "filter."
+            "Moon strength in Taurus (वृषराशि चन्द्रबल) is stated in SJ 4.61.17 but not yet enforced as a hard executable filter.",
         ],
         "resolution_policy": {
             "period_start_conditional": True,
@@ -6245,14 +5599,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.17-18",
-                "supports": "Start on Ashadha "
-                "Krishna Pratipada or "
-                "Dwitiya when the Moon "
-                "has strength in Taurus; "
-                "every evening seat "
-                "Balakrishna, arati, and "
-                "swing for two ghadi.",
-            }
+                "supports": "Start on Ashadha Krishna Pratipada or Dwitiya when the Moon has strength in Taurus; every evening seat Balakrishna, arati, and swing for two ghadi.",
+            },
         ],
     },
     "Hindola Festival Ends": {
@@ -6264,9 +5612,7 @@ FESTIVALS = {
         "tithi_options": [3],
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
-        "description": "Hindola Festival Ends marks the completion "
-        "of the Swaminarayan hindola season on "
-        "Shravana Krishna Tritiya.",
+        "description": "Hindola Festival Ends marks the completion of the Swaminarayan hindola season on Shravana Krishna Tritiya.",
         "deity": "Balakrishna",
         "karmakala_type": "sayankala",
         "sect_specific": True,
@@ -6277,12 +5623,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.19",
-                "supports": "On Shravana Krishna "
-                "Tritiya perform final "
-                "arati and remove "
-                "Balakrishna from the "
-                "hindola.",
-            }
+                "supports": "On Shravana Krishna Tritiya perform final arati and remove Balakrishna from the hindola.",
+            },
         ],
     },
     "Pavitra Festival": {
@@ -6295,8 +5637,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "aliases": ["Pavitra Arpan", "Pavitra Arpan Utsav"],
-        "description": "Swaminarayan Pavitra offering on Shravana Shukla "
-        "Ekadashi vrat day or Dwadashi",
+        "description": "Swaminarayan Pavitra offering on Shravana Shukla Ekadashi vrat day or Dwadashi",
         "deity": "Krishna",
         "karmakala_type": "sunrise",
         "sect_specific": True,
@@ -6307,10 +5648,8 @@ FESTIVALS = {
                 "kind": "date_rule",
                 "source": "Satsangi Jeevan",
                 "locator": "4.61.27",
-                "supports": "Offer pavitra on the Shravana "
-                "Shukla Ekadashi vrat day or on "
-                "Dwadashi.",
-            }
+                "supports": "Offer pavitra on the Shravana Shukla Ekadashi vrat day or on Dwadashi.",
+            },
         ],
     },
     "Swaminarayan Varaha Jayanti": {
@@ -6322,10 +5661,7 @@ FESTIVALS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "aliases": ["Shree Varaha Jayanti"],
-        "description": "Swaminarayan Varaha Jayanti "
-        "celebrates Lord Vishnu's Varaha "
-        "appearance with midday worship in the "
-        "Swaminarayan tradition.",
+        "description": "Swaminarayan Varaha Jayanti celebrates Lord Vishnu's Varaha appearance with midday worship in the Swaminarayan tradition.",
         "deity": "Vishnu (Varaha)",
         "fasting": True,
         "karmakala_type": "madhyahna",
@@ -6378,7 +5714,7 @@ FESTIVALS = {
         "vriddhi_preference": "last",
         "kshaya_preference": "last",
         "prefer_growth_before_score": True,
-        "require_vaishnava_ekadashi_today": True,
+        "ekadashi_nirnay_table": True,
     },
     "Parama Ekadashi": {
         "type": "tithi",
@@ -6386,12 +5722,11 @@ FESTIVALS = {
         "paksha": "Krishna",
         "tithi": 11,
         "aliases": ["Parama Shuddha Ekadashi"],
-        "description": "Special Ekadashi occurring ONLY during Adhik Maas "
-        "Krishna Paksha",
+        "description": "Special Ekadashi occurring ONLY during Adhik Maas Krishna Paksha",
         "deity": "Vishnu",
         "fasting": True,
         "adhika_only": True,
-        "require_vaishnava_ekadashi_today": True,
+        "ekadashi_nirnay_table": True,
     },
     "Skanda Sashti": {
         "type": "tithi",
@@ -6401,9 +5736,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Kanda Sashti (Soorasamharam)", "Skanda Shashti Vratam"],
-        "description": "Skanda Sashti celebrates Lord Murugan's victory "
-        "over Surapadman with devotion, worship and vrata "
-        "observance",
+        "description": "Skanda Sashti celebrates Lord Murugan's victory over Surapadman with devotion, worship and vrata observance",
         "deity": "Skanda",
         "regions": ["Tamil Nadu", "South India"],
         "karmakala_type": "sunset",
@@ -6422,19 +5755,6 @@ FESTIVALS = {
         "deity": "Saraswati",
         "regions": ["Kerala", "South India"],
         "karmakala_type": "sunrise",
-    },
-    "Karwa Chauth": {
-        "type": "tithi",
-        "resolver": "classical",
-        "paksha": "Krishna",
-        "tithi": 4,
-        "month_amanta": "Ashvina",
-        "month_purnimanta": "Kartika",
-        "aliases": ["Karak Chaturthi"],
-        "description": "Fasting by married women for the longevity of husbands",
-        "deity": "Gauri/Shiva",
-        "regions": ["North India"],
-        "karmakala_type": "moonrise",
     },
     "Yama Deepam": {
         "type": "tithi",
@@ -6455,8 +5775,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
         "aliases": ["Sharda Puja", "Shaaradaa Pujan", "Sharada Puja", "Deepavali Puja"],
-        "description": "Consecration of account books and Lakshmi worship on "
-        "Ashwina Amavasya",
+        "description": "Consecration of account books and Lakshmi worship on Ashwina Amavasya",
         "deity": "Lakshmi/Ganesha",
         "regions": ["Gujarat", "Maharashtra"],
         "karmakala_type": "aparahna",
@@ -6473,24 +5792,25 @@ FESTIVALS = {
         "tithi": 1,
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
-        "aliases": ["Annakut"],
-        "description": "Worship of King Bali and Govardhan Hill",
-        "deity": "Bali/Krishna",
+        "aliases": ["Bali Puja"],
+        "description": "Worship of King Bali on Kartika Shukla Pratipada",
+        "deity": "Bali",
         "karmakala_type": "sayankala",
         "strict_karmakala": True,
         "govardhan_annakut_truth_table": True,
-        "force_amanta_month": True,
         "chandradarshan_nishedh": True,
         "chandradarshan_nishedh_mode": "metadata",
         "deepotsav_sequence": "govardhan_annakut",
-        "location_sensitive": True,
+        "vriddhi_preference": "first",
+        "force_amanta_month": True,
         "resolution_policy": {
-            "sayahna_vyapini_pratipada": True,
-            "amavasya_viddha_pratipada_preferred": True,
-            "dwitiya_viddha_pratipada_rejected": True,
-            "sthula_chandra_darshana_muhurta_threshold": 9,
+            "kartika_shukla_pratipada": True,
+            "shares_dharma_sindhu_govardhan_gokridana_fallback": True,
+            "later_pratipada_full_rites_muhurta_threshold": 10,
+            "previous_viddha_fallback_below_muhurta_threshold": 9,
+            "gross_dwitiya_entry_chandra_warning_muhurta_threshold": 6,
         },
-        "source_refs": ["Satsangi Jeevan 4.58"],
+        "source_refs": ["Skanda Purana 2.4.10.9-14", "Dharma Sindhu Bali Puja Nirnaya"],
     },
     "Sata Yuga Diwas": {
         "type": "tithi",
@@ -6500,9 +5820,7 @@ FESTIVALS = {
         "month_amanta": "Kartika",
         "month_purnimanta": "Kartika",
         "aliases": ["Akshaya Navami", "Kushmanda Navami"],
-        "description": "Akshaya Navami, also connected with Sata Yuga "
-        "remembrance, is a Kartika Shukla Navami "
-        "observance of auspicious merit.",
+        "description": "Akshaya Navami, also connected with Sata Yuga remembrance, is a Kartika Shukla Navami observance of auspicious merit.",
         "deity": "Vishnu",
         "karmakala_type": "purvahna",
         "akshaya_navami_purvahna_table": True,
@@ -6513,13 +5831,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "General Manvadi/Yugadi purvahna rule",
-                "supports": "The purvahna decision is "
-                "inherited through the Akshaya "
-                "Navami/Yugadi-style rule; the "
-                "exact Sata Yuga Diwas name is "
-                "not separately listed in the "
-                "Nirnay document.",
-            }
+                "supports": "The purvahna decision is inherited through the Akshaya Navami/Yugadi-style rule; the exact Sata Yuga Diwas name is not separately listed in the Nirnay document.",
+            },
         ],
     },
     "Treta Yuga Diwas": {
@@ -6530,9 +5843,7 @@ FESTIVALS = {
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
         "aliases": ["Akshaya Tritiya"],
-        "description": "Treta Yuga Diwas is traditionally remembered on "
-        "Akshaya Tritiya and associated with auspicious "
-        "merit and dharmic beginnings.",
+        "description": "Treta Yuga Diwas is traditionally remembered on Akshaya Tritiya and associated with auspicious merit and dharmic beginnings.",
         "deity": "Vishnu/Parashurama",
         "karmakala_type": "purvahna",
         "akshaya_tritiya_purvahna_table": True,
@@ -6549,13 +5860,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Akshaya Tritiya / general Yugadi purvahna rule",
-                "supports": "Treta Yuga remembrance "
-                "inherits Akshaya Tritiya "
-                "purvahna-vyapini handling; the "
-                "exact Treta Yuga Diwas name is "
-                "not separately listed in the "
-                "Nirnay document.",
-            }
+                "supports": "Treta Yuga remembrance inherits Akshaya Tritiya purvahna-vyapini handling; the exact Treta Yuga Diwas name is not separately listed in the Nirnay document.",
+            },
         ],
     },
     "Dwapara Yuga Diwas": {
@@ -6767,30 +6073,11 @@ FESTIVALS = {
             "Agahan Akhand Dwadashi",
             "Magshar Akhand Dwadashi",
         ],
-        "description": "Akhand Dwadashi vrat on Margashirsha Shukla "
-        "Dwadashi (the day after Mokshada Ekadashi): "
-        "Vishnu / Lakshmi-Narayana worship that completes "
-        "incomplete or broken vows; milk- and curd-based "
-        "observance described in Bhavishya Purana "
-        "tradition",
+        "description": "Akhand Dwadashi vrat on Margashirsha Shukla Dwadashi (the day after Mokshada Ekadashi): Vishnu / Lakshmi-Narayana worship that completes incomplete or broken vows; milk- and curd-based observance described in Bhavishya Purana tradition",
         "deity": "Vishnu (Lakshmi-Narayana)",
         "fasting": True,
         "regions": ["North India", "Gujarat"],
         "karmakala_type": "sunrise",
-    },
-    "Vamana Dwadashi": {
-        "type": "tithi",
-        "resolver": "classical",
-        "paksha": "Shukla",
-        "tithi": 12,
-        "month_amanta": "Bhadrapada",
-        "month_purnimanta": "Bhadrapada",
-        "description": "Appearance day of Vamana avatar",
-        "deity": "Vishnu (Vamana)",
-        "karmakala_type": "madhyahna",
-        "strict_karmakala": True,
-        "nakshatra": "Shravana",
-        "prefer_nakshatra": True,
     },
     "Varaha Dwadashi": {
         "type": "tithi",
@@ -6843,9 +6130,7 @@ FESTIVALS = {
         "tithi": 11,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Vaishakha",
-        "description": "Vallabhacharya Jayanti commemorates the "
-        "appearance of Shri Vallabhacharya, the "
-        "revered founder-acharya of Pushtimarg.",
+        "description": "Vallabhacharya Jayanti commemorates the appearance of Shri Vallabhacharya, the revered founder-acharya of Pushtimarg.",
         "deity": "Vallabhacharya",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -6873,17 +6158,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named "
-                "monthly "
-                "Sankashti "
-                "identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti "
-                "Chaturthi "
-                "rule.",
-            }
+                "supports": "The named monthly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Ganesha Jayanti": {
@@ -6951,8 +6227,7 @@ FESTIVALS = {
         "nakshatra_only": True,
         "nakshatra": "Purva Phalguni",
         "allowed_months_amanta": ["Vaishakha"],
-        "description": "Grand festival of Thrissur, Kerala; observed "
-        "during Medam month Pooram Nakshatra",
+        "description": "Grand festival of Thrissur, Kerala; observed during Medam month Pooram Nakshatra",
         "deity": "Shiva/Parvati",
         "regions": ["Kerala"],
         "karmakala_type": "sunrise",
@@ -6991,8 +6266,7 @@ FESTIVALS = {
         "nakshatra_only": True,
         "nakshatra": "Hasta",
         "allowed_months_amanta": ["Bhadrapada"],
-        "description": "Annual ritual of changing the sacred thread for "
-        "Samavedis (primarily Hasta nakshatra based)",
+        "description": "Annual ritual of changing the sacred thread for Samavedis (primarily Hasta nakshatra based)",
         "deity": "Rishis/Vishnu",
         "karmakala_type": "aparahna",
         "require_nakshatra_window": True,
@@ -7006,15 +6280,13 @@ FESTIVALS = {
     },
     "Anvadhan": {
         "type": "anvadhan",
-        "description": "Fasting observed on Purnima/Amavasya; typically the day "
-        "before Ishti",
+        "description": "Fasting observed on Purnima/Amavasya; typically the day before Ishti",
         "deity": "Agni",
         "karmakala_type": "sunrise",
     },
     "Ishti": {
         "type": "day_after_anvadhan",
-        "description": "Sacrificial rites performed on the day following "
-        "Purnima/Amavasya",
+        "description": "Sacrificial rites performed on the day following Purnima/Amavasya",
         "deity": "Agni",
         "karmakala_type": "sunrise",
     },
@@ -7032,8 +6304,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 8,
-        "description": "Masik Durgashtami is the monthly Shukla Ashtami "
-        "observance dedicated to Devi.",
+        "description": "Masik Durgashtami is the monthly Shukla Ashtami observance dedicated to Devi.",
         "deity": "Durga",
         "fasting": True,
         "allow_adhika": True,
@@ -7069,8 +6340,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Shukla",
         "tithi": 1,
-        "description": "Chandra Darshana marks the first visible "
-        "crescent moon after Amavasya.",
+        "description": "Chandra Darshana marks the first visible crescent moon after Amavasya.",
         "deity": "Chandra",
         "fasting": True,
         "karmakala_type": "chandra_darshana_visibility",
@@ -7112,8 +6382,7 @@ FESTIVALS = {
         "month_amanta": "Pausha",
         "month_purnimanta": "Pausha",
         "aliases": ["Thai Amavasya", "Thai Amavasai"],
-        "description": "Auspicious Amavasya in Tamil month of Thai for "
-        "ancestor worship",
+        "description": "Auspicious Amavasya in Tamil month of Thai for ancestor worship",
         "deity": "Pitrus",
         "regions": ["Tamil Nadu"],
         "karmakala_type": "aparahna",
@@ -7124,9 +6393,7 @@ FESTIVALS = {
         "resolver": "classical",
         "paksha": "Krishna",
         "tithi": 15,
-        "description": "Darsha Amavasya is the monthly Amavasya "
-        "observance associated with pitru rites and "
-        "ancestral remembrance.",
+        "description": "Darsha Amavasya is the monthly Amavasya observance associated with pitru rites and ancestral remembrance.",
         "deity": "Chandra/Pitrus",
         "fasting": True,
         "allow_adhika": True,
@@ -7147,8 +6414,7 @@ FESTIVALS = {
             "Bhaumavati Amavasya",
             "Shani Amavasya",
         ],
-        "description": "Amavasya is the monthly new-moon day associated with "
-        "ancestral remembrance, worship and inner purification.",
+        "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
         "deity": "Pitru/Chandra",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -7164,9 +6430,7 @@ FESTIVALS = {
         "paksha": "Shukla",
         "tithi": 15,
         "aliases": ["Mukutotsav Poonam"],
-        "description": "Mukutotsav Purnima is the monthly Purnima "
-        "observance for offering a beautiful crown and "
-        "festive adornment to Thakorji.",
+        "description": "Mukutotsav Purnima is the monthly Purnima observance for offering a beautiful crown and festive adornment to Thakorji.",
         "deity": "Thakorji",
         "karmakala_type": "sunrise",
         "require_sunrise_vyapini": True,
@@ -7219,8 +6483,7 @@ FESTIVALS = {
         "allowed_months_purnimanta": ["Phalguna", "Chaitra"],
         "require_sayana_ritu": "Vasanta",
         "aliases": ["Sita Ashtami"],
-        "description": "Birth anniversary of Goddess Sita (according to "
-        "some regional calendars)",
+        "description": "Birth anniversary of Goddess Sita (according to some regional calendars)",
         "deity": "Sita",
         "karmakala_type": "sunrise",
     },
@@ -7242,9 +6505,7 @@ FESTIVALS = {
         "tithi": 8,
         "month_amanta": "Chaitra",
         "month_purnimanta": "Chaitra",
-        "description": "Fasting and worship on Chaitra Shukla "
-        "Ashtami, associated with Goddess Durga and "
-        "Ashoka blossoms",
+        "description": "Fasting and worship on Chaitra Shukla Ashtami, associated with Goddess Durga and Ashoka blossoms",
         "deity": "Durga",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -7355,8 +6616,7 @@ FESTIVALS = {
         "tithi": 15,
         "month_amanta": "Vaishakha",
         "month_purnimanta": "Vaishakha",
-        "description": "Tamil Chithirai / Vaishakha full-moon festival "
-        "(Chitra Pournami)",
+        "description": "Tamil Chithirai / Vaishakha full-moon festival (Chitra Pournami)",
         "deity": "Chitragupta",
         "regions": ["Tamil Nadu"],
         "karmakala_type": "sunrise",
@@ -7404,14 +6664,8 @@ FESTIVALS = {
             {
                 "kind": "inherited_rule",
                 "locator": "Generic Sankashti Chaturthi section",
-                "supports": "The named yearly "
-                "Sankashti identity "
-                "inherits the "
-                "generic "
-                "moonrise-vyapini "
-                "Sankashti Chaturthi "
-                "rule.",
-            }
+                "supports": "The named yearly Sankashti identity inherits the generic moonrise-vyapini Sankashti Chaturthi rule.",
+            },
         ],
     },
     "Nagula Chavithi": {
@@ -7473,8 +6727,7 @@ FESTIVALS = {
         "month_amanta": "Ashvina",
         "month_purnimanta": "Kartika",
         "aliases": ["Hanuman Puja", "Kali Chaudas", "Deepavali Hanuman Puja"],
-        "description": "Worship of Lord Hanuman during Diwali period "
-        "(resolved with Kali Chaudas)",
+        "description": "Worship of Lord Hanuman during Diwali period (resolved with Kali Chaudas)",
         "deity": "Hanuman",
         "karmakala_type": "sangava",
     },
@@ -7489,18 +6742,6 @@ FESTIVALS = {
         "deity": "Gauri/Shiva",
         "regions": ["South India"],
         "karmakala_type": "pradosha",
-    },
-    "Jagannath Ratha Yatra": {
-        "type": "tithi",
-        "resolver": "classical",
-        "paksha": "Shukla",
-        "tithi": 2,
-        "month_amanta": "Ashadha",
-        "month_purnimanta": "Ashadha",
-        "description": "Chariot festival of Jagannath, Balabhadra and Subhadra",
-        "deity": "Jagannath",
-        "karmakala_type": "sunrise",
-        "require_sunrise_vyapini": True,
     },
     "Kannada Hanuman Vratam": {
         "type": "tithi",
@@ -7529,32 +6770,13 @@ FESTIVALS = {
         "prefer_nakshatra": True,
         "karmakala_type": "sunrise",
     },
-    "Thai Pusam": {
-        "type": "tithi",
-        "resolver": "classical",
-        "paksha": "Shukla",
-        "tithi": 15,
-        "allowed_months_amanta": ["Pausha", "Magha"],
-        "allowed_months_purnimanta": ["Pausha", "Magha"],
-        "require_ayana": "Uttarayana",
-        "sun_sign": 9,
-        "nakshatra": "Pushya",
-        "prefer_nakshatra": True,
-        "description": "Murugan festival in the solar month Thai under Pushya "
-        "Nakshatra",
-        "deity": "Skanda-Murugan",
-        "fasting": True,
-        "regions": ["Tamil Nadu"],
-        "karmakala_type": "sunrise",
-    },
     "Vaikasi Visakam": {
         "type": "solar_nakshatra",
         "resolver": "classical",
         "rashi": 1,
         "nakshatra": "Vishakha",
         "nakshatra_only": True,
-        "description": "Murugan festival in the solar month Vaikasi under "
-        "Vishakha Nakshatra",
+        "description": "Murugan festival in the solar month Vaikasi under Vishakha Nakshatra",
         "deity": "Skanda-Murugan",
         "fasting": True,
         "regions": ["Tamil Nadu"],
@@ -7567,8 +6789,7 @@ TITHI_VRATAS = {
     1: {
         "vrata": "Pratipada Vrata",
         "deity": "Agni",
-        "benefit": "Removal of physical ailments; purification of internal fire "
-        "(Jatharagni)",
+        "benefit": "Removal of physical ailments; purification of internal fire (Jatharagni)",
         "description": "Auspicious for house construction and travel.",
     },
     2: {
@@ -7666,8 +6887,7 @@ TITHI_VRATAS = {
         "tithi": 10,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Fasting dedicated to Goddess Asha/Parvati for "
-        "fulfillment of desires",
+        "description": "Fasting dedicated to Goddess Asha/Parvati for fulfillment of desires",
         "deity": "Parvati",
         "fasting": True,
         "karmakala_type": "sunrise",
@@ -7679,8 +6899,7 @@ TITHI_VRATAS = {
         "tithi": 15,
         "month_amanta": "Ashadha",
         "month_purnimanta": "Ashadha",
-        "description": "Dedicated to Goddess Sati/Parvati in the form of a "
-        "cuckoo (Kokila)",
+        "description": "Dedicated to Goddess Sati/Parvati in the form of a cuckoo (Kokila)",
         "deity": "Parvati",
         "fasting": True,
         "regions": ["Gujarat", "Maharashtra"],
@@ -7737,9 +6956,7 @@ TITHI_VRATAS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Hal Chhath", "Har Chhath", "Lalahi Chhath"],
-        "description": "Regional vrata for the longevity, health and "
-        "wellbeing of children, observed in connection with "
-        "Lord Balarama and Chhathi traditions",
+        "description": "Regional vrata for the longevity, health and wellbeing of children, observed in connection with Lord Balarama and Chhathi traditions",
         "deity": "Balarama/Chhathi Mata",
         "regions": ["Bihar", "Nepal", "North India"],
         "karmakala_type": "sunrise",
@@ -7807,9 +7024,7 @@ TITHI_VRATAS = {
         "month_amanta": "Bhadrapada",
         "month_purnimanta": "Bhadrapada",
         "aliases": ["Dharo Atham", "Dharo Aatham"],
-        "description": "Durva Ashtami, also known as Dharo Atham, is a "
-        "Bhadrapada Shukla Ashtami observance associated "
-        "with sacred durva grass and auspicious worship.",
+        "description": "Durva Ashtami, also known as Dharo Atham, is a Bhadrapada Shukla Ashtami observance associated with sacred durva grass and auspicious worship.",
         "deity": "Ganesha/Shiva",
         "karmakala_type": "sunset",
         "durva_ashtami_purvaviddha_table": True,
@@ -7937,8 +7152,7 @@ TITHI_VRATAS = {
         "tithi": 10,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Ashvina",
-        "description": "Worship of Goddess Aparajita (invincible form) "
-        "on Vijayadashami",
+        "description": "Worship of Goddess Aparajita (invincible form) on Vijayadashami",
         "deity": "Aparajita (Durga)",
         "karmakala_type": "sunrise",
     },
@@ -7971,8 +7185,7 @@ TITHI_VRATAS = {
         "tithi": 3,
         "month_amanta": "Ashvina",
         "month_purnimanta": "Kartika",
-        "description": "Traditional festival of Andhra Pradesh for married "
-        "women (similar to Karwa Chauth)",
+        "description": "Traditional festival of Andhra Pradesh for married women (similar to Karwa Chauth)",
         "deity": "Gauri",
         "regions": ["Andhra Pradesh"],
         "karmakala_type": "sunrise",
@@ -8139,8 +7352,7 @@ TITHI_VRATAS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "First Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "First Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -8151,8 +7363,7 @@ TITHI_VRATAS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Second Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Second Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -8163,8 +7374,7 @@ TITHI_VRATAS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Third Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Third Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },
@@ -8175,8 +7385,7 @@ TITHI_VRATAS = {
         "month_amanta": "Shravana",
         "month_purnimanta": "Shravana",
         "force_amanta_month": True,
-        "description": "Fourth Tuesday fasting in the month of "
-        "Shravana dedicated to Goddess Gauri",
+        "description": "Fourth Tuesday fasting in the month of Shravana dedicated to Goddess Gauri",
         "deity": "Gauri",
         "fasting": True,
     },

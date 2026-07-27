@@ -66,10 +66,15 @@ class FestivalRuleEngine:
         "Revati": 27,
     }
     RAKSHA_BANDHAN_UDAYA_PURNIMA_THRESHOLD_MUHURTAS = 3.0
-    GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS = 9.0
-    CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES = 12.0
-    CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS = (1, 2)
-    CHANDRA_DARSHANA_MAX_POST_AMAVASYA_EVENINGS = 8
+    GOVARDHAN_LATER_PRATIPADA_FULL_RITES_MUHURTAS = 10.0
+    GOVARDHAN_PREVIOUS_VIDDHA_FALLBACK_BELOW_MUHURTAS = 9.0
+    GOVARDHAN_GROSS_DWITIYA_ENTRY_MUHURTAS = 6.0
+    CHANDRA_DARSHANA_MAX_POST_AMAVASYA_EVENINGS = 5
+    CHANDRA_DARSHANA_SS10_1_ECLIPTIC_MIN_DEG = 12.0
+    CHANDRA_DARSHANA_DHARMA_SINDHU_APARAHNA_MIN_MUHURTAS = 3.0
+    CHANDRA_DARSHANA_DHARMA_SINDHU_PRADOSHA_MIN_MUHURTAS = 6.0
+    CHANDRA_DARSHANA_YALLOP_MIN_CATEGORY = "B"
+    CHANDRA_DARSHANA_APPLY_DANJON_GUARD = True
     NAG_PANCHAMI_SHASHTHI_VEDHA_GHADI = 6.0
     DURGASHTAMI_PARAVIDDHA_MUHURTAS = 3.0
     AKSHAYA_TRITIYA_PURVAHNA_MUHURTAS = 3.0
@@ -94,6 +99,38 @@ class FestivalRuleEngine:
         self.assert_valid_festival_rule(festival_name, rule)
         if not self.is_executable_resolver_profile(rule):
             return None
+
+        # Named Ashwina Amavasya under purnimanta is the prior (Mahalaya) Amavasya and must
+        # use sunrise attribution (e.g. 2026-10-10). Deepavali/Chopda/Lakshmi always keep
+        # amanta Ashwina aparahna civil-day logic under both calendars (e.g. 2026-11-08).
+        try:
+            from config import PANCHANGA_CALENDAR_TYPE
+
+            cal_early = str(
+                (today.get("Hindu_Calendar") or {}).get(
+                    "Calendar_Type", PANCHANGA_CALENDAR_TYPE
+                )
+            ).lower()
+        except Exception:
+            cal_early = str(
+                (today.get("Hindu_Calendar") or {}).get("Calendar_Type", "amanta")
+            ).lower()
+        if (
+            cal_early == "purnimanta"
+            and bool(rule.get("darsha_amavasya_aparahna_table", False))
+            and not self.is_deepavali_civil_day_locked(festival_name, rule)
+            and self.normalize_month_name(
+                str(rule.get("month_purnimanta", rule.get("month_amanta", "")))
+            )
+            == "ashvina"
+        ):
+            rule = {
+                **rule,
+                "darsha_amavasya_aparahna_table": False,
+                "karmakala_type": "sunrise",
+                "require_sunrise_vyapini": True,
+                "strict_karmakala": True,
+            }
 
         ctx_today = today.get("Resolution_Context", {})
         ctx_tomorrow = tomorrow.get("Resolution_Context", {})
@@ -1185,13 +1222,13 @@ class FestivalRuleEngine:
         for i in range(self.CHANDRA_DARSHANA_MAX_POST_AMAVASYA_EVENINGS, -1, -1):
             d = date - datetime.timedelta(days=i)
             details = today if d == date else fetch_historical_snapshot(d)
-            ctx = details.get("Resolution_Context", {}) or {}
-            if not ctx:
+            day = self.chandra_darshana_day_bundle(d, details)
+            if day is None:
                 continue
 
-            abs_tithi = int(ctx.get("tithi_index_abs", 0))
+            abs_tithi = int(day["tithi_index_abs"])
             if abs_tithi == 30:
-                end_jd = float(ctx.get("tithi_end_jd", 0.0))
+                end_jd = float(day["tithi_end_jd"])
                 if end_jd > 0.0 and end_jd <= today_sunset + 1e-9:
                     seasons[f"{end_jd:.5f}"] = {
                         "amavasya_end_jd": end_jd,
@@ -1199,16 +1236,16 @@ class FestivalRuleEngine:
                     }
 
             if abs_tithi == 1:
-                end_jd = float(ctx.get("tithi_start_jd", 0.0))
-                sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
-                if end_jd > 0.0 and end_jd <= today_sunset + 1e-9:
+                start_jd = float(day["tithi_start_jd"])
+                sunrise_jd = float(day["sunrise_jd"])
+                if start_jd > 0.0 and start_jd <= today_sunset + 1e-9:
                     anchor = (
                         d - datetime.timedelta(days=1)
-                        if sunrise_jd > 0.0 and end_jd < sunrise_jd
+                        if sunrise_jd > 0.0 and start_jd < sunrise_jd
                         else d
                     )
-                    seasons[f"{end_jd:.5f}"] = {
-                        "amavasya_end_jd": end_jd,
+                    seasons[f"{start_jd:.5f}"] = {
+                        "amavasya_end_jd": start_jd,
                         "anchor_date": anchor.isoformat(),
                     }
 
@@ -1229,335 +1266,521 @@ class FestivalRuleEngine:
                 return None
 
             details = fetch_historical_snapshot(date)
-            ctx = details.get("Resolution_Context", {}) or {}
-            if float(ctx.get("sunset_jd", 0.0)) + 1e-9 < float(
-                season["amavasya_end_jd"]
-            ):
+            day = self.chandra_darshana_day_bundle(date, details)
+            if day is None:
                 continue
 
-            abs_tithi = int(ctx.get("tithi_index_abs", 0))
-            if abs_tithi not in self.CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS:
+            prev_details = fetch_historical_snapshot(date - datetime.timedelta(days=1))
+            next_details = fetch_historical_snapshot(date + datetime.timedelta(days=1))
+            prev_day = self.chandra_darshana_day_bundle(
+                date - datetime.timedelta(days=1), prev_details
+            )
+            next_day = self.chandra_darshana_day_bundle(
+                date + datetime.timedelta(days=1), next_details
+            )
+            if prev_day is None or next_day is None:
                 continue
 
-            candidate = self.evaluate_chandra_darshana_evening(date, details)
-            if candidate is None:
-                continue
-
+            candidate = self.evaluate_chandra_darshana_evening(
+                date,
+                day,
+                prev_day,
+                next_day,
+                float(season["amavasya_end_jd"]),
+                details,
+            )
             if bool(candidate.get("operational_candidate", False)):
                 return candidate
         return None
 
-    def evaluate_chandra_darshana_evening(
+    def chandra_darshana_day_bundle(
         self, date: datetime.date, details: dict[str, Any]
     ) -> dict[str, Any] | None:
         ctx = details.get("Resolution_Context", {}) or {}
-        sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
-        sunset_jd = float(ctx.get("sunset_jd", 0.0))
-        next_sunrise_jd = float(ctx.get("next_sunrise_jd", 0.0))
-        abs_tithi = int(ctx.get("tithi_index_abs", 0))
-        if abs_tithi not in self.CHANDRA_DARSHANA_SOURCE_ATTESTED_CANDIDATE_TITHIS:
+        if not ctx:
             return None
+        observer = details.get("Observer", {}) or {}
+        return {
+            "date": date.isoformat(),
+            "details": details,
+            "tithi_index_abs": int(ctx.get("tithi_index_abs", 0)),
+            "tithi_start_jd": float(ctx.get("tithi_start_jd", 0.0)),
+            "tithi_end_jd": float(ctx.get("tithi_end_jd", 0.0)),
+            "sunrise_jd": float(ctx.get("sunrise_jd", 0.0)),
+            "sunset_jd": float(ctx.get("sunset_jd", 0.0)),
+            "next_sunrise_jd": float(ctx.get("next_sunrise_jd", 0.0)),
+            "moonrise_jd": self.extract_jd(
+                details.get("Moonrise_JD", details.get("Moonrise"))
+            ),
+            "moonset_jd": self.extract_jd(
+                details.get("Moonset_JD", details.get("Moonset"))
+            ),
+            "snapshot_elong_deg": self.normalize_degrees(
+                float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
+            ),
+            "illumination_percent": float(
+                ctx.get("moon_illumination_at_sunset_percent", 0.0)
+            ),
+            "observer_latitude": float(
+                ctx.get("observer_latitude", observer.get("latitude", 0.0))
+            ),
+            "observer_longitude": float(
+                ctx.get("observer_longitude", observer.get("longitude", 0.0))
+            ),
+            "observer_elevation_m": float(
+                ctx.get(
+                    "observer_elevation_m",
+                    observer.get("elevation_m", observer.get("elevation", 0.0)),
+                )
+            ),
+        }
 
-        moonrise_jd = self.extract_jd(
-            details.get("Moonrise_JD", details.get("Moonrise"))
-        )
-        if moonrise_jd is None:
-            moonrise_jd = self.extract_jd(ctx.get("moonrise_jd"))
-        moonset_jd = self.extract_jd(details.get("Moonset_JD", details.get("Moonset")))
-        if moonset_jd is None:
-            moonset_jd = self.extract_jd(ctx.get("moonset_jd"))
+    def evaluate_chandra_darshana_evening(
+        self,
+        date: datetime.date,
+        day: dict[str, Any],
+        prev_day: dict[str, Any],
+        next_day: dict[str, Any],
+        amavasya_end_jd: float,
+        details: dict[str, Any],
+    ) -> dict[str, Any]:
+        sunrise = float(day["sunrise_jd"])
+        sunset = float(day["sunset_jd"])
+        next_sunrise = float(day["next_sunrise_jd"])
+        moonset = day["moonset_jd"]
 
-        if sunrise_jd <= 0.0 or sunset_jd <= sunrise_jd or next_sunrise_jd <= sunset_jd:
-            return None
+        if sunrise <= 0.0 or sunset <= sunrise or next_sunrise <= sunset:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_MALFORMED_CANDIDATE",
+                "Required sunrise/sunset context is malformed.",
+                None,
+            )
 
-        has_window = (
-            moonrise_jd is not None
-            and moonset_jd is not None
-            and moonrise_jd < sunset_jd
-            and sunset_jd < moonset_jd
+        if sunset <= amavasya_end_jd:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_BEFORE_CONJUNCTION",
+                "Sunset occurred before Amavasya end.",
+                None,
+            )
+
+        if moonset is None or not math.isfinite(float(moonset)):
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_MOONSET_UNAVAILABLE",
+                "Moonset JD unavailable.",
+                None,
+            )
+
+        moonset_f = float(moonset)
+        lag_days = moonset_f - sunset
+        if lag_days <= 0.0:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_NO_POSITIVE_LAG",
+                "Moon sets before or simultaneously with sunset.",
+                None,
+            )
+
+        yallop = self.chandra_darshana_yallop_metrics(
+            details,
+            sunset,
+            moonset_f,
+            float(day["observer_latitude"]),
+            float(day["observer_longitude"]),
+            float(day["observer_elevation_m"]),
         )
-        visibility_window = (
-            {"start_jd": sunset_jd, "end_jd": moonset_jd}
-            if has_window and moonset_jd is not None
-            else None
+        if not bool(yallop.get("ok", False)):
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_MODERN_YALLOP_COMPUTE_FAILED",
+                str(yallop.get("status", "Yallop calculation failed")),
+                yallop,
+            )
+
+        q = float(yallop.get("q", -99.0))
+        below_danjon = bool(yallop.get("danjon_guard_condition_met", False))
+        reject_danjon = below_danjon and self.CHANDRA_DARSHANA_APPLY_DANJON_GUARD
+        passes_modern_yallop = self.chandra_darshana_yallop_passes(
+            q, self.CHANDRA_DARSHANA_YALLOP_MIN_CATEGORY, reject_danjon
+        ) and (yallop.get("is_waxing") is True)
+
+        waxing_sep_deg = float(day["snapshot_elong_deg"])
+        ss10_passed = (yallop.get("is_waxing") is True) and (
+            waxing_sep_deg >= self.CHANDRA_DARSHANA_SS10_1_ECLIPTIC_MIN_DEG
         )
 
-        directed_separation = self.normalize_degrees(
-            float(ctx.get("moon_sun_elongation_at_sunset_degrees", 0.0))
+        classical_gates = self.evaluate_chandra_darshana_classical_hybrid_gates(
+            date, day, prev_day, next_day
         )
-        waxing_half = 0.0 < directed_separation < 180.0
-        twelve_bhaga_proxy_passed = (
-            waxing_half
-            and directed_separation >= self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES
+        ds3_aparahna_passed = bool(
+            classical_gates["dharma_sindhu"]["ds_3_muhurta_aparahna_passed"]
         )
-        proxy = self.compute_chandra_darshana_tithi_proxy(details)
-        classification = self.classify_chandra_darshana_evening(
-            {
-                "has_post_sunset_horizon_window": has_window,
-                "twelve_bhaga_proxy_passed": twelve_bhaga_proxy_passed,
-                "tithi_proxy_aparahna_3": bool(proxy["aparahna_3"]),
-                "tithi_proxy_applicable": bool(proxy["applicable"]),
-            }
+        ds6_pradosha_passed = bool(
+            classical_gates["dharma_sindhu"]["ds_6_muhurta_pradosha_passed"]
         )
-        operational_candidate = has_window and twelve_bhaga_proxy_passed
+        is_ksaya_pratipada = bool(classical_gates["nirnayamrita"]["is_ksaya_pratipada"])
+        tithi_at_sunrise = int(day["tithi_index_abs"])
 
-        night_muhurta_seconds = ((next_sunrise_jd - sunset_jd) * 86400.0) / 15.0
-        pradosha_end = sunset_jd + (3.0 * night_muhurta_seconds) / 86400.0
-        visibility_during_pradosha = (
-            has_window
-            and moonset_jd is not None
-            and min(moonset_jd, pradosha_end) > sunset_jd
+        metrics = {
+            "date": str(day["date"]),
+            "tithi_index_abs": tithi_at_sunrise,
+            "modern_yallop": yallop,
+            "ss10_1": {
+                "waxing_ecliptic_separation_deg": round(waxing_sep_deg, 4),
+                "threshold_deg": self.CHANDRA_DARSHANA_SS10_1_ECLIPTIC_MIN_DEG,
+                "passed": ss10_passed,
+            },
+            "dharma_sindhu": classical_gates["dharma_sindhu"],
+            "nirnayamrita": classical_gates["nirnayamrita"],
+            **yallop,
+        }
+
+        if not passes_modern_yallop:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_DANJON_GUARD"
+                if reject_danjon
+                else "REJECTED_MODERN_YALLOP_Q_BELOW_THRESHOLD",
+                f"Modern Yallop q={q:.4f} (cat {yallop.get('q_category', '?')}) failed threshold or Danjon guard.",
+                metrics,
+            )
+
+        if not ss10_passed:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "REJECTED_SS10_1_BELOW_12_DEG",
+                f"SS 10.1 failed: Waxing ecliptic separation {waxing_sep_deg:.2f} deg < 12.0 deg floor.",
+                metrics,
+            )
+
+        if is_ksaya_pratipada:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "DEFERRED_NIRNAYAMRITA_KSAYA_PRATIPADA",
+                "Nirnayamrita mandate: Kshaya Pratipada detected on Day 1; observation deferred to Day 2.",
+                metrics,
+            )
+
+        pratipada_early_exception_passed = ds3_aparahna_passed or ds6_pradosha_passed
+        if tithi_at_sunrise == 1 and not pratipada_early_exception_passed:
+            return self.chandra_darshana_rejected_candidate(
+                date,
+                day,
+                "DEFERRED_PRATIPADA_EARLY_EXCEPTION_NOT_MET",
+                "Pratipada early Chandra Darshana exception not met; continue to the Dvitiya civil-day default path.",
+                metrics,
+            )
+
+        if tithi_at_sunrise == 1:
+            status_code = "SUCCESS_PRATIPADA_EARLY_EXCEPTION"
+        elif tithi_at_sunrise == 2:
+            status_code = (
+                "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION"
+                if pratipada_early_exception_passed
+                else "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY"
+            )
+        else:
+            status_code = "SUCCESS_HYBRID_RESOLVED_MODERN_SS10_ONLY"
+
+        return self.chandra_darshana_accepted_candidate(
+            date,
+            day,
+            status_code,
+            (
+                f"Hybrid Engine Success: Modern Yallop q={q:.4f} "
+                f"(cat {yallop.get('q_category', '?')}) + SS 10.1 "
+                f"({waxing_sep_deg:.2f} deg >= 12 deg). Tithi at sunrise={tithi_at_sunrise}. "
+                f"Pratipada early-exception/Dvitiya corroboration: "
+                f"Aparahna={'YES' if ds3_aparahna_passed else 'NO'}, "
+                f"Pradosha={'YES' if ds6_pradosha_passed else 'NO'}."
+            ),
+            metrics,
         )
 
-        target_tithi = int(ctx.get("tithi_index_abs", 0))
-        if target_tithi not in (1, 2):
-            target_tithi = 1 if bool(proxy["applicable"]) else 2
+    def chandra_darshana_yallop_metrics(
+        self,
+        details: dict[str, Any],
+        sunset_jd: float,
+        moonset_jd: float,
+        lat: float,
+        lon: float,
+        elevation_m: float,
+    ) -> dict[str, Any]:
+        ctx = details.get("Resolution_Context", {}) or {}
+        cached = ctx.get("chandra_yallop")
+        if isinstance(cached, dict):
+            return cached
 
-        target_interval = self.derive_snapshot_tithi_interval(
-            target_tithi, "Shukla", details, None
+        from astronomy.chandra_yallop import (
+            chandra_yallop_evaluate_evening,
         )
-        if target_interval is None:
-            target_interval = {
-                "start_jd": float(ctx.get("tithi_start_jd", sunset_jd)),
-                "end_jd": float(ctx.get("tithi_end_jd", sunset_jd)),
-            }
 
-        moon_visibility_seconds = (
-            max(
+        return chandra_yallop_evaluate_evening(
+            sunset_jd, moonset_jd, lat, lon, elevation_m
+        )
+
+    def chandra_darshana_yallop_passes(
+        self, q: float, min_category: str, danjon_rejected: bool
+    ) -> bool:
+        from astronomy.chandra_yallop import chandra_yallop_passes
+
+        return chandra_yallop_passes(q, min_category, danjon_rejected)
+
+    def chandra_darshana_dvitiya_interval(
+        self, day: dict[str, Any], next_day: dict[str, Any]
+    ) -> dict[str, float]:
+        abs_tithi = int(day["tithi_index_abs"])
+        dvitiya_start_jd = 0.0
+        dvitiya_end_jd = 0.0
+
+        if abs_tithi == 2:
+            dvitiya_start_jd = float(day["tithi_start_jd"])
+            dvitiya_end_jd = float(day["tithi_end_jd"])
+        elif abs_tithi == 1:
+            dvitiya_start_jd = float(day["tithi_end_jd"])
+            next_abs = int(next_day["tithi_index_abs"])
+            if next_abs == 2:
+                dvitiya_end_jd = float(next_day["tithi_end_jd"])
+            else:
+                dvitiya_end_jd = max(
+                    dvitiya_start_jd, float(next_day["tithi_start_jd"])
+                )
+        elif abs_tithi == 30:
+            next_abs = int(next_day["tithi_index_abs"])
+            if next_abs == 2:
+                dvitiya_start_jd = float(next_day["tithi_start_jd"])
+                dvitiya_end_jd = float(next_day["tithi_end_jd"])
+            elif next_abs == 1:
+                dvitiya_start_jd = float(next_day["tithi_end_jd"])
+                dvitiya_end_jd = dvitiya_start_jd + 0.9
+
+        return {"start_jd": dvitiya_start_jd, "end_jd": dvitiya_end_jd}
+
+    def evaluate_chandra_darshana_classical_hybrid_gates(
+        self,
+        date: datetime.date,
+        day: dict[str, Any],
+        prev_day: dict[str, Any],
+        next_day: dict[str, Any],
+    ) -> dict[str, dict[str, Any]]:
+        del date, prev_day
+
+        sunrise = float(day["sunrise_jd"])
+        sunset = float(day["sunset_jd"])
+        next_sunrise = float(day["next_sunrise_jd"])
+
+        daylight_duration = sunset - sunrise
+        day_muhurta = daylight_duration / 15.0 if daylight_duration > 0.0 else 0.0
+        night_duration = next_sunrise - sunset
+        night_muhurta = night_duration / 15.0 if night_duration > 0.0 else 0.0
+
+        aparahna_start = sunrise + (9.0 * day_muhurta)
+        aparahna_end = sunrise + (12.0 * day_muhurta)
+
+        dvitiya = self.chandra_darshana_dvitiya_interval(day, next_day)
+        dvitiya_start_jd = dvitiya["start_jd"]
+        dvitiya_end_jd = dvitiya["end_jd"]
+
+        aparahna_overlap_jd = 0.0
+        if dvitiya_start_jd > 0.0 and dvitiya_end_jd > dvitiya_start_jd:
+            aparahna_overlap_jd = max(
                 0.0,
-                (visibility_window["end_jd"] - visibility_window["start_jd"]) * 86400.0,
+                min(aparahna_end, dvitiya_end_jd)
+                - max(aparahna_start, dvitiya_start_jd),
             )
-            if visibility_window is not None
-            else 0.0
+
+        aparahna_muhurtas = (
+            aparahna_overlap_jd / day_muhurta if day_muhurta > 0.0 else 0.0
         )
-        overlap_seconds = (
-            self.interval_overlap_seconds(target_interval, visibility_window)
-            if visibility_window is not None
-            else 0.0
+        ds3_muhurta_aparahna_passed = (
+            aparahna_muhurtas
+            >= self.CHANDRA_DARSHANA_DHARMA_SINDHU_APARAHNA_MIN_MUHURTAS - 1e-6
         )
-        target_at_sunrise = self.is_target_at_point(sunrise_jd, target_interval)
-        target_daylight_overlap_seconds = (
-            self.interval_overlap_seconds(
-                target_interval, {"start_jd": sunrise_jd, "end_jd": sunset_jd}
+
+        pradosha_start = sunset
+        pradosha_end = sunset + (6.0 * night_muhurta)
+        pradosha_overlap_jd = 0.0
+        if dvitiya_start_jd > 0.0 and dvitiya_end_jd > dvitiya_start_jd:
+            pradosha_overlap_jd = max(
+                0.0,
+                min(pradosha_end, dvitiya_end_jd)
+                - max(pradosha_start, dvitiya_start_jd),
             )
-            if sunset_jd > sunrise_jd
-            else 0.0
+
+        pradosha_muhurtas = (
+            pradosha_overlap_jd / night_muhurta if night_muhurta > 0.0 else 0.0
         )
-        reason = self.chandra_darshana_reason_for_classification(classification)
+        ds6_muhurta_pradosha_passed = (
+            pradosha_muhurtas
+            >= self.CHANDRA_DARSHANA_DHARMA_SINDHU_PRADOSHA_MIN_MUHURTAS - 1e-6
+        )
+
+        abs_tithi = int(day["tithi_index_abs"])
+        is_ksaya_pratipada = False
+        if abs_tithi == 30:
+            amavasya_end = float(day["tithi_end_jd"])
+            if (
+                int(next_day["tithi_index_abs"]) == 2
+                and amavasya_end > sunrise
+                and amavasya_end < next_sunrise
+            ):
+                is_ksaya_pratipada = True
+        elif abs_tithi == 1:
+            pratipada_start = float(day["tithi_start_jd"])
+            pratipada_end = float(day["tithi_end_jd"])
+            if pratipada_start > sunrise and pratipada_end < next_sunrise:
+                is_ksaya_pratipada = True
+
+        return {
+            "dharma_sindhu": {
+                "aparahna_start_jd": aparahna_start,
+                "aparahna_end_jd": aparahna_end,
+                "aparahna_dvitiya_muhurtas": round(aparahna_muhurtas, 4),
+                "ds_3_muhurta_aparahna_passed": ds3_muhurta_aparahna_passed,
+                "pradosha_start_jd": pradosha_start,
+                "pradosha_end_jd": pradosha_end,
+                "pradosha_dvitiya_muhurtas": round(pradosha_muhurtas, 4),
+                "ds_6_muhurta_pradosha_passed": ds6_muhurta_pradosha_passed,
+            },
+            "nirnayamrita": {
+                "is_ksaya_pratipada": is_ksaya_pratipada,
+                "day2_deferral_enforced": is_ksaya_pratipada,
+            },
+        }
+
+    def chandra_darshana_rejected_candidate(
+        self,
+        date: datetime.date,
+        day: dict[str, Any],
+        status_code: str,
+        reason: str,
+        metrics: dict[str, Any] | None,
+    ) -> dict[str, Any]:
+        return self.chandra_darshana_candidate(
+            date, day, False, status_code, reason, metrics
+        )
+
+    def chandra_darshana_accepted_candidate(
+        self,
+        date: datetime.date,
+        day: dict[str, Any],
+        status_code: str,
+        reason: str,
+        metrics: dict[str, Any],
+    ) -> dict[str, Any]:
+        return self.chandra_darshana_candidate(
+            date, day, True, status_code, reason, metrics
+        )
+
+    def chandra_darshana_candidate(
+        self,
+        date: datetime.date,
+        day: dict[str, Any],
+        accepted: bool,
+        status_code: str,
+        reason: str,
+        metrics: dict[str, Any] | None,
+    ) -> dict[str, Any]:
+        sunrise = float(day["sunrise_jd"])
+        sunset = float(day["sunset_jd"])
+        moonset = (
+            float(day["moonset_jd"])
+            if isinstance(day["moonset_jd"], (int, float))
+            else sunset
+        )
+        target_tithi = int(day["tithi_index_abs"])
+        target_interval = {
+            "start_jd": float(day["tithi_start_jd"]),
+            "end_jd": float(day["tithi_end_jd"]),
+        }
+        visibility_window = {
+            "start_jd": sunset,
+            "end_jd": max(sunset, moonset),
+        }
+        moon_visibility_seconds = max(
+            0.0,
+            (visibility_window["end_jd"] - visibility_window["start_jd"]) * 86400.0,
+        )
+        target_window_overlap_seconds = self.interval_overlap_seconds(
+            target_interval, visibility_window
+        )
+        daylight_overlap_seconds = self.interval_overlap_seconds(
+            target_interval, {"start_jd": sunrise, "end_jd": sunset}
+        )
+        metrics_array = metrics or {}
+        reason_key = self.chandra_darshana_reason_for_status(status_code)
 
         return {
             "date": date.isoformat(),
             "day_offset": 0,
             "required_tithi": target_tithi,
             "target_interval": target_interval,
-            "visibility_window": visibility_window
-            if visibility_window is not None
-            else {"start_jd": sunset_jd, "end_jd": sunset_jd},
-            "target_at_sunrise": target_at_sunrise,
-            "target_at_karmakala": overlap_seconds > 0.0,
-            "target_window_overlap_seconds": overlap_seconds,
-            "target_daylight_overlap_seconds": target_daylight_overlap_seconds,
+            "visibility_window": visibility_window,
+            "target_at_sunrise": self.is_target_at_point(sunrise, target_interval),
+            "target_at_karmakala": target_window_overlap_seconds > 0.0,
+            "target_window_overlap_seconds": target_window_overlap_seconds,
+            "target_daylight_overlap_seconds": daylight_overlap_seconds,
             "moon_visibility_seconds": moon_visibility_seconds,
-            "classification": classification,
-            "operational_candidate": operational_candidate,
-            "reason": reason,
+            "classification": status_code,
+            "operational_candidate": accepted,
+            "reason": reason_key,
             "visibility_assessment": {
-                "model": "source_sensitive_monthly_chandra_darshana_first_crescent",
-                "operational_candidate": operational_candidate,
-                "geometrically_supported_by_engine_proxy": operational_candidate,
+                "model": "chandra_darshana_hybrid_engine",
+                "description": "chandra_darshana_hybrid_engine_description",
+                "operational_candidate": accepted,
                 "actual_observation": "UNKNOWN",
-                "classification": classification,
-                "summary_classification": classification,
+                "classification": status_code,
+                "summary_classification": status_code,
+                "status_code": status_code,
+                "reason": reason_key,
+                "reason_detail": reason,
+                "selection_mode": "HYBRID_MODERN_PLUS_CLASSICAL" if accepted else None,
                 "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
-                "date_selection_basis": "application_definition_first_visible_crescent",
+                "date_selection_basis": "hybrid_scripture_modern_first_crescent",
                 "date_selection_is_explicit_monthly_scriptural_rule": False,
-                "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                "search_beyond_dvitiya": False,
-                "astronomical_basis": "modern_ecliptic_longitude_proxy_for_surya_siddhanta_12_bhaga_indication",
-                "astronomical_computation_basis": "directed_moon_minus_sun_ecliptic_longitude_separation_at_local_sunset_checked_against_12_degree_proxy_threshold",
-                "application_evaluation_epoch": "local_sunset",
-                "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": False,
-                "modern_proxy_for_surya_siddhanta_12_bhaga_rule": True,
-                "modern_proxy_for_surya_siddhanta_12_bhaga_indication": True,
-                "claims_full_surya_siddhanta_chapter_10_recomputation": False,
-                "claims_modern_great_circle_elongation": False,
-                "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
-                "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                "tithi_indication_monthly_use": "application_level_analogy",
-                "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
-                "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
-                "modern_directed_moon_sun_longitude_separation_at_local_sunset_degrees": directed_separation,
-                "modern_longitude_separation_normalization": "zero_to_360_directed_moon_minus_sun",
-                "visibility_proxy_requires_waxing_half": True,
-                "visibility_proxy_waxing_half_passed": waxing_half,
-                "surya_siddhanta_oblique_ascensional_interval": None,
-                "surya_siddhanta_oblique_ascensional_interval_unit": None,
-                "surya_siddhanta_oblique_ascensional_interval_computed": False,
-                "proxy_threshold_degrees": self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES,
+                "gates_included": {
+                    "modern_layer": "chandra_darshana_gate_modern_yallop_tn69",
+                    "danjon_guard": self.CHANDRA_DARSHANA_APPLY_DANJON_GUARD,
+                    "ss10_1": "chandra_darshana_gate_ss10_1",
+                    "dharma_sindhu_aparahna": "chandra_darshana_gate_dharma_sindhu_aparahna",
+                    "dharma_sindhu_pradosha": "chandra_darshana_gate_dharma_sindhu_pradosha",
+                    "nirnayamrita": "chandra_darshana_gate_nirnayamrita_kshaya",
+                },
+                "metrics": metrics_array,
+                "modern_yallop": (
+                    metrics_array["modern_yallop"]
+                    if isinstance(metrics_array.get("modern_yallop"), dict)
+                    else metrics_array
+                ),
+                "ss10_1": metrics_array.get("ss10_1"),
+                "dharma_sindhu": metrics_array.get("dharma_sindhu"),
+                "nirnayamrita": metrics_array.get("nirnayamrita"),
                 "moonset_lag_seconds": moon_visibility_seconds,
                 "moonset_lag_minutes": moon_visibility_seconds / 60.0,
-                "illumination_percent": float(
-                    ctx.get("moon_illumination_at_sunset_percent", 0.0)
-                ),
-                "horizon": {
-                    "status": "POST_SUNSET_HORIZON_WINDOW"
-                    if has_window
-                    else "NO_POST_SUNSET_HORIZON_WINDOW",
-                    "method": "rise_set_window_proxy",
-                    "requires_moonrise_before_sunset": True,
-                    "requires_moonset_after_sunset": True,
-                    "note": "Rise/set proxy; not an apparent upper-limb altitude and next-set search.",
+                "illumination_percent": float(day["illumination_percent"]),
+                "observer": {
+                    "latitude": float(day["observer_latitude"]),
+                    "longitude": float(day["observer_longitude"]),
+                    "elevation_m": float(day["observer_elevation_m"]),
                 },
-                "surya_siddhanta_visibility": {
-                    "status": "TWELVE_BHAGA_PROXY_PASSED"
-                    if twelve_bhaga_proxy_passed
-                    else "TWELVE_BHAGA_PROXY_NOT_PASSED",
-                    "method": "modern_directed_ecliptic_longitude_separation_proxy",
-                    "threshold_degrees": self.CHANDRA_DARSHANA_12_BHAGA_PROXY_DEGREES,
-                    "requires_waxing_half": True,
-                    "waxing_half_passed": waxing_half,
-                    "claims_exact_siddhantic_recomputation": False,
-                    "claims_modern_great_circle_elongation": False,
-                },
-                "nibandha_tithi_indication": {
-                    "status": "FULL_APARAHNA_INDICATION_PRESENT"
-                    if proxy["aparahna_3"]
-                    else "FULL_APARAHNA_INDICATION_NOT_ESTABLISHED",
-                    "applicable": proxy["applicable"],
-                    "original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                    "monthly_use": "application_level_analogy",
-                },
-                "stronger_six_muhurta_indication": {
-                    "status": "SIX_MUHURTA_INTERVAL_COVERED"
-                    if proxy["to_sunset_6"]
-                    else "SIX_MUHURTA_INTERVAL_NOT_COVERED",
-                    "requires_dvitiya_start_at_or_before_aparahna_start": True,
-                    "requires_dvitiya_end_at_or_after_sunset": True,
-                },
-                "pradosha": {
-                    "status": "PRADOSHA_OVERLAP_PRESENT"
-                    if visibility_during_pradosha
-                    else "NO_PRADOSHA_OVERLAP",
-                    "basis": "satsangijivan_childhood_samskara_analogy_only",
-                    "muhurta_basis": "dynamic_ratrimana_muhurta",
-                    "used_as_rejection_rule": False,
-                },
-                "monthly_observance": {
-                    "strict_source_only_status": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                    "application_status": "APPLICATION_FIRST_CRESCENT_CANDIDATE"
-                    if operational_candidate
-                    else "NOT_SELECTED_BY_APPLICATION_MODEL",
-                    "date_selection_basis": "application_definition_first_visible_crescent",
-                    "date_selection_is_explicit_monthly_scriptural_rule": False,
-                    "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                    "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                    "search_beyond_dvitiya": False,
-                },
-                "has_post_sunset_horizon_window": has_window,
-                "tithi_proxy_applicable": proxy["applicable"],
-                "dvitiya_covers_full_aparahna_3_muhurtas": proxy["aparahna_3"],
-                "dvitiya_covers_aparahna_through_sunset_6_muhurtas": proxy[
-                    "to_sunset_6"
-                ],
-                "pratipada_post_sunrise_muhurtas": proxy[
-                    "pratipada_post_sunrise_muhurtas"
-                ],
-                "dvitiya_start_jd": proxy["dvitiya_start_jd"],
-                "dvitiya_end_jd": proxy["dvitiya_end_jd"],
-                "visibility_during_pradosha": visibility_during_pradosha,
-                "forbidden_modern_thresholds_applied": False,
-                "reason": reason,
-                "basis": "application_definition_first_visible_crescent",
             },
-        }
-
-    def classify_chandra_darshana_evening(self, flags: dict[str, bool]) -> str:
-        if (
-            flags["has_post_sunset_horizon_window"]
-            and flags["twelve_bhaga_proxy_passed"]
-            and flags["tithi_proxy_applicable"]
-            and flags["tithi_proxy_aparahna_3"]
-        ):
-            return "APPLICATION_CRESCENT_CANDIDATE_WITH_NIBANDHA_INDICATION"
-        if (
-            flags["has_post_sunset_horizon_window"]
-            and flags["twelve_bhaga_proxy_passed"]
-        ):
-            return "APPLICATION_CRESCENT_CANDIDATE"
-        if flags["tithi_proxy_applicable"] and flags["tithi_proxy_aparahna_3"]:
-            return "NIBANDHA_TITHI_INDICATION_ASTRONOMICAL_PROXY_DIVERGENCE"
-        if not flags["has_post_sunset_horizon_window"]:
-            return "NO_POST_SUNSET_HORIZON_WINDOW"
-        return "TWELVE_BHAGA_PROXY_NOT_PASSED"
-
-    def compute_chandra_darshana_tithi_proxy(
-        self, details: dict[str, Any]
-    ) -> dict[str, Any]:
-        ctx = details.get("Resolution_Context", {}) or {}
-        abs_tithi = int(ctx.get("tithi_index_abs", 0))
-        sunrise_jd = float(ctx.get("sunrise_jd", 0.0))
-        sunset_jd = float(ctx.get("sunset_jd", 0.0))
-        day_muhurta_seconds = (
-            ((sunset_jd - sunrise_jd) * 86400.0) / 15.0
-            if sunset_jd > sunrise_jd
-            else 0.0
-        )
-        empty_proxy = {
-            "applicable": False,
-            "aparahna_3": False,
-            "to_sunset_6": False,
-            "pratipada_post_sunrise_muhurtas": None,
-            "dvitiya_start_jd": None,
-            "dvitiya_end_jd": None,
-        }
-        if day_muhurta_seconds <= 0.0 or abs_tithi != 1 or self.transit_engine is None:
-            return empty_proxy
-
-        aparahna_start = sunrise_jd + (9.0 * day_muhurta_seconds) / 86400.0
-        aparahna_end = sunrise_jd + (12.0 * day_muhurta_seconds) / 86400.0
-        pratipada_end = float(ctx.get("tithi_end_jd", 0.0))
-        if pratipada_end <= 0.0:
-            return empty_proxy
-
-        dvitiya_start = pratipada_end
-        transit_engine = self.transit_engine
-        dvitiya_end = transit_engine.find_angle_crossing(
-            dvitiya_start + 1e-5,
-            24.0,
-            1,
-            transit_engine.get_moon_sun_angle,
-        )
-        if dvitiya_end <= dvitiya_start:
-            return {
-                "applicable": True,
-                "aparahna_3": False,
-                "to_sunset_6": False,
-                "pratipada_post_sunrise_muhurtas": None,
-                "dvitiya_start_jd": dvitiya_start,
-                "dvitiya_end_jd": None,
-            }
-
-        return {
-            "applicable": True,
-            "aparahna_3": dvitiya_start <= aparahna_start + 1e-9
-            and dvitiya_end >= aparahna_end - 1e-9,
-            "to_sunset_6": dvitiya_start <= aparahna_start + 1e-9
-            and dvitiya_end >= sunset_jd - 1e-9,
-            "pratipada_post_sunrise_muhurtas": max(
-                0.0, (pratipada_end - sunrise_jd) * 86400.0
-            )
-            / day_muhurta_seconds,
-            "dvitiya_start_jd": dvitiya_start,
-            "dvitiya_end_jd": dvitiya_end,
         }
 
     def build_chandra_darshana_result(
         self, festival_name: str, rule: dict[str, Any], winner: dict[str, Any]
     ) -> dict[str, Any]:
-        target_interval = winner["target_interval"]
-        visibility_window = winner["visibility_window"]
+        target_interval = dict(winner["target_interval"])
+        visibility_window = dict(winner["visibility_window"])
         overlap_seconds = float(winner["target_window_overlap_seconds"])
         daylight_overlap_seconds = float(
             winner.get("target_daylight_overlap_seconds", 0.0)
@@ -1568,21 +1791,15 @@ class FestivalRuleEngine:
             "festival_name": festival_name,
             "required_tithi": int(winner["required_tithi"]),
             "paksha": "Shukla",
-            "karmakala_type": str(rule.get("karmakala_type", "moonrise")),
-            "tithi_at_karmakala_today": winner["day_offset"] == 0
-            and overlap_seconds > 0.0,
-            "tithi_at_karmakala_tomorrow": winner["day_offset"] == 1
-            and overlap_seconds > 0.0,
-            "tithi_coverage_seconds_today": overlap_seconds
-            if winner["day_offset"] == 0
-            else 0.0,
-            "tithi_coverage_seconds_tomorrow": overlap_seconds
-            if winner["day_offset"] == 1
-            else 0.0,
-            "tithi_at_sunrise_today": winner["day_offset"] == 0
-            and bool(winner["target_at_sunrise"]),
-            "tithi_at_sunrise_tomorrow": winner["day_offset"] == 1
-            and bool(winner["target_at_sunrise"]),
+            "karmakala_type": str(
+                rule.get("karmakala_type", "chandra_darshana_visibility")
+            ),
+            "tithi_at_karmakala_today": overlap_seconds > 0.0,
+            "tithi_at_karmakala_tomorrow": False,
+            "tithi_coverage_seconds_today": overlap_seconds,
+            "tithi_coverage_seconds_tomorrow": 0.0,
+            "tithi_at_sunrise_today": bool(winner["target_at_sunrise"]),
+            "tithi_at_sunrise_tomorrow": False,
             "is_tithi_vriddhi": False,
             "is_tithi_kshaya": False,
             "target_tithi_start_jd": float(target_interval["start_jd"]),
@@ -1590,12 +1807,6 @@ class FestivalRuleEngine:
             "standard_date": str(winner["date"]),
             "observance_date": str(winner["date"]),
             "observance_note": None,
-            "visibility_window": {
-                "start_jd": float(visibility_window["start_jd"]),
-                "end_jd": float(visibility_window["end_jd"]),
-                "start_iso": str(visibility_window.get("start_iso")),
-                "end_iso": str(visibility_window.get("end_iso")),
-            },
             "decision": {
                 "strict_karmakala": True,
                 "require_karmakala_match": True,
@@ -1603,14 +1814,13 @@ class FestivalRuleEngine:
                 "kshaya_preference": None,
                 "preferred_nakshatra": None,
                 "winning_reason": str(winner["reason"]),
-                "winning_score": 1500
-                + min(240, int(math.floor(moon_visibility_seconds / 60.0))),
+                "winning_score": 1500 + min(240, int(moon_visibility_seconds // 60.0)),
                 "winning_window_overlap_seconds": overlap_seconds,
-                "winning_window_coverage_ratio": min(
-                    1.0, overlap_seconds / moon_visibility_seconds
-                )
-                if moon_visibility_seconds > 0.0
-                else 0.0,
+                "winning_window_coverage_ratio": (
+                    min(1.0, overlap_seconds / moon_visibility_seconds)
+                    if moon_visibility_seconds > 0.0
+                    else 0.0
+                ),
                 "target_tithi_daylight_overlap_seconds": daylight_overlap_seconds,
                 "moon_visibility_start_jd": float(visibility_window["start_jd"]),
                 "moon_visibility_end_jd": float(visibility_window["end_jd"]),
@@ -1626,21 +1836,21 @@ class FestivalRuleEngine:
             },
         }
 
-    def chandra_darshana_reason_for_classification(self, classification: str) -> str:
+    def chandra_darshana_reason_for_status(self, status_code: str) -> str:
         return {
-            "APPLICATION_CRESCENT_CANDIDATE_WITH_NIBANDHA_INDICATION": (
-                "chandra_darshana_application_crescent_candidate_with_nibandha_indication"
+            "SUCCESS_PRATIPADA_EARLY_EXCEPTION": (
+                "chandra_darshana_success_pratipada_early_exception"
             ),
-            "APPLICATION_CRESCENT_CANDIDATE": (
-                "chandra_darshana_application_crescent_candidate"
+            "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION": (
+                "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration"
             ),
-            "NIBANDHA_TITHI_INDICATION_ASTRONOMICAL_PROXY_DIVERGENCE": (
-                "chandra_darshana_nibandha_tithi_indication_astronomical_proxy_divergence"
+            "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY": (
+                "chandra_darshana_success_dvitiya_modern_ss10_only"
             ),
-            "NO_POST_SUNSET_HORIZON_WINDOW": (
-                "chandra_darshana_no_post_sunset_horizon_window"
+            "SUCCESS_HYBRID_RESOLVED_MODERN_SS10_ONLY": (
+                "chandra_darshana_success_hybrid_modern_ss10_only"
             ),
-        }.get(classification, "chandra_darshana_twelve_bhaga_proxy_not_passed")
+        }.get(status_code, "chandra_darshana_hybrid_candidate_rejected")
 
     def normalize_degrees(self, degrees: float) -> float:
         normalized = math.fmod(degrees, 360.0)
@@ -2997,42 +3207,46 @@ class FestivalRuleEngine:
         self, day: dict[str, Any], target_interval: dict[str, Any]
     ) -> dict[str, Any]:
         sunrise_jd = float(day.get("sunrise_jd", 0.0))
-        sunset_jd = float(day.get("sunset_jd", 0.0))
-        target_start_jd = float(target_interval.get("start_jd", 0.0))
         target_end_jd = float(target_interval.get("end_jd", 0.0))
         day_muhurta_seconds = float(day.get("day_muhurta_seconds", 0.0))
-        threshold_seconds = (
-            self.GOVARDHAN_STHULA_CHANDRA_DARSHANA_MUHURTAS * day_muhurta_seconds
+        fallback_threshold_seconds = (
+            self.GOVARDHAN_PREVIOUS_VIDDHA_FALLBACK_BELOW_MUHURTAS * day_muhurta_seconds
+        )
+        full_rites_threshold_seconds = (
+            self.GOVARDHAN_LATER_PRATIPADA_FULL_RITES_MUHURTAS * day_muhurta_seconds
         )
         post_sunrise_seconds = max(0.0, (target_end_jd - sunrise_jd) * 86400.0)
 
-        # SJ 4.58: must be sayahna-vyapini (still present at sunset).
-        sayahna_vyapini = (
-            sunset_jd > 0.0
-            and target_start_jd < sunset_jd
-            and target_end_jd > sunset_jd
-        )
+        # SJ 4.58: sayahna-vyapini means overlap with the local sayankala window,
+        # not necessarily survival until the exact sunset instant.
+        sayahna_vyapini = float(day.get("target_window_overlap_seconds", 0.0)) > 0.0
         if not sayahna_vyapini:
             return {
                 "safe": False,
-                "reason": (
-                    "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
-                ),
+                "reason": "govardhan_pratipada_not_sayahna_use_amavasya_viddha_prev_day",
             }
 
-        if threshold_seconds <= 0.0 or post_sunrise_seconds < threshold_seconds:
+        if (
+            fallback_threshold_seconds <= 0.0
+            or post_sunrise_seconds < fallback_threshold_seconds
+        ):
             return {
                 "safe": False,
-                "reason": (
-                    "govardhan_below_9_muhurta_sthula_chandra_darshana_amavasya_viddha_prev_day"
-                ),
+                "reason": "govardhan_pratipada_below_9_muhurta_use_amavasya_viddha_prev_day",
+            }
+
+        if (
+            full_rites_threshold_seconds > 0.0
+            and post_sunrise_seconds >= full_rites_threshold_seconds
+        ):
+            return {
+                "safe": True,
+                "reason": "govardhan_pratipada_10_muhurta_sayahna_later_day",
             }
 
         return {
             "safe": True,
-            "reason": (
-                "govardhan_pratipada_9_muhurta_sayahna_no_sthula_chandra_darshana_same_day"
-            ),
+            "reason": "govardhan_pratipada_9_plus_muhurta_sayahna_later_day",
         }
 
     def resolve_nag_panchami_truth_table(
@@ -4086,25 +4300,37 @@ class FestivalRuleEngine:
         h, m, s = [int(x) for x in relative_time.lstrip("-").split(":")]
         return sign * ((h * 3600) + (m * 60) + s)
 
+    def is_deepavali_civil_day_locked(
+        self, festival_name: str, rule: dict[str, Any]
+    ) -> bool:
+        """Deepavali/Chopda/Lakshmi must always use amanta Ashwina aparahna civil day."""
+        if bool(rule.get("lock_deepavali_civil_day", False)):
+            return True
+        locked_names = {
+            "Chopda Pujan",
+            "Lakshmi Puja (Deepavali)",
+            "Lakshmi Puja",
+            "Diwali",
+            "Deepavali",
+        }
+        if festival_name in locked_names:
+            return True
+        for alias in rule.get("aliases") or []:
+            if str(alias) in locked_names:
+                return True
+        return False
+
     def moon_visible_after_sunset(self, details: dict[str, Any]) -> bool:
-        ctx = details.get("Resolution_Context", {})
+        ctx = details.get("Resolution_Context", {}) or {}
         sunset_jd = float(ctx.get("sunset_jd", 0.0))
-        next_sunrise_jd = float(ctx.get("next_sunrise_jd", 0.0))
-        if sunset_jd <= 0.0 or next_sunrise_jd <= sunset_jd:
-            return False
-        moonrise_jd = self._truncate_jd_to_second(
-            self.extract_jd(details.get("Moonrise_JD", details.get("Moonrise")))
-            or self.extract_jd(ctx.get("moonrise_jd"))
+        panchanga = details.get("Panchanga", {}) or {}
+        moonset_jd = self.extract_jd(
+            details.get(
+                "Moonset_JD",
+                details.get("Moonset", panchanga.get("Moonset")),
+            )
         )
-        moonset_jd = self._truncate_jd_to_second(
-            self.extract_jd(details.get("Moonset_JD", details.get("Moonset")))
-            or self.extract_jd(ctx.get("moonset_jd"))
-        )
-        if moonrise_jd is None:
-            return False
-        return moonrise_jd < next_sunrise_jd and (
-            moonset_jd is None or moonset_jd > sunset_jd
-        )
+        return sunset_jd > 0.0 and moonset_jd is not None and sunset_jd < moonset_jd
 
     def lunar_eclipse_on_day(self, details: dict[str, Any]) -> bool:
         if bool(details.get("Lunar_Eclipse", details.get("lunar_eclipse", False))):

@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-07-22T06:53:42.725856+00:00",
+        "generated_at": "2026-07-27T11:54:59.058762+00:00",
         "type": "festivals_only",
         "year": 2026,
         "calendar_type": "amanta",
@@ -19,9 +19,9 @@
         "year": 2026,
         "calendar_type": "amanta",
         "locale": "en",
-        "festival_day_count": 196,
-        "festival_entry_count": 399,
-        "total_festivals": 336,
+        "festival_day_count": 195,
+        "festival_entry_count": 397,
+        "total_festivals": 334,
         "by_date": {
             "2026-01-03": [
                 {
@@ -3407,120 +3407,6 @@
                     }
                 },
                 {
-                    "name": "Thai Poosam",
-                    "name_key": "Thai Poosam",
-                    "description": "Tamil festival dedicated to Lord Murugan; observed when Pushya nakshatra coincides with Purnima in Tamil month Thai (Jan-Feb)",
-                    "deity": "Murugan",
-                    "fasting": false,
-                    "regions": [
-                        "Tamil Nadu",
-                        "Kerala",
-                        "Karnataka",
-                        "Andhra Pradesh",
-                        "Telangana",
-                        "Sri Lanka",
-                        "Malaysia",
-                        "Singapore"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "prefer_nakshatra": true,
-                        "preferred_nakshatra": "Pushya",
-                        "preferred_nakshatra_key": "Pushya",
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                15
-                            ],
-                            "names": [
-                                "Full Moon"
-                            ]
-                        },
-                        "nakshatra": "Pushya",
-                        "nakshatra_key": "Pushya"
-                    },
-                    "resolution": {
-                        "festival_name": "Thai Poosam",
-                        "required_tithi": 15,
-                        "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461072.51595816,
-                        "target_tithi_end_jd": 2461073.423017729,
-                        "standard_date": "2026-02-01",
-                        "observance_date": "2026-02-01",
-                        "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "preferred_nakshatra": "Pushya",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1125,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala",
-                            "preferred_nakshatra_key": "Pushya",
-                            "preferred_nakshatra_name": "Pushya"
-                        },
-                        "festival_name_key": "Thai Poosam",
-                        "festival_name_localized": "Thai Poosam",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": false,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": "Pushya",
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1125,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala",
-                        "preferred_nakshatra_key": "Pushya",
-                        "preferred_nakshatra_name": "Pushya"
-                    }
-                },
-                {
                     "name": "Anvadhan",
                     "name_key": "Anvadhan",
                     "description": "Fasting observed on Purnima/Amavasya; typically the day before Ishti",
@@ -5838,10 +5724,10 @@
                             "purnima_has_sunrise_nakshatra": false,
                             "pratipada_has_sunrise_nakshatra": false,
                             "winning_role": "pratipada",
-                            "winning_reason": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
+                            "winning_reason": "Phuldolotsava defaults to Pratipada when sunrise Uttara Phalguni is absent",
                             "winning_score": 700,
                             "winning_reason_key": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
-                            "winning_reason_name": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
+                            "winning_reason_name": "Phuldolotsava defaults to Pratipada when sunrise Uttara Phalguni is absent",
                             "preferred_nakshatra_key": "Uttara Phalguni",
                             "preferred_nakshatra_name": "Uttara Phalguni"
                         },
@@ -5858,10 +5744,10 @@
                         "purnima_has_sunrise_nakshatra": false,
                         "pratipada_has_sunrise_nakshatra": false,
                         "winning_role": "pratipada",
-                        "winning_reason": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
+                        "winning_reason": "Phuldolotsava defaults to Pratipada when sunrise Uttara Phalguni is absent",
                         "winning_score": 700,
                         "winning_reason_key": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
-                        "winning_reason_name": "phuldolotsava_fallback_pratipada_without_sunrise_uttara_phalguni",
+                        "winning_reason_name": "Phuldolotsava defaults to Pratipada when sunrise Uttara Phalguni is absent",
                         "preferred_nakshatra_key": "Uttara Phalguni",
                         "preferred_nakshatra_name": "Uttara Phalguni"
                     }
@@ -5919,13 +5805,13 @@
                         "observance_date": "2026-03-04",
                         "observance_note": "Linked to Phuldolotsava on the same observance day.",
                         "decision": {
-                            "winning_reason": "same_day_linked_parent_festival",
+                            "winning_reason": "linked to the parent festival on the same day",
                             "parent_festival": "Phuldolotsava",
                             "parent_observance_date": "2026-03-04",
                             "days_after": 0,
                             "winning_score": 1000,
                             "winning_reason_key": "same_day_linked_parent_festival",
-                            "winning_reason_name": "same_day_linked_parent_festival",
+                            "winning_reason_name": "linked to the parent festival on the same day",
                             "parent_festival_key": "Phuldolotsava",
                             "parent_festival_name": "Phuldolotsava"
                         },
@@ -5933,13 +5819,13 @@
                         "festival_name_localized": "Dhuleti"
                     },
                     "rules_applied": {
-                        "winning_reason": "same_day_linked_parent_festival",
+                        "winning_reason": "linked to the parent festival on the same day",
                         "parent_festival": "Phuldolotsava",
                         "parent_observance_date": "2026-03-04",
                         "days_after": 0,
                         "winning_score": 1000,
                         "winning_reason_key": "same_day_linked_parent_festival",
-                        "winning_reason_name": "same_day_linked_parent_festival",
+                        "winning_reason_name": "linked to the parent festival on the same day",
                         "parent_festival_key": "Phuldolotsava",
                         "parent_festival_name": "Phuldolotsava"
                     }
@@ -7096,7 +6982,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "navratri_pratipada_one_muhurta_day1",
+                            "winning_reason": "Navratri Pratipada on day 1 by one-muhurta rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -7106,7 +6992,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "navratri_pratipada_one_muhurta_day1",
-                            "winning_reason_name": "navratri_pratipada_one_muhurta_day1"
+                            "winning_reason_name": "Navratri Pratipada on day 1 by one-muhurta rule"
                         },
                         "festival_name_key": "Chaitra (Vasant) Navaratri Day 1 (Shailaputri Puja)",
                         "festival_name_localized": "Chaitra (Vasant) Navaratri Day 1 (Shailaputri Puja)",
@@ -7119,7 +7005,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "navratri_pratipada_one_muhurta_day1",
+                        "winning_reason": "Navratri Pratipada on day 1 by one-muhurta rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -7134,7 +7020,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "navratri_pratipada_one_muhurta_day1",
-                        "winning_reason_name": "navratri_pratipada_one_muhurta_day1"
+                        "winning_reason_name": "Navratri Pratipada on day 1 by one-muhurta rule"
                     }
                 },
                 {
@@ -10275,7 +10161,7 @@
             ],
             "2026-04-18": [
                 {
-                    "name": "Kurma Jayanti",
+                    "name": "Swaminarayan Kurma Jayanti",
                     "name_key": "Kurma Jayanti",
                     "description": "Commemorates Kurma avatar appearance during Samudra Manthana (Satsangi Pratipada)",
                     "deity": "Vishnu (Kurma)",
@@ -10284,6 +10170,7 @@
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Kurma Jayanti",
                         "Swaminarayan Kurma Jayanti",
                         "Kurma Jayanti (Swaminarayan/Satsangi)"
                     ],
@@ -10294,7 +10181,7 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "family": "kurma_jayanti",
+                        "family": "Kurma Jayanti family",
                         "family_key": "kurma_jayanti",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
@@ -10308,7 +10195,7 @@
                         "tradition_profile_key": "Swaminarayan Kurma Jayanti rule on Vaishakha Shukla Pratipada",
                         "ritual_profile": "Satsangi Kurma Jayanti ritual profile",
                         "ritual_profile_key": "kurma_jayanti_satsangi",
-                        "dual_day_rule": "both_sunrise_vyapini_choose_para_yukta_pratipada",
+                        "dual_day_rule": "if both are sunrise-vyapini, choose the later Pratipada",
                         "dual_day_rule_key": "both_sunrise_vyapini_choose_para_yukta_pratipada",
                         "resolution_policy": {
                             "vriddhi_preference": "last"
@@ -10518,7 +10405,7 @@
                         "vriddhi_preference": "last",
                         "ritual_profile": "Satsangi Parashurama Jayanti ritual profile",
                         "ritual_profile_key": "parashurama_jayanti_satsangi",
-                        "dual_day_rule": "both_purvahna_vyapini_choose_para_tritiya",
+                        "dual_day_rule": "if both are purvahna-vyapini, choose the later Tritiya",
                         "dual_day_rule_key": "both_purvahna_vyapini_choose_para_tritiya",
                         "source_refs": [
                             "Satsangi Jeevan 4.60"
@@ -10700,7 +10587,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
+                            "winning_reason": "Akshaya Tritiya on the first day when both purvahna spans are below three muhurtas",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 7259.658671915531,
                             "winning_window_coverage_ratio": 0.3151509050054764,
@@ -10710,7 +10597,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
-                            "winning_reason_name": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1"
+                            "winning_reason_name": "Akshaya Tritiya on the first day when both purvahna spans are below three muhurtas"
                         },
                         "festival_name_key": "Treta Yuga Diwas",
                         "festival_name_localized": "Treta Yuga Diwas",
@@ -10723,7 +10610,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
+                        "winning_reason": "Akshaya Tritiya on the first day when both purvahna spans are below three muhurtas",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 7259.658671915531,
                         "winning_window_coverage_ratio": 0.3151509050054764,
@@ -10738,7 +10625,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
-                        "winning_reason_name": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1"
+                        "winning_reason_name": "Akshaya Tritiya on the first day when both purvahna spans are below three muhurtas"
                     }
                 },
                 {
@@ -10820,7 +10707,7 @@
                         "basis": "relative_day_after_parent_festival",
                         "basis_name": "relative day after parent festival",
                         "sect_specific": true,
-                        "ritual_profile": "chandan_yatra_satsangi",
+                        "ritual_profile": "Satsangi Chandan Yatra ritual profile",
                         "ritual_profile_key": "chandan_yatra_satsangi",
                         "parent_festival": "Parashurama Jayanti",
                         "parent_festival_key": "Parashurama Jayanti",
@@ -10862,13 +10749,13 @@
                         "observance_date": "2026-04-19",
                         "observance_note": "Linked to Parashurama Jayanti on the same observance day.",
                         "decision": {
-                            "winning_reason": "same_day_linked_parent_festival",
+                            "winning_reason": "linked to the parent festival on the same day",
                             "parent_festival": "Parashurama Jayanti",
                             "parent_observance_date": "2026-04-19",
                             "days_after": 0,
                             "winning_score": 1000,
                             "winning_reason_key": "same_day_linked_parent_festival",
-                            "winning_reason_name": "same_day_linked_parent_festival",
+                            "winning_reason_name": "linked to the parent festival on the same day",
                             "parent_festival_key": "Parashurama Jayanti",
                             "parent_festival_name": "Parashurama Jayanti"
                         },
@@ -10876,13 +10763,13 @@
                         "festival_name_localized": "Chandan Yatra Begins"
                     },
                     "rules_applied": {
-                        "winning_reason": "same_day_linked_parent_festival",
+                        "winning_reason": "linked to the parent festival on the same day",
                         "parent_festival": "Parashurama Jayanti",
                         "parent_observance_date": "2026-04-19",
                         "days_after": 0,
                         "winning_score": 1000,
                         "winning_reason_key": "same_day_linked_parent_festival",
-                        "winning_reason_name": "same_day_linked_parent_festival",
+                        "winning_reason_name": "linked to the parent festival on the same day",
                         "parent_festival_key": "Parashurama Jayanti",
                         "parent_festival_name": "Parashurama Jayanti"
                     }
@@ -12976,16 +12863,13 @@
                 {
                     "name": "Vaishakha Amavasya",
                     "name_key": "Vaishakha Amavasya",
-                    "description": "Amavasya falling in the month of Vaishakha; coincides with Shani Jayanti",
-                    "deity": "Pitrus/Shani",
+                    "description": "Amavasya falling on Amanta Vaishakha / Purnimanta Jyeshtha",
+                    "deity": "Pitrus",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [
-                        "Shani Jayanti",
-                        "Vat Savitri Vrat"
-                    ],
+                    "aliases": [],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -13337,7 +13221,7 @@
                         "decision": {
                             "strict_karmakala": true,
                             "require_karmakala_match": true,
-                            "winning_reason": "Application first-crescent candidate by the 12-degree proxy",
+                            "winning_reason": "Hybrid Chandra Darshana selected on Dvitiya with Dharma Sindhu corroboration",
                             "winning_score": 1623,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -13346,99 +13230,488 @@
                             "moon_visibility_end_jd": 2461179.1673842594,
                             "moon_visibility_seconds": 7398.0000257492065,
                             "visibility_assessment": {
-                                "model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+                                "model": "chandra_darshana_hybrid_engine",
+                                "description": "chandra_darshana_hybrid_engine_description",
                                 "operational_candidate": true,
-                                "geometrically_supported_by_engine_proxy": true,
                                 "actual_observation": "UNKNOWN",
-                                "classification": "APPLICATION_CRESCENT_CANDIDATE",
-                                "summary_classification": "APPLICATION_CRESCENT_CANDIDATE",
+                                "classification": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                                "summary_classification": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                                "status_code": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                                "reason": "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration",
+                                "reason_detail": "Hybrid Engine Success: Modern Yallop q=2.2900 (cat A) + SS 10.1 (24.93 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=YES, Pradosha=NO.",
+                                "selection_mode": "HYBRID_MODERN_PLUS_CLASSICAL",
                                 "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                                "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
-                                "date_selection_basis": "application_definition_first_visible_crescent",
+                                "date_selection_basis": "hybrid_scripture_modern_first_crescent",
                                 "date_selection_is_explicit_monthly_scriptural_rule": false,
-                                "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                                "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                                "search_beyond_dvitiya": false,
-                                "astronomical_basis": "modern_ecliptic_longitude_proxy_for_surya_siddhanta_12_bhaga_indication",
-                                "astronomical_computation_basis": "directed_moon_minus_sun_ecliptic_longitude_separation_at_local_sunset_checked_against_12_degree_proxy_threshold",
-                                "application_evaluation_epoch": "local_sunset",
-                                "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": false,
-                                "modern_proxy_for_surya_siddhanta_12_bhaga_rule": true,
-                                "modern_proxy_for_surya_siddhanta_12_bhaga_indication": true,
-                                "claims_full_surya_siddhanta_chapter_10_recomputation": false,
-                                "claims_modern_great_circle_elongation": false,
-                                "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
-                                "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                                "tithi_indication_monthly_use": "application_level_analogy",
-                                "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
-                                "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
-                                "modern_directed_moon_sun_longitude_separation_at_local_sunset_degrees": 24.928835468223674,
-                                "modern_longitude_separation_normalization": "zero_to_360_directed_moon_minus_sun",
-                                "visibility_proxy_requires_waxing_half": true,
-                                "visibility_proxy_waxing_half_passed": true,
-                                "surya_siddhanta_oblique_ascensional_interval_computed": false,
-                                "proxy_threshold_degrees": 12,
+                                "gates_included": {
+                                    "modern_layer": "chandra_darshana_gate_modern_yallop_tn69",
+                                    "danjon_guard": true,
+                                    "ss10_1": "chandra_darshana_gate_ss10_1",
+                                    "dharma_sindhu_aparahna": "chandra_darshana_gate_dharma_sindhu_aparahna",
+                                    "dharma_sindhu_pradosha": "chandra_darshana_gate_dharma_sindhu_pradosha",
+                                    "nirnayamrita": "chandra_darshana_gate_nirnayamrita_kshaya"
+                                },
+                                "metrics": {
+                                    "date": "2026-05-18",
+                                    "tithi_index_abs": 2,
+                                    "modern_yallop": {
+                                        "ok": true,
+                                        "best_time_jd": 2461179.119814815,
+                                        "sunset_jd": 2461179.081759259,
+                                        "moonset_jd": 2461179.1673842594,
+                                        "lag_days": 0.08562500029802322,
+                                        "lag_minutes": 123.30000042915344,
+                                        "lst_deg": 169.1054677540256,
+                                        "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                        "jme_sidereal_time_convention": "GMST",
+                                        "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                        "equatorial_nutation_applied": false,
+                                        "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                        "coordinate_time_consistency_verified": true,
+                                        "observer": {
+                                            "latitude_deg": 23.25,
+                                            "longitude_deg": 69.666667,
+                                            "elevation_m": 110,
+                                            "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                            "elevation_used_in_yallop_q": false,
+                                            "elevation_used_in_optional_topocentric_audit": true,
+                                            "wgs84_topocentric_moon_audit_only": true
+                                        },
+                                        "sun_geocentric": {
+                                            "ra_deg": 55.40756647731721,
+                                            "dec_deg": 19.638928208789476,
+                                            "dist_au": 1.011522276487647,
+                                            "ok": true,
+                                            "error": ""
+                                        },
+                                        "moon_geocentric": {
+                                            "ra_deg": 82.25681322898058,
+                                            "dec_deg": 28.013928367640958,
+                                            "dist_au": 0.0024003656786227815,
+                                            "ok": true,
+                                            "error": ""
+                                        },
+                                        "moon_topocentric_audit_only": {
+                                            "ra_deg": 81.19775234270242,
+                                            "dec_deg": 27.68024884184354,
+                                            "dist_km": 357683.60620801966,
+                                            "parallax_horizontal_deg": 1.0177391797614022
+                                        },
+                                        "sun_alt_geocentric_deg": -12.422813927181242,
+                                        "sun_az_geocentric_deg": 297.9828906113663,
+                                        "moon_alt_geocentric_deg": 13.29689655296471,
+                                        "moon_az_geocentric_deg": 295.07129428444176,
+                                        "sun_alt_deg": -12.422813927181242,
+                                        "moon_alt_deg": 13.29689655296471,
+                                        "arcl_deg": 25.881220028253246,
+                                        "arcl_coordinate_frame": "geocentric",
+                                        "arcv_deg": 25.719710480145952,
+                                        "arcv_coordinate_frame": "geocentric_airless",
+                                        "daz_deg": 2.9115963269245526,
+                                        "daz_coordinate_frame": "geocentric",
+                                        "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                        "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                        "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                        "arcl_consistency_is_tn69_eq_2_1": false,
+                                        "width_arcmin": 1.6754911894309898,
+                                        "w_prime_arcmin": 1.6754911894309898,
+                                        "sd_geocentric_arcmin": 16.636982371559643,
+                                        "sd_prime_arcmin": 16.704947758932875,
+                                        "parallax_horizontal_deg": 1.0177391797614022,
+                                        "parallax_horizontal_arcmin": 61.06435078568413,
+                                        "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                        "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                        "is_waxing": true,
+                                        "directed_ecliptic_sep_deg": 25.46910744975876,
+                                        "directed_waxing_ok": true,
+                                        "sun_ecliptic_lon_deg": 57.677464397672075,
+                                        "moon_ecliptic_lon_deg": 83.14657184743083,
+                                        "pheno": {
+                                            "phase_angle_deg": 154.06521976518943,
+                                            "illuminated_fraction": 0.050353769192711284,
+                                            "elongation_deg": 25.875316647591884,
+                                            "diameter_arcsec": 1995.968992190266,
+                                            "semi_diameter_arcmin": 16.633074934918884,
+                                            "apparent_magnitude": -6.470696043522426
+                                        },
+                                        "q": 2.290025177019905,
+                                        "computed_q": 2.290025177019905,
+                                        "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                        "yallop_poly_coeffs": {
+                                            "c0": 11.8371,
+                                            "c1": -6.3226,
+                                            "c2": 0.7319,
+                                            "c3": -0.1018,
+                                            "W_unit": "arcmin_topocentric_W_prime"
+                                        },
+                                        "q_category": "A",
+                                        "q_label": "EASILY_VISIBLE",
+                                        "category_from_q": "A",
+                                        "label_from_q": "EASILY_VISIBLE",
+                                        "category": "A",
+                                        "label": "EASILY_VISIBLE",
+                                        "danjon_guard_condition_met": false,
+                                        "danjon": {
+                                            "condition_met": false,
+                                            "threshold_deg": 7,
+                                            "part_of_q_polynomial": false,
+                                            "is_application_policy": true
+                                        },
+                                        "danjon_guard_applied": false,
+                                        "danjon_guard_degrees": 7,
+                                        "danjon_guard_threshold_deg": 7,
+                                        "danjon_guard_is_application_policy": true,
+                                        "danjon_guard_is_part_of_q_polynomial": false,
+                                        "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                        "reference": "Yallop_HMNAO_TN_69_1997",
+                                        "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                        "precision_notes": {
+                                            "binary64_throughout": true,
+                                            "no_decision_rounding": true,
+                                            "arcl_geocentric": true,
+                                            "arcv_geocentric_airless": true,
+                                            "w_prime_topocentric_sd_only": true,
+                                            "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                            "not_arcsin_of_k_a_over_delta": true,
+                                            "best_time_exact_4_over_9_lag": true,
+                                            "ephemeris_recomputed_at_best_time": true,
+                                            "yallop_poly_coefficients_published": true,
+                                            "q_never_replaced_by_sentinel": true,
+                                            "q_category_never_overwritten_by_danjon": true,
+                                            "danjon_is_application_policy_not_q_polynomial": true,
+                                            "elevation_not_in_yallop_q": true,
+                                            "not_claiming_nao_internal_bit_identical_tables": true,
+                                            "jme_sidereal_time_convention_verified_as_GMST": true,
+                                            "equatorial_no_nutation_for_mean_frame": true,
+                                            "coordinate_time_consistency_verified": true,
+                                            "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                            "arcl_consistency_does_not_affect_q": true
+                                        },
+                                        "status": "COMPUTED"
+                                    },
+                                    "ss10_1": {
+                                        "waxing_ecliptic_separation_deg": 24.9288,
+                                        "threshold_deg": 12,
+                                        "passed": true
+                                    },
+                                    "dharma_sindhu": {
+                                        "aparahna_start_jd": 2461178.8596296296,
+                                        "aparahna_end_jd": 2461178.970694444,
+                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "ds_3_muhurta_aparahna_passed": true,
+                                        "pradosha_start_jd": 2461179.081759259,
+                                        "pradosha_end_jd": 2461179.2595185186,
+                                        "pradosha_dvitiya_muhurtas": 0,
+                                        "ds_6_muhurta_pradosha_passed": false
+                                    },
+                                    "nirnayamrita": {
+                                        "is_ksaya_pratipada": false,
+                                        "day2_deferral_enforced": false
+                                    },
+                                    "ok": true,
+                                    "best_time_jd": 2461179.119814815,
+                                    "sunset_jd": 2461179.081759259,
+                                    "moonset_jd": 2461179.1673842594,
+                                    "lag_days": 0.08562500029802322,
+                                    "lag_minutes": 123.30000042915344,
+                                    "lst_deg": 169.1054677540256,
+                                    "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                    "jme_sidereal_time_convention": "GMST",
+                                    "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                    "equatorial_nutation_applied": false,
+                                    "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                    "coordinate_time_consistency_verified": true,
+                                    "observer": {
+                                        "latitude_deg": 23.25,
+                                        "longitude_deg": 69.666667,
+                                        "elevation_m": 110,
+                                        "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                        "elevation_used_in_yallop_q": false,
+                                        "elevation_used_in_optional_topocentric_audit": true,
+                                        "wgs84_topocentric_moon_audit_only": true
+                                    },
+                                    "sun_geocentric": {
+                                        "ra_deg": 55.40756647731721,
+                                        "dec_deg": 19.638928208789476,
+                                        "dist_au": 1.011522276487647,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_geocentric": {
+                                        "ra_deg": 82.25681322898058,
+                                        "dec_deg": 28.013928367640958,
+                                        "dist_au": 0.0024003656786227815,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_topocentric_audit_only": {
+                                        "ra_deg": 81.19775234270242,
+                                        "dec_deg": 27.68024884184354,
+                                        "dist_km": 357683.60620801966,
+                                        "parallax_horizontal_deg": 1.0177391797614022
+                                    },
+                                    "sun_alt_geocentric_deg": -12.422813927181242,
+                                    "sun_az_geocentric_deg": 297.9828906113663,
+                                    "moon_alt_geocentric_deg": 13.29689655296471,
+                                    "moon_az_geocentric_deg": 295.07129428444176,
+                                    "sun_alt_deg": -12.422813927181242,
+                                    "moon_alt_deg": 13.29689655296471,
+                                    "arcl_deg": 25.881220028253246,
+                                    "arcl_coordinate_frame": "geocentric",
+                                    "arcv_deg": 25.719710480145952,
+                                    "arcv_coordinate_frame": "geocentric_airless",
+                                    "daz_deg": 2.9115963269245526,
+                                    "daz_coordinate_frame": "geocentric",
+                                    "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                    "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                    "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                    "arcl_consistency_is_tn69_eq_2_1": false,
+                                    "width_arcmin": 1.6754911894309898,
+                                    "w_prime_arcmin": 1.6754911894309898,
+                                    "sd_geocentric_arcmin": 16.636982371559643,
+                                    "sd_prime_arcmin": 16.704947758932875,
+                                    "parallax_horizontal_deg": 1.0177391797614022,
+                                    "parallax_horizontal_arcmin": 61.06435078568413,
+                                    "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                    "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                    "is_waxing": true,
+                                    "directed_ecliptic_sep_deg": 25.46910744975876,
+                                    "directed_waxing_ok": true,
+                                    "sun_ecliptic_lon_deg": 57.677464397672075,
+                                    "moon_ecliptic_lon_deg": 83.14657184743083,
+                                    "pheno": {
+                                        "phase_angle_deg": 154.06521976518943,
+                                        "illuminated_fraction": 0.050353769192711284,
+                                        "elongation_deg": 25.875316647591884,
+                                        "diameter_arcsec": 1995.968992190266,
+                                        "semi_diameter_arcmin": 16.633074934918884,
+                                        "apparent_magnitude": -6.470696043522426
+                                    },
+                                    "q": 2.290025177019905,
+                                    "computed_q": 2.290025177019905,
+                                    "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                    "yallop_poly_coeffs": {
+                                        "c0": 11.8371,
+                                        "c1": -6.3226,
+                                        "c2": 0.7319,
+                                        "c3": -0.1018,
+                                        "W_unit": "arcmin_topocentric_W_prime"
+                                    },
+                                    "q_category": "A",
+                                    "q_label": "EASILY_VISIBLE",
+                                    "category_from_q": "A",
+                                    "label_from_q": "EASILY_VISIBLE",
+                                    "category": "A",
+                                    "label": "EASILY_VISIBLE",
+                                    "danjon_guard_condition_met": false,
+                                    "danjon": {
+                                        "condition_met": false,
+                                        "threshold_deg": 7,
+                                        "part_of_q_polynomial": false,
+                                        "is_application_policy": true
+                                    },
+                                    "danjon_guard_applied": false,
+                                    "danjon_guard_degrees": 7,
+                                    "danjon_guard_threshold_deg": 7,
+                                    "danjon_guard_is_application_policy": true,
+                                    "danjon_guard_is_part_of_q_polynomial": false,
+                                    "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                    "reference": "Yallop_HMNAO_TN_69_1997",
+                                    "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                    "precision_notes": {
+                                        "binary64_throughout": true,
+                                        "no_decision_rounding": true,
+                                        "arcl_geocentric": true,
+                                        "arcv_geocentric_airless": true,
+                                        "w_prime_topocentric_sd_only": true,
+                                        "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                        "not_arcsin_of_k_a_over_delta": true,
+                                        "best_time_exact_4_over_9_lag": true,
+                                        "ephemeris_recomputed_at_best_time": true,
+                                        "yallop_poly_coefficients_published": true,
+                                        "q_never_replaced_by_sentinel": true,
+                                        "q_category_never_overwritten_by_danjon": true,
+                                        "danjon_is_application_policy_not_q_polynomial": true,
+                                        "elevation_not_in_yallop_q": true,
+                                        "not_claiming_nao_internal_bit_identical_tables": true,
+                                        "jme_sidereal_time_convention_verified_as_GMST": true,
+                                        "equatorial_no_nutation_for_mean_frame": true,
+                                        "coordinate_time_consistency_verified": true,
+                                        "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                        "arcl_consistency_does_not_affect_q": true
+                                    },
+                                    "status": "COMPUTED"
+                                },
+                                "modern_yallop": {
+                                    "ok": true,
+                                    "best_time_jd": 2461179.119814815,
+                                    "sunset_jd": 2461179.081759259,
+                                    "moonset_jd": 2461179.1673842594,
+                                    "lag_days": 0.08562500029802322,
+                                    "lag_minutes": 123.30000042915344,
+                                    "lst_deg": 169.1054677540256,
+                                    "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                    "jme_sidereal_time_convention": "GMST",
+                                    "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                    "equatorial_nutation_applied": false,
+                                    "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                    "coordinate_time_consistency_verified": true,
+                                    "observer": {
+                                        "latitude_deg": 23.25,
+                                        "longitude_deg": 69.666667,
+                                        "elevation_m": 110,
+                                        "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                        "elevation_used_in_yallop_q": false,
+                                        "elevation_used_in_optional_topocentric_audit": true,
+                                        "wgs84_topocentric_moon_audit_only": true
+                                    },
+                                    "sun_geocentric": {
+                                        "ra_deg": 55.40756647731721,
+                                        "dec_deg": 19.638928208789476,
+                                        "dist_au": 1.011522276487647,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_geocentric": {
+                                        "ra_deg": 82.25681322898058,
+                                        "dec_deg": 28.013928367640958,
+                                        "dist_au": 0.0024003656786227815,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_topocentric_audit_only": {
+                                        "ra_deg": 81.19775234270242,
+                                        "dec_deg": 27.68024884184354,
+                                        "dist_km": 357683.60620801966,
+                                        "parallax_horizontal_deg": 1.0177391797614022
+                                    },
+                                    "sun_alt_geocentric_deg": -12.422813927181242,
+                                    "sun_az_geocentric_deg": 297.9828906113663,
+                                    "moon_alt_geocentric_deg": 13.29689655296471,
+                                    "moon_az_geocentric_deg": 295.07129428444176,
+                                    "sun_alt_deg": -12.422813927181242,
+                                    "moon_alt_deg": 13.29689655296471,
+                                    "arcl_deg": 25.881220028253246,
+                                    "arcl_coordinate_frame": "geocentric",
+                                    "arcv_deg": 25.719710480145952,
+                                    "arcv_coordinate_frame": "geocentric_airless",
+                                    "daz_deg": 2.9115963269245526,
+                                    "daz_coordinate_frame": "geocentric",
+                                    "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                    "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                    "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                    "arcl_consistency_is_tn69_eq_2_1": false,
+                                    "width_arcmin": 1.6754911894309898,
+                                    "w_prime_arcmin": 1.6754911894309898,
+                                    "sd_geocentric_arcmin": 16.636982371559643,
+                                    "sd_prime_arcmin": 16.704947758932875,
+                                    "parallax_horizontal_deg": 1.0177391797614022,
+                                    "parallax_horizontal_arcmin": 61.06435078568413,
+                                    "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                    "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                    "is_waxing": true,
+                                    "directed_ecliptic_sep_deg": 25.46910744975876,
+                                    "directed_waxing_ok": true,
+                                    "sun_ecliptic_lon_deg": 57.677464397672075,
+                                    "moon_ecliptic_lon_deg": 83.14657184743083,
+                                    "pheno": {
+                                        "phase_angle_deg": 154.06521976518943,
+                                        "illuminated_fraction": 0.050353769192711284,
+                                        "elongation_deg": 25.875316647591884,
+                                        "diameter_arcsec": 1995.968992190266,
+                                        "semi_diameter_arcmin": 16.633074934918884,
+                                        "apparent_magnitude": -6.470696043522426
+                                    },
+                                    "q": 2.290025177019905,
+                                    "computed_q": 2.290025177019905,
+                                    "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                    "yallop_poly_coeffs": {
+                                        "c0": 11.8371,
+                                        "c1": -6.3226,
+                                        "c2": 0.7319,
+                                        "c3": -0.1018,
+                                        "W_unit": "arcmin_topocentric_W_prime"
+                                    },
+                                    "q_category": "A",
+                                    "q_label": "EASILY_VISIBLE",
+                                    "category_from_q": "A",
+                                    "label_from_q": "EASILY_VISIBLE",
+                                    "category": "A",
+                                    "label": "EASILY_VISIBLE",
+                                    "danjon_guard_condition_met": false,
+                                    "danjon": {
+                                        "condition_met": false,
+                                        "threshold_deg": 7,
+                                        "part_of_q_polynomial": false,
+                                        "is_application_policy": true
+                                    },
+                                    "danjon_guard_applied": false,
+                                    "danjon_guard_degrees": 7,
+                                    "danjon_guard_threshold_deg": 7,
+                                    "danjon_guard_is_application_policy": true,
+                                    "danjon_guard_is_part_of_q_polynomial": false,
+                                    "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                    "reference": "Yallop_HMNAO_TN_69_1997",
+                                    "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                    "precision_notes": {
+                                        "binary64_throughout": true,
+                                        "no_decision_rounding": true,
+                                        "arcl_geocentric": true,
+                                        "arcv_geocentric_airless": true,
+                                        "w_prime_topocentric_sd_only": true,
+                                        "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                        "not_arcsin_of_k_a_over_delta": true,
+                                        "best_time_exact_4_over_9_lag": true,
+                                        "ephemeris_recomputed_at_best_time": true,
+                                        "yallop_poly_coefficients_published": true,
+                                        "q_never_replaced_by_sentinel": true,
+                                        "q_category_never_overwritten_by_danjon": true,
+                                        "danjon_is_application_policy_not_q_polynomial": true,
+                                        "elevation_not_in_yallop_q": true,
+                                        "not_claiming_nao_internal_bit_identical_tables": true,
+                                        "jme_sidereal_time_convention_verified_as_GMST": true,
+                                        "equatorial_no_nutation_for_mean_frame": true,
+                                        "coordinate_time_consistency_verified": true,
+                                        "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                        "arcl_consistency_does_not_affect_q": true
+                                    },
+                                    "status": "COMPUTED"
+                                },
+                                "ss10_1": {
+                                    "waxing_ecliptic_separation_deg": 24.9288,
+                                    "threshold_deg": 12,
+                                    "passed": true
+                                },
+                                "dharma_sindhu": {
+                                    "aparahna_start_jd": 2461178.8596296296,
+                                    "aparahna_end_jd": 2461178.970694444,
+                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "ds_3_muhurta_aparahna_passed": true,
+                                    "pradosha_start_jd": 2461179.081759259,
+                                    "pradosha_end_jd": 2461179.2595185186,
+                                    "pradosha_dvitiya_muhurtas": 0,
+                                    "ds_6_muhurta_pradosha_passed": false
+                                },
+                                "nirnayamrita": {
+                                    "is_ksaya_pratipada": false,
+                                    "day2_deferral_enforced": false
+                                },
                                 "moonset_lag_seconds": 7398.0000257492065,
                                 "moonset_lag_minutes": 123.30000042915344,
                                 "illumination_percent": 4.65839984447462,
-                                "horizon": {
-                                    "status": "POST_SUNSET_HORIZON_WINDOW",
-                                    "method": "rise_set_window_proxy",
-                                    "requires_moonrise_before_sunset": true,
-                                    "requires_moonset_after_sunset": true,
-                                    "note": "Rise/set proxy; not an apparent upper-limb altitude and next-set search."
-                                },
-                                "surya_siddhanta_visibility": {
-                                    "status": "TWELVE_BHAGA_PROXY_PASSED",
-                                    "method": "modern_directed_ecliptic_longitude_separation_proxy",
-                                    "threshold_degrees": 12,
-                                    "requires_waxing_half": true,
-                                    "waxing_half_passed": true,
-                                    "claims_exact_siddhantic_recomputation": false,
-                                    "claims_modern_great_circle_elongation": false
-                                },
-                                "nibandha_tithi_indication": {
-                                    "status": "FULL_APARAHNA_INDICATION_NOT_ESTABLISHED",
-                                    "applicable": false,
-                                    "original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                                    "monthly_use": "application_level_analogy"
-                                },
-                                "stronger_six_muhurta_indication": {
-                                    "status": "SIX_MUHURTA_INTERVAL_NOT_COVERED",
-                                    "requires_dvitiya_start_at_or_before_aparahna_start": true,
-                                    "requires_dvitiya_end_at_or_after_sunset": true
-                                },
-                                "pradosha": {
-                                    "status": "PRADOSHA_OVERLAP_PRESENT",
-                                    "basis": "satsangijivan_childhood_samskara_analogy_only",
-                                    "muhurta_basis": "dynamic_ratrimana_muhurta",
-                                    "used_as_rejection_rule": false
-                                },
-                                "monthly_observance": {
-                                    "strict_source_only_status": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                                    "application_status": "APPLICATION_FIRST_CRESCENT_CANDIDATE",
-                                    "date_selection_basis": "application_definition_first_visible_crescent",
-                                    "date_selection_is_explicit_monthly_scriptural_rule": false,
-                                    "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                                    "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                                    "search_beyond_dvitiya": false
-                                },
-                                "has_post_sunset_horizon_window": true,
-                                "tithi_proxy_applicable": false,
-                                "dvitiya_covers_full_aparahna_3_muhurtas": false,
-                                "dvitiya_covers_aparahna_through_sunset_6_muhurtas": false,
-                                "visibility_during_pradosha": true,
-                                "forbidden_modern_thresholds_applied": false,
-                                "reason": "chandra_darshana_application_crescent_candidate",
-                                "basis": "application_definition_first_visible_crescent"
+                                "observer": {
+                                    "latitude": 23.25,
+                                    "longitude": 69.666667,
+                                    "elevation_m": 110
+                                }
                             },
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "chandra_darshana_application_crescent_candidate",
-                            "winning_reason_name": "Application first-crescent candidate by the 12-degree proxy"
+                            "winning_reason_key": "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration",
+                            "winning_reason_name": "Hybrid Chandra Darshana selected on Dvitiya with Dharma Sindhu corroboration"
                         },
                         "festival_name_key": "Adhika Chandra Darshana",
                         "festival_name_localized": "Adhika Chandra Darshana",
@@ -13451,7 +13724,7 @@
                         "vriddhi_preference": null,
                         "kshaya_preference": null,
                         "preferred_nakshatra": null,
-                        "winning_reason": "Application first-crescent candidate by the 12-degree proxy",
+                        "winning_reason": "Hybrid Chandra Darshana selected on Dvitiya with Dharma Sindhu corroboration",
                         "winning_score": 1623,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -13460,96 +13733,486 @@
                         "moon_visibility_end_jd": 2461179.1673842594,
                         "moon_visibility_seconds": 7398.0000257492065,
                         "visibility_assessment": {
-                            "model": "source_sensitive_monthly_chandra_darshana_first_crescent",
+                            "model": "chandra_darshana_hybrid_engine",
+                            "description": "chandra_darshana_hybrid_engine_description",
                             "operational_candidate": true,
-                            "geometrically_supported_by_engine_proxy": true,
                             "actual_observation": "UNKNOWN",
-                            "classification": "APPLICATION_CRESCENT_CANDIDATE",
-                            "summary_classification": "APPLICATION_CRESCENT_CANDIDATE",
+                            "classification": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                            "summary_classification": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                            "status_code": "SUCCESS_DVITIYA_DEFAULT_WITH_DHARMA_SINDHU_CORROBORATION",
+                            "reason": "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration",
+                            "reason_detail": "Hybrid Engine Success: Modern Yallop q=2.2900 (cat A) + SS 10.1 (24.93 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=YES, Pradosha=NO.",
+                            "selection_mode": "HYBRID_MODERN_PLUS_CLASSICAL",
                             "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                            "strict_source_only_reason_key": "no_explicit_monthly_scriptural_date_command_in_seven_sources",
-                            "date_selection_basis": "application_definition_first_visible_crescent",
+                            "date_selection_basis": "hybrid_scripture_modern_first_crescent",
                             "date_selection_is_explicit_monthly_scriptural_rule": false,
-                            "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                            "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                            "search_beyond_dvitiya": false,
-                            "astronomical_basis": "modern_ecliptic_longitude_proxy_for_surya_siddhanta_12_bhaga_indication",
-                            "astronomical_computation_basis": "directed_moon_minus_sun_ecliptic_longitude_separation_at_local_sunset_checked_against_12_degree_proxy_threshold",
-                            "application_evaluation_epoch": "local_sunset",
-                            "evaluation_epoch_is_explicitly_commanded_by_surya_siddhanta_10_1": false,
-                            "modern_proxy_for_surya_siddhanta_12_bhaga_rule": true,
-                            "modern_proxy_for_surya_siddhanta_12_bhaga_indication": true,
-                            "claims_full_surya_siddhanta_chapter_10_recomputation": false,
-                            "claims_modern_great_circle_elongation": false,
-                            "tithi_corroboration_basis": "nibandha_tithi_visibility_indication",
-                            "tithi_indication_original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                            "tithi_indication_monthly_use": "application_level_analogy",
-                            "pradosha_basis": "satsangijivan_childhood_samskara_analogy_only",
-                            "pradosha_muhurta_basis": "dynamic_ratrimana_muhurta",
-                            "modern_directed_moon_sun_longitude_separation_at_local_sunset_degrees": 24.928835468223674,
-                            "modern_longitude_separation_normalization": "zero_to_360_directed_moon_minus_sun",
-                            "visibility_proxy_requires_waxing_half": true,
-                            "visibility_proxy_waxing_half_passed": true,
-                            "surya_siddhanta_oblique_ascensional_interval": null,
-                            "surya_siddhanta_oblique_ascensional_interval_unit": null,
-                            "surya_siddhanta_oblique_ascensional_interval_computed": false,
-                            "proxy_threshold_degrees": 12,
+                            "gates_included": {
+                                "modern_layer": "chandra_darshana_gate_modern_yallop_tn69",
+                                "danjon_guard": true,
+                                "ss10_1": "chandra_darshana_gate_ss10_1",
+                                "dharma_sindhu_aparahna": "chandra_darshana_gate_dharma_sindhu_aparahna",
+                                "dharma_sindhu_pradosha": "chandra_darshana_gate_dharma_sindhu_pradosha",
+                                "nirnayamrita": "chandra_darshana_gate_nirnayamrita_kshaya"
+                            },
+                            "metrics": {
+                                "date": "2026-05-18",
+                                "tithi_index_abs": 2,
+                                "modern_yallop": {
+                                    "ok": true,
+                                    "best_time_jd": 2461179.119814815,
+                                    "sunset_jd": 2461179.081759259,
+                                    "moonset_jd": 2461179.1673842594,
+                                    "lag_days": 0.08562500029802322,
+                                    "lag_minutes": 123.30000042915344,
+                                    "lst_deg": 169.1054677540256,
+                                    "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                    "jme_sidereal_time_convention": "GMST",
+                                    "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                    "equatorial_nutation_applied": false,
+                                    "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                    "coordinate_time_consistency_verified": true,
+                                    "observer": {
+                                        "latitude_deg": 23.25,
+                                        "longitude_deg": 69.666667,
+                                        "elevation_m": 110,
+                                        "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                        "elevation_used_in_yallop_q": false,
+                                        "elevation_used_in_optional_topocentric_audit": true,
+                                        "wgs84_topocentric_moon_audit_only": true
+                                    },
+                                    "sun_geocentric": {
+                                        "ra_deg": 55.40756647731721,
+                                        "dec_deg": 19.638928208789476,
+                                        "dist_au": 1.011522276487647,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_geocentric": {
+                                        "ra_deg": 82.25681322898058,
+                                        "dec_deg": 28.013928367640958,
+                                        "dist_au": 0.0024003656786227815,
+                                        "ok": true,
+                                        "error": ""
+                                    },
+                                    "moon_topocentric_audit_only": {
+                                        "ra_deg": 81.19775234270242,
+                                        "dec_deg": 27.68024884184354,
+                                        "dist_km": 357683.60620801966,
+                                        "parallax_horizontal_deg": 1.0177391797614022
+                                    },
+                                    "sun_alt_geocentric_deg": -12.422813927181242,
+                                    "sun_az_geocentric_deg": 297.9828906113663,
+                                    "moon_alt_geocentric_deg": 13.29689655296471,
+                                    "moon_az_geocentric_deg": 295.07129428444176,
+                                    "sun_alt_deg": -12.422813927181242,
+                                    "moon_alt_deg": 13.29689655296471,
+                                    "arcl_deg": 25.881220028253246,
+                                    "arcl_coordinate_frame": "geocentric",
+                                    "arcv_deg": 25.719710480145952,
+                                    "arcv_coordinate_frame": "geocentric_airless",
+                                    "daz_deg": 2.9115963269245526,
+                                    "daz_coordinate_frame": "geocentric",
+                                    "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                    "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                    "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                    "arcl_consistency_is_tn69_eq_2_1": false,
+                                    "width_arcmin": 1.6754911894309898,
+                                    "w_prime_arcmin": 1.6754911894309898,
+                                    "sd_geocentric_arcmin": 16.636982371559643,
+                                    "sd_prime_arcmin": 16.704947758932875,
+                                    "parallax_horizontal_deg": 1.0177391797614022,
+                                    "parallax_horizontal_arcmin": 61.06435078568413,
+                                    "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                    "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                    "is_waxing": true,
+                                    "directed_ecliptic_sep_deg": 25.46910744975876,
+                                    "directed_waxing_ok": true,
+                                    "sun_ecliptic_lon_deg": 57.677464397672075,
+                                    "moon_ecliptic_lon_deg": 83.14657184743083,
+                                    "pheno": {
+                                        "phase_angle_deg": 154.06521976518943,
+                                        "illuminated_fraction": 0.050353769192711284,
+                                        "elongation_deg": 25.875316647591884,
+                                        "diameter_arcsec": 1995.968992190266,
+                                        "semi_diameter_arcmin": 16.633074934918884,
+                                        "apparent_magnitude": -6.470696043522426
+                                    },
+                                    "q": 2.290025177019905,
+                                    "computed_q": 2.290025177019905,
+                                    "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                    "yallop_poly_coeffs": {
+                                        "c0": 11.8371,
+                                        "c1": -6.3226,
+                                        "c2": 0.7319,
+                                        "c3": -0.1018,
+                                        "W_unit": "arcmin_topocentric_W_prime"
+                                    },
+                                    "q_category": "A",
+                                    "q_label": "EASILY_VISIBLE",
+                                    "category_from_q": "A",
+                                    "label_from_q": "EASILY_VISIBLE",
+                                    "category": "A",
+                                    "label": "EASILY_VISIBLE",
+                                    "danjon_guard_condition_met": false,
+                                    "danjon": {
+                                        "condition_met": false,
+                                        "threshold_deg": 7,
+                                        "enabled_by_resolver": null,
+                                        "rejected_this_evening": null,
+                                        "part_of_q_polynomial": false,
+                                        "is_application_policy": true
+                                    },
+                                    "danjon_guard_applied": false,
+                                    "danjon_guard_degrees": 7,
+                                    "danjon_guard_threshold_deg": 7,
+                                    "danjon_guard_is_application_policy": true,
+                                    "danjon_guard_is_part_of_q_polynomial": false,
+                                    "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                    "reference": "Yallop_HMNAO_TN_69_1997",
+                                    "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                    "precision_notes": {
+                                        "binary64_throughout": true,
+                                        "no_decision_rounding": true,
+                                        "arcl_geocentric": true,
+                                        "arcv_geocentric_airless": true,
+                                        "w_prime_topocentric_sd_only": true,
+                                        "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                        "not_arcsin_of_k_a_over_delta": true,
+                                        "best_time_exact_4_over_9_lag": true,
+                                        "ephemeris_recomputed_at_best_time": true,
+                                        "yallop_poly_coefficients_published": true,
+                                        "q_never_replaced_by_sentinel": true,
+                                        "q_category_never_overwritten_by_danjon": true,
+                                        "danjon_is_application_policy_not_q_polynomial": true,
+                                        "elevation_not_in_yallop_q": true,
+                                        "not_claiming_nao_internal_bit_identical_tables": true,
+                                        "jme_sidereal_time_convention_verified_as_GMST": true,
+                                        "equatorial_no_nutation_for_mean_frame": true,
+                                        "coordinate_time_consistency_verified": true,
+                                        "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                        "arcl_consistency_does_not_affect_q": true
+                                    },
+                                    "status": "COMPUTED"
+                                },
+                                "ss10_1": {
+                                    "waxing_ecliptic_separation_deg": 24.9288,
+                                    "threshold_deg": 12,
+                                    "passed": true
+                                },
+                                "dharma_sindhu": {
+                                    "aparahna_start_jd": 2461178.8596296296,
+                                    "aparahna_end_jd": 2461178.970694444,
+                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "ds_3_muhurta_aparahna_passed": true,
+                                    "pradosha_start_jd": 2461179.081759259,
+                                    "pradosha_end_jd": 2461179.2595185186,
+                                    "pradosha_dvitiya_muhurtas": 0,
+                                    "ds_6_muhurta_pradosha_passed": false
+                                },
+                                "nirnayamrita": {
+                                    "is_ksaya_pratipada": false,
+                                    "day2_deferral_enforced": false
+                                },
+                                "ok": true,
+                                "best_time_jd": 2461179.119814815,
+                                "sunset_jd": 2461179.081759259,
+                                "moonset_jd": 2461179.1673842594,
+                                "lag_days": 0.08562500029802322,
+                                "lag_minutes": 123.30000042915344,
+                                "lst_deg": 169.1054677540256,
+                                "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                "jme_sidereal_time_convention": "GMST",
+                                "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                "equatorial_nutation_applied": false,
+                                "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                "coordinate_time_consistency_verified": true,
+                                "observer": {
+                                    "latitude_deg": 23.25,
+                                    "longitude_deg": 69.666667,
+                                    "elevation_m": 110,
+                                    "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                    "elevation_used_in_yallop_q": false,
+                                    "elevation_used_in_optional_topocentric_audit": true,
+                                    "wgs84_topocentric_moon_audit_only": true
+                                },
+                                "sun_geocentric": {
+                                    "ra_deg": 55.40756647731721,
+                                    "dec_deg": 19.638928208789476,
+                                    "dist_au": 1.011522276487647,
+                                    "ok": true,
+                                    "error": ""
+                                },
+                                "moon_geocentric": {
+                                    "ra_deg": 82.25681322898058,
+                                    "dec_deg": 28.013928367640958,
+                                    "dist_au": 0.0024003656786227815,
+                                    "ok": true,
+                                    "error": ""
+                                },
+                                "moon_topocentric_audit_only": {
+                                    "ra_deg": 81.19775234270242,
+                                    "dec_deg": 27.68024884184354,
+                                    "dist_km": 357683.60620801966,
+                                    "parallax_horizontal_deg": 1.0177391797614022
+                                },
+                                "sun_alt_geocentric_deg": -12.422813927181242,
+                                "sun_az_geocentric_deg": 297.9828906113663,
+                                "moon_alt_geocentric_deg": 13.29689655296471,
+                                "moon_az_geocentric_deg": 295.07129428444176,
+                                "sun_alt_deg": -12.422813927181242,
+                                "moon_alt_deg": 13.29689655296471,
+                                "arcl_deg": 25.881220028253246,
+                                "arcl_coordinate_frame": "geocentric",
+                                "arcv_deg": 25.719710480145952,
+                                "arcv_coordinate_frame": "geocentric_airless",
+                                "daz_deg": 2.9115963269245526,
+                                "daz_coordinate_frame": "geocentric",
+                                "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                "arcl_consistency_is_tn69_eq_2_1": false,
+                                "width_arcmin": 1.6754911894309898,
+                                "w_prime_arcmin": 1.6754911894309898,
+                                "sd_geocentric_arcmin": 16.636982371559643,
+                                "sd_prime_arcmin": 16.704947758932875,
+                                "parallax_horizontal_deg": 1.0177391797614022,
+                                "parallax_horizontal_arcmin": 61.06435078568413,
+                                "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                "is_waxing": true,
+                                "directed_ecliptic_sep_deg": 25.46910744975876,
+                                "directed_waxing_ok": true,
+                                "sun_ecliptic_lon_deg": 57.677464397672075,
+                                "moon_ecliptic_lon_deg": 83.14657184743083,
+                                "pheno": {
+                                    "phase_angle_deg": 154.06521976518943,
+                                    "illuminated_fraction": 0.050353769192711284,
+                                    "elongation_deg": 25.875316647591884,
+                                    "diameter_arcsec": 1995.968992190266,
+                                    "semi_diameter_arcmin": 16.633074934918884,
+                                    "apparent_magnitude": -6.470696043522426
+                                },
+                                "q": 2.290025177019905,
+                                "computed_q": 2.290025177019905,
+                                "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                "yallop_poly_coeffs": {
+                                    "c0": 11.8371,
+                                    "c1": -6.3226,
+                                    "c2": 0.7319,
+                                    "c3": -0.1018,
+                                    "W_unit": "arcmin_topocentric_W_prime"
+                                },
+                                "q_category": "A",
+                                "q_label": "EASILY_VISIBLE",
+                                "category_from_q": "A",
+                                "label_from_q": "EASILY_VISIBLE",
+                                "category": "A",
+                                "label": "EASILY_VISIBLE",
+                                "danjon_guard_condition_met": false,
+                                "danjon": {
+                                    "condition_met": false,
+                                    "threshold_deg": 7,
+                                    "enabled_by_resolver": null,
+                                    "rejected_this_evening": null,
+                                    "part_of_q_polynomial": false,
+                                    "is_application_policy": true
+                                },
+                                "danjon_guard_applied": false,
+                                "danjon_guard_degrees": 7,
+                                "danjon_guard_threshold_deg": 7,
+                                "danjon_guard_is_application_policy": true,
+                                "danjon_guard_is_part_of_q_polynomial": false,
+                                "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                "reference": "Yallop_HMNAO_TN_69_1997",
+                                "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                "precision_notes": {
+                                    "binary64_throughout": true,
+                                    "no_decision_rounding": true,
+                                    "arcl_geocentric": true,
+                                    "arcv_geocentric_airless": true,
+                                    "w_prime_topocentric_sd_only": true,
+                                    "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                    "not_arcsin_of_k_a_over_delta": true,
+                                    "best_time_exact_4_over_9_lag": true,
+                                    "ephemeris_recomputed_at_best_time": true,
+                                    "yallop_poly_coefficients_published": true,
+                                    "q_never_replaced_by_sentinel": true,
+                                    "q_category_never_overwritten_by_danjon": true,
+                                    "danjon_is_application_policy_not_q_polynomial": true,
+                                    "elevation_not_in_yallop_q": true,
+                                    "not_claiming_nao_internal_bit_identical_tables": true,
+                                    "jme_sidereal_time_convention_verified_as_GMST": true,
+                                    "equatorial_no_nutation_for_mean_frame": true,
+                                    "coordinate_time_consistency_verified": true,
+                                    "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                    "arcl_consistency_does_not_affect_q": true
+                                },
+                                "status": "COMPUTED"
+                            },
+                            "modern_yallop": {
+                                "ok": true,
+                                "best_time_jd": 2461179.119814815,
+                                "sunset_jd": 2461179.081759259,
+                                "moonset_jd": 2461179.1673842594,
+                                "lag_days": 0.08562500029802322,
+                                "lag_minutes": 123.30000042915344,
+                                "lst_deg": 169.1054677540256,
+                                "lst_source": "jme_sidereal_time_GMST_x15_plus_east_longitude",
+                                "jme_sidereal_time_convention": "GMST",
+                                "equatorial_coordinate_frame": "mean_equator_equinox_of_date",
+                                "equatorial_nutation_applied": false,
+                                "coordinate_pair": "mean_RA_Dec_plus_GMST",
+                                "coordinate_time_consistency_verified": true,
+                                "observer": {
+                                    "latitude_deg": 23.25,
+                                    "longitude_deg": 69.666667,
+                                    "elevation_m": 110,
+                                    "observer_model_for_q": "geocentric_horizon_at_geodetic_latitude",
+                                    "elevation_used_in_yallop_q": false,
+                                    "elevation_used_in_optional_topocentric_audit": true,
+                                    "wgs84_topocentric_moon_audit_only": true
+                                },
+                                "sun_geocentric": {
+                                    "ra_deg": 55.40756647731721,
+                                    "dec_deg": 19.638928208789476,
+                                    "dist_au": 1.011522276487647,
+                                    "ok": true,
+                                    "error": ""
+                                },
+                                "moon_geocentric": {
+                                    "ra_deg": 82.25681322898058,
+                                    "dec_deg": 28.013928367640958,
+                                    "dist_au": 0.0024003656786227815,
+                                    "ok": true,
+                                    "error": ""
+                                },
+                                "moon_topocentric_audit_only": {
+                                    "ra_deg": 81.19775234270242,
+                                    "dec_deg": 27.68024884184354,
+                                    "dist_km": 357683.60620801966,
+                                    "parallax_horizontal_deg": 1.0177391797614022
+                                },
+                                "sun_alt_geocentric_deg": -12.422813927181242,
+                                "sun_az_geocentric_deg": 297.9828906113663,
+                                "moon_alt_geocentric_deg": 13.29689655296471,
+                                "moon_az_geocentric_deg": 295.07129428444176,
+                                "sun_alt_deg": -12.422813927181242,
+                                "moon_alt_deg": 13.29689655296471,
+                                "arcl_deg": 25.881220028253246,
+                                "arcl_coordinate_frame": "geocentric",
+                                "arcv_deg": 25.719710480145952,
+                                "arcv_coordinate_frame": "geocentric_airless",
+                                "daz_deg": 2.9115963269245526,
+                                "daz_coordinate_frame": "geocentric",
+                                "arcl_from_horizontal_altaz_deg": 25.881220028253235,
+                                "arcl_consistency_error_deg": 1.0658141036401503e-14,
+                                "arcl_consistency_method": "spherical_altaz_separation_vs_equatorial_arcl",
+                                "arcl_consistency_is_tn69_eq_2_1": false,
+                                "width_arcmin": 1.6754911894309898,
+                                "w_prime_arcmin": 1.6754911894309898,
+                                "sd_geocentric_arcmin": 16.636982371559643,
+                                "sd_prime_arcmin": 16.704947758932875,
+                                "parallax_horizontal_deg": 1.0177391797614022,
+                                "parallax_horizontal_arcmin": 61.06435078568413,
+                                "width_method": "yallop_tn69_eq_3_8_to_3_10_sd_equals_k_times_parallax",
+                                "sd_formula": "SD = 0.27245 * arcsin(a/Δ)  [same unit as π]",
+                                "is_waxing": true,
+                                "directed_ecliptic_sep_deg": 25.46910744975876,
+                                "directed_waxing_ok": true,
+                                "sun_ecliptic_lon_deg": 57.677464397672075,
+                                "moon_ecliptic_lon_deg": 83.14657184743083,
+                                "pheno": {
+                                    "phase_angle_deg": 154.06521976518943,
+                                    "illuminated_fraction": 0.050353769192711284,
+                                    "elongation_deg": 25.875316647591884,
+                                    "diameter_arcsec": 1995.968992190266,
+                                    "semi_diameter_arcmin": 16.633074934918884,
+                                    "apparent_magnitude": -6.470696043522426
+                                },
+                                "q": 2.290025177019905,
+                                "computed_q": 2.290025177019905,
+                                "yallop_poly_arcv_threshold_deg": 2.819458709946902,
+                                "yallop_poly_coeffs": {
+                                    "c0": 11.8371,
+                                    "c1": -6.3226,
+                                    "c2": 0.7319,
+                                    "c3": -0.1018,
+                                    "W_unit": "arcmin_topocentric_W_prime"
+                                },
+                                "q_category": "A",
+                                "q_label": "EASILY_VISIBLE",
+                                "category_from_q": "A",
+                                "label_from_q": "EASILY_VISIBLE",
+                                "category": "A",
+                                "label": "EASILY_VISIBLE",
+                                "danjon_guard_condition_met": false,
+                                "danjon": {
+                                    "condition_met": false,
+                                    "threshold_deg": 7,
+                                    "enabled_by_resolver": null,
+                                    "rejected_this_evening": null,
+                                    "part_of_q_polynomial": false,
+                                    "is_application_policy": true
+                                },
+                                "danjon_guard_applied": false,
+                                "danjon_guard_degrees": 7,
+                                "danjon_guard_threshold_deg": 7,
+                                "danjon_guard_is_application_policy": true,
+                                "danjon_guard_is_part_of_q_polynomial": false,
+                                "model": "yallop_1997_q_tn69_geocentric_arcl_arcv_topocentric_w_prime",
+                                "reference": "Yallop_HMNAO_TN_69_1997",
+                                "claim": "Modern ephemeris implementation of Yallop 1997 TN69 q-criterion: geocentric ARCL/ARCV/DAZ, topocentric W′ via SD=0.27245·π, mean RA/Dec paired with GMST, and published best-time and category formulas. Not bit-identical HMNAO internal tables.",
+                                "precision_notes": {
+                                    "binary64_throughout": true,
+                                    "no_decision_rounding": true,
+                                    "arcl_geocentric": true,
+                                    "arcv_geocentric_airless": true,
+                                    "w_prime_topocentric_sd_only": true,
+                                    "sd_equals_k_times_horizontal_parallax_tn69_3_8": true,
+                                    "not_arcsin_of_k_a_over_delta": true,
+                                    "best_time_exact_4_over_9_lag": true,
+                                    "ephemeris_recomputed_at_best_time": true,
+                                    "yallop_poly_coefficients_published": true,
+                                    "q_never_replaced_by_sentinel": true,
+                                    "q_category_never_overwritten_by_danjon": true,
+                                    "danjon_is_application_policy_not_q_polynomial": true,
+                                    "elevation_not_in_yallop_q": true,
+                                    "not_claiming_nao_internal_bit_identical_tables": true,
+                                    "jme_sidereal_time_convention_verified_as_GMST": true,
+                                    "equatorial_no_nutation_for_mean_frame": true,
+                                    "coordinate_time_consistency_verified": true,
+                                    "arcl_consistency_uses_exact_horizontal_sphere": true,
+                                    "arcl_consistency_does_not_affect_q": true
+                                },
+                                "status": "COMPUTED"
+                            },
+                            "ss10_1": {
+                                "waxing_ecliptic_separation_deg": 24.9288,
+                                "threshold_deg": 12,
+                                "passed": true
+                            },
+                            "dharma_sindhu": {
+                                "aparahna_start_jd": 2461178.8596296296,
+                                "aparahna_end_jd": 2461178.970694444,
+                                "aparahna_dvitiya_muhurtas": 3,
+                                "ds_3_muhurta_aparahna_passed": true,
+                                "pradosha_start_jd": 2461179.081759259,
+                                "pradosha_end_jd": 2461179.2595185186,
+                                "pradosha_dvitiya_muhurtas": 0,
+                                "ds_6_muhurta_pradosha_passed": false
+                            },
+                            "nirnayamrita": {
+                                "is_ksaya_pratipada": false,
+                                "day2_deferral_enforced": false
+                            },
                             "moonset_lag_seconds": 7398.0000257492065,
                             "moonset_lag_minutes": 123.30000042915344,
                             "illumination_percent": 4.65839984447462,
-                            "horizon": {
-                                "status": "POST_SUNSET_HORIZON_WINDOW",
-                                "method": "rise_set_window_proxy",
-                                "requires_moonrise_before_sunset": true,
-                                "requires_moonset_after_sunset": true,
-                                "note": "Rise/set proxy; not an apparent upper-limb altitude and next-set search."
-                            },
-                            "surya_siddhanta_visibility": {
-                                "status": "TWELVE_BHAGA_PROXY_PASSED",
-                                "method": "modern_directed_ecliptic_longitude_separation_proxy",
-                                "threshold_degrees": 12,
-                                "requires_waxing_half": true,
-                                "waxing_half_passed": true,
-                                "claims_exact_siddhantic_recomputation": false,
-                                "claims_modern_great_circle_elongation": false
-                            },
-                            "nibandha_tithi_indication": {
-                                "status": "FULL_APARAHNA_INDICATION_NOT_ESTABLISHED",
-                                "applicable": false,
-                                "original_context": "darsa_anvadhana_and_govardhana_adjudication",
-                                "monthly_use": "application_level_analogy"
-                            },
-                            "stronger_six_muhurta_indication": {
-                                "status": "SIX_MUHURTA_INTERVAL_NOT_COVERED",
-                                "requires_dvitiya_start_at_or_before_aparahna_start": true,
-                                "requires_dvitiya_end_at_or_after_sunset": true
-                            },
-                            "pradosha": {
-                                "status": "PRADOSHA_OVERLAP_PRESENT",
-                                "basis": "satsangijivan_childhood_samskara_analogy_only",
-                                "muhurta_basis": "dynamic_ratrimana_muhurta",
-                                "used_as_rejection_rule": false
-                            },
-                            "monthly_observance": {
-                                "strict_source_only_status": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
-                                "application_status": "APPLICATION_FIRST_CRESCENT_CANDIDATE",
-                                "date_selection_basis": "application_definition_first_visible_crescent",
-                                "date_selection_is_explicit_monthly_scriptural_rule": false,
-                                "source_attested_tithi_scope": "SHUKLA_PRATIPADA_DVITIYA_TRANSITION",
-                                "operational_candidate_scope": "SHUKLA_PRATIPADA_AND_SHUKLA_DVITIYA_ONLY",
-                                "search_beyond_dvitiya": false
-                            },
-                            "has_post_sunset_horizon_window": true,
-                            "tithi_proxy_applicable": false,
-                            "dvitiya_covers_full_aparahna_3_muhurtas": false,
-                            "dvitiya_covers_aparahna_through_sunset_6_muhurtas": false,
-                            "pratipada_post_sunrise_muhurtas": null,
-                            "dvitiya_start_jd": null,
-                            "dvitiya_end_jd": null,
-                            "visibility_during_pradosha": true,
-                            "forbidden_modern_thresholds_applied": false,
-                            "reason": "chandra_darshana_application_crescent_candidate",
-                            "basis": "application_definition_first_visible_crescent"
+                            "observer": {
+                                "latitude": 23.25,
+                                "longitude": 69.666667,
+                                "elevation_m": 110
+                            }
                         },
                         "bhadra_decision": {
                             "applicable": false,
@@ -13558,36 +14221,8 @@
                             "reason": null
                         },
                         "rule_rejection_reason": null,
-                        "winning_reason_key": "chandra_darshana_application_crescent_candidate",
-                        "winning_reason_name": "Application first-crescent candidate by the 12-degree proxy"
-                    },
-                    "visibility_window": {
-                        "type": "moon_visibility",
-                        "type_name": "sunset to moonset visibility",
-                        "display": "07:27 PM to 09:31 PM",
-                        "start": "07:27 PM",
-                        "end": "09:31 PM",
-                        "start_iso": "18/05/2026 07:27:43 PM",
-                        "end_iso": "18/05/2026 09:31:02 PM",
-                        "start_jd": 2461179.081759259,
-                        "end_jd": 2461179.1673842594,
-                        "duration_seconds": 7398.0000257492065,
-                        "duration_minutes": 123.30000042915344,
-                        "duration_min": "2h 3m 18s"
-                    },
-                    "observance_window": {
-                        "type": "moon_visibility",
-                        "type_name": "sunset to moonset visibility",
-                        "display": "07:27 PM to 09:31 PM",
-                        "start": "07:27 PM",
-                        "end": "09:31 PM",
-                        "start_iso": "18/05/2026 07:27:43 PM",
-                        "end_iso": "18/05/2026 09:31:02 PM",
-                        "start_jd": 2461179.081759259,
-                        "end_jd": 2461179.1673842594,
-                        "duration_seconds": 7398.0000257492065,
-                        "duration_minutes": 123.30000042915344,
-                        "duration_min": "2h 3m 18s"
+                        "winning_reason_key": "chandra_darshana_success_dvitiya_with_dharma_sindhu_corroboration",
+                        "winning_reason_name": "Hybrid Chandra Darshana selected on Dvitiya with Dharma Sindhu corroboration"
                     }
                 }
             ],
@@ -13759,7 +14394,7 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "durgashtami_navami_viddha_3_muhurta_day1",
+                            "winning_reason": "Durgashtami with Navami-vedha on day 1 by the three-muhurta rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -13769,7 +14404,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "durgashtami_navami_viddha_3_muhurta_day1",
-                            "winning_reason_name": "durgashtami_navami_viddha_3_muhurta_day1"
+                            "winning_reason_name": "Durgashtami with Navami-vedha on day 1 by the three-muhurta rule"
                         },
                         "festival_name_key": "Adhika Masik Durgashtami",
                         "festival_name_localized": "Adhika Masik Durgashtami",
@@ -13782,7 +14417,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "durgashtami_navami_viddha_3_muhurta_day1",
+                        "winning_reason": "Durgashtami with Navami-vedha on day 1 by the three-muhurta rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -13797,7 +14432,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "durgashtami_navami_viddha_3_muhurta_day1",
-                        "winning_reason_name": "durgashtami_navami_viddha_3_muhurta_day1"
+                        "winning_reason_name": "Durgashtami with Navami-vedha on day 1 by the three-muhurta rule"
                     }
                 }
             ],
@@ -13824,7 +14459,7 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "family": "ganga_dussehra",
+                        "family": "Ganga Dussehra family",
                         "family_key": "ganga_dussehra",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
@@ -13836,7 +14471,7 @@
                         "prefer_nakshatra": true,
                         "ritual_profile": "Satsangi Gangavatar Dasahara ritual profile",
                         "ritual_profile_key": "gangavatar_dasahara_satsangi",
-                        "dual_day_rule": "choose_dashami_day_having_hasta_nakshatra",
+                        "dual_day_rule": "choose the Dashami day that has Hasta Nakshatra",
                         "dual_day_rule_key": "choose_dashami_day_having_hasta_nakshatra",
                         "preferred_nakshatra": "Hasta",
                         "preferred_nakshatra_key": "Hasta",
@@ -14680,7 +15315,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
-                            "winning_reason": "darsha_amavasya_only_first_aparahna",
+                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 9779.20002490282,
                             "winning_window_coverage_ratio": 1,
@@ -14690,7 +15325,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                         },
                         "festival_name_key": "Adhika Darsha Amavasya",
                         "festival_name_localized": "Adhika Darsha Amavasya",
@@ -14703,7 +15338,7 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "darsha_amavasya_only_first_aparahna",
+                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 9779.20002490282,
                         "winning_window_coverage_ratio": 1,
@@ -14718,7 +15353,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                     }
                 },
                 {
@@ -16057,7 +16692,7 @@
                 {
                     "name": "Jyeshtha Amavasya",
                     "name_key": "Jyeshtha Amavasya",
-                    "description": "Amavasya falling in the month of Jyeshtha",
+                    "description": "Amavasya falling in the month of Jyeshtha (Amanta) / Ashadha (Purnimanta)",
                     "deity": "Pitrus",
                     "fasting": false,
                     "regions": [
@@ -16947,110 +17582,6 @@
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
                     }
-                },
-                {
-                    "name": "Jagannath Ratha Yatra",
-                    "name_key": "Jagannath Ratha Yatra",
-                    "description": "Chariot festival of Jagannath, Balabhadra and Subhadra",
-                    "deity": "Jagannath",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "require_sunrise_vyapini": true,
-                        "tithi": {
-                            "numbers": [
-                                2
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                2
-                            ],
-                            "names": [
-                                "Second Lunar Day of Bright Half"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Ashadha",
-                            "value_key": "Ashadha",
-                            "name": "Ashadha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Jagannath Ratha Yatra",
-                        "required_tithi": 2,
-                        "paksha": "Shukla",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461236.764870608,
-                        "target_tithi_end_jd": 2461237.6412273804,
-                        "standard_date": "2026-07-16",
-                        "observance_date": "2026-07-16",
-                        "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Jagannath Ratha Yatra",
-                        "festival_name_localized": "Jagannath Ratha Yatra",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": false,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
                 }
             ],
             "2026-07-17": [
@@ -17503,6 +18034,112 @@
                             "name": "Sunday",
                             "english_name": "Sunday"
                         }
+                    }
+                },
+                {
+                    "name": "Kasumba Chhath",
+                    "name_key": "Kasumba Chhath",
+                    "description": "Pushtimarg Ashadha Shukla Shashthi festival welcoming Varsha Ritu with kasumba-colored seva and seasonal manoraths",
+                    "deity": "Krishna",
+                    "fasting": false,
+                    "regions": [
+                        "Gujarat",
+                        "Rajasthan"
+                    ],
+                    "aliases": [
+                        "Kasumbha Chhath"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "tithi": {
+                            "numbers": [
+                                6
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                6
+                            ],
+                            "names": [
+                                "Sixth Lunar Day of Bright Half"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Ashadha",
+                            "value_key": "Ashadha",
+                            "name": "Ashadha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Kasumba Chhath",
+                        "required_tithi": 6,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461240.42578284,
+                        "target_tithi_end_jd": 2461241.416880168,
+                        "standard_date": "2026-07-19",
+                        "observance_date": "2026-07-19",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Kasumba Chhath",
+                        "festival_name_localized": "Kasumba Chhath",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "ekadashi_selection": null,
+                        "sankashti_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
                     }
                 },
                 {
@@ -18962,7 +19599,7 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "family": "hindola_period",
+                        "family": "Hindola period family",
                         "family_key": "hindola_period",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
@@ -20005,7 +20642,7 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "family": "pavitra_arpan",
+                        "family": "Pavitra Arpan family",
                         "family_key": "pavitra_arpan",
                         "paksha": "Shukla",
                         "paksha_name": "Bright Half (waxing)",
@@ -20253,10 +20890,10 @@
                         "decision": {
                             "nakshatra_based": true,
                             "nakshatra_name": "Shravana",
-                            "winning_reason": "nakshatra_overlaps_karmakala_window",
+                            "winning_reason": "nakshatra overlaps the karmakala window",
                             "winning_nakshatra_window_overlap_seconds": 9177.400030195713,
                             "winning_reason_key": "nakshatra_overlaps_karmakala_window",
-                            "winning_reason_name": "nakshatra_overlaps_karmakala_window",
+                            "winning_reason_name": "nakshatra overlaps the karmakala window",
                             "nakshatra_name_key": "Shravana",
                             "nakshatra_name_localized": "Shravana"
                         },
@@ -20269,10 +20906,10 @@
                     "rules_applied": {
                         "nakshatra_based": true,
                         "nakshatra_name": "Shravana",
-                        "winning_reason": "nakshatra_overlaps_karmakala_window",
+                        "winning_reason": "nakshatra overlaps the karmakala window",
                         "winning_nakshatra_window_overlap_seconds": 9177.400030195713,
                         "winning_reason_key": "nakshatra_overlaps_karmakala_window",
-                        "winning_reason_name": "nakshatra_overlaps_karmakala_window",
+                        "winning_reason_name": "nakshatra overlaps the karmakala window",
                         "nakshatra_name_key": "Shravana",
                         "nakshatra_name_localized": "Shravana"
                     }
@@ -20707,7 +21344,7 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
-                        "family": "hindola_period",
+                        "family": "Hindola period family",
                         "family_key": "hindola_period",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
@@ -21096,7 +21733,7 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "nag_panchami_kshaya_chaturthi_viddha_day1",
+                            "winning_reason": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -21106,7 +21743,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "nag_panchami_kshaya_chaturthi_viddha_day1",
-                            "winning_reason_name": "nag_panchami_kshaya_chaturthi_viddha_day1"
+                            "winning_reason_name": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule"
                         },
                         "festival_name_key": "Nag Panchami",
                         "festival_name_localized": "Nag Panchami",
@@ -21119,7 +21756,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "nag_panchami_kshaya_chaturthi_viddha_day1",
+                        "winning_reason": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -21134,7 +21771,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "nag_panchami_kshaya_chaturthi_viddha_day1",
-                        "winning_reason_name": "nag_panchami_kshaya_chaturthi_viddha_day1"
+                        "winning_reason_name": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule"
                     }
                 },
                 {
@@ -21204,7 +21841,7 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "nag_panchami_kshaya_chaturthi_viddha_day1",
+                            "winning_reason": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -21214,7 +21851,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "nag_panchami_kshaya_chaturthi_viddha_day1",
-                            "winning_reason_name": "nag_panchami_kshaya_chaturthi_viddha_day1"
+                            "winning_reason_name": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule"
                         },
                         "festival_name_key": "Goga Pancham",
                         "festival_name_localized": "Goga Pancham",
@@ -21227,7 +21864,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "nag_panchami_kshaya_chaturthi_viddha_day1",
+                        "winning_reason": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -21242,7 +21879,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "nag_panchami_kshaya_chaturthi_viddha_day1",
-                        "winning_reason_name": "nag_panchami_kshaya_chaturthi_viddha_day1"
+                        "winning_reason_name": "Nag Panchami day 1 by kshaya Chaturthi-vedha rule"
                     }
                 }
             ],
@@ -22259,10 +22896,10 @@
                         "decision": {
                             "nakshatra_based": true,
                             "nakshatra_name": "Hasta",
-                            "winning_reason": "nakshatra_overlaps_karmakala_window",
+                            "winning_reason": "nakshatra overlaps the karmakala window",
                             "winning_nakshatra_window_overlap_seconds": 8913.1999745965,
                             "winning_reason_key": "nakshatra_overlaps_karmakala_window",
-                            "winning_reason_name": "nakshatra_overlaps_karmakala_window",
+                            "winning_reason_name": "nakshatra overlaps the karmakala window",
                             "nakshatra_name_key": "Hasta",
                             "nakshatra_name_localized": "Hasta"
                         },
@@ -22275,10 +22912,10 @@
                     "rules_applied": {
                         "nakshatra_based": true,
                         "nakshatra_name": "Hasta",
-                        "winning_reason": "nakshatra_overlaps_karmakala_window",
+                        "winning_reason": "nakshatra overlaps the karmakala window",
                         "winning_nakshatra_window_overlap_seconds": 8913.1999745965,
                         "winning_reason_key": "nakshatra_overlaps_karmakala_window",
-                        "winning_reason_name": "nakshatra_overlaps_karmakala_window",
+                        "winning_reason_name": "nakshatra overlaps the karmakala window",
                         "nakshatra_name_key": "Hasta",
                         "nakshatra_name_localized": "Hasta"
                     }
@@ -23959,7 +24596,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Vamana Dwadashi"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -24066,120 +24705,6 @@
                         "preferred_nakshatra_key": "Shravana",
                         "preferred_nakshatra_name": "Shravana"
                     }
-                },
-                {
-                    "name": "Vamana Dwadashi",
-                    "name_key": "Vamana Dwadashi",
-                    "description": "Appearance day of Vamana avatar",
-                    "deity": "Vishnu (Vamana)",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "madhyahna",
-                        "karmakala_type_name": "noon",
-                        "strict_karmakala": true,
-                        "prefer_nakshatra": true,
-                        "preferred_nakshatra": "Shravana",
-                        "preferred_nakshatra_key": "Shravana",
-                        "tithi": {
-                            "numbers": [
-                                12
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                12
-                            ],
-                            "names": [
-                                "Twelfth Lunar Day of Bright Half"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Bhadrapada",
-                            "value_key": "Bhadrapada",
-                            "name": "Bhadrapada"
-                        },
-                        "nakshatra": "Shravana",
-                        "nakshatra_key": "Shravana"
-                    },
-                    "resolution": {
-                        "festival_name": "Vamana Dwadashi",
-                        "required_tithi": 12,
-                        "paksha": "Shukla",
-                        "karmakala_type": "madhyahna",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 8737.199963629246,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461306.1761677945,
-                        "target_tithi_end_jd": 2461307.222845272,
-                        "standard_date": "2026-09-23",
-                        "observance_date": "2026-09-23",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "preferred_nakshatra": "Shravana",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1270,
-                            "winning_window_overlap_seconds": 8737.199963629246,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala",
-                            "preferred_nakshatra_key": "Shravana",
-                            "preferred_nakshatra_name": "Shravana"
-                        },
-                        "festival_name_key": "Vamana Dwadashi",
-                        "festival_name_localized": "Vamana Dwadashi",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "noon"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": "Shravana",
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1270,
-                        "winning_window_overlap_seconds": 8737.199963629246,
-                        "winning_window_coverage_ratio": 1,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala",
-                        "preferred_nakshatra_key": "Shravana",
-                        "preferred_nakshatra_name": "Shravana"
-                    }
                 }
             ],
             "2026-09-25": [
@@ -24255,7 +24780,7 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "anant_chaturdashi_2_muhurta_day1",
+                            "winning_reason": "Anant Chaturdashi on day 1 by the two-muhurta rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -24265,7 +24790,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "anant_chaturdashi_2_muhurta_day1",
-                            "winning_reason_name": "anant_chaturdashi_2_muhurta_day1"
+                            "winning_reason_name": "Anant Chaturdashi on day 1 by the two-muhurta rule"
                         },
                         "festival_name_key": "Anant Chaturdashi",
                         "festival_name_localized": "Anant Chaturdashi",
@@ -24278,7 +24803,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "anant_chaturdashi_2_muhurta_day1",
+                        "winning_reason": "Anant Chaturdashi on day 1 by the two-muhurta rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -24293,7 +24818,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "anant_chaturdashi_2_muhurta_day1",
-                        "winning_reason_name": "anant_chaturdashi_2_muhurta_day1"
+                        "winning_reason_name": "Anant Chaturdashi on day 1 by the two-muhurta rule"
                     }
                 }
             ],
@@ -25525,15 +26050,15 @@
                 {
                     "name": "Bhadrapada Amavasya",
                     "name_key": "Bhadrapada Amavasya",
-                    "description": "Amavasya falling in the month of Bhadrapada; conclusion of Pitru Paksha",
+                    "description": "Amavasya falling in the month of Bhadrapada (Pithori Amavasya / Kushagrahani Amavasya)",
                     "deity": "Pitrus",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Mahalaya Amavasya",
-                        "Sarva Pitru Amavasya"
+                        "Pithori Amavasya",
+                        "Kushagrahani Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -25628,6 +26153,115 @@
                         "sankashti_selection": null,
                         "winning_reason_key": "target_at_karmakala",
                         "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
+                    "name": "Mahalaya Amavasya",
+                    "name_key": "Mahalaya Amavasya",
+                    "description": "Mahalaya Amavasya (Sarva Pitru Amavasya) marks the conclusion of Pitru Paksha and the eve of Sharad Navratri.",
+                    "deity": "Pitrus",
+                    "fasting": false,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Sarva Pitru Amavasya",
+                        "Sarvapitra Moksha Amavasya",
+                        "Pitru Amavasya",
+                        "Peddala Amavasya"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Krishna",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type": "aparahna",
+                        "karmakala_type_name": "afternoon",
+                        "vriddhi_preference": "first",
+                        "tithi": {
+                            "numbers": [
+                                15
+                            ],
+                            "paksha": "Krishna",
+                            "paksha_name": "Dark Half (waning)",
+                            "absolute_numbers": [
+                                30
+                            ],
+                            "names": [
+                                "New Moon"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Bhadrapada",
+                            "value_key": "Bhadrapada",
+                            "name": "Bhadrapada"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Mahalaya Amavasya",
+                        "required_tithi": 15,
+                        "paksha": "Krishna",
+                        "karmakala_type": "aparahna",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 8466.599982976913,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461323.1709671514,
+                        "target_tithi_end_jd": 2461324.159706977,
+                        "standard_date": "2026-10-10",
+                        "observance_date": "2026-10-10",
+                        "decision": {
+                            "strict_karmakala": true,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_score": 20000,
+                            "winning_window_overlap_seconds": 8466.599982976913,
+                            "winning_window_coverage_ratio": 1,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
+                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        },
+                        "festival_name_key": "Mahalaya Amavasya",
+                        "festival_name_localized": "Mahalaya Amavasya",
+                        "paksha_name": "Dark Half (waning)",
+                        "karmakala_type_name": "afternoon"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": true,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_score": 20000,
+                        "winning_window_overlap_seconds": 8466.599982976913,
+                        "winning_window_coverage_ratio": 1,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "ekadashi_selection": null,
+                        "sankashti_selection": null,
+                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
+                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                     }
                 },
                 {
@@ -25836,7 +26470,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "navratri_pratipada_one_muhurta_day1",
+                            "winning_reason": "Navratri Pratipada on day 1 by one-muhurta rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -25846,7 +26480,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "navratri_pratipada_one_muhurta_day1",
-                            "winning_reason_name": "navratri_pratipada_one_muhurta_day1"
+                            "winning_reason_name": "Navratri Pratipada on day 1 by one-muhurta rule"
                         },
                         "festival_name_key": "Ashvina Sharad Navaratri Day 1 (Shailaputri Puja)",
                         "festival_name_localized": "Ashvina Sharad Navaratri Day 1 (Shailaputri Puja)",
@@ -25859,7 +26493,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "navratri_pratipada_one_muhurta_day1",
+                        "winning_reason": "Navratri Pratipada on day 1 by one-muhurta rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -25874,7 +26508,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "navratri_pratipada_one_muhurta_day1",
-                        "winning_reason_name": "navratri_pratipada_one_muhurta_day1"
+                        "winning_reason_name": "Navratri Pratipada on day 1 by one-muhurta rule"
                     }
                 },
                 {
@@ -26392,7 +27026,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "lalita_panchami_aparahna_only_first_karmakala",
+                            "winning_reason": "Lalita Panchami only on the first day in aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8388.60000371933,
                             "winning_window_coverage_ratio": 1,
@@ -26402,7 +27036,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "lalita_panchami_aparahna_only_first_karmakala",
-                            "winning_reason_name": "lalita_panchami_aparahna_only_first_karmakala"
+                            "winning_reason_name": "Lalita Panchami only on the first day in aparahna"
                         },
                         "festival_name_key": "Lalita Panchami",
                         "festival_name_localized": "Lalita Panchami",
@@ -26415,7 +27049,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "lalita_panchami_aparahna_only_first_karmakala",
+                        "winning_reason": "Lalita Panchami only on the first day in aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8388.60000371933,
                         "winning_window_coverage_ratio": 1,
@@ -26430,7 +27064,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "lalita_panchami_aparahna_only_first_karmakala",
-                        "winning_reason_name": "lalita_panchami_aparahna_only_first_karmakala"
+                        "winning_reason_name": "Lalita Panchami only on the first day in aparahna"
                     }
                 }
             ],
@@ -28992,113 +29626,6 @@
                     }
                 }
             ],
-            "2026-10-29": [
-                {
-                    "name": "Karwa Chauth",
-                    "name_key": "Karwa Chauth",
-                    "description": "Fasting by married women for the longevity of husbands",
-                    "deity": "Gauri/Shiva",
-                    "fasting": false,
-                    "regions": [
-                        "North India"
-                    ],
-                    "aliases": [
-                        "Karak Chaturthi"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "moonrise",
-                        "karmakala_type_name": "moonrise",
-                        "tithi": {
-                            "numbers": [
-                                4
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                19
-                            ],
-                            "names": [
-                                "Fourth Lunar Day of Dark Half"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Ashvina",
-                            "value_key": "Ashvina",
-                            "name": "Ashvina"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Karwa Chauth",
-                        "required_tithi": 4,
-                        "paksha": "Krishna",
-                        "karmakala_type": "moonrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461342.3174492996,
-                        "target_tithi_end_jd": 2461343.194820164,
-                        "standard_date": "2026-10-29",
-                        "observance_date": "2026-10-29",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Karwa Chauth",
-                        "festival_name_localized": "Karwa Chauth",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "moonrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                }
-            ],
             "2026-11-05": [
                 {
                     "name": "Vagh Baras",
@@ -29948,7 +30475,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "darsha_amavasya_only_first_aparahna",
+                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -29958,7 +30485,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                         },
                         "festival_name_key": "Lakshmi Puja (Deepavali)",
                         "festival_name_localized": "Lakshmi Puja (Deepavali)",
@@ -29971,7 +30498,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "darsha_amavasya_only_first_aparahna",
+                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -29986,7 +30513,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                     }
                 },
                 {
@@ -30053,7 +30580,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "darsha_amavasya_only_first_aparahna",
+                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -30063,7 +30590,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                         },
                         "festival_name_key": "Ashwina Amavasya",
                         "festival_name_localized": "Ashwina Amavasya",
@@ -30076,7 +30603,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "darsha_amavasya_only_first_aparahna",
+                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -30091,7 +30618,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                     }
                 },
                 {
@@ -30182,7 +30709,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "naraka_chaturdashi_abhyanga_chandrodaya_day1",
+                            "winning_reason": "Naraka Chaturdashi Abhyanga on day 1 by moonrise rule",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -30192,7 +30719,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "naraka_chaturdashi_abhyanga_chandrodaya_day1",
-                            "winning_reason_name": "naraka_chaturdashi_abhyanga_chandrodaya_day1"
+                            "winning_reason_name": "Naraka Chaturdashi Abhyanga on day 1 by moonrise rule"
                         },
                         "festival_name_key": "Naraka Chaturdashi Abhyanga Snan",
                         "festival_name_localized": "Naraka Chaturdashi Abhyanga Snan",
@@ -30205,7 +30732,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "naraka_chaturdashi_abhyanga_chandrodaya_day1",
+                        "winning_reason": "Naraka Chaturdashi Abhyanga on day 1 by moonrise rule",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -30220,7 +30747,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "naraka_chaturdashi_abhyanga_chandrodaya_day1",
-                        "winning_reason_name": "naraka_chaturdashi_abhyanga_chandrodaya_day1"
+                        "winning_reason_name": "Naraka Chaturdashi Abhyanga on day 1 by moonrise rule"
                     }
                 },
                 {
@@ -30404,7 +30931,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "darsha_amavasya_only_first_aparahna",
+                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -30414,7 +30941,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                         },
                         "festival_name_key": "Chopda Pujan",
                         "festival_name_localized": "Chopda Pujan",
@@ -30427,7 +30954,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "darsha_amavasya_only_first_aparahna",
+                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -30442,7 +30969,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "darsha_amavasya_only_first_aparahna"
+                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
                     }
                 },
                 {
@@ -30562,8 +31089,7 @@
                     ],
                     "aliases": [
                         "Annakut",
-                        "Govardhan Utsav",
-                        "Bali Puja"
+                        "Govardhan Utsav"
                     ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 1 falls on 2026-11-10 at sunrise, but due to tradition/ritual requiring sayankala presence, it is celebrated on 2026-11-09.",
                     "calculation_basis": {
@@ -30583,7 +31109,9 @@
                         "rule_convention": "Govardhan Puja is resolved for the configured location; city-specific public almanacs can differ by one civil date.",
                         "rule_convention_key": "Govardhan Puja is resolved for the configured location; city-specific public almanacs can differ by one civil date.",
                         "source_refs": [
-                            "Satsangi Jeevan 4.58.19-21"
+                            "Satsangi Jeevan 4.58.1-14",
+                            "Skanda Purana 2.4.10.59-64",
+                            "Dharma Sindhu Bali Puja Nirnaya"
                         ],
                         "tithi": {
                             "numbers": [
@@ -30627,7 +31155,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
-                            "winning_reason": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
+                            "winning_reason": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8030.800013244152,
                             "winning_window_coverage_ratio": 1,
@@ -30636,8 +31164,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
-                            "winning_reason_name": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
+                            "winning_reason_key": "govardhan_pratipada_not_sayahna_use_amavasya_viddha_prev_day",
+                            "winning_reason_name": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day"
                         },
                         "festival_name_key": "Govardhan Puja",
                         "festival_name_localized": "Govardhan Puja",
@@ -30650,7 +31178,7 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
+                        "winning_reason": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8030.800013244152,
                         "winning_window_coverage_ratio": 1,
@@ -30664,21 +31192,21 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
-                        "winning_reason_name": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
+                        "winning_reason_key": "govardhan_pratipada_not_sayahna_use_amavasya_viddha_prev_day",
+                        "winning_reason_name": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day"
                     }
                 },
                 {
                     "name": "Bali Pratipada",
                     "name_key": "Bali Pratipada",
-                    "description": "Worship of King Bali and Govardhan Hill",
-                    "deity": "Bali/Krishna",
+                    "description": "Worship of King Bali on Kartika Shukla Pratipada",
+                    "deity": "Bali",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Annakut"
+                        "Bali Puja"
                     ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 1 falls on 2026-11-10 at sunrise, but due to tradition/ritual requiring sayankala presence, it is celebrated on 2026-11-09.",
                     "calculation_basis": {
@@ -30692,11 +31220,12 @@
                         "karmakala_type": "sayankala",
                         "karmakala_type_name": "sayankala",
                         "strict_karmakala": true,
+                        "vriddhi_preference": "first",
                         "chandradarshan_nishedh": true,
                         "deepotsav_sequence": "govardhan_annakut",
-                        "location_sensitive": true,
                         "source_refs": [
-                            "Satsangi Jeevan 4.58"
+                            "Skanda Purana 2.4.10.9-14",
+                            "Dharma Sindhu Bali Puja Nirnaya"
                         ],
                         "tithi": {
                             "numbers": [
@@ -30738,9 +31267,9 @@
                         "observance_note": "Exception: Standard Bright Half (waxing) tithi 1 falls on 2026-11-10 at sunrise, but due to tradition/ritual requiring sayankala presence, it is celebrated on 2026-11-09.",
                         "decision": {
                             "strict_karmakala": true,
-                            "vriddhi_preference": "last",
+                            "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
+                            "winning_reason": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8030.800013244152,
                             "winning_window_coverage_ratio": 1,
@@ -30749,8 +31278,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
-                            "winning_reason_name": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
+                            "winning_reason_key": "govardhan_pratipada_not_sayahna_use_amavasya_viddha_prev_day",
+                            "winning_reason_name": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day"
                         },
                         "festival_name_key": "Bali Pratipada",
                         "festival_name_localized": "Bali Pratipada",
@@ -30760,10 +31289,10 @@
                     "rules_applied": {
                         "strict_karmakala": true,
                         "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
+                        "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
+                        "winning_reason": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8030.800013244152,
                         "winning_window_coverage_ratio": 1,
@@ -30777,8 +31306,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day",
-                        "winning_reason_name": "govardhan_pratipada_not_sayahna_or_dwitiya_evening_use_amavasya_viddha_prev_day"
+                        "winning_reason_key": "govardhan_pratipada_not_sayahna_use_amavasya_viddha_prev_day",
+                        "winning_reason_name": "Govardhan: Pratipada is not sayahna-vyapini — use the Amavasya-viddha previous day"
                     }
                 },
                 {
@@ -32266,7 +32795,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "akshaya_navami_purvahna_only_first_karmakala",
+                            "winning_reason": "Akshaya Navami only on the first day in purvahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 19811.499984562397,
                             "winning_window_coverage_ratio": 1,
@@ -32276,7 +32805,7 @@
                                 "preferred": false
                             },
                             "winning_reason_key": "akshaya_navami_purvahna_only_first_karmakala",
-                            "winning_reason_name": "akshaya_navami_purvahna_only_first_karmakala"
+                            "winning_reason_name": "Akshaya Navami only on the first day in purvahna"
                         },
                         "festival_name_key": "Sata Yuga Diwas",
                         "festival_name_localized": "Sata Yuga Diwas",
@@ -32289,7 +32818,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "akshaya_navami_purvahna_only_first_karmakala",
+                        "winning_reason": "Akshaya Navami only on the first day in purvahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 19811.499984562397,
                         "winning_window_coverage_ratio": 1,
@@ -32304,7 +32833,7 @@
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
                         "winning_reason_key": "akshaya_navami_purvahna_only_first_karmakala",
-                        "winning_reason_name": "akshaya_navami_purvahna_only_first_karmakala"
+                        "winning_reason_name": "Akshaya Navami only on the first day in purvahna"
                     }
                 }
             ],
@@ -34170,7 +34699,7 @@
             ],
             "2026-12-16": [
                 {
-                    "name": "Dhanu Sankranti",
+                    "name": "Dhanurmas Begins",
                     "name_key": "Dhanu Sankranti",
                     "description": "Dhanu Sankranti marks the Sun's entry into sidereal Sagittarius and the beginning of Dhanurmasa observances.",
                     "deity": null,

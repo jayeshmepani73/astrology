@@ -1,64 +1,58 @@
 {
   "Hora": {
-    "hora_number": 5,
+    "hora_number": 8,
     "is_day_hora": true,
-    "ruler": "Mars",
-    "hora_duration_seconds": 5281.583333333333,
-    "hora_duration_minutes": "1h 28m 1.583333333333s"
+    "ruler": "Moon",
+    "hora_duration_seconds": 5272.333333333333,
+    "hora_duration_minutes": "1h 27m 52.333333333333s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 3,
-    "name": "Kaal",
+    "division": 6,
+    "name": "Chal",
     "is_auspicious": false,
-    "division_duration_minutes": "2h 12m 2.375s"
+    "division_duration_minutes": "2h 11m 48.5s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "09:11:50 AM",
-      "end": "11:23:52 AM",
-      "duration_min": "2h 12m 2.375s",
-      "start_iso": "22/07/2026 09:11:50 AM",
-      "end_iso": "22/07/2026 11:23:52 AM"
+      "start": "02:37:21 AM",
+      "end": "04:49:09 AM",
+      "duration_min": "2h 11m 48.5s",
+      "start_iso": "27/07/2026 02:37:21 AM",
+      "end_iso": "27/07/2026 04:49:09 AM"
     },
     "Gulika": {
-      "start": "06:59:48 AM",
-      "end": "09:11:50 AM",
-      "duration_min": "2h 12m 2.375s",
-      "start_iso": "22/07/2026 06:59:48 AM",
-      "end_iso": "22/07/2026 09:11:50 AM"
+      "start": "11:24:35 AM",
+      "end": "01:36:23 PM",
+      "duration_min": "2h 11m 48.5s",
+      "start_iso": "27/07/2026 11:24:35 AM",
+      "end_iso": "27/07/2026 01:36:23 PM"
     },
     "Yamaganda": {
-      "start": "02:35:43 AM",
-      "end": "04:47:45 AM",
-      "duration_min": "2h 12m 2.375s",
-      "start_iso": "22/07/2026 02:35:43 AM",
-      "end_iso": "22/07/2026 04:47:45 AM"
+      "start": "07:00:58 AM",
+      "end": "09:12:46 AM",
+      "duration_min": "2h 11m 48.5s",
+      "start_iso": "27/07/2026 07:00:58 AM",
+      "end_iso": "27/07/2026 09:12:46 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 35,
-    "remainder": 8,
+    "sum": 45,
+    "remainder": 0,
     "panchaka_name": "Nish-Panchaka",
     "description": "Extremely Auspicious - Flawless",
     "is_auspicious": true
   },
-  "Mahadoshas": [
-    {
-      "name": "Kujasthama",
-      "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
-      "severity": "High"
-    }
-  ],
+  "Mahadoshas": [],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 15,
-    "count": 22,
-    "tara_number": 4,
-    "tara_name": "Kshema",
-    "tara_english": "Well-being Star",
-    "tara_nature": "Auspicious",
+    "transit_nakshatra_idx": 20,
+    "count": 27,
+    "tara_number": 9,
+    "tara_name": "Parama Mitra",
+    "tara_english": "Best Friend Star",
+    "tara_nature": "Most Auspicious",
     "is_tarabala_good": true,
     "paryaya": 3,
     "paryaya_rejected": false,
@@ -67,11 +61,11 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 6,
-    "house_from_moon": 10,
-    "nature": "Auspicious",
-    "effect": "Success in career & endeavors",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 8,
+    "house_from_moon": 12,
+    "nature": "Inauspicious",
+    "effect": "Expenditure & loss",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -92,10 +86,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:36:37 AM",
-    "abhijit_end": "09:47:03 AM",
-    "solar_noon": "09:11:50 AM",
-    "muhurta_duration_minutes": "1h 10m 25.266666666666s",
+    "abhijit_start": "08:37:38 AM",
+    "abhijit_end": "09:47:55 AM",
+    "solar_noon": "09:12:46 AM",
+    "muhurta_duration_minutes": "1h 10m 17.866666666667s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
