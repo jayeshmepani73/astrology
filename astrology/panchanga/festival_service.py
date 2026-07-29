@@ -120,18 +120,36 @@ class FestivalService:
                     resolved
                     and resolved["observance_date"] == date.isoformat()
                     and name not in added_keys
+                    and not self.should_suppress_nakshatra_for_better_sun_sign_candidate(
+                        rules, date, today, fetch_historical
+                    )
                 ):
                     festivals.append(self.build_festival_payload(name, rules, resolved))
                     added_keys[name] = True
                 elif yesterday and name not in added_keys:
-                    res_yest = self.rule_engine.resolve_nakshatra_based_festival(
-                        name, rules, date - datetime.timedelta(days=1), yesterday, today
-                    )
-                    if res_yest and res_yest["observance_date"] == date.isoformat():
-                        festivals.append(
-                            self.build_festival_payload(name, rules, res_yest)
+                    # Do not backfill when today's resolve already chose another day
+                    # (e.g. vriddhi_preference=last → tomorrow).
+                    if resolved and resolved["observance_date"] != date.isoformat():
+                        pass
+                    else:
+                        res_yest = self.rule_engine.resolve_nakshatra_based_festival(
+                            name,
+                            rules,
+                            date - datetime.timedelta(days=1),
+                            yesterday,
+                            today,
                         )
-                        added_keys[name] = True
+                        if (
+                            res_yest
+                            and res_yest["observance_date"] == date.isoformat()
+                            and not self.should_suppress_nakshatra_for_better_sun_sign_candidate(
+                                rules, date, today, fetch_historical
+                            )
+                        ):
+                            festivals.append(
+                                self.build_festival_payload(name, rules, res_yest)
+                            )
+                            added_keys[name] = True
             elif is_classical:
                 resolved = self.rule_engine.resolve_major_festival(
                     name, rules, date, today, tomorrow, fetch_historical
@@ -143,6 +161,9 @@ class FestivalService:
                         name, rules, date, today, yesterday, resolved
                     )
                     and not self.reject_resolved_festival_for_day(rules, today)
+                    and not self.reject_deepotsav_govardhan_without_preceding_diwali(
+                        rules, date, fetch_historical
+                    )
                     and name not in added_keys
                 ):
                     festivals.append(self.build_festival_payload(name, rules, resolved))
@@ -164,6 +185,9 @@ class FestivalService:
                         res_yest
                         and res_yest["observance_date"] == date.isoformat()
                         and not self.reject_resolved_festival_for_day(rules, today)
+                        and not self.reject_deepotsav_govardhan_without_preceding_diwali(
+                            rules, date, fetch_historical
+                        )
                     ):
                         festivals.append(
                             self.build_festival_payload(name, rules, res_yest)
@@ -260,6 +284,13 @@ class FestivalService:
             elif f_type == "kalashtami":
                 if (
                     self.matches_kalashtami_rule(today, tomorrow, yesterday)
+                    and name not in added_keys
+                ):
+                    festivals.append(self.build_festival_payload(name, rules))
+                    added_keys[name] = True
+            elif f_type == "solar_sankranti":
+                if (
+                    self.should_emit_solar_sankranti_today(rules, today, yesterday)
                     and name not in added_keys
                 ):
                     festivals.append(self.build_festival_payload(name, rules))
@@ -428,14 +459,70 @@ class FestivalService:
             return not is_vrat
         raise ValueError(f"Unknown festival selection: {selection}")
 
+    def default_festival_tradition(self) -> str:
+        """Mirror config('panchang.festivals.default_tradition') — panchang-core is Vaishnava."""
+        try:
+            from config import PANCHANG_DEFAULT_TRADITION
+
+            return str(PANCHANG_DEFAULT_TRADITION or "Vaishnava")
+        except Exception:
+            try:
+                from config import FESTIVAL_DEFAULT_TRADITION
+
+                return str(FESTIVAL_DEFAULT_TRADITION or "Vaishnava")
+            except Exception:
+                return "Vaishnava"
+
+    def phase_tithi_number_from_details(self, details: dict[str, Any]) -> int:
+        """Phase tithi 1..15 (handles Krishna absolute 16..30)."""
+        phase = int(
+            (details.get("Ekadashi_Observance") or {}).get("phase_tithi_number", 0)
+            or 0
+        )
+        if 1 <= phase <= 15:
+            return phase
+        abs_t = int((details.get("Tithi") or {}).get("index", 0) or 0)
+        if abs_t <= 0:
+            return 0
+        return ((abs_t - 1) % 15) + 1
+
     def reject_resolved_festival_for_day(
         self, rules: dict[str, Any], today: dict[str, Any]
     ) -> bool:
+        """Mirror FestivalService::rejectResolvedFestivalForDay (Vaishnava-aware)."""
+        tradition = self.default_festival_tradition()
+        is_vaishnava_mode = tradition.lower() == "vaishnava"
+        rule_tithi = rules.get("tithi", 0)
+        rule_tithis = (
+            [int(t) for t in rule_tithi if t is not None]
+            if isinstance(rule_tithi, list)
+            else [int(rule_tithi or 0)]
+        )
+        is_ekadashi_rule = 11 in rule_tithis and (
+            bool(rules.get("fasting", False))
+            or bool(rules.get("ekadashi_nirnay_table", False))
+        )
+
+        # Named Ekadashi must land on the same civil day as ISKCON / Vaishnava fasting.
+        # Only enforce when snapshot has an explicit Vaishnava decision (kshaya may leave it empty).
+        if is_vaishnava_mode and is_ekadashi_rule:
+            vaishnava = (today.get("Ekadashi_Observance") or {}).get(
+                "ekadashi_vaishnava"
+            ) or {}
+            fasting_day = str(vaishnava.get("fasting_day") or "")
+            if fasting_day and fasting_day != "Today":
+                return True
+
         if bool(rules.get("require_vaishnava_ekadashi_today", False)):
             vaishnava = (today.get("Ekadashi_Observance") or {}).get(
                 "ekadashi_vaishnava"
             ) or {}
-            return str(vaishnava.get("fasting_day") or "") != "Today"
+            if str(vaishnava.get("fasting_day") or "") == "Today":
+                return False
+            parana = (today.get("Ekadashi_Observance") or {}).get("parana")
+            phase = self.phase_tithi_number_from_details(today)
+            return parana is None or parana == [] or parana == {} or phase != 12
+
         return False
 
     def matches_shifted_vaishnava_ekadashi_name(
@@ -444,36 +531,40 @@ class FestivalService:
         today: dict[str, Any],
         yesterday: dict[str, Any] | None,
     ) -> bool:
+        """Mirror FestivalService::matchesShiftedVaishnavaEkadashiName (PHP)."""
         if yesterday is None:
             return False
 
         rule_tithi = rules.get("tithi", 0)
         rule_tithis = rule_tithi if isinstance(rule_tithi, list) else [rule_tithi]
-        if 11 not in [int(t) for t in rule_tithis if t is not None] or not bool(
-            rules.get("require_vaishnava_ekadashi_today", False)
-        ):
+        is_ekadashi_rule = 11 in [
+            int(t) for t in rule_tithis if t is not None
+        ] and (
+            bool(rules.get("fasting", False))
+            or bool(rules.get("ekadashi_nirnay_table", False))
+            or bool(rules.get("require_vaishnava_ekadashi_today", False))
+        )
+        if not is_ekadashi_rule:
             return False
 
         yesterday_vaishnava = (yesterday.get("Ekadashi_Observance") or {}).get(
             "ekadashi_vaishnava", {}
         ) or {}
-        if str(yesterday_vaishnava.get("fasting_day") or "") != "Tomorrow_Mahadvadashi":
+        yesterday_fasting = str(yesterday_vaishnava.get("fasting_day") or "")
+        if yesterday_fasting not in ("Tomorrow_Mahadvadashi", "Tomorrow"):
             return False
 
-        today_phase_tithi = int(
-            (today.get("Ekadashi_Observance") or {}).get(
-                "phase_tithi_number", today.get("Tithi", {}).get("index", 0)
-            )
-            or 0
-        )
-        yesterday_phase_tithi = int(
-            (yesterday.get("Ekadashi_Observance") or {}).get(
-                "phase_tithi_number", yesterday.get("Tithi", {}).get("index", 0)
-            )
-            or 0
-        )
-        if today_phase_tithi != 12 or yesterday_phase_tithi != 11:
+        today_phase_tithi = self.phase_tithi_number_from_details(today)
+        yesterday_phase_tithi = self.phase_tithi_number_from_details(yesterday)
+        if yesterday_phase_tithi != 11 or today_phase_tithi not in (11, 12):
             return False
+        if yesterday_fasting == "Tomorrow":
+            today_vaishnava = (today.get("Ekadashi_Observance") or {}).get(
+                "ekadashi_vaishnava", {}
+            ) or {}
+            today_is_fast = str(today_vaishnava.get("fasting_day") or "") == "Today"
+            if not today_is_fast and today_phase_tithi != 12:
+                return False
 
         yesterday_paksha = str(yesterday.get("Tithi", {}).get("paksha", ""))
         if (
@@ -1438,7 +1529,8 @@ class FestivalService:
             if rules["month"] != date.month or rules["day"] != date.day:
                 return False
 
-        # Sankranti
+        # Sankranti (plain rashi match only — after-sunset rule uses
+        # should_emit_solar_sankranti_today on the dedicated branch).
         if f_type == "solar_sankranti" and "rashi" in rules:
             if (
                 details.get("Resolution_Context", {}).get("sankranti_rashi")
@@ -1454,6 +1546,51 @@ class FestivalService:
             return False
 
         return True
+
+    def should_emit_solar_sankranti_today(
+        self,
+        rules: dict[str, Any],
+        today_details: dict[str, Any],
+        yesterday_details: dict[str, Any] | None,
+    ) -> bool:
+        """Mirror FestivalRelativeDaySupport::shouldEmitSolarSankrantiToday."""
+        target_rashi = int(rules.get("rashi", -1))
+        if target_rashi < 0:
+            return False
+
+        after_sunset_rule = bool(rules.get("after_sunset_next_day_punya_rule", False))
+        today_ctx = today_details.get("Resolution_Context") or {}
+        today_rashi = today_ctx.get("sankranti_rashi")
+        today_matches = today_rashi is not None and int(today_rashi) == target_rashi
+
+        if not after_sunset_rule:
+            return today_matches
+
+        if today_matches and self._is_sankranti_after_sunset(today_details):
+            return False
+
+        if yesterday_details is not None:
+            y_ctx = yesterday_details.get("Resolution_Context") or {}
+            y_rashi = y_ctx.get("sankranti_rashi")
+            if (
+                y_rashi is not None
+                and int(y_rashi) == target_rashi
+                and self._is_sankranti_after_sunset(yesterday_details)
+            ):
+                return True
+
+        return today_matches and not self._is_sankranti_after_sunset(today_details)
+
+    def _is_sankranti_after_sunset(self, details: dict[str, Any]) -> bool:
+        ctx = details.get("Resolution_Context") or {}
+        sankranti_jd = ctx.get("sankranti_jd")
+        sunset_jd = ctx.get("sunset_jd")
+        try:
+            if sankranti_jd is None or sunset_jd is None:
+                return False
+            return float(sankranti_jd) > float(sunset_jd) + 1e-9
+        except (TypeError, ValueError):
+            return False
 
     def resolve_day_after_festivals(
         self,
@@ -1479,38 +1616,32 @@ class FestivalService:
             if not parent_name:
                 continue
 
-            parent_date = (
+            expected_parent_date = (
                 date if days_after == 0 else date - datetime.timedelta(days=days_after)
             )
             parent_found = False
+            parent_observance_date: str | None = None
 
-            # Same-day linked festival (e.g. Chandan Yatra Begins on Parashurama Jayanti).
-            # Prefer already-resolved parent keys from this same day pass.
+            # Prefer already-resolved parent keys, then solar-aware parent match.
             if days_after == 0:
                 parent_found = (
                     self.resolved_festival_keys_contain_parent(
                         added_festival_keys, parent_name
                     )
                     or self.snapshot_contains_festival_name(today_details, parent_name)
-                    or self.check_day_after_parent(parent_name, today_details)
+                    or self.parent_observance_matches_date(
+                        parent_name, date, fetch_historical_snapshot
+                    )
+                    is not None
                 )
-            elif days_after == 1 and yesterday_details is not None:
-                parent_found = self.snapshot_contains_festival_name(
-                    yesterday_details, parent_name
-                ) or self.check_day_after_parent(parent_name, yesterday_details)
-            elif days_after > 1 and fetch_historical_snapshot is not None:
-                historical = fetch_historical_snapshot(parent_date)
-                if historical is not None:
-                    parent_found = self.snapshot_contains_festival_name(
-                        historical, parent_name
-                    ) or self.check_day_after_parent(parent_name, historical)
-            elif days_after < 0 and fetch_historical_snapshot is not None:
-                # e.g. day before Makar Sankranti
-                historical = fetch_historical_snapshot(parent_date)
-                if historical is not None:
-                    parent_found = self.snapshot_contains_festival_name(
-                        historical, parent_name
-                    ) or self.check_day_after_parent(parent_name, historical)
+                parent_observance_date = date.isoformat()
+            else:
+                parent_observance_date = self.parent_observance_matches_date(
+                    parent_name, expected_parent_date, fetch_historical_snapshot
+                )
+                parent_found = (
+                    parent_observance_date == expected_parent_date.isoformat()
+                )
 
             if not parent_found:
                 continue
@@ -1537,7 +1668,8 @@ class FestivalService:
                 "decision": {
                     "winning_reason": winning_reason,
                     "parent_festival": parent_name,
-                    "parent_observance_date": parent_date.isoformat(),
+                    "parent_observance_date": parent_observance_date
+                    or expected_parent_date.isoformat(),
                     "days_after": days_after,
                     "winning_score": 1000,
                 },
@@ -1553,12 +1685,183 @@ class FestivalService:
 
         return results
 
+    def parent_observance_matches_date(
+        self,
+        parent_name: str,
+        candidate_date: datetime.date,
+        fetch_historical_snapshot: Callable | None,
+        reject_weaker_adjacent_duplicate: bool = True,
+    ) -> str | None:
+        """Mirror PHP parentObservanceMatchesDate for solar + classical parents."""
+        if fetch_historical_snapshot is None:
+            return None
+        parent_rules = self.FESTIVALS.get(parent_name)
+        if parent_rules is None:
+            return None
+
+        parent_snapshot = fetch_historical_snapshot(candidate_date)
+        parent_tomorrow = fetch_historical_snapshot(
+            candidate_date + datetime.timedelta(days=1)
+        )
+        parent_yesterday = fetch_historical_snapshot(
+            candidate_date - datetime.timedelta(days=1)
+        )
+        if not isinstance(parent_snapshot, dict) or not isinstance(
+            parent_tomorrow, dict
+        ):
+            return None
+
+        parent_calendar = parent_snapshot.get("Hindu_Calendar") or {}
+        # PHP requires month match first so annual parents (e.g. Krishna Janmashtami
+        # → Nand Mahotsav) do not fire every Krishna Ashtami month.
+        if not self.month_rule_matches(parent_rules, parent_calendar, parent_name):
+            return None
+
+        parent_type = str(parent_rules.get("type", "tithi"))
+        if parent_type == "solar_sankranti":
+            y_snap = parent_yesterday if isinstance(parent_yesterday, dict) else None
+            if self.should_emit_solar_sankranti_today(
+                parent_rules, parent_snapshot, y_snap
+            ):
+                return candidate_date.isoformat()
+            return None
+
+        # Classical / nakshatra parents: use the engine resolver (PHP path).
+        if self.uses_classical_resolver(parent_rules) or bool(
+            parent_rules.get("nakshatra_only", False)
+        ):
+            yday = candidate_date - datetime.timedelta(days=1)
+            if bool(parent_rules.get("nakshatra_only", False)):
+                resolved = self.rule_engine.resolve_nakshatra_based_festival(
+                    parent_name,
+                    parent_rules,
+                    candidate_date,
+                    parent_snapshot,
+                    parent_tomorrow,
+                )
+                resolved_yest = (
+                    self.rule_engine.resolve_nakshatra_based_festival(
+                        parent_name,
+                        parent_rules,
+                        yday,
+                        parent_yesterday,
+                        parent_snapshot,
+                    )
+                    if isinstance(parent_yesterday, dict)
+                    else None
+                )
+            else:
+                resolved = self.rule_engine.resolve_major_festival(
+                    parent_name,
+                    parent_rules,
+                    candidate_date,
+                    parent_snapshot,
+                    parent_tomorrow,
+                    fetch_historical_snapshot,
+                )
+                resolved_yest = (
+                    self.rule_engine.resolve_major_festival(
+                        parent_name,
+                        parent_rules,
+                        yday,
+                        parent_yesterday,
+                        parent_snapshot,
+                        fetch_historical_snapshot,
+                    )
+                    if isinstance(parent_yesterday, dict)
+                    else None
+                )
+
+            if (
+                resolved is not None
+                and str(resolved.get("observance_date", ""))
+                == candidate_date.isoformat()
+            ):
+                if reject_weaker_adjacent_duplicate and self._parent_previous_day_stronger(
+                    parent_name,
+                    parent_rules,
+                    candidate_date,
+                    parent_yesterday
+                    if isinstance(parent_yesterday, dict)
+                    else None,
+                    parent_snapshot,
+                    resolved,
+                    fetch_historical_snapshot,
+                ):
+                    return None
+                return candidate_date.isoformat()
+
+            if (
+                resolved_yest is not None
+                and str(resolved_yest.get("observance_date", ""))
+                == candidate_date.isoformat()
+            ):
+                return candidate_date.isoformat()
+            return None
+
+        tithi = parent_snapshot.get("Tithi") or {}
+        if not tithi and parent_type not in {"solar_sankranti", "fixed_date", "solar"}:
+            return None
+        absolute_tithi = int(tithi.get("index", 0) or 0)
+        paksha = str(tithi.get("paksha", "Shukla"))
+        relative_tithi = absolute_tithi - 15 if absolute_tithi > 15 else absolute_tithi
+        tithi_for_matching = (
+            relative_tithi if parent_rules.get("paksha") is not None else absolute_tithi
+        )
+        if self.matches_festival_rules(
+            candidate_date, parent_rules, tithi_for_matching, paksha, parent_snapshot
+        ):
+            return candidate_date.isoformat()
+        return None
+
+    def _parent_previous_day_stronger(
+        self,
+        parent_name: str,
+        parent_rules: dict[str, Any],
+        candidate_date: datetime.date,
+        parent_yesterday: dict[str, Any] | None,
+        parent_snapshot: dict[str, Any],
+        resolved: dict[str, Any],
+        fetch_historical_snapshot: Callable | None,
+    ) -> bool:
+        """Mirror previousDayHasStrongerParentResolution (simplified score compare)."""
+        if parent_yesterday is None or fetch_historical_snapshot is None:
+            return False
+        yday = candidate_date - datetime.timedelta(days=1)
+        if bool(parent_rules.get("nakshatra_only", False)):
+            previous = self.rule_engine.resolve_nakshatra_based_festival(
+                parent_name, parent_rules, yday, parent_yesterday, parent_snapshot
+            )
+        else:
+            previous = self.rule_engine.resolve_major_festival(
+                parent_name,
+                parent_rules,
+                yday,
+                parent_yesterday,
+                parent_snapshot,
+                fetch_historical_snapshot,
+            )
+        if previous is None:
+            return False
+        if str(previous.get("observance_date", "")) != yday.isoformat():
+            return False
+        prev_score = int(
+            (previous.get("decision") or {}).get("winning_score", -1) or -1
+        )
+        cur_score = int((resolved.get("decision") or {}).get("winning_score", -1) or -1)
+        return prev_score > cur_score
+
     def check_day_after_parent(
         self, parent_name: str, snapshot: dict[str, Any]
     ) -> bool:
         parent_rules = self.FESTIVALS.get(parent_name)
         if parent_rules is None or not snapshot:
             return False
+        if str(parent_rules.get("type", "")) == "solar_sankranti":
+            # Without yesterday context after-sunset shift cannot be applied here.
+            return self.should_emit_solar_sankranti_today(
+                parent_rules, snapshot, None
+            )
         tithi = snapshot.get("Tithi")
         if not tithi:
             return False
@@ -1678,6 +1981,71 @@ class FestivalService:
             "ashwin": "ashvina",
             "ashwina": "ashvina",
         }.get(normalized, normalized)
+
+    def reject_deepotsav_govardhan_without_preceding_diwali(
+        self,
+        rules: dict[str, Any],
+        date: datetime.date,
+        fetch_historical: Callable[[datetime.date], dict[str, Any]] | None,
+    ) -> bool:
+        """Reject Govardhan/Bali without a nearby locked Deepavali civil day.
+
+        Mirrors FestivalRelativeDaySupport::rejectDeepotsavGovardhanWithoutPrecedingDiwali.
+        Returns True when the candidate must be rejected.
+        """
+        if fetch_historical is None:
+            return False
+        if str(rules.get("deepotsav_sequence", "")) != "govardhan_annakut":
+            return False
+
+        lookback_days = int(rules.get("deepotsav_preceding_diwali_days", 4))
+        for offset in range(lookback_days + 1):
+            prior_date = date - datetime.timedelta(days=offset)
+            prior_details = fetch_historical(prior_date)
+            prior_tomorrow_details = fetch_historical(
+                prior_date + datetime.timedelta(days=1)
+            )
+            if not isinstance(prior_details, dict) or not isinstance(
+                prior_tomorrow_details, dict
+            ):
+                continue
+
+            prior_calendar = prior_details.get("Hindu_Calendar") or {}
+            prior_tomorrow_calendar = prior_tomorrow_details.get("Hindu_Calendar") or {}
+
+            for diwali_name, diwali_rules in self.FESTIVALS.items():
+                if not bool(diwali_rules.get("lock_deepavali_civil_day", False)):
+                    continue
+                if self.month_rule_excluded(diwali_rules, prior_calendar):
+                    continue
+
+                month_ok = self.month_rule_matches(
+                    diwali_rules, prior_calendar, diwali_name
+                ) or self.can_resolve_across_month_boundary(
+                    diwali_rules,
+                    prior_tomorrow_calendar,
+                    self.uses_classical_resolver(diwali_rules),
+                    diwali_name,
+                )
+                if not month_ok:
+                    continue
+
+                resolved = self.rule_engine.resolve_major_festival(
+                    diwali_name,
+                    diwali_rules,
+                    prior_date,
+                    prior_details,
+                    prior_tomorrow_details,
+                    fetch_historical,
+                )
+                if (
+                    resolved is not None
+                    and str(resolved.get("observance_date", ""))
+                    == prior_date.isoformat()
+                ):
+                    return False
+
+        return True
 
     def month_rule_excluded(
         self, rules: dict[str, Any], calendar: dict[str, Any]
@@ -2249,7 +2617,124 @@ class FestivalService:
         try:
             return int(details.get("Sun_Sign_Index")) == expected
         except (TypeError, ValueError):
+            sun_lon = details.get("sun_sunrise_lon")
+            if isinstance(sun_lon, (int, float)):
+                normalized = float(sun_lon) % 360.0
+                if normalized < 0.0:
+                    normalized += 360.0
+                return int(normalized // 30.0) == expected
             return False
+
+    def purnima_affinity_score(
+        self, details: dict[str, Any], rules: dict[str, Any]
+    ) -> int:
+        tithi = details.get("Tithi") or {}
+        paksha = str(tithi.get("paksha") or "")
+        index = int(tithi.get("index") or 0)
+        phase = index - 15 if index > 15 else index
+        if paksha == "Shukla" and phase == 15:
+            return 100
+        if paksha == "Shukla" and phase == 14 and bool(
+            rules.get("allow_shukla_chaturdashi_purnima_eve")
+        ):
+            return 90
+        if paksha == "Krishna" and phase == 1:
+            return 50
+        if paksha == "Krishna" and phase == 2:
+            return 40
+        return 10
+
+    def snapshot_has_required_nakshatra_at_sunrise(
+        self, details: dict[str, Any], required_nakshatra: str
+    ) -> bool:
+        nak = details.get("Nakshatra") or details.get("Nakshatra_At_Sunrise") or {}
+        name = str(nak.get("name") or "")
+        return bool(name) and name.casefold() == required_nakshatra.casefold()
+
+    def should_suppress_nakshatra_for_better_sun_sign_candidate(
+        self,
+        rules: dict[str, Any],
+        date: datetime.date,
+        today: dict[str, Any],
+        fetch_historical: Callable | None,
+    ) -> bool:
+        """Tamil Arudra: one winner per continuous solar Dhanu window."""
+        if not bool(rules.get("prefer_best_purnima_affinity_in_sun_sign")):
+            return False
+        if fetch_historical is None or "sun_sign" not in rules:
+            return False
+        required_sun_sign = int(rules["sun_sign"])
+        if not self.sun_sign_rule_matches(required_sun_sign, today):
+            return False
+        required_nakshatra = str(rules.get("nakshatra") or "")
+        if not required_nakshatra:
+            return False
+        vriddhi_preference = str(rules.get("vriddhi_preference") or "")
+        candidates: dict[str, dict[str, Any]] = {}
+
+        for direction in (-1, 1):
+            start_offset = 0 if direction == -1 else 1
+            for offset in range(start_offset, 41):
+                day_offset = -offset if direction == -1 else offset
+                candidate_date = date + datetime.timedelta(days=day_offset)
+                snapshot = today if day_offset == 0 else fetch_historical(candidate_date)
+                if not isinstance(snapshot, dict) or not snapshot:
+                    break
+                if not self.sun_sign_rule_matches(required_sun_sign, snapshot):
+                    if day_offset == 0:
+                        return False
+                    break
+                if not self.snapshot_has_required_nakshatra_at_sunrise(
+                    snapshot, required_nakshatra
+                ):
+                    if day_offset == 0:
+                        return False
+                    continue
+                ymd = candidate_date.isoformat()
+                candidates[ymd] = {
+                    "date": ymd,
+                    "score": self.purnima_affinity_score(snapshot, rules),
+                }
+
+        if not candidates:
+            return False
+
+        dates = sorted(candidates.keys())
+        collapsed: dict[str, dict[str, Any]] = {}
+        run: list[str] = []
+
+        def flush_run() -> None:
+            nonlocal run
+            if not run:
+                return
+            pick = run[-1] if vriddhi_preference == "last" else run[0]
+            collapsed[pick] = candidates[pick]
+            run = []
+
+        prev: str | None = None
+        for ymd in dates:
+            if prev is not None:
+                prev_dt = datetime.date.fromisoformat(prev)
+                cur_dt = datetime.date.fromisoformat(ymd)
+                if prev_dt + datetime.timedelta(days=1) != cur_dt:
+                    flush_run()
+            run.append(ymd)
+            prev = ymd
+        flush_run()
+
+        best_score: int | None = None
+        best_date: str | None = None
+        for ymd, row in collapsed.items():
+            score = int(row["score"])
+            if (
+                best_score is None
+                or score > best_score
+                or (score == best_score and ymd > str(best_date))
+            ):
+                best_score = score
+                best_date = ymd
+
+        return best_date is not None and best_date != date.isoformat()
 
     def karmakala_window_jd_from_details(
         self, details: dict[str, Any], karmakala_type: str

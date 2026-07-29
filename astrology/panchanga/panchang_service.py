@@ -74,7 +74,13 @@ class PanchangService:
     Ported 1:1 from PHP panchang-core.
     """
 
-    YEARLY_SINGLE_OBSERVANCE_FESTIVALS = ["Ganga Dussehra", "Samaveda Upakarma"]
+    YEARLY_SINGLE_OBSERVANCE_FESTIVALS = [
+        "Ganga Dussehra",
+        "Samaveda Upakarma",
+        "Yashoda Jayanti",
+        "Shabari Jayanti",
+        "Janaki Jayanti",
+    ]
 
     @staticmethod
     def default_calendar_type() -> str:
@@ -518,6 +524,7 @@ class PanchangService:
                 "observer_elevation_m": elevation,
                 "observer_timezone": tz,
                 "sankranti_rashi": sankranti_info["rashi"] if sankranti_info else None,
+                "sankranti_jd": sankranti_info["jd"] if sankranti_info else None,
                 "tithi_intervals": self.interval_tracker.collect_tithi_intervals(
                     jd_sr, jd_nsr
                 ),
@@ -1636,12 +1643,16 @@ class PanchangService:
                     parent_found = False
 
                 if not parent_found and get_snap is not None:
-                    snap = get_snap(parent_date)
+                    # Use classical parent resolver + month gate (PHP parentObservanceMatchesDate).
+                    # Do NOT fall back to bare tithi matching (that made Nand Mahotsav monthly).
+                    parent_obs = self.festival_service.parent_observance_matches_date(
+                        parent, parent_date, get_snap
+                    )
                     parent_found = (
-                        self.festival_service.snapshot_contains_festival_name(
-                            snap, parent
+                        parent_obs == parent_date.isoformat()
+                        or self.festival_service.snapshot_contains_festival_name(
+                            get_snap(parent_date), parent
                         )
-                        or self._day_after_parent_matches(parent, parent_date, snap)
                     ) and not self._previous_day_has_stronger_parent_resolution(
                         parent, parent_date, get_snap
                     )
@@ -1845,16 +1856,35 @@ class PanchangService:
                     festival = cand["entry"]["festival"]
                     rules = festival.get("rules_applied", {})
                     basis = festival.get("calculation_basis", {})
-                    score = int(rules.get("winning_score", -1))
-                    reason = str(rules.get("winning_reason", ""))
-                    reason_key = str(rules.get("winning_reason_key", reason))
+                    decision = festival.get("resolution", {}).get("decision", {}) or {}
+                    score = int(
+                        rules.get("winning_score", decision.get("winning_score", -1))
+                        or -1
+                    )
+                    reason = str(
+                        rules.get(
+                            "winning_reason", decision.get("winning_reason", "")
+                        )
+                        or ""
+                    )
+                    # Always prefer machine key (localized winning_reason is display text).
+                    reason_key = str(
+                        rules.get("winning_reason_key")
+                        or decision.get("winning_reason_key")
+                        or reason
+                    )
                     date = cand["entry"]["date"]
                     pref = str(
                         rules.get(
                             "vriddhi_preference",
-                            festival.get("resolution", {})
-                            .get("decision", {})
-                            .get("vriddhi_preference", ""),
+                            decision.get("vriddhi_preference", ""),
+                        )
+                        or ""
+                    )
+                    prefer_first = bool(
+                        rules.get(
+                            "prefer_first_karmakala",
+                            decision.get("prefer_first_karmakala", False),
                         )
                     )
                     prefer_higher_tithi = bool(
@@ -1872,6 +1902,7 @@ class PanchangService:
                         "reason_key": reason_key,
                         "date": date,
                         "vriddhi_preference": pref,
+                        "prefer_first_karmakala": prefer_first,
                         "prefer_higher_tithi_option": prefer_higher_tithi,
                         "required_tithi": required_tithi,
                     }
@@ -1906,33 +1937,41 @@ class PanchangService:
             if len(items) <= 1:
                 continue
 
-            def key(item):
+            def php_key(item):
+                """Mirror PHP consolidateYearlySingleObservanceFestivals ranking."""
                 festival = item["entry"]["festival"]
-                decision = festival.get("resolution", {}).get("decision", {})
-                score = int(
-                    festival.get("rules_applied", {}).get(
-                        "winning_score", decision.get("winning_score", -1)
-                    )
-                )
+                decision = festival.get("resolution", {}).get("decision", {}) or {}
+                rules = festival.get("rules_applied") or {}
+                raw_score = rules.get("winning_score")
+                if raw_score is None:
+                    raw_score = decision.get("winning_score", -1)
+                try:
+                    score = int(raw_score)
+                except (TypeError, ValueError):
+                    score = -1
                 reason = str(
-                    festival.get("rules_applied", {}).get(
-                        "winning_reason", decision.get("winning_reason", "")
-                    )
+                    rules.get("winning_reason")
+                    or decision.get("winning_reason")
+                    or ""
                 )
-                rank = (
-                    2
-                    if reason == "target_at_karmakala"
-                    else 1
-                    if reason == "target_during_observance"
-                    else 0
-                )
+                reason_l = reason.lower().replace(" ", "_")
+                if reason == "target_at_karmakala" or "at_karmakala" in reason_l:
+                    rank = 2
+                elif (
+                    reason == "target_during_observance"
+                    or "during_observance" in reason_l
+                ):
+                    rank = 1
+                else:
+                    rank = 0
+                # max(): higher score, higher rank, then earlier date (-ordinal).
                 return (
                     score,
                     rank,
                     -datetime.date.fromisoformat(item["entry"]["date"]).toordinal(),
                 )
 
-            best = max(items, key=key)
+            best = max(items, key=php_key)
             for item in items:
                 if item["idx"] != best["idx"]:
                     remove.add(item["idx"])
@@ -1963,7 +2002,10 @@ class PanchangService:
         return filtered
 
     def _is_stronger_festival_decision(self, candidate, best):
+        """Mirror PHP isStrongerFestivalDecision (incl. Sankashti earlier-day prefer)."""
+
         def rank(reason):
+            reason = str(reason)
             return (
                 3
                 if reason.startswith("masik_janmashtami_")
@@ -1989,6 +2031,23 @@ class PanchangService:
 
         candidate_reason_key = str(candidate.get("reason_key", candidate["reason"]))
         best_reason_key = str(best.get("reason_key", best["reason"]))
+
+        # Bahukala-purva: prefer_first_karmakala keeps earlier civil day.
+        if candidate.get("prefer_first_karmakala") or best.get(
+            "prefer_first_karmakala"
+        ):
+            return candidate["date"] < best["date"]
+
+        # Sankashti / Vinayaki: same Chaturthi often resolves on Tritiya-yuta day
+        # and again on the sunrise-host day (equal score). Keep earlier observance.
+        def is_purva_chaturthi_family(r: str) -> bool:
+            return r.startswith("sankashti_") or r.startswith("vinayaki_")
+
+        if is_purva_chaturthi_family(candidate_reason_key) and is_purva_chaturthi_family(
+            best_reason_key
+        ):
+            return candidate["date"] < best["date"]
+
         if candidate_reason_key.startswith(
             "chandra_darshana_"
         ) and best_reason_key.startswith("chandra_darshana_"):
@@ -3765,7 +3824,7 @@ class PanchangService:
                 sr_jd,
                 ss_jd,
             )
-            return {"rashi": s2, "punya_kaal": pk}
+            return {"rashi": s2, "jd": s_jd, "punya_kaal": pk}
         return None
 
     def _to_julian_day_from_iso(self, value: str, tz: str) -> float:

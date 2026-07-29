@@ -665,14 +665,30 @@ class FestivalRuleEngine:
             else [int(s) for s in rule.get("allowed_sun_signs", [])]
         )
         if allowed_sun_signs:
-            sun_sign_today = today.get("Sun_Sign_Index")
-            sun_sign_tomorrow = tomorrow.get("Sun_Sign_Index")
+
+            def _sun_sign_index(snapshot: dict) -> int | None:
+                raw = snapshot.get("Sun_Sign_Index")
+                if raw is not None:
+                    try:
+                        return int(raw)
+                    except (TypeError, ValueError):
+                        pass
+                lon = snapshot.get("sun_sunrise_lon")
+                if isinstance(lon, (int, float)):
+                    normalized = float(lon) % 360.0
+                    if normalized < 0.0:
+                        normalized += 360.0
+                    return int(normalized // 30.0)
+                return None
+
+            sun_sign_today = _sun_sign_index(today)
+            sun_sign_tomorrow = _sun_sign_index(tomorrow)
             sun_today_match = (
-                sun_sign_today is not None and int(sun_sign_today) in allowed_sun_signs
+                sun_sign_today is not None and sun_sign_today in allowed_sun_signs
             )
             sun_tomorrow_match = (
                 sun_sign_tomorrow is not None
-                and int(sun_sign_tomorrow) in allowed_sun_signs
+                and sun_sign_tomorrow in allowed_sun_signs
             )
 
             if nakshatra_today_match and not sun_today_match:
@@ -766,6 +782,25 @@ class FestivalRuleEngine:
                 return None
 
         requires_purnima = bool(rule.get("requires_purnima", False))
+        purnima_required_months = [
+            self.normalize_month_name(str(m))
+            for m in (rule.get("purnima_required_months_amanta") or [])
+            if str(m).strip()
+        ]
+        amanta_month = self.normalize_month_name(
+            str(
+                (today.get("Hindu_Calendar") or {}).get("Month_Amanta_En")
+                or (today.get("Hindu_Calendar") or {}).get("Month_Amanta")
+                or ""
+            )
+        )
+        if (
+            purnima_required_months
+            and amanta_month
+            and amanta_month in purnima_required_months
+        ):
+            requires_purnima = True
+
         if requires_purnima:
             tithi_today = today.get("Tithi", {})
             tithi_tomorrow = tomorrow.get("Tithi", {})
@@ -773,10 +808,21 @@ class FestivalRuleEngine:
             tithi_index_today = int(tithi_today.get("index", 0))
             paksha_tomorrow = str(tithi_tomorrow.get("paksha", ""))
             tithi_index_tomorrow = int(tithi_tomorrow.get("index", 0))
+            allow_purnima_eve = bool(
+                rule.get("allow_shukla_chaturdashi_purnima_eve", False)
+            )
 
-            is_purnima_today = paksha_today == "Shukla" and tithi_index_today == 15
+            is_purnima_today = (paksha_today == "Shukla" and tithi_index_today == 15) or (
+                allow_purnima_eve
+                and paksha_today == "Shukla"
+                and tithi_index_today == 14
+            )
             is_purnima_tomorrow = (
                 paksha_tomorrow == "Shukla" and tithi_index_tomorrow == 15
+            ) or (
+                allow_purnima_eve
+                and paksha_tomorrow == "Shukla"
+                and tithi_index_tomorrow == 14
             )
 
             if nakshatra_today_match and is_purnima_today:
@@ -800,6 +846,15 @@ class FestivalRuleEngine:
                     tomorrow_nakshatra_window,
                 )
             return None
+
+        # Vriddhi (two sunrises): prefer last day when rule asks for it (Arudra Darshan).
+        vriddhi_preference = str(rule.get("vriddhi_preference") or "")
+        if (
+            nakshatra_today_match
+            and nakshatra_tomorrow_match
+            and vriddhi_preference == "last"
+        ):
+            nakshatra_today_match = False
 
         if nakshatra_today_match:
             return self.build_nakshatra_result(
@@ -2408,8 +2463,36 @@ class FestivalRuleEngine:
         if bool(rule.get("diwali_truth_table", False)):
             return self.resolve_diwali_truth_table(candidates)
 
-        if bool(rule.get("ekadashi_nirnay_table", False)) or bool(
-            rule.get("require_vaishnava_ekadashi_today", False)
+        # PHP also routes any fasting tithi-11 through Vaishnava ekadashi nirnay.
+        rule_tithi = rule.get("tithi", 0)
+        is_ekadashi_rule = int(rule_tithi or 0) == 11 and (
+            bool(rule.get("fasting", False))
+            or bool(rule.get("ekadashi_nirnay_table", False))
+            or bool(rule.get("require_vaishnava_ekadashi_today", False))
+        )
+
+        # Vaishnava default_tradition: never let madhyahna entry prefer override
+        # Vaishnava Ekadashi nirnay (named must match ISKCON fasting day).
+        is_vaishnava_mode = True
+        try:
+            from config import PANCHANG_DEFAULT_TRADITION
+
+            is_vaishnava_mode = (
+                str(PANCHANG_DEFAULT_TRADITION or "Vaishnava").lower() == "vaishnava"
+            )
+        except Exception:
+            is_vaishnava_mode = True
+        if bool(rule.get("prefer_tithi_entry_before_madhyahna", False)) and not (
+            is_vaishnava_mode and is_ekadashi_rule
+        ):
+            winner = self.resolve_tithi_entry_before_madhyahna(candidates)
+            if winner is not None:
+                return winner
+
+        if (
+            bool(rule.get("ekadashi_nirnay_table", False))
+            or bool(rule.get("require_vaishnava_ekadashi_today", False))
+            or is_ekadashi_rule
         ):
             return self.resolve_ekadashi_nirnay_truth_table(candidates, target_interval)
 
@@ -2422,7 +2505,7 @@ class FestivalRuleEngine:
         if bool(rule.get("sankashti_truth_table", False)) or self.is_sankashti_rule(
             rule
         ):
-            return self.resolve_sankashti_truth_table(candidates)
+            return self.resolve_sankashti_truth_table(candidates, rule)
 
         if bool(rule.get("vinayaki_chaturthi_truth_table", False)):
             return self.resolve_vinayaki_chaturthi_truth_table(candidates)
@@ -2682,6 +2765,7 @@ class FestivalRuleEngine:
         today: dict[str, Any],
         target_interval: dict[str, Any],
     ) -> dict[str, Any] | None:
+        """Mirror FestivalRuleTruthTables::resolveJanmashtamiTruthTable (PHP)."""
         day1, day2 = candidates[0], candidates[1]
         if (
             day1["target_at_karmakala"]
@@ -2699,16 +2783,27 @@ class FestivalRuleEngine:
             return self.mark_special_winner(
                 day2, "janmashtami_saptami_viddha_choose_day2"
             )
-        if day1["nakshatra_matches"] and not day2["nakshatra_matches"]:
-            return self.mark_special_winner(day1, "janmashtami_shuddha_rohini_day1")
-        if not day1["nakshatra_matches"] and day2["nakshatra_matches"]:
+        # Pure Rohini on day2 only when day2 still has Ashtami during observance/karmakala.
+        if (
+            not day1["nakshatra_matches"]
+            and day2["nakshatra_matches"]
+            and (day2["target_during_observance"] or day2["target_at_karmakala"])
+        ):
             return self.mark_special_winner(day2, "janmashtami_shuddha_rohini_day2")
-        if day1["nakshatra_matches"]:
+        # Rohini on day1 (and possibly day2): prefer day2 only if day2 still has target.
+        if day1["nakshatra_matches"] and (
+            day2["target_during_observance"] or day2["target_at_karmakala"]
+        ):
             return self.mark_special_winner(
                 day2, "janmashtami_rohini_both_days_choose_day2"
             )
         if day1["target_at_karmakala"] and not day2["target_at_karmakala"]:
             return self.mark_special_winner(day1, "janmashtami_nishitha_only_day1")
+        # Sunrise shuddha Ashtami day1 (no nishitha Rohini yoga) — PHP prefers this over bare Rohini day2.
+        if day1["target_during_observance"]:
+            return self.mark_special_winner(
+                day1, "janmashtami_shuddha_sunrise_ashtami_day1"
+            )
         if day2["target_during_observance"]:
             return self.mark_special_winner(
                 day2,
@@ -2716,11 +2811,7 @@ class FestivalRuleEngine:
                 if day2["target_at_karmakala"]
                 else "janmashtami_no_rohini_default_day2",
             )
-        return (
-            self.mark_special_winner(day1, "janmashtami_no_rohini_fallback_day1")
-            if day1["target_during_observance"]
-            else None
-        )
+        return None
 
     def resolve_vijayadashami_truth_table(
         self, candidates: list[dict[str, Any]]
@@ -3873,11 +3964,24 @@ class FestivalRuleEngine:
 
         day1_at_sunrise = bool(day1.get("target_at_sunrise", False))
         day2_at_sunrise = bool(day2.get("target_at_sunrise", False))
+        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
+        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
+
+        # Prefer prior day when Amavasya covers that day's aparahna and next
+        # sunrise is Amavasya (PHP: darsha_amavasya_day_before_sunrise_aparahna).
+        if (
+            day2_at_sunrise
+            and not day1_at_sunrise
+            and day1_overlap > 0.0
+            and day1.get("target_during_observance")
+        ):
+            return self.mark_special_winner(
+                day1, "darsha_amavasya_day_before_sunrise_aparahna"
+            )
+
         if day1_at_sunrise and day2_at_sunrise and day1.get("target_during_observance"):
             return self.mark_special_winner(day1, "darsha_amavasya_vriddhi_first_day")
 
-        day1_overlap = float(day1.get("target_window_overlap_seconds", 0.0))
-        day2_overlap = float(day2.get("target_window_overlap_seconds", 0.0))
         if day1_overlap > 0.0 and day2_overlap > 0.0:
             if abs(day1_overlap - day2_overlap) < 1.0:
                 return (
@@ -3913,6 +4017,29 @@ class FestivalRuleEngine:
             if day2.get("target_during_observance")
             else None
         )
+
+    def resolve_tithi_entry_before_madhyahna(
+        self, candidates: list[dict[str, Any]]
+    ) -> dict[str, Any] | None:
+        """Mirror FestivalRuleTruthTables::resolveTithiEntryBeforeMadhyahna (PHP)."""
+        day1 = candidates[0] if len(candidates) > 0 else None
+        if not isinstance(day1, dict):
+            return None
+        start = float(day1.get("target_interval_start_jd", 0.0) or 0.0)
+        sunrise = float(day1.get("sunrise_jd", 0.0) or 0.0)
+        sunset = float(day1.get("sunset_jd", 0.0) or 0.0)
+        if start <= 0.0 or sunrise <= 0.0 or sunset <= sunrise:
+            return None
+        madhyahna = sunrise + ((sunset - sunrise) / 2.0)
+        if (
+            start > sunrise + 1e-9
+            and start < madhyahna - 1e-9
+            and day1.get("target_during_observance")
+        ):
+            return self.mark_special_winner(
+                day1, "target_tithi_entry_before_madhyahna"
+            )
+        return None
 
     def resolve_ekadashi_nirnay_truth_table(
         self, candidates: list[dict[str, Any]], target_interval: dict[str, Any]
@@ -3976,8 +4103,12 @@ class FestivalRuleEngine:
         return None
 
     def resolve_sankashti_truth_table(
-        self, candidates: list[dict[str, Any]]
+        self,
+        candidates: list[dict[str, Any]],
+        rule: dict[str, Any] | None = None,
     ) -> dict[str, Any] | None:
+        """Mirror FestivalRuleTruthTables::resolveSankashtiTruthTable (PHP)."""
+        rule = rule or {}
         day1 = candidates[0] if len(candidates) > 0 else None
         day2 = candidates[1] if len(candidates) > 1 else None
         if not isinstance(day1, dict) or not isinstance(day2, dict):
@@ -3997,12 +4128,30 @@ class FestivalRuleEngine:
             return self.mark_sankashti_winner(
                 day2, "sankashti_only_day2_moonrise_vyapini"
             )
-        if not day1.get("target_during_observance") and day2.get(
-            "target_during_observance"
-        ):
-            return self.mark_sankashti_winner(
-                day2, "sankashti_neither_moonrise_vyapini_choose_day2"
-            )
+        # Non-strict: fall back when moonrise vyapini is absent (PHP).
+        if not bool(rule.get("strict_karmakala", False)):
+            if not day1.get("target_during_observance") and day2.get(
+                "target_during_observance"
+            ):
+                return self.mark_sankashti_winner(
+                    day2, "sankashti_neither_moonrise_vyapini_choose_day2"
+                )
+            if (
+                not day1_moonrise
+                and not day2_moonrise
+                and day1.get("target_at_sunrise")
+            ):
+                return self.mark_sankashti_winner(
+                    day1, "sankashti_no_moonrise_vyapini_sunrise_chaturthi_day1"
+                )
+            if (
+                not day1_moonrise
+                and not day2_moonrise
+                and day2.get("target_at_sunrise")
+            ):
+                return self.mark_sankashti_winner(
+                    day2, "sankashti_no_moonrise_vyapini_sunrise_chaturthi_day2"
+                )
         return None
 
     def mark_sankashti_winner(
