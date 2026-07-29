@@ -584,20 +584,86 @@ class FestivalService:
     def _dedupe_alias_festivals(
         self, festivals: list[dict[str, Any]]
     ) -> list[dict[str, Any]]:
-        names_to_remove = set()
-        for fest in festivals:
-            name = fest.get("name", "")
-            aliases = fest.get("aliases", []) or []
-            for other in festivals:
-                other_name = other.get("name", "")
-                if name != other_name and other_name in aliases:
-                    other_aliases = other.get("aliases", []) or []
-                    if name in other_aliases:
-                        if len(aliases) < len(other_aliases):
-                            names_to_remove.add(other_name)
-                    else:
-                        names_to_remove.add(other_name)
-        return [f for f in festivals if f.get("name", "") not in names_to_remove]
+        """Port of FestivalService::dedupeAliasFestivals (PHP panchang-core)."""
+        keys_to_remove: set[int] = set()
+
+        for index, fest in enumerate(festivals):
+            name = str(fest.get("name") or "")
+            key = str(fest.get("name_key") or name)
+            aliases = list(fest.get("aliases") or [])
+            fasting = bool(fest.get("fasting", False))
+
+            for other_index, other in enumerate(festivals):
+                if index == other_index:
+                    continue
+
+                other_name = str(other.get("name") or "")
+                other_key = str(other.get("name_key") or other_name)
+                other_aliases = list(other.get("aliases") or [])
+                other_fasting = bool(other.get("fasting", False))
+
+                # Never collapse festival vs vrat.
+                if fasting != other_fasting:
+                    continue
+
+                # Same canonical identity twice on one day → drop later payload.
+                if key != "" and key == other_key:
+                    if index > other_index:
+                        keys_to_remove.add(index)
+                    continue
+
+                alias_hit = (
+                    other_name in aliases
+                    or other_key in aliases
+                    or name in other_aliases
+                    or key in other_aliases
+                )
+                if not alias_hit:
+                    continue
+
+                # Prefer month-named Sankashti over generic family root.
+                if key == "Sankashti Chaturthi" and "Sankashti" in other_key and other_key != key:
+                    keys_to_remove.add(index)
+                    continue
+                if other_key == "Sankashti Chaturthi" and "Sankashti" in key and key != other_key:
+                    keys_to_remove.add(other_index)
+                    continue
+
+                self_is_canonical = key == name or (
+                    key != "" and key not in other_aliases
+                )
+                other_is_canonical = other_key == other_name or (
+                    other_key != "" and other_key not in aliases
+                )
+
+                if self_is_canonical and not other_is_canonical:
+                    keys_to_remove.add(other_index)
+                elif (not self_is_canonical) and other_is_canonical:
+                    keys_to_remove.add(index)
+                elif len(aliases) < len(other_aliases):
+                    keys_to_remove.add(other_index)
+                elif len(other_aliases) < len(aliases):
+                    keys_to_remove.add(index)
+                elif index > other_index:
+                    keys_to_remove.add(index)
+
+        merged = [
+            fest for i, fest in enumerate(festivals) if i not in keys_to_remove
+        ]
+
+        has_vinayaka = any(
+            str(f.get("name_key") or f.get("name") or "") == "Vinayaka Chaturthi"
+            for f in merged
+        )
+        if has_vinayaka:
+            merged = [
+                f
+                for f in merged
+                if str(f.get("name_key") or f.get("name") or "")
+                != "Vinayaki Chaturthi"
+            ]
+
+        return merged
 
     def _build_calculation_basis(
         self, rules: dict[str, Any], resolved: dict[str, Any] | None = None
