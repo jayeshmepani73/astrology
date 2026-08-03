@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-07-27T11:54:59.058762+00:00",
+        "generated_at": "2026-08-03T04:06:15.378136+00:00",
         "type": "festivals_only",
         "year": 2026,
         "calendar_type": "amanta",
@@ -247,7 +247,7 @@
                 {
                     "name": "Arudra Darshan",
                     "name_key": "Arudra Darshan",
-                    "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated during Margashirsha Ardra Nakshatra",
+                    "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated on Ardra (Thiruvadhirai) in Tamil Maargazhi (Sun in Dhanu)",
                     "deity": "Shiva (Nataraja)",
                     "fasting": false,
                     "regions": [
@@ -267,6 +267,7 @@
                         "basis_name": "nakshatra",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "vriddhi_preference": "last",
                         "preferred_nakshatra": "Ardra",
                         "preferred_nakshatra_key": "Ardra",
                         "nakshatra_only": true,
@@ -282,10 +283,10 @@
                         "decision": {
                             "nakshatra_based": true,
                             "nakshatra_name": "Ardra",
-                            "winning_reason": "nakshatra match",
+                            "winning_reason": "nakshatra and Purnima match",
                             "winning_nakshatra_window_overlap_seconds": 0,
-                            "winning_reason_key": "nakshatra_match",
-                            "winning_reason_name": "nakshatra match",
+                            "winning_reason_key": "nakshatra_and_purnima_match",
+                            "winning_reason_name": "nakshatra and Purnima match",
                             "nakshatra_name_key": "Ardra",
                             "nakshatra_name_localized": "Ardra"
                         },
@@ -298,10 +299,10 @@
                     "rules_applied": {
                         "nakshatra_based": true,
                         "nakshatra_name": "Ardra",
-                        "winning_reason": "nakshatra match",
+                        "winning_reason": "nakshatra and Purnima match",
                         "winning_nakshatra_window_overlap_seconds": 0,
-                        "winning_reason_key": "nakshatra_match",
-                        "winning_reason_name": "nakshatra match",
+                        "winning_reason_key": "nakshatra_and_purnima_match",
+                        "winning_reason_name": "nakshatra and Purnima match",
                         "nakshatra_name_key": "Ardra",
                         "nakshatra_name_localized": "Ardra"
                     }
@@ -10509,16 +10510,18 @@
                     }
                 },
                 {
-                    "name": "Treta Yuga Diwas",
+                    "name": "Akshaya Tritiya",
                     "name_key": "Treta Yuga Diwas",
-                    "description": "Treta Yuga Diwas is traditionally remembered on Akshaya Tritiya and associated with auspicious merit and dharmic beginnings.",
-                    "deity": "Vishnu/Parashurama",
+                    "description": "Akshaya Tritiya is an auspicious Vaishakha Shukla Tritiya associated with imperishable merit, charity, worship and the beginning of Chandan Yatra.",
+                    "deity": "Vishnu/Lakshmi",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Akshaya Tritiya"
+                        "Treta Yuga Diwas",
+                        "Akshaya Tritiya",
+                        "Akshaya Tritiya (Lakshmi-Narayana)"
                     ],
                     "observance_note": "Exception: Standard Bright Half (waxing) tithi 3 falls on 2026-04-20 at sunrise, but due to tradition/ritual requiring purvahna presence, it is celebrated on 2026-04-19.",
                     "calculation_basis": {
@@ -10536,14 +10539,8 @@
                             "vriddhi_preference": "first"
                         },
                         "source_refs": [
-                            "Nirnaya Sindhu / Dharma Sindhu"
-                        ],
-                        "source_evidence": [
-                            {
-                                "kind": "inherited_rule",
-                                "locator": "Akshaya Tritiya / general Yugadi purvahna rule",
-                                "supports": "Treta Yuga remembrance inherits Akshaya Tritiya purvahna-vyapini handling; the exact Treta Yuga Diwas name is not separately listed in the Nirnay document."
-                            }
+                            "Nirnaya Sindhu / Dharma Sindhu",
+                            "Satsangi Jeevan 4.60"
                         ],
                         "tithi": {
                             "numbers": [
@@ -10566,7 +10563,7 @@
                         }
                     },
                     "resolution": {
-                        "festival_name": "Treta Yuga Diwas",
+                        "festival_name": "Akshaya Tritiya",
                         "required_tithi": 3,
                         "paksha": "Shukla",
                         "karmakala_type": "purvahna",
@@ -10599,8 +10596,8 @@
                             "winning_reason_key": "akshaya_tritiya_both_purvahna_below_3_muhurta_purva_day1",
                             "winning_reason_name": "Akshaya Tritiya on the first day when both purvahna spans are below three muhurtas"
                         },
-                        "festival_name_key": "Treta Yuga Diwas",
-                        "festival_name_localized": "Treta Yuga Diwas",
+                        "festival_name_key": "Akshaya Tritiya",
+                        "festival_name_localized": "Akshaya Tritiya",
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type_name": "purvahna"
                     },
@@ -13390,11 +13387,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 24.9288,
+                                        "waxing_ecliptic_separation_deg": 24.9294,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 57.64079134705738,
+                                        "moon_ecliptic_longitude_deg": 82.57016089962907,
+                                        "calculation_time_jd": 2461179.081759259,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461178.1744236536,
+                                        "dvitiya_end_jd": 2461179.0163119277,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461178.8596296296,
                                         "aparahna_end_jd": 2461178.970694444,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -13406,6 +13411,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -13678,11 +13685,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.9288,
+                                    "waxing_ecliptic_separation_deg": 24.9294,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 57.64079134705738,
+                                    "moon_ecliptic_longitude_deg": 82.57016089962907,
+                                    "calculation_time_jd": 2461179.081759259,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461178.1744236536,
+                                    "dvitiya_end_jd": 2461179.0163119277,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461178.8596296296,
                                     "aparahna_end_jd": 2461178.970694444,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -13694,6 +13709,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 7398.0000257492065,
@@ -13895,11 +13912,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.9288,
+                                    "waxing_ecliptic_separation_deg": 24.9294,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 57.64079134705738,
+                                    "moon_ecliptic_longitude_deg": 82.57016089962907,
+                                    "calculation_time_jd": 2461179.081759259,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461178.1744236536,
+                                    "dvitiya_end_jd": 2461179.0163119277,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461178.8596296296,
                                     "aparahna_end_jd": 2461178.970694444,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -13911,6 +13936,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -14187,11 +14214,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 24.9288,
+                                "waxing_ecliptic_separation_deg": 24.9294,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 57.64079134705738,
+                                "moon_ecliptic_longitude_deg": 82.57016089962907,
+                                "calculation_time_jd": 2461179.081759259,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461178.1744236536,
+                                "dvitiya_end_jd": 2461179.0163119277,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461178.8596296296,
                                 "aparahna_end_jd": 2461178.970694444,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -14203,6 +14238,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 7398.0000257492065,
@@ -15315,7 +15352,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 9779.20002490282,
                             "winning_window_coverage_ratio": 1,
@@ -15324,8 +15361,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Adhika Darsha Amavasya",
                         "festival_name_localized": "Adhika Darsha Amavasya",
@@ -15338,7 +15375,7 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 9779.20002490282,
                         "winning_window_coverage_ratio": 1,
@@ -15352,8 +15389,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 },
                 {
@@ -30475,7 +30512,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -30484,8 +30521,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Lakshmi Puja (Deepavali)",
                         "festival_name_localized": "Lakshmi Puja (Deepavali)",
@@ -30498,7 +30535,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -30512,8 +30549,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 },
                 {
@@ -30580,7 +30617,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -30589,8 +30626,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Ashwina Amavasya",
                         "festival_name_localized": "Ashwina Amavasya",
@@ -30603,7 +30640,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -30617,8 +30654,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 },
                 {
@@ -30931,7 +30968,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -30940,8 +30977,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Chopda Pujan",
                         "festival_name_localized": "Chopda Pujan",
@@ -30954,7 +30991,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -30968,8 +31005,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 },
                 {
@@ -35187,7 +35224,7 @@
                 {
                     "name": "Arudra Darshan",
                     "name_key": "Arudra Darshan",
-                    "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated during Margashirsha Ardra Nakshatra",
+                    "description": "Cosmic dance of Lord Shiva as Nataraja; celebrated on Ardra (Thiruvadhirai) in Tamil Maargazhi (Sun in Dhanu)",
                     "deity": "Shiva (Nataraja)",
                     "fasting": false,
                     "regions": [
@@ -35207,6 +35244,7 @@
                         "basis_name": "nakshatra",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise",
+                        "vriddhi_preference": "last",
                         "preferred_nakshatra": "Ardra",
                         "preferred_nakshatra_key": "Ardra",
                         "nakshatra_only": true,

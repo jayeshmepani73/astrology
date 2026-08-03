@@ -4,36 +4,36 @@
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 149.83851420098355,
-      "current_degree": 28.903779992190707,
-      "date": "2029-07-21"
+      "current_degree": 29.028751147562446,
+      "date": "2029-07-23"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 149.83851420098355,
-      "current_degree": 29.882149105941473,
-      "date": "2029-08-05"
+      "current_degree": 29.69363706517958,
+      "date": "2029-08-02"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 149.83851420098355,
-      "current_degree": 30.755927331008408,
-      "date": "2029-09-04"
+      "current_degree": 30.736217856606878,
+      "date": "2029-09-01"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 149.83851420098355,
-      "current_degree": 30.052602000069925,
-      "date": "2029-10-04"
+      "current_degree": 30.204820012326856,
+      "date": "2029-10-01"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 149.83851420098355,
-      "current_degree": 28.91214707037325,
-      "date": "2030-04-07"
+      "current_degree": 29.103781831969762,
+      "date": "2030-04-09"
     }
   ],
   "Jupiter_Trine_Moon": [
@@ -41,8 +41,8 @@
       "planet": "Jupiter",
       "aspect": "Trine/Conjunct",
       "natal_degree": 275.8754027749231,
-      "current_degree": 155.05504220581554,
-      "date": "2028-08-20"
+      "current_degree": 155.38927777980226,
+      "date": "2028-08-22"
     }
   ],
   "Saturn_Trine_Jupiter": [
@@ -50,29 +50,29 @@
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 105.72135297347802,
-      "current_degree": 346.5978948235977,
-      "date": "2026-10-10"
+      "current_degree": 346.4678289854788,
+      "date": "2026-10-12"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 105.72135297347802,
-      "current_degree": 344.8413693211018,
-      "date": "2026-11-04"
+      "current_degree": 345.04305174851606,
+      "date": "2026-11-01"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 105.72135297347802,
-      "current_degree": 344.72780793141993,
-      "date": "2027-01-13"
+      "current_degree": 344.8286285688196,
+      "date": "2027-01-15"
     },
     {
       "planet": "Saturn",
       "aspect": "Trine/Conjunct",
       "natal_degree": 105.72135297347802,
-      "current_degree": 346.1977118810519,
-      "date": "2027-02-02"
+      "current_degree": 346.3451287410828,
+      "date": "2027-02-04"
     }
   ]
 }

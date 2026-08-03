@@ -476,8 +476,7 @@ class FestivalService:
     def phase_tithi_number_from_details(self, details: dict[str, Any]) -> int:
         """Phase tithi 1..15 (handles Krishna absolute 16..30)."""
         phase = int(
-            (details.get("Ekadashi_Observance") or {}).get("phase_tithi_number", 0)
-            or 0
+            (details.get("Ekadashi_Observance") or {}).get("phase_tithi_number", 0) or 0
         )
         if 1 <= phase <= 15:
             return phase
@@ -537,9 +536,7 @@ class FestivalService:
 
         rule_tithi = rules.get("tithi", 0)
         rule_tithis = rule_tithi if isinstance(rule_tithi, list) else [rule_tithi]
-        is_ekadashi_rule = 11 in [
-            int(t) for t in rule_tithis if t is not None
-        ] and (
+        is_ekadashi_rule = 11 in [int(t) for t in rule_tithis if t is not None] and (
             bool(rules.get("fasting", False))
             or bool(rules.get("ekadashi_nirnay_table", False))
             or bool(rules.get("require_vaishnava_ekadashi_today", False))
@@ -713,10 +710,18 @@ class FestivalService:
                     continue
 
                 # Prefer month-named Sankashti over generic family root.
-                if key == "Sankashti Chaturthi" and "Sankashti" in other_key and other_key != key:
+                if (
+                    key == "Sankashti Chaturthi"
+                    and "Sankashti" in other_key
+                    and other_key != key
+                ):
                     keys_to_remove.add(index)
                     continue
-                if other_key == "Sankashti Chaturthi" and "Sankashti" in key and key != other_key:
+                if (
+                    other_key == "Sankashti Chaturthi"
+                    and "Sankashti" in key
+                    and key != other_key
+                ):
                     keys_to_remove.add(other_index)
                     continue
 
@@ -738,9 +743,7 @@ class FestivalService:
                 elif index > other_index:
                     keys_to_remove.add(index)
 
-        merged = [
-            fest for i, fest in enumerate(festivals) if i not in keys_to_remove
-        ]
+        merged = [fest for i, fest in enumerate(festivals) if i not in keys_to_remove]
 
         has_vinayaka = any(
             str(f.get("name_key") or f.get("name") or "") == "Vinayaka Chaturthi"
@@ -750,8 +753,7 @@ class FestivalService:
             merged = [
                 f
                 for f in merged
-                if str(f.get("name_key") or f.get("name") or "")
-                != "Vinayaki Chaturthi"
+                if str(f.get("name_key") or f.get("name") or "") != "Vinayaki Chaturthi"
             ]
 
         return merged
@@ -1777,16 +1779,19 @@ class FestivalService:
                 and str(resolved.get("observance_date", ""))
                 == candidate_date.isoformat()
             ):
-                if reject_weaker_adjacent_duplicate and self._parent_previous_day_stronger(
-                    parent_name,
-                    parent_rules,
-                    candidate_date,
-                    parent_yesterday
-                    if isinstance(parent_yesterday, dict)
-                    else None,
-                    parent_snapshot,
-                    resolved,
-                    fetch_historical_snapshot,
+                if (
+                    reject_weaker_adjacent_duplicate
+                    and self._parent_previous_day_stronger(
+                        parent_name,
+                        parent_rules,
+                        candidate_date,
+                        parent_yesterday
+                        if isinstance(parent_yesterday, dict)
+                        else None,
+                        parent_snapshot,
+                        resolved,
+                        fetch_historical_snapshot,
+                    )
                 ):
                     return None
                 return candidate_date.isoformat()
@@ -1859,9 +1864,7 @@ class FestivalService:
             return False
         if str(parent_rules.get("type", "")) == "solar_sankranti":
             # Without yesterday context after-sunset shift cannot be applied here.
-            return self.should_emit_solar_sankranti_today(
-                parent_rules, snapshot, None
-            )
+            return self.should_emit_solar_sankranti_today(parent_rules, snapshot, None)
         tithi = snapshot.get("Tithi")
         if not tithi:
             return False
@@ -2634,8 +2637,10 @@ class FestivalService:
         phase = index - 15 if index > 15 else index
         if paksha == "Shukla" and phase == 15:
             return 100
-        if paksha == "Shukla" and phase == 14 and bool(
-            rules.get("allow_shukla_chaturdashi_purnima_eve")
+        if (
+            paksha == "Shukla"
+            and phase == 14
+            and bool(rules.get("allow_shukla_chaturdashi_purnima_eve"))
         ):
             return 90
         if paksha == "Krishna" and phase == 1:
@@ -2677,7 +2682,9 @@ class FestivalService:
             for offset in range(start_offset, 41):
                 day_offset = -offset if direction == -1 else offset
                 candidate_date = date + datetime.timedelta(days=day_offset)
-                snapshot = today if day_offset == 0 else fetch_historical(candidate_date)
+                snapshot = (
+                    today if day_offset == 0 else fetch_historical(candidate_date)
+                )
                 if not isinstance(snapshot, dict) or not snapshot:
                     break
                 if not self.sun_sign_rule_matches(required_sun_sign, snapshot):

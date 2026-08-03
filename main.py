@@ -1233,7 +1233,6 @@ def main():
         get_nakshatra_info,
         get_ritu,
         get_samvat,
-        get_samvatsara,
     )
 
     # Need Nakshatra Index/Pada
@@ -1287,17 +1286,24 @@ def main():
     paksha_val = panchanga_data["Tithi"]["paksha"]  # "Shukla" or "Krishna"
     months = get_hindu_month(sun_lon, moon_lon, paksha=paksha_val)
 
+    from datetime import date as date_cls
+
     from astrology.doshas import check_kaalsarp, check_mangal_dosha, check_pitra_dosha
     from astrology.panchanga.panchanga import (
+        build_samvatsara_calendar_fields,
         get_gujarati_samvat,
         get_kali_samvat,
-        get_samvatsara_north,
     )
 
     guj_samvat = get_gujarati_samvat(samvats["Vikram_Samvat"], months["Amanta_Index"])
-    samvatsara = get_samvatsara(samvats["Vikram_Samvat"])  # South/Std
-    samvatsara_north = get_samvatsara_north(samvats["Vikram_Samvat"])
     kali = get_kali_samvat(samvats["Vikram_Samvat"])
+    civil_date = date_cls(BIRTH["year"], BIRTH["month"], BIRTH["day"])
+    samvatsara_fields = build_samvatsara_calendar_fields(
+        samvats["Vikram_Samvat"],
+        samvats["Saka_Samvat"],
+        guj_samvat,
+        civil_date,
+    )
 
     hindu_calendar = {
         "Ayana": ayana,
@@ -1306,8 +1312,7 @@ def main():
         "Gujarati_Samvat": guj_samvat,
         "Saka_Samvat": samvats["Saka_Samvat"],
         "Kali_Samvat": kali,
-        "Samvatsara": samvatsara,
-        "Samvatsara_North": samvatsara_north,
+        **samvatsara_fields,
         "Month_Amanta": months["Amanta"],
         "Month_Purnimanta": months["Purnimanta"],
         "Calendar_Type": "Purnimanta / Amavasyant (Calculated)",

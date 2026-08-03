@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-07-27T11:55:01.355469+00:00",
+        "generated_at": "2026-08-03T04:06:17.472658+00:00",
         "type": "vrats",
         "year": 2026,
         "calendar_type": "amanta",
@@ -1846,11 +1846,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 19.9578,
+                                        "waxing_ecliptic_separation_deg": 19.9582,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 300.47228261797846,
+                                        "moon_ecliptic_longitude_deg": 320.43044413388003,
+                                        "calculation_time_jd": 2461061.042337963,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461060.3642701786,
+                                        "dvitiya_end_jd": 2461061.383965674,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461060.859800926,
                                         "aparahna_end_jd": 2461060.9510694444,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -1862,6 +1870,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -2134,11 +2144,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.9578,
+                                    "waxing_ecliptic_separation_deg": 19.9582,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 300.47228261797846,
+                                    "moon_ecliptic_longitude_deg": 320.43044413388003,
+                                    "calculation_time_jd": 2461061.042337963,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461060.3642701786,
+                                    "dvitiya_end_jd": 2461061.383965674,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461060.859800926,
                                     "aparahna_end_jd": 2461060.9510694444,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -2150,6 +2168,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 5346.000011265278,
@@ -2351,11 +2371,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.9578,
+                                    "waxing_ecliptic_separation_deg": 19.9582,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 300.47228261797846,
+                                    "moon_ecliptic_longitude_deg": 320.43044413388003,
+                                    "calculation_time_jd": 2461061.042337963,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461060.3642701786,
+                                    "dvitiya_end_jd": 2461061.383965674,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461060.859800926,
                                     "aparahna_end_jd": 2461060.9510694444,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -2367,6 +2395,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -2643,11 +2673,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 19.9578,
+                                "waxing_ecliptic_separation_deg": 19.9582,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 300.47228261797846,
+                                "moon_ecliptic_longitude_deg": 320.43044413388003,
+                                "calculation_time_jd": 2461061.042337963,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461060.3642701786,
+                                "dvitiya_end_jd": 2461061.383965674,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461060.859800926,
                                 "aparahna_end_jd": 2461060.9510694444,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -2659,6 +2697,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 5346.000011265278,
@@ -4842,19 +4882,19 @@
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
-                        "required_tithi": 1,
+                        "required_tithi": 2,
                         "paksha": "Shukla",
                         "karmakala_type": "chandra_darshana_visibility",
-                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 3307.000006735325,
                         "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461089.0007303273,
-                        "target_tithi_end_jd": 2461089.9777463675,
+                        "target_tithi_start_jd": 2461089.9777463675,
+                        "target_tithi_end_jd": 2461090.9368880903,
                         "standard_date": "2026-02-18",
                         "observance_date": "2026-02-18",
                         "decision": {
@@ -4862,9 +4902,9 @@
                             "require_karmakala_match": true,
                             "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                             "winning_score": 1555,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "target_tithi_daylight_overlap_seconds": 34606.286162137985,
+                            "winning_window_overlap_seconds": 3307.000006735325,
+                            "winning_window_coverage_ratio": 1,
+                            "target_tithi_daylight_overlap_seconds": 6698.713856935501,
                             "moon_visibility_start_jd": 2461090.055277778,
                             "moon_visibility_end_jd": 2461090.093553241,
                             "moon_visibility_seconds": 3307.000006735325,
@@ -5029,11 +5069,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 12.9622,
+                                        "waxing_ecliptic_separation_deg": 12.9624,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 329.88758464069616,
+                                        "moon_ecliptic_longitude_deg": 342.84999390674716,
+                                        "calculation_time_jd": 2461090.055277778,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461089.9777463675,
+                                        "dvitiya_end_jd": 2461090.9368880903,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461089.8640509257,
                                         "aparahna_end_jd": 2461089.959664352,
                                         "aparahna_dvitiya_muhurtas": 0,
@@ -5045,6 +5093,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 1,
+                                        "day2_sunrise_tithi_abs": 2,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -5317,11 +5367,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 12.9622,
+                                    "waxing_ecliptic_separation_deg": 12.9624,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 329.88758464069616,
+                                    "moon_ecliptic_longitude_deg": 342.84999390674716,
+                                    "calculation_time_jd": 2461090.055277778,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461089.9777463675,
+                                    "dvitiya_end_jd": 2461090.9368880903,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461089.8640509257,
                                     "aparahna_end_jd": 2461089.959664352,
                                     "aparahna_dvitiya_muhurtas": 0,
@@ -5333,6 +5391,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 3307.000006735325,
@@ -5365,9 +5425,9 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                         "winning_score": 1555,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "target_tithi_daylight_overlap_seconds": 34606.286162137985,
+                        "winning_window_overlap_seconds": 3307.000006735325,
+                        "winning_window_coverage_ratio": 1,
+                        "target_tithi_daylight_overlap_seconds": 6698.713856935501,
                         "moon_visibility_start_jd": 2461090.055277778,
                         "moon_visibility_end_jd": 2461090.093553241,
                         "moon_visibility_seconds": 3307.000006735325,
@@ -5534,11 +5594,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 12.9622,
+                                    "waxing_ecliptic_separation_deg": 12.9624,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 329.88758464069616,
+                                    "moon_ecliptic_longitude_deg": 342.84999390674716,
+                                    "calculation_time_jd": 2461090.055277778,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461089.9777463675,
+                                    "dvitiya_end_jd": 2461090.9368880903,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461089.8640509257,
                                     "aparahna_end_jd": 2461089.959664352,
                                     "aparahna_dvitiya_muhurtas": 0,
@@ -5550,6 +5618,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -5826,11 +5896,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 12.9622,
+                                "waxing_ecliptic_separation_deg": 12.9624,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 329.88758464069616,
+                                "moon_ecliptic_longitude_deg": 342.84999390674716,
+                                "calculation_time_jd": 2461090.055277778,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461089.9777463675,
+                                "dvitiya_end_jd": 2461090.9368880903,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461089.8640509257,
                                 "aparahna_end_jd": 2461089.959664352,
                                 "aparahna_dvitiya_muhurtas": 0,
@@ -5842,6 +5920,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 1,
+                                "day2_sunrise_tithi_abs": 2,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 3307.000006735325,
@@ -8055,11 +8135,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 19.8412,
+                                        "waxing_ecliptic_separation_deg": 19.8415,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 359.94406879779064,
+                                        "moon_ecliptic_longitude_deg": 19.78559889407182,
+                                        "calculation_time_jd": 2461120.0646412037,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461119.4740974326,
+                                        "dvitiya_end_jd": 2461120.375872804,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461119.8623819444,
                                         "aparahna_end_jd": 2461119.963511574,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -8071,6 +8159,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -8343,11 +8433,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.8412,
+                                    "waxing_ecliptic_separation_deg": 19.8415,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 359.94406879779064,
+                                    "moon_ecliptic_longitude_deg": 19.78559889407182,
+                                    "calculation_time_jd": 2461120.0646412037,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461119.4740974326,
+                                    "dvitiya_end_jd": 2461120.375872804,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461119.8623819444,
                                     "aparahna_end_jd": 2461119.963511574,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -8359,6 +8457,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 5177.999997138977,
@@ -8560,11 +8660,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.8412,
+                                    "waxing_ecliptic_separation_deg": 19.8415,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 359.94406879779064,
+                                    "moon_ecliptic_longitude_deg": 19.78559889407182,
+                                    "calculation_time_jd": 2461120.0646412037,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461119.4740974326,
+                                    "dvitiya_end_jd": 2461120.375872804,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461119.8623819444,
                                     "aparahna_end_jd": 2461119.963511574,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -8576,6 +8684,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -8852,11 +8962,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 19.8412,
+                                "waxing_ecliptic_separation_deg": 19.8415,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 359.94406879779064,
+                                "moon_ecliptic_longitude_deg": 19.78559889407182,
+                                "calculation_time_jd": 2461120.0646412037,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461119.4740974326,
+                                "dvitiya_end_jd": 2461120.375872804,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461119.8623819444,
                                 "aparahna_end_jd": 2461119.963511574,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -8868,6 +8986,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 5177.999997138977,
@@ -11802,19 +11922,19 @@
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
-                        "required_tithi": 1,
+                        "required_tithi": 2,
                         "paksha": "Shukla",
                         "karmakala_type": "chandra_darshana_visibility",
-                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 4089.999984204769,
                         "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461147.9942380227,
-                        "target_tithi_end_jd": 2461148.861778616,
+                        "target_tithi_start_jd": 2461148.861778616,
+                        "target_tithi_end_jd": 2461149.7219889043,
                         "standard_date": "2026-04-18",
                         "observance_date": "2026-04-18",
                         "decision": {
@@ -11822,9 +11942,9 @@
                             "require_karmakala_match": true,
                             "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                             "winning_score": 1568,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "target_tithi_daylight_overlap_seconds": 27802.672411501408,
+                            "winning_window_overlap_seconds": 4089.999984204769,
+                            "winning_window_coverage_ratio": 1,
+                            "target_tithi_daylight_overlap_seconds": 18193.327590823174,
                             "moon_visibility_start_jd": 2461149.072349537,
                             "moon_visibility_end_jd": 2461149.1196875,
                             "moon_visibility_seconds": 4089.999984204769,
@@ -11989,11 +12109,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 14.9318,
+                                        "waxing_ecliptic_separation_deg": 14.932,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 28.531692556381323,
+                                        "moon_ecliptic_longitude_deg": 43.463717926002644,
+                                        "calculation_time_jd": 2461149.072349537,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461148.861778616,
+                                        "dvitiya_end_jd": 2461149.7219889043,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461148.859405093,
                                         "aparahna_end_jd": 2461148.965877315,
                                         "aparahna_dvitiya_muhurtas": 2.9331,
@@ -12005,6 +12133,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 1,
+                                        "day2_sunrise_tithi_abs": 2,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -12277,11 +12407,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 14.9318,
+                                    "waxing_ecliptic_separation_deg": 14.932,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 28.531692556381323,
+                                    "moon_ecliptic_longitude_deg": 43.463717926002644,
+                                    "calculation_time_jd": 2461149.072349537,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461148.861778616,
+                                    "dvitiya_end_jd": 2461149.7219889043,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461148.859405093,
                                     "aparahna_end_jd": 2461148.965877315,
                                     "aparahna_dvitiya_muhurtas": 2.9331,
@@ -12293,6 +12431,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 4089.999984204769,
@@ -12325,9 +12465,9 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                         "winning_score": 1568,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "target_tithi_daylight_overlap_seconds": 27802.672411501408,
+                        "winning_window_overlap_seconds": 4089.999984204769,
+                        "winning_window_coverage_ratio": 1,
+                        "target_tithi_daylight_overlap_seconds": 18193.327590823174,
                         "moon_visibility_start_jd": 2461149.072349537,
                         "moon_visibility_end_jd": 2461149.1196875,
                         "moon_visibility_seconds": 4089.999984204769,
@@ -12494,11 +12634,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 14.9318,
+                                    "waxing_ecliptic_separation_deg": 14.932,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 28.531692556381323,
+                                    "moon_ecliptic_longitude_deg": 43.463717926002644,
+                                    "calculation_time_jd": 2461149.072349537,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461148.861778616,
+                                    "dvitiya_end_jd": 2461149.7219889043,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461148.859405093,
                                     "aparahna_end_jd": 2461148.965877315,
                                     "aparahna_dvitiya_muhurtas": 2.9331,
@@ -12510,6 +12658,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -12786,11 +12936,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 14.9318,
+                                "waxing_ecliptic_separation_deg": 14.932,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 28.531692556381323,
+                                "moon_ecliptic_longitude_deg": 43.463717926002644,
+                                "calculation_time_jd": 2461149.072349537,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461148.861778616,
+                                "dvitiya_end_jd": 2461149.7219889043,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461148.859405093,
                                 "aparahna_end_jd": 2461148.965877315,
                                 "aparahna_dvitiya_muhurtas": 2.9331,
@@ -12802,6 +12960,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 1,
+                                "day2_sunrise_tithi_abs": 2,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 4089.999984204769,
@@ -13747,7 +13907,7 @@
                     }
                 }
             ],
-            "2026-04-29": [
+            "2026-04-30": [
                 {
                     "name": "Narasimha Jayanti",
                     "name_key": "Narasimha Jayanti",
@@ -13758,7 +13918,7 @@
                         "Pan-India"
                     ],
                     "aliases": [],
-                    "observance_note": "Exception: Standard Bright Half (waxing) tithi 14 falls on 2026-04-30 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-29.",
+                    "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
                         "type_name": "tithi",
@@ -13827,35 +13987,34 @@
                         "paksha": "Shukla",
                         "karmakala_type": "pradosha",
                         "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": true,
-                        "tithi_coverage_seconds_today": 6650.0239580869675,
-                        "tithi_coverage_seconds_tomorrow": 6820.715971291065,
-                        "tithi_at_sunrise_today": false,
-                        "tithi_at_sunrise_tomorrow": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 6820.715971291065,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
                         "target_tithi_start_jd": 2461160.0986339822,
                         "target_tithi_end_jd": 2461161.1548578236,
                         "standard_date": "2026-04-30",
-                        "observance_date": "2026-04-29",
-                        "observance_note": "Exception: Standard Bright Half (waxing) tithi 14 falls on 2026-04-30 at sunrise, but due to tradition/ritual requiring pradosha presence, it is celebrated on 2026-04-29.",
+                        "observance_date": "2026-04-30",
                         "decision": {
                             "strict_karmakala": true,
                             "require_karmakala_match": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
                             "preferred_nakshatra": "Swati",
-                            "winning_reason": "shuddha day 1",
+                            "winning_reason": "narasimha_sunrise_chaturdashi_day1",
                             "winning_score": 20000,
-                            "winning_window_overlap_seconds": 6650.0239580869675,
-                            "winning_window_coverage_ratio": 0.7696786981358391,
+                            "winning_window_overlap_seconds": 6820.715971291065,
+                            "winning_window_coverage_ratio": 0.7894347181642105,
                             "bhadra_decision": {
                                 "applicable": false,
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "generic_shuddha_day1",
-                            "winning_reason_name": "shuddha day 1",
+                            "winning_reason_key": "narasimha_sunrise_chaturdashi_day1",
+                            "winning_reason_name": "narasimha_sunrise_chaturdashi_day1",
                             "preferred_nakshatra_key": "Swati",
                             "preferred_nakshatra_name": "Swati"
                         },
@@ -13870,10 +14029,10 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": "Swati",
-                        "winning_reason": "shuddha day 1",
+                        "winning_reason": "narasimha_sunrise_chaturdashi_day1",
                         "winning_score": 20000,
-                        "winning_window_overlap_seconds": 6650.0239580869675,
-                        "winning_window_coverage_ratio": 0.7696786981358391,
+                        "winning_window_overlap_seconds": 6820.715971291065,
+                        "winning_window_coverage_ratio": 0.7894347181642105,
                         "bhadra_decision": {
                             "applicable": false,
                             "rejected": false,
@@ -13884,8 +14043,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "generic_shuddha_day1",
-                        "winning_reason_name": "shuddha day 1",
+                        "winning_reason_key": "narasimha_sunrise_chaturdashi_day1",
+                        "winning_reason_name": "narasimha_sunrise_chaturdashi_day1",
                         "preferred_nakshatra_key": "Swati",
                         "preferred_nakshatra_name": "Swati"
                     }
@@ -17451,7 +17610,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 9779.20002490282,
                             "winning_window_coverage_ratio": 1,
@@ -17460,8 +17619,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Darsha Amavasya",
                         "festival_name_localized": "Darsha Amavasya",
@@ -17474,7 +17633,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 9779.20002490282,
                         "winning_window_coverage_ratio": 1,
@@ -17488,8 +17647,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 }
             ],
@@ -17723,11 +17882,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 20.9435,
+                                        "waxing_ecliptic_separation_deg": 20.9438,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                        "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                        "calculation_time_jd": 2461208.0900694444,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461207.459206122,
+                                        "dvitiya_end_jd": 2461208.307493612,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461207.8636018517,
                                         "aparahna_end_jd": 2461207.976835648,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -17739,6 +17906,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -18011,11 +18180,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9435,
+                                    "waxing_ecliptic_separation_deg": 20.9438,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                    "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                    "calculation_time_jd": 2461208.0900694444,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461207.459206122,
+                                    "dvitiya_end_jd": 2461208.307493612,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461207.8636018517,
                                     "aparahna_end_jd": 2461207.976835648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -18027,6 +18204,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 5843.000011146069,
@@ -18228,11 +18407,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9435,
+                                    "waxing_ecliptic_separation_deg": 20.9438,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                    "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                    "calculation_time_jd": 2461208.0900694444,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461207.459206122,
+                                    "dvitiya_end_jd": 2461208.307493612,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461207.8636018517,
                                     "aparahna_end_jd": 2461207.976835648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -18244,6 +18431,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -18520,11 +18709,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 20.9435,
+                                "waxing_ecliptic_separation_deg": 20.9438,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                "calculation_time_jd": 2461208.0900694444,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461207.459206122,
+                                "dvitiya_end_jd": 2461208.307493612,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461207.8636018517,
                                 "aparahna_end_jd": 2461207.976835648,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -18536,6 +18733,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 5843.000011146069,
@@ -19405,6 +19604,113 @@
                     }
                 },
                 {
+                    "name": "Vat Purnima",
+                    "name_key": "Jyeshtha Purnima",
+                    "description": "Vat Savitri observed by Purnimanta calendar",
+                    "deity": "Savitri/Brahma",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Jyeshtha Purnima",
+                        "Vat Purnima",
+                        "Vat Savitri Purnima"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "tithi": {
+                            "numbers": [
+                                15
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                15
+                            ],
+                            "names": [
+                                "Full Moon"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Jyeshtha",
+                            "value_key": "Jyeshtha",
+                            "name": "Jyeshtha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Vat Purnima",
+                        "required_tithi": 15,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461220.40057025,
+                        "target_tithi_end_jd": 2461221.497627564,
+                        "standard_date": "2026-06-29",
+                        "observance_date": "2026-06-29",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Vat Purnima",
+                        "festival_name_localized": "Vat Purnima",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "ekadashi_selection": null,
+                        "sankashti_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
                     "name": "Shri Satyanarayana Vrat",
                     "name_key": "Shri Satyanarayana Vrat",
                     "description": "Satyanarayana Puja and fasting on the full moon evening",
@@ -19478,112 +19784,6 @@
                         },
                         "festival_name_key": "Shri Satyanarayana Vrat",
                         "festival_name_localized": "Shri Satyanarayana Vrat",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunset"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1071,
-                        "winning_window_overlap_seconds": 4319.999983906746,
-                        "winning_window_coverage_ratio": 1,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Jyeshtha Purnima",
-                    "name_key": "Jyeshtha Purnima",
-                    "description": "Full moon of Jyeshtha month",
-                    "deity": "Vishnu",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Vat Purnima"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunset",
-                        "karmakala_type_name": "sunset",
-                        "strict_karmakala": true,
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                15
-                            ],
-                            "names": [
-                                "Full Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Jyeshtha",
-                            "value_key": "Jyeshtha",
-                            "name": "Jyeshtha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Jyeshtha Purnima",
-                        "required_tithi": 15,
-                        "paksha": "Shukla",
-                        "karmakala_type": "sunset",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 4319.999983906746,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461220.40057025,
-                        "target_tithi_end_jd": 2461221.497627564,
-                        "standard_date": "2026-06-29",
-                        "observance_date": "2026-06-29",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1071,
-                            "winning_window_overlap_seconds": 4319.999983906746,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Jyeshtha Purnima",
-                        "festival_name_localized": "Jyeshtha Purnima",
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type_name": "sunset"
                     },
@@ -20592,19 +20792,19 @@
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
-                        "required_tithi": 1,
+                        "required_tithi": 2,
                         "paksha": "Shukla",
                         "karmakala_type": "chandra_darshana_visibility",
-                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 3838.999977707863,
                         "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461235.9052164834,
-                        "target_tithi_end_jd": 2461236.764870608,
+                        "target_tithi_start_jd": 2461236.764870608,
+                        "target_tithi_end_jd": 2461237.6412273804,
                         "standard_date": "2026-07-15",
                         "observance_date": "2026-07-15",
                         "decision": {
@@ -20612,9 +20812,9 @@
                             "require_karmakala_match": true,
                             "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                             "winning_score": 1563,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "target_tithi_daylight_overlap_seconds": 20273.820550739765,
+                            "winning_window_overlap_seconds": 3838.999977707863,
+                            "winning_window_coverage_ratio": 1,
+                            "target_tithi_daylight_overlap_seconds": 28176.17945820093,
                             "moon_visibility_start_jd": 2461237.0909837964,
                             "moon_visibility_end_jd": 2461237.1354166665,
                             "moon_visibility_seconds": 3838.999977707863,
@@ -20779,11 +20979,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 16.497,
+                                        "waxing_ecliptic_separation_deg": 16.4973,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 113.11250891353542,
+                                        "moon_ecliptic_longitude_deg": 129.60976351188182,
+                                        "calculation_time_jd": 2461237.0909837964,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461236.764870608,
+                                        "dvitiya_end_jd": 2461237.6412273804,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461236.8666782407,
                                         "aparahna_end_jd": 2461236.978831019,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -20795,6 +21003,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 1,
+                                        "day2_sunrise_tithi_abs": 2,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -21067,11 +21277,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.497,
+                                    "waxing_ecliptic_separation_deg": 16.4973,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 113.11250891353542,
+                                    "moon_ecliptic_longitude_deg": 129.60976351188182,
+                                    "calculation_time_jd": 2461237.0909837964,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461236.764870608,
+                                    "dvitiya_end_jd": 2461237.6412273804,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461236.8666782407,
                                     "aparahna_end_jd": 2461236.978831019,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -21083,6 +21301,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 3838.999977707863,
@@ -21115,9 +21335,9 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                         "winning_score": 1563,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "target_tithi_daylight_overlap_seconds": 20273.820550739765,
+                        "winning_window_overlap_seconds": 3838.999977707863,
+                        "winning_window_coverage_ratio": 1,
+                        "target_tithi_daylight_overlap_seconds": 28176.17945820093,
                         "moon_visibility_start_jd": 2461237.0909837964,
                         "moon_visibility_end_jd": 2461237.1354166665,
                         "moon_visibility_seconds": 3838.999977707863,
@@ -21284,11 +21504,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.497,
+                                    "waxing_ecliptic_separation_deg": 16.4973,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 113.11250891353542,
+                                    "moon_ecliptic_longitude_deg": 129.60976351188182,
+                                    "calculation_time_jd": 2461237.0909837964,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461236.764870608,
+                                    "dvitiya_end_jd": 2461237.6412273804,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461236.8666782407,
                                     "aparahna_end_jd": 2461236.978831019,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -21300,6 +21528,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -21576,11 +21806,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 16.497,
+                                "waxing_ecliptic_separation_deg": 16.4973,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 113.11250891353542,
+                                "moon_ecliptic_longitude_deg": 129.60976351188182,
+                                "calculation_time_jd": 2461237.0909837964,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461236.764870608,
+                                "dvitiya_end_jd": 2461237.6412273804,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461236.8666782407,
                                 "aparahna_end_jd": 2461236.978831019,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -21592,6 +21830,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 1,
+                                "day2_sunrise_tithi_abs": 2,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 3838.999977707863,
@@ -22237,8 +22477,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -22246,8 +22486,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461245.6549787372,
+                                "ekadashi_end_jd": 2461246.753264387,
+                                "dashami_end_jd": 2461245.6549787372,
+                                "sunrise_jd": 2461246.5332523147,
+                                "arunodaya_jd": 2461246.466585648,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461246.4496064815,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461248.533854167,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Pandharpur Yatra",
                         "festival_name_localized": "Pandharpur Yatra",
@@ -22260,8 +22534,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -22272,10 +22546,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461245.6549787372,
+                            "ekadashi_end_jd": 2461246.753264387,
+                            "dashami_end_jd": 2461245.6549787372,
+                            "sunrise_jd": 2461246.5332523147,
+                            "arunodaya_jd": 2461246.466585648,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461246.4496064815,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461248.533854167,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -22353,8 +22662,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -22362,8 +22671,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461245.6549787372,
+                                "ekadashi_end_jd": 2461246.753264387,
+                                "dashami_end_jd": 2461245.6549787372,
+                                "sunrise_jd": 2461246.5332523147,
+                                "arunodaya_jd": 2461246.466585648,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461246.4496064815,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461248.533854167,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Shaka Vrata Begins",
                         "festival_name_localized": "Shaka Vrata Begins",
@@ -22376,8 +22719,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -22388,10 +22731,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461245.6549787372,
+                            "ekadashi_end_jd": 2461246.753264387,
+                            "dashami_end_jd": 2461245.6549787372,
+                            "sunrise_jd": 2461246.5332523147,
+                            "arunodaya_jd": 2461246.466585648,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461246.4496064815,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461248.533854167,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -22467,8 +22845,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -22476,8 +22854,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461245.6549787372,
+                                "ekadashi_end_jd": 2461246.753264387,
+                                "dashami_end_jd": 2461245.6549787372,
+                                "sunrise_jd": 2461246.5332523147,
+                                "arunodaya_jd": 2461246.466585648,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461246.4496064815,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461248.533854167,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Chaturmasa Begins",
                         "festival_name_localized": "Chaturmasa Begins",
@@ -22490,8 +22902,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -22502,10 +22914,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461245.6549787372,
+                            "ekadashi_end_jd": 2461246.753264387,
+                            "dashami_end_jd": 2461245.6549787372,
+                            "sunrise_jd": 2461246.5332523147,
+                            "arunodaya_jd": 2461246.466585648,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461246.4496064815,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461248.533854167,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -24150,11 +24597,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 24.3423,
+                                        "waxing_ecliptic_separation_deg": 24.3428,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 141.80096859782643,
+                                        "moon_ecliptic_longitude_deg": 166.1437700705995,
+                                        "calculation_time_jd": 2461267.0802662037,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461266.133288839,
+                                        "dvitiya_end_jd": 2461267.053656161,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461266.8637939813,
                                         "aparahna_end_jd": 2461266.9720300925,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -24166,6 +24621,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -24438,11 +24895,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.3423,
+                                    "waxing_ecliptic_separation_deg": 24.3428,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 141.80096859782643,
+                                    "moon_ecliptic_longitude_deg": 166.1437700705995,
+                                    "calculation_time_jd": 2461267.0802662037,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461266.133288839,
+                                    "dvitiya_end_jd": 2461267.053656161,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461266.8637939813,
                                     "aparahna_end_jd": 2461266.9720300925,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -24454,6 +24919,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 4153.000004589558,
@@ -24655,11 +25122,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.3423,
+                                    "waxing_ecliptic_separation_deg": 24.3428,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 141.80096859782643,
+                                    "moon_ecliptic_longitude_deg": 166.1437700705995,
+                                    "calculation_time_jd": 2461267.0802662037,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461266.133288839,
+                                    "dvitiya_end_jd": 2461267.053656161,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461266.8637939813,
                                     "aparahna_end_jd": 2461266.9720300925,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -24671,6 +25146,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -24947,11 +25424,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 24.3423,
+                                "waxing_ecliptic_separation_deg": 24.3428,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 141.80096859782643,
+                                "moon_ecliptic_longitude_deg": 166.1437700705995,
+                                "calculation_time_jd": 2461267.0802662037,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461266.133288839,
+                                "dvitiya_end_jd": 2461267.053656161,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461266.8637939813,
                                 "aparahna_end_jd": 2461266.9720300925,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -24963,6 +25448,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 4153.000004589558,
@@ -25711,8 +26198,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -25720,8 +26207,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461275.3546953294,
+                                "ekadashi_end_jd": 2461276.450776509,
+                                "dashami_end_jd": 2461275.3546953294,
+                                "sunrise_jd": 2461275.541412037,
+                                "arunodaya_jd": 2461275.47474537,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461275.457835648,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461277.541898148,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Dahi Vrata Begins",
                         "festival_name_localized": "Dahi Vrata Begins",
@@ -25734,8 +26255,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -25746,10 +26267,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461275.3546953294,
+                            "ekadashi_end_jd": 2461276.450776509,
+                            "dashami_end_jd": 2461275.3546953294,
+                            "sunrise_jd": 2461275.541412037,
+                            "arunodaya_jd": 2461275.47474537,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461275.457835648,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461277.541898148,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -27198,7 +27754,7 @@
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
                             "preferred_nakshatra": "Rohini",
-                            "winning_reason": "Janmashtami pure Rohini on day 1",
+                            "winning_reason": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -27207,8 +27763,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "janmashtami_shuddha_rohini_day1",
-                            "winning_reason_name": "Janmashtami pure Rohini on day 1",
+                            "winning_reason_key": "janmashtami_shuddha_sunrise_ashtami_day1",
+                            "winning_reason_name": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                             "preferred_nakshatra_key": "Rohini",
                             "preferred_nakshatra_name": "Rohini"
                         },
@@ -27223,7 +27779,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": "Rohini",
-                        "winning_reason": "Janmashtami pure Rohini on day 1",
+                        "winning_reason": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -27237,8 +27793,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "janmashtami_shuddha_rohini_day1",
-                        "winning_reason_name": "Janmashtami pure Rohini on day 1",
+                        "winning_reason_key": "janmashtami_shuddha_sunrise_ashtami_day1",
+                        "winning_reason_name": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                         "preferred_nakshatra_key": "Rohini",
                         "preferred_nakshatra_name": "Rohini"
                     }
@@ -27314,7 +27870,7 @@
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
                             "preferred_nakshatra": "Rohini",
-                            "winning_reason": "Janmashtami pure Rohini on day 1",
+                            "winning_reason": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
@@ -27323,8 +27879,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "janmashtami_shuddha_rohini_day1",
-                            "winning_reason_name": "Janmashtami pure Rohini on day 1",
+                            "winning_reason_key": "janmashtami_shuddha_sunrise_ashtami_day1",
+                            "winning_reason_name": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                             "preferred_nakshatra_key": "Rohini",
                             "preferred_nakshatra_name": "Rohini"
                         },
@@ -27339,7 +27895,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": "Rohini",
-                        "winning_reason": "Janmashtami pure Rohini on day 1",
+                        "winning_reason": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
@@ -27353,8 +27909,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "janmashtami_shuddha_rohini_day1",
-                        "winning_reason_name": "Janmashtami pure Rohini on day 1",
+                        "winning_reason_key": "janmashtami_shuddha_sunrise_ashtami_day1",
+                        "winning_reason_name": "Janmashtami on day 1 with shuddha Ashtami at sunrise",
                         "preferred_nakshatra_key": "Rohini",
                         "preferred_nakshatra_name": "Rohini"
                     }
@@ -28183,7 +28739,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8944.80000436306,
                             "winning_window_coverage_ratio": 1,
@@ -28192,8 +28748,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Darsha Amavasya",
                         "festival_name_localized": "Darsha Amavasya",
@@ -28206,7 +28762,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8944.80000436306,
                         "winning_window_coverage_ratio": 1,
@@ -28220,8 +28776,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 }
             ],
@@ -28268,19 +28824,19 @@
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
-                        "required_tithi": 1,
+                        "required_tithi": 2,
                         "paksha": "Shukla",
                         "karmakala_type": "chandra_darshana_visibility",
-                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 2385.000018775463,
                         "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461294.6436758693,
-                        "target_tithi_end_jd": 2461295.59496745,
+                        "target_tithi_start_jd": 2461295.59496745,
+                        "target_tithi_end_jd": 2461296.5686166342,
                         "standard_date": "2026-09-12",
                         "observance_date": "2026-09-12",
                         "decision": {
@@ -28288,9 +28844,9 @@
                             "require_karmakala_match": true,
                             "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                             "winning_score": 1539,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "target_tithi_daylight_overlap_seconds": 4236.18768453598,
+                            "winning_window_overlap_seconds": 2385.000018775463,
+                            "winning_window_coverage_ratio": 1,
+                            "target_tithi_daylight_overlap_seconds": 40329.81230914593,
                             "moon_visibility_start_jd": 2461296.061747685,
                             "moon_visibility_end_jd": 2461296.089351852,
                             "moon_visibility_seconds": 2385.000018775463,
@@ -28455,11 +29011,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 17.79,
+                                        "waxing_ecliptic_separation_deg": 17.7902,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 169.8058514778504,
+                                        "moon_ecliptic_longitude_deg": 187.5960429891052,
+                                        "calculation_time_jd": 2461296.061747685,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461295.59496745,
+                                        "dvitiya_end_jd": 2461296.5686166342,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461295.855423611,
                                         "aparahna_end_jd": 2461295.958585648,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -28471,6 +29035,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 1,
+                                        "day2_sunrise_tithi_abs": 2,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -28743,11 +29309,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 17.79,
+                                    "waxing_ecliptic_separation_deg": 17.7902,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 169.8058514778504,
+                                    "moon_ecliptic_longitude_deg": 187.5960429891052,
+                                    "calculation_time_jd": 2461296.061747685,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461295.59496745,
+                                    "dvitiya_end_jd": 2461296.5686166342,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461295.855423611,
                                     "aparahna_end_jd": 2461295.958585648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -28759,6 +29333,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 2385.000018775463,
@@ -28791,9 +29367,9 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                         "winning_score": 1539,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "target_tithi_daylight_overlap_seconds": 4236.18768453598,
+                        "winning_window_overlap_seconds": 2385.000018775463,
+                        "winning_window_coverage_ratio": 1,
+                        "target_tithi_daylight_overlap_seconds": 40329.81230914593,
                         "moon_visibility_start_jd": 2461296.061747685,
                         "moon_visibility_end_jd": 2461296.089351852,
                         "moon_visibility_seconds": 2385.000018775463,
@@ -28960,11 +29536,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 17.79,
+                                    "waxing_ecliptic_separation_deg": 17.7902,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 169.8058514778504,
+                                    "moon_ecliptic_longitude_deg": 187.5960429891052,
+                                    "calculation_time_jd": 2461296.061747685,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461295.59496745,
+                                    "dvitiya_end_jd": 2461296.5686166342,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461295.855423611,
                                     "aparahna_end_jd": 2461295.958585648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -28976,6 +29560,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -29252,11 +29838,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 17.79,
+                                "waxing_ecliptic_separation_deg": 17.7902,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 169.8058514778504,
+                                "moon_ecliptic_longitude_deg": 187.5960429891052,
+                                "calculation_time_jd": 2461296.061747685,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461295.59496745,
+                                "dvitiya_end_jd": 2461296.5686166342,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461295.855423611,
                                 "aparahna_end_jd": 2461295.958585648,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -29268,6 +29862,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 1,
+                                "day2_sunrise_tithi_abs": 2,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 2385.000018775463,
@@ -29967,8 +30563,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -29976,8 +30572,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461305.105058872,
+                                "ekadashi_end_jd": 2461306.1761677945,
+                                "dashami_end_jd": 2461305.105058872,
+                                "sunrise_jd": 2461305.5481018517,
+                                "arunodaya_jd": 2461305.481435185,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461305.464548611,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461307.548541667,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Dudh Vrata Begins",
                         "festival_name_localized": "Dudh Vrata Begins",
@@ -29990,8 +30620,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -30002,10 +30632,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461305.105058872,
+                            "ekadashi_end_jd": 2461306.1761677945,
+                            "dashami_end_jd": 2461305.105058872,
+                            "sunrise_jd": 2461305.5481018517,
+                            "arunodaya_jd": 2461305.481435185,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461305.464548611,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461307.548541667,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -31978,11 +32643,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 22.1995,
+                                        "waxing_ecliptic_separation_deg": 22.1998,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 199.216059465041,
+                                        "moon_ecliptic_longitude_deg": 221.4159094084601,
+                                        "calculation_time_jd": 2461326.041111111,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461325.1676600566,
+                                        "dvitiya_end_jd": 2461326.196973142,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461325.845851852,
                                         "aparahna_end_jd": 2461325.9434814816,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -31994,6 +32667,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -32266,11 +32941,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 22.1995,
+                                    "waxing_ecliptic_separation_deg": 22.1998,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 199.216059465041,
+                                    "moon_ecliptic_longitude_deg": 221.4159094084601,
+                                    "calculation_time_jd": 2461326.041111111,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461325.1676600566,
+                                    "dvitiya_end_jd": 2461326.196973142,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461325.845851852,
                                     "aparahna_end_jd": 2461325.9434814816,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -32282,6 +32965,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 3191.999986767769,
@@ -32483,11 +33168,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 22.1995,
+                                    "waxing_ecliptic_separation_deg": 22.1998,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 199.216059465041,
+                                    "moon_ecliptic_longitude_deg": 221.4159094084601,
+                                    "calculation_time_jd": 2461326.041111111,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461325.1676600566,
+                                    "dvitiya_end_jd": 2461326.196973142,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461325.845851852,
                                     "aparahna_end_jd": 2461325.9434814816,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -32499,6 +33192,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -32775,11 +33470,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 22.1995,
+                                "waxing_ecliptic_separation_deg": 22.1998,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 199.216059465041,
+                                "moon_ecliptic_longitude_deg": 221.4159094084601,
+                                "calculation_time_jd": 2461326.041111111,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461325.1676600566,
+                                "dvitiya_end_jd": 2461326.196973142,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461325.845851852,
                                 "aparahna_end_jd": 2461325.9434814816,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -32791,6 +33494,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 3191.999986767769,
@@ -33296,8 +34001,8 @@
                             "strict_karmakala": false,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
+                            "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -33305,8 +34010,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461334.862690596,
+                                "ekadashi_end_jd": 2461335.8878360717,
+                                "dashami_end_jd": 2461334.862690596,
+                                "sunrise_jd": 2461335.5559953703,
+                                "arunodaya_jd": 2461335.4893287034,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461335.4723263886,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Shuddha_Ekadashi",
+                                "fasting_day": "Today",
+                                "ekadashi_at_sunrise": true,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": false,
+                                "dashami_at_arunodaya": false,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": false,
+                                "third_sunrise_jd": 2461337.5566435186,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": false,
+                                "case_key": "vaishnava_shuddha_clean"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                            "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                         },
                         "festival_name_key": "Dwidala Vrata Begins",
                         "festival_name_localized": "Dwidala Vrata Begins",
@@ -33319,8 +34058,8 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
+                        "winning_reason": "Vaishnava Ekadashi is clean and shuddha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -33331,10 +34070,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461334.862690596,
+                            "ekadashi_end_jd": 2461335.8878360717,
+                            "dashami_end_jd": 2461334.862690596,
+                            "sunrise_jd": 2461335.5559953703,
+                            "arunodaya_jd": 2461335.4893287034,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461335.4723263886,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Shuddha_Ekadashi",
+                            "fasting_day": "Today",
+                            "ekadashi_at_sunrise": true,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": false,
+                            "dashami_at_arunodaya": false,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": false,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461337.5566435186,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": false,
+                            "case_key": "vaishnava_shuddha_clean"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
+                        "winning_reason_key": "ekadashi_vaishnava_shuddha_clean",
+                        "winning_reason_name": "Vaishnava Ekadashi is clean and shuddha"
                     }
                 },
                 {
@@ -35092,7 +35866,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 8043.800023198128,
                             "winning_window_coverage_ratio": 1,
@@ -35101,8 +35875,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Darsha Amavasya",
                         "festival_name_localized": "Darsha Amavasya",
@@ -35115,7 +35889,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 8043.800023198128,
                         "winning_window_coverage_ratio": 1,
@@ -35129,8 +35903,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 }
             ],
@@ -35212,7 +35986,7 @@
                                 "summary_classification": "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY",
                                 "status_code": "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY",
                                 "reason": "chandra_darshana_success_dvitiya_modern_ss10_only",
-                                "reason_detail": "Hybrid Engine Success: Modern Yallop q=1.3427 (cat A) + SS 10.1 (25.03 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=NO, Pradosha=NO.",
+                                "reason_detail": "Hybrid Engine Success: Modern Yallop q=1.3427 (cat A) + SS 10.1 (25.04 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=NO, Pradosha=NO.",
                                 "selection_mode": "HYBRID_MODERN_PLUS_CLASSICAL",
                                 "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
                                 "date_selection_basis": "hybrid_scripture_modern_first_crescent",
@@ -35364,11 +36138,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 25.0345,
+                                        "waxing_ecliptic_separation_deg": 25.035,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 229.1295244601607,
+                                        "moon_ecliptic_longitude_deg": 254.1645447397411,
+                                        "calculation_time_jd": 2461356.0269560185,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461354.8545238134,
+                                        "dvitiya_end_jd": 2461355.9331913134,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461355.8416319443,
                                         "aparahna_end_jd": 2461355.9342939816,
                                         "aparahna_dvitiya_muhurtas": 2.9643,
@@ -35380,6 +36162,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -35652,11 +36436,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 25.0345,
+                                    "waxing_ecliptic_separation_deg": 25.035,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 229.1295244601607,
+                                    "moon_ecliptic_longitude_deg": 254.1645447397411,
+                                    "calculation_time_jd": 2461356.0269560185,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461354.8545238134,
+                                    "dvitiya_end_jd": 2461355.9331913134,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461355.8416319443,
                                     "aparahna_end_jd": 2461355.9342939816,
                                     "aparahna_dvitiya_muhurtas": 2.9643,
@@ -35668,6 +36460,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 4843.000003695488,
@@ -35715,7 +36509,7 @@
                             "summary_classification": "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY",
                             "status_code": "SUCCESS_DVITIYA_DEFAULT_MODERN_SS10_ONLY",
                             "reason": "chandra_darshana_success_dvitiya_modern_ss10_only",
-                            "reason_detail": "Hybrid Engine Success: Modern Yallop q=1.3427 (cat A) + SS 10.1 (25.03 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=NO, Pradosha=NO.",
+                            "reason_detail": "Hybrid Engine Success: Modern Yallop q=1.3427 (cat A) + SS 10.1 (25.04 deg >= 12 deg). Tithi at sunrise=2. Pratipada early-exception/Dvitiya corroboration: Aparahna=NO, Pradosha=NO.",
                             "selection_mode": "HYBRID_MODERN_PLUS_CLASSICAL",
                             "strict_source_only_result": "MONTHLY_DATE_TEXTUALLY_UNDETERMINED",
                             "date_selection_basis": "hybrid_scripture_modern_first_crescent",
@@ -35869,11 +36663,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 25.0345,
+                                    "waxing_ecliptic_separation_deg": 25.035,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 229.1295244601607,
+                                    "moon_ecliptic_longitude_deg": 254.1645447397411,
+                                    "calculation_time_jd": 2461356.0269560185,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461354.8545238134,
+                                    "dvitiya_end_jd": 2461355.9331913134,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461355.8416319443,
                                     "aparahna_end_jd": 2461355.9342939816,
                                     "aparahna_dvitiya_muhurtas": 2.9643,
@@ -35885,6 +36687,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -36161,11 +36965,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 25.0345,
+                                "waxing_ecliptic_separation_deg": 25.035,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 229.1295244601607,
+                                "moon_ecliptic_longitude_deg": 254.1645447397411,
+                                "calculation_time_jd": 2461356.0269560185,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461354.8545238134,
+                                "dvitiya_end_jd": 2461355.9331913134,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461355.8416319443,
                                 "aparahna_end_jd": 2461355.9342939816,
                                 "aparahna_dvitiya_muhurtas": 2.9643,
@@ -36177,6 +36989,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 4843.000003695488,
@@ -37061,8 +37875,8 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "last",
-                            "winning_reason": "kshaya tithi shifted to next day",
-                            "winning_score": 1100,
+                            "winning_reason": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -37070,8 +37884,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "kshaya_next_day",
-                            "winning_reason_name": "kshaya tithi shifted to next day"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461364.573657372,
+                                "ekadashi_end_jd": 2461365.54299917,
+                                "dashami_end_jd": 2461364.573657372,
+                                "sunrise_jd": 2461364.5677199075,
+                                "arunodaya_jd": 2461364.5010532406,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461364.4839236108,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Viddha_Ekadashi",
+                                "fasting_day": "Tomorrow_Mahadvadashi",
+                                "ekadashi_at_sunrise": false,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": true,
+                                "dashami_at_arunodaya": true,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": true,
+                                "third_sunrise_jd": 2461366.568668981,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": true,
+                                "case_key": "vaishnava_dashami_55_ghati_vedha"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                            "winning_reason_name": "ekadashi_vaishnava_dashami_55_ghati_vedha"
                         },
                         "festival_name_key": "Dharmadev Janmotsav",
                         "festival_name_localized": "Dharmadev Janmotsav",
@@ -37084,8 +37932,8 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "last",
                         "preferred_nakshatra": null,
-                        "winning_reason": "kshaya tithi shifted to next day",
-                        "winning_score": 1100,
+                        "winning_reason": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -37096,10 +37944,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461364.573657372,
+                            "ekadashi_end_jd": 2461365.54299917,
+                            "dashami_end_jd": 2461364.573657372,
+                            "sunrise_jd": 2461364.5677199075,
+                            "arunodaya_jd": 2461364.5010532406,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461364.4839236108,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Viddha_Ekadashi",
+                            "fasting_day": "Tomorrow_Mahadvadashi",
+                            "ekadashi_at_sunrise": false,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": true,
+                            "dashami_at_arunodaya": true,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": true,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461366.568668981,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": true,
+                            "case_key": "vaishnava_dashami_55_ghati_vedha"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "kshaya_next_day",
-                        "winning_reason_name": "kshaya tithi shifted to next day"
+                        "winning_reason_key": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                        "winning_reason_name": "ekadashi_vaishnava_dashami_55_ghati_vedha"
                     }
                 },
                 {
@@ -37180,8 +38063,8 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "last",
-                            "winning_reason": "kshaya tithi shifted to next day",
-                            "winning_score": 1100,
+                            "winning_reason": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                            "winning_score": 20000,
                             "winning_window_overlap_seconds": 0,
                             "winning_window_coverage_ratio": 0,
                             "bhadra_decision": {
@@ -37189,8 +38072,42 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "kshaya_next_day",
-                            "winning_reason_name": "kshaya tithi shifted to next day"
+                            "ekadashi_selection": {
+                                "tradition": "Vaishnava",
+                                "ekadashi_start_jd": 2461364.573657372,
+                                "ekadashi_end_jd": 2461365.54299917,
+                                "dashami_end_jd": 2461364.573657372,
+                                "sunrise_jd": 2461364.5677199075,
+                                "arunodaya_jd": 2461364.5010532406,
+                                "arunodaya_ghatikas": 4,
+                                "arunodaya_minutes": 96,
+                                "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                                "fixed_ghati_minutes": 24,
+                                "dashami_vedha_threshold_jd": 2461364.4839236108,
+                                "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                                "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                                "status": "Viddha_Ekadashi",
+                                "fasting_day": "Tomorrow_Mahadvadashi",
+                                "ekadashi_at_sunrise": false,
+                                "ekadashi_at_next_sunrise": false,
+                                "ekadashi_at_previous_sunrise": false,
+                                "dashami_at_sunrise": true,
+                                "dashami_at_arunodaya": true,
+                                "dashami_at_previous_sunrise": false,
+                                "is_dashami_kshaya": false,
+                                "is_ekadashi_vriddhi": false,
+                                "is_ekadashi_kshaya": true,
+                                "third_sunrise_jd": 2461366.568668981,
+                                "dvadashi_at_next_sunrise": false,
+                                "dvadashi_at_third_sunrise": false,
+                                "is_dvadashi_vriddhi": false,
+                                "is_dvadashi_kshaya": false,
+                                "is_following_paksha_end_vriddhi": false,
+                                "dashami_pierces_nirnay_vedha": true,
+                                "case_key": "vaishnava_dashami_55_ghati_vedha"
+                            },
+                            "winning_reason_key": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                            "winning_reason_name": "ekadashi_vaishnava_dashami_55_ghati_vedha"
                         },
                         "festival_name_key": "Hatadi Festival",
                         "festival_name_localized": "Hatadi Festival",
@@ -37203,8 +38120,8 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "last",
                         "preferred_nakshatra": null,
-                        "winning_reason": "kshaya tithi shifted to next day",
-                        "winning_score": 1100,
+                        "winning_reason": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                        "winning_score": 20000,
                         "winning_window_overlap_seconds": 0,
                         "winning_window_coverage_ratio": 0,
                         "bhadra_decision": {
@@ -37215,10 +38132,45 @@
                         },
                         "rule_rejection_reason": null,
                         "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
+                        "ekadashi_selection": {
+                            "tradition": "Vaishnava",
+                            "ekadashi_start_jd": 2461364.573657372,
+                            "ekadashi_end_jd": 2461365.54299917,
+                            "dashami_end_jd": 2461364.573657372,
+                            "sunrise_jd": 2461364.5677199075,
+                            "arunodaya_jd": 2461364.5010532406,
+                            "arunodaya_ghatikas": 4,
+                            "arunodaya_minutes": 96,
+                            "arunodaya_basis": "fixed_ghati_elapsed_before_dynamic_local_sunrise",
+                            "fixed_ghati_minutes": 24,
+                            "dashami_vedha_threshold_jd": 2461364.4839236108,
+                            "dashami_vedha_threshold_ghatikas_from_previous_sunrise": 55,
+                            "dashami_vedha_threshold_basis": "fixed_ghati_elapsed_from_previous_sunrise",
+                            "status": "Viddha_Ekadashi",
+                            "fasting_day": "Tomorrow_Mahadvadashi",
+                            "ekadashi_at_sunrise": false,
+                            "ekadashi_at_next_sunrise": false,
+                            "ekadashi_at_previous_sunrise": false,
+                            "dashami_at_sunrise": true,
+                            "dashami_at_arunodaya": true,
+                            "dashami_start_jd": null,
+                            "dashami_at_previous_sunrise": false,
+                            "is_dashami_kshaya": false,
+                            "is_ekadashi_vriddhi": false,
+                            "is_ekadashi_kshaya": true,
+                            "dvadashi_end_jd": null,
+                            "third_sunrise_jd": 2461366.568668981,
+                            "dvadashi_at_next_sunrise": false,
+                            "dvadashi_at_third_sunrise": false,
+                            "is_dvadashi_vriddhi": false,
+                            "is_dvadashi_kshaya": false,
+                            "is_following_paksha_end_vriddhi": false,
+                            "dashami_pierces_nirnay_vedha": true,
+                            "case_key": "vaishnava_dashami_55_ghati_vedha"
+                        },
                         "sankashti_selection": null,
-                        "winning_reason_key": "kshaya_next_day",
-                        "winning_reason_name": "kshaya tithi shifted to next day"
+                        "winning_reason_key": "ekadashi_vaishnava_dashami_55_ghati_vedha",
+                        "winning_reason_name": "ekadashi_vaishnava_dashami_55_ghati_vedha"
                     }
                 },
                 {
@@ -38778,19 +39730,19 @@
                     },
                     "resolution": {
                         "festival_name": "Chandra Darshana",
-                        "required_tithi": 1,
+                        "required_tithi": 2,
                         "paksha": "Shukla",
                         "karmakala_type": "chandra_darshana_visibility",
-                        "tithi_at_karmakala_today": false,
+                        "tithi_at_karmakala_today": true,
                         "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_today": 3606.9999888539314,
                         "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_today": false,
                         "tithi_at_sunrise_tomorrow": false,
                         "is_tithi_vriddhi": false,
                         "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461383.535933121,
-                        "target_tithi_end_jd": 2461384.636407001,
+                        "target_tithi_start_jd": 2461384.636407001,
+                        "target_tithi_end_jd": 2461385.7453740695,
                         "standard_date": "2026-12-10",
                         "observance_date": "2026-12-10",
                         "decision": {
@@ -38798,9 +39750,9 @@
                             "require_karmakala_match": true,
                             "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                             "winning_score": 1560,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "target_tithi_daylight_overlap_seconds": 5127.564865350723,
+                            "winning_window_overlap_seconds": 3606.9999888539314,
+                            "winning_window_coverage_ratio": 1,
+                            "target_tithi_daylight_overlap_seconds": 33636.435136199,
                             "moon_visibility_start_jd": 2461385.025717593,
                             "moon_visibility_end_jd": 2461385.067465278,
                             "moon_visibility_seconds": 3606.9999888539314,
@@ -38965,11 +39917,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 16.2213,
+                                        "waxing_ecliptic_separation_deg": 16.2215,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 258.4548963093117,
+                                        "moon_ecliptic_longitude_deg": 274.6764210533766,
+                                        "calculation_time_jd": 2461385.025717593,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461384.636407001,
+                                        "dvitiya_end_jd": 2461385.7453740695,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461384.84625463,
                                         "aparahna_end_jd": 2461384.9359861114,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -38981,6 +39941,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 1,
+                                        "day2_sunrise_tithi_abs": 2,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -39253,11 +40215,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.2213,
+                                    "waxing_ecliptic_separation_deg": 16.2215,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 258.4548963093117,
+                                    "moon_ecliptic_longitude_deg": 274.6764210533766,
+                                    "calculation_time_jd": 2461385.025717593,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461384.636407001,
+                                    "dvitiya_end_jd": 2461385.7453740695,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461384.84625463,
                                     "aparahna_end_jd": 2461384.9359861114,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -39269,6 +40239,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 3606.9999888539314,
@@ -39301,9 +40273,9 @@
                         "preferred_nakshatra": null,
                         "winning_reason": "Hybrid Chandra Darshana selected by the Pratipada early-exception path",
                         "winning_score": 1560,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "target_tithi_daylight_overlap_seconds": 5127.564865350723,
+                        "winning_window_overlap_seconds": 3606.9999888539314,
+                        "winning_window_coverage_ratio": 1,
+                        "target_tithi_daylight_overlap_seconds": 33636.435136199,
                         "moon_visibility_start_jd": 2461385.025717593,
                         "moon_visibility_end_jd": 2461385.067465278,
                         "moon_visibility_seconds": 3606.9999888539314,
@@ -39470,11 +40442,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.2213,
+                                    "waxing_ecliptic_separation_deg": 16.2215,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 258.4548963093117,
+                                    "moon_ecliptic_longitude_deg": 274.6764210533766,
+                                    "calculation_time_jd": 2461385.025717593,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461384.636407001,
+                                    "dvitiya_end_jd": 2461385.7453740695,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461384.84625463,
                                     "aparahna_end_jd": 2461384.9359861114,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -39486,6 +40466,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 1,
+                                    "day2_sunrise_tithi_abs": 2,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -39762,11 +40744,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 16.2213,
+                                "waxing_ecliptic_separation_deg": 16.2215,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 258.4548963093117,
+                                "moon_ecliptic_longitude_deg": 274.6764210533766,
+                                "calculation_time_jd": 2461385.025717593,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461384.636407001,
+                                "dvitiya_end_jd": 2461385.7453740695,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461384.84625463,
                                 "aparahna_end_jd": 2461384.9359861114,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -39778,6 +40768,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 1,
+                                "day2_sunrise_tithi_abs": 2,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 3606.9999888539314,

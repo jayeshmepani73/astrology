@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-07-27 17:23:51.322674",
+  "timestamp": "2026-08-03 09:35:14.431489",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "Central (Madhyade\u015ba)",
-      "nakshatra_idx": 19,
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 25,
       "hierarchical_affected_regions": {
-        "global_regions": "Central parts of continents, Middle East, Central Africa",
-        "national_regions": "Central Asia, Egypt, Iraq, Saudi Arabia",
-        "local_regions": "Central India, Madhya Pradesh, Uttar Pradesh (partial), Delhi-NCR"
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 10,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 11,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -142,12 +142,12 @@
     },
     {
       "planet": "Rahu",
-      "kurma_direction": "South-East (\u0100gneya)",
-      "nakshatra_idx": 23,
+      "kurma_direction": "East (P\u016brva)",
+      "nakshatra_idx": 22,
       "hierarchical_affected_regions": {
-        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
-        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
-        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
+        "global_regions": "Eastern Hemisphere, East Asia, Far East",
+        "national_regions": "China, Japan, Koreas, Eastern Russia",
+        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -181,15 +181,15 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "Agni",
+    "mandala_omens": "Fiery skies, meteors, glowing horizons",
+    "mandala_effect": "Fires, drought, military conflict, royal unrest",
     "planetary_triggers": [
-      "Mars in Earthy Sign",
+      "Mars in Airy Sign",
       "Rahu in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
-    "planetary_pressure_score": 1.5
+    "planetary_pressure_score": 1.0
   },
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",

@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-07-27T11:54:48.056507+00:00",
+        "generated_at": "2026-08-03T04:06:04.713107+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -5056,7 +5056,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "last",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 9779.20002490282,
                             "winning_window_coverage_ratio": 1,
@@ -5065,8 +5065,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Adhika Darsha Amavasya",
                         "festival_name_localized": "Adhika Darsha Amavasya",
@@ -5079,7 +5079,7 @@
                         "vriddhi_preference": "last",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 9779.20002490282,
                         "winning_window_coverage_ratio": 1,
@@ -5093,8 +5093,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 },
                 {
@@ -5264,7 +5264,7 @@
                             "strict_karmakala": true,
                             "vriddhi_preference": "first",
                             "kshaya_preference": "first",
-                            "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                            "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                             "winning_score": 20000,
                             "winning_window_overlap_seconds": 9779.20002490282,
                             "winning_window_coverage_ratio": 1,
@@ -5273,8 +5273,8 @@
                                 "rejected": false,
                                 "preferred": false
                             },
-                            "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                            "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                            "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                            "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                         },
                         "festival_name_key": "Darsha Amavasya",
                         "festival_name_localized": "Darsha Amavasya",
@@ -5287,7 +5287,7 @@
                         "vriddhi_preference": "first",
                         "kshaya_preference": "first",
                         "preferred_nakshatra": null,
-                        "winning_reason": "Darsha Amavasya only on the first day in aparahna",
+                        "winning_reason": "darsha_amavasya_day_before_sunrise_aparahna",
                         "winning_score": 20000,
                         "winning_window_overlap_seconds": 9779.20002490282,
                         "winning_window_coverage_ratio": 1,
@@ -5301,8 +5301,8 @@
                         "raksha_bandhan_selection": null,
                         "ekadashi_selection": null,
                         "sankashti_selection": null,
-                        "winning_reason_key": "darsha_amavasya_only_first_aparahna",
-                        "winning_reason_name": "Darsha Amavasya only on the first day in aparahna"
+                        "winning_reason_key": "darsha_amavasya_day_before_sunrise_aparahna",
+                        "winning_reason_name": "darsha_amavasya_day_before_sunrise_aparahna"
                     }
                 }
             ],
@@ -6359,11 +6359,19 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 20.9435,
+                                        "waxing_ecliptic_separation_deg": 20.9438,
                                         "threshold_deg": 12,
-                                        "passed": true
+                                        "passed": true,
+                                        "is_waxing_at_sunset": true,
+                                        "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                        "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                        "calculation_time_jd": 2461208.0900694444,
+                                        "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                     },
                                     "dharma_sindhu": {
+                                        "dvitiya_start_jd": 2461207.459206122,
+                                        "dvitiya_end_jd": 2461208.307493612,
+                                        "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461207.8636018517,
                                         "aparahna_end_jd": 2461207.976835648,
                                         "aparahna_dvitiya_muhurtas": 3,
@@ -6375,6 +6383,8 @@
                                     },
                                     "nirnayamrita": {
                                         "is_ksaya_pratipada": false,
+                                        "day1_sunrise_tithi_abs": 2,
+                                        "day2_sunrise_tithi_abs": 3,
                                         "day2_deferral_enforced": false
                                     },
                                     "ok": true,
@@ -6647,11 +6657,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9435,
+                                    "waxing_ecliptic_separation_deg": 20.9438,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                    "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                    "calculation_time_jd": 2461208.0900694444,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461207.459206122,
+                                    "dvitiya_end_jd": 2461208.307493612,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461207.8636018517,
                                     "aparahna_end_jd": 2461207.976835648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -6663,6 +6681,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "moonset_lag_seconds": 5843.000011146069,
@@ -6864,11 +6884,19 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9435,
+                                    "waxing_ecliptic_separation_deg": 20.9438,
                                     "threshold_deg": 12,
-                                    "passed": true
+                                    "passed": true,
+                                    "is_waxing_at_sunset": true,
+                                    "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                    "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                    "calculation_time_jd": 2461208.0900694444,
+                                    "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                                 },
                                 "dharma_sindhu": {
+                                    "dvitiya_start_jd": 2461207.459206122,
+                                    "dvitiya_end_jd": 2461208.307493612,
+                                    "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461207.8636018517,
                                     "aparahna_end_jd": 2461207.976835648,
                                     "aparahna_dvitiya_muhurtas": 3,
@@ -6880,6 +6908,8 @@
                                 },
                                 "nirnayamrita": {
                                     "is_ksaya_pratipada": false,
+                                    "day1_sunrise_tithi_abs": 2,
+                                    "day2_sunrise_tithi_abs": 3,
                                     "day2_deferral_enforced": false
                                 },
                                 "ok": true,
@@ -7156,11 +7186,19 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 20.9435,
+                                "waxing_ecliptic_separation_deg": 20.9438,
                                 "threshold_deg": 12,
-                                "passed": true
+                                "passed": true,
+                                "is_waxing_at_sunset": true,
+                                "sun_ecliptic_longitude_deg": 85.44865203100105,
+                                "moon_ecliptic_longitude_deg": 106.39248086047864,
+                                "calculation_time_jd": 2461208.0900694444,
+                                "calculation_basis": "directed_moon_minus_sun_ecliptic_longitude_at_local_sunset"
                             },
                             "dharma_sindhu": {
+                                "dvitiya_start_jd": 2461207.459206122,
+                                "dvitiya_end_jd": 2461208.307493612,
+                                "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461207.8636018517,
                                 "aparahna_end_jd": 2461207.976835648,
                                 "aparahna_dvitiya_muhurtas": 3,
@@ -7172,6 +7210,8 @@
                             },
                             "nirnayamrita": {
                                 "is_ksaya_pratipada": false,
+                                "day1_sunrise_tithi_abs": 2,
+                                "day2_sunrise_tithi_abs": 3,
                                 "day2_deferral_enforced": false
                             },
                             "moonset_lag_seconds": 5843.000011146069,
@@ -12400,6 +12440,113 @@
                     }
                 },
                 {
+                    "name": "Vat Purnima",
+                    "name_key": "Jyeshtha Purnima",
+                    "description": "Vat Savitri observed by Purnimanta calendar",
+                    "deity": "Savitri/Brahma",
+                    "fasting": true,
+                    "regions": [
+                        "Pan-India"
+                    ],
+                    "aliases": [
+                        "Jyeshtha Purnima",
+                        "Vat Purnima",
+                        "Vat Savitri Purnima"
+                    ],
+                    "observance_note": null,
+                    "calculation_basis": {
+                        "type": "tithi",
+                        "type_name": "tithi",
+                        "basis": "tithi",
+                        "basis_name": "tithi",
+                        "resolver": "classical",
+                        "paksha": "Shukla",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type": "sunrise",
+                        "karmakala_type_name": "sunrise",
+                        "tithi": {
+                            "numbers": [
+                                15
+                            ],
+                            "paksha": "Shukla",
+                            "paksha_name": "Bright Half (waxing)",
+                            "absolute_numbers": [
+                                15
+                            ],
+                            "names": [
+                                "Full Moon"
+                            ]
+                        },
+                        "month": {
+                            "calendar_type": "amanta",
+                            "value": "Jyeshtha",
+                            "value_key": "Jyeshtha",
+                            "name": "Jyeshtha"
+                        }
+                    },
+                    "resolution": {
+                        "festival_name": "Vat Purnima",
+                        "required_tithi": 15,
+                        "paksha": "Shukla",
+                        "karmakala_type": "sunrise",
+                        "tithi_at_karmakala_today": true,
+                        "tithi_at_karmakala_tomorrow": false,
+                        "tithi_coverage_seconds_today": 0,
+                        "tithi_coverage_seconds_tomorrow": 0,
+                        "tithi_at_sunrise_today": true,
+                        "tithi_at_sunrise_tomorrow": false,
+                        "is_tithi_vriddhi": false,
+                        "is_tithi_kshaya": false,
+                        "target_tithi_start_jd": 2461220.40057025,
+                        "target_tithi_end_jd": 2461221.497627564,
+                        "standard_date": "2026-06-29",
+                        "observance_date": "2026-06-29",
+                        "decision": {
+                            "strict_karmakala": false,
+                            "vriddhi_preference": "first",
+                            "kshaya_preference": "first",
+                            "winning_reason": "target tithi at karmakala",
+                            "winning_score": 1000,
+                            "winning_window_overlap_seconds": 0,
+                            "winning_window_coverage_ratio": 0,
+                            "bhadra_decision": {
+                                "applicable": false,
+                                "rejected": false,
+                                "preferred": false
+                            },
+                            "winning_reason_key": "target_at_karmakala",
+                            "winning_reason_name": "target tithi at karmakala"
+                        },
+                        "festival_name_key": "Vat Purnima",
+                        "festival_name_localized": "Vat Purnima",
+                        "paksha_name": "Bright Half (waxing)",
+                        "karmakala_type_name": "sunrise"
+                    },
+                    "rules_applied": {
+                        "strict_karmakala": false,
+                        "require_karmakala_match": null,
+                        "vriddhi_preference": "first",
+                        "kshaya_preference": "first",
+                        "preferred_nakshatra": null,
+                        "winning_reason": "target tithi at karmakala",
+                        "winning_score": 1000,
+                        "winning_window_overlap_seconds": 0,
+                        "winning_window_coverage_ratio": 0,
+                        "bhadra_decision": {
+                            "applicable": false,
+                            "rejected": false,
+                            "preferred": false,
+                            "reason": null
+                        },
+                        "rule_rejection_reason": null,
+                        "raksha_bandhan_selection": null,
+                        "ekadashi_selection": null,
+                        "sankashti_selection": null,
+                        "winning_reason_key": "target_at_karmakala",
+                        "winning_reason_name": "target tithi at karmakala"
+                    }
+                },
+                {
                     "name": "Shri Satyanarayana Vrat",
                     "name_key": "Shri Satyanarayana Vrat",
                     "description": "Satyanarayana Puja and fasting on the full moon evening",
@@ -12473,112 +12620,6 @@
                         },
                         "festival_name_key": "Shri Satyanarayana Vrat",
                         "festival_name_localized": "Shri Satyanarayana Vrat",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type_name": "sunset"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1071,
-                        "winning_window_overlap_seconds": 4319.999983906746,
-                        "winning_window_coverage_ratio": 1,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
-                    "name": "Jyeshtha Purnima",
-                    "name_key": "Jyeshtha Purnima",
-                    "description": "Full moon of Jyeshtha month",
-                    "deity": "Vishnu",
-                    "fasting": true,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Vat Purnima"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Shukla",
-                        "paksha_name": "Bright Half (waxing)",
-                        "karmakala_type": "sunset",
-                        "karmakala_type_name": "sunset",
-                        "strict_karmakala": true,
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Shukla",
-                            "paksha_name": "Bright Half (waxing)",
-                            "absolute_numbers": [
-                                15
-                            ],
-                            "names": [
-                                "Full Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Jyeshtha",
-                            "value_key": "Jyeshtha",
-                            "name": "Jyeshtha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Jyeshtha Purnima",
-                        "required_tithi": 15,
-                        "paksha": "Shukla",
-                        "karmakala_type": "sunset",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 4319.999983906746,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461220.40057025,
-                        "target_tithi_end_jd": 2461221.497627564,
-                        "standard_date": "2026-06-29",
-                        "observance_date": "2026-06-29",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1071,
-                            "winning_window_overlap_seconds": 4319.999983906746,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Jyeshtha Purnima",
-                        "festival_name_localized": "Jyeshtha Purnima",
                         "paksha_name": "Bright Half (waxing)",
                         "karmakala_type_name": "sunset"
                     },
@@ -13097,11 +13138,32 @@
                 "end_iso": "31/03/2027 11:59:59 PM"
             }
         ],
+        "samvatsara_south_windows": [
+            {
+                "name": "Parabhava",
+                "start_iso": "01/04/2026 12:00:00 AM",
+                "end_iso": "31/03/2027 11:59:59 PM"
+            }
+        ],
         "samvatsara_north_windows": [
             {
                 "name": "Siddharthi",
                 "start_iso": "01/04/2026 12:00:00 AM",
                 "end_iso": "31/03/2027 11:59:59 PM"
+            }
+        ],
+        "samvatsara_brihaspati_windows": [
+            {
+                "name": "Raudra",
+                "start_iso": "21/04/2026 12:00:00 AM",
+                "end_iso": "20/04/2027 11:59:59 PM"
+            }
+        ],
+        "samvatsara_gujarati_windows": [
+            {
+                "name": "2082",
+                "start_iso": "17/04/2026 05:21:42 PM",
+                "end_iso": "09/11/2026 12:32:00 PM"
             }
         ],
         "amanta_month_windows": [

@@ -2,12 +2,6 @@
   "Karakamsha_Sign": "Sagittarius",
   "Atmakaraka": "Sun",
   "Transits": {
-    "Mars": {
-      "House_From_KL": 6,
-      "Effects": [
-        "Malefic Mars in 6H from KL: Grants courage, overcoming enemies, success in competitive fields."
-      ]
-    },
     "Rahu": {
       "House_From_KL": 3,
       "Effects": [

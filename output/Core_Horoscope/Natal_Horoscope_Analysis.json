@@ -17,7 +17,42 @@
     "Saka_Samvat": 1924,
     "Kali_Samvat": 5103,
     "Samvatsara": "Chitrabhanu",
+    "Samvatsara_South": "Chitrabhanu",
+    "Samvatsara_South_Prefix": "South",
     "Samvatsara_North": "Manmatha",
+    "Samvatsara_Brihaspati": "Durmukhi",
+    "Samvatsara_North_Display": "Manmatha / Durmukhi",
+    "Samvatsara_Gujarati": "Vijaya",
+    "Samvatsara_Systems": {
+      "south_shaka": {
+        "region": "South",
+        "era": "Shaka",
+        "era_year": 1924,
+        "name": "Chitrabhanu",
+        "system": "continuous_60"
+      },
+      "north_vikram": {
+        "region": "North",
+        "era": "Vikram_Chaitradi",
+        "era_year": 2059,
+        "name": "Manmatha",
+        "system": "vikram_era_linked_60"
+      },
+      "north_brihaspati": {
+        "region": "North",
+        "era": "Mean_Brihaspati",
+        "era_year": null,
+        "name": "Durmukhi",
+        "system": "mean_jovian_60"
+      },
+      "gujarati_vikram": {
+        "region": "Gujarat",
+        "era": "Gujarati_Vikram",
+        "era_year": 2058,
+        "name": "Vijaya",
+        "system": "gujarati_kartika_60"
+      }
+    },
     "Month_Amanta": "Bhadrapada",
     "Month_Purnimanta": "Bhadrapada",
     "Calendar_Type": "Purnimanta / Amavasyant (Calculated)"

@@ -687,8 +687,7 @@ class FestivalRuleEngine:
                 sun_sign_today is not None and sun_sign_today in allowed_sun_signs
             )
             sun_tomorrow_match = (
-                sun_sign_tomorrow is not None
-                and sun_sign_tomorrow in allowed_sun_signs
+                sun_sign_tomorrow is not None and sun_sign_tomorrow in allowed_sun_signs
             )
 
             if nakshatra_today_match and not sun_today_match:
@@ -812,7 +811,9 @@ class FestivalRuleEngine:
                 rule.get("allow_shukla_chaturdashi_purnima_eve", False)
             )
 
-            is_purnima_today = (paksha_today == "Shukla" and tithi_index_today == 15) or (
+            is_purnima_today = (
+                paksha_today == "Shukla" and tithi_index_today == 15
+            ) or (
                 allow_purnima_eve
                 and paksha_today == "Shukla"
                 and tithi_index_today == 14
@@ -1478,9 +1479,7 @@ class FestivalRuleEngine:
 
         q = float(raw_q)
         below_danjon = bool(yallop.get("danjon_guard_condition_met", False))
-        reject_danjon = (
-            self.CHANDRA_DARSHANA_APPLY_DANJON_GUARD and below_danjon
-        )
+        reject_danjon = self.CHANDRA_DARSHANA_APPLY_DANJON_GUARD and below_danjon
         passes_modern_yallop = self.chandra_darshana_yallop_passes(
             q, self.CHANDRA_DARSHANA_YALLOP_MIN_CATEGORY, reject_danjon
         ) and (yallop.get("is_waxing") is True)
@@ -1714,9 +1713,7 @@ class FestivalRuleEngine:
         aparahna_start = sunrise + (9.0 * day_muhurta)
         aparahna_end = sunrise + (12.0 * day_muhurta)
 
-        dvitiya = self.chandra_darshana_dvitiya_interval(
-            day, next_day, next_next_day
-        )
+        dvitiya = self.chandra_darshana_dvitiya_interval(day, next_day, next_next_day)
         dvitiya_start_jd = dvitiya["start_jd"]
         dvitiya_end_jd = dvitiya["end_jd"]
 
@@ -1841,7 +1838,9 @@ class FestivalRuleEngine:
             dvitiya_start_jd > 0.0 and dvitiya_end_jd > dvitiya_start_jd
         )
         target_tithi = (
-            2 if accepted and has_exact_dvitiya_interval else int(day["tithi_index_abs"])
+            2
+            if accepted and has_exact_dvitiya_interval
+            else int(day["tithi_index_abs"])
         )
         target_interval = (
             {"start_jd": dvitiya_start_jd, "end_jd": dvitiya_end_jd}
@@ -4036,9 +4035,7 @@ class FestivalRuleEngine:
             and start < madhyahna - 1e-9
             and day1.get("target_during_observance")
         ):
-            return self.mark_special_winner(
-                day1, "target_tithi_entry_before_madhyahna"
-            )
+            return self.mark_special_winner(day1, "target_tithi_entry_before_madhyahna")
         return None
 
     def resolve_ekadashi_nirnay_truth_table(
@@ -4177,12 +4174,12 @@ class FestivalRuleEngine:
         if not isinstance(day1, dict) or not isinstance(day2, dict):
             return None
 
-        day1_vyapti = float(day1.get("target_window_overlap_seconds", 0.0)) > 0.0 or bool(
-            day1.get("target_at_karmakala", False)
-        )
-        day2_vyapti = float(day2.get("target_window_overlap_seconds", 0.0)) > 0.0 or bool(
-            day2.get("target_at_karmakala", False)
-        )
+        day1_vyapti = float(
+            day1.get("target_window_overlap_seconds", 0.0)
+        ) > 0.0 or bool(day1.get("target_at_karmakala", False))
+        day2_vyapti = float(
+            day2.get("target_window_overlap_seconds", 0.0)
+        ) > 0.0 or bool(day2.get("target_at_karmakala", False))
         day1_sunrise = bool(day1.get("target_at_sunrise", False))
         day2_sunrise = bool(day2.get("target_at_sunrise", False))
         is_kshaya = (not day1_sunrise) and (not day2_sunrise)
@@ -4200,13 +4197,9 @@ class FestivalRuleEngine:
 
         # Prefer the sunrise-vyapini Chaturdashi day when it also carries pradosha.
         if day2_vyapti and day2_sunrise:
-            return self.mark_special_winner(
-                day2, "narasimha_sunrise_chaturdashi_day2"
-            )
+            return self.mark_special_winner(day2, "narasimha_sunrise_chaturdashi_day2")
         if day1_vyapti and day1_sunrise:
-            return self.mark_special_winner(
-                day1, "narasimha_sunrise_chaturdashi_day1"
-            )
+            return self.mark_special_winner(day1, "narasimha_sunrise_chaturdashi_day1")
         if day1_vyapti and not day2_vyapti:
             return self.mark_special_winner(day1, "narasimha_pradosha_only_day1")
         if day2_vyapti and not day1_vyapti:

@@ -242,6 +242,15 @@ class PanchangService:
 
         hindu_m = self.get_true_hindu_month(jd_sr)
         samvat = self.panchanga.get_samvat(date.year, date.month)
+        gujarati_samvat = self.panchanga.get_gujarati_samvat(
+            samvat["Vikram_Samvat"], hindu_m["Amanta_Index"]
+        )
+        samvatsara_fields = self.panchanga.build_samvatsara_calendar_fields(
+            samvat["Vikram_Samvat"],
+            samvat["Saka_Samvat"],
+            gujarati_samvat,
+            date,
+        )
         next_dt = pytz.timezone(tz).localize(
             datetime.datetime.combine(
                 date + datetime.timedelta(days=1), datetime.time.min
@@ -396,14 +405,9 @@ class PanchangService:
                 **hindu_m,
                 "Vikram_Samvat": samvat["Vikram_Samvat"],
                 "Saka_Samvat": samvat["Saka_Samvat"],
-                "Gujarati_Samvat": self.panchanga.get_gujarati_samvat(
-                    samvat["Vikram_Samvat"], hindu_m["Amanta_Index"]
-                ),
+                "Gujarati_Samvat": gujarati_samvat,
                 "Kali_Samvat": self.panchanga.get_kali_samvat(samvat["Vikram_Samvat"]),
-                "Samvatsara": self.panchanga.get_samvatsara(samvat["Vikram_Samvat"]),
-                "Samvatsara_North": self.panchanga.get_samvatsara_north(
-                    samvat["Vikram_Samvat"]
-                ),
+                **samvatsara_fields,
                 "Ritu": self.panchanga.get_ritu(sun_sr),
                 "Ayana": self.panchanga.get_ayana(sun_sr),
                 "Sayana_Ritu": self.panchanga.get_ritu(sayana_sun_sr),
@@ -1862,9 +1866,7 @@ class PanchangService:
                         or -1
                     )
                     reason = str(
-                        rules.get(
-                            "winning_reason", decision.get("winning_reason", "")
-                        )
+                        rules.get("winning_reason", decision.get("winning_reason", ""))
                         or ""
                     )
                     # Always prefer machine key (localized winning_reason is display text).
@@ -1950,9 +1952,7 @@ class PanchangService:
                 except (TypeError, ValueError):
                     score = -1
                 reason = str(
-                    rules.get("winning_reason")
-                    or decision.get("winning_reason")
-                    or ""
+                    rules.get("winning_reason") or decision.get("winning_reason") or ""
                 )
                 reason_l = reason.lower().replace(" ", "_")
                 if reason == "target_at_karmakala" or "at_karmakala" in reason_l:
@@ -2043,9 +2043,9 @@ class PanchangService:
         def is_purva_chaturthi_family(r: str) -> bool:
             return r.startswith("sankashti_") or r.startswith("vinayaki_")
 
-        if is_purva_chaturthi_family(candidate_reason_key) and is_purva_chaturthi_family(
-            best_reason_key
-        ):
+        if is_purva_chaturthi_family(
+            candidate_reason_key
+        ) and is_purva_chaturthi_family(best_reason_key):
             return candidate["date"] < best["date"]
 
         if candidate_reason_key.startswith(
@@ -2251,7 +2251,18 @@ class PanchangService:
                 windows = self._build_civil_calendar_value_windows(
                     start.date(),
                     end_day.date(),
-                    lambda current: self.panchanga.get_samvatsara(
+                    lambda current: self.panchanga.get_samvatsara_south(
+                        self.panchanga.get_samvat(current.year, current.month)[
+                            "Vikram_Samvat"
+                        ]
+                    ),
+                    tz,
+                )
+            elif field == "samvatsara_south":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(),
+                    end_day.date(),
+                    lambda current: self.panchanga.get_samvatsara_south(
                         self.panchanga.get_samvat(current.year, current.month)[
                             "Vikram_Samvat"
                         ]
@@ -2269,6 +2280,29 @@ class PanchangService:
                     ),
                     tz,
                 )
+            elif field == "samvatsara_brihaspati":
+                windows = self._build_civil_calendar_value_windows(
+                    start.date(),
+                    end_day.date(),
+                    lambda current: self.panchanga.get_samvatsara_brihaspati(current),
+                    tz,
+                )
+            elif field == "samvatsara_gujarati":
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                year_windows = self._build_gujarati_samvat_windows(
+                    start_jd, end_jd, tz, amanta_windows
+                )
+                windows = []
+                for window in year_windows:
+                    year = int(window["value"])
+                    named = dict(window)
+                    named["value"] = self.panchanga.get_samvatsara_gujarati(year)
+                    named["era_year"] = year
+                    windows.append(named)
+                windows = self._merge_adjacent_period_windows(windows)
             elif field == "gujarati_samvat":
                 if amanta_windows is None:
                     amanta_windows = self._build_lunar_month_period_windows(
@@ -2314,7 +2348,10 @@ class PanchangService:
                 "saka_samvat",
                 "kali_samvat",
                 "samvatsara",
+                "samvatsara_south",
                 "samvatsara_north",
+                "samvatsara_brihaspati",
+                "samvatsara_gujarati",
                 "amanta_month",
                 "purnimanta_month",
             ]
@@ -2327,6 +2364,13 @@ class PanchangService:
             "sayana_ritu_windows": "sayana_ritu",
             "tropical_ritu": "sayana_ritu",
             "tropical_ritu_windows": "sayana_ritu",
+            "samvatsara_south_windows": "samvatsara_south",
+            "south_samvatsara": "samvatsara_south",
+            "samvatsara_brihaspati_windows": "samvatsara_brihaspati",
+            "brihaspati_samvatsara": "samvatsara_brihaspati",
+            "mean_jovian_samvatsara": "samvatsara_brihaspati",
+            "samvatsara_gujarati_windows": "samvatsara_gujarati",
+            "gujarati_samvatsara": "samvatsara_gujarati",
         }
         for field in fields:
             key = aliases.get(str(field).strip().lower(), str(field).strip().lower())
@@ -2340,7 +2384,10 @@ class PanchangService:
                 "saka_samvat",
                 "kali_samvat",
                 "samvatsara",
+                "samvatsara_south",
                 "samvatsara_north",
+                "samvatsara_brihaspati",
+                "samvatsara_gujarati",
                 "amanta_month",
                 "purnimanta_month",
             }:

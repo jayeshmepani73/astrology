@@ -13,26 +13,24 @@
   "Moon": {
     "has_vedha": true,
     "vedha_planets": [
-      "Moon"
+      "Venus"
     ],
     "vedha_houses": [
-      1
+      10
     ],
     "is_vipreet": false,
-    "result": "Vedha present from Moon in houses [1]. Transit results obstructed."
+    "result": "Vedha present from Venus in houses [10]. Transit results obstructed."
   },
   "Mars": {
     "has_vedha": true,
     "vedha_planets": [
-      "Sun",
-      "Mars"
+      "Jupiter"
     ],
     "vedha_houses": [
-      8,
-      8
+      7
     ],
     "is_vipreet": false,
-    "result": "Vedha present from Sun, Mars in houses [8, 8]. Transit results obstructed."
+    "result": "Vedha present from Jupiter in houses [7]. Transit results obstructed."
   },
   "Mercury": {
     "has_vedha": true,

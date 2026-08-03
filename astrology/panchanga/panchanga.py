@@ -90,6 +90,12 @@ def get_samvat(year, month):
 
 
 def get_samvatsara(v_samvat):
+    """Southern continuous 60-name cycle (Shaka / Ugadi-linked bare name)."""
+    return get_samvatsara_south(v_samvat)
+
+
+def get_samvatsara_south(v_samvat):
+    # Equivalent to (Saka + 11) % 60 because Vikram − Saka = 135.
     return SAMVATSARA_NAMES[(v_samvat - 135 + 11) % 60]
 
 
@@ -113,7 +119,82 @@ def get_gujarati_samvat(v_samvat, m_idx):
 
 
 def get_samvatsara_north(v_samvat):
+    """Northern Chaitradi Vikram era-linked name (VS 2083 → Siddharthi)."""
     return SAMVATSARA_NAMES[(v_samvat + 9) % 60]
+
+
+def get_samvatsara_gujarati(gujarati_samvat):
+    """Gujarati Kartika New Year year-name (Gujarati 2082 → Pingala)."""
+    return SAMVATSARA_NAMES[(gujarati_samvat + 8) % 60]
+
+
+def get_samvatsara_brihaspati(date):
+    """
+    Mean-Bṛhaspati (mean-Jovian) name for a civil date.
+
+    Transition ≈ 21 April (md ≥ 421). Epoch: year 1973 maps to cycle index 0
+    so that 2026 after 21 Apr → Raudri and before → Siddharthi.
+    """
+    if hasattr(date, "month") and hasattr(date, "day") and hasattr(date, "year"):
+        year = int(date.year)
+        month_day = int(date.month) * 100 + int(date.day)
+    else:
+        # Accept ISO date string YYYY-MM-DD
+        parts = str(date)[:10].split("-")
+        year = int(parts[0])
+        month_day = int(parts[1]) * 100 + int(parts[2])
+    effective_year = year if month_day >= 421 else year - 1
+    return SAMVATSARA_NAMES[(effective_year - 1973) % 60]
+
+
+def build_samvatsara_calendar_fields(
+    vikram_samvat, saka_samvat, gujarati_samvat, date=None
+):
+    """Full regional Saṃvatsara block for Hindu_Calendar payloads."""
+    south = get_samvatsara_south(vikram_samvat)
+    north = get_samvatsara_north(vikram_samvat)
+    gujarati = get_samvatsara_gujarati(gujarati_samvat)
+    brihaspati = get_samvatsara_brihaspati(date) if date is not None else north
+    north_display = north if north == brihaspati else f"{north} / {brihaspati}"
+    return {
+        "Samvatsara": south,
+        "Samvatsara_South": south,
+        "Samvatsara_South_Prefix": "South",
+        "Samvatsara_North": north,
+        "Samvatsara_Brihaspati": brihaspati,
+        "Samvatsara_North_Display": north_display,
+        "Samvatsara_Gujarati": gujarati,
+        "Samvatsara_Systems": {
+            "south_shaka": {
+                "region": "South",
+                "era": "Shaka",
+                "era_year": saka_samvat,
+                "name": south,
+                "system": "continuous_60",
+            },
+            "north_vikram": {
+                "region": "North",
+                "era": "Vikram_Chaitradi",
+                "era_year": vikram_samvat,
+                "name": north,
+                "system": "vikram_era_linked_60",
+            },
+            "north_brihaspati": {
+                "region": "North",
+                "era": "Mean_Brihaspati",
+                "era_year": None,
+                "name": brihaspati,
+                "system": "mean_jovian_60",
+            },
+            "gujarati_vikram": {
+                "region": "Gujarat",
+                "era": "Gujarati_Vikram",
+                "era_year": gujarati_samvat,
+                "name": gujarati,
+                "system": "gujarati_kartika_60",
+            },
+        },
+    }
 
 
 # ==============================================================================
@@ -388,8 +469,28 @@ class PanchangaEngine:
         return get_samvatsara(v)
 
     @staticmethod
+    def get_samvatsara_south(v):
+        return get_samvatsara_south(v)
+
+    @staticmethod
     def get_samvatsara_north(v):
         return get_samvatsara_north(v)
+
+    @staticmethod
+    def get_samvatsara_gujarati(v):
+        return get_samvatsara_gujarati(v)
+
+    @staticmethod
+    def get_samvatsara_brihaspati(date):
+        return get_samvatsara_brihaspati(date)
+
+    @staticmethod
+    def build_samvatsara_calendar_fields(
+        vikram_samvat, saka_samvat, gujarati_samvat, date=None
+    ):
+        return build_samvatsara_calendar_fields(
+            vikram_samvat, saka_samvat, gujarati_samvat, date=date
+        )
 
     @staticmethod
     def get_kali_samvat(v):

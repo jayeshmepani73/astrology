@@ -11,12 +11,11 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import sys
 from pathlib import Path
 from typing import Any
-
-import os
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -182,9 +181,7 @@ def main() -> None:
         "source": "astrology compact range vs panchang-core",
     }
 
-    range_slug = (
-        f"{start.year}_{start.month:02d}_to_{end.year}_{end.month:02d}"
-    )
+    range_slug = f"{start.year}_{start.month:02d}_to_{end.year}_{end.month:02d}"
     out_dir = ROOT / "output" / "parity" / calendar
     fest_path = out_dir / f"compact_festivals_{range_slug}.json"
     vrat_path = out_dir / f"compact_vrats_{range_slug}.json"
