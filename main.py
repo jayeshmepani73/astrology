@@ -1232,7 +1232,6 @@ def main():
         get_hindu_month,
         get_nakshatra_info,
         get_ritu,
-        get_samvat,
     )
 
     # Need Nakshatra Index/Pada
@@ -1281,7 +1280,6 @@ def main():
     sun_lon = planets["Sun"]
     ayana = get_ayana(sun_lon)
     ritu = get_ritu(sun_lon)
-    samvats = get_samvat(BIRTH["year"], BIRTH["month"])
 
     paksha_val = panchanga_data["Tithi"]["paksha"]  # "Shukla" or "Krishna"
     months = get_hindu_month(sun_lon, moon_lon, paksha=paksha_val)
@@ -1293,11 +1291,17 @@ def main():
         build_samvatsara_calendar_fields,
         get_gujarati_samvat,
         get_kali_samvat,
+        resolve_era_years_from_amanta_context,
     )
 
-    guj_samvat = get_gujarati_samvat(samvats["Vikram_Samvat"], months["Amanta_Index"])
-    kali = get_kali_samvat(samvats["Vikram_Samvat"])
+    # Prefer Amānta/Chaitradi rule (not civil April static). Birth civil date is a
+    # proxy when true Amānta month-start JD is unavailable in this demo path.
     civil_date = date_cls(BIRTH["year"], BIRTH["month"], BIRTH["day"])
+    samvats = resolve_era_years_from_amanta_context(
+        civil_date, months["Amanta_Index"]
+    )
+    guj_samvat = samvats["Gujarati_Samvat"]
+    kali = samvats["Kali_Samvat"]
     samvatsara_fields = build_samvatsara_calendar_fields(
         samvats["Vikram_Samvat"],
         samvats["Saka_Samvat"],

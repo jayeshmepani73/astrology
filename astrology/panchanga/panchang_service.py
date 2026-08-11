@@ -241,14 +241,11 @@ class PanchangService:
         )
 
         hindu_m = self.get_true_hindu_month(jd_sr)
-        samvat = self.panchanga.get_samvat(date.year, date.month)
-        gujarati_samvat = self.panchanga.get_gujarati_samvat(
-            samvat["Vikram_Samvat"], hindu_m["Amanta_Index"]
-        )
+        era_years = self._resolve_era_years_for_hindu_month(hindu_m, tz)
         samvatsara_fields = self.panchanga.build_samvatsara_calendar_fields(
-            samvat["Vikram_Samvat"],
-            samvat["Saka_Samvat"],
-            gujarati_samvat,
+            era_years["Vikram_Samvat"],
+            era_years["Saka_Samvat"],
+            era_years["Gujarati_Samvat"],
             date,
         )
         next_dt = pytz.timezone(tz).localize(
@@ -403,10 +400,10 @@ class PanchangService:
             "Ayanamsa_JD": jd_at,
             "Hindu_Calendar": {
                 **hindu_m,
-                "Vikram_Samvat": samvat["Vikram_Samvat"],
-                "Saka_Samvat": samvat["Saka_Samvat"],
-                "Gujarati_Samvat": gujarati_samvat,
-                "Kali_Samvat": self.panchanga.get_kali_samvat(samvat["Vikram_Samvat"]),
+                "Vikram_Samvat": era_years["Vikram_Samvat"],
+                "Saka_Samvat": era_years["Saka_Samvat"],
+                "Gujarati_Samvat": era_years["Gujarati_Samvat"],
+                "Kali_Samvat": era_years["Kali_Samvat"],
                 **samvatsara_fields,
                 "Ritu": self.panchanga.get_ritu(sun_sr),
                 "Ayana": self.panchanga.get_ayana(sun_sr),
@@ -2219,66 +2216,52 @@ class PanchangService:
                     start_jd, end_jd, tz, 180.0, "Month_Purnimanta"
                 )
             elif field == "vikram_samvat":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_samvat(
-                        current.year, current.month
-                    )["Vikram_Samvat"],
-                    tz,
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_chaitradi_vikram_samvat_windows(
+                    start_jd, end_jd, tz, amanta_windows
                 )
-            elif field == "saka_samvat":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_samvat(
-                        current.year, current.month
-                    )["Saka_Samvat"],
-                    tz,
+            elif field in ("saka_samvat", "shalivahana_saka_samvat"):
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_saka_samvat_period_windows(
+                    start_jd, end_jd, tz, amanta_windows
                 )
             elif field == "kali_samvat":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_kali_samvat(
-                        self.panchanga.get_samvat(current.year, current.month)[
-                            "Vikram_Samvat"
-                        ]
-                    ),
-                    tz,
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_kali_samvat_period_windows(
+                    start_jd, end_jd, tz, amanta_windows
                 )
             elif field == "samvatsara":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_samvatsara_south(
-                        self.panchanga.get_samvat(current.year, current.month)[
-                            "Vikram_Samvat"
-                        ]
-                    ),
-                    tz,
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_samvatsara_name_period_windows(
+                    start_jd, end_jd, tz, amanta_windows, "south"
                 )
             elif field == "samvatsara_south":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_samvatsara_south(
-                        self.panchanga.get_samvat(current.year, current.month)[
-                            "Vikram_Samvat"
-                        ]
-                    ),
-                    tz,
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_samvatsara_name_period_windows(
+                    start_jd, end_jd, tz, amanta_windows, "south"
                 )
             elif field == "samvatsara_north":
-                windows = self._build_civil_calendar_value_windows(
-                    start.date(),
-                    end_day.date(),
-                    lambda current: self.panchanga.get_samvatsara_north(
-                        self.panchanga.get_samvat(current.year, current.month)[
-                            "Vikram_Samvat"
-                        ]
-                    ),
-                    tz,
+                if amanta_windows is None:
+                    amanta_windows = self._build_lunar_month_period_windows(
+                        start_jd, end_jd, tz, 0.0, "Month_Amanta"
+                    )
+                windows = self._build_samvatsara_name_period_windows(
+                    start_jd, end_jd, tz, amanta_windows, "north"
                 )
             elif field == "samvatsara_brihaspati":
                 windows = self._build_civil_calendar_value_windows(
@@ -2319,6 +2302,11 @@ class PanchangService:
         return result
 
     def _month_hindu_calendar_payload(self, calendar: dict[str, Any]) -> dict[str, Any]:
+        """Month-cell Hindu calendar fields (parity with panchang-core month cells).
+
+        Includes Amānta-resolved era years and Saṃvatsara labels so clients do not
+        fall back to the civil April Gregorian approximation.
+        """
         keys = [
             "Month_Amanta",
             "Month_Amanta_En",
@@ -2326,6 +2314,7 @@ class PanchangService:
             "Month_Purnimanta_En",
             "Is_Adhika",
             "Is_Kshaya",
+            "Is_Nija",
             "Amanta_Index",
             "Purnimanta_Index",
             "Calendar_Type",
@@ -2333,6 +2322,21 @@ class PanchangService:
             "Ritu",
             "Sayana_Ayana",
             "Sayana_Ritu",
+            # Era years — Amānta / Chaitradi (not civil April).
+            "Vikram_Samvat",
+            "Saka_Samvat",
+            "Kali_Samvat",
+            "Gujarati_Samvat",
+            # Regional Saṃvatsara names + Brihaspati model metadata.
+            "Samvatsara",
+            "Samvatsara_South",
+            "Samvatsara_South_Prefix",
+            "Samvatsara_North",
+            "Samvatsara_Brihaspati",
+            "Samvatsara_Brihaspati_Model",
+            "Samvatsara_Brihaspati_Model_Status",
+            "Samvatsara_North_Display",
+            "Samvatsara_Gujarati",
         ]
         return {key: calendar.get(key) for key in keys}
 
@@ -2371,6 +2375,9 @@ class PanchangService:
             "mean_jovian_samvatsara": "samvatsara_brihaspati",
             "samvatsara_gujarati_windows": "samvatsara_gujarati",
             "gujarati_samvatsara": "samvatsara_gujarati",
+            "shalivahana_saka_samvat": "shalivahana_saka_samvat",
+            "shalivahana_saka_samvat_windows": "shalivahana_saka_samvat",
+            "saka_samvat_windows": "saka_samvat",
         }
         for field in fields:
             key = aliases.get(str(field).strip().lower(), str(field).strip().lower())
@@ -2382,6 +2389,7 @@ class PanchangService:
                 "vikram_samvat",
                 "gujarati_samvat",
                 "saka_samvat",
+                "shalivahana_saka_samvat",
                 "kali_samvat",
                 "samvatsara",
                 "samvatsara_south",
@@ -2573,16 +2581,214 @@ class PanchangService:
         self, window: dict[str, Any], tz: str
     ) -> dict[str, Any]:
         start = self._parse_display_datetime(str(window["start_iso"]), tz)
-        vikram = self.panchanga.get_samvat(start.year, start.month)["Vikram_Samvat"]
+        vikram = self.panchanga.resolve_chaitradi_vikram_samvat(
+            start, int(window["index"])
+        )
         value = self.panchanga.get_gujarati_samvat(vikram, int(window["index"]))
         return {
             "name": str(value),
             "value": value,
+            "year": value,
+            "era_year": value,
             "start_jd": float(window["start_jd"]),
             "end_jd": float(window["end_jd"]),
             "start_iso": window["start_iso"],
             "end_iso": window["end_iso"],
         }
+
+    def _resolve_chaitradi_vikram_from_amanta_window(
+        self, window: dict[str, Any], tz: str
+    ) -> int:
+        start = self._parse_display_datetime(str(window["start_iso"]), tz)
+        return self.panchanga.resolve_chaitradi_vikram_samvat(
+            start, int(window.get("index", 0))
+        )
+
+    def _resolve_era_years_for_hindu_month(
+        self, hindu_m: dict[str, Any], tz: str
+    ) -> dict[str, int]:
+        start_jd = hindu_m.get("Amanta_Start_JD")
+        if start_jd is None:
+            raise RuntimeError(
+                "Hindu month context is missing Amanta_Start_JD; cannot resolve Chaitradi era years."
+            )
+        month_start_local = self.sun_service._jd_to_datetime(float(start_jd), tz)
+        return self.panchanga.resolve_era_years_from_amanta_context(
+            month_start_local, int(hindu_m.get("Amanta_Index", 0))
+        )
+
+    def _build_chaitradi_vikram_samvat_windows(
+        self, start_jd: float, end_jd: float, tz: str, amanta_windows: list
+    ) -> list[dict[str, Any]]:
+        windows = []
+        for window in amanta_windows:
+            vikram = self._resolve_chaitradi_vikram_from_amanta_window(window, tz)
+            name = self.panchanga.get_samvatsara_north(vikram)
+            windows.append(
+                {
+                    "name": name,
+                    "value": vikram,
+                    "year": vikram,
+                    "era_year": vikram,
+                    "start_jd": float(window["start_jd"]),
+                    "end_jd": float(window["end_jd"]),
+                    "start_iso": window["start_iso"],
+                    "end_iso": window["end_iso"],
+                }
+            )
+        windows = self._merge_adjacent_period_windows(windows)
+        return self._expand_era_windows_to_range(windows, tz, "vikram")
+
+    def _build_saka_samvat_period_windows(
+        self, start_jd: float, end_jd: float, tz: str, amanta_windows: list
+    ) -> list[dict[str, Any]]:
+        windows = []
+        for window in amanta_windows:
+            vikram = self._resolve_chaitradi_vikram_from_amanta_window(window, tz)
+            saka = vikram - 135
+            name = self.panchanga.get_samvatsara_south(vikram)
+            windows.append(
+                {
+                    "name": name,
+                    "value": saka,
+                    "year": saka,
+                    "era_year": saka,
+                    "start_jd": float(window["start_jd"]),
+                    "end_jd": float(window["end_jd"]),
+                    "start_iso": window["start_iso"],
+                    "end_iso": window["end_iso"],
+                }
+            )
+        windows = self._merge_adjacent_period_windows(windows)
+        return self._expand_era_windows_to_range(windows, tz, "saka")
+
+    def _build_kali_samvat_period_windows(
+        self, start_jd: float, end_jd: float, tz: str, amanta_windows: list
+    ) -> list[dict[str, Any]]:
+        windows = []
+        for window in amanta_windows:
+            vikram = self._resolve_chaitradi_vikram_from_amanta_window(window, tz)
+            kali = self.panchanga.get_kali_samvat(vikram)
+            windows.append(
+                {
+                    "name": str(kali),
+                    "value": kali,
+                    "year": kali,
+                    "era_year": kali,
+                    "start_jd": float(window["start_jd"]),
+                    "end_jd": float(window["end_jd"]),
+                    "start_iso": window["start_iso"],
+                    "end_iso": window["end_iso"],
+                }
+            )
+        windows = self._merge_adjacent_period_windows(windows)
+        return self._expand_era_windows_to_range(windows, tz, "kali")
+
+    def _build_samvatsara_name_period_windows(
+        self,
+        start_jd: float,
+        end_jd: float,
+        tz: str,
+        amanta_windows: list,
+        which: str,
+    ) -> list[dict[str, Any]]:
+        windows = []
+        for window in amanta_windows:
+            vikram = self._resolve_chaitradi_vikram_from_amanta_window(window, tz)
+            if which == "north":
+                name = self.panchanga.get_samvatsara_north(vikram)
+            else:
+                name = self.panchanga.get_samvatsara_south(vikram)
+            windows.append(
+                {
+                    "name": name,
+                    "value": name,
+                    "year": vikram - 135 if which != "north" else vikram,
+                    "era_year": vikram - 135 if which != "north" else vikram,
+                    "start_jd": float(window["start_jd"]),
+                    "end_jd": float(window["end_jd"]),
+                    "start_iso": window["start_iso"],
+                    "end_iso": window["end_iso"],
+                }
+            )
+        windows = self._merge_adjacent_period_windows(windows)
+        return self._expand_era_windows_to_range(windows, tz, which)
+
+    def _expand_era_windows_to_range(
+        self, windows: list[dict[str, Any]], tz: str, kind: str
+    ) -> list[dict[str, Any]]:
+        """Expand first/last windows by adjacent Amānta months while value is unchanged."""
+        if not windows:
+            return []
+        while True:
+            first = windows[0]
+            previous_window = self._build_adjacent_amanta_month_window(
+                float(first["start_jd"]), -1, tz
+            )
+            if kind == "vikram":
+                prev_val = self._resolve_chaitradi_vikram_from_amanta_window(
+                    previous_window, tz
+                )
+            elif kind == "saka":
+                prev_val = (
+                    self._resolve_chaitradi_vikram_from_amanta_window(
+                        previous_window, tz
+                    )
+                    - 135
+                )
+            elif kind == "kali":
+                prev_val = self.panchanga.get_kali_samvat(
+                    self._resolve_chaitradi_vikram_from_amanta_window(
+                        previous_window, tz
+                    )
+                )
+            elif kind == "north":
+                prev_val = self.panchanga.get_samvatsara_north(
+                    self._resolve_chaitradi_vikram_from_amanta_window(
+                        previous_window, tz
+                    )
+                )
+            else:
+                prev_val = self.panchanga.get_samvatsara_south(
+                    self._resolve_chaitradi_vikram_from_amanta_window(
+                        previous_window, tz
+                    )
+                )
+            if prev_val != first["value"]:
+                break
+            first["start_jd"] = previous_window["start_jd"]
+            first["start_iso"] = previous_window["start_iso"]
+        while True:
+            last = windows[-1]
+            next_window = self._build_adjacent_amanta_month_window(
+                float(last["end_jd"]), 1, tz
+            )
+            if kind == "vikram":
+                next_val = self._resolve_chaitradi_vikram_from_amanta_window(
+                    next_window, tz
+                )
+            elif kind == "saka":
+                next_val = (
+                    self._resolve_chaitradi_vikram_from_amanta_window(next_window, tz)
+                    - 135
+                )
+            elif kind == "kali":
+                next_val = self.panchanga.get_kali_samvat(
+                    self._resolve_chaitradi_vikram_from_amanta_window(next_window, tz)
+                )
+            elif kind == "north":
+                next_val = self.panchanga.get_samvatsara_north(
+                    self._resolve_chaitradi_vikram_from_amanta_window(next_window, tz)
+                )
+            else:
+                next_val = self.panchanga.get_samvatsara_south(
+                    self._resolve_chaitradi_vikram_from_amanta_window(next_window, tz)
+                )
+            if next_val != last["value"]:
+                break
+            last["end_jd"] = next_window["end_jd"]
+            last["end_iso"] = next_window["end_iso"]
+        return windows
 
     def _build_adjacent_amanta_month_window(
         self, boundary_jd: float, direction: int, tz: str
@@ -2660,15 +2866,34 @@ class PanchangService:
     def _public_calendar_period_windows(
         self, windows: list[dict[str, Any]]
     ) -> list[dict[str, Any]]:
+        """Public period-window shape (panchang-core 11.0.0 parity)."""
         public: list[dict[str, Any]] = []
         for window in windows:
-            item = {
+            item: dict[str, Any] = {
                 "name": str(window["name"]),
                 "start_iso": str(window["start_iso"]),
                 "end_iso": str(window["end_iso"]),
             }
+            if "year" in window and window["year"] is not None:
+                item["year"] = int(window["year"])
+            if "era_year" in window and window["era_year"] is not None:
+                item["era_year"] = int(window["era_year"])
+            if "value" in window and window["value"] is not None:
+                # Keep numeric era years as int; names stay as strings.
+                value = window["value"]
+                item["value"] = int(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else value
             if "index" in window:
                 item["index"] = int(window["index"])
+            for meta_key in (
+                "brihaspati_model",
+                "brihaspati_model_status",
+                "brihaspati_model_family",
+                "brihaspati_model_variant",
+                "brihaspati_timing_basis",
+                "assignment_rule",
+            ):
+                if meta_key in window and window[meta_key] is not None:
+                    item[meta_key] = window[meta_key]
             public.append(item)
         return public
 
@@ -2726,6 +2951,8 @@ class PanchangService:
             "Purnimanta_Index": p_idx,
             "Is_Adhika": is_a,
             "Is_Kshaya": is_k,
+            "Amanta_Start_JD": s_am,
+            "Amanta_End_JD": e_am,
         }
 
     def _build_moon_phase(

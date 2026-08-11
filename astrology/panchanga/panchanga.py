@@ -84,9 +84,79 @@ def get_ritu(sun_lon):
     return names[RITU_MONTH_MAPPING.get(s_idx, 0)]
 
 
+# Bārhaspatya model keys (panchang-core 11.0.0 parity).
+MODEL_CLASSICAL_SS = "classical_ss"
+MODEL_GRAHALAGHAVA = "grahalaghava"
+MODEL_MAKARANDA = "makaranda"
+MODEL_MODERN_EPHEMERIS = "modern_ephemeris"
+DEFAULT_BRIHASPATI_MODEL = MODEL_CLASSICAL_SS
+STATUS_CANONICAL = "canonical"
+STATUS_EXPERIMENTAL = "experimental"
+STATUS_ASTRONOMICAL_COMPARATOR = "astronomical_comparator"
+FAMILY_TRADITIONAL_BARHASPATYA = "traditional_barhaspatya"
+FAMILY_TRADITIONAL_MEAN_JUPITER = "traditional_mean_jupiter"
+FAMILY_MODERN_EPHEMERIS = "modern_ephemeris"
+
+
 def get_samvat(year, month):
+    """Civil Gregorian approximation only (month ≥ April).
+
+    Do **not** use for day/month Hindu_Calendar labels. Prefer
+    :func:`resolve_era_years_from_amanta_context` or values already present on
+    the Hindu_Calendar / hindu_calendar payload (Amānta / Chaitradi).
+    """
     adj = 0 if month >= 4 else -1
     return {"Vikram_Samvat": year + 57 + adj, "Saka_Samvat": year - 78 + adj}
+
+
+def era_years_from_hindu_calendar(calendar: dict | None) -> dict | None:
+    """Read Amānta-resolved era years from a Hindu_Calendar map, if present."""
+    if not calendar:
+        return None
+    vikram = calendar.get("Vikram_Samvat")
+    if vikram is None:
+        return None
+    vikram = int(vikram)
+    saka = calendar.get("Saka_Samvat")
+    kali = calendar.get("Kali_Samvat")
+    gujarati = calendar.get("Gujarati_Samvat")
+    amanta_index = int(calendar.get("Amanta_Index") or 0)
+    return {
+        "Vikram_Samvat": vikram,
+        "Saka_Samvat": int(saka) if saka is not None else vikram - 135,
+        "Kali_Samvat": int(kali) if kali is not None else get_kali_samvat(vikram),
+        "Gujarati_Samvat": (
+            int(gujarati)
+            if gujarati is not None
+            else get_gujarati_samvat(vikram, amanta_index)
+        ),
+    }
+
+
+def resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index: int) -> int:
+    """
+    Chaitradi Vikram from current Amānta month start (local datetime).
+
+    Matches panchang-core / calendar-period windows: Māgha–Phālguna (index ≥ 9)
+    starting in Jan–Mar use year+56; otherwise year+57. Chaitra Śukla Pratipadā
+    therefore opens the new Vikram year.
+    """
+    year = int(amanta_month_start.year)
+    month = int(amanta_month_start.month)
+    if int(amanta_index) >= 9 and month <= 3:
+        return year + 56
+    return year + 57
+
+
+def resolve_era_years_from_amanta_context(amanta_month_start, amanta_index: int) -> dict:
+    """Full era-year block for day/month Hindu_Calendar (period-window parity)."""
+    vikram = resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index)
+    return {
+        "Vikram_Samvat": vikram,
+        "Saka_Samvat": vikram - 135,
+        "Kali_Samvat": get_kali_samvat(vikram),
+        "Gujarati_Samvat": get_gujarati_samvat(vikram, amanta_index),
+    }
 
 
 def get_samvatsara(v_samvat):
@@ -128,13 +198,19 @@ def get_samvatsara_gujarati(gujarati_samvat):
     return SAMVATSARA_NAMES[(gujarati_samvat + 8) % 60]
 
 
-def get_samvatsara_brihaspati(date):
+def get_samvatsara_brihaspati(date, model: str | None = None):
     """
     Mean-Bṛhaspati (mean-Jovian) name for a civil date.
 
-    Transition ≈ 21 April (md ≥ 421). Epoch: year 1973 maps to cycle index 0
-    so that 2026 after 21 Apr → Raudri and before → Siddharthi.
+    Default model classical_ss uses the package continuous approx:
+    transition ≈ 21 April (md ≥ 421). Epoch year 1973 → index 0 so that
+    2026 after 21 Apr → Raudri and before → Siddharthi.
+
+    Optional model keys are accepted for API parity with panchang-core 11.0.0;
+    non-classical models currently share the same continuous name spine
+    (full projection engines live in panchang-core PHP).
     """
+    _ = (model or DEFAULT_BRIHASPATI_MODEL)
     if hasattr(date, "month") and hasattr(date, "day") and hasattr(date, "year"):
         year = int(date.year)
         month_day = int(date.month) * 100 + int(date.day)
@@ -148,20 +224,40 @@ def get_samvatsara_brihaspati(date):
 
 
 def build_samvatsara_calendar_fields(
-    vikram_samvat, saka_samvat, gujarati_samvat, date=None
+    vikram_samvat, saka_samvat, gujarati_samvat, date=None, model: str | None = None
 ):
-    """Full regional Saṃvatsara block for Hindu_Calendar payloads."""
+    """Full regional Saṃvatsara block for Hindu_Calendar payloads (11.0.0 parity)."""
+    brihaspati_model = (model or DEFAULT_BRIHASPATI_MODEL).strip().lower() or DEFAULT_BRIHASPATI_MODEL
+    if brihaspati_model in ("classical", "ss", "default"):
+        brihaspati_model = MODEL_CLASSICAL_SS
     south = get_samvatsara_south(vikram_samvat)
     north = get_samvatsara_north(vikram_samvat)
     gujarati = get_samvatsara_gujarati(gujarati_samvat)
-    brihaspati = get_samvatsara_brihaspati(date) if date is not None else north
-    north_display = north if north == brihaspati else f"{north} / {brihaspati}"
+    brihaspati = (
+        get_samvatsara_brihaspati(date, brihaspati_model) if date is not None else None
+    )
+    north_display = (
+        north
+        if brihaspati is None or north == brihaspati
+        else f"{north} / {brihaspati}"
+    )
+    model_status = STATUS_CANONICAL
+    model_family = FAMILY_TRADITIONAL_BARHASPATYA
+    if brihaspati_model in (MODEL_MAKARANDA, MODEL_GRAHALAGHAVA):
+        model_status = STATUS_EXPERIMENTAL
+        model_family = FAMILY_TRADITIONAL_MEAN_JUPITER
+    elif brihaspati_model == MODEL_MODERN_EPHEMERIS:
+        model_status = STATUS_ASTRONOMICAL_COMPARATOR
+        model_family = FAMILY_MODERN_EPHEMERIS
+
     return {
         "Samvatsara": south,
         "Samvatsara_South": south,
         "Samvatsara_South_Prefix": "South",
         "Samvatsara_North": north,
         "Samvatsara_Brihaspati": brihaspati,
+        "Samvatsara_Brihaspati_Model": brihaspati_model,
+        "Samvatsara_Brihaspati_Model_Status": model_status,
         "Samvatsara_North_Display": north_display,
         "Samvatsara_Gujarati": gujarati,
         "Samvatsara_Systems": {
@@ -170,28 +266,31 @@ def build_samvatsara_calendar_fields(
                 "era": "Shaka",
                 "era_year": saka_samvat,
                 "name": south,
-                "system": "continuous_60",
+                "system": "south_lunisolar_continuous",
             },
             "north_vikram": {
                 "region": "North",
                 "era": "Vikram_Chaitradi",
                 "era_year": vikram_samvat,
                 "name": north,
-                "system": "vikram_era_linked_60",
+                "system": "north_lunisolar",
             },
             "north_brihaspati": {
-                "region": "North",
-                "era": "Mean_Brihaspati",
+                "region": "North/Classical",
+                "era": "Barhaspatya_Mean_Sign",
                 "era_year": None,
                 "name": brihaspati,
-                "system": "mean_jovian_60",
+                "system": "barhaspatya_mean_sign",
+                "model": brihaspati_model,
+                "model_status": model_status,
+                "model_family": model_family,
             },
             "gujarati_vikram": {
                 "region": "Gujarat",
                 "era": "Gujarati_Vikram",
                 "era_year": gujarati_samvat,
                 "name": gujarati,
-                "system": "gujarati_kartika_60",
+                "system": "gujarati_lunisolar",
             },
         },
     }
@@ -465,6 +564,20 @@ class PanchangaEngine:
         return get_samvat(y, m)
 
     @staticmethod
+    def resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index):
+        return resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index)
+
+    @staticmethod
+    def resolve_era_years_from_amanta_context(amanta_month_start, amanta_index):
+        return resolve_era_years_from_amanta_context(
+            amanta_month_start, amanta_index
+        )
+
+    @staticmethod
+    def era_years_from_hindu_calendar(calendar):
+        return era_years_from_hindu_calendar(calendar)
+
+    @staticmethod
     def get_samvatsara(v):
         return get_samvatsara(v)
 
@@ -481,15 +594,19 @@ class PanchangaEngine:
         return get_samvatsara_gujarati(v)
 
     @staticmethod
-    def get_samvatsara_brihaspati(date):
-        return get_samvatsara_brihaspati(date)
+    def get_samvatsara_brihaspati(date, model=None):
+        return get_samvatsara_brihaspati(date, model=model)
 
     @staticmethod
     def build_samvatsara_calendar_fields(
-        vikram_samvat, saka_samvat, gujarati_samvat, date=None
+        vikram_samvat, saka_samvat, gujarati_samvat, date=None, model=None
     ):
         return build_samvatsara_calendar_fields(
-            vikram_samvat, saka_samvat, gujarati_samvat, date=date
+            vikram_samvat,
+            saka_samvat,
+            gujarati_samvat,
+            date=date,
+            model=model,
         )
 
     @staticmethod
