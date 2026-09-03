@@ -2881,7 +2881,11 @@ class PanchangService:
             if "value" in window and window["value"] is not None:
                 # Keep numeric era years as int; names stay as strings.
                 value = window["value"]
-                item["value"] = int(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else value
+                item["value"] = (
+                    int(value)
+                    if isinstance(value, (int, float)) and not isinstance(value, bool)
+                    else value
+                )
             if "index" in window:
                 item["index"] = int(window["index"])
             for meta_key in (

@@ -148,7 +148,9 @@ def resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index: int) -> in
     return year + 57
 
 
-def resolve_era_years_from_amanta_context(amanta_month_start, amanta_index: int) -> dict:
+def resolve_era_years_from_amanta_context(
+    amanta_month_start, amanta_index: int
+) -> dict:
     """Full era-year block for day/month Hindu_Calendar (period-window parity)."""
     vikram = resolve_chaitradi_vikram_samvat(amanta_month_start, amanta_index)
     return {
@@ -210,7 +212,7 @@ def get_samvatsara_brihaspati(date, model: str | None = None):
     non-classical models currently share the same continuous name spine
     (full projection engines live in panchang-core PHP).
     """
-    _ = (model or DEFAULT_BRIHASPATI_MODEL)
+    _ = model or DEFAULT_BRIHASPATI_MODEL
     if hasattr(date, "month") and hasattr(date, "day") and hasattr(date, "year"):
         year = int(date.year)
         month_day = int(date.month) * 100 + int(date.day)
@@ -227,7 +229,9 @@ def build_samvatsara_calendar_fields(
     vikram_samvat, saka_samvat, gujarati_samvat, date=None, model: str | None = None
 ):
     """Full regional Saṃvatsara block for Hindu_Calendar payloads (11.0.0 parity)."""
-    brihaspati_model = (model or DEFAULT_BRIHASPATI_MODEL).strip().lower() or DEFAULT_BRIHASPATI_MODEL
+    brihaspati_model = (
+        model or DEFAULT_BRIHASPATI_MODEL
+    ).strip().lower() or DEFAULT_BRIHASPATI_MODEL
     if brihaspati_model in ("classical", "ss", "default"):
         brihaspati_model = MODEL_CLASSICAL_SS
     south = get_samvatsara_south(vikram_samvat)
@@ -569,9 +573,7 @@ class PanchangaEngine:
 
     @staticmethod
     def resolve_era_years_from_amanta_context(amanta_month_start, amanta_index):
-        return resolve_era_years_from_amanta_context(
-            amanta_month_start, amanta_index
-        )
+        return resolve_era_years_from_amanta_context(amanta_month_start, amanta_index)
 
     @staticmethod
     def era_years_from_hindu_calendar(calendar):

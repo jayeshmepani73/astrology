@@ -392,6 +392,41 @@ class FestivalService:
                 aliases.append("Shani Trayodashi")
             rules["aliases"] = aliases
 
+        # Amāvāsyā naming: named → may alias Amavasya; weekday names elevate
+        # generic Amavasya only (Mon/Tue/Sat). Never attach Somavati/Shani onto Magha/Darsha.
+        if self._is_amavasya_named_observance(name):
+            aliases = [str(a) for a in (rules.get("aliases") or [])]
+            if name == "Amavasya" and resolved and resolved.get("observance_date"):
+                weekday_info = self._amavasya_weekday_classifier(
+                    resolved["observance_date"]
+                )
+                if weekday_info is not None:
+                    identity_key = weekday_info["identity"]
+                    display_name = weekday_info["identity"]
+                    rules["description"] = weekday_info["description"]
+                    if weekday_info.get("deity"):
+                        rules["deity"] = weekday_info["deity"]
+                    aliases = (
+                        ["Amavasya", "Amas"]
+                        + list(weekday_info.get("extra_aliases") or [])
+                        + aliases
+                    )
+                    rules["weekday_classifier"] = weekday_info["identity"]
+                    rules["naming_basis"] = "vaar"
+            elif name not in (
+                "Amavasya",
+                "Darsha Amavasya",
+                "Adhika Darsha Amavasya",
+            ):
+                # Māsa-/event-named may alias → Amavasya.
+                # Darsha stays its own technical subset identity.
+                aliases.append("Amavasya")
+            rules["aliases"] = [
+                a
+                for a in dict.fromkeys(aliases)
+                if a not in (identity_key, display_name)
+            ]
+
         raw_display_name = rules.get("display_name")
         if isinstance(raw_display_name, str) and raw_display_name:
             aliases = list(
@@ -653,6 +688,48 @@ class FestivalService:
         except (TypeError, ValueError):
             return False
 
+    @staticmethod
+    def _is_amavasya_named_observance(name: str) -> bool:
+        if name in ("Amavasya", "Darsha Amavasya", "Adhika Darsha Amavasya"):
+            return True
+        return (
+            name.endswith("Amavasya")
+            or name.endswith("Amavasai")
+            or name == "Aadi Amavasya (Karkidaka Vavu)"
+        )
+
+    @staticmethod
+    def _amavasya_weekday_classifier(observance_date: str) -> dict[str, Any] | None:
+        """Genuine weekday Amavasya names — Monday / Tuesday / Saturday only."""
+        try:
+            day = datetime.date.fromisoformat(str(observance_date)[:10])
+        except ValueError:
+            return None
+        # Match PHP/Carbon: Sunday=0 … Saturday=6
+        day_of_week = (day.weekday() + 1) % 7
+        if day_of_week == 1:
+            return {
+                "identity": "Somavati Amavasya",
+                "description": "Amavasya falling on Monday (Somavar), dedicated to Shiva and Parvati; auspicious for marital longevity, holy baths and pitru tarpan.",
+                "deity": "Shiva/Parvati",
+                "extra_aliases": ["Somvati Amavasya"],
+            }
+        if day_of_week == 2:
+            return {
+                "identity": "Bhaumavati Amavasya",
+                "description": "Amavasya falling on Tuesday (Mangalvar / Bhauma), associated with Hanuman and Mangal remedies including debt relief.",
+                "deity": "Hanuman/Mangal",
+                "extra_aliases": ["Bhauma Amavasya"],
+            }
+        if day_of_week == 6:
+            return {
+                "identity": "Shani Amavasya",
+                "description": "Amavasya falling on Saturday (Shanivar), dedicated to Lord Shani; preferred for Sade Sati / Dhaiya remedies and Saturn-related discipline.",
+                "deity": "Shani",
+                "extra_aliases": ["Shanichari Amavasya"],
+            }
+        return None
+
     def _alias_overrides(self, name: str, aliases: list[str]) -> list[str]:
         overrides = {
             "Goga Navami": ["Gugga Naumi", "Shri Goga Navami"],
@@ -859,6 +936,14 @@ class FestivalService:
             "weekday_classifier_after_resolution": rules.get(
                 "weekday_classifier_after_resolution"
             ),
+            "weekday_classifier": (
+                self._localized_festival_name(rules["weekday_classifier"])
+                if isinstance(rules.get("weekday_classifier"), str)
+                else None
+            ),
+            "weekday_classifier_key": rules.get("weekday_classifier"),
+            "naming_basis": rules.get("naming_basis"),
+            "naming_basis_name": self._localized_string(rules.get("naming_basis")),
             "ekadesha_coverage_allowed": rules.get("ekadesha_coverage_allowed"),
             "deepotsav_sequence": rules.get("deepotsav_sequence"),
             "location_sensitive": rules.get("location_sensitive"),
@@ -1318,18 +1403,10 @@ class FestivalService:
             "Birth celebration of Lord Krishna with tradition-aware observance routing": "Birth celebration of Lord Krishna with tradition-aware observance routing",
             "Lord Murugan triumph over Surapadman, calculated through Panchami-viddha evening overlap rules": "Lord Murugan triumph over Surapadman, calculated through Panchami-viddha evening overlap rules",
             # Exact PC output strings for derived observances
-            "Vaishnava / ISKCON Ekadashi fasting day resolved from sunrise and Arunodaya rules": (
-                "Vaishnava / ISKCON Ekadashi fasting day observed with devotion to Lord Vishnu"
-            ),
-            "Chandra Darshana marks the first visible crescent moon after Amavasya.": (
-                "First sighting of the moon after Amavasya"
-            ),
-            "Mahadwadashi fasting day derived from Vaishnava Ekadashi observance rules when fast shifts to Dwadashi": (
-                "Mahadwadashi fasting day observed in the Vaishnava Ekadashi tradition"
-            ),
-            "Skanda Sashti celebrates Lord Murugan's victory over Surapadman with devotion, worship and vrata observance": (
-                "Skanda Sashti celebrates Lord Murugan's victory over Surapadman with devotion, worship and vrata observance."
-            ),
+            "Vaishnava / ISKCON Ekadashi fasting day resolved from sunrise and Arunodaya rules": "Vaishnava / ISKCON Ekadashi fasting day observed with devotion to Lord Vishnu",
+            "Chandra Darshana marks the first visible crescent moon after Amavasya.": "First sighting of the moon after Amavasya",
+            "Mahadwadashi fasting day derived from Vaishnava Ekadashi observance rules when fast shifts to Dwadashi": "Mahadwadashi fasting day observed in the Vaishnava Ekadashi tradition",
+            "Skanda Sashti celebrates Lord Murugan's victory over Surapadman with devotion, worship and vrata observance": "Skanda Sashti celebrates Lord Murugan's victory over Surapadman with devotion, worship and vrata observance.",
         }.get(description, description)
         replacements = {
             "Sun enters Meena": "Sun enters Pisces",

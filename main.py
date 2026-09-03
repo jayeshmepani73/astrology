@@ -1297,9 +1297,7 @@ def main():
     # Prefer Amānta/Chaitradi rule (not civil April static). Birth civil date is a
     # proxy when true Amānta month-start JD is unavailable in this demo path.
     civil_date = date_cls(BIRTH["year"], BIRTH["month"], BIRTH["day"])
-    samvats = resolve_era_years_from_amanta_context(
-        civil_date, months["Amanta_Index"]
-    )
+    samvats = resolve_era_years_from_amanta_context(civil_date, months["Amanta_Index"])
     guj_samvat = samvats["Gujarati_Samvat"]
     kali = samvats["Kali_Samvat"]
     samvatsara_fields = build_samvatsara_calendar_fields(

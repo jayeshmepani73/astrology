@@ -1,13 +1,6 @@
 {
   "Arudha_Lagna_Sign": "Pisces",
   "Transits": {
-    "Sun": {
-      "House_From_AL": 5,
-      "Effects": [
-        "Sun in Trines (Transit in 5H from AL): Energizes the Arudha, bringing focus and authority."
-      ],
-      "Is_Favorable": true
-    },
     "Saturn": {
       "House_From_AL": 1,
       "Effects": [

@@ -21,6 +21,8 @@
     "Samvatsara_South_Prefix": "South",
     "Samvatsara_North": "Manmatha",
     "Samvatsara_Brihaspati": "Durmukhi",
+    "Samvatsara_Brihaspati_Model": "classical_ss",
+    "Samvatsara_Brihaspati_Model_Status": "canonical",
     "Samvatsara_North_Display": "Manmatha / Durmukhi",
     "Samvatsara_Gujarati": "Vijaya",
     "Samvatsara_Systems": {
@@ -29,28 +31,31 @@
         "era": "Shaka",
         "era_year": 1924,
         "name": "Chitrabhanu",
-        "system": "continuous_60"
+        "system": "south_lunisolar_continuous"
       },
       "north_vikram": {
         "region": "North",
         "era": "Vikram_Chaitradi",
         "era_year": 2059,
         "name": "Manmatha",
-        "system": "vikram_era_linked_60"
+        "system": "north_lunisolar"
       },
       "north_brihaspati": {
-        "region": "North",
-        "era": "Mean_Brihaspati",
+        "region": "North/Classical",
+        "era": "Barhaspatya_Mean_Sign",
         "era_year": null,
         "name": "Durmukhi",
-        "system": "mean_jovian_60"
+        "system": "barhaspatya_mean_sign",
+        "model": "classical_ss",
+        "model_status": "canonical",
+        "model_family": "traditional_barhaspatya"
       },
       "gujarati_vikram": {
         "region": "Gujarat",
         "era": "Gujarati_Vikram",
         "era_year": 2058,
         "name": "Vijaya",
-        "system": "gujarati_kartika_60"
+        "system": "gujarati_lunisolar"
       }
     },
     "Month_Amanta": "Bhadrapada",

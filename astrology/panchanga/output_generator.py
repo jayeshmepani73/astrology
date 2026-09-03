@@ -222,11 +222,23 @@ class OutputGeneratorService:
         return len(identities)
 
     def _catalog_festival_count(self) -> int:
-        return sum(
-            1
-            for definition in FESTIVALS.values()
-            if not definition.get("fasting", False)
-        )
+        identities: set[str] = set()
+        for key, definition in FESTIVALS.items():
+            if definition.get("fasting", False):
+                continue
+            # Generic Amavasya expands to weekday identities at emit time.
+            if key == "Amavasya":
+                identities.update(
+                    [
+                        "Amavasya",
+                        "Somavati Amavasya",
+                        "Bhaumavati Amavasya",
+                        "Shani Amavasya",
+                    ]
+                )
+                continue
+            identities.add(str(definition.get("identity_key") or key))
+        return len(identities)
 
     def _catalog_vrat_count(self) -> int:
         identities = set()

@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-08-03T04:06:04.713107+00:00",
+        "generated_at": "2026-09-03T05:24:09.723175+00:00",
         "year": 2026,
         "month": 6,
         "calendar_type": "amanta",
@@ -232,13 +232,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -519,13 +533,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -785,13 +813,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -1190,13 +1232,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -1467,13 +1523,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -1723,13 +1793,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -1999,13 +2083,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -2276,13 +2374,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -2864,13 +2976,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -3150,13 +3276,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -3426,13 +3566,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -3944,13 +4098,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -3983,6 +4151,8 @@
                         "strict_karmakala": true,
                         "pradosh_truth_table": true,
                         "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Shukra Pradosh Vrat",
+                        "weekday_classifier_key": "Shukra Pradosh Vrat",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -4430,13 +4600,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -4980,13 +5164,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -5206,7 +5404,7 @@
                 {
                     "name": "Darsha Amavasya",
                     "name_key": "Darsha Amavasya",
-                    "description": "Darsha Amavasya is the monthly Amavasya observance associated with pitru rites and ancestral remembrance.",
+                    "description": "Darsha Amavasya is the spiritually potent Amavasya subset where the new-moon tithi is fully active through the evening and night (aparahna-based selection)—total darkness and stillness before the next lunar cycle—used especially for pitru rites. It is not always identical to the broad monthly Amavasya civil label.",
                     "deity": "Chandra/Pitrus",
                     "fasting": true,
                     "regions": [
@@ -5600,13 +5798,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": true,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -5706,20 +5918,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Somavati Amavasya",
+                    "name_key": "Somavati Amavasya",
+                    "description": "Amavasya falling on Monday (Somavar), dedicated to Shiva and Parvati; auspicious for marital longevity, holy baths and pitru tarpan.",
+                    "deity": "Shiva/Parvati",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Somvati Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -5728,6 +5938,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -5735,6 +5947,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Somavati Amavasya",
+                        "weekday_classifier_key": "Somavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -6096,13 +6313,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -7542,13 +7773,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -7884,13 +8129,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -8579,13 +8838,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -8855,13 +9128,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -9234,13 +9521,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Northward Course",
-                "Sayana_Ritu": "Summer"
+                "Sayana_Ritu": "Summer",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -9549,13 +9850,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -9922,13 +10237,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -10436,13 +10765,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -10837,13 +11180,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -11320,13 +11677,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -11596,13 +11967,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -11636,6 +12021,8 @@
                         "strict_karmakala": true,
                         "pradosh_truth_table": true,
                         "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Shani Pradosh Vrat",
+                        "weekday_classifier_key": "Shani Pradosh Vrat",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -11972,13 +12359,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -12322,13 +12723,27 @@
                 "Month_Purnimanta_En": "Jyeshtha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 2,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -12997,13 +13412,27 @@
                 "Month_Purnimanta_En": "Ashadha",
                 "Is_Adhika": false,
                 "Is_Kshaya": false,
+                "Is_Nija": null,
                 "Amanta_Index": 2,
                 "Purnimanta_Index": 3,
                 "Calendar_Type": "amanta",
                 "Ayana": "Northward Course",
                 "Ritu": "Summer",
                 "Sayana_Ayana": "Southward Course",
-                "Sayana_Ritu": "Monsoon"
+                "Sayana_Ritu": "Monsoon",
+                "Vikram_Samvat": 2083,
+                "Saka_Samvat": 1948,
+                "Kali_Samvat": 5127,
+                "Gujarati_Samvat": 2082,
+                "Samvatsara": "Parabhava",
+                "Samvatsara_South": "Parabhava",
+                "Samvatsara_South_Prefix": "South",
+                "Samvatsara_North": "Siddharthi",
+                "Samvatsara_Brihaspati": "Raudra",
+                "Samvatsara_Brihaspati_Model": "classical_ss",
+                "Samvatsara_Brihaspati_Model_Status": "canonical",
+                "Samvatsara_North_Display": "Siddharthi / Raudra",
+                "Samvatsara_Gujarati": "Pingala"
             },
             "festivals": [
                 {
@@ -13069,101 +13498,132 @@
             {
                 "name": "Northward Course",
                 "start_iso": "27/01/2026 12:00:00 AM",
-                "end_iso": "16/07/2026 11:35:15 PM"
+                "end_iso": "16/07/2026 11:35:15 PM",
+                "value": "Northward Course"
             }
         ],
         "ritu_windows": [
             {
                 "name": "Summer",
                 "start_iso": "15/05/2026 06:19:27 AM",
-                "end_iso": "16/07/2026 11:35:15 PM"
+                "end_iso": "16/07/2026 11:35:15 PM",
+                "value": "Summer"
             }
         ],
         "sayana_ayana_windows": [
             {
                 "name": "Northward Course",
                 "start_iso": "27/01/2026 12:00:00 AM",
-                "end_iso": "21/06/2026 01:54:22 PM"
+                "end_iso": "21/06/2026 01:54:22 PM",
+                "value": "Northward Course"
             },
             {
                 "name": "Southward Course",
                 "start_iso": "21/06/2026 01:54:22 PM",
-                "end_iso": "24/10/2026 01:54:23 PM"
+                "end_iso": "24/10/2026 01:54:23 PM",
+                "value": "Southward Course"
             }
         ],
         "sayana_ritu_windows": [
             {
                 "name": "Summer",
                 "start_iso": "20/04/2026 07:08:58 AM",
-                "end_iso": "21/06/2026 01:54:22 PM"
+                "end_iso": "21/06/2026 01:54:22 PM",
+                "value": "Summer"
             },
             {
                 "name": "Monsoon",
                 "start_iso": "21/06/2026 01:54:22 PM",
-                "end_iso": "23/08/2026 07:48:40 AM"
+                "end_iso": "23/08/2026 07:48:40 AM",
+                "value": "Monsoon"
             }
         ],
         "vikram_samvat_windows": [
             {
-                "name": "2083",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "name": "Siddharthi",
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 2083,
+                "era_year": 2083,
+                "value": 2083
             }
         ],
         "gujarati_samvat_windows": [
             {
                 "name": "2082",
-                "start_iso": "17/04/2026 05:21:42 PM",
-                "end_iso": "09/11/2026 12:32:00 PM"
+                "start_iso": "21/10/2025 05:55:04 PM",
+                "end_iso": "09/11/2026 12:32:00 PM",
+                "year": 2082,
+                "era_year": 2082,
+                "value": 2082
             }
         ],
         "saka_samvat_windows": [
             {
-                "name": "1948",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "name": "Parabhava",
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 1948,
+                "era_year": 1948,
+                "value": 1948
             }
         ],
         "kali_samvat_windows": [
             {
                 "name": "5127",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 5127,
+                "era_year": 5127,
+                "value": 5127
             }
         ],
         "samvatsara_windows": [
             {
                 "name": "Parabhava",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 1948,
+                "era_year": 1948,
+                "value": "Parabhava"
             }
         ],
         "samvatsara_south_windows": [
             {
                 "name": "Parabhava",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 1948,
+                "era_year": 1948,
+                "value": "Parabhava"
             }
         ],
         "samvatsara_north_windows": [
             {
                 "name": "Siddharthi",
-                "start_iso": "01/04/2026 12:00:00 AM",
-                "end_iso": "31/03/2027 11:59:59 PM"
+                "start_iso": "19/03/2026 06:53:22 AM",
+                "end_iso": "07/04/2027 05:21:03 AM",
+                "year": 2083,
+                "era_year": 2083,
+                "value": "Siddharthi"
             }
         ],
         "samvatsara_brihaspati_windows": [
             {
                 "name": "Raudra",
                 "start_iso": "21/04/2026 12:00:00 AM",
-                "end_iso": "20/04/2027 11:59:59 PM"
+                "end_iso": "20/04/2027 11:59:59 PM",
+                "value": "Raudra"
             }
         ],
         "samvatsara_gujarati_windows": [
             {
                 "name": "2082",
-                "start_iso": "17/04/2026 05:21:42 PM",
-                "end_iso": "09/11/2026 12:32:00 PM"
+                "start_iso": "21/10/2025 05:55:04 PM",
+                "end_iso": "09/11/2026 12:32:00 PM",
+                "year": 2082,
+                "era_year": 2082,
+                "value": "Pingala"
             }
         ],
         "amanta_month_windows": [
@@ -13171,12 +13631,14 @@
                 "name": "Jyeshtha (Adhika)",
                 "start_iso": "17/05/2026 01:30:56 AM",
                 "end_iso": "15/06/2026 08:24:03 AM",
+                "value": "Jyeshtha (Adhika)",
                 "index": 2
             },
             {
                 "name": "Jyeshtha",
                 "start_iso": "15/06/2026 08:24:03 AM",
                 "end_iso": "14/07/2026 03:13:30 PM",
+                "value": "Jyeshtha",
                 "index": 2
             }
         ],
@@ -13185,12 +13647,14 @@
                 "name": "Jyeshtha",
                 "start_iso": "31/05/2026 02:15:06 PM",
                 "end_iso": "30/06/2026 05:26:35 AM",
+                "value": "Jyeshtha",
                 "index": 2
             },
             {
                 "name": "Ashadha",
                 "start_iso": "30/06/2026 05:26:35 AM",
                 "end_iso": "29/07/2026 08:05:37 PM",
+                "value": "Ashadha",
                 "index": 3
             }
         ]

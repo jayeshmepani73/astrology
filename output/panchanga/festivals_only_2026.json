@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-08-03T04:06:15.378136+00:00",
+        "generated_at": "2026-09-03T05:24:20.353202+00:00",
         "type": "festivals_only",
         "year": 2026,
         "calendar_type": "amanta",
@@ -20,8 +20,8 @@
         "calendar_type": "amanta",
         "locale": "en",
         "festival_day_count": 195,
-        "festival_entry_count": 397,
-        "total_festivals": 334,
+        "festival_entry_count": 390,
+        "total_festivals": 336,
         "by_date": {
             "2026-01-03": [
                 {
@@ -1139,126 +1139,16 @@
                     }
                 },
                 {
-                    "name": "Thai Amavasai",
-                    "name_key": "Thai Amavasai",
-                    "description": "Auspicious Amavasya in Tamil month of Thai for ancestor worship",
-                    "deity": "Pitrus",
-                    "fasting": false,
-                    "regions": [
-                        "Tamil Nadu"
-                    ],
-                    "aliases": [
-                        "Thai Amavasya",
-                        "Thai Amavasai"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "aparahna",
-                        "karmakala_type_name": "afternoon",
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Pausha",
-                            "value_key": "Pausha",
-                            "name": "Pausha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Thai Amavasai",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "aparahna",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 7865.999981760979,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461058.273853535,
-                        "target_tithi_end_jd": 2461059.327696806,
-                        "standard_date": "2026-01-18",
-                        "observance_date": "2026-01-18",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "last",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1131,
-                            "winning_window_overlap_seconds": 7865.999981760979,
-                            "winning_window_coverage_ratio": 1,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Thai Amavasai",
-                        "festival_name_localized": "Thai Amavasai",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "afternoon"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "last",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1131,
-                        "winning_window_overlap_seconds": 7865.999981760979,
-                        "winning_window_coverage_ratio": 1,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
                     "name": "Amavasya",
                     "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
+                    "description": "Amavasya is the broad lunar-day (tithi) name for the New Moon when the Moon cannot be seen, marking the end of the waning phase—associated with ancestral remembrance, worship and inner purification. Distinct from Darsha Amavasya (aparahna/evening–night technical subset for pitru rites) and from māsa-named Amavasya identities.",
                     "deity": "Pitru/Chandra",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Amas"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -1267,6 +1157,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -1274,6 +1166,7 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -3904,7 +3797,8 @@
                         "Pan-India"
                     ],
                     "aliases": [
-                        "Mauni Amavasya"
+                        "Mauni Amavasya",
+                        "Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -4127,20 +4021,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Bhaumavati Amavasya",
+                    "name_key": "Bhaumavati Amavasya",
+                    "description": "Amavasya falling on Tuesday (Mangalvar / Bhauma), associated with Hanuman and Mangal remedies including debt relief.",
+                    "deity": "Hanuman/Mangal",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Bhauma Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -4149,6 +4041,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -4156,6 +4050,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Bhaumavati Amavasya",
+                        "weekday_classifier_key": "Bhaumavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -6577,7 +6476,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -6691,118 +6592,6 @@
                         "basis_name": "tithi",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise"
-                    }
-                },
-                {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "strict_karmakala": true,
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "adhika": {
-                            "allow_adhika": true
-                        },
-                        "source_refs": [
-                            "Nirnaya Sindhu / Dharma Sindhu"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": false,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": false,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": true,
-                        "target_tithi_start_jd": 2461117.622087812,
-                        "target_tithi_end_jd": 2461118.5579017187,
-                        "standard_date": "2026-03-18",
-                        "observance_date": "2026-03-18",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi during observance day",
-                            "winning_score": 300,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_during_observance",
-                            "winning_reason_name": "target tithi during observance day"
-                        },
-                        "festival_name_key": "Amavasya",
-                        "festival_name_localized": "Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi during observance day",
-                        "winning_score": 300,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_during_observance",
-                        "winning_reason_name": "target tithi during observance day"
                     }
                 }
             ],
@@ -9872,7 +9661,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -9986,118 +9777,6 @@
                         "basis_name": "tithi",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise"
-                    }
-                },
-                {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "strict_karmakala": true,
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "adhika": {
-                            "allow_adhika": true
-                        },
-                        "source_refs": [
-                            "Nirnaya Sindhu / Dharma Sindhu"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461147.11233445,
-                        "target_tithi_end_jd": 2461147.9942380227,
-                        "standard_date": "2026-04-17",
-                        "observance_date": "2026-04-17",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Amavasya",
-                        "festival_name_localized": "Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
                     }
                 },
                 {
@@ -12866,7 +12545,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -12983,20 +12664,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Shani Amavasya",
+                    "name_key": "Shani Amavasya",
+                    "description": "Amavasya falling on Saturday (Shanivar), dedicated to Lord Shani; preferred for Sade Sati / Dhaiya remedies and Saturn-related discipline.",
+                    "deity": "Shani",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Shanichari Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -13005,6 +12684,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -13012,6 +12693,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Shani Amavasya",
+                        "weekday_classifier_key": "Shani Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -15486,20 +15172,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Somavati Amavasya",
+                    "name_key": "Somavati Amavasya",
+                    "description": "Amavasya falling on Monday (Somavar), dedicated to Shiva and Parvati; auspicious for marital longevity, holy baths and pitru tarpan.",
+                    "deity": "Shiva/Parvati",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Somvati Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -15508,6 +15192,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -15515,6 +15201,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Somavati Amavasya",
+                        "weekday_classifier_key": "Somavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -16735,7 +16426,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -16852,20 +16545,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Bhaumavati Amavasya",
+                    "name_key": "Bhaumavati Amavasya",
+                    "description": "Amavasya falling on Tuesday (Mangalvar / Bhauma), associated with Hanuman and Mangal remedies including debt relief.",
+                    "deity": "Hanuman/Mangal",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Bhauma Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -16874,6 +16565,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -16881,6 +16574,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Bhaumavati Amavasya",
+                        "weekday_classifier_key": "Bhaumavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -19940,114 +19638,6 @@
             ],
             "2026-08-12": [
                 {
-                    "name": "Ashadha Amavasya",
-                    "name_key": "Ashadha Amavasya",
-                    "description": "Amavasya falling in the month of Ashadha; observed as Deep Puja in some regions",
-                    "deity": "Pitrus",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Deep Puja",
-                        "Divaso"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Ashadha",
-                            "value_key": "Ashadha",
-                            "name": "Ashadha"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Ashadha Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461264.3497482706,
-                        "target_tithi_end_jd": 2461265.233781376,
-                        "standard_date": "2026-08-12",
-                        "observance_date": "2026-08-12",
-                        "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Ashadha Amavasya",
-                        "festival_name_localized": "Ashadha Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": false,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
                     "name": "Aadi Amavasya (Karkidaka Vavu)",
                     "name_key": "Aadi Amavasya (Karkidaka Vavu)",
                     "description": "Highly auspicious day for ancestor worship (Tarpanam) in South India",
@@ -20057,7 +19647,9 @@
                         "Tamil Nadu",
                         "Kerala"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -20169,118 +19761,6 @@
                         "basis_name": "tithi",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise"
-                    }
-                },
-                {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "strict_karmakala": true,
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "adhika": {
-                            "allow_adhika": true
-                        },
-                        "source_refs": [
-                            "Nirnaya Sindhu / Dharma Sindhu"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461264.3497482706,
-                        "target_tithi_end_jd": 2461265.233781376,
-                        "standard_date": "2026-08-12",
-                        "observance_date": "2026-08-12",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Amavasya",
-                        "festival_name_localized": "Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
                     }
                 }
             ],
@@ -22327,115 +21807,6 @@
             ],
             "2026-09-11": [
                 {
-                    "name": "Shravana Amavasya",
-                    "name_key": "Shravana Amavasya",
-                    "description": "Amavasya falling in the month of Shravana; celebrated as Hariyali Amavasya",
-                    "deity": "Pitrus",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Hariyali Amavasya",
-                        "Pithori Amavasya",
-                        "Aadi Amavasai"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        },
-                        "month": {
-                            "calendar_type": "amanta",
-                            "value": "Shravana",
-                            "value_key": "Shravana",
-                            "name": "Shravana"
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Shravana Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461293.7109138574,
-                        "target_tithi_end_jd": 2461294.6436758693,
-                        "standard_date": "2026-09-11",
-                        "observance_date": "2026-09-11",
-                        "decision": {
-                            "strict_karmakala": false,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Shravana Amavasya",
-                        "festival_name_localized": "Shravana Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": false,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
-                    }
-                },
-                {
                     "name": "Pola",
                     "name_key": "Pola",
                     "description": "Thanksgiving festival for farmers and bulls",
@@ -22547,7 +21918,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -22659,118 +22032,6 @@
                         "basis_name": "tithi",
                         "karmakala_type": "sunrise",
                         "karmakala_type_name": "sunrise"
-                    }
-                },
-                {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
-                    "fasting": false,
-                    "regions": [
-                        "Pan-India"
-                    ],
-                    "aliases": [
-                        "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
-                    ],
-                    "observance_note": null,
-                    "calculation_basis": {
-                        "type": "tithi",
-                        "type_name": "tithi",
-                        "basis": "tithi",
-                        "basis_name": "tithi",
-                        "resolver": "classical",
-                        "paksha": "Krishna",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type": "sunrise",
-                        "karmakala_type_name": "sunrise",
-                        "strict_karmakala": true,
-                        "require_sunrise_vyapini": true,
-                        "vriddhi_preference": "first",
-                        "adhika": {
-                            "allow_adhika": true
-                        },
-                        "source_refs": [
-                            "Nirnaya Sindhu / Dharma Sindhu"
-                        ],
-                        "tithi": {
-                            "numbers": [
-                                15
-                            ],
-                            "paksha": "Krishna",
-                            "paksha_name": "Dark Half (waning)",
-                            "absolute_numbers": [
-                                30
-                            ],
-                            "names": [
-                                "New Moon"
-                            ]
-                        }
-                    },
-                    "resolution": {
-                        "festival_name": "Amavasya",
-                        "required_tithi": 15,
-                        "paksha": "Krishna",
-                        "karmakala_type": "sunrise",
-                        "tithi_at_karmakala_today": true,
-                        "tithi_at_karmakala_tomorrow": false,
-                        "tithi_coverage_seconds_today": 0,
-                        "tithi_coverage_seconds_tomorrow": 0,
-                        "tithi_at_sunrise_today": true,
-                        "tithi_at_sunrise_tomorrow": false,
-                        "is_tithi_vriddhi": false,
-                        "is_tithi_kshaya": false,
-                        "target_tithi_start_jd": 2461293.7109138574,
-                        "target_tithi_end_jd": 2461294.6436758693,
-                        "standard_date": "2026-09-11",
-                        "observance_date": "2026-09-11",
-                        "decision": {
-                            "strict_karmakala": true,
-                            "vriddhi_preference": "first",
-                            "kshaya_preference": "first",
-                            "winning_reason": "target tithi at karmakala",
-                            "winning_score": 1000,
-                            "winning_window_overlap_seconds": 0,
-                            "winning_window_coverage_ratio": 0,
-                            "bhadra_decision": {
-                                "applicable": false,
-                                "rejected": false,
-                                "preferred": false
-                            },
-                            "winning_reason_key": "target_at_karmakala",
-                            "winning_reason_name": "target tithi at karmakala"
-                        },
-                        "festival_name_key": "Amavasya",
-                        "festival_name_localized": "Amavasya",
-                        "paksha_name": "Dark Half (waning)",
-                        "karmakala_type_name": "sunrise"
-                    },
-                    "rules_applied": {
-                        "strict_karmakala": true,
-                        "require_karmakala_match": null,
-                        "vriddhi_preference": "first",
-                        "kshaya_preference": "first",
-                        "preferred_nakshatra": null,
-                        "winning_reason": "target tithi at karmakala",
-                        "winning_score": 1000,
-                        "winning_window_overlap_seconds": 0,
-                        "winning_window_coverage_ratio": 0,
-                        "bhadra_decision": {
-                            "applicable": false,
-                            "rejected": false,
-                            "preferred": false,
-                            "reason": null
-                        },
-                        "rule_rejection_reason": null,
-                        "raksha_bandhan_selection": null,
-                        "ekadashi_selection": null,
-                        "sankashti_selection": null,
-                        "winning_reason_key": "target_at_karmakala",
-                        "winning_reason_name": "target tithi at karmakala"
                     }
                 }
             ],
@@ -26095,7 +25356,8 @@
                     ],
                     "aliases": [
                         "Pithori Amavasya",
-                        "Kushagrahani Amavasya"
+                        "Kushagrahani Amavasya",
+                        "Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -26205,7 +25467,8 @@
                         "Sarva Pitru Amavasya",
                         "Sarvapitra Moksha Amavasya",
                         "Pitru Amavasya",
-                        "Peddala Amavasya"
+                        "Peddala Amavasya",
+                        "Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -26322,20 +25585,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Shani Amavasya",
+                    "name_key": "Shani Amavasya",
+                    "description": "Amavasya falling on Saturday (Shanivar), dedicated to Lord Shani; preferred for Sade Sati / Dhaiya remedies and Saturn-related discipline.",
+                    "deity": "Shani",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Shanichari Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -26344,6 +25605,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -26351,6 +25614,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Shani Amavasya",
+                        "weekday_classifier_key": "Shani Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -30562,7 +29830,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": "Exception: Standard Dark Half (waning) tithi 15 falls on 2026-11-09 at sunrise, but due to tradition/ritual requiring afternoon presence, it is celebrated on 2026-11-08.",
                     "calculation_basis": {
                         "type": "tithi",
@@ -31368,20 +30638,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Somavati Amavasya",
+                    "name_key": "Somavati Amavasya",
+                    "description": "Amavasya falling on Monday (Somavar), dedicated to Shiva and Parvati; auspicious for marital longevity, holy baths and pitru tarpan.",
+                    "deity": "Shiva/Parvati",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Somvati Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -31390,6 +30658,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -31397,6 +30667,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Somavati Amavasya",
+                        "weekday_classifier_key": "Somavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
@@ -34059,7 +33334,9 @@
                     "regions": [
                         "Pan-India"
                     ],
-                    "aliases": [],
+                    "aliases": [
+                        "Amavasya"
+                    ],
                     "observance_note": null,
                     "calculation_basis": {
                         "type": "tithi",
@@ -34176,20 +33453,18 @@
                     }
                 },
                 {
-                    "name": "Amavasya",
-                    "name_key": "Amavasya",
-                    "description": "Amavasya is the monthly new-moon day associated with ancestral remembrance, worship and inner purification.",
-                    "deity": "Pitru/Chandra",
+                    "name": "Bhaumavati Amavasya",
+                    "name_key": "Bhaumavati Amavasya",
+                    "description": "Amavasya falling on Tuesday (Mangalvar / Bhauma), associated with Hanuman and Mangal remedies including debt relief.",
+                    "deity": "Hanuman/Mangal",
                     "fasting": false,
                     "regions": [
                         "Pan-India"
                     ],
                     "aliases": [
+                        "Amavasya",
                         "Amas",
-                        "Amavasya Vrat",
-                        "Somavati Amavasya",
-                        "Bhaumavati Amavasya",
-                        "Shani Amavasya"
+                        "Bhauma Amavasya"
                     ],
                     "observance_note": null,
                     "calculation_basis": {
@@ -34198,6 +33473,8 @@
                         "basis": "tithi",
                         "basis_name": "tithi",
                         "resolver": "classical",
+                        "document_status": "generic family rule with weekday classifier",
+                        "document_status_key": "generic_family_rule_weekday_classifier",
                         "paksha": "Krishna",
                         "paksha_name": "Dark Half (waning)",
                         "karmakala_type": "sunrise",
@@ -34205,6 +33482,11 @@
                         "strict_karmakala": true,
                         "require_sunrise_vyapini": true,
                         "vriddhi_preference": "first",
+                        "weekday_classifier_after_resolution": true,
+                        "weekday_classifier": "Bhaumavati Amavasya",
+                        "weekday_classifier_key": "Bhaumavati Amavasya",
+                        "naming_basis": "vaar",
+                        "naming_basis_name": "vaar",
                         "adhika": {
                             "allow_adhika": true
                         },
