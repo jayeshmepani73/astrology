@@ -10,6 +10,11 @@ from astrology.core import format_date_time
 from astrology.enums import CalendarType
 from astrology.panchanga.festival_rules import FESTIVALS
 from astrology.panchanga.panchang_service import PanchangService
+
+try:
+    from config import PANCHANG_SHANNAVATI_PROFILE
+except Exception:  # pragma: no cover
+    PANCHANG_SHANNAVATI_PROFILE = "dharma_sindhu"
 from astronomy.eclipse_service import EclipseService
 
 
@@ -381,6 +386,27 @@ class OutputGeneratorService:
                     resolution["standard_date"] = today_date.isoformat()
                     resolution["observance_date"] = today_date.isoformat()
         today_details["Festivals"] = festivals_for_today
+        yesterday_date = festival_date - datetime.timedelta(days=1)
+        tomorrow_date = festival_date + datetime.timedelta(days=1)
+        today_details["Shannavati_Shraddha"] = (
+            self.panchang_service.festival_service.resolve_shannavati_for_date(
+                festival_date,
+                self.panchang_service.get_festival_snapshot(
+                    festival_date, lat, lon, tz, elevation, now, calendar_type
+                ),
+                self.panchang_service.get_festival_snapshot(
+                    tomorrow_date, lat, lon, tz, elevation, now, calendar_type
+                ),
+                self.panchang_service.get_festival_snapshot(
+                    yesterday_date, lat, lon, tz, elevation, now, calendar_type
+                ),
+                lambda historical_date: self.panchang_service.get_festival_snapshot(
+                    historical_date, lat, lon, tz, elevation, now, calendar_type
+                ),
+                festivals_for_today,
+                str(PANCHANG_SHANNAVATI_PROFILE),
+            )
+        )
         if isinstance(today_details.get("Resolution_Context"), dict):
             for key in (
                 "moonrise_jd",

@@ -7,10 +7,10 @@
     "ascendant_sign": "Taurus"
   },
   "Bhrigu_Chakra_Paddhati": {
-    "current_age": 23.96,
-    "active_house_number": 12,
-    "active_sign_name": "Aries",
-    "active_sign_id": 0,
-    "cycle_number": 2
+    "current_age": 24.02,
+    "active_house_number": 1,
+    "active_sign_name": "Taurus",
+    "active_sign_id": 1,
+    "cycle_number": 3
   }
 }

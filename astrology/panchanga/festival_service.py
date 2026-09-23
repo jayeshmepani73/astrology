@@ -8,6 +8,11 @@ from astrology.core import format_date_time
 from astrology.enums import Masa, Nakshatra, Paksha, Rasi, Tithi, Vara
 from astrology.panchanga.festival_rule_engine import FestivalRuleEngine
 from astrology.panchanga.festival_rules import FESTIVALS, TITHI_VRATAS
+from astrology.panchanga.shraddha.shannavati_catalog import ShannavatiCatalog
+from astrology.panchanga.shraddha.shannavati_resolver import ShannavatiResolver
+from astrology.panchanga.shraddha.shannavati_tradition_profile import (
+    ShannavatiTraditionProfile,
+)
 
 
 class FestivalService:
@@ -21,6 +26,7 @@ class FestivalService:
         self.FESTIVALS = FESTIVALS
         self.calendar_type = "amanta"
         self.timezone = "Asia/Kolkata"
+        self.shannavati_resolution_cache: dict[str, dict[str, Any]] = {}
 
     CORE_EN_MONTH_NAMES = [
         "Chaitra",
@@ -49,6 +55,7 @@ class FestivalService:
     ) -> list[dict[str, Any]]:
         festivals = []
         added_keys = {}
+        shannavati_membership_ids = None
 
         tithi = today.get("Tithi")
         if not tithi:
@@ -244,11 +251,32 @@ class FestivalService:
                 ):
                     festivals.append(self.build_festival_payload(name, rules))
                     added_keys[name] = True
-            elif f_type == "brahma_savarni_manvadi":
-                if (
-                    self.matches_brahma_savarni_manvadi_rule(today)
-                    and name not in added_keys
-                ):
+            elif f_type == "shannavati_membership":
+                if shannavati_membership_ids is None:
+                    shannavati = self.resolve_shannavati_for_date(
+                        date,
+                        today,
+                        tomorrow,
+                        yesterday,
+                        fetch_historical,
+                        festivals,
+                        str(rules.get("shannavati_profile") or "dharma_sindhu"),
+                    )
+                    shannavati_membership_ids = {
+                        str(membership.get("id") or ""): True
+                        for membership in (shannavati.get("memberships") or [])
+                    }
+                membership_id = str(rules.get("shannavati_id") or "")
+                membership_prefix = str(rules.get("shannavati_id_prefix") or "")
+                matches_membership = (
+                    membership_id != "" and membership_id in shannavati_membership_ids
+                )
+                if not matches_membership and membership_prefix:
+                    for candidate_membership_id in shannavati_membership_ids:
+                        if str(candidate_membership_id).startswith(membership_prefix):
+                            matches_membership = True
+                            break
+                if matches_membership and name not in added_keys:
                     festivals.append(self.build_festival_payload(name, rules))
                     added_keys[name] = True
             elif f_type == "sheetala_ashtami":
@@ -1537,12 +1565,13 @@ class FestivalService:
             "day_after",
             "anvadhan",
             "day_after_anvadhan",
-            "brahma_savarni_manvadi",
             "sheetala_ashtami",
             "attukal_pongal",
             "chapchar_kut",
             "bhanu_saptami",
             "kalashtami",
+            "solar_sankranti",
+            "shannavati_membership",
         }:
             return False
 
@@ -2347,17 +2376,81 @@ class FestivalService:
         )
         return not next_also_darsha
 
-    def matches_brahma_savarni_manvadi_rule(self, today: dict[str, Any]) -> bool:
-        if self.tithi_paksha(today) != "Shukla":
-            return False
-        calendar = today.get("Hindu_Calendar") or {}
-        samvatsara = str(calendar.get("Samvatsara", ""))
-        month = self.normalize_month_name(
-            str(calendar.get("Month_Amanta_En", calendar.get("Month_Amanta", "")))
+    @staticmethod
+    def get_shannavati_nominal_count() -> int:
+        return ShannavatiCatalog.nominal_count()
+
+    @staticmethod
+    def get_shannavati_nominal_ids() -> list[str]:
+        return ShannavatiCatalog.nominal_canonical_ids()
+
+    def resolve_shannavati_for_date(
+        self,
+        date: datetime.date,
+        today_details: dict[str, Any],
+        tomorrow_details: dict[str, Any],
+        yesterday_details: dict[str, Any] | None = None,
+        fetch_historical: Callable | None = None,
+        resolved_festivals: list[dict[str, Any]] | None = None,
+        profile: ShannavatiTraditionProfile
+        | str = ShannavatiTraditionProfile.DHARMA_SINDHU,
+    ) -> dict[str, Any]:
+        resolved_festivals = resolved_festivals or []
+        if isinstance(profile, str):
+            try:
+                profile = ShannavatiTraditionProfile(profile.strip().lower())
+            except ValueError:
+                profile = ShannavatiTraditionProfile.DHARMA_SINDHU
+
+        ctx = today_details.get("Resolution_Context") or {}
+        calendar = today_details.get("Hindu_Calendar") or {}
+        resolved_sankranti_rashi = None
+        for festival in resolved_festivals:
+            basis = festival.get("calculation_basis") or {}
+            if basis.get("type") != "solar_sankranti":
+                continue
+            rashi = (basis.get("solar_rashi") or {}).get("index")
+            try:
+                rashi_index = int(rashi)
+            except (TypeError, ValueError):
+                continue
+            if 0 <= rashi_index <= 11:
+                resolved_sankranti_rashi = rashi_index
+                break
+
+        cache_key = "|".join(
+            [
+                date.isoformat(),
+                profile.value,
+                str(calendar.get("Calendar_Type") or "amanta"),
+                str(ctx.get("observer_latitude") or ""),
+                str(ctx.get("observer_longitude") or ""),
+                str(ctx.get("observer_elevation_m") or ""),
+                str(ctx.get("observer_timezone") or ""),
+                "no-sankranti"
+                if resolved_sankranti_rashi is None
+                else f"sankranti-{resolved_sankranti_rashi}",
+            ]
         )
-        if samvatsara == "Parabhava":
-            return self.tithi_phase(today) == 7 and month == "magha"
-        return self.tithi_phase(today) == 10 and month == "pausha"
+        if cache_key in self.shannavati_resolution_cache:
+            return self.shannavati_resolution_cache[cache_key]
+
+        result = ShannavatiResolver(self.rule_engine).resolve_for_date(
+            date,
+            today_details,
+            tomorrow_details,
+            yesterday_details,
+            fetch_historical,
+            profile,
+            resolved_festivals,
+        )
+        if len(self.shannavati_resolution_cache) >= 512:
+            keys = list(self.shannavati_resolution_cache.keys())[-256:]
+            self.shannavati_resolution_cache = {
+                key: self.shannavati_resolution_cache[key] for key in keys
+            }
+        self.shannavati_resolution_cache[cache_key] = result
+        return result
 
     def matches_weekday_in_lunar_month(
         self,

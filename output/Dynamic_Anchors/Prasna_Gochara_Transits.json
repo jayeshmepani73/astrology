@@ -1,18 +1,18 @@
 {
   "Sun": {
-    "house_from_prasna_lagna": 11,
+    "house_from_prasna_lagna": 12,
     "is_benefic": false
   },
   "Moon": {
-    "house_from_prasna_lagna": 8,
-    "is_benefic": false
+    "house_from_prasna_lagna": 4,
+    "is_benefic": true
   },
   "Mars": {
-    "house_from_prasna_lagna": 9,
+    "house_from_prasna_lagna": 10,
     "is_benefic": true
   },
   "Mercury": {
-    "house_from_prasna_lagna": 11,
+    "house_from_prasna_lagna": 12,
     "is_benefic": false
   },
   "Jupiter": {

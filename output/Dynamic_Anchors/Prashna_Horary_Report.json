@@ -15,17 +15,18 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Right (Pingala)",
-    "answer_tendency": "YES with effort \u2014 outcome requires action",
-    "querent_condition": "Querent is agitated, question relates to conflict/competition",
-    "success_probability": "High for aggressive/assertive queries"
+    "active_nadi": "Left (Ida)",
+    "answer_tendency": "YES \u2014 favorable outcome",
+    "querent_condition": "Querent is calm, question relates to gentle/creative matters",
+    "success_probability": "High for constructive queries"
   },
   "system_5_prashna_lagna_strength": {
     "prashna_lagna": "Tula (Libra)",
-    "moon_sign": "Vrishabha (Taurus)",
+    "moon_sign": "Makara (Capricorn)",
     "benefics_in_kendra": [
       "Jupiter",
-      "Venus"
+      "Venus",
+      "Moon"
     ],
     "benefics_in_trikona": [
       "Venus"
@@ -38,13 +39,14 @@
     "are_malefics_contained": true
   },
   "system_6_prashna_verdict": {
-    "score": 4,
+    "score": 5,
     "max_score": 6,
     "verdict": "STRONGLY FAVORABLE \u2014 desired outcome very likely",
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
       "Malefics contained in Dusthana \u2014 obstacles controlled",
-      "Pingala active \u2014 favorable for assertive queries"
+      "Ida Nadi active \u2014 favorable for gentle queries",
+      "Moon in 4th from Lagna (Kendra) \u2014 strong Prashna chart"
     ]
   },
   "reference_house_meanings": {

@@ -37,6 +37,9 @@ AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 # Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".
 PANCHANGA_CALENDAR_TYPE = "Amanta"
 PANCHANGA_LOCALE = "en"
+# Canonical Ṣaṇṇavati default. Other presentation profiles may be added
+# without changing the astronomical/tithi engine.
+PANCHANG_SHANNAVATI_PROFILE = "dharma_sindhu"
 
 import logging
 

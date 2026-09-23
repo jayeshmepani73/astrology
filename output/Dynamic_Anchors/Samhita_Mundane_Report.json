@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-09-03 10:53:11.805241",
+  "timestamp": "2026-09-23 09:49:27.211424",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -9,12 +9,12 @@
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 10,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 11,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "South-West (Nair\u1e5btha)",
-      "nakshatra_idx": 2,
+      "kurma_direction": "East (P\u016brva)",
+      "nakshatra_idx": 22,
       "hierarchical_affected_regions": {
-        "global_regions": "South-Western borders, South-West Africa",
-        "national_regions": "Brazil, Argentina, West African nations",
-        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
+        "global_regions": "Eastern Hemisphere, East Asia, Far East",
+        "national_regions": "China, Japan, Koreas, Eastern Russia",
+        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -66,12 +66,12 @@
     },
     {
       "planet": "Mercury",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 10,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 13,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 13,
+      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
+      "nakshatra_idx": 14,
       "hierarchical_affected_regions": {
-        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
-        "national_regions": "Russia (North), Northern China, Mongolia",
-        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,15 +181,14 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Agni",
-    "mandala_omens": "Fiery skies, meteors, glowing horizons",
-    "mandala_effect": "Fires, drought, military conflict, royal unrest",
+    "current_mandala": "Indra",
+    "mandala_omens": "Thunder without rain, rainbow at night",
+    "mandala_effect": "Destruction of elitist structures, harm to leaders",
     "planetary_triggers": [
-      "Mars in Airy Sign",
       "Rahu in Airy Sign"
     ],
     "earthquake_risk_level": "Low",
-    "planetary_pressure_score": 1.0
+    "planetary_pressure_score": 0.5
   },
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
