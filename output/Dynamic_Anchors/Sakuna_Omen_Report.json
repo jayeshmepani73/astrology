@@ -3,14 +3,14 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Highly Auspicious (Unobstructed)",
+  "final_interpretation": "Auspicious",
   "astrological_weather": {
     "tithi": 21,
     "nakshatra": "Rohini",
-    "hora_lord": "Venus",
-    "malefic_count": 0
+    "hora_lord": "Mars",
+    "malefic_count": 1
   },
   "details": [
-    "Astrological conditions are pure, securing the omen's blessing."
+    "Hora Lord (Mars) is a natural malefic."
   ]
 }

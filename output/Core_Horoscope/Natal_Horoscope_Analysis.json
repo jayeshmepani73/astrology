@@ -121,7 +121,24 @@
     },
     "Sunrise": "06:37:57",
     "Sunset": "18:54:15",
-    "Ishtkaal": "43:14:16",
+    "Ishtkaal": "42:50:39",
+    "Ishtkaal_30": "42:50:39",
+    "Ishtkaal_30_Parts": {
+      "ghati": 42,
+      "pala": 50,
+      "vipala": 39
+    },
+    "Ishtkaal_60": "43:13:43",
+    "Ishtkaal_60_Parts": {
+      "ghati": 43,
+      "pala": 13,
+      "vipala": 43
+    },
+    "Ishtkaal_Parts": {
+      "ghati": 42,
+      "pala": 50,
+      "vipala": 39
+    },
     "sun_sunrise_lon": 149.13602149564431,
     "moon_sunrise_lon": 266.7767986090386,
     "sunrise_hm": [

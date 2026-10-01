@@ -327,6 +327,8 @@ class PanchangService:
         transitions["sun_sign"]["sankranti_today"] = False
         transitions["sun_sign"]["next_sign"] = None
 
+        isth = self._ishtkaal(rel_sr, calculation_at, ss, nsr)
+
         # Build payload
         payload = {
             "Display_Settings": {
@@ -389,7 +391,12 @@ class PanchangService:
             "Moonrise_ISO": format_date_time(moonrise) if moonrise else None,
             "Moonset_ISO": format_date_time(moonset) if moonset else None,
             "Moonset_Day_Relation": self._moonset_day_relation(date, moonset),
-            "Ishtkaal": self._ishtkaal(rel_sr, calculation_at),
+            "Ishtkaal": isth["formatted"],
+            "Ishtkaal_30": isth["ishtkaal_30"],
+            "Ishtkaal_30_Parts": isth["ishtkaal_30_parts"],
+            "Ishtkaal_60": isth["ishtkaal_60"],
+            "Ishtkaal_60_Parts": isth["ishtkaal_60_parts"],
+            "Ishtkaal_Parts": isth["ishtkaal_30_parts"],
             "Ishtkaal_iso": format_date_time(calculation_at),
             "sun_sunrise_lon": format_angle(sun_sr),
             "moon_sunrise_lon": format_angle(moon_sr),
@@ -467,7 +474,12 @@ class PanchangService:
                     "display": format_time(moonset) if moonset else None,
                     "timestamp": int(moonset.timestamp()) if moonset else None,
                 },
-                "Ishtkaal": self._ishtkaal(rel_sr, calculation_at),
+                "Ishtkaal": isth["formatted"],
+                "Ishtkaal_30": isth["ishtkaal_30"],
+                "Ishtkaal_30_Parts": isth["ishtkaal_30_parts"],
+                "Ishtkaal_60": isth["ishtkaal_60"],
+                "Ishtkaal_60_Parts": isth["ishtkaal_60_parts"],
+                "Ishtkaal_Parts": isth["ishtkaal_30_parts"],
                 "Ishtkaal_iso": format_date_time(calculation_at),
                 "sun_sunrise_lon": format_angle(sun_sr),
                 "moon_sunrise_lon": format_angle(moon_sr),
@@ -3949,9 +3961,73 @@ class PanchangService:
             "windows": windows,
         }
 
-    def _ishtkaal(self, sr, now):
-        sec = int(abs((now - sr).total_seconds()))
-        return f"{int(sec // 1440):02d}:{int((sec % 1440) // 24):02d}:{int(((sec % 1440) % 24) / 0.4):02d}"
+    def _ishtkaal(self, sr, now, ss=None, next_sr=None):
+        if ss is not None:
+            if now <= ss:
+                dinamana = (ss - sr).total_seconds()
+                elapsed = (now - sr).total_seconds()
+                total_30 = 30.0 * (elapsed / dinamana) if dinamana > 0 else 0.0
+            else:
+                nsr = (
+                    next_sr
+                    if next_sr is not None
+                    else (sr + datetime.timedelta(days=1))
+                )
+                ratrimana = (nsr - ss).total_seconds()
+                elapsed = (now - ss).total_seconds()
+                total_30 = (
+                    30.0 + 30.0 * (elapsed / ratrimana) if ratrimana > 0 else 30.0
+                )
+        else:
+            dinamana = 12 * 3600.0
+            elapsed = (now - sr).total_seconds()
+            total_30 = 30.0 * (elapsed / dinamana)
+
+        nsr = next_sr if next_sr is not None else (sr + datetime.timedelta(days=1))
+        ahoratri = (nsr - sr).total_seconds()
+        elapsed_ahoratri = (now - sr).total_seconds()
+        total_60 = 60.0 * (elapsed_ahoratri / ahoratri) if ahoratri > 0 else 0.0
+
+        def extract_parts(tot):
+            norm = tot % 60.0
+            if norm < 0:
+                norm += 60.0
+            gh = int(norm)
+            rem_gh = norm - gh
+            tot_pl = rem_gh * 60.0
+            pl = int(tot_pl)
+            rem_pl = tot_pl - pl
+            vp = int(round(rem_pl * 60.0))
+            if vp >= 60:
+                vp = 0
+                pl += 1
+            if pl >= 60:
+                pl = 0
+                gh = (gh + 1) % 60
+            return {
+                "ghati": gh,
+                "pala": pl,
+                "vipala": vp,
+                "formatted": f"{gh:02d}:{pl:02d}:{vp:02d}",
+            }
+
+        p30 = extract_parts(total_30)
+        p60 = extract_parts(total_60)
+        return {
+            "formatted": p30["formatted"],
+            "ishtkaal_30": p30["formatted"],
+            "ishtkaal_30_parts": {
+                "ghati": p30["ghati"],
+                "pala": p30["pala"],
+                "vipala": p30["vipala"],
+            },
+            "ishtkaal_60": p60["formatted"],
+            "ishtkaal_60_parts": {
+                "ghati": p60["ghati"],
+                "pala": p60["pala"],
+                "vipala": p60["vipala"],
+            },
+        }
 
     def _annotate(self, payload, sr, tz):
         """Mirror PHP annotateTimeOnlyFieldsWithDateTime / resolveTimeStringToDateTime."""

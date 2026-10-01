@@ -159,9 +159,9 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 649.70441795,
-      "current_hour_block": 11,
-      "minutes_in_current_tattva": 1.70441795
+      "minutes_since_sunrise": 721.4880457,
+      "current_hour_block": 13,
+      "minutes_in_current_tattva": 1.4880457
     },
     "system_1_nadi_dominance": {
       "initial_at_sunrise": "Left (Ida)",
@@ -169,15 +169,15 @@
       "nadi_type": "Lunar/Chandra"
     },
     "system_2_tattva_cycle": {
-      "active_tattva": "Vayu (Air)",
-      "description": "Inauspicious, Movement/Instability (8 mins)",
+      "active_tattva": "Prithvi (Earth)",
+      "description": "Auspicious, Stable/Grounding (20 mins)",
       "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
     },
     "system_3_breath_length": {
-      "tattva": "Vayu (Air)",
-      "exhalation_length_fingers": 8,
-      "exhalation_length_inches": 6,
-      "identification_quality": "Acidic/Sour taste, Blue/Grey, Circular shape on mirror"
+      "tattva": "Prithvi (Earth)",
+      "exhalation_length_fingers": 12,
+      "exhalation_length_inches": 9,
+      "identification_quality": "Sweet taste, Yellow, Square shape on mirror"
     },
     "system_4_directional_prediction": {
       "auspicious_travel_directions": [
@@ -192,16 +192,26 @@
     },
     "system_5_activity_compatibility": {
       "by_tattva": {
-        "nature": "Inauspicious for material work",
+        "nature": "Most Auspicious \u2014 stable & grounding",
         "suitable_activities": [
-          "Uchatan (driving away/separation)",
-          "Physical exercise & training",
-          "Movement & short travel",
-          "Mantra for protection"
+          "Long-distance travel",
+          "Charity & donations",
+          "Marriage & auspicious ceremonies",
+          "Installing deities (Murti Pratishtha)",
+          "Starting education & study",
+          "Entering new homes/cities/villages",
+          "Agriculture (sowing seeds, land purchase)",
+          "Trade & business dealings",
+          "Treaty agreements & friendships",
+          "Wearing new clothes/ornaments",
+          "Coronation & meeting officials",
+          "Singing, dancing, music",
+          "Collecting wealth & grains",
+          "Starting construction (wells, tanks, buildings)"
         ],
-        "unsuitable_for": "Stable endeavors, new beginnings, financial transactions",
-        "general_outcome": "More negative than positive results expected",
-        "special_rule": "If Air flows in Ida Nadi, it becomes auspicious"
+        "unsuitable_for": "Nothing \u2014 all work undertaken is fruitful",
+        "general_outcome": "All works expected to succeed",
+        "special_rule": "Most positive and optimistic Tattva; favorable in both Nadis"
       },
       "by_nadi": {
         "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
@@ -229,7 +239,7 @@
     },
     "overall_auspiciousness": {
       "is_auspicious": true,
-      "reason": "Vayu (Air) is auspicious in Ida Nadi"
+      "reason": "Prithvi (Earth) is auspicious in Ida Nadi"
     },
     "reference_constants": {
       "system_7_longevity_rules": {
@@ -264,7 +274,7 @@
       "mode": "Day",
       "yama_number": 4,
       "activity": "Die",
-      "minutes_into_yama": 27.37441795,
+      "minutes_into_yama": 99.1580457,
       "yama_duration_min": 207.443333333
     }
   },

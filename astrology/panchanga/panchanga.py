@@ -316,9 +316,10 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
     sr, ss = get_sunrise_sunset(birth_data)
     dt = get_birth_datetime(birth_data)
     rel_sr = sr
+    rel_ss = ss
     if dt < sr:
         prev_date = (dt - datetime.timedelta(days=1)).date()
-        rel_sr, _ = get_sunrise_sunset(
+        rel_sr, rel_ss = get_sunrise_sunset(
             {
                 "year": prev_date.year,
                 "month": prev_date.month,
@@ -328,13 +329,60 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
                 "longitude": birth_data["longitude"],
             }
         )
+        next_sr = sr
+    else:
+        next_date = (dt + datetime.timedelta(days=1)).date()
+        next_sr, _ = get_sunrise_sunset(
+            {
+                "year": next_date.year,
+                "month": next_date.month,
+                "day": next_date.day,
+                "timezone": birth_data["timezone"],
+                "latitude": birth_data["latitude"],
+                "longitude": birth_data["longitude"],
+            }
+        )
 
-    sec = (dt - rel_sr).total_seconds()
-    gh, pl, vp = (
-        int(sec // 1440),
-        int((sec % 1440) // 24),
-        int(((sec % 1440) % 24) // 0.4),
-    )
+    # 1. Dynamic 30-Ghati Clock (Dinamana = 30 Gh, Ratrimana = 30 Gh)
+    if dt <= rel_ss:
+        dinamana = (rel_ss - rel_sr).total_seconds()
+        elapsed = (dt - rel_sr).total_seconds()
+        total_30 = 30.0 * (elapsed / dinamana) if dinamana > 0 else 0.0
+    else:
+        ratrimana = (next_sr - rel_ss).total_seconds()
+        elapsed = (dt - rel_ss).total_seconds()
+        total_30 = 30.0 + 30.0 * (elapsed / ratrimana) if ratrimana > 0 else 30.0
+
+    # 2. Dynamic 60-Ghati Clock (Ahoratri = 60 Gh, Sunrise to next Sunrise)
+    ahoratri = (next_sr - rel_sr).total_seconds()
+    elapsed_ahoratri = (dt - rel_sr).total_seconds()
+    total_60 = 60.0 * (elapsed_ahoratri / ahoratri) if ahoratri > 0 else 0.0
+
+    def extract_ghati_parts(total_gh):
+        norm = total_gh % 60.0
+        if norm < 0:
+            norm += 60.0
+        gh = int(norm)
+        rem_gh = norm - gh
+        tot_pl = rem_gh * 60.0
+        pl = int(tot_pl)
+        rem_pl = tot_pl - pl
+        vp = int(round(rem_pl * 60.0))
+        if vp >= 60:
+            vp = 0
+            pl += 1
+        if pl >= 60:
+            pl = 0
+            gh = (gh + 1) % 60
+        return {
+            "ghati": gh,
+            "pala": pl,
+            "vipala": vp,
+            "formatted": f"{gh:02d}:{pl:02d}:{vp:02d}",
+        }
+
+    parts_30 = extract_ghati_parts(total_30)
+    parts_60 = extract_ghati_parts(total_60)
 
     # Calculate Sun at Sunrise
     # dictionary for get_planets
@@ -360,8 +408,25 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
         "Yoga": yoga,
         "Karana": {"name": karana[0], "index": karana[1]},
         "Sunrise": rel_sr.strftime("%H:%M:%S"),
-        "Sunset": ss.strftime("%H:%M:%S"),
-        "Ishtkaal": f"{gh:02d}:{pl:02d}:{vp:02d}",
+        "Sunset": rel_ss.strftime("%H:%M:%S"),
+        "Ishtkaal": parts_30["formatted"],
+        "Ishtkaal_30": parts_30["formatted"],
+        "Ishtkaal_30_Parts": {
+            "ghati": parts_30["ghati"],
+            "pala": parts_30["pala"],
+            "vipala": parts_30["vipala"],
+        },
+        "Ishtkaal_60": parts_60["formatted"],
+        "Ishtkaal_60_Parts": {
+            "ghati": parts_60["ghati"],
+            "pala": parts_60["pala"],
+            "vipala": parts_60["vipala"],
+        },
+        "Ishtkaal_Parts": {
+            "ghati": parts_30["ghati"],
+            "pala": parts_30["pala"],
+            "vipala": parts_30["vipala"],
+        },
         "sun_sunrise_lon": sun_at_sunrise,
         "moon_sunrise_lon": moon_at_sunrise,
         "sunrise_hm": (rel_sr.hour, rel_sr.minute),
