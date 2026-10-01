@@ -786,9 +786,10 @@ class PanchangService:
         )
         kala_engine = KalaNirnayaEngine(lat, lon)
         asc_lagna_num = int(payload["Lagna"]["sign_index"]) + 1
+        sunrise_lagna_num = int(sunrise_lagna["sign_index"]) + 1
         panchaka_at_sunrise = {
             **self.panchanga.calculate_panchaka_rahita(
-                tithi["index"], v_idx + 1, n_idx + 1, asc_lagna_num
+                int(tithi["index"]), v_idx + 1, n_idx + 1, sunrise_lagna_num
             ),
             "calculated_for": "sunrise",
             "sunrise_iso": format_date_time(rel_sr),
@@ -796,25 +797,43 @@ class PanchangService:
             "tithi_name": Tithi(int(tithi["index"])).get_name(),
             "nakshatra": n_idx + 1,
             "nakshatra_name": Nakshatra(n_idx % 27).get_name(),
+            "lagna": sunrise_lagna_num,
+            "lagna_name": Rasi(int(sunrise_lagna["sign_index"])).get_name(),
         }
         panchaka_at_sunrise.pop("description", None)
+        runtime_panchaka = ElectionalEvaluator.calculate_panchaka_dosha(
+            int(curr_tithi["index"]),
+            v_idx,
+            int(curr_p["Moon"] // (360.0 / 27.0)) + 1,
+            asc_lagna_num,
+        )
         payload["Panchaka_Rahita"] = {
-            **ElectionalEvaluator.calculate_panchaka_dosha(
-                int(curr_tithi["index"]),
-                v_idx,
-                int(curr_p["Moon"] // (360.0 / 27.0)) + 1,
-                asc_lagna_num,
-            ),
-            "is_auspicious": not ElectionalEvaluator.calculate_panchaka_dosha(
-                int(curr_tithi["index"]),
-                v_idx,
-                int(curr_p["Moon"] // (360.0 / 27.0)) + 1,
-                asc_lagna_num,
-            )["has_dosha"],
+            **runtime_panchaka,
+            "is_auspicious": not runtime_panchaka["has_dosha"],
             "calculated_for": "input_now",
             "input_now_iso": format_date_time(calculation_at),
             "at_sunrise": panchaka_at_sunrise,
         }
+
+        tithi_intervals_for_panchaka = self.interval_tracker.collect_tithi_intervals(
+            jd_sr, jd_nsr
+        )
+        nak_intervals_for_panchaka = self.interval_tracker.collect_nakshatra_intervals(
+            jd_sr, jd_nsr
+        )
+        panchaka_rahita_table = self.muhurta.calculate_panchaka_rahita_table(
+            rel_sr,
+            ss,
+            nsr,
+            v_idx,
+            payload["Lagna_Full_Day"],
+            tithi_intervals_for_panchaka,
+            nak_intervals_for_panchaka,
+            tz,
+        )
+        payload["Panchaka_Rahita_Full_Day"] = panchaka_rahita_table
+        payload["Panchak_Table"] = panchaka_rahita_table
+        payload["panchak_table"] = panchaka_rahita_table
         payload["Vara_Tithi_Doshas"] = ElectionalEvaluator.calculate_vara_tithi_doshas(
             int(v_idx), int(curr_tithi["index"])
         )

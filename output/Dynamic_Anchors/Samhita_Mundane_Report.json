@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-09-23 09:49:27.211424",
+  "timestamp": "2026-10-01 17:02:29.598156",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -10,7 +10,7 @@
     {
       "planet": "Sun",
       "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 11,
+      "nakshatra_idx": 12,
       "hierarchical_affected_regions": {
         "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
         "national_regions": "Russia (North), Northern China, Mongolia",
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "East (P\u016brva)",
-      "nakshatra_idx": 22,
+      "kurma_direction": "South-West (Nair\u1e5btha)",
+      "nakshatra_idx": 3,
       "hierarchical_affected_regions": {
-        "global_regions": "Eastern Hemisphere, East Asia, Far East",
-        "national_regions": "China, Japan, Koreas, Eastern Russia",
-        "local_regions": "Bengal, Odisha, Assam, Bihar, Eastern UP"
+        "global_regions": "South-Western borders, South-West Africa",
+        "national_regions": "Brazil, Argentina, West African nations",
+        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -48,7 +48,7 @@
     {
       "planet": "Mars",
       "kurma_direction": "West (Pa\u015bchima)",
-      "nakshatra_idx": 6,
+      "nakshatra_idx": 7,
       "hierarchical_affected_regions": {
         "global_regions": "Western Hemisphere, North America, Western Europe",
         "national_regions": "USA, Canada, UK, France, Spain, Iran, Pakistan",
@@ -66,12 +66,12 @@
     },
     {
       "planet": "Mercury",
-      "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 13,
+      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
+      "nakshatra_idx": 14,
       "hierarchical_affected_regions": {
-        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
-        "national_regions": "Russia (North), Northern China, Mongolia",
-        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -193,7 +193,7 @@
   "rainfall_megha_garbha": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 21",
     "active_conception_markers": [
-      "Normal pregnancy cycle"
+      "Mercury-Venus Proximity: Sign of abundant cloud pregnancy."
     ],
     "note": "Cloud delivery expected ~195 days from current conception markers."
   },

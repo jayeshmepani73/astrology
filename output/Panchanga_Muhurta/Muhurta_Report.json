@@ -1,71 +1,77 @@
 {
   "Hora": {
-    "hora_number": 3,
+    "hora_number": 8,
     "is_day_hora": true,
-    "ruler": "Saturn",
-    "hora_duration_seconds": 5195.083333333333,
-    "hora_duration_minutes": "1h 26m 35.083333333333s"
+    "ruler": "Jupiter",
+    "hora_duration_seconds": 5186.083333333333,
+    "hora_duration_minutes": "1h 26m 26.083333333333s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 2,
+    "division": 6,
     "name": "Amrit",
     "is_auspicious": true,
-    "division_duration_minutes": "2h 9m 52.625s"
+    "division_duration_minutes": "2h 9m 39.125s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "09:20:29 AM",
-      "end": "11:30:22 AM",
-      "duration_min": "2h 9m 52.625s",
-      "start_iso": "23/09/2026 09:20:29 AM",
-      "end_iso": "23/09/2026 11:30:22 AM"
+      "start": "11:31:02 AM",
+      "end": "01:40:42 PM",
+      "duration_min": "2h 9m 39.125s",
+      "start_iso": "01/10/2026 11:31:02 AM",
+      "end_iso": "01/10/2026 01:40:42 PM"
     },
     "Gulika": {
-      "start": "07:10:37 AM",
-      "end": "09:20:29 AM",
-      "duration_min": "2h 9m 52.625s",
-      "start_iso": "23/09/2026 07:10:37 AM",
-      "end_iso": "23/09/2026 09:20:29 AM"
+      "start": "05:02:05 AM",
+      "end": "07:11:44 AM",
+      "duration_min": "2h 9m 39.125s",
+      "start_iso": "01/10/2026 05:02:05 AM",
+      "end_iso": "01/10/2026 07:11:44 AM"
     },
     "Yamaganda": {
-      "start": "02:50:52 AM",
-      "end": "05:00:44 AM",
-      "duration_min": "2h 9m 52.625s",
-      "start_iso": "23/09/2026 02:50:52 AM",
-      "end_iso": "23/09/2026 05:00:44 AM"
+      "start": "12:42:47 AM",
+      "end": "02:52:26 AM",
+      "duration_min": "2h 9m 39.125s",
+      "start_iso": "01/10/2026 12:42:47 AM",
+      "end_iso": "01/10/2026 02:52:26 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 46,
-    "remainder": 1,
-    "panchaka_name": "Mrityu Panchaka",
-    "description": "Highly Inauspicious - Danger",
-    "is_auspicious": false
+    "sum": 41,
+    "remainder": 5,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
-  "Mahadoshas": [],
+  "Mahadoshas": [
+    {
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Rahu, Ketu in Ascendant or 7th house.",
+      "severity": "Medium"
+    }
+  ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 23,
-    "count": 3,
-    "tara_number": 3,
-    "tara_name": "Vipat",
-    "tara_english": "Danger Star",
-    "tara_nature": "Inauspicious",
-    "is_tarabala_good": false,
-    "paryaya": 1,
+    "transit_nakshatra_idx": 4,
+    "count": 11,
+    "tara_number": 2,
+    "tara_name": "Sampat",
+    "tara_english": "Wealth Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
+    "paryaya": 2,
     "paryaya_rejected": false,
     "rejection_reason": ""
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 9,
-    "house_from_moon": 1,
-    "nature": "Auspicious",
-    "effect": "Happiness & satisfaction",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 1,
+    "house_from_moon": 5,
+    "nature": "Inauspicious",
+    "effect": "Loss of position",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -86,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "08:45:51 AM",
-    "abhijit_end": "09:55:07 AM",
-    "solar_noon": "09:20:29 AM",
-    "muhurta_duration_minutes": "1h 9m 16.066666666667s",
+    "abhijit_start": "08:46:49 AM",
+    "abhijit_end": "09:55:58 AM",
+    "solar_noon": "09:21:23 AM",
+    "muhurta_duration_minutes": "1h 9m 8.8666666666668s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

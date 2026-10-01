@@ -11,6 +11,9 @@ from astrology.panchanga.muhurta.inauspicious_periods_calculator import (
     InauspiciousPeriodsCalculator,
 )
 from astrology.panchanga.muhurta.lagna_table_calculator import LagnaTableCalculator
+from astrology.panchanga.muhurta.panchaka_rahita_table_calculator import (
+    PanchakaRahitaTableCalculator,
+)
 
 
 class MuhurtaService:
@@ -26,6 +29,7 @@ class MuhurtaService:
         self.inauspicious = InauspiciousPeriodsCalculator()
         self.gowri = GowriPanchangamCalculator()
         self.lagna_table = LagnaTableCalculator(jme_lib)
+        self.panchaka_table = PanchakaRahitaTableCalculator()
 
     def calculate_hora(self, sunrise, sunset, next_sunrise, current, vara_idx):
         return self.hora.calculate_hora(
@@ -113,4 +117,26 @@ class MuhurtaService:
     def calculate_lagna_table(self, sunrise, sunset, next_sunrise, ayan, lat, lon):
         return self.lagna_table.calculate_lagna_table(
             sunrise, sunset, next_sunrise, ayan, lat, lon
+        )
+
+    def calculate_panchaka_rahita_table(
+        self,
+        sunrise,
+        sunset,
+        next_sunrise,
+        vara_idx,
+        lagna_table,
+        tithi_intervals,
+        nakshatra_intervals,
+        tz,
+    ):
+        return self.panchaka_table.calculate_panchaka_rahita_table(
+            sunrise,
+            sunset,
+            next_sunrise,
+            vara_idx,
+            lagna_table,
+            tithi_intervals,
+            nakshatra_intervals,
+            tz,
         )

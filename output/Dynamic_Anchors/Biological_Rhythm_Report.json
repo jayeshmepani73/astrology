@@ -159,25 +159,25 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 218.462846183,
-      "current_hour_block": 4,
-      "minutes_in_current_tattva": 2.462846183
+      "minutes_since_sunrise": 649.70441795,
+      "current_hour_block": 11,
+      "minutes_in_current_tattva": 1.70441795
     },
     "system_1_nadi_dominance": {
-      "initial_at_sunrise": "Right (Pingala)",
+      "initial_at_sunrise": "Left (Ida)",
       "current_dominance": "Left (Ida)",
       "nadi_type": "Lunar/Chandra"
     },
     "system_2_tattva_cycle": {
-      "active_tattva": "Tejas (Fire)",
-      "description": "Mixed, Conflict/Action/Digestion (12 mins)",
+      "active_tattva": "Vayu (Air)",
+      "description": "Inauspicious, Movement/Instability (8 mins)",
       "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
     },
     "system_3_breath_length": {
-      "tattva": "Tejas (Fire)",
-      "exhalation_length_fingers": 4,
-      "exhalation_length_inches": 3,
-      "identification_quality": "Pungent/Hot taste, Red, Triangular shape on mirror"
+      "tattva": "Vayu (Air)",
+      "exhalation_length_fingers": 8,
+      "exhalation_length_inches": 6,
+      "identification_quality": "Acidic/Sour taste, Blue/Grey, Circular shape on mirror"
     },
     "system_4_directional_prediction": {
       "auspicious_travel_directions": [
@@ -192,18 +192,16 @@
     },
     "system_5_activity_compatibility": {
       "by_tattva": {
-        "nature": "Mixed \u2014 sharp/destructive work",
+        "nature": "Inauspicious for material work",
         "suitable_activities": [
-          "Warfare & competition",
-          "Difficult tasks requiring aggression",
-          "Fire oblations (specific Homas)",
-          "Metallurgy & forge work",
-          "Debate & confrontation",
-          "Administration of poison/medicine"
+          "Uchatan (driving away/separation)",
+          "Physical exercise & training",
+          "Movement & short travel",
+          "Mantra for protection"
         ],
-        "unsuitable_for": "Peaceful work, charity, marriage, new ventures",
-        "general_outcome": "Loss or damage likely for peaceful activities; success for sharp work",
-        "special_rule": "If Fire flows in Ida (Left) Nadi, it is auspicious; otherwise destructive"
+        "unsuitable_for": "Stable endeavors, new beginnings, financial transactions",
+        "general_outcome": "More negative than positive results expected",
+        "special_rule": "If Air flows in Ida Nadi, it becomes auspicious"
       },
       "by_nadi": {
         "nature": "Lunar/Chandra Swara \u2014 gentle, creative, nurturing",
@@ -231,7 +229,7 @@
     },
     "overall_auspiciousness": {
       "is_auspicious": true,
-      "reason": "Tejas (Fire) is auspicious in Ida Nadi"
+      "reason": "Vayu (Air) is auspicious in Ida Nadi"
     },
     "reference_constants": {
       "system_7_longevity_rules": {
@@ -259,15 +257,15 @@
   },
   "Panchapakshi_Biorhythms": {
     "birth_details": {
-      "janma_pakshi": "Cock",
-      "paksha": "Shukla"
+      "janma_pakshi": "Owl",
+      "paksha": "Krishna"
     },
     "current_state": {
       "mode": "Day",
-      "yama_number": 2,
-      "activity": "Eat",
-      "minutes_into_yama": 10.65951285,
-      "yama_duration_min": 207.803333333
+      "yama_number": 4,
+      "activity": "Die",
+      "minutes_into_yama": 27.37441795,
+      "yama_duration_min": 207.443333333
     }
   },
   "Hindu_Calendar_Ritu": "Monsoon"

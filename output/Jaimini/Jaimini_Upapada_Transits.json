@@ -1,13 +1,5 @@
 {
   "Upapada_Lagna_Sign": "Sagittarius",
   "Darakaraka": "Saturn",
-  "Transits": {
-    "Moon": {
-      "House_From_UL": 2,
-      "Effects": [
-        "Benefic Moon in 2H from UL: Promotes marital bliss, stability, and sustenance of the relationship."
-      ],
-      "Is_Marriage_Trigger": false
-    }
-  }
+  "Transits": {}
 }

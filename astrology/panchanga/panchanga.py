@@ -407,17 +407,17 @@ def calculate_panchaka_rahita(
         2: ("Agni Panchaka", "Inauspicious - Risk of Fire/Loss"),
         4: ("Raja Panchaka", "Inauspicious - Administrative/State Troubles"),
         6: ("Chora Panchaka", "Inauspicious - Risk of Theft"),
-        7: ("Roga Panchaka", "Inauspicious - Disease/Illness"),
+        8: ("Roga Panchaka", "Inauspicious - Disease/Illness"),
     }
 
     if r in doshas:
         name, desc = doshas[r]
         is_good = False
-    elif r == 0 or r == 8:
+    elif r == 0:
         name = "Nish-Panchaka"
         desc = "Extremely Auspicious - Flawless"
         is_good = True
-    else:  # 3, 5
+    else:  # 3, 5, 7
         name = "Shubha Panchaka"
         desc = "Auspicious"
         is_good = True
