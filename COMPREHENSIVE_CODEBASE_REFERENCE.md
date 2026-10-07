@@ -15,14 +15,84 @@
 7. [Nadi Systems & Bhrigu](#7-nadi-systems--bhrigu)
 8. [Medical & Divination Systems](#8-medical--divination-systems)
 9. [Constants Data Dictionary](#9-constants-data-dictionary)
+10. [Panchanga Port](#10-panchanga-port)
+11. [Rashmi and Satyacharya](#11-rashmi-and-satyacharya)
+12. [Lal Kitab, Mundane, Marriage, and the Export](#12-lal-kitab-mundane-marriage-and-the-export)
 
 ---
 
-In vedic_astrology (excluding tests/, output/, __pycache__/), the code uses 33 unique jme.* symbols via jpl-moshier-ephemeris-python:
+JPL access goes through `astronomy/jme_compat.py` (`jpl-moshier-ephemeris-python`). Outside `tests/`, `output/`, `__pycache__/`, `venv`, and `scripts/`, the code uses 18 functions and 45 constants on that module.
 
-  - 10 functions: calc_ut, day_of_week, get_ayanamsa_ut, get_sid_mode, houses, julday, revjul, rise_trans, set_sid_mode, time_equ
-  - 23 constants: BIT_DISC_CENTER, CALC_RISE, CALC_SET, FLG_EQUATORIAL, FLG_HELCTR, FLG_SIDEREAL, FLG_SPEED, FLG_JME, GREG_CAL, HELIO, JUPITER, MARS,
-    MEAN_NODE, MERCURY, MOON, SATURN, SIDM_FAGAN_BRADLEY, SIDM_KRISHNAMURTI, SIDM_LAHIRI, SIDM_RAMAN, SIDM_USER, SUN, VENUS
+Functions:
+
+- `calc_ut`
+- `day_of_week`
+- `get_ayanamsa_ut`
+- `get_sid_mode`
+- `houses`
+- `jd_to_utc`
+- `julday`
+- `lun_eclipse_how`
+- `lun_eclipse_when`
+- `lun_eclipse_when_loc`
+- `revjul`
+- `rise_trans`
+- `set_sid_mode`
+- `sidtime`
+- `sol_eclipse_how`
+- `sol_eclipse_when_glob`
+- `sol_eclipse_when_loc`
+- `time_equ`
+
+Constants:
+
+- `BIT_ASTRO_TWILIGHT`
+- `BIT_CIVIL_TWILIGHT`
+- `BIT_DISC_CENTER`
+- `BIT_NAUTIC_TWILIGHT`
+- `CALC_HIGH_PRECISION`
+- `CALC_ITRANSIT`
+- `CALC_MTRANSIT`
+- `CALC_RISE`
+- `CALC_SET`
+- `CALENDAR_GREGORIAN`
+- `ECLIPSE_LUNAR_PARTIAL`
+- `ECLIPSE_LUNAR_TOTAL`
+- `ECLIPSE_SOLAR_ANNULAR`
+- `ECLIPSE_SOLAR_HYBRID`
+- `ECLIPSE_SOLAR_TOTAL`
+- `ECLIPSE_VISIBLE`
+- `FLG_EQUATORIAL`
+- `FLG_HELCTR`
+- `FLG_JME`
+- `FLG_NO_ABERRATION`
+- `FLG_SIDEREAL`
+- `FLG_SPEED`
+- `FLG_TRUE_POSITION`
+- `GREG_CAL`
+- `HELIO`
+- `JME_CALC_NO_NUTATION` (read from `jme.ffi` in `astronomy/chandra_yallop.py`)
+- `JUPITER`
+- `MARS`
+- `MEAN_NODE`
+- `MERCURY`
+- `MOON`
+- `OK`
+- `SATURN`
+- `SIDM_KRISHNAMURTI`
+- `SIDM_LAHIRI`
+- `SIDM_RAMAN`
+- `SIDM_SS_CITRA`
+- `SIDM_SS_REVATI`
+- `SIDM_SURYASIDDHANTA`
+- `SIDM_TRUE_CITRA`
+- `SIDM_TRUE_REVATI`
+- `SIDM_USER`
+- `SUN`
+- `TRUE_NODE`
+- `VENUS`
+
+`astronomy/jme_compat.py` also reads these FFI constants while serving `houses`, the Julian calendar, the default sidereal mode, and the JPL probe: `JME_CALC_BARYCENTRIC`, `JME_CALC_NONE`, `JME_CALENDAR_JULIAN`, `JME_HOUSE_ALCABITIUS`, `JME_HOUSE_AZIMUTHAL`, `JME_HOUSE_CAMPANUS`, `JME_HOUSE_EQUAL`, `JME_HOUSE_GAUQUELIN`, `JME_HOUSE_KOCH`, `JME_HOUSE_KRUSINSKI`, `JME_HOUSE_MERIDIAN`, `JME_HOUSE_MORINUS`, `JME_HOUSE_PLACIDUS`, `JME_HOUSE_POLICH_PAGE`, `JME_HOUSE_PORPHYRIUS`, `JME_HOUSE_REGIOMONTANUS`, `JME_HOUSE_VEHLOW_EQUAL`, `JME_HOUSE_WHOLE_SIGN`, `JME_SIDEREAL_FAGAN_BRADLEY`.
 
 ---
 
@@ -192,8 +262,8 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   3. **Evaluating Night:** If nocturnal, the local interval overlaps past midnight into the *subsequent sunrise*. Generates `next_day` map by adding `datetime.timedelta(days=1)` to the primary date. Reinvokes `astral.sun.sun` targeting the newly shifted `next_day` value to derive `next_sunrise`. Time interval is accurately measured via `(next_sunrise - sunset).total_seconds()`. Start time evaluates exactly to actual `sunset`.
 - **Returns:** A tuple of three discrete components `(interval_seconds, start_datetime, is_day_bool)`.
 
-### 1.5 `astronomy/surya_siddhanta.py`
-- **Purpose:** A standalone, fully-functional implementation of the ancient `Surya Siddhanta` and `Vedanga Jyotisha` manual astronomical calculations for deriving coordinates completely independently from modern JPL Moshier Ephemeris tools, exact to 9 decimal places.
+### 1.5 `astrology/astronomy/surya_siddhanta.py`
+- **Purpose:** A standalone implementation of the ancient `Surya Siddhanta` and `Vedanga Jyotisha` manual astronomical calculations, independent of the JPL Moshier ephemeris.
 
 #### Class: `SuryaSiddhantaEngine`
 - **Constants:** Native matrices mapping 4,320,000 Earth year periods (`REVOLUTIONS_MAHAYUGA`), 3102 BCE epoch apogees (`MANDOCCA`), Sine lookup table `JYA_TABLE`, Epicycle perimeters `MANDA_PARIDHI` and `SHIGHRA_PARIDHI`.
@@ -216,7 +286,29 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
   - `generate_full_report(ahargana)`: Master assembly of the ancient structural data points.
 
 #### Function: `generate_ancient_ephemeris(date_utc)`
-- **Purpose:** Main execution hook converting arbitrary Python datetimes into a massive nested JSON structural dictionary populated strictly via these ancient algorithms without JPL Moshier Ephemeris.
+- **Purpose:** Main execution hook converting arbitrary Python datetimes into a nested report populated strictly via these ancient algorithms, without the JPL Moshier ephemeris.
+
+### 1.6 `astronomy/jme_compat.py`
+- **Purpose:** Import surface for the JPL Moshier library (`jpl-moshier-ephemeris-python`). The functions and constants listed above are the ones the rest of the code calls.
+- **Kernel:** Reads the DE440 kernel path from the environment. Longitudes are the ephemeris floats.
+
+### 1.7 `astronomy/sun_service.py`
+- **Purpose:** Sunrise, sunset, and Julian-day conversion for the panchanga day, which runs from one sunrise to the next. Used by `IntervalTracker`, `EclipseService`, and `PanchangService`. Distinct from `sun_times.py`, which answers the birth-chart day-or-night question through astral.
+
+### 1.8 `astronomy/eclipse_service.py`
+- **Class `EclipseService`:** Solar and lunar eclipses for a place and a year span, including sutak. Lunar eclipses below one-sixteenth magnitude are dropped (`NIRNAY_LUNAR_ECLIPSE_MINIMUM_MAGNITUDE`). Local circumstances come from `sol_eclipse_when_loc` and `lun_eclipse_when_loc`.
+
+### 1.9 `astronomy/interval_tracker.py`
+- **Class `IntervalTracker`:** Walks a Julian-day span and returns the tithi, nakshatra, yoga, karana, and solar-nakshatra windows that cover it. Festival rules, Gajachchhaya, Tripushkar, and the Panchaka Rahita day list all consume these windows. Each window carries `start_jd`, `end_jd`, `index`, and `name`. Nakshatra indexes here are 0-based (Ashwini = 0). Tithi indexes are 1 through 30.
+
+### 1.10 `astronomy/transit.py`
+- **Class `TransitEngine`:** Finds the Julian day at which the Sun, Moon, or their sum or difference crosses a target angle. Sankranti, tithi boundaries, and nakshatra boundaries are solved here rather than by stepping a clock.
+
+### 1.11 `astronomy/chandra_yallop.py`
+- **Purpose:** Yallop (1997) q-criterion for the thin crescent, ported from the panchang-core Chandra Darshana helper. Uses WGS84, the Danjon arc limit, and the published polynomial. The result is a visibility class, not a rounded longitude.
+
+### 1.12 `astronomy/service.py`
+- **Purpose:** Shared astronomy object the panchanga layer holds so sunrise, transit, and ephemeris calls share one configured engine.
 
 ---
 
@@ -225,8 +317,7 @@ The `astronomy` module handles fundamental astronomical interactions, acting as 
 The `astrology` module holds the bulk of the computational logic and interpretative rules for Vedic astrology.
 
 ### 2.1 `astrology/__init__.py`
-- **File Size:** 0 bytes
-- **Description:** Empty initialization file ensuring Python treats the directory as a package.
+- **Description:** Re-exports the helpers in `core.py` (`normalize`, `get_sign`, `get_house_num_from_lagna`, `to_dms`, the period helpers, and the formatters) so `import astrology` can reach them.
 
 ### 2.2 `astrology/core.py`
 - **Purpose:** Foundational and hyper-optimized mathematical helper functions utilized universally across the entire system.
@@ -272,28 +363,26 @@ The `astrology` module holds the bulk of the computational logic and interpretat
   3. If False, executes inclusive reverse geometric count: `((start_sign - target_sign) % 12) + 1`.
 - **Returns:** Integer distance (1-12).
 
-##### `get_time_diff_minutes_precise(target_dt, reference_dt)`
-- **Parameters:** `target_dt`, `reference_dt` (datetime objects).
-- **Logic:**
-  1. Calls `.total_seconds()` on the difference `(target_dt - reference_dt)`.
-  2. If negative (signaling wraparound midnight/previous day context), manually adds `86400.0` seconds to shift forward to a valid positive interval.
-  3. Divides total valid seconds by `60.0`.
-- **Returns:** Float (exact minutes passed).
-
-- **Logic:** Casts input to `float`, then runs Python's built in `round(..., 9)` to lock floating-point precision to exactly 9 decimal places. This stabilizes mathematical drift across systems.
-- **Returns:** Float.
+##### `get_time_diff_minutes_precise(dt1, dt2)`
+- **Parameters:** `dt1`, `dt2` (datetime objects). The difference is `dt1 - dt2`.
+- **Logic:** `(dt1 - dt2).total_seconds() / 60.0`. A negative result stays negative.
+- **Returns:** Float minutes.
 
 ##### `to_dms(deg)`
 - **Parameters:** `deg` (decimal degrees).
 - **Logic:**
-  1. Extracts pure integer Degree: `d = int(deg)`.
-  2. Computes pure integer Minute: `m = int((deg - d) * 60)`.
-  3. Computes fractional Second: `s = round((deg - d - m / 60) * 3600, 2)`.
-  4. Returns an f-string formatted precisely as `d° m' s"`.
-- **Returns:** String representation.
+  1. Degree is `int(deg)`.
+  2. Minute is the integer part of the remaining fraction times 60.
+  3. Second is the leftover fraction times 60, kept as a float.
+- **Returns:** The tuple `(degree, minute, second)`. `format_angle(angle, unit="dms")` is what prints `d° m' s"`. The printed second uses two decimal places. The stored second does not.
+
+### 2.5 Names, dignity, and chart assembly
+- **`astrology/enums.py`:** `Vara` (Sunday = 0), `Tithi`, `Paksha`, `Nakshatra`, `Yoga`, `Karana`, `Masa`, `Ritu`, `Samvatsara`, `Muhurta`, `Hora`, `Choghadiya`, `Rasi`, `CalendarType`. Each carries `get_name`. Tithi and nakshatra can be built from a longitude.
+- **`astrology/planetary_status.py`:** `build_chart_planetary_states` fills retrograde and combustion for a chart. `get_sign_dignity` and `get_planet_status` read exaltation, moolatrikona, own sign, debilitation, friend, and enemy. A retrograde planet is reported as exalted in strength by `get_planet_dignity` in `utils.py`.
+- **`astrology/chart_generation.py`:** `generate_main_equivalent_charts` builds the chart set `main.py` uses after the ephemeris step.
 
 ### 2.3 `astrology/constants.py`
-- **Purpose:** Ultimate centralized repository for all constants, classifications, structural dictionaries, and orbital physics values. (6,200+ lines)
+- **Purpose:** Ultimate centralized repository for all constants, classifications, structural dictionaries, and orbital physics values. About 6,650 lines.
 
 #### Basic Lists & Sets:
 - `ZODIAC_SIGNS`: Names of 12 signs (Aries to Pisces).
@@ -941,7 +1030,7 @@ Computes Aaya (Income), Vyaya (Expenditure), Yoni (Energy Flow), Rksha (Nakshatr
 
 ## 9. Constants Data Dictionary
 
-This section provides a complete breakdown of `astrology/constants.py`, explicitly addressing the comprehensive coverage of Shadbala, D60 Deities, Tajika, Vimshopaka, Conditional Dashas, KP, Panchanga, Avkahada, Numerology, and Lal Kitab.
+Breakdown of `astrology/constants.py`: Shadbala, D60 deities, Tajika, Vimshopaka, conditional dashas, KP, panchanga, avkahada, numerology, and Lal Kitab.
 
 ### 1. SHADBALA CONSTANTS
 - **`NAISARGIKA_BALA_VALUES`**: Pre-calculated static natural strengths. Sun=60.0, Moon=51.428571429, Venus=42.857142857, Jupiter=34.285714286, Mercury=25.714285714, Mars=17.142857143, Saturn=8.571428571.
@@ -1012,6 +1101,136 @@ This section provides a complete breakdown of `astrology/constants.py`, explicit
 - **`LK_DASHA_SEQ`**: 35-Year planetary progression sequence.
 - **`LAL_KITAB_DEBT_REMEDIES`**: Text descriptions for pacifying all 9 karmic Rins (e.g. Pitra Rin, Matru Rin).
 
+### 11. RASHMI CONSTANTS
+- **`DEEP_EXALTATION`**: Degree inside the exaltation sign where the planet has its full ray count. Sun 10, Moon 3, Mars 28, Mercury 15, Jupiter 5, Venus 27, Saturn 20.
+- **`DEEP_DEBILITATION`**: That degree plus 180°. Rays are 0 there.
+- **`MAX_RAYS`**: Sun 10, Moon 9, Mars 5, Mercury 5, Jupiter 7, Venus 8, Saturn 5. Parashara's maxima at deep exaltation. A sign factor can carry a planet past that maximum.
+
 ---
 
-**End of Comprehensive Vedic Astrology Codebase Reference**
+## 10. Panchanga Port
+
+This is the Python port of panchang-core. A panchang day runs from sunrise to the next sunrise. Festival and vrat identity totals follow the PHP catalog: **354** festival identities and **126** vrat identities. The nominal Shannavati list is **96** slots and is not added into those two totals.
+
+### 10.1 `astrology/panchanga/panchang_service.py`
+- **Class `PanchangService`:** The day engine.
+  - `get_day_details(date, latitude, longitude, timezone)`: One full panchang day. Limbs, muhurta tables, special yogas, doshas, vaasa, and shraddha.
+  - `get_festival_snapshot(...)`: The lighter day used while walking a year. One failed day is skipped rather than aborting the year.
+  - `get_festival_year_calendar(...)`: The year's festivals.
+  - `get_month_calendar(...)`: The month grid.
+  - `get_calendar_period_windows_range(...)`: Ayana, ritu, and samvatsara windows.
+  - `get_true_hindu_month(jd)`: Amanta and purnimanta month at that Julian day.
+  - `get_daily_muhurta_evaluation(...)`: The electional screen for one moment.
+  - `clear_caches()`: Drops the in-memory day cache.
+
+### 10.2 `astrology/panchanga/panchanga.py`
+- **Module functions and class `PanchangaEngine`:** Tithi, nakshatra, yoga, karana, vara, ayana, ritu, samvat, Kali and Gujarati samvat, and the four samvatsara names (south, north, Gujarati, mean Brihaspati). `era_years_from_hindu_calendar` and `resolve_chaitradi_vikram_samvat` keep the era year tied to the lunar month rather than to 1 January.
+- `calculate_panchaka_rahita(...)`: The single-moment remainder. Sum is tithi (1–30) + weekday (Sunday = 1) + nakshatra (1–27) + lagna (Aries = 1). Remainder is the sum modulo 9. Remainders 1, 2, 4, 6, and 8 are Mrityu, Agni, Raja, Chora, and Roga. The others are free of the dosha.
+- `check_21_mahadoshas(...)` and `calculate_kunda_lagna(...)` sit in the same module.
+
+### 10.3 Festival stack
+- **`festival_rules.py`:** The rule rows.
+- **`festival_rule_engine.py`:** Decides the civil date of one rule, including Chandra Darshana separation and the aparahna and pradosha muhurta counts.
+- **`festival_family_orchestrator.py`:** Multi-day families such as Navaratri and Pitru Paksha.
+- **`festival_service.py`:** Builds the year and the day list. Weekday Amavasya names (Somavati, Bhaumavati, Shani) and the seven Pradosh names are expanded here. That expansion is why the identity total is larger than the raw rule-row count.
+- **`festival_engine.py`:** Facade over the rule engine.
+- **`output_generator.py`:** `OutputGeneratorService.generate_today_panchang`, `generate_month_calendar`, `generate_festivals`, `generate_festivals_only`, `generate_vrats`, `generate_eclipses`, `generate_calendar_period_windows_range`, `generate_all`.
+- **`parity_outputs.py`:** Writes `today.json`, `month_YYYY_MM.json`, `festivals_YYYY.json`, `festivals_only_YYYY.json`, `vrats_YYYY.json`, and `eclipses_YYYY_YYYY.json` so they can be compared with panchang-core. `align_moon_illumination_scalars` keeps the moon-percentage field on the same scale as the PHP file.
+- **`kala_nirnaya.py`:** Tradition-specific choice when two tithi rules compete.
+- **`sankranti.py`:** `find_makar_sankranti_ingress`, `calculate_sankranti_phala`.
+- **`mahadiksha_guidance.py`:** Eligible when the year has an adhika month and the varsha ritu condition holds. Guru and Shukra asta are not passed in.
+- **`pc_string_en.py`:** English labels shared with the PHP package.
+- **`dharma_sindhu.py`:** Ekadashi, sankranti punya kala, and karmakala from that text.
+
+### 10.4 Muhurta (`astrology/panchanga/muhurta/`)
+- **`hora_calculator.py` — `HoraCalculator.calculate_hora` / `calculate_hora_table`:** Twelve day horas and twelve night horas. A duration that lands on a whole number of seconds is stored as that integer.
+- **`chogadiya_calculator.py` — `ChoghadiyaCalculator`:** Eight day and eight night divisions.
+- **`daily_periods_calculator.py` — `DailyPeriodsCalculator`:** Abhijit, Brahma muhurta, Nishita, Vijaya, Godhuli, sandhya, prahara, fivefold day, fivefold night, and the ten kala divisions.
+- **`gowri_panchangam_calculator.py` — `GowriPanchangamCalculator.calculate_gowri_panchangam` / `calculate_kala_vela`.**
+- **`inauspicious_periods_calculator.py` — `InauspiciousPeriodsCalculator`:** Rahu kala, yamaganda, gulika, varjyam, and pradosha.
+- **`lagna_table_calculator.py` — `LagnaTableCalculator.calculate_lagna_table`:** Udaya lagna from sunrise to the next sunrise. Each row has `lagna_number` (Aries = 1), `sign_name`, `start_jd`, `end_jd`, and the visible clip to the panchang day.
+- **`panchaka_rahita_table_calculator.py` — `PanchakaRahitaTableCalculator.calculate_panchaka_rahita_table`:** The full-day timetable. Vara is fixed at the sunrise weekday. A new row starts when tithi, nakshatra, or lagna changes, even if the name stays the same. Names are Mrityu, Agni, Raja, Chora, Roga, and Shubha for the free remainders.
+- **`muhurta_service.py` — `MuhurtaService`:** Facade over the calculators in `panchanga/muhurta/`. `panchanga/muhurta.py` exposes hora, choghadiya, tarabala, and chandrabala as functions. `muhurta/__init__.py` re-exports the classes.
+- **`muhurta_chintamani.py`:** `AshtakootaEngine` scores varna, vashya, tara, yoni, graha maitri, gana, bhakoot, and nadi out of 36. `HemadriRemedialEngine` prescribes the remedy and the vrata.
+
+### 10.5 Doshas, residences, vrata, shraddha, electional
+- **`doshas/panchak_calculator.py`:** The five-nakshatra Panchak from Dhanishta pada 3 through Revati, with the weekday subtype (Roga, Raja, Agni, Chora, Mrityu, Shubha). This is not the Panchaka Rahita remainder.
+- **`doshas/bhadra_calculator.py` and `bhadra_engine.py`:** Bhadra / Vishti.
+- **`residences/shoola_calculator.py`:** Disha shool, nakshatra shool, and the yatra screen.
+- **`residences/vaasa_calculator.py`:** Shiva, Agni, Chandra, Rahu, and Yogini vaasa, at the moment and at sunrise.
+- **`vrata/ekadashi_parana_calculator.py`:** `build_ekadashi_observance` and `build_parana_payload`.
+- **`shraddha/shannavati_catalog.py`:** The 96 nominal slots and the Manvadi and Yugadi rules. A slot may fall in both the adhika month and the nija month. `shannavati_category.py` is the category enum. `shannavati_tradition_profile.py` selects the Dharma Sindhu profile. `shraddha/__init__.py` re-exports them.
+- **`shraddha/shannavati_resolver.py`:** `resolve_for_date` returns the slots that apply, with the daylight muhurta window.
+- **`shraddha/shraddha_kala_calculator.py`:** Kutapa, Rauhina, aparahna, and the five shraddha muhurtas.
+- **`electional_evaluator.py`:** `ElectionalEvaluator`. The point-in-time Panchaka uses the table above (remainder 8 is Roga, not a separate auspicious name). Sunrise tithi and sunrise nakshatra are kept, and the lagna is the lagna of the minute being judged.
+
+### 10.6 Special yogas (`astrology/panchanga/yogas/special_yoga_calculator.py`)
+- **Class `SpecialYogaCalculator`.**
+- `calculate_special_yogas(...)`: Sarvartha Siddhi, Amrit Siddhi, Ravi Pushya, Guru Pushya, Dwipushkar, Tripushkar, Ravi Yoga, Aadal, and Vidaal. Weekday index 0 is Sunday.
+- **Tripushkar** needs Dwitiya, Saptami, or Dwadashi, on Sunday, Tuesday, or Saturday, and one of Krittika, Punarvasu, Uttara Phalguni, Vishakha, Uttara Ashadha, Purva Bhadrapada. Purva Phalguni is not in that list.
+- **Dwipushkar** uses the same lunar days and weekdays, with Mrigashira, Chitra, and Dhanishtha.
+- `calculate_gajachchhaya_yoga(...)`: Krishna Trayodashi with the Sun in Hasta and the Moon in Magha. Krishna Amavasya with the Sun and the Moon both in Hasta. The Amavasya form cannot use Magha, because Magha and Hasta are about 40° apart and the new-moon Moon stays within 12° of the Sun.
+- `calculate_maitreya_yoga(...)`: Tuesday only. Ashwini with Aries rising, or Anuradha with Scorpio rising. A window after midnight still belongs to the Tuesday panchang day.
+- `calculate_anandadi_yoga` and `calculate_amritadi_yoga`: The nakshatra counted from the weekday lord.
+
+---
+
+## 11. Rashmi and Satyacharya
+
+### 11.1 `astrology/rashmi/engine.py`
+- **`calculate_rashmi_systems(planets, planetary_states)`:** One result per text. The texts are not added together and they are not multiplied into a single total.
+- **Base rays:** Distance from deep debilitation, folded into 0–180°, divided by 180, times `MAX_RAYS`. Deep exaltation is the maximum. Deep debilitation is 0.
+- **`parashara`:** That base, then the sign factor. Exaltation sign ×3. Moolatrikona ×2. Own sign is left as it is (the text's "times two, divided by two"). Intimate friend 4/3. Friend 6/5. Neutral unchanged. Enemy 1/2. Bitter enemy 2/5. The five-fold relation is `compound_relation` of the planet toward the lord of the occupied sign. The reading follows Parashara's bands from 5 rays through more than 50.
+- **`mansagari`:** Trebled in the exaltation sign. Doubled in the planet's own sign, own dwadasamsa, or an intimate friend's sign. Plain debilitation keeps fifteen-sixteenths. Debilitated and retrograde is doubled, and that case is applied before the dwadasamsa doubling so a planet sitting in its debilitation sign is not reclassified by the varga.
+- **`phaladeepika`:** A retrograde planet is in Shakta avastha and the base is multiplied by three. A direct planet keeps the base.
+- **`uttara_kalamrita`:** A retrograde planet is given `MAX_RAYS` for that planet, the deep-exaltation strength. If it also occupies an enemy sign, `retrograde_in_enemy_sign` is true. Kalidasa does not publish a further fraction for that case.
+- **`saravali`:** No ray total. A retrograde benefic intensifies favourable results. A retrograde malefic intensifies harsh results. Jupiter, Venus, and Mercury are the benefics. The Moon is a benefic only while waxing. Mars and Saturn are malefics.
+- **`brihat_samhita`:** Records the name Rasmi Ketu and that it is an ashy-crested comet. No birth-chart number is produced.
+- Chesta bala stays in `strengths/shadbala.py`. Combustion stays in `strengths/combustion.py`.
+
+### 11.2 `astrology/satyacharya/engine.py`
+- `determine_satyacharya_birth_star(planets, ascendant, shadbala_calc)`: Compares Moon shadbala with the lagna lord. The stronger one supplies the seed nakshatra. An exact tie uses the lagna.
+- `calculate_rashmi(planets, ascendant, planetary_states)`: Calls `calculate_rashmi_systems`. `rays`, `total_rays`, and `interpretation` are the Parashara result. `systems` holds Parashara, Mansagari, Phaladeepika, Uttara Kalamrita, Saravali, and Brihat Samhita. The ray count does not use the ascendant.
+- `calculate_satyacharya_longevity(...)`: Years of life, not rays. Longitude in minutes divided by 200. Exalted or retrograde triples the years. Own sign, own navamsa, own drekkana, or vargottama doubles them. The highest multiplier is kept. The figure is gross years, before harana.
+
+---
+
+## 12. Lal Kitab, Mundane, Marriage, and the Export
+
+### 12.1 Lal Kitab (`astrology/lalkitab/`)
+- `calculate_lk_chart(planets, asc_sign)`: House number of each planet from the Lal Kitab lagna. Aries is house 1 only when the lagna is Aries.
+- `detect_artificial_planets(lk_positions)`: Masnui grahas from two planets in the same house, using `ARTIFICIAL_PLANETS`.
+- `debts.py`: The nine rins and the remedy text from `LAL_KITAB_DEBT_REMEDIES`.
+- The 35-year sequence is `LK_DASHA_SEQ`.
+
+### 12.2 Mundane (`astrology/mundane/`)
+- `samhita.py`: Country and weather combinations, with the separation of the two planets kept in full degrees.
+- `sakuna.py`: Omen readings.
+- `vastu.py`: Plot width, length, the nine-by-nine pada grid, brahmasthan, and marma points. Measures are the products themselves, not a trimmed decimal.
+
+### 12.3 Marriage (`astrology/relationship/master_engine.py`)
+- **Class `MasterMarriageEngine`:** One report that calls Parashari, Jaimini, nadi, Tajika, KP, prashna, the core classics, the additional classics, the named nadis, the sage texts, the medical reading, and the spatial reading. The eight-koota score comes from `AshtakootaEngine`.
+
+### 12.4 Knowledge tables (`astrology/knowledge/`)
+- `planets.py`, `signs.py`, `houses.py`, `nakshatras.py`: Long interpretive tables. They do not compute a longitude.
+
+### 12.5 What `main.py` writes
+Fourteen stages: ephemeris, yoga verification, divisional charts, panchanga, dashas, strengths, Jaimini, KP, Tajika, nadi, medical, Lal Kitab, transits, then the remaining classical reports. `exporters/json_exporter.py` holds `export_generic_data`. `exporters/__init__.py` re-exports that writer. Panchanga parity files are written by `generate_panchanga_parity_outputs`. `astrology/debug_set.py` intercepts a JSON dump while a write is being traced.
+
+Rashmi is under `output/Satyacharya_Bhrigu/Satyacharya_Report.json` in `Planetary_Rays`. The top-level `rays` object is Parashara. `systems` holds Mansagari, Phaladeepika, Uttara Kalamrita, Saravali, and the Brihat Samhita comet note.
+
+### 12.6 Jaimini, Tajika, KP, Nadi, and annual dasha files
+- `jaimini/lagnas.py`: `calculate_all_jaimini_lagnas` plus hora, ghatika, vighati, bhava, pranapada, sree, indu, and varnada.
+- `jaimini/longevity.py`: `calculate_brahma`, `calculate_maheshwara`, `calculate_rudra`, `calculate_jaimini_3pair_longevity`.
+- `jaimini/strength.py`: `get_sign_strength_details`, `find_stronger_sign`.
+- `jaimini/yogas.py`: The Jaimini yoga checks.
+- `tajika/yogas.py`: `TajikaYogaEngine` for ithasala, easarpha, nakta, yamaya, manau, kamboola, gairi kamboola, and khallasara.
+- `tajika/patyayini.py`: `calculate_patyayini_dasha`.
+- `tajika/sahams.py`: The day and night saham formulae consumed by `calculate_sahams`.
+- `kp/aspects.py`: KP aspect helpers used by the significator pass.
+- `nadi/panchapakshi.py`: Yama length and the bird of the current yama.
+- `nadi/timing.py`: Event timing from the nadi degree.
+- `nadi_systems/core.py`: Shared degree-in-sign helper.
+- `nadi_systems/non_sage_nadi.py`: The nadi set that is not attributed to a named sage.
+- `dasha/mudda.py`: `calculate_mudda_dasha` for the annual chart.
+- `dasha_transit_integration.py`: `DashaTransitIntegrationEngine` for activation, enhancement, and the Saravali transit directive.
