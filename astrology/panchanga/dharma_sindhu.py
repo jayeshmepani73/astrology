@@ -527,8 +527,7 @@ class KalaNirnayaEngine:
             "punya_kaal_type": config["type"],
             "punya_kaal_start_jd": punya_start,
             "punya_kaal_end_jd": punya_end,
-            "duration_ghatikas": 
-                total_duration_minutes / self.GHATI_IN_MINUTES,
+            "duration_ghatikas": total_duration_minutes / self.GHATI_IN_MINUTES,
             "duration_minutes": total_duration_minutes,
             "is_daytime_sankranti": is_daytime,
             "ghati_pala_duration": self._minutes_to_ghati_pala(total_duration_minutes),

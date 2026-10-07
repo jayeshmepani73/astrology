@@ -474,9 +474,7 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
 
         if loss_frac > 0:
             reduction = contributions[strongest_p] * loss_frac
-            contributions[strongest_p] = (
-                contributions[strongest_p] - reduction
-            )
+            contributions[strongest_p] = contributions[strongest_p] - reduction
             harana_details[strongest_p]["reductions"].append(
                 {
                     "type": "Chakrapata",

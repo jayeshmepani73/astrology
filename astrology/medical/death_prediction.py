@@ -584,13 +584,9 @@ class DeathPredictionEngine:
             "Pindayu_Years": (
                 pindayu if isinstance(pindayu, (int, float)) else pindayu
             ),
-            "Amsayu_Years": (
-                amsayu if isinstance(amsayu, (int, float)) else amsayu
-            ),
+            "Amsayu_Years": (amsayu if isinstance(amsayu, (int, float)) else amsayu),
             "Nisargayu_Years": (
-                nisargayu
-                if isinstance(nisargayu, (int, float))
-                else nisargayu
+                nisargayu if isinstance(nisargayu, (int, float)) else nisargayu
             ),
             "Jaimini_Brahma": j_factors.get("Brahma", "Unknown"),
             "Jaimini_Maheshwara": j_factors.get("Maheshwara", "Unknown"),

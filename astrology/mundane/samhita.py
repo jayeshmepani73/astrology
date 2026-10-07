@@ -52,9 +52,7 @@ def calculate_advanced_eclipse_severity(
             # Square (90) or Conjunction (0) or Opposition (180)
             if diff < 10 or abs(diff - 90) < 10 or abs(diff - 180) < 10:
                 malefic_stress += 1
-                active_stressors.append(
-                    f"{m} in critical aspect ({diff} deg)"
-                )
+                active_stressors.append(f"{m} in critical aspect ({diff} deg)")
 
     base_severity = "Moderate"
     if is_total:

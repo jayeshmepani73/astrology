@@ -142,9 +142,7 @@ def calculate_vastu_purusha_analysis(
     brahma_x_end = 6 * pada_w
     brahma_y_start = 3 * pada_l
     brahma_y_end = 6 * pada_l
-    brahma_area = (brahma_x_end - brahma_x_start) * (
-        brahma_y_end - brahma_y_start
-    )
+    brahma_area = (brahma_x_end - brahma_x_start) * (brahma_y_end - brahma_y_start)
 
     # Marma point actual coordinates
     marma_coords = {}

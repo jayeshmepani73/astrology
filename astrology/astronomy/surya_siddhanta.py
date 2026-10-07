@@ -330,9 +330,8 @@ class VedangaJyotishaEngine:
         self.TITHI_DURATION_DAYS = (
             self.CIVIL_DAYS_PER_YUGA / self.TITHIS_PER_YUGA
         )  # ~0.983870968
-        self.KSHAYA_TITHI_INTERVAL = (
-            self.CIVIL_DAYS_PER_YUGA
-            / (self.TITHIS_PER_YUGA - self.CIVIL_DAYS_PER_YUGA)
+        self.KSHAYA_TITHI_INTERVAL = self.CIVIL_DAYS_PER_YUGA / (
+            self.TITHIS_PER_YUGA - self.CIVIL_DAYS_PER_YUGA
         )  # ~61 days
         self.NAKSHATRA_DURATION_DAYS = (
             self.CIVIL_DAYS_PER_YUGA / self.NAKSHATRA_SECTORS_MOON
