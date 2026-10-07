@@ -970,69 +970,14 @@ class PanchangService:
         payload["Amritadi_Yoga"] = self.special_yoga_calculator.calculate_amritadi_yoga(
             jd_sr, jd_nsr, v_idx, tz, jd_at
         )
-        payload["Maitreya_Yoga"] = {
-            "rule_system": "weekday_nakshatra_lagna_debt_repayment",
-            "is_complete_system": True,
-            "is_present": False,
-            "window_count": 0,
-            "windows": [],
-            "rules": [
-                {
-                    "weekday_index": 2,
-                    "nakshatra_index": 0,
-                    "lagna_sign_index": 0,
-                    "combination": "Tuesday + Ashwini + Aries Lagna",
-                },
-                {
-                    "weekday_index": 2,
-                    "nakshatra_index": 16,
-                    "lagna_sign_index": 7,
-                    "combination": "Tuesday + Anuradha + Scorpio Lagna",
-                },
-            ],
-        }
-        gaja_variants = {
-            "trayodashi_hasta_magha": {
-                "rule_system": "trayodashi_tithi_sun_hasta_moon_magha",
-                "description": "Trayodashi tithi with Sun in Hasta and Moon in Magha",
-                "requires_bhadrapada_pitru_paksha": False,
-                "month_qualified": True,
-                "is_present": False,
-                "window_count": 0,
-                "windows": [],
-            },
-            "amavasya_hasta_magha": {
-                "rule_system": "amavasya_tithi_sun_hasta_moon_magha",
-                "description": "Amavasya tithi with Sun in Hasta and Moon in Magha",
-                "requires_bhadrapada_pitru_paksha": False,
-                "month_qualified": True,
-                "is_present": False,
-                "window_count": 0,
-                "windows": [],
-            },
-            "pitru_paksha_bhadrapada_krishna_trayodashi": {
-                "rule_system": "bhadrapada_krishna_trayodashi_sun_hasta_moon_magha",
-                "description": "Bhadrapada Krishna Trayodashi / Pitru Paksha with Sun in Hasta and Moon in Magha",
-                "requires_bhadrapada_pitru_paksha": True,
-                "month_qualified": (
-                    hindu_m.get("Month_Amanta_En") == "Bhadrapada"
-                    or hindu_m.get("Month_Purnimanta_En") == "Bhadrapada"
-                ),
-                "is_present": False,
-                "window_count": 0,
-                "windows": [],
-            },
-        }
-        payload["Gajachchhaya_Yoga"] = {
-            "is_complete_known_variant_set": True,
-            "variant_count": len(gaja_variants),
-            "month_context": {
-                "amanta": hindu_m.get("Month_Amanta_En"),
-                "purnimanta": hindu_m.get("Month_Purnimanta_En"),
-            },
-            "is_present": False,
-            "variants": gaja_variants,
-        }
+        payload["Maitreya_Yoga"] = self.special_yoga_calculator.calculate_maitreya_yoga(
+            jd_sr, jd_nsr, v_idx, payload["Lagna_Full_Day"], tz
+        )
+        payload["Gajachchhaya_Yoga"] = (
+            self.special_yoga_calculator.calculate_gajachchhaya_yoga(
+                jd_sr, jd_nsr, hindu_m, tz
+            )
+        )
         payload["Nakshatra_Shool"] = self.shoola_calculator.calculate_nakshatra_shool(
             self.interval_tracker.collect_nakshatra_intervals(jd_sr, jd_nsr), tz
         )

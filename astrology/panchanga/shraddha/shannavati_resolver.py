@@ -500,12 +500,22 @@ class ShannavatiResolver:
 
     def _shraddha_kala_payload(self, details: dict[str, Any]) -> dict[str, Any]:
         return {
-            "kutapa": self.shraddha_kala.kutapa(details),
-            "rauhina": self.shraddha_kala.rauhina(details),
-            "aparahna": self.shraddha_kala.aparahna(details),
-            "kutapa_to_aparahna_end": self.shraddha_kala.shraddha_muhurta_panchaka(
-                details
-            ),
+            "kutapa": {
+                "name": "Kutapa (muhurta 8)",
+                **self.shraddha_kala.kutapa(details),
+            },
+            "rauhina": {
+                "name": "Rauhina (muhurta 9)",
+                **self.shraddha_kala.rauhina(details),
+            },
+            "aparahna": {
+                "name": "Aparāhna (muhurtas 10–12)",
+                **self.shraddha_kala.aparahna(details),
+            },
+            "kutapa_to_aparahna_end": {
+                "name": "Shraddha span (muhurtas 8–12)",
+                **self.shraddha_kala.shraddha_muhurta_panchaka(details),
+            },
         }
 
     def _resolve_yoga_on_date(

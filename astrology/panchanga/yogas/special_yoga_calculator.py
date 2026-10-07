@@ -33,7 +33,7 @@ class SpecialYogaCalculator:
     }
 
     DWI_PUSHKARA_NAKSHATRAS = [4, 13, 22]
-    TRI_PUSHKARA_NAKSHATRAS = [2, 6, 10, 15, 20, 24]
+    TRI_PUSHKARA_NAKSHATRAS = [2, 6, 11, 15, 20, 24]
     PUSHKARA_TITHIS = [2, 7, 12]
     PUSHKARA_WEEKDAYS = [0, 2, 6]
     RAVI_YOGA_DISTANCES = [4, 6, 9, 10, 13, 20]
@@ -232,6 +232,209 @@ class SpecialYogaCalculator:
     def __init__(self, sun_service: SunService, interval_tracker: IntervalTracker):
         self.sun_service = sun_service
         self.interval_tracker = interval_tracker
+
+    def _clock(self, jd: float, tz: str) -> str:
+        return self.sun_service._jd_to_datetime(jd, tz).strftime("%d/%m/%Y %I:%M:%S %p")
+
+    def calculate_maitreya_yoga(
+        self,
+        jd_start: float,
+        jd_end: float,
+        weekday_index: int,
+        lagna_table: list[dict[str, Any]],
+        tz: str,
+    ) -> dict[str, Any]:
+        raw_rules = [
+            {"weekday_index": 2, "nakshatra_index": 0, "lagna_sign_index": 0},
+            {"weekday_index": 2, "nakshatra_index": 16, "lagna_sign_index": 7},
+        ]
+        rules = []
+        for rule in raw_rules:
+            rules.append(
+                {
+                    **rule,
+                    "combination": (
+                        f"{Vara(rule['weekday_index']).get_name()} + "
+                        f"{Nakshatra(rule['nakshatra_index']).get_name()} + "
+                        f"{Rasi(rule['lagna_sign_index']).get_name()} Lagna"
+                    ),
+                }
+            )
+        windows: list[dict[str, Any]] = []
+        if weekday_index == 2:
+            for rule in rules:
+                for nak in self.interval_tracker.collect_nakshatra_intervals(
+                    jd_start, jd_end
+                ):
+                    if nak["index"] != rule["nakshatra_index"]:
+                        continue
+                    for lagna in lagna_table:
+                        if lagna.get("sign_index") != rule["lagna_sign_index"]:
+                            continue
+                        start_jd = max(float(nak["start_jd"]), float(lagna["start_jd"]))
+                        end_jd = min(float(nak["end_jd"]), float(lagna["end_jd"]))
+                        if start_jd >= end_jd:
+                            continue
+                        windows.append(
+                            {
+                                "combination": rule["combination"],
+                                "weekday": Vara(weekday_index).get_name(),
+                                "nakshatra": nak["name"],
+                                "lagna": Rasi(rule["lagna_sign_index"]).get_name(),
+                                "start_jd": start_jd,
+                                "end_jd": end_jd,
+                                "start": self._clock(start_jd, tz),
+                                "end": self._clock(end_jd, tz),
+                            }
+                        )
+        return {
+            "rule_system": "weekday_nakshatra_lagna_debt_repayment",
+            "is_complete_system": True,
+            "is_present": bool(windows),
+            "window_count": len(windows),
+            "windows": windows,
+            "rules": rules,
+        }
+
+    def calculate_gajachchhaya_yoga(
+        self,
+        jd_start: float,
+        jd_end: float,
+        hindu_month: dict[str, Any],
+        tz: str,
+    ) -> dict[str, Any]:
+        variants = {
+            "trayodashi_hasta_magha": {
+                "rule_system": "krishna_trayodashi_sun_hasta_moon_magha",
+                "description": "Krishna Trayodashi with Sun in Hasta and Moon in Magha",
+                "requires_bhadrapada_pitru_paksha": False,
+                "tithi_phases": [13],
+                "require_krishna_paksha": True,
+                "moon_nakshatra_index": 9,
+            },
+            "amavasya_hasta_hasta": {
+                "rule_system": "krishna_amavasya_sun_hasta_moon_hasta",
+                "description": "Krishna Amavasya with Sun and Moon in Hasta",
+                "requires_bhadrapada_pitru_paksha": False,
+                "tithi_phases": [15],
+                "require_krishna_paksha": True,
+                "moon_nakshatra_index": 12,
+            },
+            "pitru_paksha_bhadrapada_krishna_trayodashi": {
+                "rule_system": "bhadrapada_krishna_trayodashi_sun_hasta_moon_magha",
+                "description": "Bhadrapada Krishna Trayodashi / Pitru Paksha with Sun in Hasta and Moon in Magha",
+                "requires_bhadrapada_pitru_paksha": True,
+                "tithi_phases": [13],
+                "require_krishna_paksha": True,
+                "moon_nakshatra_index": 9,
+            },
+        }
+        tithi_intervals = self.interval_tracker.collect_tithi_intervals(
+            jd_start, jd_end
+        )
+        moon_intervals = self.interval_tracker.collect_nakshatra_intervals(
+            jd_start, jd_end
+        )
+        sun_intervals = self.interval_tracker.collect_sun_nakshatra_intervals(
+            jd_start, jd_end
+        )
+        month_context = {
+            "amanta": hindu_month.get("Month_Amanta_En")
+            or hindu_month.get("Month_Amanta")
+            or "",
+            "purnimanta": hindu_month.get("Month_Purnimanta_En")
+            or hindu_month.get("Month_Purnimanta")
+            or "",
+        }
+        variant_payload: dict[str, Any] = {}
+        for key, variant in variants.items():
+            month_qualified = (
+                not variant["requires_bhadrapada_pitru_paksha"]
+                or month_context["amanta"] == "Bhadrapada"
+                or month_context["purnimanta"] == "Bhadrapada"
+            )
+            windows = (
+                self._match_gajachchhaya(
+                    tithi_intervals,
+                    moon_intervals,
+                    sun_intervals,
+                    variant["tithi_phases"],
+                    variant["require_krishna_paksha"],
+                    variant["moon_nakshatra_index"],
+                    tz,
+                )
+                if month_qualified
+                else []
+            )
+            variant_payload[key] = {
+                "rule_system": variant["rule_system"],
+                "description": variant["description"],
+                "requires_bhadrapada_pitru_paksha": variant[
+                    "requires_bhadrapada_pitru_paksha"
+                ],
+                "month_qualified": month_qualified,
+                "is_present": bool(windows),
+                "window_count": len(windows),
+                "windows": windows,
+            }
+        return {
+            "is_complete_known_variant_set": True,
+            "variant_count": len(variant_payload),
+            "month_context": month_context,
+            "is_present": any(item["is_present"] for item in variant_payload.values()),
+            "variants": variant_payload,
+        }
+
+    def _match_gajachchhaya(
+        self,
+        tithi_intervals: list[dict[str, Any]],
+        moon_intervals: list[dict[str, Any]],
+        sun_intervals: list[dict[str, Any]],
+        target_phases: list[int],
+        require_krishna: bool,
+        moon_nakshatra_index: int,
+        tz: str,
+    ) -> list[dict[str, Any]]:
+        windows = []
+        for tithi in tithi_intervals:
+            phase = int(tithi["phase_index"])
+            tithi_index = int(tithi["index"])
+            if phase not in target_phases:
+                continue
+            is_krishna = tithi_index > 15
+            if require_krishna and not is_krishna:
+                continue
+            for moon in moon_intervals:
+                if int(moon["index"]) != moon_nakshatra_index:
+                    continue
+                for sun in sun_intervals:
+                    if int(sun["index"]) != 12:
+                        continue
+                    start_jd = max(
+                        float(tithi["start_jd"]),
+                        float(moon["start_jd"]),
+                        float(sun["start_jd"]),
+                    )
+                    end_jd = min(
+                        float(tithi["end_jd"]),
+                        float(moon["end_jd"]),
+                        float(sun["end_jd"]),
+                    )
+                    if start_jd >= end_jd:
+                        continue
+                    windows.append(
+                        {
+                            "start_jd": start_jd,
+                            "end_jd": end_jd,
+                            "start": self._clock(start_jd, tz),
+                            "end": self._clock(end_jd, tz),
+                            "tithi": tithi["name"],
+                            "paksha": "Krishna" if is_krishna else "Shukla",
+                            "moon_nakshatra": moon["name"],
+                            "sun_nakshatra": sun["name"],
+                        }
+                    )
+        return windows
 
     def calculate_special_yogas(
         self,
