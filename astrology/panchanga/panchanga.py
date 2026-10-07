@@ -590,7 +590,7 @@ def calculate_kunda_lagna(asc_lon: float) -> dict:
     nak_name, pada, lord = get_nakshatra_info(kunda_val)
 
     return {
-        "kunda_longitude": round(kunda_val, 9),
+        "kunda_longitude": kunda_val,
         "nakshatra": nak_name,
         "pada": pada,
         "lord": lord,

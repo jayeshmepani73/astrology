@@ -446,4 +446,4 @@ def calculate_navamsa_prasna_degree(number: int) -> float:
     idx = number - 1
 
     starting_longitude = idx * navamsa_span
-    return round(starting_longitude, 9)
+    return starting_longitude

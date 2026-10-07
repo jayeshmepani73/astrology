@@ -119,7 +119,7 @@ class SuryaSiddhantaEngine:
 
         # Interpolate
         jya = val1 + (val2 - val1) * (remainder / 225.0)
-        return round(jya, 9)
+        return jya
 
     def calculate_ahargana(self, jd_utc: float) -> float:
         """
@@ -132,7 +132,7 @@ class SuryaSiddhantaEngine:
         jd_ujjain = jd_utc + 0.210462963
 
         ahargana = jd_ujjain - self.KALI_EPOCH_JD
-        return round(ahargana, 9)
+        return ahargana
 
     def calculate_mean_longitude(self, planet: str, ahargana: float) -> float:
         """
@@ -150,7 +150,7 @@ class SuryaSiddhantaEngine:
         fraction = total - math.floor(total)
         degrees = fraction * 360.0
 
-        return round(degrees, 9)
+        return degrees
 
     def _interpolate_paridhi(
         self, true_anomaly: float, p_even: float, p_odd: float
@@ -164,7 +164,7 @@ class SuryaSiddhantaEngine:
         # Surya Siddhanta Formula for changing epicycle:
         # P = P_even - (P_even - P_odd) * |Jya(anomaly) / 3438|
         p = p_even - (p_even - p_odd) * abs(jya_anomaly / 3438.0)
-        return round(p, 9)
+        return p
 
     def _manda_equation(self, planet: str, mean_lon: float, apogee: float) -> float:
         """
@@ -198,7 +198,7 @@ class SuryaSiddhantaEngine:
         else:
             correction = abs(correction)
 
-        return round(correction, 9)
+        return correction
 
     def _shighra_equation(
         self, planet: str, mean_lon: float, shighrocca: float
@@ -252,7 +252,7 @@ class SuryaSiddhantaEngine:
         else:
             correction = -abs(correction)
 
-        return round(correction, 9)
+        return correction
 
     def calculate_true_longitude(self, planet: str, ahargana: float) -> float:
         """
@@ -274,7 +274,7 @@ class SuryaSiddhantaEngine:
 
             manda_phala = self._manda_equation(planet, base_mean_lon, apogee)
             spashta = (base_mean_lon + manda_phala) % 360.0
-            return round(spashta, 9)
+            return spashta
 
         else:
             # Five visible planets require the advanced 4-step process (Shighra 1, Manda 1, Manda 2, Shighra 2)
@@ -304,7 +304,7 @@ class SuryaSiddhantaEngine:
             s_phala_2 = self._shighra_equation(planet, m3, s_u)
             spashta = (m3 + s_phala_2) % 360.0  # True Longitude
 
-            return round(spashta, 9)
+            return spashta
 
 
 class VedangaJyotishaEngine:
@@ -327,16 +327,15 @@ class VedangaJyotishaEngine:
         self.ADHIKA_MASA_PER_YUGA = 2  # Intercalary months
 
         # Derived precision constants
-        self.TITHI_DURATION_DAYS = round(
-            self.CIVIL_DAYS_PER_YUGA / self.TITHIS_PER_YUGA, 9
+        self.TITHI_DURATION_DAYS = (
+            self.CIVIL_DAYS_PER_YUGA / self.TITHIS_PER_YUGA
         )  # ~0.983870968
-        self.KSHAYA_TITHI_INTERVAL = round(
+        self.KSHAYA_TITHI_INTERVAL = (
             self.CIVIL_DAYS_PER_YUGA
-            / (self.TITHIS_PER_YUGA - self.CIVIL_DAYS_PER_YUGA),
-            9,
+            / (self.TITHIS_PER_YUGA - self.CIVIL_DAYS_PER_YUGA)
         )  # ~61 days
-        self.NAKSHATRA_DURATION_DAYS = round(
-            self.CIVIL_DAYS_PER_YUGA / self.NAKSHATRA_SECTORS_MOON, 9
+        self.NAKSHATRA_DURATION_DAYS = (
+            self.CIVIL_DAYS_PER_YUGA / self.NAKSHATRA_SECTORS_MOON
         )
 
     def calculate_yuga_status(self, ahargana: float) -> dict:
@@ -352,7 +351,7 @@ class VedangaJyotishaEngine:
         return {
             "yuga_year_name": names[year_idx],
             "yuga_year_index": year_idx + 1,
-            "progress_within_year": round(year_fraction - year_idx, 9),
+            "progress_within_year": year_fraction - year_idx,
         }
 
     def calculate_tithi(self, ahargana: float) -> dict:
@@ -401,12 +400,12 @@ class VedangaJyotishaEngine:
         paksha_tithi = tithi_number if tithi_number <= 15 else tithi_number - 15
 
         return {
-            "elapsed_tithis_in_yuga": round(elapsed_tithis, 9),
+            "elapsed_tithis_in_yuga": elapsed_tithis,
             "lunar_month_in_yuga": lunar_month_index,
             "tithi_number_in_month": tithi_number,
             "paksha": paksha,
             "paksha_tithi": paksha_tithi,
-            "tithi_fraction_elapsed": round(tithi_in_month - int(tithi_in_month), 9),
+            "tithi_fraction_elapsed": tithi_in_month - int(tithi_in_month),
             "is_kshaya_tithi": is_kshaya_tithi,
             "is_adhika_masa": is_adhika_masa,
             "tithi_duration_days": self.TITHI_DURATION_DAYS,
@@ -458,10 +457,10 @@ class VedangaJyotishaEngine:
         nakshatra_index = int(elapsed_nakshatras % 27.0)
 
         return {
-            "elapsed_nakshatras_in_yuga": round(elapsed_nakshatras, 9),
+            "elapsed_nakshatras_in_yuga": elapsed_nakshatras,
             "nakshatra_index": nakshatra_index,
             "nakshatra_name": nakshatra_names[nakshatra_index],
-            "nakshatra_fraction_elapsed": round((elapsed_nakshatras % 1.0), 9),
+            "nakshatra_fraction_elapsed": (elapsed_nakshatras % 1.0),
             "nakshatra_duration_days": self.NAKSHATRA_DURATION_DAYS,
         }
 
@@ -516,7 +515,7 @@ def generate_ancient_ephemeris(date_utc: datetime.datetime) -> dict:
 
     report = {
         "Datetime_UTC": date_utc.strftime("%Y-%m-%d %H:%M:%S"),
-        "Julian_Day_UTC": round(jd_utc, 9),
+        "Julian_Day_UTC": jd_utc,
         "Surya_Siddhanta_Ahargana": ahargana,
         "Vedanga_Jyotisha": vj_report,
         "Planets": {},

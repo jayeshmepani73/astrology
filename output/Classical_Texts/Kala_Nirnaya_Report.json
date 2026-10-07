@@ -65,15 +65,15 @@
     "sankranti_name": "Makara",
     "sankranti_jd": 2461098.5,
     "punya_kaal_type": "Maha_Punya_Kaal",
-    "punya_kaal_start_jd": 2461098.233333333,
-    "punya_kaal_end_jd": 2461099.016666667,
-    "duration_ghatikas": 46.999999993,
-    "duration_minutes": 1127.999999821,
+    "punya_kaal_start_jd": 2461098.2333333334,
+    "punya_kaal_end_jd": 2461099.0166666666,
+    "duration_ghatikas": 46.99999999254942,
+    "duration_minutes": 1127.999999821186,
     "is_daytime_sankranti": false,
     "ghati_pala_duration": {
       "ghati": 46,
-      "pala": 59.999999553,
-      "total_minutes": 1127.999999821
+      "pala": 59.999999552965164,
+      "total_minutes": 1127.999999821186
     }
   }
 }

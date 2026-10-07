@@ -44,7 +44,7 @@ class BhadraEngine:
             return f"{'-' if seconds < 0 else ''}{int(abs_sec // 3600):02d}:{int((abs_sec % 3600) // 60):02d}:{int(abs_sec % 60):02d}"
 
         def normalize_ghatis(value: float):
-            rounded = round(value, 2)
+            rounded = value
             return int(rounded) if float(rounded).is_integer() else rounded
 
         def iso(jd: float) -> str | None:

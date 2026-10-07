@@ -96,7 +96,7 @@ def calculate_pindayu(planets, asc_lon, sun_lon, moon_lon, planetary_states=None
         # If dist=0 (exalt), frac=1.
         # If dist=180 (debil), frac=0.
 
-        years = round((full_years / 2.0) + (full_years / 2.0) * fraction, 9)
+        years = (full_years / 2.0) + (full_years / 2.0) * fraction
         contributions[p] = years
 
     # 3. Apply Haranas (Reductions)
@@ -411,7 +411,7 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
             dist = 360 - dist
 
         fraction = (180.0 - dist) / 180.0
-        years = round((full_years / 2.0) + (full_years / 2.0) * fraction, 9)
+        years = (full_years / 2.0) + (full_years / 2.0) * fraction
         contributions[p] = years
         harana_details[p] = {"initial": years, "reductions": []}
 
@@ -426,10 +426,10 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
                 diff = 360 - diff
             orb = combustion_orbs.get(p, 15.0)
             if diff < orb:
-                reduction = round(contributions[p] * 0.5, 9)
-                contributions[p] = round(contributions[p] - reduction, 9)
+                reduction = contributions[p] * 0.5
+                contributions[p] = contributions[p] - reduction
                 harana_details[p]["reductions"].append(
-                    {"type": "Astangata", "orb": round(diff, 9), "reduction": reduction}
+                    {"type": "Astangata", "orb": diff, "reduction": reduction}
                 )
 
     # 3. Harana B: Shatrukshetra (Enemy Sign) — 1/3 reduction, except Mars
@@ -438,8 +438,8 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
             continue  # Mars exempt from enemy-sign reduction
         dig = get_planet_dignity(p, planets[p])
         if dig in ["Enemy", "GreatEnemy"]:
-            reduction = round(contributions[p] / 3.0, 9)
-            contributions[p] = round(contributions[p] - reduction, 9)
+            reduction = contributions[p] / 3.0
+            contributions[p] = contributions[p] - reduction
             harana_details[p]["reductions"].append(
                 {"type": "Shatrukshetra", "dignity": dig, "reduction": reduction}
             )
@@ -473,15 +473,15 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
             loss_frac = 1.0 / 6.0 if is_malefic else 1.0 / 12.0
 
         if loss_frac > 0:
-            reduction = round(contributions[strongest_p] * loss_frac, 9)
-            contributions[strongest_p] = round(
-                contributions[strongest_p] - reduction, 9
+            reduction = contributions[strongest_p] * loss_frac
+            contributions[strongest_p] = (
+                contributions[strongest_p] - reduction
             )
             harana_details[strongest_p]["reductions"].append(
                 {
                     "type": "Chakrapata",
                     "house": h,
-                    "loss_fraction": round(loss_frac, 9),
+                    "loss_fraction": loss_frac,
                     "reduction": reduction,
                 }
             )
@@ -499,11 +499,11 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
     benefic_in_lagna = [p for p in lagna_occupants if p in NATURAL_BENEFICS]
 
     for mal_p in malefic_in_lagna:
-        lagna_minutes = round(asc_lon * 60.0, 9)  # Convert degrees to arc-minutes
-        deduction = round((lagna_minutes * contributions[mal_p]) / 21600.0, 9)
+        lagna_minutes = asc_lon * 60.0  # Convert degrees to arc-minutes
+        deduction = (lagna_minutes * contributions[mal_p]) / 21600.0
         if benefic_in_lagna:
-            deduction = round(deduction / 2.0, 9)  # Halved if benefic also in lagna
-        contributions[mal_p] = round(contributions[mal_p] - deduction, 9)
+            deduction = deduction / 2.0  # Halved if benefic also in lagna
+        contributions[mal_p] = contributions[mal_p] - deduction
         harana_details[mal_p]["reductions"].append(
             {
                 "type": "Krurodaya",
@@ -515,12 +515,12 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
 
     # Round all final contributions to 9 decimals
     for p in contributions:
-        contributions[p] = round(contributions[p], 9)
+        contributions[p] = contributions[p]
         harana_details[p]["final"] = contributions[p]
 
     for p in contributions:
-        contributions[p] = round(contributions[p], 9)
-    total_years = round(sum(contributions.values()), 9)
+        contributions[p] = contributions[p]
+    total_years = sum(contributions.values())
 
     return {
         "Total_Years": total_years,

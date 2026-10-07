@@ -7,17 +7,11 @@
     "result": "No Vedha - Transit results will manifest fully"
   },
   "Moon": {
-    "has_vedha": true,
-    "vedha_planets": [
-      "Sun",
-      "Mars"
-    ],
-    "vedha_houses": [
-      8,
-      8
-    ],
+    "has_vedha": false,
+    "vedha_planets": [],
+    "vedha_houses": [],
     "is_vipreet": false,
-    "result": "Vedha present from Sun, Mars in houses [8, 8]. Transit results obstructed."
+    "result": "No Vedha - Transit results will manifest fully"
   },
   "Mars": {
     "has_vedha": true,

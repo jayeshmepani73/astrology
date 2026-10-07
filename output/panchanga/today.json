@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-10-01T12:45:28.775408+00:00",
+        "generated_at": "2026-10-07T06:04:07.835787+00:00",
         "type": "today_panchang",
         "calendar_type": "amanta",
         "locale": "en",
@@ -6215,17 +6215,17 @@
                 "is_present": false,
                 "variants": {
                     "trayodashi_hasta_magha": {
-                        "rule_system": "trayodashi_tithi_sun_hasta_moon_magha",
-                        "description": "Trayodashi tithi with Sun in Hasta and Moon in Magha",
+                        "rule_system": "krishna_trayodashi_sun_hasta_moon_magha",
+                        "description": "Krishna Trayodashi with Sun in Hasta and Moon in Magha",
                         "requires_bhadrapada_pitru_paksha": false,
                         "month_qualified": true,
                         "is_present": false,
                         "window_count": 0,
                         "windows": []
                     },
-                    "amavasya_hasta_magha": {
-                        "rule_system": "amavasya_tithi_sun_hasta_moon_magha",
-                        "description": "Amavasya tithi with Sun in Hasta and Moon in Magha",
+                    "amavasya_hasta_hasta": {
+                        "rule_system": "krishna_amavasya_sun_hasta_moon_hasta",
+                        "description": "Krishna Amavasya with Sun and Moon in Hasta",
                         "requires_bhadrapada_pitru_paksha": false,
                         "month_qualified": true,
                         "is_present": false,
@@ -6356,18 +6356,22 @@
                         },
                         "shraddha_kala": {
                             "kutapa": {
+                                "name": "Kutapa (muhurta 8)",
                                 "start_jd": 2461314.782640432,
                                 "end_jd": 2461314.8158549382
                             },
                             "rauhina": {
+                                "name": "Rauhina (muhurta 9)",
                                 "start_jd": 2461314.8158549382,
                                 "end_jd": 2461314.8490694445
                             },
                             "aparahna": {
+                                "name": "Aparāhna (muhurtas 10–12)",
                                 "start_jd": 2461314.8490694445,
                                 "end_jd": 2461314.9487129627
                             },
                             "kutapa_to_aparahna_end": {
+                                "name": "Shraddha span (muhurtas 8–12)",
                                 "start_jd": 2461314.782640432,
                                 "end_jd": 2461314.9487129627
                             }
@@ -6391,18 +6395,22 @@
                         },
                         "shraddha_kala": {
                             "kutapa": {
+                                "name": "Kutapa (muhurta 8)",
                                 "start_jd": 2461314.782640432,
                                 "end_jd": 2461314.8158549382
                             },
                             "rauhina": {
+                                "name": "Rauhina (muhurta 9)",
                                 "start_jd": 2461314.8158549382,
                                 "end_jd": 2461314.8490694445
                             },
                             "aparahna": {
+                                "name": "Aparāhna (muhurtas 10–12)",
                                 "start_jd": 2461314.8490694445,
                                 "end_jd": 2461314.9487129627
                             },
                             "kutapa_to_aparahna_end": {
+                                "name": "Shraddha span (muhurtas 8–12)",
                                 "start_jd": 2461314.782640432,
                                 "end_jd": 2461314.9487129627
                             }

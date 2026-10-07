@@ -1,49 +1,49 @@
 {
   "Moon": {
     "is_combust": false,
-    "separation": 126.037,
+    "separation": 126.03688857393954,
     "orb_used": 12.0,
     "is_retrograde": false
   },
   "Mars": {
     "is_combust": true,
-    "separation": 12.16,
+    "separation": 12.160359952132154,
     "orb_used": 17.0,
     "is_retrograde": false
   },
   "Mercury": {
     "is_combust": false,
-    "separation": 19.326,
+    "separation": 19.32563222961096,
     "orb_used": 12.0,
     "is_retrograde": true
   },
   "Jupiter": {
     "is_combust": false,
-    "separation": 44.117,
+    "separation": 44.117161227505534,
     "orb_used": 11.0,
     "is_retrograde": false
   },
   "Venus": {
     "is_combust": false,
-    "separation": 42.715,
+    "separation": 42.71485139942811,
     "orb_used": 10.0,
     "is_retrograde": false
   },
   "Saturn": {
     "is_combust": false,
-    "separation": 85.188,
+    "separation": 85.18790730621092,
     "orb_used": 15.0,
     "is_retrograde": false
   },
   "Rahu": {
     "is_combust": false,
-    "separation": 101.054,
+    "separation": 101.05430695374925,
     "orb_used": 0.0,
     "is_retrograde": true
   },
   "Ketu": {
     "is_combust": false,
-    "separation": 78.946,
+    "separation": 78.94569304625074,
     "orb_used": 0.0,
     "is_retrograde": true
   }

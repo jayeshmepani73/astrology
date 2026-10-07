@@ -1,10 +1,10 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-10-01 18:14:16.636715",
+  "timestamp": "2026-10-07 11:33:16.932418",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
-    "total_active_planetary_wars": 0
+    "total_active_planetary_wars": 1
   },
   "geopolitical_kurma_vibhaga": [
     {
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "South-West (Nair\u1e5btha)",
-      "nakshatra_idx": 3,
+      "kurma_direction": "North-West (V\u0101yavya)",
+      "nakshatra_idx": 9,
       "hierarchical_affected_regions": {
-        "global_regions": "South-Western borders, South-West Africa",
-        "national_regions": "Brazil, Argentina, West African nations",
-        "local_regions": "Maharashtra, Goa, Konkan coast, Gujarat (South)"
+        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
+        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
+        "local_regions": "Punjab (North), Haryana, Kashmir borders"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Indra",
-    "mandala_omens": "Thunder without rain, rainbow at night",
-    "mandala_effect": "Destruction of elitist structures, harm to leaders",
+    "current_mandala": "Varu\u1e47a",
+    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
+    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
     "planetary_triggers": [
       "Rahu in Airy Sign"
     ],
@@ -225,7 +225,20 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [],
+  "active_planetary_wars": [
+    {
+      "is_yuddha": true,
+      "type": "Apasavya",
+      "planets": [
+        "Mercury",
+        "Venus"
+      ],
+      "victor": "Venus",
+      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
+      "mundane_effect": "Regional conflicts and sudden economic shifts.",
+      "separation_deg": 0.3249150215068539
+    }
+  ],
   "eclipse_potential_analysis": {
     "status": "No active solar eclipse configuration"
   },

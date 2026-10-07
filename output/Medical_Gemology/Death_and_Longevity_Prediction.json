@@ -1,8 +1,8 @@
 {
   "Part_1_Ayurdaya_Calculated_Longevity_Ages": {
-    "Pindayu_Years": 80.08,
-    "Amsayu_Years": 93.58,
-    "Nisargayu_Years": 81.6,
+    "Pindayu_Years": 80.08060073550881,
+    "Amsayu_Years": 93.57524095429892,
+    "Nisargayu_Years": 81.60478103850961,
     "Jaimini_Brahma": {
       "planet": "Mars",
       "reasoning": "Mars won the Brahma calculation: The strongest eligible lord of the 6th/8th/12th house evaluated from the stronger of either the Ascendant or the 7th house."
@@ -15,7 +15,7 @@
       "planet": "Mercury",
       "reasoning": "Mercury is the lord of the 2nd house and is mathematically stronger than the 8th lord Jupiter by structural sign strength rules. Thus it functions as Prani Rudra (Stronger Destroyer)."
     },
-    "Calculated_Average_Lifespan": 85.09,
+    "Calculated_Average_Lifespan": 85.08687424277245,
     "Mathematical_Danger_Zone": "Critical vulnerability peaks aggressively between ages 83 and 88."
   },
   "Part_2_The_Timing_Engine_When_Dasha_Transits": {
@@ -377,47 +377,47 @@
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-07-22"
+          "Date": "2029-07-23"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-08-01"
+          "Date": "2029-08-02"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-09-05"
+          "Date": "2029-09-01"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-10-05"
+          "Date": "2029-10-01"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2030-04-08"
+          "Date": "2030-04-09"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2026-10-11"
+          "Date": "2026-10-12"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2026-11-05"
+          "Date": "2026-11-01"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2027-01-14"
+          "Date": "2027-01-15"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2027-02-03"
+          "Date": "2027-02-04"
         }
       ]
     }
@@ -463,10 +463,10 @@
   },
   "Part_8_Final_Synthesis": {
     "Longevity_Assessment": {
-      "Pindayu": 80.08,
-      "Amsayu": 93.58,
-      "Nisargayu": 81.6,
-      "Calculated_Average": 85.09,
+      "Pindayu": 80.08060073550881,
+      "Amsayu": 93.57524095429892,
+      "Nisargayu": 81.60478103850961,
+      "Calculated_Average": 85.08687424277245,
       "Longevity_Class": "Purnayu (Full Life)",
       "Danger_Zone_Ages": "82 to 89"
     },

@@ -866,7 +866,7 @@
     "nadi_amsa": {
       "nadi_index": 5,
       "d1_physical_sign_index": 1,
-      "d1_physical_degree_in_sign": 29.003451584,
+      "d1_physical_degree_in_sign": 29.003451584141374,
       "d1_sign_type": "Fixed",
       "nadi_name": "Shaankari"
     },

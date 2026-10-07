@@ -32,7 +32,7 @@ def calculate_hora(
     if is_day:
         duration_total = (sunset_dt - sunrise_dt).total_seconds()
         elapsed = (current_dt - sunrise_dt).total_seconds()
-        hora_duration = round(duration_total / 12.0, 9)
+        hora_duration = duration_total / 12.0
         hora_idx = int(elapsed // hora_duration) + 1
         base_offset = 0
     else:
@@ -42,7 +42,7 @@ def calculate_hora(
             # Handle before sunrise case if caller didn't normalize
             pass
 
-        hora_duration = round(duration_total / 12.0, 9)
+        hora_duration = duration_total / 12.0
         hora_idx = int(elapsed // hora_duration) + 1
         base_offset = 12
 
@@ -57,7 +57,7 @@ def calculate_hora(
         "is_day_hora": is_day,
         "ruler": current_ruler,
         "hora_duration_seconds": hora_duration,
-        "hora_duration_minutes": round(hora_duration / 60.0, 2),
+        "hora_duration_minutes": hora_duration / 60.0,
     }
 
 
@@ -83,7 +83,7 @@ def calculate_chogadiya(
         elapsed = (current_dt - sunset_dt).total_seconds()
         mode = "Night"
 
-    div_duration = round(duration_total / 8.0, 9)
+    div_duration = duration_total / 8.0
     div_idx = int(elapsed // div_duration)
     if div_idx >= 8:
         div_idx = 7
@@ -179,7 +179,7 @@ def calculate_chogadiya(
         "division": div_idx + 1,
         "name": name,
         "is_auspicious": name in ["Amrit", "Shubh", "Labh"],
-        "division_duration_minutes": round(div_duration / 60.0, 2),
+        "division_duration_minutes": div_duration / 60.0,
     }
 
 
@@ -190,7 +190,7 @@ def calculate_bad_times(
     Rahu Kaal, Gulika, Yamaganda with 1/8th day precision.
     """
     day_duration = (sunset_dt - sunrise_dt).total_seconds()
-    part = round(day_duration / 8.0, 9)
+    part = day_duration / 8.0
 
     rahu_parts = {1: 2, 2: 7, 3: 5, 4: 6, 5: 4, 6: 3, 0: 8}
     gulika_parts = {1: 6, 2: 5, 3: 4, 4: 3, 5: 2, 6: 1, 0: 7}
@@ -202,7 +202,7 @@ def calculate_bad_times(
         return {
             "start": start.strftime("%H:%M:%S"),
             "end": end.strftime("%H:%M:%S"),
-            "duration_min": round(part / 60.0, 2),
+            "duration_min": part / 60.0,
         }
 
     return {
@@ -328,7 +328,7 @@ def calculate_abhijit_muhurta(
     It destroys all doshas (Sarva Dosha Nashaka).
     """
     day_seconds = (sunset_dt - sunrise_dt).total_seconds()
-    muhurta_duration = round(day_seconds / 15.0, 9)
+    muhurta_duration = day_seconds / 15.0
 
     # 8th muhurta (0-indexed: 7th)
     abhijit_start = sunrise_dt + datetime.timedelta(seconds=7 * muhurta_duration)
@@ -342,7 +342,7 @@ def calculate_abhijit_muhurta(
         "abhijit_start": abhijit_start.strftime("%H:%M:%S"),
         "abhijit_end": abhijit_end.strftime("%H:%M:%S"),
         "solar_noon": solar_noon.strftime("%H:%M:%S"),
-        "muhurta_duration_minutes": round(muhurta_duration / 60.0, 2),
+        "muhurta_duration_minutes": muhurta_duration / 60.0,
         "muhurta_number": "8th of 15 (Abhijit)",
         "nature": "Sarva Dosha Nashaka — destroys all doshas",
         "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

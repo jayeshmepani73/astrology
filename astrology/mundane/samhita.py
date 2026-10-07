@@ -53,7 +53,7 @@ def calculate_advanced_eclipse_severity(
             if diff < 10 or abs(diff - 90) < 10 or abs(diff - 180) < 10:
                 malefic_stress += 1
                 active_stressors.append(
-                    f"{m} in critical aspect ({round(diff, 2)} deg)"
+                    f"{m} in critical aspect ({diff} deg)"
                 )
 
     base_severity = "Moderate"
@@ -138,7 +138,7 @@ def calculate_precise_graha_yuddha(
         "victor": victor,
         "victory_reason": reason,
         "mundane_effect": mundane_effects.get(y_type, "General unrest"),
-        "separation_deg": round(diff, 4),
+        "separation_deg": diff,
     }
 
 

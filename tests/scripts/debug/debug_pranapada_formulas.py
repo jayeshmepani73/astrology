@@ -10,7 +10,7 @@ from config import BIRTH
 def to_dms(deg):
     d = int(deg)
     m = int((deg - d) * 60)
-    s = round((deg - d - m / 60) * 3600, 2)
+    s = (deg - d - m / 60) * 3600
     return f"{d:02d}° {m:02d}' {s:05.2f}\""
 
 

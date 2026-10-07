@@ -49,16 +49,16 @@
       "length": 30.0,
       "total_area": 1350.0,
       "pada_width": 5.0,
-      "pada_length": 3.333333333,
+      "pada_length": 3.3333333333333335,
       "total_padas": 81,
       "grid": "9\u00d79 Paramasaayika Mandala"
     },
     "brahmasthan": {
       "description": "Brahma (Brahmasthan \u2014 9 central padas)",
       "x_range": "15.0 to 30.0",
-      "y_range": "9.999999999 to 19.999999998",
-      "area": 149.999999985,
-      "area_percentage": 11.11,
+      "y_range": "10.0 to 20.0",
+      "area": 150.0,
+      "area_percentage": 11.11111111111111,
       "rule": "MUST remain open \u2014 no pillars, walls, stairs, or toilets"
     },
     "deity_zones": {

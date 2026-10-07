@@ -56,7 +56,7 @@ def calculate_svara_shastra(
         start_nadi = "Right (Pingala)" if paksha == "Shukla" else "Left (Ida)"
 
     # Swara alternates every 60 minutes
-    minutes_since_sunrise = round(diff_seconds / 60.0, 9)
+    minutes_since_sunrise = diff_seconds / 60.0
     current_hour_idx = int(minutes_since_sunrise // 60)
 
     # Current Nadi determination
@@ -113,7 +113,7 @@ def calculate_svara_shastra(
         elapsed += t["dur"]
 
     tattva_name = selected_tattva["name"]
-    minutes_in_tattva = round(min_in_hour - elapsed, 9)
+    minutes_in_tattva = min_in_hour - elapsed
 
     # ================================================================
     # System 3: Breath Length (Shvasa Pramana) per Tattva

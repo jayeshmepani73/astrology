@@ -582,20 +582,20 @@ class DeathPredictionEngine:
 
         return {
             "Pindayu_Years": (
-                round(pindayu, 2) if isinstance(pindayu, (int, float)) else pindayu
+                pindayu if isinstance(pindayu, (int, float)) else pindayu
             ),
             "Amsayu_Years": (
-                round(amsayu, 2) if isinstance(amsayu, (int, float)) else amsayu
+                amsayu if isinstance(amsayu, (int, float)) else amsayu
             ),
             "Nisargayu_Years": (
-                round(nisargayu, 2)
+                nisargayu
                 if isinstance(nisargayu, (int, float))
                 else nisargayu
             ),
             "Jaimini_Brahma": j_factors.get("Brahma", "Unknown"),
             "Jaimini_Maheshwara": j_factors.get("Maheshwara", "Unknown"),
             "Jaimini_Rudra": j_factors.get("Rudra", "Unknown"),
-            "Calculated_Average_Lifespan": round(avg_longevity, 2),
+            "Calculated_Average_Lifespan": avg_longevity,
             "Mathematical_Danger_Zone": f"Critical vulnerability peaks aggressively between ages {math.floor(avg_longevity - 2)} and {math.ceil(avg_longevity + 2)}.",
         }
 
@@ -816,7 +816,7 @@ class DeathPredictionEngine:
                 res = check_mrityu_bhaga(p, lon)
                 if res.get("is_active"):
                     mrityu_bhaga_hits.append(
-                        f"{p} is exactly placed on a fatal Mrityu Bhaga degree (Diff: {round(res.get('diff', 0), 2)}°)."
+                        f"{p} is exactly placed on a fatal Mrityu Bhaga degree (Diff: {res.get('diff', 0)}°)."
                     )
 
         asc_mb = check_mrityu_bhaga("Ascendant", self.asc_lon)
@@ -927,10 +927,10 @@ class DeathPredictionEngine:
         danger_end_age = math.ceil(avg_lifespan + 3)
 
         synthesis["Longevity_Assessment"] = {
-            "Pindayu": round(pindayu, 2),
-            "Amsayu": round(amsayu, 2),
-            "Nisargayu": round(nisargayu, 2),
-            "Calculated_Average": round(avg_lifespan, 2),
+            "Pindayu": pindayu,
+            "Amsayu": amsayu,
+            "Nisargayu": nisargayu,
+            "Calculated_Average": avg_lifespan,
             "Longevity_Class": longevity_class,
             "Danger_Zone_Ages": f"{danger_start_age} to {danger_end_age}",
         }

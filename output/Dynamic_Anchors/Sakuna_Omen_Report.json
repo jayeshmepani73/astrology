@@ -5,12 +5,13 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 21,
-    "nakshatra": "Rohini",
-    "hora_lord": "Mars",
-    "malefic_count": 1
+    "tithi": 27,
+    "nakshatra": "Magha",
+    "hora_lord": "Sun",
+    "malefic_count": 2
   },
   "details": [
-    "Hora Lord (Mars) is a natural malefic."
+    "Nakshatra (Magha) is of fierce/dreadful nature.",
+    "Hora Lord (Sun) is a natural malefic."
   ]
 }

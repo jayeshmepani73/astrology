@@ -126,7 +126,7 @@ def calculate_panchapakshi(
             "mode": mode,
             "yama_number": yama_idx + 1,
             "activity": ACTIVITY_NAMES[activity_idx],
-            "minutes_into_yama": round(elapsed % yama_duration / 60.0, 9),
-            "yama_duration_min": round(yama_duration / 60.0, 9),
+            "minutes_into_yama": elapsed % yama_duration / 60.0,
+            "yama_duration_min": yama_duration / 60.0,
         },
     }

@@ -406,7 +406,7 @@ def calculate_bhav_drishti_bala(midpoints, planets, asc_lon):
 
         # Net Drishti = (Benefic - Malefic) / 4 (As per BPHS context for Bhava)
         net = (total_benefic - total_malefic) / 4.0
-        result[h + 1] = round(net, 2)
+        result[h + 1] = net
 
     return result
 
@@ -431,9 +431,9 @@ def calculate_bhava_bala_breakdown(midpoints, planets, asc_lon, shadbala_totals)
     result = {}
     for h in range(1, 13):
         result[h] = {
-            "Adhipati": round(adhipati.get(h, 0), 2),
-            "Dig": round(dig.get(h, 0), 2),
-            "Drishti": round(drishti.get(h, 0), 2),
-            "Total": round(adhipati.get(h, 0) + dig.get(h, 0) + drishti.get(h, 0), 2),
+            "Adhipati": adhipati.get(h, 0),
+            "Dig": dig.get(h, 0),
+            "Drishti": drishti.get(h, 0),
+            "Total": adhipati.get(h, 0) + dig.get(h, 0) + drishti.get(h, 0),
         }
     return result

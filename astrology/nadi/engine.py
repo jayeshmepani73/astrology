@@ -51,10 +51,10 @@ def calculate_nadiamsa_600_progression(birth_data, age_years):
         div_idx = int(deg_in_sign / 0.05) + 1
 
         res[p] = {
-            "longitude": round(float(prog_lon), 9),
+            "longitude": float(prog_lon),
             "sign": ZODIAC_SIGNS[sign_idx],
             "nadiamsa_600_index": div_idx,
-            "degree_in_sign": round(float(deg_in_sign), 9),
+            "degree_in_sign": float(deg_in_sign),
         }
 
     return res

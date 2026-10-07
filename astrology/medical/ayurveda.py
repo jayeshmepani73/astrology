@@ -68,12 +68,12 @@ def calculate_ayurvedic_profile(
     - Planetary Pathologies for all planets in Dusthana houses
     - House-based health significations for the 6th, 8th, and 12th houses
     """
-    asc_deg = round(float(asc_deg), 9)
+    asc_deg = float(asc_deg)
     asc_sign_idx = int(asc_deg / 30)
 
     # 1. Tridosha Calculation
     lagna_lord = SIGN_LORDS[asc_sign_idx]
-    moon_lon = round(float(planets.get("Moon", 0.0)), 9)
+    moon_lon = float(planets.get("Moon", 0.0))
     moon_sign_idx = int(moon_lon / 30)
     moon_lord = SIGN_LORDS[moon_sign_idx]
 

@@ -1,6 +1,6 @@
 {
     "meta": {
-        "generated_at": "2026-10-01T12:45:45.286393+00:00",
+        "generated_at": "2026-10-07T06:04:25.252448+00:00",
         "type": "festivals",
         "year": 2026,
         "calendar_type": "amanta",
@@ -3738,7 +3738,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 19.9582,
+                                        "waxing_ecliptic_separation_deg": 19.958161515901566,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -3757,7 +3757,7 @@
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461061.042337963,
                                         "pradosha_end_jd": 2461061.259763889,
-                                        "pradosha_dvitiya_muhurtas": 6,
+                                        "pradosha_dvitiya_muhurtas": 6.00000000257004,
                                         "ds_6_muhurta_pradosha_passed": true
                                     },
                                     "nirnayamrita": {
@@ -4036,7 +4036,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.9582,
+                                    "waxing_ecliptic_separation_deg": 19.958161515901566,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -4055,7 +4055,7 @@
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461061.042337963,
                                     "pradosha_end_jd": 2461061.259763889,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.00000000257004,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -4263,7 +4263,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.9582,
+                                    "waxing_ecliptic_separation_deg": 19.958161515901566,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -4282,7 +4282,7 @@
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461061.042337963,
                                     "pradosha_end_jd": 2461061.259763889,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.00000000257004,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -4565,7 +4565,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 19.9582,
+                                "waxing_ecliptic_separation_deg": 19.958161515901566,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -4584,7 +4584,7 @@
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461061.042337963,
                                 "pradosha_end_jd": 2461061.259763889,
-                                "pradosha_dvitiya_muhurtas": 6,
+                                "pradosha_dvitiya_muhurtas": 6.00000000257004,
                                 "ds_6_muhurta_pradosha_passed": true
                             },
                             "nirnayamrita": {
@@ -10625,7 +10625,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 12.9624,
+                                        "waxing_ecliptic_separation_deg": 12.962409266050997,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -10644,7 +10644,7 @@
                                         "ds_3_muhurta_aparahna_passed": false,
                                         "pradosha_start_jd": 2461090.055277778,
                                         "pradosha_end_jd": 2461090.263851852,
-                                        "pradosha_dvitiya_muhurtas": 6,
+                                        "pradosha_dvitiya_muhurtas": 6.000000005358226,
                                         "ds_6_muhurta_pradosha_passed": true
                                     },
                                     "nirnayamrita": {
@@ -10923,7 +10923,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 12.9624,
+                                    "waxing_ecliptic_separation_deg": 12.962409266050997,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -10942,7 +10942,7 @@
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461090.055277778,
                                     "pradosha_end_jd": 2461090.263851852,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000005358226,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -11150,7 +11150,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 12.9624,
+                                    "waxing_ecliptic_separation_deg": 12.962409266050997,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -11169,7 +11169,7 @@
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461090.055277778,
                                     "pradosha_end_jd": 2461090.263851852,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000005358226,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -11452,7 +11452,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 12.9624,
+                                "waxing_ecliptic_separation_deg": 12.962409266050997,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -11471,7 +11471,7 @@
                                 "ds_3_muhurta_aparahna_passed": false,
                                 "pradosha_start_jd": 2461090.055277778,
                                 "pradosha_end_jd": 2461090.263851852,
-                                "pradosha_dvitiya_muhurtas": 6,
+                                "pradosha_dvitiya_muhurtas": 6.000000005358226,
                                 "ds_6_muhurta_pradosha_passed": true
                             },
                             "nirnayamrita": {
@@ -17617,7 +17617,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 19.8415,
+                                        "waxing_ecliptic_separation_deg": 19.84153009628119,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -17915,7 +17915,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.8415,
+                                    "waxing_ecliptic_separation_deg": 19.84153009628119,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -18142,7 +18142,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 19.8415,
+                                    "waxing_ecliptic_separation_deg": 19.84153009628119,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -18444,7 +18444,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 19.8415,
+                                "waxing_ecliptic_separation_deg": 19.84153009628119,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -25199,7 +25199,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 14.932,
+                                        "waxing_ecliptic_separation_deg": 14.932025369621321,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -25214,7 +25214,7 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461148.859405093,
                                         "aparahna_end_jd": 2461148.965877315,
-                                        "aparahna_dvitiya_muhurtas": 2.9331,
+                                        "aparahna_dvitiya_muhurtas": 2.9331227491359027,
                                         "ds_3_muhurta_aparahna_passed": false,
                                         "pradosha_start_jd": 2461149.072349537,
                                         "pradosha_end_jd": 2461149.2591689816,
@@ -25497,7 +25497,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 14.932,
+                                    "waxing_ecliptic_separation_deg": 14.932025369621321,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -25512,7 +25512,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461148.859405093,
                                     "aparahna_end_jd": 2461148.965877315,
-                                    "aparahna_dvitiya_muhurtas": 2.9331,
+                                    "aparahna_dvitiya_muhurtas": 2.9331227491359027,
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461149.072349537,
                                     "pradosha_end_jd": 2461149.2591689816,
@@ -25724,7 +25724,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 14.932,
+                                    "waxing_ecliptic_separation_deg": 14.932025369621321,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -25739,7 +25739,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461148.859405093,
                                     "aparahna_end_jd": 2461148.965877315,
-                                    "aparahna_dvitiya_muhurtas": 2.9331,
+                                    "aparahna_dvitiya_muhurtas": 2.9331227491359027,
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461149.072349537,
                                     "pradosha_end_jd": 2461149.2591689816,
@@ -26026,7 +26026,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 14.932,
+                                "waxing_ecliptic_separation_deg": 14.932025369621321,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -26041,7 +26041,7 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461148.859405093,
                                 "aparahna_end_jd": 2461148.965877315,
-                                "aparahna_dvitiya_muhurtas": 2.9331,
+                                "aparahna_dvitiya_muhurtas": 2.9331227491359027,
                                 "ds_3_muhurta_aparahna_passed": false,
                                 "pradosha_start_jd": 2461149.072349537,
                                 "pradosha_end_jd": 2461149.2591689816,
@@ -32526,7 +32526,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 24.9294,
+                                        "waxing_ecliptic_separation_deg": 24.929369552571693,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -32541,7 +32541,7 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461178.8596296296,
                                         "aparahna_end_jd": 2461178.970694444,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 2.9999999924531426,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461179.081759259,
                                         "pradosha_end_jd": 2461179.2595185186,
@@ -32824,7 +32824,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.9294,
+                                    "waxing_ecliptic_separation_deg": 24.929369552571693,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -32839,7 +32839,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461178.8596296296,
                                     "aparahna_end_jd": 2461178.970694444,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.9999999924531426,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461179.081759259,
                                     "pradosha_end_jd": 2461179.2595185186,
@@ -33051,7 +33051,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.9294,
+                                    "waxing_ecliptic_separation_deg": 24.929369552571693,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -33066,7 +33066,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461178.8596296296,
                                     "aparahna_end_jd": 2461178.970694444,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.9999999924531426,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461179.081759259,
                                     "pradosha_end_jd": 2461179.2595185186,
@@ -33353,7 +33353,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 24.9294,
+                                "waxing_ecliptic_separation_deg": 24.929369552571693,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -33368,7 +33368,7 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461178.8596296296,
                                 "aparahna_end_jd": 2461178.970694444,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 2.9999999924531426,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461179.081759259,
                                 "pradosha_end_jd": 2461179.2595185186,
@@ -38020,7 +38020,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 20.9438,
+                                        "waxing_ecliptic_separation_deg": 20.943828829477596,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -38318,7 +38318,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9438,
+                                    "waxing_ecliptic_separation_deg": 20.943828829477596,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -38545,7 +38545,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 20.9438,
+                                    "waxing_ecliptic_separation_deg": 20.943828829477596,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -38847,7 +38847,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 20.9438,
+                                "waxing_ecliptic_separation_deg": 20.943828829477596,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -43668,7 +43668,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 16.4973,
+                                        "waxing_ecliptic_separation_deg": 16.4972545983464,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -43683,11 +43683,11 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461236.8666782407,
                                         "aparahna_end_jd": 2461236.978831019,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 3.0000000074736475,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461237.0909837964,
                                         "pradosha_end_jd": 2461237.2667939817,
-                                        "pradosha_dvitiya_muhurtas": 6,
+                                        "pradosha_dvitiya_muhurtas": 6.000000006356783,
                                         "ds_6_muhurta_pradosha_passed": true
                                     },
                                     "nirnayamrita": {
@@ -43966,7 +43966,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.4973,
+                                    "waxing_ecliptic_separation_deg": 16.4972545983464,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -43981,11 +43981,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461236.8666782407,
                                     "aparahna_end_jd": 2461236.978831019,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 3.0000000074736475,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461237.0909837964,
                                     "pradosha_end_jd": 2461237.2667939817,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000006356783,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -44193,7 +44193,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.4973,
+                                    "waxing_ecliptic_separation_deg": 16.4972545983464,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -44208,11 +44208,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461236.8666782407,
                                     "aparahna_end_jd": 2461236.978831019,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 3.0000000074736475,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461237.0909837964,
                                     "pradosha_end_jd": 2461237.2667939817,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000006356783,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -44495,7 +44495,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 16.4973,
+                                "waxing_ecliptic_separation_deg": 16.4972545983464,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -44510,11 +44510,11 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461236.8666782407,
                                 "aparahna_end_jd": 2461236.978831019,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 3.0000000074736475,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461237.0909837964,
                                 "pradosha_end_jd": 2461237.2667939817,
-                                "pradosha_dvitiya_muhurtas": 6,
+                                "pradosha_dvitiya_muhurtas": 6.000000006356783,
                                 "ds_6_muhurta_pradosha_passed": true
                             },
                             "nirnayamrita": {
@@ -50943,7 +50943,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 24.3428,
+                                        "waxing_ecliptic_separation_deg": 24.34280147277306,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -50958,7 +50958,7 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461266.8637939813,
                                         "aparahna_end_jd": 2461266.9720300925,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 3.0000000025813636,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461267.0802662037,
                                         "pradosha_end_jd": 2461267.2639050926,
@@ -51241,7 +51241,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.3428,
+                                    "waxing_ecliptic_separation_deg": 24.34280147277306,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -51256,7 +51256,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461266.8637939813,
                                     "aparahna_end_jd": 2461266.9720300925,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 3.0000000025813636,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461267.0802662037,
                                     "pradosha_end_jd": 2461267.2639050926,
@@ -51468,7 +51468,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 24.3428,
+                                    "waxing_ecliptic_separation_deg": 24.34280147277306,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -51483,7 +51483,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461266.8637939813,
                                     "aparahna_end_jd": 2461266.9720300925,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 3.0000000025813636,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461267.0802662037,
                                     "pradosha_end_jd": 2461267.2639050926,
@@ -51770,7 +51770,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 24.3428,
+                                "waxing_ecliptic_separation_deg": 24.34280147277306,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -51785,7 +51785,7 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461266.8637939813,
                                 "aparahna_end_jd": 2461266.9720300925,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 3.0000000025813636,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461267.0802662037,
                                 "pradosha_end_jd": 2461267.2639050926,
@@ -58670,7 +58670,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 17.7902,
+                                        "waxing_ecliptic_separation_deg": 17.79019151125479,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -58685,11 +58685,11 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461295.855423611,
                                         "aparahna_end_jd": 2461295.958585648,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 2.999999991875012,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461296.061747685,
                                         "pradosha_end_jd": 2461296.255511574,
-                                        "pradosha_dvitiya_muhurtas": 6,
+                                        "pradosha_dvitiya_muhurtas": 5.99999999711611,
                                         "ds_6_muhurta_pradosha_passed": true
                                     },
                                     "nirnayamrita": {
@@ -58968,7 +58968,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 17.7902,
+                                    "waxing_ecliptic_separation_deg": 17.79019151125479,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -58983,11 +58983,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461295.855423611,
                                     "aparahna_end_jd": 2461295.958585648,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999991875012,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461296.061747685,
                                     "pradosha_end_jd": 2461296.255511574,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 5.99999999711611,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -59195,7 +59195,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 17.7902,
+                                    "waxing_ecliptic_separation_deg": 17.79019151125479,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -59210,11 +59210,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461295.855423611,
                                     "aparahna_end_jd": 2461295.958585648,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999991875012,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461296.061747685,
                                     "pradosha_end_jd": 2461296.255511574,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 5.99999999711611,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -59497,7 +59497,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 17.7902,
+                                "waxing_ecliptic_separation_deg": 17.79019151125479,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -59512,11 +59512,11 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461295.855423611,
                                 "aparahna_end_jd": 2461295.958585648,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 2.999999991875012,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461296.061747685,
                                 "pradosha_end_jd": 2461296.255511574,
-                                "pradosha_dvitiya_muhurtas": 6,
+                                "pradosha_dvitiya_muhurtas": 5.99999999711611,
                                 "ds_6_muhurta_pradosha_passed": true
                             },
                             "nirnayamrita": {
@@ -66619,7 +66619,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 22.1998,
+                                        "waxing_ecliptic_separation_deg": 22.199849943419082,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -66634,11 +66634,11 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461325.845851852,
                                         "aparahna_end_jd": 2461325.9434814816,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 2.999999997138197,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461326.041111111,
                                         "pradosha_end_jd": 2461326.245962963,
-                                        "pradosha_dvitiya_muhurtas": 4.5651,
+                                        "pradosha_dvitiya_muhurtas": 4.565114632952133,
                                         "ds_6_muhurta_pradosha_passed": false
                                     },
                                     "nirnayamrita": {
@@ -66917,7 +66917,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 22.1998,
+                                    "waxing_ecliptic_separation_deg": 22.199849943419082,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -66932,11 +66932,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461325.845851852,
                                     "aparahna_end_jd": 2461325.9434814816,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999997138197,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461326.041111111,
                                     "pradosha_end_jd": 2461326.245962963,
-                                    "pradosha_dvitiya_muhurtas": 4.5651,
+                                    "pradosha_dvitiya_muhurtas": 4.565114632952133,
                                     "ds_6_muhurta_pradosha_passed": false
                                 },
                                 "nirnayamrita": {
@@ -67144,7 +67144,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 22.1998,
+                                    "waxing_ecliptic_separation_deg": 22.199849943419082,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -67159,11 +67159,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461325.845851852,
                                     "aparahna_end_jd": 2461325.9434814816,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999997138197,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461326.041111111,
                                     "pradosha_end_jd": 2461326.245962963,
-                                    "pradosha_dvitiya_muhurtas": 4.5651,
+                                    "pradosha_dvitiya_muhurtas": 4.565114632952133,
                                     "ds_6_muhurta_pradosha_passed": false
                                 },
                                 "nirnayamrita": {
@@ -67446,7 +67446,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 22.1998,
+                                "waxing_ecliptic_separation_deg": 22.199849943419082,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -67461,11 +67461,11 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461325.845851852,
                                 "aparahna_end_jd": 2461325.9434814816,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 2.999999997138197,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461326.041111111,
                                 "pradosha_end_jd": 2461326.245962963,
-                                "pradosha_dvitiya_muhurtas": 4.5651,
+                                "pradosha_dvitiya_muhurtas": 4.565114632952133,
                                 "ds_6_muhurta_pradosha_passed": false
                             },
                             "nirnayamrita": {
@@ -76197,7 +76197,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 25.035,
+                                        "waxing_ecliptic_separation_deg": 25.035020279580408,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -76212,7 +76212,7 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461355.8416319443,
                                         "aparahna_end_jd": 2461355.9342939816,
-                                        "aparahna_dvitiya_muhurtas": 2.9643,
+                                        "aparahna_dvitiya_muhurtas": 2.964300333059502,
                                         "ds_3_muhurta_aparahna_passed": false,
                                         "pradosha_start_jd": 2461356.0269560185,
                                         "pradosha_end_jd": 2461356.24180787,
@@ -76495,7 +76495,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 25.035,
+                                    "waxing_ecliptic_separation_deg": 25.035020279580408,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -76510,7 +76510,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461355.8416319443,
                                     "aparahna_end_jd": 2461355.9342939816,
-                                    "aparahna_dvitiya_muhurtas": 2.9643,
+                                    "aparahna_dvitiya_muhurtas": 2.964300333059502,
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461356.0269560185,
                                     "pradosha_end_jd": 2461356.24180787,
@@ -76722,7 +76722,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 25.035,
+                                    "waxing_ecliptic_separation_deg": 25.035020279580408,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -76737,7 +76737,7 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461355.8416319443,
                                     "aparahna_end_jd": 2461355.9342939816,
-                                    "aparahna_dvitiya_muhurtas": 2.9643,
+                                    "aparahna_dvitiya_muhurtas": 2.964300333059502,
                                     "ds_3_muhurta_aparahna_passed": false,
                                     "pradosha_start_jd": 2461356.0269560185,
                                     "pradosha_end_jd": 2461356.24180787,
@@ -77024,7 +77024,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 25.035,
+                                "waxing_ecliptic_separation_deg": 25.035020279580408,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -77039,7 +77039,7 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461355.8416319443,
                                 "aparahna_end_jd": 2461355.9342939816,
-                                "aparahna_dvitiya_muhurtas": 2.9643,
+                                "aparahna_dvitiya_muhurtas": 2.964300333059502,
                                 "ds_3_muhurta_aparahna_passed": false,
                                 "pradosha_start_jd": 2461356.0269560185,
                                 "pradosha_end_jd": 2461356.24180787,
@@ -83143,7 +83143,7 @@
                                         "status": "COMPUTED"
                                     },
                                     "ss10_1": {
-                                        "waxing_ecliptic_separation_deg": 16.2215,
+                                        "waxing_ecliptic_separation_deg": 16.22152474406488,
                                         "threshold_deg": 12,
                                         "passed": true,
                                         "is_waxing_at_sunset": true,
@@ -83158,11 +83158,11 @@
                                         "dvitiya_interval_available": true,
                                         "aparahna_start_jd": 2461384.84625463,
                                         "aparahna_end_jd": 2461384.9359861114,
-                                        "aparahna_dvitiya_muhurtas": 3,
+                                        "aparahna_dvitiya_muhurtas": 2.999999996886302,
                                         "ds_3_muhurta_aparahna_passed": true,
                                         "pradosha_start_jd": 2461385.025717593,
                                         "pradosha_end_jd": 2461385.246430556,
-                                        "pradosha_dvitiya_muhurtas": 6,
+                                        "pradosha_dvitiya_muhurtas": 6.000000002531766,
                                         "ds_6_muhurta_pradosha_passed": true
                                     },
                                     "nirnayamrita": {
@@ -83441,7 +83441,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.2215,
+                                    "waxing_ecliptic_separation_deg": 16.22152474406488,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -83456,11 +83456,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461384.84625463,
                                     "aparahna_end_jd": 2461384.9359861114,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999996886302,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461385.025717593,
                                     "pradosha_end_jd": 2461385.246430556,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000002531766,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -83668,7 +83668,7 @@
                                     "status": "COMPUTED"
                                 },
                                 "ss10_1": {
-                                    "waxing_ecliptic_separation_deg": 16.2215,
+                                    "waxing_ecliptic_separation_deg": 16.22152474406488,
                                     "threshold_deg": 12,
                                     "passed": true,
                                     "is_waxing_at_sunset": true,
@@ -83683,11 +83683,11 @@
                                     "dvitiya_interval_available": true,
                                     "aparahna_start_jd": 2461384.84625463,
                                     "aparahna_end_jd": 2461384.9359861114,
-                                    "aparahna_dvitiya_muhurtas": 3,
+                                    "aparahna_dvitiya_muhurtas": 2.999999996886302,
                                     "ds_3_muhurta_aparahna_passed": true,
                                     "pradosha_start_jd": 2461385.025717593,
                                     "pradosha_end_jd": 2461385.246430556,
-                                    "pradosha_dvitiya_muhurtas": 6,
+                                    "pradosha_dvitiya_muhurtas": 6.000000002531766,
                                     "ds_6_muhurta_pradosha_passed": true
                                 },
                                 "nirnayamrita": {
@@ -83970,7 +83970,7 @@
                                 "status": "COMPUTED"
                             },
                             "ss10_1": {
-                                "waxing_ecliptic_separation_deg": 16.2215,
+                                "waxing_ecliptic_separation_deg": 16.22152474406488,
                                 "threshold_deg": 12,
                                 "passed": true,
                                 "is_waxing_at_sunset": true,
@@ -83985,11 +83985,11 @@
                                 "dvitiya_interval_available": true,
                                 "aparahna_start_jd": 2461384.84625463,
                                 "aparahna_end_jd": 2461384.9359861114,
-                                "aparahna_dvitiya_muhurtas": 3,
+                                "aparahna_dvitiya_muhurtas": 2.999999996886302,
                                 "ds_3_muhurta_aparahna_passed": true,
                                 "pradosha_start_jd": 2461385.025717593,
                                 "pradosha_end_jd": 2461385.246430556,
-                                "pradosha_dvitiya_muhurtas": 6,
+                                "pradosha_dvitiya_muhurtas": 6.000000002531766,
                                 "ds_6_muhurta_pradosha_passed": true
                             },
                             "nirnayamrita": {

@@ -3,67 +3,67 @@
     "Planet": "Jupiter",
     "Type": "Trine",
     "Target": "Ketu",
-    "Orb": 3.06
+    "Orb": 3.0628542737562725
   },
   {
     "Planet": "Jupiter",
     "Type": "Semi Sextile",
     "Target": "Mars",
-    "Orb": 1.96
+    "Orb": 1.9568012753733797
   },
   {
     "Planet": "Jupiter",
     "Type": "Sextile",
     "Target": "Mercury",
-    "Orb": 3.44
+    "Orb": 3.442793457116494
   },
   {
     "Planet": "Jupiter",
     "Type": "Sextile",
     "Target": "Rahu",
-    "Orb": 3.06
+    "Orb": 3.0628542737562867
   },
   {
     "Planet": "Jupiter",
     "Type": "Semi Square",
     "Target": "Saturn",
-    "Orb": 3.93
+    "Orb": 3.9292539212946167
   },
   {
     "Planet": "Jupiter",
     "Type": "Semi Square",
     "Target": "Sun",
-    "Orb": 0.88
+    "Orb": 0.8828387724944662
   },
   {
     "Planet": "Jupiter",
     "Type": "Square",
     "Target": "Venus",
-    "Orb": 3.17
+    "Orb": 3.167987373066353
   },
   {
     "Planet": "Ketu",
     "Type": "Trine",
     "Target": "Jupiter",
-    "Orb": 3.06
+    "Orb": 3.0628542737562725
   },
   {
     "Planet": "Ketu",
     "Type": "Square",
     "Target": "Mars",
-    "Orb": 1.11
+    "Orb": 1.1060529983828928
   },
   {
     "Planet": "Ketu",
     "Type": "Sextile",
     "Target": "Mercury",
-    "Orb": 0.38
+    "Orb": 0.3799391833602215
   },
   {
     "Planet": "Ketu",
     "Type": "Semi Square",
     "Target": "Moon",
-    "Orb": 2.09
+    "Orb": 2.0911955276887966
   },
   {
     "Planet": "Ketu",
@@ -75,97 +75,97 @@
     "Planet": "Mars",
     "Type": "Semi Sextile",
     "Target": "Jupiter",
-    "Orb": 1.96
+    "Orb": 1.9568012753733797
   },
   {
     "Planet": "Mars",
     "Type": "Square",
     "Target": "Ketu",
-    "Orb": 1.11
+    "Orb": 1.1060529983828928
   },
   {
     "Planet": "Mars",
     "Type": "Semi Sextile",
     "Target": "Mercury",
-    "Orb": 1.49
+    "Orb": 1.4859921817431143
   },
   {
     "Planet": "Mars",
     "Type": "Sesquiquadrate",
     "Target": "Moon",
-    "Orb": 3.2
+    "Orb": 3.1972485260716894
   },
   {
     "Planet": "Mars",
     "Type": "Square",
     "Target": "Rahu",
-    "Orb": 1.11
+    "Orb": 1.106052998382907
   },
   {
     "Planet": "Mars",
     "Type": "Quintile",
     "Target": "Saturn",
-    "Orb": 1.03
+    "Orb": 1.027547354078763
   },
   {
     "Planet": "Mars",
     "Type": "Sextile",
     "Target": "Venus",
-    "Orb": 5.12
+    "Orb": 5.124788648439733
   },
   {
     "Planet": "Mercury",
     "Type": "Sextile",
     "Target": "Jupiter",
-    "Orb": 3.44
+    "Orb": 3.442793457116494
   },
   {
     "Planet": "Mercury",
     "Type": "Sextile",
     "Target": "Ketu",
-    "Orb": 0.38
+    "Orb": 0.3799391833602215
   },
   {
     "Planet": "Mercury",
     "Type": "Semi Sextile",
     "Target": "Mars",
-    "Orb": 1.49
+    "Orb": 1.4859921817431143
   },
   {
     "Planet": "Mercury",
     "Type": "Trine",
     "Target": "Rahu",
-    "Orb": 0.38
+    "Orb": 0.37993918336020727
   },
   {
     "Planet": "Moon",
     "Type": "Semi Square",
     "Target": "Ketu",
-    "Orb": 2.09
+    "Orb": 2.0911955276887966
   },
   {
     "Planet": "Moon",
     "Type": "Sesquiquadrate",
     "Target": "Mars",
-    "Orb": 3.2
+    "Orb": 3.1972485260716894
   },
   {
     "Planet": "Moon",
     "Type": "Sesquiquadrate",
     "Target": "Rahu",
-    "Orb": 2.09
+    "Orb": 2.0911955276887966
   },
   {
     "Planet": "Moon",
     "Type": "Quincunx",
     "Target": "Saturn",
-    "Orb": 1.22
+    "Orb": 1.2247958801504524
   },
   {
     "Planet": "Rahu",
     "Type": "Sextile",
     "Target": "Jupiter",
-    "Orb": 3.06
+    "Orb": 3.0628542737562867
   },
   {
     "Planet": "Rahu",
@@ -177,90 +177,90 @@
     "Planet": "Rahu",
     "Type": "Square",
     "Target": "Mars",
-    "Orb": 1.11
+    "Orb": 1.106052998382907
   },
   {
     "Planet": "Rahu",
     "Type": "Trine",
     "Target": "Mercury",
-    "Orb": 0.38
+    "Orb": 0.37993918336020727
   },
   {
     "Planet": "Rahu",
     "Type": "Sesquiquadrate",
     "Target": "Moon",
-    "Orb": 2.09
+    "Orb": 2.0911955276887966
   },
   {
     "Planet": "Rahu",
     "Type": "Biquintile",
     "Target": "Venus",
-    "Orb": 0.23
+    "Orb": 0.23084164682262553
   },
   {
     "Planet": "Saturn",
     "Type": "Semi Square",
     "Target": "Jupiter",
-    "Orb": 3.93
+    "Orb": 3.9292539212946167
   },
   {
     "Planet": "Saturn",
     "Type": "Quintile",
     "Target": "Mars",
-    "Orb": 1.03
+    "Orb": 1.027547354078763
   },
   {
     "Planet": "Saturn",
     "Type": "Quincunx",
     "Target": "Moon",
-    "Orb": 1.22
+    "Orb": 1.2247958801504524
   },
   {
     "Planet": "Saturn",
     "Type": "Square",
     "Target": "Sun",
-    "Orb": 4.81
+    "Orb": 4.812092693789083
   },
   {
     "Planet": "Sun",
     "Type": "Semi Square",
     "Target": "Jupiter",
-    "Orb": 0.88
+    "Orb": 0.8828387724944662
   },
   {
     "Planet": "Sun",
     "Type": "Square",
     "Target": "Saturn",
-    "Orb": 4.81
+    "Orb": 4.812092693789083
   },
   {
     "Planet": "Sun",
     "Type": "Semi Square",
     "Target": "Venus",
-    "Orb": 2.29
+    "Orb": 2.285148600571887
   },
   {
     "Planet": "Venus",
     "Type": "Square",
     "Target": "Jupiter",
-    "Orb": 3.17
+    "Orb": 3.167987373066353
   },
   {
     "Planet": "Venus",
     "Type": "Sextile",
     "Target": "Mars",
-    "Orb": 5.12
+    "Orb": 5.124788648439733
   },
   {
     "Planet": "Venus",
     "Type": "Biquintile",
     "Target": "Rahu",
-    "Orb": 0.23
+    "Orb": 0.23084164682262553
   },
   {
     "Planet": "Venus",
     "Type": "Semi Square",
     "Target": "Sun",
-    "Orb": 2.29
+    "Orb": 2.285148600571887
   }
 ]

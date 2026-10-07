@@ -40,17 +40,17 @@ class ShadbalaCalculator:
 
                 total = sthana + dig + kala + chesta + naisargika + drik
 
-                self.total_shadbala[p] = round(total, 2)
+                self.total_shadbala[p] = total
 
                 self.strength_breakdown[p] = {
-                    "Sthana": round(sthana, 2),
+                    "Sthana": sthana,
                     "Sthana_Breakdown": sthana_break,
-                    "Dig": round(dig, 2),
-                    "Kala": round(kala, 2),
+                    "Dig": dig,
+                    "Kala": kala,
                     "Kala_Breakdown": kala_break,
-                    "Chesta": round(chesta, 2),
-                    "Naisargika": round(naisargika, 2),
-                    "Drik": round(drik, 2),
+                    "Chesta": chesta,
+                    "Naisargika": naisargika,
+                    "Drik": drik,
                 }
         return self.total_shadbala, self.strength_breakdown
 
@@ -189,7 +189,7 @@ class ShadbalaCalculator:
         if dist > 180:
             dist = 360 - dist
 
-        return round((180.0 - dist) / 3.0, 2)
+        return (180.0 - dist) / 3.0
 
     def calculate_chesta_bala(self, planet):
         """
@@ -224,13 +224,13 @@ class ShadbalaCalculator:
         if kendra > 180:
             kendra = 360 - kendra
 
-        return round(kendra / 3.0, 2)
+        return kendra / 3.0
 
     def calculate_paksha_bala(self):
         """Helper for Moon's Chesta Bala."""
         angle = normalize(self.planets["Moon"] - self.planets["Sun"])
         dist_sun = angle if angle <= 180 else 360 - angle
-        return round((dist_sun / 180.0) * 60.0, 2)
+        return (dist_sun / 180.0) * 60.0
 
     def calculate_nathonatha_bala(self, planet):
         """
@@ -360,7 +360,7 @@ class ShadbalaCalculator:
         if planet == "Sun":
             val *= 2.0  # Sun's Ayana Bala is doubled
 
-        return round(min(60.0, val), 2)
+        return min(60.0, val)
 
     def calculate_tribhaga_bala(self, planet):
         """
@@ -471,7 +471,7 @@ class ShadbalaCalculator:
                 if planet == "Saturn":
                     val = 60.0
 
-        return round(val, 2)
+        return val
 
     def calculate_hora_bala(self, planet):
         """
@@ -541,7 +541,7 @@ class ShadbalaCalculator:
         order = ["Saturn", "Mars", "Mercury", "Jupiter", "Venus", "Moon", "Sun"]
         try:
             rank = order.index(planet) + 1
-            return round(rank * (60.0 / 7.0), 2)
+            return rank * (60.0 / 7.0)
         except ValueError:
             return 0.0
 
@@ -560,7 +560,7 @@ class ShadbalaCalculator:
                     total_drik += strength
                 else:
                     total_drik -= strength
-        return round(total_drik / 4.0, 2)
+        return total_drik / 4.0
 
     def calculate_yuddha_bala(self, planet):
         """
@@ -627,7 +627,7 @@ class ShadbalaCalculator:
                 else:
                     war_impact -= magnitude
 
-        return round(war_impact, 2)
+        return war_impact
 
     def get_drishti_value(self, aspector, angle):
         """
@@ -964,10 +964,10 @@ class ShadbalaCalculator:
             ratio = total / requirement if requirement > 0 else 0.0
 
             analysis[p] = {
-                "Total_Virupas": round(total, 2),
-                "Shadbala_In_Rupas": round(rupas, 2),
+                "Total_Virupas": total,
+                "Shadbala_In_Rupas": rupas,
                 "Minimum_Requirement": requirement,
-                "Ratio": round(ratio, 2),
+                "Ratio": ratio,
             }
             totals_list.append((p, total))
 

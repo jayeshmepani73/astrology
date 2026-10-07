@@ -64,7 +64,7 @@ class NadiSystem:
         return {
             "nadi_index": final_idx,
             "d1_physical_sign_index": sign_idx,
-            "d1_physical_degree_in_sign": round(deg_in_sign, 9),
+            "d1_physical_degree_in_sign": deg_in_sign,
             "d1_sign_type": sign_type,
             "nadi_name": nadi_name,
         }

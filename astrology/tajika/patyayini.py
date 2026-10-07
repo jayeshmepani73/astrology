@@ -76,7 +76,7 @@ def calculate_patyayini_dasha(planets, ascendant):
         dasha_seq.append(
             {
                 "lord": p,
-                "krishnamsha_deg": round(deg, 4),
+                "krishnamsha_deg": deg,
                 "duration_days": duration_days,
             }
         )

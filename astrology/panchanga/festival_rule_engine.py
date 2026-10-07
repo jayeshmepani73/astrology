@@ -1516,7 +1516,7 @@ class FestivalRuleEngine:
             "tithi_index_abs": tithi_at_sunrise,
             "modern_yallop": yallop,
             "ss10_1": {
-                "waxing_ecliptic_separation_deg": round(waxing_sep_deg, 4),
+                "waxing_ecliptic_separation_deg": waxing_sep_deg,
                 "threshold_deg": self.CHANDRA_DARSHANA_SS10_1_ECLIPTIC_MIN_DEG,
                 "passed": ss10_passed,
                 "is_waxing_at_sunset": bool(sunset_waxing.get("is_waxing")),
@@ -1771,11 +1771,11 @@ class FestivalRuleEngine:
                 ),
                 "aparahna_start_jd": aparahna_start,
                 "aparahna_end_jd": aparahna_end,
-                "aparahna_dvitiya_muhurtas": round(aparahna_muhurtas, 4),
+                "aparahna_dvitiya_muhurtas": aparahna_muhurtas,
                 "ds_3_muhurta_aparahna_passed": ds3_muhurta_aparahna_passed,
                 "pradosha_start_jd": pradosha_start,
                 "pradosha_end_jd": pradosha_end,
-                "pradosha_dvitiya_muhurtas": round(pradosha_muhurtas, 4),
+                "pradosha_dvitiya_muhurtas": pradosha_muhurtas,
                 "ds_6_muhurta_pradosha_passed": ds6_muhurta_pradosha_passed,
             },
             "nirnayamrita": {

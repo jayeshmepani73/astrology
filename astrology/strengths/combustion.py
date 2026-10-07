@@ -116,7 +116,7 @@ def get_all_combust_planets(
 
         results[planet] = {
             "is_combust": combust,
-            "separation": round(sep, 3),
+            "separation": sep,
             "orb_used": orb,
             "is_retrograde": is_retro,
         }

@@ -130,8 +130,8 @@ class KalaNirnayaEngine:
         """
         Initialize with observer location (default: Ujjain, India).
         """
-        self.latitude = round(latitude, 9)
-        self.longitude = round(longitude, 9)
+        self.latitude = latitude
+        self.longitude = longitude
 
     def _minutes_to_ghati_pala(self, minutes: float) -> dict:
         """Converts minutes to Ghati-Pala format."""
@@ -140,8 +140,8 @@ class KalaNirnayaEngine:
         pala = remaining_minutes * (60.0 / self.PALA_IN_SECONDS)
         return {
             "ghati": ghati,
-            "pala": round(pala, 9),
-            "total_minutes": round(minutes, 9),
+            "pala": pala,
+            "total_minutes": minutes,
         }
 
     def determine_viddha_tithi(
@@ -170,8 +170,8 @@ class KalaNirnayaEngine:
         result = {
             "tithi_number": tithi_number,
             "tithi_name": self.TITHI_NAMES[(tithi_number - 1) % 15],
-            "tithi_start_jd": round(tithi_start_jd, 9),
-            "tithi_end_jd": round(tithi_end_jd, 9),
+            "tithi_start_jd": tithi_start_jd,
+            "tithi_end_jd": tithi_end_jd,
             "status": "",
             "logic_trace": [],
             "observance_day_jd": 0.0,
@@ -199,31 +199,31 @@ class KalaNirnayaEngine:
         # Decision tree
         if tithi_at_sunrise_day1 and (not prev_tithi_pierces_day1):
             result["status"] = "Shuddha"
-            result["observance_day_jd"] = round(sunrise_day1_jd, 9)
+            result["observance_day_jd"] = sunrise_day1_jd
             result["logic_trace"].append("DECISION: Shuddha on Day 1 (pure, no vedha)")
         elif tithi_at_sunrise_day1 and prev_tithi_pierces_day1:
             result["status"] = "Viddha"
             # Check if tithi also exists at Day 2 sunrise
             if tithi_at_sunrise_day2:
-                result["observance_day_jd"] = round(sunrise_day2_jd, 9)
+                result["observance_day_jd"] = sunrise_day2_jd
                 result["logic_trace"].append(
                     "DECISION: Viddha on Day 1 -> Observe on Day 2"
                 )
             else:
-                result["observance_day_jd"] = round(sunrise_day1_jd, 9)
+                result["observance_day_jd"] = sunrise_day1_jd
                 result["logic_trace"].append(
                     "DECISION: Viddha but only exists Day 1 -> Observe Day 1 with vedha"
                 )
         elif tithi_at_sunrise_day2 and (not tithi_at_sunrise_day1):
             result["status"] = "Shuddha"
-            result["observance_day_jd"] = round(sunrise_day2_jd, 9)
+            result["observance_day_jd"] = sunrise_day2_jd
             result["logic_trace"].append(
                 "DECISION: Shuddha on Day 2 (missed Day 1 sunrise entirely)"
             )
         else:
             # Tithi doesn't exist at either sunrise = Kshaya Tithi scenario
             result["status"] = "Kshaya"
-            result["observance_day_jd"] = round(sunrise_day2_jd, 9)
+            result["observance_day_jd"] = sunrise_day2_jd
             result["logic_trace"].append(
                 "DECISION: Kshaya Tithi (lost) -> observe on next day"
             )
@@ -262,11 +262,11 @@ class KalaNirnayaEngine:
 
         result = {
             "tradition": tradition,
-            "ekadashi_start_jd": round(ekadashi_start_jd, 9),
-            "ekadashi_end_jd": round(ekadashi_end_jd, 9),
-            "dashami_end_jd": round(dashami_end_jd, 9),
-            "sunrise_jd": round(sunrise_jd, 9),
-            "arunodaya_jd": round(arunodaya_jd, 9),
+            "ekadashi_start_jd": ekadashi_start_jd,
+            "ekadashi_end_jd": ekadashi_end_jd,
+            "dashami_end_jd": dashami_end_jd,
+            "sunrise_jd": sunrise_jd,
+            "arunodaya_jd": arunodaya_jd,
             "status": "",
             "fasting_day": "",
             "logic_trace": [],
@@ -523,14 +523,13 @@ class KalaNirnayaEngine:
 
         return {
             "sankranti_name": sankranti_name,
-            "sankranti_jd": round(sankranti_jd, 9),
+            "sankranti_jd": sankranti_jd,
             "punya_kaal_type": config["type"],
-            "punya_kaal_start_jd": round(punya_start, 9),
-            "punya_kaal_end_jd": round(punya_end, 9),
-            "duration_ghatikas": round(
-                total_duration_minutes / self.GHATI_IN_MINUTES, 9
-            ),
-            "duration_minutes": round(total_duration_minutes, 9),
+            "punya_kaal_start_jd": punya_start,
+            "punya_kaal_end_jd": punya_end,
+            "duration_ghatikas": 
+                total_duration_minutes / self.GHATI_IN_MINUTES,
+            "duration_minutes": total_duration_minutes,
             "is_daytime_sankranti": is_daytime,
             "ghati_pala_duration": self._minutes_to_ghati_pala(total_duration_minutes),
         }
@@ -595,7 +594,7 @@ class KalaNirnayaEngine:
             "festival_name": festival_name,
             "required_tithi": rules["tithi"],
             "karmakala_type": rules["karmakala_type"],
-            "karmakala_jd": round(karmakala_jd, 9),
+            "karmakala_jd": karmakala_jd,
             "tithi_at_karmakala": tithi_at_karmakala,
             "tithi_at_sunrise": tithi_at_sunrise,
             "observance_day": "",

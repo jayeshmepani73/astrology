@@ -606,7 +606,7 @@ class AshtakootaEngine:
             },
             "total_score": total,
             "max_score": 36,
-            "percentage": round((total / 36.0) * 100.0, 9),
+            "percentage": (total / 36.0) * 100.0,
             "verdict": verdict,
             "nadi_dosha": nadi_dosha,
             "bhakoot_dosha": bhakoot_dosha,
@@ -799,7 +799,7 @@ class HemadriRemedialEngine:
 
         logic_trace = []
         logic_trace.append(
-            f"Shadbala({round(shadbala_value, 9)}) < Threshold({threshold}) = {is_weak}"
+            f"Shadbala({shadbala_value}) < Threshold({threshold}) = {is_weak}"
         )
         logic_trace.append(
             f"House({house_placement}) in Dusthana{self.DUSTHANA_HOUSES} = {is_dusthana}"
@@ -830,7 +830,7 @@ class HemadriRemedialEngine:
 
         return {
             "planet": planet,
-            "shadbala_value": round(shadbala_value, 9),
+            "shadbala_value": shadbala_value,
             "shadbala_threshold": threshold,
             "house_placement": house_placement,
             "severity": severity,

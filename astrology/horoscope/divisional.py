@@ -456,7 +456,7 @@ def d150_nadi_amsha(lon):
     # Fix: 150..1
     # Dual: 76..150 then 1..75 (Start 76)
     s = int(round(lon, 9) / 30)
-    d = round(lon, 9) % 30
+    d = lon % 30
     part = int(round(d / 0.2, 9))  # 0..149 (30/150 = 0.2)
 
     rem3 = s % 3
@@ -485,7 +485,7 @@ def d150_nadi_amsha(lon):
             val -= 150
         ds = val % 12
 
-    return ds, round((d * 150) % 30, 9)
+    return ds, (d * 150) % 30
 
 
 def d300_ardha_nadi_amsha(lon):
@@ -493,7 +493,7 @@ def d300_ardha_nadi_amsha(lon):
     # Fix: 299..0
     # Dual: Start 150 (0-based 150 = 151st)
     s = int(round(lon, 9) / 30)
-    d = round(lon, 9) % 30
+    d = lon % 30
     part = int(round(d / 0.1, 9))  # 0..299 (30/300 = 0.1)
 
     rem3 = s % 3
@@ -507,7 +507,7 @@ def d300_ardha_nadi_amsha(lon):
             val -= 300
         ds = val % 12
 
-    return ds, round((d * 300) % 30, 9)
+    return ds, (d * 300) % 30
 
 
 # Map dispatch

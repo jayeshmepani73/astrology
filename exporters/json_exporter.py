@@ -185,7 +185,7 @@ def export_bhava_chart(
                 "nakshalord": lord,
             }
             if bala_val is not None:
-                p_obj["bhava_bala"] = round(bala_val, 2)
+                p_obj["bhava_bala"] = bala_val
                 p_obj["strength_desc"] = f"{bala_val:.1f}%"
 
             p_list.append(p_obj)

@@ -12,14 +12,14 @@ def debug():
     jme.set_sid_mode(jme.SIDM_LAHIRI)
     lahiri = jme.get_ayanamsa_ut(jd)
     print(
-        f"Standard Lahiri: {lahiri} ({int(lahiri)}° {int((lahiri % 1) * 60)}' {round(((lahiri * 60) % 1) * 60, 2)}\")"
+        f"Standard Lahiri: {lahiri} ({int(lahiri)}° {int((lahiri % 1) * 60)}' {((lahiri * 60) % 1) * 60}\")"
     )
 
     # 2. True Chitrapaksha (Spica @ 180)
     jme.set_sid_mode(jme.SIDM_TRUE_CITRA)
     citra = jme.get_ayanamsa_ut(jd)
     print(
-        f"True Citra: {citra} ({int(citra)}° {int((citra % 1) * 60)}' {round(((citra * 60) % 1) * 60, 2)}\")"
+        f"True Citra: {citra} ({int(citra)}° {int((citra % 1) * 60)}' {((citra * 60) % 1) * 60}\")"
     )
 
     # 3. User Reference

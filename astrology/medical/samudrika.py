@@ -52,7 +52,7 @@ def evaluate_samudrika_traits(
         total_checks += 1
         face = float(physical_measurements["face_length_angulas"])
         nose = float(physical_measurements["nose_length_angulas"])
-        precision_variance = round(abs(face - (nose * 3.0)), 9)
+        precision_variance = abs(face - (nose * 3.0))
 
         if precision_variance <= 0.5:
             harmony_score += 1.5
@@ -65,7 +65,7 @@ def evaluate_samudrika_traits(
             )
 
     score_percentage = (
-        round((harmony_score / total_checks * 100.0), 9) if total_checks > 0 else 0.0
+        (harmony_score / total_checks * 100.0) if total_checks > 0 else 0.0
     )
 
     # 2. Qualitative Trait Analysis (Gati, Varna, Swara)
@@ -118,7 +118,7 @@ def evaluate_samudrika_traits(
 
     return {
         "paradigm": "Embodied Timeless Anchor (Paradigm 9)",
-        "harmony_percentage": round(score_percentage, 2),
+        "harmony_percentage": score_percentage,
         "dimensional_analysis": eval_results,
         "qualitative_analysis": qualitative_results,
         "astrological_correlations": graha_hints,

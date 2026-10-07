@@ -9,7 +9,7 @@ def normalize(d):
 def to_dms(deg):
     d = int(deg)
     m = int((deg - d) * 60)
-    s = round((deg - d - m / 60) * 3600, 2)
+    s = (deg - d - m / 60) * 3600
     return f"{d}° {m}' {s}\""
 
 

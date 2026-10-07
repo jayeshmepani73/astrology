@@ -128,7 +128,7 @@ def calculate_bhrigu_chakra_paddhati(
     active_sign_idx = (asc_sign_idx + cycle_idx) % 12
 
     return {
-        "current_age": round(current_age_years, 2),
+        "current_age": current_age_years,
         "active_house_number": active_house_num,
         "active_sign_name": ZODIAC_SIGNS[active_sign_idx],
         "active_sign_id": active_sign_idx,

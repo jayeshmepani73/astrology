@@ -22,7 +22,7 @@
           "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
-          "bhava_bala": 56.11,
+          "bhava_bala": 56.11134164698907,
           "strength_desc": "56.1%"
         },
         {
@@ -35,7 +35,7 @@
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
-          "bhava_bala": 40.35,
+          "bhava_bala": 40.35343158692489,
           "strength_desc": "40.4%"
         }
       ],
@@ -79,7 +79,7 @@
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
-          "bhava_bala": 63.08,
+          "bhava_bala": 63.08298608083598,
           "strength_desc": "63.1%"
         }
       ],
@@ -108,7 +108,7 @@
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun",
-          "bhava_bala": 20.43,
+          "bhava_bala": 20.428161059287486,
           "strength_desc": "20.4%"
         },
         {
@@ -121,7 +121,7 @@
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
-          "bhava_bala": 91.4,
+          "bhava_bala": 91.40442093722629,
           "strength_desc": "91.4%"
         }
       ],
@@ -150,7 +150,7 @@
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
-          "bhava_bala": 92.37,
+          "bhava_bala": 92.36957690519057,
           "strength_desc": "92.4%"
         }
       ],
@@ -179,7 +179,7 @@
           "nakshatra": "Swati",
           "pada": 2,
           "nakshalord": "Rahu",
-          "bhava_bala": 28.89,
+          "bhava_bala": 28.885214984467634,
           "strength_desc": "28.9%"
         }
       ],
@@ -208,7 +208,7 @@
           "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
-          "bhava_bala": 40.35,
+          "bhava_bala": 40.35343158692481,
           "strength_desc": "40.4%"
         }
       ],
@@ -237,7 +237,7 @@
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
-          "bhava_bala": 13.44,
+          "bhava_bala": 13.437938288221341,
           "strength_desc": "13.4%"
         }
       ],

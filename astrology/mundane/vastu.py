@@ -24,14 +24,14 @@ def calculate_ayadi_vargas(length: float, width: float) -> dict:
     6. Tithi (Lunar Day): (Perimeter * 9) / 30 -> Remainder
     7. Amsa (Quality): (Perimeter * 6) / 9 -> Remainder
     """
-    length = round(length, 9)
-    width = round(width, 9)
-    perimeter = round(2 * (length + width), 9)
-    area = round(length * width, 9)
+    length = length
+    width = width
+    perimeter = 2 * (length + width)
+    area = length * width
 
     def get_remainder(val, mod):
         # Precise remainder logic for floating points to 9 decimals
-        res = round(val % mod, 9)
+        res = val % mod
         return mod if res == 0 else res
 
     aya = get_remainder(perimeter * 8, 12)
@@ -132,18 +132,18 @@ def calculate_vastu_purusha_analysis(
     4. Room placement recommendations per classical rules
     5. Entrance direction analysis
     """
-    w = round(plot_width, 9)
-    length = round(plot_length, 9)
-    pada_w = round(w / 9.0, 9)  # Width of each pada
-    pada_l = round(length / 9.0, 9)  # Length of each pada
+    w = plot_width
+    length = plot_length
+    pada_w = w / 9.0  # Width of each pada
+    pada_l = length / 9.0  # Length of each pada
 
     # Brahmasthan: center 3×3 padas (padas 4-6 in both dimensions)
-    brahma_x_start = round(3 * pada_w, 9)
-    brahma_x_end = round(6 * pada_w, 9)
-    brahma_y_start = round(3 * pada_l, 9)
-    brahma_y_end = round(6 * pada_l, 9)
-    brahma_area = round(
-        (brahma_x_end - brahma_x_start) * (brahma_y_end - brahma_y_start), 9
+    brahma_x_start = 3 * pada_w
+    brahma_x_end = 6 * pada_w
+    brahma_y_start = 3 * pada_l
+    brahma_y_end = 6 * pada_l
+    brahma_area = (brahma_x_end - brahma_x_start) * (
+        brahma_y_end - brahma_y_start
     )
 
     # Marma point actual coordinates
@@ -151,8 +151,8 @@ def calculate_vastu_purusha_analysis(
     for name, info in MARMA_POINTS.items():
         fx, fy = info["fraction"]
         marma_coords[name] = {
-            "x": round(fx * length, 9),
-            "y": round(fy * w, 9),
+            "x": fx * length,
+            "y": fy * w,
             "severity": info["severity"],
         }
 
@@ -166,7 +166,7 @@ def calculate_vastu_purusha_analysis(
         "plot": {
             "width": w,
             "length": length,
-            "total_area": round(w * length, 9),
+            "total_area": w * length,
             "pada_width": pada_w,
             "pada_length": pada_l,
             "total_padas": 81,
@@ -177,7 +177,7 @@ def calculate_vastu_purusha_analysis(
             "x_range": f"{brahma_x_start} to {brahma_x_end}",
             "y_range": f"{brahma_y_start} to {brahma_y_end}",
             "area": brahma_area,
-            "area_percentage": round((brahma_area / (w * length)) * 100, 2),
+            "area_percentage": (brahma_area / (w * length)) * 100,
             "rule": "MUST remain open — no pillars, walls, stairs, or toilets",
         },
         "deity_zones": VASTU_PURUSHA_GRID_ZONES,

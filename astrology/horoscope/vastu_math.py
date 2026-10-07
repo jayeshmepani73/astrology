@@ -44,8 +44,8 @@ class AyadiShadvargaEngine:
         interpretation = self.AAYA_RESULTS.get(remainder, self.AAYA_RESULTS[0])
 
         return {
-            "formula": f"({round(length_hasta, 9)} × 8) mod 12",
-            "raw_product": round(raw, 9),
+            "formula": f"({length_hasta} × 8) mod 12",
+            "raw_product": raw,
             "remainder": remainder,
             "name": interpretation["name"],
             "effect": interpretation["effect"],
@@ -63,8 +63,8 @@ class AyadiShadvargaEngine:
         remainder = int(round(raw, 9)) % 10
 
         return {
-            "formula": f"({round(breadth_hasta, 9)} × 9) mod 10",
-            "raw_product": round(raw, 9),
+            "formula": f"({breadth_hasta} × 9) mod 10",
+            "raw_product": raw,
             "remainder": remainder,
             "prosperity_note": "Must be < Aaya for financial harmony",
         }
@@ -81,8 +81,8 @@ class AyadiShadvargaEngine:
         interpretation = self.YONI_RESULTS.get(remainder, self.YONI_RESULTS[0])
 
         return {
-            "formula": f"({round(breadth_hasta, 9)} × 3) mod 8",
-            "raw_product": round(raw, 9),
+            "formula": f"({breadth_hasta} × 3) mod 8",
+            "raw_product": raw,
             "remainder": remainder,
             "name": interpretation["name"],
             "direction": interpretation["direction"],
@@ -102,8 +102,8 @@ class AyadiShadvargaEngine:
         nakshatra_name = self.NAKSHATRA_NAMES[remainder]
 
         return {
-            "formula": f"({round(perimeter_hasta, 9)} × 8) mod 27",
-            "raw_product": round(raw, 9),
+            "formula": f"({perimeter_hasta} × 8) mod 27",
+            "raw_product": raw,
             "remainder": remainder,
             "nakshatra": nakshatra_name,
             "compatibility_note": "Must match owner's birth star tara-bala",
@@ -121,8 +121,8 @@ class AyadiShadvargaEngine:
         interpretation = self.VARA_RESULTS.get(remainder, self.VARA_RESULTS[0])
 
         return {
-            "formula": f"({round(height_hasta, 9)} × 9) mod 7",
-            "raw_product": round(raw, 9),
+            "formula": f"({height_hasta} × 9) mod 7",
+            "raw_product": raw,
             "remainder": remainder,
             "weekday": interpretation["weekday"],
             "auspicious": interpretation["auspicious"],
@@ -141,8 +141,8 @@ class AyadiShadvargaEngine:
         interpretation = self.AMSHA_RESULTS.get(remainder, self.AMSHA_RESULTS[0])
 
         return {
-            "formula": f"({round(area_hasta_sq, 9)} × 6) mod 9",
-            "raw_product": round(raw, 9),
+            "formula": f"({area_hasta_sq} × 6) mod 9",
+            "raw_product": raw,
             "remainder": remainder,
             "name": interpretation["name"],
             "quality": interpretation["quality"],
@@ -208,11 +208,11 @@ class AyadiShadvargaEngine:
 
         return {
             "input_dimensions": {
-                "length_hasta": round(length_hasta, 9),
-                "breadth_hasta": round(breadth_hasta, 9),
-                "height_hasta": round(height_hasta, 9),
-                "perimeter_hasta": round(perimeter, 9),
-                "area_sq_hasta": round(area, 9),
+                "length_hasta": length_hasta,
+                "breadth_hasta": breadth_hasta,
+                "height_hasta": height_hasta,
+                "perimeter_hasta": perimeter,
+                "area_sq_hasta": area,
             },
             "aaya": aaya,
             "vyaya": vyaya,

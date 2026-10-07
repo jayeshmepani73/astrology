@@ -16,13 +16,11 @@ from typing import Any
 
 # Deep Exaltation Degrees (Paramoucha)
 from astrology.constants import (
-    DEEP_EXALTATION,
     EXALTATION_SIGNS,
-    MAX_RAYS,
     SHADBALA_GRAHAS,
     SIGN_LORDS,
 )
-from astrology.core import get_sign, normalize
+from astrology.core import get_sign
 from astrology.panchanga.panchanga import get_nakshatra_info
 from astrology.strengths.shadbala import ShadbalaCalculator
 
@@ -90,141 +88,22 @@ def determine_satyacharya_birth_star(
 def calculate_rashmi(
     planets: dict[str, float], ascendant: float, planetary_states: dict[str, Any] = None
 ) -> dict[str, Any]:
+    """Planetary rays according to each classical text that states a rule.
+
+    ``rays``, ``total_rays``, and ``interpretation`` follow Parashara.
+    The other texts are under ``systems`` and are not added together.
+    ``ascendant`` is accepted so existing callers stay valid; ray counts
+    do not use the ascendant.
     """
-    Calculates Planetary Rays (Rashmi) based on BPHS/Satyacharya principles.
+    from astrology.rashmi.engine import calculate_rashmi_systems
 
-    Algorithm:
-    1. Calculate base ray from position relative to Deep Exaltation/Debilitation.
-       - At Deep Exaltation: Max Rays.
-       - At Deep Debilitation: 0 Rays.
-       - Intermediate: Pro-rata.
-    2. Apply Modifiers:
-       - Exaltation Sign: x3 (If not already at deep exaltation point logic? BPHS says 'If in Exaltation sign...')
-         * Standard interpretation: Calculate raw rays from position. THEN apply multipliers based on Sign Placement.
-         * Wait, if pro-rata handles the gradation, the multipliers might double-count?
-         * Clarification: The pro-rata gives the 'Sthana Rashmi'. The multipliers are 'Avastha' adjustments.
-         * Let's follow the standard algorithm:
-           a. Calculate raw rays based on distance from Deep Debilitation.
-           b. Apply factors:
-              - Exaltation Sign: x3
-              - Own Sign: x2 (Some texts say x2, others say x1.5 or no change if not Retro)
-              - Retrograde: x2 (Even if debilitated, treating as Exalted)
-              - Friend's Sign: Usually no change or x1.5? BPHS V 7-9.
-              - Enemy Sign: Reduce?
-
-    Refined BPHS/Satya Algorithm (Common Software Implementation):
-    1. Arc = (Longitude - Deep_Debilitation). Normalize to 0-360.
-    2. If Arc > 180: Arc = 360 - Arc. (So range is 0-180, representing closeness to Exaltation).
-    3. Base Rays = (Arc / 180) * Max_Rays. (0 at Debil, Max at Exalt).
-    4. Apply Modifiers to Base Rays:
-       - Dwissvabhava (Dual) Sign: No change (default).
-       - Retrograde: Rays * 2 (Satyacharya/Saravali).
-         * Note: If Retrograde AND Exalted, usually just Exalted rules apply or additive.
-         * Standard: Retrogression overrides Debilitation.
-       - Combustion: Rays = 0 (or becoming negligible).
-
-    Correction from Search Result [1]:
-    - Exaltation Sign: x3
-    - Moolatrikona: x2
-    - Own Sign: x2 (then /2? i.e. x1? No, "Multiplied by two and divided by two" means no change? Or means 1.0)
-    - Friend: x 4/3?
-    - Enemy: x 1/2.
-
-    We will implement this detailed modifier set.
-    """
-
-    # We need relations. Assuming we can get them or standard natural relations.
-    # Ideally, we should compute them. We can use ShadbalaCalculator for relation logic.
-    # But that's heavy. Let's use a simpler check or instantiate ShadbalaCalculator if needed.
-    # For now, let's use the Base Pro-Rata + Retro/Combust as primary Satya keys.
-    # The detailed fractional multipliers (4/3 etc) are very specific to BPHS.
-    # Satyacharya is often simpler:
-    # Rays = Base + (Retro ? Base : 0).
-
-    # Let's instantiate ShadbalaCalculator to get relations efficiently if we want precision
-    # But we don't have all data passed in easily (jd_ut etc are not in args).
-    # Let's rely on passed planetary_states for Retro/Combust.
-    # And use Natural Relations for simplicity, or just sign placement.
-
-    rays = {}
-    total_rays = 0.0
-
-    # Pre-calc absolute exalt/debil points
-    for p in SHADBALA_GRAHAS:
-        p_lon = planets[p]
-        max_ray = MAX_RAYS[p]
-
-        # 1. Base Calculation (Pro-rata from Debilitation)
-        # Deep Debil is (Exalt + 180).
-        # We need absolute degree of Deep Debilitation.
-        # EXALTATION_SIGNS is {Planet: SignIndex}.
-        exalt_sign_idx = EXALTATION_SIGNS[p]
-        exalt_deg = DEEP_EXALTATION[p]
-        abs_exalt = (exalt_sign_idx * 30.0) + exalt_deg
-        abs_debil = normalize(abs_exalt + 180.0)
-
-        # Distance from Deep Debilitation (0..180)
-        dist = normalize(p_lon - abs_debil)
-        if dist > 180.0:
-            dist = 360.0 - dist
-
-        # Base Rays
-        base_rays = (dist / 180.0) * max_ray
-
-        # 2. Modifiers
-        final_rays = base_rays
-
-        state = planetary_states.get(p, {}) if planetary_states else {}
-        is_retro = state.get("is_retrograde", False)
-        is_combust = state.get("is_combust", False)
-
-        # Retrograde Rule
-        if is_retro:
-            # Satya/Saravali: Retrograde planets get high rays (often considered akin to exaltation)
-            # Standard multiplier: x2
-            final_rays *= 2.0
-
-        # Combustion Rule
-        if is_combust:
-            # Combust planets lose their rays
-            final_rays = 0.0
-
-        # 3. Sign Placement Modifiers (Simplified BPHS/Satya)
-        # Check if in Exaltation Sign (not just deep)
-        sign_idx = int(get_sign(p_lon))
-        if sign_idx == exalt_sign_idx:
-            # If in exaltation sign, boost?
-            # Base calculation already accounts for proximity to Deep Exaltation.
-            # Multipliers might double-count if we aren't careful.
-            # However, the textual rule "In Exaltation Sign -> x3" usually applies to a discrete count
-            # OR it applies to the pro-rata value.
-            # Let's assume the Pro-Rata IS the method, and Retro/Combust are the main modifiers.
-            # The "x3" rule usually applies when calculating discrete "Rupa" values, not "Rashmi" rays which are continuous.
-            # Exception: BPHS Ch 43 (Rashmi) explicitly says "from the degrees... calculate rays... then apply modifiers".
-            # We will apply Exaltation x3 limit? No, that would exceed Max Rays.
-            # Max Rays (e.g. Sun 10) is the limit.
-            # If we multiply by 3, Sun becomes 30? No, standard Rashmi total is usually < 50.
-            # So the Base Ray calculation IS the main component.
-            pass
-
-        # Clamp to reasonable limits?
-        # Actually, let's keep it pure Pro-Rata + Retro/Combust as this is the most robust/common interpretation.
-        # Adding sign-based multipliers (x3, x2) to the pro-rata result often yields inflated values (e.g. 25 rays for Sun).
-        # We want the contribution to the Total Rashmi (usually 20-50 range).
-        # With base only: Sun(10)+Moon(9)+... = ~49 max.
-        # If we triple, it blows up.
-        # Conclusion: The modifiers (x3, x2) apply to a DIFFERENT base unit (not these Rays) OR
-        # they are alternative methods.
-        # We will stick to: Base (Pro-rata) + Retro(x2) + Combust(0).
-        # This aligns with the "Total Rashmi" interpretation where <50 is high.
-
-        rays[p] = round(final_rays, 9)
-        total_rays += final_rays
-
+    systems = calculate_rashmi_systems(planets, planetary_states)
+    parashara = systems["parashara"]
     return {
-        "rays": rays,
-        "total_rays": round(total_rays, 9),
-        "interpretation": _interpret_rashmi(total_rays),
+        "rays": parashara["rays"],
+        "total_rays": parashara["total_rays"],
+        "interpretation": parashara["reading"],
+        "systems": systems,
     }
 
 
@@ -337,31 +216,17 @@ def calculate_satyacharya_longevity(
         final_years = base_years * multiplier
 
         contributions[p] = {
-            "longitude": round(lon, 4),
-            "base_years": round(base_years, 4),
+            "longitude": lon,
+            "base_years": base_years,
             "multiplier": int(multiplier),
             "details": ", ".join(details) if details else "Normal",
-            "final_years": round(final_years, 4),
+            "final_years": final_years,
         }
 
         total_years += final_years
 
     return {
         "contributions": contributions,
-        "total_gross_years": round(total_years, 4),
+        "total_gross_years": total_years,
         "note": "Gross years before Harana (Reductions). Satyacharya Method (Lon/200).",
     }
-
-
-def _interpret_rashmi(total: float) -> str:
-    if total < 10:
-        return "Very Poor (Daridra)"
-    if total < 20:
-        return "Poor"
-    if total < 30:
-        return "Average"
-    if total < 40:
-        return "High Official / Wealthy"
-    if total < 50:
-        return "Ruler / Very Wealthy"
-    return "Supreme Ruler (Maharaja)"

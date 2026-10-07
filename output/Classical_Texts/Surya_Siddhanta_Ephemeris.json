@@ -1,31 +1,31 @@
 {
-  "Datetime_UTC": "2026-10-01 18:14:16",
-  "Julian_Day_UTC": 2461315.259907407,
-  "Surya_Siddhanta_Ahargana": 1872849.97037037,
+  "Datetime_UTC": "2026-10-07 11:33:16",
+  "Julian_Day_UTC": 2461320.9814351853,
+  "Surya_Siddhanta_Ahargana": 1872855.6918981485,
   "Vedanga_Jyotisha": {
     "yuga_cycle": {
       "yuga_year_name": "Idavatsara",
       "yuga_year_index": 3,
-      "progress_within_year": 0.076421777
+      "progress_within_year": 0.09205436652597498
     },
     "tithi": {
-      "elapsed_tithis_in_yuga": 772.428901032,
+      "elapsed_tithis_in_yuga": 778.2442243476627,
       "lunar_month_in_yuga": 26,
-      "tithi_number_in_month": 23,
+      "tithi_number_in_month": 29,
       "paksha": "Krishna",
-      "paksha_tithi": 8,
-      "tithi_fraction_elapsed": 0.428901032,
+      "paksha_tithi": 14,
+      "tithi_fraction_elapsed": 0.24422434766267997,
       "is_kshaya_tithi": true,
       "is_adhika_masa": true,
-      "tithi_duration_days": 0.983870968,
+      "tithi_duration_days": 0.9838709677419355,
       "kshaya_interval_days": 61.0
     },
     "nakshatra": {
-      "elapsed_nakshatras_in_yuga": 751.249398907,
-      "nakshatra_index": 22,
-      "nakshatra_name": "Dhanishtha",
-      "nakshatra_fraction_elapsed": 0.249398907,
-      "nakshatra_duration_days": 1.011608624
+      "elapsed_nakshatras_in_yuga": 756.9052698090978,
+      "nakshatra_index": 0,
+      "nakshatra_name": "Ashvini",
+      "nakshatra_fraction_elapsed": 0.9052698090978311,
+      "nakshatra_duration_days": 1.0116086235489221
     },
     "constants": {
       "civil_days_per_yuga": 1830,
@@ -37,32 +37,32 @@
   },
   "Planets": {
     "Sun": {
-      "Madhyama_Graha_Mean_Lon": 165.902443837,
-      "Spashta_Graha_True_Lon": 163.72843768
+      "Madhyama_Graha_Mean_Lon": 171.5415968041998,
+      "Spashta_Graha_True_Lon": 169.37226922475855
     },
     "Moon": {
-      "Madhyama_Graha_Mean_Lon": 50.727199571,
-      "Spashta_Graha_True_Lon": 55.403041257
+      "Madhyama_Graha_Mean_Lon": 126.11606439866591,
+      "Spashta_Graha_True_Lon": 129.2299814965365
     },
     "Mars": {
-      "Madhyama_Graha_Mean_Lon": 49.678028214,
-      "Spashta_Graha_True_Lon": 96.39979833
+      "Madhyama_Graha_Mean_Lon": 52.67621964585487,
+      "Spashta_Graha_True_Lon": 99.69529173880534
     },
     "Mercury": {
-      "Madhyama_Graha_Mean_Lon": 257.728076216,
-      "Spashta_Graha_True_Lon": 188.973122992
+      "Madhyama_Graha_Mean_Lon": 281.14238758586,
+      "Spashta_Graha_True_Lon": 195.7196845421606
     },
     "Jupiter": {
-      "Madhyama_Graha_Mean_Lon": 106.982265763,
-      "Spashta_Graha_True_Lon": 119.581509158
+      "Madhyama_Graha_Mean_Lon": 107.45770379350233,
+      "Spashta_Graha_True_Lon": 120.64716887998324
     },
     "Venus": {
-      "Madhyama_Graha_Mean_Lon": 339.82871758,
-      "Spashta_Graha_True_Lon": 175.444929101
+      "Madhyama_Graha_Mean_Lon": 348.9954426847544,
+      "Spashta_Graha_True_Lon": 171.92852147086055
     },
     "Saturn": {
-      "Madhyama_Graha_Mean_Lon": 346.806701247,
-      "Spashta_Graha_True_Lon": 338.681653515
+      "Madhyama_Graha_Mean_Lon": 346.99802517600915,
+      "Spashta_Graha_True_Lon": 338.2112087661667
     }
   }
 }

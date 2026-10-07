@@ -2367,7 +2367,7 @@ def calculate_shishu_dasha(birth_data):
             "lord": start_lord,
             "start": curr_date,
             "end": end1,
-            "duration_years": round(float(bal_y), 9),
+            "duration_years": float(bal_y),
         }
     )
     curr_date = end1
@@ -2384,7 +2384,7 @@ def calculate_shishu_dasha(birth_data):
                 "lord": lord,
                 "start": curr_date,
                 "end": end2,
-                "duration_years": round(float(dur), 9),
+                "duration_years": float(dur),
             }
         )
         curr_date = end2

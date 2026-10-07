@@ -178,7 +178,7 @@ def get_western_aspect_type(diff: float, max_orb: float = 8.0) -> tuple[str, flo
             closest_aspect = name
 
     if min_dev <= max_orb:
-        return closest_aspect, round(min_dev, 2)
+        return closest_aspect, min_dev
 
     return None, None
 
