@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "High-precision Vedic Astrology engine with JPL ephemeris"
 requires-python = ">=3.12"
 dependencies = [
-    "jpl-moshier-ephemeris-python",
+    "jmeph-ffi>=1.1.0",
     "pytz",
     "python-dateutil",
     "fastapi",

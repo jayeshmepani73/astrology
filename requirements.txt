@@ -1,4 +1,4 @@
-jmeph-ffi
+jmeph-ffi>=1.1.0
 pytz
 python-dateutil
 fastapi
