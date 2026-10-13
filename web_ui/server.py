@@ -107,6 +107,20 @@ def save_config_file(birth: dict, name: str, ayanamsa: str, calendar_type: str):
     name_clean = name.replace('"', '\\"')
     ayanamsa_clean = ayanamsa.upper()
     calendar_type_clean = calendar_type
+    import config as live_config
+
+    locale = str(getattr(live_config, "PANCHANGA_LOCALE", "en"))
+    profile = str(getattr(live_config, "PANCHANG_SHANNAVATI_PROFILE", "dharma_sindhu"))
+    current = getattr(live_config, "CURRENT", {})
+    current_lat = float(current.get("latitude", latitude))
+    current_lon = float(current.get("longitude", longitude))
+    current_alt = float(current.get("altitude", 0.0))
+    current_tz = str(current.get("timezone", timezone))
+    lmt_lines = ""
+    if birth.get("time_system"):
+        lmt_lines += f'    "time_system": "{birth["time_system"]}",\n'
+    if birth.get("utc_offset_seconds") is not None:
+        lmt_lines += f'    "utc_offset_seconds": {birth["utc_offset_seconds"]},\n'
 
     content = f"""# config.py
 from astronomy import jme_compat as jme
@@ -125,19 +139,30 @@ BIRTH = {{
     "longitude": {longitude},
     "altitude": {altitude},
     "place": "{place}",
-}}
+{lmt_lines}}}
 
 NAME = "{name_clean}"
 AYANAMSA = "{ayanamsa_clean}"
 
-# Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
-# Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
+# True Citra (TRUE_LAHIRI): Spica at 180° on the true equinox of date.
 jd_birth, _ = to_jd_utc(BIRTH)
-jme.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI))
+_sidereal_mode = SIDM_MAP.get(AYANAMSA.upper())
+if _sidereal_mode is None:
+    raise ValueError(f"Unknown ayanamsa: {{AYANAMSA}}")
+jme.set_sid_mode(_sidereal_mode)
 AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
+
+CURRENT = {{
+    "latitude": {current_lat},
+    "longitude": {current_lon},
+    "altitude": {current_alt},
+    "timezone": "{current_tz}",
+}}
 
 # Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".
 PANCHANGA_CALENDAR_TYPE = "{calendar_type_clean}"
+PANCHANGA_LOCALE = "{locale}"
+PANCHANG_SHANNAVATI_PROFILE = "{profile}"
 
 print(f"AYANAMSA_DEG: {{AYANAMSA_DEG}}")
 print(f"AYANAMSA: {{AYANAMSA}}")
@@ -195,7 +220,10 @@ def get_charts():
             from astrology.constants import SIDM_MAP
             from astronomy import jme_compat as jme
 
-            jme.set_sid_mode(SIDM_MAP.get(config.AYANAMSA.upper(), jme.SIDM_LAHIRI))
+            mode = SIDM_MAP.get(config.AYANAMSA.upper())
+            if mode is None:
+                raise ValueError(f"Unknown ayanamsa: {config.AYANAMSA}")
+            jme.set_sid_mode(mode)
             charts = generate_main_equivalent_charts(config.BIRTH, config.DIVISIONS)
 
         b = config.BIRTH
@@ -253,7 +281,10 @@ def recalculate(req: RecalculateRequest):
         from astrology.constants import SIDM_MAP
         from astronomy import jme_compat as jme
 
-        jme.set_sid_mode(SIDM_MAP.get(req.ayanamsa.upper(), jme.SIDM_LAHIRI))
+        mode = SIDM_MAP.get(req.ayanamsa.upper())
+        if mode is None:
+            raise ValueError(f"Unknown ayanamsa: {req.ayanamsa}")
+        jme.set_sid_mode(mode)
 
         # We reload config to get standard divisions
         importlib.reload(config)

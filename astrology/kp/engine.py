@@ -404,7 +404,7 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         for h in range(0, 24, 1):
             t = low + datetime.timedelta(hours=h)
             jd = jme.julday(t.year, t.month, t.day, t.hour + t.minute / 60.0)
-            ayan = jme.get_ayanamsa_ut(jd)
+            ayan = jme.get_ayanamsa_ut(jd, jme.SIDM_USER, true_of_date=False)
             asc = (jme.houses(jd, lat, lon, b"P")[1][0] - ayan) % 360
             if (
                 abs((asc - target + 180) % 360 - 180) < 15
@@ -431,7 +431,9 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
             "ayanamsa": {
                 "name": "KP New (Balachandran 2003)",
                 "mode": "USER",
-                "degree": float(jme.get_ayanamsa_ut(jd_dt)),
+                "degree": float(
+                    jme.get_ayanamsa_ut(jd_dt, jme.SIDM_USER, true_of_date=False)
+                ),
             },
             "planets": planets,
         }
@@ -440,7 +442,10 @@ def calculate_kp_horary_chart(seed, dt, lat, lon):
         # Restore configured default mode (typically Lahiri).
         from config import AYANAMSA as CONFIG_AYANAMSA
 
-        jme.set_sid_mode(SIDM_MAP.get(str(CONFIG_AYANAMSA).upper(), jme.SIDM_LAHIRI))
+        mode = SIDM_MAP.get(str(CONFIG_AYANAMSA).upper())
+        if mode is None:
+            raise ValueError(f"Unknown ayanamsa: {CONFIG_AYANAMSA}")
+        jme.set_sid_mode(mode)
 
 
 def get_house_significators(h_num, h_map, planets, cusps):

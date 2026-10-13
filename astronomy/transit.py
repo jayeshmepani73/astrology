@@ -3,7 +3,7 @@ from collections.abc import Callable
 from typing import Optional
 
 from astrology.core import normalize, signed_diff
-from astronomy.jme_compat import SIDM_LAHIRI
+from astronomy.jme_compat import SIDM_TRUE_CITRA
 
 
 class TransitEngine:
@@ -33,11 +33,34 @@ class TransitEngine:
         direction: int,
         angle_fn: Callable[[float], float],
     ) -> float:
-        """Find exact Julian Day when an angle crosses a target value using binary search."""
-        step = 0.25 * direction
-        jd1, jd2 = jd0, jd0
+        """Find a crossing with a bounded jump and bracketed secant/bisection."""
+        cur_angle = angle_fn(jd0)
+        f0 = signed_diff(cur_angle, target_angle)
+        if f0 == 0.0:
+            return jd0
+
+        # Fast-forward starting point when crossing is far away in search direction.
+        dist = (
+            normalize(target_angle - cur_angle)
+            if direction > 0
+            else normalize(cur_angle - target_angle)
+        )
+        if dist == 0.0:
+            dist = 360.0
+
+        # Bound lunar motion at 15.5 deg/day. Estimate slower solar motion so
+        # sign transitions do not require a quarter-day scan over many weeks.
+        speed_bound = 15.5
+        probe_angle = angle_fn(jd0 + direction * 0.25)
+        estimated_rate = signed_diff(probe_angle, cur_angle) / (direction * 0.25)
+        if 0.0 < estimated_rate < 10.0:
+            speed_bound = max(0.25, estimated_rate * 1.35 + 0.05)
+        safe_jump_days = max(0.0, (dist / speed_bound) * 0.75)
+        jd1 = jd0 + (direction * safe_jump_days)
         f0 = signed_diff(angle_fn(jd1), target_angle)
 
+        step = 0.25 * direction
+        jd2 = jd1
         for _ in range(500):
             jd2 = jd1 + step
             f1 = signed_diff(angle_fn(jd2), target_angle)
@@ -48,15 +71,26 @@ class TransitEngine:
             jd1, f0 = jd2, f1
 
         low, high = min(jd1, jd2), max(jd1, jd2)
-        f_low, f_high = (
-            signed_diff(angle_fn(low), target_angle),
-            signed_diff(angle_fn(high), target_angle),
-        )
+        f_low = signed_diff(angle_fn(low), target_angle)
+        f_high = signed_diff(angle_fn(high), target_angle)
 
-        for _ in range(80):
-            mid = (low + high) / 2.0
+        # Secant interpolation converges quickly for smooth longitude motion;
+        # midpoint fallback keeps the bracket safe when progress stalls.
+        for _ in range(20):
+            width = high - low
+            if width < 1e-6:
+                break
+            denominator = f_high - f_low
+            mid = (
+                (low + high) / 2.0
+                if denominator == 0.0
+                else low - f_low * width / denominator
+            )
+            margin = width * 0.05
+            if mid <= low + margin or mid >= high - margin:
+                mid = (low + high) / 2.0
             f_mid = signed_diff(angle_fn(mid), target_angle)
-            if f_mid == 0.0:
+            if abs(f_mid) < 1e-6:
                 return mid
             if (f_low < 0 and f_mid > 0) or (f_low > 0 and f_mid < 0):
                 high, f_high = mid, f_mid
@@ -68,8 +102,11 @@ class TransitEngine:
         cache_key = f"{jd:.17g}|{planet}|{flags}"
         if cache_key in self.body_longitude_cache:
             return self.body_longitude_cache[cache_key]
-        self.jme.set_sid_mode(SIDM_LAHIRI)
-        res, _ = self.jme.calc_ut(jd, planet, flags)
+        if hasattr(self.jme, "get_sid_mode") and self.jme.get_sid_mode()[0] == SIDM_TRUE_CITRA:
+            res, _ = self.jme.calc_ut(jd, planet, flags)
+        else:
+            with self.jme.sidereal_mode(SIDM_TRUE_CITRA):
+                res, _ = self.jme.calc_ut(jd, planet, flags)
         value = normalize(res[0])
         if len(self.body_longitude_cache) >= self.cache_max:
             # Keep the most recently inserted keys (insertion-ordered dict).

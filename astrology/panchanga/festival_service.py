@@ -13,6 +13,7 @@ from astrology.panchanga.shraddha.shannavati_resolver import ShannavatiResolver
 from astrology.panchanga.shraddha.shannavati_tradition_profile import (
     ShannavatiTraditionProfile,
 )
+from astrology.runtime_clock import run_now_utc
 
 
 class FestivalService:
@@ -1982,7 +1983,7 @@ class FestivalService:
         )
         # Date is only used for weekday/fixed-date checks; tithi/paksha drive matching.
         return self.matches_festival_rules(
-            datetime.date.today(),
+            run_now_utc().date(),
             parent_rules,
             tithi_for_matching,
             str(paksha),

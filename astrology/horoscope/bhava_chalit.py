@@ -97,7 +97,7 @@ def bhava_chalit_cusps(
     :return: (sandhis, midpoints) - both lists of 12 floats (degrees 0-360)
     """
     cusps_trop = jme.houses(jd_ut, lat, lon, hsys)[0]  # list length 12
-    ay = float(jme.get_ayanamsa_ut(jd_ut))
+    ay = float(jme.get_ayanamsa_ut(jd_ut, jme.SIDM_TRUE_CITRA))
 
     midpoints = [normalize(float(cusps_trop[i]) - ay) for i in range(12)]
     sandhis: list[float] = []

@@ -11,9 +11,11 @@ Astrological Utility Helper Functions & Constants
 Sources: BPHS, Jaimini Sutras, Garga Hora, Sage-Attributed Nadi
 """
 
+
 def normalize(x):
     """Normalize angle to 0-360."""
     return x % 360
+
 
 # -----------------------------------------------------------------------------
 # CONSTANTS & DEFINITIONS (Expanded)
@@ -21,33 +23,66 @@ def normalize(x):
 
 # Sign Indexes: 0=Aries ... 11=Pisces
 SIGNS_EN = [
-    "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
-    "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces",
 ]
 
 # Sanskrit Names
 SIGNS_SAN = [
-    "Mesha", "Vrishabha", "Mithuna", "Karkata", "Simha", "Kanya",
-    "Tula", "Vrischika", "Dhanu", "Makara", "Kumbha", "Meena"
+    "Mesha",
+    "Vrishabha",
+    "Mithuna",
+    "Karkata",
+    "Simha",
+    "Kanya",
+    "Tula",
+    "Vrischika",
+    "Dhanu",
+    "Makara",
+    "Kumbha",
+    "Meena",
 ]
 
 # Sign Ownership (Parashari)
 SIGN_LORDS = {
-    0: "Mars", 1: "Venus", 2: "Mercury", 3: "Moon", 4: "Sun", 5: "Mercury",
-    6: "Venus", 7: "Mars", 8: "Jupiter", 9: "Saturn", 10: "Saturn", 11: "Jupiter"
+    0: "Mars",
+    1: "Venus",
+    2: "Mercury",
+    3: "Moon",
+    4: "Sun",
+    5: "Mercury",
+    6: "Venus",
+    7: "Mars",
+    8: "Jupiter",
+    9: "Saturn",
+    10: "Saturn",
+    11: "Jupiter",
 }
 
 # Exaltation (Uchcha) & Deep Exaltation Degrees (BPHS)
 EXALTATION_DATA = {
-    "Sun": (0, 10.0),      # Aries 10 deg
-    "Moon": (1, 3.0),      # Taurus 3 deg
-    "Mars": (9, 28.0),     # Capricorn 28 deg
+    "Sun": (0, 10.0),  # Aries 10 deg
+    "Moon": (1, 3.0),  # Taurus 3 deg
+    "Mars": (9, 28.0),  # Capricorn 28 deg
     "Mercury": (5, 15.0),  # Virgo 15 deg
-    "Jupiter": (3, 5.0),   # Cancer 5 deg
-    "Venus": (11, 27.0),   # Pisces 27 deg
-    "Saturn": (6, 20.0),   # Libra 20 deg
-    "Rahu": (2, 20.0),     # Gemini (BPHS implies Taurus/Gemini variance, using Tula 20/Gemini 20 logic)
-    "Ketu": (8, 20.0)      # Sagittarius
+    "Jupiter": (3, 5.0),  # Cancer 5 deg
+    "Venus": (11, 27.0),  # Pisces 27 deg
+    "Saturn": (6, 20.0),  # Libra 20 deg
+    "Rahu": (
+        2,
+        20.0,
+    ),  # Gemini (BPHS implies Taurus/Gemini variance, using Tula 20/Gemini 20 logic)
+    "Ketu": (8, 20.0),  # Sagittarius
 }
 
 # Debilitation (Neecha) - 180 degrees opposite
@@ -55,15 +90,15 @@ DEBILITATION_SIGNS = {p: (s + 6) % 12 for p, (s, _) in EXALTATION_DATA.items()}
 
 # Moolatrikona Signs & Degree Ranges (BPHS Ch 45)
 MOOLATRIKONA_RANGES = {
-    "Sun": (4, 0, 20),      # Leo 0-20
-    "Moon": (1, 3, 30),     # Taurus 3-30
-    "Mars": (0, 0, 12),     # Aries 0-12
-    "Mercury": (5, 16, 20), # Virgo 16-20
+    "Sun": (4, 0, 20),  # Leo 0-20
+    "Moon": (1, 3, 30),  # Taurus 3-30
+    "Mars": (0, 0, 12),  # Aries 0-12
+    "Mercury": (5, 16, 20),  # Virgo 16-20
     "Jupiter": (8, 0, 10),  # Sagittarius 0-10
-    "Venus": (6, 0, 15),    # Libra 0-15
+    "Venus": (6, 0, 15),  # Libra 0-15
     "Saturn": (10, 0, 20),  # Aquarius 0-20
-    "Rahu": (2, 0, 30),     # Gemini (General)
-    "Ketu": (8, 0, 30)      # Sagittarius (General)
+    "Rahu": (2, 0, 30),  # Gemini (General)
+    "Ketu": (8, 0, 30),  # Sagittarius (General)
 }
 
 # Combustion Orbs (BPHS)
@@ -73,11 +108,11 @@ COMBUSTION_ORBS = {
     "Mercury": 14.0,
     "Jupiter": 11.0,
     "Venus": 10.0,
-    "Saturn": 15.0
+    "Saturn": 15.0,
 }
 
 # Natural Benefics & Malefics
-NATURAL_BENEFICS = ["Jupiter", "Venus", "Mercury", "Moon"] # Moon depends on paksha
+NATURAL_BENEFICS = ["Jupiter", "Venus", "Mercury", "Moon"]  # Moon depends on paksha
 NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
 
 # -----------------------------------------------------------------------------
@@ -85,15 +120,51 @@ NATURAL_MALEFICS = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
 # -----------------------------------------------------------------------------
 
 PARASHARA_RELATIONSHIPS = {
-    "Sun": {"friends": ["Moon", "Mars", "Jupiter"], "neutrals": ["Mercury"], "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]},
-    "Moon": {"friends": ["Sun", "Mercury"], "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"], "enemies": ["Rahu", "Ketu"]},
-    "Mars": {"friends": ["Sun", "Moon", "Jupiter"], "neutrals": ["Venus", "Saturn"], "enemies": ["Mercury", "Rahu", "Ketu"]},
-    "Mercury": {"friends": ["Sun", "Venus"], "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"], "enemies": ["Moon"]},
-    "Jupiter": {"friends": ["Sun", "Moon", "Mars"], "neutrals": ["Saturn", "Rahu", "Ketu"], "enemies": ["Mercury", "Venus"]},
-    "Venus": {"friends": ["Mercury", "Saturn", "Rahu", "Ketu"], "neutrals": ["Mars", "Jupiter"], "enemies": ["Sun", "Moon"]},
-    "Saturn": {"friends": ["Mercury", "Venus", "Rahu", "Ketu"], "neutrals": ["Jupiter"], "enemies": ["Sun", "Moon", "Mars"]},
-    "Rahu": {"friends": ["Jupiter", "Venus", "Saturn"], "neutrals": ["Mercury"], "enemies": ["Sun", "Moon", "Mars"]},
-    "Ketu": {"friends": ["Mars", "Venus", "Saturn"], "neutrals": ["Mercury", "Jupiter"], "enemies": ["Sun", "Moon"]}
+    "Sun": {
+        "friends": ["Moon", "Mars", "Jupiter"],
+        "neutrals": ["Mercury"],
+        "enemies": ["Venus", "Saturn", "Rahu", "Ketu"],
+    },
+    "Moon": {
+        "friends": ["Sun", "Mercury"],
+        "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],
+        "enemies": ["Rahu", "Ketu"],
+    },
+    "Mars": {
+        "friends": ["Sun", "Moon", "Jupiter"],
+        "neutrals": ["Venus", "Saturn"],
+        "enemies": ["Mercury", "Rahu", "Ketu"],
+    },
+    "Mercury": {
+        "friends": ["Sun", "Venus"],
+        "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"],
+        "enemies": ["Moon"],
+    },
+    "Jupiter": {
+        "friends": ["Sun", "Moon", "Mars"],
+        "neutrals": ["Saturn", "Rahu", "Ketu"],
+        "enemies": ["Mercury", "Venus"],
+    },
+    "Venus": {
+        "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
+        "neutrals": ["Mars", "Jupiter"],
+        "enemies": ["Sun", "Moon"],
+    },
+    "Saturn": {
+        "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
+        "neutrals": ["Jupiter"],
+        "enemies": ["Sun", "Moon", "Mars"],
+    },
+    "Rahu": {
+        "friends": ["Jupiter", "Venus", "Saturn"],
+        "neutrals": ["Mercury"],
+        "enemies": ["Sun", "Moon", "Mars"],
+    },
+    "Ketu": {
+        "friends": ["Mars", "Venus", "Saturn"],
+        "neutrals": ["Mercury", "Jupiter"],
+        "enemies": ["Sun", "Moon"],
+    },
 }
 
 # -----------------------------------------------------------------------------
@@ -102,108 +173,162 @@ PARASHARA_RELATIONSHIPS = {
 
 # Graha Drishti (Planetary Aspects)
 ASPECT_RULES = {
-    "Sun": [7], "Moon": [7], "Mercury": [7], "Venus": [7],
+    "Sun": [7],
+    "Moon": [7],
+    "Mercury": [7],
+    "Venus": [7],
     "Mars": [4, 7, 8],
     "Jupiter": [5, 7, 9],
     "Saturn": [3, 7, 10],
-    "Rahu": [5, 7, 9], "Ketu": [5, 7, 9] # Special nodal aspects (Jaimini/Nadi view)
+    "Rahu": [5, 7, 9],
+    "Ketu": [5, 7, 9],  # Special nodal aspects (Jaimini/Nadi view)
 }
 
 # Rashi Drishti (Sign Aspects - Jaimini)
 JAIMINI_RASHI_ASPECTS = {
-    0: [4, 7, 10], 1: [3, 6, 9], 2: [5, 8, 11], 3: [1, 7, 10],
-    4: [0, 6, 9], 5: [2, 8, 11], 6: [1, 4, 10], 7: [0, 3, 9],
-    8: [2, 5, 11], 9: [1, 4, 7], 10: [0, 3, 6], 11: [2, 5, 8]
+    0: [4, 7, 10],
+    1: [3, 6, 9],
+    2: [5, 8, 11],
+    3: [1, 7, 10],
+    4: [0, 6, 9],
+    5: [2, 8, 11],
+    6: [1, 4, 10],
+    7: [0, 3, 9],
+    8: [2, 5, 11],
+    9: [1, 4, 7],
+    10: [0, 3, 6],
+    11: [2, 5, 8],
 }
 
 # -----------------------------------------------------------------------------
 # HELPERS & LOGIC
 # -----------------------------------------------------------------------------
 
+
 def get_sign(lon):
     return int(lon / 30) % 12
+
 
 def get_degree_in_sign(lon):
     return lon % 30
 
+
 def get_house_num_from_lagna(sign_idx, asc_sign_idx):
     return ((sign_idx - asc_sign_idx) % 12) + 1
+
 
 def get_sign_lord(sign_idx):
     return SIGN_LORDS.get(sign_idx)
 
+
 def get_planetary_relationship(planet, target_planet):
     """Returns how Planet views Target_Planet."""
     rel = PARASHARA_RELATIONSHIPS.get(planet, {})
-    if target_planet in rel.get("friends", []): return "friend"
-    if target_planet in rel.get("neutrals", []): return "neutral"
-    if target_planet in rel.get("enemies", []): return "enemy"
+    if target_planet in rel.get("friends", []):
+        return "friend"
+    if target_planet in rel.get("neutrals", []):
+        return "neutral"
+    if target_planet in rel.get("enemies", []):
+        return "enemy"
     return None
+
 
 def get_planet_dignity(planet, lon):
     """Returns dignity state."""
     sign = get_sign(lon)
     deg = get_degree_in_sign(lon)
-    
+
     ex_data = EXALTATION_DATA.get(planet)
     if ex_data:
         ex_sign, ex_deg = ex_data
-        if sign == ex_sign: return "Exalted"
-    
-    if sign == DEBILITATION_SIGNS.get(planet): return "Debilitated"
-    
+        if sign == ex_sign:
+            return "Exalted"
+
+    if sign == DEBILITATION_SIGNS.get(planet):
+        return "Debilitated"
+
     mt = MOOLATRIKONA_RANGES.get(planet)
     if mt:
         mt_sign, start, end = mt
-        if sign == mt_sign and start <= deg <= end: return "Moolatrikona"
-            
-    if get_sign_lord(sign) == planet: return "Own"
-    
+        if sign == mt_sign and start <= deg <= end:
+            return "Moolatrikona"
+
+    if get_sign_lord(sign) == planet:
+        return "Own"
+
     return "Neutral"
 
+
 # House Classifications
-def check_kendra(h): return h in [1, 4, 7, 10]
-def check_trikona(h): return h in [1, 5, 9]
-def check_dusthana(h): return h in [6, 8, 12]
-def check_upachaya(h): return h in [3, 6, 10, 11]
-def check_maraka(h): return h in [2, 7]
+def check_kendra(h):
+    return h in [1, 4, 7, 10]
+
+
+def check_trikona(h):
+    return h in [1, 5, 9]
+
+
+def check_dusthana(h):
+    return h in [6, 8, 12]
+
+
+def check_upachaya(h):
+    return h in [3, 6, 10, 11]
+
+
+def check_maraka(h):
+    return h in [2, 7]
+
+
 def check_badhaka(h, lagna_sign):
     # Chara Lagna (Movable) -> Badhaka 11
     # Sthira Lagna (Fixed) -> Badhaka 9
     # Dwiswabhava Lagna (Dual) -> Badhaka 7
     mod = get_sign_modality(lagna_sign)
-    if mod == "Chara": return h == 11
-    if mod == "Sthira": return h == 9
-    if mod == "Dwiswabhava": return h == 7
+    if mod == "Chara":
+        return h == 11
+    if mod == "Sthira":
+        return h == 9
+    if mod == "Dwiswabhava":
+        return h == 7
     return False
 
+
 def get_sign_modality(sign_idx):
-    if sign_idx in [0, 3, 6, 9]: return "Chara" # Movable
-    if sign_idx in [1, 4, 7, 10]: return "Sthira" # Fixed
-    return "Dwiswabhava" # Dual
+    if sign_idx in [0, 3, 6, 9]:
+        return "Chara"  # Movable
+    if sign_idx in [1, 4, 7, 10]:
+        return "Sthira"  # Fixed
+    return "Dwiswabhava"  # Dual
+
 
 def get_functional_nature(planet, asc_sign):
     """
     Determines Functional Benefic/Malefic status based on Trishadaya/Kendra ownership.
     """
     owned = [s for s, l in SIGN_LORDS.items() if l == planet]
-    if not owned: return "Neutral" # Nodes
-    
+    if not owned:
+        return "Neutral"  # Nodes
+
     owned_houses = [get_house_num_from_lagna(s, asc_sign) for s in owned]
-    
+
     is_tri = any(check_trikona(h) for h in owned_houses)
     is_kend = any(check_kendra(h) for h in owned_houses)
     is_trish = any(h in [3, 6, 11] for h in owned_houses)
-    
-    if is_tri and is_kend: return "Yogakaraka"
-    if is_tri: return "Benefic"
-    if is_trish: return "Malefic"
-    if 8 in owned_houses: return "Malefic"
-    
+
+    if is_tri and is_kend:
+        return "Yogakaraka"
+    if is_tri:
+        return "Benefic"
+    if is_trish:
+        return "Malefic"
+    if 8 in owned_houses:
+        return "Malefic"
+
     # Kendra Lord logic (Natural benefic becomes malefic due to Kendradhipati Dosha)
     if is_kend:
         return "Malefic" if planet in NATURAL_BENEFICS else "Neutral"
-        
+
     return "Neutral"
 ```
 
@@ -744,19 +869,36 @@ PLANETS = {
     "Sun": {
         "name": "Sun",
         "sanskrit_name": "Surya",
-        "synonyms": ["Aditya", "Arka", "Bhanu", "Ravi", "Dinakara", "Pusha", "Hiranyagarbha"],
+        "synonyms": [
+            "Aditya",
+            "Arka",
+            "Bhanu",
+            "Ravi",
+            "Dinakara",
+            "Pusha",
+            "Hiranyagarbha",
+        ],
         "nature": {
             "guna": "Sattva (Dominant)",
             "element": "Fire (Agni)",
             "caste": "Kshatriya",
             "gender": "Male",
             "dosha": "Pitta (Bile)",
-            "temperament": "Cruel/Authoritative"
+            "temperament": "Cruel/Authoritative",
         },
         "karakas": [
-            "Soul (Atma)", "Father (Pitri)", "King/Government", "Authority", 
-            "Vitality (Ayu)", "Right Eye", "Willpower", "Fame", "Gold", 
-            "East Direction", "Intelligence (Prakriti)", "Bones"
+            "Soul (Atma)",
+            "Father (Pitri)",
+            "King/Government",
+            "Authority",
+            "Vitality (Ayu)",
+            "Right Eye",
+            "Willpower",
+            "Fame",
+            "Gold",
+            "East Direction",
+            "Intelligence (Prakriti)",
+            "Bones",
         ],
         "description": (
             "The King of the planetary cabinet. He represents the immutable soul and physical vitality. "
@@ -766,22 +908,22 @@ PLANETS = {
         "relationships": {
             "friends": ["Moon", "Mars", "Jupiter"],
             "neutrals": ["Mercury"],
-            "enemies": ["Venus", "Saturn", "Rahu", "Ketu"]
+            "enemies": ["Venus", "Saturn", "Rahu", "Ketu"],
         },
         "favorable_placement": {
-            "houses": [10, 3, 6, 11], # 10th is Digbala. 3/6/11 are Upachaya.
-            "signs": ["Aries (Exalted)", "Leo (Own)", "Scorpio", "Sagittarius"]
+            "houses": [10, 3, 6, 11],  # 10th is Digbala. 3/6/11 are Upachaya.
+            "signs": ["Aries (Exalted)", "Leo (Own)", "Scorpio", "Sagittarius"],
         },
         "unfavorable_placement": {
             "signs": ["Libra (Debilitated)", "Capricorn", "Aquarius"],
-            "houses": ["4th (Weak enemies), 5th (Loss of children), 12th (Losses)"]
+            "houses": ["4th (Weak enemies), 5th (Loss of children), 12th (Losses)"],
         },
         "retrograde_effects": "N/A (Sun never retrogrades).",
         "combust_effects": "Sun causes combustion (Asta) in other planets. When planets are combust, their external manifestations are hidden.",
         "avasthas": {
             "deep_infancy": "Weak vitality",
-            "deep_old_age": "Mature wisdom but physical decay"
-        }
+            "deep_old_age": "Mature wisdom but physical decay",
+        },
     },
     "Moon": {
         "name": "Moon",
@@ -793,12 +935,20 @@ PLANETS = {
             "caste": "Vaishya",
             "gender": "Female",
             "dosha": "Vata & Kapha",
-            "temperament": "Fickle/Variable"
+            "temperament": "Fickle/Variable",
         },
         "karakas": [
-            "Mind (Manas)", "Mother (Matru)", "Emotions", "Water", 
-            "Public (Janata)", "Nurturing", "Left Eye", "Blood/Fluids", 
-            "Northwest Direction", "Pearls", "Intelligence (Swabhave)"
+            "Mind (Manas)",
+            "Mother (Matru)",
+            "Emotions",
+            "Water",
+            "Public (Janata)",
+            "Nurturing",
+            "Left Eye",
+            "Blood/Fluids",
+            "Northwest Direction",
+            "Pearls",
+            "Intelligence (Swabhave)",
         ],
         "description": (
             "The Queen of the cabinet. She governs the mind, emotions, and maternal influence. "
@@ -808,21 +958,21 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Mercury"],
             "neutrals": ["Mars", "Jupiter", "Venus", "Saturn"],
-            "enemies": ["Rahu", "Ketu"]
+            "enemies": ["Rahu", "Ketu"],
         },
         "favorable_placement": {
-            "houses": [4, 1, 2, 5, 9, 11], # 4th is Digbala.
-            "signs": ["Taurus (Exalted)", "Cancer (Own)"]
+            "houses": [4, 1, 2, 5, 9, 11],  # 4th is Digbala.
+            "signs": ["Taurus (Exalted)", "Cancer (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Scorpio (Debilitated)"],
-            "houses": ["6th (Disease), 8th (Mental anguish), 12th (Instability)"]
+            "houses": ["6th (Disease), 8th (Mental anguish), 12th (Instability)"],
         },
         "retrograde_effects": "N/A (Moon never retrogrades).",
         "combust_effects": "Amavasya (New Moon) state. Weak mind, lack of motherly nourishment, internalized anxiety.",
         "avasthas": {
             "paksha_bala": "Strong in Shukla Paksha (Waxing), Weak in Krishna Paksha (Waning)"
-        }
+        },
     },
     "Mars": {
         "name": "Mars",
@@ -834,12 +984,21 @@ PLANETS = {
             "caste": "Kshatriya",
             "gender": "Male",
             "dosha": "Pitta",
-            "temperament": "Cruel/Active"
+            "temperament": "Cruel/Active",
         },
         "karakas": [
-            "Strength (Bala)", "Siblings", "Courage (Shaurya)", "Land/Property", 
-            "Weapons", "Enemies", "Logic/Dialectics", "Blood/Marrow", 
-            "South Direction", "Accidents", "Surgery", "Muscles"
+            "Strength (Bala)",
+            "Siblings",
+            "Courage (Shaurya)",
+            "Land/Property",
+            "Weapons",
+            "Enemies",
+            "Logic/Dialectics",
+            "Blood/Marrow",
+            "South Direction",
+            "Accidents",
+            "Surgery",
+            "Muscles",
         ],
         "description": (
             "The Commander. He represents raw energy, drive, and physical capability. "
@@ -849,22 +1008,24 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Moon", "Jupiter"],
             "neutrals": ["Venus", "Saturn"],
-            "enemies": ["Mercury", "Rahu", "Ketu"]
+            "enemies": ["Mercury", "Rahu", "Ketu"],
         },
         "favorable_placement": {
-            "houses": [3, 6, 10, 11], # 10th is Digbala.
-            "signs": ["Capricorn (Exalted)", "Aries (Own)", "Scorpio (Own)"]
+            "houses": [3, 6, 10, 11],  # 10th is Digbala.
+            "signs": ["Capricorn (Exalted)", "Aries (Own)", "Scorpio (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Cancer (Debilitated)"],
-            "houses": ["4th (Domestic disputes), 5th (Abortion/Anger), 7th (Mangal Dosha), 8th (Injuries)"]
+            "houses": [
+                "4th (Domestic disputes), 5th (Abortion/Anger), 7th (Mangal Dosha), 8th (Injuries)"
+            ],
         },
         "retrograde_effects": "Cheshta Bala increases. Intense aggression, unresolved anger, actions turning inward.",
         "combust_effects": "Burnt courage, rash actions leading to injuries, loss of strength.",
         "avasthas": {
             "deep_infancy": "Physical weakness",
-            "deep_old_age": "Destructive/Malice"
-        }
+            "deep_old_age": "Destructive/Malice",
+        },
     },
     "Mercury": {
         "name": "Mercury",
@@ -876,12 +1037,21 @@ PLANETS = {
             "caste": "Vaishya",
             "gender": "Neutral (Eunuch)",
             "dosha": "Tridosha (Mixed)",
-            "temperament": "Witty/Variable"
+            "temperament": "Witty/Variable",
         },
         "karakas": [
-            "Intellect (Buddhi)", "Speech (Vak)", "Education (Vidya)", "Writing", 
-            "Commerce", "Mathematics", "Communication", "Maternal Uncle", 
-            "Skin", "North Direction", "Astrology", "Logic"
+            "Intellect (Buddhi)",
+            "Speech (Vak)",
+            "Education (Vidya)",
+            "Writing",
+            "Commerce",
+            "Mathematics",
+            "Communication",
+            "Maternal Uncle",
+            "Skin",
+            "North Direction",
+            "Astrology",
+            "Logic",
         ],
         "description": (
             "The Prince. He governs intelligence, discrimination, and communication. "
@@ -891,22 +1061,24 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Venus"],
             "neutrals": ["Mars", "Jupiter", "Saturn", "Rahu", "Ketu"],
-            "enemies": ["Moon"]
+            "enemies": ["Moon"],
         },
         "favorable_placement": {
-            "houses": [1, 2, 4, 5, 10, 11], # 1st is Digbala.
-            "signs": ["Virgo (Exalted/Own)", "Gemini (Own)"]
+            "houses": [1, 2, 4, 5, 10, 11],  # 1st is Digbala.
+            "signs": ["Virgo (Exalted/Own)", "Gemini (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Pisces (Debilitated)"],
-            "houses": ["6th (Nervousness), 8th (Illicit activities), 12th (Loss of intellect)"]
+            "houses": [
+                "6th (Nervousness), 8th (Illicit activities), 12th (Loss of intellect)"
+            ],
         },
         "retrograde_effects": "Enhanced intellect or 'wry' wit. Reviewing the past, stuttering, unconventional thinking.",
         "combust_effects": "Nervous breakdown, indecision, lack of recognition for one's intelligence.",
         "avasthas": {
             "deep_infancy": "Dullness",
-            "deep_old_age": "Excessive lying/Cheating"
-        }
+            "deep_old_age": "Excessive lying/Cheating",
+        },
     },
     "Jupiter": {
         "name": "Jupiter",
@@ -918,12 +1090,21 @@ PLANETS = {
             "caste": "Brahmin",
             "gender": "Male",
             "dosha": "Kapha",
-            "temperament": "Mild/Benevolent"
+            "temperament": "Mild/Benevolent",
         },
         "karakas": [
-            "Wisdom (Gyana)", "Wealth (Dhana)", "Children (Putra)", "Teacher (Guru)", 
-            "Dharma", "Expansion", "Luck", "Fat/Liver", "Hearing", 
-            "Northeast Direction", "Husband (in female charts)", "Gold"
+            "Wisdom (Gyana)",
+            "Wealth (Dhana)",
+            "Children (Putra)",
+            "Teacher (Guru)",
+            "Dharma",
+            "Expansion",
+            "Luck",
+            "Fat/Liver",
+            "Hearing",
+            "Northeast Direction",
+            "Husband (in female charts)",
+            "Gold",
         ],
         "description": (
             "The Great Benefic and Preceptor of Devas. He represents wisdom, expansion, justice, and grace. "
@@ -933,22 +1114,24 @@ PLANETS = {
         "relationships": {
             "friends": ["Sun", "Moon", "Mars"],
             "neutrals": ["Saturn", "Rahu", "Ketu"],
-            "enemies": ["Mercury", "Venus"]
+            "enemies": ["Mercury", "Venus"],
         },
         "favorable_placement": {
-            "houses": [1, 5, 9, 2, 4, 10, 11], # 1st is Digbala.
-            "signs": ["Cancer (Exalted)", "Sagittarius (Own)", "Pisces (Own)"]
+            "houses": [1, 5, 9, 2, 4, 10, 11],  # 1st is Digbala.
+            "signs": ["Cancer (Exalted)", "Sagittarius (Own)", "Pisces (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Capricorn (Debilitated)"],
-            "houses": ["6th (Liver issues), 8th (Loss of children), 12th (Excessive expenditure)"]
+            "houses": [
+                "6th (Liver issues), 8th (Loss of children), 12th (Excessive expenditure)"
+            ],
         },
         "retrograde_effects": "Deep spiritual introspection, unconventional path to wisdom, questioning traditions.",
         "combust_effects": "Clouded judgment, liver issues, loss of children, spiritual crisis.",
         "avasthas": {
             "deep_infancy": "Poverty/Ignorance",
-            "deep_old_age": "Great Wisdom/King"
-        }
+            "deep_old_age": "Great Wisdom/King",
+        },
     },
     "Venus": {
         "name": "Venus",
@@ -960,12 +1143,21 @@ PLANETS = {
             "caste": "Brahmin",
             "gender": "Female",
             "dosha": "Kapha & Vata",
-            "temperament": "Pleasant/Loving"
+            "temperament": "Pleasant/Loving",
         },
         "karakas": [
-            "Wife (Kalatra)", "Love/Romance", "Arts/Beauty", "Vehicles (Vahana)", 
-            "Luxury", "Sexual pleasure", "Semen/Ovaries", "Kidneys/Eyes", 
-            "Southeast Direction", "Dance/Music", "Marine wealth", "Diamond"
+            "Wife (Kalatra)",
+            "Love/Romance",
+            "Arts/Beauty",
+            "Vehicles (Vahana)",
+            "Luxury",
+            "Sexual pleasure",
+            "Semen/Ovaries",
+            "Kidneys/Eyes",
+            "Southeast Direction",
+            "Dance/Music",
+            "Marine wealth",
+            "Diamond",
         ],
         "description": (
             "The Preceptor of Asuras. Venus governs love, beauty, art, luxury, and procreation. "
@@ -975,22 +1167,31 @@ PLANETS = {
         "relationships": {
             "friends": ["Mercury", "Saturn", "Rahu", "Ketu"],
             "neutrals": ["Mars", "Jupiter"],
-            "enemies": ["Sun", "Moon"]
+            "enemies": ["Sun", "Moon"],
         },
         "favorable_placement": {
-            "houses": [1, 2, 4, 5, 7, 9, 11, 12], # 4th is Digbala. 12th is Bhoga (Enjoyment).
-            "signs": ["Pisces (Exalted)", "Taurus (Own)", "Libra (Own)"]
+            "houses": [
+                1,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11,
+                12,
+            ],  # 4th is Digbala. 12th is Bhoga (Enjoyment).
+            "signs": ["Pisces (Exalted)", "Taurus (Own)", "Libra (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Virgo (Debilitated)"],
-            "houses": ["6th (Sexual perversion), 8th (Scandals), 10th (Lazy career)"]
+            "houses": ["6th (Sexual perversion), 8th (Scandals), 10th (Lazy career)"],
         },
         "retrograde_effects": "Re-evaluating relationships, intense but unconventional desires, past love issues resurfacing.",
         "combust_effects": "Breakups, reproductive issues, kidney trouble, loss of beauty/luxury.",
         "avasthas": {
             "deep_infancy": "No artistic taste",
-            "deep_old_age": "Sensual but unhappy"
-        }
+            "deep_old_age": "Sensual but unhappy",
+        },
     },
     "Saturn": {
         "name": "Saturn",
@@ -1002,12 +1203,22 @@ PLANETS = {
             "caste": "Shudra",
             "gender": "Neutral (Eunuch)",
             "dosha": "Vata (Cold/Dry)",
-            "temperament": "Cruel/Steady"
+            "temperament": "Cruel/Steady",
         },
         "karakas": [
-            "Longevity (Ayu)", "Death", "Sorrow", "Discipline", "Labour", 
-            "Grief", "Detachment", "Minerals", "Nerves/Bones", 
-            "West Direction", "Servants", "Old Age", "Delay"
+            "Longevity (Ayu)",
+            "Death",
+            "Sorrow",
+            "Discipline",
+            "Labour",
+            "Grief",
+            "Detachment",
+            "Minerals",
+            "Nerves/Bones",
+            "West Direction",
+            "Servants",
+            "Old Age",
+            "Delay",
         ],
         "description": (
             "The Great Malefic and Servant. He represents karma, hard work, restriction, and old age. "
@@ -1017,22 +1228,24 @@ PLANETS = {
         "relationships": {
             "friends": ["Mercury", "Venus", "Rahu", "Ketu"],
             "neutrals": ["Jupiter"],
-            "enemies": ["Sun", "Moon", "Mars"]
+            "enemies": ["Sun", "Moon", "Mars"],
         },
         "favorable_placement": {
-            "houses": [3, 6, 7, 10, 11], # 7th is Digbala.
-            "signs": ["Libra (Exalted)", "Capricorn (Own)", "Aquarius (Own)"]
+            "houses": [3, 6, 7, 10, 11],  # 7th is Digbala.
+            "signs": ["Libra (Exalted)", "Capricorn (Own)", "Aquarius (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Aries (Debilitated)"],
-            "houses": ["1st (Low vitality/Health), 4th (Depression/Loss of home), 5th (Delay in children)"]
+            "houses": [
+                "1st (Low vitality/Health), 4th (Depression/Loss of home), 5th (Delay in children)"
+            ],
         },
         "retrograde_effects": "Very strong Cheshta Bala. Heavy burdens, past karma returning, delays becoming denials or reversals.",
         "combust_effects": "Loss of patience, bone issues, oppression by authority, chronic disease.",
         "avasthas": {
             "deep_infancy": "Laziness/Idleness",
-            "deep_old_age": "Kingship/Power"
-        }
+            "deep_old_age": "Kingship/Power",
+        },
     },
     "Rahu": {
         "name": "Rahu",
@@ -1044,13 +1257,23 @@ PLANETS = {
             "caste": "Mlechha (Outcaste)",
             "gender": "Female",
             "dosha": "Vata",
-            "temperament": "Cruel/Eccentric"
+            "temperament": "Cruel/Eccentric",
         },
         "karakas": [
-            "Obsession", "Foreigners", "Poisons", "Illusion/Maya", 
-            "Innovation", "Rebellion", "Electronics", "Sudden Events", 
-            "Mass Media", "Southwest Direction", "Maternal Grandfather", 
-            "Smuggling", "Vaccination", "Aeroplanes"
+            "Obsession",
+            "Foreigners",
+            "Poisons",
+            "Illusion/Maya",
+            "Innovation",
+            "Rebellion",
+            "Electronics",
+            "Sudden Events",
+            "Mass Media",
+            "Southwest Direction",
+            "Maternal Grandfather",
+            "Smuggling",
+            "Vaccination",
+            "Aeroplanes",
         ],
         "description": (
             "The North Node. A shadow planet representing insatiable desire and materialism. "
@@ -1060,21 +1283,21 @@ PLANETS = {
         "relationships": {
             "friends": ["Jupiter", "Venus", "Saturn"],
             "neutrals": ["Mercury"],
-            "enemies": ["Sun", "Moon", "Mars"]
+            "enemies": ["Sun", "Moon", "Mars"],
         },
         "favorable_placement": {
-            "houses": [3, 6, 10, 11], # 10th is Digbala (Jaimini).
-            "signs": ["Taurus (Exalted)", "Gemini (Moolatrikona)", "Aquarius (Own)"]
+            "houses": [3, 6, 10, 11],  # 10th is Digbala (Jaimini).
+            "signs": ["Taurus (Exalted)", "Gemini (Moolatrikona)", "Aquarius (Own)"],
         },
         "unfavorable_placement": {
             "signs": ["Scorpio (Debilitated)"],
-            "houses": ["1st (Confusion), 5th (Obsession/Insanity), 7th (Unconventional spouse)"]
+            "houses": [
+                "1st (Confusion), 5th (Obsession/Insanity), 7th (Unconventional spouse)"
+            ],
         },
         "retrograde_effects": "Always retrograde (usually). Direct motion of Rahu is considered explosive.",
         "combust_effects": "Eclipses the mind of the planet it touches. Creates intense confusion or mania.",
-        "avasthas": {
-            "note": "Not usually calculated in Baladi Avasthas standardly."
-        }
+        "avasthas": {"note": "Not usually calculated in Baladi Avasthas standardly."},
     },
     "Ketu": {
         "name": "Ketu",
@@ -1086,13 +1309,21 @@ PLANETS = {
             "caste": "Mlechha (Outcaste)",
             "gender": "Neutral",
             "dosha": "Pitta",
-            "temperament": "Cruel/Spiritual"
+            "temperament": "Cruel/Spiritual",
         },
         "karakas": [
-            "Detachment", "Moksha", "Occult", "Asceticism", 
-            "Loss", "Mistakes", "Mathematics", "Hidden Wisdom", 
-            "Flags", "Computers (Micro)", "Spiritual Insight", 
-            "Grandmother (Maternal)"
+            "Detachment",
+            "Moksha",
+            "Occult",
+            "Asceticism",
+            "Loss",
+            "Mistakes",
+            "Mathematics",
+            "Hidden Wisdom",
+            "Flags",
+            "Computers (Micro)",
+            "Spiritual Insight",
+            "Grandmother (Maternal)",
         ],
         "description": (
             "The South Node. A shadow planet representing detachment and spiritual liberation. "
@@ -1102,23 +1333,22 @@ PLANETS = {
         "relationships": {
             "friends": ["Mars", "Venus", "Saturn"],
             "neutrals": ["Mercury", "Jupiter"],
-            "enemies": ["Sun", "Moon"]
+            "enemies": ["Sun", "Moon"],
         },
         "favorable_placement": {
-            "houses": [8, 12], # Moksha houses.
-            "signs": ["Scorpio (Exalted)", "Sagittarius (Moolatrikona)"]
+            "houses": [8, 12],  # Moksha houses.
+            "signs": ["Scorpio (Exalted)", "Sagittarius (Moolatrikona)"],
         },
         "unfavorable_placement": {
             "signs": ["Taurus (Debilitated)"],
-            "houses": ["1st (Lack of self), 2nd (Loss of wealth/speech), 4th (Loss of home)"]
+            "houses": [
+                "1st (Lack of self), 2nd (Loss of wealth/speech), 4th (Loss of home)"
+            ],
         },
         "retrograde_effects": "Always retrograde.",
         "combust_effects": "Sudden intense spiritual burning, negation of ego.",
-        "avasthas": {
-            "note": "Not usually calculated in Baladi Avasthas standardly."
-        }
+        "avasthas": {"note": "Not usually calculated in Baladi Avasthas standardly."},
     },
-
     # -------------------------------------------------------------------------
     # 2. UPAGRAHAS (Non-Luminous Planets) - BPHS Ch 25
     # -------------------------------------------------------------------------
@@ -1130,7 +1360,7 @@ PLANETS = {
             "The 'Poison Tongue'. Also known as Gulika (though technically distinct, they overlap). "
             "Mandi represents the slow, grinding poison of Saturn. It creates obstacles."
         ),
-        "effects": "Very similar to Gulika. Indicates where poison/suffering lies. Destroys the Bhava it occupies, except 11th."
+        "effects": "Very similar to Gulika. Indicates where poison/suffering lies. Destroys the Bhava it occupies, except 11th.",
     },
     "Gulika": {
         "name": "Gulika",
@@ -1143,51 +1373,62 @@ PLANETS = {
         "effects": (
             "Causes death/destruction if associated with Lagna/Lord. In 1st house, native is cruel. "
             "In 10th, professional downfall. In 8th, short life (unless saving grace exists)."
-        )
+        ),
     },
     "Dhuma": {
         "name": "Dhuma",
         "sanskrit_name": "Dhooma",
         "nature": "Malefic (Mars-like)",
         "description": "Smoke/Fumes. Represents pollution, fire hazards, and mental anguish.",
-        "effects": "Indicates sudden accidents. In Lagna, the native is valiant but wicked."
+        "effects": "Indicates sudden accidents. In Lagna, the native is valiant but wicked.",
     },
     "Vyatipata": {
         "name": "Vyatipata",
         "sanskrit_name": "Vyatipata",
         "nature": "Malefic (Rahu-like)",
         "description": "Calamity/Crisis. Indicates sudden falls and reversals.",
-        "effects": "Destroys longevity if afflicting the Moon. Indicates violence."
+        "effects": "Destroys longevity if afflicting the Moon. Indicates violence.",
     },
     "Parivesha": {
         "name": "Parivesha",
         "sanskrit_name": "Parivesha",
         "nature": "Malefic (Saturn-like)",
         "description": "Halo/Aura. Represents confusion and obstruction.",
-        "effects": "Creates fear, debt, and confinement."
+        "effects": "Creates fear, debt, and confinement.",
     },
     "Indrachapa": {
         "name": "Indrachapa",
         "sanskrit_name": "Indrachapa",
         "nature": "Malefic (Rainbow)",
         "description": "Rainbow. Represents illusion and sudden changes.",
-        "effects": "Generates false pride and sudden ruin."
+        "effects": "Generates false pride and sudden ruin.",
     },
     "Upaketu": {
         "name": "Upaketu",
         "sanskrit_name": "Upaketu",
         "nature": "Malefic (Ketu-like)",
         "description": "Banner/Flag. Represents hidden enemies.",
-        "effects": "Causes fear of authority. In Lagna, the native is skillful but eccentric."
+        "effects": "Causes fear of authority. In Lagna, the native is skillful but eccentric.",
     },
-    
     # Sub-Planets (Kaala Velas)
-    "Kaala": { "name": "Kaala", "description": "Son of Sun. Death force (Kalakuta)." },
-    "Mrityu": { "name": "Mrityu", "description": "Son of Mars. Associated with violent death." },
-    "Arthaprahara": { "name": "Arthaprahara", "description": "Son of Mercury. Loss of wealth/Time." },
-    "Yamaghantaka": { "name": "Yamaghantaka", "description": "Son of Jupiter. Auspicious. Breaks obstacles." },
-    "Kodanda": { "name": "Kodanda", "description": "Son of Venus. Associated with weapons/suffering." },
-    "Mandi": { "name": "Mandi", "description": "Son of Saturn. (See Mandi above)." }
+    "Kaala": {"name": "Kaala", "description": "Son of Sun. Death force (Kalakuta)."},
+    "Mrityu": {
+        "name": "Mrityu",
+        "description": "Son of Mars. Associated with violent death.",
+    },
+    "Arthaprahara": {
+        "name": "Arthaprahara",
+        "description": "Son of Mercury. Loss of wealth/Time.",
+    },
+    "Yamaghantaka": {
+        "name": "Yamaghantaka",
+        "description": "Son of Jupiter. Auspicious. Breaks obstacles.",
+    },
+    "Kodanda": {
+        "name": "Kodanda",
+        "description": "Son of Venus. Associated with weapons/suffering.",
+    },
+    "Mandi": {"name": "Mandi", "description": "Son of Saturn. (See Mandi above)."},
 }
 ```
 

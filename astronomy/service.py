@@ -14,7 +14,7 @@ from astronomy.jme_compat import (
     MERCURY,
     MOON,
     SATURN,
-    SIDM_LAHIRI,
+    SIDM_TRUE_CITRA,
     SUN,
     TRUE_NODE,
     VENUS,
@@ -87,7 +87,7 @@ class AstronomyService:
         return jd
 
     def set_ayanamsa(self, jd: float):
-        self.jme.set_sid_mode(SIDM_LAHIRI)
+        self.jme.set_sid_mode(SIDM_TRUE_CITRA)
 
     def get_planets(self, birth: dict[str, Any]) -> dict[str, float]:
         cache_key = self._birth_cache_key(birth)
@@ -181,7 +181,7 @@ class AstronomyService:
             }
         states["Ketu"] = {
             "lon": normalize(states["Rahu"]["lon"] + 180.0),
-            "speed_deg_per_day": -states["Rahu"]["speed_deg_per_day"],
+            "speed_deg_per_day": states["Rahu"]["speed_deg_per_day"],
             "is_retrograde": states["Rahu"]["is_retrograde"],
             "is_stationary": states["Rahu"]["is_stationary"],
             "is_combust": False,
@@ -214,7 +214,7 @@ class AstronomyService:
         cache_key = f"{jd:.17g}"
         if cache_key in self.ayanamsa_cache:
             return self.ayanamsa_cache[cache_key]
-        ayan = self.jme.get_ayanamsa_ut(jd)
+        ayan = self.jme.get_ayanamsa_ut(jd, self.jme.SIDM_TRUE_CITRA)
         self._trim_cache(self.ayanamsa_cache)
         self.ayanamsa_cache[cache_key] = ayan
         return ayan

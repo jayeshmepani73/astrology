@@ -139,8 +139,10 @@ def get_planet_status(
         # Nodes are intrinsically retrograde; do not let the generic retrograde
         # exaltation override flatten their dignity to "Exalted" in every chart.
         strength_dignity = dignity
+    elif is_retrograde and planet in {"Mars", "Mercury", "Jupiter", "Venus", "Saturn"}:
+        strength_dignity = "Exalted"
     else:
-        strength_dignity = get_planet_dignity(planet, lon, is_retro=is_retrograde)
+        strength_dignity = dignity
     sign_relationship = (
         None if planet in NODES else get_sign_relationship_for_planet(planet, sign_idx)
     )

@@ -103,10 +103,10 @@ def test_dignity_retro():
     print(f"Normal Dignity (Sun in Libra): {d1}")
     print(f"Retro Dignity (Sun in Libra): {d2}")
 
-    if d2 == "Exalted":
-        print("SUCCESS: Retrograde planet treated as Exalted.")
+    if d1 == "Debilitated" and d2 == "Debilitated":
+        print("SUCCESS: Retrograde keeps the sign dignity.")
     else:
-        print("FAILURE: Retrograde logic failed.")
+        print("FAILURE: Retrograde changed the sign dignity.")
 
 
 if __name__ == "__main__":

@@ -10,6 +10,7 @@ from astrology.core import format_date_time
 from astrology.enums import CalendarType
 from astrology.panchanga.festival_rules import FESTIVALS
 from astrology.panchanga.panchang_service import PanchangService
+from astrology.runtime_clock import run_now_utc
 
 try:
     from config import PANCHANG_SHANNAVATI_PROFILE
@@ -57,7 +58,7 @@ class OutputGeneratorService:
         )
 
         meta = {
-            "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+            "generated_at": run_now_utc().isoformat(),
             "type": "festivals",
             "year": year,
             "calendar_type": calendar_type.lower(),
@@ -177,7 +178,7 @@ class OutputGeneratorService:
         elevation: float,
     ) -> dict[str, Any]:
         return {
-            "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+            "generated_at": run_now_utc().isoformat(),
             "type": type_name,
             "year": year,
             "calendar_type": calendar_type.lower(),
@@ -314,7 +315,7 @@ class OutputGeneratorService:
 
         return {
             "meta": {
-                "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+                "generated_at": run_now_utc().isoformat(),
                 "type": "eclipses",
                 "from_year": start_year,
                 "to_year": end_year,
@@ -348,7 +349,7 @@ class OutputGeneratorService:
         current_at: datetime.datetime | None = None,
     ) -> dict[str, Any]:
         calendar_type = self._calendar_type(calendar_type)
-        now = current_at or datetime.datetime.now(pytz.timezone(tz))
+        now = current_at or run_now_utc().astimezone(pytz.timezone(tz))
         if now.tzinfo is None:
             now = pytz.timezone(tz).localize(now)
         else:
@@ -446,7 +447,7 @@ class OutputGeneratorService:
 
         return {
             "meta": {
-                "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+                "generated_at": run_now_utc().isoformat(),
                 "type": "today_panchang",
                 "calendar_type": calendar_type.lower(),
                 "locale": "en",
@@ -507,7 +508,7 @@ class OutputGeneratorService:
 
         return {
             "meta": {
-                "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+                "generated_at": run_now_utc().isoformat(),
                 "year": year,
                 "month": month,
                 "calendar_type": calendar_type.lower(),
@@ -584,7 +585,7 @@ class OutputGeneratorService:
         )
         return {
             "meta": {
-                "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+                "generated_at": run_now_utc().isoformat(),
                 "type": "calendar_period_windows",
                 "from_year": from_year,
                 "from_month": from_month,
@@ -642,7 +643,7 @@ class OutputGeneratorService:
     def _build_meta(self, type_str, tz, lat, lon, elev=0.0, cal_type=None, **kwargs):
         cal_type = self._calendar_type(cal_type)
         meta = {
-            "generated_at": datetime.datetime.now(pytz.UTC).isoformat(),
+            "generated_at": run_now_utc().isoformat(),
             "type": type_str,
             "location": {
                 "latitude": lat,

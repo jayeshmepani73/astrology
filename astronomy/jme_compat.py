@@ -7,12 +7,15 @@ this codebase.
 
 from __future__ import annotations
 
+import datetime
+import logging
 import os
 import sys
 import tempfile
 import urllib.error
 import urllib.request
-from collections.abc import Sequence
+from collections.abc import Iterator, Sequence
+from contextlib import contextmanager
 from ctypes import byref, c_double, c_int, create_string_buffer
 from pathlib import Path
 
@@ -44,7 +47,19 @@ def _import_jme():
 
 ffi = _import_jme()
 _jme = ffi.JmeEph()
-_sid_mode = (ffi.JME_SIDEREAL_FAGAN_BRADLEY, 0.0, 0.0)
+
+
+def _serr():
+    return create_string_buffer(256)
+
+
+_sid_mode = (ffi.JME_SIDEREAL_TRUE_CITRA, 0.0, 0.0)
+_jme.jme_set_sidereal_mode_checked(ffi.JME_SIDEREAL_TRUE_CITRA, 0.0, 0.0, _serr())
+
+_calc_ut_buf = (c_double * 6)()
+_calc_ut_serr = create_string_buffer(256)
+_ayan_val = c_double()
+_ayan_serr = create_string_buffer(256)
 
 _DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "data" / "de440.bsp"
 _JPL_PROBE_JD = 2451545.0
@@ -81,6 +96,7 @@ HELIO = ffi.JME_CALC_HELIOCENTRIC
 _FLG_BARYCENTRIC = ffi.JME_CALC_BARYCENTRIC
 
 SIDM_LAHIRI = ffi.JME_SIDEREAL_LAHIRI
+SIDM_FAGAN_BRADLEY = ffi.JME_SIDEREAL_FAGAN_BRADLEY
 SIDM_RAMAN = ffi.JME_SIDEREAL_RAMAN
 SIDM_KRISHNAMURTI = ffi.JME_SIDEREAL_KRISHNAMURTI
 SIDM_SS_CITRA = ffi.JME_SIDEREAL_SS_CITRA
@@ -239,8 +255,53 @@ def _activate_jpl_if_usable(kernel_path: Path) -> bool:
                 close_fn()
             return False
 
-    _jme.jme_set_astro_models(b"ENGINE=JPL", 0)
+    _set_astro_models(b"ENGINE=JPL")
     return True
+
+
+def _set_astro_models(models: bytes) -> None:
+    err = create_string_buffer(256)
+    rc = _jme.jme_set_astro_models_checked(models, err)
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "astro models were rejected")
+
+
+def _resolve_sun_moon_engine(requested: str) -> dict[str, int | str]:
+    expected = {
+        "JPL": ffi.JME_ENGINE_ID_JPL,
+        "MOSHIER": ffi.JME_ENGINE_ID_MOSHIER,
+        "VSOP_ELP_MEEUS": ffi.JME_ENGINE_ID_VSOP87_ELP82B,
+    }.get(requested)
+    names = {1: "JPL", 2: "MOSHIER", 3: "VSOP_ELP_MEEUS"}
+    err = create_string_buffer(256)
+    resolved: dict[str, int | str] = {"requested": requested}
+    for label, body in (("sun", SUN), ("moon", MOON)):
+        engine_id = c_int()
+        substituted = c_int()
+        rc = _jme.jme_calc_resolve_engine(
+            _JPL_PROBE_JD, int(body), byref(engine_id), byref(substituted), err
+        )
+        if int(rc) != 0:
+            raise RuntimeError(
+                err.value.decode() or f"unable to resolve the {label} engine"
+            )
+        if int(substituted.value) != 0:
+            raise RuntimeError(f"JME substituted a different center for the {label}")
+        found = int(engine_id.value)
+        if expected is not None and found != expected:
+            raise RuntimeError(
+                f"Configured JME engine {requested} expects id {expected}, "
+                f"but the {label} resolves to id {found}"
+            )
+        resolved[label] = found
+        resolved[f"{label}_name"] = names.get(found, str(found))
+    logging.getLogger("jme").info(
+        "JME engine requested=%s sun=%s moon=%s",
+        requested,
+        resolved["sun_name"],
+        resolved["moon_name"],
+    )
+    return resolved
 
 
 def _configure_runtime() -> None:
@@ -249,15 +310,15 @@ def _configure_runtime() -> None:
     kernel_path = Path(kernel_override) if kernel_override else _DEFAULT_JPL_KERNEL
 
     if requested == "AUTO":
-        _jme.jme_set_astro_models(b"ENGINE=AUTO", 0)
+        _set_astro_models(b"ENGINE=AUTO")
         return
 
     if requested == "VSOP_ELP_MEEUS":
-        _jme.jme_set_astro_models(b"ENGINE=VSOP_ELP_MEEUS", 0)
+        _set_astro_models(b"ENGINE=VSOP_ELP_MEEUS")
         return
 
     if requested == "MOSHIER":
-        _jme.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+        _set_astro_models(b"ENGINE=MOSHIER")
         return
 
     if requested == "JPL":
@@ -275,10 +336,23 @@ def _configure_runtime() -> None:
             f"ENGINE=JPL requested but kernel is unusable: {kernel_path}"
         )
 
-    _jme.jme_set_astro_models(b"ENGINE=MOSHIER", 0)
+    _set_astro_models(b"ENGINE=MOSHIER")
 
 
 _configure_runtime()
+RESOLVED_ENGINE = _resolve_sun_moon_engine(
+    os.environ.get("JME_RUNTIME_ENGINE", "JPL").strip().upper() or "JPL"
+)
+
+
+def jd_from_datetime(dt: datetime.datetime) -> float:
+    """Julian day UT from a datetime. Aware values are converted to UTC first."""
+    if dt.tzinfo is not None:
+        dt = dt.astimezone(datetime.UTC)
+    hour = (
+        dt.hour + dt.minute / 60.0 + (dt.second + dt.microsecond / 1_000_000.0) / 3600.0
+    )
+    return julday(dt.year, dt.month, dt.day, hour)
 
 
 def julday(
@@ -342,27 +416,153 @@ def set_ephe_path(path: str | bytes) -> None:
 
 def set_sid_mode(mode: int, t0: float = 0.0, ayan_t0: float = 0.0) -> None:
     global _sid_mode
-    _sid_mode = (int(mode), float(t0), float(ayan_t0))
-    _jme.jme_set_sidereal_mode(int(mode), float(t0), float(ayan_t0))
+    target = (int(mode), float(t0), float(ayan_t0))
+    if _sid_mode == target:
+        return
+    err = create_string_buffer(256)
+    rc = _jme.jme_set_sidereal_mode_checked(target[0], target[1], target[2], err)
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "sidereal mode was rejected")
+    _sid_mode = target
+
+
+@contextmanager
+def sidereal_mode(mode: int, t0: float = 0.0, ayan_t0: float = 0.0) -> Iterator[None]:
+    """Set a sidereal mode for the block and restore the previous one."""
+    previous = get_sid_mode()
+    target = (int(mode), float(t0), float(ayan_t0))
+    if previous == target:
+        yield
+        return
+    set_sid_mode(*target)
+    try:
+        yield
+    finally:
+        set_sid_mode(*previous)
 
 
 def get_sid_mode() -> tuple[int, float, float]:
     return _sid_mode
 
 
-def get_ayanamsa_ut(jd: float) -> float:
-    return (
-        float(_jme.get_ayanamsa_ut(float(jd)))
-        if hasattr(_jme, "get_ayanamsa_ut")
-        else float(_jme.jme_get_ayanamsa_ut(float(jd)))
+def get_ayanamsa_ut(
+    jd: float, model: int | None = None, *, true_of_date: bool = True
+) -> float:
+    """True-of-date ayanamsa for the active sidereal model.
+
+    The default model is the one last passed to set_sid_mode. True Citra
+    (astrology's TRUE_LAHIRI) is the project model. true_of_date adds nutation
+    so a hand-combined longitude matches a true-of-date place.
+    """
+    chosen = _sid_mode[0] if model is None else int(model)
+    flags = ffi.JME_AYANAMSA_TRUE if true_of_date else ffi.JME_AYANAMSA_MEAN
+    rc = _jme.jme_get_ayanamsa_ex2_ut(
+        float(jd), chosen, int(flags), byref(_ayan_val), None, _ayan_serr
     )
+    if int(rc) != 0:
+        raise RuntimeError(_ayan_serr.value.decode() or "ayanamsa calculation failed")
+    return float(_ayan_val.value)
+
+
+def set_topo_checked(lon: float, lat: float, alt: float = 0.0) -> None:
+    """Checked topocentric observer position. Rejects NaN and |lat| > 90."""
+    err = create_string_buffer(256)
+    rc = _jme.jme_set_topo_checked(float(lon), float(lat), float(alt), err)
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "topocentric position was rejected")
+
+
+set_topo = set_topo_checked
+
+
+def time_scale_convert(
+    jd1: float, jd2: float, from_scale: int, to_scale: int
+) -> tuple[float, float]:
+    """Exact UTC/UT1/TAI/TT/TDB/TCG/TCB conversion on a two-part JD."""
+    out1, out2 = c_double(), c_double()
+    err = create_string_buffer(256)
+    rc = _jme.jme_time_scale_convert(
+        float(jd1),
+        float(jd2),
+        int(from_scale),
+        int(to_scale),
+        byref(out1),
+        byref(out2),
+        err,
+    )
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "time scale conversion failed")
+    return float(out1.value), float(out2.value)
+
+
+def sidereal_time_ex(jd_ut: float, apparent: bool = True) -> float:
+    """Mean or apparent GST in hours, with error code checked."""
+    hours = c_double()
+    err = create_string_buffer(256)
+    rc = _jme.jme_sidereal_time_ex(
+        float(jd_ut), int(1 if apparent else 0), byref(hours), err
+    )
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "sidereal time failed")
+    return float(hours.value)
+
+
+def set_jpl_center_policy(policy: int) -> None:
+    err = create_string_buffer(256)
+    rc = _jme.jme_set_jpl_center_policy(int(policy), err)
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "JPL center policy was rejected")
+
+
+def get_jpl_center_policy() -> int:
+    return int(_jme.jme_get_jpl_center_policy())
+
+
+def leap_second_table_info() -> tuple[float, float]:
+    valid_until, last = c_double(), c_double()
+    err = create_string_buffer(256)
+    rc = _jme.jme_leap_second_table_info(byref(valid_until), byref(last), err)
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "leap second table info failed")
+    return float(valid_until.value), float(last.value)
+
+
+def delta_t_iers_table_info() -> tuple[float, float, float]:
+    first, last_obs, last = c_double(), c_double(), c_double()
+    err = create_string_buffer(256)
+    rc = _jme.jme_delta_t_iers_table_info(
+        byref(first), byref(last_obs), byref(last), err
+    )
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "Delta-T IERS table info failed")
+    return float(first.value), float(last_obs.value), float(last.value)
+
+
+def resolve_engine(jd_et: float, body: int) -> tuple[int, bool]:
+    """Which engine actually computes a body; substituted=True means silent fallback happened."""
+    engine_id, substituted = c_int(), c_int()
+    err = create_string_buffer(256)
+    rc = _jme.jme_calc_resolve_engine(
+        float(jd_et), int(body), byref(engine_id), byref(substituted), err
+    )
+    if int(rc) != 0:
+        raise RuntimeError(err.value.decode() or "engine resolution failed")
+    return int(engine_id.value), bool(int(substituted.value))
 
 
 def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
-    values = (c_double * 6)()
     flags = _compensate_flags_for_jpl_apparent_position(int(flags))
-    retflag = _jme.jme_calc_ut(float(jd), int(planet), int(flags), values, _serr())
-    return tuple(float(values[i]) for i in range(6)), int(retflag)
+    retflag = _jme.jme_calc_ut(
+        float(jd), int(planet), int(flags), _calc_ut_buf, _calc_ut_serr
+    )
+    return (
+        float(_calc_ut_buf[0]),
+        float(_calc_ut_buf[1]),
+        float(_calc_ut_buf[2]),
+        float(_calc_ut_buf[3]),
+        float(_calc_ut_buf[4]),
+        float(_calc_ut_buf[5]),
+    ), int(retflag)
 
 
 def _compensate_flags_for_jpl_apparent_position(flags: int) -> int:

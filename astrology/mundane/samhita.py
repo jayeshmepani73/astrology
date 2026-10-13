@@ -19,6 +19,7 @@ from astrology.constants import (
     KURMA_CHAKRA_MAPPINGS,
     KURMA_CHAKRA_PLANETARY_EFFECTS,
 )
+from astrology.runtime_clock import run_now_utc
 
 # =============================================================================
 # DATA TABLES & CONSTANTS (EXTENDED & DYNAMIC)
@@ -369,7 +370,7 @@ def calculate_global_world_status(
 
     return {
         "report_type": "World Status (Dynamic Samhita Snapshot)",
-        "timestamp": str(datetime.datetime.now()),  # Dynamic context
+        "timestamp": run_now_utc().isoformat(),
         "ephemeris_context": "Reflects current transit-time coordinates",
         "astrological_meta": {
             "is_solar_point_active": eclipse.get("severity") is not None,

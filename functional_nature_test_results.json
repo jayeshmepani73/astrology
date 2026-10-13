@@ -1,0 +1,110 @@
+{
+  "Aries": {
+    "Sun": "Benefic",
+    "Moon": "Neutral",
+    "Mars": "Neutral",
+    "Mercury": "Malefic",
+    "Jupiter": "Benefic",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  },
+  "Taurus": {
+    "Sun": "Neutral",
+    "Moon": "Malefic",
+    "Mars": "Neutral",
+    "Mercury": "Benefic",
+    "Jupiter": "Malefic",
+    "Venus": "Malefic",
+    "Saturn": "Yogakaraka (Benefic)"
+  },
+  "Gemini": {
+    "Sun": "Malefic",
+    "Moon": "Neutral",
+    "Mars": "Malefic",
+    "Mercury": "Neutral",
+    "Jupiter": "Malefic (Kendradhipati Dosha)",
+    "Venus": "Benefic",
+    "Saturn": "Neutral"
+  },
+  "Cancer": {
+    "Sun": "Neutral",
+    "Moon": "Neutral",
+    "Mars": "Yogakaraka (Benefic)",
+    "Mercury": "Malefic",
+    "Jupiter": "Benefic",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  },
+  "Leo": {
+    "Sun": "Neutral",
+    "Moon": "Neutral",
+    "Mars": "Yogakaraka (Benefic)",
+    "Mercury": "Malefic",
+    "Jupiter": "Neutral",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  },
+  "Virgo": {
+    "Sun": "Neutral",
+    "Moon": "Malefic",
+    "Mars": "Malefic",
+    "Mercury": "Neutral",
+    "Jupiter": "Malefic (Kendradhipati Dosha)",
+    "Venus": "Benefic",
+    "Saturn": "Neutral"
+  },
+  "Libra": {
+    "Sun": "Malefic",
+    "Moon": "Neutral",
+    "Mars": "Malefic",
+    "Mercury": "Benefic",
+    "Jupiter": "Malefic",
+    "Venus": "Neutral",
+    "Saturn": "Yogakaraka (Benefic)"
+  },
+  "Scorpio": {
+    "Sun": "Benefic",
+    "Moon": "Benefic",
+    "Mars": "Neutral",
+    "Mercury": "Malefic",
+    "Jupiter": "Benefic",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  },
+  "Sagittarius": {
+    "Sun": "Benefic",
+    "Moon": "Neutral",
+    "Mars": "Benefic",
+    "Mercury": "Malefic (Kendradhipati Dosha)",
+    "Jupiter": "Neutral",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  },
+  "Capricorn": {
+    "Sun": "Neutral",
+    "Moon": "Malefic",
+    "Mars": "Malefic",
+    "Mercury": "Benefic",
+    "Jupiter": "Malefic",
+    "Venus": "Yogakaraka (Benefic)",
+    "Saturn": "Neutral"
+  },
+  "Aquarius": {
+    "Sun": "Neutral",
+    "Moon": "Malefic",
+    "Mars": "Malefic",
+    "Mercury": "Neutral",
+    "Jupiter": "Malefic",
+    "Venus": "Yogakaraka (Benefic)",
+    "Saturn": "Neutral"
+  },
+  "Pisces": {
+    "Sun": "Malefic",
+    "Moon": "Benefic",
+    "Mars": "Benefic",
+    "Mercury": "Malefic (Kendradhipati Dosha)",
+    "Jupiter": "Neutral",
+    "Venus": "Malefic",
+    "Saturn": "Malefic"
+  }
+}

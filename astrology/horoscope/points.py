@@ -22,7 +22,9 @@ from config import AYANAMSA
 
 
 def _ensure_sidereal():
-    sid_mode = SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI)
+    sid_mode = SIDM_MAP.get(AYANAMSA.upper())
+    if sid_mode is None:
+        raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
     jme.set_sid_mode(sid_mode)
 
 
@@ -213,7 +215,7 @@ def compute_all_upagrahas(sun_lon, birth):
     def _asc_at(dt):
         _ensure_sidereal()
         jd = _dt_to_jd_ut(dt)
-        ayan = jme.get_ayanamsa_ut(jd)
+        ayan = jme.get_ayanamsa_ut(jd, jme.SIDM_TRUE_CITRA)
         _, ascmc = jme.houses(jd, birth["latitude"], birth["longitude"])
         return normalize(ascmc[0] - ayan)
 

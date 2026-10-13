@@ -120,12 +120,20 @@ class PanchangService:
 
         self.month_cache = []
         self.snapshot_cache = {}
-        self.FESTIVAL_SNAPSHOT_CACHE_MAX = 500
-        self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO = 250
+        self.festival_snapshot_cache = {}
+        self._festival_month_contexts: list[dict[str, Any]] = []
+        self._festival_moonrise_tithi_indices: set[int] | None = None
+        self.FESTIVAL_SNAPSHOT_CACHE_MAX = 5000
+        self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO = 4000
+        self._festival_year_cache: dict[str, dict[str, Any]] = {}
 
     def clear_caches(self) -> None:
         self.snapshot_cache = {}
+        self.festival_snapshot_cache = {}
+        self._festival_month_contexts = []
+        self._festival_moonrise_tithi_indices = None
         self.month_cache = []
+        self._festival_year_cache = {}
         if hasattr(self.astronomy, "clear_caches"):
             self.astronomy.clear_caches()
         if hasattr(self.sun_service, "clear_caches"):
@@ -148,6 +156,13 @@ class PanchangService:
             options = {}
         self.festival_service.timezone = tz
         calendar_type = calendar_type or self.default_calendar_type()
+        cache_key = None
+        if calculation_at is None and not options:
+            cache_key = (
+                f"{date.isoformat()}|{lat}|{lon}|{tz}|{elevation}|{calendar_type}"
+            )
+            if cache_key in self.snapshot_cache:
+                return self.snapshot_cache[cache_key]
         birth_base = {
             "year": date.year,
             "month": date.month,
@@ -402,7 +417,7 @@ class PanchangService:
             "moon_sunrise_lon": format_angle(moon_sr),
             "sunrise_hm": [rel_sr.hour, rel_sr.minute],
             "sunrise_dt": format_date_time(rel_sr),
-            "Ayanamsa": "LAHIRI (Chitra Paksha)",
+            "Ayanamsa": "True Chitra",
             "Ayanamsa_Degree": format_angle(ayanamsa_deg),
             "Ayanamsa_JD": jd_at,
             "Hindu_Calendar": {
@@ -989,7 +1004,15 @@ class PanchangService:
             hindu_m, sun_sr
         )
 
-        return self._annotate(payload, rel_sr, tz)
+        annotated = self._annotate(payload, rel_sr, tz)
+        if cache_key is not None:
+            if len(self.snapshot_cache) >= self.FESTIVAL_SNAPSHOT_CACHE_MAX:
+                items = list(self.snapshot_cache.items())
+                self.snapshot_cache = dict(
+                    items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :]
+                )
+            self.snapshot_cache[cache_key] = annotated
+        return annotated
 
     def _build_mahadiksha_guidance(
         self, hindu_month: dict[str, Any], sun_longitude: float
@@ -1127,15 +1150,334 @@ class PanchangService:
         cal_type=None,
     ) -> dict[str, Any]:
         cal_type = cal_type or self.default_calendar_type()
-        key = f"{date.isoformat()}|{lat}|{lon}|{tz}|{cal_type}"
-        if key in self.snapshot_cache:
-            return self.snapshot_cache[key]
-        snap = self.get_day_details(date, lat, lon, tz, elev, calc_at, cal_type)
-        if len(self.snapshot_cache) >= self.FESTIVAL_SNAPSHOT_CACHE_MAX:
-            items = list(self.snapshot_cache.items())
-            self.snapshot_cache = dict(items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :])
-        self.snapshot_cache[key] = snap
+        calc_key = calc_at.isoformat() if calc_at is not None else ""
+        key = f"{date.isoformat()}|{lat}|{lon}|{tz}|{elev}|{cal_type}|{calc_key}"
+        if key in self.festival_snapshot_cache:
+            return self.festival_snapshot_cache[key]
+        previous_snapshot_key = (
+            f"{(date - datetime.timedelta(days=1)).isoformat()}|{lat}|{lon}|{tz}|{elev}|{cal_type}|{calc_key}"
+        )
+        previous_snapshot = self.festival_snapshot_cache.get(previous_snapshot_key)
+
+        # Festival resolution needs sunrise Panchanga, lunar month context,
+        # tithi/nakshatra boundaries, and sunset illumination. Building a full
+        # daily payload here also calculates dozens of unrelated transit,
+        # muhurta, and interval tables for every day in the year.
+        birth = {
+            "year": date.year,
+            "month": date.month,
+            "day": date.day,
+            "hour": 0,
+            "minute": 0,
+            "second": 0,
+            "timezone": tz,
+            "latitude": lat,
+            "longitude": lon,
+            "elevation": elev,
+        }
+        sunrise, sunset = self.sun_service.get_sunrise_sunset(birth)
+        next_date = date + datetime.timedelta(days=1)
+        next_birth = {**birth, "year": next_date.year, "month": next_date.month, "day": next_date.day}
+        next_sunrise, _ = self.sun_service.get_sunrise_sunset(next_birth)
+        previous_date = date - datetime.timedelta(days=1)
+        previous_birth = {**birth, "year": previous_date.year, "month": previous_date.month, "day": previous_date.day}
+        previous_sunrise, previous_sunset = self.sun_service.get_sunrise_sunset(previous_birth)
+
+        jd_sunrise = self.sun_service._to_julian_day(sunrise.replace(microsecond=0))
+        jd_sunset = self.sun_service._to_julian_day(sunset.replace(microsecond=0))
+        jd_next_sunrise = self.sun_service._to_julian_day(next_sunrise.replace(microsecond=0))
+        jd_previous_sunrise = self.sun_service._to_julian_day(previous_sunrise.replace(microsecond=0))
+        jd_previous_sunset = self.sun_service._to_julian_day(previous_sunset.replace(microsecond=0))
+
+        sunrise_birth = {
+            **birth,
+            "hour": sunrise.hour,
+            "minute": sunrise.minute,
+            "second": sunrise.second,
+        }
+        sun_moon = self.astronomy.get_planets(sunrise_birth)
+        sun_lon, moon_lon = sun_moon["Sun"], sun_moon["Moon"]
+        tithi = self.panchanga.calculate_tithi(sun_lon, moon_lon)
+        moonrise, moonset = (None, None)
+        if self._festival_snapshot_needs_moonrise(tithi["index"]):
+            moonrise, moonset = self.sun_service.get_moonrise_moonset(birth)
+        nak_name, nak_pada, nak_lord = self.panchanga.get_nakshatra_info(moon_lon)
+        vara = self.panchanga.calculate_vara(sunrise_birth, self.sun_service)
+
+        previous_context = (previous_snapshot or {}).get("Resolution_Context") or {}
+        previous_tithi_index = int(previous_context.get("tithi_index_abs", 0) or 0)
+        if (
+            previous_tithi_index % 30 + 1 == tithi["index"]
+            and previous_context.get("tithi_end_jd") is not None
+        ):
+            tithi_start_jd = float(previous_context["tithi_end_jd"])
+        else:
+            tithi_start_jd = self.transit_engine.find_angle_crossing(
+                jd_sunrise,
+                (tithi["index"] - 1) * 12.0,
+                -1,
+                self.transit_engine.get_moon_sun_angle,
+            )
+        tithi_end_jd = self.transit_engine.find_angle_crossing(
+            jd_sunrise,
+            tithi["index"] * 12.0,
+            1,
+            self.transit_engine.get_moon_sun_angle,
+        )
+        nak_idx = int(moon_lon // (360.0 / 27.0))
+        previous_nakshatra_index = int(previous_context.get("nakshatra_index", 0) or 0)
+        if (
+            previous_nakshatra_index % 27 + 1 == nak_idx + 1
+            and previous_context.get("nakshatra_end_jd") is not None
+        ):
+            nak_start_jd = float(previous_context["nakshatra_end_jd"])
+        else:
+            nak_start_jd = self.transit_engine.find_angle_crossing(
+                jd_sunrise,
+                nak_idx * (360.0 / 27.0),
+                -1,
+                self.transit_engine.get_moon_longitude,
+            )
+        nak_end_jd = self.transit_engine.find_angle_crossing(
+            jd_sunrise,
+            (nak_idx + 1) * (360.0 / 27.0),
+            1,
+            self.transit_engine.get_moon_longitude,
+        )
+        nakshatra_windows = [
+            self._fmt_win(interval, "nakshatra", tz)
+            for interval in self.interval_tracker.collect_nakshatra_intervals(
+                jd_sunrise, jd_next_sunrise
+            )
+        ]
+        # Ṣaṇṇavati membership consumes only Vyatipata and Vaidhriti windows;
+        # the general collector solves every Yoga transition in the day.
+        yoga_windows = []
+        yoga_targets = {17, 27}
+        yoga_segment = 360.0 / 27.0
+        yoga_index = (
+            int(
+                normalize(
+                    self.transit_engine.get_sun_moon_sum(jd_sunrise + 1e-6)
+                )
+                // yoga_segment
+            )
+            % 27
+        ) + 1
+        if yoga_index in yoga_targets:
+            yoga_start_jd = self.transit_engine.find_angle_crossing(
+                jd_sunrise,
+                (yoga_index - 1) * yoga_segment,
+                -1,
+                self.transit_engine.get_sun_moon_sum,
+            )
+            yoga_end_jd = self.transit_engine.find_angle_crossing(
+                jd_sunrise,
+                yoga_index * yoga_segment,
+                1,
+                self.transit_engine.get_sun_moon_sum,
+            )
+            yoga_windows.append(
+                {
+                    "name": Yoga(yoga_index - 1).get_name(),
+                    "type": "yoga",
+                    "index": yoga_index,
+                    "start_jd": yoga_start_jd,
+                    "end_jd": yoga_end_jd,
+                }
+            )
+        else:
+            yoga_end_jd = self.transit_engine.find_angle_crossing(
+                jd_sunrise,
+                yoga_index * yoga_segment,
+                1,
+                self.transit_engine.get_sun_moon_sum,
+            )
+            next_yoga_index = (yoga_index % 27) + 1
+            if next_yoga_index in yoga_targets and yoga_end_jd < jd_next_sunrise:
+                next_yoga_end_jd = self.transit_engine.find_angle_crossing(
+                    yoga_end_jd + 1e-6,
+                    next_yoga_index * yoga_segment,
+                    1,
+                    self.transit_engine.get_sun_moon_sum,
+                )
+                yoga_windows.append(
+                    {
+                        "name": Yoga(next_yoga_index - 1).get_name(),
+                        "type": "yoga",
+                        "index": next_yoga_index,
+                        "start_jd": yoga_end_jd,
+                        "end_jd": next_yoga_end_jd,
+                    }
+                )
+
+        hindu_month = next(
+            (
+                context
+                for context in self._festival_month_contexts
+                if context["Amanta_Start_JD"] <= jd_sunrise < context["Amanta_End_JD"]
+            ),
+            None,
+        )
+        if hindu_month is None:
+            hindu_month = self.get_true_hindu_month(jd_sunrise)
+            self._festival_month_contexts.append(hindu_month)
+        era_years = self._resolve_era_years_for_hindu_month(hindu_month, tz)
+        samvatsara = self.panchanga.build_samvatsara_calendar_fields(
+            era_years["Vikram_Samvat"],
+            era_years["Saka_Samvat"],
+            era_years["Gujarati_Samvat"],
+            date,
+        )
+        ayanamsa = self.astronomy.get_ayanamsa(jd_sunrise)
+        sayana_sun_lon = normalize(sun_lon + ayanamsa)
+        hindu_calendar = {
+            **hindu_month,
+            **era_years,
+            **samvatsara,
+            "Ritu": self.panchanga.get_ritu(sun_lon),
+            "Ayana": self.panchanga.get_ayana(sun_lon),
+            "Sayana_Ritu": self.panchanga.get_ritu(sayana_sun_lon),
+            "Sayana_Ayana": self.panchanga.get_ayana(sayana_sun_lon),
+            "Calendar_Type": str(cal_type).lower(),
+        }
+
+        sunset_planets = self.astronomy.get_planets(
+            {**birth, "hour": sunset.hour, "minute": sunset.minute, "second": sunset.second}
+        )
+        sunset_elongation = minimal_angular_separation(
+            sunset_planets["Moon"], sunset_planets["Sun"]
+        )
+        previous_sunset_planets = self.astronomy.get_planets(
+            {
+                **previous_birth,
+                "hour": previous_sunset.hour,
+                "minute": previous_sunset.minute,
+                "second": previous_sunset.second,
+            }
+        )
+        previous_sunset_elongation = minimal_angular_separation(
+            previous_sunset_planets["Moon"], previous_sunset_planets["Sun"]
+        )
+        sankranti = self._check_sankranti_detailed(
+            date, tz, jd_sunrise, jd_sunset, lat, lon
+        )
+        ekadashi = self.ekadashi_parana_calculator.build_ekadashi_observance(
+            tithi["index"],
+            tithi_start_jd,
+            tithi_end_jd,
+            jd_sunrise,
+            jd_sunset,
+            jd_next_sunrise,
+            tz,
+            lat,
+            lon,
+            jd_previous_sunrise,
+            hindu_month["Month_Amanta_En"],
+            tithi["paksha"],
+        )
+
+        snap = {
+            "Tithi": tithi,
+            "Vara": vara,
+            "Nakshatra": {"name": nak_name, "pada": nak_pada, "lord": nak_lord},
+            "Sun_Sign_Index": int(sun_lon // 30.0) % 12,
+            "Hindu_Calendar": hindu_calendar,
+            "Sunrise": format_time(sunrise),
+            "Sunset": format_time(sunset),
+            "Moonrise": format_time(moonrise) if moonrise else None,
+            "Moonset": format_time(moonset) if moonset else None,
+            "Moonrise_JD": self.sun_service._to_julian_day(moonrise.replace(microsecond=0)) if moonrise else None,
+            "Moonset_JD": self.sun_service._to_julian_day(moonset.replace(microsecond=0)) if moonset else None,
+            "Nakshatra_Windows": nakshatra_windows,
+            "Yoga_Windows": yoga_windows,
+            "Ekadashi_Observance": ekadashi,
+            "Resolution_Context": {
+                "sunrise_jd": jd_sunrise,
+                "previous_sunrise_jd": jd_previous_sunrise,
+                "sunset_jd": jd_sunset,
+                "next_sunrise_jd": jd_next_sunrise,
+                "next_sunrise_iso": format_date_time(next_sunrise),
+                "tithi_index_abs": tithi["index"],
+                "tithi_index_phase": tithi["index"] - 15 if tithi["index"] > 15 else tithi["index"],
+                "paksha": tithi["paksha"],
+                "sun_longitude": sun_lon,
+                "moon_longitude": moon_lon,
+                "sunrise_iso": format_date_time(sunrise),
+                "previous_sunrise_iso": format_date_time(previous_sunrise),
+                "sunset_iso": format_date_time(sunset),
+                "prev_tithi_end_jd": tithi_start_jd,
+                "tithi_start_jd": tithi_start_jd,
+                "tithi_end_jd": tithi_end_jd,
+                "nakshatra_index": nak_idx + 1,
+                "nakshatra_start_jd": nak_start_jd,
+                "nakshatra_end_jd": nak_end_jd,
+                "moonrise_jd": self.sun_service._to_julian_day(moonrise.replace(microsecond=0)) if moonrise else None,
+                "moonset_jd": self.sun_service._to_julian_day(moonset.replace(microsecond=0)) if moonset else None,
+                "moon_sun_elongation_at_sunset_degrees": sunset_elongation,
+                "moon_illumination_at_sunset_percent": (1.0 - math.cos(math.radians(sunset_elongation))) * 50.0,
+                "previous_moon_sun_elongation_at_sunset_degrees": previous_sunset_elongation,
+                "previous_moon_illumination_at_sunset_percent": (1.0 - math.cos(math.radians(previous_sunset_elongation))) * 50.0,
+                "previous_sunset_jd": jd_previous_sunset,
+                "observer_latitude": lat,
+                "observer_longitude": lon,
+                "observer_elevation_m": elev,
+                "observer_timezone": tz,
+                "sankranti_rashi": sankranti["rashi"] if sankranti else None,
+                "sankranti_jd": sankranti["jd"] if sankranti else None,
+            },
+        }
+        if len(self.festival_snapshot_cache) >= self.FESTIVAL_SNAPSHOT_CACHE_MAX:
+            items = list(self.festival_snapshot_cache.items())
+            self.festival_snapshot_cache = dict(items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :])
+        self.festival_snapshot_cache[key] = snap
         return snap
+
+    def _festival_snapshot_needs_moonrise(self, tithi_index: int) -> bool:
+        # Crescent visibility and moonrise-vyapini vrata rules only inspect
+        # moonrise/moonset near Amavasya or on tithis with moonrise rules.
+        # Avoid a rise/set ephemeris search on the other ~300 yearly dates.
+        chandra_window = {29, 30, 1, 2, 3}
+        if tithi_index in chandra_window:
+            return True
+        if self._festival_moonrise_tithi_indices is None:
+            target_tithis: set[int] = set()
+            for rules in self.festival_service.expand_festival_rules().values():
+                if str(rules.get("karmakala_type", "")).lower() != "moonrise":
+                    continue
+                raw_tithis = rules.get("tithi", [])
+                raw_tithis = raw_tithis if isinstance(raw_tithis, list) else [raw_tithis]
+                for value in raw_tithis:
+                    try:
+                        target = int(value)
+                    except (TypeError, ValueError):
+                        continue
+                    if 1 <= target <= 30:
+                        paksha = str(
+                            rules.get("paksha")
+                            or rules.get("paksha_amanta")
+                            or rules.get("paksha_purnimanta")
+                            or "Both"
+                        ).lower()
+                        absolute_targets = (
+                            {target}
+                            if paksha == "shukla"
+                            else {target + 15}
+                            if paksha == "krishna"
+                            else {target, target + 15}
+                        )
+                        # A neighboring sunrise tithi can still contain the
+                        # required tithi at moonrise later that night.
+                        for absolute_target in absolute_targets:
+                            target_tithis.update(
+                                {
+                                    (absolute_target - 2) % 30 + 1,
+                                    absolute_target,
+                                    absolute_target % 30 + 1,
+                                }
+                            )
+            self._festival_moonrise_tithi_indices = target_tithis
+        return tithi_index in self._festival_moonrise_tithi_indices
 
     def get_festival_year_calendar(
         self,
@@ -1149,6 +1491,31 @@ class PanchangService:
         selection: str = "all",
     ) -> dict[str, Any]:
         calendar_type = calendar_type or self.default_calendar_type()
+        _cache_key = f"{year}|{lat}|{lon}|{tz}|{elevation}|{calendar_type}|{selection}"
+        if _cache_key in self._festival_year_cache:
+            return self._festival_year_cache[_cache_key]
+        if selection == "festivals":
+            all_key = f"{year}|{lat}|{lon}|{tz}|{elevation}|{calendar_type}|all"
+            all_calendar = self._festival_year_cache.get(all_key)
+            if all_calendar is not None:
+                flat = [
+                    entry
+                    for entry in all_calendar["flat"]
+                    if not bool(entry.get("festival", {}).get("fasting", False))
+                ]
+                by_date: dict[str, list[dict[str, Any]]] = {}
+                for entry in flat:
+                    by_date.setdefault(entry["date"], []).append(entry["festival"])
+                for date_key, festivals in list(by_date.items()):
+                    by_date[date_key] = self._sort_festival_entries_like_core(festivals)
+                result = {
+                    "festival_day_count": len(by_date),
+                    "festival_entry_count": len(flat),
+                    "by_date": dict(sorted(by_date.items())),
+                    "flat": flat,
+                }
+                self._festival_year_cache[_cache_key] = result
+                return result
         self.festival_service.calendar_type = str(calendar_type).lower()
         self.festival_service.timezone = tz
         festivals_by_date = {}
@@ -1218,12 +1585,14 @@ class PanchangService:
             )
         festivals_by_date = dict(sorted(festivals_by_date.items()))
 
-        return {
+        result = {
             "festival_day_count": len(festivals_by_date),
             "festival_entry_count": len(flat),
             "by_date": festivals_by_date,
             "flat": flat,
         }
+        self._festival_year_cache[_cache_key] = result
+        return result
 
     def _sort_festival_entries_like_core(self, festivals):
         precedence_pairs = [
@@ -2048,6 +2417,93 @@ class PanchangService:
             candidate["vriddhi_preference"] == "" and candidate["date"] > best["date"]
         )
 
+    def _get_month_calendar_snapshot(
+        self,
+        date: datetime.date,
+        lat: float,
+        lon: float,
+        tz: str,
+        elev: float,
+        cal_type: str,
+    ) -> dict[str, Any]:
+        """Add month-display fields to the lightweight festival snapshot."""
+        snap = dict(
+            self.get_festival_snapshot(date, lat, lon, tz, elev, cal_type=cal_type)
+        )
+        context = snap["Resolution_Context"]
+        jd_sunrise = float(context["sunrise_jd"])
+        jd_next_sunrise = float(context["next_sunrise_jd"])
+        sun_lon = float(context["sun_longitude"])
+        moon_lon = float(context["moon_longitude"])
+
+        karana_name, karana_index = self.panchanga.get_karana(sun_lon, moon_lon)
+        moonrise, moonset = self.sun_service.get_moonrise_moonset(
+            {
+                "year": date.year,
+                "month": date.month,
+                "day": date.day,
+                "hour": 0,
+                "minute": 0,
+                "second": 0,
+                "timezone": tz,
+                "latitude": lat,
+                "longitude": lon,
+                "elevation": elev,
+            }
+        )
+
+        snap.update(
+            {
+                "Tithi_Windows": [
+                    self._fmt_win(interval, "tithi", tz)
+                    for interval in self.interval_tracker.collect_tithi_intervals(
+                        jd_sunrise, jd_next_sunrise
+                    )
+                ],
+                "Nakshatra_Padas": [
+                    self._fmt_win(interval, "pada", tz)
+                    for interval in self.interval_tracker.collect_nakshatra_pada_intervals(
+                        jd_sunrise, jd_next_sunrise
+                    )
+                ],
+                "Yoga": self.panchanga.calculate_yoga(sun_lon, moon_lon),
+                "Yoga_Windows": [
+                    self._fmt_win(interval, "yoga", tz)
+                    for interval in self.interval_tracker.collect_yoga_intervals(
+                        jd_sunrise, jd_next_sunrise
+                    )
+                ],
+                "Karana": {"name": karana_name, "index": karana_index},
+                "Karana_Windows": [
+                    self._fmt_win(interval, "karana", tz)
+                    for interval in self.interval_tracker.collect_karana_intervals(
+                        jd_sunrise, jd_next_sunrise
+                    )
+                ],
+                "Sun_Sign": Rasi(int(sun_lon // 30.0)).get_name(),
+                "Moon_Sign": Rasi(int(moon_lon // 30.0)).get_name(),
+                "Moon_Phase": self._build_moon_phase(sun_lon, moon_lon),
+                "Moonrise": format_time(moonrise) if moonrise else None,
+                "Moonset": format_time(moonset) if moonset else None,
+                "Moonrise_Date": moonrise.date().isoformat() if moonrise else None,
+                "Moonset_Date": moonset.date().isoformat() if moonset else None,
+                "Moonrise_ISO": format_date_time(moonrise) if moonrise else None,
+                "Moonset_ISO": format_date_time(moonset) if moonset else None,
+                "Moonset_Day_Relation": self._moonset_day_relation(date, moonset),
+                "Moonrise_JD": self.sun_service._to_julian_day(
+                    moonrise.replace(microsecond=0)
+                )
+                if moonrise
+                else None,
+                "Moonset_JD": self.sun_service._to_julian_day(
+                    moonset.replace(microsecond=0)
+                )
+                if moonset
+                else None,
+            }
+        )
+        return snap
+
     def get_month_calendar(
         self,
         year: int,
@@ -2068,7 +2524,9 @@ class PanchangService:
         cal = {}
         for d in range(1, days + 1):
             dt = datetime.date(year, month, d)
-            snap = self.get_festival_snapshot(dt, lat, lon, tz, elev, cal_type=cal_type)
+            snap = self._get_month_calendar_snapshot(
+                dt, lat, lon, tz, elev, str(cal_type)
+            )
             key = dt.isoformat()
             sankranti = None
             if snap.get("Resolution_Context", {}).get("sankranti_rashi") is not None:
@@ -2854,14 +3312,6 @@ class PanchangService:
                 item["year"] = int(window["year"])
             if "era_year" in window and window["era_year"] is not None:
                 item["era_year"] = int(window["era_year"])
-            if "value" in window and window["value"] is not None:
-                # Keep numeric era years as int; names stay as strings.
-                value = window["value"]
-                item["value"] = (
-                    int(value)
-                    if isinstance(value, (int, float)) and not isinstance(value, bool)
-                    else value
-                )
             if "index" in window:
                 item["index"] = int(window["index"])
             for meta_key in (
@@ -3209,7 +3659,9 @@ class PanchangService:
         value = str(value or "").strip()
         tzinfo = pytz.timezone(tz)
         if not value:
-            return datetime.datetime.now(tzinfo)
+            from astrology.runtime_clock import run_now_utc
+
+            return run_now_utc().astimezone(tzinfo)
         try:
             dt = datetime.datetime.strptime(value, "%d/%m/%Y %I:%M:%S %p")
             return tzinfo.localize(dt)

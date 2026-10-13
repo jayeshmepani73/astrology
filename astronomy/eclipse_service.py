@@ -44,6 +44,11 @@ class EclipseService:
     def get_eclipses_for_year(
         self, year: int, lat: float, lon: float, tz: str
     ) -> list[dict[str, Any]]:
+        cache_key = f"{year}|{lat:.6f}|{lon:.6f}|{tz}"
+        if not hasattr(self, "_year_cache"):
+            self._year_cache = {}
+        if cache_key in self._year_cache:
+            return self._year_cache[cache_key]
         start = self.jme.julday(year, 1, 1, 0.0)
         end = self.jme.julday(year + 1, 1, 1, 0.0)
         events, seen = [], {}
@@ -67,8 +72,9 @@ class EclipseService:
                 if hash_key not in seen:
                     events.append(pick)
                     seen[hash_key] = True
-                cursor = pick["jd"] + 0.01
+                cursor = pick["jd"] + 25.0
         events.sort(key=lambda x: x["jd"])
+        self._year_cache[cache_key] = events
         return events
 
     def next_lunar_eclipse(
@@ -395,10 +401,11 @@ class EclipseService:
 
         astro_visible = int(attr_loc[8]) == ECLIPSE_VISIBLE
         # Ritual magnitude uses local disk magnitude only (not max of global/local).
-        local_disk_magnitude = float(attr_loc[0])
-        has_visible_disk = local_disk_magnitude > 0.0
+        local_disk_magnitude = float(attr_loc[0]) if same else 0.0
+        has_visible_disk = same and local_disk_magnitude > 0.0
         meets_ritual_magnitude = (
-            local_disk_magnitude >= self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE
+            same
+            and local_disk_magnitude >= self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE
         )
         # Visible window is clipped to local sunrise/sunset (rise/set truncation).
         visibility_start = self._max_jd(

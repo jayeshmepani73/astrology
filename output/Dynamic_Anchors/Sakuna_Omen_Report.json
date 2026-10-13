@@ -5,13 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 27,
-    "nakshatra": "Magha",
-    "hora_lord": "Sun",
-    "malefic_count": 2
+    "tithi": 3,
+    "nakshatra": "Vishakha",
+    "hora_lord": "Saturn",
+    "malefic_count": 1
   },
   "details": [
-    "Nakshatra (Magha) is of fierce/dreadful nature.",
-    "Hora Lord (Sun) is a natural malefic."
+    "Hora Lord (Saturn) is a natural malefic."
   ]
 }

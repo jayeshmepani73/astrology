@@ -430,7 +430,9 @@ def get_panchanga(sun_lon, moon_lon, birth_data):
         "sun_sunrise_lon": sun_at_sunrise,
         "moon_sunrise_lon": moon_at_sunrise,
         "sunrise_hm": (rel_sr.hour, rel_sr.minute),
-        "sunrise_dt": rel_sr,  # Full datetime for precision
+        "sunrise_dt": rel_sr,
+        "sunset_dt": rel_ss,
+        "next_sunrise_dt": next_sr,
     }
 
 

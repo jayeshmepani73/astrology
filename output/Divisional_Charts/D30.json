@@ -790,7 +790,34 @@
     {
       "house": 7,
       "rashi": "Taurus",
-      "planetary_positions": []
+      "planetary_positions": [
+        {
+          "planet": "Vighati Lagna",
+          "longitude": [
+            30,
+            0,
+            0.0
+          ],
+          "degree": [
+            0,
+            0,
+            0.0
+          ],
+          "nakshatra": "Krittika",
+          "pada": 2,
+          "nakshalord": "Sun",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
+        }
+      ]
     },
     {
       "house": 8,
@@ -919,32 +946,6 @@
         },
         {
           "planet": "Artha Prahara",
-          "longitude": [
-            150,
-            0,
-            0.0
-          ],
-          "degree": [
-            0,
-            0,
-            0.0
-          ],
-          "nakshatra": "Uttara Phalguni",
-          "pada": 2,
-          "nakshalord": "Sun",
-          "dignity": null,
-          "strength_dignity": null,
-          "sign_relationship": null,
-          "is_exalted": false,
-          "is_debilitated": false,
-          "is_moolatrikona": false,
-          "is_own_sign": false,
-          "is_vargottama": false,
-          "is_retrograde": false,
-          "is_combust": false
-        },
-        {
-          "planet": "Vighati Lagna",
           "longitude": [
             150,
             0,

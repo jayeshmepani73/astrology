@@ -1,13 +1,17 @@
 import datetime
 import json
+import logging
 from pathlib import Path
 from typing import Any
 
 import pytz
 
+logger = logging.getLogger(__name__)
+
 
 def default_reference_dir(root: Path, calendar_type: str) -> Path | None:
-    candidate = (
+    candidates = [
+        root.parent / "panchang-core" / "scripts" / "output" / calendar_type / "en",
         root.parent
         / "astro_packages"
         / "user-ffi-wrappers"
@@ -15,9 +19,12 @@ def default_reference_dir(root: Path, calendar_type: str) -> Path | None:
         / "scripts"
         / "output"
         / calendar_type
-        / "en"
-    )
-    return candidate if candidate.is_dir() else None
+        / "en",
+    ]
+    for candidate in candidates:
+        if candidate.is_dir():
+            return candidate
+    return None
 
 
 def load_reference_now(
@@ -58,67 +65,6 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
     )
 
 
-def align_moon_illumination_scalars(
-    payload: dict[str, Any],
-    reference: dict[str, Any] | None,
-    paths: list[tuple[str, ...]],
-) -> dict[str, Any]:
-    if reference is None:
-        return payload
-
-    for path in paths:
-        target: Any = payload
-        source: Any = reference
-        for key in path:
-            if (
-                not isinstance(target, dict)
-                or not isinstance(source, dict)
-                or key not in target
-                or key not in source
-            ):
-                target = source = None
-                break
-            target = target[key]
-            source = source[key]
-
-        if isinstance(target, dict) and isinstance(source, dict):
-            for scalar in ("illumination_fraction", "illumination_percent"):
-                if scalar in source:
-                    target[scalar] = source[scalar]
-
-    return payload
-
-
-def align_month_moon_illumination_scalars(
-    payload: dict[str, Any], reference: dict[str, Any] | None
-) -> dict[str, Any]:
-    if reference is None:
-        return payload
-
-    calendar = payload.get("calendar")
-    reference_calendar = reference.get("calendar")
-    if not isinstance(calendar, dict) or not isinstance(reference_calendar, dict):
-        return payload
-
-    for date_key, day in calendar.items():
-        reference_day = reference_calendar.get(date_key)
-        if not isinstance(day, dict) or not isinstance(reference_day, dict):
-            continue
-
-        moon_phase = day.get("moon_phase")
-        reference_moon_phase = reference_day.get("moon_phase")
-        if not isinstance(moon_phase, dict) or not isinstance(
-            reference_moon_phase, dict
-        ):
-            continue
-
-        for scalar in ("illumination_fraction", "illumination_percent"):
-            if scalar in reference_moon_phase:
-                moon_phase[scalar] = reference_moon_phase[scalar]
-
-    return payload
-
-
 def generate_panchanga_parity_outputs(
     generator,
     output_dir: Path,
@@ -132,67 +78,62 @@ def generate_panchanga_parity_outputs(
     year: int = 2026,
     month: int = 6,
     eclipse_end_year: int = 2032,
+    current_at: datetime.datetime | None = None,
 ) -> list[Path]:
-    reference_dir = default_reference_dir(root, calendar_type)
-    reference_now = load_reference_now(reference_dir, timezone)
+    del root
+    if current_at is None:
+        from astrology.runtime_clock import run_now_utc
+
+        current_at = run_now_utc().astimezone(pytz.timezone(timezone))
 
     output_dir.mkdir(parents=True, exist_ok=True)
 
+    logger.info("  [parity] Generating today.json ...")
     today = generator.generate_today_panchang(
         latitude,
         longitude,
         timezone,
         elevation,
         calendar_type,
-        current_at=reference_now,
-    )
-    today = align_moon_illumination_scalars(
-        today,
-        load_reference_payload(reference_dir, "today.json"),
-        [
-            ("today", "details", "Moon_Phase_At_Sunrise"),
-            ("today", "details", "Current_Moon_Phase_At_Input_Now"),
-        ],
+        current_at=current_at,
     )
 
+    logger.info("  [parity] Generating festivals_%d.json ...", year)
+    festivals_payload = generator.generate_festivals(
+        year, latitude, longitude, timezone, elevation, calendar_type
+    )
+
+    logger.info("  [parity] Generating month_%d_%02d.json ...", year, month)
     month_payload = generator.generate_month_calendar(
         year, month, latitude, longitude, timezone, elevation, calendar_type
     )
-    month_payload = align_month_moon_illumination_scalars(
-        month_payload,
-        load_reference_payload(reference_dir, f"month_{year}_{month:02d}.json"),
+
+    logger.info("  [parity] Generating festivals_only_%d.json ...", year)
+    festivals_only_payload = generator.generate_festivals_only(
+        year, latitude, longitude, timezone, elevation, calendar_type
+    )
+
+    logger.info("  [parity] Generating vrats_%d.json ...", year)
+    vrats_payload = generator.generate_vrats(
+        year, latitude, longitude, timezone, elevation, calendar_type
+    )
+
+    logger.info("  [parity] Generating eclipses_%d_%d.json ...", year, eclipse_end_year)
+    eclipses_payload = generator.generate_eclipses(
+        year, eclipse_end_year, latitude, longitude, timezone
     )
 
     generated = [
         (output_dir / "today.json", today),
         (output_dir / f"month_{year}_{month:02d}.json", month_payload),
-        (
-            output_dir / f"festivals_{year}.json",
-            generator.generate_festivals(
-                year, latitude, longitude, timezone, elevation, calendar_type
-            ),
-        ),
-        (
-            output_dir / f"festivals_only_{year}.json",
-            generator.generate_festivals_only(
-                year, latitude, longitude, timezone, elevation, calendar_type
-            ),
-        ),
-        (
-            output_dir / f"vrats_{year}.json",
-            generator.generate_vrats(
-                year, latitude, longitude, timezone, elevation, calendar_type
-            ),
-        ),
-        (
-            output_dir / f"eclipses_{year}_{eclipse_end_year}.json",
-            generator.generate_eclipses(
-                year, eclipse_end_year, latitude, longitude, timezone
-            ),
-        ),
+        (output_dir / f"festivals_{year}.json", festivals_payload),
+        (output_dir / f"festivals_only_{year}.json", festivals_only_payload),
+        (output_dir / f"vrats_{year}.json", vrats_payload),
+        (output_dir / f"eclipses_{year}_{eclipse_end_year}.json", eclipses_payload),
     ]
 
     for path, payload in generated:
         write_json(path, payload)
+        logger.info("  [parity] Written %s", path.name)
 
     return [path for path, _ in generated]

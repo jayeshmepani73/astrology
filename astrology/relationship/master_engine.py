@@ -16,6 +16,7 @@ from astrology.constants import (
 )
 from astrology.core import get_angular_distance, get_sign, normalize
 from astrology.horoscope.divisional import d9_navamsa
+from astrology.runtime_clock import ensure_utc, run_now_utc
 from astrology.strengths.combustion import check_combustion_simple as is_combust_simple
 from astrology.utils import (
     check_nadi_trine_connection,
@@ -29,6 +30,15 @@ from astrology.utils import (
 )
 from astrology.yogas.engine import YogaVerifier
 from astronomy import jme_compat as jme
+
+
+def _true_citra(method):
+    def wrapped(self, *args, **kwargs):
+        with jme.sidereal_mode(jme.SIDM_TRUE_CITRA):
+            return method(self, *args, **kwargs)
+
+    return wrapped
+
 
 # 9. Knowledge Base Integration (Loss-less Synthesis)
 try:
@@ -159,9 +169,7 @@ class MasterMarriageEngine:
 
         # Analysis Settings
         self.analysis_window_days = kwargs.get("analysis_window_days", 365)
-        self.analysis_start_dt = kwargs.get(
-            "analysis_start_dt", datetime.datetime.now()
-        )
+        self.analysis_start_dt = kwargs.get("analysis_start_dt", run_now_utc())
 
         # 9. Additional Dashas (Comprehensive timeline sweeps)
         self.additional_dashas = kwargs.get("additional_dashas", {})
@@ -207,9 +215,9 @@ class MasterMarriageEngine:
 
                         dt = dt.replace(tzinfo=ZoneInfo(str(tz_name)))
                     except Exception:
-                        dt = dt.replace(tzinfo=datetime.UTC)
+                        dt = ensure_utc(dt)
                 else:
-                    dt = dt.replace(tzinfo=datetime.UTC)
+                    dt = ensure_utc(dt)
             return dt
         except Exception:
             return None
@@ -234,7 +242,7 @@ class MasterMarriageEngine:
 
         age_start = 18 if age_now < 18 else age_now
         age_end = 35
-        now_utc = datetime.datetime.now(datetime.UTC)
+        now_utc = run_now_utc()
         start_dt = None
         end_dt = None
 
@@ -310,9 +318,9 @@ class MasterMarriageEngine:
             )
 
             if s_dt.tzinfo is None:
-                s_dt = s_dt.replace(tzinfo=datetime.UTC)
+                s_dt = ensure_utc(s_dt)
             if e_dt.tzinfo is None:
-                e_dt = e_dt.replace(tzinfo=datetime.UTC)
+                e_dt = ensure_utc(e_dt)
 
             win_start, win_end = self._prediction_window_dates()
             if win_start and win_end:
@@ -324,7 +332,7 @@ class MasterMarriageEngine:
 
                 bdt = self.birth_dt
                 if bdt.tzinfo is None:
-                    bdt = bdt.replace(tzinfo=datetime.UTC)
+                    bdt = ensure_utc(bdt)
                 s_age = relativedelta(s_dt, bdt).years
                 e_age = relativedelta(e_dt, bdt).years
                 return not (e_age < age_start or s_age > age_end)
@@ -380,9 +388,9 @@ class MasterMarriageEngine:
                 else end_val
             )
             if s_dt.tzinfo is None:
-                s_dt = s_dt.replace(tzinfo=datetime.UTC)
+                s_dt = ensure_utc(s_dt)
             if e_dt.tzinfo is None:
-                e_dt = e_dt.replace(tzinfo=datetime.UTC)
+                e_dt = ensure_utc(e_dt)
 
             win_start, win_end = self._prediction_window_dates()
             if win_start and win_end:
@@ -409,7 +417,7 @@ class MasterMarriageEngine:
                 age = float(val)
                 bdt = self.birth_dt
                 if bdt.tzinfo is None:
-                    bdt = bdt.replace(tzinfo=datetime.UTC)
+                    bdt = ensure_utc(bdt)
                 dt = bdt + datetime.timedelta(days=age * 365.2425)
                 return dt.isoformat()
             except Exception:
@@ -421,7 +429,7 @@ class MasterMarriageEngine:
 
             dt = parse(str(val)) if not isinstance(val, datetime.datetime) else val
             if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=datetime.UTC)
+                dt = ensure_utc(dt)
             return dt.isoformat()
         except Exception:
             return val
@@ -528,6 +536,7 @@ class MasterMarriageEngine:
             "Status": f"Dasha Lagna 7H is {dsl_status}. Activation probability is {'High' if dasha_7_lord == md_lord or occ_d7 else 'Moderate'}.",
         }
 
+    @_true_citra
     def _calculate_double_transits(
         self, start_date_str: str, end_date_str: str
     ) -> list[dict[str, str]]:
@@ -550,9 +559,9 @@ class MasterMarriageEngine:
             return []
 
         if start_dt.tzinfo is None:
-            start_dt = start_dt.replace(tzinfo=datetime.UTC)
+            start_dt = ensure_utc(start_dt)
         if end_dt.tzinfo is None:
-            end_dt = end_dt.replace(tzinfo=datetime.UTC)
+            end_dt = ensure_utc(end_dt)
 
         win_start, win_end = self._prediction_window_dates()
         if win_start and win_end:
@@ -562,8 +571,6 @@ class MasterMarriageEngine:
             end_dt = min(end_dt, win_end)
             if start_dt > end_dt:
                 return []
-
-        jme.set_sid_mode(jme.SIDM_LAHIRI)
 
         # Define hit targets as:
         # (sign_index, label, precise_lon_or_none, profile_category)
@@ -645,14 +652,7 @@ class MasterMarriageEngine:
         current_reason = ""
 
         while current_dt <= end_dt:
-            jd = jme.julday(
-                current_dt.year,
-                current_dt.month,
-                current_dt.day,
-                current_dt.hour
-                + (current_dt.minute / 60.0)
-                + (current_dt.second / 3600.0),
-            )
+            jd = jme.jd_from_datetime(current_dt)
             flags = jme.FLG_JME | jme.FLG_SIDEREAL
             j_lon = jme.calc_ut(jd, jme.JUPITER, flags)[0][0]
             s_lon = jme.calc_ut(jd, jme.SATURN, flags)[0][0]
@@ -784,12 +784,7 @@ class MasterMarriageEngine:
             return []
 
     def _get_sign_at(self, planet_id: int, dt: datetime.datetime, flags: int) -> int:
-        jd = jme.julday(
-            dt.year,
-            dt.month,
-            dt.day,
-            dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
-        )
+        jd = jme.jd_from_datetime(dt)
         lon = jme.calc_ut(jd, planet_id, flags)[0][0]
         return get_sign(lon)
 
@@ -814,10 +809,10 @@ class MasterMarriageEngine:
                 high = mid
         return high
 
+    @_true_citra
     def _get_planet_sign_windows(
         self, planet_id: int, start_dt: datetime.datetime, end_dt: datetime.datetime
     ) -> list[dict[str, Any]]:
-        jme.set_sid_mode(jme.SIDM_LAHIRI)
         flags = jme.FLG_JME | jme.FLG_SIDEREAL
         windows = []
         current = start_dt
@@ -876,6 +871,7 @@ class MasterMarriageEngine:
             axes.append((v_d9, "D9-Venus (Kalatrakaraka)", "d9_confirmatory"))
         return axes
 
+    @_true_citra
     def _evaluate_sign_state(
         self,
         dt: datetime.datetime,
@@ -883,14 +879,8 @@ class MasterMarriageEngine:
         s_sign: int,
         axes: list[tuple[int, str, str]],
     ) -> tuple[dict[str, Any], dict[str, int]]:
-        jme.set_sid_mode(jme.SIDM_LAHIRI)
         flags = jme.FLG_JME | jme.FLG_SIDEREAL
-        jd = jme.julday(
-            dt.year,
-            dt.month,
-            dt.day,
-            dt.hour + dt.minute / 60.0 + dt.second / 3600.0,
-        )
+        jd = jme.jd_from_datetime(dt)
         j_lon = jme.calc_ut(jd, jme.JUPITER, flags)[0][0]
         s_lon = jme.calc_ut(jd, jme.SATURN, flags)[0][0]
         j_asp = {
@@ -2625,6 +2615,7 @@ class MasterMarriageEngine:
         )
         return result
 
+    @_true_citra
     def _compute_vivaha_saham_transit_windows(
         self, vivah_saham_lon: float
     ) -> dict[str, Any]:
@@ -2650,12 +2641,10 @@ class MasterMarriageEngine:
         if not (start_dt and end_dt):
             start_dt = self.analysis_start_dt
             if not isinstance(start_dt, datetime.datetime):
-                start_dt = datetime.datetime.now(datetime.UTC)
-            if start_dt.tzinfo is None:
-                start_dt = start_dt.replace(tzinfo=datetime.UTC)
+                start_dt = run_now_utc()
+            start_dt = ensure_utc(start_dt)
             end_dt = start_dt + datetime.timedelta(days=self.analysis_window_days)
 
-        jme.set_sid_mode(jme.SIDM_LAHIRI)
         flags = jme.FLG_JME | jme.FLG_SIDEREAL
 
         planet_map = {
@@ -3691,9 +3680,8 @@ class MasterMarriageEngine:
         if not (start_dt and end_dt):
             start_dt = self.analysis_start_dt
             if not isinstance(start_dt, datetime.datetime):
-                start_dt = datetime.datetime.now(datetime.UTC)
-            if start_dt.tzinfo is None:
-                start_dt = start_dt.replace(tzinfo=datetime.UTC)
+                start_dt = run_now_utc()
+            start_dt = ensure_utc(start_dt)
             end_dt = start_dt + datetime.timedelta(days=self.analysis_window_days)
 
         axes = self._prepare_future_axes()
@@ -4163,12 +4151,12 @@ class MasterMarriageEngine:
         if not val:
             return None
         if isinstance(val, datetime.datetime):
-            return val if val.tzinfo else val.replace(tzinfo=datetime.UTC)
+            return val if val.tzinfo else ensure_utc(val)
         try:
             from dateutil.parser import parse
 
             dt = parse(str(val))
-            return dt if dt.tzinfo else dt.replace(tzinfo=datetime.UTC)
+            return dt if dt.tzinfo else ensure_utc(dt)
         except Exception:
             return None
 
@@ -4619,7 +4607,7 @@ class MasterMarriageEngine:
         master_output = {
             "Metadata": {
                 "Analysis": "Comprehensive Master Marriage Synthesis",
-                "Timestamp": datetime.datetime.now(datetime.UTC).isoformat(),
+                "Timestamp": run_now_utc().isoformat(),
                 "Note": "Ultimate Engine 100% compliant with Master.md. Level 5 Dashas enabled.",
                 "Prediction_Window": {
                     "Active": (self.prediction_window or {}).get("active", False),

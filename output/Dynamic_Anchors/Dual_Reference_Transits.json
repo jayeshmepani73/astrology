@@ -9,10 +9,10 @@
   },
   "Moon": {
     "planet": "Moon",
-    "house_from_moon": 8,
-    "house_from_lagna": 4,
-    "is_moon_auspicious": false,
-    "is_lagna_auspicious": true,
+    "house_from_moon": 10,
+    "house_from_lagna": 6,
+    "is_moon_auspicious": true,
+    "is_lagna_auspicious": false,
     "synthesis": "Moderate"
   },
   "Mars": {

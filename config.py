@@ -24,14 +24,24 @@ BIRTH = {
     "place": "Bhuj, Gujarat, India",
 }
 
+# Current-moment features (transits, hora, panchapakshi). Precise Bhuj.
+CURRENT = {
+    "latitude": 23.2472446,
+    "longitude": 69.668339,
+    "altitude": 0.0,
+    "timezone": "Asia/Kolkata",
+}
+
 NAME = "Jayesh Mepani"
 AYANAMSA = "TRUE_LAHIRI"
 
-# Calculate Exact Ayanamsa (Standard Lahiri / Chitrapaksha)
-# Matches AstroSage and official Indian Ephemeris (IAU 2000/2006 models).
-# Target: ~23° 53' 40" for Sept 16, 2002.
+# True Citra (TRUE_LAHIRI): Spica at 180° on the true equinox of date.
+# At this birth instant the value is 23.874740° = 23° 52′ 29.06″.
 jd_birth, _ = to_jd_utc(BIRTH)
-jme.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI))
+_sidereal_mode = SIDM_MAP.get(AYANAMSA.upper())
+if _sidereal_mode is None:
+    raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
+jme.set_sid_mode(_sidereal_mode)
 AYANAMSA_DEG = jme.get_ayanamsa_ut(jd_birth)
 
 # Panchanga-only global calendar mode. Accepted values: "Amanta", "Purnimanta".

@@ -48,11 +48,14 @@ from utils import (
 # PUBLIC SIMPLE GETTERS
 # -----------------------------------------------------------------------------
 
+
 def get_house(house_num: int) -> Dict[str, Any]:
     return HOUSES[int(house_num)]
 
+
 def get_sign_info(sign_idx: int) -> Dict[str, Any]:
     return ZODIAC_SIGNS[int(sign_idx) % 12]
+
 
 def get_planet_info(planet_name: str) -> Dict[str, Any]:
     key = planet_name.strip()
@@ -60,17 +63,20 @@ def get_planet_info(planet_name: str) -> Dict[str, Any]:
         return PLANETS[key]
     raise KeyError(f"Unknown planet: {planet_name}")
 
+
 def get_upagraha_info(name: str) -> Dict[str, Any]:
     key = name.strip()
     if key in UPAGRAHAS:
         return UPAGRAHAS[key]
     raise KeyError(f"Unknown upagraha: {name}")
 
+
 def list_planets(include_nodes: bool = True) -> List[str]:
     base = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
     if include_nodes:
         base += ["Rahu", "Ketu"]
     return base
+
 
 def list_upagrahas() -> List[str]:
     return list(UPAGRAHAS.keys())
@@ -80,19 +86,26 @@ def list_upagrahas() -> List[str]:
 # CONDITION / PLACEMENT HELPERS (engine-friendly)
 # -----------------------------------------------------------------------------
 
+
 def planet_in_sign(planet_lon: float) -> int:
     return get_sign(planet_lon)
+
 
 def planet_deg_in_sign(planet_lon: float) -> float:
     return get_degree_in_sign(planet_lon)
 
+
 def planet_house_from_lagna(planet_lon: float, asc_sign_idx: int) -> int:
     return get_house_num_from_lagna(get_sign(planet_lon), asc_sign_idx)
+
 
 def planet_sign_lord(planet_lon: float) -> str:
     return get_sign_lord(get_sign(planet_lon))
 
-def planet_sign_relation(planet_name: str, planet_lon: float, system: str = "parashara") -> str:
+
+def planet_sign_relation(
+    planet_name: str, planet_lon: float, system: str = "parashara"
+) -> str:
     """
     Relationship of planet to the sign it occupies, via host-lord relationship.
     Returns: 'own', 'friend', 'neutral', 'enemy' (or None if unknown)
@@ -101,8 +114,10 @@ def planet_sign_relation(planet_name: str, planet_lon: float, system: str = "par
     rel = get_sign_relationship_for_planet(planet_name, sign_idx, system=system)
     return rel or "neutral"
 
+
 def planet_dignity_label(planet_name: str, planet_lon: float) -> str:
     return get_planet_dignity(planet_name, planet_lon)
+
 
 def is_combust(
     planet_name: str,
@@ -122,6 +137,7 @@ def is_combust(
         diff = 360 - diff
     return diff <= orb_deg
 
+
 def retrograde_effect_profile(planet_name: str) -> Dict[str, Any]:
     """
     Engine-facing profile: “what changes when vakra (retrograde)”.
@@ -133,20 +149,25 @@ def retrograde_effect_profile(planet_name: str) -> Dict[str, Any]:
         "themes": [
             "Cheshta (dynamic) emphasis: stronger drive to manifest planet’s agenda",
             "More revision/repetition; results may appear delayed then surge",
-            "More inward/internal expression if unsupported by dignity/aspects"
+            "More inward/internal expression if unsupported by dignity/aspects",
         ],
         "best_used_for": [
-            "re-working skills", "re-doing decisions", "revisiting old commitments"
+            "re-working skills",
+            "re-doing decisions",
+            "revisiting old commitments",
         ],
         "risks": [
-            "overcorrection", "stubborn looping", "mental fixation on the planet’s domain"
+            "overcorrection",
+            "stubborn looping",
+            "mental fixation on the planet’s domain",
         ],
-        "source_note": "BPHS treats motion states (cheshta) as a strength factor; this profile is an engine-friendly interpretation."
+        "source_note": "BPHS treats motion states (cheshta) as a strength factor; this profile is an engine-friendly interpretation.",
     }
     # allow per-planet overrides from PLANETS if you want
     if "retrograde_profile" in p:
         base.update(p["retrograde_profile"])
     return base
+
 
 def combustion_effect_profile(planet_name: str) -> Dict[str, Any]:
     """
@@ -158,12 +179,14 @@ def combustion_effect_profile(planet_name: str) -> Dict[str, Any]:
         "themes": [
             "External results get scorched/overpowered by Surya’s agenda",
             "The planet becomes less socially visible; works 'behind the curtain'",
-            "If dignity is high, combustion can internalize genius rather than destroy"
+            "If dignity is high, combustion can internalize genius rather than destroy",
         ],
         "risks": [
-            "burnout", "loss of clarity", "reduced stability in the planet’s significations"
+            "burnout",
+            "loss of clarity",
+            "reduced stability in the planet’s significations",
         ],
-        "source_note": "Combustion (asta) is a traditional condition; exact thresholds are rule-set dependent."
+        "source_note": "Combustion (asta) is a traditional condition; exact thresholds are rule-set dependent.",
     }
     if "combust_profile" in p:
         base.update(p["combust_profile"])
@@ -174,11 +197,12 @@ def combustion_effect_profile(planet_name: str) -> Dict[str, Any]:
 # TEXT / “VERY DESCRIPTIVE” NARRATIVE HELPERS
 # -----------------------------------------------------------------------------
 
+
 def describe_house(house_num: int) -> str:
     h = get_house(house_num)
     lines = []
-    lines.append(f"{house_num}. {h['name']} ({h.get('sanskrit_name','')})")
-    lines.append(f"Core meaning: {h.get('description','')}")
+    lines.append(f"{house_num}. {h['name']} ({h.get('sanskrit_name', '')})")
+    lines.append(f"Core meaning: {h.get('description', '')}")
     if h.get("significations"):
         lines.append("Significations: " + ", ".join(h["significations"]))
     if h.get("themes"):
@@ -196,13 +220,23 @@ def describe_house(house_num: int) -> str:
         lines.append("Natural karakas: " + ", ".join(h["karakas"]))
     return "\n".join(lines)
 
+
 def describe_sign(sign_idx: int) -> str:
     s = get_sign_info(sign_idx)
     lines = []
-    lines.append(f"{sign_idx}. {s['name']} ({s.get('sanskrit_name','')})")
-    lines.append(s.get("bphs_description", s.get("description","")).strip())
+    lines.append(f"{sign_idx}. {s['name']} ({s.get('sanskrit_name', '')})")
+    lines.append(s.get("bphs_description", s.get("description", "")).strip())
     meta = []
-    for k in ("element", "modality", "polarity", "ruler", "rising_type", "varna", "guna", "temperament"):
+    for k in (
+        "element",
+        "modality",
+        "polarity",
+        "ruler",
+        "rising_type",
+        "varna",
+        "guna",
+        "temperament",
+    ):
         if s.get(k):
             meta.append(f"{k}={s[k]}")
     if meta:
@@ -215,6 +249,7 @@ def describe_sign(sign_idx: int) -> str:
         lines.append("Habitats/images: " + ", ".join(s["habitat"]))
     return "\n".join(lines)
 
+
 def describe_planet(
     planet_name: str,
     lon: Optional[float] = None,
@@ -225,7 +260,7 @@ def describe_planet(
 ) -> str:
     p = get_planet_info(planet_name)
     lines = []
-    lines.append(f"{p['name']} ({p.get('sanskrit_name','')})")
+    lines.append(f"{p['name']} ({p.get('sanskrit_name', '')})")
     if p.get("bphs_profile", {}).get("short_description"):
         lines.append(p["bphs_profile"]["short_description"])
     elif p.get("description"):
@@ -249,7 +284,9 @@ def describe_planet(
         deg = get_degree_in_sign(lon)
         lines.append(f"Placement: {SIGNS_EN[sign_idx]} {deg:.2f}°")
         lines.append(f"Dignity: {planet_dignity_label(planet_name, lon)}")
-        lines.append(f"Sign relationship (host-based): {planet_sign_relation(planet_name, lon)}")
+        lines.append(
+            f"Sign relationship (host-based): {planet_sign_relation(planet_name, lon)}"
+        )
 
         if asc_sign_idx is not None:
             hnum = get_house_num_from_lagna(sign_idx, asc_sign_idx)
@@ -296,14 +333,31 @@ HOUSES = {
         "aliases": ["Lagna", "Udaya", "Adya"],
         # BPHS: physique/appearance/intellect/complexion/vigour/weakness/happiness/grief/innate nature
         "significations": [
-            "Physique", "Appearance", "Intellect/Brain", "Complexion",
-            "Vigour", "Weakness", "Happiness", "Grief", "Innate Nature"
+            "Physique",
+            "Appearance",
+            "Intellect/Brain",
+            "Complexion",
+            "Vigour",
+            "Weakness",
+            "Happiness",
+            "Grief",
+            "Innate Nature",
         ],
         "themes": {
-            "identity": ["Selfhood", "Ego-structure", "Life orientation", "Personal direction"],
-            "body": ["Constitution", "Vital force", "Health baseline", "Head (Kāla-puruṣa limb logic)"],
+            "identity": [
+                "Selfhood",
+                "Ego-structure",
+                "Life orientation",
+                "Personal direction",
+            ],
+            "body": [
+                "Constitution",
+                "Vital force",
+                "Health baseline",
+                "Head (Kāla-puruṣa limb logic)",
+            ],
             "psychology": ["Temperament", "Instinctive reactions", "Self-confidence"],
-            "life_axis": ["Beginning of all bhavas; how the whole chart 'walks'"]
+            "life_axis": ["Beginning of all bhavas; how the whole chart 'walks'"],
         },
         "classifications": ["Kendra", "Trikona", "Dharma"],
         "karakas": ["Sun (Atma-vitality)"],
@@ -312,67 +366,102 @@ HOUSES = {
             "Primary entry-point for reading all houses and the native’s general fortune."
         ),
         "positives": [
-            "Clear identity", "Strong vitality", "Resilience", "Confidence", "Self-direction"
+            "Clear identity",
+            "Strong vitality",
+            "Resilience",
+            "Confidence",
+            "Self-direction",
         ],
         "negatives": [
-            "Ego rigidity", "Identity confusion", "Health instability", "Over-attachment to self-image"
+            "Ego rigidity",
+            "Identity confusion",
+            "Health instability",
+            "Over-attachment to self-image",
         ],
         "strength_notes": {
             "when_strong": [
-                "Stable health and presence", "More control over life direction",
-                "Better ability to use other yogas"
+                "Stable health and presence",
+                "More control over life direction",
+                "Better ability to use other yogas",
             ],
             "when_afflicted": [
-                "Confusion in purpose", "Weak vitality", "Distorted self-image",
-                "Chart’s promises become harder to materialize"
-            ]
+                "Confusion in purpose",
+                "Weak vitality",
+                "Distorted self-image",
+                "Chart’s promises become harder to materialize",
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     2: {
         "name": "Wealth / Family / Speech",
         "sanskrit_name": "Dhana Bhava",
         "aliases": ["Kutumba", "Vāk", "Kosha"],
         # BPHS: wealth, grains/food, family, death, enemies, metals, precious stones
         "significations": [
-            "Wealth/Accumulated assets", "Food/Grains", "Family", "Death (Maraka axis)",
-            "Enemies (secondary)", "Metals", "Precious Stones"
+            "Wealth/Accumulated assets",
+            "Food/Grains",
+            "Family",
+            "Death (Maraka axis)",
+            "Enemies (secondary)",
+            "Metals",
+            "Precious Stones",
         ],
         "themes": {
             "resources": ["Savings", "Stored wealth", "Capacity to sustain life"],
             "speech": ["Voice", "Truth/falsehood tendency", "Harshness vs sweetness"],
             "family": ["Family line", "Early conditioning", "Values transmitted"],
-            "intake": ["Food habits", "Material consumption patterns"]
+            "intake": ["Food habits", "Material consumption patterns"],
         },
         "classifications": ["Panapara", "Maraka", "Artha"],
         "karakas": ["Jupiter (Dhana)", "Mercury (Vāk/learning)"],
         "description": (
             "What is gathered and stored: wealth, family continuity, and the power (and karma) of speech."
         ),
-        "positives": ["Stable savings", "Nourishment", "Good family support", "Eloquent speech"],
-        "negatives": ["Greed", "Family disputes", "Speech causing harm", "Resource anxiety"],
+        "positives": [
+            "Stable savings",
+            "Nourishment",
+            "Good family support",
+            "Eloquent speech",
+        ],
+        "negatives": [
+            "Greed",
+            "Family disputes",
+            "Speech causing harm",
+            "Resource anxiety",
+        ],
         "strength_notes": {
-            "when_strong": ["Steady accumulation", "Speech builds respect", "Family stability"],
-            "when_afflicted": ["Loss through speech/choices", "Family tensions", "Instability in finances"]
+            "when_strong": [
+                "Steady accumulation",
+                "Speech builds respect",
+                "Family stability",
+            ],
+            "when_afflicted": [
+                "Loss through speech/choices",
+                "Family tensions",
+                "Instability in finances",
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     3: {
         "name": "Courage / Siblings / Effort",
         "sanskrit_name": "Sahaja Bhava",
         "aliases": ["Vikrama", "Bhratru"],
         # BPHS: valour, servants, brothers/sisters, upadesha, journey, parent's death
         "significations": [
-            "Valour/Courage", "Servants/assistants", "Siblings", "Upadeśa (initiatory instruction)",
-            "Journey (short travel)", "Parent’s death (as a stated topic)"
+            "Valour/Courage",
+            "Servants/assistants",
+            "Siblings",
+            "Upadeśa (initiatory instruction)",
+            "Journey (short travel)",
+            "Parent’s death (as a stated topic)",
         ],
         "themes": {
             "agency": ["Initiative", "Drive to act", "Risk appetite"],
             "skills": ["Hands/arms symbolism", "Competence through practice"],
             "communications": ["Messaging", "Writing", "Negotiation style"],
-            "siblings": ["Peer karma", "Support/rivalry dynamics"]
+            "siblings": ["Peer karma", "Support/rivalry dynamics"],
         },
         "classifications": ["Apoklima", "Upachaya", "Kama"],
         "karakas": ["Mars (Vikrama/initiative)"],
@@ -380,202 +469,323 @@ HOUSES = {
             "Effort and initiative: the house where willpower meets repeated practice. "
             "Upachaya: improves through action and time."
         ),
-        "positives": ["Bravery", "Skill acquisition", "Effective communication", "Healthy initiative"],
-        "negatives": ["Impulsiveness", "Sibling conflict", "Restlessness", "Reckless courage"],
+        "positives": [
+            "Bravery",
+            "Skill acquisition",
+            "Effective communication",
+            "Healthy initiative",
+        ],
+        "negatives": [
+            "Impulsiveness",
+            "Sibling conflict",
+            "Restlessness",
+            "Reckless courage",
+        ],
         "strength_notes": {
-            "when_strong": ["Strong self-effort; wins through persistence", "Skills compound over time"],
-            "when_afflicted": ["Energy wasted in quarrels", "Courage collapses into fear or rashness"]
+            "when_strong": [
+                "Strong self-effort; wins through persistence",
+                "Skills compound over time",
+            ],
+            "when_afflicted": [
+                "Energy wasted in quarrels",
+                "Courage collapses into fear or rashness",
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     4: {
         "name": "Mother / Home / Happiness",
         "sanskrit_name": "Bandhu (Matru/Sukha) Bhava",
         "aliases": ["Sukha", "Matru", "Griha"],
         # BPHS: conveyances, relatives, mother, happiness, treasure, lands, buildings
         "significations": [
-            "Conveyances/Vehicles", "Relatives", "Mother", "Happiness/Comfort",
-            "Treasure", "Lands", "Buildings/Home"
+            "Conveyances/Vehicles",
+            "Relatives",
+            "Mother",
+            "Happiness/Comfort",
+            "Treasure",
+            "Lands",
+            "Buildings/Home",
         ],
         "themes": {
-            "inner_stability": ["Emotional grounding", "Private peace", "Sense of safety"],
+            "inner_stability": [
+                "Emotional grounding",
+                "Private peace",
+                "Sense of safety",
+            ],
             "home": ["Property", "Domestic environment", "Roots and homeland"],
             "mother": ["Nurture", "Care patterns", "Maternal karma"],
-            "education": ["Foundational learning (as lived experience)"]
+            "education": ["Foundational learning (as lived experience)"],
         },
         "classifications": ["Kendra", "Moksha"],
         "karakas": ["Moon (Matru/mind)", "Venus (comforts/vehicles)"],
         "description": "The inner world: home, comfort, mother, and the stability that supports outer success.",
-        "positives": ["Domestic peace", "Property gains", "Emotional steadiness", "Supportive mother"],
-        "negatives": ["Domestic unrest", "Property disputes", "Emotional insecurity", "Strained maternal bond"],
+        "positives": [
+            "Domestic peace",
+            "Property gains",
+            "Emotional steadiness",
+            "Supportive mother",
+        ],
+        "negatives": [
+            "Domestic unrest",
+            "Property disputes",
+            "Emotional insecurity",
+            "Strained maternal bond",
+        ],
         "strength_notes": {
             "when_strong": ["Stable inner life; supports career and relationships"],
-            "when_afflicted": ["Restlessness at home; inner turbulence leaks into life decisions"]
+            "when_afflicted": [
+                "Restlessness at home; inner turbulence leaks into life decisions"
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     5: {
         "name": "Children / Intellect / Merit",
         "sanskrit_name": "Putra Bhava",
         "aliases": ["Buddhi", "Purva Punya"],
         # BPHS: progeny, learning, mantra, counsel
         "significations": [
-            "Progeny/Children", "Learning/Knowledge", "Mantra/Spiritual intelligence", "Counsel/Advice"
+            "Progeny/Children",
+            "Learning/Knowledge",
+            "Mantra/Spiritual intelligence",
+            "Counsel/Advice",
         ],
         "themes": {
-            "intellect": ["Creative intelligence", "Pattern-recognition", "Higher learning"],
+            "intellect": [
+                "Creative intelligence",
+                "Pattern-recognition",
+                "Higher learning",
+            ],
             "merit": ["Purva punya (stored merit)", "Grace that ripens later"],
             "children": ["Parenting karma", "Continuity of lineage"],
-            "devotion": ["Mantra capacity", "Faith applied intelligently"]
+            "devotion": ["Mantra capacity", "Faith applied intelligently"],
         },
         "classifications": ["Trikona", "Dharma"],
         "karakas": ["Jupiter (Putra/gyāna)"],
         "description": "Merit + intelligence: the house of children and refined understanding (buddhi).",
         "positives": ["Intelligence", "Good progeny", "Wise counsel", "Mantra success"],
-        "negatives": ["Poor judgment", "Issues with children", "Speculation errors", "Misuse of intelligence"],
+        "negatives": [
+            "Poor judgment",
+            "Issues with children",
+            "Speculation errors",
+            "Misuse of intelligence",
+        ],
         "strength_notes": {
             "when_strong": ["Good learning and constructive creativity"],
-            "when_afflicted": ["Intelligence becomes anxiety or arrogance; trouble with children/education"]
+            "when_afflicted": [
+                "Intelligence becomes anxiety or arrogance; trouble with children/education"
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     6: {
         "name": "Disease / Enemies / Debt",
         "sanskrit_name": "Ari Bhava",
         "aliases": ["Rina", "Roga", "Shatru"],
         # BPHS: enemies, diseases, ulcers, maternal relatives (varies), etc.
         "significations": [
-            "Enemies", "Diseases", "Debts", "Obstacles/Conflicts", "Competition/Disputes"
+            "Enemies",
+            "Diseases",
+            "Debts",
+            "Obstacles/Conflicts",
+            "Competition/Disputes",
         ],
         "themes": {
-            "struggle": ["Conflicts that train discipline", "Tests that refine character"],
+            "struggle": [
+                "Conflicts that train discipline",
+                "Tests that refine character",
+            ],
             "service": ["Daily work", "Problem-solving labor", "Overcoming adversity"],
             "health": ["Illness patterns", "Ability to fight disease"],
-            "competition": ["Rivals and the battlefield of life"]
+            "competition": ["Rivals and the battlefield of life"],
         },
         "classifications": ["Dusthana", "Upachaya", "Artha"],
         "karakas": ["Saturn (toil/service)", "Mars (conflict)"],
         "description": "The arena of conflict: debts, disease, enemies—also where endurance is forged (Upachaya).",
-        "positives": ["Ability to defeat enemies", "Work capacity", "Resilience", "Competitive success"],
-        "negatives": ["Chronic conflicts", "Debt traps", "Illness cycles", "Legal disputes"],
+        "positives": [
+            "Ability to defeat enemies",
+            "Work capacity",
+            "Resilience",
+            "Competitive success",
+        ],
+        "negatives": [
+            "Chronic conflicts",
+            "Debt traps",
+            "Illness cycles",
+            "Legal disputes",
+        ],
         "strength_notes": {
             "when_strong": ["Wins over obstacles; better immunity and discipline"],
-            "when_afflicted": ["Life feels like constant firefighting; health/finance stress loops"]
+            "when_afflicted": [
+                "Life feels like constant firefighting; health/finance stress loops"
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     7: {
         "name": "Marriage / Partnerships",
         "sanskrit_name": "Yuvati Bhava",
         "aliases": ["Kalatra", "Jamitra"],
         # BPHS: wife, trade, genital organs etc (BPHS has more in later chapters)
         "significations": [
-            "Spouse/Marriage", "Partnerships", "Trade/Commerce", "Public dealings"
+            "Spouse/Marriage",
+            "Partnerships",
+            "Trade/Commerce",
+            "Public dealings",
         ],
         "themes": {
-            "mirror": ["The 'other' as reflection of self", "How you negotiate and commit"],
+            "mirror": [
+                "The 'other' as reflection of self",
+                "How you negotiate and commit",
+            ],
             "contracts": ["Agreements", "Business partnerships", "Social alliances"],
-            "desire": ["Relational desire", "Intimacy patterns"]
+            "desire": ["Relational desire", "Intimacy patterns"],
         },
         "classifications": ["Kendra", "Kama", "Maraka"],
         "karakas": ["Venus (relationships/desire)"],
         "description": "The axis of relationship: marriage, business partnerships, and social contract.",
-        "positives": ["Stable marriage", "Successful partnerships", "Diplomacy", "Strong public support"],
-        "negatives": ["Conflict in marriage", "Betrayal", "Unstable partnerships", "Public controversy"],
+        "positives": [
+            "Stable marriage",
+            "Successful partnerships",
+            "Diplomacy",
+            "Strong public support",
+        ],
+        "negatives": [
+            "Conflict in marriage",
+            "Betrayal",
+            "Unstable partnerships",
+            "Public controversy",
+        ],
         "strength_notes": {
-            "when_strong": ["Alliances become power; relationships support life direction"],
-            "when_afflicted": ["Partnership becomes battlefield; commitments break down"]
+            "when_strong": [
+                "Alliances become power; relationships support life direction"
+            ],
+            "when_afflicted": [
+                "Partnership becomes battlefield; commitments break down"
+            ],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     8: {
         "name": "Longevity / Transformation",
         "sanskrit_name": "Randhra Bhava",
         "aliases": ["Ayu", "Mrityu", "Chidra"],
         "significations": [
-            "Longevity", "Death matters", "Hidden things", "Sudden events", "Transformation"
+            "Longevity",
+            "Death matters",
+            "Hidden things",
+            "Sudden events",
+            "Transformation",
         ],
         "themes": {
             "depth": ["Secrets", "Occult investigation", "Inner transformation"],
             "crisis": ["Shocks that change life direction", "Rebirth after losses"],
-            "inheritance": ["Other people’s resources", "Legacies and endings"]
+            "inheritance": ["Other people’s resources", "Legacies and endings"],
         },
         "classifications": ["Dusthana", "Moksha"],
         "karakas": ["Saturn (Ayu/longevity)"],
         "description": "The house of depth and change: longevity, sudden events, hidden matters, and transformation.",
-        "positives": ["Capacity for rebirth", "Occult insight", "Survival through crises"],
+        "positives": [
+            "Capacity for rebirth",
+            "Occult insight",
+            "Survival through crises",
+        ],
         "negatives": ["Accidents", "Fear", "Scandals", "Chronic troubles"],
         "strength_notes": {
             "when_strong": ["Can master crises and extract wisdom"],
-            "when_afflicted": ["Life becomes unstable; repeated shocks and losses"]
+            "when_afflicted": ["Life becomes unstable; repeated shocks and losses"],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     9: {
         "name": "Dharma / Fortune / Guru",
         "sanskrit_name": "Dharma Bhava",
         "aliases": ["Bhagya", "Guru", "Pitri"],
         "significations": [
-            "Fortune/Luck", "Dharma/ethics", "Guru/Teacher", "Higher learning", "Pilgrimage/long travel"
+            "Fortune/Luck",
+            "Dharma/ethics",
+            "Guru/Teacher",
+            "Higher learning",
+            "Pilgrimage/long travel",
         ],
         "themes": {
             "meaning": ["Belief system", "Ethics", "Life philosophy"],
             "grace": ["Fortune that arrives through merit", "Protection"],
-            "teachers": ["Guides", "Mentors", "Transmission of knowledge"]
+            "teachers": ["Guides", "Mentors", "Transmission of knowledge"],
         },
         "classifications": ["Trikona", "Dharma"],
         "karakas": ["Jupiter (dharma/guru)", "Sun (authority/father axis)"],
         "description": "The house of dharma: higher knowledge, teachers, fortune, and the moral compass.",
-        "positives": ["Good fortune", "Wise mentors", "Strong ethics", "Higher learning success"],
-        "negatives": ["Dogmatism", "Misguided belief", "Conflict with teachers", "Loss of faith"],
+        "positives": [
+            "Good fortune",
+            "Wise mentors",
+            "Strong ethics",
+            "Higher learning success",
+        ],
+        "negatives": [
+            "Dogmatism",
+            "Misguided belief",
+            "Conflict with teachers",
+            "Loss of faith",
+        ],
         "strength_notes": {
             "when_strong": ["Life gains meaning; protection from major falls"],
-            "when_afflicted": ["Misbelief; luck dries; guidance becomes confusing"]
+            "when_afflicted": ["Misbelief; luck dries; guidance becomes confusing"],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     10: {
         "name": "Karma / Career / Status",
         "sanskrit_name": "Karma Bhava",
         "aliases": ["Rajya", "Vyoma"],
         "significations": [
-            "Profession/Career", "Status/Reputation", "Authority", "Public life", "Actions (karma)"
+            "Profession/Career",
+            "Status/Reputation",
+            "Authority",
+            "Public life",
+            "Actions (karma)",
         ],
         "themes": {
             "work": ["Livelihood", "Responsibility", "Achievement"],
             "authority": ["Leadership", "Government/public dealings"],
-            "visibility": ["How the world recognizes you"]
+            "visibility": ["How the world recognizes you"],
         },
         "classifications": ["Kendra", "Upachaya", "Artha"],
         "karakas": ["Sun (authority)", "Saturn (karma/toil)", "Mercury (trade/skills)"],
         "description": "The zenith: public work, duty, status and measurable achievement (Upachaya).",
-        "positives": ["Career success", "Recognition", "Leadership", "Legacy through work"],
-        "negatives": ["Status loss", "Career instability", "Misuse of authority", "Public scandal"],
+        "positives": [
+            "Career success",
+            "Recognition",
+            "Leadership",
+            "Legacy through work",
+        ],
+        "negatives": [
+            "Status loss",
+            "Career instability",
+            "Misuse of authority",
+            "Public scandal",
+        ],
         "strength_notes": {
             "when_strong": ["Steady rise and authority through merit/work"],
-            "when_afflicted": ["Work becomes burden; reputation suffers"]
+            "when_afflicted": ["Work becomes burden; reputation suffers"],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     11: {
         "name": "Gains / Networks / Fulfillment",
         "sanskrit_name": "Labha Bhava",
         "aliases": ["Aya"],
         "significations": [
-            "Gains/Income", "Friends/Networks", "Elder siblings", "Fulfillment of desires"
+            "Gains/Income",
+            "Friends/Networks",
+            "Elder siblings",
+            "Fulfillment of desires",
         ],
         "themes": {
             "results": ["Harvest of efforts", "Income streams", "Rewards"],
             "networks": ["Allies", "Communities", "Audience and reach"],
-            "desires": ["Wishes and what it costs to fulfill them"]
+            "desires": ["Wishes and what it costs to fulfill them"],
         },
         "classifications": ["Upachaya", "Kama"],
         "karakas": ["Jupiter (labha/gains)"],
@@ -584,33 +794,45 @@ HOUSES = {
         "negatives": ["Greed trap", "Bad company", "Unending desire", "Volatile gains"],
         "strength_notes": {
             "when_strong": ["Efforts pay; allies appear; gains stabilize"],
-            "when_afflicted": ["Gains become unstable; friends become liabilities"]
+            "when_afflicted": ["Gains become unstable; friends become liabilities"],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
-
     12: {
         "name": "Loss / Release / Moksha",
         "sanskrit_name": "Vyaya Bhava",
         "aliases": ["Moksha", "Antya"],
         "significations": [
-            "Expenses/Losses", "Sleep", "Isolation/Confinement", "Foreign places", "Liberation/Moksha"
+            "Expenses/Losses",
+            "Sleep",
+            "Isolation/Confinement",
+            "Foreign places",
+            "Liberation/Moksha",
         ],
         "themes": {
-            "release": ["Letting go", "Dissolution of ego attachment", "Moksha impulse"],
+            "release": [
+                "Letting go",
+                "Dissolution of ego attachment",
+                "Moksha impulse",
+            ],
             "expenditure": ["Costs, bills, unavoidable drains", "Charity"],
-            "isolation": ["Retreat, ashram, hospitals, prisons", "Deep rest/sleep"]
+            "isolation": ["Retreat, ashram, hospitals, prisons", "Deep rest/sleep"],
         },
         "classifications": ["Dusthana", "Moksha"],
         "karakas": ["Saturn (loss/renunciation)", "Venus (bed pleasures)"],
         "description": "The end of the cycle: losses, sleep, foreignness, isolation, and liberation.",
-        "positives": ["Spiritual release", "Charity", "Foreign settlement", "Deep rest"],
+        "positives": [
+            "Spiritual release",
+            "Charity",
+            "Foreign settlement",
+            "Deep rest",
+        ],
         "negatives": ["Wasteful expense", "Addictions", "Insomnia", "Isolation pain"],
         "strength_notes": {
             "when_strong": ["Healthy release: charity/retreat yields wisdom"],
-            "when_afflicted": ["Loss without meaning: waste, escapism, mental strain"]
+            "when_afflicted": ["Loss without meaning: waste, escapism, mental strain"],
         },
-        "source_systems": ["BPHS"]
+        "source_systems": ["BPHS"],
     },
 }
 ```
@@ -650,9 +872,21 @@ ZODIAC_SIGNS = {
             "Blood-red complexion; prominent physique; quadruped; strong at night; denotes courage; "
             "resides in the East; related to kings; wanders in hills; rajo-guṇa dominant; rises with back."
         ),
-        "positives": ["Initiative", "Courage", "Direct action", "Pioneering drive", "Leadership through boldness"],
-        "negatives": ["Impulsiveness", "Reactivity", "Impatience", "Aggressive speech/action", "Ego battles"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Initiative",
+            "Courage",
+            "Direct action",
+            "Pioneering drive",
+            "Leadership through boldness",
+        ],
+        "negatives": [
+            "Impulsiveness",
+            "Reactivity",
+            "Impatience",
+            "Aggressive speech/action",
+            "Ego battles",
+        ],
+        "source_systems": ["BPHS"],
     },
     1: {
         "name": "Taurus",
@@ -673,9 +907,21 @@ ZODIAC_SIGNS = {
             "White complexion; ruled by Venus; long; quadruped; strong at night; resides in the South; "
             "represents villages and businessmen; earthy; rises with back."
         ),
-        "positives": ["Stability", "Endurance", "Practical building", "Loyalty", "Material mastery with patience"],
-        "negatives": ["Stubbornness", "Possessiveness", "Inertia", "Over-attachment", "Resistance to change"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Stability",
+            "Endurance",
+            "Practical building",
+            "Loyalty",
+            "Material mastery with patience",
+        ],
+        "negatives": [
+            "Stubbornness",
+            "Possessiveness",
+            "Inertia",
+            "Over-attachment",
+            "Resistance to change",
+        ],
+        "source_systems": ["BPHS"],
     },
     2: {
         "name": "Gemini",
@@ -696,9 +942,21 @@ ZODIAC_SIGNS = {
             "Rises with head; represents male and female holding mace and lute; lives in West; airy; biped; "
             "strong at night; lives in villages; windy temperament; even body with green hue; ruled by Mercury."
         ),
-        "positives": ["Learning speed", "Communication", "Adaptability", "Humor", "Versatile intelligence"],
-        "negatives": ["Restlessness", "Scattered focus", "Superficiality", "Indecision", "Overtalking"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Learning speed",
+            "Communication",
+            "Adaptability",
+            "Humor",
+            "Versatile intelligence",
+        ],
+        "negatives": [
+            "Restlessness",
+            "Scattered focus",
+            "Superficiality",
+            "Indecision",
+            "Overtalking",
+        ],
+        "source_systems": ["BPHS"],
     },
     3: {
         "name": "Cancer",
@@ -719,9 +977,21 @@ ZODIAC_SIGNS = {
             "Pale-red; resorts to forests; represents Brahmins; strong at night; many feet; bulky body; "
             "sattvic; watery; rises with back; ruled by Moon."
         ),
-        "positives": ["Nurturing", "Emotional intelligence", "Protectiveness", "Memory", "Caregiving strength"],
-        "negatives": ["Mood swings", "Clinging", "Fearfulness", "Over-sensitivity", "Emotional manipulation"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Nurturing",
+            "Emotional intelligence",
+            "Protectiveness",
+            "Memory",
+            "Caregiving strength",
+        ],
+        "negatives": [
+            "Mood swings",
+            "Clinging",
+            "Fearfulness",
+            "Over-sensitivity",
+            "Emotional manipulation",
+        ],
+        "source_systems": ["BPHS"],
     },
     4: {
         "name": "Leo",
@@ -742,9 +1012,21 @@ ZODIAC_SIGNS = {
             "Ruled by Sun; sattvic; quadruped; royal sign; resorts to forests; rises with head; "
             "large white body; resides in East; strong by day."
         ),
-        "positives": ["Authority", "Generosity", "Confidence", "Leadership", "Creative pride"],
-        "negatives": ["Arrogance", "Domination", "Pride injuries", "Stubborn ego", "Need for applause"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Authority",
+            "Generosity",
+            "Confidence",
+            "Leadership",
+            "Creative pride",
+        ],
+        "negatives": [
+            "Arrogance",
+            "Domination",
+            "Pride injuries",
+            "Stubborn ego",
+            "Need for applause",
+        ],
+        "source_systems": ["BPHS"],
     },
     5: {
         "name": "Virgo",
@@ -765,9 +1047,21 @@ ZODIAC_SIGNS = {
             "Hill-resorter; strong by day; rises with head; medium build; biped; resides in South; "
             "grains and fire in hands; business community; variegated; virgin; tamasic; ruled by Mercury."
         ),
-        "positives": ["Analysis", "Skillfulness", "Service ethic", "Precision", "Practical intelligence"],
-        "negatives": ["Over-criticism", "Anxiety", "Perfectionism", "Nitpicking", "Nervous overwork"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Analysis",
+            "Skillfulness",
+            "Service ethic",
+            "Precision",
+            "Practical intelligence",
+        ],
+        "negatives": [
+            "Over-criticism",
+            "Anxiety",
+            "Perfectionism",
+            "Nitpicking",
+            "Nervous overwork",
+        ],
+        "source_systems": ["BPHS"],
     },
     6: {
         "name": "Libra",
@@ -788,9 +1082,21 @@ ZODIAC_SIGNS = {
             "Shirshodaya; strong by day; black complexion; rajo-guṇa dominant; west direction; "
             "land-resorter; mischievous/destructive; represents Sudras; medium build; biped; ruled by Venus."
         ),
-        "positives": ["Diplomacy", "Harmony-making", "Aesthetics", "Justice sense", "Social intelligence"],
-        "negatives": ["Indecision", "People-pleasing", "Avoids conflict", "Surface charm over depth", "Dependency"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Diplomacy",
+            "Harmony-making",
+            "Aesthetics",
+            "Justice sense",
+            "Social intelligence",
+        ],
+        "negatives": [
+            "Indecision",
+            "People-pleasing",
+            "Avoids conflict",
+            "Surface charm over depth",
+            "Dependency",
+        ],
+        "source_systems": ["BPHS"],
     },
     7: {
         "name": "Scorpio",
@@ -811,9 +1117,21 @@ ZODIAC_SIGNS = {
             "Slender physique; centipede sign; denotes Brahmins; resides in holes; north direction; "
             "strong by day; reddish-brown; resorts to water and land; hairy physique; very sharp/passionate; ruled by Mars."
         ),
-        "positives": ["Depth", "Transformative power", "Investigative mind", "Resilience", "Loyal intensity"],
-        "negatives": ["Jealousy", "Secrecy", "Vindictiveness", "Obsession", "Destructive impulses"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Depth",
+            "Transformative power",
+            "Investigative mind",
+            "Resilience",
+            "Loyal intensity",
+        ],
+        "negatives": [
+            "Jealousy",
+            "Secrecy",
+            "Vindictiveness",
+            "Obsession",
+            "Destructive impulses",
+        ],
+        "source_systems": ["BPHS"],
     },
     8: {
         "name": "Sagittarius",
@@ -834,9 +1152,21 @@ ZODIAC_SIGNS = {
             "Rises with head; ruled by Jupiter; sattvic; tawny hue; strong at night; fiery; royal sign; "
             "first half biped, second half quadruped; even build; adores an arch; resides in East; land-resorter; splendourous."
         ),
-        "positives": ["Dharma focus", "Optimism", "Teaching impulse", "Big-picture wisdom", "Adventure"],
-        "negatives": ["Dogmatism", "Tactlessness", "Overconfidence", "Restlessness", "Moral superiority"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Dharma focus",
+            "Optimism",
+            "Teaching impulse",
+            "Big-picture wisdom",
+            "Adventure",
+        ],
+        "negatives": [
+            "Dogmatism",
+            "Tactlessness",
+            "Overconfidence",
+            "Restlessness",
+            "Moral superiority",
+        ],
+        "source_systems": ["BPHS"],
     },
     9: {
         "name": "Capricorn",
@@ -857,9 +1187,21 @@ ZODIAC_SIGNS = {
             "Ruled by Saturn; tamasic; earthy; southern direction; strong at night; rises with back; large body; "
             "variegated complexion; resorts to forests and lands; first half quadruped, second half footless moving in water."
         ),
-        "positives": ["Discipline", "Ambition", "Endurance", "Structure-building", "Long-term planning"],
-        "negatives": ["Pessimism", "Rigidity", "Coldness", "Overwork", "Status anxiety"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Discipline",
+            "Ambition",
+            "Endurance",
+            "Structure-building",
+            "Long-term planning",
+        ],
+        "negatives": [
+            "Pessimism",
+            "Rigidity",
+            "Coldness",
+            "Overwork",
+            "Status anxiety",
+        ],
+        "source_systems": ["BPHS"],
     },
     10: {
         "name": "Aquarius",
@@ -880,9 +1222,21 @@ ZODIAC_SIGNS = {
             "Man holding a pot; deep-brown complexion; medium build; biped; very strong by day; resorts to deep water; "
             "airy; rises with head; tamasic; rules Sudras; rules West; ruled by Saturn."
         ),
-        "positives": ["Systems thinking", "Innovation", "Detachment for objectivity", "Social reform impulse", "Scientific temperament"],
-        "negatives": ["Aloofness", "Rebelliousness", "Emotional distance", "Stubborn ideology", "Unpredictable breaks"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Systems thinking",
+            "Innovation",
+            "Detachment for objectivity",
+            "Social reform impulse",
+            "Scientific temperament",
+        ],
+        "negatives": [
+            "Aloofness",
+            "Rebelliousness",
+            "Emotional distance",
+            "Stubborn ideology",
+            "Unpredictable breaks",
+        ],
+        "source_systems": ["BPHS"],
     },
     11: {
         "name": "Pisces",
@@ -903,9 +1257,21 @@ ZODIAC_SIGNS = {
             "Pair of fish; strong at night; watery; sattva dominant; denotes resoluteness; water-resorter; "
             "footless; medium build; rules North; rises with head and back; ruled by Jupiter."
         ),
-        "positives": ["Compassion", "Spiritual depth", "Imagination", "Healing presence", "Faith"],
-        "negatives": ["Escapism", "Vagueness", "Over-idealization", "Boundary weakness", "Gullibility"],
-        "source_systems": ["BPHS"]
+        "positives": [
+            "Compassion",
+            "Spiritual depth",
+            "Imagination",
+            "Healing presence",
+            "Faith",
+        ],
+        "negatives": [
+            "Escapism",
+            "Vagueness",
+            "Over-idealization",
+            "Boundary weakness",
+            "Gullibility",
+        ],
+        "source_systems": ["BPHS"],
     },
 }
 ```
@@ -942,30 +1308,41 @@ PLANETS = {
             "element": "Fire",
             "varna": "Kshatriya (royal)",
             "gender": "Male",
-            "temperament": "Bilious/heat"
+            "temperament": "Bilious/heat",
         },
         "bphs_profile": {
             "short_description": "Center of authority, vitality, and visibility; the 'king' principle."
         },
         "karakas": [
-            "Authority", "Government/kingliness", "Vitality", "Fame", "Willpower", "Soul-focus"
+            "Authority",
+            "Government/kingliness",
+            "Vitality",
+            "Fame",
+            "Willpower",
+            "Soul-focus",
         ],
         "dignity": {
             "digbala_house": 10,  # BPHS: Sun gains directional strength in 10th :contentReference[oaicite:11]{index=11}
-            "moolatrikona": {"sign": "Leo", "range_deg": [0, 20]},  # BPHS :contentReference[oaicite:12]{index=12}
+            "moolatrikona": {
+                "sign": "Leo",
+                "range_deg": [0, 20],
+            },  # BPHS :contentReference[oaicite:12]{index=12}
             "own_signs": ["Leo"],
-            "notes": ["Exaltation/debilitation points are handled in utils.py constants."]
+            "notes": [
+                "Exaltation/debilitation points are handled in utils.py constants."
+            ],
         },
         "relationships": {
             "source_method": "BPHS natural friendship algorithm (based on moolatrikona adjacency).",
-            "notes": ["Prefer computing via utils rather than hard-coding (to avoid mismatch)."]
+            "notes": [
+                "Prefer computing via utils rather than hard-coding (to avoid mismatch)."
+            ],
         },
         "condition_modifiers": {
             "retrograde": "N/A (Sun is not retrograde).",
-            "combust": "Sun combusts others; if Sun is heavily afflicted, authority/vitality becomes unstable."
-        }
+            "combust": "Sun combusts others; if Sun is heavily afflicted, authority/vitality becomes unstable.",
+        },
     },
-
     "Moon": {
         "name": "Moon",
         "sanskrit_name": "Chandra",
@@ -975,23 +1352,25 @@ PLANETS = {
             "element": "Water",
             "varna": "Vaishya (social/commerce imagery)",
             "gender": "Female",
-            "temperament": "Phlegmatic; waxing/waning strength nuance"
+            "temperament": "Phlegmatic; waxing/waning strength nuance",
         },
         "bphs_profile": {
             "short_description": "Mind, receptivity, and fluctuation; nourishment and public-facing feeling life."
         },
         "karakas": ["Mind", "Mother", "Emotions", "Nourishment", "Public response"],
         "dignity": {
-            "digbala_house": 4,   # BPHS: Moon gets digbala in 4th :contentReference[oaicite:13]{index=13}
-            "moolatrikona": {"sign": "Taurus", "range_deg": [3, 30]},  # BPHS :contentReference[oaicite:14]{index=14}
+            "digbala_house": 4,  # BPHS: Moon gets digbala in 4th :contentReference[oaicite:13]{index=13}
+            "moolatrikona": {
+                "sign": "Taurus",
+                "range_deg": [3, 30],
+            },  # BPHS :contentReference[oaicite:14]{index=14}
             "own_signs": ["Cancer"],
         },
         "condition_modifiers": {
             "retrograde": "N/A (Moon not retrograde).",
-            "combust": "Near Sun, mind/feelings become overpowered; external comfort reduces, inner sensitivity rises."
-        }
+            "combust": "Near Sun, mind/feelings become overpowered; external comfort reduces, inner sensitivity rises.",
+        },
     },
-
     "Mars": {
         "name": "Mars",
         "sanskrit_name": "Mangala",
@@ -1001,7 +1380,7 @@ PLANETS = {
             "element": "Fire",
             "varna": "Kshatriya",
             "gender": "Male",
-            "temperament": "Bilious/heat"
+            "temperament": "Bilious/heat",
         },
         "bphs_profile": {
             "short_description": "Force, courage, severing, and conquest; the weapon principle."
@@ -1009,18 +1388,24 @@ PLANETS = {
         "karakas": ["Courage", "Force", "Conflict", "Severing action", "Initiative"],
         "dignity": {
             "digbala_house": 10,  # BPHS: Mars digbala in 10th :contentReference[oaicite:15]{index=15}
-            "moolatrikona": {"sign": "Aries", "range_deg": [0, 12]},  # BPHS :contentReference[oaicite:16]{index=16}
+            "moolatrikona": {
+                "sign": "Aries",
+                "range_deg": [0, 12],
+            },  # BPHS :contentReference[oaicite:16]{index=16}
             "own_signs": ["Aries", "Scorpio"],
         },
         "retrograde_profile": {
             "themes": [
                 "Action becomes self-directed: revisiting conflicts, refining courage",
-                "High force output; can either master technique or re-open battles"
+                "High force output; can either master technique or re-open battles",
             ],
-            "risks": ["Explosive anger", "Revenge looping", "Body heat/inflammation patterns"]
-        }
+            "risks": [
+                "Explosive anger",
+                "Revenge looping",
+                "Body heat/inflammation patterns",
+            ],
+        },
     },
-
     "Mercury": {
         "name": "Mercury",
         "sanskrit_name": "Budha",
@@ -1030,37 +1415,50 @@ PLANETS = {
             "element": "Earth/Air (practical + communicative blend)",
             "varna": "Vaishya (skill/commerce)",
             "gender": "Neutral",
-            "temperament": "Mixed; takes color from association"
+            "temperament": "Mixed; takes color from association",
         },
         "bphs_profile": {
             "short_description": "Intellect, language, calculation, and trade; the connector principle."
         },
-        "karakas": ["Intellect", "Speech", "Learning", "Trade", "Writing", "Computation"],
+        "karakas": [
+            "Intellect",
+            "Speech",
+            "Learning",
+            "Trade",
+            "Writing",
+            "Computation",
+        ],
         "dignity": {
-            "digbala_house": 1,   # BPHS: Mercury digbala in 1st :contentReference[oaicite:17]{index=17}
-            "moolatrikona": {"sign": "Virgo", "range_deg": [16, 20]},  # BPHS :contentReference[oaicite:18]{index=18}
+            "digbala_house": 1,  # BPHS: Mercury digbala in 1st :contentReference[oaicite:17]{index=17}
+            "moolatrikona": {
+                "sign": "Virgo",
+                "range_deg": [16, 20],
+            },  # BPHS :contentReference[oaicite:18]{index=18}
             "own_signs": ["Gemini", "Virgo"],
         },
         "retrograde_profile": {
             "themes": [
                 "Re-thinking and re-framing decisions",
                 "Sharper pattern-detection; more revision cycles",
-                "Communication becomes recursive (review, edit, re-negotiate)"
+                "Communication becomes recursive (review, edit, re-negotiate)",
             ],
             "risks": [
                 "Over-analysis paralysis",
-                "Communication misunderstandings if dignity/support is low"
-            ]
+                "Communication misunderstandings if dignity/support is low",
+            ],
         },
         "combust_profile": {
             "themes": [
                 "Intelligence goes inward: private strategizing, hidden calculations",
-                "Speech becomes careful or constrained; genius may be unrecognized publicly"
+                "Speech becomes careful or constrained; genius may be unrecognized publicly",
             ],
-            "risks": ["Nervous strain", "Overheated mind", "Reduced public credit for ideas"]
-        }
+            "risks": [
+                "Nervous strain",
+                "Overheated mind",
+                "Reduced public credit for ideas",
+            ],
+        },
     },
-
     "Jupiter": {
         "name": "Jupiter",
         "sanskrit_name": "Guru",
@@ -1070,7 +1468,7 @@ PLANETS = {
             "element": "Ether (expansion)",
             "varna": "Brahmin (teacher/priest)",
             "gender": "Male",
-            "temperament": "Phlegmatic/steady"
+            "temperament": "Phlegmatic/steady",
         },
         "bphs_profile": {
             "short_description": "Wisdom, counsel, dharma, and expansion; the teacher principle."
@@ -1078,11 +1476,13 @@ PLANETS = {
         "karakas": ["Wisdom", "Dharma", "Teaching", "Counsel", "Grace/fortune"],
         "dignity": {
             "digbala_house": 1,  # BPHS: Jupiter digbala in 1st :contentReference[oaicite:19]{index=19}
-            "moolatrikona": {"sign": "Sagittarius", "range_deg": [0, 10]},  # BPHS :contentReference[oaicite:20]{index=20}
+            "moolatrikona": {
+                "sign": "Sagittarius",
+                "range_deg": [0, 10],
+            },  # BPHS :contentReference[oaicite:20]{index=20}
             "own_signs": ["Sagittarius", "Pisces"],
-        }
+        },
     },
-
     "Venus": {
         "name": "Venus",
         "sanskrit_name": "Shukra",
@@ -1092,7 +1492,7 @@ PLANETS = {
             "element": "Water",
             "varna": "Brahmin (refined arts)",
             "gender": "Female",
-            "temperament": "Phlegmatic/pleasure-seeking tendency"
+            "temperament": "Phlegmatic/pleasure-seeking tendency",
         },
         "bphs_profile": {
             "short_description": "Desire, harmony, beauty, and relationship glue; the enjoyment/union principle."
@@ -1100,15 +1500,17 @@ PLANETS = {
         "karakas": ["Love", "Harmony", "Arts/beauty", "Union", "Pleasures"],
         "dignity": {
             "digbala_house": 4,  # BPHS: Venus digbala in 4th :contentReference[oaicite:21]{index=21}
-            "moolatrikona": {"sign": "Libra", "range_deg": [0, 15]},  # BPHS :contentReference[oaicite:22]{index=22}
+            "moolatrikona": {
+                "sign": "Libra",
+                "range_deg": [0, 15],
+            },  # BPHS :contentReference[oaicite:22]{index=22}
             "own_signs": ["Taurus", "Libra"],
         },
         # BPHS explicitly demonstrates avastha-based outcome patterns for Venus :contentReference[oaicite:23]{index=23}
         "bphs_avastha_hint": {
             "note": "BPHS gives detailed avastha result changes; you can map them into your UI as condition layers."
-        }
+        },
     },
-
     "Saturn": {
         "name": "Saturn",
         "sanskrit_name": "Shani",
@@ -1118,19 +1520,27 @@ PLANETS = {
             "element": "Air",
             "varna": "Shudra (labor)",
             "gender": "Neutral",
-            "temperament": "Windy/cold-dry"
+            "temperament": "Windy/cold-dry",
         },
         "bphs_profile": {
             "short_description": "Discipline, delay, endurance, and karmic weight; the time/pressure principle."
         },
-        "karakas": ["Labor", "Discipline", "Delay", "Endurance", "Sorrow (as purifier)"],
+        "karakas": [
+            "Labor",
+            "Discipline",
+            "Delay",
+            "Endurance",
+            "Sorrow (as purifier)",
+        ],
         "dignity": {
             "digbala_house": 7,  # BPHS: Saturn digbala in 7th :contentReference[oaicite:24]{index=24}
-            "moolatrikona": {"sign": "Aquarius", "range_deg": [0, 20]},  # BPHS :contentReference[oaicite:25]{index=25}
+            "moolatrikona": {
+                "sign": "Aquarius",
+                "range_deg": [0, 20],
+            },  # BPHS :contentReference[oaicite:25]{index=25}
             "own_signs": ["Capricorn", "Aquarius"],
-        }
+        },
     },
-
     "Rahu": {
         "name": "Rahu",
         "sanskrit_name": "Rahu",
@@ -1141,14 +1551,20 @@ PLANETS = {
             "element": "Air/Shadow",
             "varna": "Outcaste (shadow principle)",
             "gender": "Variable (traditions differ)",
-            "temperament": "Windy/erratic"
+            "temperament": "Windy/erratic",
         },
-        "bphs_profile": {"short_description": "Obsession, foreignness, disruption, eclipsing impulses; shadow appetite."},
-        "karakas": ["Obsession", "Foreignness", "Irregular events", "Eclipsing/confusion"],
+        "bphs_profile": {
+            "short_description": "Obsession, foreignness, disruption, eclipsing impulses; shadow appetite."
+        },
+        "karakas": [
+            "Obsession",
+            "Foreignness",
+            "Irregular events",
+            "Eclipsing/confusion",
+        ],
         "dignity": {"digbala_house": None, "moolatrikona": None, "own_signs": []},
-        "condition_modifiers": {"retrograde": "Naturally retrograde (node)."}
+        "condition_modifiers": {"retrograde": "Naturally retrograde (node)."},
     },
-
     "Ketu": {
         "name": "Ketu",
         "sanskrit_name": "Ketu",
@@ -1159,12 +1575,19 @@ PLANETS = {
             "element": "Fire/Shadow",
             "varna": "Outcaste (shadow principle)",
             "gender": "Neutral/variable",
-            "temperament": "Sharp/detaching"
+            "temperament": "Sharp/detaching",
         },
-        "bphs_profile": {"short_description": "Detachment, severing, inner penetration; the 'cutting off' shadow."},
-        "karakas": ["Detachment", "Severing", "Inner insight", "Spiritual dis-identification"],
+        "bphs_profile": {
+            "short_description": "Detachment, severing, inner penetration; the 'cutting off' shadow."
+        },
+        "karakas": [
+            "Detachment",
+            "Severing",
+            "Inner insight",
+            "Spiritual dis-identification",
+        ],
         "dignity": {"digbala_house": None, "moolatrikona": None, "own_signs": []},
-        "condition_modifiers": {"retrograde": "Naturally retrograde (node)."}
+        "condition_modifiers": {"retrograde": "Naturally retrograde (node)."},
     },
 }
 
@@ -1179,44 +1602,53 @@ UPAGRAHAS = {
         "group": "Kaal-vela",
         "parent": "Sun",
         "nature": "Malefic time-force",
-        "bphs_notes": ["Counted among Kaal-velas; special handling varies by rule-set."],
+        "bphs_notes": [
+            "Counted among Kaal-velas; special handling varies by rule-set."
+        ],
     },
     "Mrityu": {
         "name": "Mrityu",
         "group": "Kaal-vela",
         "parent": "Mars",
         "nature": "Malefic death-tone",
-        "bphs_notes": ["Own-rāśi note: Vrischika (Scorpio) appears in BPHS stream."]  # :contentReference[oaicite:29]{index=29}
+        "bphs_notes": [
+            "Own-rāśi note: Vrischika (Scorpio) appears in BPHS stream."
+        ],  # :contentReference[oaicite:29]{index=29}
     },
     "Arthaprahara": {
         "name": "Arthaprahara",
         "group": "Kaal-vela",
         "parent": "Mercury",
         "nature": "Loss/obstruction in wealth themes",
-        "bphs_notes": ["Own-rāśi note: Mithuna (Gemini) appears in BPHS stream."]  # :contentReference[oaicite:30]{index=30}
+        "bphs_notes": [
+            "Own-rāśi note: Mithuna (Gemini) appears in BPHS stream."
+        ],  # :contentReference[oaicite:30]{index=30}
     },
     "Yamaghantaka": {
         "name": "Yamaghantaka",
         "group": "Kaal-vela",
         "parent": "Jupiter",
         "nature": "Mixed; can protect when supported",
-        "bphs_notes": ["Own-rāśi note: Dhanu (Sagittarius) appears in BPHS stream."]  # :contentReference[oaicite:31]{index=31}
+        "bphs_notes": [
+            "Own-rāśi note: Dhanu (Sagittarius) appears in BPHS stream."
+        ],  # :contentReference[oaicite:31]{index=31}
     },
     "Gulika": {
         "name": "Gulika",
         "group": "Kaal-vela",
         "parent": "Saturn",
         "nature": "Strong malefic indicator",
-        "bphs_notes": ["Own-rāśi note: Kumbha (Aquarius) appears in BPHS stream."]  # :contentReference[oaicite:32]{index=32}
+        "bphs_notes": [
+            "Own-rāśi note: Kumbha (Aquarius) appears in BPHS stream."
+        ],  # :contentReference[oaicite:32]{index=32}
     },
-
     # Dhooma-etc group (often computed points; keep formulas as strings for your engine)
     "Dhuma": {
         "name": "Dhuma",
         "group": "Upagraha (computed)",
         "nature": "Fiery malefic haze",
         "formula": "Sun_lon + 133°20'",
-        "notes": ["Keep as computed point; interpretation should be rule-set driven."]
+        "notes": ["Keep as computed point; interpretation should be rule-set driven."],
     },
     "Vyatipata": {
         "name": "Vyatipata",
@@ -1242,13 +1674,14 @@ UPAGRAHAS = {
         "nature": "Comet/banner themes",
         "formula": "Indrachapa + 16°40'",
     },
-
     # Optional placeholder if you differentiate Mandi vs Gulika
     "Mandi": {
         "name": "Mandi",
         "group": "Upagraha (often paired with Gulika)",
         "nature": "Severe obstruction marker",
-        "notes": ["If your system treats Mandi != Gulika, compute separately; else alias to Gulika."]
+        "notes": [
+            "If your system treats Mandi != Gulika, compute separately; else alias to Gulika."
+        ],
     },
 }
 ```

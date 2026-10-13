@@ -176,6 +176,15 @@ def load_output_json(filepath: str):
 
 
 def main():
+    from zoneinfo import ZoneInfo
+
+    from astrology.runtime_clock import configure_run, run_now_utc
+    from config import CURRENT
+
+    configure_run()
+    now_utc = run_now_utc()
+    local_now = now_utc.astimezone(ZoneInfo(CURRENT["timezone"]))
+
     print("======================================================================")
     print("    12 TEMPORAL PARADIGMS OCCULT ENGINE - FULL INTEGRATION RUN")
     print("======================================================================\n")
@@ -194,17 +203,18 @@ def main():
     ayanamsa_val = get_ayanamsa(jd)
 
     # 0.1 Current Transit Context (Dynamic Mundane/Global/Prashna/Svara)
-    now_utc = datetime.datetime.now(datetime.UTC)
     current_mundane = {
-        "year": now_utc.year,
-        "month": now_utc.month,
-        "day": now_utc.day,
-        "hour": now_utc.hour,
-        "minute": now_utc.minute,
-        "second": now_utc.second,
-        "timezone": "UTC",
-        "latitude": 20.0,
-        "longitude": 77.0,
+        "year": local_now.year,
+        "month": local_now.month,
+        "day": local_now.day,
+        "hour": local_now.hour,
+        "minute": local_now.minute,
+        "second": local_now.second,
+        "microsecond": local_now.microsecond,
+        "timezone": CURRENT["timezone"],
+        "latitude": CURRENT["latitude"],
+        "longitude": CURRENT["longitude"],
+        "altitude": CURRENT["altitude"],
     }
     c_longs, c_lats, c_speeds = get_full_orbital_data(current_mundane)
     c_jd = get_julian_day(current_mundane)
@@ -557,7 +567,7 @@ def main():
 
     # Recalculate Placidus Cusps (KP Sidereal)
     kp_cusps_trop = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"], b"P")[0]
-    kp_ayan = float(jme.get_ayanamsa_ut(jd))
+    kp_ayan = float(jme.get_ayanamsa_ut(jd, jme.SIDM_USER, true_of_date=False))
 
     logger.info(
         "  KP New Ayanamsa used for this section (Balachandran 2003): %s (%.6f)",
@@ -637,7 +647,10 @@ def main():
     # This switch was temporary for high-precision KP New (Balachandran) calculations only.
     from astrology.constants import SIDM_MAP
 
-    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
+    _mode = SIDM_MAP.get(str(AYANAMSA).upper())
+    if _mode is None:
+        raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
+    jme.set_sid_mode(_mode)
 
     # Bhava Chalit Export (Sripati)
     # Calculate Sripati for Bhava Chalit Chart (Standard Vedic)
@@ -724,7 +737,7 @@ def main():
     export_generic_data("Tajika_Varshphal/Tajika_Sahams", sahams_val)
 
     # Year Lord (Varsheswara) for Current Year
-    current_year = datetime.datetime.now().year
+    current_year = local_now.year
     logger.info("  [sub] Calculating Varshphal Year Lord for %s...", current_year)
 
     # 1. Calculate Varsha Pravesh
@@ -740,32 +753,28 @@ def main():
 
     # Helper to get full chart for varsha time
     def get_varsha_chart(dt):
-        jd = jme.julday(
-            dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
-        )
+        jd = jme.jd_from_datetime(dt)
         # Use existing robust function
         from astronomy.ephemeris import get_planets
 
-        # get_planets expects a dict with y,m,d,h,min,s
+        utc_dt = dt.astimezone(datetime.UTC)
         v_dict = {
-            "year": dt.year,
-            "month": dt.month,
-            "day": dt.day,
-            "hour": dt.hour,
-            "minute": dt.minute,
-            "second": dt.second,
+            "year": utc_dt.year,
+            "month": utc_dt.month,
+            "day": utc_dt.day,
+            "hour": utc_dt.hour,
+            "minute": utc_dt.minute,
+            "second": utc_dt.second,
+            "microsecond": utc_dt.microsecond,
             "timezone": "UTC",
             "lat": BIRTH["latitude"],
             "lon": BIRTH["longitude"],
         }
         v_planets = get_planets(v_dict)
 
-        # Refine Ascendant for Varsha Location (Same as Birth for now?)
-        # Varshphal is usually cast for Birth Place logic (though current residence is debated).
-        # We use Birth Place.
-        # Calc Ascendant
+        # Sidereal ascendant at the birth place: tropical cusp minus True Citra.
         res_asc = jme.houses(jd, BIRTH["latitude"], BIRTH["longitude"])[0]
-        v_asc = res_asc[0]
+        v_asc = (res_asc[0] - jme.get_ayanamsa_ut(jd, jme.SIDM_TRUE_CITRA)) % 360.0
 
         return {
             "date": dt,
@@ -802,11 +811,11 @@ def main():
     # Tri-Pataki Chakra (Phase 7)
     # Tri-Pataki Logic: Current Year Planets vs Natal Lagna and Moon.
     # Logic uses: Natal Planets -> Progressed -> Checked against Annual Ascendant.
-    current_age_yr = datetime.datetime.now().year - BIRTH["year"]
+    current_age_yr = local_now.year - BIRTH["year"]
     natal_sign_map = {k: int(v / 30) for k, v in planets.items()}
     annual_asc_idx = int(asc / 30)  # Using Natal Asc as proxy for current check context
     tripataki_data = calculate_tripataki_vedha(
-        BIRTH["year"], datetime.datetime.now().year, natal_sign_map, annual_asc_idx
+        BIRTH["year"], local_now.year, natal_sign_map, annual_asc_idx
     )
 
     export_tripataki(tripataki_data)
@@ -1127,7 +1136,7 @@ def main():
     logger.debug("  Calculating Nadi Transit Timings (Next 5 Years)...")
     from astrology.nadi.timing import calculate_nadi_timings
 
-    nadi_timings = calculate_nadi_timings(planets, datetime.datetime.now())
+    nadi_timings = calculate_nadi_timings(planets, now_utc)
     export_generic_data("Nadi/Nadi_Transit_Timing", nadi_timings)
 
     # -------------------------------------------------------------------------
@@ -1407,7 +1416,7 @@ def main():
 
     # --- 9. Bhrigu Nandi Nadi Transits (Phase 8.2) ---
     # Calculate Current Transits (for NOW)
-    now = datetime.datetime.now()
+    now = now_utc.astimezone(ZoneInfo(BIRTH["timezone"]))
     t_dict = {
         "year": now.year,
         "month": now.month,
@@ -1415,6 +1424,7 @@ def main():
         "hour": now.hour,
         "minute": now.minute,
         "second": now.second,
+        "microsecond": now.microsecond,
         "timezone": BIRTH["timezone"],
         "lat": BIRTH["latitude"],
         "lon": BIRTH["longitude"],
@@ -2051,12 +2061,7 @@ def main():
 
     # Calculate for current age (approx)
     # Calculate for current age (approx)
-    now_utc = datetime.datetime.now(datetime.UTC)
-    # Ensure birth_dt is offset-aware or convert
-    if birth_dt.tzinfo is None:
-        birth_dt = birth_dt.replace(tzinfo=datetime.UTC)
-
-    age_days = (now_utc - birth_dt).days
+    age_days = (now_utc - birth_dt.astimezone(datetime.UTC)).days
     age_years = age_days / 365.25
     lk_dasha_now = calculate_lk_35_year_cycle(age_years)
 
@@ -2176,7 +2181,7 @@ def main():
     from astrology.bhrigu.engine import calculate_bhrigu_chakra_paddhati
 
     current_age_yr_float = (
-        datetime.datetime.now(datetime.UTC) - birth_dt.replace(tzinfo=datetime.UTC)
+        now_utc - birth_dt.astimezone(datetime.UTC)
     ).total_seconds() / (365.25 * 24 * 3600)
     bcp_data = calculate_bhrigu_chakra_paddhati(int(asc / 30), current_age_yr_float)
 
@@ -2286,7 +2291,7 @@ def main():
 
     # E. Muhurta Engine (Current Moment Checks)
     # Using current_mundane context for all time-sensitive global muhurta
-    t_now = datetime.datetime.now(datetime.UTC)
+    t_now = now_utc.astimezone(ZoneInfo(CURRENT["timezone"]))
     tithi_idx = c_panchanga["Tithi"]["index"]
     vara_idx = c_panchanga["Vara"]["index"] + 1  # 1-base
     nak_idx = (int((c_longs["Moon"] * 60) // 800) % 27) + 1  # 1-base
@@ -2333,10 +2338,8 @@ def main():
 
     # I. Chogadiya, Hora, and Rahu Kaal (Unequal Hours)
     # Strictly depends on CURRENT moment
-    next_sr = c_panchanga["sunrise_dt"] + datetime.timedelta(days=1)
-    sunset_dt = c_panchanga["sunrise_dt"] + datetime.timedelta(hours=12)
-    if "Sunset" in c_panchanga:
-        sunset_dt = c_panchanga["sunrise_dt"].replace(hour=18, minute=0, second=0)
+    sunset_dt = c_panchanga["sunset_dt"]
+    next_sr = c_panchanga["next_sunrise_dt"]
 
     hora = calculate_hora(
         c_panchanga["sunrise_dt"],
@@ -2429,13 +2432,14 @@ def main():
     c_nak_idx = NAKSHATRA_NAMES.index(c_nak_name) + 1
 
     panchapakshi = calculate_panchapakshi(
-        t_now,  # Current moment
+        t_now,
         c_panchanga["sunrise_dt"],
         sunset_dt,
         next_sr,
-        natal_nak_idx,  # <--- FIXED: Hybrid Paradigm must use Natal Nakshatra
-        c_panchanga["Tithi"]["paksha"] == "Shukla",
+        natal_nak_idx,
+        panchanga_data["Tithi"]["paksha"] == "Shukla",
         c_panchanga["Vara"]["index"],
+        c_panchanga["Tithi"]["paksha"] == "Shukla",
     )
 
     # -------------------------------------------------------------------------
@@ -2584,8 +2588,7 @@ def main():
     logger.debug("\nGenerating Classical Text Calculative Reports...")
 
     # Phase 5.1: Surya Siddhanta & Vedanga Jyotisha Ephemeris
-    current_dt = datetime.datetime.now()
-    ancient_ephemeris = generate_ancient_ephemeris(current_dt)
+    ancient_ephemeris = generate_ancient_ephemeris(now_utc)
     export_generic_data("Classical_Texts/Surya_Siddhanta_Ephemeris", ancient_ephemeris)
 
     # Phase 5.2: Kala Nirnaya (Dharma Sindhu) - Viddha Tithi Analysis

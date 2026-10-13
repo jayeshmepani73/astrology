@@ -33,6 +33,7 @@ def to_jd_utc(birth):
         birth["hour"],
         birth["minute"],
         birth["second"],
+        int(birth.get("microsecond", 0)),
     )
     tz = get_tzinfo(birth)
     try:
@@ -42,7 +43,11 @@ def to_jd_utc(birth):
     except ValueError:
         pass
     utc_dt = local_dt.astimezone(pytz.UTC)
-    hour_decimal = utc_dt.hour + utc_dt.minute / 60.0 + utc_dt.second / 3600.0
+    hour_decimal = (
+        utc_dt.hour
+        + utc_dt.minute / 60.0
+        + (utc_dt.second + utc_dt.microsecond / 1_000_000.0) / 3600.0
+    )
     return jme.julday(utc_dt.year, utc_dt.month, utc_dt.day, hour_decimal), 0
 
 
@@ -54,13 +59,14 @@ def to_jd_utc(birth):
 def _set_ayanamsa(jd):
     from config import AYANAMSA, AYANAMSA_DEG
 
-    # Use a fixed user ayanamsa only when explicitly requested.
-    # For standard named sidereal modes (e.g., LAHIRI), JPL Moshier Ephemeris
-    # computes date-specific ayanamsa dynamically from the provided JD.
+    # USER keeps a fixed degree. Named modes, including True Citra, are computed.
     if str(AYANAMSA).upper() == "USER" and AYANAMSA_DEG is not None:
         jme.set_sid_mode(jme.SIDM_USER, jd, AYANAMSA_DEG)
         return
-    jme.set_sid_mode(SIDM_MAP.get(AYANAMSA.upper(), jme.SIDM_LAHIRI))
+    mode = SIDM_MAP.get(str(AYANAMSA).upper())
+    if mode is None:
+        raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
+    jme.set_sid_mode(mode)
 
 
 def get_planets(birth):
@@ -104,7 +110,7 @@ def get_full_orbital_data(birth):
 def get_ascendant(birth):
     jd, _ = to_jd_utc(birth)
     _set_ayanamsa(jd)
-    ayanamsa = jme.get_ayanamsa_ut(jd)
+    ayanamsa = jme.get_ayanamsa_ut(jd, jme.SIDM_TRUE_CITRA)
     _, ascmc = jme.houses(jd, birth["latitude"], birth["longitude"])
     return normalize(ascmc[0] - ayanamsa)
 
@@ -116,14 +122,12 @@ def get_julian_day(birth):
 
 def get_ayanamsa(jd):
     _set_ayanamsa(jd)
-    return jme.get_ayanamsa_ut(jd)
+    return jme.get_ayanamsa_ut(jd, jme.SIDM_TRUE_CITRA)
 
 
 def calculate_planets(dt, lat, lon):
     """Bridge for generic calls (Lal Kitab/Varshphal)."""
-    jd = jme.julday(
-        dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
-    )
+    jd = jme.jd_from_datetime(dt)
     _set_ayanamsa(jd)
     out = {}
     flags = jme.FLG_JME | jme.FLG_SIDEREAL
@@ -135,10 +139,8 @@ def calculate_planets(dt, lat, lon):
 
 def calculate_houses(dt, lat, lon):
     """Bridge for generic calls."""
-    jd = jme.julday(
-        dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
-    )
+    jd = jme.jd_from_datetime(dt)
     _set_ayanamsa(jd)
-    ayan = jme.get_ayanamsa_ut(jd)
+    ayan = jme.get_ayanamsa_ut(jd, jme.SIDM_TRUE_CITRA)
     cusps, ascmc = jme.houses(jd, lat, lon)
     return [normalize(c - ayan) for c in cusps], [normalize(a - ayan) for a in ascmc]

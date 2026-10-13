@@ -6,7 +6,7 @@
         "longitude": [
           149,
           50,
-          18.651123540792014
+          39.411888851498134
         ],
         "nakshatra_lord": "Sun",
         "sub_lord": "Rahu",
@@ -16,7 +16,7 @@
         "longitude": [
           275,
           52,
-          31.44998972311896
+          20.09712862480228
         ],
         "nakshatra_lord": "Sun",
         "sub_lord": "Mercury",
@@ -25,8 +25,8 @@
       "Mars": {
         "longitude": [
           137,
-          40,
-          41.35529586503708
+          41,
+          1.5715141268310617
         ],
         "nakshatra_lord": "Venus",
         "sub_lord": "Mars",
@@ -35,8 +35,8 @@
       "Mercury": {
         "longitude": [
           169,
-          9,
-          50.927150140248614
+          10,
+          10.695822265802235
         ],
         "nakshatra_lord": "Moon",
         "sub_lord": "Mercury",
@@ -46,7 +46,7 @@
         "longitude": [
           105,
           43,
-          16.870704520870277
+          31.651644122235894
         ],
         "nakshatra_lord": "Saturn",
         "sub_lord": "Jupiter",
@@ -56,17 +56,17 @@
         "longitude": [
           192,
           33,
-          12.11616148199937
+          27.74448183478853
         ],
         "nakshatra_lord": "Rahu",
-        "sub_lord": "Saturn",
-        "strength_hierarchy": "Saturn (Sub) > Rahu (Nak) > Venus"
+        "sub_lord": "Mercury",
+        "strength_hierarchy": "Mercury (Sub) > Rahu (Nak) > Venus"
       },
       "Saturn": {
         "longitude": [
           64,
           39,
-          2.184821181490406
+          3.950125710324528
         ],
         "nakshatra_lord": "Mars",
         "sub_lord": "Venus",
@@ -75,8 +75,8 @@
       "Rahu": {
         "longitude": [
           48,
-          47,
-          3.146090043502454
+          46,
+          47.6077100363932
         ],
         "nakshatra_lord": "Moon",
         "sub_lord": "Mercury",
@@ -85,8 +85,8 @@
       "Ketu": {
         "longitude": [
           228,
-          47,
-          3.146090043451295
+          46,
+          47.6077100363932
         ],
         "nakshatra_lord": "Mercury",
         "sub_lord": "Ketu",
@@ -107,39 +107,39 @@
     "navamsa_chart": {
       "Sun": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 268.546627808852
+        "navamsa_longitude": 268.5985297221288
       },
       "Moon": {
         "sign": "Aquarius",
-        "navamsa_longitude": 322.8786249743078
+        "navamsa_longitude": 322.850242821562
       },
       "Mars": {
         "sign": "Virgo",
-        "navamsa_longitude": 159.1033882396626
+        "navamsa_longitude": 159.15392878531708
       },
       "Mercury": {
         "sign": "Gemini",
-        "navamsa_longitude": 82.47731787535062
+        "navamsa_longitude": 82.5267395556645
       },
       "Jupiter": {
         "sign": "Scorpio",
-        "navamsa_longitude": 231.49217676130218
+        "navamsa_longitude": 231.52912911030558
       },
       "Venus": {
         "sign": "Capricorn",
-        "navamsa_longitude": 292.980290403705
+        "navamsa_longitude": 293.01936120458697
       },
       "Saturn": {
         "sign": "Scorpio",
-        "navamsa_longitude": 221.85546205295373
+        "navamsa_longitude": 221.85987531427583
       },
       "Rahu": {
         "sign": "Gemini",
-        "navamsa_longitude": 79.05786522510874
+        "navamsa_longitude": 79.01901927509098
       },
       "Ketu": {
         "sign": "Sagittarius",
-        "navamsa_longitude": 259.0578652251086
+        "navamsa_longitude": 259.01901927509095
       }
     },
     "note": "Predictions based on D9 planetary dispositions."
@@ -150,48 +150,48 @@
     "sayana_planets": {
       "Sun": [
         173,
-        42,
-        48.09751834572353
+        43,
+        8.474311564471009
       ],
       "Moon": [
         299,
-        45,
-        0.8963845280504756
+        44,
+        49.159551337775156
       ],
       "Mars": [
         161,
         33,
-        10.801690669968593
+        30.633936839803937
       ],
       "Mercury": [
         193,
         2,
-        20.37354494518013
+        39.75824497877511
       ],
       "Jupiter": [
         129,
-        35,
-        46.31709932580179
+        36,
+        0.7140668352599278
       ],
       "Venus": [
         216,
         25,
-        41.562556286930885
+        56.806904547761405
       ],
       "Saturn": [
         88,
         31,
-        31.63121598642192
+        33.0125484232974
       ],
       "Rahu": [
         72,
         39,
-        32.59248484843397
+        16.670132749366076
       ],
       "Ketu": [
         252,
         39,
-        32.59248484838281
+        16.670132749366076
       ]
     },
     "fixed_star_conjunctions": []
@@ -210,7 +210,7 @@
       "pivot_longitude": [
         149,
         50,
-        18.651123540792014
+        39.411888851498134
       ],
       "rotated_chart": [
         {
@@ -299,7 +299,7 @@
       "pivot_longitude": [
         275,
         52,
-        31.44998972311896
+        20.09712862480228
       ],
       "rotated_chart": [
         {
@@ -387,8 +387,8 @@
       "pivot_planet": "Mars",
       "pivot_longitude": [
         137,
-        40,
-        41.35529586503708
+        41,
+        1.5715141268310617
       ],
       "rotated_chart": [
         {
@@ -476,8 +476,8 @@
       "pivot_planet": "Mercury",
       "pivot_longitude": [
         169,
-        9,
-        50.927150140248614
+        10,
+        10.695822265802235
       ],
       "rotated_chart": [
         {
@@ -566,7 +566,7 @@
       "pivot_longitude": [
         105,
         43,
-        16.870704520870277
+        31.651644122235894
       ],
       "rotated_chart": [
         {
@@ -655,7 +655,7 @@
       "pivot_longitude": [
         192,
         33,
-        12.11616148199937
+        27.74448183478853
       ],
       "rotated_chart": [
         {
@@ -744,7 +744,7 @@
       "pivot_longitude": [
         64,
         39,
-        2.184821181490406
+        3.950125710324528
       ],
       "rotated_chart": [
         {
@@ -866,7 +866,7 @@
     "nadi_amsa": {
       "nadi_index": 5,
       "d1_physical_sign_index": 1,
-      "d1_physical_degree_in_sign": 29.003451584141374,
+      "d1_physical_degree_in_sign": 29.003557286126934,
       "d1_sign_type": "Fixed",
       "nadi_name": "Shaankari"
     },

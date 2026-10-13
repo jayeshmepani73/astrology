@@ -1,16 +1,16 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-10-07 11:33:16.932418",
+  "timestamp": "2026-10-13T11:34:29.172711+00:00",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
-    "total_active_planetary_wars": 1
+    "total_active_planetary_wars": 0
   },
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
       "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 12,
+      "nakshatra_idx": 13,
       "hierarchical_affected_regions": {
         "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
         "national_regions": "Russia (North), Northern China, Mongolia",
@@ -28,12 +28,12 @@
     },
     {
       "planet": "Moon",
-      "kurma_direction": "North-West (V\u0101yavya)",
-      "nakshatra_idx": 9,
+      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
+      "nakshatra_idx": 15,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Western vast lands, Northern Europe, Greenland",
-        "national_regions": "Afghanistan, Central Asian 'Stans', Scandinavia",
-        "local_regions": "Punjab (North), Haryana, Kashmir borders"
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [
@@ -67,7 +67,7 @@
     {
       "planet": "Mercury",
       "kurma_direction": "North-East (Ai\u015b\u0101nya)",
-      "nakshatra_idx": 14,
+      "nakshatra_idx": 15,
       "hierarchical_affected_regions": {
         "global_regions": "North-Eastern Eurasia",
         "national_regions": "Nepal, Bhutan, Tibet (East)",
@@ -123,12 +123,12 @@
     },
     {
       "planet": "Saturn",
-      "kurma_direction": "South (Dak\u1e63i\u1e47a)",
-      "nakshatra_idx": 26,
+      "kurma_direction": "South-East (\u0100gneya)",
+      "nakshatra_idx": 25,
       "hierarchical_affected_regions": {
-        "global_regions": "Southern Hemisphere, South America, Southern Africa",
-        "national_regions": "Peru, Chile, Ecuador, South Africa, Sri Lanka",
-        "local_regions": "Tamil Nadu, Kerala, Karnataka"
+        "global_regions": "South-East Asia, Oceania, Australia/New Zealand",
+        "national_regions": "Indonesia, Philippines, Malaysia, Thailand, Australia",
+        "local_regions": "Andhra Pradesh, Coastal Odisha, Andaman Islands"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -181,9 +181,9 @@
   ],
   "earthquake_prediction": {
     "source": "B\u1e5bhat Sa\u1e43hit\u0101 Ch. 32",
-    "current_mandala": "Varu\u1e47a",
-    "mandala_omens": "Rainbows, sea turbulence, unusual cloud shapes",
-    "mandala_effect": "Heavy floods, oceanic prosperity, health of people",
+    "current_mandala": "V\u0101yu",
+    "mandala_omens": "Dust storms, violent winds, dim sun",
+    "mandala_effect": "Crop failure, breathing issues, famine",
     "planetary_triggers": [
       "Rahu in Airy Sign"
     ],
@@ -225,20 +225,7 @@
     },
     "market_sentiment": "Bearish/Liquid"
   },
-  "active_planetary_wars": [
-    {
-      "is_yuddha": true,
-      "type": "Apasavya",
-      "planets": [
-        "Mercury",
-        "Venus"
-      ],
-      "victor": "Venus",
-      "victory_reason": "Shukra is Nitya-Jayi (Permanent Victor)",
-      "mundane_effect": "Regional conflicts and sudden economic shifts.",
-      "separation_deg": 0.3249150215068539
-    }
-  ],
+  "active_planetary_wars": [],
   "eclipse_potential_analysis": {
     "status": "No active solar eclipse configuration"
   },

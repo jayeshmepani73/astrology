@@ -26,8 +26,9 @@ def calculate_panchapakshi(
     sunset: datetime.datetime,
     next_sunrise: datetime.datetime,
     nak_idx: int,
-    is_shukla: bool,
+    birth_is_shukla: bool,
     weekday_idx: int,  # 0=Sun, 1=Mon...
+    current_is_shukla: bool | None = None,
 ) -> dict[str, Any]:
     """
     Calculates the Panchapakshi activity for a given time.
@@ -51,8 +52,10 @@ def calculate_panchapakshi(
     if yama_idx >= 5:
         yama_idx = 4
 
-    # Identify Bird indices
-    janma_pakshi_name = get_janma_pakshi(nak_idx, is_shukla)
+    # The bird is the birth nakshatra and birth paksha. The activity uses the current paksha.
+    if current_is_shukla is None:
+        current_is_shukla = birth_is_shukla
+    janma_pakshi_name = get_janma_pakshi(nak_idx, birth_is_shukla)
     bird_idx = PAKSHI_NAMES.index(janma_pakshi_name)
 
     # -------------------------------------------------------------------------
@@ -109,24 +112,28 @@ def calculate_panchapakshi(
             # Rotation: y1_act -> (y1_act - 1) -> (y1_act - 2)...
             return (y1_act - y) % 5
 
-        else:  # Night logic
-            # Simplified for now or can use full night tables
-            # Night usually uses 5th activity of day or shifted sequence.
-            # Let's provide a basic accurate shift for night.
-            return (yama_idx + 2) % 5  # Placeholder shift if full table missing
+        return None
 
-    activity_idx = get_act_idx(bird_idx, weekday_idx, yama_idx, is_shukla, is_day)
+    activity_idx = get_act_idx(
+        bird_idx, weekday_idx, yama_idx, current_is_shukla, is_day
+    )
+    if activity_idx is None:
+        activity = "not available"
+    else:
+        activity = ACTIVITY_NAMES[activity_idx]
 
     return {
         "birth_details": {
             "janma_pakshi": janma_pakshi_name,
-            "paksha": "Shukla" if is_shukla else "Krishna",
+            "paksha": "Shukla" if birth_is_shukla else "Krishna",
         },
         "current_state": {
             "mode": mode,
+            "paksha": "Shukla" if current_is_shukla else "Krishna",
             "yama_number": yama_idx + 1,
-            "activity": ACTIVITY_NAMES[activity_idx],
+            "activity": activity,
             "minutes_into_yama": elapsed % yama_duration / 60.0,
             "yama_duration_min": yama_duration / 60.0,
+            "night_activity": "not available" if not is_day else None,
         },
     }

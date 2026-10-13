@@ -89,26 +89,29 @@ def determine_relationship(natural_status, temporary_status):
     natural_status: 'friend', 'neutral', 'enemy'
     temporary_status: 'friend', 'neutral', 'enemy'
     """
-    
+
     # Moolatrikona check happens BEFORE relationship calculation
     if is_moolatrikona(planet, sign):
         return "Moolatrikona", 45
-    
+
     # Own sign check
     if is_own_sign(planet, sign):
         return "Swakshetra", 30
-    
+
     # Panchadha Maitri logic
     if natural_status == "friend" and temporary_status == "friend":
         return "Pramudita", 20
-    elif (natural_status == "neutral" and temporary_status == "friend") or \
-         (natural_status == "friend" and temporary_status == "neutral"):
+    elif (natural_status == "neutral" and temporary_status == "friend") or (
+        natural_status == "friend" and temporary_status == "neutral"
+    ):
         return "Shanta", 15
-    elif (natural_status == "enemy" and temporary_status == "friend") or \
-         (natural_status == "friend" and temporary_status == "enemy"):
+    elif (natural_status == "enemy" and temporary_status == "friend") or (
+        natural_status == "friend" and temporary_status == "enemy"
+    ):
         return "Dina", 10
-    elif (natural_status == "neutral" and temporary_status == "enemy") or \
-         (natural_status == "enemy" and temporary_status == "neutral"):
+    elif (natural_status == "neutral" and temporary_status == "enemy") or (
+        natural_status == "enemy" and temporary_status == "neutral"
+    ):
         return "Dukhita", 4
     elif natural_status == "enemy" and temporary_status == "enemy":
         return "Khal", 2
@@ -138,17 +141,19 @@ def determine_relationship(natural_status, temporary_status):
 ```python
 def calculate_ojayugma_bala(planet, rashi_sign, navamsa_sign):
     ojayugma_total = 0
-    
+
     # Rashi (D1) calculation
-    if (planet in ["Moon", "Venus"] and rashi_sign in EVEN_SIGNS) or \
-       (planet not in ["Moon", "Venus"] and rashi_sign in ODD_SIGNS):
+    if (planet in ["Moon", "Venus"] and rashi_sign in EVEN_SIGNS) or (
+        planet not in ["Moon", "Venus"] and rashi_sign in ODD_SIGNS
+    ):
         ojayugma_total += 15
-    
-    # Navamsa (D9) calculation  
-    if (planet in ["Moon", "Venus"] and navamsa_sign in EVEN_SIGNS) or \
-       (planet not in ["Moon", "Venus"] and navamsa_sign in ODD_SIGNS):
+
+    # Navamsa (D9) calculation
+    if (planet in ["Moon", "Venus"] and navamsa_sign in EVEN_SIGNS) or (
+        planet not in ["Moon", "Venus"] and navamsa_sign in ODD_SIGNS
+    ):
         ojayugma_total += 15
-    
+
     return ojayugma_total  # Maximum 30 Virupas
 ```
 
@@ -176,7 +181,7 @@ def calculate_kendradi_bala(house_number):
     if house_number in [1, 4, 7, 10]:
         return 60  # Kendra
     elif house_number in [2, 5, 8, 11]:
-        return 30  # Panapara  
+        return 30  # Panapara
     elif house_number in [3, 6, 9, 12]:
         return 15  # Apoklima
     else:
@@ -297,20 +302,24 @@ def calculate_dig_bala(planet_longitude, power_cusp_longitude):
 
 **Strength Assignment Rules:**  
 ```python
-def calculate_nathonnatha_bala(planet, birth_time_minutes, sunrise_minutes, sunset_minutes):
+def calculate_nathonnatha_bala(
+    planet, birth_time_minutes, sunrise_minutes, sunset_minutes
+):
     # Mercury is always strong regardless of time
     if planet == "Mercury":
         return 60
-    
+
     # Determine if birth is day or night
     is_day_birth = sunrise_minutes <= birth_time_minutes < sunset_minutes
-    
+
     # Calculate time offset from reference points
     if is_day_birth:
         # Day birth: measure from noon
         noon_minutes = (sunrise_minutes + sunset_minutes) / 2
         time_offset = abs(birth_time_minutes - noon_minutes)
-        max_offset = max(abs(sunrise_minutes - noon_minutes), abs(sunset_minutes - noon_minutes))
+        max_offset = max(
+            abs(sunrise_minutes - noon_minutes), abs(sunset_minutes - noon_minutes)
+        )
     else:
         # Night birth: measure from midnight
         if birth_time_minutes < sunrise_minutes:
@@ -319,10 +328,10 @@ def calculate_nathonnatha_bala(planet, birth_time_minutes, sunrise_minutes, suns
             midnight_minutes = birth_time_minutes + 720  # Next midnight
         time_offset = abs(birth_time_minutes - midnight_minutes)
         max_offset = 720  # 12 hours = 720 minutes
-    
+
     # Calculate proportional strength
     strength_ratio = 1 - (time_offset / max_offset)
-    
+
     # Apply planet-specific rules
     if planet in ["Sun", "Jupiter", "Venus"]:
         return 60 * strength_ratio if is_day_birth else 0
@@ -403,26 +412,28 @@ def calculate_paksha_bala(moon_longitude, sun_longitude, planet):
 
 **Day/Night Division Logic:**  
 ```python
-def calculate_tribhaga_bala(birth_time_minutes, sunrise_minutes, sunset_minutes, planet):
+def calculate_tribhaga_bala(
+    birth_time_minutes, sunrise_minutes, sunset_minutes, planet
+):
     # Jupiter always gets 60 Virupas regardless of time
     if planet == "Jupiter":
         return 60
-    
+
     # Determine day/night duration
     is_day_birth = sunrise_minutes <= birth_time_minutes < sunset_minutes
-    
+
     if is_day_birth:
         day_duration = sunset_minutes - sunrise_minutes
         part_duration = day_duration / 3
         elapsed_time = birth_time_minutes - sunrise_minutes
-        
+
         if 0 <= elapsed_time < part_duration:
             ruling_planet = "Mercury"
         elif part_duration <= elapsed_time < 2 * part_duration:
             ruling_planet = "Sun"
         else:
             ruling_planet = "Saturn"
-    
+
     else:  # Night birth
         if birth_time_minutes < sunrise_minutes:
             night_start = sunset_minutes - 1440  # Previous day's sunset
@@ -430,18 +441,18 @@ def calculate_tribhaga_bala(birth_time_minutes, sunrise_minutes, sunset_minutes,
         else:
             night_start = sunset_minutes
             night_end = sunrise_minutes + 1440  # Next day's sunrise
-        
+
         night_duration = night_end - night_start
         part_duration = night_duration / 3
         elapsed_time = birth_time_minutes - night_start
-        
+
         if 0 <= elapsed_time < part_duration:
             ruling_planet = "Moon"
         elif part_duration <= elapsed_time < 2 * part_duration:
             ruling_planet = "Venus"
         else:
             ruling_planet = "Mars"
-    
+
     # Return 60 Virupas if planet rules the part, else 0
     return 60 if planet == ruling_planet else 0
 ```
@@ -564,26 +575,29 @@ def determine_relationship(natural_status, temporary_status):
     natural_status: 'friend', 'neutral', 'enemy'
     temporary_status: 'friend', 'neutral', 'enemy'
     """
-    
+
     # Moolatrikona check happens BEFORE relationship calculation
     if is_moolatrikona(planet, sign):
         return "Moolatrikona", 45
-    
+
     # Own sign check
     if is_own_sign(planet, sign):
         return "Swakshetra", 30
-    
+
     # Panchadha Maitri logic
     if natural_status == "friend" and temporary_status == "friend":
         return "Pramudita", 20
-    elif (natural_status == "neutral" and temporary_status == "friend") or \
-         (natural_status == "friend" and temporary_status == "neutral"):
+    elif (natural_status == "neutral" and temporary_status == "friend") or (
+        natural_status == "friend" and temporary_status == "neutral"
+    ):
         return "Shanta", 15
-    elif (natural_status == "enemy" and temporary_status == "friend") or \
-         (natural_status == "friend" and temporary_status == "enemy"):
+    elif (natural_status == "enemy" and temporary_status == "friend") or (
+        natural_status == "friend" and temporary_status == "enemy"
+    ):
         return "Dina", 10
-    elif (natural_status == "neutral" and temporary_status == "enemy") or \
-         (natural_status == "enemy" and temporary_status == "neutral"):
+    elif (natural_status == "neutral" and temporary_status == "enemy") or (
+        natural_status == "enemy" and temporary_status == "neutral"
+    ):
         return "Dukhita", 4
     elif natural_status == "enemy" and temporary_status == "enemy":
         return "Khal", 2
@@ -613,17 +627,19 @@ def determine_relationship(natural_status, temporary_status):
 ```python
 def calculate_ojayugma_bala(planet, rashi_sign, navamsa_sign):
     ojayugma_total = 0
-    
+
     # Rashi (D1) calculation
-    if (planet in ["Moon", "Venus"] and rashi_sign in EVEN_SIGNS) or \
-       (planet not in ["Moon", "Venus"] and rashi_sign in ODD_SIGNS):
+    if (planet in ["Moon", "Venus"] and rashi_sign in EVEN_SIGNS) or (
+        planet not in ["Moon", "Venus"] and rashi_sign in ODD_SIGNS
+    ):
         ojayugma_total += 15
-    
-    # Navamsa (D9) calculation  
-    if (planet in ["Moon", "Venus"] and navamsa_sign in EVEN_SIGNS) or \
-       (planet not in ["Moon", "Venus"] and navamsa_sign in ODD_SIGNS):
+
+    # Navamsa (D9) calculation
+    if (planet in ["Moon", "Venus"] and navamsa_sign in EVEN_SIGNS) or (
+        planet not in ["Moon", "Venus"] and navamsa_sign in ODD_SIGNS
+    ):
         ojayugma_total += 15
-    
+
     return ojayugma_total  # Maximum 30 Virupas
 ```
 
@@ -651,7 +667,7 @@ def calculate_kendradi_bala(house_number):
     if house_number in [1, 4, 7, 10]:
         return 60  # Kendra
     elif house_number in [2, 5, 8, 11]:
-        return 30  # Panapara  
+        return 30  # Panapara
     elif house_number in [3, 6, 9, 12]:
         return 15  # Apoklima
     else:
@@ -772,20 +788,24 @@ def calculate_dig_bala(planet_longitude, power_cusp_longitude):
 
 **Strength Assignment Rules:**  
 ```python
-def calculate_nathonnatha_bala(planet, birth_time_minutes, sunrise_minutes, sunset_minutes):
+def calculate_nathonnatha_bala(
+    planet, birth_time_minutes, sunrise_minutes, sunset_minutes
+):
     # Mercury is always strong regardless of time
     if planet == "Mercury":
         return 60
-    
+
     # Determine if birth is day or night
     is_day_birth = sunrise_minutes <= birth_time_minutes < sunset_minutes
-    
+
     # Calculate time offset from reference points
     if is_day_birth:
         # Day birth: measure from noon
         noon_minutes = (sunrise_minutes + sunset_minutes) / 2
         time_offset = abs(birth_time_minutes - noon_minutes)
-        max_offset = max(abs(sunrise_minutes - noon_minutes), abs(sunset_minutes - noon_minutes))
+        max_offset = max(
+            abs(sunrise_minutes - noon_minutes), abs(sunset_minutes - noon_minutes)
+        )
     else:
         # Night birth: measure from midnight
         if birth_time_minutes < sunrise_minutes:
@@ -794,10 +814,10 @@ def calculate_nathonnatha_bala(planet, birth_time_minutes, sunrise_minutes, suns
             midnight_minutes = birth_time_minutes + 720  # Next midnight
         time_offset = abs(birth_time_minutes - midnight_minutes)
         max_offset = 720  # 12 hours = 720 minutes
-    
+
     # Calculate proportional strength
     strength_ratio = 1 - (time_offset / max_offset)
-    
+
     # Apply planet-specific rules
     if planet in ["Sun", "Jupiter", "Venus"]:
         return 60 * strength_ratio if is_day_birth else 0
@@ -878,26 +898,28 @@ def calculate_paksha_bala(moon_longitude, sun_longitude, planet):
 
 **Day/Night Division Logic:**  
 ```python
-def calculate_tribhaga_bala(birth_time_minutes, sunrise_minutes, sunset_minutes, planet):
+def calculate_tribhaga_bala(
+    birth_time_minutes, sunrise_minutes, sunset_minutes, planet
+):
     # Jupiter always gets 60 Virupas regardless of time
     if planet == "Jupiter":
         return 60
-    
+
     # Determine day/night duration
     is_day_birth = sunrise_minutes <= birth_time_minutes < sunset_minutes
-    
+
     if is_day_birth:
         day_duration = sunset_minutes - sunrise_minutes
         part_duration = day_duration / 3
         elapsed_time = birth_time_minutes - sunrise_minutes
-        
+
         if 0 <= elapsed_time < part_duration:
             ruling_planet = "Mercury"
         elif part_duration <= elapsed_time < 2 * part_duration:
             ruling_planet = "Sun"
         else:
             ruling_planet = "Saturn"
-    
+
     else:  # Night birth
         if birth_time_minutes < sunrise_minutes:
             night_start = sunset_minutes - 1440  # Previous day's sunset
@@ -905,18 +927,18 @@ def calculate_tribhaga_bala(birth_time_minutes, sunrise_minutes, sunset_minutes,
         else:
             night_start = sunset_minutes
             night_end = sunrise_minutes + 1440  # Next day's sunrise
-        
+
         night_duration = night_end - night_start
         part_duration = night_duration / 3
         elapsed_time = birth_time_minutes - night_start
-        
+
         if 0 <= elapsed_time < part_duration:
             ruling_planet = "Moon"
         elif part_duration <= elapsed_time < 2 * part_duration:
             ruling_planet = "Venus"
         else:
             ruling_planet = "Mars"
-    
+
     # Return 60 Virupas if planet rules the part, else 0
     return 60 if planet == ruling_planet else 0
 ```
@@ -997,38 +1019,38 @@ Ayana Bala = 60 × (23°27' ± Declination) ÷ 46°54'
 ```python
 def calculate_ayana_bala(planet, declination_degrees):
     # Convert 23°27' to decimal degrees
-    max_declination = 23 + 27/60  # 23.45 degrees
+    max_declination = 23 + 27 / 60  # 23.45 degrees
     total_range = 2 * max_declination  # 46.9 degrees
-    
+
     # Apply planet-specific declination rules
     if planet in ["Sun", "Mars", "Jupiter", "Venus"]:
         if declination_degrees >= 0:  # North
             value = max_declination + declination_degrees
         else:  # South
             value = max_declination - abs(declination_degrees)
-    
+
     elif planet in ["Moon", "Saturn"]:
         if declination_degrees >= 0:  # North
             value = max_declination - declination_degrees
         else:  # South
             value = max_declination + abs(declination_degrees)
-    
+
     elif planet == "Mercury":
         # Mercury always adds declination regardless of direction
         value = max_declination + abs(declination_degrees)
-    
+
     else:
         raise ValueError("Invalid planet for Ayana calculation")
-    
+
     # Calculate base Ayana Bala
     ayana_bala = 60 * (value / total_range)
     ayana_bala = max(0, min(60, ayana_bala))  # Apply constraints
-    
+
     # Special rule for Sun: double the value
     if planet == "Sun":
         ayana_bala *= 2
         ayana_bala = min(120, ayana_bala)  # Sun's max is 120
-    
+
     return ayana_bala
 ```
 
@@ -1052,47 +1074,53 @@ def check_planetary_war(planet_positions):
     """
     war_pairs = []
     planets = list(planet_positions.keys())
-    
+
     for i in range(len(planets)):
-        for j in range(i+1, len(planets)):
+        for j in range(i + 1, len(planets)):
             planet1 = planets[i]
             planet2 = planets[j]
-            
+
             # Check if planets are within 1° longitude
             diff = abs(planet_positions[planet1] - planet_positions[planet2])
             if diff > 180:
                 diff = 360 - diff
-            
+
             if diff <= 1.0:  # Within 1° = war condition
                 war_pairs.append((planet1, planet2))
-    
+
     return war_pairs
 ```
 
 **War Resolution Algorithm:**
 ```python
-def calculate_yuddha_bala(victor_planet, loser_planet, victor_total_strength, loser_total_strength, 
-                          victor_diameter, loser_diameter):
+def calculate_yuddha_bala(
+    victor_planet,
+    loser_planet,
+    victor_total_strength,
+    loser_total_strength,
+    victor_diameter,
+    loser_diameter,
+):
     """
     Calculate war strength adjustment
     Diameters in arcseconds (BPHS standard values)
     """
     # Step 1: Calculate strength difference
     strength_diff = abs(victor_total_strength - loser_total_strength)
-    
+
     # Step 2: Calculate diameter difference
     diameter_diff = abs(victor_diameter - loser_diameter)
-    
+
     # Step 3: Calculate war value (BPHS formula)
     if diameter_diff == 0:
         war_value = strength_diff / 10  # Default if diameters equal
     else:
         war_value = strength_diff / diameter_diff
-    
+
     # Step 4: Apply adjustments
     victor_adjustment = +war_value
     loser_adjustment = -war_value
-    
+
     return victor_adjustment, loser_adjustment
 ```
 
@@ -1130,26 +1158,28 @@ def calculate_chesta_bala_sun_moon(planet, ayana_bala, paksha_bala):
 
 **General Formula for Other Planets (Mars, Mercury, Jupiter, Venus, Saturn):**  
 ```python
-def calculate_chesta_bala_general(planet, seeghrocha_longitude, mean_longitude, true_longitude):
+def calculate_chesta_bala_general(
+    planet, seeghrocha_longitude, mean_longitude, true_longitude
+):
     """
     Seeghra Kendra calculation for motional strength
     """
     # Step 1: Calculate Seeghra Kendra
     seeghra_kendra = seeghrocha_longitude - (mean_longitude + true_longitude) / 2
-    
+
     # Step 2: Normalize to 0-360°
     seeghra_kendra = seeghra_kendra % 360
-    
+
     # Step 3: Reduce to 0-180° range (shortest arc)
     if seeghra_kendra > 180:
         seeghra_kendra = 360 - seeghra_kendra
-    
+
     # Step 4: Apply Parashari formula
     chesta_bala = seeghra_kendra / 3
-    
+
     # Step 5: Apply constraints
     chesta_bala = max(0, min(60, chesta_bala))
-    
+
     return chesta_bala
 ```
 

@@ -30,14 +30,7 @@ TIMEZONE = "Asia/Kolkata"
 ELEVATION = 0.0
 ROOT = Path(__file__).resolve().parents[1]
 PHP_REFERENCE_DIR = (
-    ROOT.parent
-    / "astro_packages"
-    / "user-ffi-wrappers"
-    / "panchang-core"
-    / "scripts"
-    / "output"
-    / "amanta"
-    / "en"
+    ROOT.parent / "panchang-core" / "scripts" / "output" / "amanta" / "en"
 )
 
 

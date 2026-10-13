@@ -8,7 +8,7 @@
       "cusp_longitude": [
         41,
         52,
-        13.639157997038183
+        14.019682357961756
       ],
       "cusp_sign": "Taurus",
       "planetary_positions": [
@@ -17,32 +17,32 @@
           "longitude": [
             64,
             39,
-            2.184821181490406
+            3.950125710324528
           ],
           "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
-          "bhava_bala": 56.11134164698907,
+          "bhava_bala": 56.10835213419174,
           "strength_desc": "56.1%"
         },
         {
           "planet": "Rahu",
           "longitude": [
             48,
-            47,
-            3.146090043502454
+            46,
+            47.6077100363932
           ],
           "nakshatra": "Rohini",
           "pada": 3,
           "nakshalord": "Moon",
-          "bhava_bala": 40.35343158692489,
-          "strength_desc": "40.4%"
+          "bhava_bala": 40.32762221812285,
+          "strength_desc": "40.3%"
         }
       ],
       "midpoint_longitude": [
         59,
         0,
-        12.425702908944913
+        12.806230056963841
       ]
     },
     {
@@ -50,14 +50,14 @@
       "cusp_longitude": [
         71,
         52,
-        13.639157997038183
+        14.019682357961756
       ],
       "cusp_sign": "Gemini",
       "planetary_positions": [],
       "midpoint_longitude": [
         84,
         44,
-        14.852613085182611
+        15.23313465895967
       ]
     },
     {
@@ -65,7 +65,7 @@
       "cusp_longitude": [
         97,
         36,
-        16.06606817332704
+        16.446586959957585
       ],
       "cusp_sign": "Cancer",
       "planetary_positions": [
@@ -74,19 +74,19 @@
           "longitude": [
             105,
             43,
-            16.870704520870277
+            31.651644122235894
           ],
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
-          "bhava_bala": 63.08298608083598,
+          "bhava_bala": 63.11407426160592,
           "strength_desc": "63.1%"
         }
       ],
       "midpoint_longitude": [
         110,
         28,
-        17.27952326142031
+        17.66003926100666
       ]
     },
     {
@@ -94,7 +94,7 @@
       "cusp_longitude": [
         123,
         20,
-        18.492978349564737
+        18.873491562004574
       ],
       "cusp_sign": "Leo",
       "planetary_positions": [
@@ -103,32 +103,32 @@
           "longitude": [
             149,
             50,
-            18.651123540792014
+            39.411888851498134
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun",
-          "bhava_bala": 20.428161059287486,
+          "bhava_bala": 20.39511849504724,
           "strength_desc": "20.4%"
         },
         {
           "planet": "Mars",
           "longitude": [
             137,
-            40,
-            41.35529586503708
+            41,
+            1.5715141268310617
           ],
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
-          "bhava_bala": 91.40442093722629,
+          "bhava_bala": 91.37226124552808,
           "strength_desc": "91.4%"
         }
       ],
       "midpoint_longitude": [
         136,
         12,
-        19.706433437709165
+        20.08694386300249
       ]
     },
     {
@@ -136,7 +136,7 @@
       "cusp_longitude": [
         153,
         20,
-        18.492978349513578
+        18.873491561953415
       ],
       "cusp_sign": "Virgo",
       "planetary_positions": [
@@ -144,20 +144,20 @@
           "planet": "Mercury",
           "longitude": [
             169,
-            9,
-            50.927150140248614
+            10,
+            10.695822265802235
           ],
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
-          "bhava_bala": 92.36957690519057,
+          "bhava_bala": 92.40101098070313,
           "strength_desc": "92.4%"
         }
       ],
       "midpoint_longitude": [
         170,
         28,
-        17.27952326142031
+        17.66003926100666
       ]
     },
     {
@@ -165,7 +165,7 @@
       "cusp_longitude": [
         187,
         36,
-        16.06606817332704
+        16.446586960059904
       ],
       "cusp_sign": "Libra",
       "planetary_positions": [
@@ -174,19 +174,19 @@
           "longitude": [
             192,
             33,
-            12.11616148199937
+            27.74448183478853
           ],
           "nakshatra": "Swati",
           "pada": 2,
           "nakshalord": "Rahu",
-          "bhava_bala": 28.885214984467634,
+          "bhava_bala": 28.909936289172922,
           "strength_desc": "28.9%"
         }
       ],
       "midpoint_longitude": [
         204,
         44,
-        14.852613085131452
+        15.23313465901083
       ]
     },
     {
@@ -194,7 +194,7 @@
       "cusp_longitude": [
         221,
         52,
-        13.639157997038183
+        14.019682357961756
       ],
       "cusp_sign": "Scorpio",
       "planetary_positions": [
@@ -202,20 +202,20 @@
           "planet": "Ketu",
           "longitude": [
             228,
-            47,
-            3.146090043451295
+            46,
+            47.6077100363932
           ],
           "nakshatra": "Jyeshtha",
           "pada": 1,
           "nakshalord": "Mercury",
-          "bhava_bala": 40.35343158692481,
-          "strength_desc": "40.4%"
+          "bhava_bala": 40.32762221812288,
+          "strength_desc": "40.3%"
         }
       ],
       "midpoint_longitude": [
         239,
         0,
-        12.425702908944913
+        12.806230056912682
       ]
     },
     {
@@ -223,7 +223,7 @@
       "cusp_longitude": [
         251,
         52,
-        13.639157997038183
+        14.019682357961756
       ],
       "cusp_sign": "Sagittarius",
       "planetary_positions": [
@@ -232,19 +232,19 @@
           "longitude": [
             275,
             52,
-            31.44998972311896
+            20.09712862480228
           ],
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
-          "bhava_bala": 13.437938288221341,
-          "strength_desc": "13.4%"
+          "bhava_bala": 13.463268756456303,
+          "strength_desc": "13.5%"
         }
       ],
       "midpoint_longitude": [
         264,
         44,
-        14.852613085131452
+        15.23313465901083
       ]
     },
     {
@@ -252,14 +252,14 @@
       "cusp_longitude": [
         277,
         36,
-        16.066068173122403
+        16.446586959855267
       ],
       "cusp_sign": "Capricorn",
       "planetary_positions": [],
       "midpoint_longitude": [
         290,
         28,
-        17.27952326131799
+        17.66003926090434
       ]
     },
     {
@@ -267,14 +267,14 @@
       "cusp_longitude": [
         303,
         20,
-        18.492978349513578
+        18.873491561953415
       ],
       "cusp_sign": "Aquarius",
       "planetary_positions": [],
       "midpoint_longitude": [
         316,
         12,
-        19.70643343750453
+        20.08694386300249
       ]
     },
     {
@@ -282,14 +282,14 @@
       "cusp_longitude": [
         333,
         20,
-        18.492978349513578
+        18.873491561953415
       ],
       "cusp_sign": "Pisces",
       "planetary_positions": [],
       "midpoint_longitude": [
         350,
         28,
-        17.27952326131799
+        17.66003926090434
       ]
     },
     {
@@ -297,14 +297,14 @@
       "cusp_longitude": [
         7,
         36,
-        16.066068173122403
+        16.446586959855267
       ],
       "cusp_sign": "Aries",
       "planetary_positions": [],
       "midpoint_longitude": [
         24,
         44,
-        14.852613085131452
+        15.23313465899804
       ]
     }
   ]

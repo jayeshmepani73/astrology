@@ -23,9 +23,24 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     """
 
     hits = []
-    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
+    mode = SIDM_MAP.get(str(AYANAMSA).upper())
+    if mode is None:
+        raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
     flags = jme.FLG_JME | jme.FLG_SIDEREAL
+    _previous_sid_mode = jme.get_sid_mode()
+    jme.set_sid_mode(mode)
+    try:
+        return _find_next_transit_hits_locked(
+            planet_name, target_deg, start_date, years_to_scan, flags
+        )
+    finally:
+        jme.set_sid_mode(*_previous_sid_mode)
 
+
+def _find_next_transit_hits_locked(
+    planet_name, target_deg, start_date, years_to_scan, flags
+):
+    hits = []
     # Map name to ID
     p_map = {
         "Sun": jme.SUN,
@@ -53,10 +68,8 @@ def find_next_transit_hits(planet_name, target_deg, start_date, years_to_scan=5)
     # Step size depends on planet
     step_days = 5 if planet_name in ["Saturn", "Jupiter", "Rahu", "Ketu"] else 1
 
-    start_hour = t.hour + t.minute / 60.0 + t.second / 3600.0
-    end_hour = end_t.hour + end_t.minute / 60.0 + end_t.second / 3600.0
-    current_jd = jme.julday(t.year, t.month, t.day, start_hour)
-    end_jd = jme.julday(end_t.year, end_t.month, end_t.day, end_hour)
+    current_jd = jme.jd_from_datetime(t)
+    end_jd = jme.jd_from_datetime(end_t)
 
     while current_jd < end_jd:
         # Get Position

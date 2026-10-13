@@ -361,7 +361,7 @@ def calculate_yogini_annual_dasha(moon_lon):
 
 
 def calculate_varshpravesh(birth_data, target_year):
-    from datetime import timedelta
+    from datetime import UTC, timedelta
 
     from astrology.constants import SIDM_MAP
     from astronomy import jme_compat as jme
@@ -369,18 +369,22 @@ def calculate_varshpravesh(birth_data, target_year):
 
     natal_sun_lon = birth_data["planets"]["Sun"]
     birth_date = birth_data["date"]
-    approx_return = birth_date.replace(year=target_year)
+    if birth_date.tzinfo is None:
+        raise ValueError("Varsha Pravesh needs a timezone-aware birth instant")
+    birth_utc = birth_date.astimezone(UTC)
+    approx_return = birth_utc.replace(year=target_year)
     start_window = approx_return - timedelta(days=2)
-    jme.set_sid_mode(SIDM_MAP.get(str(AYANAMSA).upper(), jme.SIDM_LAHIRI))
+    mode = SIDM_MAP.get(str(AYANAMSA).upper())
+    if mode is None:
+        raise ValueError(f"Unknown ayanamsa: {AYANAMSA}")
 
     def get_sun_lon(dt):
-        jd = jme.julday(
-            dt.year, dt.month, dt.day, dt.hour + dt.minute / 60.0 + dt.second / 3600.0
-        )
-        return jme.calc_ut(jd, jme.SUN, jme.FLG_JME | jme.FLG_SIDEREAL)[0][0]
+        jd = jme.jd_from_datetime(dt)
+        with jme.sidereal_mode(mode):
+            return jme.calc_ut(jd, jme.SUN, jme.FLG_JME | jme.FLG_SIDEREAL)[0][0]
 
     low, high = start_window, start_window + timedelta(days=5)
-    for _ in range(30):
+    for _ in range(60):
         mid = low + (high - low) / 2
         diff = (get_sun_lon(mid) - natal_sun_lon + 180) % 360 - 180
         if diff < 0:
@@ -388,7 +392,7 @@ def calculate_varshpravesh(birth_data, target_year):
         else:
             high = mid
     return {
-        "datetime": low,
+        "datetime": low.astimezone(birth_date.tzinfo),
         "sun_longitude": natal_sun_lon,
         "age_completed": target_year - birth_date.year,
     }

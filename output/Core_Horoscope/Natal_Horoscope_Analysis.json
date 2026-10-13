@@ -100,7 +100,7 @@
       "name": "Eleventh Lunar Day of Bright Half",
       "paksha": "Shukla",
       "paksha_name": "Bright Half (waxing)",
-      "fraction_left": 0.49692595217170543
+      "fraction_left": 0.49766932315339574
     },
     "Vara": {
       "index": 1,
@@ -119,33 +119,35 @@
       "name": "Vishti",
       "index": 22
     },
-    "Sunrise": "06:37:57",
-    "Sunset": "18:54:15",
-    "Ishtkaal": "42:50:39",
-    "Ishtkaal_30": "42:50:39",
+    "Sunrise": "06:38:00",
+    "Sunset": "18:54:16",
+    "Ishtkaal": "42:50:34",
+    "Ishtkaal_30": "42:50:34",
     "Ishtkaal_30_Parts": {
       "ghati": 42,
       "pala": 50,
-      "vipala": 39
+      "vipala": 34
     },
-    "Ishtkaal_60": "43:13:43",
+    "Ishtkaal_60": "43:13:36",
     "Ishtkaal_60_Parts": {
       "ghati": 43,
       "pala": 13,
-      "vipala": 43
+      "vipala": 36
     },
     "Ishtkaal_Parts": {
       "ghati": 42,
       "pala": 50,
-      "vipala": 39
+      "vipala": 34
     },
-    "sun_sunrise_lon": 149.13602149564431,
-    "moon_sunrise_lon": 266.7767986090386,
+    "sun_sunrise_lon": 149.14182144844034,
+    "moon_sunrise_lon": 266.77479995552005,
     "sunrise_hm": [
       6,
-      37
+      38
     ],
-    "sunrise_dt": "2002-09-16T06:37:57.328276+05:30"
+    "sunrise_dt": "2002-09-16T06:38:00.408364+05:30",
+    "sunset_dt": "2002-09-16T18:54:16.384322+05:30",
+    "next_sunrise_dt": "2002-09-17T06:38:18.910456+05:30"
   },
   "Avkahada_Chakra": {
     "Varna": "Vaishya",
@@ -229,7 +231,7 @@
   },
   "Configuration": {
     "Ayanamsa": "TRUE_LAHIRI",
-    "Ayanamsa_Degree": "23.874846",
+    "Ayanamsa_Degree": "23.874740",
     "Calculation_Engine": "JPL Moshier Ephemeris (jpl-moshier-ephemeris-python)"
   }
 }

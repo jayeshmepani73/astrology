@@ -116,7 +116,7 @@ def compute_retrograde_and_combust(
 
             out["Ketu"] = {
                 "lon": ketu_lon,
-                "speed_deg_per_day": -speed,  # Ketu moves opposite to Rahu
+                "speed_deg_per_day": speed,
                 "is_retrograde": is_retro,
                 "is_stationary": is_stationary,
                 "is_combust": ketu_is_combust,

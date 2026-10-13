@@ -387,9 +387,13 @@ class FestivalFamilyOrchestrator:
                 date_val = datetime.date.fromisoformat(sunrise_iso.split("T")[0])
                 date_str = date_val.isoformat()
             except Exception:
-                date_str = datetime.date.today().isoformat()
+                from astrology.runtime_clock import run_now_utc
+
+                date_str = run_now_utc().date().isoformat()
         else:
-            date_str = datetime.date.today().isoformat()
+            from astrology.runtime_clock import run_now_utc
+
+            date_str = run_now_utc().date().isoformat()
 
         return {
             "event_name": event["name"],

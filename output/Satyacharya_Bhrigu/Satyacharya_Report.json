@@ -2,228 +2,228 @@
   "Birth_Star_Determination": {
     "method": "Satyacharya Strength Comparison",
     "winner": "Moon",
-    "description": "Moon (508.28) > Lagna Lord Venus (484.66)",
+    "description": "Moon (508.25) > Lagna Lord Venus (484.66)",
     "seed_nakshatra": "Uttara Ashadha",
     "seed_pada": 3,
     "seed_lord": "Sun",
-    "seed_longitude": 275.8754027749231,
-    "moon_shadbala": 508.27604877107484,
+    "seed_longitude": 275.8722492023958,
+    "moon_shadbala": 508.25242270810935,
     "lagna_lord": "Venus",
-    "lagna_lord_shadbala": 484.6608076281261
+    "lagna_lord_shadbala": 484.6561732165038
   },
   "Planetary_Rays": {
     "rays": {
-      "Sun": 2.231193655500912,
-      "Moon": 1.5718850693730773,
-      "Mars": 0.5466153958014277,
-      "Mercury": 14.652987797450457,
-      "Jupiter": 19.749175486427568,
-      "Venus": 1.3825213867032593,
-      "Saturn": 1.6537261812878754
+      "Sun": 2.2308732733201913,
+      "Moon": 1.5718062300598943,
+      "Mars": 0.5467713851398674,
+      "Mercury": 14.652530189299403,
+      "Jupiter": 19.74869647449604,
+      "Venus": 1.3829072711564145,
+      "Saturn": 1.653744342857102
     },
-    "total_rays": 41.78810497254457,
+    "total_rays": 41.78732916632891,
     "interpretation": "A ruler.",
     "systems": {
       "parashara": {
         "source": "Brihat Parashara Hora Shastra",
         "rays": {
-          "Sun": 2.231193655500912,
-          "Moon": 1.5718850693730773,
-          "Mars": 0.5466153958014277,
-          "Mercury": 14.652987797450457,
-          "Jupiter": 19.749175486427568,
-          "Venus": 1.3825213867032593,
-          "Saturn": 1.6537261812878754
+          "Sun": 2.2308732733201913,
+          "Moon": 1.5718062300598943,
+          "Mars": 0.5467713851398674,
+          "Mercury": 14.652530189299403,
+          "Jupiter": 19.74869647449604,
+          "Venus": 1.3829072711564145,
+          "Saturn": 1.653744342857102
         },
         "planets": {
           "Sun": {
-            "base_rays": 2.231193655500912,
+            "base_rays": 2.2308732733201913,
             "place": "own sign",
             "factor": 1.0,
-            "rays": 2.231193655500912,
-            "degree_in_sign": 29.838514200983553,
+            "rays": 2.2308732733201913,
+            "degree_in_sign": 29.844281080236527,
             "retrograde": false
           },
           "Moon": {
-            "base_rays": 3.1437701387461545,
+            "base_rays": 3.1436124601197886,
             "place": "enemy",
             "factor": 0.5,
-            "rays": 1.5718850693730773,
-            "degree_in_sign": 5.875402774923089,
+            "rays": 1.5718062300598943,
+            "degree_in_sign": 5.872249202395778,
             "retrograde": false
           },
           "Mars": {
-            "base_rays": 0.5466153958014277,
+            "base_rays": 0.5467713851398674,
             "place": "neutral",
             "factor": 1.0,
-            "rays": 0.5466153958014277,
-            "degree_in_sign": 17.6781542488514,
+            "rays": 0.5467713851398674,
+            "degree_in_sign": 17.68376986503523,
             "retrograde": false
           },
           "Mercury": {
-            "base_rays": 4.884329265816819,
+            "base_rays": 4.884176729766468,
             "place": "exaltation sign",
             "factor": 3.0,
-            "rays": 14.652987797450457,
-            "degree_in_sign": 19.164146430594514,
+            "rays": 14.652530189299403,
+            "degree_in_sign": 19.169637728407167,
             "retrograde": true
           },
           "Jupiter": {
-            "base_rays": 6.583058495475855,
+            "base_rays": 6.5828988248320135,
             "place": "exaltation sign",
             "factor": 3.0,
-            "rays": 19.749175486427568,
-            "degree_in_sign": 15.72135297347802,
+            "rays": 19.74869647449604,
+            "degree_in_sign": 15.725458790033954,
             "retrograde": false
           },
           "Venus": {
-            "base_rays": 0.6912606933516297,
+            "base_rays": 0.6914536355782073,
             "place": "moolatrikona",
             "factor": 2.0,
-            "rays": 1.3825213867032593,
-            "degree_in_sign": 12.553365600411666,
+            "rays": 1.3829072711564145,
+            "degree_in_sign": 12.557706800509663,
             "retrograde": false
           },
           "Saturn": {
-            "base_rays": 1.2402946359659066,
+            "base_rays": 1.2403082571428266,
             "place": "intimate friend",
             "factor": 1.3333333333333333,
-            "rays": 1.6537261812878754,
-            "degree_in_sign": 4.650606894772636,
+            "rays": 1.653744342857102,
+            "degree_in_sign": 4.651097257141757,
             "retrograde": false
           }
         },
-        "total_rays": 41.78810497254457,
+        "total_rays": 41.78732916632891,
         "reading": "A ruler."
       },
       "mansagari": {
         "source": "Mansagari of Janardan Harji",
         "rays": {
-          "Sun": 4.462387311001824,
-          "Moon": 3.1437701387461545,
-          "Mars": 0.5466153958014277,
-          "Mercury": 14.652987797450457,
-          "Jupiter": 19.749175486427568,
-          "Venus": 1.3825213867032593,
-          "Saturn": 2.4805892719318132
+          "Sun": 4.4617465466403825,
+          "Moon": 3.1436124601197886,
+          "Mars": 0.5467713851398674,
+          "Mercury": 14.652530189299403,
+          "Jupiter": 19.74869647449604,
+          "Venus": 1.3829072711564145,
+          "Saturn": 2.480616514285653
         },
         "planets": {
           "Sun": {
-            "rays": 4.462387311001824,
+            "rays": 4.4617465466403825,
             "rule": "own sign, own dwadasamsa, or intimate friend, doubled",
             "retrograde": false
           },
           "Moon": {
-            "rays": 3.1437701387461545,
+            "rays": 3.1436124601197886,
             "rule": "pro-rata only",
             "retrograde": false
           },
           "Mars": {
-            "rays": 0.5466153958014277,
+            "rays": 0.5467713851398674,
             "rule": "pro-rata only",
             "retrograde": false
           },
           "Mercury": {
-            "rays": 14.652987797450457,
+            "rays": 14.652530189299403,
             "rule": "exaltation sign, trebled",
             "retrograde": true
           },
           "Jupiter": {
-            "rays": 19.749175486427568,
+            "rays": 19.74869647449604,
             "rule": "exaltation sign, trebled",
             "retrograde": false
           },
           "Venus": {
-            "rays": 1.3825213867032593,
+            "rays": 1.3829072711564145,
             "rule": "own sign, own dwadasamsa, or intimate friend, doubled",
             "retrograde": false
           },
           "Saturn": {
-            "rays": 2.4805892719318132,
+            "rays": 2.480616514285653,
             "rule": "own sign, own dwadasamsa, or intimate friend, doubled",
             "retrograde": false
           }
         },
-        "total_rays": 46.418046788062505,
+        "total_rays": 46.41688084113755,
         "reading": "A king or ruler, stronger as the ray total rises."
       },
       "phaladeepika": {
         "source": "Phaladeepika of Mantreshwara",
         "rays": {
-          "Sun": 2.231193655500912,
-          "Moon": 3.1437701387461545,
-          "Mars": 0.5466153958014277,
-          "Mercury": 14.652987797450457,
-          "Jupiter": 6.583058495475855,
-          "Venus": 0.6912606933516297,
-          "Saturn": 1.2402946359659066
+          "Sun": 2.2308732733201913,
+          "Moon": 3.1436124601197886,
+          "Mars": 0.5467713851398674,
+          "Mercury": 14.652530189299403,
+          "Jupiter": 6.5828988248320135,
+          "Venus": 0.6914536355782073,
+          "Saturn": 1.2403082571428266
         },
         "planets": {
           "Sun": {
-            "rays": 2.231193655500912,
+            "rays": 2.2308732733201913,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           },
           "Moon": {
-            "rays": 3.1437701387461545,
+            "rays": 3.1436124601197886,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           },
           "Mars": {
-            "rays": 0.5466153958014277,
+            "rays": 0.5467713851398674,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           },
           "Mercury": {
-            "rays": 14.652987797450457,
+            "rays": 14.652530189299403,
             "avastha": "Shakta",
             "rule": "three-fold rays"
           },
           "Jupiter": {
-            "rays": 6.583058495475855,
+            "rays": 6.5828988248320135,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           },
           "Venus": {
-            "rays": 0.6912606933516297,
+            "rays": 0.6914536355782073,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           },
           "Saturn": {
-            "rays": 1.2402946359659066,
+            "rays": 1.2403082571428266,
             "avastha": "ordinary",
             "rule": "pro-rata rays"
           }
         },
-        "total_rays": 29.089180812292344,
+        "total_rays": 29.088448025432296,
         "reading": "A retrograde planet is in Shakta avastha and casts three-fold rays. A direct planet keeps the rays earned from its degree."
       },
       "uttara_kalamrita": {
         "source": "Uttara Kalamrita of Kalidasa",
         "rays": {
-          "Sun": 2.231193655500912,
-          "Moon": 3.1437701387461545,
-          "Mars": 0.5466153958014277,
+          "Sun": 2.2308732733201913,
+          "Moon": 3.1436124601197886,
+          "Mars": 0.5467713851398674,
           "Mercury": 5.0,
-          "Jupiter": 6.583058495475855,
-          "Venus": 0.6912606933516297,
-          "Saturn": 1.2402946359659066
+          "Jupiter": 6.5828988248320135,
+          "Venus": 0.6914536355782073,
+          "Saturn": 1.2403082571428266
         },
         "planets": {
           "Sun": {
-            "rays": 2.231193655500912,
+            "rays": 2.2308732733201913,
             "rule": "pro-rata rays",
             "sign_relation": "own",
             "retrograde_in_enemy_sign": false
           },
           "Moon": {
-            "rays": 3.1437701387461545,
+            "rays": 3.1436124601197886,
             "rule": "pro-rata rays",
             "sign_relation": "Enemy",
             "retrograde_in_enemy_sign": false
           },
           "Mars": {
-            "rays": 0.5466153958014277,
+            "rays": 0.5467713851398674,
             "rule": "pro-rata rays",
             "sign_relation": "Neutral",
             "retrograde_in_enemy_sign": false
@@ -235,25 +235,25 @@
             "retrograde_in_enemy_sign": false
           },
           "Jupiter": {
-            "rays": 6.583058495475855,
+            "rays": 6.5828988248320135,
             "rule": "pro-rata rays",
             "sign_relation": "Neutral",
             "retrograde_in_enemy_sign": false
           },
           "Venus": {
-            "rays": 0.6912606933516297,
+            "rays": 0.6914536355782073,
             "rule": "pro-rata rays",
             "sign_relation": "own",
             "retrograde_in_enemy_sign": false
           },
           "Saturn": {
-            "rays": 1.2402946359659066,
+            "rays": 1.2403082571428266,
             "rule": "pro-rata rays",
             "sign_relation": "GreatFriend",
             "retrograde_in_enemy_sign": false
           }
         },
-        "total_rays": 19.436193014841887,
+        "total_rays": 19.43591783613289,
         "reading": "A retrograde planet is given the ray strength of its deep exaltation. When that planet also occupies an enemy sign, the text notes the paradox but does not publish a further fraction, so the sign relation is kept beside the rays."
       },
       "saravali": {
@@ -301,63 +301,63 @@
   "Satyacharya_Longevity_Gross": {
     "contributions": {
       "Sun": {
-        "longitude": 149.83851420098355,
-        "base_years": 44.95155426029507,
+        "longitude": 149.84428108023653,
+        "base_years": 44.95328432407096,
         "multiplier": 2,
         "details": "Own Sign (x2)",
-        "final_years": 89.90310852059014
+        "final_years": 89.90656864814191
       },
       "Moon": {
-        "longitude": 275.8754027749231,
-        "base_years": 82.76262083247693,
+        "longitude": 275.8722492023958,
+        "base_years": 82.76167476071875,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 82.76262083247693
+        "final_years": 82.76167476071875
       },
       "Mars": {
-        "longitude": 137.6781542488514,
-        "base_years": 41.303446274655414,
+        "longitude": 137.68376986503523,
+        "base_years": 41.30513095951057,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 41.303446274655414
+        "final_years": 41.30513095951057
       },
       "Mercury": {
-        "longitude": 169.1641464305945,
-        "base_years": 50.749243929178355,
+        "longitude": 169.16963772840717,
+        "base_years": 50.75089131852215,
         "multiplier": 3,
         "details": "Exalted (x3)",
-        "final_years": 152.24773178753506
+        "final_years": 152.25267395556645
       },
       "Jupiter": {
-        "longitude": 105.72135297347802,
-        "base_years": 31.716405892043404,
+        "longitude": 105.72545879003395,
+        "base_years": 31.717637637010185,
         "multiplier": 3,
         "details": "Exalted (x3)",
-        "final_years": 95.1492176761302
+        "final_years": 95.15291291103055
       },
       "Venus": {
-        "longitude": 192.55336560041167,
-        "base_years": 57.766009680123496,
+        "longitude": 192.55770680050966,
+        "base_years": 57.7673120401529,
         "multiplier": 2,
         "details": "Own Sign (x2)",
-        "final_years": 115.53201936024699
+        "final_years": 115.5346240803058
       },
       "Saturn": {
-        "longitude": 64.65060689477264,
-        "base_years": 19.39518206843179,
+        "longitude": 64.65109725714176,
+        "base_years": 19.39532917714253,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 19.39518206843179
+        "final_years": 19.39532917714253
       },
       "Ascendant": {
-        "longitude": 59.003451584141374,
-        "base_years": 17.70103547524241,
+        "longitude": 59.003557286126934,
+        "base_years": 17.70106718583808,
         "multiplier": 1,
         "details": "Normal",
-        "final_years": 17.70103547524241
+        "final_years": 17.70106718583808
       }
     },
-    "total_gross_years": 613.994361995309,
+    "total_gross_years": 614.0099816782547,
     "note": "Gross years before Harana (Reductions). Satyacharya Method (Lon/200)."
   }
 }

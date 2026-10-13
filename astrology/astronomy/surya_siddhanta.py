@@ -536,6 +536,8 @@ def generate_ancient_ephemeris(date_utc: datetime.datetime) -> dict:
 if __name__ == "__main__":
     import json
 
-    dt = datetime.datetime.now()
+    from astrology.runtime_clock import configure_run
+
+    dt = configure_run([])
     report = generate_ancient_ephemeris(dt)
     print(json.dumps(report, indent=2))
