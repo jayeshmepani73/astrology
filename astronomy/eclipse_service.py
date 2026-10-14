@@ -404,8 +404,7 @@ class EclipseService:
         local_disk_magnitude = float(attr_loc[0]) if same else 0.0
         has_visible_disk = same and local_disk_magnitude > 0.0
         meets_ritual_magnitude = (
-            same
-            and local_disk_magnitude >= self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE
+            same and local_disk_magnitude >= self.NIRNAY_SOLAR_ECLIPSE_MINIMUM_MAGNITUDE
         )
         # Visible window is clipped to local sunrise/sunset (rise/set truncation).
         visibility_start = self._max_jd(

@@ -1154,9 +1154,7 @@ class PanchangService:
         key = f"{date.isoformat()}|{lat}|{lon}|{tz}|{elev}|{cal_type}|{calc_key}"
         if key in self.festival_snapshot_cache:
             return self.festival_snapshot_cache[key]
-        previous_snapshot_key = (
-            f"{(date - datetime.timedelta(days=1)).isoformat()}|{lat}|{lon}|{tz}|{elev}|{cal_type}|{calc_key}"
-        )
+        previous_snapshot_key = f"{(date - datetime.timedelta(days=1)).isoformat()}|{lat}|{lon}|{tz}|{elev}|{cal_type}|{calc_key}"
         previous_snapshot = self.festival_snapshot_cache.get(previous_snapshot_key)
 
         # Festival resolution needs sunrise Panchanga, lunar month context,
@@ -1177,17 +1175,35 @@ class PanchangService:
         }
         sunrise, sunset = self.sun_service.get_sunrise_sunset(birth)
         next_date = date + datetime.timedelta(days=1)
-        next_birth = {**birth, "year": next_date.year, "month": next_date.month, "day": next_date.day}
+        next_birth = {
+            **birth,
+            "year": next_date.year,
+            "month": next_date.month,
+            "day": next_date.day,
+        }
         next_sunrise, _ = self.sun_service.get_sunrise_sunset(next_birth)
         previous_date = date - datetime.timedelta(days=1)
-        previous_birth = {**birth, "year": previous_date.year, "month": previous_date.month, "day": previous_date.day}
-        previous_sunrise, previous_sunset = self.sun_service.get_sunrise_sunset(previous_birth)
+        previous_birth = {
+            **birth,
+            "year": previous_date.year,
+            "month": previous_date.month,
+            "day": previous_date.day,
+        }
+        previous_sunrise, previous_sunset = self.sun_service.get_sunrise_sunset(
+            previous_birth
+        )
 
         jd_sunrise = self.sun_service._to_julian_day(sunrise.replace(microsecond=0))
         jd_sunset = self.sun_service._to_julian_day(sunset.replace(microsecond=0))
-        jd_next_sunrise = self.sun_service._to_julian_day(next_sunrise.replace(microsecond=0))
-        jd_previous_sunrise = self.sun_service._to_julian_day(previous_sunrise.replace(microsecond=0))
-        jd_previous_sunset = self.sun_service._to_julian_day(previous_sunset.replace(microsecond=0))
+        jd_next_sunrise = self.sun_service._to_julian_day(
+            next_sunrise.replace(microsecond=0)
+        )
+        jd_previous_sunrise = self.sun_service._to_julian_day(
+            previous_sunrise.replace(microsecond=0)
+        )
+        jd_previous_sunset = self.sun_service._to_julian_day(
+            previous_sunset.replace(microsecond=0)
+        )
 
         sunrise_birth = {
             **birth,
@@ -1257,9 +1273,7 @@ class PanchangService:
         yoga_segment = 360.0 / 27.0
         yoga_index = (
             int(
-                normalize(
-                    self.transit_engine.get_sun_moon_sum(jd_sunrise + 1e-6)
-                )
+                normalize(self.transit_engine.get_sun_moon_sum(jd_sunrise + 1e-6))
                 // yoga_segment
             )
             % 27
@@ -1343,7 +1357,12 @@ class PanchangService:
         }
 
         sunset_planets = self.astronomy.get_planets(
-            {**birth, "hour": sunset.hour, "minute": sunset.minute, "second": sunset.second}
+            {
+                **birth,
+                "hour": sunset.hour,
+                "minute": sunset.minute,
+                "second": sunset.second,
+            }
         )
         sunset_elongation = minimal_angular_separation(
             sunset_planets["Moon"], sunset_planets["Sun"]
@@ -1387,8 +1406,16 @@ class PanchangService:
             "Sunset": format_time(sunset),
             "Moonrise": format_time(moonrise) if moonrise else None,
             "Moonset": format_time(moonset) if moonset else None,
-            "Moonrise_JD": self.sun_service._to_julian_day(moonrise.replace(microsecond=0)) if moonrise else None,
-            "Moonset_JD": self.sun_service._to_julian_day(moonset.replace(microsecond=0)) if moonset else None,
+            "Moonrise_JD": self.sun_service._to_julian_day(
+                moonrise.replace(microsecond=0)
+            )
+            if moonrise
+            else None,
+            "Moonset_JD": self.sun_service._to_julian_day(
+                moonset.replace(microsecond=0)
+            )
+            if moonset
+            else None,
             "Nakshatra_Windows": nakshatra_windows,
             "Yoga_Windows": yoga_windows,
             "Ekadashi_Observance": ekadashi,
@@ -1399,7 +1426,9 @@ class PanchangService:
                 "next_sunrise_jd": jd_next_sunrise,
                 "next_sunrise_iso": format_date_time(next_sunrise),
                 "tithi_index_abs": tithi["index"],
-                "tithi_index_phase": tithi["index"] - 15 if tithi["index"] > 15 else tithi["index"],
+                "tithi_index_phase": tithi["index"] - 15
+                if tithi["index"] > 15
+                else tithi["index"],
                 "paksha": tithi["paksha"],
                 "sun_longitude": sun_lon,
                 "moon_longitude": moon_lon,
@@ -1412,12 +1441,26 @@ class PanchangService:
                 "nakshatra_index": nak_idx + 1,
                 "nakshatra_start_jd": nak_start_jd,
                 "nakshatra_end_jd": nak_end_jd,
-                "moonrise_jd": self.sun_service._to_julian_day(moonrise.replace(microsecond=0)) if moonrise else None,
-                "moonset_jd": self.sun_service._to_julian_day(moonset.replace(microsecond=0)) if moonset else None,
+                "moonrise_jd": self.sun_service._to_julian_day(
+                    moonrise.replace(microsecond=0)
+                )
+                if moonrise
+                else None,
+                "moonset_jd": self.sun_service._to_julian_day(
+                    moonset.replace(microsecond=0)
+                )
+                if moonset
+                else None,
                 "moon_sun_elongation_at_sunset_degrees": sunset_elongation,
-                "moon_illumination_at_sunset_percent": (1.0 - math.cos(math.radians(sunset_elongation))) * 50.0,
+                "moon_illumination_at_sunset_percent": (
+                    1.0 - math.cos(math.radians(sunset_elongation))
+                )
+                * 50.0,
                 "previous_moon_sun_elongation_at_sunset_degrees": previous_sunset_elongation,
-                "previous_moon_illumination_at_sunset_percent": (1.0 - math.cos(math.radians(previous_sunset_elongation))) * 50.0,
+                "previous_moon_illumination_at_sunset_percent": (
+                    1.0 - math.cos(math.radians(previous_sunset_elongation))
+                )
+                * 50.0,
                 "previous_sunset_jd": jd_previous_sunset,
                 "observer_latitude": lat,
                 "observer_longitude": lon,
@@ -1429,7 +1472,9 @@ class PanchangService:
         }
         if len(self.festival_snapshot_cache) >= self.FESTIVAL_SNAPSHOT_CACHE_MAX:
             items = list(self.festival_snapshot_cache.items())
-            self.festival_snapshot_cache = dict(items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :])
+            self.festival_snapshot_cache = dict(
+                items[-self.FESTIVAL_SNAPSHOT_CACHE_TRIM_TO :]
+            )
         self.festival_snapshot_cache[key] = snap
         return snap
 
@@ -1446,7 +1491,9 @@ class PanchangService:
                 if str(rules.get("karmakala_type", "")).lower() != "moonrise":
                     continue
                 raw_tithis = rules.get("tithi", [])
-                raw_tithis = raw_tithis if isinstance(raw_tithis, list) else [raw_tithis]
+                raw_tithis = (
+                    raw_tithis if isinstance(raw_tithis, list) else [raw_tithis]
+                )
                 for value in raw_tithis:
                     try:
                         target = int(value)

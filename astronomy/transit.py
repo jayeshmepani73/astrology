@@ -102,7 +102,10 @@ class TransitEngine:
         cache_key = f"{jd:.17g}|{planet}|{flags}"
         if cache_key in self.body_longitude_cache:
             return self.body_longitude_cache[cache_key]
-        if hasattr(self.jme, "get_sid_mode") and self.jme.get_sid_mode()[0] == SIDM_TRUE_CITRA:
+        if (
+            hasattr(self.jme, "get_sid_mode")
+            and self.jme.get_sid_mode()[0] == SIDM_TRUE_CITRA
+        ):
             res, _ = self.jme.calc_ut(jd, planet, flags)
         else:
             with self.jme.sidereal_mode(SIDM_TRUE_CITRA):
