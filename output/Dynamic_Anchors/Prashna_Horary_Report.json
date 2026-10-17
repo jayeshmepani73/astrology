@@ -4,10 +4,10 @@
     "note": "No question number provided \u2014 use Mook Prashna (System 4)"
   },
   "system_2_chhatra_rashi": {
-    "prashna_lagna_idx": 10,
-    "prashna_lagna_name": "Kumbha (Aquarius)",
-    "chhatra_rashi_idx": 4,
-    "chhatra_rashi_name": "Simha (Leo)",
+    "prashna_lagna_idx": 9,
+    "prashna_lagna_name": "Makara (Capricorn)",
+    "chhatra_rashi_idx": 3,
+    "chhatra_rashi_name": "Karka (Cancer)",
     "meaning": "The 7th house from Prashna Lagna acts as protective umbrella",
     "strength_note": "If Chhatra lord is strong (exalted/own/friendly sign) \u2192 protection assured"
   },
@@ -15,22 +15,22 @@
     "note": "No direction provided \u2014 significator not computed"
   },
   "system_4_mook_prashna": {
-    "active_nadi": "Left (Ida)",
-    "answer_tendency": "YES \u2014 favorable outcome",
-    "querent_condition": "Querent is calm, question relates to gentle/creative matters",
-    "success_probability": "High for constructive queries"
+    "active_nadi": "Right (Pingala)",
+    "answer_tendency": "YES with effort \u2014 outcome requires action",
+    "querent_condition": "Querent is agitated, question relates to conflict/competition",
+    "success_probability": "High for aggressive/assertive queries"
   },
   "system_5_prashna_lagna_strength": {
-    "prashna_lagna": "Kumbha (Aquarius)",
-    "moon_sign": "Tula (Libra)",
-    "benefics_in_kendra": [],
-    "benefics_in_trikona": [
+    "prashna_lagna": "Makara (Capricorn)",
+    "moon_sign": "Dhanu (Sagittarius)",
+    "benefics_in_kendra": [
+      "Jupiter",
       "Venus",
-      "Mercury",
-      "Moon"
+      "Mercury"
     ],
+    "benefics_in_trikona": [],
     "malefics_in_dusthana": [
-      "Mars"
+      "Ketu"
     ],
     "lagna_lord_dignity": "Unknown",
     "is_lagna_strong": true,
@@ -43,7 +43,7 @@
     "factors": [
       "Benefics in Kendra/Trikona \u2014 supportive",
       "Malefics contained in Dusthana \u2014 obstacles controlled",
-      "Ida Nadi active \u2014 favorable for gentle queries"
+      "Pingala active \u2014 favorable for assertive queries"
     ]
   },
   "reference_house_meanings": {

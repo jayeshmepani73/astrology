@@ -8,7 +8,7 @@ See [COMPREHENSIVE_CODEBASE_REFERENCE.md](COMPREHENSIVE_CODEBASE_REFERENCE.md) f
 
 Built by [Jayesh Mepani (Jayesh Patel)](https://github.com/jayeshmepani).
 
-Astronomical calculations run on [JPL Moshier Ephemeris (JME)](https://github.com/jayeshmepani/jpl-ephemeris) through [jpl-moshier-ephemeris-python](https://github.com/jayeshmepani/jpl-moshier-ephemeris-python). This project does not use the Swiss Ephemeris.
+Astronomical calculations run on [JPL Moshier Ephemeris (JME)](https://github.com/jayeshmepani/jpl-ephemeris) through [jpl-moshier-ephemeris-python](https://github.com/jayeshmepani/jpl-moshier-ephemeris-python).
 
 JME and its bindings build on third-party work, credited here briefly:
 

@@ -1,82 +1,77 @@
 {
   "Hora": {
-    "hora_number": 11,
+    "hora_number": 8,
     "is_day_hora": true,
-    "ruler": "Mercury",
-    "hora_duration_seconds": 3500.9166666666665,
-    "hora_duration_minutes": "58m 20.916666666667s"
+    "ruler": "Saturn",
+    "hora_duration_seconds": 3475.1666666666665,
+    "hora_duration_minutes": "57m 55.166666666667s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 8,
-    "name": "Rog",
+    "division": 5,
+    "name": "Chal",
     "is_auspicious": false,
-    "division_duration_minutes": "1h 27m 31.375s"
+    "division_duration_minutes": "1h 26m 52.75s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "03:32:30 PM",
-      "end": "05:00:01 PM",
-      "duration_min": "1h 27m 31.375s",
-      "start_iso": "13/10/2026 03:32:30 PM",
-      "end_iso": "13/10/2026 05:00:01 PM"
+      "start": "09:42:49 AM",
+      "end": "11:09:41 AM",
+      "duration_min": "1h 26m 52.75s",
+      "start_iso": "17/10/2026 09:42:49 AM",
+      "end_iso": "17/10/2026 11:09:41 AM"
     },
     "Gulika": {
-      "start": "12:37:27 PM",
-      "end": "02:04:59 PM",
-      "duration_min": "1h 27m 31.375s",
-      "start_iso": "13/10/2026 12:37:27 PM",
-      "end_iso": "13/10/2026 02:04:59 PM"
+      "start": "06:49:03 AM",
+      "end": "08:15:56 AM",
+      "duration_min": "1h 26m 52.75s",
+      "start_iso": "17/10/2026 06:49:03 AM",
+      "end_iso": "17/10/2026 08:15:56 AM"
     },
     "Yamaganda": {
-      "start": "09:42:24 AM",
-      "end": "11:09:56 AM",
-      "duration_min": "1h 27m 31.375s",
-      "start_iso": "13/10/2026 09:42:24 AM",
-      "end_iso": "13/10/2026 11:09:56 AM"
+      "start": "02:03:27 PM",
+      "end": "03:30:20 PM",
+      "duration_min": "1h 26m 52.75s",
+      "start_iso": "17/10/2026 02:03:27 PM",
+      "end_iso": "17/10/2026 03:30:20 PM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 33,
-    "remainder": 6,
-    "panchaka_name": "Chora Panchaka",
-    "description": "Inauspicious - Risk of Theft",
+    "sum": 44,
+    "remainder": 8,
+    "panchaka_name": "Roga Panchaka",
+    "description": "Inauspicious - Disease/Illness",
     "is_auspicious": false
   },
   "Mahadoshas": [
     {
-      "name": "Sagraha Chandra",
-      "desc": "Moon conjunct Mercury, Venus. Mental stress/instability.",
-      "severity": "Medium"
-    },
-    {
       "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Rahu, Ketu in Ascendant or 7th house.",
+      "desc": "Malefics Mars in Ascendant or 7th house.",
       "severity": "Medium"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 16,
-    "count": 23,
-    "tara_number": 5,
-    "tara_name": "Pratyak",
-    "tara_english": "Obstruction Star",
-    "tara_nature": "Inauspicious",
-    "is_tarabala_good": false,
+    "transit_nakshatra_idx": 20,
+    "count": 27,
+    "tara_number": 9,
+    "tara_name": "Parama Mitra",
+    "tara_english": "Best Friend Star",
+    "tara_nature": "Most Auspicious",
+    "is_tarabala_good": true,
     "paryaya": 3,
-    "paryaya_rejected": true,
-    "rejection_reason": "Pratyak Tara in 3rd Paryaya (Nakshatras 19-27) \u2014 reject"
+    "paryaya_rejected": false,
+    "rejection_reason": ""
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 6,
-    "house_from_moon": 10,
-    "nature": "Auspicious",
-    "effect": "Success in career & endeavors",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 8,
+    "house_from_moon": 12,
+    "nature": "Inauspicious",
+    "effect": "Expenditure & loss",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -97,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "12:14:07 PM",
-    "abhijit_end": "01:00:48 PM",
-    "solar_noon": "12:37:27 PM",
-    "muhurta_duration_minutes": "46m 40.733333333333s",
+    "abhijit_start": "12:13:24 PM",
+    "abhijit_end": "12:59:44 PM",
+    "solar_noon": "12:36:34 PM",
+    "muhurta_duration_minutes": "46m 20.133333333333s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",
