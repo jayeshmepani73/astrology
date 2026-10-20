@@ -373,6 +373,15 @@ MC_MAHAVAIRA = [
     ("Marjara", "Mushaka"),
     ("Vyaghra", "Go"),
 ]
+# Narada Samhita 29.139: six enmities (Mriga/Shvana is not in the verse)
+NARADA_YONI_VAIRA = [
+    ("Nakula", "Sarpa"),
+    ("Mesha", "Vanara"),
+    ("Simha", "Gaja"),
+    ("Go", "Vyaghra"),
+    ("Mushaka", "Marjara"),
+    ("Mahisha", "Ashva"),
+]
 VEDHA_PAIRS = [
     ("Ashvini", "Jyeshtha"),
     ("Bharani", "Anuradha"),
@@ -728,11 +737,11 @@ DEFAULT_CONFIG = {
     "BHAKOOT_SUBVARIANT": "MC_6_31",
     "BHAKOOT_INIMICAL_PAIRS_BAD": False,
     "MITRA_SHADASHTAKA_GOOD": True,
-    "BHAKOOT_PARIHARA_SCHEME": "MC_6_32_ANY",
+    "BHAKOOT_PARIHARA_SCHEME": "ARSHA_ANY",
     "BHAKOOT_LORD_FRIENDSHIP_TEST": "MUTUAL_FRIENDS",
     "REQUIRE_BHAKOOT_OR_GRAHAMAITRI": True,
     "GANA_CANCELLATIONS": ["GARGA", "MC_6_33", "MC_6_36", "ATRI"],
-    "MC_6_33_GANA_JOIN": "AND",
+    "MC_6_33_GANA_JOIN": "OR",
     "YONI_CANCELLATION": True,
     "GM_CANCELLATIONS": ["VASISHTHA_NAVAMSHA", "MC_6_33_BHAKOOT"],
     "TARA_VOID_MC_6_36": True,
@@ -740,26 +749,26 @@ DEFAULT_CONFIG = {
     "SAME_STAR_LIST": "NONE",
     "THRESHOLD_SCHEME": "MANIPRABHA_BANDS",
     "LOW_SCORE_PARIHARA_OVERRIDE": True,
-    "DK_STREE_DEERGHA": 13,
-    "DK_DINA_TARA_1_9_PASS": False,
-    "DK_YONI_HOSTILE_LIST": "KALAPRAKASIKA",
-    "DK_FRIENDSHIP": "KALAPRAKASIKA",
+    "DK_STREE_DEERGHA": 9,
+    "DK_DINA_TARA_1_9_PASS": True,
+    "DK_YONI_HOSTILE_LIST": "NARADA",
+    "DK_FRIENDSHIP": "MC_6_27",
     "DK_LORD_FRIEND_TEST": "MUTUAL_FRIENDS",
     "DK_GANA_14_EXCEPTION": True,
     "DK_KP_EXCEPTION": True,
     "DK_RAMAN_ANTIDOTES": True,
     "DK_RAJJU_DINA_MANDATORY": False,
     "DK_MIN_AGREEMENTS": 5,
-    "KUJA_HOUSE_SCHEME": "KERALA_RAMAN_DHANA_VERSE",
-    "KUJA_REFERENCES": ["LAGNA", "MOON", "VENUS"],
+    "KUJA_HOUSE_SCHEME": "MC_PIYUSHADHARA_LAGNA_VERSE",
+    "KUJA_REFERENCES": ["LAGNA"],
     "KUJA_SIGN_EXCEPTIONS": True,
     "KUJA_CONJUNCTION_CANCEL": True,
     "KUJA_MUTUAL_CANCEL": True,
     "KUJA_BENEFIC_ASPECT_CANCEL": True,
-    "PM_STREE_DEERGHA": 15,
+    "PM_STREE_DEERGHA": 9,
     "PM_DINA_COUNT_MODE": "TARA_CYCLE",
-    "PM_RASI_AUTHORITY": "SARVASIDDHI",
-    "PM_FRIENDSHIP": "PM_XXI_19",
+    "PM_RASI_AUTHORITY": "BRIHASPATI_XXI_7",
+    "PM_FRIENDSHIP": "MC_6_27",
     "PM_BHUTA_SCHEME": "XXI_47",
     "PM_CHITTA_OVERRIDE": True,
     "PM_RINA_59_CHOLA_ONLY": True,
@@ -790,7 +799,13 @@ CONFIG_CHOICES = {
     "BHAKOOT_SUBVARIANT": ("MC_6_31", "JYOTIHPRAKASHA"),
     "BHAKOOT_INIMICAL_PAIRS_BAD": _BOOL,
     "MITRA_SHADASHTAKA_GOOD": _BOOL,
-    "BHAKOOT_PARIHARA_SCHEME": ("MC_6_32_ANY", "GARGA_COUNT", "NONE"),
+    "BHAKOOT_PARIHARA_SCHEME": (
+        "ARSHA_ANY",
+        "GARGA_COUNT",
+        "NARADA_LORDS",
+        "MC_6_32_ANY",
+        "NONE",
+    ),
     "BHAKOOT_LORD_FRIENDSHIP_TEST": ("MUTUAL_FRIENDS", "ONE_FRIEND_NO_ENEMY"),
     "REQUIRE_BHAKOOT_OR_GRAHAMAITRI": _BOOL,
     "MC_6_33_GANA_JOIN": ("AND", "OR"),
@@ -800,9 +815,9 @@ CONFIG_CHOICES = {
     "SAME_STAR_LIST": ("NONE", "JYOTIRNIBANDHA", "PRASNA_MARGA_XXI_15"),
     "THRESHOLD_SCHEME": ("MANIPRABHA_BANDS", "MORE_THAN_HALF_18"),
     "LOW_SCORE_PARIHARA_OVERRIDE": _BOOL,
-    "DK_STREE_DEERGHA": (13, 7, 15),
+    "DK_STREE_DEERGHA": (9, 13, 7, 15),
     "DK_DINA_TARA_1_9_PASS": _BOOL,
-    "DK_YONI_HOSTILE_LIST": ("KALAPRAKASIKA", "RAMAN", "MC_MAHAVAIRA"),
+    "DK_YONI_HOSTILE_LIST": ("NARADA", "KALAPRAKASIKA", "RAMAN", "MC_MAHAVAIRA"),
     "DK_FRIENDSHIP": ("KALAPRAKASIKA", "PM_XXI_19", "MC_6_27"),
     "DK_LORD_FRIEND_TEST": ("MUTUAL_FRIENDS", "EITHER_FRIEND"),
     "DK_GANA_14_EXCEPTION": _BOOL,
@@ -815,9 +830,14 @@ CONFIG_CHOICES = {
     "KUJA_CONJUNCTION_CANCEL": _BOOL,
     "KUJA_MUTUAL_CANCEL": _BOOL,
     "KUJA_BENEFIC_ASPECT_CANCEL": _BOOL,
-    "PM_STREE_DEERGHA": (15,),
+    "PM_STREE_DEERGHA": (9, 15),
     "PM_DINA_COUNT_MODE": ("TARA_CYCLE", "ABSOLUTE"),
-    "PM_RASI_AUTHORITY": ("SARVASIDDHI", "MUHURTA_SANGRAHA", "XXI_10"),
+    "PM_RASI_AUTHORITY": (
+        "BRIHASPATI_XXI_7",
+        "SARVASIDDHI",
+        "MUHURTA_SANGRAHA",
+        "XXI_10",
+    ),
     "PM_FRIENDSHIP": ("PM_XXI_19", "MC_6_27"),
     "PM_BHUTA_SCHEME": ("XXI_47",),
     "PM_CHITTA_OVERRIDE": _BOOL,
@@ -1119,12 +1139,21 @@ def ashtakoota(boy, girl, cfg):
             if reasons and nadi_clean:
                 bhakoot_dosha = False
                 overrides.append("BHAKOOT_CANCELLED_MC_6_32:" + "+".join(reasons))
-        elif cfg["BHAKOOT_PARIHARA_SCHEME"] == "GARGA_COUNT":
-            k = int(gm_present) + int(tara_clean) + int(rashi_vashya)
-            need = 3 if pair == {6, 8} else 2
-            if k >= need and nadi_clean:
-                bhakoot_dosha = False
-                overrides.append(f"BHAKOOT_CANCELLED_GARGA_{k}_OF_3")
+        else:
+            scheme = cfg["BHAKOOT_PARIHARA_SCHEME"]
+            if scheme in ("GARGA_COUNT", "ARSHA_ANY"):
+                # Garga (via Jyotirnibandha, Piyushadhara p272)
+                k = int(gm_present) + int(tara_clean) + int(rashi_vashya)
+                need = 3 if pair == {6, 8} else 2
+                if k >= need and nadi_clean:
+                    bhakoot_dosha = False
+                    overrides.append(f"BHAKOOT_CANCELLED_GARGA_{k}_OF_3")
+            if bhakoot_dosha and scheme in ("NARADA_LORDS", "ARSHA_ANY"):
+                # Narada Samhita 29.131: same or friendly lords redeem 2/12 and
+                # 5/9, never 6/8
+                if pair != {6, 8} and lords_friendly and nadi_clean:
+                    bhakoot_dosha = False
+                    overrides.append("BHAKOOT_CANCELLED_NARADA")
     if gana_dosha:
         if "MC_6_36" in cfg["GANA_CANCELLATIONS"] and mc636:
             gana_dosha = False
@@ -1332,6 +1361,7 @@ def dashakoota(boy, girl, cfg):
         "KALAPRAKASIKA": KP_YONI_HOSTILE,
         "RAMAN": RAMAN_YONI_HOSTILE,
         "MC_MAHAVAIRA": MC_MAHAVAIRA,
+        "NARADA": NARADA_YONI_VAIRA,
     }[cfg["DK_YONI_HOSTILE_LIST"]]
     out["yoni"] = not ((yb, yg) in hostile or (yg, yb) in hostile)
     r = count_incl(R.index(gr), R.index(br), 12)  # groom's rashi counted from bride's
@@ -1542,9 +1572,18 @@ def pm_report(boy, girl, cfg):
     r = count_incl(R.index(gr), R.index(br), 12)
     c = count_incl(gn, bn, 27)
     out = {}
+    T = (
+        {a2: {"F": FR_PM19[a2], "E": []} for a2 in P7}
+        if cfg["PM_FRIENDSHIP"] == "PM_XXI_19"
+        else FR_MC
+    )
     a = cfg["PM_RASI_AUTHORITY"]
     if r == 1:
         out["rasi"] = "good" if bn != gn else "bad"
+    elif a == "BRIHASPATI_XXI_7":
+        # Brihaspati (PM XXI.7): 6th/8th ruinous unless same or friendly lords
+        lords_ok = bl == gl or (rel(T, bl, gl) == "F" and rel(T, gl, bl) == "F")
+        out["rasi"] = "bad" if r in (6, 8) and not lords_ok else "good"
     elif a == "SARVASIDDHI":
         out["rasi"] = "bad" if r in (2, 3, 4, 5, 6) else "good"
     elif a == "MUHURTA_SANGRAHA":
@@ -1557,11 +1596,6 @@ def pm_report(boy, girl, cfg):
         out["rasi"] = "bad" if r in (2, 5, 6, 8, 12) else "good"
     else:
         out["rasi"] = "unknown_authority"
-    T = (
-        {a2: {"F": FR_PM19[a2], "E": []} for a2 in P7}
-        if cfg["PM_FRIENDSHIP"] == "PM_XXI_19"
-        else FR_MC
-    )
     out["rasyadhipa"] = (
         "good"
         if (bl == gl or rel(T, bl, gl) == "F" or rel(T, gl, bl) == "F")
@@ -1701,6 +1735,7 @@ CANCELLATION_TIERS = [
         "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)",
     ),
     ("BHAKOOT_CANCELLED_GARGA", "T0", "R-AK-26 Garga"),
+    ("BHAKOOT_CANCELLED_NARADA", "T0", "R-AK-26b Narada Samhita 29.131"),
     ("GANA_CANCELLED_MC_6_36", "T0", "R-AK-22 MC 6.36"),
     ("GANA_CANCELLED_GARGA", "T0", "R-AK-30 Garga"),
     ("GANA_CANCELLED_MC_6_33", "T0 rule / T4 join", "R-AK-29 MC 6.33"),

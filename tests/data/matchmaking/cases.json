@@ -32,7 +32,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "8",
        "checks": {
         "dina": true,
         "gana": true,
@@ -45,10 +45,10 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 1,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "1",
        "overrides": [
         "KP_EXCEPTION_RAJJU",
         "RAMAN_SD"
@@ -63,7 +63,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 6,
+       "agreements": "6",
        "checks": {
         "dina": true,
         "gana": true,
@@ -76,10 +76,10 @@
         "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 1,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "1",
        "overrides": [],
        "notes": [
         "same star excellent"
@@ -157,12 +157,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 1,
-       "star_count": 1,
-       "navamsha_count": 1,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "1",
+       "star_count": "1",
+       "navamsha_count": "1",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -188,12 +188,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 1,
-       "star_count": 1,
-       "navamsha_count": 1,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "1",
+       "star_count": "1",
+       "navamsha_count": "1",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -253,18 +253,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 28.0,
-       "adjusted_total": 28.0,
-       "restored_total": 36.0,
+       "raw_total": "28",
+       "adjusted_total": "28",
+       "restored_total": "36",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 5.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "5",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_MC_6_36"
@@ -277,7 +277,7 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Me",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -288,18 +288,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 28.0,
-       "adjusted_total": 28.0,
-       "restored_total": 28.0,
+       "raw_total": "28",
+       "adjusted_total": "28",
+       "restored_total": "28",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 5.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "5",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -310,7 +310,7 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Me",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -326,7 +326,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 7,
+       "agreements": "7",
        "checks": {
         "dina": false,
         "gana": true,
@@ -339,10 +339,10 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 1,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "1",
        "overrides": [
         "KP_EXCEPTION_RAJJU",
         "RAMAN_SD"
@@ -357,7 +357,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 5,
+       "agreements": "5",
        "checks": {
         "dina": false,
         "gana": true,
@@ -370,10 +370,10 @@
         "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 1,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "1",
        "overrides": [],
        "notes": [
         "same star in avoid list"
@@ -451,12 +451,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 1,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "1",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -482,12 +482,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 1,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "1",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -553,22 +553,22 @@
       "status": "ak_censured_overridden_by_parihara",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.0,
-       "adjusted_total": 19.0,
-       "restored_total": 34.0,
+       "raw_total": "19",
+       "adjusted_total": "19",
+       "restored_total": "34",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_MC_6_36",
-        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+        "BHAKOOT_CANCELLED_GARGA_2_OF_3"
        ],
        "flags": [],
        "boy_rashi": "Mesha",
@@ -578,8 +578,8 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -590,18 +590,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.0,
-       "adjusted_total": 19.0,
-       "restored_total": 19.0,
+       "raw_total": "19",
+       "adjusted_total": "19",
+       "restored_total": "19",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -612,8 +612,8 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -630,27 +630,24 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": true,
+        "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
-        "rajju": true,
+        "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
-       "overrides": [
-        "KP_EXCEPTION_RAJJU",
-        "RAMAN_SD"
-       ],
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
+       "overrides": [],
        "notes": [
         "same star neutral"
        ]
@@ -661,7 +658,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 6,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
@@ -669,15 +666,15 @@
         "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
        "overrides": [],
        "notes": [
         "same star neutral"
@@ -739,7 +736,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "good",
         "navamsha_88_108": "bad",
@@ -755,12 +752,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -770,7 +767,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "good",
         "navamsha_88_108": "bad",
@@ -786,12 +783,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -807,27 +804,15 @@
     },
     {
      "system": "ashtakoota",
-     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "id": "BHAKOOT_CANCELLED_GARGA_2_OF_3",
      "tier": "T0",
-     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+     "source": "R-AK-26 Garga"
     },
     {
      "system": "ashtakoota",
      "id": "LOW_SCORE_PARIHARA_OVERRIDE",
      "tier": "T2",
      "source": "R-AK-36 Maniprabha p190 mantavya"
-    },
-    {
-     "system": "dashakoota",
-     "id": "KP_EXCEPTION_RAJJU",
-     "tier": "T0",
-     "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
     }
    ],
    "overall": {
@@ -871,22 +856,22 @@
       "status": "ak_censured_overridden_by_parihara",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.0,
-       "adjusted_total": 19.0,
-       "restored_total": 34.0,
+       "raw_total": "19",
+       "adjusted_total": "19",
+       "restored_total": "34",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_MC_6_36",
-        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+        "BHAKOOT_CANCELLED_GARGA_2_OF_3"
        ],
        "flags": [],
        "boy_rashi": "Mesha",
@@ -896,8 +881,8 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -908,18 +893,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.0,
-       "adjusted_total": 19.0,
-       "restored_total": 19.0,
+       "raw_total": "19",
+       "adjusted_total": "19",
+       "restored_total": "19",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -930,8 +915,8 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -948,27 +933,24 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": true,
+        "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
-        "rajju": true,
+        "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
-       "overrides": [
-        "KP_EXCEPTION_RAJJU",
-        "RAMAN_SD"
-       ],
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
+       "overrides": [],
        "notes": [
         "same star neutral"
        ]
@@ -979,7 +961,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 6,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
@@ -987,15 +969,15 @@
         "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
        "overrides": [],
        "notes": [
         "same star neutral"
@@ -1057,7 +1039,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "good",
         "navamsha_88_108": "bad",
@@ -1073,12 +1055,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1088,7 +1070,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "good",
         "navamsha_88_108": "bad",
@@ -1104,12 +1086,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "1",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1125,27 +1107,15 @@
     },
     {
      "system": "ashtakoota",
-     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "id": "BHAKOOT_CANCELLED_GARGA_2_OF_3",
      "tier": "T0",
-     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+     "source": "R-AK-26 Garga"
     },
     {
      "system": "ashtakoota",
      "id": "LOW_SCORE_PARIHARA_OVERRIDE",
      "tier": "T2",
      "source": "R-AK-36 Maniprabha p190 mantavya"
-    },
-    {
-     "system": "dashakoota",
-     "id": "KP_EXCEPTION_RAJJU",
-     "tier": "T0",
-     "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
     }
    ],
    "overall": {
@@ -1173,18 +1143,18 @@
     "status": "ak_censured_bad_bhakoot",
     "valid": true,
     "computed_value": {
-     "raw_total": 19.0,
-     "adjusted_total": 19.0,
-     "restored_total": 27.0,
+     "raw_total": "19",
+     "adjusted_total": "19",
+     "restored_total": "27",
      "kootas": {
-      "varna": 1,
-      "vashya": 2,
-      "tara": 3,
-      "yoni": 4.0,
-      "grahamaitri": 3.0,
-      "gana": 6,
-      "bhakoot": 0,
-      "nadi": 0
+      "varna": "1",
+      "vashya": "2",
+      "tara": "3",
+      "yoni": "4",
+      "grahamaitri": "3",
+      "gana": "6",
+      "bhakoot": "0",
+      "nadi": "0"
      },
      "overrides": [
       "NADI_CANCELLED_MC_6_36"
@@ -1197,8 +1167,8 @@
      "boy_nav_lord": "Ju",
      "girl_nav_lord": "Sa",
      "bhakoot_pair": [
-      2,
-      12
+      "2",
+      "12"
      ],
      "varna_exception": false,
      "doshas_remaining": [
@@ -1211,27 +1181,24 @@
     "status": "dk_pass_min_agreements",
     "valid": true,
     "computed_value": {
-     "agreements": 8,
+     "agreements": "5",
      "checks": {
       "dina": true,
       "gana": true,
       "mahendra": false,
-      "stree_deergha": true,
+      "stree_deergha": false,
       "yoni": true,
       "rasi": true,
-      "rasyadhipati": true,
+      "rasyadhipati": false,
       "vasya": false,
-      "rajju": true,
+      "rajju": false,
       "vedha": true
      },
-     "count_bride_to_groom": 1,
-     "tara": 1,
-     "paryaya": 1,
-     "rasi_count": 12,
-     "overrides": [
-      "KP_EXCEPTION_RAJJU",
-      "RAMAN_SD"
-     ],
+     "count_bride_to_groom": "1",
+     "tara": "1",
+     "paryaya": "1",
+     "rasi_count": "12",
+     "overrides": [],
      "notes": [
       "same star neutral"
      ]
@@ -1265,7 +1232,7 @@
     "computed_value": {
      "items": {
       "rasi": "good",
-      "rasyadhipa": "good",
+      "rasyadhipa": "bad",
       "vasya": "absent",
       "dina": "good",
       "navamsha_88_108": "bad",
@@ -1281,12 +1248,12 @@
       "rajju_3x9": "bad",
       "aya_vyaya": "equal_unspecified"
      },
-     "core_items_agreeing": 2,
-     "rasi_count": 12,
-     "star_count": 1,
-     "navamsha_count": 108,
-     "aya": 5,
-     "vyaya": 5
+     "core_items_agreeing": "1",
+     "rasi_count": "12",
+     "star_count": "1",
+     "navamsha_count": "108",
+     "aya": "5",
+     "vyaya": "5"
     },
     "reason": "PM XXI.69: at least one core item lacking"
    },
@@ -1321,18 +1288,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.0,
-       "adjusted_total": 20.0,
-       "restored_total": 28.0,
+       "raw_total": "20",
+       "adjusted_total": "20",
+       "restored_total": "28",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 1.0,
-        "grahamaitri": 5.0,
-        "gana": 1,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "1",
+        "grahamaitri": "5",
+        "gana": "1",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_MC_6_36",
@@ -1346,7 +1313,7 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -1357,18 +1324,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.0,
-       "adjusted_total": 20.0,
-       "restored_total": 20.0,
+       "raw_total": "20",
+       "adjusted_total": "20",
+       "restored_total": "20",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 1.0,
-        "grahamaitri": 5.0,
-        "gana": 1,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "1",
+        "grahamaitri": "5",
+        "gana": "1",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -1379,7 +1346,7 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -1396,7 +1363,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "8",
        "checks": {
         "dina": true,
         "gana": true,
@@ -1409,10 +1376,10 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 27,
-       "tara": 9,
-       "paryaya": 3,
-       "rasi_count": 1,
+       "count_bride_to_groom": "27",
+       "tara": "9",
+       "paryaya": "3",
+       "rasi_count": "1",
        "overrides": [
         "KP_EXCEPTION_GANA"
        ],
@@ -1426,7 +1393,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 7,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": false,
@@ -1439,10 +1406,10 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 27,
-       "tara": 9,
-       "paryaya": 3,
-       "rasi_count": 1,
+       "count_bride_to_groom": "27",
+       "tara": "9",
+       "paryaya": "3",
+       "rasi_count": "1",
        "overrides": [],
        "notes": [
         "27th: diminished (same sign)"
@@ -1520,12 +1487,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "good"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 1,
-       "star_count": 27,
-       "navamsha_count": 106,
-       "aya": 3,
-       "vyaya": 2
+       "core_items_agreeing": "2",
+       "rasi_count": "1",
+       "star_count": "27",
+       "navamsha_count": "106",
+       "aya": "3",
+       "vyaya": "2"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1551,12 +1518,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "good"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 1,
-       "star_count": 27,
-       "navamsha_count": 106,
-       "aya": 3,
-       "vyaya": 2
+       "core_items_agreeing": "2",
+       "rasi_count": "1",
+       "star_count": "27",
+       "navamsha_count": "106",
+       "aya": "3",
+       "vyaya": "2"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1622,22 +1589,22 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 14.5,
-       "adjusted_total": 14.5,
-       "restored_total": 29.5,
+       "raw_total": "29/2",
+       "adjusted_total": "29/2",
+       "restored_total": "59/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 0.5,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 1.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "0",
+        "vashya": "1/2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "1",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_MC_6_36",
-        "BHAKOOT_CANCELLED_MC_6_32:tara_clean+rashi_vashya"
+        "BHAKOOT_CANCELLED_GARGA_2_OF_3"
        ],
        "flags": [],
        "boy_rashi": "Mithuna",
@@ -1647,8 +1614,8 @@
        "boy_nav_lord": "Me",
        "girl_nav_lord": "Mo",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -1661,18 +1628,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 14.5,
-       "adjusted_total": 14.5,
-       "restored_total": 14.5,
+       "raw_total": "29/2",
+       "adjusted_total": "29/2",
+       "restored_total": "29/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 0.5,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 1.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 0
+        "varna": "0",
+        "vashya": "1/2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "1",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -1683,8 +1650,8 @@
        "boy_nav_lord": "Me",
        "girl_nav_lord": "Mo",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -1702,27 +1669,24 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": true,
+        "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
-        "rajju": true,
+        "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
-       "overrides": [
-        "KP_EXCEPTION_RAJJU",
-        "RAMAN_SD"
-       ],
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
+       "overrides": [],
        "notes": [
         "same star neutral"
        ]
@@ -1733,7 +1697,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 6,
+       "agreements": "5",
        "checks": {
         "dina": true,
         "gana": true,
@@ -1741,15 +1705,15 @@
         "stree_deergha": false,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": false,
         "vedha": true
        },
-       "count_bride_to_groom": 1,
-       "tara": 1,
-       "paryaya": 1,
-       "rasi_count": 12,
+       "count_bride_to_groom": "1",
+       "tara": "1",
+       "paryaya": "1",
+       "rasi_count": "12",
        "overrides": [],
        "notes": [
         "same star neutral"
@@ -1827,12 +1791,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "2",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1858,12 +1822,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "equal_unspecified"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 12,
-       "star_count": 1,
-       "navamsha_count": 108,
-       "aya": 5,
-       "vyaya": 5
+       "core_items_agreeing": "2",
+       "rasi_count": "12",
+       "star_count": "1",
+       "navamsha_count": "108",
+       "aya": "5",
+       "vyaya": "5"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -1879,21 +1843,9 @@
     },
     {
      "system": "ashtakoota",
-     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean+rashi_vashya",
+     "id": "BHAKOOT_CANCELLED_GARGA_2_OF_3",
      "tier": "T0",
-     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
-    },
-    {
-     "system": "dashakoota",
-     "id": "KP_EXCEPTION_RAJJU",
-     "tier": "T0",
-     "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
+     "source": "R-AK-26 Garga"
     }
    ],
    "overall": {
@@ -1935,18 +1887,18 @@
       "status": "ak_madhyama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 26.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "26",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_RAJAKOOTA",
@@ -1960,8 +1912,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -1972,18 +1924,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 18.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "18",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -1994,8 +1946,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -2012,7 +1964,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -2020,15 +1972,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -2040,7 +1992,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -2048,15 +2000,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -2118,7 +2070,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -2134,12 +2086,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 11,
-       "star_count": 23,
-       "navamsha_count": 89,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "11",
+       "star_count": "23",
+       "navamsha_count": "89",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2149,7 +2101,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -2165,12 +2117,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 11,
-       "star_count": 23,
-       "navamsha_count": 89,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "11",
+       "star_count": "23",
+       "navamsha_count": "89",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2230,54 +2182,18 @@
       "status": "ak_madhyama_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 22.5,
-       "adjusted_total": 22.5,
-       "restored_total": 29.5,
+       "raw_total": "45/2",
+       "adjusted_total": "45/2",
+       "restored_total": "45/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 5.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
-       },
-       "overrides": [
-        "BHAKOOT_CANCELLED_MC_6_32:same_lord+friendly_lords"
-       ],
-       "flags": [],
-       "boy_rashi": "Mesha",
-       "girl_rashi": "Vrischika",
-       "boy_lord": "Ma",
-       "girl_lord": "Ma",
-       "boy_nav_lord": "Ma",
-       "girl_nav_lord": "Su",
-       "bhakoot_pair": [
-        6,
-        8
-       ],
-       "varna_exception": false,
-       "doshas_remaining": []
-      },
-      "reason": "20<t<25 middling"
-     },
-     "without_cancellations": {
-      "status": "ak_madhyama_bad_bhakoot",
-      "valid": true,
-      "computed_value": {
-       "raw_total": 22.5,
-       "adjusted_total": 22.5,
-       "restored_total": 22.5,
-       "kootas": {
-        "varna": 0,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 5.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "5",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -2288,8 +2204,44 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Su",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "20<t<25 middling"
+     },
+     "without_cancellations": {
+      "status": "ak_madhyama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": "45/2",
+       "adjusted_total": "45/2",
+       "restored_total": "45/2",
+       "kootas": {
+        "varna": "0",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "5",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrischika",
+       "boy_lord": "Ma",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Su",
+       "bhakoot_pair": [
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -2305,7 +2257,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "8",
        "checks": {
         "dina": false,
         "gana": true,
@@ -2318,13 +2270,12 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 12,
-       "tara": 3,
-       "paryaya": 2,
-       "rasi_count": 6,
+       "count_bride_to_groom": "12",
+       "tara": "3",
+       "paryaya": "2",
+       "rasi_count": "6",
        "overrides": [
-        "KP_EXCEPTION_RASI",
-        "RAMAN_SD"
+        "KP_EXCEPTION_RASI"
        ],
        "notes": [
         "2nd paryaya pada rule"
@@ -2336,12 +2287,12 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 6,
+       "agreements": "7",
        "checks": {
         "dina": false,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": false,
+        "stree_deergha": true,
         "yoni": true,
         "rasi": false,
         "rasyadhipati": true,
@@ -2349,10 +2300,10 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 12,
-       "tara": 3,
-       "paryaya": 2,
-       "rasi_count": 6,
+       "count_bride_to_groom": "12",
+       "tara": "3",
+       "paryaya": "2",
+       "rasi_count": "6",
        "overrides": [],
        "notes": [
         "2nd paryaya pada rule"
@@ -2413,13 +2364,13 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "good",
         "dina": "bad",
         "navamsha_88_108": "good",
         "mahendra": "absent",
-        "stree_deergha": "absent",
+        "stree_deergha": "good",
         "varna": "passable",
         "yoni_sex_31": "bad",
         "gana": "good",
@@ -2430,12 +2381,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 6,
-       "star_count": 12,
-       "navamsha_count": 45,
-       "aya": 1,
-       "vyaya": 4
+       "core_items_agreeing": "3",
+       "rasi_count": "6",
+       "star_count": "12",
+       "navamsha_count": "45",
+       "aya": "1",
+       "vyaya": "4"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2444,13 +2395,13 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "good",
         "dina": "bad",
         "navamsha_88_108": "good",
         "mahendra": "absent",
-        "stree_deergha": "absent",
+        "stree_deergha": "good",
         "varna": "passable",
         "yoni_sex_31": "bad",
         "gana": "good",
@@ -2461,12 +2412,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 6,
-       "star_count": 12,
-       "navamsha_count": 45,
-       "aya": 1,
-       "vyaya": 4
+       "core_items_agreeing": "3",
+       "rasi_count": "6",
+       "star_count": "12",
+       "navamsha_count": "45",
+       "aya": "1",
+       "vyaya": "4"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2475,22 +2426,10 @@
    },
    "cancellations_fired": [
     {
-     "system": "ashtakoota",
-     "id": "BHAKOOT_CANCELLED_MC_6_32:same_lord+friendly_lords",
-     "tier": "T0",
-     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
-    },
-    {
      "system": "dashakoota",
      "id": "KP_EXCEPTION_RASI",
      "tier": "T0",
      "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
     }
    ],
    "overall": {
@@ -2532,21 +2471,21 @@
       "status": "ak_uttama_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 25.0,
-       "adjusted_total": 25.0,
-       "restored_total": 32.0,
+       "raw_total": "25",
+       "adjusted_total": "25",
+       "restored_total": "32",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 1.0,
-        "grahamaitri": 4.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "1",
+        "grahamaitri": "4",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [
-        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+        "BHAKOOT_CANCELLED_GARGA_2_OF_3"
        ],
        "flags": [],
        "boy_rashi": "Karka",
@@ -2556,8 +2495,8 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        5,
-        9
+        "5",
+        "9"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -2568,18 +2507,18 @@
       "status": "ak_uttama_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 25.0,
-       "adjusted_total": 25.0,
-       "restored_total": 25.0,
+       "raw_total": "25",
+       "adjusted_total": "25",
+       "restored_total": "25",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 1.0,
-        "grahamaitri": 4.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "1",
+        "grahamaitri": "4",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -2590,8 +2529,8 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        5,
-        9
+        "5",
+        "9"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -2607,27 +2546,24 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 7,
+       "agreements": "5",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": true,
+        "stree_deergha": false,
         "yoni": true,
-        "rasi": true,
-        "rasyadhipati": true,
+        "rasi": false,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 9,
-       "tara": 9,
-       "paryaya": 1,
-       "rasi_count": 5,
-       "overrides": [
-        "KP_EXCEPTION_RASI",
-        "RAMAN_SD"
-       ],
+       "count_bride_to_groom": "9",
+       "tara": "9",
+       "paryaya": "1",
+       "rasi_count": "5",
+       "overrides": [],
        "notes": [
         "tara 9 not listed good or bad (config)"
        ]
@@ -2638,23 +2574,23 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 5,
+       "agreements": "5",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": false,
         "stree_deergha": false,
         "yoni": true,
         "rasi": false,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 9,
-       "tara": 9,
-       "paryaya": 1,
-       "rasi_count": 5,
+       "count_bride_to_groom": "9",
+       "tara": "9",
+       "paryaya": "1",
+       "rasi_count": "5",
        "overrides": [],
        "notes": [
         "tara 9 not listed good or bad (config)"
@@ -2715,7 +2651,7 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "absent",
         "dina": "good",
@@ -2732,12 +2668,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 5,
-       "star_count": 9,
-       "navamsha_count": 30,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "2",
+       "rasi_count": "5",
+       "star_count": "9",
+       "navamsha_count": "30",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2746,7 +2682,7 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "absent",
         "dina": "good",
@@ -2763,12 +2699,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 5,
-       "star_count": 9,
-       "navamsha_count": 30,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "2",
+       "rasi_count": "5",
+       "star_count": "9",
+       "navamsha_count": "30",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -2778,21 +2714,9 @@
    "cancellations_fired": [
     {
      "system": "ashtakoota",
-     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "id": "BHAKOOT_CANCELLED_GARGA_2_OF_3",
      "tier": "T0",
-     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
-    },
-    {
-     "system": "dashakoota",
-     "id": "KP_EXCEPTION_RASI",
-     "tier": "T0",
-     "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
+     "source": "R-AK-26 Garga"
     }
    ],
    "overall": {
@@ -2836,18 +2760,18 @@
       "status": "ak_uttamottama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 35.0,
-       "adjusted_total": 35.0,
-       "restored_total": 35.0,
+       "raw_total": "35",
+       "adjusted_total": "35",
+       "restored_total": "35",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 5.0,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "5",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -2858,7 +2782,7 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -2869,18 +2793,18 @@
       "status": "ak_uttamottama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 35.0,
-       "adjusted_total": 35.0,
-       "restored_total": 35.0,
+       "raw_total": "35",
+       "adjusted_total": "35",
+       "restored_total": "35",
        "kootas": {
-        "varna": 1,
-        "vashya": 2,
-        "tara": 3,
-        "yoni": 4.0,
-        "grahamaitri": 5.0,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "2",
+        "tara": "3",
+        "yoni": "4",
+        "grahamaitri": "5",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -2891,7 +2815,7 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        1
+        "1"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -2939,22 +2863,22 @@
       "status": "ak_censured_overridden_by_parihara",
       "valid": true,
       "computed_value": {
-       "raw_total": 15.0,
-       "adjusted_total": 15.0,
-       "restored_total": 23.0,
+       "raw_total": "15",
+       "adjusted_total": "15",
+       "restored_total": "23",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 4.0,
-        "grahamaitri": 0.5,
-        "gana": 0,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "4",
+        "grahamaitri": "1/2",
+        "gana": "0",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_RAJAKOOTA",
-        "GANA_CANCELLED_ATRI",
+        "GANA_CANCELLED_MC_6_33_OR",
         "GM_CANCELLED_VASISHTHA"
        ],
        "flags": [],
@@ -2965,8 +2889,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -2977,18 +2901,18 @@
       "status": "ak_censured_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 15.0,
-       "adjusted_total": 15.0,
-       "restored_total": 15.0,
+       "raw_total": "15",
+       "adjusted_total": "15",
+       "restored_total": "15",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 4.0,
-        "grahamaitri": 0.5,
-        "gana": 0,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "4",
+        "grahamaitri": "1/2",
+        "gana": "0",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -2999,8 +2923,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3023,9 +2947,9 @@
     },
     {
      "system": "ashtakoota",
-     "id": "GANA_CANCELLED_ATRI",
-     "tier": "T0",
-     "source": "R-AK-31 Atri"
+     "id": "GANA_CANCELLED_MC_6_33_OR",
+     "tier": "T0 rule / T4 join",
+     "source": "R-AK-29 MC 6.33"
     },
     {
      "system": "ashtakoota",
@@ -3059,22 +2983,22 @@
     "status": "ak_censured_good_bhakoot",
     "valid": true,
     "computed_value": {
-     "raw_total": 15.0,
-     "adjusted_total": 15.0,
-     "restored_total": 23.0,
+     "raw_total": "15",
+     "adjusted_total": "15",
+     "restored_total": "23",
      "kootas": {
-      "varna": 1,
-      "vashya": 1,
-      "tara": 1.5,
-      "yoni": 4.0,
-      "grahamaitri": 0.5,
-      "gana": 0,
-      "bhakoot": 7,
-      "nadi": 0
+      "varna": "1",
+      "vashya": "1",
+      "tara": "3/2",
+      "yoni": "4",
+      "grahamaitri": "1/2",
+      "gana": "0",
+      "bhakoot": "7",
+      "nadi": "0"
      },
      "overrides": [
       "NADI_CANCELLED_RAJAKOOTA",
-      "GANA_CANCELLED_ATRI",
+      "GANA_CANCELLED_MC_6_33_OR",
       "GM_CANCELLED_VASISHTHA"
      ],
      "flags": [],
@@ -3085,8 +3009,8 @@
      "boy_nav_lord": "Ma",
      "girl_nav_lord": "Ju",
      "bhakoot_pair": [
-      3,
-      11
+      "3",
+      "11"
      ],
      "varna_exception": false,
      "doshas_remaining": []
@@ -3126,22 +3050,22 @@
       "status": "ak_censured_overridden_by_parihara",
       "valid": true,
       "computed_value": {
-       "raw_total": 15.0,
-       "adjusted_total": 15.0,
-       "restored_total": 23.0,
+       "raw_total": "15",
+       "adjusted_total": "15",
+       "restored_total": "23",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 4.0,
-        "grahamaitri": 0.5,
-        "gana": 0,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "4",
+        "grahamaitri": "1/2",
+        "gana": "0",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_RAJAKOOTA",
-        "GANA_CANCELLED_ATRI",
+        "GANA_CANCELLED_MC_6_33_OR",
         "GM_CANCELLED_VASISHTHA"
        ],
        "flags": [],
@@ -3152,8 +3076,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -3164,18 +3088,18 @@
       "status": "ak_censured_not_more_than_half",
       "valid": true,
       "computed_value": {
-       "raw_total": 15.0,
-       "adjusted_total": 15.0,
-       "restored_total": 15.0,
+       "raw_total": "15",
+       "adjusted_total": "15",
+       "restored_total": "15",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 4.0,
-        "grahamaitri": 0.5,
-        "gana": 0,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "4",
+        "grahamaitri": "1/2",
+        "gana": "0",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -3186,8 +3110,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3210,9 +3134,9 @@
     },
     {
      "system": "ashtakoota",
-     "id": "GANA_CANCELLED_ATRI",
-     "tier": "T0",
-     "source": "R-AK-31 Atri"
+     "id": "GANA_CANCELLED_MC_6_33_OR",
+     "tier": "T0 rule / T4 join",
+     "source": "R-AK-29 MC 6.33"
     },
     {
      "system": "ashtakoota",
@@ -3246,22 +3170,22 @@
     "status": "ak_censured_not_more_than_half",
     "valid": true,
     "computed_value": {
-     "raw_total": 15.0,
-     "adjusted_total": 15.0,
-     "restored_total": 23.0,
+     "raw_total": "15",
+     "adjusted_total": "15",
+     "restored_total": "23",
      "kootas": {
-      "varna": 1,
-      "vashya": 1,
-      "tara": 1.5,
-      "yoni": 4.0,
-      "grahamaitri": 0.5,
-      "gana": 0,
-      "bhakoot": 7,
-      "nadi": 0
+      "varna": "1",
+      "vashya": "1",
+      "tara": "3/2",
+      "yoni": "4",
+      "grahamaitri": "1/2",
+      "gana": "0",
+      "bhakoot": "7",
+      "nadi": "0"
      },
      "overrides": [
       "NADI_CANCELLED_RAJAKOOTA",
-      "GANA_CANCELLED_ATRI",
+      "GANA_CANCELLED_MC_6_33_OR",
       "GM_CANCELLED_VASISHTHA"
      ],
      "flags": [],
@@ -3272,8 +3196,8 @@
      "boy_nav_lord": "Ma",
      "girl_nav_lord": "Ju",
      "bhakoot_pair": [
-      3,
-      11
+      "3",
+      "11"
      ],
      "varna_exception": false,
      "doshas_remaining": []
@@ -3325,7 +3249,7 @@
    "overall": {
     "status": "boy_bad_nakshatra",
     "valid": false,
-    "computed_value": 28,
+    "computed_value": "28",
     "reason": "boy: nakshatra must be integer 1..27 (closed)"
    }
   }
@@ -3346,7 +3270,7 @@
    "overall": {
     "status": "boy_rashi_inconsistent",
     "valid": false,
-    "computed_value": 2,
+    "computed_value": "2",
     "reason": "boy: supplied rashi disagrees with nakshatra+pada"
    }
   }
@@ -3426,18 +3350,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [
@@ -3450,8 +3374,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": true,
        "doshas_remaining": [
@@ -3465,18 +3389,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -3487,8 +3411,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3545,18 +3469,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.5,
-       "adjusted_total": 18.5,
-       "restored_total": 18.5,
+       "raw_total": "37/2",
+       "adjusted_total": "37/2",
+       "restored_total": "37/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [
@@ -3569,8 +3493,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": true,
        "doshas_remaining": [
@@ -3584,18 +3508,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.5,
-       "adjusted_total": 18.5,
-       "restored_total": 18.5,
+       "raw_total": "37/2",
+       "adjusted_total": "37/2",
+       "restored_total": "37/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -3606,8 +3530,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3664,18 +3588,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [
@@ -3689,8 +3613,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": true,
        "doshas_remaining": [
@@ -3704,18 +3628,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 2,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "2",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [
@@ -3728,8 +3652,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        2,
-        12
+        "2",
+        "12"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3785,18 +3709,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 18.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "18",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 4,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "4",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [
         "GM_CANCELLED_VASISHTHA"
@@ -3809,8 +3733,8 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3823,18 +3747,18 @@
       "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 18.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "18",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 4,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "4",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -3845,8 +3769,8 @@
        "boy_nav_lord": "Su",
        "girl_nav_lord": "Ma",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3902,18 +3826,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.0,
-       "adjusted_total": 20.0,
-       "restored_total": 20.0,
+       "raw_total": "20",
+       "adjusted_total": "20",
+       "restored_total": "20",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [
         "GM_CANCELLED_VASISHTHA"
@@ -3926,8 +3850,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -3940,18 +3864,18 @@
       "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.0,
-       "adjusted_total": 20.0,
-       "restored_total": 20.0,
+       "raw_total": "20",
+       "adjusted_total": "20",
+       "restored_total": "20",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -3962,8 +3886,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4020,18 +3944,18 @@
       "status": "ak_madhyama_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.5,
-       "adjusted_total": 20.5,
-       "restored_total": 20.5,
+       "raw_total": "41/2",
+       "adjusted_total": "41/2",
+       "restored_total": "41/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 1.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [
         "GM_CANCELLED_VASISHTHA"
@@ -4044,8 +3968,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4058,18 +3982,18 @@
       "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
       "valid": true,
       "computed_value": {
-       "raw_total": 20.5,
-       "adjusted_total": 20.5,
-       "restored_total": 20.5,
+       "raw_total": "41/2",
+       "adjusted_total": "41/2",
+       "restored_total": "41/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 1.0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -4080,8 +4004,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4138,18 +4062,18 @@
       "status": "ak_censured_bad_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "0",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [
         "GM_CANCELLED_VASISHTHA"
@@ -4162,8 +4086,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4176,18 +4100,18 @@
       "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
       "valid": true,
       "computed_value": {
-       "raw_total": 19.5,
-       "adjusted_total": 19.5,
-       "restored_total": 19.5,
+       "raw_total": "39/2",
+       "adjusted_total": "39/2",
+       "restored_total": "39/2",
        "kootas": {
-        "varna": 0,
-        "vashya": 2,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0,
-        "gana": 6,
-        "bhakoot": 0,
-        "nadi": 8
+        "varna": "0",
+        "vashya": "2",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "0",
+        "gana": "6",
+        "bhakoot": "0",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -4198,8 +4122,8 @@
        "boy_nav_lord": "Sa",
        "girl_nav_lord": "Ve",
        "bhakoot_pair": [
-        6,
-        8
+        "6",
+        "8"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4256,18 +4180,18 @@
       "status": "ak_madhyama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 26.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "26",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_RAJAKOOTA",
@@ -4281,8 +4205,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -4293,18 +4217,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 18.0,
-       "adjusted_total": 18.0,
-       "restored_total": 18.0,
+       "raw_total": "18",
+       "adjusted_total": "18",
+       "restored_total": "18",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -4315,8 +4239,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4362,18 +4286,18 @@
     "status": "ak_reject_nadi_dosha",
     "valid": true,
     "computed_value": {
-     "raw_total": 18.0,
-     "adjusted_total": 18.0,
-     "restored_total": 18.0,
+     "raw_total": "18",
+     "adjusted_total": "18",
+     "restored_total": "18",
      "kootas": {
-      "varna": 1,
-      "vashya": 1,
-      "tara": 1.5,
-      "yoni": 2.0,
-      "grahamaitri": 0.5,
-      "gana": 5,
-      "bhakoot": 7,
-      "nadi": 0
+      "varna": "1",
+      "vashya": "1",
+      "tara": "3/2",
+      "yoni": "2",
+      "grahamaitri": "1/2",
+      "gana": "5",
+      "bhakoot": "7",
+      "nadi": "0"
      },
      "overrides": [
       "GM_CANCELLED_VASISHTHA"
@@ -4386,8 +4310,8 @@
      "boy_nav_lord": "Ma",
      "girl_nav_lord": "Ju",
      "bhakoot_pair": [
-      3,
-      11
+      "3",
+      "11"
      ],
      "varna_exception": false,
      "doshas_remaining": [
@@ -4426,18 +4350,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 26.0,
-       "adjusted_total": 26.0,
-       "restored_total": 26.0,
+       "raw_total": "26",
+       "adjusted_total": "26",
+       "restored_total": "26",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [
         "GM_CANCELLED_VASISHTHA"
@@ -4452,8 +4376,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -4464,18 +4388,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 26.0,
-       "adjusted_total": 26.0,
-       "restored_total": 26.0,
+       "raw_total": "26",
+       "adjusted_total": "26",
+       "restored_total": "26",
        "kootas": {
-        "varna": 1,
-        "vashya": 1,
-        "tara": 1.5,
-        "yoni": 2.0,
-        "grahamaitri": 0.5,
-        "gana": 5,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "1",
+        "tara": "3/2",
+        "yoni": "2",
+        "grahamaitri": "1/2",
+        "gana": "5",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [
@@ -4488,8 +4412,8 @@
        "boy_nav_lord": "Ma",
        "girl_nav_lord": "Ju",
        "bhakoot_pair": [
-        3,
-        11
+        "3",
+        "11"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4505,7 +4429,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -4513,15 +4437,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -4533,7 +4457,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -4541,15 +4465,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -4611,7 +4535,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -4627,12 +4551,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 11,
-       "star_count": 23,
-       "navamsha_count": 89,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "11",
+       "star_count": "23",
+       "navamsha_count": "89",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -4642,7 +4566,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -4658,12 +4582,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 11,
-       "star_count": 23,
-       "navamsha_count": 89,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "11",
+       "star_count": "23",
+       "navamsha_count": "89",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -4719,18 +4643,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 21.5,
-       "adjusted_total": 21.5,
-       "restored_total": 29.5,
+       "raw_total": "43/2",
+       "adjusted_total": "43/2",
+       "restored_total": "59/2",
        "kootas": {
-        "varna": 1,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [
         "NADI_CANCELLED_RAJAKOOTA"
@@ -4743,7 +4667,7 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        7
+        "7"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -4754,18 +4678,18 @@
       "status": "ak_reject_nadi_dosha",
       "valid": true,
       "computed_value": {
-       "raw_total": 21.5,
-       "adjusted_total": 21.5,
-       "restored_total": 21.5,
+       "raw_total": "43/2",
+       "adjusted_total": "43/2",
+       "restored_total": "43/2",
        "kootas": {
-        "varna": 1,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 0
+        "varna": "1",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "0"
        },
        "overrides": [],
        "flags": [],
@@ -4776,7 +4700,7 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        7
+        "7"
        ],
        "varna_exception": false,
        "doshas_remaining": [
@@ -4792,7 +4716,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 9,
+       "agreements": "9",
        "checks": {
         "dina": true,
         "gana": true,
@@ -4805,11 +4729,13 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 16,
-       "tara": 7,
-       "paryaya": 2,
-       "rasi_count": 7,
-       "overrides": [],
+       "count_bride_to_groom": "16",
+       "tara": "7",
+       "paryaya": "2",
+       "rasi_count": "7",
+       "overrides": [
+        "RAMAN_GM_1_7"
+       ],
        "notes": [
         "2nd paryaya pada rule"
        ]
@@ -4820,7 +4746,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 9,
+       "agreements": "8",
        "checks": {
         "dina": true,
         "gana": true,
@@ -4828,15 +4754,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 16,
-       "tara": 7,
-       "paryaya": 2,
-       "rasi_count": 7,
+       "count_bride_to_groom": "16",
+       "tara": "7",
+       "paryaya": "2",
+       "rasi_count": "7",
        "overrides": [],
        "notes": [
         "2nd paryaya pada rule"
@@ -4898,7 +4824,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -4914,12 +4840,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 7,
-       "star_count": 16,
-       "navamsha_count": 60,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "7",
+       "star_count": "16",
+       "navamsha_count": "60",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -4929,7 +4855,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -4945,12 +4871,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 7,
-       "star_count": 16,
-       "navamsha_count": 60,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "7",
+       "star_count": "16",
+       "navamsha_count": "60",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -4963,6 +4889,12 @@
      "id": "NADI_CANCELLED_RAJAKOOTA",
      "tier": "T2",
      "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_GM_1_7",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
     }
    ],
    "overall": {
@@ -5004,18 +4936,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 29.5,
-       "adjusted_total": 29.5,
-       "restored_total": 29.5,
+       "raw_total": "59/2",
+       "adjusted_total": "59/2",
+       "restored_total": "59/2",
        "kootas": {
-        "varna": 1,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -5026,7 +4958,7 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        7
+        "7"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -5037,18 +4969,18 @@
       "status": "ak_uttama_good_bhakoot",
       "valid": true,
       "computed_value": {
-       "raw_total": 29.5,
-       "adjusted_total": 29.5,
-       "restored_total": 29.5,
+       "raw_total": "59/2",
+       "adjusted_total": "59/2",
+       "restored_total": "59/2",
        "kootas": {
-        "varna": 1,
-        "vashya": 0,
-        "tara": 1.5,
-        "yoni": 3.0,
-        "grahamaitri": 3.0,
-        "gana": 6,
-        "bhakoot": 7,
-        "nadi": 8
+        "varna": "1",
+        "vashya": "0",
+        "tara": "3/2",
+        "yoni": "3",
+        "grahamaitri": "3",
+        "gana": "6",
+        "bhakoot": "7",
+        "nadi": "8"
        },
        "overrides": [],
        "flags": [],
@@ -5059,7 +4991,7 @@
        "boy_nav_lord": "Ju",
        "girl_nav_lord": "Sa",
        "bhakoot_pair": [
-        7
+        "7"
        ],
        "varna_exception": false,
        "doshas_remaining": []
@@ -5073,7 +5005,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 9,
+       "agreements": "9",
        "checks": {
         "dina": true,
         "gana": true,
@@ -5086,11 +5018,13 @@
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 16,
-       "tara": 7,
-       "paryaya": 2,
-       "rasi_count": 7,
-       "overrides": [],
+       "count_bride_to_groom": "16",
+       "tara": "7",
+       "paryaya": "2",
+       "rasi_count": "7",
+       "overrides": [
+        "RAMAN_GM_1_7"
+       ],
        "notes": [
         "2nd paryaya pada rule"
        ]
@@ -5101,7 +5035,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 9,
+       "agreements": "8",
        "checks": {
         "dina": true,
         "gana": true,
@@ -5109,15 +5043,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 16,
-       "tara": 7,
-       "paryaya": 2,
-       "rasi_count": 7,
+       "count_bride_to_groom": "16",
+       "tara": "7",
+       "paryaya": "2",
+       "rasi_count": "7",
        "overrides": [],
        "notes": [
         "2nd paryaya pada rule"
@@ -5179,7 +5113,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -5195,12 +5129,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 7,
-       "star_count": 16,
-       "navamsha_count": 60,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "7",
+       "star_count": "16",
+       "navamsha_count": "60",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -5210,7 +5144,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -5226,19 +5160,26 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 7,
-       "star_count": 16,
-       "navamsha_count": 60,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "7",
+       "star_count": "16",
+       "navamsha_count": "60",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
      "verdict_differs": false
     }
    },
-   "cancellations_fired": [],
+   "cancellations_fired": [
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_GM_1_7",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
    "overall": {
     "status": "report_both_modes",
     "valid": true,
@@ -5285,18 +5226,10 @@
    "systems": {
     "kuja": {
      "with_cancellations": {
-      "status": "kuja_one_sided",
+      "status": "kuja_clear",
       "valid": true,
-      "computed_value": {
-       "boy": null,
-       "girl": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
-       }
-      },
-      "reason": "dosha in one chart only",
+      "computed_value": null,
+      "reason": "neither chart has an effective dosha",
       "boy": {
        "status": "kuja_none",
        "valid": true,
@@ -5309,35 +5242,28 @@
        "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       }
      },
      "without_cancellations": {
-      "status": "kuja_present_both",
+      "status": "kuja_one_sided",
       "valid": true,
       "computed_value": {
        "boy": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
-       "girl": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
-       }
+       "girl": null
       },
-      "reason": "dosha in both charts; mutual cancellation not applied",
+      "reason": "dosha in one chart only",
       "boy": {
        "status": "kuja_present",
        "valid": true,
@@ -5345,20 +5271,18 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       },
       "girl": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       }
      },
      "verdict_differs": true
@@ -5378,10 +5302,10 @@
     "valid": true,
     "computed_value": {
      "with_cancellations": {
-      "kuja": "kuja_one_sided"
+      "kuja": "kuja_clear"
      },
      "without_cancellations": {
-      "kuja": "kuja_present_both"
+      "kuja": "kuja_one_sided"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -5413,20 +5337,26 @@
    "systems": {
     "kuja": {
      "with_cancellations": {
-      "status": "kuja_cancelled_mutual",
+      "status": "kuja_one_sided",
       "valid": true,
-      "computed_value": null,
-      "reason": "Raman p99: dosha in both cancels",
+      "computed_value": {
+       "boy": null,
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": "1"
+       }
+      },
+      "reason": "dosha in one chart only",
       "boy": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "VENUS"
-        ],
-        "strength": 3
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_present",
@@ -5435,39 +5365,32 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
      },
      "without_cancellations": {
-      "status": "kuja_present_both",
+      "status": "kuja_one_sided",
       "valid": true,
       "computed_value": {
-       "boy": {
-        "refs": [
-         "VENUS"
-        ],
-        "strength": 3
-       },
+       "boy": null,
        "girl": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        }
       },
-      "reason": "dosha in both charts; mutual cancellation not applied",
+      "reason": "dosha in one chart only",
       "boy": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "VENUS"
-        ],
-        "strength": 3
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_present",
@@ -5476,31 +5399,24 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
      },
-     "verdict_differs": true
+     "verdict_differs": false
     }
    },
-   "cancellations_fired": [
-    {
-     "system": "kuja",
-     "id": "KUJA_CANCELLED_MUTUAL",
-     "tier": "T0",
-     "source": "R-KJ-05 Raman Muhurtha p99"
-    }
-   ],
+   "cancellations_fired": [],
    "overall": {
     "status": "report_both_modes",
     "valid": true,
     "computed_value": {
      "with_cancellations": {
-      "kuja": "kuja_cancelled_mutual"
+      "kuja": "kuja_one_sided"
      },
      "without_cancellations": {
-      "kuja": "kuja_present_both"
+      "kuja": "kuja_one_sided"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -5540,7 +5456,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "girl": null
       },
@@ -5552,7 +5468,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       },
@@ -5576,13 +5492,13 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "girl": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        }
       },
       "reason": "dosha in both charts; mutual cancellation not applied",
@@ -5593,7 +5509,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       },
@@ -5604,7 +5520,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
@@ -5661,18 +5577,28 @@
    "systems": {
     "kuja": {
      "with_cancellations": {
-      "status": "kuja_clear",
+      "status": "kuja_one_sided",
       "valid": true,
-      "computed_value": null,
-      "reason": "neither chart has an effective dosha",
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": "1"
+       },
+       "girl": null
+      },
+      "reason": "dosha in one chart only",
       "boy": {
-       "status": "kuja_none",
+       "status": "kuja_present",
        "valid": true,
        "computed_value": {
-        "refs": [],
-        "sign_exempted": []
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": "1"
        },
-       "reason": "no reference point gives Mars in a dosha house after exceptions"
+       "reason": "Mars in dosha house"
       },
       "girl": {
        "status": "kuja_none",
@@ -5687,26 +5613,33 @@
       }
      },
      "without_cancellations": {
-      "status": "kuja_one_sided",
+      "status": "kuja_present_both",
       "valid": true,
       "computed_value": {
-       "boy": null,
+       "boy": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": "1"
+       },
        "girl": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        }
       },
-      "reason": "dosha in one chart only",
+      "reason": "dosha in both charts; mutual cancellation not applied",
       "boy": {
-       "status": "kuja_none",
+       "status": "kuja_present",
        "valid": true,
        "computed_value": {
-        "refs": [],
-        "sign_exempted": []
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": "1"
        },
-       "reason": "no reference point gives Mars in a dosha house after exceptions"
+       "reason": "Mars in dosha house"
       },
       "girl": {
        "status": "kuja_present",
@@ -5715,7 +5648,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
@@ -5737,10 +5670,10 @@
     "valid": true,
     "computed_value": {
      "with_cancellations": {
-      "kuja": "kuja_clear"
+      "kuja": "kuja_one_sided"
      },
      "without_cancellations": {
-      "kuja": "kuja_one_sided"
+      "kuja": "kuja_present_both"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -5778,12 +5711,13 @@
       "computed_value": null,
       "reason": "neither chart has an effective dosha",
       "boy": {
-       "status": "kuja_cancelled_conjunction",
+       "status": "kuja_none",
        "valid": true,
-       "computed_value": [
-        "MOON"
-       ],
-       "reason": "Raman Muhurtha p100: Mars with Jupiter or Moon"
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": []
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_none",
@@ -5798,33 +5732,26 @@
       }
      },
      "without_cancellations": {
-      "status": "kuja_present_both",
+      "status": "kuja_one_sided",
       "valid": true,
       "computed_value": {
-       "boy": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
-       },
+       "boy": null,
        "girl": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        }
       },
-      "reason": "dosha in both charts; mutual cancellation not applied",
+      "reason": "dosha in one chart only",
       "boy": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_present",
@@ -5833,7 +5760,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
@@ -5842,13 +5769,6 @@
     }
    },
    "cancellations_fired": [
-    {
-     "system": "kuja",
-     "id": "KUJA_CANCELLED_CONJUNCTION",
-     "tier": "T0",
-     "source": "R-KJ-04 Raman Muhurtha p100",
-     "chart": "boy"
-    },
     {
      "system": "kuja",
      "id": "KUJA_SIGN_EXCEPTION:LAGNA",
@@ -5865,7 +5785,7 @@
       "kuja": "kuja_clear"
      },
      "without_cancellations": {
-      "kuja": "kuja_present_both"
+      "kuja": "kuja_one_sided"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -5903,12 +5823,13 @@
       "computed_value": null,
       "reason": "neither chart has an effective dosha",
       "boy": {
-       "status": "kuja_cancelled_benefic_aspect",
+       "status": "kuja_none",
        "valid": true,
-       "computed_value": [
-        "MOON"
-       ],
-       "reason": "BPHS Stri-jataka (SECONDARY report only)"
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": []
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_none",
@@ -5923,33 +5844,26 @@
       }
      },
      "without_cancellations": {
-      "status": "kuja_present_both",
+      "status": "kuja_one_sided",
       "valid": true,
       "computed_value": {
-       "boy": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
-       },
+       "boy": null,
        "girl": {
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        }
       },
-      "reason": "dosha in both charts; mutual cancellation not applied",
+      "reason": "dosha in one chart only",
       "boy": {
-       "status": "kuja_present",
+       "status": "kuja_none",
        "valid": true,
        "computed_value": {
-        "refs": [
-         "MOON"
-        ],
-        "strength": 2
+        "refs": [],
+        "sign_exempted": []
        },
-       "reason": "Mars in dosha house"
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
       },
       "girl": {
        "status": "kuja_present",
@@ -5958,7 +5872,7 @@
         "refs": [
          "LAGNA"
         ],
-        "strength": 1
+        "strength": "1"
        },
        "reason": "Mars in dosha house"
       }
@@ -5967,13 +5881,6 @@
     }
    },
    "cancellations_fired": [
-    {
-     "system": "kuja",
-     "id": "KUJA_CANCELLED_BENEFIC_ASPECT",
-     "tier": "T2",
-     "source": "R-KJ-06 SECONDARY web article",
-     "chart": "boy"
-    },
     {
      "system": "kuja",
      "id": "KUJA_SIGN_EXCEPTION:LAGNA",
@@ -5990,7 +5897,7 @@
       "kuja": "kuja_clear"
      },
      "without_cancellations": {
-      "kuja": "kuja_present_both"
+      "kuja": "kuja_one_sided"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -6094,27 +6001,24 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 7,
+       "agreements": "5",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": false,
-        "stree_deergha": true,
+        "stree_deergha": false,
         "yoni": true,
-        "rasi": true,
-        "rasyadhipati": true,
+        "rasi": false,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 9,
-       "tara": 9,
-       "paryaya": 1,
-       "rasi_count": 5,
-       "overrides": [
-        "KP_EXCEPTION_RASI",
-        "RAMAN_SD"
-       ],
+       "count_bride_to_groom": "9",
+       "tara": "9",
+       "paryaya": "1",
+       "rasi_count": "5",
+       "overrides": [],
        "notes": [
         "tara 9 not listed good or bad (config)"
        ]
@@ -6125,23 +6029,23 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 5,
+       "agreements": "5",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": false,
         "stree_deergha": false,
         "yoni": true,
         "rasi": false,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 9,
-       "tara": 9,
-       "paryaya": 1,
-       "rasi_count": 5,
+       "count_bride_to_groom": "9",
+       "tara": "9",
+       "paryaya": "1",
+       "rasi_count": "5",
        "overrides": [],
        "notes": [
         "tara 9 not listed good or bad (config)"
@@ -6152,20 +6056,7 @@
      "verdict_differs": false
     }
    },
-   "cancellations_fired": [
-    {
-     "system": "dashakoota",
-     "id": "KP_EXCEPTION_RASI",
-     "tier": "T0",
-     "source": "R-DK-12 Kalaprakasika p76"
-    },
-    {
-     "system": "dashakoota",
-     "id": "RAMAN_SD",
-     "tier": "T0 / T4 truncated",
-     "source": "R-DK-13 Raman Muhurtha p93"
-    }
-   ],
+   "cancellations_fired": [],
    "overall": {
     "status": "report_both_modes",
     "valid": true,
@@ -6201,7 +6092,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -6209,15 +6100,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -6229,7 +6120,7 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 8,
+       "agreements": "7",
        "checks": {
         "dina": true,
         "gana": true,
@@ -6237,15 +6128,15 @@
         "stree_deergha": true,
         "yoni": true,
         "rasi": true,
-        "rasyadhipati": true,
+        "rasyadhipati": false,
         "vasya": false,
         "rajju": true,
         "vedha": true
        },
-       "count_bride_to_groom": 23,
-       "tara": 5,
-       "paryaya": 3,
-       "rasi_count": 11,
+       "count_bride_to_groom": "23",
+       "tara": "5",
+       "paryaya": "3",
+       "rasi_count": "11",
        "overrides": [],
        "notes": [
         "3rd paryaya: no evil"
@@ -6289,74 +6180,97 @@
    "systems": {
     "dashakoota": {
      "with_cancellations": {
-      "status": "dk_refer_to_omen",
+      "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 4,
+       "agreements": "10",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": true,
-        "stree_deergha": false,
+        "stree_deergha": true,
         "yoni": true,
-        "rasi": false,
-        "rasyadhipati": false,
+        "rasi": true,
+        "rasyadhipati": true,
         "vasya": true,
-        "rajju": false,
-        "vedha": false
+        "rajju": true,
+        "vedha": true
        },
-       "count_bride_to_groom": 10,
-       "tara": 1,
-       "paryaya": 2,
-       "rasi_count": 4,
-       "overrides": [],
+       "count_bride_to_groom": "10",
+       "tara": "1",
+       "paryaya": "2",
+       "rasi_count": "4",
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "KP_EXCEPTION_VEDHA",
+        "KP_EXCEPTION_RASI"
+       ],
        "notes": [
         "tara 1 not listed good or bad (config)"
        ]
       },
-      "reason": "KP p76: fewer than five agree; be guided by omen (sakuna)"
+      "reason": "KP p76: at least five of ten agree"
      },
      "without_cancellations": {
-      "status": "dk_refer_to_omen",
+      "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 4,
+       "agreements": "7",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": true,
-        "stree_deergha": false,
+        "stree_deergha": true,
         "yoni": true,
         "rasi": false,
-        "rasyadhipati": false,
+        "rasyadhipati": true,
         "vasya": true,
         "rajju": false,
         "vedha": false
        },
-       "count_bride_to_groom": 10,
-       "tara": 1,
-       "paryaya": 2,
-       "rasi_count": 4,
+       "count_bride_to_groom": "10",
+       "tara": "1",
+       "paryaya": "2",
+       "rasi_count": "4",
        "overrides": [],
        "notes": [
         "tara 1 not listed good or bad (config)"
        ]
       },
-      "reason": "KP p76: fewer than five agree; be guided by omen (sakuna)"
+      "reason": "KP p76: at least five of ten agree"
      },
      "verdict_differs": false
     }
    },
-   "cancellations_fired": [],
+   "cancellations_fired": [
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_VEDHA",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RASI",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    }
+   ],
    "overall": {
     "status": "report_both_modes",
     "valid": true,
     "computed_value": {
      "with_cancellations": {
-      "dashakoota": "dk_refer_to_omen"
+      "dashakoota": "dk_pass_min_agreements"
      },
      "without_cancellations": {
-      "dashakoota": "dk_refer_to_omen"
+      "dashakoota": "dk_pass_min_agreements"
      }
     },
     "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
@@ -6384,24 +6298,28 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 5,
+       "agreements": "10",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": true,
         "stree_deergha": true,
         "yoni": true,
-        "rasi": false,
-        "rasyadhipati": false,
+        "rasi": true,
+        "rasyadhipati": true,
         "vasya": true,
-        "rajju": false,
-        "vedha": false
+        "rajju": true,
+        "vedha": true
        },
-       "count_bride_to_groom": 10,
-       "tara": 1,
-       "paryaya": 2,
-       "rasi_count": 4,
-       "overrides": [],
+       "count_bride_to_groom": "10",
+       "tara": "1",
+       "paryaya": "2",
+       "rasi_count": "4",
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "KP_EXCEPTION_VEDHA",
+        "KP_EXCEPTION_RASI"
+       ],
        "notes": [
         "tara 1 not listed good or bad (config)"
        ]
@@ -6412,23 +6330,23 @@
       "status": "dk_pass_min_agreements",
       "valid": true,
       "computed_value": {
-       "agreements": 5,
+       "agreements": "7",
        "checks": {
-        "dina": false,
+        "dina": true,
         "gana": true,
         "mahendra": true,
         "stree_deergha": true,
         "yoni": true,
         "rasi": false,
-        "rasyadhipati": false,
+        "rasyadhipati": true,
         "vasya": true,
         "rajju": false,
         "vedha": false
        },
-       "count_bride_to_groom": 10,
-       "tara": 1,
-       "paryaya": 2,
-       "rasi_count": 4,
+       "count_bride_to_groom": "10",
+       "tara": "1",
+       "paryaya": "2",
+       "rasi_count": "4",
        "overrides": [],
        "notes": [
         "tara 1 not listed good or bad (config)"
@@ -6439,7 +6357,26 @@
      "verdict_differs": false
     }
    },
-   "cancellations_fired": [],
+   "cancellations_fired": [
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_VEDHA",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RASI",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    }
+   ],
    "overall": {
     "status": "report_both_modes",
     "valid": true,
@@ -6485,7 +6422,7 @@
       "computed_value": {
        "items": {
         "rasi": "good",
-        "rasyadhipa": "good",
+        "rasyadhipa": "bad",
         "vasya": "absent",
         "dina": "bad",
         "navamsha_88_108": "good",
@@ -6501,12 +6438,12 @@
         "rajju_3x9": "bad",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 2,
-       "rasi_count": 11,
-       "star_count": 23,
-       "navamsha_count": 89,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "1",
+       "rasi_count": "11",
+       "star_count": "23",
+       "navamsha_count": "89",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -6557,7 +6494,7 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "absent",
         "dina": "good",
@@ -6574,12 +6511,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 5,
-       "star_count": 9,
-       "navamsha_count": 30,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "2",
+       "rasi_count": "5",
+       "star_count": "9",
+       "navamsha_count": "30",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
@@ -6588,7 +6525,7 @@
       "valid": true,
       "computed_value": {
        "items": {
-        "rasi": "bad",
+        "rasi": "good",
         "rasyadhipa": "good",
         "vasya": "absent",
         "dina": "good",
@@ -6605,12 +6542,12 @@
         "rajju_3x9": "good",
         "aya_vyaya": "bad"
        },
-       "core_items_agreeing": 1,
-       "rasi_count": 5,
-       "star_count": 9,
-       "navamsha_count": 30,
-       "aya": 2,
-       "vyaya": 3
+       "core_items_agreeing": "2",
+       "rasi_count": "5",
+       "star_count": "9",
+       "navamsha_count": "30",
+       "aya": "2",
+       "vyaya": "3"
       },
       "reason": "PM XXI.69: at least one core item lacking"
      },
