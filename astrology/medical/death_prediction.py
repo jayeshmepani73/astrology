@@ -802,7 +802,7 @@ class DeathPredictionEngine:
         maraka_result = self.calculate_maraka_hierarchy()
         marakas = [m["planet"] for m in maraka_result.get("Maraka_Planets", [])]
         trisadayas = [t["planet"] for t in self.calculate_trisadaya_hierarchy()]
-        death_lords = list(set(marakas + trisadayas))
+        death_lords = list(dict.fromkeys(marakas + trisadayas))
 
         # 1. Mrityu Bhaga (Fatal Degrees)
         mrityu_bhaga_hits = []

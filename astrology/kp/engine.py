@@ -112,7 +112,7 @@ def get_node_agents(planets, h_map):
             if p not in ["Rahu", "Ketu"] and is_conjunct(node, p, planets):
                 agents[node].add(p)
         # for p in get_aspects_to_planet(node, planets): agents[node].add(p) # Disabled to match Reference App (Strict Rules)
-    return {k: list(v) for k, v in agents.items()}
+    return {k: sorted(v) for k, v in agents.items()}
 
 
 def calculate_all_kp_significators(planets, cusps, h_map):
@@ -244,7 +244,7 @@ def calculate_kp_ruling_planets(
         primary["Moon_Sub"],
         primary["Day"],
     ]
-    rp_set = set(raw_rps)
+    rp_set = list(dict.fromkeys(raw_rps))
 
     # 2. Calculate Node Proxies
     # Nodes act as agents if they are:
@@ -259,7 +259,7 @@ def calculate_kp_ruling_planets(
     # Standard practice: List Nodes that represent RPs at the top or flag them.
     # We will return the standard list + a "Node Agents" list.
 
-    active_nodes = set()
+    active_nodes = []
 
     for node in ["Rahu", "Ketu"]:
         if node not in planets:
@@ -298,7 +298,7 @@ def calculate_kp_ruling_planets(
                     reasons.append(f"Aspected by {asp['Planet']} ({asp['Type']})")
 
         if is_agent:
-            active_nodes.add(node)
+            active_nodes.append(node)
             node_proxies[node] = reasons
 
     # 3. Construct Final List
@@ -307,7 +307,7 @@ def calculate_kp_ruling_planets(
 
     retro_status = {}
     if retrograde_planets:
-        all_relevant = set(raw_rps) | active_nodes
+        all_relevant = dict.fromkeys(raw_rps + active_nodes)
         for p in all_relevant:
             retro_status[p] = p in retrograde_planets
 
@@ -315,7 +315,7 @@ def calculate_kp_ruling_planets(
         "primary_rps": primary,
         "node_agents": {k: v for k, v in node_proxies.items() if v},  # Only active
         "retrograde_status": retro_status,
-        "ordered_candidates": list(active_nodes) + raw_rps,
+        "ordered_candidates": active_nodes + raw_rps,
     }
 
 

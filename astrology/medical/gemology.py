@@ -188,7 +188,7 @@ def calculate_comprehensive_gemstones(
                     "are astrologically hostile. NEVER wear them simultaneously!"
                 )
 
-    unique_warnings = list(set(warnings))
+    unique_warnings = list(dict.fromkeys(warnings))
     ascendant_name = ZODIAC_SIGNS[asc_sign_idx]
 
     return {

@@ -718,8 +718,8 @@ class MasterMarriageEngine:
             if j_hits and s_hits and j_core and s_core:
                 reason = {
                     "Transit_Status": f"Jup in {ZODIAC_SIGNS[j_sign]}, Sat in {ZODIAC_SIGNS[s_sign]}",
-                    "Jupiter_Aspects": list(set(j_hits)),
-                    "Saturn_Aspects": list(set(s_hits)),
+                    "Jupiter_Aspects": list(dict.fromkeys(j_hits)),
+                    "Saturn_Aspects": list(dict.fromkeys(s_hits)),
                     "Confirmations": [],
                 }
                 if j_has_d9 or s_has_d9:
@@ -2859,7 +2859,7 @@ class MasterMarriageEngine:
         # 5. ACTUAL Timing Calculation (Dasha-Bhukti)
         # ==========================================
         timing_planets = list(
-            set(
+            dict.fromkeys(
                 [
                     cusp_7_sub if cusp_7_sub != "Unknown" else None,
                     cusp_7_star if cusp_7_star != "Unknown" else None,
@@ -3286,7 +3286,7 @@ class MasterMarriageEngine:
             planets_dir = [direction_map.get(m, "Unknown") for m in malefics_4]
             result["Vastu_Domestic_Peace"] = {
                 "Defect_Indicator": f"Malefics in 4th house ({', '.join(malefics_4)})",
-                "Vastu_Directions_Affected": list(set(planets_dir)),
+                "Vastu_Directions_Affected": list(dict.fromkeys(planets_dir)),
                 "Effect": "Domestic disputes possibly linked to Vastu defects in these directions of the home.",
             }
 
@@ -3570,7 +3570,7 @@ class MasterMarriageEngine:
 
         return {
             "Affair_Propensity_Score": f"{combined_score}%",
-            "Contributing_Factors": list(set(factors)),  # Remove duplicates
+            "Contributing_Factors": list(dict.fromkeys(factors)),  # Remove duplicates
             "Rules_Triggered": affair_result.get("Rules_Triggered", []),
             "Reference": "BPHS Ch.18, Bhṛgu Nāḍī, Phaladeepika, Deva Keralam",
         }
@@ -4477,7 +4477,9 @@ class MasterMarriageEngine:
             if m_7_lord:
                 marriage_targets.append(m_7_lord)
 
-        vimsottari = self._find_vimsottari_periods_nested(list(set(marriage_targets)))
+        vimsottari = self._find_vimsottari_periods_nested(
+            list(dict.fromkeys(marriage_targets))
+        )
         spouse_traits = self._get_spouse_nakshatra_traits(self.seventh_lord)
 
         # Layer 2: Microscopic Spouse Profile
@@ -4498,7 +4500,9 @@ class MasterMarriageEngine:
             else:
                 chara_targets.append(get_sign(self._parse_degree_string(ul_sign_str)))
 
-        chara_dasha = self._find_chara_periods_nested(list(set(chara_targets)))
+        chara_dasha = self._find_chara_periods_nested(
+            list(dict.fromkeys(chara_targets))
+        )
         sign_names = [
             ZODIAC_SIGNS[s] for s in chara_targets if isinstance(s, int) and 0 <= s < 12
         ]
@@ -4506,7 +4510,9 @@ class MasterMarriageEngine:
         for p in marriage_targets:
             if isinstance(p, str) and p in self.planets:
                 spouse_sign_targets.append(ZODIAC_SIGNS[get_sign(self.planets[p])])
-        all_targets = list(set(marriage_targets + sign_names + spouse_sign_targets))
+        all_targets = list(
+            dict.fromkeys(marriage_targets + sign_names + spouse_sign_targets)
+        )
 
         kcd = self._find_generic_periods_nested(
             self.additional_dashas.get("Kaala_Chakra_Dasha", {}),
