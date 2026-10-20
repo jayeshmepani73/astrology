@@ -65,25 +65,19 @@ def load_static_charts():
     if CHART_DIR.exists():
         for path in CHART_DIR.glob("D*.json"):
             if path.stem[1:].isdigit():
-                try:
-                    charts.append(
-                        {
-                            "key": path.stem,
-                            "type": "divisional",
-                            "data": _read_json(path),
-                        }
-                    )
-                except Exception:
-                    pass
+                charts.append(
+                    {
+                        "key": path.stem,
+                        "type": "divisional",
+                        "data": _read_json(path),
+                    }
+                )
 
     for key, path in NON_DIVISIONAL_FILES.items():
         if path.exists():
-            try:
-                charts.append(
-                    {"key": key, "type": "non_divisional", "data": _read_json(path)}
-                )
-            except Exception:
-                pass
+            charts.append(
+                {"key": key, "type": "non_divisional", "data": _read_json(path)}
+            )
 
     return sorted(charts, key=_chart_sort_key)
 

@@ -17,6 +17,15 @@ def _find_planet(chart_data, planet_name):
     raise AssertionError(f"{planet_name} not found in chart export")
 
 
+def _house_rashi_of(chart_data, planet_name):
+    """Rashi is carried by the house; planet entries do not repeat it."""
+    for house in chart_data["houses"]:
+        for position in house["planetary_positions"]:
+            if position["planet"] == planet_name:
+                return house["rashi"]
+    raise AssertionError(f"{planet_name} not found in chart export")
+
+
 def test_retrograde_planet_keeps_actual_sign_dignity():
     status = get_planet_status(
         "Mars",
@@ -104,8 +113,8 @@ def test_export_chart_includes_status_flags_and_vargottama(tmp_path):
     mars = _find_planet(chart, "Mars")
     mercury = _find_planet(chart, "Mercury")
 
-    assert mars["rashi"] == "Aries"
-    assert mars["sign"] == "Aries"
+    assert _house_rashi_of(chart, "Mars") == "Aries"
+    assert "rashi" not in mars
     assert mars["dignity"] == "Moolatrikona"
     assert mars["strength_dignity"] == "Exalted"
     assert mars["is_moolatrikona"] is True

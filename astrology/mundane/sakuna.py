@@ -2,7 +2,6 @@ import datetime
 from typing import Any
 
 from astrology.constants import DIRECTIONAL_OMENS, MALEFIC_TITHIS, NATURAL_MALEFICS
-from astrology.panchanga.muhurta import calculate_hora
 from astrology.panchanga.panchanga import get_panchanga
 from astronomy.sun_times import get_sunrise_sunset
 
@@ -114,25 +113,6 @@ def evaluate_omen(
         dipta_notes.append(f"Nakshatra ({nak}) is of fierce/dreadful nature.")
 
     # 3. Malefic Hora
-    try:
-        if sunrise <= curr_time <= sunset:
-            hora_idx = int(
-                (curr_time - sunrise).total_seconds()
-                / ((sunset - sunrise).total_seconds() / 12.0)
-            )
-            is_day = True
-        else:
-            hora_idx = 0  # simplified night fallback
-            is_day = False
-
-        calculate_hora(
-            {"datetime": curr_time}, current_snapshot, is_day
-        )  # Approximation, standard hora func needs exact formatting
-        # We will use a simplified direct hora calculation if the import fails or is complex
-    except Exception:
-        # Fallback simplified Hora logic
-        pass
-
     # Let's cleanly calculate Hora
     # Determine day ruler from date
     day_of_week = curr_time.weekday()  # 0 = Monday

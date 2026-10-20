@@ -29,9 +29,4 @@ def mock_dump(obj, fp, *args, **kwargs):
 json.dump = mock_dump
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception:
-        import traceback
-
-        traceback.print_exc()
+    main()

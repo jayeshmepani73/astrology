@@ -94,7 +94,8 @@ def get_node_sign_quality_bphs(node, sign_idx, use_some_sages=False):
 
 def is_enemy_sign(planet, sign_idx, text="BPHS"):
     """
-    Check if planet is in an enemy sign using Host-Centric Asymmetric Logic.
+    Check if planet is in an enemy sign (BPHS, planet-centric): the sign is
+    an enemy sign when the planet counts the sign lord as its enemy.
     """
     # Nodes special handling if text is BPHS (using dignity table first?)
     # Usually Enmity check applies to all. For Nodes, BPHS gives specific Dignities.

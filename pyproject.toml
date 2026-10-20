@@ -40,3 +40,11 @@ exclude = ["**/__pycache__", "venv", "tests"]
 pythonVersion = "3.12"
 typeCheckingMode = "off"
 reportUndefinedVariable = true
+
+[tool.pytest.ini_options]
+# importlib mode keeps test directories off sys.path, so tests/scripts/debug/
+# config.py cannot replace the project's config module. The two marriage
+# files are standalone scripts (no test functions) that put that directory on
+# sys.path themselves at import time, so they are not collected.
+addopts = "--import-mode=importlib --ignore=tests/scripts/test_master_marriage.py --ignore=tests/scripts/test_marriage_prediction.py"
+pythonpath = ["."]

@@ -3730,81 +3730,76 @@ class YogaVerifier:
             "Hora Lagna" in ctx["special_lagnas"]
             and "Ghati Lagna" in ctx["special_lagnas"]
         ):
-            try:
-                jl_sign = ctx["asc_sign"]
-                hl_lon = ctx["special_lagnas"]["Hora Lagna"]
-                gl_lon = ctx["special_lagnas"]["Ghati Lagna"]
+            jl_sign = ctx["asc_sign"]
+            hl_lon = ctx["special_lagnas"]["Hora Lagna"]
+            gl_lon = ctx["special_lagnas"]["Ghati Lagna"]
 
-                hl_sign = get_sign(hl_lon)
-                gl_sign = get_sign(gl_lon)
+            hl_sign = get_sign(hl_lon)
+            gl_sign = get_sign(gl_lon)
 
-                # Check for any planet aspecting all three
-                # Jaimini Aspects:
-                # Movable (1,4,7,10) aspect Fixed (2,5,8,11) except adjacent
-                # Fixed aspect Movable except adjacent
-                # Dual aspect other Duals
+            # Check for any planet aspecting all three
+            # Jaimini Aspects:
+            # Movable (1,4,7,10) aspect Fixed (2,5,8,11) except adjacent
+            # Fixed aspect Movable except adjacent
+            # Dual aspect other Duals
 
-                def get_rashi_aspects(s):
-                    # s is 0-based index
-                    from astrology.utils import check_dual, check_fixed, check_movable
+            def get_rashi_aspects(s):
+                # s is 0-based index
+                from astrology.utils import check_dual, check_fixed, check_movable
 
-                    if check_movable(
-                        s + 1
-                    ):  # util expects 1-based house num for k/t checks? No, Movable check usually expects Sign Index?
-                        # Let's check utility usage or implement raw.
-                        # Raw: 0(Ar), 3(Cn), 6(Li), 9(Cp) -> Aspect Fixed (1,4,7,10) except (s+1) or (s-1)?
-                        # Aries(0) aspects Leo(4), Scorp(7), Aqu(10) (Fixed, excludes Tau(1))
-                        # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
-                        # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
-                        # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
-                        if s == 0:
-                            return [4, 7, 10]
-                        if s == 3:
-                            return [7, 10, 1]
-                        if s == 6:
-                            return [10, 1, 4]
-                        if s == 9:
-                            return [1, 4, 7]
+                if check_movable(
+                    s + 1
+                ):  # util expects 1-based house num for k/t checks? No, Movable check usually expects Sign Index?
+                    # Let's check utility usage or implement raw.
+                    # Raw: 0(Ar), 3(Cn), 6(Li), 9(Cp) -> Aspect Fixed (1,4,7,10) except (s+1) or (s-1)?
+                    # Aries(0) aspects Leo(4), Scorp(7), Aqu(10) (Fixed, excludes Tau(1))
+                    # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
+                    # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
+                    # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
+                    if s == 0:
+                        return [4, 7, 10]
+                    if s == 3:
+                        return [7, 10, 1]
+                    if s == 6:
+                        return [10, 1, 4]
+                    if s == 9:
+                        return [1, 4, 7]
 
-                    elif check_fixed(s + 1):
-                        # Fixed aspects Movable except adjacent (prev)
-                        # Tau(1) aspects Cn(3), Li(6), Cp(9) (Movable, excludes Ar(0))
-                        # Leo(4) aspects Li(6), Cp(9), Ar(0) (Movable, excludes Cn(3))
-                        # Sc(7) aspects Cp(9), Ar(0), Cn(3) (Movable, excludes Li(6))
-                        # Aq(10) aspects Ar(0), Cn(3), Li(6) (Movable, excludes Cp(9))
-                        if s == 1:
-                            return [3, 6, 9]
-                        if s == 4:
-                            return [6, 9, 0]
-                        if s == 7:
-                            return [9, 0, 3]
-                        if s == 10:
-                            return [0, 3, 6]
+                elif check_fixed(s + 1):
+                    # Fixed aspects Movable except adjacent (prev)
+                    # Tau(1) aspects Cn(3), Li(6), Cp(9) (Movable, excludes Ar(0))
+                    # Leo(4) aspects Li(6), Cp(9), Ar(0) (Movable, excludes Cn(3))
+                    # Sc(7) aspects Cp(9), Ar(0), Cn(3) (Movable, excludes Li(6))
+                    # Aq(10) aspects Ar(0), Cn(3), Li(6) (Movable, excludes Cp(9))
+                    if s == 1:
+                        return [3, 6, 9]
+                    if s == 4:
+                        return [6, 9, 0]
+                    if s == 7:
+                        return [9, 0, 3]
+                    if s == 10:
+                        return [0, 3, 6]
 
-                    elif check_dual(s + 1):
-                        # Dual(2,5,8,11) aspects other Duals
-                        # Gem(2) aspects Vir(5), Sag(8), Pis(11)
-                        others = list(DUAL_SIGNS)  # Make a copy to modify
-                        others.remove(s)
-                        return others
-                    return []
+                elif check_dual(s + 1):
+                    # Dual(2,5,8,11) aspects other Duals
+                    # Gem(2) aspects Vir(5), Sag(8), Pis(11)
+                    others = list(DUAL_SIGNS)  # Make a copy to modify
+                    others.remove(s)
+                    return others
+                return []
 
-                target_signs = {jl_sign, hl_sign, gl_sign}
+            target_signs = {jl_sign, hl_sign, gl_sign}
 
-                for _p_name, p_lon in ctx["planets"].items():
-                    p_sign = get_sign(p_lon)
-                    aspects = set(get_rashi_aspects(p_sign))
-                    aspects.add(
-                        p_sign
-                    )  # Planet aspects its own sign by presence? Usually yes for "influence".
+            for _p_name, p_lon in ctx["planets"].items():
+                p_sign = get_sign(p_lon)
+                aspects = set(get_rashi_aspects(p_sign))
+                aspects.add(
+                    p_sign
+                )  # Planet aspects its own sign by presence? Usually yes for "influence".
 
-                    # Check coverage
-                    if target_signs.issubset(aspects):
-                        return True
-
-            except Exception:
-                # Fallback to standard check if calculation fails
-                pass
+                # Check coverage
+                if target_signs.issubset(aspects):
+                    return True
 
         # 2. Fallback to Karaka Association (Standard)
         return (

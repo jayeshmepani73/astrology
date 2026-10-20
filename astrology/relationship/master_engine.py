@@ -19,6 +19,7 @@ from astrology.horoscope.divisional import d9_navamsa
 from astrology.runtime_clock import ensure_utc, run_now_utc
 from astrology.strengths.combustion import check_combustion_simple as is_combust_simple
 from astrology.utils import (
+    check_ithasala,
     check_nadi_trine_connection,
     get_house_lord,
     get_house_num_from_lagna,
@@ -82,22 +83,16 @@ class MasterMarriageEngine:
             return float(lon_val["Longitude"])
         if isinstance(lon_val, str):
             # Try to handle DMS or simple float as string
-            try:
-                if "°" in lon_val:
-                    # Simple DMS parser: "DD° MM' SS.SS\""
-                    parts = re.findall(r"(\d+\.?\d*)", lon_val)
-                    if len(parts) >= 1:
-                        d = float(parts[0])
-                        m = float(parts[1]) if len(parts) > 1 else 0
-                        s = float(parts[2]) if len(parts) > 2 else 0
-                        return d + m / 60.0 + s / 3600.0
-                return float(lon_val)
-            except Exception:
-                return 0.0
-        try:
-            return float(lon_val or 0.0)
-        except Exception:
-            return 0.0
+            if "°" in lon_val:
+                # Simple DMS parser: "DD° MM' SS.SS\""
+                parts = re.findall(r"(\d+\.?\d*)", lon_val)
+                if len(parts) >= 1:
+                    d = float(parts[0])
+                    m = float(parts[1]) if len(parts) > 1 else 0
+                    s = float(parts[2]) if len(parts) > 2 else 0
+                    return d + m / 60.0 + s / 3600.0
+            return float(lon_val)
+        return float(lon_val or 0.0)
 
     def __init__(self, **kwargs):
         """
@@ -210,16 +205,13 @@ class MasterMarriageEngine:
             if dt.tzinfo is None:
                 tz_name = self.birth_data.get("timezone")
                 if tz_name:
-                    try:
-                        from zoneinfo import ZoneInfo
+                    from zoneinfo import ZoneInfo
 
-                        dt = dt.replace(tzinfo=ZoneInfo(str(tz_name)))
-                    except Exception:
-                        dt = ensure_utc(dt)
+                    dt = dt.replace(tzinfo=ZoneInfo(str(tz_name)))
                 else:
                     dt = ensure_utc(dt)
             return dt
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return None
 
     def _build_prediction_window(self) -> dict[str, Any]:
@@ -247,19 +239,13 @@ class MasterMarriageEngine:
         end_dt = None
 
         if self.birth_dt:
-            try:
-                from dateutil.relativedelta import relativedelta
+            from dateutil.relativedelta import relativedelta
 
-                birth_utc = self.birth_dt.astimezone(datetime.UTC)
-                start_dt = birth_utc + relativedelta(years=age_start)
-                end_dt = birth_utc + relativedelta(years=age_end)
-                if age_now >= 18 and start_dt < now_utc:
-                    start_dt = now_utc
-            except Exception:
+            birth_utc = self.birth_dt.astimezone(datetime.UTC)
+            start_dt = birth_utc + relativedelta(years=age_start)
+            end_dt = birth_utc + relativedelta(years=age_end)
+            if age_now >= 18 and start_dt < now_utc:
                 start_dt = now_utc
-                end_dt = now_utc + datetime.timedelta(
-                    days=max(1, (age_end - age_start) * 365)
-                )
         else:
             if age_now < 18:
                 start_dt = now_utc + datetime.timedelta(days=(18 - age_now) * 365)
@@ -295,12 +281,9 @@ class MasterMarriageEngine:
 
         # Age-based timelines (e.g., start_age/end_age).
         if self._is_age_like_value(start_date) and self._is_age_like_value(end_date):
-            try:
-                s_age = float(start_date)
-                e_age = float(end_date)
-                return not (e_age < age_start or s_age > age_end)
-            except Exception:
-                return False
+            s_age = float(start_date)
+            e_age = float(end_date)
+            return not (e_age < age_start or s_age > age_end)
 
         # Date-based timelines.
         try:
@@ -337,7 +320,7 @@ class MasterMarriageEngine:
                 e_age = relativedelta(e_dt, bdt).years
                 return not (e_age < age_start or s_age > age_end)
             return True
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return False
 
     def _clip_period_to_prediction_window(
@@ -356,22 +339,19 @@ class MasterMarriageEngine:
 
         # Age-based windows
         if self._is_age_like_value(start_val) and self._is_age_like_value(end_val):
-            try:
-                s_age = float(start_val)
-                e_age = float(end_val)
-                if age_start is None or age_end is None:
-                    return (start_val, end_val)
-                cs = max(s_age, float(age_start))
-                ce = min(e_age, float(age_end))
-                if ce <= cs:
-                    return None
-
-                def _cast_age(v: float) -> Any:
-                    return v
-
-                return (_cast_age(cs), _cast_age(ce))
-            except Exception:
+            s_age = float(start_val)
+            e_age = float(end_val)
+            if age_start is None or age_end is None:
+                return (start_val, end_val)
+            cs = max(s_age, float(age_start))
+            ce = min(e_age, float(age_end))
+            if ce <= cs:
                 return None
+
+            def _cast_age(v: float) -> Any:
+                return v
+
+            return (_cast_age(cs), _cast_age(ce))
 
         # Date-based windows
         try:
@@ -400,7 +380,7 @@ class MasterMarriageEngine:
                     return None
                 return (cs.isoformat(), ce.isoformat())
             return (start_val, end_val)
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return (start_val, end_val)
 
     def _as_display_datetime(self, val: Any) -> Any:
@@ -413,15 +393,12 @@ class MasterMarriageEngine:
 
         # Age-like values -> absolute datetime (from birth_dt) for showcase readability.
         if self._is_age_like_value(val) and self.birth_dt:
-            try:
-                age = float(val)
-                bdt = self.birth_dt
-                if bdt.tzinfo is None:
-                    bdt = ensure_utc(bdt)
-                dt = bdt + datetime.timedelta(days=age * 365.2425)
-                return dt.isoformat()
-            except Exception:
-                return val
+            age = float(val)
+            bdt = self.birth_dt
+            if bdt.tzinfo is None:
+                bdt = ensure_utc(bdt)
+            dt = bdt + datetime.timedelta(days=age * 365.2425)
+            return dt.isoformat()
 
         # Date-like values -> normalized ISO datetime.
         try:
@@ -431,7 +408,7 @@ class MasterMarriageEngine:
             if dt.tzinfo is None:
                 dt = ensure_utc(dt)
             return dt.isoformat()
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return val
 
     def _calculate_sambandha(self, lord1: str, lord2: str) -> dict[str, Any]:
@@ -552,7 +529,7 @@ class MasterMarriageEngine:
         try:
             start_dt = parse(start_date_str)
             end_dt = parse(end_date_str)
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return []
 
         if not (self.prediction_window or {}).get("active", False):
@@ -778,10 +755,7 @@ class MasterMarriageEngine:
     def _safe_double_transits(self, start: Any, end: Any) -> Any:
         if self._is_age_like_value(start) or self._is_age_like_value(end):
             return []
-        try:
-            return self._calculate_double_transits(str(start), str(end))
-        except Exception:
-            return []
+        return self._calculate_double_transits(str(start), str(end))
 
     def _get_sign_at(self, planet_id: int, dt: datetime.datetime, flags: int) -> int:
         jd = jme.jd_from_datetime(dt)
@@ -990,11 +964,8 @@ class MasterMarriageEngine:
         if isinstance(val, str):
             s = val.strip()
             if re.fullmatch(r"\d+(\.\d+)?", s):
-                try:
-                    n = float(s)
-                    return 0 <= n <= 130
-                except Exception:
-                    return False
+                n = float(s)
+                return 0 <= n <= 130
         return False
 
     def _ul_sign_index(self) -> int | None:
@@ -1815,27 +1786,24 @@ class MasterMarriageEngine:
                     )
 
         # Use existing YogaVerifier for additional marriage yogas
-        try:
-            y_verifier = YogaVerifier()
-            all_yogas = y_verifier.verify_chart(self.planets, self.asc_lon)
-            for yoga in all_yogas:
-                if any(
-                    term in yoga.get("name", "").lower()
-                    for term in ["marriage", "darapada", "kalatra", "vivaha"]
-                ):
-                    if not any(y.get("Name") == yoga["name"] for y in yogas):
-                        yogas.append(
-                            {
-                                "Text": "Classical",
-                                "Name": yoga["name"],
-                                "Effect": yoga.get("description", ""),
-                                "Severity": "Benefic"
-                                if yoga.get("is_auspicious", True)
-                                else "Malefic",
-                            }
-                        )
-        except Exception:
-            pass
+        y_verifier = YogaVerifier()
+        all_yogas = y_verifier.verify_chart(self.planets, self.asc_lon)
+        for yoga in all_yogas:
+            if any(
+                term in yoga.get("name", "").lower()
+                for term in ["marriage", "darapada", "kalatra", "vivaha"]
+            ):
+                if not any(y.get("Name") == yoga["name"] for y in yogas):
+                    yogas.append(
+                        {
+                            "Text": "Classical",
+                            "Name": yoga["name"],
+                            "Effect": yoga.get("description", ""),
+                            "Severity": "Benefic"
+                            if yoga.get("is_auspicious", True)
+                            else "Malefic",
+                        }
+                    )
 
         return yogas
 
@@ -2581,20 +2549,16 @@ class MasterMarriageEngine:
                 )
 
         # Ithasala Yoga (applying aspect) and Easarpha Yoga (separating aspect)
-        # Using existing tajika_engine functions
-        try:
-            ithasala = tajika_engine.check_ithasala("Venus", "Jupiter", self.planets)
-            if ithasala[0]:
-                tajika_yogas.append(
-                    {
-                        "Name": "Ithasala Yoga",
-                        "Effect": "Applying aspect between Venus-Jupiter = marriage promise",
-                        "Details": ithasala[1],
-                        "Reference": "Tājika Nīlakaṇṭhī",
-                    }
-                )
-        except Exception:
-            pass
+        ithasala = check_ithasala("Venus", "Jupiter", self.planets)
+        if ithasala[0]:
+            tajika_yogas.append(
+                {
+                    "Name": "Ithasala Yoga",
+                    "Effect": "Applying aspect between Venus-Jupiter = marriage promise",
+                    "Details": ithasala[1],
+                    "Reference": "Tājika Nīlakaṇṭhī",
+                }
+            )
 
         if tajika_yogas:
             result["Tajika_Yogas"] = tajika_yogas
@@ -4157,7 +4121,7 @@ class MasterMarriageEngine:
 
             dt = parse(str(val))
             return dt if dt.tzinfo else ensure_utc(dt)
-        except Exception:
+        except (ValueError, TypeError, OverflowError):
             return None
 
     def _normalize_intervals(self, intervals: list[Any]) -> list[Any]:

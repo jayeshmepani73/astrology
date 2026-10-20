@@ -50,6 +50,9 @@ PANCHANGA_LOCALE = "en"
 # Canonical Ṣaṇṇavati default. Other presentation profiles may be added
 # without changing the astronomical/tithi engine.
 PANCHANG_SHANNAVATI_PROFILE = "dharma_sindhu"
+# Festival tradition used when a rule has tradition variants (panchang-core
+# config('panchang.festivals.default_tradition')).
+PANCHANG_DEFAULT_TRADITION = "Vaishnava"
 
 import logging
 

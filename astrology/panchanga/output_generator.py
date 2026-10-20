@@ -11,12 +11,8 @@ from astrology.enums import CalendarType
 from astrology.panchanga.festival_rules import FESTIVALS
 from astrology.panchanga.panchang_service import PanchangService
 from astrology.runtime_clock import run_now_utc
-
-try:
-    from config import PANCHANG_SHANNAVATI_PROFILE
-except Exception:  # pragma: no cover
-    PANCHANG_SHANNAVATI_PROFILE = "dharma_sindhu"
 from astronomy.eclipse_service import EclipseService
+from config import PANCHANG_SHANNAVATI_PROFILE
 
 
 class OutputGeneratorService:

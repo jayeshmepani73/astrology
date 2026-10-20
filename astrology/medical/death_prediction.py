@@ -1005,15 +1005,12 @@ class DeathPredictionEngine:
 
         def _parse_date_range(dr_str):
             """Parse 'YYYY-MM-DD ... to YYYY-MM-DD ...' to (start, end) datetimes."""
-            try:
-                parts = dr_str.split(" to ")
-                start_str = parts[0].strip().split("+")[0].split(".")[0].strip()
-                end_str = parts[1].strip().split("+")[0].split(".")[0].strip()
-                start = datetime.datetime.strptime(start_str, "%Y-%m-%d %H:%M:%S")
-                end = datetime.datetime.strptime(end_str, "%Y-%m-%d %H:%M:%S")
-                return start, end
-            except Exception:
-                return None, None
+            parts = dr_str.split(" to ")
+            start_str = parts[0].strip().split("+")[0].split(".")[0].strip()
+            end_str = parts[1].strip().split("+")[0].split(".")[0].strip()
+            start = datetime.datetime.strptime(start_str, "%Y-%m-%d %H:%M:%S")
+            end = datetime.datetime.strptime(end_str, "%Y-%m-%d %H:%M:%S")
+            return start, end
 
         # Filter and score triggers
         scored_windows = []
@@ -1074,14 +1071,9 @@ class DeathPredictionEngine:
 
             # Predicted age at death
             if self.birth_datetime:
-                try:
-                    mid_date = datetime.datetime.strptime(top["date_start"], "%Y-%m-%d")
-                    predicted_age = mid_date.year - self.birth_datetime.year
-                    synthesis["Primary_Predicted_Window"]["Predicted_Age"] = (
-                        predicted_age
-                    )
-                except Exception:
-                    pass
+                mid_date = datetime.datetime.strptime(top["date_start"], "%Y-%m-%d")
+                predicted_age = mid_date.year - self.birth_datetime.year
+                synthesis["Primary_Predicted_Window"]["Predicted_Age"] = predicted_age
         else:
             synthesis["Primary_Predicted_Window"] = {
                 "Note": "No Dasha trigger windows fall within the calculated longevity danger zone. This suggests strong protective factors are active."

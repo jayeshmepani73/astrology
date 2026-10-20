@@ -490,12 +490,9 @@ class FestivalService:
         return self._strip_english_companion_fields(out)
 
     def _current_locale(self) -> str:
-        try:
-            from config import PANCHANGA_LOCALE
+        from config import PANCHANGA_LOCALE
 
-            return str(PANCHANGA_LOCALE or "en")
-        except Exception:
-            return "en"
+        return str(PANCHANGA_LOCALE or "en")
 
     def _strip_english_companion_fields(self, payload: Any) -> Any:
         """Remove english_name companion fields from non-English localized payloads."""
@@ -525,17 +522,9 @@ class FestivalService:
 
     def default_festival_tradition(self) -> str:
         """Mirror config('panchang.festivals.default_tradition') — panchang-core is Vaishnava."""
-        try:
-            from config import PANCHANG_DEFAULT_TRADITION
+        from config import PANCHANG_DEFAULT_TRADITION
 
-            return str(PANCHANG_DEFAULT_TRADITION or "Vaishnava")
-        except Exception:
-            try:
-                from config import FESTIVAL_DEFAULT_TRADITION
-
-                return str(FESTIVAL_DEFAULT_TRADITION or "Vaishnava")
-            except Exception:
-                return "Vaishnava"
+        return str(PANCHANG_DEFAULT_TRADITION)
 
     def phase_tithi_number_from_details(self, details: dict[str, Any]) -> int:
         """Phase tithi 1..15 (handles Krishna absolute 16..30)."""
@@ -880,10 +869,7 @@ class FestivalService:
             method = getattr(self.rule_engine, method_name, None)
             if not callable(method):
                 return False
-            try:
-                return bool(method(rules))
-            except Exception:
-                return False
+            return bool(method(rules))
 
         is_ekadashi_table = bool(rules.get("ekadashi_nirnay_table")) or _safe_rule_flag(
             "is_ekadashi_nirnay_rule"
@@ -1206,12 +1192,12 @@ class FestivalService:
     def _with_festival_timing_window(
         self, festival: dict[str, Any], resolved: dict[str, Any]
     ) -> dict[str, Any]:
-        visibility_window = resolved.get("visibility_window")
-        if not isinstance(visibility_window, dict):
+        decision = resolved.get("decision")
+        if not isinstance(decision, dict):
             return festival
 
-        start_jd = visibility_window.get("start_jd")
-        end_jd = visibility_window.get("end_jd")
+        start_jd = decision.get("moon_visibility_start_jd")
+        end_jd = decision.get("moon_visibility_end_jd")
         if start_jd is None or end_jd is None:
             return festival
 
@@ -1391,10 +1377,8 @@ class FestivalService:
     def _localized_string(self, value: Any) -> str | None:
         if not isinstance(value, str) or not value:
             return None
-        try:
-            from astrology.panchanga.pc_string_en import PC_STRING_EN
-        except Exception:  # pragma: no cover
-            PC_STRING_EN = {}
+        from astrology.panchanga.pc_string_en import PC_STRING_EN
+
         # Prefer panchang-core Localization String/en map for exact output parity.
         if value in PC_STRING_EN:
             return PC_STRING_EN[value]
@@ -1539,12 +1523,9 @@ class FestivalService:
         calendar: dict[str, Any],
         fallback_paksha: str = "Shukla",
     ) -> Any:
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            cal_val = str(PANCHANGA_CALENDAR_TYPE)
-        except Exception:
-            cal_val = "Amanta"
+        cal_val = str(PANCHANGA_CALENDAR_TYPE)
 
         calendar_type = str(calendar.get("Calendar_Type", cal_val)).lower()
         if calendar_type == "purnimanta" and "paksha_purnimanta" in rules:
@@ -2917,12 +2898,14 @@ class FestivalService:
     def karmakala_window_jd_from_details(
         self, details: dict[str, Any], karmakala_type: str
     ) -> dict[str, float] | None:
-        try:
-            return self.rule_engine.karmakala_window_jd(
-                karmakala_type, details.get("Resolution_Context") or {}
-            )
-        except Exception:
+        ctx = details.get("Resolution_Context") or {}
+        if not all(
+            isinstance(ctx.get(key), (int, float))
+            and not isinstance(ctx.get(key), bool)
+            for key in ("sunrise_jd", "sunset_jd", "next_sunrise_jd")
+        ):
             return None
+        return self.rule_engine.karmakala_window_jd(karmakala_type, ctx)
 
     def interval_covers_full_karmakala(
         self,

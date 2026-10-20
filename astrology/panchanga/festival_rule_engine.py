@@ -104,18 +104,13 @@ class FestivalRuleEngine:
         # Named Ashwina Amavasya under purnimanta is the prior (Mahalaya) Amavasya and must
         # use sunrise attribution (e.g. 2026-10-10). Deepavali/Chopda/Lakshmi always keep
         # amanta Ashwina aparahna civil-day logic under both calendars (e.g. 2026-11-08).
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            cal_early = str(
-                (today.get("Hindu_Calendar") or {}).get(
-                    "Calendar_Type", PANCHANGA_CALENDAR_TYPE
-                )
-            ).lower()
-        except Exception:
-            cal_early = str(
-                (today.get("Hindu_Calendar") or {}).get("Calendar_Type", "amanta")
-            ).lower()
+        cal_early = str(
+            (today.get("Hindu_Calendar") or {}).get(
+                "Calendar_Type", PANCHANGA_CALENDAR_TYPE
+            )
+        ).lower()
         if (
             cal_early == "purnimanta"
             and bool(rule.get("darsha_amavasya_aparahna_table", False))
@@ -1220,12 +1215,9 @@ class FestivalRuleEngine:
         calendar: dict[str, Any],
         fallback_paksha: str = "Shukla",
     ) -> Any:
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            cal_val = str(PANCHANGA_CALENDAR_TYPE)
-        except Exception:
-            cal_val = "Amanta"
+        cal_val = str(PANCHANGA_CALENDAR_TYPE)
 
         calendar_type = str(calendar.get("Calendar_Type", cal_val)).lower()
         if calendar_type == "purnimanta" and "paksha_purnimanta" in rule:
@@ -2473,14 +2465,9 @@ class FestivalRuleEngine:
         # Vaishnava default_tradition: never let madhyahna entry prefer override
         # Vaishnava Ekadashi nirnay (named must match ISKCON fasting day).
         is_vaishnava_mode = True
-        try:
-            from config import PANCHANG_DEFAULT_TRADITION
+        from config import PANCHANG_DEFAULT_TRADITION
 
-            is_vaishnava_mode = (
-                str(PANCHANG_DEFAULT_TRADITION or "Vaishnava").lower() == "vaishnava"
-            )
-        except Exception:
-            is_vaishnava_mode = True
+        is_vaishnava_mode = str(PANCHANG_DEFAULT_TRADITION).lower() == "vaishnava"
         if bool(rule.get("prefer_tithi_entry_before_madhyahna", False)) and not (
             is_vaishnava_mode and is_ekadashi_rule
         ):
@@ -2634,15 +2621,27 @@ class FestivalRuleEngine:
             or self.is_sankashti_rule(rule)
         )
 
+    @staticmethod
+    def _single_rule_tithi(rule: dict[str, Any]) -> int:
+        """The rule's tithi when it names exactly one; 0 for multi-tithi rules.
+
+        Some rules list several tithis (``"tithi": [..]``); such a rule is not a
+        single Ekadashi, Trayodashi or Chaturthi rule.
+        """
+        value = rule.get("tithi", 0) or 0
+        if isinstance(value, (list, tuple)):
+            return 0
+        return int(value)
+
     def is_ekadashi_nirnay_rule(self, rule: dict[str, Any]) -> bool:
-        return int(rule.get("tithi", 0) or 0) == 11 and (
+        return self._single_rule_tithi(rule) == 11 and (
             bool(rule.get("ekadashi_nirnay_table", False))
             or bool(rule.get("require_vaishnava_ekadashi_today", False))
         )
 
     def is_pradosh_rule(self, rule: dict[str, Any]) -> bool:
         return (
-            int(rule.get("tithi", 0) or 0) == 13
+            self._single_rule_tithi(rule) == 13
             and self.normalize_karmakala_type(str(rule.get("karmakala_type", "")))
             == "pradosha"
             and bool(rule.get("fasting", False))
@@ -2650,7 +2649,7 @@ class FestivalRuleEngine:
 
     def is_sankashti_rule(self, rule: dict[str, Any]) -> bool:
         return (
-            int(rule.get("tithi", 0) or 0) == 4
+            self._single_rule_tithi(rule) == 4
             and str(rule.get("paksha", "")) == "Krishna"
             and self.normalize_karmakala_type(str(rule.get("karmakala_type", "")))
             == "moonrise"
@@ -3116,12 +3115,9 @@ class FestivalRuleEngine:
             # Only Purnima in window without sunrise Uttara Phalguni — defer.
             return None
 
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
-        except Exception:
-            cal_default = "amanta"
+        cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
 
         calendar_type = str(
             today.get("Hindu_Calendar", {}).get("Calendar_Type", cal_default)
@@ -3221,12 +3217,9 @@ class FestivalRuleEngine:
                 )
             )
         )
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
-        except Exception:
-            cal_default = "amanta"
+        cal_default = str(PANCHANGA_CALENDAR_TYPE).lower()
         calendar_type = str(calendar.get("Calendar_Type", cal_default)).lower()
 
         allowed_amanta = [
@@ -3919,18 +3912,9 @@ class FestivalRuleEngine:
 
     def _date_start_jd(self, date: datetime.date) -> float:
         """Julian Day at 00:00 (gregorian) for civil-date boundary comparisons."""
-        try:
-            from astronomy.jme_compat import julday
+        from astronomy.jme_compat import julday
 
-            return float(julday(date.year, date.month, date.day, 0.0))
-        except Exception:
-            y, m, d = date.year, date.month, date.day
-            if m <= 2:
-                y -= 1
-                m += 12
-            a = y // 100
-            b = 2 - a + a // 4
-            return int(365.25 * (y + 4716)) + int(30.6001 * (m + 1)) + d + b - 1524.5
+        return float(julday(date.year, date.month, date.day, 0.0))
 
     def resolve_gauri_tritiya_truth_table(
         self, candidates: list[dict[str, Any]]
@@ -4155,10 +4139,7 @@ class FestivalRuleEngine:
         self, candidate: dict[str, Any], reason: str
     ) -> dict[str, Any]:
         winner = self.mark_special_winner(candidate, reason)
-        try:
-            is_angarak = datetime.date.fromisoformat(str(winner["date"])).weekday() == 1
-        except Exception:
-            is_angarak = False
+        is_angarak = datetime.date.fromisoformat(str(winner["date"])).weekday() == 1
         winner["sankashti_selection"] = {
             "is_angarak_sankashti": is_angarak,
             "special_name": "Angarak Sankashti Chaturthi" if is_angarak else None,

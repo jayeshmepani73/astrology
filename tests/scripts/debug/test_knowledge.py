@@ -21,13 +21,13 @@ def test_knowledge_base():
         for key in ["name", "sanskrit_name", "ruler", "element", "nature"]:
             assert key in s_data, f"Sign {s_id} missing {key}"
 
-        # Check New Detailed Structures
-        assert "description" in s_data, f"Sign {s_id} missing description"
-        desc = s_data["description"]
-        if isinstance(desc, dict):
-            # Expecting dict with bphs, jaimini, etc.
-            assert "bphs" in desc, f"Sign {s_id} description missing BPHS"
-            assert "nadi" in desc, f"Sign {s_id} description missing Nadi"
+        # Classical descriptions are grouped by tradition.
+        assert "descriptive_traditions" in s_data, (
+            f"Sign {s_id} missing descriptive_traditions"
+        )
+        desc = s_data["descriptive_traditions"]
+        assert "bphs" in desc, f"Sign {s_id} descriptive_traditions missing BPHS"
+        assert "nadi" in desc, f"Sign {s_id} descriptive_traditions missing Nadi"
 
         assert "attributes" in s_data, f"Sign {s_id} missing attributes"
         attrs = s_data["attributes"]
@@ -37,21 +37,14 @@ def test_knowledge_base():
 
         assert "destiny_patterns" in s_data, f"Sign {s_id} missing destiny_patterns"
         assert "planetary_nuances" in s_data, f"Sign {s_id} missing planetary_nuances"
-        # Check for 'neutral' key in planetary_nuances
-        assert "neutral" in s_data["planetary_nuances"], (
-            f"Sign {s_id} planetary_nuances missing 'neutral' key"
-        )
-
-    # Deep check for one sign (e.g., Aries - 0)
-    aries = ZODIAC_SIGNS[0]
-    assert "planetary_nuances" in aries
-    assert "neutral" in aries["planetary_nuances"], (
-        "Aries nuances should have 'neutral' key"
-    )
+        for key in ("exalted", "debilitated", "moolatrikona", "planetary_relations"):
+            assert key in s_data["planetary_nuances"], (
+                f"Sign {s_id} planetary_nuances missing '{key}'"
+            )
 
     # Check Sagittarius Moolatrikona correction
     sagittarius = ZODIAC_SIGNS[8]
-    assert "Jupiter" in sagittarius["planetary_nuances"]["moolatrikona"], (
+    assert sagittarius["planetary_nuances"]["moolatrikona"]["planet"] == "Jupiter", (
         "Sagittarius Moolatrikona should be Jupiter"
     )
 
@@ -62,10 +55,6 @@ def test_knowledge_base():
     # ---------------------------------------------------------
     print(f"\n[HOUSES] Count: {len(HOUSES)}")
     assert len(HOUSES) == 12, "Should be 12 houses"
-    # Deep check for one house (e.g., 2nd House)
-    h2 = HOUSES[2]
-    assert "significations" in h2
-    assert "neutral_planets" in h2, "House 2 should have 'neutral_planets'"
 
     for h_id, h_data in HOUSES.items():
         # Check New Fields
@@ -74,8 +63,10 @@ def test_knowledge_base():
         assert "physical" in sigs, f"House {h_id} missing physical significations"
         assert "spiritual" in sigs, f"House {h_id} missing spiritual significations"
 
-        assert "bphs_description" in h_data, f"House {h_id} missing bphs_description"
-        assert "nadi_attributes" in h_data, f"House {h_id} missing nadi_attributes"
+        assert "bphs" in h_data["classical_perspectives"], (
+            f"House {h_id} classical_perspectives missing BPHS"
+        )
+        assert "karmic_framework" in h_data, f"House {h_id} missing karmic_framework"
         assert "physiodynamics" in h_data, f"House {h_id} missing physiodynamics"
         assert "remedial_measures" in h_data, f"House {h_id} missing remedial_measures"
 
@@ -120,9 +111,9 @@ def test_knowledge_base():
         f" -> Aries Nadi Insight: {ZODIAC_SIGNS[0]['attributes']['spiritual'].get('nadi_insight')}"
     )
     print(
-        f" -> 5th House Karma: {HOUSES[5]['nadi_attributes'].get('karmic_indicator')}"
+        f" -> 5th House Karma: {HOUSES[5]['karmic_framework'].get('prarabdha_karma')}"
     )
-    print(f" -> Mandi Remedy: {PLANETS['Upagrahas']['Mandi'].get('remedy')}")
+    print(f" -> Mandi Effects: {PLANETS['Upagrahas']['Mandi'].get('effects')}")
 
     print("\n✅ Verification COMPLETE. All checks passed.")
 

@@ -11,42 +11,32 @@ def test_utils():
     print("Testing BPHS Utils...")
 
     # 1. Test Asymmetric Enmity: Sun in Capricorn
-    # Host: Saturn (9). Saturn's view of Sun: Enemy?
-    # PARASHARA_RELATIONSHIPS['Saturn']['enemies'] -> ['Sun', 'Moon', 'Mars']
-    # So is_enemy_sign('Sun', 9) should be True.
+    # Sun's view of the host Saturn: PARASHARA_RELATIONSHIPS['Sun']['enemies']
+    # includes Saturn, so is_enemy_sign('Sun', 9) is True.
     res = is_enemy_sign("Sun", 9)
     print(
-        f"Sun in Capricorn (Host Saturn hates Sun): is_enemy_sign? {res} (Expected: True)"
+        f"Sun in Capricorn (Sun counts Saturn as enemy): is_enemy_sign? {res} (Expected: True)"
     )
     assert res, "Sun in Capricorn should be Enemy Sign"
 
-    # 2. Test Symmetric/Neutral: Moon in Capricorn
-    # Host: Saturn (9). Saturn's view of Moon: Enemy?
-    # PARASHARA_RELATIONSHIPS['Saturn']['enemies'] -> ['Sun', 'Moon', 'Mars']. Yes.
+    # 2. Planet-centric (BPHS): the planet's own view of the sign lord decides.
+    # Moon has no enemies (PARASHARA_RELATIONSHIPS['Moon']['enemies'] lists
+    # only the nodes), so Moon in Capricorn is not an enemy sign even though
+    # Saturn counts the Moon as an enemy.
     res = is_enemy_sign("Moon", 9)
-    print(
-        f"Moon in Capricorn (Host Saturn hates Moon): is_enemy_sign? {res} (Expected: True)"
-    )
-    assert res, "Moon in Capricorn should be Enemy Sign"
+    print(f"Moon in Capricorn: is_enemy_sign? {res} (Expected: False)")
+    assert not res, "Moon in Capricorn is not an enemy sign for the Moon"
 
-    # Wait, reverse check? Saturn in Cancer (3). Host Moon.
-    # Moon's view of Saturn: Neutral.
-    # So is_enemy_sign('Saturn', 3) should be False (Neutral).
+    # Saturn in Cancer: Saturn counts the Moon (host) as an enemy.
     res = is_enemy_sign("Saturn", 3)
-    print(
-        f"Saturn in Cancer (Host Moon is neutral to Saturn): is_enemy_sign? {res} (Expected: False)"
-    )
-    assert not res, "Saturn in Cancer should be Neutral Sign"
+    print(f"Saturn in Cancer: is_enemy_sign? {res} (Expected: True)")
+    assert res, "Saturn in Cancer is an enemy sign for Saturn"
 
-    # 3. Test Mars-Ketu update
-    # Host: Mars (0 - Aries). Guest: Ketu.
-    # Mars view of Ketu: Friend (Updated).
-    # So is_enemy_sign('Ketu', 0) should be False.
+    # 3. Nodes have no BPHS Ch. 3 relationships; their dignity is checked with
+    # get_node_sign_quality_bphs, so is_enemy_sign is False for them.
     res = is_enemy_sign("Ketu", 0)
-    print(
-        f"Ketu in Aries (Host Mars friends Ketu): is_enemy_sign? {res} (Expected: False)"
-    )
-    assert not res, "Ketu in Aries should be Friend Sign"
+    print(f"Ketu in Aries (node): is_enemy_sign? {res} (Expected: False)")
+    assert not res, "Nodes are never reported as in an enemy sign"
 
     # 4. Test Node Dignities (BPHS)
     # Rahu in Taurus (1) -> Exalted

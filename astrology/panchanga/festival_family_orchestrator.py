@@ -381,19 +381,13 @@ class FestivalFamilyOrchestrator:
             return None
 
         # Resolve date
-        sunrise_iso = ctx.get("sunrise_iso", "")
-        if sunrise_iso:
-            try:
-                date_val = datetime.date.fromisoformat(sunrise_iso.split("T")[0])
-                date_str = date_val.isoformat()
-            except Exception:
-                from astrology.runtime_clock import run_now_utc
-
-                date_str = run_now_utc().date().isoformat()
-        else:
-            from astrology.runtime_clock import run_now_utc
-
-            date_str = run_now_utc().date().isoformat()
+        # sunrise_iso is the panchanga display format "dd/mm/YYYY hh:mm:ss AM".
+        sunrise_iso = str(ctx["sunrise_iso"])
+        date_str = (
+            datetime.datetime.strptime(sunrise_iso, "%d/%m/%Y %I:%M:%S %p")
+            .date()
+            .isoformat()
+        )
 
         return {
             "event_name": event["name"],

@@ -84,12 +84,9 @@ class PanchangService:
 
     @staticmethod
     def default_calendar_type() -> str:
-        try:
-            from config import PANCHANGA_CALENDAR_TYPE
+        from config import PANCHANGA_CALENDAR_TYPE
 
-            value = str(PANCHANGA_CALENDAR_TYPE)
-        except Exception:
-            value = "Amanta"
+        value = str(PANCHANGA_CALENDAR_TYPE)
         return (
             "Purnimanta" if value.lower() in ("purnimanta", "purnimant") else "Amanta"
         )
@@ -4542,7 +4539,7 @@ class PanchangService:
                             if sr.tzinfo is not None and parsed.tzinfo is None:
                                 parsed = sr.tzinfo.localize(parsed)
                             local_last = parsed
-                        except Exception:
+                        except ValueError:
                             pass
                         continue
                     if "/" in v or "-" in v or "," in v:
