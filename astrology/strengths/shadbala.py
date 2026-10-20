@@ -75,6 +75,17 @@ def hora_lord(weekday_lord: str, horas_elapsed: int) -> str:
     return CHALDEAN_ORDER[(start_idx + horas_elapsed) % 7]
 
 
+def _sun_event_jd(jd: float, rsmi: int, geopos: tuple[float, float, float]) -> float:
+    """Sunrise/sunset JD from jd; raises when the event does not occur."""
+    retflag, tret = jme.rise_trans(jd, jme.SUN, rsmi, geopos)
+    if retflag < 0:
+        raise jme.EphemerisError(
+            f"Sun rise/set (mode {rsmi}) does not occur within a day of JD {jd!r} UT "
+            f"at longitude {geopos[0]!r}, latitude {geopos[1]!r}"
+        )
+    return float(tret[0])
+
+
 def _tz_hours_from_birth(birth: dict[str, Any]) -> float:
     tz_raw = birth.get("timezone", 0.0)
     if isinstance(tz_raw, (int, float)):
@@ -305,8 +316,8 @@ class ShadbalaCalculator:
 
         t, sr, ss = (
             self.jd,
-            float(jme.rise_trans(self.jd, jme.SUN, rsmi, geopos)[1][0]),
-            float(jme.rise_trans(self.jd, jme.SUN, ssmi, geopos)[1][0]),
+            _sun_event_jd(self.jd, rsmi, geopos),
+            _sun_event_jd(self.jd, ssmi, geopos),
         )
 
         is_day = False
@@ -315,11 +326,11 @@ class ShadbalaCalculator:
             part_len = (ss - sr) / 3.0
             elapsed = t - sr
         elif t < sr:  # Pre-dawn
-            ss_prev = jme.rise_trans(t - 1.0, jme.SUN, ssmi, geopos)[1][0]
+            ss_prev = _sun_event_jd(t - 1.0, ssmi, geopos)
             part_len = (sr - ss_prev) / 3.0
             elapsed = t - ss_prev
         else:  # Post-dusk
-            sr_next = jme.rise_trans(t + 1.0, jme.SUN, rsmi, geopos)[1][0]
+            sr_next = _sun_event_jd(t + 1.0, rsmi, geopos)
             part_len = (sr_next - ss) / 3.0
             elapsed = t - ss
 
@@ -439,13 +450,11 @@ class ShadbalaCalculator:
 
         # 2. Hora
         geopos = (self.lon, self.lat, 0.0)
-        sr = jme.rise_trans(
-            self.jd, jme.SUN, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos
-        )[1][0]
+        sr = _sun_event_jd(self.jd, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos)
         if self.jd < sr:
-            sr = jme.rise_trans(
-                self.jd - 1.0, jme.SUN, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos
-            )[1][0]
+            sr = _sun_event_jd(
+                self.jd - 1.0, jme.CALC_RISE | jme.BIT_DISC_CENTER, geopos
+            )
         hora = hora_lord(vara, int((self.jd - sr) * 24.0))
 
         abda, masa = self._get_abda_masa_lords_accurate()

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import datetime
 import logging
+import math
 import os
 import sys
 import tempfile
@@ -63,8 +64,12 @@ _ayan_serr = create_string_buffer(256)
 
 _DEFAULT_JPL_KERNEL = Path(__file__).resolve().parents[1] / "data" / "de440.bsp"
 _JPL_PROBE_JD = 2451545.0
-# de440.bsp is ~114 MiB; reject tiny/corrupt placeholders.
+# Reject tiny/corrupt placeholders: de440.bsp is ~114 MiB, de440s.bsp ~31 MiB.
 _JPL_KERNEL_MIN_BYTES = 100_000_000
+_JPL_KERNEL_MIN_BYTES_BY_NAME = {
+    "de440.bsp": 100_000_000,
+    "de440s.bsp": 30_000_000,
+}
 _JPL_KERNEL_URLS = (
     "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440.bsp",
     "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440.bsp",
@@ -167,7 +172,10 @@ def _kernel_looks_complete(kernel_path: Path) -> bool:
     try:
         return (
             kernel_path.is_file()
-            and kernel_path.stat().st_size >= _JPL_KERNEL_MIN_BYTES
+            and kernel_path.stat().st_size
+            >= _JPL_KERNEL_MIN_BYTES_BY_NAME.get(
+                kernel_path.name.lower(), _JPL_KERNEL_MIN_BYTES
+            )
         )
     except OSError:
         return False
@@ -343,6 +351,55 @@ _configure_runtime()
 RESOLVED_ENGINE = _resolve_sun_moon_engine(
     os.environ.get("JME_RUNTIME_ENGINE", "JPL").strip().upper() or "JPL"
 )
+
+
+class EphemerisError(RuntimeError):
+    """The engine rejected a calculation; no value is produced."""
+
+
+class EphemerisRangeError(EphemerisError):
+    """The requested instant lies outside the loaded ephemeris kernel."""
+
+
+def kernel_coverage() -> tuple[str, float, float] | None:
+    """Loaded JPL kernel name and its first/last JD (TDB), or None without JPL."""
+    first, last, continuous = c_double(), c_double(), c_int()
+    err = create_string_buffer(256)
+    if int(_jme.jme_jpl_coverage(byref(first), byref(last), byref(continuous), err)):
+        return None
+    raw = _jme.jme_jpl_file()
+    name = Path(raw.decode("utf-8", "replace")).name if raw else "JPL kernel"
+    return name, float(first.value), float(last.value)
+
+
+def _jd_label(jd: float) -> str:
+    year, month, day, _ = revjul(jd)
+    return f"{year:04d}-{month:02d}-{day:02d}"
+
+
+def _ephemeris_failure(jd_ut: float, what: str, detail: str) -> EphemerisError:
+    coverage = kernel_coverage()
+    detail = detail.strip() or "no engine message"
+    if coverage is not None:
+        name, first, last = coverage
+        jd_tdb = float(jd_ut) + float(_jme.jme_delta_t(float(jd_ut)))
+        if not first <= jd_tdb <= last:
+            return EphemerisRangeError(
+                f"{what}: JD {jd_ut!r} UT ({_jd_label(jd_ut)}) is outside the "
+                f"coverage of ephemeris kernel {name}: JD {first!r} to {last!r} "
+                f"TDB ({_jd_label(first)} to {_jd_label(last)}). "
+                f"Engine: {detail}"
+            )
+    return EphemerisError(f"{what} failed at JD {jd_ut!r} UT: {detail}")
+
+
+def _require_kernel_time(jd_ut: float, what: str) -> None:
+    """Raise unless the engine can serve the geocentric Sun at jd_ut."""
+    values = (c_double * 6)()
+    err = create_string_buffer(256)
+    rc = _jme.jme_calc_ut(float(jd_ut), int(SUN), ffi.JME_CALC_NONE, values, err)
+    if int(rc) < 0:
+        raise _ephemeris_failure(jd_ut, what, err.value.decode("utf-8", "replace"))
 
 
 def jd_from_datetime(dt: datetime.datetime) -> float:
@@ -555,6 +612,16 @@ def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
     retflag = _jme.jme_calc_ut(
         float(jd), int(planet), int(flags), _calc_ut_buf, _calc_ut_serr
     )
+    if int(retflag) < 0:
+        raise _ephemeris_failure(
+            jd,
+            f"calc_ut(body={int(planet)})",
+            _calc_ut_serr.value.decode("utf-8", "replace"),
+        )
+    if not all(math.isfinite(_calc_ut_buf[i]) for i in range(6)):
+        raise EphemerisError(
+            f"calc_ut(body={int(planet)}) returned a non-finite value at JD {jd!r} UT"
+        )
     return (
         float(_calc_ut_buf[0]),
         float(_calc_ut_buf[1]),
@@ -581,7 +648,7 @@ def houses(
 ) -> tuple[tuple[float, ...], tuple[float, ...]]:
     cusps = (c_double * 13)()
     ascmc = (c_double * 10)()
-    _jme.jme_houses(
+    rc = _jme.jme_houses(
         float(jd),
         float(latitude),
         float(longitude),
@@ -589,6 +656,8 @@ def houses(
         cusps,
         ascmc,
     )
+    if int(rc) < 0:
+        raise EphemerisError(f"houses failed at JD {jd!r} UT (code {int(rc)})")
     return tuple(float(cusps[i]) for i in range(1, 13)), tuple(
         float(ascmc[i]) for i in range(10)
     )
@@ -603,6 +672,12 @@ def rise_trans(
     attemp: float = 0.0,
     flags: int = FLG_JME,
 ):
+    """Rise/set/transit search from jd.
+
+    A negative return with the kernel covering the search window means the
+    event does not occur (e.g. polar day/night) and is returned to the caller.
+    A window outside the kernel raises EphemerisRangeError.
+    """
     tret = (c_double * 10)()
     retflag = _jme.jme_rise_trans(
         float(jd),
@@ -616,12 +691,20 @@ def rise_trans(
         tret,
         _serr(),
     )
+    if int(retflag) < 0:
+        _require_kernel_time(float(jd), "rise_trans")
+        _require_kernel_time(float(jd) + 1.0, "rise_trans")
     return int(retflag), tuple(float(tret[i]) for i in range(10))
 
 
 def time_equ(jd: float) -> float:
     value = c_double()
-    _jme.jme_time_equ(float(jd), byref(value), _serr())
+    err = _serr()
+    rc = _jme.jme_time_equ(float(jd), byref(value), err)
+    if int(rc) < 0:
+        raise _ephemeris_failure(jd, "time_equ", err.value.decode("utf-8", "replace"))
+    if not math.isfinite(value.value):
+        raise EphemerisError(f"time_equ returned a non-finite value at JD {jd!r} UT")
     return float(value.value)
 
 
@@ -643,12 +726,30 @@ ECLIPSE_SOLAR_ANNULAR = ffi.JME_ECLIPSE_SOLAR_ANNULAR
 ECLIPSE_SOLAR_HYBRID = ffi.JME_ECLIPSE_SOLAR_HYBRID
 
 
+_JPL_STATE_FAILURE = "JPL body state computation failed"
+
+
+def _check_eclipse(jd: float, ret: int, serr) -> None:
+    """A negative return is either "no eclipse found" or an ephemeris failure.
+
+    "No eclipse" is returned to the caller unchanged. A start outside the
+    kernel, or a search that ran into a body-state failure, raises.
+    """
+    if ret >= 0:
+        return
+    _require_kernel_time(jd, "eclipse search")
+    detail = serr.value.decode("utf-8", "replace")
+    if _JPL_STATE_FAILURE in detail:
+        raise _ephemeris_failure(jd, "eclipse search", detail)
+
+
 def lun_eclipse_when(
     jd: float, flags: int, backward: bool
 ) -> tuple[int, tuple[float, ...], str]:
     tret = (c_double * 10)()
     serr = _serr()
     ret = _jme.jme_lun_eclipse_when(float(jd), int(flags), 0, tret, int(backward), serr)
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(tret[i]) for i in range(10)),
@@ -662,6 +763,7 @@ def lun_eclipse_how(
     attr = (c_double * 20)()
     serr = _serr()
     ret = _jme.jme_lun_eclipse_how(float(jd), int(flags), _geopos(geopos), attr, serr)
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(attr[i]) for i in range(20)),
@@ -678,6 +780,7 @@ def lun_eclipse_when_loc(
     ret = _jme.jme_lun_eclipse_when_loc(
         float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr
     )
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(tret[i]) for i in range(10)),
@@ -694,6 +797,7 @@ def sol_eclipse_when_glob(
     ret = _jme.jme_sol_eclipse_when_glob(
         float(jd), int(flags), int(body), tret, int(backward), serr
     )
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(tret[i]) for i in range(10)),
@@ -707,6 +811,7 @@ def sol_eclipse_how(
     attr = (c_double * 20)()
     serr = _serr()
     ret = _jme.jme_sol_eclipse_how(float(jd), int(flags), _geopos(geopos), attr, serr)
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(attr[i]) for i in range(20)),
@@ -723,6 +828,7 @@ def sol_eclipse_when_loc(
     ret = _jme.jme_sol_eclipse_when_loc(
         float(jd), int(flags), _geopos(geopos), tret, attr, int(backward), serr
     )
+    _check_eclipse(jd, int(ret), serr)
     return (
         int(ret),
         tuple(float(tret[i]) for i in range(10)),

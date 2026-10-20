@@ -42,6 +42,10 @@ def _calc_ut_raw(
     values = (c_double * 6)()
     serr = create_string_buffer(256)
     rc = jme._jme.jme_calc_ut(float(jd), int(body), int(flags), values, serr)
+    if int(rc) < 0:
+        raise jme._ephemeris_failure(
+            jd, f"calc_ut(body={int(body)})", serr.value.decode("utf-8", "replace")
+        )
     return (
         tuple(float(values[i]) for i in range(6)),
         int(rc),
@@ -183,8 +187,10 @@ def chandra_yallop_pheno_moon(jd: float) -> dict[str, float] | None:
     rc = jme._jme.jme_pheno_ut(
         float(jd), int(jme.MOON), chandra_yallop_base_flags(), attr, err
     )
-    if rc != int(jme.OK) and rc != 0:
-        return None
+    if int(rc) < 0:
+        raise jme._ephemeris_failure(
+            jd, "pheno_ut(Moon)", err.value.decode("utf-8", "replace")
+        )
     return {
         "phase_angle_deg": float(attr[0]),
         "illuminated_fraction": float(attr[1]),
