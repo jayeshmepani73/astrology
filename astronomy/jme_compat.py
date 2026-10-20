@@ -98,7 +98,6 @@ FLG_NO_ABERRATION = ffi.JME_CALC_NO_ABERRATION
 FLG_HELCTR = ffi.JME_CALC_HELIOCENTRIC
 FLG_EQUATORIAL = ffi.JME_CALC_EQUATORIAL
 HELIO = ffi.JME_CALC_HELIOCENTRIC
-_FLG_BARYCENTRIC = ffi.JME_CALC_BARYCENTRIC
 
 SIDM_LAHIRI = ffi.JME_SIDEREAL_LAHIRI
 SIDM_FAGAN_BRADLEY = ffi.JME_SIDEREAL_FAGAN_BRADLEY
@@ -608,7 +607,6 @@ def resolve_engine(jd_et: float, body: int) -> tuple[int, bool]:
 
 
 def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
-    flags = _compensate_flags_for_jpl_apparent_position(int(flags))
     retflag = _jme.jme_calc_ut(
         float(jd), int(planet), int(flags), _calc_ut_buf, _calc_ut_serr
     )
@@ -630,14 +628,6 @@ def calc_ut(jd: float, planet: int, flags: int = FLG_JME):
         float(_calc_ut_buf[4]),
         float(_calc_ut_buf[5]),
     ), int(retflag)
-
-
-def _compensate_flags_for_jpl_apparent_position(flags: int) -> int:
-    if not (flags & FLG_JME):
-        return flags
-    if flags & (FLG_TRUE_POSITION | FLG_HELCTR | _FLG_BARYCENTRIC):
-        return flags
-    return flags | FLG_NO_ABERRATION
 
 
 def houses(

@@ -121,9 +121,7 @@ class TransitEngine:
     def get_moon_sun_angle(self, jd: float) -> float:
         import astronomy.jme_compat as jme_lib
 
-        # NOTE: FLG_NO_ABERRATION compensates a JME JPL-mode quirk that otherwise
-        # applies annual aberration twice (~20.5" Sun error).
-        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL | jme_lib.FLG_NO_ABERRATION
+        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL
         return normalize(
             self.calc_body_at_jd(jd, jme_lib.MOON, flags)
             - self.calc_body_at_jd(jd, jme_lib.SUN, flags)
@@ -132,27 +130,25 @@ class TransitEngine:
     def get_sun_longitude(self, jd: float) -> float:
         import astronomy.jme_compat as jme_lib
 
-        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL | jme_lib.FLG_NO_ABERRATION
+        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL
         return self.calc_body_at_jd(jd, jme_lib.SUN, flags)
 
     def get_tropical_sun_longitude(self, jd: float) -> float:
         """Tropical (non-sidereal) sun longitude — PHP getTropicalSunLongitude."""
         import astronomy.jme_compat as jme_lib
 
-        return self.calc_body_at_jd(
-            jd, jme_lib.SUN, jme_lib.FLG_JME | jme_lib.FLG_NO_ABERRATION
-        )
+        return self.calc_body_at_jd(jd, jme_lib.SUN, jme_lib.FLG_JME)
 
     def get_moon_longitude(self, jd: float) -> float:
         import astronomy.jme_compat as jme_lib
 
-        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL | jme_lib.FLG_NO_ABERRATION
+        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL
         return self.calc_body_at_jd(jd, jme_lib.MOON, flags)
 
     def get_sun_moon_sum(self, jd: float) -> float:
         import astronomy.jme_compat as jme_lib
 
-        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL | jme_lib.FLG_NO_ABERRATION
+        flags = jme_lib.FLG_JME | jme_lib.FLG_SIDEREAL
         return normalize(
             self.calc_body_at_jd(jd, jme_lib.SUN, flags)
             + self.calc_body_at_jd(jd, jme_lib.MOON, flags)

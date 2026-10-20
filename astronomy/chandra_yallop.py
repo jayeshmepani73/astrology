@@ -38,7 +38,7 @@ def chandra_yallop_norm_deg(deg: float) -> float:
 def _calc_ut_raw(
     jd: float, body: int, flags: int
 ) -> tuple[tuple[float, ...], int, str]:
-    """Call JME without jme_compat aberration compensation (matches PHP yallop)."""
+    """Call JME directly, keeping the return code and error text (matches PHP yallop)."""
     values = (c_double * 6)()
     serr = create_string_buffer(256)
     rc = jme._jme.jme_calc_ut(float(jd), int(body), int(flags), values, serr)

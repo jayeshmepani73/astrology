@@ -41,15 +41,31 @@ class PanchangModuleSyncTest(unittest.TestCase):
         cls.eclipses = EclipseService(jme)
         cls.generator = OutputGeneratorService(cls.panchang, cls.eclipses)
 
-    def test_jpl_apparent_position_calls_apply_no_aberration_compensation(self):
-        base_flags = jme.FLG_JME | jme.FLG_SIDEREAL
-        compensated = jme._compensate_flags_for_jpl_apparent_position(base_flags)
-        self.assertTrue(compensated & jme.FLG_NO_ABERRATION)
+    def test_solar_cardinal_points_match_published_2026_instants(self):
+        published = {
+            0.0: datetime.datetime(2026, 3, 20, 14, 46, tzinfo=datetime.UTC),
+            90.0: datetime.datetime(2026, 6, 21, 8, 24, tzinfo=datetime.UTC),
+            180.0: datetime.datetime(2026, 9, 23, 0, 5, tzinfo=datetime.UTC),
+            270.0: datetime.datetime(2026, 12, 21, 20, 50, tzinfo=datetime.UTC),
+        }
+        for target, instant in published.items():
+            published_jd = instant.timestamp() / 86400.0 + 2440587.5
 
-        true_flags = jme.FLG_JME | jme.FLG_SIDEREAL | jme.FLG_TRUE_POSITION
-        self.assertEqual(
-            true_flags, jme._compensate_flags_for_jpl_apparent_position(true_flags)
-        )
+            def offset(jd, target=target):
+                lon = jme.calc_ut(jd, jme.SUN)[0][0]
+                return (lon - target + 540.0) % 360.0 - 180.0
+
+            lo, hi = published_jd - 0.5, published_jd + 0.5
+            self.assertLess(offset(lo), 0.0)
+            self.assertGreater(offset(hi), 0.0)
+            for _ in range(60):
+                mid = (lo + hi) / 2.0
+                if offset(mid) < 0.0:
+                    lo = mid
+                else:
+                    hi = mid
+            crossing = (lo - 2440587.5) * 86400.0
+            self.assertLess(abs(crossing - instant.timestamp()), 60.0, instant)
 
     def test_shree_hari_antardhan_host_day_kshaya_preference_is_valid(self):
         rule = FESTIVALS["Shree Hari Antardhan"]
