@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[3]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from itertools import pairwise
+
 from astrology.constants import ZODIAC_SIGNS
 from astrology.horoscope.divisional import divisional
 from astrology.jaimini.engine import all_arudhas, chara_karakas
@@ -215,7 +217,7 @@ def stable_zones(rows):
     end = datetime(BIRTH["year"], BIRTH["month"], BIRTH["day"], *END_TIME)
     points = [start] + [row["_trigger_dt"] for row in rows] + [end]
     zones = []
-    for a, b in zip(points, points[1:], strict=True):
+    for a, b in pairwise(points):
         if a < b:
             zones.append(
                 {
