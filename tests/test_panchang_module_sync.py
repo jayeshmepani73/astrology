@@ -67,6 +67,33 @@ class PanchangModuleSyncTest(unittest.TestCase):
             crossing = (lo - 2440587.5) * 86400.0
             self.assertLess(abs(crossing - instant.timestamp()), 60.0, instant)
 
+    def test_mula_varjyam_windows_at_twenty_and_fifty_six_ghatis(self):
+        def windows(day):
+            details = self.panchang.get_day_details(
+                datetime.date(2026, 10, day), LATITUDE, LONGITUDE, TIMEZONE, ELEVATION
+            )
+            return details["Varjyam"]["windows"]
+
+        sixteenth = windows(16)
+        self.assertEqual(len(sixteenth), 1)
+        self.assertEqual(sixteenth[0]["offset_ghati"], 20)
+        self.assertEqual(sixteenth[0]["varjyam_start_iso"], "16/10/2026 03:45:40 PM")
+        self.assertEqual(sixteenth[0]["varjyam_end_iso"], "16/10/2026 05:33:38 PM")
+
+        spill = windows(17)[0]
+        self.assertEqual(spill["offset_ghati"], 56)
+        self.assertEqual(spill["varjyam_start_iso"], "17/10/2026 07:57:21 AM")
+        self.assertEqual(spill["varjyam_end_iso"], "17/10/2026 09:45:19 AM")
+        self.assertEqual(spill["window_end_jd"], spill["nakshatra_end_jd"])
+
+        for window in (sixteenth[0], spill):
+            duration = window["nakshatra_end_jd"] - window["nakshatra_start_jd"]
+            self.assertEqual(
+                window["window_start_jd"],
+                window["nakshatra_start_jd"]
+                + (duration * window["offset_ghati"] / 60.0),
+            )
+
     def test_shree_hari_antardhan_host_day_kshaya_preference_is_valid(self):
         rule = FESTIVALS["Shree Hari Antardhan"]
 

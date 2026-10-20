@@ -35,7 +35,7 @@ class InauspiciousPeriodsCalculator:
         15: {"name": "Vishakha", "amrita": [38], "varjyam": [14]},
         16: {"name": "Anuradha", "amrita": [34], "varjyam": [10]},
         17: {"name": "Jyeshtha", "amrita": [38], "varjyam": [14]},
-        18: {"name": "Mula", "amrita": [44], "varjyam": [21]},
+        18: {"name": "Mula", "amrita": [44], "varjyam": [20, 56]},
         19: {"name": "Purva Ashadha", "amrita": [48], "varjyam": [24]},
         20: {"name": "Uttara Ashadha", "amrita": [44], "varjyam": [20]},
         21: {"name": "Shravana", "amrita": [34], "varjyam": [10]},
@@ -175,10 +175,19 @@ class InauspiciousPeriodsCalculator:
         scope_end_jd: float,
         include_partial: bool,
     ) -> dict[str, Any] | None:
+        end_ghati = off_ghati + self.PERIOD_GHATIS
+        if off_ghati < 0 or end_ghati > 60:
+            raise ValueError(
+                "Nakshatra period must lie within the 60 ghatis of its Nakshatra."
+            )
         nak_dur = nak_end_jd - nak_start_jd
         per_dur = nak_dur * self.PERIOD_GHATIS / 60.0
         win_start = nak_start_jd + (nak_dur * off_ghati / 60.0)
-        win_end = win_start + per_dur
+        win_end = (
+            nak_end_jd
+            if end_ghati == 60
+            else nak_start_jd + (nak_dur * end_ghati / 60.0)
+        )
 
         if win_start >= scope_end_jd or win_end <= scope_start_jd:
             return None
