@@ -13,12 +13,12 @@
           "longitude": [
             94,
             30,
-            56.049609268586664
+            59.47285120411152
           ],
           "degree": [
             4,
             30,
-            56.049609268586664
+            59.47285120411152
           ],
           "nakshatra": "Pushya",
           "pada": 1,
@@ -28,33 +28,53 @@
           "planet": "Hora Lagna",
           "longitude": [
             99,
-            37,
-            57.039692882863164
+            24,
+            8.820298919372362
           ],
           "degree": [
             9,
-            37,
-            57.039692882863164
+            24,
+            8.820298919372362
           ],
           "nakshatra": "Pushya",
           "pada": 2,
-          "nakshalord": "Saturn"
+          "nakshalord": "Saturn",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Sree Lagna",
           "longitude": [
             97,
-            41,
-            48.577322282008026
+            43,
+            29.605671933331905
           ],
           "degree": [
             7,
-            41,
-            48.577322282008026
+            43,
+            29.605671933331905
           ],
           "nakshatra": "Pushya",
           "pada": 2,
-          "nakshalord": "Saturn"
+          "nakshalord": "Saturn",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -66,13 +86,13 @@
           "planet": "Mandi",
           "longitude": [
             148,
-            7,
-            26.57406966009603
+            10,
+            11.676401760678345
           ],
           "degree": [
             28,
-            7,
-            26.57406966009603
+            10,
+            11.676401760678345
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
@@ -80,7 +100,43 @@
           "aliases": [
             "Manda",
             "Yamaputra"
-          ]
+          ],
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
+        },
+        {
+          "planet": "Vighati Lagna",
+          "longitude": [
+            128,
+            44,
+            20.336578596616164
+          ],
+          "degree": [
+            8,
+            44,
+            20.336578596616164
+          ],
+          "nakshatra": "Magha",
+          "pada": 3,
+          "nakshalord": "Ketu",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -93,12 +149,12 @@
           "longitude": [
             158,
             57,
-            48.45096044005459
+            51.644390729488805
           ],
           "degree": [
             8,
             57,
-            48.45096044005459
+            51.644390729488805
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 4,
@@ -123,20 +179,30 @@
             "Ara",
             "Kona"
           ],
+          "dignity": "Neutral",
+          "strength_dignity": "Neutral",
+          "sign_relationship": "neutral",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": false,
-          "is_combust": true
+          "is_combust": false,
+          "separation_from_sun": 109.3687317189416,
+          "combustion_orb": 17.0
         },
         {
           "planet": "Parivesha",
           "longitude": [
             151,
             40,
-            4.325788193636981
+            0.9214221616275609
           ],
           "degree": [
             1,
             40,
-            4.325788193636981
+            0.9214221616275609
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 2,
@@ -144,39 +210,43 @@
           "aliases": [
             "Upaketu"
           ],
-          "alias": "Paridhi"
+          "alias": "Paridhi",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Artha Prahara",
           "longitude": [
             178,
-            40,
-            51.318572253399
+            46,
+            49.59560658952796
           ],
           "degree": [
             28,
-            40,
-            51.31857225334784
+            46,
+            49.59560658957912
           ],
           "nakshatra": "Chitra",
           "pada": 2,
-          "nakshalord": "Mars"
-        },
-        {
-          "planet": "Vighati Lagna",
-          "longitude": [
-            163,
-            23,
-            20.496213178848848
-          ],
-          "degree": [
-            13,
-            23,
-            20.496213178848848
-          ],
-          "nakshatra": "Hasta",
-          "pada": 2,
-          "nakshalord": "Moon"
+          "nakshalord": "Mars",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -189,12 +259,12 @@
           "longitude": [
             208,
             19,
-            55.67421180636302
+            59.07857783837244
           ],
           "degree": [
             28,
             19,
-            55.67421180636302
+            59.07857783837244
           ],
           "nakshatra": "Vishakha",
           "pada": 3,
@@ -203,7 +273,17 @@
             "Kodanda",
             "Rainbow"
           ],
-          "alias": "Kodanda"
+          "alias": "Kodanda",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Varnada Lagna",
@@ -219,7 +299,17 @@
           ],
           "nakshatra": "Chitra",
           "pada": 3,
-          "nakshalord": "Mars"
+          "nakshalord": "Mars",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -232,12 +322,12 @@
           "longitude": [
             231,
             27,
-            3.4224635244459023
+            6.76449145725428
           ],
           "degree": [
             21,
             27,
-            3.4224635244459023
+            6.76449145725428
           ],
           "nakshatra": "Jyeshtha",
           "pada": 2,
@@ -259,20 +349,30 @@
             "Tridivesha",
             "Devamantri"
           ],
+          "dignity": "Friend",
+          "strength_dignity": "Friend",
+          "sign_relationship": "friend",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": false,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": 36.881198357628335,
+          "combustion_orb": 11.0
         },
         {
           "planet": "Saturn",
           "longitude": [
             221,
             50,
-            44.50567659927174
+            47.88996538811716
           ],
           "degree": [
             11,
             50,
-            44.50567659927174
+            47.889965388066
           ],
           "nakshatra": "Anuradha",
           "pada": 3,
@@ -297,8 +397,18 @@
             "Kruradrishti",
             "Sapti"
           ],
+          "dignity": "Neutral",
+          "strength_dignity": "Neutral",
+          "sign_relationship": "neutral",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": false,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": 46.48644128153643,
+          "combustion_orb": 15.0
         }
       ]
     },
@@ -311,12 +421,12 @@
           "longitude": [
             268,
             19,
-            55.674212885205634
+            59.07857891926142
           ],
           "degree": [
             28,
             19,
-            55.674212885205634
+            59.07857891926142
           ],
           "nakshatra": "Uttara Ashadha",
           "pada": 1,
@@ -353,19 +463,31 @@
             "Sarv\u0101tmak",
             "Puru\u1e63a",
             "Praj\u0101pati"
-          ]
+          ],
+          "dignity": "Friend",
+          "strength_dignity": "Friend",
+          "sign_relationship": "friend",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false,
+          "separation_from_sun": 0.0,
+          "combustion_orb": null
         },
         {
           "planet": "Ketu",
           "longitude": [
             259,
-            4,
-            10.288777303785537
+            1,
+            50.43903671695716
           ],
           "degree": [
             19,
-            4,
-            10.288777303887855
+            1,
+            50.43903671695716
           ],
           "nakshatra": "Purva Ashadha",
           "pada": 2,
@@ -386,8 +508,18 @@
             "Minda",
             "Kuliya"
           ],
+          "dignity": "Moolatrikona",
+          "strength_dignity": "Moolatrikona",
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": true,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": true,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": null,
+          "combustion_orb": null
         }
       ]
     },
@@ -400,12 +532,12 @@
           "longitude": [
             292,
             49,
-            53.856887428773916
+            57.29410138788808
           ],
           "degree": [
             22,
             49,
-            53.8568874286716
+            57.29410138788808
           ],
           "nakshatra": "Shravana",
           "pada": 4,
@@ -426,8 +558,18 @@
             "Surashatruguru",
             "Ditisutaguru"
           ],
+          "dignity": "Friend",
+          "strength_dignity": "Friend",
+          "sign_relationship": "friend",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": false,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": 24.49950431179684,
+          "combustion_orb": 10.0
         }
       ]
     },
@@ -440,12 +582,12 @@
           "longitude": [
             320,
             7,
-            4.167670753968196
+            7.782674743434654
           ],
           "degree": [
             20,
             7,
-            4.167670753968196
+            7.782674743434654
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 1,
@@ -475,24 +617,44 @@
             "Amritasu",
             "Jaivatrika"
           ],
+          "dignity": "Enemy",
+          "strength_dignity": "Enemy",
+          "sign_relationship": "enemy",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": false,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": 51.78575113772894,
+          "combustion_orb": 12.0
         },
         {
           "planet": "Indu Lagna",
           "longitude": [
             320,
             7,
-            4.167670753968196
+            7.782674743434654
           ],
           "degree": [
             20,
             7,
-            4.167670753968196
+            7.782674743434654
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 1,
-          "nakshalord": "Jupiter"
+          "nakshalord": "Jupiter",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -505,70 +667,110 @@
           "longitude": [
             331,
             40,
-            4.325788193636981
+            0.9214221616275609
           ],
           "degree": [
             1,
             40,
-            4.325788193636981
+            0.9214221616275609
           ],
           "nakshatra": "Purva Bhadrapada",
           "pada": 4,
           "nakshalord": "Jupiter",
           "aliases": [
             "Pata"
-          ]
+          ],
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Upaketu",
           "longitude": [
             358,
             19,
-            55.674212886228815
+            59.078578918238236
           ],
           "degree": [
             28,
             19,
-            55.674212886228815
+            59.078578918238236
           ],
           "nakshatra": "Revati",
           "pada": 4,
           "nakshalord": "Mercury",
           "aliases": [
             "Sikhi"
-          ]
+          ],
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Kaala",
           "longitude": [
             348,
-            30,
-            26.624747161304185
+            35,
+            14.76529117614973
           ],
           "degree": [
             18,
-            30,
-            26.624747161304185
+            35,
+            14.76529117620089
           ],
           "nakshatra": "Revati",
           "pada": 1,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Yama Ghantaka",
           "longitude": [
             353,
-            34,
-            2.1948678438639035
+            40,
+            7.261352080331562
           ],
           "degree": [
             23,
-            34,
-            2.1948678438639035
+            40,
+            7.261352080331562
           ],
           "nakshatra": "Revati",
           "pada": 3,
-          "nakshalord": "Mercury"
+          "nakshalord": "Mercury",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -581,115 +783,185 @@
           "longitude": [
             28,
             19,
-            55.67421180636302
+            59.07857783837244
           ],
           "degree": [
             28,
             19,
-            55.67421180636302
+            59.07857783837244
           ],
           "nakshatra": "Krittika",
           "pada": 1,
-          "nakshalord": "Sun"
+          "nakshalord": "Sun",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Gulika",
           "longitude": [
             0,
-            18,
-            12.376059693751245
+            21,
+            9.557239365585133
           ],
           "degree": [
             0,
-            18,
-            12.376059693751245
+            21,
+            9.557239365585133
           ],
           "nakshatra": "Ashwini",
           "pada": 1,
           "nakshalord": "Ketu",
           "aliases": [
             "Kshana"
-          ]
+          ],
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Mrityu",
           "longitude": [
             4,
-            52,
-            44.0622291892214
+            56,
+            46.56541549517442
           ],
           "degree": [
             4,
-            52,
-            44.0622291892214
+            56,
+            46.56541549517442
           ],
           "nakshatra": "Ashwini",
           "pada": 2,
-          "nakshalord": "Ketu"
+          "nakshalord": "Ketu",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Pranapada",
           "longitude": [
-            21,
-            20,
-            9.329012891248567
+            19,
+            1,
+            36.4957789019536
           ],
           "degree": [
-            21,
-            20,
-            9.329012891248567
+            19,
+            1,
+            36.4957789019536
           ],
           "nakshatra": "Bharani",
-          "pada": 3,
-          "nakshalord": "Venus"
+          "pada": 2,
+          "nakshalord": "Venus",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Ghati Lagna",
           "longitude": [
             26,
-            34,
-            59.08791288426073
+            0,
+            23.43287891462751
           ],
           "degree": [
             26,
-            34,
-            59.08791288426073
+            0,
+            23.43287891462751
           ],
           "nakshatra": "Bharani",
           "pada": 4,
-          "nakshalord": "Venus"
+          "nakshalord": "Venus",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Bhava Lagna",
           "longitude": [
             3,
-            58,
-            56.35695288362513
+            52,
+            3.9494389197261626
           ],
           "degree": [
             3,
-            58,
-            56.35695288362513
+            52,
+            3.9494389197261626
           ],
           "nakshatra": "Ashwini",
           "pada": 2,
-          "nakshalord": "Ketu"
+          "nakshalord": "Ketu",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         },
         {
           "planet": "Pranapada Lagna",
           "longitude": [
-            21,
-            20,
-            9.329012891248567
+            19,
+            1,
+            36.4957789019536
           ],
           "degree": [
-            21,
-            20,
-            9.329012891248567
+            19,
+            1,
+            36.4957789019536
           ],
           "nakshatra": "Bharani",
-          "pada": 3,
-          "nakshalord": "Venus"
+          "pada": 2,
+          "nakshalord": "Venus",
+          "dignity": null,
+          "strength_dignity": null,
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": false,
+          "is_vargottama": false,
+          "is_retrograde": false,
+          "is_combust": false
         }
       ]
     },
@@ -707,12 +979,12 @@
           "longitude": [
             82,
             31,
-            26.258427086329448
+            29.680648732132795
           ],
           "degree": [
             22,
             31,
-            26.258427086329448
+            29.680648732132795
           ],
           "nakshatra": "Punarvasu",
           "pada": 1,
@@ -733,20 +1005,30 @@
             "Sutaka",
             "Chandraja"
           ],
+          "dignity": "Own",
+          "strength_dignity": "Exalted",
+          "sign_relationship": "own",
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": false,
+          "is_own_sign": true,
+          "is_vargottama": false,
           "is_retrograde": true,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": 174.19183390828135,
+          "combustion_orb": 12.0
         },
         {
           "planet": "Rahu",
           "longitude": [
             79,
-            4,
-            10.288777303887855
+            1,
+            50.439036717366434
           ],
           "degree": [
             19,
-            4,
-            10.288777303887855
+            1,
+            50.439036717366434
           ],
           "nakshatra": "Ardra",
           "pada": 4,
@@ -770,8 +1052,18 @@
             "Patila",
             "Kala"
           ],
+          "dignity": "Moolatrikona",
+          "strength_dignity": "Moolatrikona",
+          "sign_relationship": null,
+          "is_exalted": false,
+          "is_debilitated": false,
+          "is_moolatrikona": true,
+          "is_own_sign": false,
+          "is_vargottama": false,
           "is_retrograde": true,
-          "is_combust": false
+          "is_combust": false,
+          "separation_from_sun": null,
+          "combustion_orb": null
         }
       ]
     }

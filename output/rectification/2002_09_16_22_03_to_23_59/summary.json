@@ -299,7 +299,7 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "10:15:16 PM",
+        "Time": "10:15:15 PM",
         "Previous Time": "10:14:45 PM",
         "Next Time": "10:15:45 PM",
         "Changes": "D24 Moon: Libra -> Scorpio\nD60 Moon: Capricorn -> Aquarius",
@@ -333,8 +333,8 @@
       },
       {
         "Time": "10:15:40 PM",
-        "Previous Time": "10:15:16 PM",
-        "Next Time": "10:16:16 PM",
+        "Previous Time": "10:15:15 PM",
+        "Next Time": "10:16:15 PM",
         "Changes": "D24 Asc: Virgo -> Libra",
         "Exact Trigger": "D24 Asc: Virgo -> Libra",
         "D9 Asc": "Aquarius",
@@ -1322,7 +1322,7 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "11:00:29 PM",
+        "Time": "11:00:28 PM",
         "Previous Time": "10:59:30 PM",
         "Next Time": "11:00:30 PM",
         "Changes": "D60 Asc: Libra -> Scorpio",
@@ -1356,8 +1356,8 @@
       },
       {
         "Time": "11:02:27 PM",
-        "Previous Time": "11:01:29 PM",
-        "Next Time": "11:02:29 PM",
+        "Previous Time": "11:01:28 PM",
+        "Next Time": "11:02:28 PM",
         "Changes": "D60 Asc: Scorpio -> Sagittarius",
         "Exact Trigger": "D60 Asc: Scorpio -> Sagittarius",
         "D9 Asc": "Taurus",
@@ -1619,7 +1619,7 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "11:12:36 PM",
+        "Time": "11:12:35 PM",
         "Previous Time": "11:12:24 PM",
         "Next Time": "11:13:24 PM",
         "Changes": "D60 Moon: Aquarius -> Pisces",
@@ -1653,8 +1653,8 @@
       },
       {
         "Time": "11:13:25 PM",
-        "Previous Time": "11:12:36 PM",
-        "Next Time": "11:13:36 PM",
+        "Previous Time": "11:12:35 PM",
+        "Next Time": "11:13:35 PM",
         "Changes": "D24 Asc: Virgo -> Libra",
         "Exact Trigger": "D24 Asc: Virgo -> Libra",
         "D9 Asc": "Gemini",
@@ -2657,13 +2657,13 @@
       },
       {
         "start": "10:14:45 PM",
-        "end": "10:15:16 PM",
-        "duration_seconds": 31
+        "end": "10:15:15 PM",
+        "duration_seconds": 30
       },
       {
-        "start": "10:15:16 PM",
+        "start": "10:15:15 PM",
         "end": "10:15:40 PM",
-        "duration_seconds": 24
+        "duration_seconds": 25
       },
       {
         "start": "10:15:40 PM",
@@ -2812,13 +2812,13 @@
       },
       {
         "start": "10:58:30 PM",
-        "end": "11:00:29 PM",
-        "duration_seconds": 119
+        "end": "11:00:28 PM",
+        "duration_seconds": 118
       },
       {
-        "start": "11:00:29 PM",
+        "start": "11:00:28 PM",
         "end": "11:02:27 PM",
-        "duration_seconds": 118
+        "duration_seconds": 119
       },
       {
         "start": "11:02:27 PM",
@@ -2857,13 +2857,13 @@
       },
       {
         "start": "11:12:24 PM",
-        "end": "11:12:36 PM",
-        "duration_seconds": 12
+        "end": "11:12:35 PM",
+        "duration_seconds": 11
       },
       {
-        "start": "11:12:36 PM",
+        "start": "11:12:35 PM",
         "end": "11:13:25 PM",
-        "duration_seconds": 49
+        "duration_seconds": 50
       },
       {
         "start": "11:13:25 PM",
@@ -3028,7 +3028,7 @@
         "changes": "D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
       },
       {
-        "time": "10:15:16 PM",
+        "time": "10:15:15 PM",
         "change_count": 2,
         "changes": "D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius"
       },
@@ -3334,7 +3334,7 @@
         "changes": "D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo"
       },
       {
-        "time": "10:15:16 PM",
+        "time": "10:15:15 PM",
         "previous_time": "10:14:45 PM",
         "next_time": "10:15:45 PM",
         "priority_hits": [
@@ -3697,7 +3697,7 @@
         "changes": "D60 Asc: Leo -> Virgo"
       },
       {
-        "time": "11:00:29 PM",
+        "time": "11:00:28 PM",
         "previous_time": "10:59:30 PM",
         "next_time": "11:00:30 PM",
         "priority_hits": [
@@ -3708,8 +3708,8 @@
       },
       {
         "time": "11:02:27 PM",
-        "previous_time": "11:01:29 PM",
-        "next_time": "11:02:29 PM",
+        "previous_time": "11:01:28 PM",
+        "next_time": "11:02:28 PM",
         "priority_hits": [
           "D60"
         ],
@@ -3737,7 +3737,7 @@
         "changes": "D60 Asc: Aries -> Taurus"
       },
       {
-        "time": "11:12:36 PM",
+        "time": "11:12:35 PM",
         "previous_time": "11:12:24 PM",
         "next_time": "11:13:24 PM",
         "priority_hits": [
@@ -3878,8 +3878,8 @@
       },
       {
         "time": "10:15:40 PM",
-        "previous_time": "10:15:16 PM",
-        "next_time": "10:16:16 PM",
+        "previous_time": "10:15:15 PM",
+        "next_time": "10:16:15 PM",
         "priority_hits": [
           "D24"
         ],
@@ -3938,8 +3938,8 @@
       },
       {
         "time": "11:13:25 PM",
-        "previous_time": "11:12:36 PM",
-        "next_time": "11:13:36 PM",
+        "previous_time": "11:12:35 PM",
+        "next_time": "11:13:35 PM",
         "priority_hits": [
           "D24"
         ],
@@ -4288,9 +4288,9 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "10:15:16 PM",
-        "Previous Time": "10:15:15 PM",
-        "Next Time": "10:15:45 PM",
+        "Time": "10:15:15 PM",
+        "Previous Time": "10:14:45 PM",
+        "Next Time": "10:15:15 PM",
         "Changes": "D24 Moon: Libra -> Scorpio\nD60 Moon: Capricorn -> Aquarius",
         "Exact Trigger": "D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius",
         "D9 Asc": "Aquarius",
@@ -4322,8 +4322,8 @@
       },
       {
         "Time": "10:15:40 PM",
-        "Previous Time": "10:15:16 PM",
-        "Next Time": "10:15:46 PM",
+        "Previous Time": "10:15:15 PM",
+        "Next Time": "10:15:45 PM",
         "Changes": "D24 Asc: Virgo -> Libra",
         "Exact Trigger": "D24 Asc: Virgo -> Libra",
         "D9 Asc": "Aquarius",
@@ -5311,7 +5311,7 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "11:00:29 PM",
+        "Time": "11:00:28 PM",
         "Previous Time": "11:00:00 PM",
         "Next Time": "11:00:30 PM",
         "Changes": "D60 Asc: Libra -> Scorpio",
@@ -5345,8 +5345,8 @@
       },
       {
         "Time": "11:02:27 PM",
-        "Previous Time": "11:01:59 PM",
-        "Next Time": "11:02:29 PM",
+        "Previous Time": "11:01:58 PM",
+        "Next Time": "11:02:28 PM",
         "Changes": "D60 Asc: Scorpio -> Sagittarius",
         "Exact Trigger": "D60 Asc: Scorpio -> Sagittarius",
         "D9 Asc": "Taurus",
@@ -5608,7 +5608,7 @@
         "D60 Ketu": "Taurus"
       },
       {
-        "Time": "11:12:36 PM",
+        "Time": "11:12:35 PM",
         "Previous Time": "11:12:24 PM",
         "Next Time": "11:12:54 PM",
         "Changes": "D60 Moon: Aquarius -> Pisces",
@@ -5642,8 +5642,8 @@
       },
       {
         "Time": "11:13:25 PM",
-        "Previous Time": "11:13:06 PM",
-        "Next Time": "11:13:36 PM",
+        "Previous Time": "11:13:05 PM",
+        "Next Time": "11:13:35 PM",
         "Changes": "D24 Asc: Virgo -> Libra",
         "Exact Trigger": "D24 Asc: Virgo -> Libra",
         "D9 Asc": "Gemini",
@@ -6646,13 +6646,13 @@
       },
       {
         "start": "10:14:45 PM",
-        "end": "10:15:16 PM",
-        "duration_seconds": 31
+        "end": "10:15:15 PM",
+        "duration_seconds": 30
       },
       {
-        "start": "10:15:16 PM",
+        "start": "10:15:15 PM",
         "end": "10:15:40 PM",
-        "duration_seconds": 24
+        "duration_seconds": 25
       },
       {
         "start": "10:15:40 PM",
@@ -6801,13 +6801,13 @@
       },
       {
         "start": "10:58:30 PM",
-        "end": "11:00:29 PM",
-        "duration_seconds": 119
+        "end": "11:00:28 PM",
+        "duration_seconds": 118
       },
       {
-        "start": "11:00:29 PM",
+        "start": "11:00:28 PM",
         "end": "11:02:27 PM",
-        "duration_seconds": 118
+        "duration_seconds": 119
       },
       {
         "start": "11:02:27 PM",
@@ -6846,13 +6846,13 @@
       },
       {
         "start": "11:12:24 PM",
-        "end": "11:12:36 PM",
-        "duration_seconds": 12
+        "end": "11:12:35 PM",
+        "duration_seconds": 11
       },
       {
-        "start": "11:12:36 PM",
+        "start": "11:12:35 PM",
         "end": "11:13:25 PM",
-        "duration_seconds": 49
+        "duration_seconds": 50
       },
       {
         "start": "11:13:25 PM",
@@ -7017,7 +7017,7 @@
         "changes": "D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
       },
       {
-        "time": "10:15:16 PM",
+        "time": "10:15:15 PM",
         "change_count": 2,
         "changes": "D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius"
       },
@@ -7323,9 +7323,9 @@
         "changes": "D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo"
       },
       {
-        "time": "10:15:16 PM",
-        "previous_time": "10:15:15 PM",
-        "next_time": "10:15:45 PM",
+        "time": "10:15:15 PM",
+        "previous_time": "10:14:45 PM",
+        "next_time": "10:15:15 PM",
         "priority_hits": [
           "D24",
           "D60"
@@ -7686,7 +7686,7 @@
         "changes": "D60 Asc: Leo -> Virgo"
       },
       {
-        "time": "11:00:29 PM",
+        "time": "11:00:28 PM",
         "previous_time": "11:00:00 PM",
         "next_time": "11:00:30 PM",
         "priority_hits": [
@@ -7697,8 +7697,8 @@
       },
       {
         "time": "11:02:27 PM",
-        "previous_time": "11:01:59 PM",
-        "next_time": "11:02:29 PM",
+        "previous_time": "11:01:58 PM",
+        "next_time": "11:02:28 PM",
         "priority_hits": [
           "D60"
         ],
@@ -7726,7 +7726,7 @@
         "changes": "D60 Asc: Aries -> Taurus"
       },
       {
-        "time": "11:12:36 PM",
+        "time": "11:12:35 PM",
         "previous_time": "11:12:24 PM",
         "next_time": "11:12:54 PM",
         "priority_hits": [
@@ -7867,8 +7867,8 @@
       },
       {
         "time": "10:15:40 PM",
-        "previous_time": "10:15:16 PM",
-        "next_time": "10:15:46 PM",
+        "previous_time": "10:15:15 PM",
+        "next_time": "10:15:45 PM",
         "priority_hits": [
           "D24"
         ],
@@ -7927,8 +7927,8 @@
       },
       {
         "time": "11:13:25 PM",
-        "previous_time": "11:13:06 PM",
-        "next_time": "11:13:36 PM",
+        "previous_time": "11:13:05 PM",
+        "next_time": "11:13:35 PM",
         "priority_hits": [
           "D24"
         ],

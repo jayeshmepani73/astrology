@@ -1,19 +1,19 @@
 {
   "Sun": {
     "planet": "Sun",
-    "house_from_moon": 9,
-    "house_from_lagna": 5,
-    "is_moon_auspicious": false,
-    "is_lagna_auspicious": true,
+    "house_from_moon": 10,
+    "house_from_lagna": 6,
+    "is_moon_auspicious": true,
+    "is_lagna_auspicious": false,
     "synthesis": "Moderate"
   },
   "Moon": {
     "planet": "Moon",
-    "house_from_moon": 12,
-    "house_from_lagna": 8,
+    "house_from_moon": 1,
+    "house_from_lagna": 9,
     "is_moon_auspicious": false,
-    "is_lagna_auspicious": false,
-    "synthesis": "Weak"
+    "is_lagna_auspicious": true,
+    "synthesis": "Moderate"
   },
   "Mars": {
     "planet": "Mars",

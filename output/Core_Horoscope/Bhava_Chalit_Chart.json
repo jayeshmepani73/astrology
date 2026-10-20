@@ -17,12 +17,12 @@
           "longitude": [
             64,
             39,
-            3.950125710324528
+            2.5608512500389224
           ],
           "nakshatra": "Mrigashira",
           "pada": 4,
           "nakshalord": "Mars",
-          "bhava_bala": 56.10835213419174,
+          "bhava_bala": 56.1113513528148,
           "strength_desc": "56.1%"
         },
         {
@@ -74,12 +74,12 @@
           "longitude": [
             105,
             43,
-            31.651644122235894
+            17.242044751806134
           ],
           "nakshatra": "Pushya",
           "pada": 4,
           "nakshalord": "Saturn",
-          "bhava_bala": 63.11407426160592,
+          "bhava_bala": 63.082966269615895,
           "strength_desc": "63.1%"
         }
       ],
@@ -103,25 +103,25 @@
           "longitude": [
             149,
             50,
-            39.411888851498134
+            19.02938593300405
           ],
           "nakshatra": "Uttara Phalguni",
           "pada": 1,
           "nakshalord": "Sun",
-          "bhava_bala": 20.39511849504724,
+          "bhava_bala": 20.428164707625907,
           "strength_desc": "20.4%"
         },
         {
           "planet": "Mars",
           "longitude": [
             137,
-            41,
-            1.5715141268310617
+            40,
+            41.71013738767897
           ],
           "nakshatra": "Purva Phalguni",
           "pada": 2,
           "nakshalord": "Venus",
-          "bhava_bala": 91.37226124552808,
+          "bhava_bala": 91.40446255468288,
           "strength_desc": "91.4%"
         }
       ],
@@ -144,13 +144,13 @@
           "planet": "Mercury",
           "longitude": [
             169,
-            10,
-            10.695822265802235
+            9,
+            51.30739195531987
           ],
           "nakshatra": "Hasta",
           "pada": 3,
           "nakshalord": "Moon",
-          "bhava_bala": 92.40101098070313,
+          "bhava_bala": 92.3695764609992,
           "strength_desc": "92.4%"
         }
       ],
@@ -174,12 +174,12 @@
           "longitude": [
             192,
             33,
-            27.74448183478853
+            12.498073512217616
           ],
           "nakshatra": "Swati",
           "pada": 2,
           "nakshalord": "Rahu",
-          "bhava_bala": 28.909936289172922,
+          "bhava_bala": 28.88521724203217,
           "strength_desc": "28.9%"
         }
       ],
@@ -232,13 +232,13 @@
           "longitude": [
             275,
             52,
-            20.09712862480228
+            31.851746128568266
           ],
           "nakshatra": "Uttara Ashadha",
           "pada": 3,
           "nakshalord": "Sun",
-          "bhava_bala": 13.463268756456303,
-          "strength_desc": "13.5%"
+          "bhava_bala": 13.437892440449662,
+          "strength_desc": "13.4%"
         }
       ],
       "midpoint_longitude": [

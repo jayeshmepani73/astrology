@@ -1,80 +1,62 @@
 {
   "Bhrigu_Nandi_Nadi_Transits": {
     "Sun": {
-      "transit_sign": "Virgo",
+      "transit_sign": "Libra",
       "transit_type": "fast",
       "links": [
         {
           "type": "12th House (Prev)",
-          "natal_planet": "Sun",
-          "sign": "Leo",
-          "desc": "Transit Sun is supported by/leaving Natal Sun."
-        },
-        {
-          "type": "Trine (5/9)",
-          "natal_planet": "Moon",
-          "sign": "Capricorn",
-          "desc": "Transit Sun connects to Natal Moon."
-        },
-        {
-          "type": "12th House (Prev)",
-          "natal_planet": "Mars",
-          "sign": "Leo",
-          "desc": "Transit Sun is supported by/leaving Natal Mars."
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Sun is supported by/leaving Natal Mercury."
         },
         {
           "type": "Conjunction (1)",
-          "natal_planet": "Mercury",
-          "sign": "Virgo",
-          "desc": "Transit Sun is with Natal Mercury."
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Sun is with Natal Venus."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Saturn",
+          "sign": "Gemini",
+          "desc": "Transit Sun connects to Natal Saturn."
         },
         {
           "type": "2nd House (Next)",
-          "natal_planet": "Venus",
-          "sign": "Libra",
-          "desc": "Transit Sun is moving towards Natal Venus."
+          "natal_planet": "Ketu",
+          "sign": "Scorpio",
+          "desc": "Transit Sun is moving towards Natal Ketu."
+        }
+      ]
+    },
+    "Moon": {
+      "transit_sign": "Capricorn",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Moon",
+          "sign": "Capricorn",
+          "desc": "Transit Moon is with Natal Moon."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Mercury."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Jupiter",
+          "sign": "Cancer",
+          "desc": "Transit Moon aspects Natal Jupiter."
         },
         {
           "type": "Trine (5/9)",
           "natal_planet": "Rahu",
           "sign": "Taurus",
-          "desc": "Transit Sun connects to Natal Rahu."
-        }
-      ]
-    },
-    "Moon": {
-      "transit_sign": "Sagittarius",
-      "transit_type": "fast",
-      "links": [
-        {
-          "type": "Trine (5/9)",
-          "natal_planet": "Sun",
-          "sign": "Leo",
-          "desc": "Transit Moon connects to Natal Sun."
-        },
-        {
-          "type": "2nd House (Next)",
-          "natal_planet": "Moon",
-          "sign": "Capricorn",
-          "desc": "Transit Moon is moving towards Natal Moon."
-        },
-        {
-          "type": "Trine (5/9)",
-          "natal_planet": "Mars",
-          "sign": "Leo",
-          "desc": "Transit Moon connects to Natal Mars."
-        },
-        {
-          "type": "Opposition (7)",
-          "natal_planet": "Saturn",
-          "sign": "Gemini",
-          "desc": "Transit Moon aspects Natal Saturn."
-        },
-        {
-          "type": "12th House (Prev)",
-          "natal_planet": "Ketu",
-          "sign": "Scorpio",
-          "desc": "Transit Moon is supported by/leaving Natal Ketu."
+          "desc": "Transit Moon connects to Natal Rahu."
         }
       ]
     },
@@ -323,9 +305,9 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Purvashadha",
-        "region": "Bahya (Exterior)",
-        "path": "Egress",
+        "nakshatra": "Dhanishta",
+        "region": "Stambha (Innermost)",
+        "path": "Ingress",
         "danger_level": "Low"
       },
       "Mars": {
@@ -375,25 +357,25 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 20,
-    "count": 27,
-    "tara_number": 9,
-    "tara_name": "Parama Mitra",
-    "tara_english": "Best Friend Star",
-    "tara_nature": "Most Auspicious",
-    "is_tarabala_good": true,
-    "paryaya": 3,
+    "transit_nakshatra_idx": 23,
+    "count": 3,
+    "tara_number": 3,
+    "tara_name": "Vipat",
+    "tara_english": "Danger Star",
+    "tara_nature": "Inauspicious",
+    "is_tarabala_good": false,
+    "paryaya": 1,
     "paryaya_rejected": false,
     "rejection_reason": ""
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 8,
-    "house_from_moon": 12,
-    "nature": "Inauspicious",
-    "effect": "Expenditure & loss",
-    "is_chandrabala_good": false,
+    "transit_moon_sign_idx": 9,
+    "house_from_moon": 1,
+    "nature": "Auspicious",
+    "effect": "Happiness & satisfaction",
+    "is_chandrabala_good": true,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,

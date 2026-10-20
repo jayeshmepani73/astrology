@@ -100,7 +100,7 @@
       "name": "Eleventh Lunar Day of Bright Half",
       "paksha": "Shukla",
       "paksha_name": "Bright Half (waxing)",
-      "fraction_left": 0.49766932315339574
+      "fraction_left": 0.4969254083288064
     },
     "Vara": {
       "index": 1,
@@ -139,8 +139,8 @@
       "pala": 50,
       "vipala": 34
     },
-    "sun_sunrise_lon": 149.14182144844034,
-    "moon_sunrise_lon": 266.77479995552005,
+    "sun_sunrise_lon": 149.13616041038708,
+    "moon_sunrise_lon": 266.7773508529052,
     "sunrise_hm": [
       6,
       38

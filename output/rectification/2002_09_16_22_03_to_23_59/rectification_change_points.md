@@ -19,8 +19,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 10:12:55 PM | 10:12:05 PM | 10:13:05 PM | Capricorn | Aquarius | Aquarius | Virgo | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Capricorn -> Aquarius<br>D20 Asc: Capricorn -> Aquarius<br>D60 Asc: Virgo -> Libra | D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra |
 | 10:14:08 PM | 10:13:55 PM | 10:14:55 PM | Aquarius | Aquarius | Aquarius | Virgo | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D9 Asc: Capricorn -> Aquarius | D9 Asc: Capricorn -> Aquarius |
 | 10:14:45 PM | 10:14:08 PM | 10:15:08 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
-| 10:15:16 PM | 10:14:45 PM | 10:15:45 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Moon: Libra -> Scorpio<br>D60 Moon: Capricorn -> Aquarius | D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius |
-| 10:15:40 PM | 10:15:16 PM | 10:16:16 PM | Aquarius | Aquarius | Aquarius | Libra | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
+| 10:15:15 PM | 10:14:45 PM | 10:15:45 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Moon: Libra -> Scorpio<br>D60 Moon: Capricorn -> Aquarius | D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius |
+| 10:15:40 PM | 10:15:15 PM | 10:16:15 PM | Aquarius | Aquarius | Aquarius | Libra | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
 | 10:16:35 PM | 10:15:40 PM | 10:16:40 PM | Aquarius | Aquarius | Aquarius | Libra | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
 | 10:18:26 PM | 10:17:35 PM | 10:18:35 PM | Aquarius | Aquarius | Pisces | Libra | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Aquarius -> Pisces<br>D60 Asc: Sagittarius -> Capricorn | D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn |
 | 10:20:17 PM | 10:19:26 PM | 10:20:26 PM | Aquarius | Aquarius | Pisces | Scorpio | Aquarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Libra -> Scorpio<br>D60 Asc: Capricorn -> Aquarius | D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius |
@@ -50,8 +50,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 10:54:35 PM | 10:53:36 PM | 10:54:36 PM | Taurus | Taurus | Virgo | Gemini | Leo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Cancer -> Leo | D60 Asc: Cancer -> Leo |
 | 10:56:33 PM | 10:55:35 PM | 10:56:35 PM | Taurus | Taurus | Virgo | Gemini | Virgo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Leo -> Virgo | D60 Asc: Leo -> Virgo |
 | 10:58:30 PM | 10:57:33 PM | 10:58:33 PM | Taurus | Gemini | Libra | Cancer | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Taurus -> Gemini<br>D20 Asc: Virgo -> Libra<br>D24 Asc: Gemini -> Cancer<br>D60 Asc: Virgo -> Libra | D10 Asc: Taurus -> Gemini; D20 Asc: Virgo -> Libra; D24 Asc: Gemini -> Cancer; D60 Asc: Virgo -> Libra |
-| 11:00:29 PM | 10:59:30 PM | 11:00:30 PM | Taurus | Gemini | Libra | Cancer | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
-| 11:02:27 PM | 11:01:29 PM | 11:02:29 PM | Taurus | Gemini | Libra | Cancer | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
+| 11:00:28 PM | 10:59:30 PM | 11:00:30 PM | Taurus | Gemini | Libra | Cancer | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
+| 11:02:27 PM | 11:01:28 PM | 11:02:28 PM | Taurus | Gemini | Libra | Cancer | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
 | 11:03:26 PM | 11:02:27 PM | 11:03:27 PM | Taurus | Gemini | Libra | Leo | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Cancer -> Leo | D24 Asc: Cancer -> Leo |
 | 11:04:26 PM | 11:03:26 PM | 11:04:26 PM | Taurus | Gemini | Scorpio | Leo | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Libra -> Scorpio<br>D60 Asc: Sagittarius -> Capricorn | D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn |
 | 11:05:05 PM | 11:04:26 PM | 11:05:26 PM | Gemini | Gemini | Scorpio | Leo | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D9 Asc: Taurus -> Gemini | D9 Asc: Taurus -> Gemini |
@@ -59,8 +59,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 11:08:24 PM | 11:07:25 PM | 11:08:25 PM | Gemini | Gemini | Scorpio | Virgo | Pisces | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Leo -> Virgo<br>D60 Asc: Aquarius -> Pisces | D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces |
 | 11:10:24 PM | 11:09:24 PM | 11:10:24 PM | Gemini | Cancer | Sagittarius | Virgo | Aries | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Gemini -> Cancer<br>D20 Asc: Scorpio -> Sagittarius<br>D60 Asc: Pisces -> Aries | D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries |
 | 11:12:24 PM | 11:11:24 PM | 11:12:24 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Aries -> Taurus | D60 Asc: Aries -> Taurus |
-| 11:12:36 PM | 11:12:24 PM | 11:13:24 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Moon: Aquarius -> Pisces | D60 Moon: Aquarius -> Pisces |
-| 11:13:25 PM | 11:12:36 PM | 11:13:36 PM | Gemini | Cancer | Sagittarius | Libra | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
+| 11:12:35 PM | 11:12:24 PM | 11:13:24 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Moon: Aquarius -> Pisces | D60 Moon: Aquarius -> Pisces |
+| 11:13:25 PM | 11:12:35 PM | 11:13:35 PM | Gemini | Cancer | Sagittarius | Libra | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
 | 11:14:25 PM | 11:13:25 PM | 11:14:25 PM | Gemini | Cancer | Sagittarius | Libra | Gemini | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Taurus -> Gemini | D60 Asc: Taurus -> Gemini |
 | 11:16:26 PM | 11:16:25 PM | 11:17:25 PM | Gemini | Cancer | Capricorn | Libra | Cancer | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Sagittarius -> Capricorn<br>D60 Asc: Gemini -> Cancer | D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer |
 | 11:18:27 PM | 11:18:26 PM | 11:19:26 PM | Cancer | Cancer | Capricorn | Scorpio | Leo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Libra -> Scorpio<br>D60 Asc: Cancer -> Leo<br>D9 Asc: Gemini -> Cancer | D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer |
@@ -101,8 +101,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:11:05 PM to 10:12:55 PM (110s)
 - 10:12:55 PM to 10:14:08 PM (73s)
 - 10:14:08 PM to 10:14:45 PM (37s)
-- 10:14:45 PM to 10:15:16 PM (31s)
-- 10:15:16 PM to 10:15:40 PM (24s)
+- 10:14:45 PM to 10:15:15 PM (30s)
+- 10:15:15 PM to 10:15:40 PM (25s)
 - 10:15:40 PM to 10:16:35 PM (55s)
 - 10:16:35 PM to 10:18:26 PM (111s)
 - 10:18:26 PM to 10:20:17 PM (111s)
@@ -132,8 +132,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:53:36 PM to 10:54:35 PM (59s)
 - 10:54:35 PM to 10:56:33 PM (118s)
 - 10:56:33 PM to 10:58:30 PM (117s)
-- 10:58:30 PM to 11:00:29 PM (119s)
-- 11:00:29 PM to 11:02:27 PM (118s)
+- 10:58:30 PM to 11:00:28 PM (118s)
+- 11:00:28 PM to 11:02:27 PM (119s)
 - 11:02:27 PM to 11:03:26 PM (59s)
 - 11:03:26 PM to 11:04:26 PM (60s)
 - 11:04:26 PM to 11:05:05 PM (39s)
@@ -141,8 +141,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 11:06:25 PM to 11:08:24 PM (119s)
 - 11:08:24 PM to 11:10:24 PM (120s)
 - 11:10:24 PM to 11:12:24 PM (120s)
-- 11:12:24 PM to 11:12:36 PM (12s)
-- 11:12:36 PM to 11:13:25 PM (49s)
+- 11:12:24 PM to 11:12:35 PM (11s)
+- 11:12:35 PM to 11:13:25 PM (50s)
 - 11:13:25 PM to 11:14:25 PM (60s)
 - 11:14:25 PM to 11:16:26 PM (121s)
 - 11:16:26 PM to 11:18:27 PM (121s)
@@ -178,7 +178,7 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:07:26 PM (2 changes): D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer
 - 10:11:05 PM (2 changes): D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo
 - 10:12:55 PM (3 changes): D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra
-- 10:15:16 PM (2 changes): D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
+- 10:15:15 PM (2 changes): D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
 - 10:18:26 PM (2 changes): D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn
 - 10:20:17 PM (2 changes): D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius
 - 10:24:01 PM (3 changes): D10 Asc: Aquarius -> Pisces; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries
@@ -221,7 +221,7 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 13. 11:47:15 PM [11:46:51 PM to 11:47:51 PM] score=40 hits=D10, D20, D60: D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra
 14. 10:07:26 PM [10:06:32 PM to 10:07:32 PM] score=30 hits=D20, D60: D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer
 15. 10:11:05 PM [10:10:15 PM to 10:11:15 PM] score=30 hits=D24, D60: D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo
-16. 10:15:16 PM [10:14:45 PM to 10:15:45 PM] score=30 hits=D24, D60: D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
+16. 10:15:15 PM [10:14:45 PM to 10:15:45 PM] score=30 hits=D24, D60: D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
 17. 10:18:26 PM [10:17:35 PM to 10:18:35 PM] score=30 hits=D20, D60: D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn
 18. 10:20:17 PM [10:19:26 PM to 10:20:26 PM] score=30 hits=D24, D60: D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius
 19. 10:41:02 PM [10:40:07 PM to 10:41:07 PM] score=30 hits=D20, D60: D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn
@@ -256,11 +256,11 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 48. 10:50:41 PM [10:49:45 PM to 10:50:45 PM] score=20 hits=D60: D60 Asc: Taurus -> Gemini
 49. 10:54:35 PM [10:53:36 PM to 10:54:36 PM] score=20 hits=D60: D60 Asc: Cancer -> Leo
 50. 10:56:33 PM [10:55:35 PM to 10:56:35 PM] score=20 hits=D60: D60 Asc: Leo -> Virgo
-51. 11:00:29 PM [10:59:30 PM to 11:00:30 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
-52. 11:02:27 PM [11:01:29 PM to 11:02:29 PM] score=20 hits=D60: D60 Asc: Scorpio -> Sagittarius
+51. 11:00:28 PM [10:59:30 PM to 11:00:30 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
+52. 11:02:27 PM [11:01:28 PM to 11:02:28 PM] score=20 hits=D60: D60 Asc: Scorpio -> Sagittarius
 53. 11:06:25 PM [11:06:05 PM to 11:07:05 PM] score=20 hits=D60: D60 Asc: Capricorn -> Aquarius
 54. 11:12:24 PM [11:11:24 PM to 11:12:24 PM] score=20 hits=D60: D60 Asc: Aries -> Taurus
-55. 11:12:36 PM [11:12:24 PM to 11:13:24 PM] score=20 hits=D60: D60 Moon: Aquarius -> Pisces
+55. 11:12:35 PM [11:12:24 PM to 11:13:24 PM] score=20 hits=D60: D60 Moon: Aquarius -> Pisces
 56. 11:14:25 PM [11:13:25 PM to 11:14:25 PM] score=20 hits=D60: D60 Asc: Taurus -> Gemini
 57. 11:20:28 PM [11:20:27 PM to 11:21:27 PM] score=20 hits=D60: D60 Asc: Leo -> Virgo
 58. 11:24:32 PM [11:24:31 PM to 11:25:31 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
@@ -274,13 +274,13 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 66. 11:55:40 PM [11:55:36 PM to 11:56:36 PM] score=20 hits=D60: D60 Asc: Capricorn -> Aquarius
 67. 11:57:46 PM [11:57:40 PM to 11:58:40 PM] score=20 hits=D60: D60 Asc: Aquarius -> Pisces
 68. 10:06:32 PM [10:05:37 PM to 10:06:37 PM] score=10 hits=D24: D24 Asc: Cancer -> Leo
-69. 10:15:40 PM [10:15:16 PM to 10:16:16 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
+69. 10:15:40 PM [10:15:15 PM to 10:16:15 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
 70. 10:24:57 PM [10:24:01 PM to 10:25:01 PM] score=10 hits=D24: D24 Asc: Scorpio -> Sagittarius
 71. 10:34:22 PM [10:33:25 PM to 10:34:25 PM] score=10 hits=D24: D24 Asc: Capricorn -> Aquarius
 72. 10:43:55 PM [10:42:57 PM to 10:43:57 PM] score=10 hits=D24: D24 Asc: Pisces -> Aries
 73. 10:53:36 PM [10:52:38 PM to 10:53:38 PM] score=10 hits=D24: D24 Asc: Taurus -> Gemini
 74. 11:03:26 PM [11:02:27 PM to 11:03:27 PM] score=10 hits=D24: D24 Asc: Cancer -> Leo
-75. 11:13:25 PM [11:12:36 PM to 11:13:36 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
+75. 11:13:25 PM [11:12:35 PM to 11:13:35 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
 76. 11:23:31 PM [11:23:30 PM to 11:24:30 PM] score=10 hits=D24: D24 Asc: Scorpio -> Sagittarius
 77. 11:33:45 PM [11:33:43 PM to 11:34:43 PM] score=10 hits=D24: D24 Asc: Capricorn -> Aquarius
 78. 11:44:07 PM [11:44:04 PM to 11:45:04 PM] score=10 hits=D24: D24 Asc: Pisces -> Aries
@@ -299,8 +299,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 10:12:55 PM | 10:12:35 PM | 10:13:05 PM | Capricorn | Aquarius | Aquarius | Virgo | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Capricorn -> Aquarius<br>D20 Asc: Capricorn -> Aquarius<br>D60 Asc: Virgo -> Libra | D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra |
 | 10:14:08 PM | 10:13:55 PM | 10:14:25 PM | Aquarius | Aquarius | Aquarius | Virgo | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D9 Asc: Capricorn -> Aquarius | D9 Asc: Capricorn -> Aquarius |
 | 10:14:45 PM | 10:14:38 PM | 10:15:08 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
-| 10:15:16 PM | 10:15:15 PM | 10:15:45 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Moon: Libra -> Scorpio<br>D60 Moon: Capricorn -> Aquarius | D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius |
-| 10:15:40 PM | 10:15:16 PM | 10:15:46 PM | Aquarius | Aquarius | Aquarius | Libra | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
+| 10:15:15 PM | 10:14:45 PM | 10:15:15 PM | Aquarius | Aquarius | Aquarius | Virgo | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Moon: Libra -> Scorpio<br>D60 Moon: Capricorn -> Aquarius | D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius |
+| 10:15:40 PM | 10:15:15 PM | 10:15:45 PM | Aquarius | Aquarius | Aquarius | Libra | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
 | 10:16:35 PM | 10:16:10 PM | 10:16:40 PM | Aquarius | Aquarius | Aquarius | Libra | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
 | 10:18:26 PM | 10:18:05 PM | 10:18:35 PM | Aquarius | Aquarius | Pisces | Libra | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Aquarius -> Pisces<br>D60 Asc: Sagittarius -> Capricorn | D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn |
 | 10:20:17 PM | 10:19:56 PM | 10:20:26 PM | Aquarius | Aquarius | Pisces | Scorpio | Aquarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Libra -> Scorpio<br>D60 Asc: Capricorn -> Aquarius | D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius |
@@ -330,8 +330,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 10:54:35 PM | 10:54:06 PM | 10:54:36 PM | Taurus | Taurus | Virgo | Gemini | Leo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Cancer -> Leo | D60 Asc: Cancer -> Leo |
 | 10:56:33 PM | 10:56:05 PM | 10:56:35 PM | Taurus | Taurus | Virgo | Gemini | Virgo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Leo -> Virgo | D60 Asc: Leo -> Virgo |
 | 10:58:30 PM | 10:58:03 PM | 10:58:33 PM | Taurus | Gemini | Libra | Cancer | Libra | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Taurus -> Gemini<br>D20 Asc: Virgo -> Libra<br>D24 Asc: Gemini -> Cancer<br>D60 Asc: Virgo -> Libra | D10 Asc: Taurus -> Gemini; D20 Asc: Virgo -> Libra; D24 Asc: Gemini -> Cancer; D60 Asc: Virgo -> Libra |
-| 11:00:29 PM | 11:00:00 PM | 11:00:30 PM | Taurus | Gemini | Libra | Cancer | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
-| 11:02:27 PM | 11:01:59 PM | 11:02:29 PM | Taurus | Gemini | Libra | Cancer | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
+| 11:00:28 PM | 11:00:00 PM | 11:00:30 PM | Taurus | Gemini | Libra | Cancer | Scorpio | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Libra -> Scorpio | D60 Asc: Libra -> Scorpio |
+| 11:02:27 PM | 11:01:58 PM | 11:02:28 PM | Taurus | Gemini | Libra | Cancer | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Scorpio -> Sagittarius | D60 Asc: Scorpio -> Sagittarius |
 | 11:03:26 PM | 11:02:57 PM | 11:03:27 PM | Taurus | Gemini | Libra | Leo | Sagittarius | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Cancer -> Leo | D24 Asc: Cancer -> Leo |
 | 11:04:26 PM | 11:03:56 PM | 11:04:26 PM | Taurus | Gemini | Scorpio | Leo | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Libra -> Scorpio<br>D60 Asc: Sagittarius -> Capricorn | D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn |
 | 11:05:05 PM | 11:04:56 PM | 11:05:26 PM | Gemini | Gemini | Scorpio | Leo | Capricorn | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D9 Asc: Taurus -> Gemini | D9 Asc: Taurus -> Gemini |
@@ -339,8 +339,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 | 11:08:24 PM | 11:07:55 PM | 11:08:25 PM | Gemini | Gemini | Scorpio | Virgo | Pisces | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Leo -> Virgo<br>D60 Asc: Aquarius -> Pisces | D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces |
 | 11:10:24 PM | 11:09:54 PM | 11:10:24 PM | Gemini | Cancer | Sagittarius | Virgo | Aries | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D10 Asc: Gemini -> Cancer<br>D20 Asc: Scorpio -> Sagittarius<br>D60 Asc: Pisces -> Aries | D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries |
 | 11:12:24 PM | 11:11:54 PM | 11:12:24 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Aries -> Taurus | D60 Asc: Aries -> Taurus |
-| 11:12:36 PM | 11:12:24 PM | 11:12:54 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Moon: Aquarius -> Pisces | D60 Moon: Aquarius -> Pisces |
-| 11:13:25 PM | 11:13:06 PM | 11:13:36 PM | Gemini | Cancer | Sagittarius | Libra | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
+| 11:12:35 PM | 11:12:24 PM | 11:12:54 PM | Gemini | Cancer | Sagittarius | Virgo | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Moon: Aquarius -> Pisces | D60 Moon: Aquarius -> Pisces |
+| 11:13:25 PM | 11:13:05 PM | 11:13:35 PM | Gemini | Cancer | Sagittarius | Libra | Taurus | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Virgo -> Libra | D24 Asc: Virgo -> Libra |
 | 11:14:25 PM | 11:13:55 PM | 11:14:25 PM | Gemini | Cancer | Sagittarius | Libra | Gemini | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D60 Asc: Taurus -> Gemini | D60 Asc: Taurus -> Gemini |
 | 11:16:26 PM | 11:16:25 PM | 11:16:55 PM | Gemini | Cancer | Capricorn | Libra | Cancer | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D20 Asc: Sagittarius -> Capricorn<br>D60 Asc: Gemini -> Cancer | D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer |
 | 11:18:27 PM | 11:18:26 PM | 11:18:56 PM | Cancer | Cancer | Capricorn | Scorpio | Leo | Sun | Mercury | Saturn | Sagittarius | Sagittarius | Sagittarius | Aquarius | Pisces | D24 Asc: Libra -> Scorpio<br>D60 Asc: Cancer -> Leo<br>D9 Asc: Gemini -> Cancer | D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer |
@@ -381,8 +381,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:11:05 PM to 10:12:55 PM (110s)
 - 10:12:55 PM to 10:14:08 PM (73s)
 - 10:14:08 PM to 10:14:45 PM (37s)
-- 10:14:45 PM to 10:15:16 PM (31s)
-- 10:15:16 PM to 10:15:40 PM (24s)
+- 10:14:45 PM to 10:15:15 PM (30s)
+- 10:15:15 PM to 10:15:40 PM (25s)
 - 10:15:40 PM to 10:16:35 PM (55s)
 - 10:16:35 PM to 10:18:26 PM (111s)
 - 10:18:26 PM to 10:20:17 PM (111s)
@@ -412,8 +412,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:53:36 PM to 10:54:35 PM (59s)
 - 10:54:35 PM to 10:56:33 PM (118s)
 - 10:56:33 PM to 10:58:30 PM (117s)
-- 10:58:30 PM to 11:00:29 PM (119s)
-- 11:00:29 PM to 11:02:27 PM (118s)
+- 10:58:30 PM to 11:00:28 PM (118s)
+- 11:00:28 PM to 11:02:27 PM (119s)
 - 11:02:27 PM to 11:03:26 PM (59s)
 - 11:03:26 PM to 11:04:26 PM (60s)
 - 11:04:26 PM to 11:05:05 PM (39s)
@@ -421,8 +421,8 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 11:06:25 PM to 11:08:24 PM (119s)
 - 11:08:24 PM to 11:10:24 PM (120s)
 - 11:10:24 PM to 11:12:24 PM (120s)
-- 11:12:24 PM to 11:12:36 PM (12s)
-- 11:12:36 PM to 11:13:25 PM (49s)
+- 11:12:24 PM to 11:12:35 PM (11s)
+- 11:12:35 PM to 11:13:25 PM (50s)
 - 11:13:25 PM to 11:14:25 PM (60s)
 - 11:14:25 PM to 11:16:26 PM (121s)
 - 11:16:26 PM to 11:18:27 PM (121s)
@@ -458,7 +458,7 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 - 10:07:26 PM (2 changes): D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer
 - 10:11:05 PM (2 changes): D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo
 - 10:12:55 PM (3 changes): D10 Asc: Capricorn -> Aquarius; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra
-- 10:15:16 PM (2 changes): D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
+- 10:15:15 PM (2 changes): D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
 - 10:18:26 PM (2 changes): D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn
 - 10:20:17 PM (2 changes): D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius
 - 10:24:01 PM (3 changes): D10 Asc: Aquarius -> Pisces; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries
@@ -501,7 +501,7 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 13. 11:47:15 PM [11:46:51 PM to 11:47:21 PM] score=40 hits=D10, D20, D60: D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra
 14. 10:07:26 PM [10:07:02 PM to 10:07:32 PM] score=30 hits=D20, D60: D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer
 15. 10:11:05 PM [10:10:45 PM to 10:11:15 PM] score=30 hits=D24, D60: D24 Asc: Leo -> Virgo; D60 Asc: Leo -> Virgo
-16. 10:15:16 PM [10:15:15 PM to 10:15:45 PM] score=30 hits=D24, D60: D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
+16. 10:15:15 PM [10:14:45 PM to 10:15:15 PM] score=30 hits=D24, D60: D24 Moon: Libra -> Scorpio; D60 Moon: Capricorn -> Aquarius
 17. 10:18:26 PM [10:18:05 PM to 10:18:35 PM] score=30 hits=D20, D60: D20 Asc: Aquarius -> Pisces; D60 Asc: Sagittarius -> Capricorn
 18. 10:20:17 PM [10:19:56 PM to 10:20:26 PM] score=30 hits=D24, D60: D24 Asc: Libra -> Scorpio; D60 Asc: Capricorn -> Aquarius
 19. 10:41:02 PM [10:40:37 PM to 10:41:07 PM] score=30 hits=D20, D60: D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn
@@ -536,11 +536,11 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 48. 10:50:41 PM [10:50:15 PM to 10:50:45 PM] score=20 hits=D60: D60 Asc: Taurus -> Gemini
 49. 10:54:35 PM [10:54:06 PM to 10:54:36 PM] score=20 hits=D60: D60 Asc: Cancer -> Leo
 50. 10:56:33 PM [10:56:05 PM to 10:56:35 PM] score=20 hits=D60: D60 Asc: Leo -> Virgo
-51. 11:00:29 PM [11:00:00 PM to 11:00:30 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
-52. 11:02:27 PM [11:01:59 PM to 11:02:29 PM] score=20 hits=D60: D60 Asc: Scorpio -> Sagittarius
+51. 11:00:28 PM [11:00:00 PM to 11:00:30 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
+52. 11:02:27 PM [11:01:58 PM to 11:02:28 PM] score=20 hits=D60: D60 Asc: Scorpio -> Sagittarius
 53. 11:06:25 PM [11:06:05 PM to 11:06:35 PM] score=20 hits=D60: D60 Asc: Capricorn -> Aquarius
 54. 11:12:24 PM [11:11:54 PM to 11:12:24 PM] score=20 hits=D60: D60 Asc: Aries -> Taurus
-55. 11:12:36 PM [11:12:24 PM to 11:12:54 PM] score=20 hits=D60: D60 Moon: Aquarius -> Pisces
+55. 11:12:35 PM [11:12:24 PM to 11:12:54 PM] score=20 hits=D60: D60 Moon: Aquarius -> Pisces
 56. 11:14:25 PM [11:13:55 PM to 11:14:25 PM] score=20 hits=D60: D60 Asc: Taurus -> Gemini
 57. 11:20:28 PM [11:20:27 PM to 11:20:57 PM] score=20 hits=D60: D60 Asc: Leo -> Virgo
 58. 11:24:32 PM [11:24:31 PM to 11:25:01 PM] score=20 hits=D60: D60 Asc: Libra -> Scorpio
@@ -554,13 +554,13 @@ Rows are emitted only when at least one tracked value changes. Trigger times are
 66. 11:55:40 PM [11:55:36 PM to 11:56:06 PM] score=20 hits=D60: D60 Asc: Capricorn -> Aquarius
 67. 11:57:46 PM [11:57:40 PM to 11:58:10 PM] score=20 hits=D60: D60 Asc: Aquarius -> Pisces
 68. 10:06:32 PM [10:06:07 PM to 10:06:37 PM] score=10 hits=D24: D24 Asc: Cancer -> Leo
-69. 10:15:40 PM [10:15:16 PM to 10:15:46 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
+69. 10:15:40 PM [10:15:15 PM to 10:15:45 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
 70. 10:24:57 PM [10:24:31 PM to 10:25:01 PM] score=10 hits=D24: D24 Asc: Scorpio -> Sagittarius
 71. 10:34:22 PM [10:33:55 PM to 10:34:25 PM] score=10 hits=D24: D24 Asc: Capricorn -> Aquarius
 72. 10:43:55 PM [10:43:27 PM to 10:43:57 PM] score=10 hits=D24: D24 Asc: Pisces -> Aries
 73. 10:53:36 PM [10:53:08 PM to 10:53:38 PM] score=10 hits=D24: D24 Asc: Taurus -> Gemini
 74. 11:03:26 PM [11:02:57 PM to 11:03:27 PM] score=10 hits=D24: D24 Asc: Cancer -> Leo
-75. 11:13:25 PM [11:13:06 PM to 11:13:36 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
+75. 11:13:25 PM [11:13:05 PM to 11:13:35 PM] score=10 hits=D24: D24 Asc: Virgo -> Libra
 76. 11:23:31 PM [11:23:30 PM to 11:24:00 PM] score=10 hits=D24: D24 Asc: Scorpio -> Sagittarius
 77. 11:33:45 PM [11:33:43 PM to 11:34:13 PM] score=10 hits=D24: D24 Asc: Capricorn -> Aquarius
 78. 11:44:07 PM [11:44:04 PM to 11:44:34 PM] score=10 hits=D24: D24 Asc: Pisces -> Aries

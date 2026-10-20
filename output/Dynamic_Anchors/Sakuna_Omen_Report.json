@@ -5,12 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 7,
-    "nakshatra": "Purva Ashadha",
-    "hora_lord": "Mars",
+    "tithi": 10,
+    "nakshatra": "Dhanishta",
+    "hora_lord": "Sun",
     "malefic_count": 1
   },
   "details": [
-    "Hora Lord (Mars) is a natural malefic."
+    "Hora Lord (Sun) is a natural malefic."
   ]
 }
