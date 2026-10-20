@@ -1,8 +1,8 @@
 """Marriage-compatibility (vivaha melapaka) engine.
 
 Implements Ashtakoota, Dashakoota (Kalaprakasika), Kuja dosha matching and the
-Prasna Marga XXI report. Every rule carries the identifier of the ruleset it
-encodes (R-...). Points are exact rationals (``fractions.Fraction``): half points
+Prasna Marga XXI report. Each fired cancellation cites its rule id (R-...)
+and source. Points are exact rationals (``fractions.Fraction``): half points
 from Tara, Vashya and Graha Maitri are never rounded.
 
 Every match is evaluated twice, with every cancellation (parihara) applied and
@@ -109,10 +109,11 @@ YONI14_TRANSCRIBED = grid("yoni_14x14_maniprabha.csv")
 GM7_DM = grid("grahamaitri_7x7_daivajna_manohara.csv")
 GM7_MP = grid("grahamaitri_7x7_maniprabha.csv")
 
-# Yoni scan re-read (this pass): only Ashva-row/Simha-col changes (scan glyph = 1, CSV had 2).
+# Yoni scan re-read: the Ashva row / Simha column cell reads 1 in the scan (transcription had 2).
 YONI14_SCAN = {a: dict(row) for a, row in YONI14_TRANSCRIBED.items()}
 YONI14_SCAN["Ashva"]["Simha"] = Fraction(1)
-# Owner decisions 2026-10-20 (T2, owner's secondary sources; not scan-verified): Ashva/Mesha=3, Ashva/Sarpa=2, Mahisha/Gaja=2 both ways
+# Owner decision D-3 (T2, secondary sources; not scan-verified): Ashva/Mesha=3 and
+# Ashva/Sarpa=2 follow from USE_HIGHER; Mahisha/Gaja=2 both ways is set explicitly
 YONI_OWNER_OVERRIDES = {
     ("Mahisha", "Gaja"): Fraction(2),
     ("Gaja", "Mahisha"): Fraction(2),
@@ -1686,7 +1687,7 @@ CANCELLATION_KEYS_WITHOUT["BHAKOOT_PARIHARA_SCHEME"] = "NONE"
 CANCELLATION_KEYS_WITHOUT["REQUIRE_BHAKOOT_OR_GRAHAMAITRI"] = (
     True  # raw rule MC 6.33 (a rule, not a parihara)
 )
-# tier of each cancellation label (prefix match), from the rule rows in meta.py
+# tier of each cancellation label (prefix match) with its rule id and source
 CANCELLATION_TIERS = [
     ("NADI_CANCELLED_MC_6_36", "T0", "R-AK-22 MC 6.36"),
     (
@@ -1731,7 +1732,7 @@ def tier_of(label):
 
 
 def evaluate_single(boy, girl, cfg=None):
-    """One configuration, one result set (the pre-D-4 behaviour; used for variant tests)."""
+    """Evaluate one explicit configuration and return one result set."""
     cfg = resolve_config(cfg)
     vb, vg = validate(boy, "boy"), validate(girl, "girl")
     if not vb["valid"]:
