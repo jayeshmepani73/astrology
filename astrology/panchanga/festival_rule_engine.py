@@ -1061,6 +1061,11 @@ class FestivalRuleEngine:
                 "end_jd": float(ctx_tomorrow.get("tithi_end_jd", 0.0)),
             }
 
+        # When both sunrises carry the same tithi the next tithi starts after
+        # tomorrow's sunrise and belongs to the following day pair.
+        if today_abs == tomorrow_abs:
+            return None
+
         # Transition e.g., 30 -> 1
         today_plus_one = (today_abs % 30) + 1
         if today_plus_one == target_abs:

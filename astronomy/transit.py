@@ -5,6 +5,35 @@ from typing import Optional
 from astrology.core import normalize, signed_diff
 from astronomy.jme_compat import SIDM_TRUE_CITRA
 
+CROSSING_SETTLE_HALF_WIDTH_DAYS = 1.0e-5
+
+
+def settle_angle_crossing(
+    estimate: float, target_angle: float, angle_fn: Callable[[float], float]
+) -> float:
+    """Settle a crossing estimate onto the first double at which the angle reached the target.
+
+    Searches started from different days stop their secant iterations at slightly
+    different points; bisecting a fixed-width bracket down to adjacent doubles makes
+    every caller land on the same instant for the same physical crossing.
+    """
+    low = estimate - CROSSING_SETTLE_HALF_WIDTH_DAYS
+    high = estimate + CROSSING_SETTLE_HALF_WIDTH_DAYS
+    low_before = signed_diff(angle_fn(low), target_angle) < 0.0
+    high_before = signed_diff(angle_fn(high), target_angle) < 0.0
+    if low_before == high_before:
+        return estimate
+    while True:
+        mid = (low + high) / 2.0
+        if mid <= low or mid >= high:
+            break
+        offset = signed_diff(angle_fn(mid), target_angle)
+        if (offset < 0.0) == low_before and offset != 0.0:
+            low = mid
+        else:
+            high = mid
+    return high
+
 
 class TransitEngine:
     """
@@ -65,7 +94,7 @@ class TransitEngine:
             jd2 = jd1 + step
             f1 = signed_diff(angle_fn(jd2), target_angle)
             if f0 == 0.0:
-                return jd1
+                return settle_angle_crossing(jd1, target_angle, angle_fn)
             if abs(f1 - f0) < 180.0 and ((f0 < 0 and f1 > 0) or (f0 > 0 and f1 < 0)):
                 break
             jd1, f0 = jd2, f1
@@ -91,12 +120,12 @@ class TransitEngine:
                 mid = (low + high) / 2.0
             f_mid = signed_diff(angle_fn(mid), target_angle)
             if abs(f_mid) < 1e-6:
-                return mid
+                return settle_angle_crossing(mid, target_angle, angle_fn)
             if (f_low < 0 and f_mid > 0) or (f_low > 0 and f_mid < 0):
                 high, f_high = mid, f_mid
             else:
                 low, f_low = mid, f_mid
-        return (low + high) / 2.0
+        return settle_angle_crossing((low + high) / 2.0, target_angle, angle_fn)
 
     def calc_body_at_jd(self, jd: float, planet: int, flags: int) -> float:
         cache_key = f"{jd:.17g}|{planet}|{flags}"
