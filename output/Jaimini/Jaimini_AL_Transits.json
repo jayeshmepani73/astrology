@@ -1,6 +1,13 @@
 {
   "Arudha_Lagna_Sign": "Pisces",
   "Transits": {
+    "Moon": {
+      "House_From_AL": 12,
+      "Effects": [
+        "Favorable Moon (Transit in 12H from AL): Fruitful emotional and material period."
+      ],
+      "Is_Favorable": true
+    },
     "Saturn": {
       "House_From_AL": 1,
       "Effects": [

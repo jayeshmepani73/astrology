@@ -1,53 +1,53 @@
 {
   "Hora": {
-    "hora_number": 15,
-    "is_day_hora": false,
-    "ruler": "Mars",
-    "hora_duration_seconds": 3746.25,
-    "hora_duration_minutes": "1h 2m 26.25s"
+    "hora_number": 9,
+    "is_day_hora": true,
+    "ruler": "Moon",
+    "hora_duration_seconds": 3449.8333333333335,
+    "hora_duration_minutes": "57m 29.833333333333s"
   },
   "Chogadiya": {
-    "mode": "Night",
-    "division": 2,
-    "name": "Labh",
-    "is_auspicious": true,
-    "division_duration_minutes": "1h 33m 39.375s"
+    "mode": "Day",
+    "division": 6,
+    "name": "Udveg",
+    "is_auspicious": false,
+    "division_duration_minutes": "1h 26m 14.75s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "03:28:48 PM",
-      "end": "04:55:12 PM",
-      "duration_min": "1h 26m 24s",
-      "start_iso": "20/10/2026 03:28:48 PM",
-      "end_iso": "20/10/2026 04:55:12 PM"
+      "start": "12:35:50 PM",
+      "end": "02:02:05 PM",
+      "duration_min": "1h 26m 14.75s",
+      "start_iso": "21/10/2026 12:35:50 PM",
+      "end_iso": "21/10/2026 02:02:05 PM"
     },
     "Gulika": {
-      "start": "12:36:00 PM",
-      "end": "02:02:24 PM",
-      "duration_min": "1h 26m 24s",
-      "start_iso": "20/10/2026 12:36:00 PM",
-      "end_iso": "20/10/2026 02:02:24 PM"
+      "start": "11:09:36 AM",
+      "end": "12:35:50 PM",
+      "duration_min": "1h 26m 14.75s",
+      "start_iso": "21/10/2026 11:09:36 AM",
+      "end_iso": "21/10/2026 12:35:50 PM"
     },
     "Yamaganda": {
-      "start": "09:43:12 AM",
-      "end": "11:09:36 AM",
-      "duration_min": "1h 26m 24s",
-      "start_iso": "20/10/2026 09:43:12 AM",
-      "end_iso": "20/10/2026 11:09:36 AM"
+      "start": "08:17:06 AM",
+      "end": "09:43:21 AM",
+      "duration_min": "1h 26m 14.75s",
+      "start_iso": "21/10/2026 08:17:06 AM",
+      "end_iso": "21/10/2026 09:43:21 AM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 38,
-    "remainder": 2,
-    "panchaka_name": "Agni Panchaka",
-    "description": "Inauspicious - Risk of Fire/Loss",
+    "sum": 49,
+    "remainder": 4,
+    "panchaka_name": "Raja Panchaka",
+    "description": "Inauspicious - Administrative/State Troubles",
     "is_auspicious": false
   },
   "Mahadoshas": [
     {
-      "name": "Bhrigu Shatka",
-      "desc": "Venus in 6th House. Disastrous for partnerships.",
-      "severity": "High"
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Rahu, Ketu in Ascendant or 7th house.",
+      "severity": "Medium"
     }
   ],
   "Tarabala": {
@@ -67,11 +67,11 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 9,
-    "house_from_moon": 1,
-    "nature": "Auspicious",
-    "effect": "Happiness & satisfaction",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 10,
+    "house_from_moon": 2,
+    "nature": "Inauspicious",
+    "effect": "Financial loss",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -92,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "12:12:57 PM",
-    "abhijit_end": "12:59:02 PM",
-    "solar_noon": "12:36:00 PM",
-    "muhurta_duration_minutes": "46m 4.8000000000002s",
+    "abhijit_start": "12:12:50 PM",
+    "abhijit_end": "12:58:50 PM",
+    "solar_noon": "12:35:50 PM",
+    "muhurta_duration_minutes": "45m 59.866666666667s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

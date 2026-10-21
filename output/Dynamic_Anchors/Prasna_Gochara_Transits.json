@@ -1,38 +1,38 @@
 {
   "Sun": {
-    "house_from_prasna_lagna": 6,
-    "is_benefic": false
-  },
-  "Moon": {
     "house_from_prasna_lagna": 9,
     "is_benefic": true
   },
+  "Moon": {
+    "house_from_prasna_lagna": 1,
+    "is_benefic": true
+  },
   "Mars": {
-    "house_from_prasna_lagna": 3,
+    "house_from_prasna_lagna": 6,
     "is_benefic": false
   },
   "Mercury": {
-    "house_from_prasna_lagna": 6,
-    "is_benefic": false
+    "house_from_prasna_lagna": 9,
+    "is_benefic": true
   },
   "Jupiter": {
-    "house_from_prasna_lagna": 3,
+    "house_from_prasna_lagna": 6,
     "is_benefic": false
   },
   "Venus": {
-    "house_from_prasna_lagna": 6,
-    "is_benefic": false
+    "house_from_prasna_lagna": 9,
+    "is_benefic": true
   },
   "Saturn": {
-    "house_from_prasna_lagna": 11,
+    "house_from_prasna_lagna": 2,
     "is_benefic": false
   },
   "Rahu": {
-    "house_from_prasna_lagna": 10,
+    "house_from_prasna_lagna": 1,
     "is_benefic": true
   },
   "Ketu": {
-    "house_from_prasna_lagna": 4,
+    "house_from_prasna_lagna": 7,
     "is_benefic": true
   }
 }
