@@ -1,5 +1,7 @@
 from enum import Enum, IntEnum
 
+from astrology.zodiac_division import nakshatra_index, nakshatra_pada
+
 
 class CalendarType(Enum):
     Amanta = "Amanta"
@@ -261,15 +263,11 @@ class Nakshatra(IntEnum):
 
     @classmethod
     def from_longitude(cls, longitude: float) -> "Nakshatra":
-        index = int((longitude % 360.0) // (360.0 / 27.0))
-        return cls(index)
+        return cls(nakshatra_index(longitude))
 
     @staticmethod
     def get_pada(longitude: float) -> int:
-        normalized = longitude % 360.0
-        span = 360.0 / 27.0
-        progress = normalized % span
-        return int(progress // (span / 4.0)) + 1
+        return nakshatra_pada(longitude)
 
 
 class Yoga(IntEnum):

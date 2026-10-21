@@ -14,6 +14,7 @@ from astrology.constants import (
     YOGA_NAMES,
 )
 from astrology.enums import Paksha, Tithi, Vara
+from astrology.zodiac_division import nakshatra_index, nakshatra_pada
 from astronomy.ephemeris import get_planets, normalize
 from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
 
@@ -23,11 +24,10 @@ from astronomy.sun_times import get_birth_datetime, get_sunrise_sunset
 
 
 def get_nakshatra_info(longitude):
-    total_minutes = longitude * 60
-    nak_idx = int(total_minutes // 800)
+    nak_idx = nakshatra_index(longitude)
     return (
-        NAKSHATRA_NAMES[nak_idx % 27],
-        int((total_minutes % 800) // 200) + 1,
+        NAKSHATRA_NAMES[nak_idx],
+        nakshatra_pada(longitude),
         VIMSHOTTARI_ORDER[nak_idx % 9],
     )
 

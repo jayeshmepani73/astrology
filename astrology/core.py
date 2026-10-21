@@ -3,6 +3,8 @@ import datetime
 import math
 from typing import Any
 
+from astrology.zodiac_division import navamsa_sign
+
 SECONDS_PER_HOUR = 3600.0
 
 
@@ -59,7 +61,7 @@ def get_time_diff_minutes_precise(dt1, dt2):
 
 def get_navamsa_sign(lon):
     """Calculates Navamsha sign index (0-11)."""
-    return int((lon * 9) / 30) % 12
+    return navamsa_sign(lon)
 
 
 def get_duration_ymd(total_years, fraction_of_120=1.0):

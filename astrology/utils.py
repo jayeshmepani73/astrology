@@ -40,6 +40,7 @@ from astrology.core import (
 from astrology.horoscope.aspects import (
     get_aspects_to_planet,
 )
+from astrology.zodiac_division import nakshatra_index
 
 # -----------------------------------------------------------------------------
 # RESTORED LOGIC FUNCTIONS
@@ -280,7 +281,7 @@ def get_sign_lord(sign_idx):
 
 def get_nakshatra(lon):
     """Returns nakshatra index (0-26) for given longitude"""
-    return int((lon % 360) / (13 + (20 / 60)))
+    return nakshatra_index(lon)
 
 
 def get_nakshatra_lord(lon):

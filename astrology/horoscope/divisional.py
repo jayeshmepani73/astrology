@@ -1,3 +1,6 @@
+from astrology.zodiac_division import rashi_index, sign_part
+
+
 def division_harmonic(lon, n):
     """Generic harmonic division (used if no specific rule exists)."""
     # (Lon * n) % 360
@@ -7,9 +10,9 @@ def division_harmonic(lon, n):
     # But usually we want:
     # Sign = int(Lon / (30/N)) ...
     # Let's assume standard Cyclical if not specified.
-    sign = int(lon / 30)
+    sign = rashi_index(lon)
     deg = lon % 30
-    part = int(deg / (30.0 / n))
+    part = sign_part(lon, n)
 
     # Generic continuous counting (like D12? 1,2,3...)
     d_sign = (sign + part) % 12
@@ -18,7 +21,7 @@ def division_harmonic(lon, n):
 
 
 def d1_rasi(lon):
-    return int(lon / 30), lon % 30
+    return rashi_index(lon), lon % 30
 
 
 def d2_hora(lon):
@@ -91,9 +94,9 @@ def d7_saptamsa(lon):
 
 def d9_navamsa(lon):
     # Std: Moveable=1, Fixed=9, Dual=5
-    s = int(lon / 30)
+    s = rashi_index(lon)
     d = lon % 30
-    part = int(d / (30 / 9.0))  # 0..8
+    part = sign_part(lon, 9)  # 0..8
 
     # Sign types (0-based)
     # Movable: 0(Ar), 3(Cn), 6(Li), 9(Cp)
