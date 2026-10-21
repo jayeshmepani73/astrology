@@ -1,14 +1,12 @@
 """Build matchmaking inputs from chart longitudes (sidereal degrees)."""
 
-from fractions import Fraction
-
-from astrology.core import normalize
 from astrology.matchmaking.engine import R
+from astrology.zodiac_division import nakshatra_index, nakshatra_pada, rashi_index
 
 
 def get_sign(lon: float) -> int:
     """Sign index 0..11 computed exactly from the binary value of ``lon``."""
-    return int(Fraction(lon) / 30) % 12
+    return rashi_index(lon)
 
 
 def _house_from(sign_idx: int, ref_sign_idx: int) -> int:
@@ -34,17 +32,19 @@ def person_from_chart(
     """
     if "Moon" not in planets:
         raise ValueError("Moon longitude is required for matchmaking")
-    moon = normalize(planets["Moon"])
-    # exact rational arithmetic on the binary value of the longitude, so a Moon
-    # on a pada boundary always lands in the pada that starts there
-    gpada = int(Fraction(moon) * 108 / 360)
-    person: dict = {"nakshatra": gpada // 4 + 1, "pada": gpada % 4 + 1}
+    moon = planets["Moon"]
+    # exact division of the binary value of the longitude, so a Moon on a pada
+    # boundary always lands in the pada that starts there
+    person: dict = {
+        "nakshatra": nakshatra_index(moon) + 1,
+        "pada": nakshatra_pada(moon),
+    }
     if navamsha_lord_strong is not None:
         person["navamsha_lord_strong"] = navamsha_lord_strong
     if mutual_love is not None:
         person["mutual_love"] = mutual_love
     if "Mars" in planets:
-        mars_sign = get_sign(normalize(planets["Mars"]))
+        mars_sign = get_sign(planets["Mars"])
         moon_sign = get_sign(moon)
         kuja: dict = {
             "mars_sign": R[mars_sign],
@@ -52,15 +52,13 @@ def person_from_chart(
             "conj_moon": mars_sign == moon_sign,
         }
         if asc_lon is not None:
-            kuja["house_from_lagna"] = _house_from(
-                mars_sign, get_sign(normalize(asc_lon))
-            )
+            kuja["house_from_lagna"] = _house_from(mars_sign, get_sign(asc_lon))
         if "Venus" in planets:
             kuja["house_from_venus"] = _house_from(
-                mars_sign, get_sign(normalize(planets["Venus"]))
+                mars_sign, get_sign(planets["Venus"])
             )
         if "Jupiter" in planets:
-            kuja["conj_jupiter"] = mars_sign == get_sign(normalize(planets["Jupiter"]))
+            kuja["conj_jupiter"] = mars_sign == get_sign(planets["Jupiter"])
         if benefic_aspect_on_mars is not None:
             kuja["benefic_aspect"] = benefic_aspect_on_mars
         person["kuja"] = kuja
