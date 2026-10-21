@@ -969,3 +969,23 @@ class PanchangModuleSyncTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_electional_visha_ghati_uses_the_varjyam_table():
+    from astrology.panchanga.electional_evaluator import ElectionalEvaluator
+    from astrology.panchanga.muhurta.inauspicious_periods_calculator import (
+        InauspiciousPeriodsCalculator,
+    )
+
+    table = InauspiciousPeriodsCalculator.NAKSHATRA_AMRITA_VARJYAM_OFFSETS
+    for nak_num in range(1, 28):
+        result = ElectionalEvaluator.calculate_varjyam(nak_num)
+        assert result["visha_ghati_start_constants"] == table[nak_num - 1]["varjyam"]
+        assert result["has_dosha"] is True
+    assert ElectionalEvaluator.calculate_varjyam(19)["visha_ghati_start_constants"] == [
+        20,
+        56,
+    ]
+    assert ElectionalEvaluator.calculate_varjyam(2)["visha_ghati_start_constants"] == [
+        24
+    ]

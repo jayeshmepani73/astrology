@@ -2,6 +2,9 @@ from typing import Any
 
 from astrology.constants import SECONDS_PER_HOUR
 from astrology.enums import Nakshatra, Rasi, Tithi, Vara
+from astrology.panchanga.muhurta.inauspicious_periods_calculator import (
+    InauspiciousPeriodsCalculator,
+)
 
 
 class ElectionalEvaluator:
@@ -21,36 +24,6 @@ class ElectionalEvaluator:
         8: {"name": "Roga", "english": "Disease", "severity": "high"},
         9: {"name": "Rahita", "english": "Auspicious", "severity": "none"},
         0: {"name": "Rahita", "english": "Auspicious", "severity": "none"},
-    }
-
-    VISHA_GHATI_CONSTANTS = {
-        1: 50,
-        2: 4,
-        3: 30,
-        4: 40,
-        5: 14,
-        6: 21,
-        7: 30,
-        8: 20,
-        9: 32,
-        10: 30,
-        11: 20,
-        12: 1,
-        13: 21,
-        14: 20,
-        15: 14,
-        16: 14,
-        17: 10,
-        18: 14,
-        19: 20,
-        20: 20,
-        21: 20,
-        22: 10,
-        23: 10,
-        24: 18,
-        25: 16,
-        26: 30,
-        27: 30,
     }
 
     DAGDHA_TITHI_MAP = {
@@ -312,12 +285,14 @@ class ElectionalEvaluator:
 
     @staticmethod
     def calculate_varjyam(nak_num: int) -> dict[str, Any]:
-        visha = ElectionalEvaluator.VISHA_GHATI_CONSTANTS.get(nak_num, 0)
-        has_dosha = visha > 0
+        offsets = InauspiciousPeriodsCalculator.NAKSHATRA_AMRITA_VARJYAM_OFFSETS[
+            (nak_num - 1) % 27
+        ]["varjyam"]
         return {
             "nakshatra_name": Nakshatra((nak_num - 1) % 27).get_name(),
-            "has_dosha": has_dosha,
-            "severity": "high" if has_dosha else "none",
+            "visha_ghati_start_constants": list(offsets),
+            "has_dosha": True,
+            "severity": "high",
         }
 
     @staticmethod
