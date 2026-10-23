@@ -53,3 +53,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 ## 7. Gaps / owner decisions
 - SOURCE GAP: BPHS purvajanma-shapa chapter gives different (curse) rules; audit_F #38 modern. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.
 - Owner option: map to BPHS purvajanma-shapa (pitri-shapa) verses instead; not drafted (outside input set).
+- doshas/engine.py always evaluates it (mismatches #22).

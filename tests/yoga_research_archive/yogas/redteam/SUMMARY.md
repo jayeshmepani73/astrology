@@ -49,3 +49,10 @@ Merge recommendation:
 |---|---|---|---|---|---|---|
 | F_v2 | 26/26 repo (stale patches 25) | 3 | 1 | 2 | 0 | Conditional GO (regenerate F04; yogas.py:370 conflict with A, take `is not None`; label swifter_own Interp) |
 | A owner defaults | 70/70 in /tmp/amain (1 transient fail on first run) | (a) yes, not new; (b) yes, BS 68.4 is about a weak Sun/Moon, not combustion; (c) yes, compound basis correct per BPHS 3.55-58 | – | – | 0 | Conditional GO (the edits are uncommitted, in /tmp/amain only) |
+
+## v2 round, part 3 (2026-10-23 IST)
+| Batch | Tests | Confirmed | Downgrade | Bug/New | Unverified | Overturned | Go/no-go |
+|---|---|---|---|---|---|---|---|
+| B_v2 | 51/51 | 3 | 1 (Vapi subset default swallows Sankhya in non-kendra signs; BJ 12.5/Sastri favour all-four) | 1 (Dala 4-kendra option unformable when the Moon is excluded) | 0 | 0 | Conditional GO |
+| E_v2b | 144/144 | 7 | 0 | 0 | 1 group (E2-13, options off) | 0 | GO |
+| C pass 7 | 97/97 | 4 | 0 | 0 | C2-9, C-7 | 0 | GO (C_v2 upgraded from conditional) |

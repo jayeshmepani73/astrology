@@ -22,6 +22,7 @@
 | 1 | Three yogas Hari, Hara, Brahma | T0 | JP 7.162 ("the following are the three yogas", read l.399); BPHS 36 trimurti (batch C) |
 | 2 | Combine "any" (each is its own yoga) | T0 | JP 7.162 wording |
 | 3 | DB "all three" | T3 | engine DB |
+| 4 | Three separate yogas | T2 | BPHS 36.35-36 (Santhanam, engine citation) |
 
 ## 4. Pseudocode
 
@@ -53,4 +54,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → HHB.MISSING | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- none beyond the tiers shown.
+- Engine: "any" only, no "all" option; raman and jataka_parijata share one branch (mismatches #16).

@@ -27,6 +27,7 @@
 | 5 | Mars with Jupiter/Moon cancels | T0 | Raman Muhurtha p100 (R-KJ-04) |
 | 6 | Saturn 7/1/5/8/10; strong Ju/Ve in 1/7; Mars retro/debilitated/enemy/combust | T1 | Muhurta Ganapati 62, 64, 66 (R-KJ-07/09), options off |
 | 7 | Mutual dosha (R-KJ-05) | T0 | matchmaking only, not natal |
+| 8 | Houses 1,4,7,8,12 (Scheme A) default | T0 | anonymous verse quoted in Piyushadhara on Muhurta Chintamani 6.7; Raman p98-100 |
 
 ## 4. Pseudocode
 
@@ -68,3 +69,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - doshas/engine.py uses {1,2,4,7,8,12} (union, no source) — default here is Scheme A.
+- Engine union [1,2,4,7,8,12] from Lagna OR Moon and always-on exception list have no source (mismatches #18).

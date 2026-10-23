@@ -53,3 +53,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 ## 7. Gaps / owner decisions
 - SOURCE GAP: Raman Studies in Jaimini §38 (secondary) defines a significator, no formation; BPHS 44-48 no महेश्वर. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.
 - q27: Maheshwara is a significator; "formed" has no source.
+- Engine returns False always; no allow_unsourced option (mismatches #21).

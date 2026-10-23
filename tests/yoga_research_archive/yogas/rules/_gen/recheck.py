@@ -76,7 +76,7 @@ RESOLVE=[
  ('G1 wiring in main.py (C14)',None),
  ('Mode all vs any','RESOLVED (T1): "any" pair default (each JUS pair is an independent sutra); "all" option.'),
  ('should "Parama Raja" instead map to BPHS 39.48','RESOLVED: no "Parama Raja" verse in the library (grep 2026-10-23); stays an alias of Jaimini rajayoga.'),
- ('Karaka scheme G-PRIM-2','RESOLVED (T0): 7 karakas default (BPHS 32.1 own wording); 8 and 7_rahu_on_tie options (q18 prefers 8 — conflict recorded).'),
+ ('Karaka scheme G-PRIM-2','RESOLVED (T0): 7 karakas default (BPHS 32.1 own wording); 8 and 7_rahu_on_tie options. q18 verification: BPHS 32.13-16 gives the 7-karaka variant (Mother karaka = Putra karaka); no conflict.'),
  ('Malefic set for Jaimini context not stated','RESOLVED (T1): natural malefics per P3 (paksha Moon).'),
  ('Owner: supply Rangacharya Lesson 3','RESOLVED: Rangacharya Argala Application 1 / Lesson 3 now saved (yoga_sources/rangacharya_yogada) — rule written (T2).'),
  ('Old engine logic (any planet as Yogada','RESOLVED: Yogada = AP order ≥ 4 by default (P11); engine "any planet" = AP-1 option.'),
@@ -105,7 +105,7 @@ def apply_AC(A,B,C):
     opt(y,'kalanidhi_link','"jp" (Me and Ve join/aspect Jupiter OR Jupiter in a sign of Me/Ve)',None,'BPHS 36.31 "kṣetre tayor vā" — red-team A-1 Overturned → T0'); ev(y,('Sign branch: Jupiter in a sign of Mercury or Venus','T0','BPHS 36.31 "kṣetre tayor vā" (redteam/A.md A-1)'))
     retier_status(y,'DEFINED (T0)'); log(y,'kalanidhi_link default yuti_or_drishti → jp (sign branch restored, A-1)')
     y=find(A,'kalpadruma yoga')
-    opt(y,'kalpadruma_accept_own','FALSE (exaltation only)','TRUE (own or exalted)','"svatuṅga" tatpurusha = own exaltation; Santhanam English "or are exalted" (open_questions/q22) — T0/T1. red-team A-2 asked for both readings: own sign is the labelled ALT'); log(y,'kalpadruma: default kept exaltation-only per q22 (red-team A-2 own-sign reading exposed as ALT; conflict recorded)')
+    opt(y,'kalpadruma_accept_own','FALSE (exaltation only)','TRUE (own or exalted)','"svatuṅga" tatpurusha = own exaltation; Santhanam English "or are exalted" (open_questions/q22) — T0/T1. red-team A-2 asked for both readings: own sign is the labelled ALT'); log(y,'kalpadruma: default kept exaltation-only per q22 (red-team A-2 own-sign reading exposed as ALT; code matches, mismatches #14)')
     y=find(A,'amala'); opt(y,'amala_exclusive','TRUE (≥1 benefic, no malefic)','FALSE (JP: any benefic)','BPHS kevala — red-team A-3 Confirmed, T0')
     opt(y,'amala_reference_combiner','"or"','"and" (both lagna and moon)','red-team A-3 edition choice — T2'); retier_status(y,'DEFINED (T0)'); log(y,'amala: "exactly one" not used; ≥1 benefic & no malefic; added AND/OR option (A-3)')
     y=find(A,'kemadruma yoga')

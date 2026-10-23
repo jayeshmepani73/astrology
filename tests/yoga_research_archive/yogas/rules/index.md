@@ -14,13 +14,13 @@
 | 3 | Combustion | Surya Siddhanta orbs | Santhanam table | T0; conflict noted |
 | 4 | Friendship | compound (q17) | natural | T0 |
 | 5 | STRONG | Shadbala minimums 390/360/300/420/390/330/300 virupas (q09) | dignity proxy (old batch-D fallback) | T0; overrides D fallback |
-| 6 | Chara karakas | 7-karaka (BPHS 32.1) | 8-karaka (q18) | T0; conflict |
-| 7 | Tajika orbs | swifter planet's orb, inclusive (q12b) | max of two (q12) | T0/T2; conflict |
+| 6 | Chara karakas | 7 karakas (BPHS 32.1-2; 32.13-16 MK = PK) | 8 karakas, 7_rahu_on_tie | T0 (q18 verified) |
+| 7 | Tajika ithasala orb | faster planet's own orb, inclusive | either_own (max of the two), moiety, tilaka12 | T1 interpretation (TN comm. 2.5-6, HR 3.3-3.4; q12b) |
 | 8 | Ithasala / Ishrafa | perfected ≤ 0°30′ / separation ≥ 1° | — | audit_F, P9 |
 | 9 | Shashta-varsha | `garga_1_7` | Saravali 10.8 literal (impossible) | T1 |
 | 10 | Sarvartha-siddhi | verse table (q10), Fri {0,6,16,21,26} | commentary Wed {2,8,12,16}, Fri {0,6,10,21,26} | T0 vs T2; conflict |
-| 11 | Mangal dosha | Scheme A {1,4,7,8,12}; WITH cancels R-KJ-03/04 | R-KJ-07/09 option (off); engine union {1,2,4,7,8,12} no source | q11 |
-| 12 | Vibhuka planet | Saturn (DB) | Venus (audit_E) | T3 both; conflict |
+| 11 | Mangal dosha | houses 1, 4, 7, 8, 12 from Lagna; WITH cancels R-KJ-03/04 | Scheme B, Lagna+Moon+Venus, MG options (off) | T0 (Piyushadhara verse on MC 6.7; q11) |
+| 12 | Vibhuka | Gada form: all grahas in 7th and 10th (Yavana name, BJ 12.6 notes) — not a Pravrajya | subset reading | T1 (q29); vibhuka_planet retired |
 | 13 | Krishi | D9 chart, 9th house | — | T1 |
 | 14 | Vahan | prasada reading | — | T1 |
 | 15 | Pushkala | PD 6.19 dispositor; any strong aspector | — | T0 |
@@ -31,12 +31,20 @@
 | 20 | PD 6.44 bhava yogas | conjunctive (no वा) | `pd_bhava_conjunctive = FALSE` (Sastri "or") | T0 / T2 |
 | 21 | Dasavarga yogas | exact count, D60 list, WITH cancels combust/debilitated (BPHS 6.53) | `dv_count = at_least` | T0 |
 | 22 | Harihara Brahma | any of the three (JP 7.162 "three yogas") | `all` (DB) | T0 / T3 |
+| 24 | Neechabhanga | DEFINED from PD 7.26-30; PD 7.27 both lords in kendra from Lagna (no "mutual" in e-text) | pd727_reference lagna_or_moon / mutual; include_pd_7_30; include_jp_7_14 | T0 verse, T1 reference (q20) |
+| 25 | Vimsati-dina | DEFINED, Garga Hora 1.6-7; Moon 6/8 (Sanskrit) | 6/9 (English ed., DB) | T0 (q29) |
 | 23 | main.py special_lagnas gap | dropped (bug patched, audit_C) | — | — |
+
+## Engine divergences (from reconcile/mismatches.md; code not edited)
+
+- The engine has no WITH/WITHOUT dual evaluation (P0) and no `allow_unsourced_rules` gate: the NO SOURCE rules still fire by default in code.
+- NATURAL_BENEFICS is static; Mercury is never conditional (rule follows BPHS 3.11).
+- Per-yoga notes (Amala, Kalanidhi, Kemadruma, Harihara Brahma, Shashta-varsha, Mangal dosha, Vimsati-dina 0° bug, Deva Mani/Jayamangala dispatch, Maheshwara, Pitra Dosha, duplicate _check_srinatha) are in each file's gaps.
 
 ## Counts
 
 - Files: 241 — A 29, B 38, C 37, D 54, E 29, F 20, G 34
-- Status: DEFINED 173, NO SOURCE 62, ALIAS 4, NOT APPLICABLE 2
+- Status: DEFINED 175, NO SOURCE 60, ALIAS 4, NOT APPLICABLE 2
 
 ## Index
 
@@ -55,7 +63,7 @@
 | sasa yoga | A | [sasa_yoga.md](sasa_yoga.md) | DEFINED (T0) | RECHECK: BPHS Santhanam OCR is in the library (yoga_sources/bphs); Mahapurusha chapter located — tier stays T0 for the kendra+own/exalted rule.; RESOLVED (T0): "bali/balishtha" = STRONG(p) by BPHS 27.32-33 shadbala minimums (q09); combust gate is an option (default FALSE).; RESOLVED (T0): combustion orbs from Surya Siddhanta 9.6-9 (P5, q16).; No dignity cancellation (e.g. neecha-bhanga interplay) in source; none modelled. |
 | adhi yoga | A | [adhi_yoga.md](adhi_yoga.md) | DEFINED (T0) | "strength grades the result" (BPHS 37.5) is not defined numerically; grade here = count (Raman, T2).; HS 19.1 Lagna reference is an alternate. |
 | lagnadhi yoga | A | [lagnadhi_yoga.md](lagnadhi_yoga.md) | DEFINED (T0) | RESOLVED (T1): any benefic in the house set suffices (plural "śubhaiḥ" collective; Raman). Option lagnadhi_require_all_houses.; RESOLVED (T1): nodes cast no aspect (P4.1).; RESOLVED (T0): BPHS 26.2-5 full aspects (P4.1). |
-| amala | A | [amala.md](amala.md) | DEFINED (T0) | RESOLVED: BPHS default (only benefics, ≥1, no malefic — red-team A-3 Confirmed); JP "any" is option; reference lagna OR moon default, AND as option (A-3 Downgrade). |
+| amala | A | [amala.md](amala.md) | DEFINED (T0) | RESOLVED: BPHS default (only benefics, ≥1, no malefic — red-team A-3 Confirmed); JP "any" is option; reference lagna OR moon default, AND as option (A-3 Downgrade).; Engine: Moon benefic only if waxing; nodes counted; Mercury unconditionally benefic (BPHS 3.11 supports the rule); no reference/combiner options (mismatches #1-3). |
 | asubha yoga | A | [asubha_yoga.md](asubha_yoga.md) | DEFINED (T0) | RESOLVED (T0/T1): paksha rule 0 ≤ e < 180 — decides T4/T5 by P3. |
 | budhaditya | A | [budhaditya.md](budhaditya.md) | DEFINED (T2) | No classical (Arsha) source in input set; Raman only (T2).; RESOLVED (T1): Raman gives no number; default no degree limit (same-sign conjunction); option budhaditya_max_sep (degrees). |
 | chandra mangala yoga | A | [chandra_mangala_yoga.md](chandra_mangala_yoga.md) | DEFINED (T2) | No Arsha source; Raman only. |
@@ -64,9 +72,9 @@
 | guru-chandra yoga | A | [guru_chandra_yoga.md](guru_chandra_yoga.md) | NO SOURCE | SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3).; BNN not found. Saravali 31.34-37 gives results of Jupiter+Moon conjunct in kendras but names no yoga (progress_A_pass1) — supports only the conjunction branch, results-level, T2. |
 | chandratreya yoga | A | [chandratreya_yoga.md](chandratreya_yoga.md) | NO SOURCE | SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3).; Atri searched, not found (audit_A). |
 | gaja-kesari | A | [gaja_kesari.md](gaja_kesari.md) | DEFINED (T0/T4) | RESOLVED (T1, q17): occupant viewpoint, compound relation (P6); natural relation is ALT.; RESOLVED (T0): Surya Siddhanta 9.6-9 table (P5, q16).; RESOLVED: BPHS default (Arsha; red-team A-5 Confirmed); PD/JP Moon-only kendra rule is option.; RESOLVED: default FALSE (no verse); option retained as T3. |
-| kemadruma yoga | A | [kemadruma_yoga.md](kemadruma_yoga.md) | DEFINED (T0) | RESOLVED (q23; red-team A-10): form if no planet (excl. Sun, nodes) in 2nd/12th from Moon; cancellations C1-C4 default in WITH mode, JP set behind kemadruma_jp.; RECHECK: JP Vol II (Adh.7) is in the library (yoga_sources/jataka_parijata); tier T2 kept until the verse line is read.; OVERTURNED by red-team A-11: PD 6.5 sources the kendra cancellation; now default ON in WITH mode (T0; lagna-kendra clause T2 edition note).; RESOLVED (T1): documented; B2 is reachable only under the alternate formation readings. |
+| kemadruma yoga | A | [kemadruma_yoga.md](kemadruma_yoga.md) | DEFINED (T0) | RESOLVED (q23; red-team A-10): form if no planet (excl. Sun, nodes) in 2nd/12th from Moon; cancellations C1-C4 default in WITH mode, JP set behind kemadruma_jp.; RECHECK: JP Vol II (Adh.7) is in the library (yoga_sources/jataka_parijata); tier T2 kept until the verse line is read.; OVERTURNED by red-team A-11: PD 6.5 sources the kendra cancellation; now default ON in WITH mode (T0; lagna-kendra clause T2 edition note).; RESOLVED (T1): documented; B2 is reachable only under the alternate formation readings.; Engine: all bhanga options default FALSE and single evaluation (no WITH/WITHOUT) — mismatches #6. |
 | hara yoga | A | [hara_yoga.md](hara_yoga.md) | DEFINED (T0) | RESOLVED (T1): any (plural collective).; Name collision: "hara yoga (specific)" (batch C) is a different, unsourced rule. |
-| kalanidhi yoga | A | [kalanidhi_yoga.md](kalanidhi_yoga.md) | DEFINED (T0) | RESOLVED (red-team A-1): sign branch "kṣetre tayor vā" restored as OR (default "jp"); yuti/drishti branch retained. |
+| kalanidhi yoga | A | [kalanidhi_yoga.md](kalanidhi_yoga.md) | DEFINED (T0) | RESOLVED (red-team A-1): sign branch "kṣetre tayor vā" restored as OR (default "jp"); yuti/drishti branch retained.; Engine names: kalanidhi_sign_branch + kalanidhi_link "yuti_or_drishti" (same behaviour); engine options "strict", "ckn" have no cited verse — not added (mismatches #5). |
 | kalpadruma yoga | A | [kalpadruma_yoga.md](kalpadruma_yoga.md) | DEFINED (T0) | RESOLVED (q22; red-team A-2): chain L1 → dispositor → its dispositor → navamsha dispositor; each in kendra/kona or exalted. Own sign is the ALT. |
 | shakata yoga | A | [shakata_yoga.md](shakata_yoga.md) | DEFINED (T0/T2) | Only cancellation sourced (PD 6.14). DB generic boilerplate not used. |
 | vasumati yoga | A | [vasumati_yoga.md](vasumati_yoga.md) | DEFINED (T0) | RESOLVED (T1): Moon counts by paksha (P3). |
@@ -76,7 +84,7 @@
 | nala | B | [nala.md](nala.md) | DEFINED (T0) | RESOLVED (T0): applied in WITH mode, off in WITHOUT mode — BJ 12.12 / Saravali 21.7; owner rule [t1u] "apply cancellations wherever applicable".; RESOLVED (T0, red-team B-4): Sankhya yields to every previously stated yoga ("vihāyānyān udīritān", BPHS 35.17), Ashraya included. |
 | maala | B | [maala.md](maala.md) | DEFINED (T0) | RESOLVED (T0, red-team B-1): three kendras (BPHS 35 "kendratraya"); BJ 12.2 "kendraiḥ" is the alternate.; RESOLVED (T2): exclusive default kept.; RESOLVED (T0/T1): paksha rule 0 ≤ e < 180 (P3). |
 | sarpa | B | [sarpa.md](sarpa.md) | DEFINED (T0) | RESOLVED (T0, red-team B-1): three kendras (BPHS 35 "kendratraya"); BJ 12.2 "kendraiḥ" is the alternate.; RESOLVED (T2): exclusive default kept.; RESOLVED (T0/T1): paksha rule 0 ≤ e < 180 (P3). |
-| gada | B | [gada.md](gada.md) | DEFINED (T0) | Yavana four-way split not modelled as separate names. |
+| gada | B | [gada.md](gada.md) | DEFINED (T0) | Yavana split: 7-10 variant modelled as "Vibhuka Pravrajya Yoga" file (q29); others not separate DB names. |
 | sakata | B | [sakata.md](sakata.md) | DEFINED (T0) | Distinct from Chandra Shakata (batch A). |
 | vihaga | B | [vihaga.md](vihaga.md) | DEFINED (T0) | — |
 | sringataka | B | [sringataka.md](sringataka.md) | DEFINED (T0) | — |
@@ -112,7 +120,7 @@
 | harsha yoga | C | [harsha_yoga.md](harsha_yoga.md) | DEFINED (T0/T2) | RESOLVED (red-team C-8): PD 6.57 default — dusthana lord in 6/8/12 OR the bhava joined/aspected by malefics as the extra clause; Raman "respectively" and UK mode kept as options.; RESOLVED (T1): texts silent → no exclusion. |
 | sarala yoga | C | [sarala_yoga.md](sarala_yoga.md) | DEFINED (T0/T2) | RESOLVED (red-team C-8): PD 6.57 default — dusthana lord in 6/8/12 OR the bhava joined/aspected by malefics as the extra clause; Raman "respectively" and UK mode kept as options.; RESOLVED (T1): texts silent → no exclusion. |
 | vimala yoga | C | [vimala_yoga.md](vimala_yoga.md) | DEFINED (T0/T2) | RESOLVED (red-team C-8): PD 6.57 default — dusthana lord in 6/8/12 OR the bhava joined/aspected by malefics as the extra clause; Raman "respectively" and UK mode kept as options.; RESOLVED (T1): texts silent → no exclusion. |
-| neechabhanga | C | [neechabhanga.md](neechabhanga.md) | NO SOURCE (T0) | RESOLVED (q20): Neechabhanga raja yoga is itself a formation → evaluated identically in WITH and WITHOUT; a separate flag debility_cancelled is exposed to other yogas only in WITH mode.; RESOLVED (red-team C-1): R3 rewritten — both lords in kendra from lagna (or Moon); "mutual" withdrawn, so bhanga is no longer near-universal.; RESOLVED: no bhanga verse; option nb_retro_counts (default FALSE). PD 4.5 calls retrograde planets strong but names no bhanga — T2. |
+| neechabhanga | C | [neechabhanga.md](neechabhanga.md) | DEFINED (T0) | JP 7.14 option: the second half ("tadbhAvape charagR^ihAMshasamanvite") is modelled loosely; refine if enabled.; RESOLVED: no bhanga verse; option nb_retro_counts (default FALSE). PD 4.5 calls retrograde planets strong but names no bhanga — T2.; Engine: no retrograde option; pd727_reference default "lagna" matches code (mismatches #12). |
 | kendra/kona rajayoga | C | [kendra_kona_rajayoga.md](kendra_kona_rajayoga.md) | DEFINED (T0) | RESOLVED (T0/T1): BPHS 34.15 (Santhanam OCR l.24005-24012) — "evil house" = 6/8/12 by default (Santhanam note on Moola-trikona override added as option kk_mt_override); 3/11 is option.; L1 counts as both kendra and trikona lord; whether L1 alone pairs with itself — excluded (kl≠tl). |
 | dharma-karmadhipati | C | [dharma_karmadhipati.md](dharma_karmadhipati.md) | DEFINED (T0) | — |
 | brahma (trimurti) | C | [brahma_trimurti.md](brahma_trimurti.md) | DEFINED (T0) | "Hara (trimurti)" is in batch A as `hara yoga`. |
@@ -128,7 +136,7 @@
 | parijata yoga (parashara) | C | [parijata_yoga_parashara.md](parijata_yoga_parashara.md) | DEFINED (T0) | Alias of Parijata; "Parashara" attribution unsupported. |
 | jaimini rajayoga | C | [jaimini_rajayoga.md](jaimini_rajayoga.md) | DEFINED (T0) | RESOLVED (T1): "any" pair default (each JUS pair is an independent sutra); "all" option. |
 | parama raja yoga (jaimini) | C | [parama_raja_yoga_jaimini.md](parama_raja_yoga_jaimini.md) | ALIAS | RESOLVED: no "Parama Raja" verse in the library (grep 2026-10-23); stays an alias of Jaimini rajayoga. |
-| jaimini rajayoga (ak-pk) | C | [jaimini_rajayoga_ak_pk.md](jaimini_rajayoga_ak_pk.md) | DEFINED (T0) | RESOLVED (T0): 7 karakas default (BPHS 32.1 own wording); 8 and 7_rahu_on_tie options (q18 prefers 8 — conflict recorded). |
+| jaimini rajayoga (ak-pk) | C | [jaimini_rajayoga_ak_pk.md](jaimini_rajayoga_ak_pk.md) | DEFINED (T0) | RESOLVED (T0): 7 karakas default (BPHS 32.1 own wording); 8 and 7_rahu_on_tie options. q18 verification: BPHS 32.13-16 gives the 7-karaka variant (Mother karaka = Putra karaka); no conflict. |
 | jaimini rajayoga (ak-amk) | C | [jaimini_rajayoga_ak_amk.md](jaimini_rajayoga_ak_amk.md) | NO SOURCE (T3) | SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3). |
 | jaimini rajayoga (ak-dk) | C | [jaimini_rajayoga_ak_dk.md](jaimini_rajayoga_ak_dk.md) | NO SOURCE (T3) | SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3). |
 | jaimini rajayoga (amk-pk) | C | [jaimini_rajayoga_amk_pk.md](jaimini_rajayoga_amk_pk.md) | NO SOURCE (T3) | SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3). |
@@ -150,7 +158,7 @@
 | Bheri Yoga | D | [bheri_yoga.md](bheri_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Chamara | D | [chamara.md](chamara.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Devendra Yoga | D | [devendra_yoga.md](devendra_yoga.md) | NO SOURCE (T3) | SOURCE GAP: BPHS 36 (Sanskrit) has no Devendra; Saravali 1907 OCR, JP 7, HS 19 searched (audit_D). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
-| Harihara Brahma Yoga | D | [harihara_brahma_yoga.md](harihara_brahma_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
+| Harihara Brahma Yoga | D | [harihara_brahma_yoga.md](harihara_brahma_yoga.md) | DEFINED (T0) | Engine: "any" only, no "all" option; raman and jataka_parijata share one branch (mismatches #16). |
 | Kahala Yoga | D | [kahala_yoga.md](kahala_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Khadga | D | [khadga.md](khadga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Kurma Yoga | D | [kurma_yoga.md](kurma_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
@@ -165,7 +173,7 @@
 | Shankha Yoga | D | [shankha_yoga.md](shankha_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Srikantha Yoga | D | [srikantha_yoga.md](srikantha_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Virinchi Yoga | D | [virinchi_yoga.md](virinchi_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
-| Srinatha Yoga | D | [srinatha_yoga.md](srinatha_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
+| Srinatha Yoga | D | [srinatha_yoga.md](srinatha_yoga.md) | DEFINED (T0) | Engine has two def _check_srinatha; Python keeps the last (mismatches #23). |
 | Vishnu | D | [vishnu.md](vishnu.md) | DEFINED (T2) | none beyond the tiers shown. |
 | Sreemanta Yoga | D | [sreemanta_yoga.md](sreemanta_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Paramparagat Vivah Yoga | D | [paramparagat_vivah_yoga.md](paramparagat_vivah_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Bhrigu Samhita library dir: no named yoga (D-22). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
@@ -206,7 +214,7 @@
 | Goluka Pravrajya Yoga | E | [goluka_pravrajya_yoga.md](goluka_pravrajya_yoga.md) | DEFINED (T0/T3) | Name ↔ planet mapping is not textual (E-3); the order name (BPHS 79.2-3) is reported instead. |
 | Hamsa Pravrajya Yoga | E | [hamsa_pravrajya_yoga.md](hamsa_pravrajya_yoga.md) | DEFINED (T0/T3) | Name ↔ planet mapping is not textual (E-3); the order name (BPHS 79.2-3) is reported instead. |
 | Shakti Pravrajya Yoga | E | [shakti_pravrajya_yoga.md](shakti_pravrajya_yoga.md) | DEFINED (T0/T3) | Name ↔ planet mapping is not textual (E-3); the order name (BPHS 79.2-3) is reported instead. |
-| Vibhuka Pravrajya Yoga | E | [vibhuka_pravrajya_yoga.md](vibhuka_pravrajya_yoga.md) | DEFINED (T0/T3) | Name ↔ planet mapping is not textual (E-3); the order name (BPHS 79.2-3) is reported instead. |
+| Vibhuka Pravrajya Yoga | E | [vibhuka_pravrajya_yoga.md](vibhuka_pravrajya_yoga.md) | DEFINED (T1) | Bhattotpala Vivriti Sanskrit for the Yavana names not in the library (q29).; Engine routes Vibhuka to _pravrajya(ctx, "Venus"); rule retires vibhuka_planet (mismatches #15). |
 | Gulika Dosha | E | [gulika_dosha.md](gulika_dosha.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Muni Ayu Yoga | E | [muni_ayu_yoga.md](muni_ayu_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Nihsva Yoga | E | [nihsva_yoga.md](nihsva_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
@@ -220,33 +228,33 @@
 | Jaimini Ayu Yoga | E | [jaimini_ayu_yoga.md](jaimini_ayu_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Jaimini Daridra Yoga | E | [jaimini_daridra_yoga.md](jaimini_daridra_yoga.md) | DEFINED (T0/T3) | none beyond the tiers shown. |
 | Jaimini Kemadruma Yoga | E | [jaimini_kemadruma_yoga.md](jaimini_kemadruma_yoga.md) | NO SOURCE (T3) | SOURCE GAP: BPHS 29/30/37 and JUS 1.3 searched; DB sutra not found. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
-| Maheshwara Yoga | E | [maheshwara_yoga.md](maheshwara_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Raman Studies in Jaimini §38 (secondary) defines a significator, no formation; BPHS 44-48 no महेश्वर. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; q27: Maheshwara is a significator; "formed" has no source. |
+| Maheshwara Yoga | E | [maheshwara_yoga.md](maheshwara_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Raman Studies in Jaimini §38 (secondary) defines a significator, no formation; BPHS 44-48 no महेश्वर. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; q27: Maheshwara is a significator; "formed" has no source.; Engine returns False always; no allow_unsourced option (mismatches #21). |
 | Parajata Yoga | E | [parajata_yoga.md](parajata_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Shrapit Yoga | E | [shrapit_yoga.md](shrapit_yoga.md) | NO SOURCE (T3) | SOURCE GAP: ~30 library texts searched (audit_E pass 4): not found; modern. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
 | Homeless Yoga | E | [homeless_yoga.md](homeless_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Suka Nadi not found. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
 | Arishta Bhanga (Kendra-Shubha) | E | [arishta_bhanga_kendra_shubha.md](arishta_bhanga_kendra_shubha.md) | DEFINED (T0) | none beyond the tiers shown. |
-| Shashta-Varsha Mrityu Yoga | E | [shashta_varsha_mrityu_yoga.md](shashta_varsha_mrityu_yoga.md) | DEFINED (T0) | Owner decision resolved: default changed to garga_1_7 because Saravali 10.8 read literally can never fire (T0 fact); DB rule matches GH 1.7. |
-| Vimsati-Dina Mrityu Yoga | E | [vimsati_dina_mrityu_yoga.md](vimsati_dina_mrityu_yoga.md) | NO SOURCE (T3) | SOURCE GAP: audit_E searched BPHS 9-10, Saravali 10-12, BJ 6, JP 4, PD 13, SC 10-12, JB 15; BUT Garga Hora 8-9 (audit_G) gives exactly this rule. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; RECHECK: Garga Hora 8-9 (Santhanam) states this rule (audit_G). Set allow_unsourced_rules TRUE or route to "Arishta Yoga (Garga - Rahu/Moon)" GH8/GH9 paths, which are T0. |
+| Shashta-Varsha Mrityu Yoga | E | [shashta_varsha_mrityu_yoga.md](shashta_varsha_mrityu_yoga.md) | DEFINED (T0) | Owner decision resolved: default changed to garga_1_7 because Saravali 10.8 read literally can never fire (T0 fact); DB rule matches GH 1.7.; Engine default still saravali_10_8 ("db_garga" branch name; alias saravali_10_7) — mismatches #17. |
+| Vimsati-Dina Mrityu Yoga | E | [vimsati_dina_mrityu_yoga.md](vimsati_dina_mrityu_yoga.md) | DEFINED (T0) | Engine treats 0.0° as missing ("if not rahu or not moon") — code bug (mismatches #19).; Engine DB uses 6/9 (English edition); Sanskrit is 6/8. |
 | Kaal Sarp Yoga | E | [kaal_sarp_yoga.md](kaal_sarp_yoga.md) | NO SOURCE (T3) | SOURCE GAP: not in ~30 classical library texts. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
 | Bahistree Yoga | E | [bahistree_yoga.md](bahistree_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Lomasa Samhita not found. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
 | Ikkabala Yoga | F | [ikkabala_yoga.md](ikkabala_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Induvara Yoga | F | [induvara_yoga.md](induvara_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
-| Ithasala Yoga | F | [ithasala_yoga.md](ithasala_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Isharafa Yoga | F | [isharafa_yoga.md](isharafa_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Nakta Yoga | F | [nakta_yoga.md](nakta_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Yamaya Yoga | F | [yamaya_yoga.md](yamaya_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Manau Yoga | F | [manau_yoga.md](manau_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Kamboola Yoga | F | [kamboola_yoga.md](kamboola_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Gairi-Kamboola Yoga | F | [gairi_kamboola_yoga.md](gairi_kamboola_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Khallasara Yoga | F | [khallasara_yoga.md](khallasara_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Rudda Yoga | F | [rudda_yoga.md](rudda_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Duphali-Kuttha Yoga | F | [duphali_kuttha_yoga.md](duphali_kuttha_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Dutthottha-Davira Yoga | F | [dutthottha_davira_yoga.md](dutthottha_davira_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
-| Tambira Yoga | F | [tambira_yoga.md](tambira_yoga.md) | DEFINED (T0) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Ithasala Yoga | F | [ithasala_yoga.md](ithasala_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Isharafa Yoga | F | [isharafa_yoga.md](isharafa_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Nakta Yoga | F | [nakta_yoga.md](nakta_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Yamaya Yoga | F | [yamaya_yoga.md](yamaya_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Manau Yoga | F | [manau_yoga.md](manau_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Kamboola Yoga | F | [kamboola_yoga.md](kamboola_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Gairi-Kamboola Yoga | F | [gairi_kamboola_yoga.md](gairi_kamboola_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Khallasara Yoga | F | [khallasara_yoga.md](khallasara_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Rudda Yoga | F | [rudda_yoga.md](rudda_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Duphali-Kuttha Yoga | F | [duphali_kuttha_yoga.md](duphali_kuttha_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Dutthottha-Davira Yoga | F | [dutthottha_davira_yoga.md](dutthottha_davira_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
+| Tambira Yoga | F | [tambira_yoga.md](tambira_yoga.md) | DEFINED (T0/T1) | none beyond tiers; Tajika has no cancellation layer, WITH = WITHOUT. |
 | Kuttha Yoga | F | [kuttha_yoga.md](kuttha_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Durpaha Yoga | F | [durpaha_yoga.md](durpaha_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
-| Mangal Dosha | F | [mangal_dosha.md](mangal_dosha.md) | DEFINED (T0/T1) | doshas/engine.py uses {1,2,4,7,8,12} (union, no source) — default here is Scheme A. |
-| Pitra Dosha | F | [pitra_dosha.md](pitra_dosha.md) | NO SOURCE (T3) | SOURCE GAP: BPHS purvajanma-shapa chapter gives different (curse) rules; audit_F #38 modern. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; Owner option: map to BPHS purvajanma-shapa (pitri-shapa) verses instead; not drafted (outside input set). |
+| Mangal Dosha | F | [mangal_dosha.md](mangal_dosha.md) | DEFINED (T0/T1) | doshas/engine.py uses {1,2,4,7,8,12} (union, no source) — default here is Scheme A.; Engine union [1,2,4,7,8,12] from Lagna OR Moon and always-on exception list have no source (mismatches #18). |
+| Pitra Dosha | F | [pitra_dosha.md](pitra_dosha.md) | NO SOURCE (T3) | SOURCE GAP: BPHS purvajanma-shapa chapter gives different (curse) rules; audit_F #38 modern. Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; Owner option: map to BPHS purvajanma-shapa (pitri-shapa) verses instead; not drafted (outside input set).; doshas/engine.py always evaluates it (mismatches #22). |
 | Kaalsarp (doshas module) | F | [kaalsarp_doshas_module.md](kaalsarp_doshas_module.md) | ALIAS | none |
 | Sarvartha-Siddhi Yoga | F | [sarvartha_siddhi_yoga.md](sarvartha_siddhi_yoga.md) | DEFINED (T0) | Owner decision resolved: verse table default (q10); applies to panchang-core, nirnay and astrology together — change not made in those repos. |
 | Karakamsa-Guru Krishi Yoga | G | [karakamsa_guru_krishi_yoga.md](karakamsa_guru_krishi_yoga.md) | DEFINED (T0) | none beyond the tiers shown. |
@@ -273,8 +281,8 @@
 | Shubha Yoga (Garga - Jiva Lagna) | G | [shubha_yoga_garga_jiva_lagna.md](shubha_yoga_garga_jiva_lagna.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Surya-Vyaya Daridra Yoga (Garga) | G | [surya_vyaya_daridra_yoga_garga.md](surya_vyaya_daridra_yoga_garga.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Vishesha Raja Yoga (Garga) | G | [vishesha_raja_yoga_garga.md](vishesha_raja_yoga_garga.md) | DEFINED (T0) | none beyond the tiers shown. |
-| Deva Mani Yoga | G | [deva_mani_yoga.md](deva_mani_yoga.md) | NOT APPLICABLE | Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries. |
-| Jayamangala Yoga | G | [jayamangala_yoga.md](jayamangala_yoga.md) | NOT APPLICABLE | Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries. |
+| Deva Mani Yoga | G | [deva_mani_yoga.md](deva_mani_yoga.md) | NOT APPLICABLE | Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries.; Engine still dispatches it; .get(l11,0) bug (mismatches #20). |
+| Jayamangala Yoga | G | [jayamangala_yoga.md](jayamangala_yoga.md) | NOT APPLICABLE | Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries.; Engine still dispatches it (mismatches #20). |
 | Pushkala Yoga (Bharadvaja) | G | [pushkala_yoga_bharadvaja.md](pushkala_yoga_bharadvaja.md) | DEFINED (T0) | none beyond the tiers shown. |
 | Brihaspati Raja Yoga | G | [brihaspati_raja_yoga.md](brihaspati_raja_yoga.md) | NO SOURCE (T3) | SOURCE GAP: no classical source found (audit_G #28). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option. |
 | Dhana-Karma Yoga | G | [dhana_karma_yoga.md](dhana_karma_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Kashyapa Hora/Samhita not found (web, archive.org). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; Engine dhana-karma accepts opposition, others conjunction only; uniform kashyapa_opposition option (default FALSE). |
@@ -284,12 +292,45 @@
 | Pitra-Dosha Yoga (Kashyapa) | G | [pitra_dosha_yoga_kashyapa.md](pitra_dosha_yoga_kashyapa.md) | NO SOURCE (T3) | SOURCE GAP: Kashyapa Hora/Samhita not found (web, archive.org). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; Engine dhana-karma accepts opposition, others conjunction only; uniform kashyapa_opposition option (default FALSE). |
 | Pitra-Matra Yoga | G | [pitra_matra_yoga.md](pitra_matra_yoga.md) | NO SOURCE (T3) | SOURCE GAP: Kashyapa Hora/Samhita not found (web, archive.org). Default NOT_EVALUABLE_NO_SOURCE; DB rule is the T3 option.; Engine dhana-karma accepts opposition, others conjunction only; uniform kashyapa_opposition option (default FALSE). |
 
+## Reconcile changes (mismatches.md, q12b, q18, q20, q29)
+
+| Yoga | Batch | Change |
+|---|---|---|
+| neechabhanga | C | status NO SOURCE → DEFINED (T0) from PD 7.26-30; R2 (PD 7.27) both lords in kendra from Lagna by default (no "mutual" in e-text), mutual/lagna_or_moon options; PD 7.30 and JP 7.14 options added (mismatches #12-13, q20) |
+| Vibhuka Pravrajya Yoga | E | Vibhuka re-defined as Gada sub-variant (7th+10th) per BJ 12.6 notes; vibhuka_planet Saturn/Venus option retired (q29, mismatches #15) |
+| gada | B | Yavana name evidence upgraded to BJ 12.6 notes (q29) |
+| Vimsati-Dina Mrityu Yoga | E | NO SOURCE → DEFINED (T0) from Garga Hora 1.6-7 (Pathak Sanskrit); Moon houses default 6/8, English 6/9 option; 0° test added (q29, mismatches #19) |
+| Ithasala Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Isharafa Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Nakta Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Yamaya Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Manau Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Kamboola Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Gairi-Kamboola Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Khallasara Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Rudda Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Duphali-Kuttha Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Dutthottha-Davira Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| Tambira Yoga | F | orb rule tier T2 → T1 interpretation (q12b); citations HR 3.4 added (mismatches #10) |
+| amala | A | BPHS 3.11 Moon evidence + amala_include_nodes option; engine divergences noted (#1-3) |
+| kalanidhi yoga | A | JP 7.158 added; engine option-name divergence noted (#5) |
+| kemadruma yoga | A | engine-only bhanga options added as labelled T4 options (citations unverified); PD 6.5 tier note (#6-7) |
+| Harihara Brahma Yoga | D | BPHS 36.35-36 citation added; engine notes (#16) |
+| Shashta-Varsha Mrityu Yoga | E | engine default divergence noted (#17) |
+| Mangal Dosha | F | Scheme A 1,4,7,8,12 default confirmed; engine union noted (#18) |
+| Deva Mani Yoga | G | Engine still dispatches it; .get(l11,0) bug (mismatches #20). |
+| Jayamangala Yoga | G | Engine still dispatches it (mismatches #20). |
+| Maheshwara Yoga | E | Engine returns False always; no allow_unsourced option (mismatches #21). |
+| Pitra Dosha | F | doshas/engine.py always evaluates it (mismatches #22). |
+| Srinatha Yoga | D | engine duplicate-def noted (#23) |
+
+
 ## A–C changes log (citation recheck)
 
 | Yoga | Batch | Change |
 |---|---|---|
 | kalanidhi yoga | A | kalanidhi_link default yuti_or_drishti → jp (sign branch restored, A-1) |
-| kalpadruma yoga | A | kalpadruma: default kept exaltation-only per q22 (red-team A-2 own-sign reading exposed as ALT; conflict recorded) |
+| kalpadruma yoga | A | kalpadruma: default kept exaltation-only per q22 (red-team A-2 own-sign reading exposed as ALT; code matches, mismatches #14) |
 | amala | A | amala: "exactly one" not used; ≥1 benefic & no malefic; added AND/OR option (A-3) |
 | kemadruma yoga | A | Moon-in-kendra cancellation: no source → PD 6.5, default ON in WITH mode (A-11) |
 | gaja-kesari | A | enemy basis T4 → T1 (guest, compound; q17); combust orbs → Surya Siddhanta (q16) |
@@ -428,4 +469,5 @@
 | narayana yoga | C | gap resolved: Engine rule text not reproduced… |
 | kamala yoga (saunaka) | B | gap resolved: Brihat Saunaka Hora not found… |
 | vajra yoga (saunaka) | B | gap resolved: Brihat Saunaka Hora not found… |
+| neechabhanga | C | gap resolved: Retrograde-debilitated = strong… |
 

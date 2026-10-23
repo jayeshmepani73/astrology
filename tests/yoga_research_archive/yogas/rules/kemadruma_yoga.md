@@ -20,6 +20,11 @@
 | kema_moon_in_kendra_cancels | TRUE in WITH mode | FALSE | PD 6.5 (Santhanam reading); vedicpupil reads it as an "or" formation clause — red-team A-11, T2 |
 | kema_jp80_bhanga | TRUE in WITH mode | FALSE | JP 7.80 [V via vedicpupil] — T2 |
 | include_nodes | FALSE | TRUE | Raman excludes nodes — T2 |
+| kema_aspect_on_moon_cancels | FALSE | TRUE | Saravali 13.2 (engine citation; not re-verified, T4) |
+| kema_aspected_by_all_cancels | FALSE | TRUE | Manasagari 4.13.1 (engine citation; not re-verified, T4) |
+| kema_all_four_kendras_cancels | FALSE | TRUE | JB 13.14 (engine citation; not re-verified, T4) |
+| kema_jb_13_15 | FALSE | TRUE | JB 13.15 (engine citation; not re-verified, T4) |
+| kema_mode | "parashari" | "jaimini" | JU 1.2.119 (engine citation; not re-verified, T4) |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -35,6 +40,7 @@
 | 9 | BHANGA-3 planet in kendra from Moon | T0 (alt) | PD 6.5 "some" |
 | 10 | BHANGA-4 Moon in kendra from Lagna | no source | audit_A_trees 7 |
 | 11 | Bhanga: Moon or planets in kendra (from lagna / Moon) | T0/T2 | PD 6.5 (redteam/A.md A-11) |
+| 12 | PD 6.5 cancellations attributed to "some" | T1 | PD 6.5 — default ON in WITH mode kept (WITH/WITHOUT both reported) |
 
 ## 4. Pseudocode
 
@@ -100,3 +106,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 - RECHECK: JP Vol II (Adh.7) is in the library (yoga_sources/jataka_parijata); tier T2 kept until the verse line is read.
 - OVERTURNED by red-team A-11: PD 6.5 sources the kendra cancellation; now default ON in WITH mode (T0; lagna-kendra clause T2 edition note).
 - RESOLVED (T1): documented; B2 is reachable only under the alternate formation readings.
+- Engine: all bhanga options default FALSE and single evaluation (no WITH/WITHOUT) — mismatches #6.

@@ -55,3 +55,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Owner decision resolved: default changed to garga_1_7 because Saravali 10.8 read literally can never fire (T0 fact); DB rule matches GH 1.7.
+- Engine default still saravali_10_8 ("db_garga" branch name; alias saravali_10_7) — mismatches #17.

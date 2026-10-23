@@ -14,13 +14,13 @@
 | 3 | Combustion | Surya Siddhanta orbs | Santhanam table | T0; conflict noted |
 | 4 | Friendship | compound (q17) | natural | T0 |
 | 5 | STRONG | Shadbala minimums 390/360/300/420/390/330/300 virupas (q09) | dignity proxy (old batch-D fallback) | T0; overrides D fallback |
-| 6 | Chara karakas | 7-karaka (BPHS 32.1) | 8-karaka (q18) | T0; conflict |
-| 7 | Tajika orbs | swifter planet's orb, inclusive (q12b) | max of two (q12) | T0/T2; conflict |
+| 6 | Chara karakas | 7 karakas (BPHS 32.1-2; 32.13-16 MK = PK) | 8 karakas, 7_rahu_on_tie | T0 (q18 verified) |
+| 7 | Tajika ithasala orb | faster planet's own orb, inclusive | either_own (max of the two), moiety, tilaka12 | T1 interpretation (TN comm. 2.5-6, HR 3.3-3.4; q12b) |
 | 8 | Ithasala / Ishrafa | perfected ≤ 0°30′ / separation ≥ 1° | — | audit_F, P9 |
 | 9 | Shashta-varsha | `garga_1_7` | Saravali 10.8 literal (impossible) | T1 |
 | 10 | Sarvartha-siddhi | verse table (q10), Fri {0,6,16,21,26} | commentary Wed {2,8,12,16}, Fri {0,6,10,21,26} | T0 vs T2; conflict |
-| 11 | Mangal dosha | Scheme A {1,4,7,8,12}; WITH cancels R-KJ-03/04 | R-KJ-07/09 option (off); engine union {1,2,4,7,8,12} no source | q11 |
-| 12 | Vibhuka planet | Saturn (DB) | Venus (audit_E) | T3 both; conflict |
+| 11 | Mangal dosha | houses 1, 4, 7, 8, 12 from Lagna; WITH cancels R-KJ-03/04 | Scheme B, Lagna+Moon+Venus, MG options (off) | T0 (Piyushadhara verse on MC 6.7; q11) |
+| 12 | Vibhuka | Gada form: all grahas in 7th and 10th (Yavana name, BJ 12.6 notes) — not a Pravrajya | subset reading | T1 (q29); vibhuka_planet retired |
 | 13 | Krishi | D9 chart, 9th house | — | T1 |
 | 14 | Vahan | prasada reading | — | T1 |
 | 15 | Pushkala | PD 6.19 dispositor; any strong aspector | — | T0 |
@@ -31,4 +31,12 @@
 | 20 | PD 6.44 bhava yogas | conjunctive (no वा) | `pd_bhava_conjunctive = FALSE` (Sastri "or") | T0 / T2 |
 | 21 | Dasavarga yogas | exact count, D60 list, WITH cancels combust/debilitated (BPHS 6.53) | `dv_count = at_least` | T0 |
 | 22 | Harihara Brahma | any of the three (JP 7.162 "three yogas") | `all` (DB) | T0 / T3 |
+| 24 | Neechabhanga | DEFINED from PD 7.26-30; PD 7.27 both lords in kendra from Lagna (no "mutual" in e-text) | pd727_reference lagna_or_moon / mutual; include_pd_7_30; include_jp_7_14 | T0 verse, T1 reference (q20) |
+| 25 | Vimsati-dina | DEFINED, Garga Hora 1.6-7; Moon 6/8 (Sanskrit) | 6/9 (English ed., DB) | T0 (q29) |
 | 23 | main.py special_lagnas gap | dropped (bug patched, audit_C) | — | — |
+
+## Engine divergences (from reconcile/mismatches.md; code not edited)
+
+- The engine has no WITH/WITHOUT dual evaluation (P0) and no `allow_unsourced_rules` gate: the NO SOURCE rules still fire by default in code.
+- NATURAL_BENEFICS is static; Mercury is never conditional (rule follows BPHS 3.11).
+- Per-yoga notes (Amala, Kalanidhi, Kemadruma, Harihara Brahma, Shashta-varsha, Mangal dosha, Vimsati-dina 0° bug, Deva Mani/Jayamangala dispatch, Maheshwara, Pitra Dosha, duplicate _check_srinatha) are in each file's gaps.

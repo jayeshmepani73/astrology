@@ -24,6 +24,7 @@
 | 2 | joined or aspected by both Mercury and Venus | T0/T4 | BPHS 36.31-32; Sanskrit yuti/drishti unverified |
 | 3 | ALT or in the sign of Me/Ve | T0 | JP 7.158 (progress_A_pass1) |
 | 4 | Sign branch: Jupiter in a sign of Mercury or Venus | T0 | BPHS 36.31 "kṣetre tayor vā" (redteam/A.md A-1) |
+| 5 | Sign branch also in | T0 | JP 7.158 |
 
 ## 4. Pseudocode
 
@@ -62,3 +63,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 ## 7. Gaps / owner decisions
 - RESOLVED (red-team A-1): sign branch "kṣetre tayor vā" restored as OR (default "jp"); yuti/drishti branch retained.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.
+- Engine names: kalanidhi_sign_branch + kalanidhi_link "yuti_or_drishti" (same behaviour); engine options "strict", "ckn" have no cited verse — not added (mismatches #5).

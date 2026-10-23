@@ -40,3 +40,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries.
+- Engine still dispatches it (mismatches #20).

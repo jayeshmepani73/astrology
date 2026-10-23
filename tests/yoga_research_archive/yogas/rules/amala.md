@@ -18,6 +18,7 @@
 | amala_reference | "lagna_or_moon" | "lagna","moon" | BPHS 36.5-6; PD 6.19 — T0 |
 | amala_moon_as_benefic | TRUE | FALSE (Moon by paksha per P3) | engine option (audit_A 0002) — T3 |
 | amala_reference_combiner | "or" | "and" (both lagna and moon) | red-team A-3 edition choice — T2 |
+| amala_include_nodes | FALSE (SEVEN_GRAHAS) | TRUE (nodes in the 10th break exclusivity; engine PLANETS_LIST) | undetermined, no verse — T3 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -25,6 +26,7 @@
 | 1 | Only benefic(s) in 10th from Lagna or Moon | T0 | BPHS 36.5-6; PD 6.19 (audit_A row 2) |
 | 2 | ALT: a benefic in 10th (no "exclusively") | T0 | JP 7.118-119 (progress_A_pass1) |
 | 3 | Moon-as-benefic switch | T3 | audit_A 0002 |
+| 4 | Waning (kshina) Moon is a malefic | T0 | BPHS 3.11 — supports paksha test for the Moon (mismatches #1) |
 
 ## 4. Pseudocode
 
@@ -69,3 +71,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 ## 7. Gaps / owner decisions
 - RESOLVED: BPHS default (only benefics, ≥1, no malefic — red-team A-3 Confirmed); JP "any" is option; reference lagna OR moon default, AND as option (A-3 Downgrade).
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.
+- Engine: Moon benefic only if waxing; nodes counted; Mercury unconditionally benefic (BPHS 3.11 supports the rule); no reference/combiner options (mismatches #1-3).

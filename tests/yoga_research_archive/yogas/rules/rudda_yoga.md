@@ -1,5 +1,5 @@
 # Rudda Yoga  (batch F)
-- **Status:** DEFINED (T0)
+- **Status:** DEFINED (T0; orb T1)
 - **Engine method / dispatch (audit):** see inventory.md
 - **Primitives used:** P1, P9, P8 (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -15,7 +15,7 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| tajika_orb_mode | "swifter_own", inclusive (TN comm. 2.5-6; HR 3.3; q12b) | "either_own" (max, q12), "moiety" (MODERN, T3), "tilaka12" | T2 default |
+| tajika_orb_mode | "swifter_own", inclusive — the faster planet's own orb | "either_own" (max of the two orbs), "moiety" (modern, T3), "tilaka12" | T1 interpretation: TN comm. 2.5-6 + HR 3.3/3.4 formulas (q12b); TYS 6.20-22 example leans to either_own |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -24,6 +24,7 @@
 | 2 | Combustion (set) orbs | T0 | P5 (Surya Siddhanta) |
 | 3 | Timing | T0 | TBh 4.26 |
 | 4 | "Approaching rays", "overcome" | no source | not evaluated |
+| 5 | Ithasala orb = faster planet's own orb | T1 (interpretation) | TN comm. 2.5-6 (l.2952); HR 3.3, 3.4 (q12b); not stated as a verse rule |
 
 ## 4. Pseudocode
 

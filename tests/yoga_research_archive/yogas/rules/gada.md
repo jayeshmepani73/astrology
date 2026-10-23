@@ -23,6 +23,7 @@
 | 3 | Pattern: occupied = {1,4} OR occupied = {4,7} OR occupied = {7,10} OR occupied = {10,1} | T0 | BPHS 35.9 (audit_B key verses) |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
 | 5 | Yavanas split Gada into Gada, Sanaha, Vibhuka, Dhuriya | T2 | Raman (audit_B addendum) |
+| 6 | Yavana names Gada/Sankha/Vibhuka/Dhvaja | T1 | BJ 12.6 notes (Sastri l.16590-16597) |
 
 ## 4. Pseudocode
 
@@ -73,5 +74,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Moon missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Yavana four-way split not modelled as separate names.
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).
+- Yavana split: 7-10 variant modelled as "Vibhuka Pravrajya Yoga" file (q29); others not separate DB names.

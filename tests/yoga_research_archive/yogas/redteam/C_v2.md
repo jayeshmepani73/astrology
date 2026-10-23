@@ -45,3 +45,21 @@
 1. the argala default is made legacy, or its docs are relabelled "modern/non-Arsha";
 2. the D1 label is softened;
 3. the tests are re-run.
+
+## Pass 7 check (2026-10-23 IST)
+Branch wip/yoga-audit-C (6b24e77). Tests run on a copy (/tmp/rtC) with venv-astro, using research/yogas/audit_C/tests/test_raja_batch_c*.py with PYTHONPATH=tests: **97/97 passed**.
+
+1. **BPHS 34.11, one-sided occupation – Confirmed.**
+   - Verse (par3140.itx L363–364): "kendrakoṇapatī syātāṃ parasparagṛhopagau / ekabhe dvau sthitau vāpi hy ekabhe 'nyataraḥ sthitaḥ", i.e. exchange, OR both in one sign, OR one of them placed [in the other's sign].
+   - A default of True is text-based. The code applies it to both kendra-kona (L4889) and dharma-karmadhipati (L2045); 9L/10L is a case of kendra-kona, so that is correct.
+   - Interp note: "the other's sign" is coded as *any* sign the other planet owns. The verse does not narrow it.
+2. **Restored legacy argala – Confirmed.** `_legacy_argala_from_sign_class` is logically identical to the b797f46 rule: all of 2/4/11 occupied from a movable/fixed sign holding a planet, or any of them for dual. It is labelled "pre-audit engine rule, unsourced", and the Rangacharya default is labelled non-Arsha/modern. Neither carries an Arsha claim, which is correct.
+3. **JP 7.156 D1 – Confirmed.** `navamsa_of="D1"` is labelled an "alternate parse of tad-". The verse "vilagnanāthasthitarāśināthasthāneśvaro vā 'pi tadaṃśanāthaḥ" admits both parses.
+4. **C2-2 "svatuṅga" – Confirmed (exaltation only); own sign is an Alternate.**
+   - JP 7.156 reads "svatuṅgago", and sva-tuṅga is a tatpuruṣa: "its own exaltation".
+   - Reading it as "own sign or exaltation" would need a dvandva such as svarkṣa-tuṅga, which the text does not have. Raman's own-sign reading is therefore an Alternate, and `allow_own_sign=False` is correct.
+   - The same word occurs in BPHS 36.33 Kalpadruma (par3140.itx L604): "kendre koṇe svatuṅge vā yogaḥ kalpadrumo mataḥ". Batch A's `kalpadruma_accept_own=False` is therefore consistent, and both options should be documented with the same rationale.
+   - The audit still lists C2-2 as "OPEN"; it can be closed on this parse.
+- C2-9 and C-7 are still Unverified (unchanged).
+
+**Go/no-go (C): GO.** The one item left is a documentation sync: close C2-2 and cross-reference it with A's Kalpadruma option.
