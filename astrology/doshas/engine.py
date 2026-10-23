@@ -38,12 +38,30 @@ def check_kaalsarp(planets, asc_deg):
 # ==============================================================================
 
 
-def check_mangal_dosha(planets, asc_deg):
+def check_mangal_dosha(planets, asc_deg, options=None):
+    """Mangal (Kuja) dosha.
+
+    Default: Mars in the 1st, 4th, 7th, 8th or 12th from the Lagna (scheme A,
+    the anonymous verse quoted in Piyushadhara on Muhurta Chintamani 6.7;
+    Raman, Muhurtha pp. 98-100).
+    Options:
+      mangal_scheme="B" - 2nd, 4th, 7th, 8th, 12th (the Kerala verse, Raman
+          Muhurtha p. 98).
+      mangal_refs="lagna_moon_venus" - also count from the Moon and Venus
+          (Raman Muhurtha pp. 98-99); "lagna_moon" counts from the Moon too.
+    Cancellations (result kept with and without them): the sign exceptions
+    (Raman Muhurtha pp. 99-100; Muhurta Ganapati 63) and Mars joined with
+    Jupiter or the Moon (Raman Muhurtha p. 100).
+    """
+    o = options or {}
     ml, mol, vl = planets["Mars"], planets["Moon"], planets["Venus"]
     ms, mos, vs, ass = int(ml / 30), int(mol / 30), int(vl / 30), int(asc_deg / 30)
-    dh = [0, 1, 3, 6, 7, 11]
-    mhl, mhm, _mhv = (ms - ass) % 12, (ms - mos) % 12, (ms - vs) % 12
-    dl, dm = mhl in dh, mhm in dh
+    dh = [1, 3, 6, 7, 11] if o.get("mangal_scheme", "A") == "B" else [0, 3, 6, 7, 11]
+    refs = o.get("mangal_refs", "lagna")
+    mhl, mhm, mhv = (ms - ass) % 12, (ms - mos) % 12, (ms - vs) % 12
+    dl = mhl in dh
+    dm = refs in ("lagna_moon", "lagna_moon_venus") and mhm in dh
+    dv = refs == "lagna_moon_venus" and mhv in dh
     ex = []
     if ms in [0, 7]:
         ex.append("Own Sign")
@@ -61,7 +79,13 @@ def check_mangal_dosha(planets, asc_deg):
         ex.append("7th in Cancer/Capricorn")
     if mhl == 7 and ms in [8, 11]:
         ex.append("8th in Jupiter Sign")
-    has = dl or dm
+    ju = planets.get("Jupiter")
+    if ju is not None and int(ju / 30) == ms:
+        ex.append("Mars with Jupiter")
+    if ms == mos:
+        ex.append("Mars with Moon")
+    has = dl or dm or dv
+    src = [n for n, f in (("Lagna", dl), ("Moon", dm), ("Venus", dv)) if f]
     st = "EFFECTIVE" if (has and not ex) else ("LESS_EFFECTIVE" if has else "NONE")
     rems = {
         "Simple": "Feed red lentils and jaggery to cows on Tuesdays. Recite Hanuman Chalisa.",
@@ -71,12 +95,11 @@ def check_mangal_dosha(planets, asc_deg):
     return {
         "Has_Dosha": has,
         "Status": st,
-        "Description": f"Present (from {('Lagna' if dl else '')}{', ' if dl and dm else ''}{('Moon' if dm else '')})".replace(
-            "()", ""
-        )
+        "Description": f"Present (from {', '.join(src)})"
         if has
         else "No Mangal Dosha",
         "Exceptions": ", ".join(ex) or "None",
+        "Has_Dosha_With_Cancellation": has and not ex,
         "Remedies": rems if has else {},
     }
 
