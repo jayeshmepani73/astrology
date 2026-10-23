@@ -1738,47 +1738,76 @@ class YogaVerifier:
 
     def _check_gaja_kesari(self, ctx):
         """
-        Gaja-Kesari Yoga ('Elephant-Lion') - BPHS Ch 36
-        Formation: Jupiter in Kendra (1st, 4th, 7th, or 10th) from Moon, or when they conjoin.
-        Both should be strong.
-        Effects: The native is virtuous, intelligent, and full of noble qualities; wealthy and accumulates
-        significant resources; famous and enjoys lasting good reputation; long-lived with stable health;
-        protection from enemies and obstacles; stable mind, emotional intelligence, and good memory;
-        natural leadership abilities and royal bearing; blessed with education, learning, and wisdom.
-        Context: Named for the qualities of an elephant (Gaja - wisdom, memory) and lion (Kesari - courage, royalty),
-        this yoga combines Jupiter's wisdom with Moon's mental stability.
+        Gaja-Kesari Yoga - BPHS 36.3-4 (Arsha default).
+        Formation:
+          (a) Jupiter in a kendra (1/4/7/10) from the Lagna OR from the Moon;
+          (b) Jupiter conjunct with, or aspected by, a benefic
+              (Mercury, Venus, Moon; Mercury counts only when not conjunct a
+              malefic - BPHS 3);
+          (c) Jupiter not debilitated, not combust, not in an inimical sign
+              (sign owned by a natural enemy of Jupiter: Mercury, Venus).
+        Options:
+          gaja_kesari_mode="phaladeepika" -> PD 6.14 / Raman "Kesari": Jupiter
+              in a kendra from the Moon only, no further conditions.
+          gk_moon_counts_as_benefic (default True).
+          gk_enemy_sign_basis: "guest" (default, Jupiter's view of the sign
+              lord), "host" (engine's get_sign_relationship_for_planet) or "off".
+          gk_reject_moon_debilitated (default False; prior engine behaviour,
+              not Arsha).
         """
-        jup = ctx["planets"].get("Jupiter")
-        mon = ctx["planets"].get("Moon")
-        if not jup or not mon:
+        P = ctx["planets"]
+        jup, mon = P.get("Jupiter"), P.get("Moon")
+        if jup is None or mon is None:
+            return False
+        js, ms = get_sign(jup), get_sign(mon)
+        from_moon = check_kendra(self._rel_house(ms, js))
+        if self._opt(ctx, "gaja_kesari_mode", "bphs") == "phaladeepika":
+            return from_moon
+        from_lagna = check_kendra(get_house_num_from_lagna(js, ctx["asc_sign"]))
+        if not (from_lagna or from_moon):
             return False
 
-        # Check Jupiter in Kendra from Moon
-        dist = ((get_sign(jup) - get_sign(mon)) % 12) + 1
-        is_kendra = check_kendra(dist)
-
-        # Check conjunction
-        is_conjunction = get_sign(jup) == get_sign(mon)
-
-        # Either Jupiter in Kendra from Moon OR conjunction
-        if not (is_kendra or is_conjunction):
+        # (b) benefic yuti or drishti on Jupiter
+        bens = ["Mercury", "Venus"]
+        if self._opt(ctx, "gk_moon_counts_as_benefic", True):
+            bens.append("Moon")
+        mal = set(NATURAL_MALEFICS)
+        aspecting = set(get_aspects_to_planet("Jupiter", P))
+        linked = False
+        for b in bens:
+            if P.get(b) is None:
+                continue
+            bs = get_sign(P[b])
+            if b == "Mercury" and any(
+                m in P and get_sign(P[m]) == bs for m in mal
+            ):
+                continue
+            if bs == js or b in aspecting:
+                linked = True
+                break
+        if not linked:
             return False
 
-        # Check Moon strength (per Parashara)
-        # NOTE: In Parashara, Moon's relationship with Saturn is NEUTRAL (not Enemy).
-        # So Moon in Capricorn/Aquarius does NOT disqualify Gaja-Kesari.
-        # Only true debilitation (Scorpio) weakens the yoga significantly.
-        moon_dignity = get_planet_dignity("Moon", mon)
-
-        if moon_dignity == "Debilitated":
-            return False  # Moon in Scorpio - yoga significantly weakened
-
-        # Check Jupiter strength (not debilitated)
-        jup_dignity = get_planet_dignity("Jupiter", jup)
-        if jup_dignity == "Debilitated":
-            return False  # Jupiter in Capricorn - yoga nullified
-
+        # (c) Jupiter not debilitated / combust / in inimical sign
+        if get_planet_dignity("Jupiter", jup) == "Debilitated":
+            return False
+        if self._combust_state("Jupiter", ctx):
+            return False
+        basis = self._opt(ctx, "gk_enemy_sign_basis", "guest")
+        lord = get_sign_lord(js)
+        if basis == "guest" and lord in PARASHARA_RELATIONSHIPS["Jupiter"]["enemies"]:
+            return False
+        if basis == "host":
+            from astrology.utils import get_sign_relationship_for_planet
+            if get_sign_relationship_for_planet("Jupiter", js) == "enemy":
+                return False
+        if self._opt(ctx, "gk_reject_moon_debilitated", False):
+            if get_planet_dignity("Moon", mon) == "Debilitated":
+                return False
         return True
+
+
+
 
     def _check_kemadruma(self, ctx):
         """
