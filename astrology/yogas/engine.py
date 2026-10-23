@@ -1811,62 +1811,40 @@ class YogaVerifier:
 
     def _check_kemadruma(self, ctx):
         """
-        Kemadruma Yoga - BPHS Ch 37
-        Formation: NO planets (excluding Sun, Rahu, Ketu) in 2nd or 12th houses from the Moon.
-
-        Cancellation Rules (Kemadruma Bhanga) per JSON:
-        1. Any planet (other than Sun) in 2nd or 12th from Moon cancels it
-        2. Moon in Kendra from Lagna cancels it
-        3. Benefic planets in Kendras from Moon cancels it (Gajakesari/Adhi-type)
-        4. Jupiter aspect/conjunction to Moon mitigates it
-
-        Effects: Financial difficulties, lack of support, mental distress.
+        Kemadruma Yoga - BPHS 37.11-13 (Arsha default).
+        Formed when, excluding the Sun (and the nodes), NO planet is
+          (a) in the 2nd or 12th from the Moon,
+          (b) conjunct the Moon, or
+          (c) in a kendra from the Lagna.
+        Options (non-Arsha bhanga rules, default False):
+          kema_kendra_from_moon_cancels - Phaladeepika 6.5 "some say": any
+              planet (other than Sun) in a kendra from the Moon cancels.
+          kema_moon_in_kendra_cancels - the Moon itself in a kendra from
+              Lagna cancels (later texts; prior engine behaviour).
         """
-        # 1. Check Primary Condition: No valid planets in 2 or 12 from Moon
-        has_2 = self._check_adj("Moon", 2, ["Sun", "Rahu", "Ketu"], ctx)
-        has_12 = self._check_adj("Moon", 12, ["Sun", "Rahu", "Ketu"], ctx)
-
-        if has_2 or has_12:
-            return False  # Not Kemadruma - planets present
-
-        # 2. Check Cancellation: Moon in Kendra from Lagna
-        moon_lon = ctx["planets"].get("Moon")
-        if moon_lon:
-            moon_sign = get_sign(moon_lon)
-            moon_house = get_house_num_from_lagna(moon_sign, ctx["asc_sign"])
-            if check_kendra(moon_house):
-                return False  # Cancelled - Moon in Kendra
-
-        # 3. Check Cancellation: Benefic planets in Kendra from Moon
-        if moon_lon:
-            moon_sign = get_sign(moon_lon)
-            for p in ["Jupiter", "Venus", "Mercury"]:  # Natural benefics
-                if p not in ctx["planets"]:
-                    continue
-                p_sign = get_sign(ctx["planets"][p])
-                # Kendra from Moon = 1/4/7/10 houses from Moon's sign
-                dist = ((p_sign - moon_sign) % 12) + 1
-                if dist in [1, 4, 7, 10]:
-                    return False  # Cancelled - Benefic in Kendra from Moon
-
-        # 4. Check Cancellation: Jupiter conjunct Moon
-        if moon_lon and "Jupiter" in ctx["planets"]:
-            jup_lon = ctx["planets"]["Jupiter"]
-            if get_sign(moon_lon) == get_sign(jup_lon):
-                return False  # Cancelled - Jupiter conjunct Moon
-
-        # 5. Check Cancellation: Any planet in Kendra from Lagna (original check)
-        for p in YOGA_PLANETS:
-            if p in ["Rahu", "Ketu"]:
-                continue
-            if p not in ctx["planets"]:
-                continue
-            s = get_sign(ctx["planets"][p])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if check_kendra(h):
-                return False  # Cancelled
-
+        P = ctx["planets"]
+        mon = P.get("Moon")
+        if mon is None:
+            return False
+        ms = get_sign(mon)
+        others = [p for p in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")
+                  if P.get(p) is not None]
+        for p in others:
+            ps = get_sign(P[p])
+            rh = self._rel_house(ms, ps)
+            if rh in (1, 2, 12):
+                return False
+            if check_kendra(get_house_num_from_lagna(ps, ctx["asc_sign"])):
+                return False
+            if self._opt(ctx, "kema_kendra_from_moon_cancels", False) and check_kendra(rh):
+                return False
+        if self._opt(ctx, "kema_moon_in_kendra_cancels", False):
+            if check_kendra(get_house_num_from_lagna(ms, ctx["asc_sign"])):
+                return False
         return True
+
+
+
 
     def _check_senadhipa(self, ctx):
         """
