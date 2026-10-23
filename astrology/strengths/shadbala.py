@@ -20,11 +20,10 @@ from astrology.constants import (
     EXALTATION_SIGNS,
     JME_PLANET_IDS,
     MINIMUM_SHADBALA_REQUIREMENTS,
-    MOOLATRIKONA_RANGES,
     NAISARGIKA_BALA_VALUES,
     SHADBALA_GRAHAS,
     SIGN_LORDS,
-    STHANA_BALA_POINTS,
+    SAPTAVARGAJA_SCHEMES,
 )
 from astrology.core import (
     get_angular_distance,
@@ -103,7 +102,11 @@ class ShadbalaCalculator:
         ascendant: float,
         jd_ut: float,
         birth_data: dict[str, Any],
+        saptavargaja_scheme: str = "BPHS",
     ):
+        if saptavargaja_scheme not in SAPTAVARGAJA_SCHEMES:
+            raise ValueError(f"Unknown saptavargaja scheme: {saptavargaja_scheme}")
+        self.saptavargaja_scheme = saptavargaja_scheme
         self.all_bodies = {k: float(v) for k, v in planets.items()}
         self.planets = {
             p: float(self.all_bodies[p])
@@ -135,8 +138,21 @@ class ShadbalaCalculator:
         return out
 
     def saptavargaja_bala(self) -> dict[str, float]:
-        # Scores: 45, 30, 20, 15, 10, 4, 2 (approx)
-        scores = STHANA_BALA_POINTS
+        """
+        Saptavargaja Bala, BPHS ch.27 v.2-4 (Santhanam tr.).
+
+        Points per varga: Moolatrikona 45, own 30, great friend 20, friend 15,
+        neutral 10, enemy 4, great enemy 2 (BPHS, default). The Sripati scale
+        (Raman, Graha and Bhava Balas, Art. 30) is used with
+        saptavargaja_scheme="Sripati".
+
+        Moolatrikona points apply only in the Rasi (D1); in the other six
+        vargas a planet in its Moolatrikona sign is scored as own sign or by
+        relationship (Raman Art. 30). The compound (Panchadha) relationship
+        with the varga lord is always taken from the Rasi chart (Santhanam,
+        notes to v.2-4).
+        """
+        scores = SAPTAVARGAJA_SCHEMES[self.saptavargaja_scheme]
         vargas = [1, 2, 3, 7, 9, 12, 30]
         out = {p: 0.0 for p in SHADBALA_GRAHAS}
 
@@ -146,16 +162,8 @@ class ShadbalaCalculator:
                 sign_idx, _ = divisional(self.planets[p], v_num)
                 sign_idx = int(sign_idx)
 
-                # Check Moolatrikona (Priority 1)
-                is_mt = False
-                if v_num == 1:
-                    is_mt = get_moolatrikona_status(p, self.planets[p])
-                else:
-                    # For other vargas, check if Sign is MT Sign
-                    if p in MOOLATRIKONA_RANGES:
-                        mt_sign, _, _ = MOOLATRIKONA_RANGES[p]
-                        if sign_idx == mt_sign:
-                            is_mt = True
+                # Moolatrikona (Rasi only)
+                is_mt = v_num == 1 and get_moolatrikona_status(p, self.planets[p])
 
                 if is_mt:
                     total += scores["Moolatrikona"]

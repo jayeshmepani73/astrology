@@ -523,6 +523,24 @@ STHANA_BALA_POINTS = {
     "Debilitated": 0.0,  # BPHS Ch 27: Neecha gets 0
 }
 
+# Sripati Paddhati scale as tabulated by B.V. Raman, Graha and Bhava Balas
+# (1996), Art. 30. Selectable with saptavargaja_scheme="Sripati".
+STHANA_BALA_POINTS_SRIPATI = {
+    "Moolatrikona": 45.0,
+    "Own": 30.0,
+    "GreatFriend": 22.5,
+    "Friend": 15.0,
+    "Neutral": 7.5,
+    "Enemy": 3.75,
+    "GreatEnemy": 1.875,
+    "Debilitated": 0.0,
+}
+
+SAPTAVARGAJA_SCHEMES = {
+    "BPHS": STHANA_BALA_POINTS,
+    "Sripati": STHANA_BALA_POINTS_SRIPATI,
+}
+
 # Refined Scale (Deprecated, use STHANA_BALA_POINTS)
 VARGA_BALA_SCORE = STHANA_BALA_POINTS
 
