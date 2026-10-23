@@ -1668,8 +1668,8 @@
             "formed": true,
             "planet": "Moon",
             "benefic_contacts": [
-              "Jupiter",
-              "Mercury"
+              "Mercury",
+              "Jupiter"
             ],
             "malefic_contacts": [],
             "unverified": [
