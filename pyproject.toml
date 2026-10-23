@@ -46,5 +46,7 @@ reportUndefinedVariable = true
 # config.py cannot replace the project's config module. The two marriage
 # files are standalone scripts (no test functions) that put that directory on
 # sys.path themselves at import time, so they are not collected.
-addopts = "--import-mode=importlib --ignore=tests/scripts/test_master_marriage.py --ignore=tests/scripts/test_marriage_prediction.py"
+# tests/yoga_research_archive holds research notes and test files written
+# against earlier engine states; kept for reference, not collected.
+addopts = "--import-mode=importlib --ignore=tests/scripts/test_master_marriage.py --ignore=tests/scripts/test_marriage_prediction.py --ignore=tests/yoga_research_archive"
 pythonpath = ["."]
