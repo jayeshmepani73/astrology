@@ -46,6 +46,57 @@ from astrology.utils import (
 )
 
 
+NABHASA_PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+NABHASA_BENEFICS = ["Jupiter", "Venus", "Mercury", "Moon"]
+NABHASA_MALEFICS = ["Sun", "Mars", "Saturn"]
+# Benefic/malefic classification for Subha and Nabhasa Dala/Vajra/Yava.
+# "bphs_3_11" (default, Arsha): BPHS 3.11 / BJ 2.5 / JP 2.8-9 / PD 2.27 --
+#   Sun, Saturn, Mars, waning (kshina) Moon, Rahu, Ketu are krura; Mercury is
+#   krura when joined (same sign) with a krura body; the rest are saumya.
+# "static": fixed lists NABHASA_BENEFICS / NABHASA_MALEFICS.
+# "raman_no_moon": Raman 300 -- Moon belongs to neither group (Dala/Vajra/Yava).
+BENEFIC_CLASSIFICATION = "bphs_3_11"
+# Moon nature boundary (research/moon_paksha/report.md). Elongation e =
+# (Moon - Sun) mod 360, in [0, 360).
+# "paksha" (default): benefic iff 0 <= e < 180 (Shukla). Root texts say only
+#   "waning"; the exact 0/180 edges are an interpretation (report: Interp.):
+#   the Amavasya instant e == 0 opens Shukla, e == 180 opens Krishna.
+# "ashtami": Shukla-8 to Krishna-8 (Raman GBB; Uttara Kalamrita gloss);
+#   MOON_ASHTAMI_EDGE "half_moon" -> 90 <= e < 270, "tithi_start" -> 84 <= e < 264.
+MOON_NATURE_RULE = "paksha"
+MOON_ASHTAMI_EDGE = "half_moon"
+# JP 2.10 / Santhanam note on BPHS 3.11: a waning Moon conjunct (same sign) or
+# aspected by a benefic is auspicious. Off by default (most lists are silent).
+MOON_BENEFIC_ASSOCIATION_OVERRIDE = False
+# Akriti occupancy (red-team B-3): "exclusive" (default; every pattern house
+# occupied, nothing elsewhere) or "subset" (all grahas within the pattern).
+AKRITI_OCCUPANCY = "exclusive"
+# Ashraya (Rajju/Musala/Nala) precedence (q01). BPHS 35 is silent.
+# "bj_12_12" (default): BJ 12.12 "ashrayoktas tu viphala bhavanty anyair vimishritah",
+#   Saravali 21.7 -- no Ashraya result when a Dala or Akriti yoga also forms (Sastri's note:
+#   Sankhya and Ashraya become void on coinciding with Akriti; Sankhya itself already yields
+#   to earlier yogas per BPHS 35.17 / BJ 12.10, so it is not counted against Ashraya).
+# "bhattotpala": as bj_12_12, plus Gola prevails over Ashraya and Ashraya over
+#   Kedara/Sula/Yuga (Bhattotpala on BJ 12.12, via Sastri).
+# "none": Ashraya always reported.
+NABHASA_PRECEDENCE = "bj_12_12"
+# Legacy switch: True/False forces bj_12_12/none when set (None = use NABHASA_PRECEDENCE).
+ASHRAYA_SUPPRESSED_BY_DALA_AKRITI = None
+# Subha/Asubha (BPHS 36.1, q03): both may fire; a lagna with both natures is flagged
+# mixed (ctx["yoga_flags"]). SUBHA_EXCLUSIVE=True requires no malefic (Interp. option).
+SUBHA_EXCLUSIVE = False
+# Vapi (q04): "panaphara_apoklima" (default; BPHS 35.12 Santhanam, BJ 12.5 Sastri,
+# Saravali 21.14, Raman 300 #93: all 7 in 2/5/8/11 or all 7 in 3/6/9/12) or
+# "literal_bphs" (BPHS 35.12 / BJ 12.5 bare "kendrad anyatra": all 7 outside kendras).
+VAPI_RULE = "panaphara_apoklima"
+VAPI_REQUIRE_ALL_FOUR = False  # strict "tad" reading of BJ 12.5 (option)
+# Mala/Sarpa (q05): Moon left out (Bhattotpala quoting Garga and Badarayana on BJ 12.2;
+# Raman 300 #106). "paksha" counts it per BPHS 3.11 (option).
+DALA_MOON = "exclude"
+# Kendras: 3 (BPHS 35.8 "kendratrayagataih", BJ 12.2) or 4 (Saravali 21.18).
+DALA_KENDRAS = 3
+
+
 class YogaVerifier:
     def __init__(self, yoga_db_path=None):
         self.yogas = []
@@ -272,7 +323,7 @@ class YogaVerifier:
         if n == "kusuma yoga":
             return self._check_kusuma(ctx)
         if n == "kuta yoga":
-            return self._check_nabhasa_akriti("kuta yoga", ctx)
+            return self._check_koota(ctx)
         if n == "lagnadhi yoga":
             return self._check_lagnadhi(ctx)
         if n == "lakshmi yoga":
@@ -310,7 +361,7 @@ class YogaVerifier:
         if n == "ruchaka yoga":
             return self._check_ruchaka(ctx)
         if n == "sakata":
-            return self._check_nabhasa_akriti("sakata", ctx)
+            return self._check_sakata(ctx)
         if n == "samudra":
             return self._check_samudra(ctx)
         if n == "sara":
@@ -318,7 +369,7 @@ class YogaVerifier:
         if n == "sarada yoga":
             return self._check_sarada(ctx)
         if n == "sarpa":
-            return self._check_nabhasa_dala("sarpa", ctx)
+            return self._check_sarpa(ctx)
         if n == "sasa yoga":
             return self._check_sasa(ctx)
         if n == "shakata yoga":
@@ -332,7 +383,7 @@ class YogaVerifier:
         if n == "shoola yoga (arishta)":
             return self._check_shoola_arishta(ctx)
         if n == "shoola yoga (nabhasa)":
-            return self._check_nabhasa_akriti("shoola yoga (nabhasa)", ctx)
+            return self._check_soola(ctx)
         if n == "srikantha yoga":
             return self._check_srikantha(ctx)
         if n == "srinatha yoga":
@@ -350,13 +401,13 @@ class YogaVerifier:
         if n == "vajra":
             return self._check_vajra(ctx)
         if n == "vajra yoga (parashara)":
-            return self._check_nabhasa_akriti("vajra yoga (parashara)", ctx)
+            return self._check_vajra(ctx)
         if n == "vapi":
             return self._check_vapi(ctx)
         if n == "vasi":
             return self._check_vasi(ctx)
         if n == "veena yoga":
-            return self._check_nabhasa_akriti("veena yoga", ctx)
+            return self._check_vallaki(ctx)
         if n == "vesi yoga":
             return self._check_vesi(ctx)
         if n == "vibhuka pravrajya yoga":
@@ -626,9 +677,9 @@ class YogaVerifier:
         if n == "simhasana yoga":
             return self._check_simhasana_yoga(ctx)
         if n == "kamala yoga (saunaka)":
-            return self._check_nabhasa_akriti("kamala yoga (saunaka)", ctx)
+            return self._check_kamala(ctx)
         if n == "vajra yoga (saunaka)":
-            return self._check_nabhasa_akriti("vajra yoga (saunaka)", ctx)
+            return self._check_vajra(ctx)
         if n == "gauri yoga":
             return self._check_gauri(ctx)
         if n == "lakshmi-narayana yoga":
@@ -1549,12 +1600,27 @@ class YogaVerifier:
         Actually, standard Subha/Asubha usually relates to the Lagna itself.
         If the rule says "Occupied by Benefics in 1, 2, and 12", it means 3 houses.
         """
-        # Strict Check: Benefics in 1 AND 2 AND 12.
-        has_1 = self._has_benefic_in_house(1, ctx)
-        has_2 = self._has_benefic_in_house(2, ctx)
-        has_12 = self._has_benefic_in_house(12, ctx)
+        # Benefics per BPHS 3.11 (waning Moon / Mercury with malefic are krura).
+        # No text adds retrograde, combust, debility, degree, aspect or
+        # nakshatra qualifiers to Subha (BPHS 36.1, JP 7.125).
+        st = self._subha_asubha_state(ctx)
+        if st["subha"] and st["asubha"]:
+            ctx.setdefault("yoga_flags", {})["subha yoga"] = {"mixed": True}
+        if SUBHA_EXCLUSIVE and st["subha"] and st["asubha"]:
+            return False
+        return st["subha"]
 
-        return has_1 and has_2 and has_12
+    def _subha_asubha_state(self, ctx):
+        """BPHS 36.1: Subha = benefic in lagna, or benefics in both 12th and 2nd;
+        Asubha = the same with malefics (krura per BPHS 3.11, nodes included).
+        The text gives no rule for a mixed lagna; both fire (q03)."""
+        ben, mal = self._natures(ctx, dala=False)
+        mal = mal + [n for n in ("Rahu", "Ketu") if n in ctx["planets"]]
+        def houses(ps):
+            return {get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
+                    for p in ps if p in ctx["planets"]}
+        hb, hm = houses(ben), houses(mal)
+        return {"subha": 1 in hb or {2, 12} <= hb, "asubha": 1 in hm or {2, 12} <= hm}
 
     def _check_kahala(self, ctx):
         """
@@ -1996,36 +2062,15 @@ class YogaVerifier:
         return False
 
     def _check_asubha(self, ctx):
-        """
-        Asubha Yoga - BPHS Ch 36
-        Formation: The Lagna (1st House) is hemmed in or occupied by Natural Malefics (Saturn, Mars, Sun, Rahu/Ketu)
-        in the 1st, 2nd, and 12th houses. Specifically requires Natural Malefics in these three houses (Lagna, 2nd, and 12th).
-        Effects: The native is lustful; inclined to sinful deeds; unhappy; may be treacherous or work against others;
-        suffers from poverty or loss of status.
-        Context: A crushing yoga where the self (1st) is besieged by negative energy from wealthy/family (2nd) and loss (12th) houses.
-        """
-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-
-        # Check if all three houses (1st, 2nd, 12th) have malefics
-        lagna_has_malefic = False
-        house2_has_malefic = False
-        house12_has_malefic = False
-
-        for m in malefics:
-            if m not in ctx["planets"]:
-                continue
-            s = get_sign(ctx["planets"][m])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-
-            if h == 1:  # Lagna (1st house)
-                lagna_has_malefic = True
-            elif h == 2:  # 2nd house
-                house2_has_malefic = True
-            elif h == 12:  # 12th house
-                house12_has_malefic = True
-
-        # All three conditions must be met
-        return lagna_has_malefic and house2_has_malefic and house12_has_malefic
+        """Asubha Yoga - BPHS 36.1: a malefic in lagna, or malefics in both 12th and 2nd.
+        Malefics per BPHS 3.11 (Sun, Mars, Saturn, waning Moon, Rahu, Ketu, Mercury with
+        a malefic). Mixed lagna: both Subha and Asubha fire, flagged (q03)."""
+        st = self._subha_asubha_state(ctx)
+        if st["subha"] and st["asubha"]:
+            ctx.setdefault("yoga_flags", {})["asubha yoga"] = {"mixed": True}
+            if SUBHA_EXCLUSIVE:
+                return False
+        return st["asubha"]
 
     def _check_dharma_karmadhipati(self, ctx):
         """
@@ -2400,9 +2445,13 @@ class YogaVerifier:
         for i in range(4):
             target_houses.add(((start_from - 1 + i) % 12) + 1)
 
-        return occupied_houses.issubset(target_houses)
+        return self._akriti_eq(occupied_houses, target_houses)
 
     def _check_nala(self, ctx):
+        formed = self._check_nala_raw(ctx)
+        return formed and not self._ashraya_suppressed(ctx)
+
+    def _check_nala_raw(self, ctx):
         # Rule: All 7 planets in Dual signs (2, 5, 8, 11)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         dual_signs = DUAL_SIGNS
@@ -2429,7 +2478,9 @@ class YogaVerifier:
             if h not in kendra_houses:
                 return False
 
-        return True
+        # BPHS 35.12: all four Kendras occupied (mixed planets).
+        houses = self._nabhasa_houses(ctx)
+        return self._akriti_eq(set(houses.values()), set(KENDRA_HOUSES))
 
     def _check_vajra(self, ctx):
         """
@@ -2445,35 +2496,18 @@ class YogaVerifier:
         may have a transformative impact on others or society.
         Context: This yoga indicates concentrated power and strength like the thunderbolt of Indra or the diamond's indestructibility.
         """
-        # Rule: Benefics in 1st and 7th houses; Malefics in 4th and 10th houses
-        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
-        malefics = NATURAL_MALEFICS_WITHOUT_NODES
+        # BPHS 35.11: all benefics in 1/7 and all malefics in 4/10, each
+        # of the four Kendras occupied.
+        return self._check_vajra_yava(ctx, benefic_houses={1, 7}, malefic_houses={4, 10})
 
-        # Check benefics in 1 and 7
-        benefic_houses = set()
-        for b in benefics:
-            if b in ctx["planets"]:
-                s = get_sign(ctx["planets"][b])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                benefic_houses.add(h)
-
-        # Must have benefics in BOTH 1 and 7
-        if not ({1, 7}.issubset(benefic_houses)):
+    def _check_vajra_yava(self, ctx, benefic_houses, malefic_houses):
+        houses = self._nabhasa_houses(ctx)
+        if houses is None:
             return False
-
-        # Check malefics in 4 and 10
-        malefic_houses = set()
-        for m in malefics:
-            if m in ctx["planets"]:
-                s = get_sign(ctx["planets"][m])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                malefic_houses.add(h)
-
-        # Must have malefics in BOTH 4 and 10
-        if not ({4, 10}.issubset(malefic_houses)):
-            return False
-
-        return True
+        b, m = self._natures(ctx)
+        ben = {houses[p] for p in b}
+        mal = {houses[p] for p in m}
+        return ben == benefic_houses and mal == malefic_houses
 
     def _check_hala(self, ctx):
         """
@@ -2505,12 +2539,16 @@ class YogaVerifier:
         valid_sets = [{2, 6, 10}, {3, 7, 11}, {4, 8, 12}]
 
         for valid_set in valid_sets:
-            if occupied_houses.issubset(valid_set):
+            if self._akriti_eq(occupied_houses, valid_set):
                 return True
 
         return False
 
     def _check_rajju(self, ctx):
+        formed = self._check_rajju_raw(ctx)
+        return formed and not self._ashraya_suppressed(ctx)
+
+    def _check_rajju_raw(self, ctx):
         """
         Rajju Yoga ('Cord/Rope') - BPHS Chapter 35, one of the 20 Akriti Nabhasa Yogas
         Formation: All seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy Movable signs (Aries, Cancer, Libra, Capricorn).
@@ -2536,6 +2574,10 @@ class YogaVerifier:
         return True
 
     def _check_musala(self, ctx):
+        formed = self._check_musala_raw(ctx)
+        return formed and not self._ashraya_suppressed(ctx)
+
+    def _check_musala_raw(self, ctx):
         # Rule: All 7 planets in Fixed signs (1, 4, 7, 10)
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
         fixed_signs = FIXED_SIGNS
@@ -2567,34 +2609,8 @@ class YogaVerifier:
         may be involved in health, nutrition, or wellness fields.
         Context: This is the opposite of Vajra Yoga - instead of concentrated power, it indicates basic sustenance and practical living.
         """
-        # Rule: Malefics in 1st and 7th; Benefics in 4th and 10th
-        # This is opposite of Vajra
-        malefics = ["Sun", "Mars", "Saturn"]
-        benefics = ["Jupiter", "Venus", "Mercury"]
-
-        # Check malefics in 1 and 7
-        malefic_houses = set()
-        for m in malefics:
-            if m in ctx["planets"]:
-                s = get_sign(ctx["planets"][m])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                malefic_houses.add(h)
-
-        if not ({1, 7}.issubset(malefic_houses)):
-            return False
-
-        # Check benefics in 4 and 10
-        benefic_houses = set()
-        for b in benefics:
-            if b in ctx["planets"]:
-                s = get_sign(ctx["planets"][b])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                benefic_houses.add(h)
-
-        if not ({4, 10}.issubset(benefic_houses)):
-            return False
-
-        return True
+        # BPHS 35.11 (viparita of Vajra).
+        return self._check_vajra_yava(ctx, benefic_houses={4, 10}, malefic_houses={1, 7})
 
     def _check_vapi(self, ctx):
         """
@@ -2624,7 +2640,16 @@ class YogaVerifier:
             if h not in valid_houses:
                 return False
 
-        return True
+        # BPHS 35.12 (Santhanam), BJ 12.6: all four Panapharas, or all four
+        # Apoklimas, occupied. The bare "outside Kendras" reading would also
+        # swallow every Gola/Yuga in a non-Kendra sign.
+        occupied = set(self._nabhasa_houses(ctx).values())
+        if VAPI_RULE == "literal_bphs":
+            return True
+        for grp in (set(PANAPARA_HOUSES), set(apoklimas)):
+            if occupied <= grp and (not VAPI_REQUIRE_ALL_FOUR or occupied == grp):
+                return True
+        return False
 
     def _check_chakra(self, ctx):
         """
@@ -2660,7 +2685,9 @@ class YogaVerifier:
         for i in range(6):
             set2.add((lagna_sign + 1 + i * 2) % 12)
 
-        return occupied_signs.issubset(set1) or occupied_signs.issubset(set2)
+        # BPHS 35.15: six alternate signs from Lagna, all six occupied.
+        # Alternate signs from the 2nd are Samudra, not Chakra.
+        return self._akriti_eq(occupied_signs, set1)
 
     def _check_matsya(self, ctx):
         # Rule: Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th
@@ -2808,7 +2835,8 @@ class YogaVerifier:
             if h not in [4, 10]:
                 return False
 
-        return True
+        houses = self._nabhasa_houses(ctx)
+        return self._akriti_eq(set(houses.values()), {4, 10})
 
     def _check_gada(self, ctx):
         """
@@ -2835,7 +2863,7 @@ class YogaVerifier:
         valid_pairs = [{1, 4}, {4, 7}, {7, 10}, {10, 1}]
 
         for pair in valid_pairs:
-            if occupied_houses.issubset(pair):
+            if self._akriti_eq(occupied_houses, pair):
                 return True
 
         return False
@@ -2848,15 +2876,10 @@ class YogaVerifier:
         for i in range(7):
             target_houses.add(((start_from - 1 + i) % 12) + 1)
 
-        for p in core_7:
-            if p not in ctx["planets"]:
-                return False
-            s = get_sign(ctx["planets"][p])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h not in target_houses:
-                return False
-
-        return True
+        houses = self._nabhasa_houses(ctx)
+        if houses is None:
+            return False
+        return self._akriti_eq(set(houses.values()), target_houses)
 
     def _check_nauka(self, ctx):
         # Rule: All planets in houses 1-7 (from Lagna)
@@ -2906,8 +2929,12 @@ class YogaVerifier:
         Context: This is one of the more favorable Akriti yogas, granting power through service rather than inheritance
         (since it starts from Panaphara/Apoklima, not Kendra).
         """
-        # Rule: All planets in houses 2-8
-        return self._check_7_consecutive_houses(ctx, 2)
+        # BJ 12.8: seven consecutive houses starting from any
+        # Panaphara/Apoklima house (8 variants).
+        return any(
+            self._check_7_consecutive_houses(ctx, start)
+            for start in (2, 3, 5, 6, 8, 9, 11, 12)
+        )
 
     def _check_samudra(self, ctx):
         """
@@ -2931,14 +2958,14 @@ class YogaVerifier:
         for _i in range(6):
             valid_signs.add((second_sign + _i * 2) % 12)
 
+        occupied = set()
         for p in core_7:
             if p not in ctx["planets"]:
                 return False
-            s = get_sign(ctx["planets"][p])
-            if s not in valid_signs:
-                return False
+            occupied.add(get_sign(ctx["planets"][p]))
 
-        return True
+        # BPHS 35.15: all six alternate signs from the 2nd occupied.
+        return self._akriti_eq(occupied, valid_signs)
 
     def _check_sringataka(self, ctx):
         """
@@ -2967,7 +2994,8 @@ class YogaVerifier:
             if h not in trikona_houses:
                 return False
 
-        return True
+        houses = self._nabhasa_houses(ctx)
+        return self._akriti_eq(set(houses.values()), set(TRIKONA_HOUSES))
 
     def _check_sara(self, ctx):
         """
@@ -2999,7 +3027,10 @@ class YogaVerifier:
             s = get_sign(ctx["planets"][p])
             occupied_signs.add(s)
 
-        return len(occupied_signs) == 7
+        return len(occupied_signs) == 7 and not self._has_prior_nabhasa(ctx)
+
+    def _check_damini(self, ctx):
+        return self._count_occupied_signs(ctx) == 6 and not self._has_prior_nabhasa(ctx)
 
     def _check_brahma_trimurti(self, ctx):
         """
@@ -3157,7 +3188,8 @@ class YogaVerifier:
         Sankhya Rule: Operates only if no other Nabhasa yoga is formed.
         """
         # Rule: All 7 planets in only 1 sign
-        return self._count_occupied_signs(ctx) == 1
+        # BPHS 35.17 / BJ 12.10: only when no earlier Nabhasa yoga forms.
+        return self._count_occupied_signs(ctx) == 1 and not self._has_prior_nabhasa(ctx)
 
     def _check_yuga(self, ctx):
         """
@@ -3178,11 +3210,14 @@ class YogaVerifier:
         Sankhya Rule: Operates only if no other Nabhasa yoga is formed.
         """
         # Rule: All 7 planets in only 2 signs
-        return self._count_occupied_signs(ctx) == 2
+        # BPHS 35.17 / BJ 12.10: only when no earlier Nabhasa yoga forms.
+        return self._count_occupied_signs(ctx) == 2 and not self._has_prior_nabhasa(ctx) \
+            and not (NABHASA_PRECEDENCE == "bhattotpala" and self._ashraya_formed(ctx))
 
     def _check_soola(self, ctx):
         # Rule: All 7 planets in only 3 signs
-        return self._count_occupied_signs(ctx) == 3
+        return self._count_occupied_signs(ctx) == 3 and not self._has_prior_nabhasa(ctx) \
+            and not (NABHASA_PRECEDENCE == "bhattotpala" and self._ashraya_formed(ctx))
 
     def _check_shoola_arishta(self, ctx):
         """
@@ -3458,7 +3493,8 @@ class YogaVerifier:
 
     def _check_kedara(self, ctx):
         # Rule: All 7 planets in only 4 signs
-        return self._count_occupied_signs(ctx) == 4
+        return self._count_occupied_signs(ctx) == 4 and not self._has_prior_nabhasa(ctx) \
+            and not (NABHASA_PRECEDENCE == "bhattotpala" and self._ashraya_formed(ctx))
 
     def _check_pasha(self, ctx):
         """
@@ -3472,7 +3508,7 @@ class YogaVerifier:
         Context: This is one of the challenging Akriti yogas, indicating a life of constraint and moral challenges.
         """
         # Rule: All 7 planets in only 5 signs
-        return self._count_occupied_signs(ctx) == 5
+        return self._count_occupied_signs(ctx) == 5 and not self._has_prior_nabhasa(ctx)
 
     def _check_khadga(self, ctx):
         # Rule: 2nd Lord in 9th, 9th Lord in 2nd, and Lagna Lord in a Kendra.
@@ -5724,35 +5760,133 @@ class YogaVerifier:
 
     def _check_maala(self, ctx):
         """
-        Maala Yoga - Nabhasa Dala Yoga opposite to Sarpa
-        Rule: Natural BENEFICS (Jupiter/Venus/Mercury/Moon) in 3+ Kendras (1/4/7/10)
-              AND NO natural malefics (Sun/Mars/Saturn) in Kendras.
+        Maala (Srak) Yoga - BPHS 35.8, BJ 12.2.
+        Benefics occupy three (or all four) Kendras; no malefic in any Kendra
+        (Badarayana, quoted in BJ 12.2 commentary). Nodes are not counted.
         """
-        kendras = KENDRA_HOUSES
+        b, m = self._dala_natures(ctx)
+        return self._check_dala(ctx, b, m)
 
-        # Count benefics in Kendras
-        benefics_in_kendras = 0
-        for p in ["Jupiter", "Venus", "Mercury", "Moon"]:
-            if p in ctx["planets"]:
-                house = get_house_num_from_lagna(
-                    get_sign(ctx["planets"][p]), ctx["asc_sign"]
-                )
-                if house in kendras:
-                    benefics_in_kendras += 1
+    def _check_sarpa(self, ctx):
+        """Sarpa (Bhujanga) Yoga - BPHS 35.8, BJ 12.2. Mirror of Maala."""
+        b, m = self._dala_natures(ctx)
+        return self._check_dala(ctx, m, b)
 
-        # Check if malefics are in Kendras
-        malefics_in_kendras = False
-        for p in ["Sun", "Mars", "Saturn"]:
-            if p in ctx["planets"]:
-                house = get_house_num_from_lagna(
-                    get_sign(ctx["planets"][p]), ctx["asc_sign"]
-                )
-                if house in kendras:
-                    malefics_in_kendras = True
-                    break
+    def _check_dala(self, ctx, own, other):
+        houses = self._nabhasa_houses(ctx)
+        if houses is None:
+            return False
+        own_kendras = {houses[p] for p in own if houses[p] in KENDRA_HOUSES}
+        other_in_kendra = any(houses[p] in KENDRA_HOUSES for p in other)
+        if DALA_KENDRAS == 4:
+            return own_kendras == set(KENDRA_HOUSES) and not other_in_kendra
+        return len(own_kendras) >= 3 and not other_in_kendra
 
-        # Need at least 3 benefics in Kendras and no malefics in Kendras
-        return benefics_in_kendras >= 3 and not malefics_in_kendras
+    def _dala_natures(self, ctx):
+        b, m = self._natures(ctx)
+        if DALA_MOON == "exclude":
+            b = [p for p in b if p != "Moon"]
+            m = [p for p in m if p != "Moon"]
+        return b, m
+
+    def _ashraya_suppressed(self, ctx):
+        mode = NABHASA_PRECEDENCE
+        if ASHRAYA_SUPPRESSED_BY_DALA_AKRITI is not None:
+            mode = "bj_12_12" if ASHRAYA_SUPPRESSED_BY_DALA_AKRITI else "none"
+        if mode == "none":
+            return False
+        if self._has_prior_nabhasa(ctx):
+            return True
+        return mode == "bhattotpala" and self._check_gola(ctx)
+
+    def _ashraya_formed(self, ctx):
+        return any(f(ctx) and not self._ashraya_suppressed(ctx)
+                   for f in (self._check_rajju_raw, self._check_musala_raw, self._check_nala_raw))
+
+    def _akriti_eq(self, occupied, target):
+        occupied, target = set(occupied), set(target)
+        if AKRITI_OCCUPANCY == "subset":
+            return bool(occupied) and occupied <= target
+        return occupied == target
+
+    def _moon_is_waxing(self, pl):
+        e = (pl["Moon"] - pl["Sun"]) % 360
+        if MOON_NATURE_RULE == "ashtami":
+            lo, hi = (84.0, 264.0) if MOON_ASHTAMI_EDGE == "tithi_start" else (90.0, 270.0)
+            return lo <= e < hi
+        return 0.0 <= e < 180.0
+
+    def _benefic_touches_moon(self, pl, benefics):
+        """Benefic in the Moon's sign or graha-drishti on it (7th; Jupiter 5/9)."""
+        ms = get_sign(pl["Moon"])
+        for b in benefics:
+            if b not in pl:
+                continue
+            d = (ms - get_sign(pl[b])) % 12 + 1  # house of Moon counted from b
+            if d in (1, 7) or (b == "Jupiter" and d in (5, 9)):
+                return True
+        return False
+
+    def _natures(self, ctx, dala=True):
+        """(benefics, malefics) among the 7 planets per BENEFIC_CLASSIFICATION."""
+        if BENEFIC_CLASSIFICATION == "static":
+            return list(NABHASA_BENEFICS), list(NABHASA_MALEFICS)
+        pl = ctx["planets"]
+        krura = {"Sun", "Mars", "Saturn"}
+        if "Moon" in pl and "Sun" in pl and not self._moon_is_waxing(pl):
+            krura.add("Moon")
+        krura_bodies = set(krura) | {n for n in ("Rahu", "Ketu") if n in pl}
+        if "Mercury" in pl:
+            ms = get_sign(pl["Mercury"])
+            if any(get_sign(pl[k]) == ms for k in krura_bodies if k in pl):
+                krura.add("Mercury")
+        if (MOON_BENEFIC_ASSOCIATION_OVERRIDE and "Moon" in krura
+                and self._benefic_touches_moon(
+                    pl, [p for p in ("Jupiter", "Venus", "Mercury") if p not in krura])):
+            krura.discard("Moon")
+        ben = [p for p in NABHASA_PLANETS if p not in krura]
+        mal = [p for p in NABHASA_PLANETS if p in krura]
+        if dala and BENEFIC_CLASSIFICATION == "raman_no_moon":
+            ben = [p for p in ben if p != "Moon"]
+            mal = [p for p in mal if p != "Moon"]
+        return ben, mal
+
+    def _nabhasa_houses(self, ctx):
+        """House (from Lagna) of each of the seven Nabhasa planets."""
+        out = {}
+        for p in NABHASA_PLANETS:
+            if p not in ctx["planets"]:
+                return None
+            out[p] = get_house_num_from_lagna(
+                get_sign(ctx["planets"][p]), ctx["asc_sign"]
+            )
+        return out
+
+    def _has_prior_nabhasa(self, ctx, include_ashraya=False):
+        """True if any Dala or Akriti yoga forms (BPHS 35.17, BJ 12.10).
+
+        Ashraya yogas are not counted by default: every one-sign chart is
+        also Rajju/Musala/Nala, so counting them would make Gola impossible.
+        Pass include_ashraya=True for the literal reading.
+        """
+        checks = (
+            self._check_maala, self._check_sarpa,
+            self._check_gada, self._check_sakata, self._check_vihaga,
+            self._check_sringataka, self._check_hala, self._check_vajra,
+            self._check_yava, self._check_kamala, self._check_vapi,
+            self._check_yupa, self._check_sara, self._check_shakti,
+            self._check_danda, self._check_nauka, self._check_koota,
+            self._check_chatra, self._check_chapa, self._check_ardhachandra,
+            self._check_chakra, self._check_samudra,
+        )
+        if include_ashraya:
+            checks = (self._check_rajju, self._check_musala, self._check_nala) + checks
+        return any(c(ctx) for c in checks)
+
+    def _check_sakata(self, ctx):
+        """Sakata (Nabhasa) - BPHS 35.9: all planets in 1st and 7th, both occupied."""
+        houses = self._nabhasa_houses(ctx)
+        return houses is not None and self._akriti_eq(set(houses.values()), {1, 7})
 
     # -------------------------------------------------------------------------
     # BATCH 2: MISSING YOGA IMPLEMENTATIONS (10)
