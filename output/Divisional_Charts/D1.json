@@ -1163,7 +1163,13 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "provisional": true,
+        "strength_basis": "dignity_fallback"
+      },
+      "provisional": true
     },
     {
       "name": "Sarpa",
@@ -1326,6 +1332,51 @@
       ]
     },
     {
+      "name": "Sreemanta Yoga",
+      "description": "Sreemanta Yoga (Srimanta, 'The Wealthy') is a prosperity yoga from Jaimini Upadesha Sutras 1.3.15: 'Chandra Guru Shukreshu Srimantah'. **Formation Logic**: The **Moon**, **Jupiter**, OR **Venus** (any one or more of these Natural Benefics) occupies the **2nd House from the Arudha Lagna (AL)**. The 2nd from AL is also called the **Koshapada** (treasury of the image). **Singularity/Plurality**: Even ONE of these planets creates Srimanta; multiple planets amplify wealth. **Alternative per JUS**: If the Koshapada (2nd from AL or Patni Lagna) falls in signs ruled by Moon, Jupiter, or Venus, it also indicates prosperity. **Exaltation Enhancement**: If the planet is exalted (Moon in Taurus, Venus in Pisces, Jupiter in Cancer), the wealth is dynastic/institutional level. **Effects per JUS 1.3.15**: The native is exceptionally wealthy ('Srimanta'); resources flow to sustain reputation; prosperity through public-facing activities (since AL = public image); wealth sustains the native's status in society. **Context**: This is the TRUE Jaimini definition - NOT the Indu Lagna/Tara Lagna version from later commentaries like Phalaratnamala.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Moon OR Jupiter OR Venus in the 2nd house from Arudha Lagna (Koshapada). JUS 1.3.15.",
+      "cancellation_rules": [
+        "Malefics in 2nd from AL diminish or negate the yoga.",
+        "If the benefic is combust or debilitated without cancellation, results are reduced."
+      ],
+      "strength_conditions": [
+        "Exalted benefic in 2nd from AL = dynastic wealth.",
+        "Multiple benefics (Moon + Jupiter + Venus) = extreme prosperity."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "arudha_lagna_sign": 11,
+        "influences_11th_from_AL": [
+          [
+            "Sun",
+            "aspects"
+          ],
+          [
+            "Moon",
+            "occupies"
+          ],
+          [
+            "Mars",
+            "aspects"
+          ],
+          [
+            "Rahu",
+            "aspects"
+          ],
+          [
+            "Ketu",
+            "aspects"
+          ]
+        ],
+        "fair_means": true,
+        "questionable_means": true,
+        "malefics_in_12th_from_AL": [],
+        "source": "BPHS Bhava Padas 8-15; Jaimini 1.3.2-5"
+      }
+    },
+    {
       "name": "Tripadargala",
       "description": "Tripadargala Rajayoga ('Three-Quarter Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Fixed Sign** (Taurus, Leo, Scorpio, Aquarius). (3) Planets occupy **TWO out of THREE** primary Argala positions (2nd, 4th, 11th from Yogada) without full obstruction. **Quantification**: 'Tripada' means three-footed or three-quarters. One support pillar is missing. **Effects per JUS**: High status with one element lacking (e.g., power without liquid wealth, or wealth without emotional support); success in most but not all areas; requires attention to the missing pillar. **Obstruction Rules**: 12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th - if obstructing house is stronger than Argala house, that pillar fails. **Context**: Middle tier in hierarchy - stronger than Ardhargala, weaker than Poornargala.",
       "status": "Active",
@@ -1392,23 +1443,32 @@
       "strength_conditions": []
     },
     {
-      "name": "Brahmaloka Yoga",
-      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
+      "name": "Gopura Yoga",
+      "description": "Signifies the 'City Gate'. The native becomes a commander of an army, owner of immovable property, and protector of kin.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 8 beneficial Vargas.",
+      "rule": "Planet occupies 4 beneficial Vargas.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
         "qualifying_planets": [
           {
-            "planet": "Jupiter",
-            "beneficial_vargas": 8
+            "planet": "Sun",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Mercury",
+            "beneficial_vargas": 4
+          },
+          {
+            "planet": "Saturn",
+            "beneficial_vargas": 4
           }
         ],
-        "required_vargas": 8,
+        "required_vargas": 4,
         "is_formed": true,
-        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga."
+        "note": "4 good vargas (Dasavarga).",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {
@@ -1422,81 +1482,36 @@
       "strength_analysis": {
         "qualifying_planets": [
           {
-            "planet": "Sun",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Mars",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 8
-          },
-          {
             "planet": "Venus",
-            "beneficial_vargas": 7
+            "beneficial_vargas": 6
           }
         ],
         "required_vargas": 6,
         "is_formed": true,
-        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga.",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {
-      "name": "Parijata Yoga (Lomasa)",
-      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "name": "Simhasana Yoga",
+      "description": "Signifies 'The Throne'. Indicates high government position, association with kings, and a fearless nature.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "rule": "Planet occupies 5 beneficial Vargas.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
         "qualifying_planets": [
           {
-            "planet": "Sun",
-            "beneficial_vargas": 6
-          },
-          {
             "planet": "Moon",
-            "beneficial_vargas": 4
-          },
-          {
-            "planet": "Mars",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Mercury",
             "beneficial_vargas": 5
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 8
-          },
-          {
-            "planet": "Venus",
-            "beneficial_vargas": 7
           }
         ],
-        "required_vargas": 2,
+        "required_vargas": 5,
         "is_formed": true,
-        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+        "note": "5 good vargas (Dasavarga).",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
-    },
-    {
-      "name": "Vidya Yoga",
-      "description": "Vidya Yoga indicates deep learning and academic excellence. **Formation Logic**: Conjunction of the 2nd Lord (accumulated knowledge/speech) and the 5th Lord (intellect/creativity). **Effects**: The native is a scholar or academic; possesses great wisdom and memory; excels in studies and examinations; skilled in poetry or mathematics; respected for their learning. **Context**: Fusion of the House of Speech (2nd) and House of Mind (5th).",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Conjunction of 2nd Lord and 5th Lord.",
-      "cancellation_rules": [
-        "Weakened if in 6, 8, 12 houses.",
-        "Weakened if lords are weak or combust."
-      ],
-      "strength_conditions": [
-        "Stronger if Mercury or Jupiter influences the conjunction.",
-        "Stronger in Kendra or Trikona houses."
-      ]
     },
     {
       "name": "Ikkabala Yoga",
@@ -1608,31 +1623,6 @@
         ],
         "aspect": "Hostile",
         "note": "Success through hard-won cooperation."
-      }
-    },
-    {
-      "name": "Astra Yoga",
-      "description": "Astra Yoga is associated with weapons/tools, competitive skill, and capacity for decisive action. Astra symbolizes instruments of force and strategy. Effects: tactical intelligence, ability to handle conflict, success in technical/weapon-like fields (engineering, defense, surgery, policing), and ability to protect oneself.",
-      "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **6th House** (or Strong Malefic) AND Strong 6th Lord. **Tactical intelligence and skill.**",
-      "cancellation_rules": [
-        "If the decisive/technical significators are severely afflicted, the \u2018weapon\u2019 energy can turn into injury, disputes, or self-harmful rashness rather than skill."
-      ],
-      "strength_conditions": [
-        "Best when the key planets are strong and the yoga activates upachaya houses (3/6/10/11) for constructive mastery."
-      ],
-      "strength_analysis": {
-        "house": 6,
-        "house_lord": "Venus",
-        "lord_dignity": "Moolatrikona",
-        "benefics_in_house": [
-          "Venus"
-        ],
-        "malefics_in_house": [],
-        "is_formed": true,
-        "formation_note": "Benefic (Venus) in house 6 and Lord Venus is strong (Moolatrikona).",
-        "strength_level": "High"
       }
     }
   ]

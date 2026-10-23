@@ -1165,6 +1165,29 @@
       ]
     },
     {
+      "name": "Parvata Yoga",
+      "description": "Parvata Yoga ('Mountain') is an auspicious yoga from BPHS indicating eminence, stability, and elevated status like a mountain. **Formation Options**: (1) BENEFIC planets (Jupiter/Venus/Mercury) in Kendras (1/4/7/10) AND 6th & 8th houses are either EMPTY or contain ONLY benefics; OR (2) Lagna lord and 12th lord in mutual Kendras with benefic aspects. The mountain symbolizes stability, height, and permanence. **Effects per BPHS**: The native is wealthy and financially secure; eloquent and persuasive speaker; charitable and generous; learned in scriptures (Shastras); joyful and content; famous and renowned; becomes leader of community or city; attains distinguished social status and prominence; intellectual pursuits and material comforts; charismatic personality; leadership roles; financial growth; social influence; harmonious relationships; generous and popular; reaches pinnacle of chosen field; long, healthy, prosperous life. **Context**: The mountain represents someone who stands tall, stable, and visible to all - this yoga grants such elevated and unmovable status.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics in Kendras + 6th/8th houses empty or only benefics, OR Lagna lord and 12th lord in mutual Kendras with benefic aspects. Named 'Mountain' - stable eminence.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "variants": [
+          "benefics_in_kendras_7_8_clean"
+        ],
+        "source": "BPHS 36.7-8"
+      }
+    },
+    {
       "name": "Shakti Pravrajya Yoga",
       "description": "Sanyasa - Shakti Yoga is a specific ascetic combination from BPHS Ch 79. **Formation Logic**: (1) **Four or more planets** conjoin in a single sign. (2) **Mars** is the strongest planet among them. **Effects per BPHS**: The native becomes an ascetic of the Shakti order; associated with red robes, fire worship, or Tantra; powerful energy; may perform severe penance and difficult rituals. **Context**: A fiery path of renunciation often involving active or intense spiritual practices.",
       "status": "Active",
@@ -1298,6 +1321,35 @@
       ]
     },
     {
+      "name": "Sreemanta Yoga",
+      "description": "Sreemanta Yoga (Srimanta, 'The Wealthy') is a prosperity yoga from Jaimini Upadesha Sutras 1.3.15: 'Chandra Guru Shukreshu Srimantah'. **Formation Logic**: The **Moon**, **Jupiter**, OR **Venus** (any one or more of these Natural Benefics) occupies the **2nd House from the Arudha Lagna (AL)**. The 2nd from AL is also called the **Koshapada** (treasury of the image). **Singularity/Plurality**: Even ONE of these planets creates Srimanta; multiple planets amplify wealth. **Alternative per JUS**: If the Koshapada (2nd from AL or Patni Lagna) falls in signs ruled by Moon, Jupiter, or Venus, it also indicates prosperity. **Exaltation Enhancement**: If the planet is exalted (Moon in Taurus, Venus in Pisces, Jupiter in Cancer), the wealth is dynastic/institutional level. **Effects per JUS 1.3.15**: The native is exceptionally wealthy ('Srimanta'); resources flow to sustain reputation; prosperity through public-facing activities (since AL = public image); wealth sustains the native's status in society. **Context**: This is the TRUE Jaimini definition - NOT the Indu Lagna/Tara Lagna version from later commentaries like Phalaratnamala.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Moon OR Jupiter OR Venus in the 2nd house from Arudha Lagna (Koshapada). JUS 1.3.15.",
+      "cancellation_rules": [
+        "Malefics in 2nd from AL diminish or negate the yoga.",
+        "If the benefic is combust or debilitated without cancellation, results are reduced."
+      ],
+      "strength_conditions": [
+        "Exalted benefic in 2nd from AL = dynastic wealth.",
+        "Multiple benefics (Moon + Jupiter + Venus) = extreme prosperity."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "arudha_lagna_sign": 10,
+        "influences_11th_from_AL": [
+          [
+            "Venus",
+            "aspects"
+          ]
+        ],
+        "fair_means": true,
+        "questionable_means": false,
+        "malefics_in_12th_from_AL": [],
+        "source": "BPHS Bhava Padas 8-15; Jaimini 1.3.2-5"
+      }
+    },
+    {
       "name": "Subhargala",
       "description": "Subhargala (Benefic Argala) is formed in Jaimini system when benefic planets occupy or aspect the 2nd, 4th, or 11th houses from a reference point (Lagna, Moon, or any house being analyzed). Argala means 'bolt' or 'intervention' - Subhargala is benefic intervention. **Formation Logic**: Natural benefics (Jupiter, Venus, Mercury, waxing Moon) in 2nd, 4th, or 11th from reference point. Multiple benefics = stronger Argala. 3rd, 10th, and 12th houses can cause Virodha (obstruction) Argala. **Effects per Jaimini Sutras**: Positive intervention in the matters of the reference house; support and resources flow toward that area of life; 2nd position = wealth/family support; 4th position = emotional/property support; 11th position = gains/fulfillment support; benefic influences protect and enhance the house's significations. **Context**: Argala is a key Jaimini concept - Subhargala specifically refers to positive, supportive intervention from benefic planets.",
       "status": "Active",
@@ -1339,6 +1391,15 @@
         "is_formed": true,
         "note": "Auspicious combination of self-strength and domestic support."
       }
+    },
+    {
+      "name": "Brahmanda Buddhi Yoga",
+      "description": "Brammaanda Buddhi Yoga ('Cosmic Intelligence') is a Bhrigu Nadi combination for exceptional mental capacity. **Formation Logic**: **Mercury** (Buddhi/Intellect) and **Rahu** (Infinite/Boundless) in **conjunction**. **Planetary Mechanics**: Mercury governs analytical thinking; Rahu amplifies and expands beyond normal limits. Together they create a mind capable of grasping vast, complex systems. **Effects per Bhrigu Nandi Nadi**: Genius-level intellect; ability to see patterns in massive datasets; success in software engineering, astronomy, mathematics, or any field requiring processing of complex systems; unconventional thinking; may be seen as eccentric; mental restlessness. **Caution**: Can indicate mental obsession or overthinking if Mercury is weak or Rahu is afflicted. **Strength Conditions**: Mercury should be in own/exalted sign (Gemini/Virgo) for constructive results; afflicted Mercury+Rahu can indicate mental disorders. **Context**: 'Brammaanda' means cosmic egg/universe - the mind expands to universal scale.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Mercury + Rahu in Conjunction. Bhrigu Nandi Nadi.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Guru Gangadhara Yoga",
@@ -1422,79 +1483,53 @@
       }
     },
     {
-      "name": "Paravata Yoga",
-      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "name": "Brahmaloka Yoga",
+      "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 6 beneficial Vargas.",
+      "rule": "Planet occupies 8 beneficial Vargas.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
         "qualifying_planets": [
           {
-            "planet": "Sun",
-            "beneficial_vargas": 7
+            "planet": "Mars",
+            "beneficial_vargas": 8
           },
           {
             "planet": "Mercury",
-            "beneficial_vargas": 7
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Venus",
-            "beneficial_vargas": 7
+            "beneficial_vargas": 8
           }
         ],
-        "required_vargas": 6,
+        "required_vargas": 8,
         "is_formed": true,
-        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
+        "note": "Realm of the Creator. 8+ beneficial vargas per Lomasa Shodashavarga.",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {
-      "name": "Parijata Yoga (Lomasa)",
-      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
+      "name": "Devaloka Yoga",
+      "description": "Signifies 'Realm of Gods'. Ruler of a province, divine nature, and leadership in assemblies.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "rule": "Planet occupies 7 beneficial Vargas.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
         "qualifying_planets": [
           {
             "planet": "Sun",
-            "beneficial_vargas": 7
-          },
-          {
-            "planet": "Moon",
-            "beneficial_vargas": 5
-          },
-          {
-            "planet": "Mars",
-            "beneficial_vargas": 5
-          },
-          {
-            "planet": "Mercury",
-            "beneficial_vargas": 7
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Venus",
             "beneficial_vargas": 7
           },
           {
             "planet": "Saturn",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 7
           }
         ],
-        "required_vargas": 2,
+        "required_vargas": 7,
         "is_formed": true,
-        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+        "note": "7 good vargas (Dasavarga).",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {
@@ -1586,98 +1621,6 @@
         "Stronger when the obstructing planet is Saturn/Mars/Rahu or strongly placed.",
         "More absolute when it blocks key significators directly."
       ]
-    },
-    {
-      "name": "Saurya Yoga",
-      "description": "Saurya Yoga emphasizes courage, authority, dignity, and leadership potential. Saurya means solar valor. Mechanism: formed by configurations that make command-capacity operative\u2014strong authority factors produce initiative, resilience, and readiness to take responsibility.",
-      "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **3rd House** AND Strong 3rd Lord; OR 3rd Lord is Strong and House has no Malefics. **Leadership and valor.**",
-      "cancellation_rules": [
-        "If authority factors are heavily afflicted, valor can manifest as conflict, rashness, or ego troubles rather than stable status."
-      ],
-      "strength_conditions": [
-        "Strong Sun and strong kendra support (especially 1st/10th axis) increases leadership manifestation."
-      ],
-      "strength_analysis": {
-        "house": 3,
-        "house_lord": "Sun",
-        "lord_dignity": "Friend",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
-        "is_formed": true,
-        "formation_note": "Lord Sun is strong (Friend) and house 3 is vacant (no malefics).",
-        "strength_level": "Medium"
-      }
-    },
-    {
-      "name": "Jaladhi Yoga",
-      "description": "Jaladhi Yoga (Ocean Yoga) signifies vastness: wealth, influence, and resources that are deep and plentiful like an ocean. Mechanism: created by configurations that expand the accumulation and reach of the native\u2019s resources\u2014strong gains/wealth/power channels become large-scale rather than limited.",
-      "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **4th House** AND Strong 4th Lord; OR 4th Lord is Strong and House has no Malefics. **Oceanic abundance.**",
-      "cancellation_rules": [
-        "If the wealth/gains axis is severely afflicted, abundance becomes turbulent (wealth with instability, storms in the ocean)."
-      ],
-      "strength_conditions": [
-        "Stronger when benefics dominate and the gains/wealth lords are dignified and well-supported."
-      ],
-      "strength_analysis": {
-        "house": 4,
-        "house_lord": "Mercury",
-        "lord_dignity": "Friend",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
-        "is_formed": true,
-        "formation_note": "Lord Mercury is strong (Friend) and house 4 is vacant (no malefics).",
-        "strength_level": "Medium"
-      }
-    },
-    {
-      "name": "Kama Yoga",
-      "description": "Kama Yoga is a yoga of pleasure, refined enjoyment, and satisfaction of worldly desires (k\u0101ma). Effects: strong romantic/pleasure capacity, enjoyment of arts, luxuries, social delight, and comfort with sensual life. It can also indicate capacity to fulfill ambitions and desires.",
-      "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **7th House** AND Strong 7th Lord. **Worldly pleasures and fulfilled desire.**",
-      "cancellation_rules": [
-        "If pleasure significators are heavily afflicted, kama becomes dissatisfaction, scandal, or compulsive excess rather than happiness."
-      ],
-      "strength_conditions": [
-        "Stronger and healthier when Venus is dignified and supported by Jupiter and a strong Moon."
-      ],
-      "strength_analysis": {
-        "house": 7,
-        "house_lord": "Jupiter",
-        "lord_dignity": "Exalted",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
-        "is_formed": true,
-        "formation_note": "Lord Jupiter is strong (Exalted) and house 7 is vacant (no malefics).",
-        "strength_level": "High"
-      }
-    },
-    {
-      "name": "Khyati Yoga",
-      "description": "Khyati Yoga is a reputation and fame yoga. Khy\u0101ti means renown. Effects: recognition, fame, public visibility, respect from people, and strong name-image. It often manifests through career achievements, merit, and network reach.",
-      "status": "Active",
-      "system": "Phaladeepika",
-      "rule": "Benefic in **10th House** AND Strong 10th Lord. **Public renoun and lasting fame.**",
-      "cancellation_rules": [
-        "If public/reputation houses are severely damaged, fame can shift into notoriety or controversy."
-      ],
-      "strength_conditions": [
-        "Best when benefics support the career/reputation axis and the relevant lord(s) are strong and unafflicted."
-      ],
-      "strength_analysis": {
-        "house": 10,
-        "house_lord": "Jupiter",
-        "lord_dignity": "Exalted",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
-        "is_formed": true,
-        "formation_note": "Lord Jupiter is strong (Exalted) and house 10 is vacant (no malefics).",
-        "strength_level": "High"
-      }
     }
   ]
 }

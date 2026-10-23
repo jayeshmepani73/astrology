@@ -1203,7 +1203,14 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "variants": [
+          "benefics_in_kendras_7_8_clean"
+        ],
+        "source": "BPHS 36.7-8"
+      }
     },
     {
       "name": "Ruchaka Yoga",
@@ -1375,7 +1382,27 @@
       "strength_conditions": [
         "Exalted benefic in 2nd from AL = dynastic wealth.",
         "Multiple benefics (Moon + Jupiter + Venus) = extreme prosperity."
-      ]
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "arudha_lagna_sign": 1,
+        "influences_11th_from_AL": [
+          [
+            "Moon",
+            "aspects"
+          ],
+          [
+            "Mercury",
+            "occupies"
+          ]
+        ],
+        "fair_means": true,
+        "questionable_means": false,
+        "malefics_in_12th_from_AL": [
+          "Sun"
+        ],
+        "source": "BPHS Bhava Padas 8-15; Jaimini 1.3.2-5"
+      }
     },
     {
       "name": "Subhargala",
@@ -1499,39 +1526,11 @@
       }
     },
     {
-      "name": "Paravata Yoga",
-      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "name": "Devaloka Yoga",
+      "description": "Signifies 'Realm of Gods'. Ruler of a province, divine nature, and leadership in assemblies.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 6 beneficial Vargas.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "qualifying_planets": [
-          {
-            "planet": "Sun",
-            "beneficial_vargas": 7
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 7
-          }
-        ],
-        "required_vargas": 6,
-        "is_formed": true,
-        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga."
-      }
-    },
-    {
-      "name": "Parijata Yoga (Lomasa)",
-      "description": "The first level of the Varga hierarchy. Indicates happiness in the middle part of life, respect in assemblies, and modest wealth.",
-      "status": "Active",
-      "system": "Lomasa Samhita",
-      "rule": "Planet occupies 2 beneficial Vargas (Exaltation, Moolatrikona, Own Sign, Vargottama) in the Dashavarga/Shodashavarga scheme.",
+      "rule": "Planet occupies 7 beneficial Vargas.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1542,28 +1541,80 @@
           },
           {
             "planet": "Moon",
-            "beneficial_vargas": 4
-          },
-          {
-            "planet": "Mars",
-            "beneficial_vargas": 5
-          },
-          {
-            "planet": "Jupiter",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Venus",
-            "beneficial_vargas": 5
+            "beneficial_vargas": 7
           },
           {
             "planet": "Saturn",
             "beneficial_vargas": 7
           }
         ],
-        "required_vargas": 2,
+        "required_vargas": 7,
         "is_formed": true,
-        "note": "First level of Varga hierarchy. 2+ beneficial vargas per Lomasa."
+        "note": "7 good vargas (Dasavarga).",
+        "source": "BPHS 6.42-53 (Dasavarga)"
+      }
+    },
+    {
+      "name": "Paravata Yoga",
+      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 6 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Mars",
+            "beneficial_vargas": 6
+          }
+        ],
+        "required_vargas": 6,
+        "is_formed": true,
+        "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga.",
+        "source": "BPHS 6.42-53 (Dasavarga)"
+      }
+    },
+    {
+      "name": "Shakravahana Yoga",
+      "description": "Signifies 'Chariot of Indra'. Universal fame, enjoyment of highest luxuries, unmatched power, akin to a demigod.",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 9 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Venus",
+            "beneficial_vargas": 9
+          }
+        ],
+        "required_vargas": 9,
+        "is_formed": true,
+        "note": "Chariot of Indra. 9+ beneficial vargas per Lomasa Shodashavarga.",
+        "source": "BPHS 6.42-53 (Dasavarga)"
+      }
+    },
+    {
+      "name": "Shridhama Yoga",
+      "description": "Signifies 'Abode of Vishnu'. Emperor status, complete self-realization, and final liberation (Moksha).",
+      "status": "Active",
+      "system": "Lomasa Samhita",
+      "rule": "Planet occupies 10 beneficial Vargas.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "qualifying_planets": [
+          {
+            "planet": "Jupiter",
+            "beneficial_vargas": 10
+          }
+        ],
+        "required_vargas": 10,
+        "is_formed": true,
+        "note": "Abode of Vishnu. Planet in ALL 10 beneficial vargas per Lomasa.",
+        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {
@@ -1580,6 +1631,34 @@
         "Stronger if the 10th Lord is Exalted or in Own Sign.",
         "Stronger if aspected by benefics (Jupiter/Venus)."
       ]
+    },
+    {
+      "name": "Bhagya Yoga",
+      "description": "Bhagya Yoga forms when the 9th Lord (Bhagyesha) is placed in a Kendra house (1, 4, 7, 10). **Formation Logic**: The lord of fortune (9th) enters a house of action/manifestation (Kendra). **Effects**: The native is extremely fortunate; achieves success with less effort; receives support from elders and nature; inclined towards spirituality and righteousness; inherits wealth or status. **Context**: Fortune (9th) manifesting in the pillars of life (Kendras).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th Lord placed in a Kendra house (1, 4, 7, 10).",
+      "cancellation_rules": [
+        "Weakened if 9th Lord is Debilitated.",
+        "Weakened if 9th Lord is Combust or Retrograde (depending on view)."
+      ],
+      "strength_conditions": [
+        "Stronger if 9th Lord is Exalted or Vargottama.",
+        "Stronger if associated with Lagna Lord."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "house": 9,
+        "house_lord": "Venus",
+        "lord_house": 9,
+        "lord_dignity": "Moolatrikona",
+        "lord_combust": false,
+        "benefics_in_house": [
+          "Venus"
+        ],
+        "benefics_aspecting": [],
+        "source": "Phaladeepika 6.44"
+      }
     },
     {
       "name": "Induvara Yoga",
@@ -1625,6 +1704,32 @@
       }
     },
     {
+      "name": "Saurya Yoga",
+      "description": "Saurya Yoga emphasizes courage, authority, dignity, and leadership potential. Saurya means solar valor. Mechanism: formed by configurations that make command-capacity operative\u2014strong authority factors produce initiative, resilience, and readiness to take responsibility.",
+      "status": "Active",
+      "system": "Phaladeepika",
+      "rule": "Benefic in **3rd House** AND Strong 3rd Lord; OR 3rd Lord is Strong and House has no Malefics. **Leadership and valor.**",
+      "cancellation_rules": [
+        "If authority factors are heavily afflicted, valor can manifest as conflict, rashness, or ego troubles rather than stable status."
+      ],
+      "strength_conditions": [
+        "Strong Sun and strong kendra support (especially 1st/10th axis) increases leadership manifestation."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "house": 3,
+        "house_lord": "Mars",
+        "lord_house": 10,
+        "lord_dignity": "Own",
+        "lord_combust": false,
+        "benefics_in_house": [],
+        "benefics_aspecting": [
+          "Venus"
+        ],
+        "source": "Phaladeepika 6.44"
+      }
+    },
+    {
       "name": "Jaladhi Yoga",
       "description": "Jaladhi Yoga (Ocean Yoga) signifies vastness: wealth, influence, and resources that are deep and plentiful like an ocean. Mechanism: created by configurations that expand the accumulation and reach of the native\u2019s resources\u2014strong gains/wealth/power channels become large-scale rather than limited.",
       "status": "Active",
@@ -1637,41 +1742,43 @@
         "Stronger when benefics dominate and the gains/wealth lords are dignified and well-supported."
       ],
       "strength_analysis": {
+        "is_formed": true,
         "house": 4,
         "house_lord": "Venus",
+        "lord_house": 9,
         "lord_dignity": "Moolatrikona",
+        "lord_combust": false,
         "benefics_in_house": [
           "Jupiter"
         ],
-        "malefics_in_house": [
-          "Saturn"
-        ],
-        "is_formed": true,
-        "formation_note": "Benefic (Jupiter) in house 4 and Lord Venus is strong (Moolatrikona).",
-        "strength_level": "Weakened by malefic presence"
+        "benefics_aspecting": [],
+        "source": "Phaladeepika 6.44"
       }
     },
     {
-      "name": "Kama Yoga",
-      "description": "Kama Yoga is a yoga of pleasure, refined enjoyment, and satisfaction of worldly desires (k\u0101ma). Effects: strong romantic/pleasure capacity, enjoyment of arts, luxuries, social delight, and comfort with sensual life. It can also indicate capacity to fulfill ambitions and desires.",
+      "name": "Khyati Yoga",
+      "description": "Khyati Yoga is a reputation and fame yoga. Khy\u0101ti means renown. Effects: recognition, fame, public visibility, respect from people, and strong name-image. It often manifests through career achievements, merit, and network reach.",
       "status": "Active",
       "system": "Phaladeepika",
-      "rule": "Benefic in **7th House** AND Strong 7th Lord. **Worldly pleasures and fulfilled desire.**",
+      "rule": "Benefic in **10th House** AND Strong 10th Lord. **Public renoun and lasting fame.**",
       "cancellation_rules": [
-        "If pleasure significators are heavily afflicted, kama becomes dissatisfaction, scandal, or compulsive excess rather than happiness."
+        "If public/reputation houses are severely damaged, fame can shift into notoriety or controversy."
       ],
       "strength_conditions": [
-        "Stronger and healthier when Venus is dignified and supported by Jupiter and a strong Moon."
+        "Best when benefics support the career/reputation axis and the relevant lord(s) are strong and unafflicted."
       ],
       "strength_analysis": {
-        "house": 7,
-        "house_lord": "Sun",
-        "lord_dignity": "Exalted",
-        "benefics_in_house": [],
-        "malefics_in_house": [],
         "is_formed": true,
-        "formation_note": "Lord Sun is strong (Exalted) and house 7 is vacant (no malefics).",
-        "strength_level": "High"
+        "house": 10,
+        "house_lord": "Mars",
+        "lord_house": 10,
+        "lord_dignity": "Own",
+        "lord_combust": false,
+        "benefics_in_house": [],
+        "benefics_aspecting": [
+          "Jupiter"
+        ],
+        "source": "Phaladeepika 6.44"
       }
     }
   ]
