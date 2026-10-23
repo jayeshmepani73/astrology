@@ -63,3 +63,40 @@ Three editions agree, letter for letter:
 | A2-2 | Chandra Kala Nadi options (Lagnadhi fixed lagna; Kalanidhi "ckn") | Unverified (Santhanam translation only) | Default off. OK. Labelling the "day = Sun in 7–12" proxy as Interp. is correct. |
 | A2-3 | Moon nature hook (paksha default) | Unverified here (separate moon_paksha research) | Pluggable. OK. |
 | A2-4 | Tests | **Confirmed:** 67/67 with venv-astro | — |
+
+## Owner-default decisions check (2026-10-23 IST)
+**Where the changes live.** The changes are **not** in /workspace/audit_A/repo (HEAD fe3db96, clean) and not in research patches 0001–0021 (all dated 22:44). They exist only as **uncommitted edits in /tmp/amain** (HEAD 3ec4659; `git diff --stat`: engine.py 86 lines changed, tests/test_batch_A.py 62 lines changed; 127 insertions and 21 deletions in total). A patch or commit for them still has to be produced.
+
+**Tests** (/workspace/venv-astro, /tmp/amain, tests/test_batch_A.py):
+- First run: 69 passed, 1 failed (test_gk_enemy_sign_compound_default).
+- That test passed in isolation.
+- Two more full runs: **70/70 passed**.
+
+The failure was transient. The likeliest cause is that the working tree was being edited while the tests ran; it could also be order-dependent. Recheck once the edits are committed.
+
+(a) **Kalpadruma own sign as an option.** This is **Confirmed, but not new.** `kalpadruma_accept_own` (default False) already existed in v1, and the default is unchanged.
+
+(b) **Mahapurusha combustion gate off by default; 'mixed' option.**
+- **Implemented**: `mahapurusha_combust_gate` now defaults to False (engine L766). The docstring states that BPHS 75.1 and PD 6.1 have no combustion gate. **Confirmed.**
+- BS 68.4 (GRETIL numbering, L9101–9103) reads: "tad-dhātu-mahābhūta-prakṛti-dyuti-varṇa-sattva-rūpa-ādyaiḥ / **abala-ravi-indu-yutais taiḥ saṅkīrṇā lakṣaṇaiḥ puruṣāḥ**". BS 68.6 adds: "saṅkīrṇāḥ syur na nṛpā daśāsu teṣāṃ bhavanti sukha-bhājaḥ". So the verse makes a Mahapurusha planet joined with a **weak Sun or Moon** the "mixed" type. It does **not** speak of combustion. The new option `mahapurusha_weak_luminary_mixed` (default False) codes exactly this: same sign, weak luminary, status "Mixed". The citation is **Confirmed**.
+- Caveats:
+  - "Weak" falls back to debilitation when no Shadbala is supplied. That is not in the verse, and the code honestly flags it `provisional`. Using the BPHS 27.32-33 minimum is also an Interp.
+  - The existing option that cites "BS 69.6" uses a different numbering edition: GRETIL 68.6 is the matching verse.
+  - BS 68.1 "balayutaiḥ" and BPHS "balibhiḥ" still have no default strength test. This is an open Interp; no verse defines the test.
+
+(c) **Gaja-Kesari uses compound friendship.**
+- **Implemented**: `gk_enemy_sign_basis` defaults to "compound" (L1953); the new `_compound_relation` is at L1063.
+- Checked against BPHS ch. 3 (SANSKRITDOCS_par0110.itx L227–234):
+  - **3.55** defines only the *natural* friends: the lords of 2/4/5/8/9/12 and of exaltation, counted from the mūlatrikoṇa.
+  - 3.56 gives the temporary friends: 10/4/11/3/2/12, "daśabandhvāyasahajasvāntya". The code's (2,3,4,10,11,12) is **correct**.
+  - 3.57–58 give the five-fold compound: adhimitra / mitra / sama / śatru / adhiśatru. The code's mapping is **correct**.
+  - 3.58 closes with "evaṃ vivicya daivajño jātakasya phalaṃ vadet".
+- So "citing BPHS 3.55" alone is **imprecise**. The docstring correctly says 3.55-58.
+- Applying the compound relation to GK's "inimical sign" condition rests on the general instruction in 3.58. BPHS 36.3 does not specify it. The default is therefore textually defensible: **Confirmed as Interp**, not a verse mandate.
+- Edge case: if the sign lord's longitude is missing, the function returns None and the GK is not rejected. That is acceptable.
+
+### Revised go/no-go (A)
+**Conditional GO (unchanged level).** The decisions are correctly implemented and correctly cited. Conditions before merge:
+1. Commit or export the /tmp/amain edits as a patch (they are absent from audit_A/repo and patches 0001–0021).
+2. Rerun the A suite on the committed tree to rule out the one transient failure.
+3. Cite "BPHS 3.55-58" (not 3.55) in the owner notes, and note the GRETIL vs 69.x numbering of BS.

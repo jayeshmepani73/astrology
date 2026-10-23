@@ -43,3 +43,9 @@ Merge recommendation:
 "Unverified resolved" sections were appended to A, B, C, D, E, E_v2, F and G:
 - C-5, D-19 and the D-20 source are settled from the typed e-texts.
 - The rest remain Unverified because no e-text exists for them: BNN, Raman, Tajika, Garga Sanskrit and Jaimini.
+
+## v2 round, part 2 (2026-10-23 IST)
+| Batch | Tests | Confirmed | Downgrade | Unverified | Overturned | Go/no-go |
+|---|---|---|---|---|---|---|
+| F_v2 | 26/26 repo (stale patches 25) | 3 | 1 | 2 | 0 | Conditional GO (regenerate F04; yogas.py:370 conflict with A, take `is not None`; label swifter_own Interp) |
+| A owner defaults | 70/70 in /tmp/amain (1 transient fail on first run) | (a) yes, not new; (b) yes, BS 68.4 is about a weak Sun/Moon, not combustion; (c) yes, compound basis correct per BPHS 3.55-58 | – | – | 0 | Conditional GO (the edits are uncommitted, in /tmp/amain only) |
