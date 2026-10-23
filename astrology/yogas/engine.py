@@ -5964,7 +5964,7 @@ class YogaVerifier:
         mon = ctx["planets"].get("Moon")
         ket = ctx["planets"].get("Ketu")
 
-        if not jup or not mon or not ket:
+        if jup is None or mon is None or ket is None:
             return False
 
         # Check if Jup-Moon connection AND Moon-Ketu connection exists
@@ -6048,8 +6048,8 @@ class YogaVerifier:
 
     def _check_guru_chandra(self, ctx):
         """
-        Guru-Chandra Yoga ('Jupiter-Moon') - BPHS
-        Formation: Jupiter and Moon in conjunction (same house/sign) OR mutual aspect OR in Kendra relationship.
+        Guru-Chandra Yoga ('Jupiter-Moon') - Bhrigu Nandi Nadi (no classical verse verified).
+        Formation: Jupiter and Moon in the same sign OR in mutual trine (1/5/9).
         Effects: The native possesses wisdom combined with emotional intelligence;
         has a balanced approach to knowledge and feelings;
         gains through teaching, counseling, or advisory roles;
@@ -6065,11 +6065,10 @@ class YogaVerifier:
         jup = ctx["planets"].get("Jupiter")
         moon = ctx["planets"].get("Moon")
 
-        if not jup or not moon:
+        if jup is None or moon is None:
             return False
 
         # Check if Jupiter and Moon are in conjunction
-        jup_sign = get_sign(jup)
         jup_sign = get_sign(jup)
         moon_sign = get_sign(moon)
 
@@ -8620,7 +8619,6 @@ class YogaVerifier:
     def _check_chandratreya(self, ctx):
         """Chandratreya (Atri Hora): Moon in trines to Mercury and Jupiter."""
         planets = ctx["planets"]
-        ctx["asc_sign"]
         moon = planets.get("Moon")
         mer = planets.get("Mercury")
         jup = planets.get("Jupiter")
