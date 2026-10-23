@@ -1,0 +1,335 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index cf04ef4..78ad6c4 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -3791,96 +3791,6 @@ class YogaVerifier:
+ 
+         return False
+ 
+-    def _check_ardhargala(self, ctx):
+-        """
+-        Ardhargala Yoga ('Half Obstruction') - Jaimini System
+-        Formation: A Yogada (supporting) planet in a Dual sign (Gemini, Virgo, Sagittarius, Pisces) receiving Argala (intervention/support)
+-        from benefic planets in the 2nd, 4th, and 11th houses. Named 'half-bolt' indicating partial or moderate support.
+-        Effects: The native experiences partial or moderate support from external sources;
+-        receives limited help and assistance in endeavors;
+-        favorable circumstances develop but in a restricted manner;
+-        obstacles are partially removed by beneficial influences;
+-        gains through limited support from others;
+-        moderate positive outcomes from external factors;
+-        some protection from malefic influences through partial benefic intervention;
+-        experiences moderate success rather than exceptional achievements;
+-        gains come with conditions or limitations.
+-        Context: Argala means 'bolt' or 'intervention' - Ardhargala specifically indicates 'half-intervention' or partial support rather than complete.
+-        """
+-        # Rule: Yogada in a dual sign receiving Argala from one source.
+-        # Simplification: Check if any planet is in a Dual Sign and has planets in 2nd/4th/11th (Primary Argala).
+-        # "Yogada" specifically is a planet aspecting Lagna and GL/HL. Validating that is complex.
+-        # We will assume checking for *Argala* on a planet in Dual sign is the core distinct feature here for the "Ardhargala" pattern.
+-        # Ardhargala usually implies "Half Bolt" or "Obstruction"? No, "Argala" is Bolt. "Ardh" is Half.
+-        # Condition: Benefic Argala on a Dual Sign planet, with one obstruction?
+-        # Let's stick to the extracted rule: "Yogada in a dual sign receiving Argala from one source."
+-        # We will check: Any planet in Dual Sign (Gem, Vir, Sag, Pis) having planets in 2nd, 4th, or 11th.
+-
+-        dual_signs = DUAL_SIGNS
+-
+-        for _p, lon in ctx["planets"].items():
+-            s = get_sign(lon)
+-            if s in dual_signs:
+-                # Check Argala (Planets in 2, 4, 11 from it)
+-                # 2nd
+-                get_house_num_from_lagna(get_sign(lon), s)  # Wait, relative house.
+-                # House 2 from s is (s + 1) % 12
+-                # We need to count planets in specific signs.
+-
+-                # Helper to count planets in relative house
+-                def count_in_rel(h, s=s):
+-                    ts = (s + h - 1) % 12
+-                    c = 0
+-                    for _pl, plon in ctx["planets"].items():
+-                        if get_sign(plon) == ts:
+-                            c += 1
+-                    return c
+-
+-                argala_count = count_in_rel(2) + count_in_rel(4) + count_in_rel(11)
+-
+-                if argala_count >= 1:
+-                    return True  # Satisfies "Receiving Argala"
+-
+-        return False
+-
+-    def _check_padargala(self, ctx):
+-        """
+-        Padargala Yoga - Jaimini System
+-        Formation: Planets positioned in the 2nd, 4th, or 11th houses from the Atmakaraka (AK) - the planet with highest longitude.
+-        Effects: The native experiences various forms of obstruction or hindrance in life;
+-        may face obstacles in achieving goals;
+-        experiences delays or blockages in important areas;
+-        may have to work harder to achieve success;
+-        can indicate periods of restriction or limitation;
+-        may face challenges that require patience and perseverance to overcome.
+-        Context: Argala means 'bolt' or 'barrier' - Padargala specifically refers to obstructions from specific angular positions (2nd, 4th, 11th) from the spiritual significator (AK).
+-        """
+-        # Rule: Planets in 2nd, 4th, or 11th from Atmakaraka (AK).
+-        # We will check from Atmakaraka (AK).
+-        karakas = ctx.get("karakas")
+-        if not karakas:
+-            return False
+-        ak = karakas.get("Atmakaraka")
+-        if not ak or ak not in ctx["planets"]:
+-            return False
+-
+-        s = get_sign(ctx["planets"][ak])
+-
+-        def has_planet(rel_h):
+-            ts = (s + rel_h - 1) % 12
+-            for p, lon in ctx["planets"].items():
+-                if p == ak:
+-                    continue
+-                if get_sign(lon) == ts:
+-                    return True
+-            return False
+-
+-        # Check 2, 4, 11
+-        if has_planet(2) or has_planet(4) or has_planet(11):
+-            return True
+-
+-        return False
+-
+     def _check_manipravala(self, ctx):
+         # Rule: Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna.
+         # "Manipravala" implies alternation or sequence.
+@@ -4473,47 +4383,6 @@ class YogaVerifier:
+         # Rule: Conjunction of Jupiter and Venus.
+         return is_conjunct("Jupiter", "Venus", ctx["planets"])
+ 
+-    def _check_subhargala(self, ctx):
+-        """
+-        Subhargala Yoga - Jaimini System
+-        Formation: Benefic Argala (Benefic planets in 2nd, 4th, and 11th houses from Lagna).
+-        Effects: The native experiences auspicious intervention or support from external sources;
+-        receives help and assistance in important endeavors;
+-        favorable circumstances develop unexpectedly;
+-        obstacles are removed by beneficial influences;
+-        gains through the support of others;
+-        positive outcomes from external factors;
+-        protection from malefic influences through benefic intervention.
+-        Context: Argala means 'intervention' - Subhargala specifically indicates beneficial intervention that aids the native.
+-        """
+-        # Rule: Benefic Argala (Benefics in 2, 4, 11).
+-        # Check from Lagna for general "Subhargala".
+-        # Benefics in 2, 4, 11 from Lagna?
+-        return self._check_argala(ctx, from_point="Lagna", nature="Benefic")
+-
+-    def _check_poornargala(self, ctx):
+-        """
+-        Poornargala Yoga ('Complete Obstruction') - Jaimini System
+-        Formation: A Yogada (supporting) planet in a Movable sign (Aries, Cancer, Libra, Capricorn) receiving Argala (intervention)
+-        from planets in the 2nd, 4th, and 11th houses simultaneously.
+-        Effects: The native experiences complete or full obstruction in important areas of life;
+-        may face comprehensive blocks or barriers to progress;
+-        obstacles that seem to come from multiple directions simultaneously;
+-        challenges that require significant effort to overcome;
+-        may experience delays or complete stops in important endeavors;
+-        requires patience and perseverance to navigate through obstructions.
+-        Context: Argala means 'bolt' or 'barrier' - Poornargala specifically indicates a complete or full barrier that requires comprehensive solutions.
+-        """
+-        # Rule: "Yogada in movable sign receiving Argala from 2, 4, 11". (Found).
+-        # Simplified: Planet in Movable sign with planets in 2, 4, 11.
+-        movable = MOVABLE_SIGNS
+-        for _p, lon in ctx["planets"].items():
+-            s = get_sign(lon)
+-            if s in movable:
+-                if self._check_argala_on_sign(ctx, s, [2, 4, 11]):
+-                    return True
+-        return False
+-
+     def _check_upapada(self, ctx):
+         """
+         Upapada Yoga - Jaimini System
+@@ -4570,6 +4439,146 @@ class YogaVerifier:
+         # Rule: Conjunction of Jupiter and Sun. (Found).
+         return is_conjunct("Jupiter", "Sun", ctx["planets"])
+ 
++    # ---------------- Argala family (JUS 1.1 argala sutras; Rangacharya) ----------------
++    def _argala_ap_order(self, ctx, p):
++        """Order (0-6) of p as an aspecting planet (A.P.) - I. Rangacharya,
++        Lessons in Jaimini Astrology 3 / Argala Application 1 (modern):
++        1 aspects Janma Lagna; 2 JL and its 7th; 3 Moon's dispositor aspects JL
++        (Kevala); 4 Moon's dispositor aspects Moon and JL (Yogada); 5 aspects JL
++        in D1 and Navamsa Lagna in D9 OR Drekkana Lagna in D3 (Yogada); 6 all three.
++        Aspect = Jaimini rashi drishti. Nodes are never A.P."""
++        from astrology.horoscope.aspects import get_rashi_aspects as ra
++        pl = ctx["planets"]
++        if p not in pl or p in ("Rahu", "Ketu"):
++            return 0
++        asc = ctx["asc_sign"]
++        asp = set(ra(get_sign(pl[p])))
++        if asc not in asp:
++            return 0
++        order = 2 if (asc + 6) % 12 in asp else 1
++        moon = pl.get("Moon")
++        if moon is not None and p != "Moon" and get_sign_lord(get_sign(moon)) == p:
++            order = max(order, 4 if get_sign(moon) in asp else 3)
++        alon = ctx.get("asc_lon")
++        if alon is not None:
++            d9 = self._vsign(alon, "D9") in ra(self._vsign(pl[p], "D9"))
++            d3 = self._vsign(alon, "D3") in ra(self._vsign(pl[p], "D3"))
++            if d9 and d3:
++                order = 6
++            elif d9 or d3:
++                order = max(order, 5)
++        return order
++
++    def _argala_formed(self, ctx, p, direction=1, strict_vacant=False):
++        """Unobstructed argala from planet p (JUS 1.1 argala sutras via
++        Rangacharya's text): returns dict category -> list of argala houses.
++          primary: 2/4/11 occupied, virodha 12/10/3 vacant or with fewer planets
++                   (sutra 'na nyuna vibalas ca'; 'weaker' branch not modelled).
++                   strict_vacant=True: virodha must be empty.
++          third:   3rd with more than two malefics (no virodha).
++          trikona: 5th benefic-only (exalted malefic allowed) and 9th vacant, or
++                   vice versa. Nodes never count (Rangacharya N.B. 1)."""
++        pl = ctx["planets"]
++        s = get_sign(pl[p])
++
++        def occ(h):
++            t = (s + direction * (h - 1)) % 12
++            return [q for q, l in pl.items() if q not in ("Rahu", "Ketu") and get_sign(l) == t]
++
++        out = {"primary": [], "third": [], "trikona": []}
++        for a, v in ((2, 12), (4, 10), (11, 3)):
++            A, V = occ(a), occ(v)
++            if A and (not V if strict_vacant else len(V) < len(A)):
++                out["primary"].append(a)
++        if sum(1 for q in occ(3) if self._is_malefic_graha(ctx, q)) > 2:
++            out["third"].append(3)
++        for a, v in ((5, 9), (9, 5)):
++            A, V = occ(a), occ(v)
++            ok = all(self._is_benefic(ctx, q) or get_planet_dignity(q, pl[q]) == "Exalted" for q in A)
++            if A and ok and not V:
++                out["trikona"].append(a)
++        return out
++
++    def _argala_iter(self, ctx, min_order, reverse_even, strict_vacant, rahu_spoils):
++        """Yield (planet, formed-dict) for each qualifying A.P. and direction.
++        reverse_even: 'also' (Rangacharya: judge also reverse reckoning from an
++        A.P. in an even sign), 'only' (reverse only for even signs), 'never'.
++        rahu_spoils: Rahu conjoined with the A.P. destroys (Rangacharya)."""
++        pl = ctx["planets"]
++        for p in pl:
++            if self._argala_ap_order(ctx, p) < min_order:
++                continue
++            if rahu_spoils and "Rahu" in pl and get_sign(pl["Rahu"]) == get_sign(pl[p]):
++                continue
++            even = get_sign(pl[p]) % 2 == 1
++            dirs = [1]
++            if even and reverse_even == "also":
++                dirs = [1, -1]
++            elif even and reverse_even == "only":
++                dirs = [-1]
++            for d in dirs:
++                yield p, self._argala_formed(ctx, p, d, strict_vacant)
++
++    def _check_subhargala(self, ctx, school="rangacharya", min_order=1,
++                          reverse_even="also", strict_vacant=False, rahu_spoils=True):
++        """
++        Subhargala - JUS 1.3.23 "shubhargale dhanasamriddhih" (sutra quoted in
++        Rangacharya, Argala Application 1); formation rules per Rangacharya
++        (modern): from any aspecting planet (order >= min_order), at least one
++        unobstructed argala of any category (see _argala_formed).
++        school="legacy_lagna": old code - a benefic in 2/4/11 from Lagna.
++        """
++        if school == "legacy_lagna":
++            return self._check_argala(ctx, from_point="Lagna", nature="Benefic")
++        for _p, f in self._argala_iter(ctx, min_order, reverse_even, strict_vacant, rahu_spoils):
++            if f["primary"] or f["third"] or f["trikona"]:
++                return True
++        return False
++
++    def _argala_named(self, ctx, signs, need, min_order, reverse_even, strict_vacant, rahu_spoils):
++        pl = ctx["planets"]
++        for p, f in self._argala_iter(ctx, min_order, reverse_even, strict_vacant, rahu_spoils):
++            if get_sign(pl[p]) in signs and len(f["primary"]) >= need:
++                return True
++        return False
++
++    def _check_poornargala(self, ctx, min_order=4, reverse_even="also",
++                           strict_vacant=False, rahu_spoils=True):
++        """Poornargala - Rangacharya, Lessons in Jaimini Astrology 4 (modern;
++        no Arsha verse names it - searched BPHS, JUS, PD, JP, Saravali, HS):
++        Yogada (A.P. order >= 4) in a movable sign with all three primary
++        argalas (2, 4, 11) unobstructed."""
++        return self._argala_named(ctx, MOVABLE_SIGNS, 3, min_order, reverse_even, strict_vacant, rahu_spoils)
++
++    def _check_tripadargala(self, ctx, min_order=4, reverse_even="also",
++                            strict_vacant=False, rahu_spoils=True):
++        """Tripadargala - Rangacharya Lesson 4 (modern): Yogada in a fixed sign
++        with at least two unobstructed primary argalas."""
++        return self._argala_named(ctx, FIXED_SIGNS, 2, min_order, reverse_even, strict_vacant, rahu_spoils)
++
++    def _check_ardhargala(self, ctx, min_order=4, reverse_even="also",
++                          strict_vacant=False, rahu_spoils=True):
++        """Ardhargala - Rangacharya Lesson 4 (modern): Yogada in a dual sign
++        with at least one unobstructed primary argala."""
++        return self._argala_named(ctx, DUAL_SIGNS, 1, min_order, reverse_even, strict_vacant, rahu_spoils)
++
++    def _check_padargala(self, ctx, min_order=4, reverse_even="also",
++                         strict_vacant=False, rahu_spoils=True, school="rangacharya"):
++        """Padargala - Rangacharya Lesson 4 (modern): from a Yogada, a benefic
++        (or exalted malefic) in the 5th or 9th with the other trine vacant.
++        school="legacy_ak": old code - any planet in 2/4/11 from AK."""
++        if school == "legacy_ak":
++            k = ctx.get("karakas") or {}
++            ak = k.get("Atmakaraka")
++            pl = ctx["planets"]
++            if ak not in pl:
++                return False
++            return any(self._hn(ctx, q, get_sign(pl[ak])) in (2, 4, 11) for q in pl if q != ak)
++        for _p, f in self._argala_iter(ctx, min_order, reverse_even, strict_vacant, rahu_spoils):
++            if f["trikona"]:
++                return True
++        return False
++
+     def _check_argala(self, ctx, from_point="Lagna", nature="Benefic"):
+         # Helper for Subhargala
+         if from_point == "Lagna":
+@@ -4894,38 +4903,6 @@ class YogaVerifier:
+     # TRIPADARGALA (Jaimini Raja Yoga)
+     # Rule: Yogada in Fixed sign receiving benefic Argalas.
+     # =========================================================================
+-    def _check_tripadargala(self, ctx):
+-        """
+-        Tripadargala Yoga - Jaimini System
+-        Formation: Yogada (supporting) planet in a Fixed sign (Taurus, Leo, Scorpio, Aquarius) receiving benefic Argala (intervention/support)
+-        from planets in the 2nd, 4th, and 11th houses.
+-        Effects: The native gains royal or high-status positions;
+-        achieves success through support from others;
+-        receives beneficial interventions at critical moments;
+-        enjoys protection and assistance in important endeavors;
+-        gains through collective efforts and teamwork;
+-        has the ability to influence and command others;
+-        experiences favorable circumstances and opportunities;
+-        may hold positions of authority or leadership;
+-        blessed with resources and support systems.
+-        Context: Tripadargala means 'threefold intervention' - indicating strong support from multiple directions.
+-        """
+-        # Fixed signs: Taurus(1), Leo(4), Scorpio(7), Aquarius(10)
+-        fixed_signs = FIXED_SIGNS
+-
+-        # Check if any planet in a fixed sign has Argala support from 2, 4, 11
+-        for _p, lon in ctx["planets"].items():
+-            s = get_sign(lon)
+-            if s in fixed_signs:
+-                # Check Argala from positions 2, 4, 11 from this sign
+-                if self._check_argala_on_sign(ctx, s, [2, 4, 11]):
+-                    return True
+-        return False
+-
+-    # =========================================================================
+-    # GARGA HORA YOGAS (14 specific combinations)
+-    # =========================================================================
+-
+     def _check_garga_auspicious_jupiter_lagna(self, ctx):
+         """
+         Rule: Jupiter in Lagna; Mars NOT in 7th; Venus NOT in 8th; Sun NOT in 9th.

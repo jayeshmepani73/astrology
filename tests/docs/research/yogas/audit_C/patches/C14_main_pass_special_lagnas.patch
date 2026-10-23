@@ -1,0 +1,12 @@
+diff --git a/main.py b/main.py
+index b5026b5..84d7479 100644
+--- a/main.py
++++ b/main.py
+@@ -280,6 +280,7 @@ def main():
+         planets,
+         asc,
+         all_bodies=all_bodies_d1,
++        special_lagnas=special_lagnas_raw,
+         planetary_states=planetary_states,
+         chart_type="D1",
+     )

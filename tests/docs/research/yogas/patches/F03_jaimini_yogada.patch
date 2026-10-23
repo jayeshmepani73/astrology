@@ -1,0 +1,108 @@
+diff --git a/astrology/jaimini/yogas.py b/astrology/jaimini/yogas.py
+index 510370c..a0bc359 100644
+--- a/astrology/jaimini/yogas.py
++++ b/astrology/jaimini/yogas.py
+@@ -13,61 +13,53 @@ def check_rashi_aspect(aspecting_sign, aspected_sign):
+     return aspected_sign in get_rashi_aspects(aspecting_sign)
+ 
+ 
+-def calculate_yogada(planets, asc_lon, charts=None):
+-    """
+-    Identifies Yogada planets.
+-    1. Aspects Lagna (D1) AND Moon (D1).
+-    2. Aspects Lagna (D1) AND Lagna (D9).
+-    Using Jaimini Rashi Drishti.
++_YOGADA_GRAHAS = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")
++
++
++def calculate_yogada(planets, asc_lon, charts=None, special_lagnas=None):
++    """Yogada planets (Jaimini Rashi drishti; conjunction counts as association).
++
++    Every satisfied type is reported (no early ``continue``), so nothing is lost.
++    Types:
++      * "Lagna + HL" / "Lagna + GL" / "Lagna + HL + GL (Maha Yogada)" - Jaimini
++        Sutra 1.3 tradition (P.V.R. Narasimha Rao, Sanjay Rath, Upadesa);
++        sutra numbering unverified.
++      * "Lagna + Moon (D1)" - Rangacharya reading: the lord of the Moon sign
++        aspecting Lagna and Moon (``moon_sign_lord`` True); the generic any-planet
++        form is kept but flagged ``moon_sign_lord`` False (alternate).
++      * "Lagna(D1) + Lagna (D9)", "Lagna(D1) + Lagna (D3)" - "evam amsato
++        drkkanatas ca" (JS 1.3).
+     """
+-    # 1. Get Signs
++    from astrology.constants import SIGN_LORDS
++
++    def sees(a, b):
++        return a == b or check_rashi_aspect(a, b)
++
+     s_asc = int(asc_lon / 30)
+     s_moon = int(planets["Moon"] / 30)
++    moon_lord = SIGN_LORDS[s_moon]
++    sl = special_lagnas or {}
++    s_hl = int(sl["Hora Lagna"] / 30) if "Hora Lagna" in sl else None
++    s_gl = int(sl["Ghatika Lagna"] / 30) if "Ghatika Lagna" in sl else None
+ 
+     yogadas = []
+-
+     for p, lon in planets.items():
++        if p not in _YOGADA_GRAHAS:
++            continue
+         s_p = int(lon / 30)
+-
+-        # Check Aspect on Lagna
+-        # Planet is in s_p. Does s_p aspect s_asc?
+-        # OR is p in s_asc? (Conjunction counts as association/aspect in Jaimini often)
+-        # Jaimini: "Aspects". Usually includes conjunction.
+-
+-        aspects_lagna = (s_p == s_asc) or check_rashi_aspect(s_p, s_asc)
+-        aspects_moon = (s_p == s_moon) or check_rashi_aspect(s_p, s_moon)
+-
+-        if aspects_lagna and aspects_moon:
+-            yogadas.append({"planet": p, "type": "Lagna + Moon (D1)"})
+-            continue  # Found one type
+-
+-        # Check D9 Lagna
+-        if charts and "D9" in charts and "Ascendant" in charts["D9"]:
+-            s_asc_d9 = int(charts["D9"]["Ascendant"] / 30)
+-            # Planet p in D9 position
+-            lon_p_d9 = charts["D9"].get(p)
+-            if lon_p_d9 is not None:
+-                s_p_d9 = int(lon_p_d9 / 30)
+-                aspects_lagna_d1 = (s_p == s_asc) or check_rashi_aspect(s_p, s_asc)
+-                aspects_lagna_d9 = (s_p_d9 == s_asc_d9) or check_rashi_aspect(
+-                    s_p_d9, s_asc_d9
+-                )
+-                if aspects_lagna_d1 and aspects_lagna_d9:
+-                    yogadas.append({"planet": p, "type": "Lagna(D1) + Lagna (D9)"})
+-                    continue
+-
+-        # Check D3 Lagna
+-        if charts and "D3" in charts and "Ascendant" in charts["D3"]:
+-            s_asc_d3 = int(charts["D3"]["Ascendant"] / 30)
+-            lon_p_d3 = charts["D3"].get(p)
+-            if lon_p_d3 is not None:
+-                s_p_d3 = int(lon_p_d3 / 30)
+-                # aspects_lagna_d1 is already computed? No, need scope or re-calc
+-                aspects_lagna_d1 = (s_p == s_asc) or check_rashi_aspect(s_p, s_asc)
+-                aspects_lagna_d3 = (s_p_d3 == s_asc_d3) or check_rashi_aspect(
+-                    s_p_d3, s_asc_d3
+-                )
+-                if aspects_lagna_d1 and aspects_lagna_d3:
+-                    yogadas.append({"planet": p, "type": "Lagna(D1) + Lagna (D3)"})
+-
++        lag = sees(s_p, s_asc)
++        if lag and s_hl is not None and s_gl is not None and sees(s_p, s_hl) and sees(s_p, s_gl):
++            yogadas.append({"planet": p, "type": "Lagna + HL + GL (Maha Yogada)"})
++        else:
++            if lag and s_hl is not None and sees(s_p, s_hl):
++                yogadas.append({"planet": p, "type": "Lagna + HL"})
++            if lag and s_gl is not None and sees(s_p, s_gl):
++                yogadas.append({"planet": p, "type": "Lagna + GL"})
++        if lag and sees(s_p, s_moon):
++            yogadas.append({"planet": p, "type": "Lagna + Moon (D1)",
++                            "moon_sign_lord": p == moon_lord})
++        for dn in ("D9", "D3"):
++            if charts and dn in charts and "Ascendant" in charts[dn] and charts[dn].get(p) is not None:
++                if lag and sees(int(charts[dn][p] / 30), int(charts[dn]["Ascendant"] / 30)):
++                    yogadas.append({"planet": p, "type": f"Lagna(D1) + Lagna ({dn})"})
+     return yogadas

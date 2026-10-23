@@ -1,0 +1,53 @@
+{
+ "identifier": "kpki-shri-bhrigu-samhita-mahashastra-kundali-khanda-by-",
+ "mediatype": "texts",
+ "creator": "Pt Shyambharose Gangasharan Gyansagar Press",
+ "description": "'Shri Bhrigu Samhita Mahashastra Kundali Khanda By Bhrigu Sanskrit Astrology Pothi Illustrated Meerut - Pt Shyambharose Gangasharan Gyansagar Press', Rare Books at Balmeeki-Campus",
+ "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+ "subject": [
+  "Balmeeki-Lib-1",
+  "Nepal Sanskrit University",
+  "Balmeeki-Campus-Kathmandu",
+  "Balmeeki-eGangotri",
+  "eGangotri-Nepal",
+  "eGangotri",
+  "MIDF"
+ ],
+ "title": "Shri Bhrigu Samhita Mahashastra Kundali Khanda By Bhrigu Sanskrit Astrology Pothi Illustrated Meerut Pt Shyambharose Gangasharan Gyansagar Press",
+ "uploader": "balmiki.campus@outlook.com",
+ "publicdate": "2026-06-08 16:57:49",
+ "addeddate": "2026-06-08 16:57:49",
+ "curation": "[curator]validator@archive.org[/curator][date]20260608165833[/date][comment]checked for malware[/comment]",
+ "identifier-access": "http://archive.org/details/kpki-shri-bhrigu-samhita-mahashastra-kundali-khanda-by-",
+ "identifier-ark": "ark:/13960/s2164bqxp67",
+ "ppi": "305",
+ "ocr": "tesseract 5.3.0-6-g76ae",
+ "ocr_parameters": "-l chi_sim+deu+eng+hin+jpn+que+jav+fas+ben+mar+nor+ltz+afr+pus+nep+lat+ara+kor+asm+bos+urd+spa+hye+Devanagari+Latin+Arabic+Bengali",
+ "ocr_module_version": "0.0.21",
+ "ocr_autonomous": "true",
+ "ocr_detected_script": [
+  "Bengali",
+  "Arabic",
+  "Devanagari",
+  "Latin"
+ ],
+ "ocr_detected_script_conf": [
+  "0.2789",
+  "0.2571",
+  "0.1952",
+  "0.2680"
+ ],
+ "ocr_detected_lang": "qu",
+ "ocr_detected_lang_conf": "1.0000",
+ "page_number_confidence": "0",
+ "page_number_module_version": "1.0.5",
+ "collection_added": [
+  "opensource",
+  "patron-library-collection"
+ ],
+ "collection": [
+  "nepal-sanskrit-university",
+  "patron-library-collection"
+ ]
+}

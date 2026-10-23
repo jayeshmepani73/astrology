@@ -1,0 +1,23 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 64111fc..46fbb24 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2146,7 +2146,8 @@ class YogaVerifier:
+ 
+         return True
+ 
+-    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False):
++    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,
++                            include_self_in_kendra=False):
+         """
+         Neechabhanga - Phaladeepika 7.26-7.29, Jataka Parijata 7.13.
+         (No neechabhanga verse in BPHS - see audit_C.md.)
+@@ -2187,6 +2188,8 @@ class YogaVerifier:
+                 return True
+             if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+                 return True
++            if include_self_in_kendra and in_kendra(p):  # translator note to PD 7.26-30
++                return True
+         return False
+ 
+     def _check_sunapha(self, ctx):

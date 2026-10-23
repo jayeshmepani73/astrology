@@ -1,0 +1,439 @@
+# ===================== NAMED THRESHOLDS AND CONSTANTS =====================
+SET NAKSHATRA_MIN TO 1                      # closed
+SET NAKSHATRA_MAX TO 27                     # closed
+SET PADA_MIN TO 1                           # closed
+SET PADA_MAX TO 4                           # closed
+SET PADAS_PER_RASHI TO 9
+SET NAVAMSHA_CYCLE TO 12
+SET TARA_CYCLE TO 9
+SET TARA_BAD_REMAINDERS TO LIST(3, 5, 7)        # MC 6.24
+SET TARA_POINTS_BOTH_GOOD TO 3
+SET TARA_POINTS_ONE_GOOD TO 1.5
+SET TARA_POINTS_NONE_GOOD TO 0
+SET BHAKOOT_BAD_PAIRS TO SET_OF(PAIR(6,8), PAIR(5,9), PAIR(2,12))   # MC 6.31
+SET BHAKOOT_GOOD_POINTS TO 7
+SET BHAKOOT_BAD_POINTS TO 0
+SET NADI_DIFFERENT_POINTS TO 8
+SET NADI_SAME_POINTS TO 0
+SET GM_PRESENT_MIN_POINTS TO 3              # T3: no enmity on either side
+SET GARGA_NEED_SHADASHTAKA TO 3             # Garga via p272
+SET GARGA_NEED_OTHER TO 2
+SET GOOD_BHAKOOT_CENSURED_BELOW TO 16       # [0,16)  Maniprabha p174
+SET GOOD_BHAKOOT_MADHYAMA_BELOW TO 20       # [16,20)
+SET GOOD_BHAKOOT_UTTAMA_BELOW TO 30         # [20,30)  then [30,36]
+SET BAD_BHAKOOT_CENSURED_AT_MOST TO 20      # [0,20]
+SET BAD_BHAKOOT_MADHYAMA_BELOW TO 25        # (20,25)
+SET BAD_BHAKOOT_UTTAMA_BELOW TO 30          # [25,30)  then [30,36]
+SET MORE_THAN_HALF_MIN_EXCLUSIVE TO 18      # (18,36]
+SET DK_MIN_AGREEMENTS TO 5                  # closed: >= 5   KP p76
+SET DK_GANA_EXCEPTION_BEYOND TO 14          # open: count > 14  KP p72
+SET MAHENDRA_COUNTS TO LIST(4,7,10,13,16,19,22,25)
+SET DK_DINA_GOOD_TARAS TO LIST(2,4,6,8)
+SET DK_DINA_BAD_TARAS TO LIST(3,5,7)
+SET DK_PARYAYA2_BAD_PADA TO MAP(3 -> 1, 5 -> 4, 7 -> 3)
+SET DK_VAINASIKA_COUNT TO 22
+SET DK_LAST_COUNT TO 27
+SET PM_NAVAMSHA_BAD_COUNTS TO LIST(88, 108)
+
+# ===================== P1 INPUT VALIDATION =====================
+FUNCTION VALIDATE_PERSON(person, label)
+    IF person.nakshatra IS ABSENT OR person.pada IS ABSENT THEN
+        RETURN RESULT(status=label+"_missing_star", valid=false, computed_value=NONE, reason="nakshatra or pada absent")
+    END IF
+    IF NOT IS_INTEGER(person.nakshatra) OR person.nakshatra < NAKSHATRA_MIN OR person.nakshatra > NAKSHATRA_MAX THEN
+        RETURN RESULT(status=label+"_bad_nakshatra", valid=false, computed_value=person.nakshatra, reason="nakshatra must be integer in [1,27]")
+    END IF
+    IF NOT IS_INTEGER(person.pada) OR person.pada < PADA_MIN OR person.pada > PADA_MAX THEN
+        RETURN RESULT(status=label+"_bad_pada", valid=false, computed_value=person.pada, reason="pada must be integer in [1,4]")
+    END IF
+    IF person.rashi IS PRESENT AND person.rashi NOT EQUAL DERIVE_RASHI(person.nakshatra, person.pada) THEN
+        RETURN RESULT(status=label+"_rashi_inconsistent", valid=false, computed_value=person.rashi, reason="supplied rashi disagrees with nakshatra+pada")
+    END IF
+    RETURN RESULT(status="ok", valid=true, computed_value=NONE, reason=label+" valid")
+END FUNCTION
+# R-IN-03: if birth star unknown for either person, caller substitutes name_nakshatra for BOTH before calling.
+
+# ===================== DERIVATION (selection) =====================
+FUNCTION GLOBAL_PADA(n, p)          RETURN (n - 1) * 4 + p                          END FUNCTION
+FUNCTION DERIVE_RASHI(n, p)         RETURN FLOOR((GLOBAL_PADA(n,p) - 1) / PADAS_PER_RASHI) + 1   END FUNCTION
+FUNCTION DERIVE_NAVAMSHA(n, p)      RETURN ((GLOBAL_PADA(n,p) - 1) MOD NAVAMSHA_CYCLE) + 1       END FUNCTION
+FUNCTION COUNT_INCLUSIVE(a, b, m)   RETURN ((b - a) MOD m) + 1                      END FUNCTION
+FUNCTION PADAS_OF_STAR_IN_RASHI(n, p)
+    RETURN number of q in 1..4 WITH DERIVE_RASHI(n,q) EQUAL DERIVE_RASHI(n,p)
+END FUNCTION
+FUNCTION IS_ABHIJIT(n, p)  RETURN (n = 21 AND p = 4) OR (n = 22 AND p = 1)   END FUNCTION
+FUNCTION ZIGZAG(k, L)
+    SET pos TO k MOD (2 * L)
+    IF pos < L THEN RETURN pos + 1 ELSE RETURN 2 * L - pos END IF
+END FUNCTION
+FUNCTION NADI4_INDEX(n, p)   # list = Krittika..UttaraAshadha, Abhijit, Shravana..Revati, Ashvini, Bharani (28)
+    RETURN ZIGZAG(position of (IF IS_ABHIJIT(n,p) THEN "Abhijit" ELSE STAR(n)) in STARS28_FROM_KRITTIKA, 4)
+END FUNCTION
+FUNCTION NADI5_INDEX(n, p, include_abhijit)   # list starts at Mrigashira
+    RETURN ZIGZAG(position in STARS_FROM_MRIGASHIRA(include_abhijit), 5)
+END FUNCTION
+FUNCTION PADA_NADI(n, p)  RETURN ["Vata","Pitta","Shleshma","Shleshma","Pitta","Vata"][(GLOBAL_PADA(n,p) - 1) MOD 6]  END FUNCTION
+
+FUNCTION DERIVE(boy, girl)
+    SET d.B TO STAR(boy.nakshatra);  SET d.G TO STAR(girl.nakshatra)
+    SET d.br TO RASHI(DERIVE_RASHI(boy.nakshatra, boy.pada)); SET d.gr TO RASHI(DERIVE_RASHI(girl.nakshatra, girl.pada))
+    SET d.bl TO LORD(d.br); SET d.gl TO LORD(d.gr)
+    SET d.bnav TO LORD(DERIVE_NAVAMSHA(boy...)); SET d.gnav TO LORD(DERIVE_NAVAMSHA(girl...))
+    SET d.same_star TO boy.nakshatra = girl.nakshatra
+    SET d.same_rashi TO d.br = d.gr
+    SET d.same_pada TO d.same_star AND boy.pada = girl.pada
+    SET d.c_gb TO COUNT_INCLUSIVE(girl.nakshatra, boy.nakshatra, 27)   # bride -> groom
+    SET d.c_bg TO COUNT_INCLUSIVE(boy.nakshatra, girl.nakshatra, 27)
+    SET d.r_gb TO COUNT_INCLUSIVE(index(d.gr), index(d.br), 12)
+    SET d.r_bg TO COUNT_INCLUSIVE(index(d.br), index(d.gr), 12)
+    SET d.mc636 TO (d.same_rashi AND NOT d.same_star) OR (d.same_star AND NOT d.same_rashi) OR (d.same_star AND d.same_rashi AND NOT d.same_pada)
+    RETURN d
+END FUNCTION
+
+# ===================== ASHTAKOOTA: evaluation functions =====================
+FUNCTION EVAL_VARNA(d, cfg)
+    SET table TO IF cfg.VARNA_SCHEME = "MC_6_22" THEN VARNA_MC ELSE VARNA_RAMAN
+    IF RANK(table[d.br]) <= RANK(table[d.gr]) THEN RETURN 1       # rank 1 = Brahmana
+    ELSE IF cfg.VARNA_LORD_EXCEPTION AND RANK(PLANET_VARNA[d.bl]) < RANK(PLANET_VARNA[d.gl]) THEN
+        RETURN 0 WITH FLAG "VARNA_LORD_EXCEPTION_APPLIED"         # rashi varna 'not to be considered'; points not restored (T3)
+    ELSE RETURN 0
+    END IF
+END FUNCTION
+FUNCTION EVAL_VASHYA(d, cfg)
+    IF cfg.VASHYA_SCHEME NOT EQUAL "MC_MANIPRABHA_4X4" THEN RETURN UNSUPPORTED END IF
+    RETURN VASHYA_POINTS[(CLASS[d.gr], CLASS[d.br])]               # (kanya, vara)
+END FUNCTION
+FUNCTION EVAL_TARA(d)
+    SET good_gb TO (d.c_gb MOD TARA_CYCLE) NOT IN TARA_BAD_REMAINDERS
+    SET good_bg TO (d.c_bg MOD TARA_CYCLE) NOT IN TARA_BAD_REMAINDERS
+    IF good_gb AND good_bg THEN RETURN TARA_POINTS_BOTH_GOOD
+    ELSE IF good_gb OR good_bg THEN RETURN TARA_POINTS_ONE_GOOD
+    ELSE RETURN TARA_POINTS_NONE_GOOD
+    END IF
+END FUNCTION
+FUNCTION EVAL_YONI(d, cfg)
+    SET table TO IF cfg.YONI_CELL_POLICY = "AS_TRANSCRIBED" THEN YONI14_TRANSCRIBED ELSE YONI14_SCAN_REREAD
+    SET symmetric_mode TO cfg.YONI_FORCE_SYMMETRY IN LIST("USE_HIGHER","USE_LOWER") AND cfg.YONI_CELL_POLICY NOT EQUAL "OWNER_DECISION_REQUIRED"
+    IF symmetric_mode THEN
+        SET table TO FORCE_SYMMETRY(table, cfg.YONI_FORCE_SYMMETRY)   # owner D-3: USE_HIGHER default
+    ELSE
+        # OFF: printed asymmetric values kept
+    END IF
+    SET hits_asym TO (YONI[d.G], YONI[d.B]) IN YONI_ASYMMETRIC_CELLS (either order)
+    IF hits_asym AND NOT symmetric_mode AND cfg.YONI_CELL_POLICY = "OWNER_DECISION_REQUIRED" THEN RETURN UNRESOLVED END IF
+    RETURN table[YONI[d.G]][YONI[d.B]]                              # row = girl yoni (orientation T4)
+END FUNCTION
+FUNCTION FORCE_SYMMETRY(table, mode)
+    FOR EACH row yoni a, column yoni b
+        IF PAIR(a,b) = PAIR("Mahisha","Gaja") in either order THEN SET out[a][b] TO 2        # owner D-3 (T2)
+        ELSE IF mode = "USE_HIGHER" THEN SET out[a][b] TO MAX(table[a][b], table[b][a])  # Ashva/Mesha 3, Ashva/Sarpa 2
+        ELSE SET out[a][b] TO MIN(table[a][b], table[b][a])                               # Ashva/Mesha 2, Ashva/Sarpa 1
+        END IF
+    END FOR
+    RETURN out
+END FUNCTION
+FUNCTION EVAL_GRAHA_MAITRI(d, cfg)
+    IF cfg.GRAHA_MAITRI_SCHEME = "DAIVAJNA_MANOHARA" THEN RETURN GM7_DM[d.gl][d.bl]          # owner D-2 default
+    ELSE IF cfg.GRAHA_MAITRI_SCHEME = "MANIPRABHA_TABLE" THEN RETURN GM7_MANIPRABHA[d.gl][d.bl]
+    ELSE IF cfg.GRAHA_MAITRI_SCHEME = "MANIPRABHA_GLOSS" THEN RETURN GLOSS_POINTS(relation pair)   # FF5 FN4 NN3 FE2 NE0 EE0; same lord 5
+    ELSE RETURN UNSUPPORTED
+    END IF
+END FUNCTION
+FUNCTION EVAL_GANA(d)  RETURN GANA_POINTS[(GANA[d.G], GANA[d.B])]  END FUNCTION   # (kanya, vara)
+FUNCTION EVAL_BHAKOOT(d, cfg)
+    SET bad TO PAIR(d.r_gb, d.r_bg) IN BHAKOOT_BAD_PAIRS
+    IF bad AND cfg.BHAKOOT_SUBVARIANT = "JYOTIHPRAKASHA" AND PAIR(d.r_gb, d.r_bg) NOT EQUAL PAIR(6,8) THEN
+        SET bad TO d.r_bg IN LIST(5, 2)                                 # girl 5th/2nd from boy bad; 9th/12th good
+    END IF
+    IF bad AND cfg.MITRA_SHADASHTAKA_GOOD AND PAIR(d.r_gb, d.r_bg) = PAIR(6,8) AND (d.gr,d.br) IN MITRA_SHADASHTAKA (either order) THEN
+        SET bad TO false
+    END IF
+    SET inimical TO (d.gr,d.br) IN BHAKOOT_INIMICAL_1_7 + BHAKOOT_INIMICAL_4_10 (either order)
+    IF inimical AND cfg.BHAKOOT_INIMICAL_PAIRS_BAD THEN SET bad TO true END IF
+    IF bad THEN RETURN (BHAKOOT_BAD_POINTS, bad, inimical) ELSE RETURN (BHAKOOT_GOOD_POINTS, bad, inimical) END IF
+END FUNCTION
+FUNCTION EVAL_NADI(boy, girl, d, cfg)
+    SET same TO NADI3[d.B] = NADI3[d.G]
+    SET basis TO "NADI3"
+    SET k TO PADAS_OF_STAR_IN_RASHI(girl.nakshatra, girl.pada)
+    IF cfg.NADI_REGION = "AHALYA_4" AND k = 3 THEN
+        SET s4 TO NADI4_INDEX(boy) = NADI4_INDEX(girl)
+        IF cfg.NADI_COMBINATION = "REPLACE" THEN SET same TO s4 ELSE SET same TO same OR s4 END IF
+        SET basis TO "NADI4"
+    ELSE IF cfg.NADI_REGION = "PANCHALA_5" AND k = 2 THEN
+        SET s5 TO NADI5_INDEX(boy, cfg.NADI5_INCLUDE_ABHIJIT) = NADI5_INDEX(girl, cfg.NADI5_INCLUDE_ABHIJIT)
+        IF cfg.NADI_COMBINATION = "REPLACE" THEN SET same TO s5 ELSE SET same TO same OR s5 END IF
+        SET basis TO "NADI5"
+    ELSE IF cfg.NADI_REGION IN LIST("AHALYA_4","PANCHALA_5") AND k = 1 THEN
+        FLAG "NADI_GIRL_STAR_1_PADA_IN_RASHI_UNCOVERED_FALLBACK_3"   # fallback: 3-nadi result kept
+    ELSE
+        # SARVADESHA_3 or region scheme not triggered: 3-nadi result kept
+    END IF
+    IF same AND cfg.NADI_GODAVARI_SOUTH AND basis = "NADI3" AND NADI3[d.B] NOT EQUAL "Madhya" THEN
+        SET same TO false;  FLAG "GODAVARI_SIDE_NADI_NOT_BLAMED"
+    END IF
+    IF same AND cfg.NADI_PADA_FALLBACK AND PADA_NADI(boy) NOT EQUAL PADA_NADI(girl) THEN
+        SET same TO false;  FLAG "RAMAN_PADA_NADI_FALLBACK"
+    END IF
+    IF same THEN RETURN NADI_SAME_POINTS ELSE RETURN NADI_DIFFERENT_POINTS END IF
+END FUNCTION
+
+# ---------- precomputed named booleans ----------
+FUNCTION AK_BOOLEANS(d, k, cfg)       # k = koota points
+    SET b.lords_same TO d.bl = d.gl
+    SET b.lords_mutual_friends TO REL_MC(d.bl,d.gl) = "F" AND REL_MC(d.gl,d.bl) = "F"
+    SET b.lords_loose_friends TO "E" NOT IN LIST(REL_MC(d.bl,d.gl), REL_MC(d.gl,d.bl)) AND "F" IN LIST(REL_MC(d.bl,d.gl), REL_MC(d.gl,d.bl))
+    SET b.lords_friendly TO b.lords_same OR (IF cfg.BHAKOOT_LORD_FRIENDSHIP_TEST = "MUTUAL_FRIENDS" THEN b.lords_mutual_friends ELSE b.lords_loose_friends)
+    SET b.nav_friendly TO d.bnav = d.gnav OR (REL_MC(d.bnav,d.gnav) = "F" AND REL_MC(d.gnav,d.bnav) = "F")
+    SET b.nav_strong TO boy.navamsha_lord_strong = true AND girl.navamsha_lord_strong = true   # input; absent = false
+    SET b.tara_clean TO k.tara = TARA_POINTS_BOTH_GOOD
+    SET b.rashi_vashya TO (CLASS[d.br] = "Nara" AND d.gr NOT EQUAL "Simha") OR (d.br = "Simha" AND d.gr NOT EQUAL "Vrischika")
+    SET b.gm_present TO k.grahamaitri >= GM_PRESENT_MIN_POINTS
+    SET b.bhakoot_bad TO k.bhakoot_bad
+    SET b.rajakoota TO NOT b.bhakoot_bad AND PAIR(d.r_gb, d.r_bg) IN SET_OF(PAIR(1,1), PAIR(7,7), PAIR(4,10), PAIR(3,11)) AND NOT k.bhakoot_inimical
+    RETURN b
+END FUNCTION
+
+# ---------- named overrides (cancellations negating doshas) ----------
+FUNCTION AK_OVERRIDES(d, k, b, cfg)
+    SET dosha.nadi TO k.nadi = NADI_SAME_POINTS
+    SET dosha.bhakoot TO b.bhakoot_bad
+    SET dosha.gana TO (GANA[d.B] = "Rakshasa" AND NOT GANA[d.G] = "Rakshasa") OR (GANA[d.G] = "Rakshasa" AND NOT GANA[d.B] = "Rakshasa")
+    SET dosha.yoni TO k.yoni = 0
+    SET dosha.gm TO NOT b.gm_present AND NOT b.lords_same
+    SET dosha.tara TO k.tara = TARA_POINTS_NONE_GOOD
+    # O-1 NADI_CANCELLED_MC_6_36
+    IF dosha.nadi AND d.mc636 AND cfg.CANCELLATIONS_IMPLICIT THEN SET dosha.nadi TO false; ADD "NADI_CANCELLED_MC_6_36"
+    # O-2 NADI_CANCELLED_RAJAKOOTA (optional, conflicts with Narada)
+    ELSE IF dosha.nadi AND cfg.RAJAKOOTA_CANCELS_NADI AND b.rajakoota THEN SET dosha.nadi TO false; ADD "NADI_CANCELLED_RAJAKOOTA"
+    ELSE # no nadi override
+    END IF
+    SET nadi_clean TO k.nadi = NADI_DIFFERENT_POINTS OR (cfg.NADI_CANCELLED_COUNTS_AS_CLEAN AND NOT dosha.nadi)
+    # O-3 BHAKOOT_CANCELLED (MC 6.32 any-one or Garga count); precondition nadi_clean
+    IF dosha.bhakoot AND nadi_clean THEN
+        IF cfg.BHAKOOT_PARIHARA_SCHEME = "MC_6_32_ANY" THEN
+            IF b.lords_same OR b.lords_friendly OR (b.nav_friendly AND b.nav_strong) OR b.tara_clean OR b.rashi_vashya THEN
+                SET dosha.bhakoot TO false; ADD "BHAKOOT_CANCELLED_MC_6_32:<reasons>"
+            END IF
+        ELSE IF cfg.BHAKOOT_PARIHARA_SCHEME = "GARGA_COUNT" THEN          # "NONE" (WITHOUT mode): no parihara
+            SET count TO COUNT_TRUE(b.gm_present, b.tara_clean, b.rashi_vashya)
+            SET need TO IF PAIR(d.r_gb, d.r_bg) = PAIR(6,8) THEN GARGA_NEED_SHADASHTAKA ELSE GARGA_NEED_OTHER
+            IF count >= need THEN SET dosha.bhakoot TO false; ADD "BHAKOOT_CANCELLED_GARGA_<count>_OF_3" END IF
+        END IF
+    END IF
+    # O-4 GANA (first matching enabled rule wins; order = priority 6a..6d)
+    IF dosha.gana THEN
+        IF "MC_6_36" IN cfg.GANA_CANCELLATIONS AND d.mc636 THEN SET dosha.gana TO false; ADD "GANA_CANCELLED_MC_6_36"
+        ELSE IF "GARGA" IN cfg.GANA_CANCELLATIONS AND b.gm_present AND NOT b.bhakoot_bad THEN SET dosha.gana TO false; ADD "GANA_CANCELLED_GARGA"
+        ELSE IF "MC_6_33" IN cfg.GANA_CANCELLATIONS AND JOIN(cfg.MC_6_33_GANA_JOIN, b.lords_friendly, b.nav_friendly) THEN SET dosha.gana TO false; ADD "GANA_CANCELLED_MC_6_33_<join>"
+        ELSE IF "ATRI" IN cfg.GANA_CANCELLATIONS AND (b.lords_friendly OR b.nav_friendly) THEN SET dosha.gana TO false; ADD "GANA_CANCELLED_ATRI"
+        ELSE # gana dosha stands
+        END IF
+    END IF
+    # O-5 YONI_CANCELLED_P264
+    IF dosha.yoni AND cfg.YONI_CANCELLATION AND NOT b.bhakoot_bad AND k.vashya > 0 THEN SET dosha.yoni TO false; ADD "YONI_CANCELLED_P264" END IF
+    # O-6 GRAHA MAITRI
+    IF dosha.gm THEN
+        IF "VASISHTHA_NAVAMSHA" IN cfg.GM_CANCELLATIONS AND b.nav_friendly THEN SET dosha.gm TO false; ADD "GM_CANCELLED_VASISHTHA"
+        ELSE IF "MC_6_33_BHAKOOT" IN cfg.GM_CANCELLATIONS AND NOT b.bhakoot_bad THEN SET dosha.gm TO false; ADD "GM_CANCELLED_MC_6_33"
+        ELSE # stands
+        END IF
+    END IF
+    # O-7 TARA_CANCELLED_MC_6_36
+    IF dosha.tara AND cfg.TARA_VOID_MC_6_36 AND d.mc636 THEN SET dosha.tara TO false; ADD "TARA_CANCELLED_MC_6_36" END IF
+    RETURN dosha
+END FUNCTION
+
+# ---------- comparison ----------
+FUNCTION AK_BAND(total, bhakoot_bad, cfg)
+    IF cfg.THRESHOLD_SCHEME = "MORE_THAN_HALF_18" THEN
+        IF total > MORE_THAN_HALF_MIN_EXCLUSIVE THEN RETURN "ak_pass_more_than_half" ELSE RETURN "ak_censured_not_more_than_half" END IF
+    ELSE IF NOT bhakoot_bad THEN
+        IF total < GOOD_BHAKOOT_CENSURED_BELOW THEN RETURN "ak_censured_good_bhakoot"
+        ELSE IF total < GOOD_BHAKOOT_MADHYAMA_BELOW THEN RETURN "ak_madhyama_good_bhakoot"
+        ELSE IF total < GOOD_BHAKOOT_UTTAMA_BELOW THEN RETURN "ak_uttama_good_bhakoot"
+        ELSE RETURN "ak_uttamottama_good_bhakoot"
+        END IF
+    ELSE
+        IF total <= BAD_BHAKOOT_CENSURED_AT_MOST THEN RETURN "ak_censured_bad_bhakoot"
+        ELSE IF total < BAD_BHAKOOT_MADHYAMA_BELOW THEN RETURN "ak_madhyama_bad_bhakoot"
+        ELSE IF total < BAD_BHAKOOT_UTTAMA_BELOW THEN RETURN "ak_uttama_bad_bhakoot"
+        ELSE RETURN "ak_uttamottama_bad_bhakoot"
+        END IF
+    END IF
+END FUNCTION
+# NOTE: band uses the RAW bhakoot (bad even if cancelled) because Maniprabha's bands are keyed to 'dushta bhakoot'.
+
+FUNCTION ASHTAKOOTA(boy, girl, cfg)
+    SET d TO DERIVE(boy, girl)
+    IF d.same_pada THEN RETURN RESULT(status="ak_reject_same_star_same_pada", valid=true, computed_value=NONE, reason="Narada/Vasishtha p277") END IF
+    IF d.same_star AND cfg.SAME_STAR_LIST = "JYOTIRNIBANDHA" AND d.G NOT IN JYOTIRNIBANDHA_SAME_STAR_OK THEN
+        RETURN RESULT(status="ak_reject_same_star_not_in_list", valid=true, computed_value=NONE, reason="Jyotirnibandha p278")
+    ELSE IF d.same_star AND cfg.SAME_STAR_LIST = "PRASNA_MARGA_XXI_15" AND d.G IN PM_SAME_STAR_FORBIDDEN THEN
+        RETURN RESULT(status="ak_reject_same_star_pm_forbidden", valid=true, computed_value=NONE, reason="PM XXI.15")
+    ELSE # continue
+    END IF
+    IF EVAL_VASHYA(d,cfg) = UNSUPPORTED THEN RETURN RESULT(status="ak_config_unsupported_vashya", valid=false, computed_value=cfg.VASHYA_SCHEME, reason="no source table") END IF
+    IF EVAL_YONI(d,cfg) = UNRESOLVED THEN RETURN RESULT(status="ak_yoni_cell_unresolved", valid=false, computed_value=(YONI[d.G],YONI[d.B]), reason="asymmetric Yoni cell; owner decision") END IF
+    SET k TO all eight EVAL_* results
+    SET raw TO SUM(k)
+    SET b TO AK_BOOLEANS(d, k, cfg)
+    SET dosha TO AK_OVERRIDES(d, k, b, cfg)
+    SET restored TO raw + (8 IF nadi cancelled) + (7 IF bhakoot cancelled)      # always reported (D-4)
+    SET total TO (IF cfg.CANCELLATION_RESTORES_POINTS THEN restored ELSE raw)
+    IF dosha.nadi AND cfg.NADI_DOSHA_IS_VETO THEN
+        RETURN RESULT(status="ak_reject_nadi_dosha", valid=true, computed_value=total, reason="MC 6.34 + Narada p275")
+    END IF
+    IF cfg.REQUIRE_BHAKOOT_OR_GRAHAMAITRI AND dosha.bhakoot AND dosha.gm THEN
+        RETURN RESULT(status="ak_reject_bhakoot_and_grahamaitri_both_bad", valid=true, computed_value=total, reason="Maniprabha on MC 6.33")
+    END IF
+    SET band TO AK_BAND(total, b.bhakoot_bad, cfg)
+    IF band STARTS WITH "ak_censured" AND cfg.LOW_SCORE_PARIHARA_OVERRIDE AND overrides NOT EMPTY AND no dosha remains THEN
+        RETURN RESULT(status="ak_censured_overridden_by_parihara", valid=true, computed_value=total, reason="Maniprabha mantavya")
+    END IF
+    RETURN RESULT(status=band, valid=true, computed_value=total, reason="Maniprabha p174 band")
+END FUNCTION
+
+# ===================== DASHAKOOTA (Kalaprakasika) =====================
+FUNCTION DK_DINA(d, boy, cfg)
+    SET tara TO ((d.c_gb - 1) MOD 9) + 1;  SET paryaya TO FLOOR((d.c_gb - 1) / 9) + 1
+    IF d.c_gb = 1 THEN
+        IF d.B IN KP_SAME_STAR_AVOID THEN SET ok TO false ELSE SET ok TO true END IF
+    ELSE IF d.c_gb = DK_LAST_COUNT THEN SET ok TO d.same_rashi
+    ELSE IF d.c_gb = DK_VAINASIKA_COUNT OR d.c_bg = DK_VAINASIKA_COUNT THEN SET ok TO false
+    ELSE IF paryaya = 3 THEN SET ok TO true
+    ELSE IF paryaya = 2 AND tara IN KEYS(DK_PARYAYA2_BAD_PADA) THEN SET ok TO boy.pada NOT EQUAL DK_PARYAYA2_BAD_PADA[tara]
+    ELSE IF tara IN DK_DINA_GOOD_TARAS THEN SET ok TO true
+    ELSE IF tara IN DK_DINA_BAD_TARAS THEN SET ok TO false
+    ELSE SET ok TO cfg.DK_DINA_TARA_1_9_PASS             # taras 1, 9 unlisted (T4)
+    END IF
+    IF (d.B,d.G) IN KP_GOOD_PAIRS (either order) THEN SET ok TO true END IF   # p70 footnote: exception to 7th
+    IF (d.B,d.G) IN KP_BAD_PAIRS (either order) THEN SET ok TO false END IF
+    RETURN ok
+END FUNCTION
+FUNCTION DASHAKOOTA(boy, girl, cfg)
+    SET d TO DERIVE(boy, girl)
+    SET chk.dina TO DK_DINA(d, boy, cfg)
+    IF GANA[d.B] = GANA[d.G] OR PAIR(GANA[d.B],GANA[d.G]) = PAIR("Deva","Manushya") in either order THEN SET chk.gana TO true
+    ELSE IF cfg.DK_GANA_14_EXCEPTION AND d.c_bg > DK_GANA_EXCEPTION_BEYOND THEN SET chk.gana TO true
+    ELSE SET chk.gana TO false
+    END IF
+    SET chk.mahendra TO d.c_gb IN MAHENDRA_COUNTS
+    SET chk.stree_deergha TO d.c_gb > cfg.DK_STREE_DEERGHA          # open bound: 'beyond'
+    SET chk.yoni TO (YONI[d.B],YONI[d.G]) NOT IN HOSTILE_LIST(cfg.DK_YONI_HOSTILE_LIST) (either order)
+    IF d.r_gb = 1 THEN SET chk.rasi TO true
+    ELSE IF d.r_gb = 2 THEN SET chk.rasi TO IS_EVEN_SIGN(d.br)
+    ELSE IF d.r_gb = 6 THEN SET chk.rasi TO (d.gr,d.br) IN KP_RASI_6_GOOD_PAIRS
+    ELSE IF d.r_gb IN LIST(3,4,5) THEN SET chk.rasi TO false
+    ELSE SET chk.rasi TO true                                        # 7..12 converses and 7th
+    END IF
+    SET chk.rasyadhipati TO d.bl = d.gl OR FRIEND_TEST(cfg.DK_LORD_FRIEND_TEST, TABLE(cfg.DK_FRIENDSHIP), d.bl, d.gl)
+    SET chk.vasya TO d.br IN KP_VASYA[d.gr] OR d.gr IN KP_VASYA[d.br]
+    SET chk.rajju TO RAJJU5[d.B] NOT EQUAL RAJJU5[d.G]
+    SET chk.vedha TO NOT VEDHA(d.B, d.G)
+    IF cfg.DK_KP_EXCEPTION AND (d.bl = d.gl OR chk.rasyadhipati OR d.r_gb = 7) THEN
+        FOR EACH x IN LIST(rajju, vedha, gana, rasi): IF NOT chk.x THEN SET chk.x TO true; ADD "KP_EXCEPTION_"+x END IF
+    END IF
+    IF cfg.DK_RAMAN_ANTIDOTES THEN
+        IF NOT chk.stree_deergha AND chk.rasi AND chk.rasyadhipati THEN SET chk.stree_deergha TO true END IF
+        IF NOT chk.rasyadhipati AND d.r_gb = 7 THEN SET chk.rasyadhipati TO true END IF
+        IF NOT chk.rajju AND chk.rasyadhipati AND chk.rasi AND chk.dina AND chk.mahendra THEN SET chk.rajju TO true END IF
+    END IF
+    SET n TO COUNT(chk is true)
+    IF cfg.DK_RAJJU_DINA_MANDATORY AND NOT (chk.rajju AND chk.dina) THEN
+        RETURN RESULT(status="dk_reject_rajju_or_dina_missing", valid=true, computed_value=n, reason="KP p76 strict option")
+    END IF
+    IF n >= DK_MIN_AGREEMENTS THEN RETURN RESULT(status="dk_pass_min_agreements", valid=true, computed_value=n, reason="KP p76 at least five")
+    ELSE RETURN RESULT(status="dk_refer_to_omen", valid=true, computed_value=n, reason="KP p76 fewer than five: be guided by omen")
+    END IF
+END FUNCTION
+
+# ===================== KUJA =====================
+FUNCTION KUJA_PERSON(person, cfg)
+    IF person.kuja IS ABSENT THEN RETURN RESULT(status="kuja_input_missing", valid=false, computed_value=NONE, reason="kuja inputs absent") END IF
+    IF person.kuja.mars_sign NOT IN RASHIS THEN RETURN RESULT(status="kuja_bad_mars_sign", valid=false, computed_value=person.kuja.mars_sign, reason="mars_sign invalid") END IF
+    SET hits TO EMPTY
+    FOR EACH ref IN cfg.KUJA_REFERENCES
+        SET h TO person.kuja.house_from[ref]
+        IF h IS ABSENT THEN CONTINUE
+        ELSE IF NOT IS_INTEGER(h) OR h < 1 OR h > 12 THEN RETURN RESULT(status="kuja_bad_house", valid=false, computed_value=h, reason="house must be in [1,12]")
+        ELSE IF h NOT IN KUJA_HOUSES[cfg.KUJA_HOUSE_SCHEME] THEN CONTINUE
+        ELSE IF cfg.KUJA_SIGN_EXCEPTIONS AND mars_sign IN LIST("Kumbha","Simha") THEN CONTINUE
+        ELSE IF cfg.KUJA_SIGN_EXCEPTIONS AND mars_sign IN KUJA_SIGN_EXEMPT[h] THEN CONTINUE
+        ELSE ADD ref TO hits
+        END IF
+    END FOR
+    IF hits IS EMPTY THEN RETURN RESULT(status="kuja_none", valid=true, computed_value=EMPTY, reason="no dosha house after exceptions") END IF
+    IF cfg.KUJA_CONJUNCTION_CANCEL AND (person.kuja.conj_jupiter OR person.kuja.conj_moon) THEN
+        RETURN RESULT(status="kuja_cancelled_conjunction", valid=true, computed_value=hits, reason="Raman p100")
+    END IF
+    IF cfg.KUJA_BENEFIC_ASPECT_CANCEL AND person.kuja.benefic_aspect THEN
+        RETURN RESULT(status="kuja_cancelled_benefic_aspect", valid=true, computed_value=hits, reason="BPHS (secondary)")
+    END IF
+    RETURN RESULT(status="kuja_present", valid=true, computed_value=MAX strength of hits (Lagna 1 < Moon 2 < Venus 3), reason="Mars in dosha house")
+END FUNCTION
+FUNCTION KUJA_MATCH(boy, girl, cfg)
+    SET kb TO KUJA_PERSON(boy, cfg); SET kg TO KUJA_PERSON(girl, cfg)
+    IF NOT kb.valid OR NOT kg.valid THEN RETURN RESULT(status="kuja_not_evaluated", valid=false, computed_value=(kb.status,kg.status), reason="kuja input missing or malformed") END IF
+    IF kb.status = "kuja_present" AND kg.status = "kuja_present" AND cfg.KUJA_MUTUAL_CANCEL THEN
+        RETURN RESULT(status="kuja_cancelled_mutual", valid=true, computed_value=NONE, reason="Raman p99")
+    ELSE IF kb.status = "kuja_present" AND kg.status = "kuja_present" THEN
+        RETURN RESULT(status="kuja_present_both", valid=true, computed_value=(kb,kg), reason="dosha in both; mutual cancellation not applied")
+    ELSE IF kb.status = "kuja_present" OR kg.status = "kuja_present" THEN
+        RETURN RESULT(status="kuja_one_sided", valid=true, computed_value=(kb,kg), reason="dosha in one chart only")
+    ELSE
+        RETURN RESULT(status="kuja_clear", valid=true, computed_value=NONE, reason="no effective dosha")
+    END IF
+END FUNCTION
+
+# ===================== PRASNA MARGA (graded report, no units) =====================
+FUNCTION PRASNA_MARGA(boy, girl, cfg)
+    IF cfg.PM_CHITTA_OVERRIDE AND cfg.CANCELLATIONS_IMPLICIT AND boy.mutual_love = true AND girl.mutual_love = true THEN
+        RETURN RESULT(status="pm_accept_chitta_override", valid=true, computed_value=NONE, reason="PM XXI.54-55")
+    END IF
+    SET items TO grades for: rasi(cfg.PM_RASI_AUTHORITY), rasyadhipa(cfg.PM_FRIENDSHIP), vasya(PM list), dina(3,5,6,7 bad),
+        navamsha_88_108, mahendra(4,7,10 boy-from-girl OR 4,7 girl-from-boy), stree_deergha(> PM_STREE_DEERGHA),
+        varna(by star), yoni_sex_31, gana(+XXI.34 exception via stree_deergha, only IF cfg.CANCELLATIONS_IMPLICIT), pakshi, vedha, vedha_division,
+        bhuta(cfg.PM_BHUTA_SCHEME), rajju_3x9, aya_vyaya
+    SET core_ok TO COUNT of LIST(vasya, mahendra, rasi, rasyadhipa) graded "good"     # Yoni (animal) unmappable: gap
+    IF core_ok = 4 THEN RETURN RESULT(status="pm_core_agree", valid=true, computed_value=items, reason="PM XXI.69 core items agree")
+    ELSE RETURN RESULT(status="pm_core_incomplete", valid=true, computed_value=items, reason="PM XXI.69 a core item lacks")
+    END IF
+END FUNCTION
+
+# ===================== TOP LEVEL (owner decision D-4: both modes) =====================
+CONSTANT WITH_CANCELLATIONS = { CANCELLATIONS_IMPLICIT: true, VARNA_LORD_EXCEPTION: true, NADI_CANCELLED_COUNTS_AS_CLEAN: true,
+    RAJAKOOTA_CANCELS_NADI: true, MITRA_SHADASHTAKA_GOOD: true, GANA_CANCELLATIONS: ["MC_6_36","GARGA","MC_6_33","ATRI"],
+    YONI_CANCELLATION: true, GM_CANCELLATIONS: ["VASISHTHA_NAVAMSHA","MC_6_33_BHAKOOT"], TARA_VOID_MC_6_36: true,
+    LOW_SCORE_PARIHARA_OVERRIDE: true, DK_GANA_14_EXCEPTION: true, DK_KP_EXCEPTION: true, DK_RAMAN_ANTIDOTES: true,
+    KUJA_SIGN_EXCEPTIONS: true, KUJA_CONJUNCTION_CANCEL: true, KUJA_MUTUAL_CANCEL: true, KUJA_BENEFIC_ASPECT_CANCEL: true,
+    PM_CHITTA_OVERRIDE: true }                         # BHAKOOT_PARIHARA_SCHEME: as configured (MC_6_32_ANY | GARGA_COUNT)
+CONSTANT WITHOUT_CANCELLATIONS = every key above set to false / empty list, plus BHAKOOT_PARIHARA_SCHEME: "NONE"
+CONSTANT CANCELLATION_TIERS = table label-prefix -> (tier, rule id)   # see engine CANCELLATION_TIERS / RULESET 7.5
+
+FUNCTION EVALUATE_SINGLE(boy, girl, cfg)      # one explicit configuration (variant studies)
+    SET vb TO VALIDATE_PERSON(boy, "boy")
+    IF NOT vb.valid THEN RETURN vb END IF
+    SET vg TO VALIDATE_PERSON(girl, "girl")
+    IF NOT vg.valid THEN RETURN vg END IF
+    IF cfg.MODE IN LIST("ALL","ASHTAKOOTA") THEN SET out.ashtakoota TO ASHTAKOOTA(boy, girl, cfg) END IF
+    IF cfg.MODE IN LIST("ALL","DASHAKOOTA") THEN SET out.dashakoota TO DASHAKOOTA(boy, girl, cfg) END IF
+    IF cfg.MODE IN LIST("ALL","KUJA") THEN SET out.kuja TO KUJA_MATCH(boy, girl, cfg) END IF
+    IF cfg.MODE IN LIST("ALL","PRASNA_MARGA") THEN SET out.prasna_marga TO PRASNA_MARGA(boy, girl, cfg) END IF
+    RETURN RESULT(status="report_only", valid=true, computed_value=out, reason="systems reported side by side; no merged verdict")
+END FUNCTION
+
+FUNCTION EVALUATE(boy, girl, cfg)             # D-4: what the end user receives
+    SET w  TO EVALUATE_SINGLE(boy, girl, cfg OVERLAID WITH WITH_CANCELLATIONS)
+    SET wo TO EVALUATE_SINGLE(boy, girl, cfg OVERLAID WITH WITHOUT_CANCELLATIONS)
+    IF NOT w.valid THEN RETURN w END IF                                  # input errors identical in both modes
+    FOR EACH system s IN w.computed_value
+        SET systems[s] TO { with_cancellations: w[s], without_cancellations: wo[s], verdict_differs: w[s].status <> wo[s].status }
+    END FOR
+    SET fired TO for every override/exception label in w (AK overrides + MITRA_SHADASHTAKA + VARNA_LORD_EXCEPTION + LOW_SCORE override;
+                 DK KP_EXCEPTION_*, RAMAN_*, gana >14; Kuja sign exceptions, conjunction, benefic aspect, mutual; PM chitta, XXI.34):
+                 { system, id, tier = CANCELLATION_TIERS[id], source }
+    RETURN RESULT(status="report_both_modes", valid=true,
+                  computed_value={ systems, cancellations_fired: fired },
+                  reason="D-4: both modes side by side; end user chooses; no merged verdict")
+END FUNCTION

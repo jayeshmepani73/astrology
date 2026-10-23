@@ -1,0 +1,6636 @@
+[
+ {
+  "id": "T01_same_star_same_pada",
+  "boy": {
+   "nakshatra": 4,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 4,
+   "pada": 2
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_reject_same_star_same_pada",
+      "valid": true,
+      "computed_value": null,
+      "reason": "Narada/Vasishtha via Piyushadhara p277: same star and same rashi and no pada difference"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_same_star_same_pada",
+      "valid": true,
+      "computed_value": null,
+      "reason": "Narada/Vasishtha via Piyushadhara p277: same star and same rashi and no pada difference"
+     },
+     "verdict_differs": false
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 1,
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "same star excellent"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 6,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": false,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 1,
+       "overrides": [],
+       "notes": [
+        "same star excellent"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 1,
+       "star_count": 1,
+       "navamsha_count": 1,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 1,
+       "star_count": 1,
+       "navamsha_count": 1,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_reject_same_star_same_pada",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_same_star_same_pada",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T02_same_star_diff_pada_same_rashi",
+  "boy": {
+   "nakshatra": 2,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 2,
+   "pada": 2
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 28.0,
+       "adjusted_total": 28.0,
+       "restored_total": 36.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 5.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_MC_6_36"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Me",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 28.0,
+       "adjusted_total": 28.0,
+       "restored_total": 28.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 5.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Me",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 7,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 1,
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "same star in avoid list"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 5,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": false,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 1,
+       "overrides": [],
+       "notes": [
+        "same star in avoid list"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 1,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 1,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T03_same_star_diff_rashi_pada_boundary_chain",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_overridden_by_parihara",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.0,
+       "adjusted_total": 19.0,
+       "restored_total": 34.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_MC_6_36",
+        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "Maniprabha mantavya: low gunas but doshas cancelled"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.0,
+       "adjusted_total": 19.0,
+       "restored_total": 19.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "bhakoot"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 6,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": false,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "tier": "T0",
+     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "LOW_SCORE_PARIHARA_OVERRIDE",
+     "tier": "T2",
+     "source": "R-AK-36 Maniprabha p190 mantavya"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_overridden_by_parihara",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T03b_same_chain_previous_default_not_clean",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "config_overrides": {
+   "NADI_CANCELLED_COUNTS_AS_CLEAN": false
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_overridden_by_parihara",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.0,
+       "adjusted_total": 19.0,
+       "restored_total": 34.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_MC_6_36",
+        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "Maniprabha mantavya: low gunas but doshas cancelled"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.0,
+       "adjusted_total": 19.0,
+       "restored_total": 19.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "bhakoot"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 6,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": false,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "tier": "T0",
+     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "LOW_SCORE_PARIHARA_OVERRIDE",
+     "tier": "T2",
+     "source": "R-AK-36 Maniprabha p190 mantavya"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_overridden_by_parihara",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  },
+  "single_config_variant": {
+   "ashtakoota": {
+    "status": "ak_censured_bad_bhakoot",
+    "valid": true,
+    "computed_value": {
+     "raw_total": 19.0,
+     "adjusted_total": 19.0,
+     "restored_total": 27.0,
+     "kootas": {
+      "varna": 1,
+      "vashya": 2,
+      "tara": 3,
+      "yoni": 4.0,
+      "grahamaitri": 3.0,
+      "gana": 6,
+      "bhakoot": 0,
+      "nadi": 0
+     },
+     "overrides": [
+      "NADI_CANCELLED_MC_6_36"
+     ],
+     "flags": [],
+     "boy_rashi": "Mesha",
+     "girl_rashi": "Vrishabha",
+     "boy_lord": "Ma",
+     "girl_lord": "Ve",
+     "boy_nav_lord": "Ju",
+     "girl_nav_lord": "Sa",
+     "bhakoot_pair": [
+      2,
+      12
+     ],
+     "varna_exception": false,
+     "doshas_remaining": [
+      "bhakoot"
+     ]
+    },
+    "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+   },
+   "dashakoota": {
+    "status": "dk_pass_min_agreements",
+    "valid": true,
+    "computed_value": {
+     "agreements": 8,
+     "checks": {
+      "dina": true,
+      "gana": true,
+      "mahendra": false,
+      "stree_deergha": true,
+      "yoni": true,
+      "rasi": true,
+      "rasyadhipati": true,
+      "vasya": false,
+      "rajju": true,
+      "vedha": true
+     },
+     "count_bride_to_groom": 1,
+     "tara": 1,
+     "paryaya": 1,
+     "rasi_count": 12,
+     "overrides": [
+      "KP_EXCEPTION_RAJJU",
+      "RAMAN_SD"
+     ],
+     "notes": [
+      "same star neutral"
+     ]
+    },
+    "reason": "KP p76: at least five of ten agree"
+   },
+   "kuja": {
+    "status": "kuja_not_evaluated",
+    "valid": false,
+    "computed_value": [
+     "kuja_input_missing",
+     "kuja_input_missing"
+    ],
+    "reason": "kuja input missing or malformed",
+    "boy": {
+     "status": "kuja_input_missing",
+     "valid": false,
+     "computed_value": null,
+     "reason": "kuja inputs absent"
+    },
+    "girl": {
+     "status": "kuja_input_missing",
+     "valid": false,
+     "computed_value": null,
+     "reason": "kuja inputs absent"
+    }
+   },
+   "prasna_marga": {
+    "status": "pm_core_incomplete",
+    "valid": true,
+    "computed_value": {
+     "items": {
+      "rasi": "good",
+      "rasyadhipa": "good",
+      "vasya": "absent",
+      "dina": "good",
+      "navamsha_88_108": "bad",
+      "mahendra": "absent",
+      "stree_deergha": "absent",
+      "varna": "best",
+      "yoni_sex_31": "ordinary",
+      "gana": "good",
+      "pakshi": "good",
+      "vedha": "good",
+      "vedha_division": "bad",
+      "bhuta": "good",
+      "rajju_3x9": "bad",
+      "aya_vyaya": "equal_unspecified"
+     },
+     "core_items_agreeing": 2,
+     "rasi_count": 12,
+     "star_count": 1,
+     "navamsha_count": 108,
+     "aya": 5,
+     "vyaya": 5
+    },
+    "reason": "PM XXI.69: at least one core item lacking"
+   },
+   "overall": {
+    "status": "report_only",
+    "valid": true,
+    "computed_value": {
+     "ashtakoota": "ak_censured_bad_bhakoot",
+     "dashakoota": "dk_pass_min_agreements",
+     "kuja": "kuja_not_evaluated",
+     "prasna_marga": "pm_core_incomplete"
+    },
+    "reason": "systems are reported side by side; no merged verdict (regional schools not merged)"
+   }
+  }
+ },
+ {
+  "id": "T04_same_rashi_diff_star_same_nadi",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 3
+  },
+  "girl": {
+   "nakshatra": 4,
+   "pada": 2
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.0,
+       "adjusted_total": 20.0,
+       "restored_total": 28.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 1.0,
+        "grahamaitri": 5.0,
+        "gana": 1,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_MC_6_36",
+        "GANA_CANCELLED_MC_6_36"
+       ],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.0,
+       "adjusted_total": 20.0,
+       "restored_total": 20.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 1.0,
+        "grahamaitri": 5.0,
+        "gana": 1,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "gana"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 27,
+       "tara": 9,
+       "paryaya": 3,
+       "rasi_count": 1,
+       "overrides": [
+        "KP_EXCEPTION_GANA"
+       ],
+       "notes": [
+        "27th: diminished (same sign)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 7,
+       "checks": {
+        "dina": true,
+        "gana": false,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 27,
+       "tara": 9,
+       "paryaya": 3,
+       "rasi_count": 1,
+       "overrides": [],
+       "notes": [
+        "27th: diminished (same sign)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "admissible",
+        "yoni_sex_31": "bad",
+        "gana": "ordinary",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "good"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 1,
+       "star_count": 27,
+       "navamsha_count": 106,
+       "aya": 3,
+       "vyaya": 2
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "admissible",
+        "yoni_sex_31": "bad",
+        "gana": "ordinary",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "good"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 1,
+       "star_count": 27,
+       "navamsha_count": 106,
+       "aya": 3,
+       "vyaya": 2
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GANA_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_GANA",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T05_pada_boundary_punarvasu3_vs_4",
+  "boy": {
+   "nakshatra": 7,
+   "pada": 3
+  },
+  "girl": {
+   "nakshatra": 7,
+   "pada": 4
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 14.5,
+       "adjusted_total": 14.5,
+       "restored_total": 29.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 0.5,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 1.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_MC_6_36",
+        "BHAKOOT_CANCELLED_MC_6_32:tara_clean+rashi_vashya"
+       ],
+       "flags": [],
+       "boy_rashi": "Mithuna",
+       "girl_rashi": "Karka",
+       "boy_lord": "Me",
+       "girl_lord": "Mo",
+       "boy_nav_lord": "Me",
+       "girl_nav_lord": "Mo",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 14.5,
+       "adjusted_total": 14.5,
+       "restored_total": 14.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 0.5,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 1.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mithuna",
+       "girl_rashi": "Karka",
+       "boy_lord": "Me",
+       "girl_lord": "Mo",
+       "boy_nav_lord": "Me",
+       "girl_nav_lord": "Mo",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "bhakoot",
+        "grahamaitri"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [
+        "KP_EXCEPTION_RAJJU",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 6,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": false,
+        "vedha": true
+       },
+       "count_bride_to_groom": 1,
+       "tara": 1,
+       "paryaya": 1,
+       "rasi_count": 12,
+       "overrides": [],
+       "notes": [
+        "same star neutral"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "bad",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "best",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "good",
+        "vedha": "good",
+        "vedha_division": "bad",
+        "bhuta": "good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "equal_unspecified"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 12,
+       "star_count": 1,
+       "navamsha_count": 108,
+       "aya": 5,
+       "vyaya": 5
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_MC_6_36",
+     "tier": "T0",
+     "source": "R-AK-22 MC 6.36"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean+rashi_vashya",
+     "tier": "T0",
+     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RAJJU",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T06_reject_nadi",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 6,
+   "pada": 1
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_madhyama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 26.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_RAJAKOOTA",
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "16<=t<20 middling"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 18.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "grahamaitri"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "good",
+        "gana": "fairly_good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 11,
+       "star_count": 23,
+       "navamsha_count": 89,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "good",
+        "gana": "fairly_good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 11,
+       "star_count": 23,
+       "navamsha_count": 89,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_RAJAKOOTA",
+     "tier": "T2",
+     "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_madhyama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T07_bhakoot_6_8_cancel_same_lord",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 17,
+   "pada": 1
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_madhyama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 22.5,
+       "adjusted_total": 22.5,
+       "restored_total": 29.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 5.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "BHAKOOT_CANCELLED_MC_6_32:same_lord+friendly_lords"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrischika",
+       "boy_lord": "Ma",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Su",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<t<25 middling"
+     },
+     "without_cancellations": {
+      "status": "ak_madhyama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 22.5,
+       "adjusted_total": 22.5,
+       "restored_total": 22.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 5.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Vrischika",
+       "boy_lord": "Ma",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Su",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "20<t<25 middling"
+     },
+     "verdict_differs": false
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": true,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 12,
+       "tara": 3,
+       "paryaya": 2,
+       "rasi_count": 6,
+       "overrides": [
+        "KP_EXCEPTION_RASI",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 6,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": true,
+        "vasya": true,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 12,
+       "tara": 3,
+       "paryaya": 2,
+       "rasi_count": 6,
+       "overrides": [],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "good",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "passable",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 6,
+       "star_count": 12,
+       "navamsha_count": 45,
+       "aya": 1,
+       "vyaya": 4
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "good",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "passable",
+        "yoni_sex_31": "bad",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 6,
+       "star_count": 12,
+       "navamsha_count": 45,
+       "aya": 1,
+       "vyaya": 4
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "BHAKOOT_CANCELLED_MC_6_32:same_lord+friendly_lords",
+     "tier": "T0",
+     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RASI",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_madhyama_bad_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_madhyama_bad_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T08_pass_high",
+  "boy": {
+   "nakshatra": 8,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 27,
+   "pada": 4
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 25.0,
+       "adjusted_total": 25.0,
+       "restored_total": 32.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 1.0,
+        "grahamaitri": 4.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "BHAKOOT_CANCELLED_MC_6_32:tara_clean"
+       ],
+       "flags": [],
+       "boy_rashi": "Karka",
+       "girl_rashi": "Mina",
+       "boy_lord": "Mo",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        5,
+        9
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "25<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_uttama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 25.0,
+       "adjusted_total": 25.0,
+       "restored_total": 25.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 1.0,
+        "grahamaitri": 4.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Karka",
+       "girl_rashi": "Mina",
+       "boy_lord": "Mo",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        5,
+        9
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "25<=t<30 good"
+     },
+     "verdict_differs": false
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 7,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 9,
+       "tara": 9,
+       "paryaya": 1,
+       "rasi_count": 5,
+       "overrides": [
+        "KP_EXCEPTION_RASI",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "tara 9 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 5,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 9,
+       "tara": 9,
+       "paryaya": 1,
+       "rasi_count": 5,
+       "overrides": [],
+       "notes": [
+        "tara 9 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "admissible",
+        "yoni_sex_31": "good",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 5,
+       "star_count": 9,
+       "navamsha_count": 30,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "admissible",
+        "yoni_sex_31": "good",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 5,
+       "star_count": 9,
+       "navamsha_count": 30,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "BHAKOOT_CANCELLED_MC_6_32:tara_clean",
+     "tier": "T0",
+     "source": "R-AK-25 MC 6.32 (nadi-clean via MC 6.36 = owner D-1, T1)"
+    },
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RASI",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_bad_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_uttama_bad_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T08b_uttamottama",
+  "boy": {
+   "nakshatra": 5,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 4,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttamottama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 35.0,
+       "adjusted_total": 35.0,
+       "restored_total": 35.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 5.0,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "30<=t<=36 best"
+     },
+     "without_cancellations": {
+      "status": "ak_uttamottama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 35.0,
+       "adjusted_total": 35.0,
+       "restored_total": 35.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 2,
+        "tara": 3,
+        "yoni": 4.0,
+        "grahamaitri": 5.0,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        1
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "30<=t<=36 best"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttamottama_good_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_uttamottama_good_bhakoot"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T08c_censured_good_bhakoot_veto_off",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 24,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "NADI_DOSHA_IS_VETO": false,
+   "LOW_SCORE_PARIHARA_OVERRIDE": false
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_overridden_by_parihara",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 15.0,
+       "adjusted_total": 15.0,
+       "restored_total": 23.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 4.0,
+        "grahamaitri": 0.5,
+        "gana": 0,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_RAJAKOOTA",
+        "GANA_CANCELLED_ATRI",
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kumbha",
+       "boy_lord": "Ma",
+       "girl_lord": "Sa",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "Maniprabha mantavya: low gunas but doshas cancelled"
+     },
+     "without_cancellations": {
+      "status": "ak_censured_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 15.0,
+       "adjusted_total": 15.0,
+       "restored_total": 15.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 4.0,
+        "grahamaitri": 0.5,
+        "gana": 0,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kumbha",
+       "boy_lord": "Ma",
+       "girl_lord": "Sa",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "gana",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha p174: <16 censured (good bhakoot)"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_RAJAKOOTA",
+     "tier": "T2",
+     "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GANA_CANCELLED_ATRI",
+     "tier": "T0",
+     "source": "R-AK-31 Atri"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "LOW_SCORE_PARIHARA_OVERRIDE",
+     "tier": "T2",
+     "source": "R-AK-36 Maniprabha p190 mantavya"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_overridden_by_parihara"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_censured_good_bhakoot"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  },
+  "single_config_variant": {
+   "ashtakoota": {
+    "status": "ak_censured_good_bhakoot",
+    "valid": true,
+    "computed_value": {
+     "raw_total": 15.0,
+     "adjusted_total": 15.0,
+     "restored_total": 23.0,
+     "kootas": {
+      "varna": 1,
+      "vashya": 1,
+      "tara": 1.5,
+      "yoni": 4.0,
+      "grahamaitri": 0.5,
+      "gana": 0,
+      "bhakoot": 7,
+      "nadi": 0
+     },
+     "overrides": [
+      "NADI_CANCELLED_RAJAKOOTA",
+      "GANA_CANCELLED_ATRI",
+      "GM_CANCELLED_VASISHTHA"
+     ],
+     "flags": [],
+     "boy_rashi": "Mesha",
+     "girl_rashi": "Kumbha",
+     "boy_lord": "Ma",
+     "girl_lord": "Sa",
+     "boy_nav_lord": "Ma",
+     "girl_nav_lord": "Ju",
+     "bhakoot_pair": [
+      3,
+      11
+     ],
+     "varna_exception": false,
+     "doshas_remaining": []
+    },
+    "reason": "Maniprabha p174: <16 censured (good bhakoot)"
+   },
+   "overall": {
+    "status": "report_only",
+    "valid": true,
+    "computed_value": {
+     "ashtakoota": "ak_censured_good_bhakoot"
+    },
+    "reason": "systems are reported side by side; no merged verdict (regional schools not merged)"
+   }
+  }
+ },
+ {
+  "id": "T08d_threshold_more_than_half",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 24,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "NADI_DOSHA_IS_VETO": false,
+   "THRESHOLD_SCHEME": "MORE_THAN_HALF_18",
+   "LOW_SCORE_PARIHARA_OVERRIDE": false
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_overridden_by_parihara",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 15.0,
+       "adjusted_total": 15.0,
+       "restored_total": 23.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 4.0,
+        "grahamaitri": 0.5,
+        "gana": 0,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_RAJAKOOTA",
+        "GANA_CANCELLED_ATRI",
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kumbha",
+       "boy_lord": "Ma",
+       "girl_lord": "Sa",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "Maniprabha mantavya: low gunas but doshas cancelled"
+     },
+     "without_cancellations": {
+      "status": "ak_censured_not_more_than_half",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 15.0,
+       "adjusted_total": 15.0,
+       "restored_total": 15.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 4.0,
+        "grahamaitri": 0.5,
+        "gana": 0,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kumbha",
+       "boy_lord": "Ma",
+       "girl_lord": "Sa",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "gana",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha p174: <=18"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_RAJAKOOTA",
+     "tier": "T2",
+     "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GANA_CANCELLED_ATRI",
+     "tier": "T0",
+     "source": "R-AK-31 Atri"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "LOW_SCORE_PARIHARA_OVERRIDE",
+     "tier": "T2",
+     "source": "R-AK-36 Maniprabha p190 mantavya"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_overridden_by_parihara"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_censured_not_more_than_half"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  },
+  "single_config_variant": {
+   "ashtakoota": {
+    "status": "ak_censured_not_more_than_half",
+    "valid": true,
+    "computed_value": {
+     "raw_total": 15.0,
+     "adjusted_total": 15.0,
+     "restored_total": 23.0,
+     "kootas": {
+      "varna": 1,
+      "vashya": 1,
+      "tara": 1.5,
+      "yoni": 4.0,
+      "grahamaitri": 0.5,
+      "gana": 0,
+      "bhakoot": 7,
+      "nadi": 0
+     },
+     "overrides": [
+      "NADI_CANCELLED_RAJAKOOTA",
+      "GANA_CANCELLED_ATRI",
+      "GM_CANCELLED_VASISHTHA"
+     ],
+     "flags": [],
+     "boy_rashi": "Mesha",
+     "girl_rashi": "Kumbha",
+     "boy_lord": "Ma",
+     "girl_lord": "Sa",
+     "boy_nav_lord": "Ma",
+     "girl_nav_lord": "Ju",
+     "bhakoot_pair": [
+      3,
+      11
+     ],
+     "varna_exception": false,
+     "doshas_remaining": []
+    },
+    "reason": "Maniprabha p174: <=18"
+   },
+   "overall": {
+    "status": "report_only",
+    "valid": true,
+    "computed_value": {
+     "ashtakoota": "ak_censured_not_more_than_half"
+    },
+    "reason": "systems are reported side by side; no merged verdict (regional schools not merged)"
+   }
+  }
+ },
+ {
+  "id": "T09_missing_pada",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 5,
+   "pada": null
+  },
+  "config_overrides": {},
+  "result": {
+   "overall": {
+    "status": "girl_missing_star",
+    "valid": false,
+    "computed_value": null,
+    "reason": "girl: nakshatra or pada absent"
+   }
+  }
+ },
+ {
+  "id": "T10_malformed_nakshatra",
+  "boy": {
+   "nakshatra": 28,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "config_overrides": {},
+  "result": {
+   "overall": {
+    "status": "boy_bad_nakshatra",
+    "valid": false,
+    "computed_value": 28,
+    "reason": "boy: nakshatra must be integer 1..27 (closed)"
+   }
+  }
+ },
+ {
+  "id": "T10b_rashi_inconsistent",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "rashi": 2
+  },
+  "girl": {
+   "nakshatra": 5,
+   "pada": 1
+  },
+  "config_overrides": {},
+  "result": {
+   "overall": {
+    "status": "boy_rashi_inconsistent",
+    "valid": false,
+    "computed_value": 2,
+    "reason": "boy: supplied rashi disagrees with nakshatra+pada"
+   }
+  }
+ },
+ {
+  "id": "T11_yoni_asym_owner_decision",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "config_overrides": {
+   "YONI_CELL_POLICY": "OWNER_DECISION_REQUIRED",
+   "YONI_FORCE_SYMMETRY": "OFF",
+   "MODE": "ASHTAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_yoni_cell_unresolved",
+      "valid": false,
+      "computed_value": [
+       "Ashva",
+       "Mesha"
+      ],
+      "reason": "Pair hits an asymmetric Yoni cell; owner decision required"
+     },
+     "without_cancellations": {
+      "status": "ak_yoni_cell_unresolved",
+      "valid": false,
+      "computed_value": [
+       "Ashva",
+       "Mesha"
+      ],
+      "reason": "Pair hits an asymmetric Yoni cell; owner decision required"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_yoni_cell_unresolved"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_yoni_cell_unresolved"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T11b_yoni_owner_use_higher",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [
+        "VARNA_LORD_EXCEPTION_APPLIED"
+       ],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": true,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "VARNA_LORD_EXCEPTION_APPLIED",
+     "tier": "T0",
+     "source": "R-AK-05 Maniprabha p175"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T11c_yoni_use_lower",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "YONI_FORCE_SYMMETRY": "USE_LOWER"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.5,
+       "adjusted_total": 18.5,
+       "restored_total": 18.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [
+        "VARNA_LORD_EXCEPTION_APPLIED"
+       ],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": true,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.5,
+       "adjusted_total": 18.5,
+       "restored_total": 18.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "VARNA_LORD_EXCEPTION_APPLIED",
+     "tier": "T0",
+     "source": "R-AK-05 Maniprabha p175"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T11d_yoni_printed_asymmetric",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "YONI_FORCE_SYMMETRY": "OFF"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [
+        "VARNA_LORD_EXCEPTION_APPLIED",
+        "YONI_ASYMMETRIC_CELL_USED"
+       ],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": true,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 2,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [
+        "YONI_ASYMMETRIC_CELL_USED"
+       ],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Mesha",
+       "boy_lord": "Ve",
+       "girl_lord": "Ma",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        2,
+        12
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "gana"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "VARNA_LORD_EXCEPTION_APPLIED",
+     "tier": "T0",
+     "source": "R-AK-05 Maniprabha p175"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T11e_yoni_mahisha_gaja_owner",
+  "boy": {
+   "nakshatra": 2,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 13,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 18.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 4,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kanya",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 18.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 4,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Kanya",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Su",
+       "girl_nav_lord": "Ma",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha on MC 6.33: one of bhakoot-shuddhi / grahamaitri must hold"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_bhakoot_and_grahamaitri_both_bad"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T12_gm_scheme_DM",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 19,
+   "pada": 2
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.0,
+       "adjusted_total": 20.0,
+       "restored_total": 20.0,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.0,
+       "adjusted_total": 20.0,
+       "restored_total": 20.0,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha on MC 6.33: one of bhakoot-shuddhi / grahamaitri must hold"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_bhakoot_and_grahamaitri_both_bad"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T12b_gm_scheme_MP",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 19,
+   "pada": 2
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "GRAHA_MAITRI_SCHEME": "MANIPRABHA_TABLE"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_madhyama_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.5,
+       "adjusted_total": 20.5,
+       "restored_total": 20.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 1.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "20<t<25 middling"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 20.5,
+       "adjusted_total": 20.5,
+       "restored_total": 20.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 1.0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha on MC 6.33: one of bhakoot-shuddhi / grahamaitri must hold"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_madhyama_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_bhakoot_and_grahamaitri_both_bad"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T12c_gm_scheme_gloss",
+  "boy": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "girl": {
+   "nakshatra": 19,
+   "pada": 2
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "GRAHA_MAITRI_SCHEME": "MANIPRABHA_GLOSS"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_censured_bad_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot"
+       ]
+      },
+      "reason": "Maniprabha p174: <=20 censured (bad bhakoot)"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_bhakoot_and_grahamaitri_both_bad",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 19.5,
+       "adjusted_total": 19.5,
+       "restored_total": 19.5,
+       "kootas": {
+        "varna": 0,
+        "vashya": 2,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0,
+        "gana": 6,
+        "bhakoot": 0,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrishabha",
+       "girl_rashi": "Dhanu",
+       "boy_lord": "Ve",
+       "girl_lord": "Ju",
+       "boy_nav_lord": "Sa",
+       "girl_nav_lord": "Ve",
+       "bhakoot_pair": [
+        6,
+        8
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "bhakoot",
+        "grahamaitri"
+       ]
+      },
+      "reason": "Maniprabha on MC 6.33: one of bhakoot-shuddhi / grahamaitri must hold"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_censured_bad_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_bhakoot_and_grahamaitri_both_bad"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T06b_reject_nadi_rajakoota_off",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 6,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "ASHTAKOOTA",
+   "RAJAKOOTA_CANCELS_NADI": false
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_madhyama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 26.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_RAJAKOOTA",
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "16<=t<20 middling"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 18.0,
+       "adjusted_total": 18.0,
+       "restored_total": 18.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi",
+        "grahamaitri"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_RAJAKOOTA",
+     "tier": "T2",
+     "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    },
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_madhyama_good_bhakoot"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  },
+  "single_config_variant": {
+   "ashtakoota": {
+    "status": "ak_reject_nadi_dosha",
+    "valid": true,
+    "computed_value": {
+     "raw_total": 18.0,
+     "adjusted_total": 18.0,
+     "restored_total": 18.0,
+     "kootas": {
+      "varna": 1,
+      "vashya": 1,
+      "tara": 1.5,
+      "yoni": 2.0,
+      "grahamaitri": 0.5,
+      "gana": 5,
+      "bhakoot": 7,
+      "nadi": 0
+     },
+     "overrides": [
+      "GM_CANCELLED_VASISHTHA"
+     ],
+     "flags": [],
+     "boy_rashi": "Mesha",
+     "girl_rashi": "Mithuna",
+     "boy_lord": "Ma",
+     "girl_lord": "Me",
+     "boy_nav_lord": "Ma",
+     "girl_nav_lord": "Ju",
+     "bhakoot_pair": [
+      3,
+      11
+     ],
+     "varna_exception": false,
+     "doshas_remaining": [
+      "nadi"
+     ]
+    },
+    "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+   },
+   "overall": {
+    "status": "report_only",
+    "valid": true,
+    "computed_value": {
+     "ashtakoota": "ak_reject_nadi_dosha"
+    },
+    "reason": "systems are reported side by side; no merged verdict (regional schools not merged)"
+   }
+  }
+ },
+ {
+  "id": "T13_godavari_side_nadi",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 6,
+   "pada": 1
+  },
+  "config_overrides": {
+   "NADI_GODAVARI_SOUTH": true
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 26.0,
+       "adjusted_total": 26.0,
+       "restored_total": 26.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [
+        "GM_CANCELLED_VASISHTHA"
+       ],
+       "flags": [
+        "GODAVARI_SIDE_NADI_NOT_BLAMED"
+       ],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 26.0,
+       "adjusted_total": 26.0,
+       "restored_total": 26.0,
+       "kootas": {
+        "varna": 1,
+        "vashya": 1,
+        "tara": 1.5,
+        "yoni": 2.0,
+        "grahamaitri": 0.5,
+        "gana": 5,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [
+        "GODAVARI_SIDE_NADI_NOT_BLAMED"
+       ],
+       "boy_rashi": "Mesha",
+       "girl_rashi": "Mithuna",
+       "boy_lord": "Ma",
+       "girl_lord": "Me",
+       "boy_nav_lord": "Ma",
+       "girl_nav_lord": "Ju",
+       "bhakoot_pair": [
+        3,
+        11
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "grahamaitri"
+       ]
+      },
+      "reason": "20<=t<30 good"
+     },
+     "verdict_differs": false
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "good",
+        "gana": "fairly_good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 11,
+       "star_count": 23,
+       "navamsha_count": 89,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "good",
+        "gana": "fairly_good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 11,
+       "star_count": 23,
+       "navamsha_count": 89,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "GM_CANCELLED_VASISHTHA",
+     "tier": "T0",
+     "source": "R-AK-33 Vasishtha"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T14_ahalya_4nadi_additional",
+  "boy": {
+   "nakshatra": 18,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "config_overrides": {
+   "NADI_REGION": "AHALYA_4"
+  },
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 21.5,
+       "adjusted_total": 21.5,
+       "restored_total": 29.5,
+       "kootas": {
+        "varna": 1,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [
+        "NADI_CANCELLED_RAJAKOOTA"
+       ],
+       "flags": [],
+       "boy_rashi": "Vrischika",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        7
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_reject_nadi_dosha",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 21.5,
+       "adjusted_total": 21.5,
+       "restored_total": 21.5,
+       "kootas": {
+        "varna": 1,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 0
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrischika",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        7
+       ],
+       "varna_exception": false,
+       "doshas_remaining": [
+        "nadi"
+       ]
+      },
+      "reason": "MC 6.34 + Narada (p275): ekanadi rejected even with all gunas"
+     },
+     "verdict_differs": true
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 9,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 16,
+       "tara": 7,
+       "paryaya": 2,
+       "rasi_count": 7,
+       "overrides": [],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 9,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 16,
+       "tara": 7,
+       "paryaya": 2,
+       "rasi_count": 7,
+       "overrides": [],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 7,
+       "star_count": 16,
+       "navamsha_count": 60,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 7,
+       "star_count": 16,
+       "navamsha_count": 60,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "ashtakoota",
+     "id": "NADI_CANCELLED_RAJAKOOTA",
+     "tier": "T2",
+     "source": "R-AK-24 rajakoota verse via Maniprabha p184-185"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_reject_nadi_dosha",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T14b_ahalya_3nadi_only_baseline",
+  "boy": {
+   "nakshatra": 18,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 3,
+   "pada": 2
+  },
+  "config_overrides": {},
+  "result": {
+   "systems": {
+    "ashtakoota": {
+     "with_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 29.5,
+       "adjusted_total": 29.5,
+       "restored_total": 29.5,
+       "kootas": {
+        "varna": 1,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrischika",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        7
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "without_cancellations": {
+      "status": "ak_uttama_good_bhakoot",
+      "valid": true,
+      "computed_value": {
+       "raw_total": 29.5,
+       "adjusted_total": 29.5,
+       "restored_total": 29.5,
+       "kootas": {
+        "varna": 1,
+        "vashya": 0,
+        "tara": 1.5,
+        "yoni": 3.0,
+        "grahamaitri": 3.0,
+        "gana": 6,
+        "bhakoot": 7,
+        "nadi": 8
+       },
+       "overrides": [],
+       "flags": [],
+       "boy_rashi": "Vrischika",
+       "girl_rashi": "Vrishabha",
+       "boy_lord": "Ma",
+       "girl_lord": "Ve",
+       "boy_nav_lord": "Ju",
+       "girl_nav_lord": "Sa",
+       "bhakoot_pair": [
+        7
+       ],
+       "varna_exception": false,
+       "doshas_remaining": []
+      },
+      "reason": "20<=t<30 good"
+     },
+     "verdict_differs": false
+    },
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 9,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 16,
+       "tara": 7,
+       "paryaya": 2,
+       "rasi_count": 7,
+       "overrides": [],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 9,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 16,
+       "tara": 7,
+       "paryaya": 2,
+       "rasi_count": 7,
+       "overrides": [],
+       "notes": [
+        "2nd paryaya pada rule"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    },
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    },
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 7,
+       "star_count": 16,
+       "navamsha_count": 60,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "ordinary",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 7,
+       "star_count": 16,
+       "navamsha_count": 60,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "ashtakoota": "ak_uttama_good_bhakoot",
+      "dashakoota": "dk_pass_min_agreements",
+      "kuja": "kuja_not_evaluated",
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T15_kuja_one_sided_after_exception",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Karka",
+    "house_from_lagna": 7
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_moon": 8
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_one_sided",
+      "valid": true,
+      "computed_value": {
+       "boy": null,
+       "girl": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       }
+      },
+      "reason": "dosha in one chart only",
+      "boy": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": [
+         "LAGNA"
+        ]
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_present_both",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "girl": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       }
+      },
+      "reason": "dosha in both charts; mutual cancellation not applied",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_SIGN_EXCEPTION:LAGNA",
+     "tier": "T0",
+     "source": "R-KJ-03 Raman Muhurtha p99-100",
+     "chart": "boy"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_one_sided"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_present_both"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T16_kuja_mutual_cancel",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_venus": 2
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Vrishabha",
+    "house_from_lagna": 7
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_cancelled_mutual",
+      "valid": true,
+      "computed_value": null,
+      "reason": "Raman p99: dosha in both cancels",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "VENUS"
+        ],
+        "strength": 3
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_present_both",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "VENUS"
+        ],
+        "strength": 3
+       },
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       }
+      },
+      "reason": "dosha in both charts; mutual cancellation not applied",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "VENUS"
+        ],
+        "strength": 3
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_CANCELLED_MUTUAL",
+     "tier": "T0",
+     "source": "R-KJ-05 Raman Muhurtha p99"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_cancelled_mutual"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_present_both"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T17_kuja_house1_MC_scheme",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_lagna": 1
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Simha",
+    "house_from_lagna": 8
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA",
+   "KUJA_HOUSE_SCHEME": "MC_PIYUSHADHARA_LAGNA_VERSE"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_one_sided",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "girl": null
+      },
+      "reason": "dosha in one chart only",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": [
+         "LAGNA"
+        ]
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_present_both",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       }
+      },
+      "reason": "dosha in both charts; mutual cancellation not applied",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_SIGN_EXCEPTION:LAGNA",
+     "tier": "T0",
+     "source": "R-KJ-03 Raman Muhurtha p99-100",
+     "chart": "girl"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_one_sided"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_present_both"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T17b_kuja_house1_Kerala_scheme",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_lagna": 1
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Simha",
+    "house_from_lagna": 8
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_clear",
+      "valid": true,
+      "computed_value": null,
+      "reason": "neither chart has an effective dosha",
+      "boy": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": []
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      },
+      "girl": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": [
+         "LAGNA"
+        ]
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_one_sided",
+      "valid": true,
+      "computed_value": {
+       "boy": null,
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       }
+      },
+      "reason": "dosha in one chart only",
+      "boy": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": []
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_SIGN_EXCEPTION:LAGNA",
+     "tier": "T0",
+     "source": "R-KJ-03 Raman Muhurtha p99-100",
+     "chart": "girl"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_clear"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_one_sided"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T18_kuja_conjunction_chain",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_moon": 8,
+    "conj_jupiter": true
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Tula",
+    "house_from_lagna": 12
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_clear",
+      "valid": true,
+      "computed_value": null,
+      "reason": "neither chart has an effective dosha",
+      "boy": {
+       "status": "kuja_cancelled_conjunction",
+       "valid": true,
+       "computed_value": [
+        "MOON"
+       ],
+       "reason": "Raman Muhurtha p100: Mars with Jupiter or Moon"
+      },
+      "girl": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": [
+         "LAGNA"
+        ]
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_present_both",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       }
+      },
+      "reason": "dosha in both charts; mutual cancellation not applied",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_CANCELLED_CONJUNCTION",
+     "tier": "T0",
+     "source": "R-KJ-04 Raman Muhurtha p100",
+     "chart": "boy"
+    },
+    {
+     "system": "kuja",
+     "id": "KUJA_SIGN_EXCEPTION:LAGNA",
+     "tier": "T0",
+     "source": "R-KJ-03 Raman Muhurtha p99-100",
+     "chart": "girl"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_clear"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_present_both"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T18b_kuja_benefic_aspect",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Mesha",
+    "house_from_moon": 8,
+    "benefic_aspect": true
+   }
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1,
+   "kuja": {
+    "mars_sign": "Tula",
+    "house_from_lagna": 12
+   }
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_clear",
+      "valid": true,
+      "computed_value": null,
+      "reason": "neither chart has an effective dosha",
+      "boy": {
+       "status": "kuja_cancelled_benefic_aspect",
+       "valid": true,
+       "computed_value": [
+        "MOON"
+       ],
+       "reason": "BPHS Stri-jataka (SECONDARY report only)"
+      },
+      "girl": {
+       "status": "kuja_none",
+       "valid": true,
+       "computed_value": {
+        "refs": [],
+        "sign_exempted": [
+         "LAGNA"
+        ]
+       },
+       "reason": "no reference point gives Mars in a dosha house after exceptions"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_present_both",
+      "valid": true,
+      "computed_value": {
+       "boy": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "girl": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       }
+      },
+      "reason": "dosha in both charts; mutual cancellation not applied",
+      "boy": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "MOON"
+        ],
+        "strength": 2
+       },
+       "reason": "Mars in dosha house"
+      },
+      "girl": {
+       "status": "kuja_present",
+       "valid": true,
+       "computed_value": {
+        "refs": [
+         "LAGNA"
+        ],
+        "strength": 1
+       },
+       "reason": "Mars in dosha house"
+      }
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "kuja",
+     "id": "KUJA_CANCELLED_BENEFIC_ASPECT",
+     "tier": "T2",
+     "source": "R-KJ-06 SECONDARY web article",
+     "chart": "boy"
+    },
+    {
+     "system": "kuja",
+     "id": "KUJA_SIGN_EXCEPTION:LAGNA",
+     "tier": "T0",
+     "source": "R-KJ-03 Raman Muhurtha p99-100",
+     "chart": "girl"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_clear"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_present_both"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T19_kuja_missing",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "KUJA"
+  },
+  "result": {
+   "systems": {
+    "kuja": {
+     "with_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "without_cancellations": {
+      "status": "kuja_not_evaluated",
+      "valid": false,
+      "computed_value": [
+       "kuja_input_missing",
+       "kuja_input_missing"
+      ],
+      "reason": "kuja input missing or malformed",
+      "boy": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      },
+      "girl": {
+       "status": "kuja_input_missing",
+       "valid": false,
+       "computed_value": null,
+       "reason": "kuja inputs absent"
+      }
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "kuja": "kuja_not_evaluated"
+     },
+     "without_cancellations": {
+      "kuja": "kuja_not_evaluated"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T20_dk_pass",
+  "boy": {
+   "nakshatra": 8,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 27,
+   "pada": 4
+  },
+  "config_overrides": {
+   "MODE": "DASHAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 7,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 9,
+       "tara": 9,
+       "paryaya": 1,
+       "rasi_count": 5,
+       "overrides": [
+        "KP_EXCEPTION_RASI",
+        "RAMAN_SD"
+       ],
+       "notes": [
+        "tara 9 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 5,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 9,
+       "tara": 9,
+       "paryaya": 1,
+       "rasi_count": 5,
+       "overrides": [],
+       "notes": [
+        "tara 9 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "dashakoota",
+     "id": "KP_EXCEPTION_RASI",
+     "tier": "T0",
+     "source": "R-DK-12 Kalaprakasika p76"
+    },
+    {
+     "system": "dashakoota",
+     "id": "RAMAN_SD",
+     "tier": "T0 / T4 truncated",
+     "source": "R-DK-13 Raman Muhurtha p93"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     },
+     "without_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T21_dk_same_pair_as_T06",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 6,
+   "pada": 1
+  },
+  "config_overrides": {
+   "MODE": "DASHAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 8,
+       "checks": {
+        "dina": true,
+        "gana": true,
+        "mahendra": false,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": true,
+        "rasyadhipati": true,
+        "vasya": false,
+        "rajju": true,
+        "vedha": true
+       },
+       "count_bride_to_groom": 23,
+       "tara": 5,
+       "paryaya": 3,
+       "rasi_count": 11,
+       "overrides": [],
+       "notes": [
+        "3rd paryaya: no evil"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     },
+     "without_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T22_dk_stree_deergha_7_vs_13_vs_15",
+  "boy": {
+   "nakshatra": 23,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 3
+  },
+  "config_overrides": {
+   "MODE": "DASHAKOOTA"
+  },
+  "result": {
+   "systems": {
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_refer_to_omen",
+      "valid": true,
+      "computed_value": {
+       "agreements": 4,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": false,
+        "vasya": true,
+        "rajju": false,
+        "vedha": false
+       },
+       "count_bride_to_groom": 10,
+       "tara": 1,
+       "paryaya": 2,
+       "rasi_count": 4,
+       "overrides": [],
+       "notes": [
+        "tara 1 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: fewer than five agree; be guided by omen (sakuna)"
+     },
+     "without_cancellations": {
+      "status": "dk_refer_to_omen",
+      "valid": true,
+      "computed_value": {
+       "agreements": 4,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": false,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": false,
+        "vasya": true,
+        "rajju": false,
+        "vedha": false
+       },
+       "count_bride_to_groom": 10,
+       "tara": 1,
+       "paryaya": 2,
+       "rasi_count": 4,
+       "overrides": [],
+       "notes": [
+        "tara 1 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: fewer than five agree; be guided by omen (sakuna)"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "dashakoota": "dk_refer_to_omen"
+     },
+     "without_cancellations": {
+      "dashakoota": "dk_refer_to_omen"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T22b_sd7",
+  "boy": {
+   "nakshatra": 23,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 14,
+   "pada": 3
+  },
+  "config_overrides": {
+   "MODE": "DASHAKOOTA",
+   "DK_STREE_DEERGHA": 7
+  },
+  "result": {
+   "systems": {
+    "dashakoota": {
+     "with_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 5,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": false,
+        "vasya": true,
+        "rajju": false,
+        "vedha": false
+       },
+       "count_bride_to_groom": 10,
+       "tara": 1,
+       "paryaya": 2,
+       "rasi_count": 4,
+       "overrides": [],
+       "notes": [
+        "tara 1 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "without_cancellations": {
+      "status": "dk_pass_min_agreements",
+      "valid": true,
+      "computed_value": {
+       "agreements": 5,
+       "checks": {
+        "dina": false,
+        "gana": true,
+        "mahendra": true,
+        "stree_deergha": true,
+        "yoni": true,
+        "rasi": false,
+        "rasyadhipati": false,
+        "vasya": true,
+        "rajju": false,
+        "vedha": false
+       },
+       "count_bride_to_groom": 10,
+       "tara": 1,
+       "paryaya": 2,
+       "rasi_count": 4,
+       "overrides": [],
+       "notes": [
+        "tara 1 not listed good or bad (config)"
+       ]
+      },
+      "reason": "KP p76: at least five of ten agree"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     },
+     "without_cancellations": {
+      "dashakoota": "dk_pass_min_agreements"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T23_pm_chitta_override",
+  "boy": {
+   "nakshatra": 1,
+   "pada": 1,
+   "mutual_love": true
+  },
+  "girl": {
+   "nakshatra": 6,
+   "pada": 1,
+   "mutual_love": true
+  },
+  "config_overrides": {
+   "MODE": "PRASNA_MARGA"
+  },
+  "result": {
+   "systems": {
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_accept_chitta_override",
+      "valid": true,
+      "computed_value": null,
+      "reason": "PM XXI.54-55: mutual love overrides other agreement"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "good",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "bad",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "good",
+        "varna": "bad",
+        "yoni_sex_31": "good",
+        "gana": "fairly_good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "bad",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 2,
+       "rasi_count": 11,
+       "star_count": 23,
+       "navamsha_count": 89,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": true
+    }
+   },
+   "cancellations_fired": [
+    {
+     "system": "prasna_marga",
+     "id": "PM_CHITTA_OVERRIDE",
+     "tier": "T0",
+     "source": "R-PM-21 PM XXI.54-55"
+    }
+   ],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "prasna_marga": "pm_accept_chitta_override"
+     },
+     "without_cancellations": {
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ },
+ {
+  "id": "T24_pm_report",
+  "boy": {
+   "nakshatra": 8,
+   "pada": 1
+  },
+  "girl": {
+   "nakshatra": 27,
+   "pada": 4
+  },
+  "config_overrides": {
+   "MODE": "PRASNA_MARGA"
+  },
+  "result": {
+   "systems": {
+    "prasna_marga": {
+     "with_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "admissible",
+        "yoni_sex_31": "good",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 5,
+       "star_count": 9,
+       "navamsha_count": 30,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "without_cancellations": {
+      "status": "pm_core_incomplete",
+      "valid": true,
+      "computed_value": {
+       "items": {
+        "rasi": "bad",
+        "rasyadhipa": "good",
+        "vasya": "absent",
+        "dina": "good",
+        "navamsha_88_108": "good",
+        "mahendra": "absent",
+        "stree_deergha": "absent",
+        "varna": "admissible",
+        "yoni_sex_31": "good",
+        "gana": "good",
+        "pakshi": "unspecified",
+        "vedha": "good",
+        "vedha_division": "good",
+        "bhuta": "passable_or_good",
+        "rajju_3x9": "good",
+        "aya_vyaya": "bad"
+       },
+       "core_items_agreeing": 1,
+       "rasi_count": 5,
+       "star_count": 9,
+       "navamsha_count": 30,
+       "aya": 2,
+       "vyaya": 3
+      },
+      "reason": "PM XXI.69: at least one core item lacking"
+     },
+     "verdict_differs": false
+    }
+   },
+   "cancellations_fired": [],
+   "overall": {
+    "status": "report_both_modes",
+    "valid": true,
+    "computed_value": {
+     "with_cancellations": {
+      "prasna_marga": "pm_core_incomplete"
+     },
+     "without_cancellations": {
+      "prasna_marga": "pm_core_incomplete"
+     }
+    },
+    "reason": "D-4: both modes reported side by side; end user chooses; no merged verdict"
+   }
+  }
+ }
+]

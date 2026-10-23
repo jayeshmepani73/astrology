@@ -1,0 +1,132 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index d78aa9a..91f212f 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2143,24 +2143,80 @@ class YogaVerifier:
+ 
+         return True
+ 
++    @staticmethod
++    def _vsign(lon, v="D1"):
++        """Varga sign from a D1 longitude: D1, D9 (navamsa), D3 (Parashari drekkana)."""
++        lon = lon % 360.0
++        s = int(lon // 30)
++        if v == "D1":
++            return s
++        if v == "D9":
++            return int(lon * 9 // 30) % 12
++        if v == "D3":
++            return (s + 4 * int((lon % 30) // 10)) % 12
++        raise ValueError(v)
++
++    def _is_benefic(self, ctx, p):
++        """Natural benefic test. Pluggable: ctx['benefic_fn'](p, ctx) overrides.
++        Moon (default, moon_paksha/report.md): benefic iff Shukla paksha,
++        elongation (Moon-Sun) mod 360 in [0,180). ctx['moon_nature']:
++        'paksha' (default) | 'ashtami' (90<=e<270) | 'always' (legacy: Moon
++        always benefic). If the Sun is absent, falls back to 'always'."""
++        fn = ctx.get("benefic_fn")
++        if callable(fn):
++            return bool(fn(p, ctx))
++        if p in ("Jupiter", "Venus", "Mercury"):
++            return True
++        if p != "Moon":
++            return False
++        mode = ctx.get("moon_nature", "paksha")
++        pl = ctx["planets"]
++        if mode == "always" or "Sun" not in pl or "Moon" not in pl:
++            return True
++        e = (pl["Moon"] - pl["Sun"]) % 360.0
++        if mode == "ashtami":
++            return 90.0 <= e < 270.0
++        return e < 180.0
++
++    def _is_malefic_graha(self, ctx, p):
++        """Sun/Mars/Saturn and the non-benefic Moon (nodes excluded; argala)."""
++        fn = ctx.get("malefic_fn")
++        if callable(fn):
++            return bool(fn(p, ctx))
++        if p in ("Sun", "Mars", "Saturn"):
++            return True
++        return p == "Moon" and not self._is_benefic(ctx, p)
++
+     def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,
+-                            include_self_in_kendra=False):
+-        """
+-        Neechabhanga - Phaladeepika 7.26-7.29, Jataka Parijata 7.13.
+-        (No neechabhanga verse in BPHS - see audit_C.md.)
+-        A debilitated graha (Sun..Saturn; nodes excluded) has its fall cancelled if:
+-          R1 lord of the debilitation sign is in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
+-          R2 lord of the planet's EXALTATION sign is in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
+-          R3 those two lords are in mutual kendras (PD 7.27)
+-          R4 the debilitated planet is aspected by its sign lord (PD 7.28)
+-        Option include_exalted_here_variant: the planet exalted in the
+-        debilitation sign in kendra ("according to some" - translator note).
++                            include_self_in_kendra=False,
++                            include_pd_7_28_aspect=False,
++                            include_jp_7_14=False):
++        """
++        Neechabhanga - Phaladeepika 7.26, 7.27, 7.29 (Sastri 1950, library OCR);
++        Jataka Parijata 7.13 (Sastri Vol I, library OCR). No verse in BPHS.
++        Default tree (debilitated graha Sun..Saturn; nodes excluded):
++          R1 lord of the debilitation sign in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
++          R2 lord of the planet's exaltation sign in a kendra from Lagna or Moon (same)
++          (PD 7.27 "kendre": both lords in kendra - implied by R1/R2, kept as
++           grade only; the earlier "mutual kendra" reading was removed after
++           red-team C-1. Sastri's English says "mutually"; not coded.)
++        Options (all off by default; labelled extensions):
++          include_pd_7_28_aspect - debilitated planet aspected by its sign lord
++            (PD 7.28; red-team C-2: general raja-yoga verse, extension).
++          include_exalted_here_variant - planet exalted in that sign in kendra
++            (PD 7.26 translator note "according to some"; red-team C-3).
++          include_self_in_kendra - the debilitated planet itself in kendra
++            (translator note, not verse).
++          include_jp_7_14 - lord of the debilitated planet's navamsa in
++            kendra/trikona AND (Janma lagna movable OR L1 in a movable-sign
++            navamsa) (JP 7.14, Sastri Vol I).
+         """
+         from astrology.constants import EXALTATION_SIGNS
+         from astrology.horoscope.aspects import get_aspects_to_planet as _asp
+         pl = ctx["planets"]
++        asc = ctx["asc_sign"]
+         moon = pl.get("Moon")
+-        refs = [ctx["asc_sign"]] + ([get_sign(moon)] if moon is not None else [])
++        refs = [asc] + ([get_sign(moon)] if moon is not None else [])
+ 
+         def in_kendra(p):
+             if p not in pl:
+@@ -2177,16 +2233,19 @@ class YogaVerifier:
+             ex_lord = get_sign_lord(EXALTATION_SIGNS[p])
+             if in_kendra(deb_lord) or in_kendra(ex_lord):
+                 return True
+-            if deb_lord in pl and ex_lord in pl and deb_lord != ex_lord:
+-                d = ((get_sign(pl[ex_lord]) - get_sign(pl[deb_lord])) % 12) + 1
+-                if d in [1, 4, 7, 10]:
+-                    return True
+-            if deb_lord != p and deb_lord in _asp(p, pl):
++            if include_pd_7_28_aspect and deb_lord != p and deb_lord in _asp(p, pl):
+                 return True
+             if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+                 return True
+-            if include_self_in_kendra and in_kendra(p):  # translator note to PD 7.26-30
++            if include_self_in_kendra and in_kendra(p):
+                 return True
++            if include_jp_7_14:
++                nl = get_sign_lord(self._vsign(pl[p], "D9"))
++                l1 = get_house_lord(1, asc)
++                if nl in pl and self._hn(ctx, nl) in (1, 4, 5, 7, 9, 10):
++                    l1_mov = l1 in pl and self._vsign(pl[l1], "D9") in MOVABLE_SIGNS
++                    if asc in MOVABLE_SIGNS or l1_mov:
++                        return True
+         return False
+ 
+     def _check_sunapha(self, ctx):
+@@ -4600,7 +4659,7 @@ class YogaVerifier:
+ 
+         return False
+ 
+-    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=True):
++    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=False):
+         """
+         Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).
+         Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);

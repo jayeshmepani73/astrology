@@ -1,0 +1,81 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 71489a3..8f233e0 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -8947,39 +8947,46 @@ class YogaVerifier:
+ 
+     # --- Group 8: Gauri ---
+ 
+-    def _check_gauri(self, ctx):
+-        """Gauri (Shiva Hora): 10th Lord's Navamsa dispositor exalted + LL in 10th."""
+-        planets = ctx["planets"]
+-        asc_sign = ctx["asc_sign"]
++    def _check_gauri(self, ctx, school="raman_primary"):
++        """
++        Gauri - Raman, 300 Combinations (1947) #28:
++        lord of the navamsa occupied by the 10th lord is in the 10th house,
++        exalted, and conjoined with the Lagna lord.
++        school="raman_alternate": 9th lord and Moon both in own/exaltation
++        signs that are kendras or trikonas (Raman's 'another school').
++        """
++        pl = ctx["planets"]
++        asc = ctx["asc_sign"]
++        if school == "raman_alternate":
++            l9 = get_house_lord(9, asc)
++            for p in (l9, "Moon"):
++                if p not in pl:
++                    return False
++                h = get_house_num_from_lagna(get_sign(pl[p]), asc)
++                if get_planet_dignity(p, pl[p]) not in ("Exalted", "Own", "Moolatrikona"):
++                    return False
++                if not (check_kendra(h) or check_trikona(h)):
++                    return False
++            return True
+         ll = ctx["asc_lord"]
+-        # Check LL in 10th house
+-        ll_h = get_house_num_from_lagna(get_sign(planets[ll]), asc_sign)
+-        if ll_h != 10:
+-            return False
+-        # Get 10th Lord
+-        l10 = get_house_lord(10, asc_sign)
+-        if not l10 or l10 not in planets:
++        l10 = get_house_lord(10, asc)
++        if ll not in pl or not l10 or l10 not in pl:
+             return False
+-        # Get 10th Lord's Navamsa sign (D9)
+-        charts = ctx.get("charts", {})
+-        d9 = charts.get("D9", {})
+-        if d9 and l10 in d9:
++        d9 = ctx.get("charts", {}).get("D9", {})
++        if l10 in d9:
+             nav_sign = get_sign(d9[l10])
+         else:
+-            # Fallback: compute navamsa sign from longitude
+-            l10_lon = planets[l10]
+-            nav_sign = int((l10_lon % 30) / (30.0 / 9.0)) % 12
+-        nav_lord = get_sign_lord(nav_sign)
+-        if nav_lord not in planets:
++            nav_sign = int((pl[l10] % 360.0) * 9 // 30) % 12  # standard navamsa
++        nl = get_sign_lord(nav_sign)
++        if nl not in pl:
+             return False
+-        nav_lord_dig = get_planet_dignity(nav_lord, planets[nav_lord])
+-        if nav_lord_dig != "Exalted":
++        nl_sign = get_sign(pl[nl])
++        if get_house_num_from_lagna(nl_sign, asc) != 10:
+             return False
+-        return {
+-            "lagna_lord": ll,
+-            "10th_lord": l10,
+-            "navamsa_dispositor": nav_lord,
+-            "dispositor_dignity": nav_lord_dig,
+-            "is_formed": True,
+-            "note": "10L Navamsa lord exalted + LL in 10th. Grace of Goddess Gauri per Shiva Hora.",
+-        }
++        if get_planet_dignity(nl, pl[nl]) != "Exalted":
++            return False
++        if get_sign(pl[ll]) != nl_sign:
++            return False
++        return {"lagna_lord": ll, "10th_lord": l10, "navamsa_dispositor": nl,
++                "is_formed": True, "note": "Raman #28 (1947)"}
++

@@ -1,0 +1,34 @@
+[
+ {
+  "cell": "Ashva(row)/Simha(col) vs Simha/Ashva",
+  "transcribed": "2 vs 1",
+  "scan_reading": "row Ashva, col Simha glyph is १ (1), same shape as Simha/Ashva १",
+  "finding": "TRANSCRIPTION ERROR: should be 1; symmetric 1/1",
+  "confidence": "medium-high",
+  "applied_in": "YONI_CELL_POLICY=SCAN_REREAD"
+ },
+ {
+  "cell": "Ashva/Mesha vs Mesha/Ashva",
+  "transcribed": "3 vs 2",
+  "scan_reading": "Ashva row Mesha col clearly ३ (3); Mesha row Ashva col clearly २ (2)",
+  "finding": "ASYMMETRY IS IN THE PRINTED TABLE (not a transcription error)",
+  "confidence": "high",
+  "applied_in": "kept as printed; flagged YONI_ASYMMETRIC_CELL_USED"
+ },
+ {
+  "cell": "Ashva/Sarpa vs Sarpa/Ashva",
+  "transcribed": "2 vs 1",
+  "scan_reading": "Ashva row Sarpa col (yoni_R.png) clearly २ (2); Sarpa row Ashva col clearly १ (1)",
+  "finding": "ASYMMETRY IS IN THE PRINTED TABLE",
+  "confidence": "high",
+  "applied_in": "kept as printed; flagged"
+ },
+ {
+  "cell": "Mahisha/Gaja vs Gaja/Mahisha",
+  "transcribed": "1 vs 2",
+  "scan_reading": "Gaja row Mahisha col clearly २ (2); Mahisha row Gaja col glyph is broken/faint (reads like a damaged १)",
+  "finding": "UNRESOLVED: damaged glyph; probably printed asymmetric 1 vs 2",
+  "confidence": "low",
+  "applied_in": "kept 1 as transcribed; flagged; needs a better scan or another printing"
+ }
+]

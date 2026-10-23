@@ -1,0 +1,3205 @@
+{
+ "nakshatras": [
+  {
+   "idx": 1,
+   "nakshatra": "Ashvini",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Ashva",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Brahmana",
+   "pakshi_PM_XXI_37": "Bharandha",
+   "bhuta_PM_XXI_47": "Prithvi",
+   "gotra_KP_p77": "Marichi",
+   "gotra_PM_XXI_35": "Marichi",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Mesha|p2:Mesha|p3:Mesha|p4:Mesha"
+  },
+  {
+   "idx": 2,
+   "nakshatra": "Bharani",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Gaja",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Kshatriya",
+   "pakshi_PM_XXI_37": "Bharandha",
+   "bhuta_PM_XXI_47": "Prithvi",
+   "gotra_KP_p77": "Marichi",
+   "gotra_PM_XXI_35": "Vasishtha",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Mesha|p2:Mesha|p3:Mesha|p4:Mesha"
+  },
+  {
+   "idx": 3,
+   "nakshatra": "Krittika",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Mesha",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Vaishya",
+   "pakshi_PM_XXI_37": "Bharandha",
+   "bhuta_PM_XXI_47": "Prithvi",
+   "gotra_KP_p77": "Marichi",
+   "gotra_PM_XXI_35": "Angirasa",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Mesha|p2:Vrishabha|p3:Vrishabha|p4:Vrishabha"
+  },
+  {
+   "idx": 4,
+   "nakshatra": "Rohini",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Sarpa",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 3,
+   "varna_PM_XXI_27": "Shudra",
+   "pakshi_PM_XXI_37": "Bharandha",
+   "bhuta_PM_XXI_47": "Prithvi",
+   "gotra_KP_p77": "Marichi",
+   "gotra_PM_XXI_35": "Atri",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Vrishabha|p2:Vrishabha|p3:Vrishabha|p4:Vrishabha"
+  },
+  {
+   "idx": 5,
+   "nakshatra": "Mrigashira",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Sarpa",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "H",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "E",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Shiro",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 1,
+   "nadi5_index_Garga_with_Abhijit": 1,
+   "varna_PM_XXI_27": "Anuloma",
+   "pakshi_PM_XXI_37": "Bharandha",
+   "bhuta_PM_XXI_47": "Prithvi",
+   "gotra_KP_p77": "Vasishtha",
+   "gotra_PM_XXI_35": "Pulaha",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Vrishabha|p2:Vrishabha|p3:Mithuna|p4:Mithuna"
+  },
+  {
+   "idx": 6,
+   "nakshatra": "Ardra",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Shvana",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 2,
+   "nadi5_index_Garga_with_Abhijit": 2,
+   "varna_PM_XXI_27": "Pratiloma",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Vasishtha",
+   "gotra_PM_XXI_35": "UNMAPPED",
+   "rina_varga_PM_XXI_60": "1",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Mithuna|p2:Mithuna|p3:Mithuna|p4:Mithuna"
+  },
+  {
+   "idx": 7,
+   "nakshatra": "Punarvasu",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Marjara",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 3,
+   "nadi5_index_Garga_with_Abhijit": 3,
+   "varna_PM_XXI_27": "Brahmana",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Vasishtha",
+   "gotra_PM_XXI_35": "Kratu",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Mithuna|p2:Mithuna|p3:Mithuna|p4:Karka"
+  },
+  {
+   "idx": 8,
+   "nakshatra": "Pushya",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Mesha",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Kshatriya",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Vasishtha",
+   "gotra_PM_XXI_35": "UNMAPPED",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Karka|p2:Karka|p3:Karka|p4:Karka"
+  },
+  {
+   "idx": 9,
+   "nakshatra": "Ashlesha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Marjara",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Vaishya",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Angiras",
+   "gotra_PM_XXI_35": "Vasishtha",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Karka|p2:Karka|p3:Karka|p4:Karka"
+  },
+  {
+   "idx": 10,
+   "nakshatra": "Magha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Mushaka",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Shudra",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Angiras",
+   "gotra_PM_XXI_35": "Angirasa",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Simha|p2:Simha|p3:Simha|p4:Simha"
+  },
+  {
+   "idx": 11,
+   "nakshatra": "PurvaPhalguni",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Mushaka",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Anuloma",
+   "pakshi_PM_XXI_37": "Pingala",
+   "bhuta_PM_XXI_47": "Jala",
+   "gotra_KP_p77": "Angiras",
+   "gotra_PM_XXI_35": "Marichi|Atri",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Simha|p2:Simha|p3:Simha|p4:Simha"
+  },
+  {
+   "idx": 12,
+   "nakshatra": "UttaraPhalguni",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Go",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 3,
+   "nadi5_index_Garga_with_Abhijit": 3,
+   "varna_PM_XXI_27": "Pratiloma",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Teja",
+   "gotra_KP_p77": "Angiras",
+   "gotra_PM_XXI_35": "Pulaha",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Simha|p2:Kanya|p3:Kanya|p4:Kanya"
+  },
+  {
+   "idx": 13,
+   "nakshatra": "Hasta",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Mahisha",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 2,
+   "nadi5_index_Garga_with_Abhijit": 2,
+   "varna_PM_XXI_27": "Brahmana",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Teja",
+   "gotra_KP_p77": "Atri",
+   "gotra_PM_XXI_35": "UNMAPPED",
+   "rina_varga_PM_XXI_60": "1",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Kanya|p2:Kanya|p3:Kanya|p4:Kanya"
+  },
+  {
+   "idx": 14,
+   "nakshatra": "Chitra",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Vyaghra",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Shiro",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 1,
+   "nadi5_index_Garga_with_Abhijit": 1,
+   "varna_PM_XXI_27": "Kshatriya",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Teja",
+   "gotra_KP_p77": "Atri",
+   "gotra_PM_XXI_35": "Kratu",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Kanya|p2:Kanya|p3:Tula|p4:Tula"
+  },
+  {
+   "idx": 15,
+   "nakshatra": "Swati",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Mahisha",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 1,
+   "nadi5_index_Garga_with_Abhijit": 1,
+   "varna_PM_XXI_27": "Vaishya",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Teja",
+   "gotra_KP_p77": "Atri",
+   "gotra_PM_XXI_35": "Marichi",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Tula|p2:Tula|p3:Tula|p4:Tula"
+  },
+  {
+   "idx": 16,
+   "nakshatra": "Vishakha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Vyaghra",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 2,
+   "nadi5_index_Garga_with_Abhijit": 2,
+   "varna_PM_XXI_27": "Shudra",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Teja",
+   "gotra_KP_p77": "Atri",
+   "gotra_PM_XXI_35": "Vasishtha",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Tula|p2:Tula|p3:Tula|p4:Vrischika"
+  },
+  {
+   "idx": 17,
+   "nakshatra": "Anuradha",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Mriga",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 3,
+   "nadi5_index_Garga_with_Abhijit": 3,
+   "varna_PM_XXI_27": "Anuloma",
+   "pakshi_PM_XXI_37": "Kaka",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulastya",
+   "gotra_PM_XXI_35": "Angirasa",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Vrischika|p2:Vrischika|p3:Vrischika|p4:Vrischika"
+  },
+  {
+   "idx": 18,
+   "nakshatra": "Jyeshtha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Mriga",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Pratiloma",
+   "pakshi_PM_XXI_37": "Kukkuta",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulastya",
+   "gotra_PM_XXI_35": "Atri",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Vrischika|p2:Vrischika|p3:Vrischika|p4:Vrischika"
+  },
+  {
+   "idx": 19,
+   "nakshatra": "Mula",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Shvana",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "H",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "E",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Brahmana",
+   "pakshi_PM_XXI_37": "Kukkuta",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulastya",
+   "gotra_PM_XXI_35": "Pulaha",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Dhanu|p2:Dhanu|p3:Dhanu|p4:Dhanu"
+  },
+  {
+   "idx": 20,
+   "nakshatra": "PurvaAshadha",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Vanara",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 5,
+   "nadi5_index_Garga_with_Abhijit": 5,
+   "varna_PM_XXI_27": "Kshatriya",
+   "pakshi_PM_XXI_37": "Kukkuta",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulastya",
+   "gotra_PM_XXI_35": "UNMAPPED",
+   "rina_varga_PM_XXI_60": "1",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Dhanu|p2:Dhanu|p3:Dhanu|p4:Dhanu"
+  },
+  {
+   "idx": 21,
+   "nakshatra": "UttaraAshadha",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Nakula",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 4,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Vaishya",
+   "pakshi_PM_XXI_37": "Kukkuta",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulaha",
+   "gotra_PM_XXI_35": "Kratu",
+   "rina_varga_PM_XXI_60": "1|3",
+   "kp_same_star": "neutral",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Dhanu|p2:Makara|p3:Makara|p4:Makara"
+  },
+  {
+   "idx": 22,
+   "nakshatra": "Shravana",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Vanara",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 4,
+   "nadi5_index_Garga_no_Abhijit": 3,
+   "nadi5_index_Garga_with_Abhijit": 2,
+   "varna_PM_XXI_27": "Shudra",
+   "pakshi_PM_XXI_37": "Kukkuta",
+   "bhuta_PM_XXI_47": "Vayu",
+   "gotra_KP_p77": "Pulaha",
+   "gotra_PM_XXI_35": "Vasishtha",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Makara|p2:Makara|p3:Makara|p4:Makara"
+  },
+  {
+   "idx": 23,
+   "nakshatra": "Dhanishtha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Simha",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "F",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Shiro",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 3,
+   "nadi5_index_Garga_no_Abhijit": 2,
+   "nadi5_index_Garga_with_Abhijit": 1,
+   "varna_PM_XXI_27": "Anuloma",
+   "pakshi_PM_XXI_37": "Mayura",
+   "bhuta_PM_XXI_47": "Akasha",
+   "gotra_KP_p77": "Pulaha",
+   "gotra_PM_XXI_35": "Angirasa",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Makara|p2:Makara|p3:Kumbha|p4:Kumbha"
+  },
+  {
+   "idx": 24,
+   "nakshatra": "Shatabhisha",
+   "gana_MC6_29": "Rakshasa",
+   "yoni_MC6_25": "Ashva",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "H",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "E",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Kantha",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 1,
+   "nadi5_index_Garga_with_Abhijit": 1,
+   "varna_PM_XXI_27": "Pratiloma",
+   "pakshi_PM_XXI_37": "Mayura",
+   "bhuta_PM_XXI_47": "Akasha",
+   "gotra_KP_p77": "Kratu(OCR 'Grutha')",
+   "gotra_PM_XXI_35": "Atri",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": true,
+   "padas_by_rashi": "p1:Kumbha|p2:Kumbha|p3:Kumbha|p4:Kumbha"
+  },
+  {
+   "idx": 25,
+   "nakshatra": "PurvaBhadrapada",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Simha",
+   "sex_Raman_p82": "M",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Adi",
+   "rajju5_KP": "Nabhi/Udara",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 1,
+   "nadi5_index_Garga_with_Abhijit": 2,
+   "varna_PM_XXI_27": "Brahmana",
+   "pakshi_PM_XXI_37": "Mayura",
+   "bhuta_PM_XXI_47": "Akasha",
+   "gotra_KP_p77": "Kratu(OCR 'Grutha')",
+   "gotra_PM_XXI_35": "Pulaha",
+   "rina_varga_PM_XXI_60": "2",
+   "kp_same_star": "avoid",
+   "jyotirnibandha_same_star_ok": false,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Kumbha|p2:Kumbha|p3:Kumbha|p4:Mina"
+  },
+  {
+   "idx": 26,
+   "nakshatra": "UttaraBhadrapada",
+   "gana_MC6_29": "Manushya",
+   "yoni_MC6_25": "Go",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "M",
+   "sex_PM_XXI_31": "M",
+   "nadi3_MC6_34": "Madhya",
+   "rajju5_KP": "Kati/Ooru",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 1,
+   "nadi5_index_Garga_no_Abhijit": 2,
+   "nadi5_index_Garga_with_Abhijit": 3,
+   "varna_PM_XXI_27": "Kshatriya",
+   "pakshi_PM_XXI_37": "Mayura",
+   "bhuta_PM_XXI_47": "Akasha",
+   "gotra_KP_p77": "Kratu(OCR 'Grutha')",
+   "gotra_PM_XXI_35": "UNMAPPED",
+   "rina_varga_PM_XXI_60": "UNMAPPED",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Mina|p2:Mina|p3:Mina|p4:Mina"
+  },
+  {
+   "idx": 27,
+   "nakshatra": "Revati",
+   "gana_MC6_29": "Deva",
+   "yoni_MC6_25": "Gaja",
+   "sex_Raman_p82": "F",
+   "sex_Kalaprakasika_p77": "M",
+   "sex_PM_XXI_30": "F",
+   "sex_PM_XXI_31": "F",
+   "nadi3_MC6_34": "Antya",
+   "rajju5_KP": "Pada",
+   "nadi4_index_Garga_if_not_Abhijit_pada": 2,
+   "nadi5_index_Garga_no_Abhijit": 3,
+   "nadi5_index_Garga_with_Abhijit": 4,
+   "varna_PM_XXI_27": "Vaishya",
+   "pakshi_PM_XXI_37": "Mayura",
+   "bhuta_PM_XXI_47": "Akasha",
+   "gotra_KP_p77": "Kratu(OCR 'Grutha')",
+   "gotra_PM_XXI_35": "Kratu",
+   "rina_varga_PM_XXI_60": "3",
+   "kp_same_star": "excellent",
+   "jyotirnibandha_same_star_ok": true,
+   "pm_same_star_forbidden": false,
+   "padas_by_rashi": "p1:Mina|p2:Mina|p3:Mina|p4:Mina"
+  }
+ ],
+ "padas": [
+  {
+   "global_pada": 1,
+   "nakshatra": "Ashvini",
+   "pada": 1,
+   "rashi": "Mesha",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 2,
+   "nakshatra": "Ashvini",
+   "pada": 2,
+   "rashi": "Mesha",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 3,
+   "nakshatra": "Ashvini",
+   "pada": 3,
+   "rashi": "Mesha",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 4,
+   "nakshatra": "Ashvini",
+   "pada": 4,
+   "rashi": "Mesha",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 5,
+   "nakshatra": "Bharani",
+   "pada": 1,
+   "rashi": "Mesha",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 6,
+   "nakshatra": "Bharani",
+   "pada": 2,
+   "rashi": "Mesha",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 7,
+   "nakshatra": "Bharani",
+   "pada": 3,
+   "rashi": "Mesha",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 8,
+   "nakshatra": "Bharani",
+   "pada": 4,
+   "rashi": "Mesha",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 9,
+   "nakshatra": "Krittika",
+   "pada": 1,
+   "rashi": "Mesha",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 10,
+   "nakshatra": "Krittika",
+   "pada": 2,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 11,
+   "nakshatra": "Krittika",
+   "pada": 3,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 12,
+   "nakshatra": "Krittika",
+   "pada": 4,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 13,
+   "nakshatra": "Rohini",
+   "pada": 1,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 14,
+   "nakshatra": "Rohini",
+   "pada": 2,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 15,
+   "nakshatra": "Rohini",
+   "pada": 3,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 16,
+   "nakshatra": "Rohini",
+   "pada": 4,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 17,
+   "nakshatra": "Mrigashira",
+   "pada": 1,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 18,
+   "nakshatra": "Mrigashira",
+   "pada": 2,
+   "rashi": "Vrishabha",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 19,
+   "nakshatra": "Mrigashira",
+   "pada": 3,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 20,
+   "nakshatra": "Mrigashira",
+   "pada": 4,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 21,
+   "nakshatra": "Ardra",
+   "pada": 1,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 22,
+   "nakshatra": "Ardra",
+   "pada": 2,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 23,
+   "nakshatra": "Ardra",
+   "pada": 3,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 24,
+   "nakshatra": "Ardra",
+   "pada": 4,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 25,
+   "nakshatra": "Punarvasu",
+   "pada": 1,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 26,
+   "nakshatra": "Punarvasu",
+   "pada": 2,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 27,
+   "nakshatra": "Punarvasu",
+   "pada": 3,
+   "rashi": "Mithuna",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 28,
+   "nakshatra": "Punarvasu",
+   "pada": 4,
+   "rashi": "Karka",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 29,
+   "nakshatra": "Pushya",
+   "pada": 1,
+   "rashi": "Karka",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 30,
+   "nakshatra": "Pushya",
+   "pada": 2,
+   "rashi": "Karka",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 31,
+   "nakshatra": "Pushya",
+   "pada": 3,
+   "rashi": "Karka",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 32,
+   "nakshatra": "Pushya",
+   "pada": 4,
+   "rashi": "Karka",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 33,
+   "nakshatra": "Ashlesha",
+   "pada": 1,
+   "rashi": "Karka",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 34,
+   "nakshatra": "Ashlesha",
+   "pada": 2,
+   "rashi": "Karka",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 35,
+   "nakshatra": "Ashlesha",
+   "pada": 3,
+   "rashi": "Karka",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 36,
+   "nakshatra": "Ashlesha",
+   "pada": 4,
+   "rashi": "Karka",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 37,
+   "nakshatra": "Magha",
+   "pada": 1,
+   "rashi": "Simha",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 38,
+   "nakshatra": "Magha",
+   "pada": 2,
+   "rashi": "Simha",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 39,
+   "nakshatra": "Magha",
+   "pada": 3,
+   "rashi": "Simha",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 40,
+   "nakshatra": "Magha",
+   "pada": 4,
+   "rashi": "Simha",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 41,
+   "nakshatra": "PurvaPhalguni",
+   "pada": 1,
+   "rashi": "Simha",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 42,
+   "nakshatra": "PurvaPhalguni",
+   "pada": 2,
+   "rashi": "Simha",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 43,
+   "nakshatra": "PurvaPhalguni",
+   "pada": 3,
+   "rashi": "Simha",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 44,
+   "nakshatra": "PurvaPhalguni",
+   "pada": 4,
+   "rashi": "Simha",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 45,
+   "nakshatra": "UttaraPhalguni",
+   "pada": 1,
+   "rashi": "Simha",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 46,
+   "nakshatra": "UttaraPhalguni",
+   "pada": 2,
+   "rashi": "Kanya",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 47,
+   "nakshatra": "UttaraPhalguni",
+   "pada": 3,
+   "rashi": "Kanya",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 48,
+   "nakshatra": "UttaraPhalguni",
+   "pada": 4,
+   "rashi": "Kanya",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 49,
+   "nakshatra": "Hasta",
+   "pada": 1,
+   "rashi": "Kanya",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 50,
+   "nakshatra": "Hasta",
+   "pada": 2,
+   "rashi": "Kanya",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 51,
+   "nakshatra": "Hasta",
+   "pada": 3,
+   "rashi": "Kanya",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 52,
+   "nakshatra": "Hasta",
+   "pada": 4,
+   "rashi": "Kanya",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 53,
+   "nakshatra": "Chitra",
+   "pada": 1,
+   "rashi": "Kanya",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 54,
+   "nakshatra": "Chitra",
+   "pada": 2,
+   "rashi": "Kanya",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 55,
+   "nakshatra": "Chitra",
+   "pada": 3,
+   "rashi": "Tula",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 56,
+   "nakshatra": "Chitra",
+   "pada": 4,
+   "rashi": "Tula",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 57,
+   "nakshatra": "Swati",
+   "pada": 1,
+   "rashi": "Tula",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 58,
+   "nakshatra": "Swati",
+   "pada": 2,
+   "rashi": "Tula",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 59,
+   "nakshatra": "Swati",
+   "pada": 3,
+   "rashi": "Tula",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 60,
+   "nakshatra": "Swati",
+   "pada": 4,
+   "rashi": "Tula",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 61,
+   "nakshatra": "Vishakha",
+   "pada": 1,
+   "rashi": "Tula",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 62,
+   "nakshatra": "Vishakha",
+   "pada": 2,
+   "rashi": "Tula",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 63,
+   "nakshatra": "Vishakha",
+   "pada": 3,
+   "rashi": "Tula",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 64,
+   "nakshatra": "Vishakha",
+   "pada": 4,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 65,
+   "nakshatra": "Anuradha",
+   "pada": 1,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 66,
+   "nakshatra": "Anuradha",
+   "pada": 2,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 67,
+   "nakshatra": "Anuradha",
+   "pada": 3,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 68,
+   "nakshatra": "Anuradha",
+   "pada": 4,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 69,
+   "nakshatra": "Jyeshtha",
+   "pada": 1,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 70,
+   "nakshatra": "Jyeshtha",
+   "pada": 2,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 71,
+   "nakshatra": "Jyeshtha",
+   "pada": 3,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 72,
+   "nakshatra": "Jyeshtha",
+   "pada": 4,
+   "rashi": "Vrischika",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 73,
+   "nakshatra": "Mula",
+   "pada": 1,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 74,
+   "nakshatra": "Mula",
+   "pada": 2,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 75,
+   "nakshatra": "Mula",
+   "pada": 3,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 76,
+   "nakshatra": "Mula",
+   "pada": 4,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 77,
+   "nakshatra": "PurvaAshadha",
+   "pada": 1,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 78,
+   "nakshatra": "PurvaAshadha",
+   "pada": 2,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 79,
+   "nakshatra": "PurvaAshadha",
+   "pada": 3,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 80,
+   "nakshatra": "PurvaAshadha",
+   "pada": 4,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 5,
+   "nadi5_with_abhijit": 5
+  },
+  {
+   "global_pada": 81,
+   "nakshatra": "UttaraAshadha",
+   "pada": 1,
+   "rashi": "Dhanu",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 82,
+   "nakshatra": "UttaraAshadha",
+   "pada": 2,
+   "rashi": "Makara",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 83,
+   "nakshatra": "UttaraAshadha",
+   "pada": 3,
+   "rashi": "Makara",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 84,
+   "nakshatra": "UttaraAshadha",
+   "pada": 4,
+   "rashi": "Makara",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": true,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 4,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 85,
+   "nakshatra": "Shravana",
+   "pada": 1,
+   "rashi": "Makara",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": true,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 86,
+   "nakshatra": "Shravana",
+   "pada": 2,
+   "rashi": "Makara",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 87,
+   "nakshatra": "Shravana",
+   "pada": 3,
+   "rashi": "Makara",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 88,
+   "nakshatra": "Shravana",
+   "pada": 4,
+   "rashi": "Makara",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 4,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 89,
+   "nakshatra": "Dhanishtha",
+   "pada": 1,
+   "rashi": "Makara",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 90,
+   "nakshatra": "Dhanishtha",
+   "pada": 2,
+   "rashi": "Makara",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 91,
+   "nakshatra": "Dhanishtha",
+   "pada": 3,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 92,
+   "nakshatra": "Dhanishtha",
+   "pada": 4,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 2,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 3,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 93,
+   "nakshatra": "Shatabhisha",
+   "pada": 1,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 94,
+   "nakshatra": "Shatabhisha",
+   "pada": 2,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 95,
+   "nakshatra": "Shatabhisha",
+   "pada": 3,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 96,
+   "nakshatra": "Shatabhisha",
+   "pada": 4,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 1
+  },
+  {
+   "global_pada": 97,
+   "nakshatra": "PurvaBhadrapada",
+   "pada": 1,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Mesha",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 98,
+   "nakshatra": "PurvaBhadrapada",
+   "pada": 2,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Vrishabha",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 99,
+   "nakshatra": "PurvaBhadrapada",
+   "pada": 3,
+   "rashi": "Kumbha",
+   "navamsha_sign": "Mithuna",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 3,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 100,
+   "nakshatra": "PurvaBhadrapada",
+   "pada": 4,
+   "rashi": "Mina",
+   "navamsha_sign": "Karka",
+   "navamsha_lord": "Mo",
+   "padas_of_star_in_this_rashi": 1,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 1,
+   "nadi5_with_abhijit": 2
+  },
+  {
+   "global_pada": 101,
+   "nakshatra": "UttaraBhadrapada",
+   "pada": 1,
+   "rashi": "Mina",
+   "navamsha_sign": "Simha",
+   "navamsha_lord": "Su",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 102,
+   "nakshatra": "UttaraBhadrapada",
+   "pada": 2,
+   "rashi": "Mina",
+   "navamsha_sign": "Kanya",
+   "navamsha_lord": "Me",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 103,
+   "nakshatra": "UttaraBhadrapada",
+   "pada": 3,
+   "rashi": "Mina",
+   "navamsha_sign": "Tula",
+   "navamsha_lord": "Ve",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 104,
+   "nakshatra": "UttaraBhadrapada",
+   "pada": 4,
+   "rashi": "Mina",
+   "navamsha_sign": "Vrischika",
+   "navamsha_lord": "Ma",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 1,
+   "nadi5_no_abhijit": 2,
+   "nadi5_with_abhijit": 3
+  },
+  {
+   "global_pada": 105,
+   "nakshatra": "Revati",
+   "pada": 1,
+   "rashi": "Mina",
+   "navamsha_sign": "Dhanu",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 106,
+   "nakshatra": "Revati",
+   "pada": 2,
+   "rashi": "Mina",
+   "navamsha_sign": "Makara",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Shleshma",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 107,
+   "nakshatra": "Revati",
+   "pada": 3,
+   "rashi": "Mina",
+   "navamsha_sign": "Kumbha",
+   "navamsha_lord": "Sa",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Pitta",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 4
+  },
+  {
+   "global_pada": 108,
+   "nakshatra": "Revati",
+   "pada": 4,
+   "rashi": "Mina",
+   "navamsha_sign": "Mina",
+   "navamsha_lord": "Ju",
+   "padas_of_star_in_this_rashi": 4,
+   "abhijit": false,
+   "pada_nadi_Raman_p92": "Vata",
+   "nadi4_Garga": 2,
+   "nadi5_no_abhijit": 3,
+   "nadi5_with_abhijit": 4
+  }
+ ],
+ "rashis": [
+  {
+   "rashi": "Mesha",
+   "lord": "Ma",
+   "odd_even": "odd",
+   "varna_MC6_22": "Kshatriya",
+   "varna_Raman_KP": "Vaishya",
+   "vashya_class_MC": "Chatushpada",
+   "vasya_Raman_p88": "Simha|Vrischika",
+   "vasya_KP_p75": "Simha|Vrischika",
+   "vasya_PM_XXI_17": "Simha|Vrischika",
+   "rasi_yoni_PM_XXI_12": "Pashu",
+   "lord_varna_Maniprabha_p175": "Kshatriya"
+  },
+  {
+   "rashi": "Vrishabha",
+   "lord": "Ve",
+   "odd_even": "even",
+   "varna_MC6_22": "Vaishya",
+   "varna_Raman_KP": "Shudra",
+   "vashya_class_MC": "Chatushpada",
+   "vasya_Raman_p88": "Karka|Tula",
+   "vasya_KP_p75": "Karka|Simha",
+   "vasya_PM_XXI_17": "Karka|Tula",
+   "rasi_yoni_PM_XXI_12": "Pashu",
+   "lord_varna_Maniprabha_p175": "Brahmana"
+  },
+  {
+   "rashi": "Mithuna",
+   "lord": "Me",
+   "odd_even": "odd",
+   "varna_MC6_22": "Shudra",
+   "varna_Raman_KP": "Vaishya",
+   "vashya_class_MC": "Nara",
+   "vasya_Raman_p88": "Kanya",
+   "vasya_KP_p75": "Kanya",
+   "vasya_PM_XXI_17": "Kanya",
+   "rasi_yoni_PM_XXI_12": "Nara",
+   "lord_varna_Maniprabha_p175": "Shudra"
+  },
+  {
+   "rashi": "Karka",
+   "lord": "Mo",
+   "odd_even": "even",
+   "varna_MC6_22": "Brahmana",
+   "varna_Raman_KP": "Brahmana",
+   "vashya_class_MC": "Jalachara",
+   "vasya_Raman_p88": "Vrischika|Dhanu",
+   "vasya_KP_p75": "Vrischika|Dhanu",
+   "vasya_PM_XXI_17": "Vrischika|Dhanu",
+   "rasi_yoni_PM_XXI_12": "Sarisripa",
+   "lord_varna_Maniprabha_p175": "Vaishya"
+  },
+  {
+   "rashi": "Simha",
+   "lord": "Su",
+   "odd_even": "odd",
+   "varna_MC6_22": "Kshatriya",
+   "varna_Raman_KP": "Kshatriya",
+   "vashya_class_MC": "Chatushpada",
+   "vasya_Raman_p88": "Tula",
+   "vasya_KP_p75": "Tula",
+   "vasya_PM_XXI_17": "Tula",
+   "rasi_yoni_PM_XXI_12": "Pashu",
+   "lord_varna_Maniprabha_p175": "Kshatriya"
+  },
+  {
+   "rashi": "Kanya",
+   "lord": "Me",
+   "odd_even": "even",
+   "varna_MC6_22": "Vaishya",
+   "varna_Raman_KP": "Shudra",
+   "vashya_class_MC": "Nara",
+   "vasya_Raman_p88": "Mina|Mithuna",
+   "vasya_KP_p75": "Mithuna|Mina",
+   "vasya_PM_XXI_17": "Mithuna|Mina",
+   "rasi_yoni_PM_XXI_12": "Nara",
+   "lord_varna_Maniprabha_p175": "Shudra"
+  },
+  {
+   "rashi": "Tula",
+   "lord": "Ve",
+   "odd_even": "odd",
+   "varna_MC6_22": "Shudra",
+   "varna_Raman_KP": "Kshatriya",
+   "vashya_class_MC": "Nara",
+   "vasya_Raman_p88": "Makara|Kanya",
+   "vasya_KP_p75": "Makara",
+   "vasya_PM_XXI_17": "Kanya|Makara",
+   "rasi_yoni_PM_XXI_12": "Nara",
+   "lord_varna_Maniprabha_p175": "Brahmana"
+  },
+  {
+   "rashi": "Vrischika",
+   "lord": "Ma",
+   "odd_even": "even",
+   "varna_MC6_22": "Brahmana",
+   "varna_Raman_KP": "Brahmana",
+   "vashya_class_MC": "Keeta",
+   "vasya_Raman_p88": "Karka",
+   "vasya_KP_p75": "Kanya|Karka",
+   "vasya_PM_XXI_17": "Karka",
+   "rasi_yoni_PM_XXI_12": "Sarisripa",
+   "lord_varna_Maniprabha_p175": "Kshatriya"
+  },
+  {
+   "rashi": "Dhanu",
+   "lord": "Ju",
+   "odd_even": "odd",
+   "varna_MC6_22": "Kshatriya",
+   "varna_Raman_KP": "Kshatriya",
+   "vashya_class_MC": "Chatushpada",
+   "vasya_Raman_p88": "Mina",
+   "vasya_KP_p75": "Mina",
+   "vasya_PM_XXI_17": "Mina",
+   "rasi_yoni_PM_XXI_12": "Nara",
+   "lord_varna_Maniprabha_p175": "Brahmana"
+  },
+  {
+   "rashi": "Makara",
+   "lord": "Sa",
+   "odd_even": "even",
+   "varna_MC6_22": "Vaishya",
+   "varna_Raman_KP": "Shudra",
+   "vashya_class_MC": "Jalachara",
+   "vasya_Raman_p88": "Mesha|Kumbha",
+   "vasya_KP_p75": "Kumbha|Mesha",
+   "vasya_PM_XXI_17": "Mesha|Kumbha",
+   "rasi_yoni_PM_XXI_12": "Pakshi|Pashu",
+   "lord_varna_Maniprabha_p175": "Chandala"
+  },
+  {
+   "rashi": "Kumbha",
+   "lord": "Sa",
+   "odd_even": "odd",
+   "varna_MC6_22": "Shudra",
+   "varna_Raman_KP": "Vaishya",
+   "vashya_class_MC": "Jalachara",
+   "vasya_Raman_p88": "Mesha",
+   "vasya_KP_p75": "Mesha",
+   "vasya_PM_XXI_17": "Makara",
+   "rasi_yoni_PM_XXI_12": "Nara",
+   "lord_varna_Maniprabha_p175": "Chandala"
+  },
+  {
+   "rashi": "Mina",
+   "lord": "Ju",
+   "odd_even": "even",
+   "varna_MC6_22": "Brahmana",
+   "varna_Raman_KP": "Brahmana",
+   "vashya_class_MC": "Jalachara",
+   "vasya_Raman_p88": "Makara",
+   "vasya_KP_p75": "Makara",
+   "vasya_PM_XXI_17": "Makara",
+   "rasi_yoni_PM_XXI_12": "Pakshi",
+   "lord_varna_Maniprabha_p175": "Brahmana"
+  }
+ ],
+ "lists": {
+  "friendships_MC_6_27": {
+   "Su": {
+    "F": [
+     "Ma",
+     "Ju",
+     "Mo"
+    ],
+    "E": [
+     "Ve",
+     "Sa"
+    ]
+   },
+   "Mo": {
+    "F": [
+     "Me",
+     "Su"
+    ],
+    "E": []
+   },
+   "Ma": {
+    "F": [
+     "Mo",
+     "Ju",
+     "Su"
+    ],
+    "E": [
+     "Me"
+    ]
+   },
+   "Me": {
+    "F": [
+     "Ve",
+     "Su"
+    ],
+    "E": [
+     "Mo"
+    ]
+   },
+   "Ju": {
+    "F": [
+     "Su",
+     "Ma",
+     "Mo"
+    ],
+    "E": [
+     "Me",
+     "Ve"
+    ]
+   },
+   "Ve": {
+    "F": [
+     "Me",
+     "Sa"
+    ],
+    "E": [
+     "Mo",
+     "Su"
+    ]
+   },
+   "Sa": {
+    "F": [
+     "Ve",
+     "Me"
+    ],
+    "E": [
+     "Mo",
+     "Su",
+     "Ma"
+    ]
+   }
+  },
+  "friendships_Kalaprakasika_p74": {
+   "Ma": {
+    "F": [
+     "Me",
+     "Ve"
+    ],
+    "E": [
+     "Su",
+     "Mo",
+     "Ju",
+     "Sa"
+    ]
+   },
+   "Ve": {
+    "F": [
+     "Ma",
+     "Me",
+     "Ju",
+     "Sa"
+    ],
+    "E": [
+     "Su",
+     "Mo"
+    ]
+   },
+   "Me": {
+    "F": [
+     "Mo",
+     "Ma",
+     "Ju",
+     "Ve",
+     "Sa"
+    ],
+    "E": [
+     "Su"
+    ]
+   },
+   "Mo": {
+    "F": [
+     "Me",
+     "Ju"
+    ],
+    "E": []
+   },
+   "Su": {
+    "F": [
+     "Ju"
+    ],
+    "E": [
+     "Mo",
+     "Ma",
+     "Me",
+     "Ve",
+     "Sa"
+    ]
+   },
+   "Ju": {
+    "F": [
+     "Su",
+     "Mo",
+     "Me",
+     "Ve",
+     "Sa"
+    ],
+    "E": [
+     "Ma"
+    ]
+   },
+   "Sa": {
+    "F": [],
+    "E": [
+     "Ju"
+    ]
+   }
+  },
+  "friends_PM_XXI_19": {
+   "Su": [
+    "Ju"
+   ],
+   "Mo": [
+    "Me",
+    "Ju"
+   ],
+   "Ma": [
+    "Me",
+    "Ve"
+   ],
+   "Me": [
+    "Mo",
+    "Ma",
+    "Ju",
+    "Ve",
+    "Sa"
+   ],
+   "Ju": [
+    "Su",
+    "Mo",
+    "Me",
+    "Sa"
+   ],
+   "Ve": [
+    "Ma",
+    "Me",
+    "Ju",
+    "Sa"
+   ],
+   "Sa": [
+    "Me",
+    "Ju",
+    "Ve"
+   ]
+  },
+  "KP_yoni_hostile": [
+   [
+    "Vanara",
+    "Mesha"
+   ],
+   [
+    "Mriga",
+    "Gaja"
+   ],
+   [
+    "Ashva",
+    "Mahisha"
+   ],
+   [
+    "Go",
+    "Vyaghra"
+   ],
+   [
+    "Mushaka",
+    "Marjara"
+   ],
+   [
+    "Sarpa",
+    "Mushaka"
+   ],
+   [
+    "Sarpa",
+    "Nakula"
+   ],
+   [
+    "Shvana",
+    "Mriga"
+   ]
+  ],
+  "Raman_yoni_hostile": [
+   [
+    "Go",
+    "Vyaghra"
+   ],
+   [
+    "Gaja",
+    "Simha"
+   ],
+   [
+    "Ashva",
+    "Mahisha"
+   ],
+   [
+    "Shvana",
+    "Mriga"
+   ],
+   [
+    "Sarpa",
+    "Nakula"
+   ],
+   [
+    "Vanara",
+    "Marjara"
+   ],
+   [
+    "Marjara",
+    "Mushaka"
+   ]
+  ],
+  "MC_mahavaira": [
+   [
+    "Ashva",
+    "Mahisha"
+   ],
+   [
+    "Simha",
+    "Gaja"
+   ],
+   [
+    "Mesha",
+    "Vanara"
+   ],
+   [
+    "Nakula",
+    "Sarpa"
+   ],
+   [
+    "Mriga",
+    "Shvana"
+   ],
+   [
+    "Marjara",
+    "Mushaka"
+   ],
+   [
+    "Vyaghra",
+    "Go"
+   ]
+  ],
+  "vedha_pairs": [
+   [
+    "Ashvini",
+    "Jyeshtha"
+   ],
+   [
+    "Bharani",
+    "Anuradha"
+   ],
+   [
+    "Krittika",
+    "Vishakha"
+   ],
+   [
+    "Rohini",
+    "Swati"
+   ],
+   [
+    "Ardra",
+    "Shravana"
+   ],
+   [
+    "Punarvasu",
+    "UttaraAshadha"
+   ],
+   [
+    "Pushya",
+    "PurvaAshadha"
+   ],
+   [
+    "Ashlesha",
+    "Mula"
+   ],
+   [
+    "Magha",
+    "Revati"
+   ],
+   [
+    "PurvaPhalguni",
+    "UttaraBhadrapada"
+   ],
+   [
+    "UttaraPhalguni",
+    "PurvaBhadrapada"
+   ],
+   [
+    "Hasta",
+    "Shatabhisha"
+   ]
+  ],
+  "vedha_triple": [
+   "Mrigashira",
+   "Chitra",
+   "Dhanishtha"
+  ],
+  "mahendra_counts": [
+   4,
+   7,
+   10,
+   13,
+   16,
+   19,
+   22,
+   25
+  ],
+  "KP_dina_good_taras": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "KP_dina_bad_taras": [
+   3,
+   5,
+   7
+  ],
+  "KP_paryaya2_bad_pada_by_tara": {
+   "3": 1,
+   "5": 4,
+   "7": 3
+  },
+  "KP_bad_star_pairs": [
+   [
+    "Krittika",
+    "Ashlesha"
+   ],
+   [
+    "Ashlesha",
+    "Swati"
+   ],
+   [
+    "Chitra",
+    "PurvaAshadha"
+   ],
+   [
+    "Anuradha",
+    "Dhanishtha"
+   ],
+   [
+    "Dhanishtha",
+    "Bharani"
+   ],
+   [
+    "Shatabhisha",
+    "Krittika"
+   ]
+  ],
+  "KP_good_star_pairs": [
+   [
+    "Ardra",
+    "UttaraPhalguni"
+   ],
+   [
+    "PurvaPhalguni",
+    "Anuradha"
+   ],
+   [
+    "Chitra",
+    "Pushya"
+   ],
+   [
+    "Punarvasu",
+    "Hasta"
+   ]
+  ],
+  "KP_other_pair_notes": [
+   [
+    "Jyeshtha",
+    "Shatabhisha",
+    "incline to ruin the family"
+   ],
+   [
+    "UttaraPhalguni",
+    "Mrigashira",
+    "death"
+   ],
+   [
+    "Hasta",
+    "Mula",
+    "pecuniary loss"
+   ]
+  ],
+  "KP_ordered_pair_effects_groom_bride": [
+   [
+    "Rohini",
+    "Magha",
+    "many sons"
+   ],
+   [
+    "PurvaBhadrapada",
+    "Rohini",
+    "many sons"
+   ],
+   [
+    "Ashvini",
+    "Punarvasu",
+    "daughters"
+   ],
+   [
+    "Swati",
+    "UttaraAshadha",
+    "daughters"
+   ],
+   [
+    "Revati",
+    "Ardra",
+    "rancour"
+   ],
+   [
+    "Jyeshtha",
+    "UttaraPhalguni",
+    "rancour"
+   ],
+   [
+    "Vishakha",
+    "Magha",
+    "wicked sons"
+   ],
+   [
+    "Vishakha",
+    "Shravana",
+    "become enemies"
+   ],
+   [
+    "Ashvini",
+    "Shravana",
+    "live apart"
+   ],
+   [
+    "UttaraBhadrapada",
+    "Mrigashira",
+    "widowhood"
+   ],
+   [
+    "UttaraAshadha",
+    "Revati",
+    "enjoyment"
+   ],
+   [
+    "Mula",
+    "PurvaBhadrapada",
+    "prosperity"
+   ],
+   [
+    "PurvaAshadha",
+    "UttaraBhadrapada",
+    "mutual affection"
+   ],
+   [
+    "Bharani",
+    "Pushya",
+    "affluence"
+   ]
+  ],
+  "KP_same_star_excellent": [
+   "Rohini",
+   "Ardra",
+   "Magha",
+   "Hasta",
+   "Vishakha",
+   "Shravana",
+   "UttaraBhadrapada",
+   "Revati"
+  ],
+  "KP_same_star_neutral": [
+   "Ashvini",
+   "Krittika",
+   "Mrigashira",
+   "Punarvasu",
+   "Pushya",
+   "PurvaPhalguni",
+   "UttaraPhalguni",
+   "Chitra",
+   "Anuradha",
+   "PurvaAshadha",
+   "UttaraAshadha"
+  ],
+  "KP_same_star_avoid": [
+   "Bharani",
+   "Ashlesha",
+   "Swati",
+   "Jyeshtha",
+   "Mula",
+   "Dhanishtha",
+   "Shatabhisha",
+   "PurvaBhadrapada"
+  ],
+  "KP_same_sign_order_exempt_pairs": [
+   [
+    "Bharani",
+    "Krittika"
+   ],
+   [
+    "Dhanishtha",
+    "Shatabhisha"
+   ],
+   [
+    "Pushya",
+    "Ashlesha"
+   ]
+  ],
+  "KP_groom_next_allowed_bride_stars": [
+   "Ashvini",
+   "Krittika",
+   "Mrigashira",
+   "Magha",
+   "Hasta",
+   "Swati",
+   "PurvaAshadha",
+   "Shatabhisha"
+  ],
+  "KP_rasi_6th_good_pairs_bride_groom": [
+   [
+    "Mesha",
+    "Kanya"
+   ],
+   [
+    "Dhanu",
+    "Vrishabha"
+   ],
+   [
+    "Tula",
+    "Mina"
+   ],
+   [
+    "Kumbha",
+    "Karka"
+   ],
+   [
+    "Simha",
+    "Makara"
+   ],
+   [
+    "Mithuna",
+    "Vrischika"
+   ]
+  ],
+  "Jyotirnibandha_same_star_ok": [
+   "Rohini",
+   "Ardra",
+   "Magha",
+   "Vishakha",
+   "Pushya",
+   "Shravana",
+   "Revati",
+   "UttaraPhalguni",
+   "UttaraAshadha",
+   "UttaraBhadrapada"
+  ],
+  "PM_same_star_forbidden": [
+   "Jyeshtha",
+   "Mula",
+   "PurvaAshadha",
+   "Pushya",
+   "Ashlesha",
+   "Magha",
+   "Hasta",
+   "Rohini",
+   "Dhanishtha",
+   "Shatabhisha",
+   "Ardra",
+   "Bharani"
+  ],
+  "bhakoot_inimical_1_7": [
+   [
+    "Makara",
+    "Karka"
+   ],
+   [
+    "Simha",
+    "Kumbha"
+   ]
+  ],
+  "bhakoot_inimical_4_10": [
+   [
+    "Tula",
+    "Makara"
+   ],
+   [
+    "Simha",
+    "Vrishabha"
+   ],
+   [
+    "Karka",
+    "Mesha"
+   ],
+   [
+    "Mina",
+    "Mithuna"
+   ],
+   [
+    "Kanya",
+    "Dhanu"
+   ],
+   [
+    "Vrischika",
+    "Kumbha"
+   ]
+  ],
+  "mitra_shadashtaka_Jaganmohana": [
+   [
+    "Karka",
+    "Mesha"
+   ],
+   [
+    "Vrishabha",
+    "Tula"
+   ],
+   [
+    "Karka",
+    "Dhanu"
+   ],
+   [
+    "Mina",
+    "Simha"
+   ],
+   [
+    "Makara",
+    "Mithuna"
+   ],
+   [
+    "Kanya",
+    "Kumbha"
+   ]
+  ],
+  "PM_gotra_XXI_35": {
+   "Marichi": [
+    "Ashvini",
+    "PurvaPhalguni",
+    "Swati",
+    "Abhijit"
+   ],
+   "Vasishtha": [
+    "Bharani",
+    "Ashlesha",
+    "Vishakha",
+    "Shravana"
+   ],
+   "Angirasa": [
+    "Krittika",
+    "Magha",
+    "Anuradha",
+    "Dhanishtha"
+   ],
+   "Atri": [
+    "Rohini",
+    "PurvaPhalguni(OCR duplicate 'Pubba')",
+    "Jyeshtha",
+    "Shatabhisha"
+   ],
+   "Pulaha": [
+    "Mrigashira",
+    "UttaraPhalguni('Uttara')",
+    "Mula",
+    "PurvaBhadrapada"
+   ],
+   "Kratu": [
+    "Punarvasu",
+    "Chitra",
+    "UttaraAshadha",
+    "Revati"
+   ]
+  },
+  "PM_rina_varga_XXI_60": {
+   "1": [
+    "Ardra",
+    "Hasta",
+    "PurvaAshadha",
+    "UttaraAshadha"
+   ],
+   "2": [
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Magha",
+    "PurvaPhalguni",
+    "UttaraPhalguni",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Dhanishtha",
+    "Shatabhisha",
+    "PurvaBhadrapada"
+   ],
+   "3": [
+    "Ashvini",
+    "Bharani",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "UttaraAshadha",
+    "Shravana",
+    "Revati"
+   ]
+  },
+  "kaksha_lords_PM_XXI_53": [
+   "Sa",
+   "Ju",
+   "Ma",
+   "Su",
+   "Ve",
+   "Me",
+   "Mo",
+   "Lagna"
+  ],
+  "kuja_houses": {
+   "MC_PIYUSHADHARA_LAGNA_VERSE": [
+    1,
+    12,
+    4,
+    7,
+    8
+   ],
+   "KERALA_RAMAN_DHANA_VERSE": [
+    2,
+    12,
+    4,
+    7,
+    8
+   ]
+  },
+  "kuja_sign_exempt_Raman_p99": {
+   "2": [
+    "Mithuna",
+    "Kanya"
+   ],
+   "12": [
+    "Vrishabha",
+    "Tula"
+   ],
+   "4": [
+    "Mesha",
+    "Vrischika"
+   ],
+   "7": [
+    "Makara",
+    "Karka"
+   ],
+   "8": [
+    "Dhanu",
+    "Mina"
+   ]
+  },
+  "kuja_absolute_exempt_signs": [
+   "Kumbha",
+   "Simha"
+  ],
+  "kuja_reference_strength_Raman_p99": {
+   "LAGNA": 1,
+   "MOON": 2,
+   "VENUS": 3
+  },
+  "planet_varna_Maniprabha_p175": {
+   "Ju": "Brahmana",
+   "Ve": "Brahmana",
+   "Su": "Kshatriya",
+   "Ma": "Kshatriya",
+   "Mo": "Vaishya",
+   "Me": "Shudra",
+   "Sa": "Chandala"
+  },
+  "pada_nadi_sequence_Raman_p92": [
+   "Vata",
+   "Pitta",
+   "Shleshma",
+   "Shleshma",
+   "Pitta",
+   "Vata"
+  ],
+  "stars28_for_4nadi_from_Krittika": [
+   "Krittika",
+   "Rohini",
+   "Mrigashira",
+   "Ardra",
+   "Punarvasu",
+   "Pushya",
+   "Ashlesha",
+   "Magha",
+   "PurvaPhalguni",
+   "UttaraPhalguni",
+   "Hasta",
+   "Chitra",
+   "Swati",
+   "Vishakha",
+   "Anuradha",
+   "Jyeshtha",
+   "Mula",
+   "PurvaAshadha",
+   "UttaraAshadha",
+   "Abhijit",
+   "Shravana",
+   "Dhanishtha",
+   "Shatabhisha",
+   "PurvaBhadrapada",
+   "UttaraBhadrapada",
+   "Revati",
+   "Ashvini",
+   "Bharani"
+  ],
+  "varga_koota_MC_6_37": {
+   "vargas": [
+    "a(vowels):Garuda",
+    "ka:Marjara",
+    "cha:Simha",
+    "Ta:Shvana",
+    "ta:Sarpa",
+    "pa:Mushaka",
+    "ya:Mriga",
+    "sha:Mesha"
+   ],
+   "enemy": "5th from own"
+  }
+ }
+}

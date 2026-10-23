@@ -1,0 +1,31 @@
+{
+ "identifier": "jataka-bharanam",
+ "mediatype": "texts",
+ "description": "Jyotish Grantha",
+ "language": "hin",
+ "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+ "subject": "Jyotish Grantha",
+ "title": "jataka-bharanam",
+ "uploader": "kiitabghaar@gmail.com",
+ "publicdate": "2021-12-03 10:25:10",
+ "addeddate": "2021-12-03 10:25:10",
+ "curation": "[curator]validator@archive.org[/curator][date]20211203103156[/date][comment]checked for malware[/comment]",
+ "identifier-access": "http://archive.org/details/jataka-bharanam",
+ "identifier-ark": "ark:/13960/s2hrbw5xs6c",
+ "imagecount": "442",
+ "ppi": "600",
+ "ocr": "tesseract 5.0.0-rc2-1-gf788",
+ "ocr_parameters": "-l hin",
+ "ocr_module_version": "0.0.14",
+ "ocr_detected_script": "Devanagari",
+ "ocr_detected_script_conf": "1.0000",
+ "ocr_detected_lang": "hi",
+ "ocr_detected_lang_conf": "1.0000",
+ "collection": [
+  "booksbylanguage_hindi",
+  "booksbylanguage"
+ ],
+ "foldoutcount": "0",
+ "page_number_confidence": "9",
+ "page_number_module_version": "1.0.5"
+}

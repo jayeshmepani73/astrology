@@ -1,0 +1,38 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index bfdb3cf..a74f7e6 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7250,18 +7250,21 @@ class YogaVerifier:
+                 and self._hn(ctx, get_house_lord(10, a)) == 5)
+ 
+     def _check_brahma_specific(self, ctx):
+-        l9 = get_house_lord(9, ctx["asc_sign"])
+-        l9_sign = get_sign(ctx["planets"].get(l9, 0))
+-        if get_house_num_from_lagna(
+-            get_sign(ctx["planets"].get("Jupiter", 0)), l9_sign
+-        ) in [1, 4, 7, 10]:
+-            l2 = get_house_lord(2, ctx["asc_sign"])
+-            l2_sign = get_sign(ctx["planets"].get(l2, 0))
+-            l11 = get_house_lord(11, ctx["asc_sign"])
+-            return get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get(l11, 0)), l2_sign
+-            ) in [1, 4, 7, 10]
+-        return False
++        """Brahma Yoga - Raman 300 Comb. (1947) #65: Jupiter in a kendra from
++        the 9th lord, Venus in a kendra from the 11th lord, and Mercury in a
++        kendra from the Lagna lord or the 10th lord."""
++        a = ctx["asc_sign"]
++        pl = ctx["planets"]
++
++        def k_from(p, lord):
++            if lord not in pl:
++                return False
++            return self._hn(ctx, p, get_sign(pl[lord])) in (1, 4, 7, 10)
++
++        return (k_from("Jupiter", get_house_lord(9, a))
++                and k_from("Venus", get_house_lord(11, a))
++                and (k_from("Mercury", get_house_lord(1, a))
++                     or k_from("Mercury", get_house_lord(10, a))))
+ 
+     def _check_hari_specific(self, ctx):
+         l2 = get_house_lord(2, ctx["asc_sign"])

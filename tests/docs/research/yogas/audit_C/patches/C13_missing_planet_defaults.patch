@@ -1,0 +1,90 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index ae6d608..9b263f1 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7087,10 +7087,8 @@ class YogaVerifier:
+         )
+ 
+     def _check_karmadhipati(self, ctx):
+-        l10 = get_house_lord(10, ctx["asc_sign"])
+-        return get_house_num_from_lagna(
+-            get_sign(ctx["planets"].get(l10, 0)), ctx["asc_sign"]
+-        ) in [1, 4, 7, 10]
++        """10th lord in a kendra from Lagna (source unverified). Missing -> False."""
++        return self._hn(ctx, get_house_lord(10, ctx["asc_sign"])) in (1, 4, 7, 10)
+ 
+     def _check_bhagya_yoga(self, ctx):
+         l9 = get_house_lord(9, ctx["asc_sign"])
+@@ -7114,45 +7112,20 @@ class YogaVerifier:
+                 and self._hn(ctx, "Moon") == 5)
+ 
+     def _check_shakra_yoga(self, ctx):
+-        moon_sign = get_sign(ctx["planets"].get("Moon", 0))
+-        if (
+-            get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get("Venus", 0)), moon_sign
+-            )
+-            == 9
+-        ):
+-            ven_sign = get_sign(ctx["planets"].get("Venus", 0))
+-            return (
+-                get_house_num_from_lagna(
+-                    get_sign(ctx["planets"].get("Jupiter", 0)), ven_sign
+-                )
+-                == 4
+-            )
+-        return False
++        """Unverified rule kept: Venus 9th from Moon, Jupiter 4th from Venus."""
++        pl = ctx["planets"]
++        if "Moon" not in pl or "Venus" not in pl:
++            return False
++        return (self._hn(ctx, "Venus", get_sign(pl["Moon"])) == 9
++                and self._hn(ctx, "Jupiter", get_sign(pl["Venus"])) == 4)
+ 
+     def _check_vishwa_yoga(self, ctx):
+-        return (
+-            get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get("Jupiter", 0)), ctx["asc_sign"]
+-            )
+-            == 10
+-            and get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get("Venus", 0)), ctx["asc_sign"]
+-            )
+-            == 10
+-        )
++        """Unverified rule kept: Jupiter and Venus in the 10th."""
++        return self._hn(ctx, "Jupiter") == 10 and self._hn(ctx, "Venus") == 10
+ 
+     def _check_kala_yoga(self, ctx):
+-        return (
+-            get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get("Jupiter", 0)), ctx["asc_sign"]
+-            )
+-            == 10
+-            and get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get("Saturn", 0)), ctx["asc_sign"]
+-            )
+-            == 10
+-        )
++        """Unverified rule kept: Jupiter and Saturn in the 10th."""
++        return self._hn(ctx, "Jupiter") == 10 and self._hn(ctx, "Saturn") == 10
+ 
+     def _check_subhapada(self, ctx):
+         """Subhapada (source unverified): L1, L4, L9 all in exaltation/own/MT.
+@@ -7165,14 +7138,8 @@ class YogaVerifier:
+         return all(get_planet_dignity(p, pl[p]) in ("Exalted", "Own", "Moolatrikona") for p in ps)
+ 
+     def _check_narayana_angular(self, ctx):
+-        p_list = ["Mercury", "Jupiter", "Venus"]
+-        houses = [
+-            get_house_num_from_lagna(
+-                get_sign(ctx["planets"].get(p, 0)), ctx["asc_sign"]
+-            )
+-            for p in p_list
+-        ]
+-        return all(h in [1, 4, 7, 10] for h in houses)
++        """Unverified rule kept: Mercury, Jupiter, Venus all in kendras."""
++        return all(self._hn(ctx, p) in (1, 4, 7, 10) for p in ("Mercury", "Jupiter", "Venus"))
+ 
+     def _hn(self, ctx, p, ref_sign=None):
+         """House of planet p from ref_sign (default lagna); None if absent."""

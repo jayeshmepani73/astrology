@@ -1,0 +1,65 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index fa393e3..74791fa 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -1628,35 +1628,32 @@ class YogaVerifier:
+         occupied = self._get_occupied_houses(ctx)
+         return {1, 4, 7, 10}.issubset(occupied)
+ 
+-    def _check_rajalakshana(self, ctx):
+-        # Rule: Benefics in 2, 4, 5; OR Strong 10th Lord with benefic associations.
+-        # This is an OR condition.
+-
+-        # Condition 1: Benefics in 2, 4, 5. (All 3 houses must have benefics? Or Benefics concentrated there? "Benefics in 2, 4, 5")
+-        # Usually implies Occupancy of these houses by Benefics.
+-        cond1 = (
+-            self._has_benefic_in_house(2, ctx)
+-            and self._has_benefic_in_house(4, ctx)
+-            and self._has_benefic_in_house(5, ctx)
+-        )
+-        if cond1:
+-            return True
+-
+-        # Condition 2: Strong 10th Lord with benefic associations.
+-        l10 = get_house_lord(10, ctx["asc_sign"])
+-        if not self._is_strong(l10, ctx):
+-            return False
+-
+-        # Check association (Aspect/Conjunction) with Benefic
+-        # Check Conjunction
+-        is_assoc = False
+-        for ben in NATURAL_BENEFICS:
+-            if ben == l10:
++    def _check_rajalakshana(self, ctx, school="raman"):
++        """
++        Rajalakshana (dead method: not dispatched).
++        school="raman": Jupiter, Venus, Mercury and Moon all in Lagna/kendras
++          [Raman 300 Comb. 1947 #10].
++        school="jaimini": benefics (Jup/Ven/Mer/Moon) in 2nd, 4th AND 5th
++          from the Lagna lord or the 7th lord, no malefic there
++          [JUS 1.3.32-33; 8th listed by siva.sh translation of 1.3.32 - kept out,
++          unverified].
++        The former 'strong L10 with benefic' branch: searched, not found - removed.
++        """
++        pl = ctx["planets"]
++        if school == "raman":
++            return all(p in pl and get_house_num_from_lagna(get_sign(pl[p]), ctx["asc_sign"]) in (1, 4, 7, 10)
++                       for p in ("Jupiter", "Venus", "Mercury", "Moon"))
++        ben = ("Jupiter", "Venus", "Mercury", "Moon")
++        mal = ("Sun", "Mars", "Saturn", "Rahu", "Ketu")
++        for h in (1, 7):
++            lord = get_house_lord(h, ctx["asc_sign"])
++            if lord not in pl:
+                 continue
+-            if is_conjunct(l10, ben, ctx["planets"]):
+-                is_assoc = True
+-                break
+-        return is_assoc
++            r = get_sign(pl[lord])
++            occ = lambda n, grp: any(p in pl and get_sign(pl[p]) == (r + n - 1) % 12 for p in grp)
++            if all(occ(n, ben) and not occ(n, mal) for n in (2, 4, 5)):
++                return True
++        return False
+ 
+     def _check_harihara_brahma(self, ctx):
+         """

@@ -1,0 +1,961 @@
+
+:root{--vpc-bg:#FCFBF8;--vpc-surface:#FFFFFF;--vpc-bg-3:#F6F4EF;--vpc-gold-wash:#F7F1DF;--vpc-text:#191714;--vpc-text-2:#544F48;--vpc-text-3:#706B63;--vpc-saffron:#876818;--vpc-accent:#6E5412;--vpc-accent-deep:#4F3C0D;--vpc-tint:#F5EEDD;--vpc-line:rgba(25, 23, 20, 0.11);--vpc-line-2:rgba(25, 23, 20, 0.18);--vpc-line-soft:rgba(25, 23, 20, 0.08);--vpc-shadow:rgba(25, 23, 20, 0.14);--vpc-shadow-deep:rgba(25, 23, 20, 0.16);--vpc-shadow-soft:rgba(25, 23, 20, 0.05);--vpc-tab-glow:rgba(110, 84, 18, 0.35);--vpc-tab-ring:rgba(110, 84, 18, 0.2);--vpc-play-ink:#191714;--vpc-play-ink-hi:#000000;--vpc-play-text:#FFFFFF;--vpc-hero-text:#F3EBDD;--vpc-hero-muted:rgba(243, 235, 221, 0.72);--vpc-hero-gold:#E8C877;--vpc-hero-line:rgba(232, 200, 119, 0.35);--vpc-hero-fill:rgba(243, 235, 221, 0.08);--vpc-night:#0E0C1D;--vpc-night-2:#15122A;--vpc-night-text:#F3EBDD;--vpc-night-muted:#B9B0C8;--vpc-night-faint:#8F87A3;--vpc-night-gold:#E8C877;--vpc-night-gold-hi:#F6E3B0;--vpc-night-star:#F6EFDF;--vpc-night-rule:rgba(232, 200, 119, 0.22);--vpc-night-card:rgba(255, 255, 255, 0.035);--vpc-night-mark:rgba(232, 200, 119, 0.05);--vpc-night-glow:rgba(201, 162, 78, 0.10);--vpc-case-strong:#2E6B3A;--vpc-case-strong-wash:#EEF4E6;--vpc-case-medium:#7A5A17;--vpc-case-medium-wash:#F7F1DF;--vpc-glow-gold:rgba(212, 175, 55, 0.12);--vpc-glow-brand:rgba(201, 162, 78, 0.16)}
+(function(d){var h=d.documentElement;d.addEventListener('keydown',function(e){if(e.key==='Tab')h.setAttribute('data-kbd','')},true);d.addEventListener('pointerdown',function(){h.removeAttribute('data-kbd')},true)})(document)
+(function(){
+  var now = Date.now();
+  try {
+    var d = JSON.parse(localStorage.getItem('vp_app_banner_dismissed') || 'null');
+    var da = d ? now - d.t : -1;
+    if (d && d.v === 2 && da >= 0 && da 
+= 0 && ia 
+= 0 && sa 
+if(/^\/hi(\/|$)/.test(location.pathname))document.documentElement.lang='hi'
+html.has-vp-light,html.has-vp-light body{background:#FCFBF8}
+(function(){var M=[[".vp-light","has-vp-light"],["[data-vp-hero=\"dark\"]","has-hero-dark"],[".vp-admin","has-vp-admin"],[".mp-root","has-mp-root"],[".sc-root","has-sc-root"],[".mb-main","has-mb-main"],[".kp-root","has-kp-root"],[".vp-home","has-vp-home"],[".zd-page","has-zd-page"],[".nd-page","has-nd-page"],[".zd-conj","has-zd-conj"],[".ws","has-ws"],[".wr-root","has-wr-root"],[".vp-home-cal","has-vp-home-cal"],[".ob-root","has-ob-root"]],h=document.documentElement;
+function run(){for(var i=0;i
+VedicPupil
+Chat
+Tools
+▾
+Astrology
+Birth Chart
+Rashi & Nakshatra
+Mahadasha
+Kundli Matching
+Numerology
+Calculator
+Name
+Lo Shu Grid
+Mobile Number
+Business Name
+Muhurat
+Vivah
+Griha Pravesh
+C-Section
+Plot & Flat Registry
+Vastu
+Vastu Compass
+All tools →
+Library
+Vastu
+Reports
+▾
+Life Report
+Health Report
+Wealth Report
+Marriage Report
+Career Report
+Numerology
+Numerology Report
+Mobile Number Report
+Business Name Report
+Numerology Bundle (all three)
+Consultation
+Pricing
+Navigate
+01
+Chat
+→
+02
+Tools
+▾
+Astrology
+Birth Chart
+→
+Rashi & Nakshatra
+→
+Mahadasha
+→
+Kundli Matching
+→
+Numerology
+Calculator
+→
+Name
+→
+Lo Shu Grid
+→
+Mobile Number
+→
+Business Name
+→
+Muhurat
+Vivah
+→
+Griha Pravesh
+→
+C-Section
+→
+Plot & Flat Registry
+→
+Vastu
+Vastu Compass
+→
+All tools →
+03
+Library
+→
+04
+Vastu
+→
+05
+Reports
+Life Report
+→
+Health Report
+→
+Wealth Report
+→
+Marriage Report
+→
+Career Report
+→
+Numerology
+Numerology Report
+→
+Mobile Number Report
+→
+Business Name Report
+→
+Numerology Bundle (all three)
+→
+06
+Consultation
+→
+07
+Pricing
+→
+Loading…
+VedicPupil
+Classical Vedic astrology, grounded in the manuscript tradition — built by Santosh Singh, jyotisha practitioner.
+Get it on
+Google Play
+Explore
+Explore
+▾
+Vastu
+Conjunctions
+Case Studies
+Daily Horoscope
+Panchang Today
+Nakshatras
+Tools
+Tools
+▾
+Birth Chart
+Numerology
+C-Section Muhurat
+Kundli Matching
+Mahadasha
+All tools →
+Reports
+Reports
+▾
+Life Report
+Career Report
+Wealth Report
+Marriage Report
+All reports →
+Astro Guidance
+Astro Guidance
+▾
+Relationship Mirror
+Career Astrology
+Medical Astrology
+Health Map
+Past Life Astrology
+Astrology Questions
+Daily Report on WhatsApp
+About
+Privacy
+Terms
+Refund
+Contact
+Follow Santosh
+© 2026 Ommune IT Solutions Pvt Ltd · Made in Bharat
+Home
+Charts
+Chat
+Library
+Tools
+🔖
+Save
+✦
+Have a question about this? Ask 
+VedicPupil AI
+Ask 
+VedicPupil AI
+requestAnimationFrame(function(){$RT=performance.now()});
+(self.__next_f=self.__next_f||[]).push([0])
+self.__next_f.push([1,"1:\"$Sreact.fragment\"\n11:I[253348,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/11fobb31figx_.js\"],\"default\"]\n1a:I[479520,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"\"]\n1c:I[902855,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n1d:I[54169,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n1e:I[348091,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n1f:I[459600,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n20:I[353501,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n21:I[339756,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n22:I[408821,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0cs5c-uoe6.gs.js\"],\"default\"]\n23:I[837457,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n24:I[536051,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0uri2q7acnhyo.js\"],\"default\"]\n25:I[522016,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"\"]\n26:I[428129,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n27:I[603655,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n28:I[66324,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n29:I[264042,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2a:I[64982,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2b:I[139250,[\"/_next/static"])
+self.__next_f.push([1,"/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2c:I[572129,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2d:I[561429,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2e:I[652808,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n2f:I[314768,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n30:I[23262,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"default\"]\n33:I[339756,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"LoadingBoundaryProvider\"]\n35:I[897367,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"OutletBoundary\"]\n36:\"$Sreact.suspense\"\n39:I[897367,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"ViewportBoundary\"]\n3b:I[897367,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"MetadataBoundary\"]\n:HL[\"/_next/static/chunks/0fbd7jv6wyxct.css\",\"style\"]\n:HL[\"/_next/static/chunks/0hl-kmxl_42zi.css\",\"style\"]\n:HL[\"/_next/static/chunks/09_.z9yrmz~32.css\",\"style\"]\n:HL[\"/_next/static/chunks/0mvo23v6lmxgk.css\",\"style\"]\n:HL[\"/_next/static/chunks/0jf63swaodwes.css\",\"style\"]\n:HL[\"/_next/static/chunks/02tsm5~~c_hyu.css\",\"style\"]\n:HL[\"/_next/static/chunks/0~n5s.gfn5jbv.css\",\"style\"]\n:HL[\"/_next/static/chunks/0jt1g~b1h2dov.css\",\"style\"]\n:HL[\"/_next/static/chunks/0ubd8n2f~2pkq.css\",\"style\"]\n:HL[\"/_next/static/chunks/0gufm6r.on._4.css\",\"style\"]\n:HL[\"/_next/static/chunks/0hbd4pbc8-lui.css\",\"style\"]\n:HL[\"/_next/static/media/lora_latin_italic-s.p.0o9~3wzuvo.a_.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/lora_latin_normal-s.p.0oeo8epbafgia.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/manrope_latin_normal-s.p.0kho-wj7-y-w1.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/notoserifdevanagari_devanagari_normal-s.p.0aib72x6dawen.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/chunks/00b1cyxmcclof.css\",\"style\"]\n:HL[\"/_next/static/chunks/0-2xsn2ejbjsb.css\",\"style\"]\n:HL[\"/_next/static/chunks/0nj3h7gdx_hyp.css\",\"style\"]\n:HL[\"/_next/static/chunks/16r6_m837i_-t.css\",\"style\"]\n2:T54b,:root{--vpc-bg:#FCFBF8;--vpc-surface:#FFFFFF;--vpc-bg-3:#F6F4EF;--vpc-gold-wash:#F7F1DF;--vpc-text:#191714;--vpc-text-2:#544F48;--vpc-text-3:#706B63;--vpc-saffron:#876818;--vpc-accent:#6E5412;--vpc-accent-deep:#4F3C0D;--vpc-tint:#F5EEDD;--vpc-line:rgba(25, 23, 20, 0.11);--vpc-line-2:rgba(25, 23, 20, 0.18);--vpc-line-soft:rgba(25, 23, 20, 0.08);--vpc-shadow:rgba(25, 23, 20, 0.14);--vpc-shadow-deep:rgba(25, 23, 20, 0.16);--vpc-shadow-soft:rgba(25, 23, 20, 0.05);--vpc-tab-glow:rgba(110, 84, 18, 0.35);--vpc-ta"])
+self.__next_f.push([1,"b-ring:rgba(110, 84, 18, 0.2);--vpc-play-ink:#191714;--vpc-play-ink-hi:#000000;--vpc-play-text:#FFFFFF;--vpc-hero-text:#F3EBDD;--vpc-hero-muted:rgba(243, 235, 221, 0.72);--vpc-hero-gold:#E8C877;--vpc-hero-line:rgba(232, 200, 119, 0.35);--vpc-hero-fill:rgba(243, 235, 221, 0.08);--vpc-night:#0E0C1D;--vpc-night-2:#15122A;--vpc-night-text:#F3EBDD;--vpc-night-muted:#B9B0C8;--vpc-night-faint:#8F87A3;--vpc-night-gold:#E8C877;--vpc-night-gold-hi:#F6E3B0;--vpc-night-star:#F6EFDF;--vpc-night-rule:rgba(232, 200, 119, 0.22);--vpc-night-card:rgba(255, 255, 255, 0.035);--vpc-night-mark:rgba(232, 200, 119, 0.05);--vpc-night-glow:rgba(201, 162, 78, 0.10);--vpc-case-strong:#2E6B3A;--vpc-case-strong-wash:#EEF4E6;--vpc-case-medium:#7A5A17;--vpc-case-medium-wash:#F7F1DF;--vpc-glow-gold:rgba(212, 175, 55, 0.12);--vpc-glow-brand:rgba(201, 162, 78, 0.16)}"])
+self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"library\",\"books\",\"brihat-parashara-hora-shastra\",\"chapter-36\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"library\",{\"children\":[\"books\",{\"children\":[[\"book\",\"brihat-parashara-hora-shastra\",\"d\",null],{\"children\":[[\"chapter\",\"chapter-36\",\"d\",null],{\"children\":[\"(view)\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",4]},\"$undefined\",\"$undefined\",8]},\"$undefined\",\"$undefined\",8]},\"$undefined\",\"$undefined\",8]},\"$undefined\",\"$undefined\",8]},\"$undefined\",\"$undefined\",24],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0fbd7jv6wyxct.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0hl-kmxl_42zi.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/09_.z9yrmz~32.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0mvo23v6lmxgk.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"4\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0jf63swaodwes.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"5\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/02tsm5~~c_hyu.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"6\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0~n5s.gfn5jbv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/162gewfw4kgf-.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-2\",{\"src\":\"/_next/static/chunks/07c-lnk~jaka..js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-3\",{\"src\":\"/_next/static/chunks/0efwwjkiroicb.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-4\",{\"src\":\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"fraunces_90772d67-module__Ws5vEG__variable lora_8acf35f3-module__tyBYCG__variable manrope_35c9240b-module__zaWbMW__variable notoserifdevanagari_663f6581-module__eM61_a__variable notoserifdevanagaricentred_51c45406-module__SoeE4a__variable vpsymbols_ff9aae74-module__cCMsca__variable tirosanskrit_d37d770a-module__G4MY3G__variable tirosanskritiast_c74ffe69-module__PostVa__variable\",\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$2\"}}],[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"(function(d){var h=d.documentElement;d.addEventListener('keydown',function(e){if(e.key==='Tab')h.setAttribute('data-kbd','')},true);d.addEventListener('pointerdown',function(){h.removeAttribute('data-kbd')},true)})(document)\"}}],\"$L3\",\"$L4\",\"$L5\",\"$L6\",\"$L7\"]}],\"$L8\"]}]]}],{\"children\":[\"$L9\",{\"children\":[\"$La\",{\"children\":[\"$Lb\",{\"children\":[\"$Lc\",{\"children\":[\"$Ld\",{\"children\":[\"$Le\",{},null,false,null]},null,false,\"$@f\"]},null,false,null]},null,false,null]},null,false,\"$@f\"]},null,false,\"$@f\"]},null,false,null],\"$L10\",false]],\"m\":\"$undefined\",\"G\":[\"$11\",[\"$L12\",\"$L13\",\"$L14\",\"$L15\",\"$L16\",\"$L17\",\"$L18\"]],\"S\":false,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"eyiV2z45LiRo6PR5vlZ0p\"}\n"])
+self.__next_f.push([1,"19:T432,(function(){\n  var now = Date.now();\n  try {\n    var d = JSON.parse(localStorage.getItem('vp_app_banner_dismissed') || 'null');\n    var da = d ? now - d.t : -1;\n    if (d \u0026\u0026 d.v === 2 \u0026\u0026 da \u003e= 0 \u0026\u0026 da \u003c 90 * 864e5) return;\n  } catch (e) {}\n  try {\n    var i = JSON.parse(localStorage.getItem('vp_app_installed') || 'null');\n    var ia = i ? now - i.t : -1;\n    if (i \u0026\u0026 i.installed \u0026\u0026 ia \u003e= 0 \u0026\u0026 ia \u003c 7 * 864e5) return;\n  } catch (e) {}\n  try {\n    var s = JSON.parse(localStorage.getItem('vp_signup_app') || 'null');\n    var sa = s ? now - s.t : -1;\n    var tok = localStorage.getItem('vp_token') || sessionStorage.getItem('vp_token');\n    if (s \u0026\u0026 s.app \u0026\u0026 tok \u0026\u0026 sa \u003e= 0 \u0026\u0026 sa \u003c 30 * 864e5) return;\n  } catch (e) {}\n  var android = false;\n  try {\n    var u = navigator.userAgentData;\n    android = (u \u0026\u0026 typeof u.mobile === 'boolean')\n      ? (u.platform === 'Android' \u0026\u0026 u.mobile === true)\n      : (/Android/.test(navigator.userAgent) \u0026\u0026 /Mobile/.test(navigator.userAgent));\n  } catch (e) {}\n  if (android) document.documentElement.setAttribute('data-vp-app', '1');\n})()3:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$19\"}}]\n4:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"if(/^\\\\/hi(\\\\/|$)/.test(location.pathname))document.documentElement.lang='hi'\"}}]\n5:[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"html.has-vp-light,html.has-vp-light body{background:#FCFBF8}\"}}]\n6:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"(function(){var M=[[\\\".vp-light\\\",\\\"has-vp-light\\\"],[\\\"[data-vp-hero=\\\\\\\"dark\\\\\\\"]\\\",\\\"has-hero-dark\\\"],[\\\".vp-admin\\\",\\\"has-vp-admin\\\"],[\\\".mp-root\\\",\\\"has-mp-root\\\"],[\\\".sc-root\\\",\\\"has-sc-root\\\"],[\\\".mb-main\\\",\\\"has-mb-main\\\"],[\\\".kp-root\\\",\\\"has-kp-root\\\"],[\\\".vp-home\\\",\\\"has-vp-home\\\"],[\\\".zd-page\\\",\\\"has-zd-page\\\"],[\\\".nd-page\\\",\\\"has-nd-page\\\"],[\\\".zd-conj\\\",\\\"has-zd-conj\\\"],[\\\".ws\\\",\\\"has-ws\\\"],[\\\".wr-root\\\",\\\"has-wr-root\\\"],[\\\".vp-home-cal\\\",\\\"has-vp-home-cal\\\"],[\\\".ob-root\\\",\\\"has-ob-root\\\"]],h=document.documentElement;\\nfunction run(){for(var i=0;i\u003cM.length;i++){var on=!!document.querySelector(M[i][0]);if(h.classList.contains(M[i][1])!==on)h.classList.toggle(M[i][1],on)}}\\nwindow.__vpFlags=run;\\ntry{var mo=new MutationObserver(run);mo.observe(h,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){run();mo.disconnect()})}catch(e){}\\n})()\"}}]\n7:[\"$\",\"$L1a\",null,{\"id\":\"gtm-script\",\"strategy\":\"afterInteractive\",\"dangerouslySetInnerHTML\":{\"__html\":\"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\\n              new Date().getTime(),event:'gtm.js'});var started=false;function go(){if(started)return;started=true;\\n              var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'\u0026l='+l:'';j.async=true;j.src=\\n              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}\\n              ['pointerdown','keydown','scroll','touchstart','mousemove'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true});});\\n              function later(){setTimeout(go,10000);}\\n              if(d.readyState==='complete')later();else w.addEventListener('load',later);\\n              })(window,document,'script','dataLayer','GTM-WD4F9H3D');\"}}]\n1b:[\"$\",\"iframe\",null,{\"src\":\"https://www.googletagmanager.com/ns.html?id=GTM-WD4F9H3D\",\"height\":\"0\",\"width\":\"0\",\"style\":{\"display\":\"none\",\"visibility\":\"hidden\"}}]\n"])
+self.__next_f.push([1,"8:[\"$\",\"body\",null,{\"children\":[[\"$\",\"noscript\",null,{\"children\":\"$1b\"}],[\"$\",\"$L1c\",null,{}],[\"$\",\"$L1d\",null,{}],[\"$\",\"$L1e\",null,{}],[\"$\",\"$L1f\",null,{}],[\"$\",\"div\",null,{\"className\":\"glow-bg\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"grain\",\"aria-hidden\":\"true\"}],[\"$\",\"$L20\",null,{}],[\"$\",\"main\",null,{\"children\":[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$22\",\"errorStyles\":[],\"errorScripts\":[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/0cs5c-uoe6.gs.js\",\"async\":true}]],\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"div\",null,{\"className\":\"e404-main vp-light sf-page vp-glow vp-glow-foot\",\"children\":[\"$\",\"div\",null,{\"className\":\"e404-card\",\"children\":[[\"$\",\"$L24\",null,{\"size\":220,\"className\":\"e404-loader\"}],[\"$\",\"p\",null,{\"className\":\"e404-deva vp-deva\",\"lang\":\"sa\",\"children\":[\"नष्टः पन्थाः\",\"$undefined\"]}],[\"$\",\"p\",null,{\"className\":\"e404-code\",\"children\":[\"4\",[\"$\",\"em\",null,{\"children\":\"0\"}],\"4\"]}],[\"$\",\"h1\",null,{\"className\":\"e404-title\",\"children\":[\"This page does not exist\",[\"$\",\"br\",null,{}],\"in \",[\"$\",\"em\",null,{\"children\":\"any chart we know.\"}]]}],[\"$\",\"p\",null,{\"className\":\"e404-sub\",\"children\":\"The path was not written here. Perhaps it was never built, or the URL drifted off-course. Either way — the stars will guide you back.\"}],[\"$\",\"nav\",null,{\"className\":\"e404-nav\",\"aria-label\":\"Return navigation\",\"children\":[[\"$\",\"$L25\",null,{\"href\":\"/\",\"className\":\"e404-nav-card\",\"children\":[[\"$\",\"div\",null,{\"className\":\"e404-nav-icon\",\"aria-hidden\":\"true\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 24 24\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"strokeWidth\":\"1.75\",\"children\":[[\"$\",\"path\",null,{\"d\":\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"}],[\"$\",\"polyline\",null,{\"points\":\"9 22 9 12 15 12 15 22\"}]]}]}],[\"$\",\"span\",null,{\"children\":\"Home\"}]]}],[\"$\",\"$L25\",null,{\"href\":\"/library\",\"className\":\"e404-nav-card\",\"children\":[[\"$\",\"div\",null,{\"className\":\"e404-nav-icon\",\"aria-hidden\":\"true\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 24 24\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"strokeWidth\":\"1.75\",\"children\":[[\"$\",\"path\",null,{\"d\":\"M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z\"}],[\"$\",\"path\",null,{\"d\":\"M4 19V5\"}]]}]}],[\"$\",\"span\",null,{\"children\":\"Library\"}]]}],[\"$\",\"$L25\",null,{\"href\":\"/tools\",\"className\":\"e404-nav-card\",\"children\":[[\"$\",\"div\",null,{\"className\":\"e404-nav-icon\",\"aria-hidden\":\"true\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 24 24\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"strokeWidth\":\"1.75\",\"children\":[[\"$\",\"circle\",null,{\"cx\":\"12\",\"cy\":\"12\",\"r\":\"3\"}],[\"$\",\"path\",null,{\"d\":\"M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2\",\"strokeLinecap\":\"round\"}]]}]}],[\"$\",\"span\",null,{\"children\":\"Tools\"}]]}],[\"$\",\"$L25\",null,{\"href\":\"/birth-chart-calculator\",\"className\":\"e404-nav-card\",\"children\":[[\"$\",\"div\",null,{\"className\":\"e404-nav-icon\",\"aria-hidden\":\"true\",\"children\":[\"$\",\"svg\",null,{\"viewBox\":\"0 0 24 24\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"strokeWidth\":\"1.75\",\"children\":[[\"$\",\"rect\",null,{\"x\":\"3\",\"y\":\"3\",\"width\":\"18\",\"height\":\"18\",\"rx\":\"1\"}],[\"$\",\"path\",null,{\"d\":\"M3 3l18 18M21 3L3 21M12 3l9 9-9 9-9-9z\"}]]}]}],[\"$\",\"span\",null,{\"children\":\"Chart\"}]]}]]}]]}]}],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}],[\"$\",\"$L26\",null,{}],[\"$\",\"$L27\",null,{}],[\"$\",\"$L28\",null,{}],[\"$\",\"$L29\",null,{}],[\"$\",\"$L2a\",null,{}],[\"$\",\"$L2b\",null,{}],[\"$\",\"$L2c\",null,{}],[\"$\",\"$L2d\",null,{}],[\"$\",\"$L2e\",null,{}],[\"$\",\"$L2f\",null,{}],[\"$\",\"$L30\",null,{}]]}]\n"])
+self.__next_f.push([1,"9:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\na:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\nb:[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0jt1g~b1h2dov.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0ubd8n2f~2pkq.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0gufm6r.on._4.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0hbd4pbc8-lui.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/0vo5twgfzsjun.js\",\"async\":true,\"nonce\":\"$undefined\"}]],\"$L31\"]}]\nc:[\"$\",\"$1\",\"c\",{\"children\":[null,\"$L32\"]}]\nd:[\"$\",\"$L33\",null,{\"loading\":[[\"$\",\"div\",\"l\",{\"className\":\"lib-container vp-light lib-skel\",\"aria-busy\":\"true\",\"aria-live\":\"polite\",\"children\":[[\"$\",\"span\",null,{\"className\":\"visually-hidden\",\"children\":\"Loading…\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-crumb\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-h1\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-h1 short\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-line\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-line\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-bar lib-skel-line short\"}],[\"$\",\"div\",null,{\"className\":\"lib-skel-grid\",\"children\":[[\"$\",\"div\",\"0\",{\"className\":\"lib-skel-card\"}],[\"$\",\"div\",\"1\",{\"className\":\"lib-skel-card\"}],[\"$\",\"div\",\"2\",{\"className\":\"lib-skel-card\"}],[\"$\",\"div\",\"3\",{\"className\":\"lib-skel-card\"}],[\"$\",\"div\",\"4\",{\"className\":\"lib-skel-card\"}],[\"$\",\"div\",\"5\",{\"className\":\"lib-skel-card\"}]]}]]}],[],[]],\"children\":[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]}]\ne:[\"$\",\"$1\",\"c\",{\"children\":[\"$L34\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/00b1cyxmcclof.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0-2xsn2ejbjsb.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0nj3h7gdx_hyp.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/16r6_m837i_-t.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/0ezulxuj6-l_..js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/05mslj-vg20qp.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L35\",null,{\"children\":[\"$\",\"$36\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@37\"}]}]]}]\n38:[]\nf:\"$W38\"\n10:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L39\",null,{\"children\":\"$L3a\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L3b\",null,{\"children\":[\"$\",\"$36\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L3c\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\n12:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0fbd7jv6wyxct.css"])
+self.__next_f.push([1,"\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n13:[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0hl-kmxl_42zi.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n14:[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/09_.z9yrmz~32.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n15:[\"$\",\"link\",\"3\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0mvo23v6lmxgk.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n16:[\"$\",\"link\",\"4\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0jf63swaodwes.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n17:[\"$\",\"link\",\"5\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/02tsm5~~c_hyu.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n18:[\"$\",\"link\",\"6\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/0~n5s.gfn5jbv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n31:[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]\n3a:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#FCFBF8\"}]]\n32:[\"$\",\"$L21\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L23\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]\n"])
+self.__next_f.push([1,"3d:I[27201,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\"],\"IconMark\"]\n37:null\n"])
+self.__next_f.push([1,"3c:[[\"$\",\"title\",\"0\",{\"children\":\"Various Yogas – Brihat Parashara Hora Shastra Chapter 36\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Chapter 36 of Brihat Parashara Hora Shastra sets out various yogas through planetary placements, strengths, aspects, and house relationships. It begins with…\"}],[\"$\",\"link\",\"2\",{\"rel\":\"manifest\",\"href\":\"/site.webmanifest\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"meta\",\"3\",{\"name\":\"keywords\",\"content\":\"various yogas\"}],[\"$\",\"meta\",\"4\",{\"name\":\"robots\",\"content\":\"index, follow\"}],[\"$\",\"link\",\"5\",{\"rel\":\"canonical\",\"href\":\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\"}],[\"$\",\"link\",\"6\",{\"rel\":\"alternate\",\"hrefLang\":\"en\",\"href\":\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\"}],[\"$\",\"link\",\"7\",{\"rel\":\"alternate\",\"hrefLang\":\"hi\",\"href\":\"https://vedicpupil.in/hi/library/books/brihat-parashara-hora-shastra/chapter-36\"}],[\"$\",\"link\",\"8\",{\"rel\":\"alternate\",\"hrefLang\":\"x-default\",\"href\":\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:title\",\"content\":\"Various Yogas – Brihat Parashara Hora Shastra Chapter 36\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:description\",\"content\":\"Chapter 36 of Brihat Parashara Hora Shastra sets out various yogas through planetary placements, strengths, aspects, and house relationships. It begins with…\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:url\",\"content\":\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:site_name\",\"content\":\"VedicPupil\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:locale\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:image\",\"content\":\"https://vedicpupil.in/og?t=Various+Yogas\u0026k=Brihat+Parashara+Hora+Shastra+%C2%B7+Chapter+36\u0026s=39+verses+%C2%B7+Sanskrit+with+English\u0026cv=0\u0026ct=Brihat+Parashara+Hora+Shastra\u0026ca=Parashara\u0026cn=i\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"17\",{\"property\":\"og:image:alt\",\"content\":\"Various Yogas\"}],[\"$\",\"meta\",\"18\",{\"property\":\"og:type\",\"content\":\"article\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:title\",\"content\":\"Various Yogas – Brihat Parashara Hora Shastra Chapter 36\"}],[\"$\",\"meta\",\"21\",{\"name\":\"twitter:description\",\"content\":\"Chapter 36 of Brihat Parashara Hora Shastra sets out various yogas through planetary placements, strengths, aspects, and house relationships. It begins with…\"}],[\"$\",\"meta\",\"22\",{\"name\":\"twitter:image\",\"content\":\"https://vedicpupil.in/og?t=Various+Yogas\u0026k=Brihat+Parashara+Hora+Shastra+%C2%B7+Chapter+36\u0026s=39+verses+%C2%B7+Sanskrit+with+English\u0026cv=0\u0026ct=Brihat+Parashara+Hora+Shastra\u0026ca=Parashara\u0026cn=i\"}],[\"$\",\"meta\",\"23\",{\"name\":\"twitter:image:alt\",\"content\":\"Various Yogas\"}],[\"$\",\"meta\",\"24\",{\"name\":\"twitter:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"25\",{\"name\":\"twitter:image:height\",\"content\":\"630\"}],[\"$\",\"link\",\"26\",{\"rel\":\"icon\",\"href\":\"/favicon.ico\",\"sizes\":\"16x16 32x32 48x48\"}],[\"$\",\"link\",\"27\",{\"rel\":\"icon\",\"href\":\"/icon.svg\",\"type\":\"image/svg+xml\"}],[\"$\",\"link\",\"28\",{\"rel\":\"icon\",\"href\":\"/icon-192.png\",\"sizes\":\"192x192\",\"type\":\"image/png\"}],[\"$\",\"link\",\"29\",{\"rel\":\"apple-touch-icon\",\"href\":\"/apple-touch-icon.png\",\"sizes\":\"180x180\",\"type\":\"image/png\"}],[\"$\",\"$L3d\",\"30\",{}]]\n"])
+Various Yogas – Brihat Parashara Hora Shastra Chapter 36
+document.querySelectorAll('body link[rel="icon"], body link[rel="apple-touch-icon"]').forEach(el => document.head.appendChild(el))
+$RB=[];$RV=function(a){$RT=performance.now();for(var b=0;b
+a&&2E3
+$RC("B:0","S:0")
+self.__next_f.push([1,"34:[\"$\",\"div\",null,{\"className\":\"lib-container vp-light lc-page vp-glow vp-glow-foot\",\"style\":{\"--lc-bg\":\"#FCFBF8\",\"--lc-card\":\"#FFFFFF\",\"--lc-text\":\"#191714\",\"--lc-text-2\":\"#544F48\",\"--lc-text-3\":\"#706B63\",\"--lc-line\":\"rgba(25, 23, 20, 0.11)\",\"--lc-line-2\":\"rgba(25, 23, 20, 0.18)\",\"--lc-gold\":\"var(--bk)\",\"--lc-gold-deep\":\"var(--bk)\",\"--lc-gold-text\":\"var(--bk)\",\"--lc-gold-wash\":\"color-mix(in srgb, var(--bk) 8%, var(--lc-card))\",\"--lc-gold-tint\":\"color-mix(in srgb, var(--bk) 5%, var(--lc-card))\",\"--lc-gold-rule\":\"color-mix(in srgb, var(--bk) 18%, transparent)\",\"--lc-gold-ring\":\"color-mix(in srgb, var(--bk) 34%, transparent)\",\"--lc-gold-glow\":\"color-mix(in srgb, var(--bk) 30%, transparent)\",\"--lc-shadow\":\"rgba(25, 23, 20, 0.14)\",\"--lc-shadow-soft\":\"rgba(25, 23, 20, 0.05)\",\"--lc-scrim\":\"rgba(25, 23, 20, 0.42)\",\"--lc-ink\":\"#191714\",\"--lc-ink-text\":\"#FCFBF8\",\"--lc-night\":\"#0E0C1D\",\"--lc-night-2\":\"#15122A\",\"--lc-night-text\":\"#F3EBDD\",\"--lc-night-muted\":\"#B9B0C8\",\"--lc-night-gold\":\"#E8C877\",\"--lc-night-gold-hi\":\"#F6E3B0\",\"--lc-night-rule\":\"rgba(232, 200, 119, 0.22)\",\"--lc-night-star\":\"#F6EFDF\",\"--lc-night-glow\":\"rgba(201, 162, 78, 0.10)\",\"--lc-night-faint\":\"#8F87A3\",\"--lc-night-card\":\"rgba(255, 255, 255, 0.035)\",\"--lc-night-pill\":\"rgba(255, 255, 255, 0.08)\",\"--lh-bg\":\"#FCFBF8\",\"--lh-card\":\"#FFFFFF\",\"--lh-bg-3\":\"#F6F4EF\",\"--lh-text\":\"#191714\",\"--lh-text-2\":\"#544F48\",\"--lh-text-3\":\"#706B63\",\"--lh-line\":\"rgba(25, 23, 20, 0.11)\",\"--lh-line-2\":\"rgba(25, 23, 20, 0.18)\",\"--lh-line-soft\":\"rgba(25, 23, 20, 0.08)\",\"--lh-gold\":\"#6E5412\",\"--lh-gold-deep\":\"#4F3C0D\",\"--lh-gold-text\":\"#876818\",\"--lh-gold-wash\":\"#F7F1DF\",\"--lh-gold-tint\":\"#F5EEDD\",\"--lh-gold-ring\":\"rgba(110, 84, 18, 0.2)\",\"--lh-shadow\":\"rgba(25, 23, 20, 0.14)\",\"--lh-shadow-deep\":\"rgba(25, 23, 20, 0.16)\",\"--lh-shadow-soft\":\"rgba(25, 23, 20, 0.05)\",\"--lh-foil\":\"#E8C877\",\"--lh-foil-soft\":\"rgba(232, 200, 119, 0.55)\",\"--lh-foil-faint\":\"rgba(232, 200, 119, 0.22)\",\"--lh-cover-text\":\"#F3EBDD\",\"--lh-cover-muted\":\"rgba(243, 235, 221, 0.74)\",\"--lh-weave-light\":\"rgba(255, 255, 255, 0.035)\",\"--lh-weave-dark\":\"rgba(0, 0, 0, 0.07)\",\"--lh-spine\":\"rgba(0, 0, 0, 0.28)\",\"--lh-sheen\":\"rgba(255, 255, 255, 0.10)\",\"--lh-cover-shadow\":\"rgba(25, 18, 10, 0.32)\",\"--lh-cover-0\":\"#5A1F1B\",\"--lh-cover-1\":\"#1E2B4A\",\"--lh-cover-2\":\"#1F3A2E\",\"--lh-cover-3\":\"#4B2E19\",\"--lh-cover-4\":\"#3E1F3B\",\"--lh-cover-5\":\"#163B3D\",\"--lh-cover-6\":\"#5B3E10\",\"--lh-cover-7\":\"#2C2F3D\",\"--lh-cover-8\":\"#4A1822\",\"--lh-cover-9\":\"#34421F\",\"--lh-cover-10\":\"#14233E\",\"--lh-cover-11\":\"#6A3612\",\"--bk\":\"var(--lh-cover-0)\",\"--glow-tint\":\"color-mix(in srgb, var(--bk) 12%, transparent)\",\"--glow-foot\":\"color-mix(in srgb, var(--bk) 15%, transparent)\"},\"children\":[[[\"$\",\"script\",\"0\",{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"BreadcrumbList\\\",\\\"itemListElement\\\":[{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":1,\\\"name\\\":\\\"Home\\\",\\\"item\\\":\\\"https://vedicpupil.in\\\"},{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":2,\\\"name\\\":\\\"Library\\\",\\\"item\\\":\\\"https://vedicpupil.in/library\\\"},{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":3,\\\"name\\\":\\\"Brihat Parashara Hora Shastra\\\",\\\"item\\\":\\\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra\\\"},{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":4,\\\"name\\\":\\\"Chapter 36\\\",\\\"item\\\":\\\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\\\"}]}\"}}],[\"$\",\"script\",\"1\",{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Article\\\",\\\"headline\\\":\\\"Chapter Guide to various yogas\\\",\\\"description\\\":\\\"This page gives the 39 verses on various yogas in Sanskrit, with English for the two supplied translations.\\\",\\\"inLanguage\\\":\\\"en\\\",\\\"mainEntityOfPage\\\":\\\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36\\\",\\\"author\\\":{\\\"@type\\\":\\\"Person\\\",\\\"name\\\":\\\"Santosh Singh\\\"},\\\"publisher\\\":{\\\"@type\\\":\\\"Organization\\\",\\\"name\\\":\\\"VedicPupil\\\",\\\"url\\\":\\\"https://vedicpupil.in\\\"},\\\"isPartOf\\\":{\\\"@type\\\":\\\"Book\\\",\\\"name\\\":\\\"Brihat Parashara Hora Shastra\\\",\\\"url\\\":\\\"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra\\\",\\\"author\\\":{\\\"@type\\\":\\\"Person\\\",\\\"name\\\":\\\"Parashara\\\"}}}\"}}],\"$L3e\"],\"$L3f\",\"$L40\",\"$L41\",\"$L42\",\"$L43\",\"$L44\",\"$L45\"]}]\n"])
+self.__next_f.push([1,"47:I[807118,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n48:I[194883,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n4e:I[862031,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n4f:I[978939,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n46:T422,{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What does this chapter mean by various yogas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It gives named combinations of planets, houses, signs, strengths, and aspects. The verses state results for yogas such as Gajakesari, Amalakirti, Parvata, Sarada, Lakshmi, and Kalanidhi.\"}},{\"@type\":\"Question\",\"name\":\"What results are linked with Gajakesari Yoga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The chapter links Gajakesari Yoga with radiance, wealth, intelligence, good qualities, and royal favor. Its stated formation includes Jupiter in a kendra from the ascendant or Moon with benefic influence and without specified weakness.\"}},{\"@type\":\"Question\",\"name\":\"Which yogas are described near the end of the chapter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The final verses describe Hari, Hara, Brahma, Lagnadhi, Parijata, and several named divisional placements. Their stated results include comfort, learning, wealth, fame, prosperity, and leadership.\"}}]}3e:[\"$\",\"script\",\"2\",{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"$46\"}}]\n"])
+self.__next_f.push([1,"3f:[\"$\",\"div\",null,{\"className\":\"lib-toprow lc-toprow\",\"children\":[[\"$\",\"nav\",null,{\"className\":\"sf-crumb\",\"aria-label\":\"Breadcrumb\",\"children\":[[\"$\",\"span\",\"0\",{\"style\":{\"display\":\"contents\"},\"children\":[false,[\"$\",\"$L25\",null,{\"href\":\"/\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Home\",\"$undefined\"]}]}]]}],[\"$\",\"span\",\"1\",{\"style\":{\"display\":\"contents\"},\"children\":[[\"$\",\"span\",null,{\"className\":\"sep\",\"aria-hidden\":\"true\",\"children\":\"›\"}],[\"$\",\"$L25\",null,{\"href\":\"/library\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Library\",\"$undefined\"]}]}]]}],[\"$\",\"span\",\"2\",{\"style\":{\"display\":\"contents\"},\"children\":[[\"$\",\"span\",null,{\"className\":\"sep\",\"aria-hidden\":\"true\",\"children\":\"›\"}],[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Brihat Parashara Hora Shastra\",\"$undefined\"]}]}]]}],[\"$\",\"span\",\"3\",{\"style\":{\"display\":\"contents\"},\"children\":[[\"$\",\"span\",null,{\"className\":\"sep\",\"aria-hidden\":\"true\",\"children\":\"›\"}],[\"$\",\"span\",null,{\"aria-current\":\"page\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chapter 36\",\"$undefined\"]}]}]]}]]}],[\"$\",\"$L47\",null,{\"lang\":\"en\",\"en\":\"/library/books/brihat-parashara-hora-shastra/chapter-36\",\"hi\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36\"}]]}]\n"])
+self.__next_f.push([1,"40:[\"$\",\"header\",null,{\"className\":\"lc-hero\",\"children\":[[\"$\",\"div\",null,{\"className\":\"lc-hero-main\",\"children\":[[\"$\",\"p\",null,{\"className\":\"lc-eyebrow\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-eyebrow-dot\",\"aria-hidden\":\"true\"}],[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Brihat Parashara Hora Shastra · Chapter 36\",\"$undefined\"]}]]}],[\"$\",\"h1\",null,{\"id\":\"lv-title\",\"className\":\"lc-h1\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Various Yogas\",\"$undefined\"]}]}],[\"$\",\"p\",null,{\"className\":\"lc-deva vp-deva\",\"lang\":\"sa\",\"children\":[\"अथ विविधयोगाध्यायः\",\"$undefined\"]}],[\"$\",\"p\",null,{\"className\":\"lc-summary\",\"children\":[[\"$\",\"span\",\"t0\",{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chapter 36 of Brihat Parashara Hora Shastra sets out various yogas through planetary placements, strengths, aspects, and house relationships. It begins with auspicious and inauspicious combinations in the ascendant, then gives named rules and their stated results.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-meta\",\"children\":[[\"$\",\"span\",null,{\"children\":[[\"$\",\"strong\",null,{\"children\":39}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"verses\",\"$undefined\"]}]]}],[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chapter 36 of 97\",\"$undefined\"]}],[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"by Parashara\",\"$undefined\"]}],false]}]]}],[\"$\",\"div\",null,{\"className\":\"lc-hero-art\",\"children\":[\"$\",\"div\",null,{\"className\":\"lhb-cover lc-cover\",\"style\":{\"--cover\":\"var(--lh-cover-0)\"},\"aria-hidden\":\"true\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lhb-cover-frame\",\"aria-hidden\":\"true\"}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-orn\",\"aria-hidden\":\"true\",\"children\":[[\"$\",\"i\",null,{}],\"i\",[\"$\",\"i\",null,{}]]}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-body\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lhb-cover-title\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Brihat Parashara Hora Shastra\",\"$undefined\"]}]}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-by\",\"lang\":\"$undefined\",\"children\":[\"Parashara\",\"$undefined\"]}]]}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-foot\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lhb-cover-chip\",\"lang\":\"$undefined\",\"children\":[\"Sanskrit\",\"$undefined\"]}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-meta\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lhb-cover-counts\",\"children\":[[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"3,937 verses\",\"$undefined\"]}],[\"$\",\"span\",null,{\"className\":\"lhb-cover-sep\",\"aria-hidden\":\"true\",\"children\":\" · \"}],[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"97 chapters\",\"$undefined\"]}]]}],[\"$\",\"span\",null,{\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"fully explained\",\"$undefined\"]}]}]]}]]}]]}]}]]}]\n"])
+self.__next_f.push([1,"41:[\"$\",\"$L48\",null,{\"lang\":\"en\",\"pageType\":\"chapter\",\"slot\":\"top\"}]\n"])
+self.__next_f.push([1,"42:[\"$\",\"div\",null,{\"className\":\"lc-layout\",\"children\":[[\"$\",\"aside\",null,{\"className\":\"lc-rail\",\"aria-label\":\"Chapters\",\"children\":[[\"$\",\"p\",null,{\"className\":\"lc-rail-h\",\"lang\":\"$undefined\",\"children\":[\"Jump to verse\",\"$undefined\"]}],[\"$\",\"ol\",null,{\"className\":\"lc-rail-grid\",\"children\":[[\"$\",\"li\",\"1\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-1\",\"data-go\":1,\"aria-current\":\"true\",\"children\":\"1\"}]}],[\"$\",\"li\",\"2\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-2\",\"data-go\":2,\"aria-current\":\"$undefined\",\"children\":\"2\"}]}],[\"$\",\"li\",\"3\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-3\",\"data-go\":3,\"aria-current\":\"$undefined\",\"children\":\"3\"}]}],[\"$\",\"li\",\"4\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-4\",\"data-go\":4,\"aria-current\":\"$undefined\",\"children\":\"4\"}]}],[\"$\",\"li\",\"5\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-5\",\"data-go\":5,\"aria-current\":\"$undefined\",\"children\":\"5\"}]}],[\"$\",\"li\",\"6\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-6\",\"data-go\":6,\"aria-current\":\"$undefined\",\"children\":\"6\"}]}],[\"$\",\"li\",\"7\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-7\",\"data-go\":7,\"aria-current\":\"$undefined\",\"children\":\"7\"}]}],[\"$\",\"li\",\"8\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-8\",\"data-go\":8,\"aria-current\":\"$undefined\",\"children\":\"8\"}]}],[\"$\",\"li\",\"9\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-9\",\"data-go\":9,\"aria-current\":\"$undefined\",\"children\":\"9\"}]}],[\"$\",\"li\",\"10\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-10\",\"data-go\":10,\"aria-current\":\"$undefined\",\"children\":\"10\"}]}],[\"$\",\"li\",\"11\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-11\",\"data-go\":11,\"aria-current\":\"$undefined\",\"children\":\"11\"}]}],[\"$\",\"li\",\"12\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-12\",\"data-go\":12,\"aria-current\":\"$undefined\",\"children\":\"12\"}]}],[\"$\",\"li\",\"13\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-13\",\"data-go\":13,\"aria-current\":\"$undefined\",\"children\":\"13\"}]}],[\"$\",\"li\",\"14\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-14\",\"data-go\":14,\"aria-current\":\"$undefined\",\"children\":\"14\"}]}],[\"$\",\"li\",\"15\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-15\",\"data-go\":15,\"aria-current\":\"$undefined\",\"children\":\"15\"}]}],[\"$\",\"li\",\"16\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-16\",\"data-go\":16,\"aria-current\":\"$undefined\",\"children\":\"16\"}]}],[\"$\",\"li\",\"17\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-17\",\"data-go\":17,\"aria-current\":\"$undefined\",\"children\":\"17\"}]}],[\"$\",\"li\",\"18\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-18\",\"data-go\":18,\"aria-current\":\"$undefined\",\"children\":\"18\"}]}],[\"$\",\"li\",\"19\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-19\",\"data-go\":19,\"aria-current\":\"$undefined\",\"children\":\"19\"}]}],[\"$\",\"li\",\"20\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-20\",\"data-go\":20,\"aria-current\":\"$undefined\",\"children\":\"20\"}]}],[\"$\",\"li\",\"21\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-21\",\"data-go\":21,\"aria-current\":\"$undefined\",\"children\":\"21\"}]}],[\"$\",\"li\",\"22\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-22\",\"data-go\":22,\"aria-current\":\"$undefined\",\"children\":\"22\"}]}],[\"$\",\"li\",\"23\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-23\",\"data-go\":23,\"aria-current\":\"$undefined\",\"children\":\"23\"}]}],[\"$\",\"li\",\"24\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-24\",\"data-go\":24,\"aria-current\":\"$undefined\",\"children\":\"24\"}]}],[\"$\",\"li\",\"25\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-25\",\"data-go\":25,\"aria-current\":\"$undefined\",\"children\":\"25\"}]}],[\"$\",\"li\",\"26\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-26\",\"data-go\":26,\"aria-current\":\"$undefined\",\"children\":\"26\"}]}],[\"$\",\"li\",\"27\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-27\",\"data-go\":27,\"aria-current\":\"$undefined\",\"children\":\"27\"}]}],[\"$\",\"li\",\"28\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-28\",\"data-go\":28,\"aria-current\":\"$undefined\",\"children\":\"28\"}]}],[\"$\",\"li\",\"29\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-29\",\"data-go\":29,\"aria-current\":\"$undefined\",\"children\":\"29\"}]}],[\"$\",\"li\",\"30\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-30\",\"data-go\":30,\"aria-current\":\"$undefined\",\"children\":\"30\"}]}],[\"$\",\"li\",\"31\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-31\",\"data-go\":31,\"aria-current\":\"$undefined\",\"children\":\"31\"}]}],[\"$\",\"li\",\"32\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-32\",\"data-go\":32,\"aria-current\":\"$undefined\",\"children\":\"32\"}]}],[\"$\",\"li\",\"33\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-33\",\"data-go\":33,\"aria-current\":\"$undefined\",\"children\":\"33\"}]}],[\"$\",\"li\",\"34\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-34\",\"data-go\":34,\"aria-current\":\"$undefined\",\"children\":\"34\"}]}],[\"$\",\"li\",\"35\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-35\",\"data-go\":35,\"aria-current\":\"$undefined\",\"children\":\"35\"}]}],[\"$\",\"li\",\"36\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-36\",\"data-go\":36,\"aria-current\":\"$undefined\",\"children\":\"36\"}]}],[\"$\",\"li\",\"37\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-37\",\"data-go\":37,\"aria-current\":\"$undefined\",\"children\":\"37\"}]}],\"$L49\",\"$L4a\"]}],\"$L4b\",\"$L4c\"]}],\"$L4d\"]}]\n"])
+self.__next_f.push([1,"43:[\"$\",\"$L4e\",null,{}]\n44:[\"$\",\"$L4f\",null,{\"verses\":[{\"n\":1,\"id\":\"1\",\"page\":1},{\"n\":2,\"id\":\"2\",\"page\":1},{\"n\":3,\"id\":\"3\",\"page\":1},{\"n\":4,\"id\":\"4\",\"page\":1},{\"n\":5,\"id\":\"5\",\"page\":1},{\"n\":6,\"id\":\"6\",\"page\":1},{\"n\":7,\"id\":\"7\",\"page\":1},{\"n\":8,\"id\":\"8\",\"page\":1},{\"n\":9,\"id\":\"9\",\"page\":1},{\"n\":10,\"id\":\"10\",\"page\":1},{\"n\":11,\"id\":\"11\",\"page\":1},{\"n\":12,\"id\":\"12\",\"page\":1},{\"n\":13,\"id\":\"13\",\"page\":1},{\"n\":14,\"id\":\"14\",\"page\":1},{\"n\":15,\"id\":\"15\",\"page\":1},{\"n\":16,\"id\":\"16\",\"page\":1},{\"n\":17,\"id\":\"17\",\"page\":1},{\"n\":18,\"id\":\"18\",\"page\":1},{\"n\":19,\"id\":\"19\",\"page\":1},{\"n\":20,\"id\":\"20\",\"page\":1},{\"n\":21,\"id\":\"21\",\"page\":1},{\"n\":22,\"id\":\"22\",\"page\":1},{\"n\":23,\"id\":\"23\",\"page\":1},{\"n\":24,\"id\":\"24\",\"page\":1},{\"n\":25,\"id\":\"25\",\"page\":1},{\"n\":26,\"id\":\"26\",\"page\":1},{\"n\":27,\"id\":\"27\",\"page\":1},{\"n\":28,\"id\":\"28\",\"page\":1},{\"n\":29,\"id\":\"29\",\"page\":1},{\"n\":30,\"id\":\"30\",\"page\":1},{\"n\":31,\"id\":\"31\",\"page\":1},{\"n\":32,\"id\":\"32\",\"page\":1},{\"n\":33,\"id\":\"33\",\"page\":1},{\"n\":34,\"id\":\"34\",\"page\":1},{\"n\":35,\"id\":\"35\",\"page\":1},{\"n\":36,\"id\":\"36\",\"page\":1},{\"n\":37,\"id\":\"37\",\"page\":1},{\"n\":38,\"id\":\"38\",\"page\":1},{\"n\":39,\"id\":\"39\",\"page\":1}],\"page\":1,\"path\":\"/library/books/brihat-parashara-hora-shastra/chapter-36\",\"lang\":\"en\",\"en\":\"/library/books/brihat-parashara-hora-shastra/chapter-36\",\"hiPath\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36\",\"unit\":\"Verse\"}]\n45:[\"$\",\"div\",null,{\"id\":\"lc-toast\",\"className\":\"lc-toast\",\"role\":\"status\",\"aria-live\":\"polite\"}]\n"])
+self.__next_f.push([1,"49:[\"$\",\"li\",\"38\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-38\",\"data-go\":38,\"aria-current\":\"$undefined\",\"children\":\"38\"}]}]\n4a:[\"$\",\"li\",\"39\",{\"children\":[\"$\",\"a\",null,{\"className\":\"lc-rail-n\",\"href\":\"#verse-39\",\"data-go\":39,\"aria-current\":\"$undefined\",\"children\":\"39\"}]}]\n4b:[\"$\",\"div\",null,{\"className\":\"lc-rail-nav\",\"children\":[[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-35\",\"rel\":\"prev\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"← Chapter 35 · Nabhasa Yogas\",\"$undefined\"]}]}],[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-37\",\"rel\":\"next\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chapter 37 · Yogas from the Moon →\",\"$undefined\"]}]}],[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra\",\"className\":\"is-all\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"All chapters\",\"$undefined\"]}]}]]}]\n4c:[\"$\",\"div\",null,{\"className\":\"lc-rail-cta\",\"children\":[[\"$\",\"p\",null,{\"className\":\"lc-rail-cta-h\",\"lang\":\"$undefined\",\"children\":[\"Check these rules in your own chart\",\"$undefined\"]}],[\"$\",\"$L25\",null,{\"href\":\"/yoga-in-vedic-astrology\",\"className\":\"lc-rail-cta-btn\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Check free →\",\"$undefined\"]}]}]]}]\n"])
+self.__next_f.push([1,"4d:[\"$\",\"div\",null,{\"className\":\"lc-main\",\"children\":[[\"$\",\"p\",null,{\"className\":\"lc-intro\",\"children\":[[\"$\",\"span\",\"t0\",{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Gajakesari Yoga requires Jupiter in a kendra from the ascendant or Moon with benefic influence and without weakness; its results include radiance, wealth, learning, good qualities, and royal favor. Amalakirti Yoga places benefics in the tenth from the ascendant or Moon and is linked with lasting reputation, generosity, and public respect. Later verses define Sarada Yoga with the tenth lord in the fifth, a strong Sun in its own sign, and other specified placements. The chapter also describes Lakshmi, Kusuma, Kalanidhi, Kalpadruma, Parijata, Hari, Hara, Brahma, and Lagnadhi Yogas, with results such as prosperity, learning, comfort, fame, and leadership.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-source\",\"lang\":\"$undefined\",\"children\":[\"The English below is our translation from the Sanskrit.\",\"$undefined\"]}],[\"$\",\"section\",null,{\"className\":\"lc-points\",\"aria-labelledby\":\"lc-points-h\",\"children\":[[\"$\",\"h2\",null,{\"id\":\"lc-points-h\",\"className\":\"lc-points-h\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"This chapter in 4 points\",\"$undefined\"]}]}],[\"$\",\"ol\",null,{\"children\":[[\"$\",\"li\",\"Gajakesari Yoga is formed when Jupiter is in a kendra from the ascendant or Moon, receives benefic influence, and is free from specified weaknesses.\",{\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-points-n\",\"aria-hidden\":\"true\",\"children\":1}],[\"$\",\"span\",null,{\"className\":\"lc-points-t\",\"lang\":\"$undefined\",\"children\":[\"Gajakesari Yoga is formed when Jupiter is in a kendra from the ascendant or Moon, receives benefic influence, and is free from specified weaknesses.\",\"$undefined\"]}],\"$undefined\"]}],[\"$\",\"li\",\"Sarada Yoga includes the tenth lord in the fifth, Mercury in a kendra, a strong Sun in its own sign, Jupiter or Mercury in a lunar trine, and Mars in the eleventh.\",{\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-points-n\",\"aria-hidden\":\"true\",\"children\":2}],[\"$\",\"span\",null,{\"className\":\"lc-points-t\",\"lang\":\"$undefined\",\"children\":[\"Sarada Yoga includes the tenth lord in the fifth, Mercury in a kendra, a strong Sun in its own sign, Jupiter or Mercury in a lunar trine, and Mars in the eleventh.\",\"$undefined\"]}],[\"$\",\"a\",null,{\"className\":\"lc-points-ref\",\"href\":\"#verse-19\",\"data-go\":19,\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"v.19\",\"$undefined\"]}]}]]}],[\"$\",\"li\",\"Lakshmi Yoga is described through a strong ascendant lord and a powerful placement of the ninth lord in a kendra, trikona, or own or exalted sign.\",{\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-points-n\",\"aria-hidden\":\"true\",\"children\":3}],[\"$\",\"span\",null,{\"className\":\"lc-points-t\",\"lang\":\"$undefined\",\"children\":[\"Lakshmi Yoga is described through a strong ascendant lord and a powerful placement of the ninth lord in a kendra, trikona, or own or exalted sign.\",\"$undefined\"]}],\"$undefined\"]}],[\"$\",\"li\",\"The final verses describe Parijata, Hari, Hara, Brahma, Lagnadhi, and divisional placements connected with comfort, learning, wealth, fame, and leadership.\",{\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-points-n\",\"aria-hidden\":\"true\",\"children\":4}],[\"$\",\"span\",null,{\"className\":\"lc-points-t\",\"lang\":\"$undefined\",\"children\":[\"The final verses describe Parijata, Hari, Hara, Brahma, Lagnadhi, and divisional placements connected with comfort, learning, wealth, fame, and leadership.\",\"$undefined\"]}],\"$undefined\"]}]]}]]}],[\"$\",\"section\",null,{\"className\":\"lc-verses-sec is-collapsed\",\"id\":\"lc-verses-sec\",\"aria-labelledby\":\"lc-verses-h\",\"children\":[[\"$\",\"div\",null,{\"className\":\"lc-verses-head\",\"id\":\"verses\",\"children\":[[\"$\",\"h2\",null,{\"id\":\"lc-verses-h\",\"className\":\"lc-h2\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse List: various yogas, verse by verse\",\"$undefined\"]}]}],[\"$\",\"span\",null,{\"className\":\"lc-verses-sub\",\"lang\":\"$undefined\",\"children\":[\"Sanskrit · English · Simple meaning\",\"$undefined\"]}]]}],false,[[\"$\",\"div\",\"g0\",{\"className\":\"lc-vgroup\",\"children\":[null,[\"$\",\"ol\",null,{\"className\":\"lc-verses\",\"children\":[[\"$\",\"li\",\"1\",{\"id\":\"v-1\",\"data-v\":1,\"className\":\"lc-verse is-first\",\"children\":[\"$L50\",\"$L51\",[\"$L52\"],\"$L53\",\"$L54\",\"$L55\"]}],\"$L56\",\"$L57\",\"$L58\",\"$L59\",\"$L5a\",\"$L5b\",\"$L5c\",\"$L5d\",\"$L5e\",\"$L5f\",\"$L60\",\"$L61\",\"$L62\",\"$L63\",\"$L64\",\"$L65\",\"$L66\",\"$L67\",\"$L68\",\"$L69\",\"$L6a\",\"$L6b\",\"$L6c\",\"$L6d\",\"$L6e\",\"$L6f\",\"$L70\",\"$L71\",\"$L72\",\"$L73\",\"$L74\",\"$L75\",\"$L76\",\"$L77\",\"$L78\",\"$L79\",\"$L7a\",\"$L7b\"]}]]}]],\"$L7c\",false]}],\"$L7d\",\"$L7e\",\"$L7f\",\"$L80\"]}]\n"])
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vedicpupil.in"},{"@type":"ListItem","position":2,"name":"Library","item":"https://vedicpupil.in/library"},{"@type":"ListItem","position":3,"name":"Brihat Parashara Hora Shastra","item":"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra"},{"@type":"ListItem","position":4,"name":"Chapter 36","item":"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36"}]}
+{"@context":"https://schema.org","@type":"Article","headline":"Chapter Guide to various yogas","description":"This page gives the 39 verses on various yogas in Sanskrit, with English for the two supplied translations.","inLanguage":"en","mainEntityOfPage":"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36","author":{"@type":"Person","name":"Santosh Singh"},"publisher":{"@type":"Organization","name":"VedicPupil","url":"https://vedicpupil.in"},"isPartOf":{"@type":"Book","name":"Brihat Parashara Hora Shastra","url":"https://vedicpupil.in/library/books/brihat-parashara-hora-shastra","author":{"@type":"Person","name":"Parashara"}}}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does this chapter mean by various yogas?","acceptedAnswer":{"@type":"Answer","text":"It gives named combinations of planets, houses, signs, strengths, and aspects. The verses state results for yogas such as Gajakesari, Amalakirti, Parvata, Sarada, Lakshmi, and Kalanidhi."}},{"@type":"Question","name":"What results are linked with Gajakesari Yoga?","acceptedAnswer":{"@type":"Answer","text":"The chapter links Gajakesari Yoga with radiance, wealth, intelligence, good qualities, and royal favor. Its stated formation includes Jupiter in a kendra from the ascendant or Moon with benefic influence and without specified weakness."}},{"@type":"Question","name":"Which yogas are described near the end of the chapter?","acceptedAnswer":{"@type":"Answer","text":"The final verses describe Hari, Hara, Brahma, Lagnadhi, Parijata, and several named divisional placements. Their stated results include comfort, learning, wealth, fame, prosperity, and leadership."}}]}
+Home
+›
+Library
+›
+Brihat Parashara Hora Shastra
+›
+Chapter 36
+English
+हिन्दी
+Brihat Parashara Hora Shastra · Chapter 36
+Various Yogas
+अथ विविधयोगाध्यायः
+Chapter 36 of Brihat Parashara Hora Shastra sets out various yogas through planetary placements, strengths, aspects, and house relationships. It begins with auspicious and inauspicious combinations in the ascendant, then gives named rules and their stated results.
+39
+verses
+Chapter 36 of 97
+by Parashara
+i
+Brihat Parashara Hora Shastra
+Parashara
+Sanskrit
+3,937 verses
+ · 
+97 chapters
+fully explained
+Jump to verse
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+Android app
+Today’s panchang, your saved charts, and some of these calculators. Free, like the rest of this.
+The app asks for a sign-in. This page does not.
+Get it on Google Play
+Not now
+Verse
+1
+of
+/
+39
+English
+हिन्दी
+$RS=function(a,b){a=document.getElementById(a);b=document.getElementById(b);for(a.parentNode.removeChild(a);a.firstChild;)b.parentNode.insertBefore(a.firstChild,b);b.parentNode.removeChild(b)};$RS("S:2","P:2")
+self.__next_f.push([1,"81:I[588451,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n82:I[503465,[\"/_next/static/chunks/162gewfw4kgf-.js\",\"/_next/static/chunks/0-xtxheh~o_x9.js\",\"/_next/static/chunks/07c-lnk~jaka..js\",\"/_next/static/chunks/0efwwjkiroicb.js\",\"/_next/static/chunks/0_j~z_rf5k4_p.js\",\"/_next/static/chunks/0vo5twgfzsjun.js\",\"/_next/static/chunks/0ezulxuj6-l_..js\",\"/_next/static/chunks/05mslj-vg20qp.js\"],\"default\"]\n50:[\"$\",\"span\",null,{\"id\":\"verse-1\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}]\n51:[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.1\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"2nd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"2nd house\",\"$undefined\"]}],[\"$\",\"span\",\"12th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"12th house\",\"$undefined\"]}]]]}]\n52:[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्ने शुभयुते योगः शुभः पापयुतेऽशुभः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"व्ययस्वगैः शुभैः पापैः क्रमाद्योगौ शुभाऽशुभौ\"}]]}],false,\"$undefined\"]}]\n53:[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"A yoga with the ascendant joined by benefics is auspicious, and inauspicious when joined by malefics; likewise, benefics and malefics placed in the 12th and the 2nd (sva) make the yoga auspicious and inauspicious respectively.\",\"$undefined\"]}]]}]\n54:[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lagna with benefics: good results; with malefics: results need care.\",\"$undefined\"]}]]}]\n55:[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.1\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-1\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-1\",\"label\":\"Brihat Parashara Hora Shastra 36.1\",\"lang\":\"en\",\"unit\":\"Verse\"}]\n"])
+self.__next_f.push([1,"56:[\"$\",\"li\",\"2\",{\"id\":\"v-2\",\"data-v\":2,\"className\":\"lc-verse is-first\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-2\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.2\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"शुभयोगोद्भवो वाग्मी रूपशीलगुणवन्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"पापयोगोद्भवः कामी पापकर्मा परार्थयुक्\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born of a benefic yoga is eloquent and endowed with beauty, character and virtue; one born of a malefic yoga tends to be strongly driven by desire, to do wrongful deeds and to be occupied with others' concerns.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Benefic yoga: eloquent, good looks and character. Malefic yoga: strong desires and conduct need care.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.2\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-2\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-2\",\"label\":\"Brihat Parashara Hora Shastra 36.2\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"57:[\"$\",\"li\",\"3\",{\"id\":\"v-3\",\"data-v\":3,\"className\":\"lc-verse is-first\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-3\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.3\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"Moon\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Moon\",\"$undefined\"]}],[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"केन्द्रे देवगुरौ लग्नाच्चन्द्राद्वा शुभदृग्युते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"नीचास्तारिगृहैर्हीने योगोऽयं गजकेसरी\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When Jupiter is in a kendra from the ascendant or from the Moon, joined or aspected by a benefic, and not in debilitation, combustion or an enemy's house, this is the Gajakesari yoga (continued in the next verse).\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Gajakesari yoga: Jupiter in a kendra from lagna or Moon, with benefic help and not weak.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.3\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-3\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-3\",\"label\":\"Brihat Parashara Hora Shastra 36.3\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"58:[\"$\",\"li\",\"4\",{\"id\":\"v-4\",\"data-v\":4,\"className\":\"lc-verse\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-4\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.4\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"गजकेसरीसञ्जातस्तेजस्वी धनवान् भवेत् ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"मेधावी गुणसम्पन्नो राजप्रियकरो नरः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Gajakesari yoga is splendid, wealthy, intelligent and endowed with virtues, and is dear to the king.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Gajakesari yoga result: brilliance, wealth, intelligence, royal favour.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.4\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-4\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-4\",\"label\":\"Brihat Parashara Hora Shastra 36.4\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"59:[\"$\",\"li\",\"5\",{\"id\":\"v-5\",\"data-v\":5,\"className\":\"lc-verse\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-5\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.5\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Moon\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Moon\",\"$undefined\"]}],[\"$\",\"span\",\"10th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"10th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"दशमेऽङ्गात्तथा चन्द्रात् केवलैश्च शुभैर्युते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"स योगोऽमलकीत्र्त्याख्यः कीर्तिराचन्द्रतारकी\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When the 10th from the ascendant and from the Moon is occupied only by benefics, that is called the Amalakirti yoga, whose fame lasts as long as the moon and stars.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Amalakirti yoga: only benefics in the 10th from lagna and from Moon; lasting fame.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.5\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-5\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-5\",\"label\":\"Brihat Parashara Hora Shastra 36.5\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5a:[\"$\",\"li\",\"6\",{\"id\":\"v-6\",\"data-v\":6,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-6\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.6\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"राजपूज्ये महाभोगी दाता बन्धुजनप्रियः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"परोपकारी धर्मात्मा गुणढ्योऽमलकीर्तिजः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Amalakirti yoga is honoured by kings, a great enjoyer [of life], generous, dear to his relatives, a benefactor of others, righteous and rich in virtues.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Amalakirti result: royal respect, comforts, generosity, kindness, good character.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.6\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-6\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-6\",\"label\":\"Brihat Parashara Hora Shastra 36.6\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5b:[\"$\",\"li\",\"7\",{\"id\":\"v-7\",\"data-v\":7,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-7\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.7\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}],[\"$\",\"span\",\"8th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"8th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सप्तमे चाऽष्टमे शुद्धे शुभग्रहयुतेऽथवा ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"केन्द्रेषु शुभयुक्तेषु योगः पर्वतसंज्ञकः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When the 7th and 8th are free of malefics or are joined by benefics, and the kendras are occupied by benefics, it is called the Parvata yoga.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Parvata yoga: 7th and 8th clean or with benefics, benefics in kendras.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.7\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-7\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-7\",\"label\":\"Brihat Parashara Hora Shastra 36.7\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5c:[\"$\",\"li\",\"8\",{\"id\":\"v-8\",\"data-v\":8,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-8\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.8\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"भाग्यवान् पर्वतोत्पन्नः वाग्मी दाता च शास्त्रवित् ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"हास्यप्रियो यशस्वी च तेजस्वी पुरनायकः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Parvata yoga is fortunate, eloquent, generous and learned in the shastras, fond of humour, famous, splendid, and a leader of a town.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Parvata result: fortune, good speech, generosity, learning, fame, leadership.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.8\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-8\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-8\",\"label\":\"Brihat Parashara Hora Shastra 36.8\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5d:[\"$\",\"li\",\"9\",{\"id\":\"v-9\",\"data-v\":9,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-9\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.9\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"10th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"10th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सुखेशेज्यौ मिथः केन्द्रगतौ बलिनि लग्नपे ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"काहलो वा स्वभोच्चस्थे सुखेशे कर्मपान्विते\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Kahala yoga arises when the 4th lord and Jupiter are in kendras from each other and the lagna lord is strong, or when the 4th lord is in its own or exalted sign and joined by the 10th lord (continued in the next verse).\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kahala yoga: Jupiter and the 4th lord in kendras from each other with a strong lagna lord, or a strong 4th lord joined by the 10th lord.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.9\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-9\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-9\",\"label\":\"Brihat Parashara Hora Shastra 36.9\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5e:[\"$\",\"li\",\"10\",{\"id\":\"v-10\",\"data-v\":10,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-10\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.10\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"ओजस्वी साहसी धूर्तश्चतुरङ्गबलान्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"यत्किञ्चिद् ग्रामनाथश्च काहले जायते नरः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Kahala yoga is energetic, adventurous and shrewd, has an army of four kinds, and becomes something of a lord of a village.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kahala result: energy, courage, shrewdness, some authority over a village or group.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.10\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-10\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-10\",\"label\":\"Brihat Parashara Hora Shastra 36.10\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"5f:[\"$\",\"li\",\"11\",{\"id\":\"v-11\",\"data-v\":11,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-11\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.11\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नेशे तुङ्गगे केन्द्रे गुरुदृष्टे तु चामरः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"शुभद्वये विलग्ने वा नवमे दशमे मदे\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Chamara yoga arises when the lagna lord is exalted in a kendra and aspected by Jupiter, or when two benefics are in the ascendant, the 9th, the 10th or the 7th (continued in the next verse).\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chamara yoga: exalted lagna lord in a kendra seen by Jupiter, or two benefics in 1st, 7th, 9th or 10th.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.11\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-11\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-11\",\"label\":\"Brihat Parashara Hora Shastra 36.11\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"60:[\"$\",\"li\",\"12\",{\"id\":\"v-12\",\"data-v\":12,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-12\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.12\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"राजा वा राजपुज्यो वा चिरजीवी च पण्डितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"वाग्मी सर्वकलाविद् वा चामरे जायते जनः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Chamara yoga is a king or honoured by kings, long-lived and learned, eloquent, and skilled in all the arts.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Chamara result: high standing, long life, learning, good speech, many arts.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.12\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-12\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-12\",\"label\":\"Brihat Parashara Hora Shastra 36.12\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"61:[\"$\",\"li\",\"13\",{\"id\":\"v-13\",\"data-v\":13,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-13\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.13\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"6th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"6th house\",\"$undefined\"]}],[\"$\",\"span\",\"9th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"9th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सवले लग्नपे पुत्रषष्ठपौ केन्द्रगौ मिथः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"शंखो वा लग्नकर्मेशौ चरे बलिनि भाग्यपे\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Shankha yoga arises when the lagna lord is strong and the 5th and 6th lords are in kendras from each other, or when the lagna and 10th lords are in a movable sign and the 9th lord is strong (continued in the next verse).\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Shankha yoga: strong lagna lord with 5th and 6th lords in mutual kendras, or lagna and 10th lords in a movable sign with strong 9th lord.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.13\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-13\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-13\",\"label\":\"Brihat Parashara Hora Shastra 36.13\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"62:[\"$\",\"li\",\"14\",{\"id\":\"v-14\",\"data-v\":14,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-14\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.14\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"धनस्त्रीपुत्रसंयुक्तो दयालुः पुण्यवान् सुधीः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"पुण्यकर्मा चिरञ्जीवी शंखयोगोद्भवो नरः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Shankha yoga is endowed with wealth, wife and sons, is merciful, meritorious and wise, performs virtuous deeds and is long-lived.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Shankha result: wealth, family, kindness, good deeds, long life.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.14\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-14\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-14\",\"label\":\"Brihat Parashara Hora Shastra 36.14\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"63:[\"$\",\"li\",\"15\",{\"id\":\"v-15\",\"data-v\":15,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-15\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.15\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"Venus\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Venus\",\"$undefined\"]}],[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"2nd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"2nd house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सबले भाग्यपे भेरी खगैः स्वान्त्योदयास्तगैः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"सबले भाग्यपे वाऽसौ केन्द्रे शुक्रेज्यलग्नपैः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Bheri yoga arises when the 9th lord is strong and planets are in the 2nd, 12th, the ascendant and the 7th; or, with a strong 9th lord, when Venus, Jupiter and the lagna lord are in kendras.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Bheri yoga: strong 9th lord with planets in 1st, 2nd, 7th, 12th; or Venus, Jupiter and lagna lord in kendras.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.15\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-15\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-15\",\"label\":\"Brihat Parashara Hora Shastra 36.15\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"64:[\"$\",\"li\",\"16\",{\"id\":\"v-16\",\"data-v\":16,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-16\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.16\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"धनस्त्रीपुत्रसंयुक्तो भूपः कीर्तिगुणान्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"आचारवान् सुखी भोगी भेरीयोगे जनो भवेत्\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Bheri yoga is endowed with wealth, wife and sons, is a king with fame and virtues, well-mannered, happy and an enjoyer [of life].\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Bheri result: wealth, family, fame, good conduct, comfort.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.16\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-16\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-16\",\"label\":\"Brihat Parashara Hora Shastra 36.16\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"65:[\"$\",\"li\",\"17\",{\"id\":\"v-17\",\"data-v\":17,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-17\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.17\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सबले लग्नपे खेटाः केन्द्रे कोणे स्वभोच्चगाः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"मृगङ्गयोगो जातोऽत्र भूपो वा तत्समः सुखी\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Mridanga yoga arises when the lagna lord is strong and planets are in kendras or trines in their own or exalted signs; one born in it is a king or like a king, and happy.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Mridanga yoga: strong lagna lord, planets in kendras or trines in own or exalted signs; royal comfort.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.17\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-17\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-17\",\"label\":\"Brihat Parashara Hora Shastra 36.17\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"66:[\"$\",\"li\",\"18\",{\"id\":\"v-18\",\"data-v\":18,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-18\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.18\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Venus\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Venus\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}],[\"$\",\"span\",\"9th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"9th house\",\"$undefined\"]}],[\"$\",\"span\",\"10th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"10th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"कीमेशे कर्मगे तुङ्गे कर्मेशे भाग्यपान्विते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"योगः श्रीनाथसंज्ञोऽत्र जातः शुक्रसमो नृपः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When the 7th lord is exalted in the 10th and the 10th lord is joined with the 9th lord, this is called the Shrinatha yoga; one born in it is a king equal to Venus.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Shrinatha yoga: exalted 7th lord in the 10th with 10th lord joined to the 9th lord; king-like comfort.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.18\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-18\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-18\",\"label\":\"Brihat Parashara Hora Shastra 36.18\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"67:[\"$\",\"li\",\"19\",{\"id\":\"v-19\",\"data-v\":19,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-19\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.19\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"Mars\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Mars\",\"$undefined\"]}],[\"$\",\"span\",\"Mercury\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Mercury\",\"$undefined\"]}],[\"$\",\"span\",\"Moon\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Moon\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"कर्मेशे सुतगे केन्द्रे बुधेऽर्के सबले स्वभे ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"चन्द्रात् कोणे गुरौ ज्ञे वा कुजे लाभे च शारदः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"With the 10th lord in the 5th, Mercury in a kendra, the Sun strong in its own sign, Jupiter or Mercury in a trine from the Moon, and Mars in the 11th, Sarada Yoga is formed.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"With the 10th lord in the 5th, Mercury in an angle, the Sun strong in its own sign, Jupiter or Mercury in a trine from the Moon, and Mars in the 11th, this is Sarada Yoga.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.19\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-19\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-19\",\"label\":\"Brihat Parashara Hora Shastra 36.19\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"68:[\"$\",\"li\",\"20\",{\"id\":\"v-20\",\"data-v\":20,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-20\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.20\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"धनस्त्रीपुत्रसंयुक्तः सुखी विद्वान् नृपप्रियः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"तपस्वी धर्मसंयुक्तः शारदे जायते जनः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"With Sarada Yoga, [the person] is endowed with wealth, a wife, and a son; [the person] is happy and learned, dear to the king, an ascetic, and devoted to dharma.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"With the Sarada combination, the person has wealth, a wife, and a son, is happy and learned, is liked by the ruler, and is an ascetic devoted to right conduct.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.20\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-20\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-20\",\"label\":\"Brihat Parashara Hora Shastra 36.20\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"69:[\"$\",\"li\",\"21\",{\"id\":\"v-21\",\"data-v\":21,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-21\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.21\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"8th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"8th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"धर्मलग्नगते सौम्ये पञ्चमे सदसद्युते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"पापे च चतुरस्रस्थे योगोऽयं मत्स्यसंज्ञकः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When a benefic is in the 9th and in the ascendant, the 5th has both a benefic and a malefic, and a malefic is in the chaturasra (4th and 8th), this is called the Matsya yoga.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Matsya yoga: a benefic in the 1st and 9th, both benefic and malefic in the 5th, a malefic in the 4th or 8th.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.21\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-21\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-21\",\"label\":\"Brihat Parashara Hora Shastra 36.21\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6a:[\"$\",\"li\",\"22\",{\"id\":\"v-22\",\"data-v\":22,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-22\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.22\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"कालज्ञः करुणामूर्तिर्गुणधीबलरूपवान् ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"यशोविद्यातपस्वी च मत्स्ययोगे हि जायते\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Matsya yoga knows timing, is an embodiment of compassion, endowed with virtue, intellect, strength and beauty, and becomes famous, learned and ascetic.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Matsya result: sense of timing, compassion, intellect, fame, learning, discipline.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.22\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-22\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-22\",\"label\":\"Brihat Parashara Hora Shastra 36.22\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6b:[\"$\",\"li\",\"23\",{\"id\":\"v-23\",\"data-v\":23,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-23\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.23\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"3rd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"3rd house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"6th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"6th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"पुत्रारिमदगाः सौम्याः स्वभोच्चसुहृदंशगाः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"त्रिलाभोदयगाः पापाः कूर्मयोगः स्वभोच्चगाः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When benefics are in the 5th, 6th and 7th in their own, exalted or friendly navamshas, and malefics are in the 3rd, 11th and ascendant in their own or exalted signs, it is the Kurma yoga.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kurma yoga: benefics in 5th, 6th, 7th and malefics in 1st, 3rd, 11th, all well placed.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.23\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-23\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-23\",\"label\":\"Brihat Parashara Hora Shastra 36.23\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6c:[\"$\",\"li\",\"24\",{\"id\":\"v-24\",\"data-v\":24,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-24\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.24\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"कूर्मयोगे जनो भूपो धीरो धर्मगुणान्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"कीर्तिमानुपकारी च सुखी मानवनायकः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Kurma yoga is a king, resolute and endowed with dharma and virtues, famous, helpful to others, happy and a leader of men.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kurma result: authority, steadiness, good character, fame, kindness, comfort.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.24\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-24\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-24\",\"label\":\"Brihat Parashara Hora Shastra 36.24\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6d:[\"$\",\"li\",\"25\",{\"id\":\"v-25\",\"data-v\":25,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-25\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.25\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"2nd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"2nd house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"भाग्येशे धनभावास्थे धनेशे भाग्यभावगे ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नेशे केन्द्रकोणस्थे खड्गयोगः स कथ्यते\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When the 9th lord is in the 2nd house, the 2nd lord is in the 9th, and the lagna lord is in a kendra or trine, it is called the Khadga yoga.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Khadga yoga: 9th lord in the 2nd, 2nd lord in the 9th, lagna lord in a kendra or trine.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.25\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-25\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-25\",\"label\":\"Brihat Parashara Hora Shastra 36.25\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6e:[\"$\",\"li\",\"26\",{\"id\":\"v-26\",\"data-v\":26,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-26\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.26\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"खड्गयोगे समुत्पन्नो धनभाग्यसुखान्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"शास्त्रज्ञो बुद्धिवीर्याढ्यः कृतज्ञः कुशलो नरः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Khadga yoga is endowed with wealth, fortune and happiness, learned in the shastras, rich in intellect and valour, grateful and skilful.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Khadga result: wealth, luck, happiness, learning, courage, gratitude, skill.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.26\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-26\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-26\",\"label\":\"Brihat Parashara Hora Shastra 36.26\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"6f:[\"$\",\"li\",\"27\",{\"id\":\"v-27\",\"data-v\":27,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-27\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.27\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"केन्द्रे मूलत्रिकोणस्ते भाग्येशे वा स्वभोच्चगे ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नाधिपे बलाढ्ये च लक्ष्मीयोगः प्रकीर्त्यते\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Lakshmi yoga is declared when the 9th lord is in a kendra in its moolatrikona sign, or in its own or exalted sign, and the lagna lord is strong.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lakshmi yoga: strong 9th lord in a kendra in moolatrikona, own or exalted sign, with strong lagna lord.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.27\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-27\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-27\",\"label\":\"Brihat Parashara Hora Shastra 36.27\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"70:[\"$\",\"li\",\"28\",{\"id\":\"v-28\",\"data-v\":28,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-28\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.28\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सुरूपो गुणवान् भूपो बहुपुत्रधनान्वितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"यशस्वी धर्मसम्पन्नो लक्ष्मीयोगे जनो भवेत्\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Lakshmi yoga is handsome, virtuous, a king, endowed with many sons and wealth, famous and full of dharma.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lakshmi result: good looks, virtue, authority, children, wealth, fame.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.28\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-28\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-28\",\"label\":\"Brihat Parashara Hora Shastra 36.28\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"71:[\"$\",\"li\",\"29\",{\"id\":\"v-29\",\"data-v\":29,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-29\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.29\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Moon\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Moon\",\"$undefined\"]}],[\"$\",\"span\",\"Saturn\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Saturn\",\"$undefined\"]}],[\"$\",\"span\",\"Venus\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Venus\",\"$undefined\"]}],[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्ने स्थिरे भृगौ केन्द्रे चन्द्रकोणे शभान्विते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"मानस्थानगते सौरे योगोऽयं कुसुमाभिधः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"This is called the Kusuma yoga: the ascendant is a fixed sign, Venus is in a kendra, the Moon is in a trine joined by a benefic, and Saturn is in the 10th.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kusuma yoga: fixed lagna, Venus in a kendra, Moon with a benefic in a trine, Saturn in the 10th.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.29\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-29\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-29\",\"label\":\"Brihat Parashara Hora Shastra 36.29\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"72:[\"$\",\"li\",\"30\",{\"id\":\"v-30\",\"data-v\":30,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-30\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.30\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"भूपो वा भूपतुल्यो वा दता भोगी सुखी जनः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"कुलमुख्यो गुणी विद्वान् जायते कुसुमाह्वये\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Kusuma yoga is a king or equal to a king, generous, an enjoyer [of life] and happy, a chief of his family, virtuous and learned.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kusuma result: high position, generosity, comfort, family leadership, virtue, learning.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.30\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-30\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-30\",\"label\":\"Brihat Parashara Hora Shastra 36.30\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"73:[\"$\",\"li\",\"31\",{\"id\":\"v-31\",\"data-v\":31,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-31\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.31\",\"$undefined\"]}]}],[[\"$\",\"span\",\"Jupiter\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Jupiter\",\"$undefined\"]}],[\"$\",\"span\",\"Mercury\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Mercury\",\"$undefined\"]}],[\"$\",\"span\",\"Venus\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"Venus\",\"$undefined\"]}],[\"$\",\"span\",\"2nd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"2nd house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"द्वितीये पञ्चमे जीवे बुधशुक्रयुतेक्षिते ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"क्षत्रे तयोर्वा सम्प्रप्ते योगः स च कलानिधिः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When Jupiter is in the 2nd or 5th, joined or aspected by Mercury and Venus, or has reached the sign of those two, it is the Kalanidhi yoga.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kalanidhi yoga: Jupiter in the 2nd or 5th with or seen by Mercury and Venus, or in their signs.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.31\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-31\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-31\",\"label\":\"Brihat Parashara Hora Shastra 36.31\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"74:[\"$\",\"li\",\"32\",{\"id\":\"v-32\",\"data-v\":32,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-32\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.32\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"कलानिधिसमुत्पन्नो गुणवान् भूपवन्दितः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"रोगहीनः सुखी जातो धनविद्यासमन्वितः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Kalanidhi yoga is full of good qualities, respected by kings, without disease, content, and endowed with wealth and learning.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kalanidhi result: virtue, honour, good health, happiness, wealth, learning.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.32\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-32\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-32\",\"label\":\"Brihat Parashara Hora Shastra 36.32\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"75:[\"$\",\"li\",\"33\",{\"id\":\"v-33\",\"data-v\":33,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-33\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.33\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"5th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"5th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नेशतद्गतर्क्षेशतद्गतर्क्षेशतदंशपाः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"केन्द्रे कोणे स्वतुङ्गे वा योगः कल्पद्रुमो मतः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Kalpadruma yoga is held to arise when the lagna lord, the lord of the sign he occupies, the lord of the sign that one occupies, and the lord of that one's navamsha are in a kendra, a trine, or their own or exalted sign.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Kalpadruma yoga: the chain of lords from the lagna lord all in kendras, trines, or own or exalted signs.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.33\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-33\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-33\",\"label\":\"Brihat Parashara Hora Shastra 36.33\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"76:[\"$\",\"li\",\"34\",{\"id\":\"v-34\",\"data-v\":34,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-34\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.34\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"सर्वैश्वर्ययुतो भूपो धर्मात्मा बलसंयुतः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"युद्धप्रियो दयालुश्च पारिजाते नरो भवेत्\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"One born in the Parijata yoga is endowed with all prosperity, a king, righteous, strong, fond of war and compassionate.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Parijata result: prosperity, authority, righteousness, strength, courage, kindness.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.34\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-34\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-34\",\"label\":\"Brihat Parashara Hora Shastra 36.34\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"77:[\"$\",\"li\",\"35\",{\"id\":\"v-35\",\"data-v\":35,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-35\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.35\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}],[\"$\",\"span\",\"2nd house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"2nd house\",\"$undefined\"]}],[\"$\",\"span\",\"4th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"4th house\",\"$undefined\"]}],[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"स्वान्त्याष्टस्थैर्द्वितीयेशाद् हरियोगः शुभग्रहैः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"कामेशाद् बन्धुधर्माष्टस्थितैः सौम्यैर्हराभिधः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"The Hari yoga arises from benefics placed in the 2nd, 12th and 8th from the 2nd lord; the Hara yoga arises from benefics placed in the 4th, 9th and 8th from the 7th lord.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Hari yoga: benefics in 2nd, 12th, 8th from the 2nd lord. Hara yoga: benefics in 4th, 9th, 8th from the 7th lord.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.35\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-35\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-35\",\"label\":\"Brihat Parashara Hora Shastra 36.35\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"78:[\"$\",\"li\",\"36\",{\"id\":\"v-36\",\"data-v\":36,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-36\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.36\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नेशाद् बन्धुकर्मायस्थितैर्ब्रह्माह्वयः स्मृतः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"एषु जातः सुखी विद्वान् धनपुत्रादिसंयुतः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"From the lagna lord, [benefics] placed in the 4th, 10th and 11th form the yoga called Brahma. Those born in these [three yogas] are happy, learned, and endowed with wealth, sons and so on.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Brahma yoga: benefics in 4th, 10th, 11th from the lagna lord. Hari, Hara and Brahma give comfort, learning, wealth and children.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.36\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-36\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-36\",\"label\":\"Brihat Parashara Hora Shastra 36.36\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"79:[\"$\",\"li\",\"37\",{\"id\":\"v-37\",\"data-v\":37,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-37\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.37\",\"$undefined\"]}]}],[[\"$\",\"span\",\"7th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"7th house\",\"$undefined\"]}],[\"$\",\"span\",\"8th house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"8th house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नान्मदाष्टगैः सौम्यैः पापदृग्योगवर्जितैः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"योगो लग्नाधियोगोऽस्मिन् महात्मा शास्त्रवित् सुखी\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When benefics are in the 7th and 8th from the ascendant, free from aspect or conjunction of malefics, it is the Lagnadhi yoga; in it one is great-souled, learned in the shastras and happy.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lagnadhi yoga: benefics in the 7th and 8th from lagna, untouched by malefics.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.37\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-37\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-37\",\"label\":\"Brihat Parashara Hora Shastra 36.37\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"7a:[\"$\",\"li\",\"38\",{\"id\":\"v-38\",\"data-v\":38,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-38\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.38\",\"$undefined\"]}]}],[[\"$\",\"span\",\"1st house\",{\"className\":\"lc-tag\",\"lang\":\"$undefined\",\"children\":[\"1st house\",\"$undefined\"]}]]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"लग्नपे पारिजातस्थे सुखी वर्गोत्तमे ह्यरुक् ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"गोपुरे धनधान्याढ्या भूपः सिंहासने स्थिते\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When the lagna lord is in the Parijata [division] one is happy; in the vargottama one is healthy; in the Gopura one is rich in wealth and grain; and when it is in the Simhasana [division] one is a king.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lagna lord in special divisions: Parijata happy, vargottama healthy, Gopura wealthy, Simhasana kingly.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.38\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-38\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-38\",\"label\":\"Brihat Parashara Hora Shastra 36.38\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"7b:[\"$\",\"li\",\"39\",{\"id\":\"v-39\",\"data-v\":39,\"className\":\"lc-verse is-more\",\"children\":[[\"$\",\"span\",null,{\"id\":\"verse-39\",\"className\":\"lc-anchor\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"lc-verse-head\",\"children\":[[\"$\",\"h3\",null,{\"className\":\"lc-pill\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Verse 36.39\",\"$undefined\"]}]}],[]]}],[[\"$\",\"div\",\"0\",{\"className\":\"vp-verse vp-verse--lg vp-verse--start lc-sa\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"vp-verse-sa\",\"lang\":\"sa\",\"children\":[[\"$\",\"span\",\"0\",{\"className\":\"vp-verse-line\",\"children\":\"विद्वान् पारावते श्रीमान् देवलोके सवाहनः ।\"}],[\"$\",\"span\",\"1\",{\"className\":\"vp-verse-line\",\"children\":\"ऐरावतस्थिते जातो विख्यातो भूपवन्दितः\"}]]}],false,\"$undefined\"]}]],[\"$\",\"div\",null,{\"className\":\"lc-tr\",\"children\":[null,[\"$\",\"p\",null,{\"className\":\"lc-tr-p\",\"lang\":\"$undefined\",\"children\":[\"When [the lagna lord is] in Paravata, one is learned and prosperous; in Devaloka, one has vehicles; one born when it is in Airavata is famous and honoured by kings.\",\"$undefined\"]}]]}],[\"$\",\"p\",null,{\"className\":\"lc-simple\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-simple-k\",\"lang\":\"$undefined\",\"children\":[\"Simple meaning:\",\"$undefined\"]}],\" \",[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Lagna lord in special divisions: Paravata learned, Devaloka vehicles, Airavata famous.\",\"$undefined\"]}]]}],[\"$\",\"$L81\",null,{\"verseRef\":\"bphs.36.39\",\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-36/verse-39\",\"alt\":\"/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-39\",\"label\":\"Brihat Parashara Hora Shastra 36.39\",\"lang\":\"en\",\"unit\":\"Verse\"}]]}]\n"])
+self.__next_f.push([1,"7c:[\"$\",\"$L82\",null,{\"label\":\"Show verses 6–39\"}]\n"])
+self.__next_f.push([1,"7d:[\"$\",\"section\",null,{\"className\":\"bs-section\",\"id\":\"faq\",\"aria-labelledby\":\"bs-faq-h\",\"children\":[[\"$\",\"h2\",null,{\"id\":\"bs-faq-h\",\"className\":\"bs-h2\",\"children\":\"Common questions\"}],[\"$\",\"div\",null,{\"className\":\"bs-faq\",\"children\":[[\"$\",\"details\",\"What does this chapter mean by various yogas?\",{\"className\":\"bs-faq-i\",\"open\":true,\"children\":[[\"$\",\"summary\",null,{\"children\":[[\"$\",\"h3\",null,{\"className\":\"bs-faq-q\",\"children\":\"What does this chapter mean by various yogas?\"}],[\"$\",\"span\",null,{\"className\":\"bs-faq-x\",\"aria-hidden\":\"true\"}]]}],[\"$\",\"p\",null,{\"className\":\"bs-faq-a\",\"children\":\"It gives named combinations of planets, houses, signs, strengths, and aspects. The verses state results for yogas such as Gajakesari, Amalakirti, Parvata, Sarada, Lakshmi, and Kalanidhi.\"}]]}],[\"$\",\"details\",\"What results are linked with Gajakesari Yoga?\",{\"className\":\"bs-faq-i\",\"open\":false,\"children\":[[\"$\",\"summary\",null,{\"children\":[[\"$\",\"h3\",null,{\"className\":\"bs-faq-q\",\"children\":\"What results are linked with Gajakesari Yoga?\"}],[\"$\",\"span\",null,{\"className\":\"bs-faq-x\",\"aria-hidden\":\"true\"}]]}],[\"$\",\"p\",null,{\"className\":\"bs-faq-a\",\"children\":\"The chapter links Gajakesari Yoga with radiance, wealth, intelligence, good qualities, and royal favor. Its stated formation includes Jupiter in a kendra from the ascendant or Moon with benefic influence and without specified weakness.\"}]]}],[\"$\",\"details\",\"Which yogas are described near the end of the chapter?\",{\"className\":\"bs-faq-i\",\"open\":false,\"children\":[[\"$\",\"summary\",null,{\"children\":[[\"$\",\"h3\",null,{\"className\":\"bs-faq-q\",\"children\":\"Which yogas are described near the end of the chapter?\"}],[\"$\",\"span\",null,{\"className\":\"bs-faq-x\",\"aria-hidden\":\"true\"}]]}],[\"$\",\"p\",null,{\"className\":\"bs-faq-a\",\"children\":\"The final verses describe Hari, Hara, Brahma, Lagnadhi, Parijata, and several named divisional placements. Their stated results include comfort, learning, wealth, fame, prosperity, and leadership.\"}]]}]]}]]}]\n"])
+self.__next_f.push([1,"7e:[\"$\",\"nav\",null,{\"className\":\"lc-chnav\",\"aria-label\":\"Chapters\",\"children\":[[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-35\",\"className\":\"lc-chnav-a\",\"rel\":\"prev\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-chnav-k\",\"lang\":\"$undefined\",\"children\":[\"← Previous\",\"$undefined\"]}],[\"$\",\"span\",null,{\"className\":\"lc-chnav-t\",\"lang\":\"$undefined\",\"children\":[\"Chapter 35 · Nabhasa Yogas\",\"$undefined\"]}]]}],[\"$\",\"$L25\",null,{\"href\":\"/library/books/brihat-parashara-hora-shastra/chapter-37\",\"className\":\"lc-chnav-a is-next\",\"rel\":\"next\",\"children\":[[\"$\",\"span\",null,{\"className\":\"lc-chnav-k\",\"lang\":\"$undefined\",\"children\":[\"Next →\",\"$undefined\"]}],[\"$\",\"span\",null,{\"className\":\"lc-chnav-t\",\"lang\":\"$undefined\",\"children\":[\"Chapter 37 · Yogas from the Moon\",\"$undefined\"]}]]}]]}]\n7f:[\"$\",\"$L48\",null,{\"lang\":\"en\",\"pageType\":\"chapter\",\"slot\":\"end\"}]\n80:[\"$\",\"section\",null,{\"className\":\"lc-related\",\"aria-labelledby\":\"lc-rel-h\",\"children\":[[\"$\",\"h2\",null,{\"id\":\"lc-rel-h\",\"className\":\"lc-related-h\",\"children\":[\"$\",\"span\",null,{\"className\":\"$undefined\",\"lang\":\"$undefined\",\"children\":[\"Read next\",\"$undefined\"]}]}],[\"$\",\"ul\",null,{\"className\":\"lc-rel-row\",\"style\":{\"--cols\":4},\"children\":[[\"$\",\"li\",\"/birth-chart-calculator\",{\"children\":[\"$\",\"$L25\",null,{\"href\":\"/birth-chart-calculator\",\"className\":\"lc-rel-pill\",\"children\":\"Birth Chart Calculator - Generate a kundli\"}]}],[\"$\",\"li\",\"/library/planets\",{\"children\":[\"$\",\"$L25\",null,{\"href\":\"/library/planets\",\"className\":\"lc-rel-pill\",\"children\":\"Planets in Houses - Read classical rules\"}]}],[\"$\",\"li\",\"/library/houses\",{\"children\":[\"$\",\"$L25\",null,{\"href\":\"/library/houses\",\"className\":\"lc-rel-pill\",\"children\":\"Twelve Houses - Review house meanings\"}]}],[\"$\",\"li\",\"/library\",{\"children\":[\"$\",\"$L25\",null,{\"href\":\"/library\",\"className\":\"lc-rel-pill\",\"children\":\"Classical Library - Browse related verses\"}]}]]}]]}]\n"])
+38
+$RS("S:4","P:4")
+39
+$RS("S:5","P:5")
+← Chapter 35 · Nabhasa Yogas
+Chapter 37 · Yogas from the Moon →
+All chapters
+$RS("S:6","P:6")
+Check these rules in your own chart
+Check free →
+$RS("S:7","P:7")
+Gajakesari Yoga requires Jupiter in a kendra from the ascendant or Moon with benefic influence and without weakness; its results include radiance, wealth, learning, good qualities, and royal favor. Amalakirti Yoga places benefics in the tenth from the ascendant or Moon and is linked with lasting reputation, generosity, and public respect. Later verses define Sarada Yoga with the tenth lord in the fifth, a strong Sun in its own sign, and other specified placements. The chapter also describes Lakshmi, Kusuma, Kalanidhi, Kalpadruma, Parijata, Hari, Hara, Brahma, and Lagnadhi Yogas, with results such as prosperity, learning, comfort, fame, and leadership.
+The English below is our translation from the Sanskrit.
+This chapter in 4 points
+1
+Gajakesari Yoga is formed when Jupiter is in a kendra from the ascendant or Moon, receives benefic influence, and is free from specified weaknesses.
+2
+Sarada Yoga includes the tenth lord in the fifth, Mercury in a kendra, a strong Sun in its own sign, Jupiter or Mercury in a lunar trine, and Mars in the eleventh.
+v.19
+3
+Lakshmi Yoga is described through a strong ascendant lord and a powerful placement of the ninth lord in a kendra, trikona, or own or exalted sign.
+4
+The final verses describe Parijata, Hari, Hara, Brahma, Lagnadhi, and divisional placements connected with comfort, learning, wealth, fame, and leadership.
+Verse List: various yogas, verse by verse
+Sanskrit · English · Simple meaning
+Verse 36.1
+1st house
+2nd house
+12th house
+लग्ने शुभयुते योगः शुभः पापयुतेऽशुभः ।
+व्ययस्वगैः शुभैः पापैः क्रमाद्योगौ शुभाऽशुभौ
+A yoga with the ascendant joined by benefics is auspicious, and inauspicious when joined by malefics; likewise, benefics and malefics placed in the 12th and the 2nd (sva) make the yoga auspicious and inauspicious respectively.
+Simple meaning:
+Lagna with benefics: good results; with malefics: results need care.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.2
+शुभयोगोद्भवो वाग्मी रूपशीलगुणवन्वितः ।
+पापयोगोद्भवः कामी पापकर्मा परार्थयुक्
+One born of a benefic yoga is eloquent and endowed with beauty, character and virtue; one born of a malefic yoga tends to be strongly driven by desire, to do wrongful deeds and to be occupied with others' concerns.
+Simple meaning:
+Benefic yoga: eloquent, good looks and character. Malefic yoga: strong desires and conduct need care.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.3
+Jupiter
+Moon
+1st house
+4th house
+केन्द्रे देवगुरौ लग्नाच्चन्द्राद्वा शुभदृग्युते ।
+नीचास्तारिगृहैर्हीने योगोऽयं गजकेसरी
+When Jupiter is in a kendra from the ascendant or from the Moon, joined or aspected by a benefic, and not in debilitation, combustion or an enemy's house, this is the Gajakesari yoga (continued in the next verse).
+Simple meaning:
+Gajakesari yoga: Jupiter in a kendra from lagna or Moon, with benefic help and not weak.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.4
+गजकेसरीसञ्जातस्तेजस्वी धनवान् भवेत् ।
+मेधावी गुणसम्पन्नो राजप्रियकरो नरः
+One born in the Gajakesari yoga is splendid, wealthy, intelligent and endowed with virtues, and is dear to the king.
+Simple meaning:
+Gajakesari yoga result: brilliance, wealth, intelligence, royal favour.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.5
+Moon
+10th house
+दशमेऽङ्गात्तथा चन्द्रात् केवलैश्च शुभैर्युते ।
+स योगोऽमलकीत्र्त्याख्यः कीर्तिराचन्द्रतारकी
+When the 10th from the ascendant and from the Moon is occupied only by benefics, that is called the Amalakirti yoga, whose fame lasts as long as the moon and stars.
+Simple meaning:
+Amalakirti yoga: only benefics in the 10th from lagna and from Moon; lasting fame.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.6
+राजपूज्ये महाभोगी दाता बन्धुजनप्रियः ।
+परोपकारी धर्मात्मा गुणढ्योऽमलकीर्तिजः
+One born in the Amalakirti yoga is honoured by kings, a great enjoyer [of life], generous, dear to his relatives, a benefactor of others, righteous and rich in virtues.
+Simple meaning:
+Amalakirti result: royal respect, comforts, generosity, kindness, good character.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.7
+1st house
+4th house
+7th house
+8th house
+सप्तमे चाऽष्टमे शुद्धे शुभग्रहयुतेऽथवा ।
+केन्द्रेषु शुभयुक्तेषु योगः पर्वतसंज्ञकः
+When the 7th and 8th are free of malefics or are joined by benefics, and the kendras are occupied by benefics, it is called the Parvata yoga.
+Simple meaning:
+Parvata yoga: 7th and 8th clean or with benefics, benefics in kendras.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.8
+भाग्यवान् पर्वतोत्पन्नः वाग्मी दाता च शास्त्रवित् ।
+हास्यप्रियो यशस्वी च तेजस्वी पुरनायकः
+One born in the Parvata yoga is fortunate, eloquent, generous and learned in the shastras, fond of humour, famous, splendid, and a leader of a town.
+Simple meaning:
+Parvata result: fortune, good speech, generosity, learning, fame, leadership.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.9
+Jupiter
+1st house
+4th house
+10th house
+सुखेशेज्यौ मिथः केन्द्रगतौ बलिनि लग्नपे ।
+काहलो वा स्वभोच्चस्थे सुखेशे कर्मपान्विते
+The Kahala yoga arises when the 4th lord and Jupiter are in kendras from each other and the lagna lord is strong, or when the 4th lord is in its own or exalted sign and joined by the 10th lord (continued in the next verse).
+Simple meaning:
+Kahala yoga: Jupiter and the 4th lord in kendras from each other with a strong lagna lord, or a strong 4th lord joined by the 10th lord.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.10
+ओजस्वी साहसी धूर्तश्चतुरङ्गबलान्वितः ।
+यत्किञ्चिद् ग्रामनाथश्च काहले जायते नरः
+One born in the Kahala yoga is energetic, adventurous and shrewd, has an army of four kinds, and becomes something of a lord of a village.
+Simple meaning:
+Kahala result: energy, courage, shrewdness, some authority over a village or group.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.11
+Jupiter
+1st house
+4th house
+7th house
+लग्नेशे तुङ्गगे केन्द्रे गुरुदृष्टे तु चामरः ।
+शुभद्वये विलग्ने वा नवमे दशमे मदे
+The Chamara yoga arises when the lagna lord is exalted in a kendra and aspected by Jupiter, or when two benefics are in the ascendant, the 9th, the 10th or the 7th (continued in the next verse).
+Simple meaning:
+Chamara yoga: exalted lagna lord in a kendra seen by Jupiter, or two benefics in 1st, 7th, 9th or 10th.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.12
+राजा वा राजपुज्यो वा चिरजीवी च पण्डितः ।
+वाग्मी सर्वकलाविद् वा चामरे जायते जनः
+One born in the Chamara yoga is a king or honoured by kings, long-lived and learned, eloquent, and skilled in all the arts.
+Simple meaning:
+Chamara result: high standing, long life, learning, good speech, many arts.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.13
+1st house
+5th house
+6th house
+9th house
+सवले लग्नपे पुत्रषष्ठपौ केन्द्रगौ मिथः ।
+शंखो वा लग्नकर्मेशौ चरे बलिनि भाग्यपे
+The Shankha yoga arises when the lagna lord is strong and the 5th and 6th lords are in kendras from each other, or when the lagna and 10th lords are in a movable sign and the 9th lord is strong (continued in the next verse).
+Simple meaning:
+Shankha yoga: strong lagna lord with 5th and 6th lords in mutual kendras, or lagna and 10th lords in a movable sign with strong 9th lord.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.14
+धनस्त्रीपुत्रसंयुक्तो दयालुः पुण्यवान् सुधीः ।
+पुण्यकर्मा चिरञ्जीवी शंखयोगोद्भवो नरः
+One born in the Shankha yoga is endowed with wealth, wife and sons, is merciful, meritorious and wise, performs virtuous deeds and is long-lived.
+Simple meaning:
+Shankha result: wealth, family, kindness, good deeds, long life.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.15
+Jupiter
+Venus
+1st house
+2nd house
+सबले भाग्यपे भेरी खगैः स्वान्त्योदयास्तगैः ।
+सबले भाग्यपे वाऽसौ केन्द्रे शुक्रेज्यलग्नपैः
+The Bheri yoga arises when the 9th lord is strong and planets are in the 2nd, 12th, the ascendant and the 7th; or, with a strong 9th lord, when Venus, Jupiter and the lagna lord are in kendras.
+Simple meaning:
+Bheri yoga: strong 9th lord with planets in 1st, 2nd, 7th, 12th; or Venus, Jupiter and lagna lord in kendras.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.16
+धनस्त्रीपुत्रसंयुक्तो भूपः कीर्तिगुणान्वितः ।
+आचारवान् सुखी भोगी भेरीयोगे जनो भवेत्
+One born in the Bheri yoga is endowed with wealth, wife and sons, is a king with fame and virtues, well-mannered, happy and an enjoyer [of life].
+Simple meaning:
+Bheri result: wealth, family, fame, good conduct, comfort.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.17
+1st house
+4th house
+5th house
+7th house
+सबले लग्नपे खेटाः केन्द्रे कोणे स्वभोच्चगाः ।
+मृगङ्गयोगो जातोऽत्र भूपो वा तत्समः सुखी
+The Mridanga yoga arises when the lagna lord is strong and planets are in kendras or trines in their own or exalted signs; one born in it is a king or like a king, and happy.
+Simple meaning:
+Mridanga yoga: strong lagna lord, planets in kendras or trines in own or exalted signs; royal comfort.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.18
+Venus
+7th house
+9th house
+10th house
+कीमेशे कर्मगे तुङ्गे कर्मेशे भाग्यपान्विते ।
+योगः श्रीनाथसंज्ञोऽत्र जातः शुक्रसमो नृपः
+When the 7th lord is exalted in the 10th and the 10th lord is joined with the 9th lord, this is called the Shrinatha yoga; one born in it is a king equal to Venus.
+Simple meaning:
+Shrinatha yoga: exalted 7th lord in the 10th with 10th lord joined to the 9th lord; king-like comfort.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.19
+Jupiter
+Mars
+Mercury
+Moon
+कर्मेशे सुतगे केन्द्रे बुधेऽर्के सबले स्वभे ।
+चन्द्रात् कोणे गुरौ ज्ञे वा कुजे लाभे च शारदः
+With the 10th lord in the 5th, Mercury in a kendra, the Sun strong in its own sign, Jupiter or Mercury in a trine from the Moon, and Mars in the 11th, Sarada Yoga is formed.
+Simple meaning:
+With the 10th lord in the 5th, Mercury in an angle, the Sun strong in its own sign, Jupiter or Mercury in a trine from the Moon, and Mars in the 11th, this is Sarada Yoga.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.20
+धनस्त्रीपुत्रसंयुक्तः सुखी विद्वान् नृपप्रियः ।
+तपस्वी धर्मसंयुक्तः शारदे जायते जनः
+With Sarada Yoga, [the person] is endowed with wealth, a wife, and a son; [the person] is happy and learned, dear to the king, an ascetic, and devoted to dharma.
+Simple meaning:
+With the Sarada combination, the person has wealth, a wife, and a son, is happy and learned, is liked by the ruler, and is an ascetic devoted to right conduct.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.21
+1st house
+4th house
+5th house
+8th house
+धर्मलग्नगते सौम्ये पञ्चमे सदसद्युते ।
+पापे च चतुरस्रस्थे योगोऽयं मत्स्यसंज्ञकः
+When a benefic is in the 9th and in the ascendant, the 5th has both a benefic and a malefic, and a malefic is in the chaturasra (4th and 8th), this is called the Matsya yoga.
+Simple meaning:
+Matsya yoga: a benefic in the 1st and 9th, both benefic and malefic in the 5th, a malefic in the 4th or 8th.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.22
+कालज्ञः करुणामूर्तिर्गुणधीबलरूपवान् ।
+यशोविद्यातपस्वी च मत्स्ययोगे हि जायते
+One born in the Matsya yoga knows timing, is an embodiment of compassion, endowed with virtue, intellect, strength and beauty, and becomes famous, learned and ascetic.
+Simple meaning:
+Matsya result: sense of timing, compassion, intellect, fame, learning, discipline.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.23
+1st house
+3rd house
+5th house
+6th house
+पुत्रारिमदगाः सौम्याः स्वभोच्चसुहृदंशगाः ।
+त्रिलाभोदयगाः पापाः कूर्मयोगः स्वभोच्चगाः
+When benefics are in the 5th, 6th and 7th in their own, exalted or friendly navamshas, and malefics are in the 3rd, 11th and ascendant in their own or exalted signs, it is the Kurma yoga.
+Simple meaning:
+Kurma yoga: benefics in 5th, 6th, 7th and malefics in 1st, 3rd, 11th, all well placed.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.24
+कूर्मयोगे जनो भूपो धीरो धर्मगुणान्वितः ।
+कीर्तिमानुपकारी च सुखी मानवनायकः
+One born in the Kurma yoga is a king, resolute and endowed with dharma and virtues, famous, helpful to others, happy and a leader of men.
+Simple meaning:
+Kurma result: authority, steadiness, good character, fame, kindness, comfort.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.25
+1st house
+2nd house
+4th house
+5th house
+भाग्येशे धनभावास्थे धनेशे भाग्यभावगे ।
+लग्नेशे केन्द्रकोणस्थे खड्गयोगः स कथ्यते
+When the 9th lord is in the 2nd house, the 2nd lord is in the 9th, and the lagna lord is in a kendra or trine, it is called the Khadga yoga.
+Simple meaning:
+Khadga yoga: 9th lord in the 2nd, 2nd lord in the 9th, lagna lord in a kendra or trine.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.26
+खड्गयोगे समुत्पन्नो धनभाग्यसुखान्वितः ।
+शास्त्रज्ञो बुद्धिवीर्याढ्यः कृतज्ञः कुशलो नरः
+One born in the Khadga yoga is endowed with wealth, fortune and happiness, learned in the shastras, rich in intellect and valour, grateful and skilful.
+Simple meaning:
+Khadga result: wealth, luck, happiness, learning, courage, gratitude, skill.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.27
+1st house
+4th house
+5th house
+7th house
+केन्द्रे मूलत्रिकोणस्ते भाग्येशे वा स्वभोच्चगे ।
+लग्नाधिपे बलाढ्ये च लक्ष्मीयोगः प्रकीर्त्यते
+The Lakshmi yoga is declared when the 9th lord is in a kendra in its moolatrikona sign, or in its own or exalted sign, and the lagna lord is strong.
+Simple meaning:
+Lakshmi yoga: strong 9th lord in a kendra in moolatrikona, own or exalted sign, with strong lagna lord.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.28
+सुरूपो गुणवान् भूपो बहुपुत्रधनान्वितः ।
+यशस्वी धर्मसम्पन्नो लक्ष्मीयोगे जनो भवेत्
+One born in the Lakshmi yoga is handsome, virtuous, a king, endowed with many sons and wealth, famous and full of dharma.
+Simple meaning:
+Lakshmi result: good looks, virtue, authority, children, wealth, fame.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.29
+Moon
+Saturn
+Venus
+1st house
+लग्ने स्थिरे भृगौ केन्द्रे चन्द्रकोणे शभान्विते ।
+मानस्थानगते सौरे योगोऽयं कुसुमाभिधः
+This is called the Kusuma yoga: the ascendant is a fixed sign, Venus is in a kendra, the Moon is in a trine joined by a benefic, and Saturn is in the 10th.
+Simple meaning:
+Kusuma yoga: fixed lagna, Venus in a kendra, Moon with a benefic in a trine, Saturn in the 10th.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.30
+भूपो वा भूपतुल्यो वा दता भोगी सुखी जनः ।
+कुलमुख्यो गुणी विद्वान् जायते कुसुमाह्वये
+One born in the Kusuma yoga is a king or equal to a king, generous, an enjoyer [of life] and happy, a chief of his family, virtuous and learned.
+Simple meaning:
+Kusuma result: high position, generosity, comfort, family leadership, virtue, learning.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.31
+Jupiter
+Mercury
+Venus
+2nd house
+द्वितीये पञ्चमे जीवे बुधशुक्रयुतेक्षिते ।
+क्षत्रे तयोर्वा सम्प्रप्ते योगः स च कलानिधिः
+When Jupiter is in the 2nd or 5th, joined or aspected by Mercury and Venus, or has reached the sign of those two, it is the Kalanidhi yoga.
+Simple meaning:
+Kalanidhi yoga: Jupiter in the 2nd or 5th with or seen by Mercury and Venus, or in their signs.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.32
+कलानिधिसमुत्पन्नो गुणवान् भूपवन्दितः ।
+रोगहीनः सुखी जातो धनविद्यासमन्वितः
+One born in the Kalanidhi yoga is full of good qualities, respected by kings, without disease, content, and endowed with wealth and learning.
+Simple meaning:
+Kalanidhi result: virtue, honour, good health, happiness, wealth, learning.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.33
+1st house
+4th house
+5th house
+7th house
+लग्नेशतद्गतर्क्षेशतद्गतर्क्षेशतदंशपाः ।
+केन्द्रे कोणे स्वतुङ्गे वा योगः कल्पद्रुमो मतः
+The Kalpadruma yoga is held to arise when the lagna lord, the lord of the sign he occupies, the lord of the sign that one occupies, and the lord of that one's navamsha are in a kendra, a trine, or their own or exalted sign.
+Simple meaning:
+Kalpadruma yoga: the chain of lords from the lagna lord all in kendras, trines, or own or exalted signs.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.34
+सर्वैश्वर्ययुतो भूपो धर्मात्मा बलसंयुतः ।
+युद्धप्रियो दयालुश्च पारिजाते नरो भवेत्
+One born in the Parijata yoga is endowed with all prosperity, a king, righteous, strong, fond of war and compassionate.
+Simple meaning:
+Parijata result: prosperity, authority, righteousness, strength, courage, kindness.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.35
+1st house
+2nd house
+4th house
+7th house
+स्वान्त्याष्टस्थैर्द्वितीयेशाद् हरियोगः शुभग्रहैः ।
+कामेशाद् बन्धुधर्माष्टस्थितैः सौम्यैर्हराभिधः
+The Hari yoga arises from benefics placed in the 2nd, 12th and 8th from the 2nd lord; the Hara yoga arises from benefics placed in the 4th, 9th and 8th from the 7th lord.
+Simple meaning:
+Hari yoga: benefics in 2nd, 12th, 8th from the 2nd lord. Hara yoga: benefics in 4th, 9th, 8th from the 7th lord.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.36
+लग्नेशाद् बन्धुकर्मायस्थितैर्ब्रह्माह्वयः स्मृतः ।
+एषु जातः सुखी विद्वान् धनपुत्रादिसंयुतः
+From the lagna lord, [benefics] placed in the 4th, 10th and 11th form the yoga called Brahma. Those born in these [three yogas] are happy, learned, and endowed with wealth, sons and so on.
+Simple meaning:
+Brahma yoga: benefics in 4th, 10th, 11th from the lagna lord. Hari, Hara and Brahma give comfort, learning, wealth and children.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.37
+7th house
+8th house
+लग्नान्मदाष्टगैः सौम्यैः पापदृग्योगवर्जितैः ।
+योगो लग्नाधियोगोऽस्मिन् महात्मा शास्त्रवित् सुखी
+When benefics are in the 7th and 8th from the ascendant, free from aspect or conjunction of malefics, it is the Lagnadhi yoga; in it one is great-souled, learned in the shastras and happy.
+Simple meaning:
+Lagnadhi yoga: benefics in the 7th and 8th from lagna, untouched by malefics.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.38
+1st house
+लग्नपे पारिजातस्थे सुखी वर्गोत्तमे ह्यरुक् ।
+गोपुरे धनधान्याढ्या भूपः सिंहासने स्थिते
+When the lagna lord is in the Parijata [division] one is happy; in the vargottama one is healthy; in the Gopura one is rich in wealth and grain; and when it is in the Simhasana [division] one is a king.
+Simple meaning:
+Lagna lord in special divisions: Parijata happy, vargottama healthy, Gopura wealthy, Simhasana kingly.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Verse 36.39
+विद्वान् पारावते श्रीमान् देवलोके सवाहनः ।
+ऐरावतस्थिते जातो विख्यातो भूपवन्दितः
+When [the lagna lord is] in Paravata, one is learned and prosperous; in Devaloka, one has vehicles; one born when it is in Airavata is famous and honoured by kings.
+Simple meaning:
+Lagna lord in special divisions: Paravata learned, Devaloka vehicles, Airavata famous.
+Open verse
+Open
+हिन्दी में
+Copy
+Share
+Report error
+Report
+Show verses 6–39
+Common questions
+What does this chapter mean by various yogas?
+It gives named combinations of planets, houses, signs, strengths, and aspects. The verses state results for yogas such as Gajakesari, Amalakirti, Parvata, Sarada, Lakshmi, and Kalanidhi.
+What results are linked with Gajakesari Yoga?
+The chapter links Gajakesari Yoga with radiance, wealth, intelligence, good qualities, and royal favor. Its stated formation includes Jupiter in a kendra from the ascendant or Moon with benefic influence and without specified weakness.
+Which yogas are described near the end of the chapter?
+The final verses describe Hari, Hara, Brahma, Lagnadhi, Parijata, and several named divisional placements. Their stated results include comfort, learning, wealth, fame, prosperity, and leadership.
+← Previous
+Chapter 35 · Nabhasa Yogas
+Next →
+Chapter 37 · Yogas from the Moon
+Read next
+Birth Chart Calculator - Generate a kundli
+Planets in Houses - Read classical rules
+Twelve Houses - Review house meanings
+Classical Library - Browse related verses
+$RS("S:8","P:8")
+$RC("B:1","S:1")

@@ -1,0 +1,59 @@
+From 7bee068bcc3a898a389a6dcb021174b165beb793 Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:20:10 +0530
+Subject: [PATCH 14/21] 13 vasumati
+
+---
+ astrology/yogas/engine.py | 36 +++++++++++++++++++++++++-----------
+ 1 file changed, 25 insertions(+), 11 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 0201b02..e75976d 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7378,17 +7378,31 @@ class YogaVerifier:
+         )
+ 
+     def _check_vasumati_yoga(self, ctx):
+-        benefics = ["Mercury", "Jupiter", "Venus"]
+-        upachaya = [3, 6, 10, 11]
+-        count = 0
+-        for b in benefics:
+-            if b in ctx["planets"]:
+-                h = get_house_num_from_lagna(
+-                    get_sign(ctx["planets"][b]), ctx["asc_sign"]
+-                )
+-                if h in upachaya:
+-                    count += 1
+-        return count >= 3
++        """
++        Vasumati Yoga - Phaladeepika 6.19 (BPHS 37.6 gives the same placement
++        from the Moon as a graded Dhana yoga).
++        Formation: all benefics (Mercury, Jupiter, Venus) in upachayas
++        (3/6/10/11) counted from the Lagna OR from the Moon.
++        Option vasumati_min_benefics (default 3): 1 or 2 gives Raman's
++        graded reading.
++        """
++        P = ctx["planets"]
++        need = self._opt(ctx, "vasumati_min_benefics", 3)
++        refs = [ctx["asc_sign"]]
++        if P.get("Moon") is not None:
++            refs.append(get_sign(P["Moon"]))
++        for ref in refs:
++            n = sum(
++                1 for b in ("Mercury", "Jupiter", "Venus")
++                if P.get(b) is not None
++                and self._rel_house(ref, get_sign(P[b])) in (3, 6, 10, 11)
++            )
++            if n >= need:
++                return True
++        return False
++
++
++
+ 
+     def _check_kaalsarp(self, ctx):
+         planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+-- 
+2.47.3
+

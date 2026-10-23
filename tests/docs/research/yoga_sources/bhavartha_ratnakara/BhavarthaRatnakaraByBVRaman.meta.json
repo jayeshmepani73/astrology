@@ -1,0 +1,37 @@
+{
+ "identifier": "BhavarthaRatnakaraByBVRaman",
+ "mediatype": "texts",
+ "description": "English Translation of Bhavartha Ratnakara by B.V. Raman",
+ "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+ "subject": [
+  "Bhavartha Ratnakara",
+  "Jyotish",
+  "Vedic Astrology"
+ ],
+ "title": "Bhavartha Ratnakara By B V Raman",
+ "publicdate": "2016-10-12 08:18:30",
+ "uploader": "mysticsanket@yahoo.co.in",
+ "addeddate": "2016-10-12 08:18:30",
+ "curation": "[curator]validator@archive.org[/curator][date]20161012082355[/date][comment]checked for malware[/comment]",
+ "language": "Sanskrit",
+ "identifier-access": "http://archive.org/details/BhavarthaRatnakaraByBVRaman",
+ "identifier-ark": "ark:/13960/t3pw1f14x",
+ "ppi": "300",
+ "repub_state": "4",
+ "backup_location": "ia906208_20",
+ "ocr": "tesseract 5.0.0-1-g862e",
+ "ocr_parameters": "-l san",
+ "ocr_module_version": "0.0.15",
+ "ocr_detected_script": "Latin",
+ "ocr_detected_script_conf": "0.8257",
+ "ocr_detected_lang": "ne",
+ "ocr_detected_lang_conf": "1.0000",
+ "page_number_confidence": "83",
+ "collection": [
+  "booksbylanguage_sanskrit",
+  "booksbylanguage"
+ ],
+ "page_number_module_version": "1.0.5",
+ "pdf_degraded": "invalid-jp2-headers",
+ "pdf_module_version": "0.0.25"
+}

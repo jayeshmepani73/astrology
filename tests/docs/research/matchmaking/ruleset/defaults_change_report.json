@@ -1,0 +1,22 @@
+{
+ "pada_pairs": 11664,
+ "status_changes": {
+  "ashtakoota": 2354,
+  "any_system": 2354
+ },
+ "ashtakoota_raw_total_changes": 1002,
+ "transitions": {
+  "ashtakoota: ak_censured_bad_bhakoot -> ak_censured_overridden_by_parihara": 678,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_madhyama_good_bhakoot": 392,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_censured_overridden_by_parihara": 269,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_uttama_good_bhakoot": 263,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_censured_good_bhakoot": 246,
+  "ashtakoota: ak_censured_bad_bhakoot -> ak_uttama_good_bhakoot": 228,
+  "ashtakoota: ak_madhyama_bad_bhakoot -> ak_uttama_good_bhakoot": 130,
+  "ashtakoota: ak_madhyama_bad_bhakoot -> ak_uttamottama_good_bhakoot": 102,
+  "ashtakoota: ak_uttama_good_bhakoot -> ak_uttamottama_good_bhakoot": 16,
+  "ashtakoota: ak_uttama_bad_bhakoot -> ak_uttamottama_good_bhakoot": 16,
+  "ashtakoota: ak_censured_bad_bhakoot -> ak_madhyama_bad_bhakoot": 8,
+  "ashtakoota: ak_reject_bhakoot_and_grahamaitri_both_bad -> ak_censured_bad_bhakoot": 6
+ }
+}

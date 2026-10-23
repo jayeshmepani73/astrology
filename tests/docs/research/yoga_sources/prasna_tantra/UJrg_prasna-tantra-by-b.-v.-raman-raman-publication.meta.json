@@ -1,0 +1,43 @@
+{
+ "identifier": "UJrg_prasna-tantra-by-b.-v.-raman-raman-publication",
+ "mediatype": "texts",
+ "collection": [
+  "mumukshubhawhncollection",
+  "patron-library-collection"
+ ],
+ "creator": "Raman Publication",
+ "description": "Mumukshu Bhawan Varanasi Collection, 'Prasna Tantra by B.V.Raman - Raman Publication'",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+ "subject": [
+  "eGangotri-36",
+  "Mumukshu Bhawan Varanasi Collection",
+  "\u092e\u0941\u092e\u0941\u0915\u094d\u0937\u0941 \u092d\u0935\u0928 \u0938\u0902\u0917\u094d\u0930\u0939 \u0935\u093e\u0930\u093e\u0923\u0938\u0940",
+  "Mumukshu Bhawan Manuscript Collection"
+ ],
+ "title": "Prasna Tantra By B. V. Raman Raman Publication",
+ "uploader": "mumukshu.bhawan.vns@gmail.com",
+ "publicdate": "2021-12-16 21:34:07",
+ "addeddate": "2021-12-16 21:34:07",
+ "curation": "[curator]validator@archive.org[/curator][date]20211216213440[/date][comment]checked for malware[/comment]",
+ "identifier-access": "http://archive.org/details/UJrg_prasna-tantra-by-b.-v.-raman-raman-publication",
+ "identifier-ark": "ark:/13960/s22d07hm3sd",
+ "ppi": "600",
+ "ocr": "tesseract 5.0.0-1-g862e",
+ "ocr_parameters": "-l lat+eng+Latin",
+ "ocr_module_version": "0.0.14",
+ "ocr_autonomous": "true",
+ "ocr_detected_script": [
+  "Latin",
+  "Arabic"
+ ],
+ "ocr_detected_script_conf": [
+  "0.9908",
+  "0.0069"
+ ],
+ "ocr_detected_lang": "en",
+ "ocr_detected_lang_conf": "1.0000",
+ "page_number_confidence": "94",
+ "collection_added": "patron-library-collection",
+ "page_number_module_version": "1.0.5"
+}

@@ -1,0 +1,27 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index c06c6d8..01b4a8c 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -4832,10 +4832,10 @@ class YogaVerifier:
+         # Agni Marutha Yoga: Conjunction of Mars and Saturn.
+         mars = ctx["planets"].get("Mars")
+         saturn = ctx["planets"].get("Saturn")
+-        if not mars or not saturn:
++        if mars is None or saturn is None:  # 0.0 is a valid longitude
+             return False
+ 
+-        # Check if Mars and Saturn are in the same sign (conjunction)
++        # Unconfirmed (no source in library); dead method.
+         smars = get_sign(mars)
+         ssaturn = get_sign(saturn)
+ 
+@@ -6396,7 +6396,8 @@ class YogaVerifier:
+         rah = ctx["planets"].get("Rahu")
+         jup = ctx["planets"].get("Jupiter")
+ 
+-        if not sat or not mon or not mar or not rah or not jup:
++        # Garga Hora 'General Principles' 41-42 (library OCR). Guard: 0.0 is a valid longitude.
++        if any(x is None for x in (sat, mon, mar, rah, jup)):
+             return False
+ 
+         return (

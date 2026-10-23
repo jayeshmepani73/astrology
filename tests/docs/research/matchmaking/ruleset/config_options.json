@@ -1,0 +1,387 @@
+[
+ {
+  "key": "MODE",
+  "values": "ALL | ASHTAKOOTA | DASHAKOOTA | KUJA | PRASNA_MARGA",
+  "default": "ALL",
+  "tier": "T3",
+  "basis": "engine"
+ },
+ {
+  "key": "VARNA_SCHEME",
+  "values": "MC_6_22 | RAMAN_KALAPRAKASIKA",
+  "default": "MC_6_22",
+  "tier": "T0",
+  "basis": "MC 6.22 vs Raman p90/KP p77"
+ },
+ {
+  "key": "VARNA_LORD_EXCEPTION",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Maniprabha p175"
+ },
+ {
+  "key": "VASHYA_SCHEME",
+  "values": "MC_MANIPRABHA_4X4 | MODERN_SPLIT(unsupported)",
+  "default": "MC_MANIPRABHA_4X4",
+  "tier": "T0/T4",
+  "basis": "MC 6.23; modern split unsourced"
+ },
+ {
+  "key": "GRAHA_MAITRI_SCHEME",
+  "values": "DAIVAJNA_MANOHARA | MANIPRABHA_TABLE | MANIPRABHA_GLOSS",
+  "default": "DAIVAJNA_MANOHARA",
+  "tier": "T0 verse; OWNER DECISION D-2",
+  "basis": "owner chose the verse 1/0.5/0; Maniprabha table 2/1 and gloss 2/0 kept as non-default options; owner web sources = T2, not cited as primary"
+ },
+ {
+  "key": "YONI_CELL_POLICY",
+  "values": "AS_TRANSCRIBED | SCAN_REREAD | OWNER_DECISION_REQUIRED",
+  "default": "SCAN_REREAD",
+  "tier": "T0 scan / T4",
+  "basis": "base table before symmetry (Ashva/Simha = 1 from scan)"
+ },
+ {
+  "key": "YONI_FORCE_SYMMETRY",
+  "values": "USE_HIGHER | USE_LOWER | OFF (printed asymmetric values)",
+  "default": "USE_HIGHER",
+  "tier": "T2; OWNER DECISION D-3",
+  "basis": "owner: Ashva/Mesha=3, Ashva/Sarpa=2, Mahisha/Gaja=2 both ways; owner sources secondary"
+ },
+ {
+  "key": "NADI_REGION",
+  "values": "SARVADESHA_3 | AHALYA_4 | PANCHALA_5",
+  "default": "SARVADESHA_3",
+  "tier": "T0",
+  "basis": "Narada/Garga p275"
+ },
+ {
+  "key": "NADI_COMBINATION",
+  "values": "ADDITIONAL | REPLACE",
+  "default": "ADDITIONAL",
+  "tier": "T2",
+  "basis": "Piyushadhara p275"
+ },
+ {
+  "key": "NADI5_INCLUDE_ABHIJIT",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T4",
+  "basis": "Garga silent for 5-nadi"
+ },
+ {
+  "key": "NADI_GODAVARI_SOUTH",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T0",
+  "basis": "Piyushadhara p276"
+ },
+ {
+  "key": "NADI_PADA_FALLBACK",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T0",
+  "basis": "Raman p92"
+ },
+ {
+  "key": "NADI_DOSHA_IS_VETO",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Narada p275"
+ },
+ {
+  "key": "NADI_CANCELLED_COUNTS_AS_CLEAN",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T1; OWNER DECISION D-1",
+  "basis": "owner: apply cancellations wherever applicable"
+ },
+ {
+  "key": "RAJAKOOTA_CANCELS_NADI",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2; OWNER DECISION D-1 (conflicts with Narada veto, see open item)",
+  "basis": "Maniprabha p185 verse"
+ },
+ {
+  "key": "BHAKOOT_SUBVARIANT",
+  "values": "MC_6_31 | JYOTIHPRAKASHA",
+  "default": "MC_6_31",
+  "tier": "T0",
+  "basis": "README 1.7"
+ },
+ {
+  "key": "BHAKOOT_INIMICAL_PAIRS_BAD",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T4",
+  "basis": "p267"
+ },
+ {
+  "key": "MITRA_SHADASHTAKA_GOOD",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2; OWNER DECISION D-1",
+  "basis": "Jaganmohana p268"
+ },
+ {
+  "key": "BHAKOOT_PARIHARA_SCHEME",
+  "values": "MC_6_32_ANY | GARGA_COUNT | NONE (forced in WITHOUT mode)",
+  "default": "MC_6_32_ANY (WITH mode)",
+  "tier": "T0",
+  "basis": "MC 6.32 / Garga p272"
+ },
+ {
+  "key": "BHAKOOT_LORD_FRIENDSHIP_TEST",
+  "values": "MUTUAL_FRIENDS | ONE_FRIEND_NO_ENEMY",
+  "default": "MUTUAL_FRIENDS",
+  "tier": "T4",
+  "basis": "'मैत्री' undefined"
+ },
+ {
+  "key": "REQUIRE_BHAKOOT_OR_GRAHAMAITRI",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Maniprabha on MC 6.33"
+ },
+ {
+  "key": "GANA_CANCELLATIONS",
+  "values": "subset of GARGA, MC_6_33, ATRI, MC_6_36",
+  "default": "GARGA, MC_6_33, MC_6_36, ATRI",
+  "tier": "T0; OWNER DECISION D-1",
+  "basis": "README 1.6"
+ },
+ {
+  "key": "MC_6_33_GANA_JOIN",
+  "values": "AND | OR",
+  "default": "AND",
+  "tier": "T4",
+  "basis": "Piyushadhara AND vs Maniprabha OR"
+ },
+ {
+  "key": "YONI_CANCELLATION",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "p264"
+ },
+ {
+  "key": "GM_CANCELLATIONS",
+  "values": "subset of VASISHTHA_NAVAMSHA, MC_6_33_BHAKOOT",
+  "default": "both",
+  "tier": "T0",
+  "basis": "p270, MC 6.33"
+ },
+ {
+  "key": "TARA_VOID_MC_6_36",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2",
+  "basis": "Piyushadhara p277"
+ },
+ {
+  "key": "CANCELLATION_RESTORES_POINTS",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T3; OWNER DECISION D-4 (both totals always reported)",
+  "basis": "band uses raw by default; restored_total always in computed_value"
+ },
+ {
+  "key": "CANCELLATIONS_IMPLICIT",
+  "values": "true | false (set by mode)",
+  "default": "true in WITH, false in WITHOUT",
+  "tier": "T1; OWNER DECISION D-4",
+  "basis": "gates rules that were always-on cancellations/exceptions: MC 6.36 nadi, varna lord exception, DK gana >14, PM chitta override, PM XXI.34"
+ },
+ {
+  "key": "EVALUATION_MODES",
+  "values": "fixed: WITH_CANCELLATIONS and WITHOUT_CANCELLATIONS, both always returned",
+  "default": "both",
+  "tier": "T1; OWNER DECISION D-4",
+  "basis": "engine evaluate(); evaluate_single() runs one explicit config for variant studies"
+ },
+ {
+  "key": "SAME_STAR_LIST",
+  "values": "NONE | JYOTIRNIBANDHA | PRASNA_MARGA_XXI_15",
+  "default": "NONE",
+  "tier": "T0",
+  "basis": "p278; PM XXI.15"
+ },
+ {
+  "key": "THRESHOLD_SCHEME",
+  "values": "MANIPRABHA_BANDS | MORE_THAN_HALF_18",
+  "default": "MANIPRABHA_BANDS",
+  "tier": "T0/T2",
+  "basis": "Maniprabha p174"
+ },
+ {
+  "key": "LOW_SCORE_PARIHARA_OVERRIDE",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2; OWNER DECISION D-1",
+  "basis": "Maniprabha p190"
+ },
+ {
+  "key": "DK_STREE_DEERGHA",
+  "values": "13 | 7 | 15",
+  "default": "13",
+  "tier": "T0",
+  "basis": "KP p72; PM XXI.26"
+ },
+ {
+  "key": "DK_DINA_TARA_1_9_PASS",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T4",
+  "basis": "KP silent"
+ },
+ {
+  "key": "DK_YONI_HOSTILE_LIST",
+  "values": "KALAPRAKASIKA | RAMAN | MC_MAHAVAIRA",
+  "default": "KALAPRAKASIKA",
+  "tier": "T0",
+  "basis": "KP p73; Raman p84"
+ },
+ {
+  "key": "DK_FRIENDSHIP",
+  "values": "KALAPRAKASIKA | PM_XXI_19 | MC_6_27",
+  "default": "KALAPRAKASIKA",
+  "tier": "T0",
+  "basis": "KP p74"
+ },
+ {
+  "key": "DK_LORD_FRIEND_TEST",
+  "values": "MUTUAL_FRIENDS | EITHER_FRIEND",
+  "default": "MUTUAL_FRIENDS",
+  "tier": "T4",
+  "basis": "KP silent"
+ },
+ {
+  "key": "DK_GANA_14_EXCEPTION",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "KP p72"
+ },
+ {
+  "key": "DK_KP_EXCEPTION",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "KP p76"
+ },
+ {
+  "key": "DK_RAMAN_ANTIDOTES",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0; OWNER DECISION D-1",
+  "basis": "Raman p93"
+ },
+ {
+  "key": "DK_RAJJU_DINA_MANDATORY",
+  "values": "true | false",
+  "default": "false",
+  "tier": "T2",
+  "basis": "KP p76"
+ },
+ {
+  "key": "DK_MIN_AGREEMENTS",
+  "values": "5",
+  "default": "5",
+  "tier": "T0",
+  "basis": "KP p76"
+ },
+ {
+  "key": "KUJA_HOUSE_SCHEME",
+  "values": "MC_PIYUSHADHARA_LAGNA_VERSE | KERALA_RAMAN_DHANA_VERSE",
+  "default": "KERALA_RAMAN_DHANA_VERSE",
+  "tier": "T0",
+  "basis": "p242 / Raman p98"
+ },
+ {
+  "key": "KUJA_REFERENCES",
+  "values": "subset of LAGNA, MOON, VENUS",
+  "default": "LAGNA, MOON, VENUS",
+  "tier": "T0",
+  "basis": "Raman p98"
+ },
+ {
+  "key": "KUJA_SIGN_EXCEPTIONS",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Raman p99-100"
+ },
+ {
+  "key": "KUJA_CONJUNCTION_CANCEL",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Raman p100"
+ },
+ {
+  "key": "KUJA_MUTUAL_CANCEL",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "Raman p99"
+ },
+ {
+  "key": "KUJA_BENEFIC_ASPECT_CANCEL",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2; OWNER DECISION D-1",
+  "basis": "secondary only (BPHS via web article)"
+ },
+ {
+  "key": "PM_STREE_DEERGHA",
+  "values": "15",
+  "default": "15",
+  "tier": "T0",
+  "basis": "PM XXI.26"
+ },
+ {
+  "key": "PM_DINA_COUNT_MODE",
+  "values": "TARA_CYCLE | ABSOLUTE",
+  "default": "TARA_CYCLE",
+  "tier": "T4",
+  "basis": "PM XXI.21"
+ },
+ {
+  "key": "PM_RASI_AUTHORITY",
+  "values": "SARVASIDDHI | MUHURTA_SANGRAHA | XXI_10",
+  "default": "SARVASIDDHI",
+  "tier": "T0",
+  "basis": "PM XXI.4-14"
+ },
+ {
+  "key": "PM_FRIENDSHIP",
+  "values": "PM_XXI_19 | MC_6_27",
+  "default": "PM_XXI_19",
+  "tier": "T0",
+  "basis": "PM XXI.19-20"
+ },
+ {
+  "key": "PM_BHUTA_SCHEME",
+  "values": "XXI_47 | SARVASIDDHI_XXI_49",
+  "default": "XXI_47",
+  "tier": "T0",
+  "basis": "PM XXI.47-49"
+ },
+ {
+  "key": "PM_CHITTA_OVERRIDE",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T0",
+  "basis": "PM XXI.54"
+ },
+ {
+  "key": "PM_RINA_59_CHOLA_ONLY",
+  "values": "true | false",
+  "default": "true",
+  "tier": "T2",
+  "basis": "PM XXI.59 notes"
+ }
+]

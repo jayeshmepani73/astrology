@@ -1,0 +1,275 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 01b4a8c..01cbaf0 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -1072,8 +1072,7 @@ class YogaVerifier:
+         if not lon:
+             return True
+ 
+-        dig = get_planet_dignity(planet_name, lon)
+-        if dig == "Debilitated":
++        if self._is_debilitated(ctx, planet_name, lon):
+             return True
+ 
+         if self._is_combust(planet_name, ctx):
+@@ -1813,7 +1812,7 @@ class YogaVerifier:
+ 
+         return True
+ 
+-    def _check_gaja_kesari(self, ctx):
++    def _check_gaja_kesari(self, ctx, bphs_36_3_gates=False):
+         """
+         Gaja-Kesari Yoga ('Elephant-Lion') - BPHS Ch 36
+         Formation: Jupiter in Kendra (1st, 4th, 7th, or 10th) from Moon, or when they conjoin.
+@@ -1845,16 +1844,18 @@ class YogaVerifier:
+         # NOTE: In Parashara, Moon's relationship with Saturn is NEUTRAL (not Enemy).
+         # So Moon in Capricorn/Aquarius does NOT disqualify Gaja-Kesari.
+         # Only true debilitation (Scorpio) weakens the yoga significantly.
+-        moon_dignity = get_planet_dignity("Moon", mon)
+-
+-        if moon_dignity == "Debilitated":
++        if self._is_debilitated(ctx, "Moon"):
+             return False  # Moon in Scorpio - yoga significantly weakened
+ 
+-        # Check Jupiter strength (not debilitated)
+-        jup_dignity = get_planet_dignity("Jupiter", jup)
+-        if jup_dignity == "Debilitated":
++        if self._is_debilitated(ctx, "Jupiter"):
+             return False  # Jupiter in Capricorn - yoga nullified
+ 
++        # BPHS 36.3 (par3140.itx l.543-544) "nIchAstArigR^ihair hIne": Jupiter
++        # free of debilitation, combustion and enemy sign. Option (off: legacy).
++        # Which friendship ('ari') is meant is open (q17); _enemy_sign default compound.
++        if bphs_36_3_gates and (self._is_combust("Jupiter", ctx) or self._enemy_sign(ctx, "Jupiter")):
++            return False
++
+         return True
+ 
+     def _check_kemadruma(self, ctx):
+@@ -2187,66 +2188,138 @@ class YogaVerifier:
+             return True
+         return p == "Moon" and not self._is_benefic(ctx, p)
+ 
+-    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,
+-                            include_self_in_kendra=False,
+-                            include_pd_7_28_aspect=False,
+-                            include_jp_7_14=False):
+-        """
+-        Neechabhanga - Phaladeepika 7.26, 7.27, 7.29 (Sastri 1950, library OCR);
+-        Jataka Parijata 7.13 (Sastri Vol I, library OCR). No verse in BPHS.
+-        Default tree (debilitated graha Sun..Saturn; nodes excluded):
+-          R1 lord of the debilitation sign in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
+-          R2 lord of the planet's exaltation sign in a kendra from Lagna or Moon (same)
+-          (PD 7.27 "kendre": both lords in kendra - implied by R1/R2, kept as
+-           grade only; the earlier "mutual kendra" reading was removed after
+-           red-team C-1. Sastri's English says "mutually"; not coded.)
+-        Options (all off by default; labelled extensions):
+-          include_pd_7_28_aspect - debilitated planet aspected by its sign lord
+-            (PD 7.28; red-team C-2: general raja-yoga verse, extension).
+-          include_exalted_here_variant - planet exalted in that sign in kendra
+-            (PD 7.26 translator note "according to some"; red-team C-3).
+-          include_self_in_kendra - the debilitated planet itself in kendra
+-            (translator note, not verse).
+-          include_jp_7_14 - lord of the debilitated planet's navamsa in
+-            kendra/trikona AND (Janma lagna movable OR L1 in a movable-sign
+-            navamsa) (JP 7.14, Sastri Vol I).
++    def _neechabhanga_rules(self, ctx, p, pd727_reference="lagna", include_pd_7_30=False,
++                            include_pd_7_28_aspect=False, include_exalted_here_variant=False,
++                            include_self_in_kendra=False, include_jp_7_14=False):
++        """Rule ids satisfied for debilitated planet p (empty list if none / not debilitated).
++        Texts (sanskritdocuments e-texts, typed):
++          PD 7.26 (phaladIpika.itx l.707-708) = JP 7.23 e-text / 7.13 Sastri
++          (jAtakapArijAtaH.itx l.1577-1578, identical wording): "tad-rAshinAtho
++          'pi tad-uchchanAthaH | sa chandralagnAd yadi kendravartI" - lord of the
++          debilitation sign OR of the exaltation sign in kendra from Moon or Lagna.
++          PD 7.29 (l.713-716): same, "vilagnAd ... chandrAd vA".
++          PD 7.27 (l.709-710): "tadrAshyadhipas taduchchapaH kendre" - both lords
++          in kendra; reference unstated (Interp.): pd727_reference =
++          "lagna" (default) | "lagna_or_moon" | "mutual" (Sastri's English
++          "mutually"; no parasparam/anyonyam in the Sanskrit).
++          PD 7.30 (l.717-718), option: "nIchochchabheshau dvAv eka eva vA
++          kendrasthash chet" - both, or even one; reference unstated, follows
++          pd727_reference ("mutual" -> lagna).
++          JP 7.24 e-text / 7.14 Sastri (l.1579-1580), option include_jp_7_14.
++          PD 7.28 (l.711-712), option include_pd_7_28_aspect (extension).
+         """
+         from astrology.constants import EXALTATION_SIGNS
+         from astrology.horoscope.aspects import get_aspects_to_planet as _asp
+         pl = ctx["planets"]
++        if p not in pl or p in ("Rahu", "Ketu") or get_planet_dignity(p, pl[p]) != "Debilitated":
++            return []
+         asc = ctx["asc_sign"]
+         moon = pl.get("Moon")
+-        refs = [asc] + ([get_sign(moon)] if moon is not None else [])
++        lag = [asc]
++        lag_moon = lag + ([get_sign(moon)] if moon is not None else [])
+ 
+-        def in_kendra(p):
+-            if p not in pl:
++        def kendra_from(q, refs):
++            if q not in pl:
+                 return False
+-            s = get_sign(pl[p])
+-            return any(((s - r) % 12) + 1 in [1, 4, 7, 10] for r in refs)
++            s = get_sign(pl[q])
++            return any(((s - r) % 12) + 1 in (1, 4, 7, 10) for r in refs)
+ 
+-        exalts_here = {v: k for k, v in EXALTATION_SIGNS.items() if k not in ("Rahu", "Ketu")}
++        s = get_sign(pl[p])
++        dl = get_sign_lord(s)
++        el = get_sign_lord(EXALTATION_SIGNS[p])
++        out = []
++        if kendra_from(dl, lag_moon) or kendra_from(el, lag_moon):
++            out.append("PD7.26/7.29=JP7.13")
++        ref = lag_moon if pd727_reference == "lagna_or_moon" else lag
++        if pd727_reference == "mutual":
++            if dl in pl and el in pl and dl != el and kendra_from(el, [get_sign(pl[dl])]):
++                out.append("PD7.27[mutual]")
++        elif pd727_reference == "lagna_or_moon":
++            if any(kendra_from(dl, [r]) and kendra_from(el, [r]) for r in ref):
++                out.append("PD7.27[lagna_or_moon]")
++        elif pd727_reference == "lagna":
++            if kendra_from(dl, ref) and kendra_from(el, ref):
++                out.append("PD7.27[lagna]")
++        else:
++            raise ValueError(pd727_reference)
++        if include_pd_7_30 and (kendra_from(dl, ref) or kendra_from(el, ref)):
++            out.append("PD7.30")
++        if include_pd_7_28_aspect and dl != p and dl in _asp(p, pl):
++            out.append("PD7.28")
++        if include_exalted_here_variant:
++            ex_here = {v: k for k, v in EXALTATION_SIGNS.items() if k not in ("Rahu", "Ketu")}.get(s)
++            if kendra_from(ex_here, lag_moon):
++                out.append("PD7.26-note:exalted-here")
++        if include_self_in_kendra and kendra_from(p, lag_moon):
++            out.append("PD-note:self-in-kendra")
++        if include_jp_7_14:
++            nl = get_sign_lord(self._vsign(pl[p], "D9"))
++            l1 = get_house_lord(1, asc)
++            if nl in pl and self._hn(ctx, nl) in (1, 4, 5, 7, 9, 10):
++                if asc in MOVABLE_SIGNS or (l1 in pl and self._vsign(pl[l1], "D9") in MOVABLE_SIGNS):
++                    out.append("JP7.14")
++        return out
++
++    def _check_neechabhanga(self, ctx, mode="formation", **opts):
++        """
++        Neechabhanga (PD 7.26-7.30; JP 7.13-7.14 Sastri = 7.23-7.24 e-text).
++        mode="formation": raja-yoga formation - each verse ends "rAjA /
++          chakravartI bhavet"; True if any debilitated graha meets a rule.
++        mode="cancellation": dict {planet: [rule ids]} of debilitated planets
++          whose fall is cancelled ({} = none).
++        opts: see _neechabhanga_rules (pd727_reference default "lagna", Interp.).
++        """
++        res = {}
+         for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
+-            if p not in pl or get_planet_dignity(p, pl[p]) != "Debilitated":
+-                continue
+-            s = get_sign(pl[p])
+-            deb_lord = get_sign_lord(s)
+-            ex_lord = get_sign_lord(EXALTATION_SIGNS[p])
+-            if in_kendra(deb_lord) or in_kendra(ex_lord):
+-                return True
+-            if include_pd_7_28_aspect and deb_lord != p and deb_lord in _asp(p, pl):
+-                return True
+-            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+-                return True
+-            if include_self_in_kendra and in_kendra(p):
+-                return True
+-            if include_jp_7_14:
+-                nl = get_sign_lord(self._vsign(pl[p], "D9"))
+-                l1 = get_house_lord(1, asc)
+-                if nl in pl and self._hn(ctx, nl) in (1, 4, 5, 7, 9, 10):
+-                    l1_mov = l1 in pl and self._vsign(pl[l1], "D9") in MOVABLE_SIGNS
+-                    if asc in MOVABLE_SIGNS or l1_mov:
+-                        return True
+-        return False
++            r = self._neechabhanga_rules(ctx, p, **opts)
++            if r:
++                res[p] = r
++        if mode == "cancellation":
++            return res
++        if mode != "formation":
++            raise ValueError(mode)
++        return bool(res)
++
++    def _is_neecha_bhanga(self, ctx, p):
++        """Per-planet cancellation, options from ctx['neechabhanga_opts']."""
++        return bool(self._neechabhanga_rules(ctx, p, **(ctx.get("neechabhanga_opts") or {})))
++
++    def _is_debilitated(self, ctx, p, lon=None):
++        """'Debilitated' gate used by other yogas. With
++        ctx['neechabhanga_lifts_debility']=True (option, off by default; no
++        verse found that says cancellation lifts other yogas' gate - Interp.),
++        a planet whose fall is cancelled is not treated as debilitated."""
++        pl = ctx["planets"]
++        lon = pl.get(p) if lon is None else lon
++        if lon is None or get_planet_dignity(p, lon) != "Debilitated":
++            return False
++        if ctx.get("neechabhanga_lifts_debility") and self._is_neecha_bhanga(ctx, p):
++            return False
++        return True
++
++    def _enemy_sign(self, ctx, p, lon=None):
++        """'Enemy sign' (ari-griha) per open_questions/q17.md.
++        Viewpoint: the occupant p reckons the sign lord (BPHS 3.55 friendship is
++        counted from the planet; asymmetric). Basis ctx['friendship_basis']:
++        "compound" (default; BPHS 3.57-58 panchadha, "jAtakasya phalaM vadet")
++        | "natural" (BPHS 3.55 only). Enemy = Enemy/GreatEnemy (compound) or
++        enemy (natural). Own/exaltation/moolatrikona never enemy. Nodes: no
++        BPHS-verse table -> never enemy. BPHS 36.3 'arigriha' does not say
++        which basis - open."""
++        from astrology.horoscope.relationships import compound_relation, permanent_relation
++        pl = ctx["planets"]
++        lon = pl.get(p) if lon is None else lon
++        if lon is None or p in ("Rahu", "Ketu"):
++            return False
++        lord = get_sign_lord(get_sign(lon))
++        if lord == p or get_planet_dignity(p, lon) in ("Exalted", "Own", "Moolatrikona"):
++            return False
++        basis = ctx.get("friendship_basis", "compound")
++        if basis == "natural":
++            return permanent_relation(p, lord) == "enemy"
++        if basis != "compound":
++            raise ValueError(basis)
++        return compound_relation(p, lord, dict(pl, **{p: lon})) in ("Enemy", "GreatEnemy")
+ 
+     def _check_sunapha(self, ctx):
+         # Rule: Any planet (except Sun) in 2nd from Moon.
+@@ -4237,8 +4310,7 @@ class YogaVerifier:
+                 return False
+ 
+             # Dignity
+-            dig = get_planet_dignity(p, lon)
+-            if dig in ["Debilitated", "Enemy Sign"]:
++            if self._is_debilitated(ctx, p, lon) or self._enemy_sign(ctx, p, lon):
+                 return False
+ 
+         return True
+@@ -4266,8 +4338,7 @@ class YogaVerifier:
+             if not (check_kendra(h) or check_trikona(h)):
+                 return False
+ 
+-            dig = get_planet_dignity(p, lon)
+-            if dig in ["Debilitated", "Enemy Sign"]:
++            if self._is_debilitated(ctx, p, lon) or self._enemy_sign(ctx, p, lon):
+                 return False
+ 
+         return True
+@@ -8331,7 +8402,7 @@ class YogaVerifier:
+             if not (check_kendra(h) or check_trikona(h) or h == 2):
+                 return False
+             dig = get_planet_dignity(p, planets[p])
+-            if dig in ["Debilitated", "Enemy", "GreatEnemy"]:
++            if self._is_debilitated(ctx, p) or self._enemy_sign(ctx, p):
+                 return False
+             details[p] = {"house": h, "dignity": dig}
+         return {
+@@ -8354,7 +8425,7 @@ class YogaVerifier:
+         jup_h = get_house_num_from_lagna(get_sign(jup), asc_sign)
+         if rahu_h != 6 or not check_kendra(jup_h):
+             return False
+-        if get_planet_dignity("Jupiter", jup) == "Debilitated":
++        if self._is_debilitated(ctx, "Jupiter"):
+             return False
+         return {
+             "rahu_house": 6,

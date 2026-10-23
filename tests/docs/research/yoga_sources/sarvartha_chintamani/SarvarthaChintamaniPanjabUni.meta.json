@@ -1,0 +1,36 @@
+{
+ "identifier": "SarvarthaChintamaniPanjabUni",
+ "mediatype": "texts",
+ "creator": "eGangotri",
+ "description": "\"Panjab University Chandigarh Manuscript Collection\", 'Sarvartha Chintamani - Panjab Uni'",
+ "language": "san",
+ "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+ "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+ "subject": [
+  "\"Panjab University Chandigarh Manuscript Collection\"",
+  "\"Sanskrit Manuscripts\"",
+  "\"Devanagari Manuscripts\"",
+  "eGangotri-30"
+ ],
+ "title": "Sarvartha Chintamani Panjab Uni",
+ "publicdate": "2018-08-29 15:17:08",
+ "uploader": "swamianantabodha8@gmail.com",
+ "addeddate": "2018-08-29 15:17:08",
+ "curation": "[curator]validator@archive.org[/curator][date]20180829151751[/date][comment]checked for malware[/comment]",
+ "identifier-access": "http://archive.org/details/SarvarthaChintamaniPanjabUni",
+ "identifier-ark": "ark:/13960/t1sf9xw0x",
+ "ppi": "600",
+ "collection": [
+  "booksbylanguage_hindi",
+  "booksbylanguage"
+ ],
+ "backup_location": "ia906801_12",
+ "ocr": "tesseract 5.0.0-alpha-20201231-10-g1236",
+ "ocr_parameters": "-l san",
+ "ocr_module_version": "0.0.13",
+ "ocr_detected_script": "Devanagari",
+ "ocr_detected_script_conf": "0.9680",
+ "ocr_detected_lang": "hi",
+ "ocr_detected_lang_conf": "1.0000",
+ "collection_added": "booksbylanguage"
+}

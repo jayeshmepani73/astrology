@@ -1,0 +1,176 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 91f212f..cf04ef4 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2971,90 +2971,102 @@ class YogaVerifier:
+ 
+         return len(occupied_signs) == 7
+ 
+-    def _check_brahma_trimurti(self, ctx):
++    # JP 7.162: Hari = benefics 2/12/8 from L2; Hara = Jupiter, Moon, Mercury
++    # in 4/9/8 from L7; Brahma = Sun, Venus, Mars in 4/10/11 from L1.
++    _JP_TRIMURTI = {
++        2: ((None, None, None), (2, 12, 8)),
++        7: (("Jupiter", "Moon", "Mercury"), (4, 9, 8)),
++        1: (("Sun", "Venus", "Mars"), (4, 10, 11)),
++    }
++
++    def _check_brahma_trimurti(self, ctx, school="bphs"):
++        """
++        Brahma (Trimurti).
++        BPHS 36.35-36 (Santhanam, library OCR): benefics occupy each of the
++        houses (4, 10, 11) counted from the sign of the lord of house 1.
++        school="jataka_parijata": JP 7.162 (Sastri Vol I) - see _JP_TRIMURTI.
++        Benefic test is pluggable (_is_benefic; Moon by paksha).
+         """
+-        Brahma (Trimurti) Yoga - BPHS Ch 36
+-        Formation: Natural Benefic planets (Jupiter, Venus, Mercury, strong Moon) must occupy the 4th, 10th, and 11th houses
+-        counted from the Lagna Lord.
+-        Effects: The native earns through knowledge and wisdom; is highly respected by learned people; is long-lived and charitable;
+-        possesses creative power; enjoys good health and wealth.
+-        Context: Activates the creative/creation aspect (Brahma) relative to the self (Lagna Lord).
+-        """
+-        # Rule: Benefics in 4th/10th/11th from Lagna Lord
+-        l1 = get_house_lord(1, ctx["asc_sign"])
+-        if not l1 or l1 not in ctx["planets"]:
++        pl = ctx["planets"]
++        lord = get_house_lord(1, ctx["asc_sign"])
++        if not lord or lord not in pl:
+             return False
+-
+-        l1_sign = get_sign(ctx["planets"][l1])
+-        target_houses = [4, 10, 11]
+-
+-        for h in target_houses:
+-            target_sign = (l1_sign + h - 1) % 12
+-            has_benefic = False
+-            for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
+-                if b in ctx["planets"]:
+-                    if get_sign(ctx["planets"][b]) == target_sign:
+-                        has_benefic = True
+-                        break
+-            if not has_benefic:
++        ref = get_sign(pl[lord])
++        if school == "jataka_parijata":
++            grahas, hs = self._JP_TRIMURTI[1]
++            for g, h in zip(grahas, hs):
++                if g is None:
++                    continue
++                if g not in pl or self._hn(ctx, g, ref) != h:
++                    return False
++            if grahas[0] is None:  # Hari in JP = benefics, as BPHS
++                school = "bphs"
++            else:
++                return True
++        for h in (4, 10, 11):
++            t = (ref + h - 1) % 12
++            if not any(get_sign(l) == t and self._is_benefic(ctx, q) for q, l in pl.items()):
+                 return False
+-
+         return True
+ 
+-    def _check_hari_trimurti(self, ctx):
++    def _check_hari_trimurti(self, ctx, school="bphs"):
+         """
+-        Hari (Trimurti) - BPHS Ch 36
+-        Formation: Natural Benefic planets (Jupiter/Venus/Mercury/Moon) occupy the 2nd, 8th, and 12th houses counted from the 2nd Lord.
+-        Effects: The native is happy and learned; possesses gold and wealth; is favored by kings/rulers; enjoys family happiness.
+-        Context: Part of the Hari-Hara-Brahma set, focusing on preservation (Hari/Vishnu).
++        Hari (Trimurti).
++        BPHS 36.35-36 (Santhanam, library OCR): benefics occupy each of the
++        houses (2, 12, 8) counted from the sign of the lord of house 2.
++        school="jataka_parijata": JP 7.162 (Sastri Vol I) - see _JP_TRIMURTI.
++        Benefic test is pluggable (_is_benefic; Moon by paksha).
+         """
+-        # Rule: Benefics in 2nd/8th/12th from 2nd Lord
+-        l2 = get_house_lord(2, ctx["asc_sign"])
+-        if not l2 or l2 not in ctx["planets"]:
++        pl = ctx["planets"]
++        lord = get_house_lord(2, ctx["asc_sign"])
++        if not lord or lord not in pl:
+             return False
+-
+-        l2_sign = get_sign(ctx["planets"][l2])
+-        target_houses = [2, 8, 12]
+-
+-        for h in target_houses:
+-            target_sign = (l2_sign + h - 1) % 12
+-            has_benefic = False
+-            for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
+-                if b in ctx["planets"]:
+-                    if get_sign(ctx["planets"][b]) == target_sign:
+-                        has_benefic = True
+-                        break
+-            if not has_benefic:
++        ref = get_sign(pl[lord])
++        if school == "jataka_parijata":
++            grahas, hs = self._JP_TRIMURTI[2]
++            for g, h in zip(grahas, hs):
++                if g is None:
++                    continue
++                if g not in pl or self._hn(ctx, g, ref) != h:
++                    return False
++            if grahas[0] is None:  # Hari in JP = benefics, as BPHS
++                school = "bphs"
++            else:
++                return True
++        for h in (2, 12, 8):
++            t = (ref + h - 1) % 12
++            if not any(get_sign(l) == t and self._is_benefic(ctx, q) for q, l in pl.items()):
+                 return False
+-
+         return True
+ 
+-    def _check_hara(self, ctx):
++    def _check_hara(self, ctx, school="bphs"):
+         """
+-        Hara Yoga - BPHS Ch 36 (Trimurti-type)
+-        Formation: Natural Benefic planets (Jupiter/Venus/Mercury/Moon) occupy the 4th, 8th, and 9th houses counted from the 7th Lord.
+-        Effects: The native is energetic and strong; courageous; victorious over enemies; achieves goals; enjoys wealth and happiness.
+-        Context: Part of the Hari-Hara-Brahma set, focusing on destruction and transformation (Hara/Shiva).
++        Hara (Trimurti).
++        BPHS 36.35-36 (Santhanam, library OCR): benefics occupy each of the
++        houses (4, 9, 8) counted from the sign of the lord of house 7.
++        school="jataka_parijata": JP 7.162 (Sastri Vol I) - see _JP_TRIMURTI.
++        Benefic test is pluggable (_is_benefic; Moon by paksha).
+         """
+-        # Rule: Benefics in 4th/8th/9th from 7th Lord
+-        l7 = get_house_lord(7, ctx["asc_sign"])
+-        if not l7 or l7 not in ctx["planets"]:
++        pl = ctx["planets"]
++        lord = get_house_lord(7, ctx["asc_sign"])
++        if not lord or lord not in pl:
+             return False
+-
+-        l7_sign = get_sign(ctx["planets"][l7])
+-        target_houses = [4, 8, 9]
+-
+-        for h in target_houses:
+-            target_sign = (l7_sign + h - 1) % 12
+-            has_benefic = False
+-            for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
+-                if b in ctx["planets"]:
+-                    if get_sign(ctx["planets"][b]) == target_sign:
+-                        has_benefic = True
+-                        break
+-            if not has_benefic:
++        ref = get_sign(pl[lord])
++        if school == "jataka_parijata":
++            grahas, hs = self._JP_TRIMURTI[7]
++            for g, h in zip(grahas, hs):
++                if g is None:
++                    continue
++                if g not in pl or self._hn(ctx, g, ref) != h:
++                    return False
++            if grahas[0] is None:  # Hari in JP = benefics, as BPHS
++                school = "bphs"
++            else:
++                return True
++        for h in (4, 9, 8):
++            t = (ref + h - 1) % 12
++            if not any(get_sign(l) == t and self._is_benefic(ctx, q) for q, l in pl.items()):
+                 return False
+-
+         return True
+ 
+     def _check_vishnu(self, ctx):

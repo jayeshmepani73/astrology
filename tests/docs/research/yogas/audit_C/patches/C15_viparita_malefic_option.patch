@@ -1,0 +1,47 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 9b263f1..64111fc 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7237,18 +7237,33 @@ class YogaVerifier:
+         """Dispatched 'parama raja (jaimini)': same JUS 1.3.24 rule."""
+         return self._check_jaimini_rajayoga(ctx)
+ 
+-    def _check_viparita_named(self, l_house, ctx):
++    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False):
+         """
+-        Harsha (6), Sarala (8), Vimala (12) - Phaladeepika 6.57 (as cited
+-        in audit_C); Raman, 300 Combinations (1947) #109-111.
+-        Rule (default): lord of the given dusthana occupies 6th, 8th or 12th
+-        from Lagna. Missing lord -> False (no 0.0 default).
++        Harsha (6), Sarala (8), Vimala (12).
++        Default: lord of the n-th house in 6/8/12 from Lagna
++          [PD 6.57; Raman 300 Comb. 1947 #109-111].
++        Option require_malefic_on_bhava: additionally the n-th bhava is
++          occupied or graha-aspected by a natural malefic (alternate reading
++          of PD 6.57 by some translators).
+         """
+-        lord = get_house_lord(l_house, ctx["asc_sign"])
+-        if not lord or lord not in ctx["planets"]:
++        from astrology.horoscope.aspects import get_graha_drishti_houses
++        pl = ctx["planets"]
++        asc = ctx["asc_sign"]
++        lord = get_house_lord(l_house, asc)
++        if not lord or lord not in pl:
+             return False
+-        h = get_house_num_from_lagna(get_sign(ctx["planets"][lord]), ctx["asc_sign"])
+-        return h in [6, 8, 12]
++        if get_house_num_from_lagna(get_sign(pl[lord]), asc) not in (6, 8, 12):
++            return False
++        if not require_malefic_on_bhava:
++            return True
++        target = (asc + l_house - 1) % 12
++        for m in ("Sun", "Mars", "Saturn", "Rahu", "Ketu"):
++            if m not in pl:
++                continue
++            s = get_sign(pl[m])
++            if s == target or ((target - s) % 12) + 1 in get_graha_drishti_houses(m):
++                return True
++        return False
+ 
+     def _check_vipareeta_raja(self, l_house, ctx):
+         lord = get_house_lord(l_house, ctx["asc_sign"])

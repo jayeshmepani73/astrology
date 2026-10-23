@@ -1,0 +1,126 @@
+From bd2211ac08ec0d94c61f581bfe96aa54fca5fc35 Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:20:10 +0530
+Subject: [PATCH 16/21] 15 lunar/solar adjacency docstrings + remove shadowed
+ duplicate defs
+
+---
+ astrology/yogas/engine.py | 66 ++++++++++++++++++++++++---------------
+ 1 file changed, 40 insertions(+), 26 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index e113493..b5cd9c0 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -759,24 +759,20 @@ class YogaVerifier:
+ 
+ 
+ 
+-    def _check_sunapha(self, ctx):
+-        """
+-        Sunapha Yoga - BPHS Ch 37
+-        Formation: Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 2nd house from Moon.
+-        Sun, Rahu, Ketu excluded. Grants king-like qualities and outer strength.
+-        Effects: The native is likened to a king - possessing royal qualities;
+-        free from diseases and health issues; virtuous and ethical in conduct;
+-        famous and well-recognized; charming and attractive personality;
+-        happy and content in life.
+-        Context: One of the three lunar yogas (with Anapha and Durudhara) - Sunapha emphasizes external strength and support.
+-        """
+-        return self._check_adj("Moon", 2, ["Sun", "Rahu", "Ketu"], ctx)
+ 
+-    def _check_anapha(self, ctx):
+-        return self._check_adj("Moon", 12, ["Sun", "Rahu", "Ketu"], ctx)
+ 
+-    def _check_durudhara(self, ctx):
+-        return self._check_sunapha(ctx) and self._check_anapha(ctx)
++
++
++
++
++
++
++
++
++
++
++
++
+ 
+     def _check_nabhasa_sankhya(self, name, ctx):
+         core_planets = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+@@ -1993,30 +1989,41 @@ class YogaVerifier:
+ 
+     def _check_ubhayachari(self, ctx):
+         """
+-        Ubhayachari Yoga - Nadi Astrology
+-        Formation: Sun with Moon, Rahu, or Ketu in 2nd house from Sun AND Sun with Moon, Rahu, or Ketu in 12th house from Sun.
+-        Effects: The native has dual nature, moving between extremes; may have fluctuating fortunes.
++        Ubhayachari Yoga - BPHS 38.1-4; Phaladeepika 6.8.
++        Formation: planets other than the Moon (Mars..Saturn; nodes excluded
++        per Raman) in BOTH the 2nd and the 12th from the Sun.
+         """
+         return self._check_adj(
+             "Sun", 2, ["Moon", "Rahu", "Ketu"], ctx
+         ) and self._check_adj("Sun", 12, ["Moon", "Rahu", "Ketu"], ctx)
+ 
++
++
++
+     def _check_vesi(self, ctx):
+         """
+-        Vesi Yoga - Nadi Astrology
+-        Formation: Sun with Moon, Rahu, or Ketu in 2nd house from Sun.
+-        Effects: Similar to Ubhayachari but with specific focus on 2nd house influences.
++        Vesi (Vosi) Yoga - BPHS 38.1-4; Phaladeepika 6.8.
++        Formation: a planet other than the Moon (Mars..Saturn; nodes excluded
++        per Raman) in the 2nd from the Sun. Benefic -> Subha-vesi, malefic ->
++        Papa-vesi (contrary results).
+         """
+         return self._check_adj("Sun", 2, ["Moon", "Rahu", "Ketu"], ctx)
+ 
++
++
++
+     def _check_vasi(self, ctx):
+         """
+-        Vasi Yoga - Nadi Astrology
+-        Formation: Sun with Moon, Rahu, or Ketu in 12th house from Sun.
+-        Effects: Similar to Ubhayachari but with specific focus on 12th house influences.
++        Vasi Yoga - BPHS 38.1-4; Phaladeepika 6.8.
++        Formation: a planet other than the Moon (Mars..Saturn; nodes excluded
++        per Raman) in the 12th from the Sun. Benefic/malefic -> subha/papa.
+         """
+         return self._check_adj("Sun", 12, ["Moon", "Rahu", "Ketu"], ctx)
+ 
++
++    # Helper
++
++
+     # Helper
+     def _check_adj(self, center_p, offset, exclude, ctx):
+         c_lon = ctx["planets"].get(center_p)
+@@ -2159,12 +2166,19 @@ class YogaVerifier:
+         return False
+ 
+     def _check_sunapha(self, ctx):
+-        # Rule: Any planet (except Sun) in 2nd from Moon.
++        """
++        Sunapha Yoga - BPHS 37.7-10; Phaladeepika 6.5.
++        Formation: a planet other than the Sun (Mars/Mercury/Jupiter/Venus/
++        Saturn; nodes excluded) in the 2nd from the Moon.
++        """
+         valid_planets = ["Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+         return self._check_adj_with_subset(
+             "Moon", 2, ["Sun", "Rahu", "Ketu", "Moon"], ctx, valid_planets
+         )
+ 
++
++
++
+     def _check_anapha(self, ctx):
+         """
+         Anapha Yoga - BPHS Ch 37
+-- 
+2.47.3
+

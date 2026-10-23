@@ -1,0 +1,52 @@
+From 5cdaaa73b92f9ad07a93874fb26af4615184e5ac Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:19:42 +0530
+Subject: [PATCH 08/21] 07 hara
+
+---
+ astrology/yogas/engine.py | 22 +++++++++++++++++++++-
+ 1 file changed, 21 insertions(+), 1 deletion(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 38ef3ca..b02939f 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -246,7 +246,7 @@ class YogaVerifier:
+         if n == "hamsa yoga":
+             return self._check_hamsa(ctx)
+         if n == "hara yoga":
+-            return self._check_hara_specific(ctx)
++            return self._check_hara_bphs(ctx)
+         if n == "hari (trimurti)":
+             return self._check_hari_trimurti(ctx)
+         if n == "harihara brahma yoga":
+@@ -7299,6 +7299,26 @@ class YogaVerifier:
+         h9 = get_house_num_from_lagna(get_sign(ctx["planets"].get(l9, 0)), l10_sign)
+         return h7 in [1, 4, 5, 7, 9, 10] and h9 in [1, 4, 5, 7, 9, 10]
+ 
++    def _check_hara_bphs(self, ctx):
++        """
++        Hara Yoga (Trimurti) - BPHS 36.35-36.
++        Formation: benefics occupy the 4th, the 9th AND the 8th counted from
++        the sign occupied by the 7th lord (each of the three houses holds at
++        least one natural benefic).
++        Effects: happy, learned, wealthy, virtuous.
++        """
++        P = ctx["planets"]
++        l7 = get_house_lord(7, ctx["asc_sign"])
++        if P.get(l7) is None:
++            return False
++        ref = get_sign(P[l7])
++        need = {4, 8, 9}
++        got = {
++            self._rel_house(ref, get_sign(lon))
++            for p, lon in P.items() if p in NATURAL_BENEFICS
++        }
++        return need.issubset(got)
++
+     def _check_kashyapa_dhana(self, ctx):
+         # Rule: Saturn and Venus planetary pair (Conjunction or Mutual Aspect).
+         saturn = ctx["planets"].get("Saturn")
+-- 
+2.47.3
+

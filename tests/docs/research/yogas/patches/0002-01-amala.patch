@@ -1,0 +1,86 @@
+From 1dc59725e2d0ea95c93826d7577c0b3b5555ae0a Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:19:42 +0530
+Subject: [PATCH 02/21] 01 amala
+
+---
+ astrology/yogas/engine.py | 61 ++++++++++++++++-----------------------
+ 1 file changed, 25 insertions(+), 36 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 70e587a..edf80df 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -1986,44 +1986,33 @@ class YogaVerifier:
+ 
+     def _check_amala(self, ctx):
+         """
+-        Amala Yoga - BPHS
+-        Formation: Natural BENEFIC (Jupiter/Venus/Mercury/waxing Moon) ALONE in 10th house from Lagna OR Moon.
+-        Malefics or multiple planets in 10th negate the yoga. Grants lasting fame through ethical action.
+-        Effects: The native attains lasting fame that endures 'as long as the Moon and stars exist';
+-        honored by kings, rulers, and authority figures; enjoys abundant pleasures and comforts;
+-        charitable and generous nature; fond of and helpful to relatives; pious, religious, and virtuous in conduct;
+-        maintains spotless character and reputation.
+-        """
+-        # Check 10th house from Lagna
+-        planets_in_10th_from_lagna = []
+-        for p, lon in ctx["planets"].items():
+-            h_lagna = get_house_num_from_lagna(get_sign(lon), ctx["asc_sign"])
+-            if h_lagna == 10:
+-                planets_in_10th_from_lagna.append(p)
+-
+-        # If only one planet in 10th from Lagna and it's a benefic
+-        if len(planets_in_10th_from_lagna) == 1:
+-            single_planet = planets_in_10th_from_lagna[0]
+-            if single_planet in NATURAL_BENEFICS:
+-                return True
++        Amala Yoga - BPHS 36.5-6; Phaladeepika 6.19; Raman 300 Comb.
++        Formation (Arsha): the 10th from Lagna OR from the Moon is occupied
++        EXCLUSIVELY by benefics ("kevala-shubha"): >=1 occupant, every occupant
++        a natural benefic. Two or more benefics with no other planet qualify.
++        Options: amala_moon_as_benefic (default True; BPHS 34 calls the Moon a
++        benefic when waxing - pass False to exclude the Moon).
++        Effects: lasting fame, honoured by rulers, virtuous, charitable.
++        """
++        P = ctx["planets"]
++        bens = set(NATURAL_BENEFICS)
++        if not self._opt(ctx, "amala_moon_as_benefic", True):
++            bens.discard("Moon")
++
++        def pure(ref_sign, exclude):
++            occ = [
++                p for p, lon in P.items()
++                if p != exclude and self._rel_house(ref_sign, get_sign(lon)) == 10
++            ]
++            return bool(occ) and all(p in bens for p in occ)
++
++        if pure(ctx["asc_sign"], None):
++            return True
++        mon = P.get("Moon")
++        return mon is not None and pure(get_sign(mon), "Moon")
++
+ 
+-        # Check 10th house from Moon
+-        mon = ctx["planets"].get("Moon")
+-        if mon:
+-            moon_sign = get_sign(mon)
+-            planets_in_10th_from_moon = []
+-            for p, lon in ctx["planets"].items():
+-                h_moon = ((get_sign(lon) - moon_sign) % 12) + 1
+-                if h_moon == 10:
+-                    planets_in_10th_from_moon.append(p)
+-
+-            # If only one planet in 10th from Moon and it's a benefic
+-            if len(planets_in_10th_from_moon) == 1:
+-                single_planet = planets_in_10th_from_moon[0]
+-                if single_planet in NATURAL_BENEFICS:
+-                    return True
+ 
+-        return False
+ 
+     def _check_asubha(self, ctx):
+         """
+-- 
+2.47.3
+

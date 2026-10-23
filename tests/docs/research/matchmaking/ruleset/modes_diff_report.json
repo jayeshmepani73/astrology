@@ -1,0 +1,51 @@
+{
+ "pada_pairs": 11664,
+ "verdict_differs_by_system": {
+  "ashtakoota": 3193,
+  "dashakoota": 803
+ },
+ "verdict_differs_any_system_excl_kuja": 3830,
+ "ashtakoota_points_restored_differs_from_raw": 4448,
+ "pairs_passing_nadi_only_via_rajakoota_T2": 1170,
+ "kuja": "input-dependent (mars houses/aspects), not enumerable from pada pairs; see tests T15-T18b",
+ "transitions_without_to_with": {
+  "dashakoota: dk_refer_to_omen -> dk_pass_min_agreements": 803,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_uttama_good_bhakoot": 635,
+  "ashtakoota: ak_censured_bad_bhakoot -> ak_censured_overridden_by_parihara": 545,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_madhyama_good_bhakoot": 428,
+  "ashtakoota: ak_reject_bhakoot_and_grahamaitri_both_bad -> ak_censured_bad_bhakoot": 361,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_censured_overridden_by_parihara": 315,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_censured_good_bhakoot": 246,
+  "ashtakoota: ak_censured_bad_bhakoot -> ak_uttama_good_bhakoot": 228,
+  "ashtakoota: ak_madhyama_bad_bhakoot -> ak_uttama_good_bhakoot": 130,
+  "ashtakoota: ak_madhyama_bad_bhakoot -> ak_uttamottama_good_bhakoot": 102,
+  "ashtakoota: ak_reject_bhakoot_and_grahamaitri_both_bad -> ak_censured_overridden_by_parihara": 87,
+  "ashtakoota: ak_reject_bhakoot_and_grahamaitri_both_bad -> ak_madhyama_bad_bhakoot": 86,
+  "ashtakoota: ak_uttama_bad_bhakoot -> ak_uttamottama_good_bhakoot": 16,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_madhyama_bad_bhakoot": 8,
+  "ashtakoota: ak_reject_nadi_dosha -> ak_censured_bad_bhakoot": 6
+ },
+ "cancellations_fired_counts": {
+  "dashakoota:RAMAN_SD [T0 / T4 truncated]": 2916,
+  "ashtakoota:BHAKOOT_CANCELLED_MC_6_32 [T0]": 2870,
+  "dashakoota:DK_GANA_14_EXCEPTION [T0]": 2592,
+  "ashtakoota:GM_CANCELLED_MC_6_33 [T0]": 1910,
+  "ashtakoota:GANA_CANCELLED_ATRI [T0]": 1632,
+  "dashakoota:KP_EXCEPTION_RASI [T0]": 1620,
+  "ashtakoota:GM_CANCELLED_VASISHTHA [T0]": 1610,
+  "dashakoota:KP_EXCEPTION_GANA [T0]": 1334,
+  "dashakoota:KP_EXCEPTION_RAJJU [T0]": 1294,
+  "ashtakoota:VARNA_LORD_EXCEPTION_APPLIED [T0]": 1215,
+  "ashtakoota:GANA_CANCELLED_GARGA [T0]": 1172,
+  "ashtakoota:NADI_CANCELLED_RAJAKOOTA [T2]": 1170,
+  "ashtakoota:LOW_SCORE_PARIHARA_OVERRIDE [T2]": 947,
+  "ashtakoota:MITRA_SHADASHTAKA [T2]": 810,
+  "prasna_marga:PM_GANA_EXCEPTION_XXI_34 [T0]": 576,
+  "ashtakoota:NADI_CANCELLED_MC_6_36 [T0]": 468,
+  "ashtakoota:GANA_CANCELLED_MC_6_33_AND [T0 rule / T4 join]": 460,
+  "ashtakoota:GANA_CANCELLED_MC_6_36 [T0]": 344,
+  "ashtakoota:YONI_CANCELLED_P264 [T0 rule / T1 op.]": 324,
+  "dashakoota:RAMAN_GM_1_7 [T0 / T4 truncated]": 324,
+  "dashakoota:KP_EXCEPTION_VEDHA [T0]": 316
+ }
+}

@@ -1,0 +1,84 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index bc2088e..71489a3 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2029,68 +2029,25 @@ class YogaVerifier:
+ 
+     def _check_dharma_karmadhipati(self, ctx):
+         """
+-        Dharma-Karmadhipati Yoga - BPHS
+-        Formation: 9th lord and 10th lord connected through:
+-        Conjunction (best in 10th), mutual aspect, house exchange, or mutual Kendra/Trikona placement.
+-        Effects: Highly auspicious for success, financial prosperity, and fame;
+-        inclination towards righteous actions; clear sense of purpose and destiny;
+-        ability to fulfill duties even in challenges; recognition for work;
+-        potential for high government positions; clear life direction; professional success;
+-        capacity for positive world impact; profound wisdom; spiritual growth; harmonious relationships.
+-        Context: This is one of the strongest Raja Yogas - unites Bhagya (fortune/luck) with Karma (action/work) -
+-        the perfect alignment of destiny and effort.
++        Dharma-Karmadhipati - BPHS 34.11, 39.37; Raman 300 Comb.
++        9th and 10th lords: same planet, conjunction, full mutual aspect, or
++        exchange. (The former 'mutual kendra/trikona from lagna' test was not
++        classical and measured from lagna, not from each other: removed.)
+         """
++        from astrology.utils import SIGN_LORDS
++        pl = ctx["planets"]
+         l9 = get_house_lord(9, ctx["asc_sign"])
+         l10 = get_house_lord(10, ctx["asc_sign"])
+         if not l9 or not l10:
+             return False
+-
+-        # If same planet (e.g. Saturn for Taurus/Libra), it is a Yoga (Raja Yoga Karaka)
+         if l9 == l10:
+             return True
+-
+-        # OR Conjunction
+-        if is_conjunct(l9, l10, ctx["planets"]):
+-            return True
+-
+-        # OR Mutual Aspect (7th house mainly or special mutual)
+-        if has_mutual_aspect(l9, l10, ctx["planets"]):
++        if l9 not in pl or l10 not in pl:
++            return False
++        if is_conjunct(l9, l10, pl) or has_mutual_aspect(l9, l10, pl):
+             return True
+-
+-        # Get longitudes first
+-        l9_lon = ctx["planets"].get(l9)
+-        l10_lon = ctx["planets"].get(l10)
+-
+-        # OR Exchange (Parivartana)
+-        # L9 in Sign of L10 AND L10 in Sign of L9
+-        if l9_lon and l10_lon:
+-            s9 = get_sign(l9_lon)
+-            s10 = get_sign(l10_lon)
+-            # Find lords of these signs
+-            from astrology.utils import SIGN_LORDS
+-
+-            lord_s9 = SIGN_LORDS[s9] if s9 < 12 else None
+-            lord_s10 = SIGN_LORDS[s10] if s10 < 12 else None
+-
+-            # If L9 is in L10's sign (lord_s9 == l10) AND L10 is in L9's sign (lord_s10 == l9)
+-            if lord_s9 == l10 and lord_s10 == l9:
+-                return True
+-
+-        # OR Mutual Kendra/Trikona placement
+-        if l9_lon and l10_lon:
+-            s9 = get_sign(l9_lon)
+-            s10 = get_sign(l10_lon)
+-            h9 = get_house_num_from_lagna(s9, ctx["asc_sign"])
+-            h10 = get_house_num_from_lagna(s10, ctx["asc_sign"])
+-
+-            # Check if L9 is in Kendra/Trikona from L10's position and vice versa
+-            l9_in_kt_from_l10 = check_kendra(h9) or check_trikona(h9)
+-            l10_in_kt_from_l9 = check_kendra(h10) or check_trikona(h10)
+-
+-            if l9_in_kt_from_l10 and l10_in_kt_from_l9:
+-                return True
+-
+-        return False
++        s9, s10 = get_sign(pl[l9]), get_sign(pl[l10])
++        return SIGN_LORDS[s9] == l10 and SIGN_LORDS[s10] == l9
+ 
+     def _check_ubhayachari(self, ctx):
+         """

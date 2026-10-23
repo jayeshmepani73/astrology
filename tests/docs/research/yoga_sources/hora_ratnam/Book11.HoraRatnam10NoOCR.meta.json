@@ -1,0 +1,23 @@
+{
+ "identifier": "Book11.HoraRatnam10NoOCR",
+ "mediatype": "texts",
+ "collection": [
+  "opensource",
+  "community"
+ ],
+ "description": "astro",
+ "scanner": "Internet Archive HTML5 Uploader 1.4",
+ "subject": "hora ratnam",
+ "title": "Book 11. Hora Ratnam 10 No OCR",
+ "publicdate": "2013-06-22 22:58:02",
+ "uploader": "jyotishforfree@yahoo.com.au",
+ "addeddate": "2013-06-22 22:58:02",
+ "identifier-access": "http://archive.org/details/Book11.HoraRatnam10NoOCR",
+ "identifier-ark": "ark:/13960/t6f20ks8c",
+ "ppi": "300",
+ "ocr": "ABBYY FineReader 8.0",
+ "repub_state": "4",
+ "curation": "[curator]malware@archive.org[/curator][date]20140323085230[/date][comment]checked for malware[/comment]",
+ "language": "English",
+ "backup_location": "ia905702_23"
+}

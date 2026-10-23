@@ -1,0 +1,45 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 89ef2a4..feb916e 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -380,7 +380,7 @@ class YogaVerifier:
+         if n == "duskrti yoga":
+             return self._check_duskrti(ctx)
+         if n == "harsha yoga":
+-            return self._check_vipareeta_raja(6, ctx)
++            return self._check_viparita_named(6, ctx)
+         if n == "kuhu yoga":
+             return self._check_vipareeta_raja(4, ctx)
+         if n == "nirbhagya yoga":
+@@ -388,9 +388,9 @@ class YogaVerifier:
+         if n == "pamara yoga":
+             return self._check_pamara(ctx)
+         if n == "sarala yoga":
+-            return self._check_vipareeta_raja(8, ctx)
++            return self._check_viparita_named(8, ctx)
+         if n == "vimala yoga":
+-            return self._check_vipareeta_raja(12, ctx)
++            return self._check_viparita_named(12, ctx)
+         if n == "parijata yoga (parashara)":
+             return self._check_parijata_classic(ctx)
+         if n == "vasumati yoga":
+@@ -7476,6 +7476,19 @@ class YogaVerifier:
+ 
+         return False
+ 
++    def _check_viparita_named(self, l_house, ctx):
++        """
++        Harsha (6), Sarala (8), Vimala (12) - Phaladeepika 6.57 (as cited
++        in audit_C); Raman, 300 Combinations (1947) #109-111.
++        Rule (default): lord of the given dusthana occupies 6th, 8th or 12th
++        from Lagna. Missing lord -> False (no 0.0 default).
++        """
++        lord = get_house_lord(l_house, ctx["asc_sign"])
++        if not lord or lord not in ctx["planets"]:
++            return False
++        h = get_house_num_from_lagna(get_sign(ctx["planets"][lord]), ctx["asc_sign"])
++        return h in [6, 8, 12]
++
+     def _check_vipareeta_raja(self, l_house, ctx):
+         lord = get_house_lord(l_house, ctx["asc_sign"])
+         if not lord:

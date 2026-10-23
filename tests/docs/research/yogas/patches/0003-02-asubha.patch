@@ -1,0 +1,68 @@
+From f75a825f959399a332523c27f213b1b4c3f7140a Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:19:42 +0530
+Subject: [PATCH 03/21] 02 asubha
+
+---
+ astrology/yogas/engine.py | 42 +++++++++++++++------------------------
+ 1 file changed, 16 insertions(+), 26 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index edf80df..e9f6dd5 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2016,35 +2016,25 @@ class YogaVerifier:
+ 
+     def _check_asubha(self, ctx):
+         """
+-        Asubha Yoga - BPHS Ch 36
+-        Formation: The Lagna (1st House) is hemmed in or occupied by Natural Malefics (Saturn, Mars, Sun, Rahu/Ketu)
+-        in the 1st, 2nd, and 12th houses. Specifically requires Natural Malefics in these three houses (Lagna, 2nd, and 12th).
+-        Effects: The native is lustful; inclined to sinful deeds; unhappy; may be treacherous or work against others;
+-        suffers from poverty or loss of status.
+-        Context: A crushing yoga where the self (1st) is besieged by negative energy from wealthy/family (2nd) and loss (12th) houses.
+-        """
+-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+-
+-        # Check if all three houses (1st, 2nd, 12th) have malefics
+-        lagna_has_malefic = False
+-        house2_has_malefic = False
+-        house12_has_malefic = False
++        Asubha Yoga - BPHS 36.1-2
++        Formation (Arsha): a malefic in the Lagna, OR malefics in BOTH the
++        12th and the 2nd from Lagna (either limb suffices; BPHS does not
++        require all three houses).
++        Option asubha_require_all=True reproduces the old 1st+2nd+12th rule.
++        Effects: lustful, sinful, unhappy, given to others' wealth.
++        """
++        malefics = set(NATURAL_MALEFICS)
++        houses = {
++            get_house_num_from_lagna(get_sign(lon), ctx["asc_sign"])
++            for p, lon in ctx["planets"].items() if p in malefics
++        }
++        in1, in2, in12 = 1 in houses, 2 in houses, 12 in houses
++        if self._opt(ctx, "asubha_require_all", False):
++            return in1 and in2 and in12
++        return in1 or (in2 and in12)
+ 
+-        for m in malefics:
+-            if m not in ctx["planets"]:
+-                continue
+-            s = get_sign(ctx["planets"][m])
+-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
+ 
+-            if h == 1:  # Lagna (1st house)
+-                lagna_has_malefic = True
+-            elif h == 2:  # 2nd house
+-                house2_has_malefic = True
+-            elif h == 12:  # 12th house
+-                house12_has_malefic = True
+ 
+-        # All three conditions must be met
+-        return lagna_has_malefic and house2_has_malefic and house12_has_malefic
+ 
+     def _check_dharma_karmadhipati(self, ctx):
+         """
+-- 
+2.47.3
+

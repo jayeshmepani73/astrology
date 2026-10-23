@@ -1,0 +1,35 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 46fbb24..fa393e3 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -4603,9 +4603,11 @@ class YogaVerifier:
+ 
+         return False
+ 
+-    def _check_kendra_kona_rajayoga(self, ctx):
++    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=True):
+         """
+         Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).
++        Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);
++        use_placement=False keeps only exchange/conjunction/mutual aspect.
+         Kendra lord (1,4,7,10) and trikona lord (1,5,9) related by:
+           exchange, conjunction, full mutual graha drishti, or the trikona lord
+           placed in a kendra / kendra lord in a trikona (34.11-12).
+@@ -4617,7 +4619,7 @@ class YogaVerifier:
+         asc = ctx["asc_sign"]
+         pl = ctx["planets"]
+         lords = {h: get_house_lord(h, asc) for h in range(1, 13)}
+-        evil = {lords[h] for h in (6, 8, 12)}
++        evil = {lords[h] for h in evil_houses}
+ 
+         def ok(p):
+             return p == lords[1] or p not in evil
+@@ -4638,7 +4640,7 @@ class YogaVerifier:
+                     return True
+                 hk = get_house_num_from_lagna(sk, asc)
+                 ht = get_house_num_from_lagna(st, asc)
+-                if ht in (4, 7, 10) or hk in (5, 9):
++                if use_placement and (ht in (4, 7, 10) or hk in (5, 9)):
+                     return True
+         return False
+ 

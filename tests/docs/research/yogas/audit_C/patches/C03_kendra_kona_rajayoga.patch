@@ -1,0 +1,76 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 7976aed..bc2088e 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -4703,39 +4703,42 @@ class YogaVerifier:
+         return False
+ 
+     def _check_kendra_kona_rajayoga(self, ctx):
+-        # Kendra/Kona Rajayoga: Kendra Lord and Trikona Lord conjunct or mutually aspect.
++        """
++        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).
++        Kendra lord (1,4,7,10) and trikona lord (1,5,9) related by:
++          exchange, conjunction, full mutual graha drishti, or the trikona lord
++          placed in a kendra / kendra lord in a trikona (34.11-12).
++        34.13: one planet owning a kendra AND a trikona (yogakaraka) suffices.
++        34.15: a lord that also owns 6/8/12 does not confer the yoga by
++          relation alone (Lagna lord exempt).
++        """
+         from astrology.utils import SIGN_LORDS
+-
+-        kendra_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 4, 7, 10]]
+-        trikona_lords = [get_house_lord(h, ctx["asc_sign"]) for h in [1, 5, 9]]
+-
+-        # Remove None
+-        kendra_lords = [lord for lord in kendra_lords if lord]
+-        trikona_lords = [lord for lord in trikona_lords if lord]
+-
+-        for kl in kendra_lords:
+-            for tl in trikona_lords:
+-                if kl == tl:
+-                    continue  # Same planet (e.g. L1)
+-                if kl not in ctx["planets"] or tl not in ctx["planets"]:
++        asc = ctx["asc_sign"]
++        pl = ctx["planets"]
++        lords = {h: get_house_lord(h, asc) for h in range(1, 13)}
++        evil = {lords[h] for h in (6, 8, 12)}
++
++        def ok(p):
++            return p == lords[1] or p not in evil
++
++        kls = {lords[h] for h in (1, 4, 7, 10)}
++        tls = {lords[h] for h in (1, 5, 9)}
++        for p in kls & tls:
++            if p != lords[1] and ok(p):
++                return True  # yogakaraka (34.13)
++        for kl in kls:
++            for tl in tls:
++                if kl == tl or kl not in pl or tl not in pl or not (ok(kl) and ok(tl)):
+                     continue
+-
+-                sk = get_sign(ctx["planets"][kl])
+-                st = get_sign(ctx["planets"][tl])
+-
+-                if sk == st:
+-                    return True  # Conjunction
+-
+-                # Aspect (7th)
+-                if abs(sk - st) == 6:
++                sk, st = get_sign(pl[kl]), get_sign(pl[tl])
++                if sk == st or has_mutual_aspect(kl, tl, pl):
+                     return True
+-
+-                # Exchange
+-                lord_k = SIGN_LORDS[sk]
+-                lord_t = SIGN_LORDS[st]
+-                if lord_k == tl and lord_t == kl:
++                if SIGN_LORDS[sk] == tl and SIGN_LORDS[st] == kl:
++                    return True
++                hk = get_house_num_from_lagna(sk, asc)
++                ht = get_house_num_from_lagna(st, asc)
++                if ht in (4, 7, 10) or hk in (5, 9):
+                     return True
+-
+         return False
+ 
+     def _check_karakamsa_guru(self, ctx):

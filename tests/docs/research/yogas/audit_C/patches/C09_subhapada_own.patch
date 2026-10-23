@@ -1,0 +1,29 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index a74f7e6..7e72c19 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7214,16 +7214,14 @@ class YogaVerifier:
+         )
+ 
+     def _check_subhapada(self, ctx):
+-        l1 = get_house_lord(1, ctx["asc_sign"])
+-        l4 = get_house_lord(4, ctx["asc_sign"])
+-        l9 = get_house_lord(9, ctx["asc_sign"])
+-        p_list = [l1, l4, l9]
+-        return all(
+-            get_planet_dignity(p, ctx["planets"].get(p, 0))
+-            in ["Exalted", "Own Sign", "Moolatrikona"]
+-            for p in p_list
+-            if p in ctx["planets"]
+-        )
++        """Subhapada (source unverified): L1, L4, L9 all in exaltation/own/MT.
++        Fix: dignity string is "Own" (was "Own Sign"); missing lord -> False."""
++        a = ctx["asc_sign"]
++        pl = ctx["planets"]
++        ps = [get_house_lord(h, a) for h in (1, 4, 9)]
++        if any(p not in pl for p in ps):
++            return False
++        return all(get_planet_dignity(p, pl[p]) in ("Exalted", "Own", "Moolatrikona") for p in ps)
+ 
+     def _check_narayana_angular(self, ctx):
+         p_list = ["Mercury", "Jupiter", "Venus"]

@@ -1,0 +1,97 @@
+From 6d67ae798b07c8c20713d11b25042daa9bd985ea Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:20:10 +0530
+Subject: [PATCH 09/21] 08 kalanidhi
+
+---
+ astrology/yogas/engine.py | 68 ++++++++++++++-------------------------
+ 1 file changed, 24 insertions(+), 44 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index b02939f..b801aab 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -5606,56 +5606,36 @@ class YogaVerifier:
+ 
+     def _check_kalanidhi(self, ctx):
+         """
+-        Kalanidhi Yoga ('Treasure of Time') - BPHS Ch 36
+-        Formation: Jupiter in 2nd or 5th house AND (Conjoined/Aspected by Mercury AND Venus, OR in signs ruled by Mercury/Venus).
+-        Effects: The native is scholarly and learned; wealthy and prosperous; enjoys pleasures and luxuries;
+-        has a good reputation and is respected; possesses executive power and artistic sensitivity.
+-        Context: Combines the wisdom of Jupiter with the intelligence of Mercury and the luxury/arts of Venus.
++        Kalanidhi Yoga - BPHS 36.31-32.
++        Formation: Jupiter in the 2nd or 5th from Lagna, joined with OR
++        aspected by BOTH Mercury and Venus (each of them must be conjunct
++        Jupiter or cast its 7th aspect on Jupiter). Jupiter merely occupying
++        a sign of Mercury/Venus does NOT form the yoga (prior engine error).
++        Option kalanidhi_link: "yuti_or_drishti" (default), "drishti" (aspect
++        only), "yuti" (conjunction only) - the verse is read both ways;
++        Sanskrit wording not independently verified.
+         """
+-        jup = ctx["planets"].get("Jupiter")
+-        if not jup:
+-            return False
+-
+-        jup_house = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
+-
+-        # Jupiter must be in 2nd or 5th house
+-        if jup_house not in [2, 5]:
++        P = ctx["planets"]
++        jup = P.get("Jupiter")
++        if jup is None:
+             return False
+-
+-        # Check if Jupiter is conjoined with Mercury and Venus
+-        mer = ctx["planets"].get("Mercury")
+-        ven = ctx["planets"].get("Venus")
+-        if not mer or not ven:
++        js = get_sign(jup)
++        if get_house_num_from_lagna(js, ctx["asc_sign"]) not in (2, 5):
+             return False
++        mode = self._opt(ctx, "kalanidhi_link", "yuti_or_drishti")
++        aspecting = set(get_aspects_to_planet("Jupiter", P))
++        for b in ("Mercury", "Venus"):
++            if P.get(b) is None:
++                return False
++            yuti = get_sign(P[b]) == js
++            drishti = b in aspecting
++            ok = {"yuti": yuti, "drishti": drishti}.get(mode, yuti or drishti)
++            if not ok:
++                return False
++        return True
+ 
+-        jup_sign = get_sign(jup)
+-        mer_sign = get_sign(mer)
+-        ven_sign = get_sign(ven)
+-
+-        # Check conjunction
+-        if jup_sign == mer_sign and jup_sign == ven_sign:
+-            return True
+-
+-        # Check if Jupiter is in Mercury's or Venus's sign
+-        # Get sign lords to check if Jupiter is in Mercury/Venus sign
+-        jup_in_mer_sign = False
+-        jup_in_ven_sign = False
+-
+-        # Mercury rules Gemini (2) and Virgo (5)
+-        if jup_sign in [2, 5]:
+-            jup_in_mer_sign = True
+-
+-        # Venus rules Taurus (1) and Libra (6)
+-        if jup_sign in [1, 6]:
+-            jup_in_ven_sign = True
+ 
+-        if jup_in_mer_sign or jup_in_ven_sign:
+-            return True
+ 
+-        # Check aspect by Mercury and Venus
+-        # This would require more complex aspect checking
+-        # For now, we'll just check conjunction possibility
+-        return False
+ 
+     def _check_maala(self, ctx):
+         """
+-- 
+2.47.3
+

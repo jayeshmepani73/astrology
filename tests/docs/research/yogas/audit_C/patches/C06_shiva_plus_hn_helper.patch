@@ -1,0 +1,29 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 8f233e0..1cdab34 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7240,12 +7240,19 @@ class YogaVerifier:
+         ]
+         return all(h in [1, 4, 7, 10] for h in houses)
+ 
++    def _hn(self, ctx, p, ref_sign=None):
++        """House of planet p from ref_sign (default lagna); None if absent."""
++        if not p or p not in ctx["planets"]:
++            return None
++        ref = ctx["asc_sign"] if ref_sign is None else ref_sign
++        return get_house_num_from_lagna(get_sign(ctx["planets"][p]), ref)
++
+     def _check_shiva_yoga_raj(self, ctx):
+-        l5 = get_house_lord(5, ctx["asc_sign"])
+-        l10 = get_house_lord(10, ctx["asc_sign"])
+-        return is_conjunct(l5, l10, ctx["planets"]) or has_mutual_aspect(
+-            l5, l10, ctx["planets"]
+-        )
++        """Siva Yoga - Raman 300 Comb.: L5 in 9th, L9 in 10th, L10 in 5th."""
++        a = ctx["asc_sign"]
++        return (self._hn(ctx, get_house_lord(5, a)) == 9
++                and self._hn(ctx, get_house_lord(9, a)) == 10
++                and self._hn(ctx, get_house_lord(10, a)) == 5)
+ 
+     def _check_brahma_specific(self, ctx):
+         l9 = get_house_lord(9, ctx["asc_sign"])

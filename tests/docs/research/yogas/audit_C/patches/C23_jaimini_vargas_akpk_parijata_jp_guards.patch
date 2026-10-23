@@ -1,0 +1,188 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 78ad6c4..c06c6d8 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -3711,27 +3711,47 @@ class YogaVerifier:
+             return None
+         return ctx["asc_sign"], get_sign(hl), get_sign(gl)
+ 
+-    def _check_jaimini_rajayoga(self, ctx, mode="all", occupation_counts=False):
++    def _check_jaimini_rajayoga(self, ctx, mode="all", occupation_counts=False,
++                                vargas=("D1",), same_planet=True):
++        """
++        Jaimini Rajayoga - JUS 1.3.24; BPHS 39.12, 39.25 (Santhanam, library OCR);
++        Raman, Studies in Jaimini Astrology s.140 (library OCR).
++        Default: one graha whose Jaimini rashi drishti covers Janma, Hora and
++        Ghatika Lagna (mode="all"; Raman s.140: "If one or two of the Lagnas
++        are aspected, then the Yoga is not formed").
++        mode="any": BPHS 39.12 "Even if a single planet aspects the natal
++        ascendant or Hora Lagna or Ghatika Lagna".
++        vargas: BPHS 39.25 - the three lagnas "their decanates and Navamsha"
++        aspected by a planet; e.g. ("D1","D9","D3") or ("D1","D9").
++        same_planet=False: Raman s.140 "not clear whether ... the same planet";
++        different planets may cover different lagnas.
++        occupation_counts: not in the text; off by default.
+         """
+-        Jaimini Rajayoga - JUS 1.3.24; BPHS 39.12 (Santhanam).
+-        One graha, by Jaimini rashi drishti, aspects Janma, Hora and Ghatika
+-        Lagna (mode="all", default). mode="any": BPHS 39.12 English reading
+-        (lagna OR HL OR GL). occupation_counts: treat occupation as influence
+-        (not in the text; off by default). The old karaka-pair fallback was
+-        removed: those are separate yogas (ak-amk etc.).
+-        Accepts "Ghati Lagna" and "Ghatika Lagna" keys.
+-        """
+-        from astrology.horoscope.aspects import get_rashi_aspects
+-        sig = self._special_lagna_signs(ctx)
+-        if sig is None:
++        from astrology.horoscope.aspects import get_rashi_aspects as ra
++        sl = ctx.get("special_lagnas", {}) or {}
++        hl = sl.get("Hora Lagna", sl.get("HL"))
++        gl = sl.get("Ghati Lagna", sl.get("Ghatika Lagna", sl.get("GL")))
++        if hl is None or gl is None:
+             return False
+-        for p, lon in ctx["planets"].items():
+-            s = get_sign(lon)
+-            cov = set(get_rashi_aspects(s)) | ({s} if occupation_counts else set())
+-            hits = [t in cov for t in sig]
+-            if (all(hits) if mode == "all" else any(hits)):
+-                return True
+-        return False
++        pl = ctx["planets"]
++        alon = ctx.get("asc_lon")
++        if alon is None and any(v != "D1" for v in vargas):
++            return False
++
++        def targets(v):
++            jl = ctx["asc_sign"] if v == "D1" else self._vsign(alon, v)
++            return (jl, self._vsign(hl, v), self._vsign(gl, v))
++
++        def covers(p, v, t):
++            s = self._vsign(pl[p], v)
++            return t in ra(s) or (occupation_counts and s == t)
++
++        def ok(hits):
++            return all(hits) if mode == "all" else any(hits)
++
++        if same_planet:
++            return any(all(ok([covers(p, v, t) for t in targets(v)]) for v in vargas) for p in pl)
++        return all(ok([any(covers(p, v, t) for p in pl) for t in targets(v)]) for v in vargas)
+ 
+     def _check_jaimini_ak_amk(self, ctx):
+         return self._check_jaimini_karaka_relation("Atmakaraka", "Amatyakaraka", ctx)
+@@ -3739,8 +3759,33 @@ class YogaVerifier:
+     def _check_jaimini_ak_dk(self, ctx):
+         return self._check_jaimini_karaka_relation("Atmakaraka", "Darakaraka", ctx)
+ 
+-    def _check_jaimini_ak_pk(self, ctx):
+-        return self._check_jaimini_karaka_relation("Atmakaraka", "Putrakaraka", ctx)
++    def _check_jaimini_ak_pk(self, ctx, school="bphs_39_3"):
++        """
++        AK-PK - BPHS 39.3-5 (Santhanam, library OCR): Raja yogas "from the
++        Karakamsa ascendant and the natal ascendant ... the pair of Atmakaraka
++        and Putra karaka" associated (here: conjunction or Jaimini rashi drishti).
++        school="bphs_39_6": BPHS 39.6-7 Maha Raja yoga - AK and PK each in the
++        ascendant or 5th, or in exaltation / own sign / own navamsa, and each
++        in aspect to a benefic (graha drishti or conjunction).
++        """
++        if school != "bphs_39_6":
++            return self._check_jaimini_karaka_relation("Atmakaraka", "Putrakaraka", ctx)
++        from astrology.horoscope.aspects import get_graha_drishti_houses as gd
++        k = ctx.get("karakas") or {}
++        pl = ctx["planets"]
++        for x in (k.get("Atmakaraka"), k.get("Putrakaraka")):
++            if x not in pl:
++                return False
++            place = (self._hn(ctx, x) in (1, 5)
++                     or get_planet_dignity(x, pl[x]) in ("Exalted", "Own")
++                     or get_sign_lord(self._vsign(pl[x], "D9")) == x)
++            sx = get_sign(pl[x])
++            ben = any(b != x and self._is_benefic(ctx, b)
++                      and (get_sign(pl[b]) == sx or ((sx - get_sign(pl[b])) % 12) + 1 in gd(b))
++                      for b in pl)
++            if not (place and ben):
++                return False
++        return True
+ 
+     def _check_jaimini_amk_pk(self, ctx):
+         return self._check_jaimini_karaka_relation("Amatyakaraka", "Putrakaraka", ctx)
+@@ -3754,7 +3799,7 @@ class YogaVerifier:
+             return False
+         p1 = k.get(k1_name)
+         p2 = k.get(k2_name)
+-        if not p1 or not p2:
++        if p1 not in ctx["planets"] or p2 not in ctx["planets"]:
+             return False
+ 
+         # Check Conjunction
+@@ -3902,7 +3947,7 @@ class YogaVerifier:
+ 
+         return False
+ 
+-    def _check_parijata_classic(self, ctx, allow_own_sign=False):
++    def _check_parijata_classic(self, ctx, allow_own_sign=False, navamsa_of="D2"):
+         """
+         Parijata Yoga - Jataka Parijata 7.156; Raman 300 Comb. (1947) #49.
+         L1 sits in sign S1; D1 = lord of S1; D1 sits in S2; D2 = lord of S2
+@@ -3919,10 +3964,16 @@ class YogaVerifier:
+         d1 = get_sign_lord(get_sign(pl[l1]))
+         if d1 not in pl:
+             return False
+-        cands = [get_sign_lord(get_sign(pl[d1]))]
+-        d9 = ctx.get("charts", {}).get("D9", {})
+-        nav = get_sign(d9[d1]) if d1 in d9 else int((pl[d1] % 360.0) * 9 // 30) % 12
+-        cands.append(get_sign_lord(nav))
++        d2 = get_sign_lord(get_sign(pl[d1]))
++        cands = [d2]
++        # JP 7.156 (Sastri Vol I): "the lord of the Navamsa occupied by the lord
++        # of the secondly found Rasi" = navamsa lord of D2 (default).
++        # navamsa_of="D1": earlier reading of Sanskrit "tad-amsha-natha".
++        src = d1 if navamsa_of == "D1" else d2
++        if src in pl:
++            d9 = ctx.get("charts", {}).get("D9", {})
++            nav = get_sign(d9[src]) if src in d9 else self._vsign(pl[src], "D9")
++            cands.append(get_sign_lord(nav))
+         good = {"Exalted"} | ({"Own", "Moolatrikona"} if allow_own_sign else set())
+         for c in cands:
+             if c not in pl:
+@@ -7223,23 +7274,28 @@ class YogaVerifier:
+                      or k_from("Mercury", get_house_lord(10, a))))
+ 
+     def _check_hari_specific(self, ctx):
++        """Unconfirmed rule kept (no source found): Venus in kendra from L2 and
++        L11 conjunct Venus. Fix: missing planets -> False (was longitude 0)."""
++        pl = ctx["planets"]
+         l2 = get_house_lord(2, ctx["asc_sign"])
+-        l2_sign = get_sign(ctx["planets"].get(l2, 0))
+-        if get_house_num_from_lagna(
+-            get_sign(ctx["planets"].get("Venus", 0)), l2_sign
+-        ) in [1, 4, 7, 10]:
+-            l11 = get_house_lord(11, ctx["asc_sign"])
+-            return is_conjunct(l11, "Venus", ctx["planets"])
++        l11 = get_house_lord(11, ctx["asc_sign"])
++        if l2 not in pl or "Venus" not in pl or l11 not in pl:
++            return False
++        if self._hn(ctx, "Venus", get_sign(pl[l2])) in (1, 4, 7, 10):
++            return is_conjunct(l11, "Venus", pl)
+         return False
+ 
+     def _check_hara_specific(self, ctx):
+-        l10 = get_house_lord(10, ctx["asc_sign"])
+-        l10_sign = get_sign(ctx["planets"].get(l10, 0))
+-        l7 = get_house_lord(7, ctx["asc_sign"])
+-        l9 = get_house_lord(9, ctx["asc_sign"])
+-        h7 = get_house_num_from_lagna(get_sign(ctx["planets"].get(l7, 0)), l10_sign)
+-        h9 = get_house_num_from_lagna(get_sign(ctx["planets"].get(l9, 0)), l10_sign)
+-        return h7 in [1, 4, 5, 7, 9, 10] and h9 in [1, 4, 5, 7, 9, 10]
++        """Unconfirmed rule kept (no source found): L7 and L9 in kendra/trikona
++        from L10. Fix: missing planets -> False (was longitude 0)."""
++        pl = ctx["planets"]
++        a = ctx["asc_sign"]
++        l10, l7, l9 = (get_house_lord(h, a) for h in (10, 7, 9))
++        if any(p not in pl for p in (l10, l7, l9)):
++            return False
++        r = get_sign(pl[l10])
++        good = (1, 4, 5, 7, 9, 10)
++        return self._hn(ctx, l7, r) in good and self._hn(ctx, l9, r) in good
+ 
+     def _check_kashyapa_dhana(self, ctx):
+         # Rule: Saturn and Venus planetary pair (Conjunction or Mutual Aspect).

@@ -1,0 +1,75 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index da08a49..ae6d608 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -1919,40 +1919,38 @@ class YogaVerifier:
+ 
+         return True
+ 
+-    def _check_senadhipa(self, ctx):
++    def _check_senadhipa(self, ctx, refs=("AK", "AL", "Lagna"), need_both=True):
+         """
+-        Senadhipa Yoga ('Commander-in-Chief') - JUS 1.3.36
+-        Formation: Natural Malefics in 3rd AND/OR 6th houses from Arudha Lagna (AL).
+-        Effects: Military commander, armed forces, executive leadership.
++        Senadhipa - BPHS 40.7: malefics in the 3rd and 6th from AK, AL or
++        Lagna. JUS 1.3.36 (karmani daase vaa paape senaanyah): malefics in
++        3rd OR 6th from Lagna lord / 7th lord -> refs=("L1","L7"),
++        need_both=False.
+         """
+-        # Get AL from arudhas or calculate
+-        al_sign = None
+-        if "arudhas" in ctx and "AL" in ctx["arudhas"]:
+-            al_sign = get_sign(ctx["arudhas"]["AL"])
+-        else:
+-            al_sign = self._get_arudha_lagna(ctx)
+-
+-        if al_sign is None:
+-            return False
+-
+-        # 3rd and 6th from AL
+-        third_from_al = (al_sign + 2) % 12
+-        sixth_from_al = (al_sign + 5) % 12
+-
+-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
+-        malefic_in_3 = False
+-        malefic_in_6 = False
+-
+-        for m in malefics:
+-            if m not in ctx["planets"]:
+-                continue
+-            p_sign = get_sign(ctx["planets"][m])
+-            if p_sign == third_from_al:
+-                malefic_in_3 = True
+-            if p_sign == sixth_from_al:
+-                malefic_in_6 = True
+-
+-        return malefic_in_3 or malefic_in_6
++        pl = ctx["planets"]
++        signs = []
++        for r in refs:
++            if r == "Lagna":
++                signs.append(ctx["asc_sign"])
++            elif r == "AL":
++                al = ctx.get("arudhas", {}).get("AL")
++                s = get_sign(al) if al is not None else self._get_arudha_lagna(ctx)
++                if s is not None:
++                    signs.append(s)
++            elif r == "AK":
++                ak = (ctx.get("karakas") or {}).get("Atmakaraka")
++                if ak in pl:
++                    signs.append(get_sign(pl[ak]))
++            elif r in ("L1", "L7"):
++                lord = get_house_lord(1 if r == "L1" else 7, ctx["asc_sign"])
++                if lord in pl:
++                    signs.append(get_sign(pl[lord]))
++        mal = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
++        occ = {get_sign(pl[m]) for m in mal if m in pl}
++        for s in signs:
++            a, b = (s + 2) % 12 in occ, (s + 5) % 12 in occ
++            if (a and b) if need_both else (a or b):
++                return True
++        return False
+ 
+     def _check_amala(self, ctx):
+         """

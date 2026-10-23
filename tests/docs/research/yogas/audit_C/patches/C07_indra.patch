@@ -1,0 +1,32 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 1cdab34..bfdb3cf 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -7163,19 +7163,14 @@ class YogaVerifier:
+         return is_conjunct(l2, l5, ctx["planets"])
+ 
+     def _check_indra_yoga(self, ctx):
+-        moon_sign = get_sign(ctx["planets"].get("Moon", 0))
+-        if (
+-            get_house_num_from_lagna(get_sign(ctx["planets"].get("Mars", 0)), moon_sign)
+-            == 3
+-        ):
+-            mars_sign = get_sign(ctx["planets"].get("Mars", 0))
+-            return (
+-                get_house_num_from_lagna(
+-                    get_sign(ctx["planets"].get("Jupiter", 0)), mars_sign
+-                )
+-                == 7
+-            )
+-        return False
++        """Indra Yoga - Raman 300 Comb. (1947) #66: lords of 5 and 11
++        interchange houses and the Moon is in the 5th."""
++        a = ctx["asc_sign"]
++        l5, l11 = get_house_lord(5, a), get_house_lord(11, a)
++        if l5 == l11:
++            return False
++        return (self._hn(ctx, l5) == 11 and self._hn(ctx, l11) == 5
++                and self._hn(ctx, "Moon") == 5)
+ 
+     def _check_shakra_yoga(self, ctx):
+         moon_sign = get_sign(ctx["planets"].get("Moon", 0))

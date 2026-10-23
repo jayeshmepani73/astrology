@@ -1,0 +1,41 @@
+{
+ "identifier": "PingreeYJ",
+ "mediatype": "texts",
+ "creator": "David Pingree",
+ "date": "1978",
+ "description": "<div>Sphujidhvaja, and David Edwin Pingree. <i>The Yavanaj\u0101taka of Sphujidhvaja</i>. Cambridge (Mass.): Harvard University Press, 1978. </div><div><br /></div><div>Worldcat Permalink: <a href=\"http://www.worldcat.org/oclc/1014731021\" rel=\"ugc nofollow\">http://www.worldcat.org/oclc/1014731021</a><br /></div>",
+ "language": "san",
+ "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+ "subject": [
+  "Sanskrit",
+  "astronomy",
+  "astrology",
+  "history of science"
+ ],
+ "title": "Pingree, Yavanaj\u0101taka 1978",
+ "publicdate": "2018-08-13 01:54:03",
+ "uploader": "wujastyk@gmail.com",
+ "addeddate": "2018-08-13 01:54:03",
+ "curation": "[curator]validator@archive.org[/curator][date]20180813020306[/date][comment]checked for malware[/comment]",
+ "identifier-access": "http://archive.org/details/PingreeYJ",
+ "identifier-ark": "ark:/13960/t6p059h5d",
+ "ppi": "600",
+ "backup_location": "ia906800_22",
+ "collection": [
+  "booksbylanguage_sanskrit",
+  "booksbylanguage"
+ ],
+ "ocr": "tesseract 5.3.0-6-g76ae",
+ "ocr_parameters": "-l san",
+ "ocr_module_version": "0.0.21",
+ "ocr_detected_script": "Latin",
+ "ocr_detected_script_conf": "0.9477",
+ "ocr_detected_lang": "hi",
+ "ocr_detected_lang_conf": "1.0000",
+ "page_number_confidence": "99",
+ "page_number_module_version": "1.0.5",
+ "external-identifier": [
+  "urn:lcp:1978 Yavanajataka 1:epub:465e563f-386b-4854-9f08-69ba56f92599",
+  "urn:lcp:1978 Yavanajataka 2:epub:7cc4ee79-a548-4895-9d4f-313a0e911118"
+ ]
+}

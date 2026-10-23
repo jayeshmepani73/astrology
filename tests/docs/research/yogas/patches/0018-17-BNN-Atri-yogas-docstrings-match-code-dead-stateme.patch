@@ -1,0 +1,59 @@
+From 838b3e9c8c9ade094d9428b0fb18d4b77601eab0 Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:20:19 +0530
+Subject: [PATCH 18/21] 17 BNN/Atri yogas: docstrings match code; dead
+ statements
+
+---
+ astrology/yogas/engine.py | 10 ++++------
+ 1 file changed, 4 insertions(+), 6 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index e4b6108..f21edf5 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -5964,7 +5964,7 @@ class YogaVerifier:
+         mon = ctx["planets"].get("Moon")
+         ket = ctx["planets"].get("Ketu")
+ 
+-        if not jup or not mon or not ket:
++        if jup is None or mon is None or ket is None:
+             return False
+ 
+         # Check if Jup-Moon connection AND Moon-Ketu connection exists
+@@ -6048,8 +6048,8 @@ class YogaVerifier:
+ 
+     def _check_guru_chandra(self, ctx):
+         """
+-        Guru-Chandra Yoga ('Jupiter-Moon') - BPHS
+-        Formation: Jupiter and Moon in conjunction (same house/sign) OR mutual aspect OR in Kendra relationship.
++        Guru-Chandra Yoga ('Jupiter-Moon') - Bhrigu Nandi Nadi (no classical verse verified).
++        Formation: Jupiter and Moon in the same sign OR in mutual trine (1/5/9).
+         Effects: The native possesses wisdom combined with emotional intelligence;
+         has a balanced approach to knowledge and feelings;
+         gains through teaching, counseling, or advisory roles;
+@@ -6065,12 +6065,11 @@ class YogaVerifier:
+         jup = ctx["planets"].get("Jupiter")
+         moon = ctx["planets"].get("Moon")
+ 
+-        if not jup or not moon:
++        if jup is None or moon is None:
+             return False
+ 
+         # Check if Jupiter and Moon are in conjunction
+         jup_sign = get_sign(jup)
+-        jup_sign = get_sign(jup)
+         moon_sign = get_sign(moon)
+ 
+         # 1. Conjunction (Same Sign)
+@@ -8620,7 +8619,6 @@ class YogaVerifier:
+     def _check_chandratreya(self, ctx):
+         """Chandratreya (Atri Hora): Moon in trines to Mercury and Jupiter."""
+         planets = ctx["planets"]
+-        ctx["asc_sign"]
+         moon = planets.get("Moon")
+         mer = planets.get("Mercury")
+         jup = planets.get("Jupiter")
+-- 
+2.47.3
+

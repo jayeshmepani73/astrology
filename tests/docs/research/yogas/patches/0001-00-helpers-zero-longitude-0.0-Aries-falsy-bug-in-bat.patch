@@ -1,0 +1,109 @@
+From a1157a34717891309b2635f9885223dabc399818 Mon Sep 17 00:00:00 2001
+From: audit <audit@local>
+Date: Fri, 23 Oct 2026 22:18:12 +0530
+Subject: [PATCH 01/21] 00 helpers + zero-longitude (0.0 Aries) falsy bug in
+ batch-A paths
+
+---
+ astrology/yogas/engine.py | 40 ++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 35 insertions(+), 5 deletions(-)
+
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index 89ef2a4..70e587a 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -3,6 +3,7 @@ import os
+ 
+ from astrology.constants import (
+     COMBUSTION_ORBS,
++    COMBUSTION_ORBS_RETRO,
+     DUAL_SIGNS,
+     DUSTHANA_HOUSES,
+     FIXED_SIGNS,
+@@ -11,6 +12,7 @@ from astrology.constants import (
+     NATURAL_BENEFICS,
+     NATURAL_MALEFICS,
+     NATURAL_MALEFICS_WITHOUT_NODES,
++    PARASHARA_RELATIONSHIPS,
+     PANAPARA_HOUSES,
+     TRIKONA_HOUSES,
+     UPACHAYA_HOUSES,
+@@ -1047,7 +1049,7 @@ class YogaVerifier:
+     def _is_strong(self, planet_name, ctx):
+         # Strong = Exalted, Own, Moolatrikona
+         lon = ctx["planets"].get(planet_name)
+-        if not lon:
++        if lon is None:
+             return False
+         dig = get_planet_dignity(planet_name, lon)
+         return dig in ["Exalted", "Own", "Moolatrikona"]
+@@ -1066,10 +1068,38 @@ class YogaVerifier:
+             return states[planet_name].get("is_combust", False)
+         return False
+ 
++    # ---- Batch-A audit helpers -------------------------------------------
++    def _opt(self, ctx, key, default):
++        """Classical-variant switch. Defaults are the Arsha (BPHS) reading;
++        alternates (Phaladeepika, Raman, etc.) are selected via
++        ctx["yoga_options"][key]."""
++        return (ctx.get("yoga_options") or {}).get(key, default)
++
++    def _combust_state(self, planet_name, ctx):
++        """Combustion: planetary_states wins when supplied; otherwise the
++        engine's orbs (COMBUSTION_ORBS, retrograde orbs for Mercury/Venus)."""
++        states = ctx.get("planetary_states") or {}
++        if planet_name in states and "is_combust" in states[planet_name]:
++            return bool(states[planet_name]["is_combust"])
++        p = ctx["planets"].get(planet_name)
++        sun = ctx["planets"].get("Sun")
++        if p is None or sun is None or planet_name not in COMBUSTION_ORBS:
++            return False
++        orb = COMBUSTION_ORBS[planet_name]
++        if self._is_retrograde(planet_name, ctx) and planet_name in COMBUSTION_ORBS_RETRO:
++            orb = COMBUSTION_ORBS_RETRO[planet_name]
++        d = abs(p - sun) % 360
++        if d > 180:
++            d = 360 - d
++        return d < orb
++
++    def _rel_house(self, from_sign, to_sign):
++        return ((to_sign - from_sign) % 12) + 1
++
+     def _is_weak(self, planet_name, ctx):
+         """Check if planet is weak (debilitated, combust, or in enemy sign)."""
+         lon = ctx["planets"].get(planet_name)
+-        if not lon:
++        if lon is None:
+             return True
+ 
+         dig = get_planet_dignity(planet_name, lon)
+@@ -1756,7 +1786,7 @@ class YogaVerifier:
+         """
+         # Rule: Benefics in 6, 7, 8 from Moon.
+         mon_lon = ctx["planets"].get("Moon")
+-        if not mon_lon:
++        if mon_lon is None:
+             return False
+         mon_sign = get_sign(mon_lon)
+ 
+@@ -2121,7 +2151,7 @@ class YogaVerifier:
+     # Helper
+     def _check_adj(self, center_p, offset, exclude, ctx):
+         c_lon = ctx["planets"].get(center_p)
+-        if not c_lon:
++        if c_lon is None:
+             return False
+         target = (get_sign(c_lon) + (offset - 1)) % 12
+         for p, lon in ctx["planets"].items():
+@@ -2320,7 +2350,7 @@ class YogaVerifier:
+     def _check_adj_with_subset(self, center_p, offset, exclude, ctx, planet_subset):
+         # Modified version of _check_adj that accepts planet_subset
+         c_lon = ctx["planets"].get(center_p)
+-        if not c_lon:
++        if c_lon is None:
+             return False
+         target = (get_sign(c_lon) + (offset - 1)) % 12
+         for p, lon in ctx["planets"].items():
+-- 
+2.47.3
+

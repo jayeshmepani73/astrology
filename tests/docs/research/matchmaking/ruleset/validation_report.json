@@ -1,0 +1,328 @@
+{
+ "checks": [
+  {
+   "check": "tara_shape",
+   "pass": true,
+   "detail": [
+    27,
+    27
+   ]
+  },
+  {
+   "check": "tara_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "yoni_shape",
+   "pass": true,
+   "detail": [
+    27,
+    27
+   ]
+  },
+  {
+   "check": "yoni_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "gana_shape",
+   "pass": true,
+   "detail": [
+    27,
+    27
+   ]
+  },
+  {
+   "check": "gana_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "nadi_shape",
+   "pass": true,
+   "detail": [
+    27,
+    27
+   ]
+  },
+  {
+   "check": "nadi_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "bhakoot_shape",
+   "pass": true,
+   "detail": [
+    12,
+    12
+   ]
+  },
+  {
+   "check": "bhakoot_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "grahamaitri_shape",
+   "pass": true,
+   "detail": [
+    12,
+    12
+   ]
+  },
+  {
+   "check": "grahamaitri_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "varna_MC_shape",
+   "pass": true,
+   "detail": [
+    12,
+    12
+   ]
+  },
+  {
+   "check": "varna_MC_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "varna_Raman_shape",
+   "pass": true,
+   "detail": [
+    12,
+    12
+   ]
+  },
+  {
+   "check": "varna_Raman_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "vashya_MCclasses_shape",
+   "pass": true,
+   "detail": [
+    12,
+    12
+   ]
+  },
+  {
+   "check": "vashya_MCclasses_matches_source_rule",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "nadi3_zigzag_equals_MC_6_34",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "gm_dm_symmetric",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "gm_mp_symmetric",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_exactly_4_asymmetric_cells",
+   "pass": true,
+   "detail": [
+    [
+     "Ashva",
+     "Simha",
+     2.0,
+     1.0
+    ],
+    [
+     "Ashva",
+     "Mesha",
+     3.0,
+     2.0
+    ],
+    [
+     "Ashva",
+     "Sarpa",
+     2.0,
+     1.0
+    ],
+    [
+     "Mahisha",
+     "Gaja",
+     1.0,
+     2.0
+    ]
+   ]
+  },
+  {
+   "check": "yoni14_mahavaira_zero",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_diagonal_4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "108_padas_rashi_9_each",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sex_lists_cover_27",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "kp_gotra_28",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "vedha_cover",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_owner_symmetric",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_owner_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_lower_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "yoni14_owner_differs_from_scan_only_in_asym_cells",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "graha_maitri_DM_vs_MP_diff_cells": [
+  [
+   "Mo",
+   "Me",
+   1.0,
+   2.0
+  ],
+  [
+   "Mo",
+   "Ve",
+   0.5,
+   1.0
+  ],
+  [
+   "Mo",
+   "Sa",
+   0.5,
+   1.0
+  ],
+  [
+   "Ma",
+   "Me",
+   0.5,
+   1.0
+  ],
+  [
+   "Ma",
+   "Sa",
+   0.5,
+   1.0
+  ],
+  [
+   "Me",
+   "Mo",
+   1.0,
+   2.0
+  ],
+  [
+   "Me",
+   "Ma",
+   0.5,
+   1.0
+  ],
+  [
+   "Me",
+   "Ju",
+   0.5,
+   1.0
+  ],
+  [
+   "Ju",
+   "Me",
+   0.5,
+   1.0
+  ],
+  [
+   "Ju",
+   "Ve",
+   0.5,
+   1.0
+  ],
+  [
+   "Ve",
+   "Mo",
+   0.5,
+   1.0
+  ],
+  [
+   "Ve",
+   "Ju",
+   0.5,
+   1.0
+  ],
+  [
+   "Sa",
+   "Mo",
+   0.5,
+   1.0
+  ],
+  [
+   "Sa",
+   "Ma",
+   0.5,
+   1.0
+  ]
+ ],
+ "yoni_asymmetric_cells_transcribed": [
+  [
+   "Ashva",
+   "Simha",
+   2.0,
+   1.0
+  ],
+  [
+   "Ashva",
+   "Mesha",
+   3.0,
+   2.0
+  ],
+  [
+   "Ashva",
+   "Sarpa",
+   2.0,
+   1.0
+  ],
+  [
+   "Mahisha",
+   "Gaja",
+   1.0,
+   2.0
+  ]
+ ]
+}

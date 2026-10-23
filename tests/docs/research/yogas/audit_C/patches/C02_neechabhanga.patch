@@ -1,0 +1,133 @@
+diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
+index feb916e..7976aed 100644
+--- a/astrology/yogas/engine.py
++++ b/astrology/yogas/engine.py
+@@ -2191,91 +2191,47 @@ class YogaVerifier:
+ 
+         return True
+ 
+-    def _check_neechabhanga(self, ctx):
+-        """
+-        Neechabhanga Yoga - BPHS
+-        Formation: Cancellation of debilitation of a planet through specific conditions.
+-        Effects: Nullifies the negative effects of a debilitated planet,
+-        allowing it to give positive results.
+-        Cancellation Conditions:
+-        1. The dispositor of the debilitated planet is in a Kendra from Lagna or Moon.
+-        2. The planet that is exalted in the sign of debilitation is in a Kendra from Lagna or Moon.
+-        3. The lord of the sign occupied by the debilitated planet is in a Kendra from Lagna or Moon.
+-        """
+-        # Find any debilitated planet.
+-        # Check cancellations.
++    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False):
++        """
++        Neechabhanga - Phaladeepika 7.26-7.29, Jataka Parijata 7.13.
++        (No neechabhanga verse in BPHS - see audit_C.md.)
++        A debilitated graha (Sun..Saturn; nodes excluded) has its fall cancelled if:
++          R1 lord of the debilitation sign is in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
++          R2 lord of the planet's EXALTATION sign is in a kendra from Lagna or Moon (PD 7.26/7.29, JP 7.13)
++          R3 those two lords are in mutual kendras (PD 7.27)
++          R4 the debilitated planet is aspected by its sign lord (PD 7.28)
++        Option include_exalted_here_variant: the planet exalted in the
++        debilitation sign in kendra ("according to some" - translator note).
++        """
++        from astrology.constants import EXALTATION_SIGNS
++        from astrology.horoscope.aspects import get_aspects_to_planet as _asp
++        pl = ctx["planets"]
++        moon = pl.get("Moon")
++        refs = [ctx["asc_sign"]] + ([get_sign(moon)] if moon is not None else [])
++
++        def in_kendra(p):
++            if p not in pl:
++                return False
++            s = get_sign(pl[p])
++            return any(((s - r) % 12) + 1 in [1, 4, 7, 10] for r in refs)
+ 
+-        debilitated_planets = []
+-        for p, lon in ctx["planets"].items():
+-            if p not in YOGA_PLANETS:
++        exalts_here = {v: k for k, v in EXALTATION_SIGNS.items() if k not in ("Rahu", "Ketu")}
++        for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
++            if p not in pl or get_planet_dignity(p, pl[p]) != "Debilitated":
+                 continue
+-            dig = get_planet_dignity(p, lon)
+-            if dig == "Debilitated":
+-                debilitated_planets.append(p)
+-
+-        if not debilitated_planets:
+-            return False
+-
+-        # Check cancellation for EACH debilitated planet
+-        for p in debilitated_planets:
+-            is_cancelled = False
+-            s = get_sign(ctx["planets"][p])
+-
+-            # Rule 1: Dispositor of Deb Planet (Sign Lord) in Kendra from Lagna or Moon.
+-            lord = get_sign_lord(s)
+-            if lord and lord in ctx["planets"]:
+-                l_lon = ctx["planets"][lord]
+-
+-                # Check from Lagna
+-                h_l = get_house_num_from_lagna(get_sign(l_lon), ctx["asc_sign"])
+-                if check_kendra(h_l):
+-                    is_cancelled = True
+-
+-                # Check from Moon
+-                mon = ctx["planets"].get("Moon")
+-                if mon:
+-                    s_m = get_sign(mon)
+-                    h_m = ((get_sign(l_lon) - s_m) % 12) + 1
+-                    if check_kendra(h_m):
+-                        is_cancelled = True
+-
+-            if is_cancelled:
++            s = get_sign(pl[p])
++            deb_lord = get_sign_lord(s)
++            ex_lord = get_sign_lord(EXALTATION_SIGNS[p])
++            if in_kendra(deb_lord) or in_kendra(ex_lord):
+                 return True
+-
+-            # Rule 2: Planet that is Exalted in that sign in Kendra from Lagna/Moon.
+-            # Map of Exaltation Signs owners.
+-            # Sign Index -> Planet that Exalts there.
+-            # Aries(0)->Sun, Taurus(1)->Moon, Capricorn(9)->Mars, Virgo(5)->Mercury,
+-            # Cancer(3)->Jupiter, Pisces(11)->Venus, Libra(6)->Saturn.
+-            exalts_in = {
+-                0: "Sun",
+-                1: "Moon",
+-                9: "Mars",
+-                5: "Mercury",
+-                3: "Jupiter",
+-                11: "Venus",
+-                6: "Saturn",
+-            }
+-            who_exalts_here = exalts_in.get(s)
+-
+-            if who_exalts_here and who_exalts_here in ctx["planets"]:
+-                p_ex_lon = ctx["planets"][who_exalts_here]
+-                # Check Kendra from Lagna
+-                h_l = get_house_num_from_lagna(get_sign(p_ex_lon), ctx["asc_sign"])
+-                if check_kendra(h_l):
+-                    is_cancelled = True
+-
+-                # Moon
+-                mon = ctx["planets"].get("Moon")
+-                if mon:
+-                    s_m = get_sign(mon)
+-                    h_m = ((get_sign(p_ex_lon) - s_m) % 12) + 1
+-                    if check_kendra(h_m):
+-                        is_cancelled = True
+-
+-            if is_cancelled:
++            if deb_lord in pl and ex_lord in pl and deb_lord != ex_lord:
++                d = ((get_sign(pl[ex_lord]) - get_sign(pl[deb_lord])) % 12) + 1
++                if d in [1, 4, 7, 10]:
++                    return True
++            if deb_lord != p and deb_lord in _asp(p, pl):
++                return True
++            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+                 return True
+-
+         return False
+ 
+     def _check_sunapha(self, ctx):
