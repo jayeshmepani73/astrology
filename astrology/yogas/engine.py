@@ -50,6 +50,34 @@ from astrology.utils import (
 )
 
 
+
+# BPHS 3.11: Mercury is a malefic when joined (same sign) with a malefic -
+# Sun, Mars, Saturn, Rahu, Ketu or the waning Moon. Option
+# yoga_options["mercury_benefic_rule"]="always" restores the earlier
+# behaviour (Mercury always benefic).
+def _mercury_benefic(ctx):
+    if "mercury_benefic" in ctx:
+        return ctx["mercury_benefic"]
+    pl = ctx.get("planets", {})
+    if (ctx.get("yoga_options") or {}).get("mercury_benefic_rule", "bphs_3_11") == "always":
+        return True
+    me = pl.get("Mercury")
+    if me is None:
+        return True
+    ms = get_sign(me)
+    mal = [p for p in ("Sun", "Mars", "Saturn", "Rahu", "Ketu") if pl.get(p) is not None]
+    sun, moon = pl.get("Sun"), pl.get("Moon")
+    if sun is not None and moon is not None and (moon - sun) % 360.0 >= 180.0:
+        mal.append("Moon")
+    return not any(get_sign(pl[p]) == ms for p in mal)
+
+
+def _bf(ctx, seq):
+    """Benefic list filtered by BPHS 3.11 (Mercury joined with a malefic is dropped)."""
+    if "Mercury" in seq and not _mercury_benefic(ctx):
+        return type(seq)(p for p in seq if p != "Mercury") if isinstance(seq, (list, tuple)) else [p for p in seq if p != "Mercury"]
+    return seq
+
 def _gh_house(ctx, p):
     v = ctx["planets"].get(p)
     if v is None:
@@ -91,7 +119,7 @@ def _gh_arishta_bhanga(ctx):
     # GH 21: one of Jup/Ven/Mer in kendra "with sthana bala".  Metric per
     # BPHS 27.34-35 (default); ctx["strength_mode"]="dignity_proxy" = labelled
     # approximation.
-    for p in ("Jupiter", "Venus", "Mercury"):
+    for p in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
         h = _gh_house(ctx, p)
         if h in (1, 4, 7, 10) and _gh_is_strong(ctx, p):
             out.append("GH 21"); break
@@ -108,7 +136,7 @@ def _gh_arishta_bhanga(ctx):
     # GH 25: Rahu in lagna in Aries/Taurus/Cancer aspected by a benefic
     r = pl.get("Rahu")
     if r is not None and _gh_house(ctx, "Rahu") == 1 and get_sign(r) in (0, 1, 3):
-        if any(_gh_aspects(ctx, b, get_sign(r)) for b in ("Jupiter", "Venus", "Mercury", "Moon")):
+        if any(_gh_aspects(ctx, b, get_sign(r)) for b in _bf(ctx, ("Jupiter", "Venus", "Mercury", "Moon"))):
             out.append("GH 25")
     return out
 
@@ -440,6 +468,10 @@ class YogaVerifier:
             "asc_lord": get_sign_lord(asc_sign),
             "yoga_options": dict(yoga_options) if yoga_options else {},
         }
+        ctx["mercury_benefic"] = _mercury_benefic(ctx)
+        if not ctx["mercury_benefic"]:
+            ctx["benefics_cache"] = [p for p in ctx["benefics_cache"] if p != "Mercury"]
+            ctx["malefics_cache"] = ctx["malefics_cache"] + ["Mercury"]
 
         # Calculate Divisional Charts (D-Charts) for advanced yogas if not provided
         # D9 = Navamsa (Core Strength/Dharma)
@@ -1229,7 +1261,7 @@ class YogaVerifier:
             s = get_sign(lon)
             h = get_house_num_from_lagna(s, ctx["asc_sign"])
             if h in kendras:
-                if p in NATURAL_BENEFICS:
+                if p in _bf(ctx, NATURAL_BENEFICS):
                     benefics_in_kendra.append(p)
                 if p in NATURAL_MALEFICS:
                     malefics_in_kendra.append(p)
@@ -1369,7 +1401,7 @@ class YogaVerifier:
         if not ben and self._opt(ctx, "moon_benefic_aspect_override", False):
             ms = get_sign(P["Moon"])
             asp = set(get_aspects_to_planet("Moon", P))
-            for b in ("Jupiter", "Venus", "Mercury"):
+            for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
                 if P.get(b) is not None and (get_sign(P[b]) == ms or b in asp):
                     return True
         return ben
@@ -1905,8 +1937,8 @@ class YogaVerifier:
         pl = ctx["planets"]
         if school == "raman":
             return all(p in pl and get_house_num_from_lagna(get_sign(pl[p]), ctx["asc_sign"]) in (1, 4, 7, 10)
-                       for p in ("Jupiter", "Venus", "Mercury", "Moon"))
-        ben = ("Jupiter", "Venus", "Mercury", "Moon")
+                       for p in _bf(ctx, ("Jupiter", "Venus", "Mercury", "Moon")))
+        ben = _bf(ctx, ("Jupiter", "Venus", "Mercury", "Moon"))
         mal = ("Sun", "Mars", "Saturn", "Rahu", "Ketu")
         for h in (1, 7):
             lord = get_house_lord(h, ctx["asc_sign"])
@@ -1920,7 +1952,7 @@ class YogaVerifier:
 
     # Helper Methods
     def _has_benefic_in_house(self, house_num, ctx):
-        for p in NATURAL_BENEFICS:
+        for p in _bf(ctx, NATURAL_BENEFICS):
             if p not in ctx["planets"]:
                 continue
             s = get_sign(ctx["planets"][p])
@@ -1985,7 +2017,7 @@ class YogaVerifier:
         need = self._opt(ctx, "adhi_min_benefics", 1)
         no_mal = self._opt(ctx, "adhi_no_malefics", False)
         for rs in refs:
-            n = sum(1 for b in ("Mercury", "Jupiter", "Venus")
+            n = sum(1 for b in _bf(ctx, ("Mercury", "Jupiter", "Venus"))
                     if P.get(b) is not None and self._rel_house(rs, get_sign(P[b])) in (6, 7, 8))
             if n < need:
                 continue
@@ -2019,7 +2051,7 @@ class YogaVerifier:
             return False
         jp = self._opt(ctx, "lagnadhi_mode", "bphs") == "jp"
         houses = {6, 7, 8} if jp else set(self._opt(ctx, "lagnadhi_houses", [7, 8]))
-        bens = [b for b in ("Mercury", "Jupiter", "Venus")
+        bens = [b for b in _bf(ctx, ("Mercury", "Jupiter", "Venus"))
                 if P.get(b) is not None
                 and get_house_num_from_lagna(get_sign(P[b]), asc) in houses]
         if not bens:
@@ -2307,7 +2339,7 @@ class YogaVerifier:
         Effects: lasting fame, honoured by rulers, virtuous, charitable.
         """
         P = ctx["planets"]
-        bens = set(NATURAL_BENEFICS)
+        bens = set(_bf(ctx, NATURAL_BENEFICS))
         if not (self._opt(ctx, "amala_moon_as_benefic", True) and self._moon_is_benefic(ctx)):
             bens.discard("Moon")
         exclusive = self._opt(ctx, "amala_exclusive", True)
@@ -2514,7 +2546,7 @@ class YogaVerifier:
         fn = ctx.get("benefic_fn")
         if callable(fn):
             return bool(fn(p, ctx))
-        if p in ("Jupiter", "Venus", "Mercury"):
+        if p in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
             return True
         if p != "Moon":
             return False
@@ -3610,7 +3642,7 @@ class YogaVerifier:
         # Or: ALL Benefics in Kendras?
         # BPHS Dala Yogas: "If **all** benefics occupy the Kendras, the Yoga is known as Mala."
 
-        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
+        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"])
         kendras = KENDRA_HOUSES
 
         # Check ALL benefics are in Kendras
@@ -4153,7 +4185,7 @@ class YogaVerifier:
         One in each house.
         """
         # Check 2, 9, 11 for Benefics
-        benefics = ["Jupiter", "Venus", "Mercury"]
+        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury"])
         # Moon can count if strong, but standard rule implies the major benefics
         # Let's check strict placement: One benefic in 2, One in 9, One in 11.
 
@@ -4616,7 +4648,7 @@ class YogaVerifier:
         if moon is None:
             return False
         ms = get_sign(moon)
-        n = sum(1 for b in ("Mercury", "Jupiter", "Venus")
+        n = sum(1 for b in _bf(ctx, ("Mercury", "Jupiter", "Venus"))
                 if P.get(b) is not None
                 and self._rel_house(ms, get_sign(P[b])) in UPACHAYA_HOUSES)
         if n == 0:
@@ -5591,7 +5623,7 @@ class YogaVerifier:
         eighth_from_al = (al_sign + 7) % 12
 
         malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
+        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"])
 
         malefics_in_2nd = []
         malefics_in_8th = []
@@ -5648,7 +5680,7 @@ class YogaVerifier:
         malefics_in_upachaya = 0
 
         # Check for benefics in Kendra houses
-        for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
+        for b in _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"]):
             if b in ctx["planets"]:
                 h = get_house_num_from_lagna(
                     get_sign(ctx["planets"][b]), ctx["asc_sign"]
@@ -6741,13 +6773,13 @@ class YogaVerifier:
             ben = pk == "shukla"
         if not ben and self._cls_opt("moon_benefic_association"):
             ms = get_sign(pl["Moon"])
-            nb = [b for b in ("Jupiter", "Venus", "Mercury") if b in pl]
+            nb = [b for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")) if b in pl]
             if any(get_sign(pl[b]) == ms for b in nb) or self._sign_aspected_by(ms, pl, nb):
                 ben = True
         return ben
 
     def _benefics(self, ctx):
-        out = [b for b in ("Jupiter", "Venus", "Mercury") if b in ctx["planets"]]
+        out = [b for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")) if b in ctx["planets"]]
         if self._moon_benefic_cls(ctx):
             out.append("Moon")
         return out
@@ -6908,7 +6940,7 @@ class YogaVerifier:
         l1 = lord(1)
         marakas = [m for m in {lord(2), lord(7)} if m]
         malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
+        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"])
         trika_lords = {lord(6), lord(8), lord(12)}
         hit = []
 
@@ -7318,7 +7350,7 @@ class YogaVerifier:
             sat_hetu = any("Saturn" in deciding[k] for k in used)
             ss = get_sign(planets["Saturn"])
             sat_dig = get_planet_dignity("Saturn", planets["Saturn"]) in ("Exalted", "Own", "Moolatrikona")
-            ben = ["Jupiter", "Venus", "Mercury", "Moon"]
+            ben = _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"])
             mal = ["Sun", "Mars", "Rahu", "Ketu"]
             def contacts(sign, who):
                 return [q for q in who if q in planets and get_sign(planets[q]) == sign] + \
@@ -7497,13 +7529,13 @@ class YogaVerifier:
         planets = ctx["planets"]
         strong = lambda p: self._is_strong(p, ctx) is True  # noqa: E731  BPHS 27.32-33
         if self._cls_opt("arishta_bhanga_mode") == "db_garga":
-            found = [b for b in ("Jupiter", "Venus", "Mercury", "Moon")
+            found = [b for b in _bf(ctx, ("Jupiter", "Venus", "Mercury", "Moon"))
                      if b in planets and check_kendra(self._house_of(b, ctx))
                      and get_planet_dignity(b, planets[b]) != "Debilitated"
                      and not self._is_combust(b, ctx)]
             return {"is_formed": True, "branches": ["db_garga"], "planets": found} if found else False
         br = []
-        if any(b in planets and check_kendra(self._house_of(b, ctx)) for b in ("Mercury", "Jupiter", "Venus")):
+        if any(b in planets and check_kendra(self._house_of(b, ctx)) for b in _bf(ctx, ("Mercury", "Jupiter", "Venus"))):
             br.append("BPHS 10.2")
         if strong("Jupiter") and self._house_of("Jupiter", ctx) == 1:
             br.append("BPHS 10.3")
@@ -7518,14 +7550,14 @@ class YogaVerifier:
         if self._cls_opt("arishta_bhanga_10_5") and pk is not None and "Sun" in planets:
             shukla = pk == "shukla"
             day = self._house_of("Sun", ctx) in (7, 8, 9, 10, 11, 12)
-            lag_ben = self._sign_aspected_by(ctx["asc_sign"], planets, ["Jupiter", "Venus", "Mercury"])
+            lag_ben = self._sign_aspected_by(ctx["asc_sign"], planets, _bf(ctx, ["Jupiter", "Venus", "Mercury"]))
             if (shukla and not day and lag_ben) or (not shukla and day):
                 br.append("BPHS 10.5")
         if self._cls_opt("arishta_hora_sara"):
             if strong(l1) and self._house_of(l1, ctx) in (1, 4, 5, 7, 9, 10):
                 br.append("Hora Sara 5.49")
             l8 = get_house_lord(8, ctx["asc_sign"])
-            for b in ("Jupiter", "Venus", "Mercury"):
+            for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
                 if strong(b) and check_kendra(self._house_of(b, ctx)) and not (
                         l8 in planets and l8 != b and get_sign(planets[l8]) == get_sign(planets[b])):
                     br.append("Hora Sara 5.50")
@@ -7548,7 +7580,7 @@ class YogaVerifier:
             mals = self._malefics(ctx)
             if self._house_of("Jupiter", ctx) == 1:
                 br.append("SC 11.1")
-            for b in ("Jupiter", "Venus", "Mercury"):
+            for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
                 if b in planets and strong(b) and check_kendra(self._house_of(b, ctx)):
                     bs = get_sign(planets[b])
                     if not self._sign_aspected_by(bs, planets, mals) and \
@@ -8004,7 +8036,7 @@ class YogaVerifier:
         need = {4, 8, 9}
         got = {
             self._rel_house(ref, get_sign(lon))
-            for p, lon in P.items() if p in NATURAL_BENEFICS
+            for p, lon in P.items() if p in _bf(ctx, NATURAL_BENEFICS)
         }
         return need.issubset(got)
 
@@ -8147,7 +8179,7 @@ class YogaVerifier:
             refs.append(get_sign(P["Moon"]))
         for ref in refs:
             n = sum(
-                1 for b in ("Mercury", "Jupiter", "Venus")
+                1 for b in _bf(ctx, ("Mercury", "Jupiter", "Venus"))
                 if P.get(b) is not None
                 and self._rel_house(ref, get_sign(P[b])) in (3, 6, 10, 11)
             )
@@ -8308,7 +8340,7 @@ class YogaVerifier:
         # 2. 2nd House Support
         # Check occupants
         occupants = get_planet_in_house(2, asc_sign, planets)
-        benefics = [p for p in occupants if p in NATURAL_BENEFICS]
+        benefics = [p for p in occupants if p in _bf(ctx, NATURAL_BENEFICS)]
 
         # Check Lord of 2nd? (Definition says "supported by benefics", can mean occupants or lord strength)
         l2 = get_house_lord(2, asc_sign)
@@ -8452,7 +8484,7 @@ class YogaVerifier:
         # Simplified: Moon has Ithasala with a Benefic (Jup, Ven, Mer).
         moon = "Moon"
         planets = ctx["planets"]
-        benefics = ["Jupiter", "Venus", "Mercury"]
+        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury"])
 
         for ben in benefics:
             is_ith, _ = check_ithasala(moon, ben, planets)
@@ -8768,8 +8800,8 @@ class YogaVerifier:
         """
         p_2 = get_planet_in_house(2, ctx["asc_sign"], ctx["planets"]) or []
         p_12 = get_planet_in_house(12, ctx["asc_sign"], ctx["planets"]) or []
-        bens_2 = [p for p in p_2 if p in NATURAL_BENEFICS]
-        bens_12 = [p for p in p_12 if p in NATURAL_BENEFICS]
+        bens_2 = [p for p in p_2 if p in _bf(ctx, NATURAL_BENEFICS)]
+        bens_12 = [p for p in p_12 if p in _bf(ctx, NATURAL_BENEFICS)]
         if not bens_2 or not bens_12:
             return False
         if self._opt(ctx, "subhakartari_pure", False):
@@ -9094,7 +9126,7 @@ class YogaVerifier:
         planets = ctx["planets"]
         asc_sign = ctx["asc_sign"]
         bens = []
-        for b in NATURAL_BENEFICS:
+        for b in _bf(ctx, NATURAL_BENEFICS):
             if b in planets:
                 h = get_house_num_from_lagna(get_sign(planets[b]), asc_sign)
                 if not check_kendra(h):
@@ -9535,7 +9567,7 @@ class YogaVerifier:
         if res is not True and o.get("moon_benefic_aspect_override"):
             ms = self._bd_sign("Moon", ctx)
             if ms is not None:
-                for b in ("Jupiter", "Venus", "Mercury"):
+                for b in _bf(ctx, ("Jupiter", "Venus", "Mercury")):
                     bs = self._bd_sign(b, ctx)
                     if bs is not None and (bs == ms or self._bd_aspects_sign(b, ms, ctx)):
                         return True
@@ -9544,8 +9576,8 @@ class YogaVerifier:
     def _bd_benefics(self, ctx):
         """NATURAL_BENEFICS with the Moon included only when _bd_moon_benefic is True."""
         if self._bd_moon_benefic(ctx) is not True:
-            return tuple(p for p in NATURAL_BENEFICS if p != "Moon")
-        return tuple(NATURAL_BENEFICS)
+            return tuple(p for p in _bf(ctx, NATURAL_BENEFICS) if p != "Moon")
+        return tuple(_bf(ctx, NATURAL_BENEFICS))
 
     def _bd_malefics(self, ctx):
         if self._bd_moon_benefic(ctx) is False:

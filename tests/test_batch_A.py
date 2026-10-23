@@ -142,7 +142,7 @@ def test_gk_combust():
 # ---- Hara -----------------------------------------------------------------
 def test_hara_bphs():
     # Aries Lagna: 7th lord Venus in Aries; 4th=CN Jupiter, 8th=SC Moon, 9th=SG Mercury
-    c = ctx(AR, Venus=AR, Jupiter=CN, Moon=SC, Mercury=SG, Sun=SG)
+    c = ctx(AR, Venus=AR, Jupiter=CN, Moon=SC, Mercury=SG, Sun=CP)
     assert lib("hara yoga", c)
     c2 = ctx(AR, Venus=AR, Jupiter=CN, Moon=SC, Sun=SG, Mercury=CP)
     assert not lib("hara yoga", c2)
