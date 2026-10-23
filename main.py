@@ -2023,6 +2023,8 @@ def main():
 
     t_ctx = {
         "planets": planets,
+        "asc_lon": asc,  # houses are counted from the lagna, not from Aries
+        "planetary_states": planetary_states,  # true speeds, retrograde, combust
         "houses": planets_houses,
         "retrograde_list": retro_list,
     }
@@ -2126,7 +2128,10 @@ def main():
         "Longevity_3Pairs": calculate_jaimini_3pair_longevity(planets, asc, hl_lon),
         "Karakamsha_Info": get_karakamsha_info(planets, d9_planets),
         "Yogada": calculate_yogada(
-            planets, asc, charts={"D9": d9_planets, "D3": d3_planets}
+            planets,
+            asc,
+            charts={"D9": d9_planets, "D3": d3_planets},
+            special_lagnas=lagnas_raw,
         ),
     }
     export_generic_data("Jaimini/Jaimini_Advanced_Report", jaimini_advanced)
