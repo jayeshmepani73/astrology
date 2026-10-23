@@ -967,6 +967,47 @@ class YogaVerifier:
         ctx["yoga_options"][key]."""
         return (ctx.get("yoga_options") or {}).get(key, default)
 
+    def _moon_is_benefic(self, ctx):
+        """Moon's natural nature (pluggable; /workspace/research/moon_paksha/
+        report.md). Options:
+          moon_is_benefic: bool or callable(ctx)->bool - hard override.
+          moon_nature_mode:
+            "paksha" (default; JP 2.8-9 "waning Moon malign", PVR,
+                Parashara's Light): elongation (Moon-Sun) mod 360 in
+                [0, 180) = benefic (Shukla).
+            "ashtami" (Uttara Kalamrita tr. gloss, Raman Graha & Bhava
+                Balas 52-55): Shukla 8 to Krishna 8 = benefic; edges per
+                moon_ashtami_edge "half_moon" (90 <= e < 270, default) or
+                "tithi_start" (84 <= e < 264).
+            "always": Moon always benefic (pre-audit engine behaviour).
+          moon_benefic_aspect_override (default False; JP 2.10, Santhanam
+              note on BPHS 3.11): a malefic-by-phase Moon conjunct or
+              aspected by Jupiter/Venus/Mercury counts as benefic.
+        Strength bands (0-120/120-240/240-360, Paksha Bala) are separate
+        and NOT used here. Missing Sun longitude -> benefic (no data)."""
+        v = self._opt(ctx, "moon_is_benefic", None)
+        if v is not None:
+            return bool(v(ctx)) if callable(v) else bool(v)
+        mode = self._opt(ctx, "moon_nature_mode", "paksha")
+        if mode == "always":
+            return True
+        P = ctx["planets"]
+        if P.get("Moon") is None or P.get("Sun") is None:
+            return True
+        e = (P["Moon"] - P["Sun"]) % 360.0
+        if mode == "ashtami":
+            lo, hi = (84.0, 264.0) if self._opt(ctx, "moon_ashtami_edge", "half_moon") == "tithi_start" else (90.0, 270.0)
+            ben = lo <= e < hi
+        else:
+            ben = e < 180.0
+        if not ben and self._opt(ctx, "moon_benefic_aspect_override", False):
+            ms = get_sign(P["Moon"])
+            asp = set(get_aspects_to_planet("Moon", P))
+            for b in ("Jupiter", "Venus", "Mercury"):
+                if P.get(b) is not None and (get_sign(P[b]) == ms or b in asp):
+                    return True
+        return ben
+
     def _combust_state(self, planet_name, ctx):
         """Combustion: planetary_states wins when supplied; otherwise the
         engine's orbs (COMBUSTION_ORBS, retrograde orbs for Mercury/Venus)."""
@@ -1739,10 +1780,15 @@ class YogaVerifier:
           lagnadhi_houses=[6, 7, 8] - Adhi-from-Lagna (Raman/later) reading.
           lagnadhi_mode="jp" - Jataka Parijata 7.114: benefics in 6/7/8 from
               Lagna, free of malefic yuti/drishti, AND the 4th house free of
-              malefics (no malefic occupant).
+              malefics (no malefic occupant). Same rule: Hora Sara 19.17.
+          lagnadhi_fixed_lagna_only - Chandra Kala Nadi S.3282.
         """
         P = ctx["planets"]
         asc = ctx["asc_sign"]
+        # Chandra Kala Nadi (Santhanam vol.3) S.3282: "for a fixed sign
+        # ascending, Lagnadhi Yoga will be possible" (option, default off).
+        if self._opt(ctx, "lagnadhi_fixed_lagna_only", False) and asc % 3 != 1:
+            return False
         jp = self._opt(ctx, "lagnadhi_mode", "bphs") == "jp"
         houses = {6, 7, 8} if jp else set(self._opt(ctx, "lagnadhi_houses", [7, 8]))
         bens = [b for b in ("Mercury", "Jupiter", "Venus")
@@ -1820,7 +1866,7 @@ class YogaVerifier:
 
         # (b) benefic yuti or drishti on Jupiter
         bens = ["Mercury", "Venus"]
-        if self._opt(ctx, "gk_moon_counts_as_benefic", True):
+        if self._opt(ctx, "gk_moon_counts_as_benefic", True) and self._moon_is_benefic(ctx):
             bens.append("Moon")
         mal = set(NATURAL_MALEFICS)
         aspecting = set(get_aspects_to_planet("Jupiter", P))
@@ -1870,7 +1916,7 @@ class YogaVerifier:
         Options (all non-Arsha, default off):
           kema_kendra_from_moon_cancels - Phaladeepika 6.5 "some say";
               Hora Sara 19.8: a planet in a kendra from the Moon cancels.
-          kema_moon_in_kendra_cancels - Brihat Jataka 13.3 / Sarvartha
+          kema_moon_in_kendra_cancels - Phaladeepika 6.5, Brihat Jataka 13.3 / Sarvartha
               Chintamani 9.1.7: the Moon itself in a kendra cancels.
           kema_aspect_on_moon_cancels - Saravali 13.2 ("samasta-graha-
               adrishte"): any planet (non-Sun) aspecting the Moon cancels.
@@ -1887,6 +1933,17 @@ class YogaVerifier:
           kema_mode="jaimini" - Jaimini Upadesa 1.2.119 (B. Suryanarain Rao
               tr.): malefics equal in number (>=1) in the 2nd and 8th from
               the Lagna or from the Arudha Lagna. Replaces the Moon rule.
+          kema_lagna_kendra_cancels (default True, BPHS 37.11-13 (c)); False
+              = Brihat Jataka 13.3 / Jatakabharana 13.7 formation (2nd/12th
+              only; conjunction handled by kema_conjunction_cancels).
+          kema_conjunction_cancels (default True, BPHS (b)); False =
+              Jatakabharana 13.7 literal (2nd/12th only).
+          kema_all_four_kendras_cancels - Jatakabharana 13.14: planets in
+              all four kendras (from Lagna) cancel ("caturshu kendreshu";
+              read as every kendra occupied; non-Sun planets).
+          kema_jb_13_15 - Jatakabharana 13.15: Jupiter+Mars in Libra, Sun in
+              Virgo, Moon in Aries unaspected by the remaining planets
+              (Mercury, Venus, Saturn) cancels.
         """
         P = ctx["planets"]
         asc = ctx["asc_sign"]
@@ -1924,9 +1981,12 @@ class YogaVerifier:
         for p in others:
             ps = get_sign(P[p])
             rh = self._rel_house(ms, ps)
-            if rh in (1, 2, 12):
+            if rh in (2, 12):
                 return False
-            if check_kendra(get_house_num_from_lagna(ps, asc)):
+            if rh == 1 and self._opt(ctx, "kema_conjunction_cancels", True):
+                return False
+            if self._opt(ctx, "kema_lagna_kendra_cancels", True) and \
+                    check_kendra(get_house_num_from_lagna(ps, asc)):
                 return False
             if self._opt(ctx, "kema_kendra_from_moon_cancels", False) and check_kendra(rh):
                 return False
@@ -1937,6 +1997,15 @@ class YogaVerifier:
                 return False
         if self._opt(ctx, "kema_aspected_by_all_cancels", False):
             if others and all(p in asp_moon for p in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")):
+                return False
+        if self._opt(ctx, "kema_all_four_kendras_cancels", False):
+            occ = {get_house_num_from_lagna(get_sign(P[p]), asc) for p in others}
+            if occ.issuperset({1, 4, 7, 10}):
+                return False
+        if self._opt(ctx, "kema_jb_13_15", False):
+            sg = lambda p: get_sign(P[p]) if P.get(p) is not None else None
+            if sg("Jupiter") == 6 and sg("Mars") == 6 and sg("Sun") == 5 \
+                    and ms == 0 and not ({"Mercury", "Venus", "Saturn"} & asp_moon):
                 return False
         if self._opt(ctx, "kema_jp_bhanga", False):
             # JP 7.80 (i) Moon in a kendra aspected by Jupiter. The other
@@ -2005,7 +2074,7 @@ class YogaVerifier:
         """
         P = ctx["planets"]
         bens = set(NATURAL_BENEFICS)
-        if not self._opt(ctx, "amala_moon_as_benefic", True):
+        if not (self._opt(ctx, "amala_moon_as_benefic", True) and self._moon_is_benefic(ctx)):
             bens.discard("Moon")
         exclusive = self._opt(ctx, "amala_exclusive", True)
 
@@ -5720,16 +5789,21 @@ class YogaVerifier:
     def _check_kalanidhi(self, ctx):
         """
         Kalanidhi Yoga - BPHS 36.31-32.
-        Formation: Jupiter in the 2nd or 5th from Lagna, joined with OR
-        aspected by BOTH Mercury and Venus (each of them must be conjunct
-        Jupiter or cast its 7th aspect on Jupiter). Jupiter merely occupying
-        a sign of Mercury/Venus does NOT form the yoga (prior engine error).
+        Formation (BPHS 36.31 "...kshetre tayor va samprapte"; JP 7.158):
+        Jupiter in the 2nd or 5th from Lagna AND EITHER (i) joined with or
+        aspected by BOTH Mercury and Venus (each conjunct Jupiter or casting
+        its 7th aspect on it) OR (ii) Jupiter in a sign of Mercury/Venus.
+        (Red-team A-1: the sign branch is Arsha and is the default.)
+        "strict" = branch (i) only.
         Option kalanidhi_link: "yuti_or_drishti" (default), "drishti" (aspect
         only), "yuti" (conjunction only), "jp" (yuti_or_drishti, OR Jupiter
-        in a sign of Mercury/Venus - Jataka Parijata 7.158); the verse is read both ways;
+        in a sign of Mercury/Venus - Jataka Parijata 7.158), "ckn" (Chandra
+        Kala Nadi S.5417-18, different yoga, see _kalanidhi_ckn); the verse is read both ways;
         Sanskrit wording not independently verified.
         """
         P = ctx["planets"]
+        if self._opt(ctx, "kalanidhi_link", None) == "ckn":
+            return self._kalanidhi_ckn(ctx)
         jup = P.get("Jupiter")
         if jup is None:
             return False
@@ -5737,7 +5811,7 @@ class YogaVerifier:
         if get_house_num_from_lagna(js, ctx["asc_sign"]) not in (2, 5):
             return False
         mode = self._opt(ctx, "kalanidhi_link", "yuti_or_drishti")
-        if mode == "jp" and get_sign_lord(js) in ("Mercury", "Venus"):
+        if self._opt(ctx, "kalanidhi_sign_branch", True) and mode != "strict" and get_sign_lord(js) in ("Mercury", "Venus"):
             # Jataka Parijata 7.158: OR Jupiter in a sign of Mercury/Venus.
             return True
         aspecting = set(get_aspects_to_planet("Jupiter", P))
@@ -5753,6 +5827,32 @@ class YogaVerifier:
 
 
 
+
+    def _kalanidhi_ckn(self, ctx):
+        """Chandra Kala Nadi (Santhanam vol.3) S.5417-5418, a homonymous
+        Kala Nidhi: movable Lagna; its lord in a kendra, conjunct or aspected
+        by Jupiter or Venus; day birth (ctx["is_day_birth"] if given, else
+        Sun in houses 7-12 from Lagna as proxy)."""
+        P = ctx["planets"]
+        asc = ctx["asc_sign"]
+        if asc % 3 != 0:
+            return False
+        lord = get_sign_lord(asc)
+        if P.get(lord) is None:
+            return False
+        ls = get_sign(P[lord])
+        if not check_kendra(get_house_num_from_lagna(ls, asc)):
+            return False
+        asp = set(get_aspects_to_planet(lord, P))
+        if not any(b != lord and P.get(b) is not None and
+                   (get_sign(P[b]) == ls or b in asp) for b in ("Jupiter", "Venus")):
+            return False
+        day = ctx.get("is_day_birth")
+        if day is None:
+            if P.get("Sun") is None:
+                return False
+            day = get_house_num_from_lagna(get_sign(P["Sun"]), asc) >= 7
+        return bool(day)
 
     def _check_maala(self, ctx):
         """
