@@ -2,7 +2,7 @@
   "planetary_remedies": [
     {
       "planet": "Sun",
-      "shadbala_value": 405.3528888822909,
+      "shadbala_value": 402.35750076979764,
       "shadbala_threshold": 390.0,
       "house_placement": 5,
       "severity": "NONE",
@@ -19,14 +19,14 @@
         "mantra_count": 7000
       },
       "logic_trace": [
-        "Shadbala(405.3528888822909) < Threshold(390.0) = False",
+        "Shadbala(402.35750076979764) < Threshold(390.0) = False",
         "House(5) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Moon",
-      "shadbala_value": 508.2743721359081,
+      "shadbala_value": 497.17747251420246,
       "shadbala_threshold": 360.0,
       "house_placement": 10,
       "severity": "NONE",
@@ -43,14 +43,14 @@
         "mantra_count": 11000
       },
       "logic_trace": [
-        "Shadbala(508.2743721359081) < Threshold(360.0) = False",
+        "Shadbala(497.17747251420246) < Threshold(360.0) = False",
         "House(10) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Mars",
-      "shadbala_value": 381.10892468871043,
+      "shadbala_value": 381.1129262821797,
       "shadbala_threshold": 300.0,
       "house_placement": 5,
       "severity": "NONE",
@@ -67,14 +67,14 @@
         "mantra_count": 10000
       },
       "logic_trace": [
-        "Shadbala(381.10892468871043) < Threshold(300.0) = False",
+        "Shadbala(381.1129262821797) < Threshold(300.0) = False",
         "House(5) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Mercury",
-      "shadbala_value": 455.7780519057224,
+      "shadbala_value": 461.61695969579785,
       "shadbala_threshold": 420.0,
       "house_placement": 6,
       "severity": "MILD",
@@ -91,14 +91,14 @@
         "mantra_count": 9000
       },
       "logic_trace": [
-        "Shadbala(455.7780519057224) < Threshold(420.0) = False",
+        "Shadbala(461.61695969579785) < Threshold(420.0) = False",
         "House(6) in Dusthana{8, 12, 6} = True",
         "DECISION: Strong but Dusthana -> MILD -> Preventive Dana"
       ]
     },
     {
       "planet": "Jupiter",
-      "shadbala_value": 446.3068003568642,
+      "shadbala_value": 469.3029868394842,
       "shadbala_threshold": 390.0,
       "house_placement": 4,
       "severity": "NONE",
@@ -115,14 +115,14 @@
         "mantra_count": 19000
       },
       "logic_trace": [
-        "Shadbala(446.3068003568642) < Threshold(390.0) = False",
+        "Shadbala(469.3029868394842) < Threshold(390.0) = False",
         "House(4) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Venus",
-      "shadbala_value": 484.660911096365,
+      "shadbala_value": 487.57616643221974,
       "shadbala_threshold": 330.0,
       "house_placement": 7,
       "severity": "NONE",
@@ -139,14 +139,14 @@
         "mantra_count": 16000
       },
       "logic_trace": [
-        "Shadbala(484.660911096365) < Threshold(330.0) = False",
+        "Shadbala(487.57616643221974) < Threshold(330.0) = False",
         "House(7) in Dusthana{8, 12, 6} = False",
         "DECISION: Strong AND good house -> No remedy needed"
       ]
     },
     {
       "planet": "Saturn",
-      "shadbala_value": 262.10808691368675,
+      "shadbala_value": 288.0757711346681,
       "shadbala_threshold": 300.0,
       "house_placement": 3,
       "severity": "MODERATE",
@@ -163,7 +163,7 @@
         "mantra_count": 23000
       },
       "logic_trace": [
-        "Shadbala(262.10808691368675) < Threshold(300.0) = True",
+        "Shadbala(288.0757711346681) < Threshold(300.0) = True",
         "House(3) in Dusthana{8, 12, 6} = False",
         "DECISION: Weak but NOT Dusthana -> MODERATE -> Dana + Mantra"
       ]

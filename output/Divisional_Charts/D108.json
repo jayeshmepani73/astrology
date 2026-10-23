@@ -1135,6 +1135,22 @@
       ]
     },
     {
+      "name": "Hamsa Yoga",
+      "description": "Hamsa Yoga is one of the 5 Pancha Mahapurusha Yogas from BPHS, formed when JUPITER occupies a Kendra house (1st, 4th, 7th, or 10th) in its OWN sign (Sagittarius or Pisces) or EXALTATION sign (Cancer). Named 'Hamsa' meaning 'swan,' it symbolizes purity, wisdom, and spiritual discrimination. **Formation Logic**: Jupiter must be in Kendra AND in Sagittarius, Pisces, or Cancer. Not valid if Jupiter is combust or severely afflicted. **Effects per BPHS**: The native possesses exceptional wisdom and philosophical intellect; strong spiritual inclinations and moral integrity; respected as a guide, teacher, or mentor; prosperity and good fortune; high political or government positions possible; compassionate, generous, and ethical nature; long lifespan and good health; valued for counsel and guidance; may have a melodious voice; marks of sacred symbols on palms. **Context**: Most spiritual of the Mahapurusha yogas - the swan represents one who can separate milk from water, truth from falsehood.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "JUPITER in Kendra (1/4/7/10) in own signs (Sagittarius/Pisces) or exaltation (Cancer). Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - wisdom/spirituality.",
+      "cancellation_rules": [
+        "Combustion, heavy malefic affliction, or weakness of the yoga-forming planet can reduce the yoga from 'great person' status to ordinary competence.",
+        "If the planet is in Kendra but not in own/exaltation (or otherwise lacks strength), results become partial/conditional."
+      ],
+      "strength_conditions": [
+        "Strong when the planet is in a Kendra (1/4/7/10) and in own or exaltation sign, with good Shadbala and minimal affliction.",
+        "Stronger if it also forms from the Moon (the planet is in Kendra from Moon as well), and if Sun and Moon are not weak (classics caution that weak luminaries can reduce 'kingly' outcomes).",
+        "Gives peak results in the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planet and its dispositors."
+      ]
+    },
+    {
       "name": "Kalpadruma Yoga",
       "description": "Kalpadruma Yoga ('Tree of Wishes') is a powerful dispositor chain yoga described in BPHS Ch 36. **Formation Logic (Step-by-Step Chain)**: (1) Identify the **Lagna Lord (Planet A)**. (2) Identify the Dispositor of Planet A, i.e., the lord of the sign occupied by Planet A (**Planet B**). (3) Identify the Dispositor of Planet B (**Planet C**). (4) Identify the Navamsa Lord of Planet C (**Planet D**). **Condition**: All four planets (A, B, C, D) must be placed in either a Kendra (1, 4, 7, 10), a Trikona (1, 5, 9), or be in their Own or Exaltation sign. The strength must be unbroken across the chain. **Effects per BPHS**: The native becomes a king or equal; possesses vast influence and wealth; is righteous, merciful, and strong-minded; engages in successful battles (literal or metaphorical). **Context**: This yoga tests the 'genetic' strength of the chart's foundation (Lagna) deep into the Navamsa (D9) level, ensuring the root support is unshakeable.",
       "status": "Active",

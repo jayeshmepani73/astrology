@@ -1150,22 +1150,6 @@
       ]
     },
     {
-      "name": "Hara Yoga",
-      "description": "Hara Yoga (destructive power) is formed when benefic planets occupy the 4th, 8th, and 9th houses from the 7th Lord. **Formation Logic**: Locate the 7th Lord. Check positions 4, 8, and 9 from it. These must be occupied by benefics. **Effects per BPHS**: The native is energetic and strong; courageous; victorious over enemies; achieves goals; enjoys wealth and happiness. **Context**: Part of the Hari-Hara-Brahma set, focusing on destruction and transformation (Hara/Shiva).",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Benefics occupy 4th, 8th, and 9th houses from the 7th Lord.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Kedara Yoga",
       "description": "Kedara Yoga (meaning 'Field/Agricultural Land') is one of the seven Nabhasa Sankhya Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy exactly FOUR Rashis (signs/houses). Named after agricultural fields, this yoga connects the native to land, productivity, and earthly prosperity. **Formation Logic**: Count the distinct signs occupied by the 7 planets; if exactly 4 signs are occupied (8 houses remain empty), this yoga forms. **Effects per BPHS and Saravali**: The native is useful and helpful to many people; often involved in agriculture, farming, or land-related activities; truthful and honest in dealings; happy and generally content with life; may be fickle-minded or changeable in opinions; wealthy, particularly through land, property, and real estate; acquires lands and agricultural wealth; virtuous and upright in character; modest and humble; charitable and helpful to others; respected in society; dedicated to fighting for truth and honesty. **Context**: This is considered one of the more favorable Sankhya yogas, especially for material prosperity through land and agriculture. **Sankhya Rule**: Operates only when no other Nabhasa yoga is formed.",
       "status": "Active",

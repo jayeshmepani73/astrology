@@ -1894,6 +1894,8 @@ class YogaVerifier:
               panchadha relationship of Jupiter toward the sign lord
               (natural + temporary; enemy or great enemy = inimical sign;
               BPHS 3.58 "evam vivichya daivajno jatakasya phalam vadet").
+              Interp.: BPHS 36.3 "arigrha" does not say natural or compound;
+              compound is read from 3.58 (judge the nativity accordingly).
               "guest" - natural relationship only, Jupiter's view of the lord;
               "host" - engine's get_sign_relationship_for_planet; "off".
           gk_reject_moon_debilitated (default False; prior engine behaviour,

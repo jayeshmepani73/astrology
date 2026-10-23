@@ -1101,22 +1101,6 @@
       ]
     },
     {
-      "name": "Gaja-Kesari",
-      "description": "Gajakesari Yoga ('Elephant-Lion Yoga') is one of the most celebrated and auspicious yogas in Vedic astrology, formed when Jupiter and Moon are in mutual Kendras (1st, 4th, 7th, or 10th houses from each other), or when they conjoin. Named for the qualities of an elephant (Gaja - wisdom, memory) and lion (Kesari - courage, royalty), this yoga combines Jupiter's wisdom with Moon's mental stability. **Effects**: The native is virtuous, intelligent, and full of noble qualities; wealthy and accumulates significant resources; famous and enjoys lasting good reputation; long-lived with stable health; protection from enemies and obstacles; stable mind, emotional intelligence, and good memory; natural leadership abilities and royal bearing; blessed with education, learning, and wisdom. **Strongest formation**: Jupiter in Kendra from Moon while both are in benefic signs, not combust, and in good dignity. This yoga is commonly found but its full effects manifest only when both planets are strong.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Jupiter in Kendra (1st, 4th, 7th, 10th) from Moon, or Jupiter-Moon conjunction. Both should be strong.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Harihara Brahma Yoga",
       "description": "Harihara Brahma Yoga is a composite 'super-yoga' described in BPHS (Chapter 36, Verses 35-36). It comprises three subsidiary yogas representing the Trinity: **Hari Yoga** (Preserver), **Hara Yoga** (Destroyer), and **Brahma Yoga** (Creator). **Formation Logic**: (1) **Hari**: Benefics in 2nd, 8th, and 12th houses from the 2nd Lord. (2) **Hara**: Benefics in 4th, 8th, and 9th houses from the 7th Lord. (3) **Brahma**: Benefics in 4th, 10th, and 11th houses from the Lagna Lord. **Effects**: If all three form, the native is a supreme knower of truth, conquering the three worlds. Even a single component grants strong results: Hari gives wealth and family happiness; Hara gives power and victory; Brahma gives creativity and wisdom.",
       "status": "Active",
@@ -1130,6 +1114,23 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Kemadruma Yoga",
+      "description": "Kemadruma Yoga is an inauspicious lunar yoga from BPHS formed when NO planets occupy the 2nd or 12th houses from the Moon (Sun excluded from consideration). Per classical texts, this yoga indicates poverty, struggle, and lack of support\u2014the Moon stands alone without planetary companionship. **Effects**: Financial difficulties and poverty; lack of education or learning despite intelligence; separated from family or lacking support; mental distress and emotional isolation; struggles despite inherent capabilities. **IMPORTANT Cancellations (Kemadruma Bhanga)**: The yoga is cancelled and loses malefic effects if: (1) Any planet is in Kendra from Lagna or Moon; (2) Moon is in Kendra with benefic aspect; (3) Full Moon in benefic sign with aspect; (4) Moon conjunct benefic; (5) Strong Moon in Navamsha. When cancelled, the native rises from humble beginnings to prominence. Many successful people have cancelled Kemadruma, achieving greatness through perseverance.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "No planets (excluding Sun) in 2nd or 12th from Moon. Often cancelled by planets in Kendras.",
+      "cancellation_rules": [
+        "Kemadruma is cancelled if there is at least one planet (other than the Sun) in the 2nd or 12th from the Moon.",
+        "Kemadruma is also cancelled if the Moon is in a Kendra from the Lagna, or if benefic planets occupy Kendras from the Moon (Gajakesari/Adhi-type supports).",
+        "Strong Jupiter aspect/conjunction to the Moon is a classic mitigation and can convert outcomes to resilience rather than deprivation."
+      ],
+      "strength_conditions": [
+        "Most harmful when the Moon is weak (waning, combust/afflicted, in debilitation or enemy sign) and simultaneously isolated with no supporting Kendras.",
+        "More pronounced if the Lagna/Lagna lord are also weak and the chart lacks counterbalancing dhanayogas/rajayogas.",
+        "Particularly eventful during Moon da\u015b\u0101/antarda\u015b\u0101 or when Moon-related houses are activated."
       ]
     },
     {
@@ -1243,6 +1244,15 @@
         "status": "Arishta",
         "note": "Fortune lord in dusthana. Misfortune and lack of luck."
       }
+    },
+    {
+      "name": "Vasumati Yoga",
+      "description": "Considerable wealth and assets, financial independence.",
+      "status": "Active",
+      "system": "Parashara/Standard",
+      "rule": "Benefics (Mer, Jup, Ven) occupy Upachaya houses (3, 6, 10, 11) from Lagna or Moon.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Ardhargala",
