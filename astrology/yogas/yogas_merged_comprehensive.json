@@ -2457,15 +2457,19 @@
     },
     {
       "name": "Shakata Yoga",
-      "category": "Nabhasa (Akriti)",
+      "category": "Chandra (Moon-Jupiter)",
       "system": "Parashara",
-      "description": "Cyclic rises and falls, unstable prosperity, wheel-like life.",
-      "rule": "All 7 planets in 1st and 7th houses only.",
+      "description": "Cyclic rises and falls, unstable prosperity, wheel-like life. Distinct from Nabhasa Sakata (BPHS 35).",
+      "rule": "Moon in 6th, 8th or 12th from Jupiter; absent if Moon is in a Kendra from Lagna (Phaladeepika 6.14).",
       "aliases": [],
       "sources": [
         {
-          "text": "BPHS",
-          "chapter": "35"
+          "text": "Phaladeepika",
+          "chapter": "6",
+          "verse": "14"
+        },
+        {
+          "text": "Raman, Three Hundred Important Combinations"
         }
       ]
     },
