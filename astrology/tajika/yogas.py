@@ -367,7 +367,7 @@ class TajikaYogaEngine:
 
         # Combust logic (Needs Sun)
         sun_lon = ctx["planets"].get("Sun")
-        if sun_lon:
+        if sun_lon is not None:
             for p in [p_lagna, p_karya]:
                 if p == "Sun":
                     continue

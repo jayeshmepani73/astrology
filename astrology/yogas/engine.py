@@ -1008,7 +1008,7 @@ class YogaVerifier:
 
         # Check L9
         l9_lon = ctx["planets"].get(l9)
-        if not l9_lon:
+        if l9_lon is None:
             return False
         if not self._is_strong(l9, ctx):
             return False  # Must be in dignity
@@ -1022,7 +1022,7 @@ class YogaVerifier:
         # Moon in Kendra/Trikona + Jupiter aspect? Or "Moon in Exalt/Own in Kendra/Trikona aspects Jupiter"?
         # BPHS: Moon in Own/Exalt in Kendra/Trikona, aspected by Jupiter.
         mon = ctx["planets"].get("Moon")
-        if not mon:
+        if mon is None:
             return False
         if not self._is_strong("Moon", ctx):
             return False
@@ -1034,7 +1034,7 @@ class YogaVerifier:
 
         # Aspect by Jupiter (conjunction or 5/7/9)
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
         j_s = get_sign(jup)
         # Jup aspects: same(1), 5, 7, 9
@@ -1073,7 +1073,7 @@ class YogaVerifier:
         # Text says: "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction."
         l7 = get_house_lord(7, ctx["asc_sign"])
         l7_lon = ctx["planets"].get(l7)
-        if not l7_lon:
+        if l7_lon is None:
             return False
 
         # 1. L7 Exalted
@@ -1107,7 +1107,7 @@ class YogaVerifier:
         # Rule: L1 exalted/own in Kendra, aspected by Jupiter.
         l1 = get_house_lord(1, ctx["asc_sign"])
         l1_lon = ctx["planets"].get(l1)
-        if not l1_lon:
+        if l1_lon is None:
             return False
 
         # 1. L1 Strong (Exalt/Own)
@@ -1122,7 +1122,7 @@ class YogaVerifier:
 
         # 3. Aspect by Jupiter
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
         j_s = get_sign(jup)
         dist = ((s - j_s) % 12) + 1
@@ -1151,7 +1151,7 @@ class YogaVerifier:
             if l5 and l6:
                 l5_lon = ctx["planets"].get(l5)
                 l6_lon = ctx["planets"].get(l6)
-                if l5_lon and l6_lon:
+                if l5_lon is not None and l6_lon is not None:
                     dist = ((get_sign(l5_lon) - get_sign(l6_lon)) % 12) + 1
                     if check_kendra(dist):
                         return True
@@ -1162,7 +1162,7 @@ class YogaVerifier:
         l10_lon = ctx["planets"].get(l10)
         l9 = get_house_lord(9, ctx["asc_sign"])
 
-        if l1_lon and l10_lon and self._is_strong(l9, ctx):
+        if l1_lon is not None and l10_lon is not None and self._is_strong(l9, ctx):
             s1 = get_sign(l1_lon)
             s10 = get_sign(l10_lon)
             if check_movable(s1) and check_movable(s10):
@@ -1339,7 +1339,7 @@ class YogaVerifier:
 
         # Strong Jupiter anywhere cancels
         jup = ctx["planets"].get("Jupiter")
-        if jup:
+        if jup is not None:
             dig = get_planet_dignity("Jupiter", jup)
             if dig in ["Exalted", "Own", "Moolatrikona"]:
                 return False  # Cancelled by strong Jupiter
@@ -1492,7 +1492,7 @@ class YogaVerifier:
         l4_lon = ctx["planets"].get(l4)
         l9_lon = ctx["planets"].get(l9)
 
-        if not l4_lon or not l9_lon:
+        if l4_lon is None or l9_lon is None:
             return False
 
         # Check mutual kendra
@@ -1954,7 +1954,7 @@ class YogaVerifier:
 
         # OR Exchange (Parivartana)
         # L9 in Sign of L10 AND L10 in Sign of L9
-        if l9_lon and l10_lon:
+        if l9_lon is not None and l10_lon is not None:
             s9 = get_sign(l9_lon)
             s10 = get_sign(l10_lon)
             # Find lords of these signs
@@ -1968,7 +1968,7 @@ class YogaVerifier:
                 return True
 
         # OR Mutual Kendra/Trikona placement
-        if l9_lon and l10_lon:
+        if l9_lon is not None and l10_lon is not None:
             s9 = get_sign(l9_lon)
             s10 = get_sign(l10_lon)
             h9 = get_house_num_from_lagna(s9, ctx["asc_sign"])
@@ -2116,7 +2116,7 @@ class YogaVerifier:
 
                 # Check from Moon
                 mon = ctx["planets"].get("Moon")
-                if mon:
+                if mon is not None:
                     s_m = get_sign(mon)
                     h_m = ((get_sign(l_lon) - s_m) % 12) + 1
                     if check_kendra(h_m):
@@ -2150,7 +2150,7 @@ class YogaVerifier:
 
                 # Moon
                 mon = ctx["planets"].get("Moon")
-                if mon:
+                if mon is not None:
                     s_m = get_sign(mon)
                     h_m = ((get_sign(p_ex_lon) - s_m) % 12) + 1
                     if check_kendra(h_m):
@@ -3026,7 +3026,7 @@ class YogaVerifier:
         mars = ctx["planets"].get("Mars")
         venus = ctx["planets"].get("Venus")
 
-        if not mars or not venus:
+        if mars is None or venus is None:
             return False
 
         return get_sign(mars) == get_sign(venus)
@@ -3134,7 +3134,7 @@ class YogaVerifier:
         # Jupiter aspects 5, 7, 9 houses from itself.
 
         jupyter = ctx["planets"].get("Jupiter")
-        if not jupyter:
+        if jupyter is None:
             return False
 
         ju_sign = get_sign(jupyter)
@@ -3295,7 +3295,7 @@ class YogaVerifier:
 
         mon = ctx["planets"].get("Moon")
         mer = ctx["planets"].get("Mercury")
-        if not mon or not mer:
+        if mon is None or mer is None:
             return False
 
         # Check signs
@@ -3316,7 +3316,7 @@ class YogaVerifier:
         # Rule: Sun in 9th house in Leo.
         # Implies Ascendant must be Sagittarius (for Leo-9th)
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         s_sun = get_sign(sun)
@@ -3333,7 +3333,7 @@ class YogaVerifier:
         # Rule: Saturn in the 6th house in Libra.
         # Implies Ascendant must be Taurus (for Libra-6th)
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
 
         s_sat = get_sign(sat)
@@ -3422,7 +3422,7 @@ class YogaVerifier:
         moon = ctx["planets"].get("Moon")
         asc_sign = ctx["asc_sign"]
 
-        if not sun or not moon:
+        if sun is None or moon is None:
             return False
 
         sun_sign = get_sign(sun)
@@ -3520,7 +3520,7 @@ class YogaVerifier:
         sat = ctx["planets"].get("Saturn")
         rahu = ctx["planets"].get("Rahu")
 
-        if not sat or not rahu:
+        if sat is None or rahu is None:
             return False
 
         return get_sign(sat) == get_sign(rahu)
@@ -3538,7 +3538,7 @@ class YogaVerifier:
         mon = ctx["planets"].get("Moon")
         sat = ctx["planets"].get("Saturn")
 
-        if not (ven and mon and sat):
+        if not (ven is not None and mon is not None and sat is not None):
             return False
 
         # Check Venus in Kendra
@@ -4060,7 +4060,7 @@ class YogaVerifier:
 
         # Check Moon in 5th or 9th
         moon = ctx["planets"].get("Moon")
-        if not moon:
+        if moon is None:
             return False
         moon_sign = get_sign(moon)
         moon_house = get_house_num_from_lagna(moon_sign, ctx["asc_sign"])
@@ -4136,14 +4136,14 @@ class YogaVerifier:
         # Sun Exalted
         # Sun exalted in Aries (0).
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
         if get_sign(sun) != 0:
             return False  # Aries
 
         # Moon in 9th
         mon = ctx["planets"].get("Moon")
-        if not mon:
+        if mon is None:
             return False
         hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
         if hmon != 9:
@@ -4177,7 +4177,7 @@ class YogaVerifier:
 
         sun = ctx["planets"].get("Sun")
         mon = ctx["planets"].get("Moon")
-        if not sun or not mon:
+        if sun is None or mon is None:
             return False
 
         # Day Birth approx
@@ -4203,7 +4203,7 @@ class YogaVerifier:
 
         # Check if that Lord is Exalted in D1
         nl_pos_d1 = ctx["planets"].get(navamsa_lord)
-        if not nl_pos_d1:
+        if nl_pos_d1 is None:
             return False
 
         if get_planet_dignity(navamsa_lord, nl_pos_d1) == "Exalted":
@@ -4288,7 +4288,7 @@ class YogaVerifier:
 
         p5 = ctx["planets"].get(l5)
         p11 = ctx["planets"].get(l11)
-        if not p5 or not p11:
+        if p5 is None or p11 is None:
             return False
 
         s5 = get_sign(p5)
@@ -4301,7 +4301,7 @@ class YogaVerifier:
         if h5 == 11 and h11 == 5:
             # Moon in 5th
             mon = ctx["planets"].get("Moon")
-            if mon:
+            if mon is not None:
                 hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
                 if hmon == 5:
                     return True
@@ -4338,7 +4338,7 @@ class YogaVerifier:
         # Assuming "Gulika" key exists in ctx["all_bodies"] if calculated.
         # If not, return False (Not implemented/Not found).
         g_lon = ctx["all_bodies"].get("Gulika")
-        if not g_lon:
+        if g_lon is None:
             return False
 
         # Check if Gulika in Lagna (House 1)
@@ -4378,7 +4378,7 @@ class YogaVerifier:
 
         # Check if Maheshwara planet is strong (in own/exaltation/moolatrikona)
         mp_lon = ctx["planets"].get(maheshwara_planet)
-        if not mp_lon:
+        if mp_lon is None:
             return False
 
         dig = get_planet_dignity(maheshwara_planet, mp_lon)
@@ -4410,7 +4410,7 @@ class YogaVerifier:
 
         # Check if Jupiter is in 9th from Karakamsha
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
 
         jup_sign = get_sign(jup)
@@ -4704,7 +4704,7 @@ class YogaVerifier:
 
         # Jupiter in Karakamsa
         jup = ctx["planets"].get("Jupiter")
-        if jup:
+        if jup is not None:
             jup_sign = get_sign(jup)
 
             # Condition 1: In Karakamsa
@@ -4729,7 +4729,7 @@ class YogaVerifier:
         # Agni Marutha Yoga: Conjunction of Mars and Saturn.
         mars = ctx["planets"].get("Mars")
         saturn = ctx["planets"].get("Saturn")
-        if not mars or not saturn:
+        if mars is None or saturn is None:
             return False
 
         # Check if Mars and Saturn are in the same sign (conjunction)
@@ -4827,10 +4827,10 @@ class YogaVerifier:
         mer_in_kendra = False
         jup_in_kendra = False
 
-        if mer:
+        if mer is not None:
             h = get_house_num_from_lagna(get_sign(mer), ctx["asc_sign"])
             mer_in_kendra = check_kendra(h)
-        if jup:
+        if jup is not None:
             h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
             jup_in_kendra = check_kendra(h)
 
@@ -4839,7 +4839,7 @@ class YogaVerifier:
 
         # 3. Sun strong (own sign Leo or exalted in Aries)
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
         sun_sign = get_sign(sun)
         # Leo = 4, Aries = 0
@@ -4888,7 +4888,7 @@ class YogaVerifier:
         Rule: Jupiter in Lagna; Mars NOT in 7th; Venus NOT in 8th; Sun NOT in 9th.
         """
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
 
         # Jupiter in Lagna (1st house)
@@ -4898,21 +4898,21 @@ class YogaVerifier:
 
         # Mars NOT in 7th
         mars = ctx["planets"].get("Mars")
-        if mars:
+        if mars is not None:
             mars_h = get_house_num_from_lagna(get_sign(mars), ctx["asc_sign"])
             if mars_h == 7:
                 return False
 
         # Venus NOT in 8th
         venus = ctx["planets"].get("Venus")
-        if venus:
+        if venus is not None:
             ven_h = get_house_num_from_lagna(get_sign(venus), ctx["asc_sign"])
             if ven_h == 8:
                 return False
 
         # Sun NOT in 9th
         sun = ctx["planets"].get("Sun")
-        if sun:
+        if sun is not None:
             sun_h = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
             if sun_h == 9:
                 return False
@@ -4925,7 +4925,7 @@ class YogaVerifier:
         """
         jup = ctx["planets"].get("Jupiter")
         ven = ctx["planets"].get("Venus")
-        if not jup or not ven:
+        if jup is None or ven is None:
             return False
 
         jup_h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
@@ -4939,7 +4939,7 @@ class YogaVerifier:
         """
         jup = ctx["planets"].get("Jupiter")
         ven = ctx["planets"].get("Venus")
-        if not jup or not ven:
+        if jup is None or ven is None:
             return False
 
         jup_h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
@@ -4971,37 +4971,37 @@ class YogaVerifier:
 
         # Saturn in Libra (exalted) = sign 6
         sat = ctx["planets"].get("Saturn")
-        if not sat or get_sign(sat) != 6:
+        if sat is None or get_sign(sat) != 6:
             return False
 
         # Jupiter in Taurus = sign 1
         jup = ctx["planets"].get("Jupiter")
-        if not jup or get_sign(jup) != 1:
+        if jup is None or get_sign(jup) != 1:
             return False
 
         # Moon in Gemini = sign 2
         moon = ctx["planets"].get("Moon")
-        if not moon or get_sign(moon) != 2:
+        if moon is None or get_sign(moon) != 2:
             return False
 
         # Mars in Capricorn = sign 9
         mars = ctx["planets"].get("Mars")
-        if not mars or get_sign(mars) != 9:
+        if mars is None or get_sign(mars) != 9:
             return False
 
         # Venus in Leo = sign 4
         ven = ctx["planets"].get("Venus")
-        if not ven or get_sign(ven) != 4:
+        if ven is None or get_sign(ven) != 4:
             return False
 
         # Sun in Virgo = sign 5
         sun = ctx["planets"].get("Sun")
-        if not sun or get_sign(sun) != 5:
+        if sun is None or get_sign(sun) != 5:
             return False
 
         # Mercury in Virgo = sign 5
         mer = ctx["planets"].get("Mercury")
-        if not mer or get_sign(mer) != 5:
+        if mer is None or get_sign(mer) != 5:
             return False
 
         return True
@@ -5012,7 +5012,7 @@ class YogaVerifier:
         """
         moon = ctx["planets"].get("Moon")
         mer = ctx["planets"].get("Mercury")
-        if not moon or not mer:
+        if moon is None or mer is None:
             return False
 
         # Both in Gemini (sign 2)
@@ -5032,7 +5032,7 @@ class YogaVerifier:
         # Moon and Saturn in 2nd
         moon = ctx["planets"].get("Moon")
         sat = ctx["planets"].get("Saturn")
-        if not moon or not sat:
+        if moon is None or sat is None:
             return False
 
         moon_h = get_house_num_from_lagna(get_sign(moon), ctx["asc_sign"])
@@ -5042,13 +5042,13 @@ class YogaVerifier:
 
         # Jupiter in Aries (sign 0)
         jup = ctx["planets"].get("Jupiter")
-        if not jup or get_sign(jup) != 0:
+        if jup is None or get_sign(jup) != 0:
             return False
 
         # Rahu and Venus in 10th
         rahu = ctx["planets"].get("Rahu")
         ven = ctx["planets"].get("Venus")
-        if not rahu or not ven:
+        if rahu is None or ven is None:
             return False
 
         rahu_h = get_house_num_from_lagna(get_sign(rahu), ctx["asc_sign"])
@@ -5064,7 +5064,7 @@ class YogaVerifier:
         # Rule: Parivartana (Exchange) between Mars and Jupiter.
         mars = ctx["planets"].get("Mars")
         jup = ctx["planets"].get("Jupiter")
-        if not mars or not jup:
+        if mars is None or jup is None:
             return False
 
         s_mars = get_sign(mars)
@@ -5082,7 +5082,7 @@ class YogaVerifier:
         # Rule: Rahu and Moon conjunction in 1st, 6th, 8th, or 9th house.
         rahu = ctx["planets"].get("Rahu")
         moon = ctx["planets"].get("Moon")
-        if not rahu or not moon:
+        if rahu is None or moon is None:
             return False
 
         s_rahu = get_sign(rahu)
@@ -5112,7 +5112,7 @@ class YogaVerifier:
         jup = ctx["planets"].get("Jupiter")
         sat = ctx["planets"].get("Saturn")
         mer = ctx["planets"].get("Mercury")
-        if not (jup and sat and mer):
+        if not (jup is not None and sat is not None and mer is not None):
             return False
 
         s_jup = get_sign(jup)
@@ -5128,22 +5128,22 @@ class YogaVerifier:
         # Rule: Saturn in Aquarius; Mars in Capricorn; Moon in Aries; Sun in 2nd house.
         # Saturn in Aquarius (10)
         sat = ctx["planets"].get("Saturn")
-        if not sat or get_sign(sat) != 10:
+        if sat is None or get_sign(sat) != 10:
             return False
 
         # Mars in Capricorn (9)
         mars = ctx["planets"].get("Mars")
-        if not mars or get_sign(mars) != 9:
+        if mars is None or get_sign(mars) != 9:
             return False
 
         # Moon in Aries (0)
         moon = ctx["planets"].get("Moon")
-        if not moon or get_sign(moon) != 0:
+        if moon is None or get_sign(moon) != 0:
             return False
 
         # Sun in 2nd house
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
         h_sun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
 
@@ -5154,7 +5154,7 @@ class YogaVerifier:
         Rule: Saturn in 6th house in Libra (exalted).
         """
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
 
         # Saturn in Libra (sign 6)
@@ -5172,7 +5172,7 @@ class YogaVerifier:
         # Saturn and Moon in Lagna
         sat = ctx["planets"].get("Saturn")
         moon = ctx["planets"].get("Moon")
-        if not sat or not moon:
+        if sat is None or moon is None:
             return False
 
         sat_h = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
@@ -5183,7 +5183,7 @@ class YogaVerifier:
         # Sun and Jupiter in Trines (1, 5, 9)
         sun = ctx["planets"].get("Sun")
         jup = ctx["planets"].get("Jupiter")
-        if not sun or not jup:
+        if sun is None or jup is None:
             return False
 
         sun_h = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
@@ -5193,7 +5193,7 @@ class YogaVerifier:
 
         # Mars in 10th
         mars = ctx["planets"].get("Mars")
-        if not mars:
+        if mars is None:
             return False
         mars_h = get_house_num_from_lagna(get_sign(mars), ctx["asc_sign"])
 
@@ -5204,7 +5204,7 @@ class YogaVerifier:
         Rule: Sun in 9th house in Leo.
         """
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         # Sun in Leo (sign 4)
@@ -5222,7 +5222,7 @@ class YogaVerifier:
         sun = ctx["planets"].get("Sun")
         mer = ctx["planets"].get("Mercury")
         rahu = ctx["planets"].get("Rahu")
-        if not sun or not mer or not rahu:
+        if sun is None or mer is None or rahu is None:
             return False
 
         sun_h = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
@@ -5238,7 +5238,7 @@ class YogaVerifier:
         ven = ctx["planets"].get("Venus")
         jup = ctx["planets"].get("Jupiter")
         moon = ctx["planets"].get("Moon")
-        if not ven or not jup or not moon:
+        if ven is None or jup is None or moon is None:
             return False
 
         # All three in Pisces (sign 11)
@@ -5258,7 +5258,7 @@ class YogaVerifier:
         moon = ctx["planets"].get("Moon")
         jupiter = ctx["planets"].get("Jupiter")
 
-        if not saturn or not moon or not jupiter:
+        if saturn is None or moon is None or jupiter is None:
             return False
 
         s_sat = get_sign(saturn)
@@ -5317,7 +5317,7 @@ class YogaVerifier:
         # Check Jupiter and Moon in Lagna (1st house)
         jupiter = ctx["planets"].get("Jupiter")
         moon = ctx["planets"].get("Moon")
-        if not jupiter or not moon:
+        if jupiter is None or moon is None:
             return False
 
         jup_sign = get_sign(jupiter)
@@ -5331,7 +5331,7 @@ class YogaVerifier:
         # Check Venus and Mercury in Kendras
         ven = ctx["planets"].get("Venus")
         mer = ctx["planets"].get("Mercury")
-        if not ven or not mer:
+        if ven is None or mer is None:
             return False
 
         ven_house = get_house_num_from_lagna(get_sign(ven), ctx["asc_sign"])
@@ -5363,7 +5363,7 @@ class YogaVerifier:
         # Check Venus and Jupiter in Kendra
         ven = ctx["planets"].get("Venus")
         jup = ctx["planets"].get("Jupiter")
-        if not ven or not jup:
+        if ven is None or jup is None:
             return False
 
         ven_house = get_house_num_from_lagna(get_sign(ven), ctx["asc_sign"])
@@ -5374,7 +5374,7 @@ class YogaVerifier:
 
         # Check Saturn Exalted in Kendra (Saturn exalted in Libra - index 6)
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
 
         sat_sign = get_sign(sat)
@@ -5404,7 +5404,7 @@ class YogaVerifier:
 
         sun = ctx["planets"].get("Sun")
         moon = ctx["planets"].get("Moon")
-        if not sun or not moon:
+        if sun is None or moon is None:
             return False
 
         sun_lon = sun
@@ -5414,7 +5414,7 @@ class YogaVerifier:
         if is_vishti_karana(sun_lon, moon_lon):
             # Check cancellation: Jupiter in Lagna or aspecting Moon/Lagna
             jup = ctx["planets"].get("Jupiter")
-            if jup:
+            if jup is not None:
                 jup_h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
                 if jup_h == 1:  # Jupiter in Lagna cancels the dosha
                     return False
@@ -5929,7 +5929,7 @@ class YogaVerifier:
         jup = ctx["planets"].get("Jupiter")
         mer = ctx["planets"].get("Mercury")
 
-        if not jup or not mer:
+        if jup is None or mer is None:
             return False
 
         # Check if Jupiter and Mercury are in Kendra or Trikona houses
@@ -5991,7 +5991,7 @@ class YogaVerifier:
         mer = ctx["planets"].get("Mercury")
         sun = ctx["planets"].get("Sun")
 
-        if not jup or not mer or not sun:
+        if jup is None or mer is None or sun is None:
             return False
 
         s_jup = get_sign(jup)
@@ -6018,7 +6018,7 @@ class YogaVerifier:
         """
         # 1. Rahu in 2nd
         rahu = ctx["planets"].get("Rahu")
-        if not rahu:
+        if rahu is None:
             return False
         h_rahu = get_house_num_from_lagna(get_sign(rahu), ctx["asc_sign"])
         if h_rahu != 2:
@@ -6026,7 +6026,7 @@ class YogaVerifier:
 
         # 2. Saturn in 5th
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
         h_sat = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
         if h_sat != 5:
@@ -6035,7 +6035,7 @@ class YogaVerifier:
         # 3. Mer + Jup in 11th
         mer = ctx["planets"].get("Mercury")
         jup = ctx["planets"].get("Jupiter")
-        if not mer or not jup:
+        if mer is None or jup is None:
             return False
 
         h_mer = get_house_num_from_lagna(get_sign(mer), ctx["asc_sign"])
@@ -6106,7 +6106,7 @@ class YogaVerifier:
         sat = ctx["planets"].get("Saturn")
         jup = ctx["planets"].get("Jupiter")
 
-        if not moon or not sat or not jup:
+        if moon is None or sat is None or jup is None:
             return False
 
         moon_house = get_house_num_from_lagna(get_sign(moon), ctx["asc_sign"])
@@ -6130,7 +6130,7 @@ class YogaVerifier:
         Rule: Saturn in 6th house in Libra (exalted).
         """
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
 
         # Saturn in Libra (sign 6)
@@ -6147,7 +6147,7 @@ class YogaVerifier:
         Rule: Sun in 9th house in Leo.
         """
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         # Sun in Leo (sign 4)
@@ -6225,7 +6225,7 @@ class YogaVerifier:
         Source: Jataka Tattva / Saravali.
         """
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         # 1. House Placement
@@ -6288,7 +6288,7 @@ class YogaVerifier:
         Rule: Jupiter in 1st house (Lagna). Garga Hora - simple but powerful protection.
         """
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
 
         h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
@@ -6311,7 +6311,7 @@ class YogaVerifier:
         rah = ctx["planets"].get("Rahu")
         jup = ctx["planets"].get("Jupiter")
 
-        if not sat or not mon or not mar or not rah or not jup:
+        if sat is None or mon is None or mar is None or rah is None or jup is None:
             return False
 
         return (
@@ -6378,7 +6378,7 @@ class YogaVerifier:
         """
         mar = ctx["planets"].get("Mars")
         jup = ctx["planets"].get("Jupiter")
-        if not mar or not jup:
+        if mar is None or jup is None:
             return False
 
         mar_s = get_sign(mar)
@@ -6437,7 +6437,7 @@ class YogaVerifier:
         # This yoga involves Sun in inauspicious positions combined with malefic influence on wealth houses
         # Sun in dusthana or debilitated AND malefics in 2nd and 11th houses
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         # Check if Sun is in dusthana houses (6, 8, 12) or debilitated
@@ -6480,7 +6480,7 @@ class YogaVerifier:
         """
         # This yoga involves Sun in inauspicious positions combined with malefic influence on wealth houses
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
 
         # Check if Sun is in dusthana houses (6, 8, 12) which indicate expenses/losses
@@ -6516,7 +6516,7 @@ class YogaVerifier:
         # 1. Saturn + Moon in Lagna (House 1)
         sat = ctx["planets"].get("Saturn")
         mon = ctx["planets"].get("Moon")
-        if not sat or not mon:
+        if sat is None or mon is None:
             return False
 
         h_sat = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
@@ -6526,7 +6526,7 @@ class YogaVerifier:
 
         # 2. Mars in 10th
         mar = ctx["planets"].get("Mars")
-        if not mar:
+        if mar is None:
             return False
         if get_house_num_from_lagna(get_sign(mar), ctx["asc_sign"]) != 10:
             return False
@@ -6534,7 +6534,7 @@ class YogaVerifier:
         # 3. Sun + Jupiter in Trikona (5 or 9)
         sun = ctx["planets"].get("Sun")
         jup = ctx["planets"].get("Jupiter")
-        if not sun or not jup:
+        if sun is None or jup is None:
             return False
 
         h_sun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
@@ -6551,7 +6551,7 @@ class YogaVerifier:
         mar = ctx["planets"].get("Mars")
         mon = ctx["planets"].get("Moon")
         sun = ctx["planets"].get("Sun")
-        if not sat or not mar or not mon or not sun:
+        if sat is None or mar is None or mon is None or sun is None:
             return False
 
         # Sat in Aqu (10)
@@ -6569,7 +6569,7 @@ class YogaVerifier:
         # Jup in 1, Ven in 12
         jup = ctx["planets"].get("Jupiter")
         ven = ctx["planets"].get("Venus")
-        if not jup or not ven:
+        if jup is None or ven is None:
             return False
 
         h_jup = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
@@ -6581,7 +6581,7 @@ class YogaVerifier:
         # Jup in 8, Ven in 3
         jup = ctx["planets"].get("Jupiter")
         ven = ctx["planets"].get("Venus")
-        if not jup or not ven:
+        if jup is None or ven is None:
             return False
 
         h_jup = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
@@ -6596,7 +6596,7 @@ class YogaVerifier:
 
         mon = ctx["planets"].get("Moon")
         mer = ctx["planets"].get("Mercury")
-        if not mon or not mer:
+        if mon is None or mer is None:
             return False
 
         return get_sign(mon) == 2 and get_sign(mer) == 2
@@ -6606,7 +6606,7 @@ class YogaVerifier:
         ven = ctx["planets"].get("Venus")
         jup = ctx["planets"].get("Jupiter")
         mon = ctx["planets"].get("Moon")
-        if not ven or not jup or not mon:
+        if ven is None or jup is None or mon is None:
             return False
 
         s_pisces = 11
@@ -6619,7 +6619,7 @@ class YogaVerifier:
     def _check_surya_vyaya(self, ctx):
         # Sun in 12th
         sun = ctx["planets"].get("Sun")
-        if not sun:
+        if sun is None:
             return False
         return get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"]) == 12
 
@@ -6635,7 +6635,7 @@ class YogaVerifier:
         # Check Mutual Aspect (Opposition)
         s = ctx["planets"].get("Sun")
         m = ctx["planets"].get("Mars")
-        if not s or not m:
+        if s is None or m is None:
             return False
 
         # Opposition check (abs diff of signs == 6)
@@ -6664,7 +6664,7 @@ class YogaVerifier:
         ven = ctx["planets"].get("Venus")
         mer = ctx["planets"].get("Mercury")
 
-        if not ven or not mer:
+        if ven is None or mer is None:
             return False
 
         asc = ctx["asc_sign"]
@@ -6679,7 +6679,7 @@ class YogaVerifier:
 
         # Cancellation: Sun in 12th
         sun = ctx["planets"].get("Sun")
-        if sun and get_house_num_from_lagna(get_sign(sun), asc) == 12:
+        if sun is not None and get_house_num_from_lagna(get_sign(sun), asc) == 12:
             return False
 
         # 3. Malefic in 2nd
@@ -6709,7 +6709,7 @@ class YogaVerifier:
         """
         rahu = ctx["planets"].get("Rahu")
         moon = ctx["planets"].get("Moon")
-        if not rahu or not moon:
+        if rahu is None or moon is None:
             return False
 
         asc = ctx["asc_sign"]
@@ -6744,7 +6744,7 @@ class YogaVerifier:
         """
         # Check basic placement first to save time
         jup = ctx["planets"].get("Jupiter")
-        if not jup:
+        if jup is None:
             return False
 
         asc = ctx["asc_sign"]
@@ -6822,7 +6822,7 @@ class YogaVerifier:
         """
         mars = ctx["planets"].get("Mars")
         ketu = ctx["planets"].get("Ketu")
-        if not mars or not ketu:
+        if mars is None or ketu is None:
             return False
 
         # Conjunction: Same Sign
@@ -6945,7 +6945,7 @@ class YogaVerifier:
         """
         # 3. Sat in 10th
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
         h_sat = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
         if h_sat != 10:
@@ -6990,7 +6990,7 @@ class YogaVerifier:
         """
         # 1. Ven in 1
         ven = ctx["planets"].get("Venus")
-        if not ven:
+        if ven is None:
             return False
         h_ven = get_house_num_from_lagna(get_sign(ven), ctx["asc_sign"])
         if h_ven != 1:
@@ -6998,7 +6998,7 @@ class YogaVerifier:
 
         # 2. Sat aspects Ven (3, 7, 10 aspects of Saturn)
         sat = ctx["planets"].get("Saturn")
-        if not sat:
+        if sat is None:
             return False
 
         (get_sign(ven) - get_sign(sat)) % 12
@@ -7062,7 +7062,7 @@ class YogaVerifier:
         """
         jup = ctx["planets"].get("Jupiter")
         sat = ctx["planets"].get("Saturn")
-        if not jup or not sat:
+        if jup is None or sat is None:
             return False
 
         # Conjunction
@@ -7261,7 +7261,7 @@ class YogaVerifier:
         # Rule: Saturn and Venus planetary pair (Conjunction or Mutual Aspect).
         saturn = ctx["planets"].get("Saturn")
         venus = ctx["planets"].get("Venus")
-        if not saturn or not venus:
+        if saturn is None or venus is None:
             return False
 
         # Check Conjunction
@@ -7280,7 +7280,7 @@ class YogaVerifier:
         # Rule: Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine.
         jup = ctx["planets"].get("Jupiter")
         sun = ctx["planets"].get("Sun")
-        if not jup or not sun:
+        if jup is None or sun is None:
             return False
 
         j_sign = get_sign(jup)
@@ -7447,7 +7447,7 @@ class YogaVerifier:
         """
         sun = ctx["planets"].get("Sun")
         moon = ctx["planets"].get("Moon")
-        if not sun or not moon:
+        if sun is None or moon is None:
             return False
 
         # Check Node Interference
@@ -7457,11 +7457,11 @@ class YogaVerifier:
         sun_sign = get_sign(sun)
         moon_sign = get_sign(moon)
 
-        if rahu:
+        if rahu is not None:
             r_sign = get_sign(rahu)
             if r_sign == sun_sign or r_sign == moon_sign:
                 return False
-        if ketu:
+        if ketu is not None:
             k_sign = get_sign(ketu)
             if k_sign == sun_sign or k_sign == moon_sign:
                 return False
@@ -7495,7 +7495,7 @@ class YogaVerifier:
         # Rule: Moon in 7th house aspected by Jupiter.
         moon = ctx["planets"].get("Moon")
         jupiter = ctx["planets"].get("Jupiter")
-        if not moon or not jupiter:
+        if moon is None or jupiter is None:
             return False
 
         # Moon in 7th
