@@ -205,6 +205,12 @@ def _gh_arudha_sign(ctx, house, co_lord_mode="primary"):
     return ar
 
 
+# q29 Vimsati-dina arishta options (Garga Hora 1.6-7 default; OCR source, unverified)
+VIMSATI_GARGA_MOON_HOUSES = (6, 8)  # (6, 9) = English edition 1.8-9
+VIMSATI_SARAVALI_10_81 = False
+VIMSATI_SARAVALI_TRINE_INCLUDES_1 = False
+VIMSATI_MANASAGARI = False
+
 class YogaVerifier:
     def __init__(self, yoga_db_path=None):
         self.yogas = []
@@ -6913,31 +6919,39 @@ class YogaVerifier:
 
     def _check_vimsati_dina_mrityu(self, ctx):
         """
-        Vimsati-Dina Mrityu Yoga ('20-Day Death Yoga') - BPHS
-        Formation: Specific planetary combinations indicating death within 20 days of birth or during specific dasa periods.
-        Effects: The native may face death or serious health crisis within 20 days;
-        requires careful monitoring of dasa periods and transits during critical times;
-        may experience near-death experiences or major health challenges in early life or during specific periods.
-        Context: This yoga specifically indicates a critical period within 20 days.
-        Rule: (Rahu Lagna + Moon 6/9) OR (Rahu 4th + Moon in Angle 1/4/7/10).
+        Vimsati-dina arishta: danger (bhaya) within 20 nights of birth. An arishta
+        flag, not a death prediction.
+        Default (Garga Hora ch.1 vv.6-7, Pathak Sanskrit ed.):
+          v.6  Rahu in the lagna AND Moon in the 6th or 8th;
+          v.7  Rahu in the 4th AND Moon in a kendra (1/4/7/10).
+        Options (module constants):
+          VIMSATI_GARGA_MOON_HOUSES = (6, 9): English edition (1.8-9) reading of v.6.
+          VIMSATI_SARAVALI_10_81: also flag Saravali 10.81 (Sun in a trine, 5th/9th,
+            from the Moon -> lives 20 days); VIMSATI_SARAVALI_TRINE_INCLUDES_1 adds the
+            Moon's own sign (interpretation; default False).
+          VIMSATI_MANASAGARI: also flag Manasagari (Rahu 4th AND Moon 6th or 8th).
+        SOURCE NOTE: Garga text read from OCR scan, not verified against typed text.
         """
         rahu = ctx["planets"].get("Rahu")
         moon = ctx["planets"].get("Moon")
-        if not rahu or not moon:
+        if rahu is None or moon is None:
             return False
-
         asc = ctx["asc_sign"]
         rahu_h = get_house_num_from_lagna(get_sign(rahu), asc)
         moon_h = get_house_num_from_lagna(get_sign(moon), asc)
-
-        # Condition 1: Rahu in Lagna AND Moon in 6 or 9
-        if rahu_h == 1 and moon_h in [6, 9]:
+        if rahu_h == 1 and moon_h in tuple(VIMSATI_GARGA_MOON_HOUSES):
             return True
-
-        # Condition 2: Rahu in 4th AND Moon in Angle (1, 4, 7, 10)
-        if rahu_h == 4 and check_kendra(moon_h):
+        if rahu_h == 4 and moon_h in (1, 4, 7, 10):
             return True
-
+        if VIMSATI_MANASAGARI and rahu_h == 4 and moon_h in (6, 8):
+            return True
+        if VIMSATI_SARAVALI_10_81:
+            sun = ctx["planets"].get("Sun")
+            if sun is not None:
+                d = (get_sign(sun) - get_sign(moon)) % 12 + 1
+                trines = (1, 5, 9) if VIMSATI_SARAVALI_TRINE_INCLUDES_1 else (5, 9)
+                if d in trines:
+                    return True
         return False
 
     def _check_sage_life_span(self, ctx):
