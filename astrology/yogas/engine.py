@@ -1698,43 +1698,33 @@ class YogaVerifier:
 
     def _check_lagnadhi(self, ctx):
         """
-        Lagnadhi Yoga - BPHS Ch 36
-        Formation: Benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna),
-        without aspect or conjunction of malefics.
-        Effects: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister;
-        learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house).
+        Lagnadhi Yoga - BPHS 36.37.
+        Formation (Arsha): benefics (Mercury, Jupiter, Venus) in the 7th and
+        8th from Lagna (at least one there), with no malefic conjunct them and
+        no malefic aspecting them.
+        Option lagnadhi_houses=[6, 7, 8] gives the Adhi-from-Lagna (Raman/
+        later) reading.
         """
-        # Rule: Benefics in 6, 7, 8 from Lagna w/o Malefics.
-        # User Feedback: Malefic in 7th breaks it.
-        # Check Occupancy 6, 7, 8 by Benefics
-        occupied_by_benefic = False
-        houses_checked = [6, 7, 8]
-
-        # 1. Must have benefics
-        for b in ["Mercury", "Jupiter", "Venus"]:
-            if b not in ctx["planets"]:
-                continue
-            s = get_sign(ctx["planets"][b])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h in houses_checked:
-                occupied_by_benefic = True
-
-        if not occupied_by_benefic:
+        P = ctx["planets"]
+        houses = set(self._opt(ctx, "lagnadhi_houses", [7, 8]))
+        asc = ctx["asc_sign"]
+        bens = [b for b in ("Mercury", "Jupiter", "Venus")
+                if P.get(b) is not None
+                and get_house_num_from_lagna(get_sign(P[b]), asc) in houses]
+        if not bens:
             return False
-
-        # 2. Must NOT have Malefics in those houses (Conjunction check)
-        # Note: Text also says "Aspect", but Aspect is hard to check perfectly without full engine.
-        # Checking Conjunction first.
-        malefics = NATURAL_MALEFICS
-        for m in malefics:
-            if m not in ctx["planets"]:
-                continue
-            s = get_sign(ctx["planets"][m])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h in houses_checked:
-                return False  # Malefic present in Adhi zone -> Broken
-
+        mal = set(NATURAL_MALEFICS)
+        for b in bens:
+            bs = get_sign(P[b])
+            for m in mal:
+                if P.get(m) is not None and get_sign(P[m]) == bs:
+                    return False
+            if mal & set(get_aspects_to_planet(b, P)):
+                return False
         return True
+
+
+
 
     def _check_gaja_kesari(self, ctx):
         """
