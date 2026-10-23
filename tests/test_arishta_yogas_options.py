@@ -130,7 +130,9 @@ def test_shrapit_saturn_at_zero():
 # --- Shashta: Garga option & any ---
 def test_shashta_modes():
     p = dict(P, Jupiter=L(7))  # Aries lagna, Jupiter Scorpio = 8th
-    assert run("shashta-varsha mrityu yoga", p, L(0)) is None
+    assert run("shashta-varsha mrityu yoga", p, L(0)) is not None  # Garga Hora 1.7 default
+    assert run("shashta-varsha mrityu yoga", p, L(0), options={"shashta_mode": "saravali_10_8"}) is None
+    assert run("shashta-varsha mrityu yoga", p, L(0), options={"shashta_garga_houses": (6, 8, 12)}) is not None
     assert run("shashta-varsha mrityu yoga", p, L(0), options={"shashta_mode": "any"}) is not None
 
 # --- pass 4: pluggable paksha, Hora Sara 5.49-5.51, Jataka Tattva pravrajya, Saravali 10.8 ---
@@ -178,7 +180,7 @@ def test_saravali_10_8_label_and_alias():
     import inspect
     src = inspect.getsource(YogaVerifier._check_shashta_varsha_mrityu)
     assert "Saravali 10.8" in src
-    assert YogaVerifier._ARISHTA_DEFAULT_OPTIONS["shashta_mode"] == "saravali_10_8"
+    assert YogaVerifier._ARISHTA_DEFAULT_OPTIONS["shashta_mode"] == "garga_1_7"
 
 # --- pass 5 ---
 def _br(r):

@@ -1339,7 +1339,7 @@ def main():
 
     # 6. Chart Aux & Dosha Analysis
     mangal = check_mangal_dosha(planets, asc)
-    pitra = check_pitra_dosha(planets, asc)
+    pitra = check_pitra_dosha(planets, asc, mandi=upagrahas.get("Mandi"))
     kaalsarp = check_kaalsarp(planets, asc)
 
     # Dasha Balance from Vimsottari Sequence

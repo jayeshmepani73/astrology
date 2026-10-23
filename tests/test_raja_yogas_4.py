@@ -9,10 +9,10 @@ N = V._check_neechabhanga
 
 def test_pd727_lagna_default_both_lords():
     c = ctx(0, {"Sun": 6, "Venus": 3, "Mars": 9})
-    r = N(c, mode="cancellation")["Sun"]
+    r = N(c, mode="cancellation", pd727_reference="lagna")["Sun"]
     assert "PD7.27[lagna]" in r and "PD7.26/7.29=JP7.13" in r
     one = ctx(0, {"Sun": 6, "Venus": 3, "Mars": 1})
-    assert "PD7.27[lagna]" not in N(one, mode="cancellation")["Sun"]
+    assert "PD7.27[lagna]" not in N(one, mode="cancellation", pd727_reference="lagna")["Sun"]
 
 def test_pd727_mutual_option():
     c = ctx(0, {"Sun": 6, "Venus": 1, "Mars": 4})   # Leo is 4th from Taurus
@@ -22,8 +22,8 @@ def test_pd727_mutual_option():
 
 def test_pd727_lagna_or_moon_option():
     c = ctx(0, {"Sun": 6, "Venus": 1, "Mars": 4, "Moon": 1})
-    assert "PD7.27[lagna_or_moon]" in N(c, mode="cancellation", pd727_reference="lagna_or_moon")["Sun"]
-    assert not any(x.startswith("PD7.27") for x in N(c, mode="cancellation")["Sun"])
+    assert "PD7.27[lagna_or_moon]" in N(c, mode="cancellation")["Sun"]  # default
+    assert not any(x.startswith("PD7.27") for x in N(c, mode="cancellation", pd727_reference="lagna")["Sun"])
 
 def test_pd727_bad_reference():
     with pytest.raises(ValueError):

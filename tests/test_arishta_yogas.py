@@ -109,7 +109,8 @@ def test_shashta_varsha_implemented():
     # Taurus lagna, Jupiter in Scorpio? -> 7th; use Aries lagna, Jupiter in Scorpio = 8th
     p = dict(BASE, Jupiter=L(7))
     assert run("shashta-varsha mrityu yoga", p, L(0, 5), options={"shashta_mode": "db_garga"}) is not None
-    assert run("shashta-varsha mrityu yoga", p, L(0, 5)) is None  # default Saravali 10.8
+    assert run("shashta-varsha mrityu yoga", p, L(0, 5)) is not None  # default Garga Hora 1.7
+    assert run("shashta-varsha mrityu yoga", p, L(0, 5), options={"shashta_mode": "saravali_10_8"}) is None
 
 def test_kaalsarp_implemented():
     p = {"Sun": L(1), "Moon": L(2), "Mars": L(3), "Mercury": L(1, 20), "Jupiter": L(4),

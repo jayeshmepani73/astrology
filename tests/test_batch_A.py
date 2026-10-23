@@ -185,7 +185,7 @@ def test_kalpadruma_exalted_outside_kendra():
 def test_kemadruma_bphs_formed():
     # Moon in Aries, Lagna Aries? -> use Lagna Taurus. Planets in 3,5,6,9,11-from-Lagna-free spots
     # Lagna TA; kendras TA,LE,SC,AQ. Moon AR (12th), others must avoid TA/PI (2/12 from Moon), AR, kendras.
-    c = ctx(TA, Moon=AR, Sun=TA, Mars=GE, Mercury=CN, Jupiter=VI, Venus=LI, Saturn=CP)
+    c = ctx(TA, dict(_KOFF), Moon=AR, Sun=TA, Mars=GE, Mercury=CN, Jupiter=VI, Venus=LI, Saturn=CP)
     assert lib("kemadruma yoga", c)
 
 
@@ -195,7 +195,7 @@ def test_kemadruma_conjunct_moon_cancels():
 
 
 def test_kemadruma_sun_in_kendra_does_not_cancel():
-    c = ctx(TA, Moon=AR, Sun=LE, Mars=GE, Mercury=CN, Jupiter=VI, Venus=LI, Saturn=CP)
+    c = ctx(TA, dict(_KOFF), Moon=AR, Sun=LE, Mars=GE, Mercury=CN, Jupiter=VI, Venus=LI, Saturn=CP)
     assert lib("kemadruma yoga", c)
 
 
@@ -268,7 +268,8 @@ def _o(**kw):
 
 
 # Kemadruma without the default cancellations (PD 6.5 / BJ 13.3, JP 7.80)
-_KOFF = {"kema_moon_in_kendra_cancels": False, "kema_jp_bhanga": False}
+_KOFF = {"kema_kendra_from_moon_cancels": False, "kema_moon_in_kendra_cancels": False,
+         "kema_jp_bhanga": False}
 
 
 # ---- engine-wide 0.0 deg ---------------------------------------------------
@@ -342,11 +343,11 @@ def test_adhi_no_malefics_and_min_benefics():
 
 # ---- Kemadruma alternates ------------------------------------------------------
 def test_kema_saravali_aspect_and_hora_sara_kendra_from_moon():
-    c = ctx(AR, Moon=TA, Mars=VI, Jupiter=SC)  # Jupiter 7th from Moon, 8th from Lagna
+    c = ctx(AR, dict(_KOFF), Moon=TA, Mars=VI, Jupiter=SC)  # Jupiter 7th from Moon, 8th from Lagna
     assert lib("kemadruma yoga", c)
-    c["yoga_options"] = _o(kema_aspect_on_moon_cancels=True)
+    c["yoga_options"] = dict(_KOFF, kema_aspect_on_moon_cancels=True)
     assert not lib("kemadruma yoga", c)
-    c["yoga_options"] = _o(kema_kendra_from_moon_cancels=True)
+    c["yoga_options"] = dict(_KOFF, kema_kendra_from_moon_cancels=True)
     assert not lib("kemadruma yoga", c)
 
 
@@ -365,9 +366,9 @@ def test_kema_jp80_needs_jupiter_aspect():
 
 
 def test_kema_manasagari_aspected_by_all():
-    c = ctx(TA, Moon=AR, Mars=LI, Mercury=LI, Jupiter=LI, Venus=LI, Saturn=LI)
+    c = ctx(TA, dict(_KOFF), Moon=AR, Mars=LI, Mercury=LI, Jupiter=LI, Venus=LI, Saturn=LI)
     assert lib("kemadruma yoga", c)
-    c["yoga_options"] = _o(kema_aspected_by_all_cancels=True)
+    c["yoga_options"] = dict(_KOFF, kema_aspected_by_all_cancels=True)
     assert not lib("kemadruma yoga", c)
 
 
@@ -536,9 +537,9 @@ def test_kema_lagna_kendra_switch_bj_jb():
 
 
 def test_kema_conjunction_switch_jb13_7():
-    c = ctx(TA, **_kema_base(Saturn=AR))
+    c = ctx(TA, dict(_KOFF), **_kema_base(Saturn=AR))
     assert not lib("kemadruma yoga", c)
-    c["yoga_options"] = {"kema_conjunction_cancels": False}
+    c["yoga_options"] = dict(_KOFF, kema_conjunction_cancels=False)
     assert lib("kemadruma yoga", c)
 
 

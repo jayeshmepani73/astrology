@@ -109,7 +109,73 @@ def check_mangal_dosha(planets, asc_deg, options=None):
 # ==============================================================================
 
 
-def check_pitra_dosha(planets, asc_deg):
+_SIGN_LORDS = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury",
+               "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
+_PITRA_MALEFICS = ("Sun", "Mars", "Saturn", "Rahu", "Ketu")
+
+
+def check_pitra_dosha(planets, asc_deg, mandi=None, options=None):
+    """Pitra dosha.
+
+    Default mode "jp_8_34" (Jataka Parijata, putra chapter v.34, the verse
+    that names pitr-dosha: "navame papasamyukte mandayukte sutadhipe |
+    trikone mandisamyukte"): a malefic in the 9th, the 5th lord joined with
+    Saturn, and Mandi in a trine (1st, 5th or 9th). Needs Mandi.
+    Option pitra_dosha_mode="bphs_pitrishapa" (BPHS, curses from past births,
+    v.20): Sun in the 5th, debilitated, in a navamsa of Saturn, with malefics
+    on both sides (4th and 6th; Interp. of "parshvayoh").
+    Option "db" (no primary source; only with allow_unsourced_rules): the
+    earlier rule (Sun/Moon with a node, or a node in the 1st, 5th or 9th).
+    """
+    o = options or {}
+    mode = o.get("pitra_dosha_mode", "jp_8_34")
+    if mode == "db":
+        if not o.get("allow_unsourced_rules"):
+            return {"Has_Dosha": False, "Type": "None", "Mode": mode,
+                    "Description": "not evaluated (no primary source)", "Effects": ["None"]}
+        return dict(_pitra_db(planets, asc_deg), Mode=mode)
+    ass = int(asc_deg / 30)
+
+    def h(lon):
+        return (int(lon / 30) - ass) % 12 + 1
+
+    rea = []
+    if mode == "jp_8_34":
+        if mandi is None:
+            return {"Has_Dosha": False, "Type": "None", "Mode": mode,
+                    "Description": "not evaluated (Mandi longitude missing)", "Effects": ["None"]}
+        mal9 = [m for m in _PITRA_MALEFICS if planets.get(m) is not None and h(planets[m]) == 9]
+        l5 = _SIGN_LORDS[(ass + 4) % 12]
+        sat = planets.get("Saturn")
+        l5_sat = l5 != "Saturn" and sat is not None and planets.get(l5) is not None \
+            and int(planets[l5] / 30) == int(sat / 30)
+        mandi_tr = h(mandi) in (1, 5, 9)
+        if mal9 and l5_sat and mandi_tr:
+            rea = [f"Malefic in 9th ({', '.join(mal9)})", f"5th lord {l5} with Saturn",
+                   f"Mandi in house {h(mandi)}"]
+    elif mode == "bphs_pitrishapa":
+        sun = planets.get("Sun")
+        if sun is not None and h(sun) == 5 and int(sun / 30) == 6 \
+                and int(sun * 9 / 30) % 12 in (9, 10):
+            flank = [{m for m in _PITRA_MALEFICS if m != "Sun" and planets.get(m) is not None
+                      and h(planets[m]) == x} for x in (4, 6)]
+            if flank[0] and flank[1]:
+                rea = ["Sun debilitated in the 5th in a Saturn navamsa, hemmed by malefics"]
+    else:
+        raise ValueError(mode)
+    has = bool(rea)
+    return {
+        "Has_Dosha": has,
+        "Type": "Pitru-Dosha" if has else "None",
+        "Mode": mode,
+        "Description": "Pitra Dosha per " + ("Jataka Parijata (putra ch. v.34)" if mode == "jp_8_34" else "BPHS (purvajanma-shapa v.20)")
+        if has
+        else "No Pitra Dosha.",
+        "Effects": rea or ["None"],
+    }
+
+
+def _pitra_db(planets, asc_deg):
     sl, mol, rl, kl = planets["Sun"], planets["Moon"], planets["Rahu"], planets["Ketu"]
     ass = int(asc_deg / 30)
 

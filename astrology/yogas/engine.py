@@ -2184,7 +2184,8 @@ class YogaVerifier:
           (b) conjunct the Moon, or
           (c) in a kendra from the Lagna.
         Options (non-Arsha unless stated; default off unless stated):
-          kema_kendra_from_moon_cancels - Phaladeepika 6.5 "some say";
+          kema_kendra_from_moon_cancels (default True) - Phaladeepika 6.5
+              ("kathitah", the text's own voice);
               Hora Sara 19.8: a planet in a kendra from the Moon cancels.
           kema_moon_in_kendra_cancels (default True) - Phaladeepika 6.5, Brihat Jataka 13.3 / Sarvartha
               Chintamani 9.1.7: the Moon itself in a kendra cancels.
@@ -2192,7 +2193,7 @@ class YogaVerifier:
               adrishte"): any planet (non-Sun) aspecting the Moon cancels.
           kema_aspected_by_all_cancels - Manasagari 4.13.1: the Moon
               aspected by all the (non-luminary) planets cancels.
-          Default ON: kema_moon_in_kendra_cancels and kema_jp_bhanga (the
+          Default ON: kema_kendra_from_moon_cancels, kema_moon_in_kendra_cancels and kema_jp_bhanga (the
           cancellation verses PD 6.5, BJ 13.3, JP 7.80). The result both
           WITH and WITHOUT cancellation is kept in ctx["kemadruma_detail"]
           and YogaVerifier.kemadruma_detail.
@@ -2267,9 +2268,9 @@ class YogaVerifier:
                 and "Jupiter" not in asp_moon:
             formed = True
         cancel = []
-        if self._opt(ctx, "kema_kendra_from_moon_cancels", False) and \
+        if self._opt(ctx, "kema_kendra_from_moon_cancels", True) and \
                 any(check_kendra(self._rel_house(ms, get_sign(P[p]))) for p in others):
-            cancel.append("kendra_from_moon (PD 6.5 some say)")
+            cancel.append("kendra_from_moon (PD 6.5)")
         if self._opt(ctx, "kema_moon_in_kendra_cancels", True) and check_kendra(mh):
             cancel.append("moon_in_kendra (PD 6.5, BJ 13.3)")
         if self._opt(ctx, "kema_aspect_on_moon_cancels", False):
@@ -2355,6 +2356,11 @@ class YogaVerifier:
               benefic when waxing - pass False to exclude the Moon).
           amala_exclusive (default True). False = Jataka Parijata 7.118: a
               benefic in the 10th suffices (other occupants allowed).
+          amala_occupants (default "grahas_plus_nodes": BPHS 36.5 with 3.11,
+              Rahu and Ketu are krura and break "kevala shubha");
+              "seven_grahas" = BJ 2.5 papa list (nodes not counted).
+          amala_reference (default "lagna_or_moon": JP 7.119 "lagnad va
+              chandralagnad va"; BPHS 36.5 "tatha"); "lagna" or "moon".
         Effects: lasting fame, honoured by rulers, virtuous, charitable.
         """
         P = ctx["planets"]
@@ -2362,19 +2368,24 @@ class YogaVerifier:
         if not (self._opt(ctx, "amala_moon_as_benefic", True) and self._moon_is_benefic(ctx)):
             bens.discard("Moon")
         exclusive = self._opt(ctx, "amala_exclusive", True)
+        seven = self._opt(ctx, "amala_occupants", "grahas_plus_nodes") == "seven_grahas"
+        aref = self._opt(ctx, "amala_reference", "lagna_or_moon")
 
         def ok(ref_sign, exclude):
             occ = [
                 p for p, lon in P.items()
                 if p != exclude and lon is not None
                 and self._rel_house(ref_sign, get_sign(lon)) == 10
+                and not (seven and p in ("Rahu", "Ketu"))
             ]
             if exclusive:
                 return bool(occ) and all(p in bens for p in occ)
             return any(p in bens for p in occ)
 
-        if ok(ctx["asc_sign"], None):
+        if aref in ("lagna_or_moon", "lagna") and ok(ctx["asc_sign"], None):
             return True
+        if aref == "lagna":
+            return False
         mon = P.get("Moon")
         return mon is not None and ok(get_sign(mon), "Moon")
 
@@ -2587,7 +2598,7 @@ class YogaVerifier:
             return True
         return p == "Moon" and not self._is_benefic(ctx, p)
 
-    def _neechabhanga_rules(self, ctx, p, pd727_reference="lagna", include_pd_7_30=False,
+    def _neechabhanga_rules(self, ctx, p, pd727_reference="lagna_or_moon", include_pd_7_30=False,
                             include_pd_7_28_aspect=False, include_exalted_here_variant=False,
                             include_self_in_kendra=False, include_jp_7_14=False):
         """Rule ids satisfied for debilitated planet p (empty list if none / not debilitated).
@@ -2599,7 +2610,8 @@ class YogaVerifier:
           PD 7.29 (l.713-716): same, "vilagnAd ... chandrAd vA".
           PD 7.27 (l.709-710): "tadrAshyadhipas taduchchapaH kendre" - both lords
           in kendra; reference unstated (Interp.): pd727_reference =
-          "lagna" (default) | "lagna_or_moon" | "mutual" (Sastri's English
+          "lagna_or_moon" (default, Interp.: the reference the neighbouring
+          verses 7.26/7.29 state) | "lagna" | "mutual" (Sastri's English
           "mutually"; no parasparam/anyonyam in the Sanskrit).
           PD 7.30 (l.717-718), option: "nIchochchabheshau dvAv eka eva vA
           kendrasthash chet" - both, or even one; reference unstated, follows
@@ -2666,7 +2678,7 @@ class YogaVerifier:
           chakravartI bhavet"; True if any debilitated graha meets a rule.
         mode="cancellation": dict {planet: [rule ids]} of debilitated planets
           whose fall is cancelled ({} = none).
-        opts: see _neechabhanga_rules (pd727_reference default "lagna", Interp.).
+        opts: see _neechabhanga_rules (pd727_reference default "lagna_or_moon", Interp.).
         """
         res = {}
         for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
@@ -6496,9 +6508,13 @@ class YogaVerifier:
         "jaimini_kakshya": True,
         # Arishta-bhanga BPHS 10.5 day/night by Sun in houses 7-12 (whole sign).
         "arishta_bhanga_10_5": True,
-        # Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched). "saravali_10_8"
-        # (default; old alias "saravali_10_7" accepted; JB 15 parallel number unverified), "jp_4_44", "db_garga", or "any".
-        "shashta_mode": "saravali_10_8",
+        # Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched).
+        # "garga_1_7" (default; Garga Hora 1.7 Eng. = 1.5 Pathak: Jupiter in a sign
+        # of Mars in the 2nd, 6th or 8th; old alias "db_garga"), "saravali_10_8"
+        # (Saravali 10.9 in the 1907 ed.; literal reading never fires), "jp_4_44", or "any".
+        "shashta_mode": "garga_1_7",
+        # Garga houses: (2, 6, 8) Sanskrit "dvitiyakah"; (6, 8, 12) Pathak's Hindi.
+        "shashta_garga_houses": (2, 6, 8),
         # Gulika adverse houses: (1,) BPHS 25.62 / PD 25.8 default; (1, 7) adds BPHS 25.68.
         "gulika_houses": (1,),
         # Kaal Sarp: "longitude" (default) or "same_sign_breaks" (Raman: a planet in the
@@ -7306,7 +7322,9 @@ class YogaVerifier:
 
     def _check_shashta_varsha_mrityu(self, ctx):
         """Death within six years. No BPHS rule (ch. 9 has none).
-        saravali_10_8 (default; book verse 10.8 = vedicpupil page index 7; earlier cited
+        garga_1_7 (default): see db_garga below; houses from option
+          shashta_garga_houses (default (2, 6, 8); (6, 8, 12) Pathak's Hindi).
+        saravali_10_8 (option; book verse 10.8 = vedicpupil page index 7; earlier cited
           wrongly as 10.7; JB 15 parallel unverified): Venus in a sign of the Sun or Moon
           (Leo/Cancer), aspected by ALL natural benefics (Jupiter, Mercury), each placed in
           the 12th, 6th or 8th. (Moon not counted: it rules the sign group; flagged.)
@@ -7333,9 +7351,9 @@ class YogaVerifier:
                     l1 in pl and l1 != "Moon" and \
                     self._sign_aspected_by(get_sign(pl[l1]), pl, ["Moon"]):
                 br.append("JP 4.44")
-        if mode in ("db_garga", "any") and "Jupiter" in pl:
+        if mode in ("garga_1_7", "db_garga", "any") and "Jupiter" in pl:
             js = get_sign(pl["Jupiter"])
-            if js in (0, 7) and self._house_of("Jupiter", ctx) in (2, 6, 8):
+            if js in (0, 7) and self._house_of("Jupiter", ctx) in tuple(self._cls_opt("shashta_garga_houses")):
                 br.append("Garga Hora 1.7")
         return {"is_formed": True, "branches": br} if br else False
 
