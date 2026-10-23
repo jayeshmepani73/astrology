@@ -150,7 +150,7 @@ def get_sayanaadi_avastha(planet, lon, birth_data, name_first_syllable_value=1):
     n = zodiac_segment(lon, 108) % 9 + 1
 
     moon_lon = birth_data["planets"].get("Moon")
-    if not moon_lon:
+    if moon_lon is None:
         return None
     a = nakshatra_index(moon_lon) + 1
 
