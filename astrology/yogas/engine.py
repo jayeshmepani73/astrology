@@ -666,205 +666,74 @@ class YogaVerifier:
 
     def _check_bhadra(self, ctx):
         """
-        Bhadra Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
-        Formation: MERCURY in Kendra (1/4/7/10) in own sign (Gemini/Virgo) or exaltation (Virgo).
-        Must not be combust (<14° from Sun). One of 5 Pancha Mahapurusha yogas - intellectual excellence.
-        Effects: The native possesses high intelligence and sharp analytical mind; exceptional communication and writing skills;
-        rational, logical thinking ability; articulate and persuasive in speech; success in business, law, teaching, journalism, IT, or commerce;
-        accumulated wealth through intellectual pursuits; luxurious, comfortable life; compassionate and helpful nature; self-dependent attitude.
-        Context: Named 'Bhadra' meaning 'auspicious/blessed,' it indicates intellectual excellence.
+        Bhadra Yoga - BPHS 75.1; Phaladeepika 6.1 (Pancha Mahapurusha, Mercury).
+        Formation: Mercury strong, in own/exaltation sign, in a kendra from Lagna.
+        See _check_mahapurusha for the strength gate and options.
         """
-        # Check if Mercury is in a Kendra
-        mercury = ctx["planets"].get("Mercury")
-        if not mercury:
-            return False
+        return self._check_mahapurusha("Mercury", ctx)
 
-        # Check if Mercury is in Kendra
-        mer_house = get_house_num_from_lagna(get_sign(mercury), ctx["asc_sign"])
-        if not check_kendra(mer_house):
-            return False
 
-        # Check if Mercury is in own sign (Gemini/Virgo) or exaltation (Virgo)
-        mer_sign = get_sign(mercury)
-        # Mercury owns Gemini (2) and Virgo (5), and is exalted in Virgo (5)
-        if mer_sign not in [2, 5]:  # Gemini or Virgo
-            return False
 
-        # Check if Mercury is combust (within 14 degrees of Sun)
-        sun = ctx["planets"].get("Sun")
-        if sun:
-            # Calculate the difference between Mercury and Sun
-            diff = abs(mercury - sun)
-            if diff > 180:
-                diff = 360 - diff
-            if diff < COMBUSTION_ORBS["Mercury"]:  # Within combustion range
-                return False
-
-        return True
 
     def _check_hamsa(self, ctx):
         """
-        Hamsa Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
-        Formation: JUPITER in Kendra (1/4/7/10) in own signs (Sagittarius/Pisces) or exaltation (Cancer).
-        Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - wisdom/spirituality.
-        Effects: The native possesses exceptional wisdom and philosophical intellect; strong spiritual inclinations and moral integrity;
-        respected as a guide, teacher, or mentor; prosperity and good fortune; high political or government positions possible;
-        compassionate, generous, and ethical nature; long lifespan and good health; valued for counsel and guidance;
-        may have a melodious voice; marks of sacred symbols on palms.
+        Hamsa Yoga - BPHS 75.1; Phaladeepika 6.1 (Pancha Mahapurusha, Jupiter).
+        Formation: Jupiter strong, in own/exaltation sign, in a kendra from Lagna.
+        See _check_mahapurusha for the strength gate and options.
         """
-        # Check if Jupiter is in a Kendra
-        jupiter = ctx["planets"].get("Jupiter")
-        if not jupiter:
-            return False
+        return self._check_mahapurusha("Jupiter", ctx)
 
-        # Check if Jupiter is in Kendra
-        jup_house = get_house_num_from_lagna(get_sign(jupiter), ctx["asc_sign"])
-        if not check_kendra(jup_house):
-            return False
 
-        # Check if Jupiter is in own signs (Sagittarius/Pisces) or exaltation (Cancer)
-        jup_sign = get_sign(jupiter)
-        # Jupiter owns Sagittarius (8) and Pisces (11), and is exalted in Cancer (3)
-        if jup_sign not in [8, 11, 3]:  # Sagittarius, Pisces, or Cancer
-            return False
 
-        # Check if Jupiter is combust (within 11 degrees of Sun per BPHS)
-        sun = ctx["planets"].get("Sun")
-        if sun:
-            # Calculate the difference between Jupiter and Sun
-            diff = abs(jupiter - sun)
-            if diff > 180:
-                diff = 360 - diff
-            if diff < COMBUSTION_ORBS["Jupiter"]:  # Within combustion range
-                return False
-
-        return True
 
     def _check_malavya(self, ctx):
         """
-        Malavya Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
-        Formation: VENUS in Kendra (1/4/7/10) in own signs (Taurus/Libra) or exaltation (Pisces).
-        Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - luxury/artistic excellence.
-        Effects: The native possesses artistic talents and appreciation for beauty; luxury and comfort in life;
-        success in creative fields like art, music, dance; attracts wealth through aesthetic pursuits;
-        charming personality; romantic and affectionate nature; enjoys sensual pleasures;
-        gains from feminine influences; may have fair complexion; graceful movements.
+        Malavya Yoga - BPHS 75.1; Phaladeepika 6.1 (Pancha Mahapurusha, Venus).
+        Formation: Venus strong, in own/exaltation sign, in a kendra from Lagna.
+        See _check_mahapurusha for the strength gate and options.
         """
-        # Check if Venus is in a Kendra
-        venus = ctx["planets"].get("Venus")
-        if not venus:
-            return False
+        return self._check_mahapurusha("Venus", ctx)
 
-        # Check if Venus is in Kendra
-        ven_house = get_house_num_from_lagna(get_sign(venus), ctx["asc_sign"])
-        if not check_kendra(ven_house):
-            return False
 
-        # Check if Venus is in own signs (Taurus/Libra) or exaltation (Pisces)
-        ven_sign = get_sign(venus)
-        # Venus owns Taurus (1) and Libra (6), and is exalted in Pisces (11)
-        if ven_sign not in [1, 6, 11]:  # Taurus, Libra, or Pisces
-            return False
 
-        # Check if Venus is combust (within 10 degrees of Sun)
-        sun = ctx["planets"].get("Sun")
-        if sun:
-            # Calculate the difference between Venus and Sun
-            diff = abs(venus - sun)
-            if diff > 180:
-                diff = 360 - diff
-            if diff < COMBUSTION_ORBS["Venus"]:  # Within combustion range
-                return False
-
-        return True
 
     def _check_sasa(self, ctx):
         """
-        Sasa Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
-        Formation: SATURN in Kendra (1/4/7/10) in own signs (Capricorn/Aquarius) or exaltation (Libra).
-        Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - discipline/power excellence.
-        Effects: The native possesses discipline, hard work, and perseverance; gains success through sustained effort;
-        authority and responsibility; leadership in organizational structures; patience and endurance;
-        material success through systematic approaches; respect earned through dedication;
-        ability to handle difficult situations; gains through service to others;
-        recognition for hard work and commitment.
+        Sasa Yoga - BPHS 75.1; Phaladeepika 6.1 (Pancha Mahapurusha, Saturn).
+        Formation: Saturn strong, in own/exaltation sign, in a kendra from Lagna.
+        See _check_mahapurusha for the strength gate and options.
         """
-        # Check if Saturn is in a Kendra
-        saturn = ctx["planets"].get("Saturn")
-        if not saturn:
-            return False
+        return self._check_mahapurusha("Saturn", ctx)
 
-        # Check if Saturn is in Kendra
-        sat_house = get_house_num_from_lagna(get_sign(saturn), ctx["asc_sign"])
-        if not check_kendra(sat_house):
-            return False
 
-        # Check if Saturn is in own signs (Capricorn/Aquarius) or exaltation (Libra)
-        sat_sign = get_sign(saturn)
-        # Saturn owns Capricorn (9) and Aquarius (10), and is exalted in Libra (6)
-        if sat_sign not in [9, 10, 6]:  # Capricorn, Aquarius, or Libra
-            return False
 
-        # Check if Saturn is combust (within 15 degrees of Sun)
-        sun = ctx["planets"].get("Sun")
-        if sun:
-            # Calculate the difference between Saturn and Sun
-            diff = abs(saturn - sun)
-            if diff > 180:
-                diff = 360 - diff
-            if diff < COMBUSTION_ORBS["Saturn"]:  # Within combustion range
-                return False
-
-        return True
 
     def _check_ruchaka(self, ctx):
         """
-        Ruchaka Yoga - BPHS Ch 75 (One of the 5 Pancha Mahapurusha Yogas)
-        Formation: MARS in Kendra (1/4/7/10) in own signs (Aries/Scorpio) or exaltation (Capricorn).
-        Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - courage/excellence.
-        Effects: The native possesses courage, valor, and determination; leadership in military or combat situations;
-        success in competitive fields; physical strength and stamina; ability to overcome obstacles;
-        authoritative nature; success through bold initiatives; gains through service in defense or security;
-        respect earned through bravery; ability to protect and defend others; strong willpower.
+        Ruchaka Yoga - BPHS 75.1; Phaladeepika 6.1 (Pancha Mahapurusha, Mars).
+        Formation: Mars strong, in own/exaltation sign, in a kendra from Lagna.
+        See _check_mahapurusha for the strength gate and options.
         """
-        # Check if Mars is in a Kendra
-        mars = ctx["planets"].get("Mars")
-        if not mars:
-            return False
+        return self._check_mahapurusha("Mars", ctx)
 
-        # Check if Mars is in Kendra
-        mar_house = get_house_num_from_lagna(get_sign(mars), ctx["asc_sign"])
-        if not check_kendra(mar_house):
-            return False
 
-        # Check if Mars is in own signs (Aries/Scorpio) or exaltation (Capricorn)
-        mar_sign = get_sign(mars)
-        # Mars owns Aries (0) and Scorpio (7), and is exalted in Capricorn (9)
-        if mar_sign not in [0, 7, 9]:  # Aries, Scorpio, or Capricorn
-            return False
 
-        # Check if Mars is combust (within 17 degrees of Sun)
-        sun = ctx["planets"].get("Sun")
-        if sun:
-            # Calculate the difference between Mars and Sun
-            diff = abs(mars - sun)
-            if diff > 180:
-                diff = 360 - diff
-            if diff < COMBUSTION_ORBS["Mars"]:  # Within combustion range
-                return False
-
-        return True
 
     def _check_mahapurusha(self, planet, ctx):
         """
-        Mahapurusha Yoga - BPHS Ch 75
-        Formation: Planet in Own or Exaltation Sign AND in Kendra from Lagna.
-        Five types: Ruchaka (Mars), Bhadra (Mercury), Hamsa (Jupiter), Malavya (Venus), Sasa (Saturn).
-        Effects: Each type has specific characteristics based on the planet involved.
+        Pancha Mahapurusha - BPHS 75.1 ("svabhoccagata-kendrasthair balibhih
+        kujadibhih"), Phaladeepika 6.1, Raman 300.
+        Formation: the planet in its own or exaltation sign AND in a kendra
+        (1/4/7/10) from Lagna, and strong (balibhih).
+        Strength gate: not combust (planetary_states when supplied, else the
+        engine orbs incl. retrograde orbs). "balibhih" is the textual basis;
+        combustion as the operative test is an interpretation -
+        option mahapurusha_combust_gate (default True).
+        Option mahapurusha_from_moon (default False): Phaladeepika 6.4 also
+        counts the kendras from the Moon.
         """
-        # Rule: Planet in Own or Exaltation Sign AND in Kendra from Lagna.
         p_lon = ctx["planets"].get(planet)
-        if not p_lon:
+        if p_lon is None:
             return False
         s_idx = get_sign(p_lon)
         valid_signs = {
@@ -876,8 +745,19 @@ class YogaVerifier:
         }
         if s_idx not in valid_signs.get(planet, []):
             return False
-        h_num = get_house_num_from_lagna(s_idx, ctx["asc_sign"])
-        return check_kendra(h_num)
+        in_kendra = check_kendra(get_house_num_from_lagna(s_idx, ctx["asc_sign"]))
+        if not in_kendra and self._opt(ctx, "mahapurusha_from_moon", False):
+            mon = ctx["planets"].get("Moon")
+            if mon is not None:
+                in_kendra = check_kendra(self._rel_house(get_sign(mon), s_idx))
+        if not in_kendra:
+            return False
+        if self._opt(ctx, "mahapurusha_combust_gate", True) and self._combust_state(planet, ctx):
+            return False
+        return True
+
+
+
 
     def _check_sunapha(self, ctx):
         """
