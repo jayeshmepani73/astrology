@@ -1513,31 +1513,151 @@
       "strength_conditions": []
     },
     {
-      "name": "Isharafa Yoga",
-      "description": "Isharafa Yoga represents separation rather than application \u2014 i.e., the planets are moving away from the exactitude of an aspect instead of toward it. In Tajika logic, separation often indicates that the matter has already occurred, is slipping away, or cannot be perfected in the coming period unless repeated by new applying links.",
+      "name": "Ithasala Yoga",
+      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Faster planet is **Separating** from a Slower planet. **Past event or failure indicator.**",
+      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
       "cancellation_rules": [
-        "If another stronger Ithasala forms with key significators, Isharafa becomes a past phase and not final outcome.",
-        "If supportive Kamboola links exist, separation can sometimes mean partial completion already achieved."
+        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
+        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
+        "If Durpaha dominates, completion becomes difficult even if application exists."
       ],
       "strength_conditions": [
-        "More harmful when malefics dominate the separating pair.",
-        "Less harmful when separation is between benefics and benefic reception exists."
+        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
+        "Stronger if Moon supports (by aspect or Kamboola linkage).",
+        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
+      ],
+      "strength_analysis": {
+        "swifter": "Moon",
+        "slower": "Jupiter",
+        "orb": 12.0,
+        "aspect": "friendly_secret",
+        "count": 3,
+        "swifter_deg": 5.253086243547614,
+        "slower_deg": 4.32873674125301,
+        "diff": 0.9243495022946036,
+        "type": "itthasala_within_one_degree_past",
+        "strength20": 18.45941749617566,
+        "pair": [
+          "Jupiter",
+          "Moon"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Duphali-Kuttha Yoga",
+      "description": "Duphali-Kuttha Yoga is a Tajika yoga indicating dual-fruit outcome: either (a) the matter gives two-phase results, or (b) the event produces both immediate and secondary benefits. It often indicates a result that manifests with additional gain or parallel outcome.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "A planet is **Strong** (Exalted/Own) and transmits strength to another. **Dual results or secondary benefits.**",
+      "cancellation_rules": [
+        "If malefics dominate, the second fruit becomes burden/extra responsibility rather than benefit."
+      ],
+      "strength_conditions": [
+        "Stronger if benefics dominate and support the chain planets."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "slower": "Jupiter",
+        "swifter": "Moon",
+        "alternate_commentator_swifter_dignified": false,
+        "pair": [
+          "Jupiter",
+          "Moon"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Dutthottha-Davira Yoga",
+      "description": "Dutthottha-Davira Yoga is a Tajika yoga describing troubled perfection \u2014 the matter can proceed but in a problematic, conflict-heavy, or damage-with-result way. It often points to complications, reversals, or disputes around the event. Effects: legal tension, hostile negotiations, uneasy deals, results that require struggle, completion that comes with side effects.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord or Significator is **Weak** (Combust/Debilitated) or in 6/8/12. **Troubled execution or conflict.**",
+      "cancellation_rules": [
+        "Strong benefic protections can reduce side-effects to minor inconvenience."
+      ],
+      "strength_conditions": [
+        "Severity increases when Mars/Saturn/Rahu dominate."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "matches": [
+          {
+            "form": 1,
+            "significator": "Moon",
+            "helper": "Mars"
+          }
+        ],
+        "unverified": [
+          "'weak' operationalised as fall or enemy domicile"
+        ],
+        "pair": [
+          "Jupiter",
+          "Moon"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
       ],
       "strength_analysis": {
         "pair": [
           "Jupiter",
           "Moon"
         ],
-        "aspect": "Friendly",
-        "degrees": [
-          "4.33\u00b0",
-          "5.25\u00b0"
-        ],
         "is_formed": true,
-        "note": "Separating aspect - event past or failing."
+        "planets": {
+          "Jupiter": {
+            "formed": true,
+            "planet": "Jupiter",
+            "reasons": [
+              "malefic contact: Mars,Saturn,Sun",
+              "itthasala with fallen Moon"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Moon": {
+            "formed": true,
+            "planet": "Moon",
+            "reasons": [
+              "malefic contact: Mars,Sun",
+              "itthasala with fallen Mars",
+              "itthasala with fallen Jupiter"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
     }
   ]

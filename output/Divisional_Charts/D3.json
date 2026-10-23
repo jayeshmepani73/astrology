@@ -1569,31 +1569,134 @@
         "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
       ],
       "strength_analysis": {
+        "swifter": "Venus",
+        "slower": "Saturn",
+        "orb": 7.0,
+        "aspect": "friendly_open",
+        "count": 5,
+        "swifter_deg": 7.66041506126021,
+        "slower_deg": 13.952134042708366,
+        "diff": 6.291718981448156,
+        "type": "itthasala_ongoing",
+        "strength20": 2.0236600530052686,
+        "strength_beyond_swifter_orb": false,
+        "days_remaining_yadava": 75.50062777737787,
+        "slower_retrograde": false,
         "pair": [
           "Saturn",
           "Venus"
         ],
-        "aspect": "Friendly",
-        "degrees": [
-          "13.95\u00b0",
-          "7.66\u00b0"
-        ],
         "is_formed": true,
-        "strength_level": "Medium"
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
     },
     {
-      "name": "Dutthottha-Davira Yoga",
-      "description": "Dutthottha-Davira Yoga is a Tajika yoga describing troubled perfection \u2014 the matter can proceed but in a problematic, conflict-heavy, or damage-with-result way. It often points to complications, reversals, or disputes around the event. Effects: legal tension, hostile negotiations, uneasy deals, results that require struggle, completion that comes with side effects.",
+      "name": "Khallasara Yoga",
+      "description": "Khallasara Yoga indicates purification or a clear channel between promise and outcome, where the event can manifest without distortion, ambiguity, or interference. In practical prediction, it is treated as an indicator that the matter becomes straightforward and is not entangled in unnecessary complications.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord or Significator is **Weak** (Combust/Debilitated) or in 6/8/12. **Troubled execution or conflict.**",
+      "rule": "Lagna Lord or Significator is in a void (no aspect) but then moves to a **Benefic aspect**. **Purification of outcome.**",
       "cancellation_rules": [
-        "Strong benefic protections can reduce side-effects to minor inconvenience."
+        "If malefics dominate or strong Rudda exists, clarity becomes disturbed."
       ],
       "strength_conditions": [
-        "Severity increases when Mars/Saturn/Rahu dominate."
-      ]
+        "Stronger if benefics dominate and year lords are strong."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "alternate_jirnatajika": false,
+        "pair": [
+          "Saturn",
+          "Venus"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Rudda Yoga",
+      "description": "Rudda Yoga is the Tajika yoga of obstruction. It is one of the most important cancellation/denial indicators because it shows that even when an application/perfection seems possible, something blocks it. Rudda may represent a literal barrier: authority refusal, documentation problem, third-party interference, sudden restriction, or external veto.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "**Ithasala** is formed but one planet is Retrograde or Debilitated. **Stubborn obstruction or denial.**",
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "Stronger when the obstructing planet is Saturn/Mars/Rahu or strongly placed.",
+        "More absolute when it blocks key significators directly."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "reasons": [
+          [
+            "Saturn",
+            "house 6"
+          ]
+        ],
+        "tbh_4_26_timing": null,
+        "unverified": [
+          "'approaching the sun's rays' and 'overcome by a malefic' not operationalised"
+        ],
+        "pair": [
+          "Saturn",
+          "Venus"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Saturn",
+          "Venus"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Saturn": {
+            "formed": true,
+            "planet": "Saturn",
+            "reasons": [
+              "malefic contact: Mars,Sun",
+              "house 6"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Venus": {
+            "formed": true,
+            "planet": "Venus",
+            "reasons": [
+              "malefic contact: Mars,Saturn,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
     },
     {
       "name": "Asura Yoga",

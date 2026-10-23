@@ -1504,6 +1504,97 @@
       ]
     },
     {
+      "name": "Ikkabala Yoga",
+      "description": "Ikkabala Yoga is one of the core Tajika yogas used in annual (Varshaphala) judgment to measure whether two planets are in a condition of 'mutual operative strength' that can carry an event to completion. It is typically judged between (a) the lord/significator of the matter (Karyesha) and (b) the planet representing the agent or the year (e.g., Varsha Lagna lord / Muntha lord / Saham lord). When Ikkabala exists, results become more concrete, practical, and timely.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord and 10th Lord (or Moon) are in a mutually strengthening condition (Mutual Kendra/Trikona or Panapara) without affliction. **Mutual operative strength indicator.**",
+      "cancellation_rules": [
+        "If the same planets are simultaneously involved in heavy obstruction yogas (e.g., Rudda), Ikkabala\u2019s enabling power is reduced.",
+        "If the planets are extremely weak (severe combustion, extreme debility without relief), the yoga becomes theoretical rather than effective."
+      ],
+      "strength_conditions": [
+        "Stronger when both planets are dignified (own/exaltation/moolatrikona) or supported by reception.",
+        "Stronger when both are unafflicted and not hemmed by malefics.",
+        "More event-producing when supported by Ithasala or Kamboola type links."
+      ],
+      "strength_analysis": {
+        "houses": {
+          "Sun": 8,
+          "Moon": 1,
+          "Mars": 4,
+          "Mercury": 2,
+          "Jupiter": 11,
+          "Venus": 5,
+          "Saturn": 10
+        },
+        "mode": "samjnatantra",
+        "source": "ST 2.17 (default); TYS 6.5 (yadava option)",
+        "st": {
+          "ikkavala": true,
+          "induvara": false,
+          "evaluable": true
+        },
+        "yadava": {
+          "ikkavala": true,
+          "induvara": false,
+          "evaluable": true
+        },
+        "ikkavala": true,
+        "induvara": false,
+        "evaluable": true,
+        "is_formed": true,
+        "configuration": "ikkavala"
+      }
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Venus",
+          "Moon"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Venus": {
+            "formed": true,
+            "planet": "Venus",
+            "reasons": [
+              "malefic contact: Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Moon": {
+            "formed": true,
+            "planet": "Moon",
+            "reasons": [
+              "malefic contact: Mars,Saturn"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
       "name": "Dhenu Yoga",
       "description": "Dhenu Yoga is a house-based prosperity yoga describing sustained resources, nourishment, and comfort. The cow (Dhenu) symbolizes continuous support and replenishing wealth. Mechanism: it forms through a strong wealth/accumulation channel and benefic reinforcement, producing steady replenishment rather than fragile gains.",
       "status": "Active",

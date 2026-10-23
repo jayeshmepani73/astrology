@@ -1601,85 +1601,53 @@
       "strength_conditions": []
     },
     {
-      "name": "Ikkabala Yoga",
-      "description": "Ikkabala Yoga is one of the core Tajika yogas used in annual (Varshaphala) judgment to measure whether two planets are in a condition of 'mutual operative strength' that can carry an event to completion. It is typically judged between (a) the lord/significator of the matter (Karyesha) and (b) the planet representing the agent or the year (e.g., Varsha Lagna lord / Muntha lord / Saham lord). When Ikkabala exists, results become more concrete, practical, and timely.",
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord and 10th Lord (or Moon) are in a mutually strengthening condition (Mutual Kendra/Trikona or Panapara) without affliction. **Mutual operative strength indicator.**",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
       "cancellation_rules": [
-        "If the same planets are simultaneously involved in heavy obstruction yogas (e.g., Rudda), Ikkabala\u2019s enabling power is reduced.",
-        "If the planets are extremely weak (severe combustion, extreme debility without relief), the yoga becomes theoretical rather than effective."
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
       ],
       "strength_conditions": [
-        "Stronger when both planets are dignified (own/exaltation/moolatrikona) or supported by reception.",
-        "Stronger when both are unafflicted and not hemmed by malefics.",
-        "More event-producing when supported by Ithasala or Kamboola type links."
-      ]
-    },
-    {
-      "name": "Ithasala Yoga",
-      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
-      "cancellation_rules": [
-        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
-        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
-        "If Durpaha dominates, completion becomes difficult even if application exists."
-      ],
-      "strength_conditions": [
-        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
-        "Stronger if Moon supports (by aspect or Kamboola linkage).",
-        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
+        "Harder when malefics dominate and key planets lack dignity."
       ],
       "strength_analysis": {
         "pair": [
           "Mercury",
           "Jupiter"
-        ],
-        "aspect": "Hostile",
-        "degrees": [
-          "9.94\u00b0",
-          "17.31\u00b0"
         ],
         "is_formed": true,
-        "strength_level": "Medium"
+        "planets": {
+          "Mercury": {
+            "formed": true,
+            "planet": "Mercury",
+            "reasons": [
+              "retrograde",
+              "malefic contact: Mars,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Jupiter": {
+            "formed": true,
+            "planet": "Jupiter",
+            "reasons": [
+              "set",
+              "malefic contact: Mars,Saturn,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
-    },
-    {
-      "name": "Manau Yoga",
-      "description": "Manau Yoga is a Tajika yoga of cooperative exchange \u2014 it indicates that mutual participation, agreement, or interpersonal negotiation is central to fulfillment. In judgment, it often shows that the matter will not happen through unilateral action, but by mutual consent and coordination.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Benefics involved in mutual application/reception. **Success through cooperation and mutual consent.**",
-      "cancellation_rules": [
-        "Afflicted planets produce forced agreements, coercion, or unstable partnerships.",
-        "Rudda can prevent final agreement even if negotiation exists."
-      ],
-      "strength_conditions": [
-        "Stronger if benefics dominate and Moon is strong.",
-        "Stronger if supported by Ithasala or Kamboola."
-      ],
-      "strength_analysis": {
-        "pair": [
-          "Mercury",
-          "Jupiter"
-        ],
-        "aspect": "Hostile",
-        "note": "Success through hard-won cooperation."
-      }
-    },
-    {
-      "name": "Rudda Yoga",
-      "description": "Rudda Yoga is the Tajika yoga of obstruction. It is one of the most important cancellation/denial indicators because it shows that even when an application/perfection seems possible, something blocks it. Rudda may represent a literal barrier: authority refusal, documentation problem, third-party interference, sudden restriction, or external veto.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "**Ithasala** is formed but one planet is Retrograde or Debilitated. **Stubborn obstruction or denial.**",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "Stronger when the obstructing planet is Saturn/Mars/Rahu or strongly placed.",
-        "More absolute when it blocks key significators directly."
-      ]
     }
   ]
 }

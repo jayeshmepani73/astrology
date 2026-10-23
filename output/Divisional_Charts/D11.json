@@ -1539,6 +1539,53 @@
       "rule": "Jupiter in Kendra from 9th Lord AND Lord 11 in Kendra from Lord 2 (simplified variant per user request).",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Saturn",
+          "Venus"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Saturn": {
+            "formed": true,
+            "planet": "Saturn",
+            "reasons": [
+              "malefic contact: Mars"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Venus": {
+            "formed": true,
+            "planet": "Venus",
+            "reasons": [
+              "malefic contact: Mars,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
     }
   ]
 }

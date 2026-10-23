@@ -1502,6 +1502,166 @@
       "strength_conditions": []
     },
     {
+      "name": "Ithasala Yoga",
+      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
+      "cancellation_rules": [
+        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
+        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
+        "If Durpaha dominates, completion becomes difficult even if application exists."
+      ],
+      "strength_conditions": [
+        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
+        "Stronger if Moon supports (by aspect or Kamboola linkage).",
+        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
+      ],
+      "strength_analysis": {
+        "swifter": "Sun",
+        "slower": "Mars",
+        "orb": 15.0,
+        "aspect": "friendly_secret",
+        "count": 3,
+        "swifter_deg": 0.0,
+        "slower_deg": 0.0,
+        "diff": 0.0,
+        "type": "itthasala_perfected",
+        "strength20": 20.0,
+        "strength_beyond_swifter_orb": false,
+        "days_remaining_yadava": 0.0,
+        "slower_retrograde": false,
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Manau Yoga",
+      "description": "Manau Yoga is a Tajika yoga of cooperative exchange \u2014 it indicates that mutual participation, agreement, or interpersonal negotiation is central to fulfillment. In judgment, it often shows that the matter will not happen through unilateral action, but by mutual consent and coordination.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Benefics involved in mutual application/reception. **Success through cooperation and mutual consent.**",
+      "cancellation_rules": [
+        "Afflicted planets produce forced agreements, coercion, or unstable partnerships.",
+        "Rudda can prevent final agreement even if negotiation exists."
+      ],
+      "strength_conditions": [
+        "Stronger if benefics dominate and Moon is strong.",
+        "Stronger if supported by Ithasala or Kamboola."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "matches": [
+          {
+            "malefic": "Saturn",
+            "robs": "Sun",
+            "aspect": "inimical_open",
+            "diff": 0.0,
+            "rule": "TYS 6.19 / MJ 3.8"
+          }
+        ],
+        "alternate_matches": [
+          {
+            "malefic": "Saturn",
+            "with": "Sun",
+            "type": "itthasala_perfected",
+            "rule": "Haribhatta"
+          }
+        ],
+        "unverified": [
+          "second limb (malefic in house of the matter taking light) needs the karya house"
+        ],
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Kamboola Yoga",
+      "description": "Kamboola Yoga is the Tajika yoga of supporting confirmation \u2014 it indicates that a matter is not only promised but also receives backing from an enabling chain, often involving the Moon as a transmitter of light or confirmation factor. Effects: increased certainty, practical realization, better public/social visibility of the event, and reduced ambiguity.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "**Ithasala** exists between two planets, and the **Moon** aspects one or both, confirming the result. **Strong confirmation.**",
+      "cancellation_rules": [
+        "If Moon is heavily afflicted or weak, Kamboola becomes unreliable.",
+        "If Rudda blocks the chain, confirmation does not lead to completion."
+      ],
+      "strength_conditions": [
+        "Strong Moon, benefic support, and dignified promise planets increase event certainty."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "moon_with": [
+          "Mars"
+        ],
+        "moon_with_both": false,
+        "moon_class": "inferior",
+        "grades": {
+          "Mars": "inferior/inferior",
+          "Sun": "inferior/inferior"
+        },
+        "strength20": null,
+        "strength_components": [
+          20.0,
+          20.0
+        ],
+        "insignificant_ST_2_53": false,
+        "note": "superior/superior standard requires Moon with both (Balabhadra); Yadava TYS 6.24 accepts either",
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Rudda Yoga",
+      "description": "Rudda Yoga is the Tajika yoga of obstruction. It is one of the most important cancellation/denial indicators because it shows that even when an application/perfection seems possible, something blocks it. Rudda may represent a literal barrier: authority refusal, documentation problem, third-party interference, sudden restriction, or external veto.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "**Ithasala** is formed but one planet is Retrograde or Debilitated. **Stubborn obstruction or denial.**",
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "Stronger when the obstructing planet is Saturn/Mars/Rahu or strongly placed.",
+        "More absolute when it blocks key significators directly."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "reasons": [
+          [
+            "Sun",
+            "house 12"
+          ]
+        ],
+        "tbh_4_26_timing": null,
+        "unverified": [
+          "'approaching the sun's rays' and 'overcome by a malefic' not operationalised"
+        ],
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
       "name": "Durpaha Yoga",
       "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
       "status": "Active",
@@ -1512,7 +1672,46 @@
       ],
       "strength_conditions": [
         "Harder when malefics dominate and key planets lack dignity."
-      ]
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Mars": {
+            "formed": true,
+            "planet": "Mars",
+            "reasons": [
+              "malefic contact: Saturn,Sun",
+              "itthasala with fallen Sun",
+              "itthasala with fallen Mercury",
+              "itthasala with fallen Saturn"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Sun": {
+            "formed": true,
+            "planet": "Sun",
+            "reasons": [
+              "malefic contact: Mars,Saturn",
+              "house 12",
+              "itthasala with fallen Saturn"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
     },
     {
       "name": "Dhenu Yoga",

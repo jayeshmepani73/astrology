@@ -1628,56 +1628,127 @@
       ]
     },
     {
-      "name": "Isharafa Yoga",
-      "description": "Isharafa Yoga represents separation rather than application \u2014 i.e., the planets are moving away from the exactitude of an aspect instead of toward it. In Tajika logic, separation often indicates that the matter has already occurred, is slipping away, or cannot be perfected in the coming period unless repeated by new applying links.",
+      "name": "Ithasala Yoga",
+      "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Faster planet is **Separating** from a Slower planet. **Past event or failure indicator.**",
+      "rule": "Faster planet is **Applying** to a Slower planet within Orb and mutually aspecting (Vartamana). **Primary indicator of event fruition.**",
       "cancellation_rules": [
-        "If another stronger Ithasala forms with key significators, Isharafa becomes a past phase and not final outcome.",
-        "If supportive Kamboola links exist, separation can sometimes mean partial completion already achieved."
+        "If Rudda Yoga blocks the application, Ithasala becomes non-fruitful or delayed.",
+        "If the applying planet becomes severely combust/debilitated before perfection, the event weakens.",
+        "If Durpaha dominates, completion becomes difficult even if application exists."
       ],
       "strength_conditions": [
-        "More harmful when malefics dominate the separating pair.",
-        "Less harmful when separation is between benefics and benefic reception exists."
+        "Stronger if the applying planet is benefic or well-placed and receives dignity/reception.",
+        "Stronger if Moon supports (by aspect or Kamboola linkage).",
+        "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
+      ],
+      "strength_analysis": {
+        "swifter": "Moon",
+        "slower": "Mercury",
+        "orb": 12.0,
+        "aspect": "friendly_open",
+        "count": 5,
+        "swifter_deg": 22.87962936532142,
+        "slower_deg": 22.4782684798883,
+        "diff": 0.401360885433121,
+        "type": "itthasala_within_one_degree_past",
+        "strength20": 19.3310651909448,
+        "pair": [
+          "Mercury",
+          "Moon"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Rudda Yoga",
+      "description": "Rudda Yoga is the Tajika yoga of obstruction. It is one of the most important cancellation/denial indicators because it shows that even when an application/perfection seems possible, something blocks it. Rudda may represent a literal barrier: authority refusal, documentation problem, third-party interference, sudden restriction, or external veto.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "**Ithasala** is formed but one planet is Retrograde or Debilitated. **Stubborn obstruction or denial.**",
+      "cancellation_rules": [],
+      "strength_conditions": [
+        "Stronger when the obstructing planet is Saturn/Mars/Rahu or strongly placed.",
+        "More absolute when it blocks key significators directly."
+      ],
+      "strength_analysis": {
+        "formed": true,
+        "reasons": [
+          [
+            "Mercury",
+            "retrograde"
+          ],
+          [
+            "Moon",
+            "house 6"
+          ]
+        ],
+        "tbh_4_26_timing": "delay_then_success",
+        "unverified": [
+          "'approaching the sun's rays' and 'overcome by a malefic' not operationalised"
+        ],
+        "pair": [
+          "Mercury",
+          "Moon"
+        ],
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
       ],
       "strength_analysis": {
         "pair": [
           "Mercury",
           "Moon"
         ],
-        "aspect": "Friendly",
-        "degrees": [
-          "22.48\u00b0",
-          "22.88\u00b0"
-        ],
         "is_formed": true,
-        "note": "Separating aspect - event past or failing."
+        "planets": {
+          "Mercury": {
+            "formed": true,
+            "planet": "Mercury",
+            "reasons": [
+              "retrograde",
+              "malefic contact: Mars,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Moon": {
+            "formed": true,
+            "planet": "Moon",
+            "reasons": [
+              "malefic contact: Saturn,Sun",
+              "house 6"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
-    },
-    {
-      "name": "Duphali-Kuttha Yoga",
-      "description": "Duphali-Kuttha Yoga is a Tajika yoga indicating dual-fruit outcome: either (a) the matter gives two-phase results, or (b) the event produces both immediate and secondary benefits. It often indicates a result that manifests with additional gain or parallel outcome.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "A planet is **Strong** (Exalted/Own) and transmits strength to another. **Dual results or secondary benefits.**",
-      "cancellation_rules": [
-        "If malefics dominate, the second fruit becomes burden/extra responsibility rather than benefit."
-      ],
-      "strength_conditions": [
-        "Stronger if benefics dominate and support the chain planets."
-      ]
-    },
-    {
-      "name": "Kuttha Yoga",
-      "description": "Kuttha Yoga is a judgment yoga about how planets deliver results: it emphasizes that when Kuttha is present, planets deliver outcomes strictly according to their strength (bala), dignity, and operational capacity. Effects: strong planets give clearly; weak planets fail; mixed planets give mixed outcomes.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord is **Strong** (Own/Exalted/Moolatrikona), ensuring results based on strength. **Direct outcome indicator.**",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "The stronger the key significator planet, the more literal and direct the outcome."
-      ]
     },
     {
       "name": "Khyati Yoga",

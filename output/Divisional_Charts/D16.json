@@ -1625,21 +1625,6 @@
       ]
     },
     {
-      "name": "Induvara Yoga",
-      "description": "Induvara Yoga is a Tajika operational yoga that refines the working power of a planetary interaction \u2014 specifically whether the planets involved can produce results cleanly and with favorable outcome quality. Interpretation: Often judged when Moon (Indu) is strongly involved in annual chart dynamics; the yoga is used to decide whether the lunar-driven event pipeline is functioning in a healthy manner.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Moon is in **Ithasala** (Applying Aspect) with Benefics, or Lagna Lord is in Ithasala with Moon. **Outcome quality indicator.**",
-      "cancellation_rules": [
-        "Severe lunar affliction (dark Moon, heavy malefic impact) reduces practical benefit.",
-        "If Rudda or Durpaha dominates, outcome quality declines even if yoga exists."
-      ],
-      "strength_conditions": [
-        "Stronger when Moon is waxing/strong and supported by benefics.",
-        "Stronger when the yoga planets have good strength indicators in the annual chart."
-      ]
-    },
-    {
       "name": "Ithasala Yoga",
       "description": "Ithasala Yoga is the single most important Tajika yoga for predicting whether a promised event in the annual chart will actually happen. It is essentially the Tajika equivalent of a strong application-to-perfection logic. Core Meaning: a faster planet applies to a slower planet by aspect within allowable orb (Tajika drishti/orb logic). This represents active movement toward union, agreement, and completion.",
       "status": "Active",
@@ -1656,17 +1641,112 @@
         "Produces clearer results when supported by Ikkabala/Induvara strength yogas."
       ],
       "strength_analysis": {
+        "swifter": "Moon",
+        "slower": "Mars",
+        "orb": 12.0,
+        "aspect": "friendly_secret",
+        "count": 11,
+        "swifter_deg": 4.008229982793637,
+        "slower_deg": 12.852045055056351,
+        "diff": 8.843815072262714,
+        "type": "itthasala_ongoing",
+        "strength20": 5.260308212895476,
+        "strength_beyond_swifter_orb": false,
+        "days_remaining_yadava": 106.12578086715257,
+        "slower_retrograde": false,
         "pair": [
           "Mars",
           "Moon"
         ],
-        "aspect": "Friendly",
-        "degrees": [
-          "12.85\u00b0",
-          "4.01\u00b0"
+        "is_formed": true,
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Isharafa Yoga",
+      "description": "Isharafa Yoga represents separation rather than application \u2014 i.e., the planets are moving away from the exactitude of an aspect instead of toward it. In Tajika logic, separation often indicates that the matter has already occurred, is slipping away, or cannot be perfected in the coming period unless repeated by new applying links.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Faster planet is **Separating** from a Slower planet. **Past event or failure indicator.**",
+      "cancellation_rules": [
+        "If another stronger Ithasala forms with key significators, Isharafa becomes a past phase and not final outcome.",
+        "If supportive Kamboola links exist, separation can sometimes mean partial completion already achieved."
+      ],
+      "strength_conditions": [
+        "More harmful when malefics dominate the separating pair.",
+        "Less harmful when separation is between benefics and benefic reception exists."
+      ],
+      "strength_analysis": {
+        "swifter": "Sun",
+        "slower": "Mars",
+        "orb": 15.0,
+        "aspect": "inimical_open",
+        "count": 7,
+        "swifter_deg": 27.417908381924462,
+        "slower_deg": 12.852045055056351,
+        "diff": 14.565863326868111,
+        "type": "isarapha",
+        "strength20": 19.421151102490814,
+        "yadava_good_past_12": true,
+        "benefic_pair_non_destructive": false,
+        "pair": [
+          "Mars",
+          "Sun"
         ],
         "is_formed": true,
-        "strength_level": "Medium"
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
+    },
+    {
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "status": "Active",
+      "system": "Tajika Neelakanthi",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
+      "cancellation_rules": [
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
+      ],
+      "strength_conditions": [
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Mars",
+          "Sun"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Mars": {
+            "formed": true,
+            "planet": "Mars",
+            "reasons": [
+              "malefic contact: Saturn,Sun",
+              "7th from own domicile"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Sun": {
+            "formed": true,
+            "planet": "Sun",
+            "reasons": [
+              "malefic contact: Mars,Saturn"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
     },
     {

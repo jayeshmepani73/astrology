@@ -1518,19 +1518,48 @@
       ]
     },
     {
-      "name": "Induvara Yoga",
-      "description": "Induvara Yoga is a Tajika operational yoga that refines the working power of a planetary interaction \u2014 specifically whether the planets involved can produce results cleanly and with favorable outcome quality. Interpretation: Often judged when Moon (Indu) is strongly involved in annual chart dynamics; the yoga is used to decide whether the lunar-driven event pipeline is functioning in a healthy manner.",
+      "name": "Ikkabala Yoga",
+      "description": "Ikkabala Yoga is one of the core Tajika yogas used in annual (Varshaphala) judgment to measure whether two planets are in a condition of 'mutual operative strength' that can carry an event to completion. It is typically judged between (a) the lord/significator of the matter (Karyesha) and (b) the planet representing the agent or the year (e.g., Varsha Lagna lord / Muntha lord / Saham lord). When Ikkabala exists, results become more concrete, practical, and timely.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Moon is in **Ithasala** (Applying Aspect) with Benefics, or Lagna Lord is in Ithasala with Moon. **Outcome quality indicator.**",
+      "rule": "Lagna Lord and 10th Lord (or Moon) are in a mutually strengthening condition (Mutual Kendra/Trikona or Panapara) without affliction. **Mutual operative strength indicator.**",
       "cancellation_rules": [
-        "Severe lunar affliction (dark Moon, heavy malefic impact) reduces practical benefit.",
-        "If Rudda or Durpaha dominates, outcome quality declines even if yoga exists."
+        "If the same planets are simultaneously involved in heavy obstruction yogas (e.g., Rudda), Ikkabala\u2019s enabling power is reduced.",
+        "If the planets are extremely weak (severe combustion, extreme debility without relief), the yoga becomes theoretical rather than effective."
       ],
       "strength_conditions": [
-        "Stronger when Moon is waxing/strong and supported by benefics.",
-        "Stronger when the yoga planets have good strength indicators in the annual chart."
-      ]
+        "Stronger when both planets are dignified (own/exaltation/moolatrikona) or supported by reception.",
+        "Stronger when both are unafflicted and not hemmed by malefics.",
+        "More event-producing when supported by Ithasala or Kamboola type links."
+      ],
+      "strength_analysis": {
+        "houses": {
+          "Sun": 2,
+          "Moon": 10,
+          "Mars": 8,
+          "Mercury": 2,
+          "Jupiter": 1,
+          "Venus": 8,
+          "Saturn": 4
+        },
+        "mode": "samjnatantra",
+        "source": "ST 2.17 (default); TYS 6.5 (yadava option)",
+        "st": {
+          "ikkavala": true,
+          "induvara": false,
+          "evaluable": true
+        },
+        "yadava": {
+          "ikkavala": true,
+          "induvara": false,
+          "evaluable": true
+        },
+        "ikkavala": true,
+        "induvara": false,
+        "evaluable": true,
+        "is_formed": true,
+        "configuration": "ikkavala"
+      }
     },
     {
       "name": "Isharafa Yoga",
@@ -1547,42 +1576,74 @@
         "Less harmful when separation is between benefics and benefic reception exists."
       ],
       "strength_analysis": {
+        "swifter": "Moon",
+        "slower": "Jupiter",
+        "orb": 12.0,
+        "aspect": "inimical_secret",
+        "count": 4,
+        "swifter_deg": 24.398146826607103,
+        "slower_deg": 17.46552555939752,
+        "diff": 6.9326212672095835,
+        "type": "isarapha",
+        "strength20": 11.554368778682639,
+        "yadava_good_past_12": false,
+        "benefic_pair_non_destructive": true,
         "pair": [
           "Jupiter",
           "Moon"
         ],
-        "aspect": "Hostile",
-        "degrees": [
-          "17.47\u00b0",
-          "24.40\u00b0"
-        ],
         "is_formed": true,
-        "note": "Separating aspect - event past or failing."
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
     },
     {
-      "name": "Duphali-Kuttha Yoga",
-      "description": "Duphali-Kuttha Yoga is a Tajika yoga indicating dual-fruit outcome: either (a) the matter gives two-phase results, or (b) the event produces both immediate and secondary benefits. It often indicates a result that manifests with additional gain or parallel outcome.",
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "A planet is **Strong** (Exalted/Own) and transmits strength to another. **Dual results or secondary benefits.**",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
       "cancellation_rules": [
-        "If malefics dominate, the second fruit becomes burden/extra responsibility rather than benefit."
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
       ],
       "strength_conditions": [
-        "Stronger if benefics dominate and support the chain planets."
-      ]
-    },
-    {
-      "name": "Kuttha Yoga",
-      "description": "Kuttha Yoga is a judgment yoga about how planets deliver results: it emphasizes that when Kuttha is present, planets deliver outcomes strictly according to their strength (bala), dignity, and operational capacity. Effects: strong planets give clearly; weak planets fail; mixed planets give mixed outcomes.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord is **Strong** (Own/Exalted/Moolatrikona), ensuring results based on strength. **Direct outcome indicator.**",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "The stronger the key significator planet, the more literal and direct the outcome."
-      ]
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Jupiter",
+          "Moon"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Jupiter": {
+            "formed": true,
+            "planet": "Jupiter",
+            "reasons": [
+              "malefic contact: Saturn"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Moon": {
+            "formed": true,
+            "planet": "Moon",
+            "reasons": [
+              "malefic contact: Mars,Saturn,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
     }
   ]
 }

@@ -1637,42 +1637,76 @@
         "Less harmful when separation is between benefics and benefic reception exists."
       ],
       "strength_analysis": {
+        "swifter": "Mars",
+        "slower": "Saturn",
+        "orb": 8.0,
+        "aspect": "friendly_secret",
+        "count": 11,
+        "swifter_deg": 10.695168956461202,
+        "slower_deg": 9.042680854167429,
+        "diff": 1.6524881022937734,
+        "type": "isarapha",
+        "strength20": 4.1312202557344335,
+        "yadava_good_past_12": false,
+        "benefic_pair_non_destructive": false,
         "pair": [
           "Saturn",
           "Mars"
         ],
-        "aspect": "Friendly",
-        "degrees": [
-          "9.04\u00b0",
-          "10.70\u00b0"
-        ],
         "is_formed": true,
-        "note": "Separating aspect - event past or failing."
+        "unverified_global": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
       }
     },
     {
-      "name": "Duphali-Kuttha Yoga",
-      "description": "Duphali-Kuttha Yoga is a Tajika yoga indicating dual-fruit outcome: either (a) the matter gives two-phase results, or (b) the event produces both immediate and secondary benefits. It often indicates a result that manifests with additional gain or parallel outcome.",
+      "name": "Durpaha Yoga",
+      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "A planet is **Strong** (Exalted/Own) and transmits strength to another. **Dual results or secondary benefits.**",
+      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
       "cancellation_rules": [
-        "If malefics dominate, the second fruit becomes burden/extra responsibility rather than benefit."
+        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
       ],
       "strength_conditions": [
-        "Stronger if benefics dominate and support the chain planets."
-      ]
-    },
-    {
-      "name": "Kuttha Yoga",
-      "description": "Kuttha Yoga is a judgment yoga about how planets deliver results: it emphasizes that when Kuttha is present, planets deliver outcomes strictly according to their strength (bala), dignity, and operational capacity. Effects: strong planets give clearly; weak planets fail; mixed planets give mixed outcomes.",
-      "status": "Active",
-      "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord is **Strong** (Own/Exalted/Moolatrikona), ensuring results based on strength. **Direct outcome indicator.**",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "The stronger the key significator planet, the more literal and direct the outcome."
-      ]
+        "Harder when malefics dominate and key planets lack dignity."
+      ],
+      "strength_analysis": {
+        "pair": [
+          "Saturn",
+          "Mars"
+        ],
+        "is_formed": true,
+        "planets": {
+          "Saturn": {
+            "formed": true,
+            "planet": "Saturn",
+            "reasons": [
+              "malefic contact: Mars,Sun",
+              "house 12"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          },
+          "Mars": {
+            "formed": true,
+            "planet": "Mars",
+            "reasons": [
+              "set",
+              "malefic contact: Saturn,Sun"
+            ],
+            "unverified": [
+              "mouth/tail of Rahu not evaluated",
+              "ST 2.73-74 Moon rules not evaluated"
+            ]
+          }
+        },
+        "unverified": [
+          "speed: mean-motion order used (true speeds unavailable)"
+        ]
+      }
     },
     {
       "name": "Jaladhi Yoga",
