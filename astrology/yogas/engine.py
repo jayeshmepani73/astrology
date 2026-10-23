@@ -1251,15 +1251,24 @@ class YogaVerifier:
 
     def _check_chandra_mangala(self, ctx):
         """
-        Chandra Mangala Yoga - BPHS Ch 37 (Lunar Yogas)
-        Formation: Moon and Mars in CONJUNCTION or MUTUAL ASPECT.
-        Effects: The native earns wealth through unscrupulous means or aggressive business tactics;
-        possesses mental strength and determination; mother may face difficulties;
-        emotional intensity and passion; financial gains, often through competitive or aggressive methods;
-        may have challenging temperament combining lunar sensitivity with Martian aggression.
+        Chandra-Mangala Yoga - Raman, 300 Important Combinations (Moon and
+        Mars together). Not a named yoga in BPHS ch.37 (citation corrected).
+        Formation: Moon and Mars in the same sign.
+        Option chandra_mangala_mutual_aspect (default False): Raman's own
+        extension - mutual 7th-house aspect also qualifies.
+        Effects: wealth through unscrupulous or aggressive means; mother may face difficulties.
         """
-        # Moon + Mars conjunction (or aspect? BPHS usually implies Conjunction for named yoga).
-        return is_conjunct("Moon", "Mars", ctx["planets"])
+        P = ctx["planets"]
+        if P.get("Moon") is None or P.get("Mars") is None:
+            return False
+        if get_sign(P["Moon"]) == get_sign(P["Mars"]):
+            return True
+        if self._opt(ctx, "chandra_mangala_mutual_aspect", False):
+            return has_mutual_aspect("Moon", "Mars", P)
+        return False
+
+
+
 
     def _check_guru_mangala(self, ctx):
         """
