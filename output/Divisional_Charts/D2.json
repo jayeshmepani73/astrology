@@ -1467,15 +1467,6 @@
       "strength_conditions": []
     },
     {
-      "name": "Jaimini Rajayoga (AmK-PK)",
-      "description": "Jaimini Rajayoga (Amatyakaraka-Putrakaraka) is formed in the Jaimini system when the Amatyakaraka (AmK, second-highest degree - career/minister significator) and Putrakaraka (PK, fifth-highest degree - children/creativity significator) are connected. This yoga links career success with creative/intellectual pursuits. **Formation Logic**: Identify AmK (2nd highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Career in creative or intellectual fields; success through children-related professions (education, pediatrics); creative works bring professional recognition; intelligence applied to career advancement; children facilitate career success; advisory roles in creative/educational fields. **Context**: AmK (minister/career) connected to PK (creativity/children) indicates professional success through creative, intellectual, or children-related pursuits.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
       "name": "Parajata Yoga",
       "description": "Parajata Yoga indicates illegitimacy or scandalous birth circumstances per JUS 1.4.44-49. **Formation Logic**: The **Karakamsa** (the Navamsa sign occupied by the Atmakaraka) is occupied ONLY by **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun). No benefic planet should be conjoined or aspecting the Karakamsa. **Critical Exception**: If the **Atmakaraka itself is a natural malefic** (Mars, Saturn, Sun), the native is NOT considered illegitimate based on this yoga alone - the malefic nature is inherent to the soul, not indicative of birth circumstances. **Effects per JUS**: Birth under questionable circumstances; illegitimacy; scandal surrounding parentage; social stigma regarding birth; if the yoga is not fully present but partially indicated (mixed planets), the result is 'Apavada-matra' - mere rumor/scandal rather than actual illegitimacy. **Cancellation/Reduction**: Benefic Shadvarga strength reduces effects to rumors only. Strong Jupiter anywhere in chart provides protection. **Context**: Karakamsa is the soul's 'seat' - malefic occupation indicates karmic burden from past life regarding birth.",
       "status": "Active",
@@ -1562,8 +1553,7 @@
         "ul_sign": 0,
         "benefics": [
           "Jupiter",
-          "Venus",
-          "Mercury"
+          "Venus"
         ],
         "malefic_affliction": [
           "lord:Mars"
@@ -1571,74 +1561,6 @@
         "benefic_protection": true,
         "note": "UL per BPHS 29.1-5; JS 1.4.2 affliction cancelled by JS 1.4.3 when benefic_protection."
       }
-    },
-    {
-      "name": "Rashmi Yoga",
-      "description": "A high-order Raja Yoga specific to Bhrigu Nadi. It represents a 'royal pivot' in the chart. Unlike standard conjunctions, this is formed by a harmonic link between the Sun's rays (soul/illumination) and the Moon's receptivity (mind), functioning as a singular unit of authority without nodal interference. It is often used in 'Blank Chart' predictions.",
-      "status": "Active",
-      "system": "Bhrigu Samhita",
-      "rule": "Harmonic link/ray connection between Sun and Moon (distinct from Amavasya/Purnima) without Rahu/Ketu interference.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Satkalatra Yoga",
-      "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
-      "status": "Active",
-      "system": "Bhrigu Samhita",
-      "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Bhu Dhana Yoga",
-      "description": "Bhu Dhana Yoga ('Earth/Material Wealth') is a Bhrigu Nadi combination for massive material prosperity. **Formation Logic**: **Venus** (Wealth/Money) + **Rahu** (Amplification/Foreign) in **conjunction**. **Planetary Mechanics**: Venus represents money, luxury, and material comfort; Rahu magnifies whatever it touches beyond normal limits. Together they create explosive wealth potential. **Effects per Bhrigu Nandi Nadi**: Immense wealth accumulation; wealth often from foreign or unconventional sources; luxury lifestyle; may indicate extravagance or insatiable materialism; success in finance, entertainment, or luxury goods; attraction to expensive pleasures. **Caution**: Can indicate attachment to material pleasures or wealth through questionable means if Rahu is severely afflicted. **Strength Conditions**: Strongest when Venus is in own/exalted sign (Taurus/Libra/Pisces); afflicted combinations may indicate fraud or losses through speculation. **Context**: 'Bhu' means earth/material - indicates wealth rooted in physical/material realm.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Venus + Rahu in Conjunction. Bhrigu Nandi Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Brahmanda Buddhi Yoga",
-      "description": "Brammaanda Buddhi Yoga ('Cosmic Intelligence') is a Bhrigu Nadi combination for exceptional mental capacity. **Formation Logic**: **Mercury** (Buddhi/Intellect) and **Rahu** (Infinite/Boundless) in **conjunction**. **Planetary Mechanics**: Mercury governs analytical thinking; Rahu amplifies and expands beyond normal limits. Together they create a mind capable of grasping vast, complex systems. **Effects per Bhrigu Nandi Nadi**: Genius-level intellect; ability to see patterns in massive datasets; success in software engineering, astronomy, mathematics, or any field requiring processing of complex systems; unconventional thinking; may be seen as eccentric; mental restlessness. **Caution**: Can indicate mental obsession or overthinking if Mercury is weak or Rahu is afflicted. **Strength Conditions**: Mercury should be in own/exalted sign (Gemini/Virgo) for constructive results; afflicted Mercury+Rahu can indicate mental disorders. **Context**: 'Brammaanda' means cosmic egg/universe - the mind expands to universal scale.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Mercury + Rahu in Conjunction. Bhrigu Nandi Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Brihat Dhana Yoga",
-      "description": "Brihat Dhana Yoga ('Great Wealth') in Bhrigu Nadi refers to powerful wealth combinations involving planetary conjunctions, not just house lord connections. **Formation Logic per Bhrigu Nandi Nadi**: Strong conjunctions involving wealth-giving planets: (1) **Venus + Rahu** (Bhu Dhana variant) - Venus is wealth, Rahu amplifies exponentially; (2) **Jupiter + Venus** - combines wisdom with luxury; (3) Jupiter/Venus connected to 2nd/11th houses. **Effects**: Massive wealth accumulation often from unconventional or foreign sources; financial abundance; multiple income streams; luxury lifestyle; prosperity lasting generations. **Natural Benefics**: Jupiter, Venus, Mercury (when well-associated). **Strength Conditions**: Planets in own/exalted signs; unafflicted by malefic aspects; Venus+Rahu especially powerful in signs of Venus. **Context**: 'Brihat' means expansive/great - indicates wealth beyond ordinary Dhana yogas.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Venus + Rahu conjunction (Bhu Dhana) OR Jupiter + Venus OR strong wealth-planet connections to 2/11. Bhrigu Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
-      "description": "Dharma Karmathipathi Yoga in Bhrigu Nadi differs from the Parashari version. Here, **planets ARE the principles**, not house lords. **Formation Logic**: **Jupiter** (Dharma/Righteousness personified) and **Saturn** (Karma/Duty personified) in **conjunction** or **mutual aspect**. **Planetary Mechanics**: Jupiter IS righteousness; Saturn IS work/karma. Their union creates a destiny centered on righteous profession. **Effects per Bhrigu Nandi Nadi**: Success in dharmic professions (judges, teachers, priests, counselors); career built on ethical foundations; success comes LATE (Saturn delays but solidifies); professional reputation for integrity; may face early career struggles before recognition; lasting career achievements. **Timing**: Results manifest after Saturn matures (age 36+). **Strength Conditions**: Stronger when Saturn is in own/exalted sign; Jupiter not debilitated. **Context**: Unlike Parashari (9th/10th lords), Bhrigu treats planets as autonomous cosmic principles.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Jupiter + Saturn in Conjunction OR Mutual Aspect. Bhrigu Nandi Nadi variant.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "link": "Conjunction",
-        "is_formed": true,
-        "note": "Jupiter-Saturn link (BNN dharma-karma)."
-      }
-    },
-    {
-      "name": "Sanjeevani Yoga",
-      "description": "Sanjeevani Yoga is a highly auspicious Bhrigu Nadi combination involving Jupiter (Jiva) and Venus (Shukra/Sanjeevani Vidya). It bestows immense vitality, life force, and the ability to recover from severe illnesses or crises. Venus holds the secret of immortality (Mrita Sanjeevani) in mythology. This yoga indicates a native with a charming personality, long life, and latent healing powers or medical aptitude. They often enjoy luxury ('Golden Spoon') and spiritual protection.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Jupiter and Venus in Conjunction (occupying the same sign).",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Saraswati Yoga (Nadi)",
@@ -1664,57 +1586,6 @@
         "is_formed": true,
         "strength_mode": "bphs27_sthana",
         "note": "Phaladeepika 6.26."
-      }
-    },
-    {
-      "name": "Shrapit Yoga",
-      "description": "Shrapit Yoga ('Cursed') is formed when Saturn and Rahu are CONJUNCT in the horoscope. This is considered one of the most challenging yogas, indicating karmic debts from past lives that manifest as significant obstacles in the current life. **Formation Logic**: Saturn and Rahu in the same house/sign (conjunction). The house placement determines the life area most affected. **Effects per classical texts**: Past life karma creating present obstacles; relationship difficulties, especially delays or denials in marriage; health issues, particularly chronic conditions; financial struggles; mental tension and anxiety; obstacles in career progress; may affect family harmony; feelings of being 'cursed' or unlucky. **Remedial measures**: The texts prescribe specific remedies including worship of Lord Shiva, charity, and mantra recitation to mitigate effects. **Context**: Saturn represents karma and restrictions, Rahu represents obsession and past-life debts - their union creates a 'curse' pattern requiring karmic resolution.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Saturn and Rahu in Conjunction (occupying the same sign).",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "Analysis of the house placement is crucial."
-      ]
-    },
-    {
-      "name": "Tejo Agni Yoga",
-      "description": "Tejo Agni Yoga ('Radiant Fire') is a Nadi yoga formed by the combination of Sun (Tejas/Radiance) and Mars (Agni/Fire). **Formation Logic**: Sun and Mars in conjunction or mutual aspect. **Effects per Nadi Texts**: Intense heat and energy; high ambition and drive; leadership qualities; 'burning' capability; success in competitive fields; potential for aggression or temper; technical/mechanical skills; Pitta constitution dominance. **Context**: Combines the Soul's radiance (Sun) with Action's fire (Mars) - creates a powerhouse of energy.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Sun and Mars in Conjunction (Same Sign) or Mutual Aspect.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Homeless Yoga",
-      "description": "Indicates the native will have no residence of their own or live in places meant for orphans.",
-      "status": "Active",
-      "system": "Suka Nadi",
-      "rule": "Rule 60: Saturn with Ketu (specific house combos). Rule 81: Rahu in 4th with a malefic aspected by Saturn.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "is_formed": true,
-        "rules": [
-          "rule60_saturn_ketu"
-        ],
-        "source": "Suka Nadi (unverified)"
-      }
-    },
-    {
-      "name": "Venus-Node Raja Yoga",
-      "description": "A specific Nadi Raja Yoga where the nodes act as catalysts for sudden rise when the self is protected by Venus.",
-      "status": "Active",
-      "system": "Suka Nadi",
-      "rule": "Rahu or Ketu in 6th or 8th house AND Venus occupies the Ascendant.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "venus_house": 1,
-        "node": "Rahu",
-        "is_formed": true,
-        "note": "Venus-Rahu amplifies Venusian powers. Material success."
       }
     },
     {
@@ -1754,86 +1625,6 @@
       "strength_analysis": {
         "is_formed": true,
         "note": "GH 64-65 auspicious yoga."
-      }
-    },
-    {
-      "name": "Deva Mani Yoga",
-      "description": "A 'yoga' formed by physical markings on a horse. Indicates the horse brings victory to the king.",
-      "status": "Active",
-      "system": "Asva Sastra",
-      "rule": "Specific whorl on the neck/chest of the horse.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Kaal Sarp Yoga",
-      "description": "The categorization of the 12 types (Anant, Kulik, Vasuki, etc.) based on Rahu/Ketu placement is a Devala contribution.",
-      "status": "Active",
-      "system": "Devala Hora",
-      "rule": "All planets hemmed between Rahu and Ketu.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "is_formed": true,
-        "type": "Kaal Amrit (Ketu->Rahu)"
-      }
-    },
-    {
-      "name": "Dhana-Karma Yoga",
-      "description": "Expectation of wealth; benefits in future; artistic profession or wealth through women.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Saturn and Venus planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Dharma-Karma Yoga (Kashyapa)",
-      "description": "Combining profession with wisdom. Native follows a prominent person; success comes after delay.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Saturn and Jupiter planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "planet1": "Saturn",
-        "planet2": "Jupiter",
-        "sign": 4,
-        "is_formed": true,
-        "note": "Saturn-Jupiter pair. Profession with wisdom, success after delay per Kashyapa."
-      }
-    },
-    {
-      "name": "Karma-Klesha Yoga",
-      "description": "'Snake binding the Worker'. Unnecessary strain and hardships.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Saturn and Rahu planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "planet1": "Saturn",
-        "planet2": "Rahu",
-        "sign": 4,
-        "is_formed": true,
-        "note": "Saturn-Rahu pair. Unnecessary strain and hardships per Kashyapa.",
-        "status": "Arishta"
-      }
-    },
-    {
-      "name": "Pitra-Matra Yoga",
-      "description": "Indicates father travels frequently, support from eminent persons, and royal favor.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Sun and Moon planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "planet1": "Sun",
-        "planet2": "Moon",
-        "sign": 3,
-        "is_formed": true,
-        "note": "Sun-Moon pair. Father travels, support from eminent persons per Kashyapa."
       }
     },
     {
@@ -1881,69 +1672,6 @@
         "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga.",
         "source": "BPHS 6.42-53 (Dasavarga)"
       }
-    },
-    {
-      "name": "Lakshmi-Narayana Yoga",
-      "description": "Lakshmi-Narayana Yoga is a highly auspicious combination representing the union of Lakshmi (wealth) and Narayana (preservation/dharma). **Formation Logic**: Conjunction of Mercury (Intellect/Vishnu) and Venus (Wealth/Lakshmi) in a benefic house. **Effects**: The native is blessed with immense wealth, artistic talents, intelligence, and a spotless reputation; enjoys royal comforts and high status; possesses eloquence and personal charm. **Context**: Combines the 4th/9th Lord (Venus) and 9th/10th Lord (Mercury) energies for many ascendants.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Mercury and Venus conjoined in a Kendra or Trikona house.",
-      "cancellation_rules": [
-        "Weakened if conjoined with Sun (Combustion) or Malefics (Rahu/Ketu/Saturn).",
-        "Ineffective if placed in Dusthana houses (6, 8, 12)."
-      ],
-      "strength_conditions": [
-        "Stronger in signs of Gemini, Virgo, Libra, Taurus, or Pisces (exaltation/own signs).",
-        "Stronger in Kendra (1, 4, 7, 10) or Trikona (5, 9) houses."
-      ]
-    },
-    {
-      "name": "Karmadhipati Yoga",
-      "description": "Karmadhipati Yoga forms when the 10th Lord (Karmesha) is strongly placed in a Kendra, specifically the Lagna, 4th, 7th, or 10th. **Formation Logic**: The planet ruling the profession (10th) takes a commanding position (Kendra) in the chart. **Effects**: The native becomes a leader in their field; commands respect and authority; achieves high professional success; is action-oriented and dutiful. **Context**: A specific form of 'Kendra-Adhipati' strength applied to the 10th Lord.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "10th Lord placed in a Kendra house (1, 4, 7, 10).",
-      "cancellation_rules": [
-        "Weakened if the 10th Lord is Debilitated or Combust.",
-        "Weakened if aspected by hostile malefics."
-      ],
-      "strength_conditions": [
-        "Stronger if the 10th Lord is Exalted or in Own Sign.",
-        "Stronger if aspected by benefics (Jupiter/Venus)."
-      ]
-    },
-    {
-      "name": "Vidya Yoga",
-      "description": "Vidya Yoga indicates deep learning and academic excellence. **Formation Logic**: Conjunction of the 2nd Lord (accumulated knowledge/speech) and the 5th Lord (intellect/creativity). **Effects**: The native is a scholar or academic; possesses great wisdom and memory; excels in studies and examinations; skilled in poetry or mathematics; respected for their learning. **Context**: Fusion of the House of Speech (2nd) and House of Mind (5th).",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Conjunction of 2nd Lord and 5th Lord.",
-      "cancellation_rules": [
-        "Weakened if in 6, 8, 12 houses.",
-        "Weakened if lords are weak or combust."
-      ],
-      "strength_conditions": [
-        "Stronger if Mercury or Jupiter influences the conjunction.",
-        "Stronger in Kendra or Trikona houses."
-      ]
-    },
-    {
-      "name": "Narayana Yoga",
-      "description": "Narayana Yoga (also called Chattusagara in some variations) forms when major benefics occupy the angles. **Formation Logic**: Mercury, Jupiter, and Venus all placed in Kendra houses (1, 4, 7, 10). **Effects**: The native is equal to a king; protected from all sides; learned and wealthy; destroys enemies without violence; enjoys a long and prosperous life. **Context**: A specific variation of the 'Three Benefics in Kendra' principle.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Mercury, Jupiter, and Venus all in Kendra houses.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Hari Yoga (Specific)",
-      "description": "Hari Yoga (Specific Variant) from BPHS Ch 36. **Formation Logic**: Benefics in 2nd, 8th, and 12th from 2nd Lord? (Text varies). Common definition: Benefics in 2, 8, 12 from 2nd Lord. **Effects**: Happy, wealthy, and blessed with sons. **Context**: Protection of wealth axis.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Benefics in 2nd, 8th, 12th from 2nd Lord (or user variant: Venus in Kendra from Lord 2).",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Durpaha Yoga",
@@ -2023,6 +1751,252 @@
         ],
         "source": "Phaladeepika 6.57"
       }
+    }
+  ],
+  "yogas_not_evaluated": [
+    {
+      "name": "Devendra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Makuta Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shoola Yoga (Arishta)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Trimurti Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Ardhargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Kemadruma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Maheshwara Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Poornargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Tripadargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Paramparagat Vivah Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Rashmi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Satkalatra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Subharya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Bhu Dhana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brahmanda Buddhi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brihat Dhana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dattatreya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karma Yoga (Saptarishi)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Guru Gangadhara Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Guru-Chandra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kantaka Yoga (Nadi)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sanjeevani Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sharada Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shrapit Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sivaraja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Suki Nadi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Tejo Agni Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Ashta Lakshmi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Homeless Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Venus-Node Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sthira-Rashi Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Deva Mani Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jayamangala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Chandratreya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brihaspati Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Gurumangala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kaal Sarp Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dhana-Karma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karma Yoga (Kashyapa)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jivatma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Karma-Klesha Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Pitra-Dosha Yoga (Kashyapa)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Pitra-Matra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Bahistree Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kamala Yoga (Saunaka)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vajra Yoga (Saunaka)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Lakshmi-Narayana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Karmadhipati Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vidya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shakra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vishwa Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Subhapada Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Narayana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brahma Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Hari Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Hara Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
     }
   ]
 }

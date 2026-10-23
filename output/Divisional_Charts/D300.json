@@ -1343,24 +1343,6 @@
       }
     },
     {
-      "name": "Jaimini Rajayoga (AK-AmK)",
-      "description": "Jaimini Rajayoga (Atmakaraka-Amatyakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Amatyakaraka (AmK, planet with second-highest degree - minister/career significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's purpose (AK) with the practical path to success (AmK). **Formation Logic**: Identify AK (highest degree planet) and AmK (second-highest degree planet). They must be conjunct, in mutual Jaimini aspect (sign-based), or in the same house/sign. **Effects per Jaimini Sutras**: Success in career and professional life; status and power achievement; the career aligns with soul purpose; mentors and advisors support life goals; leadership qualities manifest; financial stability through career; recognition for professional achievements; the 'minister' serves the 'king' (soul). **Context**: In Jaimini, AK is the king (soul) and AmK is the minister (career guidance) - their union indicates career success aligned with soul purpose.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-DK)",
-      "description": "Jaimini Rajayoga (Atmakaraka-Darakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Darakaraka (DK, planet with lowest degree among Sun-Saturn - spouse significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's journey with partnership destiny. **Formation Logic**: Identify AK (highest degree) and DK (lowest degree among 7 planets). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Marriage or partnership becomes central to life purpose; spouse plays crucial role in soul evolution; success through partnerships; karmic lessons learned through marriage; partner may be of high status or bring elevation; marriage aligned with destiny; deep soul connection with spouse. **Context**: AK represents the soul, DK represents the spouse - their union indicates a karmically significant marriage where the partner is integral to the soul's journey.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
       "name": "Padargala",
       "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
       "status": "Active",
@@ -1494,60 +1476,6 @@
       }
     },
     {
-      "name": "Satkalatra Yoga",
-      "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
-      "status": "Active",
-      "system": "Bhrigu Samhita",
-      "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Dattatreya Yoga",
-      "description": "Datattreya Yoga is a Bhrigu Nadi combination named after Dattatreya, the 'Guru of Gurus' - an incarnation combining Brahma, Vishnu, and Shiva. **Formation Logic**: **Jupiter** (Wisdom) + **Mercury** (Intellect) + **Sun** (Soul) in **conjunction** or **1-5-9 trine relationship**. **Planetary Mechanics**: Sun illuminates, Mercury analyzes, Jupiter expands - together they create the ultimate advisor/consultant archetype. **Effects per Bhrigu Nandi Nadi**: The native becomes a natural advisor, consultant, or spiritual teacher; operates with soul-level authority; exceptional wisdom in practical matters; 'Guru' qualities recognized by others; success in counseling, teaching, or advisory roles; intuitive problem-solving ability; respected for ethical guidance. **Strength Conditions**: Strongest when all three planets are unafflicted and in dignified signs; Mercury not combust (within 14\u00b0 of Sun reduces intellect clarity). **Context**: Dattatreya wandered teaching wisdom across the land - natives with this yoga often serve as guides to others.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Jupiter + Mercury + Sun in Conjunction OR 1-5-9 Trine. Bhrigu Nandi Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Shrapit Yoga",
-      "description": "Shrapit Yoga ('Cursed') is formed when Saturn and Rahu are CONJUNCT in the horoscope. This is considered one of the most challenging yogas, indicating karmic debts from past lives that manifest as significant obstacles in the current life. **Formation Logic**: Saturn and Rahu in the same house/sign (conjunction). The house placement determines the life area most affected. **Effects per classical texts**: Past life karma creating present obstacles; relationship difficulties, especially delays or denials in marriage; health issues, particularly chronic conditions; financial struggles; mental tension and anxiety; obstacles in career progress; may affect family harmony; feelings of being 'cursed' or unlucky. **Remedial measures**: The texts prescribe specific remedies including worship of Lord Shiva, charity, and mantra recitation to mitigate effects. **Context**: Saturn represents karma and restrictions, Rahu represents obsession and past-life debts - their union creates a 'curse' pattern requiring karmic resolution.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Saturn and Rahu in Conjunction (occupying the same sign).",
-      "cancellation_rules": [],
-      "strength_conditions": [
-        "Analysis of the house placement is crucial."
-      ]
-    },
-    {
-      "name": "Sivaraja Yoga",
-      "description": "Sivaraja Yoga ('Yoga of the Sovereign Soul') is a powerful Bhrigu Nadi combination from the Bhrigu Nandi Nadi tradition. **Formation Logic**: **Jupiter** (Jiva/Life Force) and **Sun** (Atma/Soul) in **conjunction** (occupying the same sign) OR in **1-5-9 trine relationship**. **Planetary Mechanics**: Jupiter is the Jeeva Karaka (significator of the living being/native); Sun is the Atma Karaka (significator of the soul and authority). When these two merge, biological life unites with sovereign soul authority. **Effects per Bhrigu Nadi**: The native attains the status of a 'Rajarishi' (King-Sage); possesses innate dignity and ethical authority; high administrative power without corruption; natural leadership recognized by others; government favor and connections; spiritual wisdom combined with worldly success; the native 'shines' with an inner radiance. **Strength Conditions**: Stronger when Jupiter is not combust (within 11\u00b0 of Sun); best when both are in signs of dignity (own/exalted/friend). **Context**: Named after Lord Shiva as the Supreme Raja - combines spiritual sovereignty with material authority.",
-      "status": "Active",
-      "system": "Nadi",
-      "rule": "Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine relationship. Bhrigu Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Homeless Yoga",
-      "description": "Indicates the native will have no residence of their own or live in places meant for orphans.",
-      "status": "Active",
-      "system": "Suka Nadi",
-      "rule": "Rule 60: Saturn with Ketu (specific house combos). Rule 81: Rahu in 4th with a malefic aspected by Saturn.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "is_formed": true,
-        "rules": [
-          "rule60_saturn_ketu"
-        ],
-        "source": "Suka Nadi (unverified)"
-      }
-    },
-    {
       "name": "Arishta Yoga (Garga - Rahu/Moon)",
       "description": "Arishta Yoga (Rahu/Moon) from Garga Hora is formed when Rahu and Moon are in conjunction or specific afflicting positions. This combination, also known as Grahan Yoga (eclipse), indicates mental and emotional challenges. **Formation Logic**: Rahu conjunct Moon, OR Rahu aspecting Moon, OR Moon in Rahu's nakshatra. The closer the conjunction, the stronger the effect. **Effects per Garga Hora**: Mental disturbances and anxiety; emotional instability; mother-related concerns; confusion and unclear thinking; past-life karmic issues manifesting through psychological patterns; potential for unusual or unconventional thinking; obsessive tendencies; possible sudden events in life. **Remedial context**: Worship of Moon deity, Chandra mantras, white charity on Mondays. **Positive potential**: If well-placed, can give intuitive abilities, unconventional wisdom, and success in foreign lands. **Context**: Rahu eclipses the Moon (mind) - this creates the Arishta (adversity) of mental fog, but can also grant unique psychological insights.",
       "status": "Active",
@@ -1568,61 +1496,6 @@
         ],
         "mother_excepted": false,
         "note": "Rahu-Moon arishta per Garga Hora; bhanga lists GH 20-25 cancellers met."
-      }
-    },
-    {
-      "name": "Deva Mani Yoga",
-      "description": "A 'yoga' formed by physical markings on a horse. Indicates the horse brings victory to the king.",
-      "status": "Active",
-      "system": "Asva Sastra",
-      "rule": "Specific whorl on the neck/chest of the horse.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Kaal Sarp Yoga",
-      "description": "The categorization of the 12 types (Anant, Kulik, Vasuki, etc.) based on Rahu/Ketu placement is a Devala contribution.",
-      "status": "Active",
-      "system": "Devala Hora",
-      "rule": "All planets hemmed between Rahu and Ketu.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "is_formed": true,
-        "type": "Kaal Amrit (Ketu->Rahu)"
-      }
-    },
-    {
-      "name": "Jivatma Yoga",
-      "description": "'Soul meets Wisdom'. Native is famous, commands respect, active in social service at a national level.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Sun and Jupiter planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "planet1": "Sun",
-        "planet2": "Jupiter",
-        "sign": 1,
-        "is_formed": true,
-        "note": "Sun-Jupiter pair. Fame, respect, national-level service per Kashyapa."
-      }
-    },
-    {
-      "name": "Karma-Klesha Yoga",
-      "description": "'Snake binding the Worker'. Unnecessary strain and hardships.",
-      "status": "Active",
-      "system": "Kashyapa Hora",
-      "rule": "Saturn and Rahu planetary pair.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "planet1": "Saturn",
-        "planet2": "Rahu",
-        "sign": 4,
-        "is_formed": true,
-        "note": "Saturn-Rahu pair. Unnecessary strain and hardships per Kashyapa.",
-        "status": "Arishta"
       }
     },
     {
@@ -1670,21 +1543,6 @@
         "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga.",
         "source": "BPHS 6.42-53 (Dasavarga)"
       }
-    },
-    {
-      "name": "Lakshmi-Narayana Yoga",
-      "description": "Lakshmi-Narayana Yoga is a highly auspicious combination representing the union of Lakshmi (wealth) and Narayana (preservation/dharma). **Formation Logic**: Conjunction of Mercury (Intellect/Vishnu) and Venus (Wealth/Lakshmi) in a benefic house. **Effects**: The native is blessed with immense wealth, artistic talents, intelligence, and a spotless reputation; enjoys royal comforts and high status; possesses eloquence and personal charm. **Context**: Combines the 4th/9th Lord (Venus) and 9th/10th Lord (Mercury) energies for many ascendants.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Mercury and Venus conjoined in a Kendra or Trikona house.",
-      "cancellation_rules": [
-        "Weakened if conjoined with Sun (Combustion) or Malefics (Rahu/Ketu/Saturn).",
-        "Ineffective if placed in Dusthana houses (6, 8, 12)."
-      ],
-      "strength_conditions": [
-        "Stronger in signs of Gemini, Virgo, Libra, Taurus, or Pisces (exaltation/own signs).",
-        "Stronger in Kendra (1, 4, 7, 10) or Trikona (5, 9) houses."
-      ]
     },
     {
       "name": "Bhagya Yoga",
@@ -1833,6 +1691,252 @@
         ],
         "source": "Phaladeepika 6.57"
       }
+    }
+  ],
+  "yogas_not_evaluated": [
+    {
+      "name": "Devendra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Makuta Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shoola Yoga (Arishta)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Trimurti Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Ardhargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Kemadruma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Maheshwara Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Poornargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Tripadargala",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Paramparagat Vivah Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Rashmi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Satkalatra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Subharya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Bhu Dhana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brahmanda Buddhi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brihat Dhana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dattatreya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karma Yoga (Saptarishi)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Guru Gangadhara Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Guru-Chandra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kantaka Yoga (Nadi)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sanjeevani Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sharada Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shrapit Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sivaraja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Suki Nadi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Tejo Agni Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Ashta Lakshmi Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Homeless Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Venus-Node Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Sthira-Rashi Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Deva Mani Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jayamangala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Chandratreya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brihaspati Raja Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Gurumangala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kaal Sarp Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dhana-Karma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Dharma-Karma Yoga (Kashyapa)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Jivatma Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Karma-Klesha Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Pitra-Dosha Yoga (Kashyapa)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Pitra-Matra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Bahistree Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kamala Yoga (Saunaka)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vajra Yoga (Saunaka)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Lakshmi-Narayana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Karmadhipati Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vidya Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Shakra Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Vishwa Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Kala Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Subhapada Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Narayana Yoga",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Brahma Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Hari Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
+    },
+    {
+      "name": "Hara Yoga (Specific)",
+      "status": "not evaluated (no primary source)"
     }
   ]
 }
