@@ -1256,6 +1256,22 @@
       ]
     },
     {
+      "name": "Lagnadhi Yoga",
+      "description": "Lagnadhi Yoga ('Adhi from Lagna') is a Raja Yoga formed when benefic planets (Mercury, Jupiter, Venus) occupy the 6th, 7th, and 8th houses from the Ascendant (Lagna), without aspect or conjunction of malefics. **Formation Logic**: Benefics (Mercury, Jupiter, Venus) must be in the 6th, 7th, and 8th houses from the Lagna. No malefics should aspect or conjoin these benefics. **Effects per BPHS**: The native becomes a person of high status, distinct from ordinary men; serves kings or becomes a king/minister; learned, wealthy, and long-lived; victorious over enemies (6th house), happy in marriage (7th house), and resilient (8th house). **Difference from Chandradhi**: Forms from Lagna. **Note**: Distinct from Adhi Yoga (Lunar).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Benefics (Mercury, Jupiter, Venus) in 6th, 7th, 8th from Lagna, without malefic aspect/conjunction.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
       "name": "Lakshmi Yoga",
       "description": "Lakshmi Yoga is one of the most auspicious wealth and fortune yogas from BPHS, formed when: (1) The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10); AND (2) The 9th lord is in Moolatrikona, own sign, or exaltation; AND (3) The Lagna Lord is strong (endowed with strength). Named after Goddess Lakshmi, the deity of wealth, fortune, and prosperity, this yoga grants Her blessings. **Formation Logic**: 9th lord must be angular AND dignified AND Lagna lord must be strong. All conditions required. **Effects per BPHS**: The native is charming and attractive; virtuous and ethical in conduct; attains kingly status or great authority; blessed with many sons and progeny; accumulates abundant wealth; achieves lasting fame and recognition; possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi. **Context**: The Konas (1/5/9) are called 'Lakshmi Sthanas' (Lakshmi's houses) - this yoga maximizes the 9th house fortune potential.",
       "status": "Active",
@@ -1293,6 +1309,22 @@
       "status": "Active",
       "system": "Parashara",
       "rule": "Debilitated planet's debilitation CANCELLED through: Dispositor in Kendra, exaltation planet in Kendra, exchange/conjunction with dispositor, exalted in Navamsha, or retrograde. Rise from weakness to power.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Parijata Yoga",
+      "description": "Parijata Yoga ('Coral Tree') is formed when the Lord of the sign where the Lagna Lord is placed, is in a Kendra or Trikona from the Lagna. Named after the divine Parijata tree, it indicates a life of comfort, luxury, and fulfillment. **Formation Logic**: (1) Identify the Lagna Lord. (2) Identify the Lord of the sign where the Lagna Lord is placed (this is the dispositor of the Lagna Lord). (3) This dispositor must be in a Kendra (1/4/7/10) or Trikona (1/5/9) from the Lagna. **Effects per BPHS**: The native is a king or equal; enjoys all material comforts and luxuries; possesses a strong and healthy physique; lives a long life; respected and honored by society; charitable and generous; achieves success in all endeavors. **Context**: The Parijata tree is a wish-fulfilling tree in Hindu mythology, granting beauty and abundance. This yoga grants similar blessings through a strong connection between the self (Lagna) and its foundational support (Lagna Lord's dispositor).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Dispositor of Lagna Lord in Kendra or Trikona from Lagna.",
       "cancellation_rules": [
         "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
         "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
@@ -1359,20 +1391,13 @@
       ]
     },
     {
-      "name": "Ardhargala",
-      "description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively.",
+      "name": "Parijata Yoga (Parashara)",
+      "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
       "status": "Active",
-      "system": "Jaimini",
-      "rule": "Yogada in Dual Sign AND planets in ONLY 1 of the 3 primary Argala positions (2nd OR 4th OR 11th from Yogada). JUS 1.1.5-10.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "system": "Parashara/Standard",
+      "rule": "Lagna Lord in auspicious sign AND its dispositor (and dispositor's dispositor) dignified in Kendra/Trine. OR Benefics strongly influencing 11th.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Jaimini Ayu Yoga",
@@ -1391,22 +1416,6 @@
       "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
       "cancellation_rules": [],
       "strength_conditions": []
-    },
-    {
-      "name": "Padargala",
-      "description": "Padargala Rajayoga is a Jaimini Argala yoga. **Formation Logic**: Benefic planets or Exalted Malefics in the 5th or 9th house (Trikona Argala) from the Yogada. **Effects**: Success through intelligence, children, or luck (5th/9th matters); spiritual merit supporting status. 'Pada' relates to the foot or foundation. **Context**: Jaimini Argala based on Trikonas.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Benefic/Exalted Malefic in 5th or 9th from Yogada. Jaimini Trikona Argala.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
     },
     {
       "name": "Parajata Yoga",
@@ -1665,23 +1674,6 @@
       "strength_conditions": []
     },
     {
-      "name": "Gauri Yoga",
-      "description": "Named after the benevolent Goddess. Native hails from a distinguished family, performs pious acts, and receives grace of State/Divine.",
-      "status": "Active",
-      "system": "Shiva Hora",
-      "rule": "Lord of the Navamsa occupied by the 10th Lord is Exalted AND combined with Lagna Lord in the 10th house.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "lagna_lord": "Moon",
-        "10th_lord": "Mars",
-        "navamsa_dispositor": "Saturn",
-        "dispositor_dignity": "Exalted",
-        "is_formed": true,
-        "note": "10L Navamsa lord exalted + LL in 10th. Grace of Goddess Gauri per Shiva Hora."
-      }
-    },
-    {
       "name": "Narayana Yoga",
       "description": "Narayana Yoga (also called Chattusagara in some variations) forms when major benefics occupy the angles. **Formation Logic**: Mercury, Jupiter, and Venus all placed in Kendra houses (1, 4, 7, 10). **Effects**: The native is equal to a king; protected from all sides; learned and wealthy; destroys enemies without violence; enjoys a long and prosperous life. **Context**: A specific variation of the 'Three Benefics in Kendra' principle.",
       "status": "Active",
@@ -1691,11 +1683,11 @@
       "strength_conditions": []
     },
     {
-      "name": "Shiva Yoga",
-      "description": "Shiva Yoga is a specific Raja Yoga forming a link between the 5th (Creation/Mind) and 10th (Action/Status). **Formation Logic**: Conjunction of 5th Lord and 10th Lord. **Effects**: The native possesses divine wisdom and executive power; serves the state or high authority; is deeply respected and leads a righteous life. **Context**: A powerful Dharma-Karma or Trikona-Kendra connection.",
+      "name": "Brahma Yoga (Specific)",
+      "description": "Brahma Yoga (Specific Variant) from BPHS Ch 36. **Formation Logic**: Jupiter in a Kendra from the 9th Lord, AND Venus in a Kendra from the 11th Lord, AND Mercury in a Kendra from the Lagna Lord (or similar variation). **Effects**: The native is equal to Brahma; creates new systems/knowledge; long-lived; learned in Vedas/Sciences; highly respected. **Context**: Alignment of the three wisdom dealers (Jup, Ven, Mer) relative to key house lords.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Conjunction of 5th Lord and 10th Lord.",
+      "rule": "Jupiter in Kendra from 9th Lord AND Lord 11 in Kendra from Lord 2 (simplified variant per user request).",
       "cancellation_rules": [],
       "strength_conditions": []
     },
