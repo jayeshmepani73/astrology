@@ -176,112 +176,112 @@
       "Saturn": 8.571428571
     },
     "Drik_Bala": {
-      "Sun": -2.9883954064111506,
-      "Moon": 77.59153517668199,
-      "Mars": -7.50783091961479,
-      "Mercury": 8.8212386133252,
-      "Jupiter": -5.535372387986357,
-      "Venus": 31.60894673787861,
-      "Saturn": 0.30620075658878676
+      "Sun": -5.98378351890436,
+      "Moon": 66.49463555497637,
+      "Mars": -7.503829326145517,
+      "Mercury": 14.66014640340066,
+      "Jupiter": 17.460814094633662,
+      "Venus": 34.52420207373334,
+      "Saturn": 26.27388497757013
     },
     "Shadbala_Total": {
-      "Sun": 405.3528888822909,
-      "Moon": 508.2743721359081,
-      "Mars": 381.10892468871043,
-      "Mercury": 455.7780519057224,
-      "Jupiter": 446.3068003568642,
-      "Venus": 484.660911096365,
-      "Saturn": 262.10808691368675
+      "Sun": 402.35750076979764,
+      "Moon": 497.17747251420246,
+      "Mars": 381.1129262821797,
+      "Mercury": 461.61695969579785,
+      "Jupiter": 469.3029868394842,
+      "Venus": 487.57616643221974,
+      "Saturn": 288.0757711346681
     }
   },
   "Totals": {
-    "Sun": 405.3528888822909,
-    "Moon": 508.2743721359081,
-    "Mars": 381.10892468871043,
-    "Mercury": 455.7780519057224,
-    "Jupiter": 446.3068003568642,
-    "Venus": 484.660911096365,
-    "Saturn": 262.10808691368675
+    "Sun": 402.35750076979764,
+    "Moon": 497.17747251420246,
+    "Mars": 381.1129262821797,
+    "Mercury": 461.61695969579785,
+    "Jupiter": 469.3029868394842,
+    "Venus": 487.57616643221974,
+    "Saturn": 288.0757711346681
   },
   "Analysis": {
     "by_planet": {
       "Sun": {
-        "virupas": 405.3528888822909,
-        "rupas": 6.755881481371516,
+        "virupas": 402.35750076979764,
+        "rupas": 6.705958346163294,
         "minimum_required": 390.0,
-        "ratio_to_minimum": 1.0393663817494638
+        "ratio_to_minimum": 1.0316858994097375
       },
       "Moon": {
-        "virupas": 508.2743721359081,
-        "rupas": 8.471239535598468,
+        "virupas": 497.17747251420246,
+        "rupas": 8.286291208570042,
         "minimum_required": 360.0,
-        "ratio_to_minimum": 1.411873255933078
+        "ratio_to_minimum": 1.3810485347616734
       },
       "Mars": {
-        "virupas": 381.10892468871043,
-        "rupas": 6.3518154114785075,
+        "virupas": 381.1129262821797,
+        "rupas": 6.351882104702995,
         "minimum_required": 300.0,
-        "ratio_to_minimum": 1.2703630822957015
+        "ratio_to_minimum": 1.270376420940599
       },
       "Mercury": {
-        "virupas": 455.7780519057224,
-        "rupas": 7.596300865095373,
+        "virupas": 461.61695969579785,
+        "rupas": 7.6936159949299645,
         "minimum_required": 420.0,
-        "ratio_to_minimum": 1.0851858378707677
+        "ratio_to_minimum": 1.0990879992757092
       },
       "Jupiter": {
-        "virupas": 446.3068003568642,
-        "rupas": 7.438446672614403,
+        "virupas": 469.3029868394842,
+        "rupas": 7.821716447324737,
         "minimum_required": 390.0,
-        "ratio_to_minimum": 1.1443764111714467
+        "ratio_to_minimum": 1.2033409918961133
       },
       "Venus": {
-        "virupas": 484.660911096365,
-        "rupas": 8.077681851606084,
+        "virupas": 487.57616643221974,
+        "rupas": 8.126269440536996,
         "minimum_required": 330.0,
-        "ratio_to_minimum": 1.4686694275647425
+        "ratio_to_minimum": 1.47750353464309
       },
       "Saturn": {
-        "virupas": 262.10808691368675,
-        "rupas": 4.368468115228112,
+        "virupas": 288.0757711346681,
+        "rupas": 4.801262852244468,
         "minimum_required": 300.0,
-        "ratio_to_minimum": 0.8736936230456225
+        "ratio_to_minimum": 0.9602525704488937
       }
     },
     "ranking": [
       {
         "planet": "Moon",
-        "virupas": 508.2743721359081,
+        "virupas": 497.17747251420246,
         "rank": 1
       },
       {
         "planet": "Venus",
-        "virupas": 484.660911096365,
+        "virupas": 487.57616643221974,
         "rank": 2
       },
       {
-        "planet": "Mercury",
-        "virupas": 455.7780519057224,
+        "planet": "Jupiter",
+        "virupas": 469.3029868394842,
         "rank": 3
       },
       {
-        "planet": "Jupiter",
-        "virupas": 446.3068003568642,
+        "planet": "Mercury",
+        "virupas": 461.61695969579785,
         "rank": 4
       },
       {
         "planet": "Sun",
-        "virupas": 405.3528888822909,
+        "virupas": 402.35750076979764,
         "rank": 5
       },
       {
         "planet": "Mars",
-        "virupas": 381.10892468871043,
+        "virupas": 381.1129262821797,
         "rank": 6
       },
       {
         "planet": "Saturn",
-        "virupas": 262.10808691368675,
+        "virupas": 288.0757711346681,
         "rank": 7
       }
     ]
@@ -289,12 +289,12 @@
   "Drig_Bala_Matrix": {
     "Sun": {
       "Sun": 0.0,
-      "Moon": 23.963104899945677,
+      "Moon": 33.01844755002716,
       "Mars": 0.0,
       "Mercury": 0.0,
       "Jupiter": 7.058581575164055,
-      "Venus": 6.357426206608238,
-      "Saturn": 40.187907926300824
+      "Venus": 0.0,
+      "Saturn": 85.18790792630082
     },
     "Moon": {
       "Sun": 23.963104899945677,
@@ -303,20 +303,20 @@
       "Mercury": 36.64436883969816,
       "Jupiter": 40.30811650076487,
       "Venus": 38.322042686837875,
-      "Saturn": 1.224803026355147
+      "Saturn": 44.38759848682243
     },
     "Mars": {
       "Sun": 0.0,
-      "Moon": 11.80273844201642,
+      "Moon": 39.09863077899179,
       "Mars": 0.0,
-      "Mercury": 0.7429996186899643,
+      "Mercury": 0.0,
       "Jupiter": 0.9783983461994268,
-      "Venus": 12.437609435572853,
-      "Saturn": 33.94491706325687
+      "Venus": 0.0,
+      "Saturn": 73.02754146837157
     },
     "Mercury": {
       "Sun": 0.0,
-      "Moon": 36.64436883969816,
+      "Moon": 23.35563116030184,
       "Mars": 0.7429996186899501,
       "Mercury": 0.0,
       "Jupiter": 18.442795929778754,
@@ -324,17 +324,17 @@
       "Saturn": 37.74322964712427
     },
     "Jupiter": {
-      "Sun": 7.058581575164055,
-      "Moon": 40.30811650076487,
-      "Mars": 0.9783983461994126,
-      "Mercury": 18.442795929778754,
+      "Sun": 0.0,
+      "Moon": 55.07702912519122,
+      "Mars": 0.0,
+      "Mercury": 1.721397964889377,
       "Jupiter": 0.0,
-      "Venus": 41.83201556354459,
-      "Saturn": 22.141489551945426
+      "Venus": 13.41600778177228,
+      "Saturn": 5.535372387986357
     },
     "Venus": {
       "Sun": 6.357426206608224,
-      "Moon": 38.322042686837904,
+      "Moon": 11.661021343418938,
       "Mars": 12.437609435572853,
       "Mercury": 0.0,
       "Jupiter": 41.83201556354456,
@@ -342,12 +342,12 @@
       "Saturn": 22.097239660482728
     },
     "Saturn": {
-      "Sun": 40.187907926300795,
+      "Sun": 12.593953963150412,
       "Moon": 1.224803026355147,
-      "Mars": 28.027541468371567,
-      "Mercury": 37.74322964712427,
-      "Jupiter": 5.535372387986342,
-      "Venus": 22.097239660482728,
+      "Mars": 6.513770734185783,
+      "Mercury": 22.256770352875733,
+      "Jupiter": 0.0,
+      "Venus": 33.951380169758636,
       "Saturn": 0.0
     }
   },
@@ -845,47 +845,47 @@
         "bhava_madhya_deg": 59.003557286126934,
         "bhava_madhya_sign": "Taurus",
         "bhava_lord": "Venus",
-        "bhavadhipati_bala": 484.660911096365,
+        "bhavadhipati_bala": 487.57616643221974,
         "bhava_dig_bala": 30.0,
-        "bhava_drishti_bala": 19.656654700615142,
-        "bhava_bala_total": 534.3175657969801,
-        "bhava_bala_rupas": 8.905292763283002,
-        "relative_rank": 3
+        "bhava_drishti_bala": 16.081314547916865,
+        "bhava_bala_total": 533.6574809801366,
+        "bhava_bala_rupas": 8.894291349668944,
+        "relative_rank": 4
       },
       "2": {
         "bhava": 2,
         "bhava_madhya_deg": 84.73756475962749,
         "bhava_madhya_sign": "Gemini",
         "bhava_lord": "Mercury",
-        "bhavadhipati_bala": 455.7780519057224,
+        "bhavadhipati_bala": 461.61695969579785,
         "bhava_dig_bala": 50.0,
-        "bhava_drishti_bala": 47.7537468366144,
-        "bhava_bala_total": 553.5317987423368,
-        "bhava_bala_rupas": 9.225529979038948,
-        "relative_rank": 2
+        "bhava_drishti_bala": 15.733725391350216,
+        "bhava_bala_total": 527.350685087148,
+        "bhava_bala_rupas": 8.7891780847858,
+        "relative_rank": 6
       },
       "3": {
         "bhava": 3,
         "bhava_madhya_deg": 110.47157223312806,
         "bhava_madhya_sign": "Cancer",
         "bhava_lord": "Moon",
-        "bhavadhipati_bala": 508.2743721359081,
+        "bhavadhipati_bala": 497.17747251420246,
         "bhava_dig_bala": 50.0,
-        "bhava_drishti_bala": 16.285916902235883,
-        "bhava_bala_total": 574.560289038144,
-        "bhava_bala_rupas": 9.5760048173024,
-        "relative_rank": 1
+        "bhava_drishti_bala": 2.4966624383292775,
+        "bhava_bala_total": 549.6741349525317,
+        "bhava_bala_rupas": 9.161235582542195,
+        "relative_rank": 2
       },
       "4": {
         "bhava": 4,
         "bhava_madhya_deg": 136.2055797066286,
         "bhava_madhya_sign": "Leo",
         "bhava_lord": "Sun",
-        "bhavadhipati_bala": 405.3528888822909,
+        "bhavadhipati_bala": 402.35750076979764,
         "bhava_dig_bala": 0.0,
-        "bhava_drishti_bala": -20.575949547665743,
-        "bhava_bala_total": 384.7769393346252,
-        "bhava_bala_rupas": 6.412948988910419,
+        "bhava_drishti_bala": -22.366124549317437,
+        "bhava_bala_total": 379.9913762204802,
+        "bhava_bala_rupas": 6.33318960367467,
         "relative_rank": 10
       },
       "5": {
@@ -893,11 +893,11 @@
         "bhava_madhya_deg": 170.47157223312806,
         "bhava_madhya_sign": "Virgo",
         "bhava_lord": "Mercury",
-        "bhavadhipati_bala": 455.7780519057224,
+        "bhavadhipati_bala": 461.61695969579785,
         "bhava_dig_bala": 20.0,
-        "bhava_drishti_bala": 8.837446476493664,
-        "bhava_bala_total": 484.61549838221606,
-        "bhava_bala_rupas": 8.076924973036935,
+        "bhava_drishti_bala": 8.726971861372501,
+        "bhava_bala_total": 490.3439315571703,
+        "bhava_bala_rupas": 8.172398859286172,
         "relative_rank": 7
       },
       "6": {
@@ -905,23 +905,23 @@
         "bhava_madhya_deg": 204.7375647596275,
         "bhava_madhya_sign": "Libra",
         "bhava_lord": "Venus",
-        "bhavadhipati_bala": 484.660911096365,
+        "bhavadhipati_bala": 487.57616643221974,
         "bhava_dig_bala": 10.0,
-        "bhava_drishti_bala": 35.72876975552722,
-        "bhava_bala_total": 530.3896808518922,
-        "bhava_bala_rupas": 8.839828014198202,
-        "relative_rank": 6
+        "bhava_drishti_bala": 30.58652605374008,
+        "bhava_bala_total": 528.1626924859598,
+        "bhava_bala_rupas": 8.802711541432664,
+        "relative_rank": 5
       },
       "7": {
         "bhava": 7,
         "bhava_madhya_deg": 239.00355728612692,
         "bhava_madhya_sign": "Scorpio",
         "bhava_lord": "Mars",
-        "bhavadhipati_bala": 381.10892468871043,
+        "bhavadhipati_bala": 381.1129262821797,
         "bhava_dig_bala": 60.0,
-        "bhava_drishti_bala": 1.5322981202869528,
-        "bhava_bala_total": 442.6412228089974,
-        "bhava_bala_rupas": 7.37735371348329,
+        "bhava_drishti_bala": 23.08942863847677,
+        "bhava_bala_total": 464.2023549206565,
+        "bhava_bala_rupas": 7.736705915344275,
         "relative_rank": 9
       },
       "8": {
@@ -929,23 +929,23 @@
         "bhava_madhya_deg": 264.7375647596275,
         "bhava_madhya_sign": "Sagittarius",
         "bhava_lord": "Jupiter",
-        "bhavadhipati_bala": 446.3068003568642,
+        "bhavadhipati_bala": 469.3029868394842,
         "bhava_dig_bala": 40.0,
-        "bhava_drishti_bala": 45.97807941642468,
-        "bhava_bala_total": 532.2848797732888,
-        "bhava_bala_rupas": 8.871414662888148,
-        "relative_rank": 5
+        "bhava_drishti_bala": 29.429637035301102,
+        "bhava_bala_total": 538.7326238747853,
+        "bhava_bala_rupas": 8.978877064579756,
+        "relative_rank": 3
       },
       "9": {
         "bhava": 9,
         "bhava_madhya_deg": 290.47157223312803,
         "bhava_madhya_sign": "Capricorn",
         "bhava_lord": "Saturn",
-        "bhavadhipati_bala": 262.10808691368675,
+        "bhavadhipati_bala": 288.0757711346681,
         "bhava_dig_bala": 10.0,
-        "bhava_drishti_bala": 69.87466789163642,
-        "bhava_bala_total": 341.98275480532317,
-        "bhava_bala_rupas": 5.699712580088719,
+        "bhava_drishti_bala": 72.10558518874026,
+        "bhava_bala_total": 370.1813563234084,
+        "bhava_bala_rupas": 6.169689272056806,
         "relative_rank": 11
       },
       "10": {
@@ -953,11 +953,11 @@
         "bhava_madhya_deg": 316.2055797066286,
         "bhava_madhya_sign": "Aquarius",
         "bhava_lord": "Saturn",
-        "bhavadhipati_bala": 262.10808691368675,
+        "bhavadhipati_bala": 288.0757711346681,
         "bhava_dig_bala": 30.0,
-        "bhava_drishti_bala": -41.60510836864768,
-        "bhava_bala_total": 250.50297854503907,
-        "bhava_bala_rupas": 4.175049642417318,
+        "bhava_drishti_bala": 12.413845515503183,
+        "bhava_bala_total": 330.4896166501713,
+        "bhava_bala_rupas": 5.508160277502855,
         "relative_rank": 12
       },
       "11": {
@@ -965,40 +965,40 @@
         "bhava_madhya_deg": 350.47157223312803,
         "bhava_madhya_sign": "Pisces",
         "bhava_lord": "Jupiter",
-        "bhavadhipati_bala": 446.3068003568642,
+        "bhavadhipati_bala": 469.3029868394842,
         "bhava_dig_bala": 10.0,
-        "bhava_drishti_bala": 77.82622473068287,
-        "bhava_bala_total": 534.133025087547,
-        "bhava_bala_rupas": 8.90221708479245,
-        "relative_rank": 4
+        "bhava_drishti_bala": 81.15815855151604,
+        "bhava_bala_total": 560.4611453910003,
+        "bhava_bala_rupas": 9.341019089850004,
+        "relative_rank": 1
       },
       "12": {
         "bhava": 12,
         "bhava_madhya_deg": 24.7375647596275,
         "bhava_madhya_sign": "Aries",
         "bhava_lord": "Mars",
-        "bhavadhipati_bala": 381.10892468871043,
+        "bhavadhipati_bala": 381.1129262821797,
         "bhava_dig_bala": 40.0,
-        "bhava_drishti_bala": 40.53227068331422,
-        "bhava_bala_total": 461.64119537202464,
-        "bhava_bala_rupas": 7.694019922867077,
+        "bhava_drishti_bala": 57.340466710673134,
+        "bhava_bala_total": 478.45339299285286,
+        "bhava_bala_rupas": 7.974223216547547,
         "relative_rank": 8
       }
     },
     "components": {
       "bhavadhipati_bala": {
-        "1": 484.660911096365,
-        "2": 455.7780519057224,
-        "3": 508.2743721359081,
-        "4": 405.3528888822909,
-        "5": 455.7780519057224,
-        "6": 484.660911096365,
-        "7": 381.10892468871043,
-        "8": 446.3068003568642,
-        "9": 262.10808691368675,
-        "10": 262.10808691368675,
-        "11": 446.3068003568642,
-        "12": 381.10892468871043
+        "1": 487.57616643221974,
+        "2": 461.61695969579785,
+        "3": 497.17747251420246,
+        "4": 402.35750076979764,
+        "5": 461.61695969579785,
+        "6": 487.57616643221974,
+        "7": 381.1129262821797,
+        "8": 469.3029868394842,
+        "9": 288.0757711346681,
+        "10": 288.0757711346681,
+        "11": 469.3029868394842,
+        "12": 381.1129262821797
       },
       "bhava_dig_bala": {
         "1": 30.0,
@@ -1015,18 +1015,18 @@
         "12": 40.0
       },
       "bhava_drishti_bala": {
-        "1": 19.656654700615142,
-        "2": 47.7537468366144,
-        "3": 16.285916902235883,
-        "4": -20.575949547665743,
-        "5": 8.837446476493664,
-        "6": 35.72876975552722,
-        "7": 1.5322981202869528,
-        "8": 45.97807941642468,
-        "9": 69.87466789163642,
-        "10": -41.60510836864768,
-        "11": 77.82622473068287,
-        "12": 40.53227068331422
+        "1": 16.081314547916865,
+        "2": 15.733725391350216,
+        "3": 2.4966624383292775,
+        "4": -22.366124549317437,
+        "5": 8.726971861372501,
+        "6": 30.58652605374008,
+        "7": 23.08942863847677,
+        "8": 29.429637035301102,
+        "9": 72.10558518874026,
+        "10": 12.413845515503183,
+        "11": 81.15815855151604,
+        "12": 57.340466710673134
       }
     }
   }
