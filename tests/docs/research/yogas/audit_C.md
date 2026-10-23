@@ -326,3 +326,46 @@ Shakra, Vishwa, Kala, Narayana, Subhapada, Karmadhipati (as named), Manipravala,
   - The Raman #63 Siva scan is missing.
   - The Saravali OCR is garbled.
   - Chandra Kala Nadi 5377-79 (amsha-count Harihara) is not coded; it needs a vimshopaka/varga-count engine.
+
+## Pass 6 (23 Oct 2026, IST): q20 verification, q17, q19 (C25, C26)
+
+**JP 7.13, checked against the e-text** `jataka_parijata/SANSKRITDOCS_jAtakapArijAtaH.itx`:
+- **VQ** l.1577-1578 (verse number **23** in the e-text = Sastri 7.13): "nIcha~Ngato janmani yo grahaH syAttadrAshinAtho.api taduchchanAthaH | sa chandralagnAdyadi kendravartI rAjA bhaveddharmikachakravartI || 23||". The wording matches PD 7.26 almost word for word. It confirms R1: either lord ("api"), in a kendra from the Moon or Lagna.
+- **VQ** l.1579-1580 (e-text verse **24** = Sastri 7.14): "nIchasthitagrahanavAMshapatau trikoNe kendre.athavA charagR^ihe yadi janmalagne | tadbhAvape charagR^ihAMshasamanvite vA …". This confirms the `include_jp_7_14` option.
+- The numbering is off by 10 between the e-text and Sastri.
+- Parijata (e-text l.1956, v.156): "…sthAneshvaro vA.api tadaMshanAdhaH". "tad" is still ambiguous, so the `navamsa_of` option stays.
+
+**Neechabhanga (C25)**:
+- New per-planet rule ids come from `_neechabhanga_rules`.
+- `_check_neechabhanga(mode=...)`:
+  - `"formation"` (the default) returns a bool, because each verse ends "rAjA/chakravartI bhavet".
+  - `"cancellation"` returns `{planet: [rule ids]}`.
+- `pd727_reference` is labelled Interp. and cites PD e-text l.709-710:
+  - `"lagna"` (default): both lords in a kendra from Lagna.
+  - `"lagna_or_moon"`.
+  - `"mutual"`: Sastri's English. The Sanskrit has no parasparam or anyonyam.
+- `include_pd_7_30` (e-text l.717-718, "dvAv eka eva vA"): both lords, or even one, in a kendra, measured from the `pd727_reference` point.
+- Existing options are kept: PD 7.28 aspect, exalted-here, self-in-kendra, JP 7.14.
+- `_is_neecha_bhanga(ctx, p)` reads its options from `ctx["neechabhanga_opts"]`.
+- `_is_debilitated(ctx, p)` treats a cancelled planet as not debilitated only if `ctx["neechabhanga_lifts_debility"]` is True. That defaults to off, since no verse was found for it (Interp.). It is used in:
+  - Gaja Kesari (Moon and Jupiter)
+  - `_is_weak`
+  - Srikantha
+  - Virinchi
+  - Saraswati (Nadi)
+  - the Jupiter gate of the Rahu-6/Jupiter-kendra yoga
+
+**q17 enemy sign (C25)**:
+- `_enemy_sign(ctx, p)` judges from the occupant's viewpoint.
+- `ctx["friendship_basis"]` is `"compound"` by default (BPHS 3.57-58), with `"natural"` as the option.
+- Own, exaltation and moolatrikona signs are never enemy signs. Nodes never count.
+- Fixed a dead gate in Srikantha and Virinchi: they compared against "Enemy Sign", which `get_planet_dignity` never returns. They now use `_enemy_sign`.
+- Saraswati (Nadi) used the host-centric dignity; it now uses `_enemy_sign` too.
+- Gaja Kesari has a new option `bphs_36_3_gates=False` (par3140.itx l.543-544, "nIchAstArigR^ihairhIne"): Jupiter must not be combust or in an enemy sign. Whether 'ari' means natural or compound enmity is **open**.
+
+**q19 (C26, `astrology/horoscope/aspects.py`)**:
+- `NODE_GRAHA_DRISHTI="none"` by default. `get_graha_drishti_houses`, `get_aspects_to_planet` and `get_aspects_to_house` take `node_mode` ∈ {none, 7_only, 5_7_9, jyotistattva_full}.
+- `ketu_aspects` / `KETU_FOLLOWS_RAHU`.
+- Rashi drishti is unchanged and still includes the nodes.
+
+**Tests**: `test_raja_batch_c_pass6.py` (14). Batch C: 93 passed. Repo suite: 187 passed, 1 skipped, 1 failed. The failure is `test_panchang_module_sync`, which needs `/workspace/audit_C/panchang-core/.../today.json`; that file doesn't exist. It is an environment problem, not caused by these changes.

@@ -22,7 +22,7 @@ A(G('Upapada Yoga','UPAPADA','lagna_lon, lon of 7 grahas','''    UL = ARUDHA(12)
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "UPAPADA.N")''',
 [('UL = arudha of 12th','T0','BPHS 29.1-7; JUS 1.4.1'),('Benefic on UL = "yoga"','T2 (named yoga is DB)','JUS 1.4.1-3 (KVA); Raman Studies in Jaimini'),('Rasi drishti','T0','JS 1.1')],
 [('UPAPADA.F','benefic on UL','both','FORMED'),('UPAPADA.N','else','both','NOT_FORMED')],
-[('T1','formed','Lagna Ar; L12 Jupiter in Pi?→ distance 1 → pada = Pi (same house) → 10th from Pi = Sg; Ve in Sg','UL Sg occupied by Venus','FORMED','FORMED')],options=[MOON_OPT,('arudha_dual_lord','"stronger"','"primary"','BPHS 29.6-7')],prims=['P1','P3','P10','P8']))
+[('T1','formed','Lagna Ar; L12 Jupiter in Pi → pada falls in the 12th itself → 10th from it = Sg; Ve in Sg','UL Sg occupied by Venus','FORMED','FORMED')],options=[MOON_OPT,('arudha_dual_lord','"stronger"','"primary"','BPHS 29.6-7')],prims=['P1','P3','P10','P8']))
 A(G('Vahan Yoga (Jaimini)','VAHAN','lagna_lon, D9 of AK, lon of 9 grahas','''    KK = D9SIGN(AK); h4 = KK + 3
     pr = ((Moon occupies or RASI_ASPECTS h4) AND (Venus occupies or RASI_ASPECTS h4)) OR EXISTS exalted planet in h4      # JS ~1.2.45-50; BPHS Karakamsa 33-35
     IF config.vahan_reading = "db_or" THEN pr = Moon OR Venus in h4 END IF
@@ -30,7 +30,7 @@ A(G('Vahan Yoga (Jaimini)','VAHAN','lagna_lon, D9 of AK, lon of 9 grahas','''   
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "VAHAN.N")''',
 [('Moon AND Venus (occupy/aspect) or exalted planet in 4th from KK','T0','JS 4th-from-KK sutras (Rao numbering, sutra no. UNVERIFIED); BPHS Karakamsa 33-35'),('Topic is residence (prasada), not vehicle','T0','same'),('Malefics change material, not cancel','T0','same'),('Exaltation by D1 dignity','T1','text silent'),('DB "OR" reading; malefic cancellation','T3','engine DB')],
 [('VAHAN.F','prasada rule','both','FORMED'),('VAHAN.N','else','both','NOT_FORMED')],
-[('T1','formed','KK Ar; h4 Cn; Moon in Cn; Venus in Cp (rasi aspect: movable Cp aspects fixed except adjacent → Cn? no: Cp aspects Ta, Le, Sc)','Venus fails; Jupiter in Cn exalted → F','FORMED','FORMED')],
+[('T1','formed','KK Ar; h4 Cn; Moon in Cn; Venus in Cp (movable Cp rasi-aspects Ta, Le, Sc, not Cn); Jupiter in Cn (exalted)','Moon+Venus branch fails; exalted-planet branch true','FORMED','FORMED')],
 inputs=[LAG,G7,NOD,('D9 signs','KK','INPUT_MISSING')],options=[('vahan_reading','"prasada" (JS/BPHS)','"db_or"','T3 alt')],prims=['P1','P8'],gaps=['Vehicle (yana) sutra belongs to Arudha pada (JS 1.3), number UNVERIFIED; not built.']))
 A(UG('Dharma-Karma Yoga (Saptarishi)','DKSAP','lagna_lon, lon of 9 grahas','Rahu in 2nd (Taurus) + Mercury & Jupiter in 11th + Saturn in 5th (Saptarishi Nadi, "Jatakam 36")','Saptarishi Nadi located (MGOS) but not read',
 '''    IF SIGN(lagna)=Aries AND SIGN(Rahu)=Taurus AND H(Mercury)=11 AND H(Jupiter)=11 AND H(Saturn)=5 THEN RETURN RESULT("FORMED", TRUE, NONE, "DKSAP.F") END IF
@@ -102,11 +102,11 @@ A(G('Rajayoga (Garga - Moon/Saturn 2nd, Jupiter Aries)','GMS2','lagna_lon, lon o
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "GMS2.N")''',[('Mo+Sa 2nd, Jupiter Aries, Rahu+Venus 10th','T0','Garga Hora 35'),('DB fixed Libra lagna','T3','unsupported')],[('GMS2.F','all','both','FORMED'),('GMS2.N','else','both','NOT_FORMED')],
 [('T1','formed','Lagna Li; Mo, Sa Sc; Ju Ar; Ra, Ve Cn','all','FORMED','FORMED')],inputs=[LAG,G7,NOD]))
 A(G('Rajayoga (Garga - Saturn 6th Libra)','GS6L','lagna_lon, lon Saturn','''    IF SIGN(Saturn)=Libra AND H(Saturn)=6 THEN RETURN RESULT("FORMED", TRUE, NONE, "GS6L.F") END IF     # GH 54(b)
-    RETURN RESULT("NOT_FORMED", FALSE, NONE, "GS6L.N")''',[('Saturn in Libra as 6th (Pisces lagna)','T0','Garga Hora 54(b)'),('DB "Lagna Taurus"','T3','wrong: Libra is 6th from Pisces')],[('GS6L.F','rule','both','FORMED'),('GS6L.N','else','both','NOT_FORMED')],[('T1','formed','Lagna Pi; Sa Li','H6','FORMED','FORMED'),('T2','DB chart','Lagna Ta; Sa Li (H6)','Li is H6 from Ta too → FORMED','FORMED','FORMED')]))
+    RETURN RESULT("NOT_FORMED", FALSE, NONE, "GS6L.N")''',[('Saturn in Libra as 6th (Taurus lagna)','T0','Garga Hora 54(b); DB Taurus lagna is consistent')],[('GS6L.F','rule','both','FORMED'),('GS6L.N','else','both','NOT_FORMED')],[('T1','formed','Lagna Ta; Sa Li','H6','FORMED','FORMED'),('T2','not 6th','Lagna Pi; Sa Li (H8)','N','NOT_FORMED','NOT_FORMED')]))
 A(G('Rajayoga (Garga - Sun in 9th Leo)','GSUN9','lagna_lon, lon Sun','''    IF SIGN(Sun)=Leo AND H(Sun)=9 THEN RETURN RESULT("CONDITIONAL", FALSE, "GH 27 co-born arishta; royal only if a co-born survives", "GSUN9.K") END IF
     IF config.include_gh54a AND SIGN(Sun)=Leo AND H(Sun)=10 THEN RETURN RESULT("FORMED", TRUE, "GH 54(a)", "GSUN9.F") END IF
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "GSUN9.N")''',[('Sun in Leo 9th: co-born die; survivor becomes king','T0','Garga Hora 27'),('Sun in Leo 10th Rajayoga','T0','Garga Hora 54(a)')],
-[('GSUN9.K','GH27','both','CONDITIONAL'),('GSUN9.F','GH54a option','both','FORMED'),('GSUN9.N','else','both','NOT_FORMED')],[('T1','conditional','Lagna Sg; Su Le','H9','CONDITIONAL','CONDITIONAL'),('T2','54a','Lagna Ta; Su Le; include_gh54a','H10','FORMED','FORMED')],options=[('include_gh54a','TRUE','FALSE','audit_G #20')]))
+[('GSUN9.K','GH27','both','CONDITIONAL'),('GSUN9.F','GH54a option','both','FORMED'),('GSUN9.N','else','both','NOT_FORMED')],[('T1','conditional','Lagna Sg; Su Le','H9','CONDITIONAL','CONDITIONAL'),('T2','54a','Lagna Sc; Su Le (H10); include_gh54a','H10','FORMED','FORMED')],options=[('include_gh54a','TRUE','FALSE','audit_G #20')]))
 A(G('Rajayoga (Garga - Venus/Jupiter/Moon Pisces)','GPISCES','lon Venus/Jupiter/Moon','''    IF SIGN(Venus)=Pisces AND SIGN(Jupiter)=Pisces AND SIGN(Moon)=Pisces THEN RETURN RESULT("FORMED", TRUE, NONE, "GPISCES.F") END IF   # GH 2
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "GPISCES.N")''',[('Ve+Ju+Mo in Pisces','T0','Garga Hora 2')],[('GPISCES.F','rule','both','FORMED'),('GPISCES.N','else','both','NOT_FORMED')],[('T1','formed','Ve 340, Ju 345, Mo 359.9','all Pi','FORMED','FORMED'),('T2','boundary','Mo 0.0 (Aries)','N','NOT_FORMED','NOT_FORMED')],inputs=[G7]))
 A(G('Shubha Yoga (Garga - Jiva Lagna)','GSHUBHA','lagna_lon, lon Jupiter/Mars/Venus/Sun','''    g63 = H(Mars)=7 AND H(Venus)=8 AND H(Sun)=9
