@@ -1,6 +1,8 @@
 import json
 import os
 
+from astrology.constants import MINIMUM_SHADBALA_REQUIREMENTS
+
 from astrology.constants import (
     COMBUSTION_ORBS,
     DUAL_SIGNS,
@@ -248,7 +250,7 @@ class YogaVerifier:
         if n == "hari (trimurti)":
             return self._check_hari_trimurti(ctx)
         if n == "harihara brahma yoga":
-            return self._check_brahma_specific(ctx)
+            return self._check_trimurti_bphs(ctx)
         if n == "kahala yoga":
             return self._check_kahala(ctx)
         if n == "kalanidhi yoga":
@@ -502,7 +504,7 @@ class YogaVerifier:
         if n == "subharya yoga":
             return self._check_subharya_yoga(ctx)
         if n == "bhu dhana yoga":
-            return self._check_brihat_dhana(ctx)
+            return self._check_bhu_dhana(ctx)
         if n == "brahmanda buddhi yoga":
             return self._check_brahmanda_buddhi(ctx)
         if n == "brihat dhana yoga":
@@ -516,7 +518,7 @@ class YogaVerifier:
         if n == "dharma-karmadhipati yoga (bhrigu)":
             return self._check_dharma_karmadhipati_bhrigu(ctx)
         if n == "guru gangadhara yoga":
-            return self._check_hara_specific(ctx)
+            return self._check_guru_gangadhara(ctx)
         if n == "guru-chandra yoga":
             return self._check_guru_chandra(ctx)
         if n == "kantaka yoga (nadi)":
@@ -1045,9 +1047,10 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
 
     def _is_strong(self, planet_name, ctx):
-        # Strong = Exalted, Own, Moolatrikona
+        # Strong = Exalted, Own, Moolatrikona. Fixed: 0.0 deg Aries is a
+        # valid longitude (was `if not lon`).
         lon = ctx["planets"].get(planet_name)
-        if not lon:
+        if lon is None:
             return False
         dig = get_planet_dignity(planet_name, lon)
         return dig in ["Exalted", "Own", "Moolatrikona"]
@@ -1082,58 +1085,33 @@ class YogaVerifier:
         return False
 
     def _check_lakshmi(self, ctx):
-        """
-        Lakshmi Yoga - BPHS Ch 36
-        Formation: The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10);
-        AND the 9th lord is in Moolatrikona, own sign, or exaltation;
-        AND the Lagna Lord is strong (endowed with strength).
-        Effects: The native is charming and attractive; virtuous and ethical in conduct;
-        attains kingly status or great authority; blessed with many sons and progeny;
-        accumulates abundant wealth; achieves lasting fame and recognition;
-        possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi.
-        """
-        # L9 in Kendra in Own/Exalt/Mool + L1 Strong
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l1 = get_house_lord(1, ctx["asc_sign"])
-
-        # Check L1 Strength
-        if not self._is_strong(l1, ctx):
+        """BPHS 36: 9th lord in a kendra in own/MT/exaltation AND lagna lord
+        strong (default, unchanged). Option lakshmi_school="jataka_parijata"
+        (JP 7.152 tr.): 9th lord in a kendra that is its MOOLATRIKONA sign AND
+        lagna lord in its exaltation sign (and strong)."""
+        asc = ctx["asc_sign"]
+        l1, l9 = get_house_lord(1, asc), get_house_lord(9, asc)
+        if self._bd_opts(ctx).get("lakshmi_school") == "phaladeepika":
+            # PD 6.21: 9th lord and Venus each in own/exaltation sign in a kendra or kona.
+            return all(self._bd_house(p, ctx) in (1, 4, 7, 10, 5, 9) and self._bd_dig(p, ctx) in ("Exalted", "Moolatrikona", "Own") for p in (l9, "Venus"))
+        if self._bd_house(l9, ctx) not in (1, 4, 7, 10):
             return False
-
-        # Check L9
-        l9_lon = ctx["planets"].get(l9)
-        if not l9_lon:
-            return False
-        if not self._is_strong(l9, ctx):
-            return False  # Must be in dignity
-
-        # Check L9 in Kendra
-        s = get_sign(l9_lon)
-        h = get_house_num_from_lagna(s, ctx["asc_sign"])
-        return check_kendra(h)
+        if self._bd_opts(ctx).get("lakshmi_school") == "jataka_parijata":
+            return self._bd_dig(l9, ctx) == "Moolatrikona" and self._bd_dig(l1, ctx) == "Exalted"
+        return self._is_strong(l1, ctx) and self._is_strong(l9, ctx)
 
     def _check_gouri(self, ctx):
-        # Moon in Kendra/Trikona + Jupiter aspect? Or "Moon in Exalt/Own in Kendra/Trikona aspects Jupiter"?
-        # BPHS: Moon in Own/Exalt in Kendra/Trikona, aspected by Jupiter.
-        mon = ctx["planets"].get("Moon")
-        if not mon:
+        """Raman 300 #28 (dead method - no DB entry): the lord of the navamsa
+        sign occupied by the 10th lord is exalted in the 10th house and
+        conjunct the lagna lord."""
+        asc = ctx["asc_sign"]
+        l1, l10 = get_house_lord(1, asc), get_house_lord(10, asc)
+        d9 = self._bd_sign(l10, ctx, "D9")
+        if d9 is None:
             return False
-        if not self._is_strong("Moon", ctx):
-            return False
-
-        s = get_sign(mon)
-        h = get_house_num_from_lagna(s, ctx["asc_sign"])
-        if not (check_kendra(h) or check_trikona(h)):
-            return False
-
-        # Aspect by Jupiter (conjunction or 5/7/9)
-        jup = ctx["planets"].get("Jupiter")
-        if not jup:
-            return False
-        j_s = get_sign(jup)
-        # Jup aspects: same(1), 5, 7, 9
-        dist = ((s - j_s) % 12) + 1
-        return dist in [1, 5, 7, 9]
+        nl = get_sign_lord(d9)
+        return (self._bd_house(nl, ctx) == 10 and self._bd_dig(nl, ctx) == "Exalted"
+                and (nl == l1 or self._bd_conj(nl, l1, ctx)))
 
     def _check_saraswati(self, ctx):
         """
@@ -1162,177 +1140,115 @@ class YogaVerifier:
                 return False
         return True
 
-    def _check_srinatha(self, ctx):
-        # L7 Exalted in 10th + L9/L10 Conjunct (or distinct L9/L10 rules?)
-        # Text says: "7th Lord exalted in 10th and 9th Lord/10th Lord conjunction."
-        l7 = get_house_lord(7, ctx["asc_sign"])
-        l7_lon = ctx["planets"].get(l7)
-        if not l7_lon:
-            return False
-
-        # 1. L7 Exalted
-        dig = get_planet_dignity(l7, l7_lon)
-        if dig != "Exalted":
-            return False
-
-        # 2. L7 in 10th
-        s7 = get_sign(l7_lon)
-        h7 = get_house_num_from_lagna(s7, ctx["asc_sign"])
-        if h7 != 10:
-            return False
-
-        # 3. L9/L10 Conjunct
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        return is_conjunct(l9, l10, ctx["planets"])
-
-    def _check_chamara(self, ctx):
-        """
-        Chamara Yoga ('Royal Whisk/Fly-whisk') - BPHS
-        Formation: Lagna Lord EXALTED in a Kendra (1/4/7/10) AND aspected by Jupiter; OR 2 benefics in Lagna/7th/9th/10th.
-        Named after royal whisk - grants scholarly excellence and royal status.
-        Effects: The native is like royalty or highly respected by rulers and authorities; long-lived with good health;
-        scholarly and learned in various subjects; eloquent in speech and writing; skilled in multiple arts and disciplines;
-        achieves name, fame, and riches; attains high social and official status; strong administrative abilities;
-        intellectual brilliance; exhibits self-control, discipline, and helpful nature; makes wise decisions;
-        courageous and determined; optimistic outlook; children bring pride.
-        Context: The Chamara was the ultimate symbol of royalty in ancient India - this yoga grants qualities worthy of such royal treatment.
-        """
-        # Rule: L1 exalted/own in Kendra, aspected by Jupiter.
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        l1_lon = ctx["planets"].get(l1)
-        if not l1_lon:
-            return False
-
-        # 1. L1 Strong (Exalt/Own)
-        if not self._is_strong(l1, ctx):
-            return False
-
-        # 2. L1 in Kendra
-        s = get_sign(l1_lon)
-        h = get_house_num_from_lagna(s, ctx["asc_sign"])
-        if not check_kendra(h):
-            return False
-
-        # 3. Aspect by Jupiter
-        jup = ctx["planets"].get("Jupiter")
-        if not jup:
-            return False
-        j_s = get_sign(jup)
-        dist = ((s - j_s) % 12) + 1
-        return dist in [1, 5, 7, 9]
-
     def _check_shankha(self, ctx):
-        """
-        Shankha Yoga ('Conch') - BPHS Ch 36
-        Formation: Two variants exist: (1) Lagna Lord strong AND 5th Lord and 6th Lord in mutual Kendra positions (1/4/7/10 from each other).
-        (2) Lagna Lord and 10th Lord in Movable signs AND 9th Lord strong.
-        Effects: The native is wealthy and prosperous; enjoys material comforts and luxuries;
-        has a good reputation and is respected; gains from foreign lands or international activities;
-        enjoys success in business or professional life; may have connections with government or authority figures;
-        possesses executive abilities and leadership qualities;
-        gains through intellectual or scholarly pursuits (5th) over obstacles/enemies (6th);
-        has a commanding presence and authority;
-        may be involved in education, research, or medical fields.
-        Context: Combines intelligence/creativity (5th) with the ability to overcome obstacles (6th) under strong self (Lagna).
-        """
-        # Rule 1: L1 Strong + L5/L6 in Mutual Kendras (1/4/7/10 from each other)
-        # Rule 2: L1 & L10 in Movable + L9 Strong
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        if self._is_strong(l1, ctx):
-            l5 = get_house_lord(5, ctx["asc_sign"])
-            l6 = get_house_lord(6, ctx["asc_sign"])
-            if l5 and l6:
-                l5_lon = ctx["planets"].get(l5)
-                l6_lon = ctx["planets"].get(l6)
-                if l5_lon and l6_lon:
-                    dist = ((get_sign(l5_lon) - get_sign(l6_lon)) % 12) + 1
-                    if check_kendra(dist):
-                        return True
-
-        # Rule 2
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        l1_lon = ctx["planets"].get(l1)
-        l10_lon = ctx["planets"].get(l10)
-        l9 = get_house_lord(9, ctx["asc_sign"])
-
-        if l1_lon and l10_lon and self._is_strong(l9, ctx):
-            s1 = get_sign(l1_lon)
-            s10 = get_sign(l10_lon)
-            if check_movable(s1) and check_movable(s10):
-                return True
-
-        return False
+        """BPHS 36.13: सबले लग्नपे पुत्रषष्ठपौ केन्द्रगौ मिथः ।
+        शंखो वा लग्नकर्मेशौ चरे बलिनि भाग्यपे ॥
+        (a) lagna lord strong AND 5th & 6th lords in mutual kendras; or
+        (b) lagna lord and 10th lord (together - Santhanam "along with") in a
+        movable sign AND 9th lord strong. Option shankha_lords_together=False:
+        both lords merely in movable signs (dual reading of the Sanskrit)."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        l1, l5, l6, l9, l10 = (get_house_lord(h, asc) for h in (1, 5, 6, 9, 10))
+        if opts.get("shankha_school") == "phaladeepika":
+            # PD 6.37: a kendra lord and a kona lord conjoined in an auspicious
+            # bhava (Interp.: not 6/8/12); 9th+10th lords together = Raja yoga, so
+            # the pair must not be exactly {L9, L10}. Lagna lord (both kendra and
+            # kona lord) pairs with another lord only.
+            kl = {get_house_lord(h, asc) for h in (1, 4, 7, 10)}
+            tl = {get_house_lord(h, asc) for h in (1, 5, 9)}
+            for a in kl:
+                for b in tl:
+                    if a == b or {a, b} == {l9, l10}:
+                        continue
+                    if self._bd_conj(a, b, ctx) and self._bd_house(a, ctx) not in (6, 8, 12):
+                        return {"is_formed": True, "variants": ["pd_kendra_kona_lords_conjoined"], "pair": sorted([a, b]), "source": "Phaladeepika 6.37"}
+            return False
+        v = []
+        if self._bd_strong(l1, ctx) and self._bd_mutual_kendra(l5, l6, ctx):
+            v.append("strong_lagna_lord_5th_6th_lords_mutual_kendra")
+        s1, s10 = self._bd_sign(l1, ctx), self._bd_sign(l10, ctx)
+        if s1 is not None and s10 is not None and s1 in MOVABLE_SIGNS and s10 in MOVABLE_SIGNS:
+            together = s1 == s10
+            if (together or opts.get("shankha_lords_together") is False) and self._bd_strong(l9, ctx):
+                v.append("lagna_and_10th_lords_in_movable_sign_strong_9th_lord")
+        if not v:
+            return False
+        return self._bd_annotate({"is_formed": True, "variants": v, "source": "BPHS 36.13-14"}, [l1, l5, l6, l9, l10], ctx)
 
     def _check_bheri(self, ctx):
-        """
-        Bheri Yoga ('Kettledrum') - BPHS Ch 36
-        Formation: (1) The 9th Lord (Lord of Fortune/Dharma) must be strong (in Exaltation, Own Sign, or Vargottama, and placed in a Kendra/Trikona).
-        (2) ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) must be distributed within the 1st (Lagna), 2nd, 7th, and 12th houses.
-        Effects: The native is blessed with long life; possesses substantial wealth and property; is happy and religiously inclined;
-        commands respect and authority like a king; enjoys family bliss.
-        Context: The placement in 1/7 (Self/Partner) and 2/12 (Wealth/Expenditure) creates a balanced axis of resources and relationships supported by strong Dharma (9th).
-        """
-        # Check 9th Lord strength
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        if not l9 or l9 not in ctx["planets"]:
+        """BPHS 36.15: सबले भाग्यपे भेरी खगैः स्वान्त्योदयास्तगैः ।
+        सबले भाग्यपे वाऽसौ केन्द्रे शुक्रेज्यलग्नपैः ॥
+        9th lord strong AND ((a) 2nd, 12th, 1st and 7th each occupied by a
+        planet, or (b) Venus, Jupiter and lagna lord each in a kendra from
+        lagna). Occupants for (a): default the seven grahas Sun..Saturn, nodes
+        excluded, consistent with batch B (audit_B.md item 1; Raman 1947 "the
+        seven planets"); option bheri_include_nodes=True adds Rahu/Ketu;
+        option bheri_occupants overrides the list. Option bheri_exclusive=True
+        (red-team D-5 alternate reading of "खगैः स्वान्त्योदयास्तगैः"):
+        additionally no counted planet outside the 1st/2nd/7th/12th."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        l1, l9 = get_house_lord(1, asc), get_house_lord(9, asc)
+        pool = opts.get("bheri_occupants")
+        if pool is None:
+            pool = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+            if opts.get("bheri_include_nodes"):
+                pool = pool + ["Rahu", "Ketu"]
+        if opts.get("bheri_school") == "jataka_parijata":
+            # JP 7.140 tr.: (a) planets in 2,12,1,7 AND 10th lord strong; or
+            # (b) Venus and lagna lord in kendras from Jupiter AND 9th lord strong.
+            l10 = get_house_lord(10, asc)
+            js = self._bd_sign("Jupiter", ctx)
+            v = []
+            if self._bd_strong(l10, ctx) and all(self._bd_occ(self._bd_hsign(h, ctx), ctx, pool) for h in (2, 12, 1, 7)):
+                v.append("jp_planets_2_12_1_7_strong_10th_lord")
+            if js is not None and self._bd_strong(l9, ctx) and all(self._bd_house(p, ctx, js) in KENDRA_HOUSES for p in ("Venus", l1)):
+                v.append("jp_venus_lagna_lord_kendra_from_jupiter")
+            return {"is_formed": True, "variants": v, "source": "JP 7.140"} if v else False
+        if not self._bd_strong(l9, ctx):
             return False
-
-        # Check if 9th Lord is strong (in own/exaltation or in Kendra/Trikona)
-        l9_lon = ctx["planets"][l9]
-        l9_dignity = get_planet_dignity(l9, l9_lon)
-        is_strong_dignity = l9_dignity in ["Exalted", "Own", "Moolatrikona"]
-
-        l9_sign = get_sign(l9_lon)
-        l9_house = get_house_num_from_lagna(l9_sign, ctx["asc_sign"])
-        is_strong_position = check_kendra(l9_house) or check_trikona(l9_house)
-
-        if not (is_strong_dignity and is_strong_position):
+        v = []
+        if all(self._bd_occ(self._bd_hsign(h, ctx), ctx, pool) for h in (2, 12, 1, 7)) and (
+            not opts.get("bheri_exclusive")
+            or all(self._bd_house(p, ctx) in (1, 2, 7, 12) for p in pool if p in ctx["planets"])
+        ):
+            v.append("planets_in_2_12_1_7")
+        if all(self._bd_house(p, ctx) in KENDRA_HOUSES for p in ("Venus", "Jupiter", l1)):
+            v.append("venus_jupiter_lagna_lord_in_kendras")
+        if not v:
             return False
-
-        # Check that ALL 7 planets are in ONLY 1st, 2nd, 7th, and 12th houses
-        core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
-        target_houses = [1, 2, 7, 12]
-
-        for p in core_7:
-            if p not in ctx["planets"]:
-                return False
-            s = get_sign(ctx["planets"][p])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h not in target_houses:
-                return False
-
-        return True
+        return self._bd_annotate({"is_formed": True, "variants": v, "source": "BPHS 36.15-16"}, [l1, l9, "Venus", "Jupiter"], ctx)
 
     def _check_mridanga(self, ctx):
-        # Rule: Lagna Lord strong, and other planets in own/exaltation signs in Kendras/Trikonas.
-        # "Other planets" - how many? Usually implies significant strength across chart.
-        # BPHS: L1 Strong + Planets in Own/Exalt in Kendras/Trikonas.
-        # Let's require L1 Strong AND at least 2 other planets Strong in Kendra/Trikona.
-
-        l1 = get_house_lord(1, ctx["asc_sign"])
+        """BPHS 36 (Mridanga): lagna lord strong AND planets (plural; >=2,
+        Sanskrit plural) other than L1 in own/MT/exaltation signs in
+        kendras/trikonas. Default unchanged from original code.
+        Option mridanga_school="jataka_parijata" (JP 7.142, V.S. Sastri tr.):
+        for some planet X exalted, the lord N of X's NAVAMSA sign is in a
+        kendra/kona AND N is there in its own or exaltation sign AND L1 is strong."""
+        asc = ctx["asc_sign"]
+        l1 = get_house_lord(1, asc)
         if not self._is_strong(l1, ctx):
             return False
-
-        strong_others_count = 0
-        valid_houses = [1, 4, 7, 10, 5, 9]
-
-        for p, lon in ctx["planets"].items():
-            if p == l1:
+        if self._bd_opts(ctx).get("mridanga_school") == "jataka_parijata":
+            for x in YOGA_PLANETS:
+                if self._bd_dig(x, ctx) != "Exalted":
+                    continue
+                d9 = self._bd_sign(x, ctx, "D9")
+                if d9 is None:
+                    continue
+                n = get_sign_lord(d9)
+                if self._bd_house(n, ctx) in (1, 4, 7, 10, 5, 9) and self._bd_dig(n, ctx) in ("Exalted", "Own", "Moolatrikona"):
+                    return {"is_formed": True, "exalted": x, "navamsa_lord": n, "source": "JP 7.142"}
+            return False
+        cnt = 0
+        for p in YOGA_PLANETS:
+            if p == l1 or p not in ctx["planets"]:
                 continue
-            if p not in YOGA_PLANETS:
-                continue
-
-            # Check Strength
-            dig = get_planet_dignity(p, lon)
-            if dig in ["Exalted", "Own", "Moolatrikona"]:
-                # Check House
-                s = get_sign(lon)
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h in valid_houses:
-                    strong_others_count += 1
-
-        return strong_others_count >= 2
+            if self._bd_dig(p, ctx) in ("Exalted", "Own", "Moolatrikona") and self._bd_house(p, ctx) in (1, 4, 7, 10, 5, 9):
+                cnt += 1
+        return cnt >= 2
 
     def _check_budha_aditya(self, ctx):
         # Sun + Mercury in same sign.
@@ -1557,71 +1473,88 @@ class YogaVerifier:
         return has_1 and has_2 and has_12
 
     def _check_kahala(self, ctx):
-        """
-        Kahala Yoga ('Drum') - BPHS Ch 36
-        Formation: Two variants exist: (1) The 4th Lord and 9th Lord are in mutual Kendra positions (1, 4, 7, 10 from each other)
-        AND the Lagna Lord is strong. (2) The 4th Lord is Exalted or in its Own Sign AND is conjoined with the 10th Lord.
-        Effects: The native is aggressive; daring; head of a village/army or organization; wealthy; commands resources.
-        Context: Combines heart/home (4th) with fortune (9th) or career (10th) to create a leader with emotional/foundational strength.
-        """
-        # Rule: Lords of 4th and 9th in mutual Kendras, AND Lagna Lord is strong.
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        if not self._is_strong(l1, ctx):
+        """BPHS 36.9: सुखेशेज्यौ मिथः केन्द्रगतौ बलिनि लग्नपे ।
+        काहलो वा स्वभोच्चस्थे सुखेशे कर्मपान्विते ॥
+        (a) 4th lord and Jupiter in mutual kendras AND lagna lord strong; or
+        (b) 4th lord in own/exaltation sign AND conjunct the 10th lord.
+        Option kahala_school="jataka_parijata" (JP 7.130 / Raman #15):
+        (a) uses the 4th and 9th lords; (b) 10th lord conjunct OR aspecting."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        l1, l4, l9, l10 = (get_house_lord(h, asc) for h in (1, 4, 9, 10))
+        jp = opts.get("kahala_school") == "jataka_parijata"
+        if opts.get("kahala_school") == "phaladeepika":
+            # PD 6.35: lord D2 of the sign held by D1 (= dispositor of the lagna
+            # lord) is in own/exaltation sign in a kendra or kona.
+            d1 = get_sign_lord(self._bd_sign(l1, ctx)) if self._bd_sign(l1, ctx) is not None else None
+            d2 = get_sign_lord(self._bd_sign(d1, ctx)) if d1 and self._bd_sign(d1, ctx) is not None else None
+            ok = d2 is not None and self._bd_house(d2, ctx) in (1, 4, 7, 10, 5, 9) and self._bd_dig(d2, ctx) in ("Exalted", "Moolatrikona", "Own")
+            return {"is_formed": True, "variants": ["pd_dispositor_chain"], "source": "Phaladeepika 6.35"} if ok else False
+        partner = l9 if jp else "Jupiter"
+        v = []
+        if partner != l4 and self._bd_mutual_kendra(l4, partner, ctx) and self._bd_strong(l1, ctx):
+            v.append("4th_lord_and_%s_mutual_kendra_strong_lagna_lord" % ("9th_lord" if jp else "jupiter"))
+        if self._bd_dig(l4, ctx) in ("Exalted", "Moolatrikona", "Own"):
+            link = self._bd_conj(l4, l10, ctx)
+            if jp and not link:
+                link = self._bd_aspects_sign(l10, self._bd_sign(l4, ctx), ctx)
+            if link:
+                v.append("4th_lord_own_or_exalted_with_10th_lord")
+        if not v:
             return False
-
-        l4 = get_house_lord(4, ctx["asc_sign"])
-        l9 = get_house_lord(9, ctx["asc_sign"])
-
-        if not l4 or not l9:
-            return False
-        l4_lon = ctx["planets"].get(l4)
-        l9_lon = ctx["planets"].get(l9)
-
-        if not l4_lon or not l9_lon:
-            return False
-
-        # Check mutual kendra
-        dist = ((get_sign(l4_lon) - get_sign(l9_lon)) % 12) + 1
-        return check_kendra(dist)
+        return {"is_formed": True, "variants": v, "source": "BPHS 36.9-10"}
 
     def _check_parvata(self, ctx):
-        # Rule: Benefics in Kendras (all? or just present?), AND 6th/8th vacant or occupied ONLY by benefics.
-        # Strict Parvata: Benefics occupy the Kendras (plural implies significant presence), AND 6/8 clean.
-        # Helper for "House Vacant or Benefic Only"
+        """BPHS 36.7: सप्तमे चाऽष्टमे शुद्धे शुभग्रहयुतेऽथवा ।
+        केन्द्रेषु शुभयुक्तेषु योगः पर्वतसंज्ञकः ॥
+        Benefics in kendras AND the 7th and 8th each vacant or holding only
+        benefics. Options: parvata_houses=[6,8] (JP 7.128, Raman #14,
+        C.G. Rajan); parvata_kendras_only_benefics=True (PyJHora/BVR reading:
+        no malefic in any kendra); parvata_lord_variant=True adds the
+        Venkateswara-edition form: lagna lord and 12th lord in mutual kendras
+        and each aspected by a natural friend (BPHS Santhanam note 3)."""
+        from astrology.constants import PARASHARA_RELATIONSHIPS
 
-        # Option 1: Benefics in Kendras + 6/8 Free/Benefic
-        opt1 = False
-        if self._is_house_safe(6, ctx) and self._is_house_safe(8, ctx):
-            has_benefic_in_kendra = False
-            valid_kendras = KENDRA_HOUSES
-            for p in NATURAL_BENEFICS:
-                if p not in ctx["planets"]:
-                    continue
-                s = get_sign(ctx["planets"][p])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h in valid_kendras:
-                    has_benefic_in_kendra = True
-                    break
-            if has_benefic_in_kendra:
-                opt1 = True
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        ben = set(self._bd_benefics(ctx))
+        kendra_occ = [p for h in KENDRA_HOUSES for p in self._bd_occ(self._bd_hsign(h, ctx), ctx)]
+        ok_k = any(p in ben for p in kendra_occ)
+        if opts.get("parvata_kendras_only_benefics"):
+            ok_k = ok_k and all(p in ben for p in kendra_occ)
+        houses = opts.get("parvata_houses", [7, 8])
+        school = opts.get("parvata_school")
+        if school == "phaladeepika":
+            # PD 6.35: dispositor of the lagna lord in own/exaltation sign in a kendra/kona.
+            l1 = get_house_lord(1, asc)
+            s1 = self._bd_sign(l1, ctx)
+            d1 = get_sign_lord(s1) if s1 is not None else None
+            ok = d1 is not None and self._bd_house(d1, ctx) in (1, 4, 7, 10, 5, 9) and self._bd_dig(d1, ctx) in ("Exalted", "Moolatrikona", "Own")
+            return {"is_formed": True, "variants": ["pd_lagna_dispositor"], "source": "Phaladeepika 6.35"} if ok else False
+        if school == "hora_sara":
+            # Hora Sara 19.19 (Santhanam): planets in 1, 7, 10 and 4; none in 12 and 8; 9th occupied.
+            occ = lambda h: self._bd_occ(self._bd_hsign(h, ctx), ctx, list(YOGA_PLANETS))
+            ok = all(occ(h) for h in (1, 4, 7, 10, 9)) and not occ(12) and not occ(8)
+            return {"is_formed": True, "variants": ["hora_sara_19_19"], "source": "Hora Sara 19.19"} if ok else False
+        ok_h = all(
+            all(p in ben for p in self._bd_occ(self._bd_hsign(h, ctx), ctx)) for h in houses
+        )
+        v = []
+        if ok_k and ok_h:
+            v.append("benefics_in_kendras_%s_clean" % "_".join(str(h) for h in houses))
+        if opts.get("parvata_lord_variant"):
+            l1, l12 = get_house_lord(1, asc), get_house_lord(12, asc)
 
-        if opt1:
-            return True
+            def seen_by_friend(x):
+                fr = PARASHARA_RELATIONSHIPS.get(x, {}).get("friends", [])
+                sx = self._bd_sign(x, ctx)
+                return sx is not None and any(self._bd_aspects_sign(f, sx, ctx) for f in fr)
 
-        # Option 2: Lagna Lord and 12th Lord in Mutual Kendras
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        l12 = get_house_lord(12, ctx["asc_sign"])
-
-        if l1 and l12 and l1 in ctx["planets"] and l12 in ctx["planets"]:
-            l1_lon = ctx["planets"][l1]
-            l12_lon = ctx["planets"][l12]
-
-            # Check if they are in Kendras from each other
-            dist = ((get_sign(l1_lon) - get_sign(l12_lon)) % 12) + 1
-            if check_kendra(dist):
-                return True
-
-        return False
+            if l1 != l12 and self._bd_mutual_kendra(l1, l12, ctx) and seen_by_friend(l1) and seen_by_friend(l12):
+                v.append("lagna_and_12th_lords_mutual_kendra_aspected_by_friends")
+        if not v:
+            return False
+        return {"is_formed": True, "variants": v, "source": "BPHS 36.7-8"}
 
     def _check_chatussagara(self, ctx):
         # All 4 Kendras occupied by planets.
@@ -1657,59 +1590,6 @@ class YogaVerifier:
                 is_assoc = True
                 break
         return is_assoc
-
-    def _check_harihara_brahma(self, ctx):
-        """
-        Harihara Brahma Yoga - BPHS Ch 36
-        Formation: A composite 'super-yoga' comprising three subsidiary yogas representing the Trinity:
-        HARI (Preserver) - Benefics in 2nd, 8th, 12th from the 2nd Lord.
-        HARA (Destroyer) - Benefics in 4th, 8th, 9th from the 7th Lord.
-        BRAHMA (Creator) - Benefics in 4th, 10th, 11th from the Lagna Lord.
-        Effects: If all three form, the native is a supreme knower of truth, conquering the three worlds.
-        Even a single component grants strong results: Hari gives wealth and family happiness; Hara gives power and victory;
-        Brahma gives creativity and wisdom.
-        Context: Combines the powers of preservation, destruction, and creation - the complete cosmic cycle.
-        """
-        # Rule 1: Benefics in 8/12 from 2nd Lord.
-        # Rule 2: Jupiter/Moon/Mercury in 4/8/9 from 7th Lord.
-
-        # Check Rule 1
-        l2 = get_house_lord(2, ctx["asc_sign"])
-        if l2 and l2 in ctx["planets"]:
-            l2_s = get_sign(ctx["planets"][l2])
-            # Check 8th and 12th from L2 for Benefics
-            # Need Benefics in BOTH? Or ANY? "Benefics in 8/12".
-            # Usually implies placement in these houses relative to L2.
-            # Let's require at least one benefic in 8 or 12 from L2.
-            has_ben_8_12 = False
-            for b in NATURAL_BENEFICS:
-                if b not in ctx["planets"]:
-                    continue
-                b_s = get_sign(ctx["planets"][b])
-                h_rel = ((b_s - l2_s) % 12) + 1
-                if h_rel in [8, 12]:
-                    has_ben_8_12 = True
-                    break
-            if has_ben_8_12:
-                return True
-
-        # Check Rule 2
-        l7 = get_house_lord(7, ctx["asc_sign"])
-        if l7 and l7 in ctx["planets"]:
-            l7_s = get_sign(ctx["planets"][l7])
-            # Check Jup/Moon/Mer in 4, 8, 9
-            target_planets = ["Jupiter", "Moon", "Mercury"]
-            valid_rel_houses = [4, 8, 9]
-
-            for tp in target_planets:
-                if tp not in ctx["planets"]:
-                    continue
-                tp_s = get_sign(ctx["planets"][tp])
-                h_rel = ((tp_s - l7_s) % 12) + 1
-                if h_rel in valid_rel_houses:
-                    return True
-
-        return False
 
     # Helper Methods
     def _has_benefic_in_house(self, house_num, ctx):
@@ -2663,125 +2543,58 @@ class YogaVerifier:
         return occupied_signs.issubset(set1) or occupied_signs.issubset(set2)
 
     def _check_matsya(self, ctx):
-        # Rule: Benefics in Lagna/9th, Malefics in 4th/8th, mixed planets in 5th
-        benefics = ["Jupiter", "Venus", "Mercury"]
-        malefics = ["Sun", "Mars", "Saturn"]
+        """BPHS 36.21: धर्मलग्नगते सौम्ये पञ्चमे सदसद्युते ।
+        पापे च चतुरस्रस्थे योगोऽयं मत्स्यसंज्ञकः ॥
+        Benefic in the 1st and in the 9th, the 5th holds both a benefic and a
+        malefic, malefic(s) in the chaturasra = 4th and 8th (each).
+        Option matsya_school="malefics_1_9" (Venkateswara/Thakur Prasad
+        editions, C.G. Rajan, JP 7.146, Raman #53): malefics in 1st & 9th.
+        Option matsya_chaturasra="either": a malefic in 4th OR 8th."""
+        opts = self._bd_opts(ctx)
+        ben, mal = self._bd_benefics(ctx), self._bd_malefics(ctx)
 
-        # Check benefics in 1 and 9
-        benefic_in_1 = False
-        benefic_in_9 = False
-        for b in benefics:
-            if b in ctx["planets"]:
-                s = get_sign(ctx["planets"][b])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h == 1:
-                    benefic_in_1 = True
-                if h == 9:
-                    benefic_in_9 = True
+        def has(h, grp):
+            return bool(self._bd_occ(self._bd_hsign(h, ctx), ctx, grp))
 
-        if not (benefic_in_1 and benefic_in_9):
-            return False
-
-        # Check malefics in 4 and 8
-        malefic_in_4 = False
-        malefic_in_8 = False
-        for m in malefics:
-            if m in ctx["planets"]:
-                s = get_sign(ctx["planets"][m])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h == 4:
-                    malefic_in_4 = True
-                if h == 8:
-                    malefic_in_8 = True
-
-        if not (malefic_in_4 and malefic_in_8):
-            return False
-
-        # Check mixed planets (both benefic and malefic) in 5th
-        # "Mixed" implies at least one of each type
-        has_benefic_in_5 = False
-        has_malefic_in_5 = False
-
-        for b in benefics:
-            if b in ctx["planets"]:
-                s = get_sign(ctx["planets"][b])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h == 5:
-                    has_benefic_in_5 = True
-
-        for m in malefics:
-            if m in ctx["planets"]:
-                s = get_sign(ctx["planets"][m])
-                h = get_house_num_from_lagna(s, ctx["asc_sign"])
-                if h == 5:
-                    has_malefic_in_5 = True
-
-        # Moon is natural benefic, check if in 5th
-        if "Moon" in ctx["planets"]:
-            s = get_sign(ctx["planets"]["Moon"])
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-            if h == 5:
-                has_benefic_in_5 = True
-
-        return has_benefic_in_5 and has_malefic_in_5
+        g19 = mal if opts.get("matsya_school") == "malefics_1_9" else ben
+        c48 = [has(4, mal), has(8, mal)]
+        c48ok = any(c48) if opts.get("matsya_chaturasra") == "either" else all(c48)
+        if has(1, g19) and has(9, g19) and has(5, ben) and has(5, mal) and c48ok:
+            return {"is_formed": True, "source": "BPHS 36.21-22"}
+        return False
 
     def _check_kurma(self, ctx):
-        """
-        Kurma Yoga ('Tortoise') - BPHS Ch 35 (Named Yogas)
-        Named after Lord Vishnu's Kurma avatar, symbolizing stability and patience.
-
-        Formation per BPHS:
-        - Natural benefics (Jupiter, Venus, Mercury, Moon) in 5th, 6th, 7th houses
-          AND these benefics must be in own/exaltation/friendly sign
-        - Natural malefics (Sun, Mars, Saturn) in 1st, 3rd, 11th houses
-          AND these malefics must be in own/exaltation sign
-
-        Effects: The native is kingly, wealthy, grateful, happy, helpful.
-        """
-        benefic_houses = [5, 6, 7]
-        malefic_houses = [1, 3, 11]
-
-        # Track which houses have qualifying benefics
-        benefic_in_target = {5: False, 6: False, 7: False}
-        for b in NATURAL_BENEFICS:
-            if b not in ctx["planets"]:
-                continue
-            b_lon = ctx["planets"][b]
-            s = get_sign(b_lon)
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-
-            if h in benefic_houses:
-                # Check dignity: Own, Exalted, or Moolatrikona
-                dig = get_planet_dignity(b, b_lon)
-                if dig in ["Exalted", "Own", "Moolatrikona"]:
-                    benefic_in_target[h] = True
-
-        # Must have at least benefics in ALL THREE target houses (5, 6, 7)
-        if not all(benefic_in_target.values()):
+        """BPHS 36.23: पुत्रारिमदगाः सौम्याः स्वभोच्चसुहृदंशगाः ।
+        त्रिलाभोदयगाः पापाः कूर्मयोगः स्वभोच्चगाः ॥
+        Benefics in the 5th/6th/7th in own, exalted or friendly NAVAMSAS
+        (अंश), malefics in 3rd/11th/1st in own or exalted (rasi) signs.
+        Default (collective; Raman #54 chart 39 has Jupiter, Mercury, Moon in
+        5/6/7): at least one benefic in 5-7, every benefic there satisfies the
+        navamsa condition; at least one malefic in 1/3/11, every malefic there
+        own/MT/exalted. Option kurma_each_house=True: every one of the six
+        houses must hold a qualifying planet (literal plural reading).
+        Option kurma_benefic_dignity_chart="D1": test benefics in rasi."""
+        opts = self._bd_opts(ctx)
+        ch = opts.get("kurma_benefic_dignity_chart", "D9")
+        chart = None if ch == "D1" else ch
+        good_b = ("Exalted", "Moolatrikona", "Own", "Friend")
+        good_m = ("Exalted", "Moolatrikona", "Own")
+        bset, mset = {}, {}
+        for h in (5, 6, 7):
+            bset[h] = self._bd_occ(self._bd_hsign(h, ctx), ctx, self._bd_benefics(ctx))
+        for h in (3, 11, 1):
+            mset[h] = self._bd_occ(self._bd_hsign(h, ctx), ctx, NATURAL_MALEFICS)
+        allb = [p for v in bset.values() for p in v]
+        allm = [p for v in mset.values() for p in v]
+        if not allb or not allm:
             return False
-
-        # Track which houses have qualifying malefics
-        malefic_in_target = {1: False, 3: False, 11: False}
-        for m in NATURAL_MALEFICS:
-            if m in ["Rahu", "Ketu"]:
-                continue  # Nodes excluded for Kurma
-            if m not in ctx["planets"]:
-                continue
-            m_lon = ctx["planets"][m]
-            s = get_sign(m_lon)
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-
-            if h in malefic_houses:
-                # Check dignity: Own or Exalted only (stricter rule for malefics)
-                dig = get_planet_dignity(m, m_lon)
-                if dig in ["Exalted", "Own"]:
-                    malefic_in_target[h] = True
-
-        # Must have at least malefics in ALL THREE target houses (1, 3, 11)
-        if not all(malefic_in_target.values()):
+        if not all(self._bd_dig(p, ctx, chart) in good_b for p in allb):
             return False
-
-        return True
+        if not all(self._bd_dig(p, ctx) in good_m for p in allm):
+            return False
+        if opts.get("kurma_each_house") and not (all(bset.values()) and all(mset.values())):
+            return False
+        return {"is_formed": True, "benefics": allb, "malefics": allm, "source": "BPHS 36.23-24"}
 
     def _check_vihaga(self, ctx):
         """
@@ -3088,47 +2901,17 @@ class YogaVerifier:
         return True
 
     def _check_vishnu(self, ctx):
-        """
-        Vishnu Yoga (Trimurti) - BPHS Ch 36
-        Formation: 9th Lord (Fortune/Dharma) exalted AND 10th Lord (Career/Action) in Kendra house OR with natural benefics (Jupiter/Venus/Mercury/Moon).
-        Effects: The native is righteous and follows dharma; successful in career and professional life;
-        gains through righteous means and ethical conduct;
-        enjoys respect and recognition for work;
-        may have connections with government or authority figures;
-        possesses executive abilities and leadership qualities;
-        gains through service to society or public welfare;
-        has a balanced approach to duty and righteousness;
-        may be involved in governance, administration, or public service;
-        achieves success through systematic and ethical approaches.
-        Context: Combines fortune/righteousness (9th) with career/action (10th) to create dharmic success.
-        """
-        # Rule: 9th Lord exalted + 10th Lord in Kendra or with Benefics
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l10 = get_house_lord(10, ctx["asc_sign"])
-
-        if not l9 or l9 not in ctx["planets"]:
+        """Raman 300 #62 (also PyJHora vishnu_yoga, PVR): the lord of the
+        navamsa sign of the 9th lord, AND the 10th lord, both in the 2nd house
+        together with the 9th lord. Not found in BPHS/PD/JP/Saravali."""
+        asc = ctx["asc_sign"]
+        l9, l10 = get_house_lord(9, asc), get_house_lord(10, asc)
+        d9s = self._bd_sign(l9, ctx, "D9")
+        if d9s is None:
             return False
-        if not l10 or l10 not in ctx["planets"]:
-            return False
-
-        # L9 must be exalted
-        if get_planet_dignity(l9, ctx["planets"][l9]) != "Exalted":
-            return False
-
-        # L10 in Kendra or with Benefics
-        l10_sign = get_sign(ctx["planets"][l10])
-        l10_house = get_house_num_from_lagna(l10_sign, ctx["asc_sign"])
-
-        # Check if in Kendra
-        if check_kendra(l10_house):
-            return True
-
-        # Check if conjunct Benefics
-        for b in ["Jupiter", "Venus", "Mercury", "Moon"]:
-            if b in ctx["planets"]:
-                if get_sign(ctx["planets"][b]) == l10_sign:
-                    return True
-
+        nl = get_sign_lord(d9s)
+        if all(self._bd_house(p, ctx) == 2 for p in (l9, l10, nl)):
+            return self._bd_annotate({"is_formed": True, "navamsa_lord_of_9th_lord": nl, "source": "Raman 300 #62"}, [l9, l10, nl], ctx)
         return False
 
     def _check_bhrigu_mangala(self, ctx):
@@ -3216,97 +2999,62 @@ class YogaVerifier:
                 occupied_signs.add(s)
         return len(occupied_signs)
 
+    # ---------------- BPHS 36 yogas (Arsha default) ----------------
     def _check_chamara(self, ctx):
-        # Rule: Lagna Lord exalted OR in own sign, placed in a Kendra house, AND aspected by Jupiter.
-        # Note: "Aspected by Jupiter" requires aspect logic.
-
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        if not l1 or l1 not in ctx["planets"]:
+        """BPHS 36.11: लग्नेशे तुङ्गगे केन्द्रे गुरुदृष्टे तु चामरः ।
+        शुभद्वये विलग्ने वा नवमे दशमे मदे ॥
+        (a) Lagna lord exalted in a kendra AND aspected (graha drishti) by
+        Jupiter; or (b) two benefics in the 1st, 9th, 10th or 7th.
+        Options: chamara_two_benefics="same_house" (default, both in one of
+        those houses) | "across" (>=2 benefics anywhere in 1/7/9/10)."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        l1 = get_house_lord(1, asc)
+        res = {"variants": []}
+        h1 = self._bd_house(l1, ctx)
+        if (
+            h1 in KENDRA_HOUSES
+            and self._bd_dig(l1, ctx) == "Exalted"
+            and l1 != "Jupiter"
+            and self._bd_aspects_sign("Jupiter", self._bd_sign(l1, ctx), ctx)
+        ):
+            res["variants"].append("lagna_lord_exalted_in_kendra_aspected_by_jupiter")
+        mode = opts.get("chamara_two_benefics", "same_house")
+        counts = {
+            h: len(self._bd_occ(self._bd_hsign(h, ctx), ctx, self._bd_benefics(ctx)))
+            for h in (1, 9, 10, 7)
+        }
+        if mode == "across":
+            if sum(counts.values()) >= 2:
+                res["variants"].append("two_benefics_in_1_7_9_10")
+        elif any(c >= 2 for c in counts.values()):
+            res["variants"].append("two_benefics_in_one_of_1_7_9_10")
+        if not res["variants"]:
             return False
-
-        # Check Dignity (Exalted or Own)
-        l1_lon = ctx["planets"][l1]
-        dig = get_planet_dignity(l1, l1_lon)
-        if dig not in ["Exalted", "Own Sign"]:
-            return False
-
-        # Check Placement (Kendra)
-        l1_sign = get_sign(l1_lon)
-        l1_house = get_house_num_from_lagna(l1_sign, ctx["asc_sign"])
-        if not check_kendra(l1_house):
-            return False
-
-        # Check Aspect by Jupiter
-        # If Jupiter is L1, it aspects itself? Classic texts usually imply aspect from *another* benefic,
-        # but if L1 is Jupiter and it's in Kendra/Exalted, does it count?
-        # Usually Chamara requires L1 well placed + Jupiter aspect/association.
-        # Let's verify standard aspect rules.
-        # Jupiter aspects 5, 7, 9 houses from itself.
-
-        jupyter = ctx["planets"].get("Jupiter")
-        if not jupyter:
-            return False
-
-        ju_sign = get_sign(jupyter)
-
-        # Calculate signs aspected by Jupiter
-        aspects = [
-            (ju_sign + 4) % 12,
-            (ju_sign + 6) % 12,
-            (ju_sign + 8) % 12,
-        ]  # 5th, 7th, 9th (index offset 4, 6, 8)
-        # Note: (start_sign_idx + offset) % 12
-
-        # If Jupiter is in same sign as L1, is it "aspected"? Usually "associated".
-        # Text says "aspected by Jupiter". Often includes conjunction in broad sense, or specifically drishti.
-        # Let's count conjunction or aspect.
-
-        if ju_sign == l1_sign:
-            return True  # Conjunction
-
-        if l1_sign in aspects:
-            return True  # Aspect
-
-        return False
+        res["is_formed"] = True
+        res["source"] = "BPHS 36.11-12"
+        return res
 
     def _check_srinatha(self, ctx):
-        """
-        Srinatha Yoga - BPHS Ch 36
-        Formation: 7th Lord exalted in 10th house AND 9th Lord & 10th Lord are conjoined.
-        Effects: The native is wealthy and prosperous; enjoys material comforts and luxuries;
-        has a good reputation and is respected; gains from foreign lands or international activities;
-        enjoys success in business or professional life; may have connections with government or authority figures;
-        possesses executive abilities and leadership qualities;
-        gains through partnerships or relationships;
-        may be involved in trade, commerce, or diplomatic activities;
-        has a commanding presence and authority.
-        Context: Combines partnership (7th) with career (10th) and fortune (9th) to create material success.
-        """
-        # Rule: 7th Lord exalted in 10th house AND 9th Lord & 10th Lord are conjoined.
-        l7 = get_house_lord(7, ctx["asc_sign"])
-        if not l7 or l7 not in ctx["planets"]:
+        """BPHS 36 'कामेशे कर्मगे तुङ्गे': 7th lord exalted in the 10th AND
+        9th and 10th lords conjoined (default, unchanged).
+        Option srinatha_school="jataka_parijata" (JP 7.143 tr.): 7th lord in
+        the 10th AND 10th lord exalted AND conjoined with the 9th lord.
+        Option srinatha_school="raman" (Raman 1947 #32: "If the exalted lord
+        of the seventh occupies the tenth and the lord of the 10th is in the
+        9th"; red-team D-13)."""
+        asc = ctx["asc_sign"]
+        l7, l9, l10 = (get_house_lord(h, asc) for h in (7, 9, 10))
+        if self._bd_opts(ctx).get("srinatha_school") == "phaladeepika":
+            # PD 6.28: Venus, 9th lord, Mercury each in kendra/kona in exalted/own/friendly sign.
+            return self._bd_pd28_trio(["Venus", l9, "Mercury"], ctx, "Srinatha")
+        if self._bd_house(l7, ctx) != 10:
             return False
-
-        # Check L7 exalted
-        l7_lon = ctx["planets"][l7]
-        if get_planet_dignity(l7, l7_lon) != "Exalted":
-            return False
-
-        # Check L7 in 10th
-        l7_sign = get_sign(l7_lon)
-        l7_house = get_house_num_from_lagna(l7_sign, ctx["asc_sign"])
-        if l7_house != 10:
-            return False
-
-        # Check L9 and L10 conjunction
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        if not l9 or not l10:
-            return False
-        if l9 not in ctx["planets"] or l10 not in ctx["planets"]:
-            return False
-
-        return get_sign(ctx["planets"][l9]) == get_sign(ctx["planets"][l10])
+        if self._bd_opts(ctx).get("srinatha_school") == "raman":
+            return self._bd_dig(l7, ctx) == "Exalted" and self._bd_house(l10, ctx) == 9
+        if self._bd_opts(ctx).get("srinatha_school") == "jataka_parijata":
+            return self._bd_dig(l10, ctx) == "Exalted" and (l9 == l10 or self._bd_conj(l9, l10, ctx))
+        return self._bd_dig(l7, ctx) == "Exalted" and self._bd_conj(l9, l10, ctx)
 
     def _check_mala(self, ctx):
         """
@@ -3475,126 +3223,47 @@ class YogaVerifier:
         return self._count_occupied_signs(ctx) == 5
 
     def _check_khadga(self, ctx):
-        # Rule: 2nd Lord in 9th, 9th Lord in 2nd, and Lagna Lord in a Kendra.
-        # This is a Parivartana between 2nd and 9th + L1 strength.
-
-        l2 = get_house_lord(2, ctx["asc_sign"])
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l1 = get_house_lord(1, ctx["asc_sign"])
-
-        if not (l2 and l9 and l1):
-            return False
-        if not (l2 in ctx["planets"] and l9 in ctx["planets"] and l1 in ctx["planets"]):
-            return False
-
-        # Check L2 in 9th
-        l2_sign = get_sign(ctx["planets"][l2])
-        l2_house = get_house_num_from_lagna(l2_sign, ctx["asc_sign"])
-        if l2_house != 9:
-            return False
-
-        # Check L9 in 2nd
-        l9_sign = get_sign(ctx["planets"][l9])
-        l9_house = get_house_num_from_lagna(l9_sign, ctx["asc_sign"])
-        if l9_house != 2:
-            return False
-
-        # Check L1 in Kendra
-        l1_sign = get_sign(ctx["planets"][l1])
-        l1_house = get_house_num_from_lagna(l1_sign, ctx["asc_sign"])
-        if not check_kendra(l1_house):
-            return False
-
-        return True
+        """BPHS 36.25: भाग्येशे धनभावास्थे धनेशे भाग्यभावगे ।
+        लग्नेशे केन्द्रकोणस्थे खड्गयोगः स कथ्यते ॥
+        9th lord in 2nd AND 2nd lord in 9th AND lagna lord in kendra/trikona."""
+        asc = ctx["asc_sign"]
+        l1, l2, l9 = (get_house_lord(h, asc) for h in (1, 2, 9))
+        if (
+            self._bd_house(l9, ctx) == 2
+            and self._bd_house(l2, ctx) == 9
+            and self._bd_house(l1, ctx) in (1, 4, 7, 10, 5, 9)
+        ):
+            return self._bd_annotate({"is_formed": True, "source": "BPHS 36.25-26"}, [l1, l2, l9], ctx)
+        return False
 
     def _check_mahabhagya(self, ctx):
-        """
-        Mahabhagya Yoga - BPHS Ch 36
-        Formation: MALES: Day birth + Lagna/Sun/Moon all in ODD signs.
-        FEMALES: Night birth + Lagna/Sun/Moon all in EVEN signs.
-        Effects: The native is blessed with immense luck and fortune from birth;
-        often born into wealthy families; possesses charming, attractive personality;
-        uninterrupted educational journey; continuous flow of wealth and money;
-        lives a luxurious, comfortable life; good character and compassionate nature;
-        harmonious married life; happiness from children.
-        """
-        # Rule:
-        # Male: Day birth, Sun/Moon/Asc in Odd signs.
-        # Female: Night birth, Sun/Moon/Asc in Even signs.
-        # Note: We don't have gender or exact Day/Night boolean in ctx yet.
-        # We will infer Day/Night from Sun's position relative to Ascendant (Approx).
-        # Sun in Houses 7, 8, 9, 10, 11, 12 => Day (visible above horizon, roughly).
-        # Sun in Houses 1, 2, 3, 4, 5, 6 => Night (below horizon).
-        # Note: This is an approximation. House 1/7 can be twilight.
-        # A better check would be distinct. simpler: Return True if *either* condition set matches.
-
-        sun = ctx["planets"].get("Sun")
-        moon = ctx["planets"].get("Moon")
-        asc_sign = ctx["asc_sign"]
-
-        if not sun or not moon:
+        """Phaladeepika 6.14: ओजेष्वर्केन्दुलग्नान्यजनि दिवि पुमांश्चेन्महाभाग्ययोगः
+        स्त्रीणां तद्व्यत्यये ... Male, day birth, Sun, Moon and lagna in odd
+        signs; female, night birth, all three in even signs (Raman #25 same).
+        Gender from ctx["gender"] ("male"/"female"). If gender is absent the
+        result is returned only with requires_gender_confirmation=True and
+        the variant that matches, never asserted. Day/night: _bd_is_day."""
+        day = self._bd_is_day(ctx)
+        if day is None:
             return False
-
-        sun_sign = get_sign(sun)
-        moon_sign = get_sign(moon)
-
-        # Calculate Sun House to approximate Day/Night
-        sun_house = get_house_num_from_lagna(sun_sign, asc_sign)
-        # Roughly: 7 to 12 is Day, 1 to 6 is Night.
-        # (Technically Sun in 1st can be Day if just risen, but we stick to broadly accepted house positions for day/night differentiation in absence of sunset times).
-        # Actually classical texts say: Sun in 1-7 is Day? No, Ascendant is East.
-        # 1st house is Eastern Horizon. 7th is Western.
-        # Sun traverses 12 -> 1 (sunrise) -> 10 (noon) -> 7 (sunset)?
-        # Wait, diurnal motion is clockwise in houses?
-        # Sun rises in 1st, moves to 12th, 11th, 10th (Noon), 9th... 7th (Sunset).
-        # So Sun in 12, 11, 10, 9, 8, 7 is DAY.
-        # Sun in 6, 5, 4, 3, 2, 1 is NIGHT.
-        # Wait, Sun in 1st is sunrise.
-
-        # Let's adjust: Sun in 1 could be day or night.
-        # Let's check the logic: 10th is Noon. 7th is Sunset.
-        # So 7 to 12 (roughly) is visible sky? No.
-        # 1 (Rise) -> 12 -> ... -> 7 (Set).
-        # So 8, 9, 10, 11, 12, 1 are Day?
-        # 10 is MC (Noon).
-        # So houses 7,8,9,10,11,12 are the visible hemisphere. Yes.
-        # Houses 1,2,3,4,5,6 are invisible.
-        # So Sun in 7-12 is Day.
-
-        # But wait, Sun rises in 1. So 1 contains the Sunrise.
-        # For Mahabhagya, exact IsDay is crucial. Without it, verifying is hard.
-        # I will check for consistency:
-        # Male pattern: Sun/Moon/Asc Odd.
-        # Female pattern: Sun/Moon/Asc Even.
-        # If one of these sign patterns matches, I will return True and note assumption.
-
-        # Check Odd Signs (Male Pattern)
-        (
-            (sun_sign % 2 == 0) and (moon_sign % 2 == 0) and (asc_sign % 2 == 0)
-        )  # 0-indexed: Aries=0(Odd), Taurus=1(Even)
-        # Wait. Aries=0. 0 is Even number, but Aries is Odd sign (1).
-        # Pattern:
-        # 0 (Aries) -> Odd
-        # 1 (Taurus) -> Even
-        # 2 (Gemini) -> Odd
-        # So even index = Odd Sign. Odd index = Even Sign.
-
-        all_odd = (sun_sign % 2 == 0) and (moon_sign % 2 == 0) and (asc_sign % 2 == 0)
-        all_even = (sun_sign % 2 != 0) and (moon_sign % 2 != 0) and (asc_sign % 2 != 0)
-
-        if all_odd:
-            # Requires Day Birth
-            # Assume Day if Sun in 7-12
-            return (
-                sun_house in [7, 8, 9, 10, 11, 12] or sun_house == 1
-            )  # Allow 1 for sunrise
-
-        if all_even:
-            # Requires Night Birth
-            # Sun in 1-6 (excluding 1 if we count it as day?)
-            return sun_house in [2, 3, 4, 5, 6]
-
-        return False
+        signs = [self._bd_sign("Sun", ctx), self._bd_sign("Moon", ctx), ctx["asc_sign"]]
+        if None in signs:
+            return False
+        odd = all(s % 2 == 0 for s in signs)  # 0-indexed: Aries(0) is odd
+        even = all(s % 2 == 1 for s in signs)
+        male_ok, female_ok = day and odd, (not day) and even
+        g = (ctx.get("gender") or "").lower()
+        if g == "male":
+            ok, var = male_ok, "male_day_odd"
+        elif g == "female":
+            ok, var = female_ok, "female_night_even"
+        else:
+            if not (male_ok or female_ok):
+                return False
+            return {"is_formed": True, "requires_gender_confirmation": True,
+                    "variant": "male_day_odd" if male_ok else "female_night_even",
+                    "source": "Phaladeepika 6.14"}
+        return {"is_formed": True, "variant": var, "source": "Phaladeepika 6.14"} if ok else False
 
     def _check_sanyasa(self, ctx):
         # Rule: 4 or more planets in a single house (Pravrajya Yoga)
@@ -3636,37 +3305,33 @@ class YogaVerifier:
         return get_sign(sat) == get_sign(rahu)
 
     def _check_kusuma(self, ctx):
-        """
-        Kusuma Yoga - BPHS Ch 36
-        Formation: Fixed Lagna (Taurus/Leo/Scorpio/Aquarius) AND Venus in Kendra
-        AND Moon in Trikona with Benefic AND Saturn in 10th House.
-        Effects: The native acts like a king; charitable and wealthy;
-        enjoys pleasures; has spotless reputation.
-        """
-        # Rule: Venus in Kendra, Moon in Trikona, Saturn in 10th.
-        ven = ctx["planets"].get("Venus")
-        mon = ctx["planets"].get("Moon")
-        sat = ctx["planets"].get("Saturn")
-
-        if not (ven and mon and sat):
+        """BPHS 36.29: लग्ने स्थिरे भृगौ केन्द्रे चन्द्रकोणे शुभान्विते ।
+        मानस्थानगते सौरे योगोऽयं कुसुमाभिधः ॥
+        Fixed lagna AND Venus in kendra AND Moon in a trikona (1/5/9) joined
+        by a benefic (other than the Moon) AND Saturn in the 10th.
+        (Raman #52 gives an unrelated rule - Jupiter in lagna, Moon 7th, Sun
+        8th from Moon - recorded as alternate only, option kusuma_school="raman")."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        if opts.get("kusuma_school") == "raman":
+            ms = self._bd_sign("Moon", ctx)
+            ok = (
+                self._bd_house("Jupiter", ctx) == 1
+                and self._bd_house("Moon", ctx) == 7
+                and ms is not None
+                and self._bd_house("Sun", ctx, ms) == 8
+            )
+            return {"is_formed": True, "source": "Raman 300 #52"} if ok else False
+        if asc not in FIXED_SIGNS:
             return False
-
-        # Check Venus in Kendra
-        ven_house = get_house_num_from_lagna(get_sign(ven), ctx["asc_sign"])
-        if not check_kendra(ven_house):
-            return False
-
-        # Check Moon in Trikona (1, 5, 9)
-        mon_house = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
-        if mon_house not in [1, 5, 9]:
-            return False
-
-        # Check Saturn in 10th
-        sat_house = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
-        if sat_house != 10:
-            return False
-
-        return True
+        ms = self._bd_sign("Moon", ctx)
+        moon_ok = (
+            self._bd_house("Moon", ctx) in TRIKONA_HOUSES
+            and any(p != "Moon" for p in self._bd_occ(ms, ctx, self._bd_benefics(ctx)))
+        )
+        if self._bd_house("Venus", ctx) in KENDRA_HOUSES and moon_ok and self._bd_house("Saturn", ctx) == 10:
+            return {"is_formed": True, "source": "BPHS 36.29-30"}
+        return False
 
     def _check_vahan(self, ctx):
         """
@@ -4179,244 +3844,35 @@ class YogaVerifier:
 
         return True
 
-    def _check_sivaraja(self, ctx):
-        """
-        Sivaraja Yoga - BPHS
-        Formation: 9th Lord (Fortune/Dharma) and 10th Lord (Career/Action) in conjunction (same house/sign) OR mutual aspect (7th house relationship).
-        Effects: The native possesses spiritual and material success;
-        combines dharma (righteousness) with karma (action);
-        achieves success through dharmic means;
-        gains recognition for righteous conduct;
-        enjoys prosperity through ethical career;
-        has spiritual wisdom applied to practical matters;
-        blessed with both material and spiritual achievements;
-        may hold positions of authority with spiritual understanding;
-        balances worldly duties with spiritual pursuits;
-        gains through religious or dharmic activities;
-        respected for both knowledge and practical application.
-        Context: Combines the fortune of the 9th house with the career of the 10th house - creates dharmic success in worldly affairs.
-        """
-        # Rule: 9th Lord and 10th Lord connection (Conjunction or Aspect).
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        if not l9 or not l10:
-            return False
-
-        # Check connection
-        # 1. Conjunction
-        s9 = get_sign(ctx["planets"][l9])
-        s10 = get_sign(ctx["planets"][l10])
-        if s9 == s10:
-            return True
-
-        # 2. Mutual Aspect (7th house relationship)
-        # Simple mutual 7th aspect:
-        if abs(s9 - s10) == 6:
-            return True  # 7th house apart (0-indexed: 0-6 is 7th apart)
-
-        return False
-
     def _check_gandharva(self, ctx):
-        """
-        Gandharva Yoga - BPHS
-        Formation: 10th Lord in Kama Trikona houses (3rd, 7th, 11th) AND Sun exalted (in Aries) AND Moon in 9th house.
-        Effects: The native possesses musical and artistic talents;
-        has skills in entertainment, performance, or creative arts;
-        may be involved in music, dance, or singing;
-        gains through artistic or entertainment activities;
-        has a charming and attractive personality;
-        enjoys pleasures and comforts;
-        may have connections with celebrities or artists;
-        blessed with aesthetic appreciation and creative abilities;
-        may be involved in media, broadcasting, or communication arts;
-        has the ability to entertain and delight others;
-        experiences happiness through creative expression.
-        Context: Named after the celestial musicians (Gandharvas) of heaven, this yoga grants artistic and musical talents.
-        """
-        # Rule: 10th Lord in 3, 7, 11 (Kama Trikona); Sun Exalted; Moon in 9th.
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        if not l10:
-            return False
-
-        # L10 in 3, 7, 11
-        h10l = get_house_num_from_lagna(get_sign(ctx["planets"][l10]), ctx["asc_sign"])
-        if h10l not in [3, 7, 11]:
-            return False
-
-        # Sun Exalted
-        # Sun exalted in Aries (0).
-        sun = ctx["planets"].get("Sun")
-        if not sun:
-            return False
-        if get_sign(sun) != 0:
-            return False  # Aries
-
-        # Moon in 9th
-        mon = ctx["planets"].get("Moon")
-        if not mon:
-            return False
-        hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
-        if hmon != 9:
-            return False
-
-        return True
+        """Raman 300 #60 (dead method - no DB entry): 10th lord in a kama
+        trikona (3/7/11), lagna lord conjunct Jupiter, Sun exalted (strong),
+        Moon in the 9th."""
+        asc = ctx["asc_sign"]
+        l1, l10 = get_house_lord(1, asc), get_house_lord(10, asc)
+        return (
+            self._bd_house(l10, ctx) in (3, 7, 11)
+            and l1 != "Jupiter" and self._bd_conj(l1, "Jupiter", ctx)
+            and self._bd_dig("Sun", ctx) == "Exalted"
+            and self._bd_house("Moon", ctx) == 9
+        )
 
     def _check_garuda(self, ctx):
-        """
-        Garuda Yoga - BPHS
-        Formation: Day birth (Sun in 7th-12th houses) AND Shukla Paksha (Moon ahead of Sun by 0-180°)
-        AND the Lord of the Navamsa occupied by Moon is Exalted in the D1 chart.
-        Named after the divine eagle carrier of Lord Vishnu.
-        Effects: The native gains swift success and rapid progress in life;
-        has the ability to overcome obstacles quickly;
-        achieves goals with speed and efficiency;
-        may be involved in transportation, aviation, or communication fields;
-        possesses executive power and leadership qualities;
-        gains through service to authority figures;
-        has a commanding presence and protective nature;
-        experiences quick solutions to problems;
-        may have connections with government or high officials;
-        blessed with protection and support from higher authorities.
-        Context: Named after Garuda, the divine eagle that carries Lord Vishnu - symbolizing swift movement and protection.
-        """
-        # Rule: Day birth + Shukla Paksha + Lord of Navamsa of Moon is Exalted.
-        # 1. Day Birth: Sun in 7-12 (Approx).
-        # 2. Shukla Paksha: Moon ahead of Sun (0-180 deg).
-        # 3. Navamsa Lord of Moon -> Exalted in D1? Or Exalted in D9?
-        # Usually "Lord of Navamsa occupied by Moon is Exalted" implies that Lord's status in D1 (Rashi).
-
-        sun = ctx["planets"].get("Sun")
-        mon = ctx["planets"].get("Moon")
-        if not sun or not mon:
+        """Raman 300 #66 (dead method - no DB entry): lord of the Moon's
+        navamsa sign exalted (rasi), day birth (exact, _bd_is_day), waxing
+        Moon (0 < Moon-Sun < 180)."""
+        d9 = self._bd_sign("Moon", ctx, "D9")
+        sun, moon = ctx["planets"].get("Sun"), ctx["planets"].get("Moon")
+        if d9 is None or sun is None or moon is None:
             return False
-
-        # Day Birth approx
-        hsun = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
-        if hsun not in [7, 8, 9, 10, 11, 12, 1]:  # Broad day
-            return False  # Strict rule: Must be day birth
-
-        # Shukla Paksha
-        # Angle from Sun to Moon
-        diff = (mon - sun) % 360
-        if not (0 < diff < 180):
-            return False  # Waxing
-
-        # Lord of Navamsa occupied by Moon
-        d9_moon_pos = ctx["charts"].get("D9", {}).get("Moon")
-        if d9_moon_pos is None:
-            return False
-
-        d9_moon_sign = int(d9_moon_pos / 30)
-        from astrology.utils import SIGN_LORDS
-
-        navamsa_lord = SIGN_LORDS[d9_moon_sign]
-
-        # Check if that Lord is Exalted in D1
-        nl_pos_d1 = ctx["planets"].get(navamsa_lord)
-        if not nl_pos_d1:
-            return False
-
-        if get_planet_dignity(navamsa_lord, nl_pos_d1) == "Exalted":
-            return True
-
-        return False
+        el = (moon - sun) % 360.0
+        return self._bd_dig(get_sign_lord(d9), ctx) == "Exalted" and self._bd_is_day(ctx) is True and self._bd_moon_waxing(ctx) is True
 
     def _check_srikantha(self, ctx):
-        """
-        Srikantha Yoga - BPHS
-        Formation: Lagna Lord, Sun, and Moon all in Kendra (1/4/7/10) or Trikona (1/5/9) houses AND Strong (in own/exaltation/moolatrikona).
-        Effects: The native is spiritually inclined and wise; possesses divine knowledge and understanding;
-        has a good reputation and is respected; gains from spiritual or religious activities;
-        enjoys success in spiritual or educational fields; may have connections with temples or religious institutions;
-        possesses executive abilities and leadership qualities in spiritual matters;
-        gains through devotion and spiritual practices;
-        has a commanding presence in religious or philosophical discussions;
-        may be involved in teaching or spreading spiritual knowledge.
-        Context: Combines self (Lagna), soul (Sun), and mind (Moon) in powerful positions for spiritual advancement.
-        """
-        # Rule: Lagna Lord, Sun, Moon all in Kendra/Trikona & Strong (Exalted/Own/Friendly).
-        targets = ["Sun", "Moon"]
-        l1 = get_house_lord(1, ctx["asc_sign"])
-        if l1:
-            targets.append(l1)
-
-        for p in targets:
-            if p not in ctx["planets"]:
-                return False
-            lon = ctx["planets"][p]
-            h = get_house_num_from_lagna(get_sign(lon), ctx["asc_sign"])
-
-            # Kendra or Trikona
-            if not (check_kendra(h) or check_trikona(h)):
-                return False
-
-            # Dignity
-            dig = get_planet_dignity(p, lon)
-            if dig in ["Debilitated", "Enemy Sign"]:
-                return False
-
-        return True
+        return self._bd_pd28_trio([get_house_lord(1, ctx["asc_sign"]), "Sun", "Moon"], ctx, "Srikantha")
 
     def _check_virinchi(self, ctx):
-        """
-        Virinchi Yoga - BPHS Ch 36
-        Formation: Jupiter, Saturn, and the 5th Lord all positioned in Kendra (1/4/7/10) or Trikona (1/5/9) houses AND strong (in own/exaltation/moolatrikona).
-        Effects: The native is scholarly and learned; wealthy and prosperous; enjoys pleasures and luxuries;
-        has a good reputation and is respected; possesses executive power and artistic sensitivity.
-        Context: Named after Brahma's creative power - grants creative and intellectual excellence.
-        """
-        # Rule: Jupiter, Saturn, 5th Lord all in Kendra/Trikona & Strong.
-        l5 = get_house_lord(5, ctx["asc_sign"])
-        targets = ["Jupiter", "Saturn"]
-        if l5:
-            targets.append(l5)
-
-        for p in targets:
-            if p not in ctx["planets"]:
-                return False
-            lon = ctx["planets"][p]
-            h = get_house_num_from_lagna(get_sign(lon), ctx["asc_sign"])
-
-            if not (check_kendra(h) or check_trikona(h)):
-                return False
-
-            dig = get_planet_dignity(p, lon)
-            if dig in ["Debilitated", "Enemy Sign"]:
-                return False
-
-        return True
-
-        # Rule:
-        # Variant 1: 5th & 11th Lords exchange, Moon in 5th.
-        # Variant 2: Mars in 3rd, Saturn in 12th... (Too specific)
-        # We try Variant 1 (Parivartana 5-11 + Moon).
-
-        l5 = get_house_lord(5, ctx["asc_sign"])
-        l11 = get_house_lord(11, ctx["asc_sign"])
-        if not l5 or not l11:
-            return False
-
-        p5 = ctx["planets"].get(l5)
-        p11 = ctx["planets"].get(l11)
-        if not p5 or not p11:
-            return False
-
-        s5 = get_sign(p5)
-        s11 = get_sign(p11)
-
-        h5 = get_house_num_from_lagna(s5, ctx["asc_sign"])
-        h11 = get_house_num_from_lagna(s11, ctx["asc_sign"])
-
-        # Exchange: L5 in 11, L11 in 5
-        if h5 == 11 and h11 == 5:
-            # Moon in 5th
-            mon = ctx["planets"].get("Moon")
-            if mon:
-                hmon = get_house_num_from_lagna(get_sign(mon), ctx["asc_sign"])
-                if hmon == 5:
-                    return True
-
-        return False
+        return self._bd_pd28_trio(["Jupiter", get_house_lord(5, ctx["asc_sign"]), "Saturn"], ctx, "Virinchi")
 
     def _check_angaraka(self, ctx):
         # Rule: Conjunction of Mars and Ketu.
@@ -4851,40 +4307,6 @@ class YogaVerifier:
 
         return smars == ssaturn
 
-    def _check_brihat_dhana(self, ctx):
-        """
-        Brihat Dhana Yoga ('Great Wealth') - BPHS
-        Formation: The lords of the 2nd, 5th, 9th, and 11th houses ALL positioned in Kendra (1/4/7/10) or Trikona (1/5/9) houses AND NOT debilitated.
-        Effects: The native accumulates vast wealth and extensive resources;
-        enjoys great prosperity and financial abundance;
-        gains through multiple sources and channels;
-        possesses extensive property and assets;
-        may be involved in large-scale business or commercial enterprises;
-        achieves financial success through righteous means;
-        has access to diverse income streams;
-        blessed with abundant material comforts and luxuries;
-        enjoys financial security and stability;
-        may be involved in banking, finance, or investment sectors.
-        Context: Brihat means 'great/large' and Dhana means 'wealth' - indicating great or extensive wealth accumulation.
-        """
-        # Rule: 2nd, 5th, 9th, 11th Lords all in Kendra/Trikona and not debilitated.
-        lords = [get_house_lord(h, ctx["asc_sign"]) for h in [2, 5, 9, 11]]
-        lords = [lord for lord in lords if lord]
-
-        count = 0
-        for lord in lords:
-            if lord not in ctx["planets"]:
-                continue
-            h = get_house_num_from_lagna(
-                get_sign(ctx["planets"][lord]), ctx["asc_sign"]
-            )
-            dig = get_planet_dignity(lord, ctx["planets"][lord])
-
-            if (check_kendra(h) or check_trikona(h)) and dig != "Debilitated":
-                count += 1
-
-        return count >= 3  # At least 3 out of 4
-
     def _check_arishta_bhanga(self, ctx):
         """
         Arishta Bhanga ('Cancellation of Evil') - BPHS
@@ -4917,48 +4339,43 @@ class YogaVerifier:
     # Rule: 10th Lord in 5th, Mercury/Jupiter in Kendra, Sun strong.
     # =========================================================================
     def _check_sarada(self, ctx):
-        """
-        Sarada Yoga - BPHS Ch 36
-        Formation: 10th Lord in 5th house AND Mercury/Jupiter in Kendra AND Sun strong (in own sign Leo or exalted in Aries).
-        Effects: The native is scholarly and learned; wealthy and prosperous; enjoys pleasures and luxuries;
-        has a good reputation and is respected; possesses executive power and artistic sensitivity.
-        Context: Combines career (10th) with creativity/intellect (5th) and wisdom (Mercury/Jupiter) with solar vitality.
-        """
-        # 1. 10th Lord in 5th house
-        l10 = get_house_lord(10, ctx["asc_sign"])
-        if not l10 or l10 not in ctx["planets"]:
+        """BPHS 36.19: कर्मेशे सुतगे केन्द्रे बुधेऽर्के सबले स्वभे ।
+        चन्द्रात् कोणे गुरौ ज्ञे वा कुजे लाभे च शारदः ॥
+        Sanskrit is ONE conjunctive list (PyJHora agrees; JP 7.144 is also
+        conjunctive but differs in detail - see sarada_school):
+        10th lord in 5th AND Mercury in a kendra AND Sun strong in own sign
+        (Leo) AND (Jupiter or Mercury in a trine from the Moon) AND Mars in
+        the 11th. Option sarada_split=True: Santhanam's English, which reads
+        two alternative yogas: (10L in 5, Mercury in kendra, Sun in Leo) OR
+        (Jupiter/Mercury in trine from Moon, Mars in 11th).
+        "Trine" = TRIKONA_HOUSES (1,5,9) counted from the Moon."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        l10 = get_house_lord(10, asc)
+        a = (
+            self._bd_house(l10, ctx) == 5
+            and self._bd_house("Mercury", ctx) in KENDRA_HOUSES
+            and self._bd_sign("Sun", ctx) == 4
+        )
+        ms = self._bd_sign("Moon", ctx)
+        b = ms is not None and any(
+            self._bd_house(p, ctx, ms) in TRIKONA_HOUSES for p in ("Jupiter", "Mercury")
+        ) and self._bd_house("Mars", ctx) == 11
+        if opts.get("sarada_school") == "jataka_parijata":
+            # JP 7.144 tr.: 10L in 5, Mercury kendra, Sun own sign (strong),
+            # Jupiter in trine from Moon, Mars in trine from Mercury;
+            # alternative: Jupiter 11th from Mercury with the other conditions.
+            mer = self._bd_sign("Mercury", ctx)
+            jm = ms is not None and self._bd_house("Jupiter", ctx, ms) in TRIKONA_HOUSES
+            j11 = mer is not None and self._bd_house("Jupiter", ctx, mer) == 11
+            mt = mer is not None and self._bd_house("Mars", ctx, mer) in TRIKONA_HOUSES
+            b = mt and (jm or j11)
+            ok = a and b
+        else:
+            ok = (a or b) if opts.get("sarada_split") else (a and b)
+        if not ok:
             return False
-
-        l10_h = get_house_num_from_lagna(get_sign(ctx["planets"][l10]), ctx["asc_sign"])
-        if l10_h != 5:
-            return False
-
-        # 2. Mercury or Jupiter in Kendra
-        mer = ctx["planets"].get("Mercury")
-        jup = ctx["planets"].get("Jupiter")
-
-        mer_in_kendra = False
-        jup_in_kendra = False
-
-        if mer:
-            h = get_house_num_from_lagna(get_sign(mer), ctx["asc_sign"])
-            mer_in_kendra = check_kendra(h)
-        if jup:
-            h = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
-            jup_in_kendra = check_kendra(h)
-
-        if not (mer_in_kendra or jup_in_kendra):
-            return False
-
-        # 3. Sun strong (own sign Leo or exalted in Aries)
-        sun = ctx["planets"].get("Sun")
-        if not sun:
-            return False
-        sun_sign = get_sign(sun)
-        # Leo = 4, Aries = 0
-        sun_strong = sun_sign in [0, 4]
-
-        return sun_strong
+        return self._bd_annotate({"is_formed": True, "part_a": a, "part_b": b, "source": "BPHS 36.19-20"}, [l10, "Mercury", "Sun", "Jupiter", "Mars", "Moon"], ctx)
 
     # =========================================================================
     # TRIPADARGALA (Jaimini Raja Yoga)
@@ -5364,53 +4781,13 @@ class YogaVerifier:
         return False
 
     def _check_guru_gangadhara(self, ctx):
-        """
-        Guru Gangadhara Yoga: Connection (Conjunction/Trine) of Saturn, Moon, and Jupiter.
-        """
-        saturn = ctx["planets"].get("Saturn")
-        moon = ctx["planets"].get("Moon")
-        jupiter = ctx["planets"].get("Jupiter")
-
-        if not saturn or not moon or not jupiter:
+        """DB rule (Bhrigu Nandi Nadi - unverified): Saturn, Moon and Jupiter
+        all in conjunction or mutual trines (1-5-9) = all three in the same
+        triplicity (sign % 4 equal)."""
+        s = [self._bd_sign(p, ctx) for p in ("Saturn", "Moon", "Jupiter")]
+        if None in s:
             return False
-
-        s_sat = get_sign(saturn)
-        s_moon = get_sign(moon)
-        s_jup = get_sign(jupiter)
-
-        # Check for conjunction (same sign)
-        if s_sat == s_moon == s_jup:
-            return True
-
-        # Check for trine (5th/9th relationship - 4 or 8 signs apart)
-        # Saturn-Moon trine
-        dist_sm = ((s_moon - s_sat) % 12) + 1
-        # Saturn-Jupiter trine
-        dist_sj = ((s_jup - s_sat) % 12) + 1
-        # Moon-Jupiter trine
-        dist_mj = ((s_jup - s_moon) % 12) + 1
-
-        # All three should be connected by trine (5th/9th) or conjunction
-        # For a complete connection, we expect at least 2 of the 3 pairs to be in trine
-        trine_count = 0
-        if dist_sm in [5, 9]:
-            trine_count += 1
-        if dist_sj in [5, 9]:
-            trine_count += 1
-        if dist_mj in [5, 9]:
-            trine_count += 1
-
-        # Also check if any are conjunct
-        conjunct_count = 0
-        if s_sat == s_moon:
-            conjunct_count += 1
-        if s_sat == s_jup:
-            conjunct_count += 1
-        if s_moon == s_jup:
-            conjunct_count += 1
-
-        # Either all three in conjunction, or all three connected by trines
-        return (conjunct_count >= 1) or (trine_count >= 2)
+        return len({x % 4 for x in s}) == 1
 
     # -------------------------------------------------------------------------
     # BATCH 1: MISSING YOGA IMPLEMENTATIONS (10)
@@ -5562,60 +4939,24 @@ class YogaVerifier:
         # Check if Sun and Mercury are in the same sign (conjunction)
         return get_sign(sun) == get_sign(mer)
 
+    # ---------------- Raman-sourced / DB-rule yogas ----------------
     def _check_devendra(self, ctx):
-        """
-        Devendra Yoga - BPHS Chapter 36
-        Formation: Fixed Lagna (Fixed Signs) AND Exchange between Lagna/11th Lords AND Exchange between 2nd/10th Lords.
-        Named after the King of Gods (Indra).
-        Effects: The native becomes a ruler of men, comparable to Indra; possesses immense wealth (2nd/11th connection);
-        enjoys a high reputation; commands vast resources; is beautiful or attractive; and has a regal demeanor.
-        It creates a powerful link between Self (1st), Gains (11th), Wealth (2nd), and Career (10th).
-        Context: Indra is the deity of thunder, rain, and the heavens, symbolizing supreme sovereignty.
-        """
-        # Check for Fixed Lagna (Taurus=1, Leo=4, Scorpio=7, Aquarius=10)
-        fixed_signs = FIXED_SIGNS
-        if ctx["asc_sign"] not in fixed_signs:
+        """Raman 300 #55 (PyJHora devendra_yoga): fixed lagna, lagna & 11th
+        lords exchange, 2nd & 10th lords exchange. Raman: "mere exchange ...
+        is not enough ... lords must be really powerful" -> reported as
+        strength, enforce with option devendra_require_strong=True."""
+        asc = ctx["asc_sign"]
+        if asc not in FIXED_SIGNS:
             return False
-
-        # Get house lords
-        l1_lord = get_house_lord(1, ctx["asc_sign"])
-        l11_lord = get_house_lord(11, ctx["asc_sign"])
-        l2_lord = get_house_lord(2, ctx["asc_sign"])
-        l10_lord = get_house_lord(10, ctx["asc_sign"])
-
-        if not all([l1_lord, l11_lord, l2_lord, l10_lord]):
+        l1, l2, l10, l11 = (get_house_lord(h, asc) for h in (1, 2, 10, 11))
+        if not (self._bd_house(l1, ctx) == 11 and self._bd_house(l11, ctx) == 1
+                and self._bd_house(l2, ctx) == 10 and self._bd_house(l10, ctx) == 2):
             return False
-
-        # Check if l1_lord is in position of l11_lord and vice versa (exchange)
-        l1_lord_pos = ctx["planets"].get(l1_lord)
-        l11_lord_pos = ctx["planets"].get(l11_lord)
-        l2_lord_pos = ctx["planets"].get(l2_lord)
-        l10_lord_pos = ctx["planets"].get(l10_lord)
-
-        if not all([l1_lord_pos, l11_lord_pos, l2_lord_pos, l10_lord_pos]):
+        if self._bd_opts(ctx).get("devendra_require_strong") and not all(
+            self._bd_dig(p, ctx) in ("Exalted", "Moolatrikona", "Own", "Friend") for p in (l1, l2, l10, l11)
+        ):
             return False
-
-        # Check exchange between Lagna (1st) and 11th lords
-        l1_house_from_l11 = get_house_num_from_lagna(
-            get_sign(l1_lord_pos), ctx["asc_sign"]
-        )
-        l11_house_from_l1 = get_house_num_from_lagna(
-            get_sign(l11_lord_pos), ctx["asc_sign"]
-        )
-
-        exchange_1_11 = l1_house_from_l11 == 11 and l11_house_from_l1 == 1
-
-        # Check exchange between 2nd and 10th lords
-        l2_house_from_l10 = get_house_num_from_lagna(
-            get_sign(l2_lord_pos), ctx["asc_sign"]
-        )
-        l10_house_from_l2 = get_house_num_from_lagna(
-            get_sign(l10_lord_pos), ctx["asc_sign"]
-        )
-
-        exchange_2_10 = l2_house_from_l10 == 10 and l10_house_from_l2 == 2
-
-        return exchange_1_11 and exchange_2_10
+        return self._bd_annotate({"is_formed": True, "source": "Raman 300 #55"}, [l1, l2, l10, l11], ctx)
 
     def _check_goluka_pravrajya(self, ctx):
         """
@@ -6036,44 +5377,9 @@ class YogaVerifier:
         return False
 
     def _check_brahmanda_buddhi(self, ctx):
-        """
-        Brahmanda Buddhi Yoga ('Cosmic Intelligence') - BPHS
-        Formation: Jupiter and Mercury in Kendra (1/4/7/10) or Trikona (1/5/9) houses AND in their own, exaltation, or Moolatrikona signs.
-        Effects: The native possesses cosmic intelligence and universal wisdom;
-        has profound understanding of life's mysteries;
-        excels in philosophical, scientific, or metaphysical studies;
-        gains knowledge of higher truths and cosmic laws;
-        may be involved in research, teaching, or spiritual pursuits;
-        possesses exceptional analytical and cognitive abilities;
-        understands complex concepts and systems;
-        has intuitive insights into universal principles;
-        may be drawn to cosmology, physics, or spiritual sciences;
-        blessed with intellectual brilliance and wisdom.
-        Context: Brahmanda means 'cosmic universe' and Buddhi means 'intelligence' - grants understanding of universal principles.
-        """
-        # This yoga involves Jupiter and Mercury in Kendra or Trikona houses in their own, exaltation, or Moolatrikona signs
-        jup = ctx["planets"].get("Jupiter")
-        mer = ctx["planets"].get("Mercury")
-
-        if not jup or not mer:
-            return False
-
-        # Check if Jupiter and Mercury are in Kendra or Trikona houses
-        jup_house = get_house_num_from_lagna(get_sign(jup), ctx["asc_sign"])
-        mer_house = get_house_num_from_lagna(get_sign(mer), ctx["asc_sign"])
-
-        # Check if both are in Kendra or Trikona
-        jup_kt = check_kendra(jup_house) or check_trikona(jup_house)
-        mer_kt = check_kendra(mer_house) or check_trikona(mer_house)
-
-        # Also check if they are in their own or exaltation signs
-        jup_dignity = get_planet_dignity("Jupiter", jup)
-        mer_dignity = get_planet_dignity("Mercury", mer)
-
-        jup_strong = jup_dignity in ["Exalted", "Own", "Moolatrikona"]
-        mer_strong = mer_dignity in ["Exalted", "Own", "Moolatrikona"]
-
-        return (jup_kt and mer_kt) and (jup_strong or mer_strong)
+        """DB rule: Mercury conjunct Rahu (Nadi - unverified). Previous code
+        checked a Jupiter-Mercury kendra/trikona rule unrelated to the DB."""
+        return self._bd_conj("Mercury", "Rahu", ctx)
 
     def _check_chandra_mouleeswara(self, ctx):
         """
@@ -7064,42 +6370,16 @@ class YogaVerifier:
         return False
 
     def _check_makuta(self, ctx):
-        """
-        Makuta Yoga ('Crown')
-        1. Jup in 9th from 9th Lord.
-        2. Benefic in 9th from Jup.
-        3. Sat in 10th.
-        """
-        # 3. Sat in 10th
-        sat = ctx["planets"].get("Saturn")
-        if not sat:
-            return False
-        h_sat = get_house_num_from_lagna(get_sign(sat), ctx["asc_sign"])
-        if h_sat != 10:
-            return False
-
-        # 1. Jup in 9th from 9th Lord
+        """Raman 300 #56 (PyJHora makuta_yoga): Jupiter in the 9th from the
+        9th lord, a benefic in the 9th from Jupiter, Saturn in the 10th."""
         l9 = get_house_lord(9, ctx["asc_sign"])
-        if not l9 or l9 not in ctx["planets"]:
+        r9, js = self._bd_sign(l9, ctx), self._bd_sign("Jupiter", ctx)
+        if r9 is None or js is None or self._bd_house("Jupiter", ctx, r9) != 9:
             return False
-
-        l9_sign = get_sign(ctx["planets"][l9])
-        h_jup_from_l9 = ((get_sign(ctx["planets"].get("Jupiter")) - l9_sign) % 12) + 1
-        if h_jup_from_l9 != 9:
+        t = (js + 8) % 12
+        if not any(p != "Jupiter" for p in self._bd_occ(t, ctx, self._bd_benefics(ctx))):
             return False
-
-        # 2. Benefic in 9th from Jup
-        jup_sign = get_sign(ctx["planets"].get("Jupiter"))
-        target_sign = (jup_sign + 8) % 12  # 9th sign from Jupiter
-
-        has_benefic = False
-        for ben in NATURAL_BENEFICS:
-            if ben in ctx["planets"]:
-                if get_sign(ctx["planets"][ben]) == target_sign:
-                    has_benefic = True
-                    break
-
-        return has_benefic
+        return self._bd_house("Saturn", ctx) == 10
 
     def _check_mullu(self, ctx):
         """
@@ -7167,20 +6447,43 @@ class YogaVerifier:
         return al_sign
 
     def _check_sreemanta(self, ctx):
-        """
-        Sreemanta Yoga
-        Moon, Jupiter, or Venus in 2nd from Arudha Lagna (AL).
-        """
-        al_sign = self._get_arudha_lagna(ctx)
+        """BPHS (Santhanam ch. 29 'Bhava Padas') 8-11 and Jaimini Sutra 1.3.2:
+        the 11th from Lagna Pada (AL) occupied OR aspected by a planet -> rich
+        ('Srimanta'); benefic -> fair means, malefic -> questionable means;
+        own/exalted -> plenty. vv.12-15: 12th from AL unaspected/free of
+        malefics -> uninterrupted gains. Aspect = Jaimini rasi drishti
+        (default; option sreemanta_aspect="graha").
+        DB rule ("Moon/Jupiter/Venus in 2nd from AL, JUS 1.3.15") could not be
+        verified in any text; BPHS 29.30-37 assigns 2nd-from-AL Mercury/Venus
+        other results (ruler/poet). Kept as option sreemanta_rule="db_2nd"."""
+        from astrology.horoscope.aspects import get_rashi_aspects
 
-        # 2nd from AL
-        target_sign = (al_sign + 1) % 12
-
-        for p in ["Moon", "Jupiter", "Venus"]:
-            if p in ctx["planets"]:
-                if get_sign(ctx["planets"][p]) == target_sign:
-                    return True
-        return False
+        opts = self._bd_opts(ctx)
+        al = self._get_arudha_lagna(ctx)
+        if opts.get("sreemanta_rule") == "db_2nd":
+            t = (al + 1) % 12
+            ok = any(self._bd_sign(p, ctx) == t for p in ("Moon", "Jupiter", "Venus"))
+            return {"is_formed": True, "source": "DB rule (unverified)"} if ok else False
+        t = (al + 10) % 12
+        infl = []
+        for p in ctx["planets"]:
+            s = self._bd_sign(p, ctx)
+            if s == t:
+                infl.append((p, "occupies"))
+            elif opts.get("sreemanta_aspect") == "graha":
+                if self._bd_aspects_sign(p, t, ctx):
+                    infl.append((p, "aspects"))
+            elif t in get_rashi_aspects(s):
+                infl.append((p, "aspects"))
+        if not infl:
+            return False
+        t12 = (al + 11) % 12
+        mal12 = [p for p in NATURAL_MALEFICS if self._bd_sign(p, ctx) == t12]
+        return {"is_formed": True, "arudha_lagna_sign": al, "influences_11th_from_AL": infl,
+                "fair_means": any(p in self._bd_benefics(ctx) for p, _ in infl),
+                "questionable_means": any(p in NATURAL_MALEFICS for p, _ in infl),
+                "malefics_in_12th_from_AL": mal12,
+                "source": "BPHS Bhava Padas 8-15; Jaimini 1.3.2-5"}
 
     def _check_dharma_karma_bhrigu(self, ctx):
         """
@@ -7225,9 +6528,13 @@ class YogaVerifier:
 
     # --- 14 NEW UNIQUE YOGAS LOGIC ---
     def _check_lakshmi_narayana(self, ctx):
-        return is_conjunct("Mercury", "Venus", ctx["planets"]) or has_mutual_aspect(
-            "Mercury", "Venus", ctx["planets"]
-        )
+        """DB rule: Mercury and Venus conjoined in a kendra or trikona.
+        (Previous code: conjunction anywhere OR mutual aspect - which is
+        impossible anyway since Mercury-Venus are never 7 signs apart.)
+        Source text not found (BPHS 'Raja Yoga' citation unverified)."""
+        if not self._bd_conj("Mercury", "Venus", ctx):
+            return False
+        return self._bd_house("Mercury", ctx) in (1, 4, 7, 10, 5, 9)
 
     def _check_karmadhipati(self, ctx):
         l10 = get_house_lord(10, ctx["asc_sign"])
@@ -7236,15 +6543,31 @@ class YogaVerifier:
         ) in [1, 4, 7, 10]
 
     def _check_bhagya_yoga(self, ctx):
-        l9 = get_house_lord(9, ctx["asc_sign"])
-        return get_house_num_from_lagna(
-            get_sign(ctx["planets"].get(l9, 0)), ctx["asc_sign"]
-        ) in [1, 4, 7, 10]
+        """Default: Phaladeepika 6.44 bhava yoga of the 9th (the only named
+        classical 'Bhagya yoga' found). Option bhagya_rule="db_l9_kendra"
+        (DB rule, BPHS citation not found) or "raman_241" (a strong benefic
+        in 1st/3rd/5th that aspects the 9th - Raman 300 #241)."""
+        r = self._bd_opts(ctx).get("bhagya_rule")
+        if r == "db_l9_kendra":
+            return self._bd_house(get_house_lord(9, ctx["asc_sign"]), ctx) in KENDRA_HOUSES
+        if r == "raman_241":
+            t = self._bd_hsign(9, ctx)
+            return any(
+                self._bd_house(p, ctx) in (1, 3, 5) and self._bd_strong(p, ctx) and self._bd_aspects_sign(p, t, ctx)
+                for p in self._bd_benefics(ctx)
+            )
+        return self._check_bhava_yoga_generic(9, ctx)
 
     def _check_vidya_yoga(self, ctx):
-        l2 = get_house_lord(2, ctx["asc_sign"])
-        l5 = get_house_lord(5, ctx["asc_sign"])
-        return is_conjunct(l2, l5, ctx["planets"])
+        """DB rule: 2nd lord conjunct 5th lord. Fix: Taurus (Mercury) and
+        Scorpio (Jupiter) lagnas have the same planet as both lords; a planet
+        is not 'conjunct' itself, so the yoga is not formed there unless
+        option vidya_same_lord_counts=True. Source unverified."""
+        asc = ctx["asc_sign"]
+        l2, l5 = get_house_lord(2, asc), get_house_lord(5, asc)
+        if l2 == l5:
+            return bool(self._bd_opts(ctx).get("vidya_same_lord_counts")) and l2 in ctx["planets"]
+        return self._bd_conj(l2, l5, ctx)
 
     def _check_indra_yoga(self, ctx):
         moon_sign = get_sign(ctx["planets"].get("Moon", 0))
@@ -7523,14 +6846,13 @@ class YogaVerifier:
         return h in [1, 4, 7, 10, 5, 9]
 
     def _check_devaloka_yoga(self, ctx):
-        # Dignified lords
-        return False  # Placeholder
+        return self._check_lomasa_varga_yoga(ctx, 7, "Devaloka", "7 good vargas (Dasavarga).")
 
     def _check_gopura_yoga(self, ctx):
-        return False  # Placeholder
+        return self._check_lomasa_varga_yoga(ctx, 4, "Gopura", "4 good vargas (Dasavarga).")
 
     def _check_simhasana_yoga(self, ctx):
-        return False  # Placeholder
+        return self._check_lomasa_varga_yoga(ctx, 5, "Simhasana", "5 good vargas (Dasavarga).")
 
     def _check_rashmi_yoga(self, ctx):
         """
@@ -8018,67 +7340,45 @@ class YogaVerifier:
     # PHALADEEPIKA BHAVA YOGAS
     # -------------------------------------------------------------------------
 
+    # ---------------- Phaladeepika 6.44 bhava yogas ----------------
     def _check_bhava_yoga_generic(self, house_num, ctx, yoga_name_check=None):
-        """
-        Generic check for Phaladeepika Bhava Yogas (Dhenu, Saurya, etc.).
-        Returns rich analysis dict.
-        """
-        planets = ctx["planets"]
-        asc_sign = ctx["asc_sign"]
-
-        # 1. House Occupants
-        occupants = get_planet_in_house(house_num, asc_sign, planets)
-        benefics_in_house = [p for p in occupants if p in NATURAL_BENEFICS]
-        malefics_in_house = [p for p in occupants if p in NATURAL_MALEFICS]
-
-        has_benefic = len(benefics_in_house) > 0
-        has_malefic = len(malefics_in_house) > 0
-
-        # 2. House Lord Strength
-        h_lord = get_house_lord(house_num, asc_sign)
-        if not h_lord:
+        """Phaladeepika 6.44: भावैः सौम्ययुतेक्षितैस्तदधिपैः सुस्थानगैर्भास्वरैः
+        स्वोच्चस्वर्क्षगतैर्विलग्नभवनाद्योगाः क्रमाद्द्वादश ।
+        (1) the bhava is occupied OR aspected (graha drishti) by a natural
+        benefic (सौम्ययुतेक्षितैः); AND (2) DEFAULT (red-team D-16: the
+        Sanskrit is a run of instrumentals with no वा; vedicpupil reads
+        "and"): its lord is in a good house (not 6/8/12 - PD 6.57 gives the
+        lord in 6/8/12 as the opposite set) AND brilliant (not combust,
+        भास्वरैः) AND in exaltation/own (incl. MT) sign (स्वोच्चस्वर्क्षगतैः).
+        Option pd_bhava_conjunctive=False: Subrahmanya Sastri's "or"
+        ("lords occupying good houses or being brilliant and in their
+        exaltation or Swakshetra"), i.e. good house OR (bright AND dignified).
+        Order (6.44): 1 Chamara 2 Dhenu 3 Saurya 4 Jaladhi 5 Chhatra 6 Astra
+        7 Kama 8 Asura 9 Bhagya 10 Khyati 11 Suparijata 12 Musala."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        hs = self._bd_hsign(house_num, ctx)
+        occ_b = self._bd_occ(hs, ctx, self._bd_benefics(ctx))
+        asp_b = [p for p in self._bd_benefics(ctx) if p in ctx["planets"] and self._bd_sign(p, ctx) != hs and self._bd_aspects_sign(p, hs, ctx)]
+        if not (occ_b or asp_b):
             return False
-
-        l_lon = planets[h_lord]
-        l_dig = self._get_dignity(h_lord, l_lon, ctx)
-        is_strong_lord = l_dig in ["Exalted", "Own", "Moolatrikona", "Friend"]
-
-        # Analysis Construction
-        analysis = {
-            "house": house_num,
-            "house_lord": h_lord,
-            "lord_dignity": l_dig,
-            "benefics_in_house": benefics_in_house,
-            "malefics_in_house": malefics_in_house,
-            "is_formed": False,
-        }
-
-        # Rule 1: Benefic in House AND Strong Lord -> Good Yoga
-        if has_benefic and is_strong_lord:
-            analysis["is_formed"] = True
-            analysis["formation_note"] = (
-                f"Benefic ({', '.join(benefics_in_house)}) in house {house_num} and Lord {h_lord} is strong ({l_dig})."
-            )
-
-        # Rule 2: Strong Lord and No Malefic in House -> Good Yoga
-        elif is_strong_lord and not has_malefic and not occupants:
-            analysis["is_formed"] = True
-            analysis["formation_note"] = (
-                f"Lord {h_lord} is strong ({l_dig}) and house {house_num} is vacant (no malefics)."
-            )
-
-        if analysis["is_formed"]:
-            # Check Strength/Cancellation
-            strength = "Medium"
-            if l_dig in ["Exalted", "Moolatrikona"]:
-                strength = "High"
-            if has_malefic:
-                strength = "Weakened by malefic presence"
-
-            analysis["strength_level"] = strength
-            return analysis
-
-        return False
+        lord = get_house_lord(house_num, asc)
+        lh = self._bd_house(lord, ctx)
+        if lh is None:
+            return False
+        good_house = lh not in (6, 8, 12)
+        bright = not self._is_combust(lord, ctx)
+        dignified = self._bd_dig(lord, ctx) in ("Exalted", "Moolatrikona", "Own")
+        if opts.get("pd_bhava_conjunctive", True):
+            ok = good_house and bright and dignified
+        else:
+            ok = good_house or (bright and dignified)
+        if not ok:
+            return False
+        return {"is_formed": True, "house": house_num, "house_lord": lord, "lord_house": lh,
+                "lord_dignity": self._bd_dig(lord, ctx), "lord_combust": not bright,
+                "benefics_in_house": occ_b, "benefics_aspecting": asp_b,
+                "source": "Phaladeepika 6.44"}
 
     def _check_dhenu(self, ctx):
         return self._check_bhava_yoga_generic(2, ctx)
@@ -8090,22 +7390,13 @@ class YogaVerifier:
         return self._check_bhava_yoga_generic(4, ctx)
 
     def _check_astra(self, ctx):
-        # Astra (6th): Usually Malefics are good in 6th (Upachaya)?
-        # But for "Bhava Good Yoga", it usually means strong/benefic.
         return self._check_bhava_yoga_generic(6, ctx)
 
     def _check_kama(self, ctx):
         return self._check_bhava_yoga_generic(7, ctx)
 
     def _check_asura(self, ctx):
-        # Asura (8th): 8th House Yoga.
-        # Usually requires Malefics? Or Strong 8th Lord?
-        # Check if Malefics in 8th or 8th Lord is Malefic and strong.
-        occupants = get_planet_in_house(8, ctx["asc_sign"], ctx["planets"])
-        has_malefic = any(p in NATURAL_MALEFICS for p in occupants)
-        if has_malefic:
-            return True
-        return False
+        return self._check_bhava_yoga_generic(8, ctx)
 
     def _check_khyati(self, ctx):
         return self._check_bhava_yoga_generic(10, ctx)
@@ -8431,25 +7722,21 @@ class YogaVerifier:
     # --- Group 3: Special (3 yogas) ---
 
     def _check_ashta_lakshmi(self, ctx):
-        """Ashta Lakshmi Yoga: Rahu in 6th + Jupiter in kendra, both not debilitated."""
-        planets = ctx["planets"]
-        asc_sign = ctx["asc_sign"]
-        rahu = planets.get("Rahu")
-        jup = planets.get("Jupiter")
-        if rahu is None or jup is None:
-            return False
-        rahu_h = get_house_num_from_lagna(get_sign(rahu), asc_sign)
-        jup_h = get_house_num_from_lagna(get_sign(jup), asc_sign)
-        if rahu_h != 6 or not check_kendra(jup_h):
-            return False
-        if get_planet_dignity("Jupiter", jup) == "Debilitated":
-            return False
-        return {
-            "rahu_house": 6,
-            "jupiter_house": jup_h,
-            "is_formed": True,
-            "note": "Eight forms of Lakshmi. Wealth, victory, fame.",
-        }
+        """DB rule (Suka Jataka - text not found): (a) 4th & 9th lords
+        together in the lagna aspected by Jupiter or Venus AND Moon in the
+        7th; OR (b) Rahu in 6th with Jupiter in a kendra. The extra
+        'Jupiter not debilitated' check is not in the DB rule; kept only as
+        option ashta_lakshmi_jupiter_not_debilitated=True."""
+        asc = ctx["asc_sign"]
+        l4, l9 = get_house_lord(4, asc), get_house_lord(9, asc)
+        v = []
+        if self._bd_house(l4, ctx) == 1 and self._bd_house(l9, ctx) == 1 and self._bd_house("Moon", ctx) == 7:
+            if any(p not in (l4, l9) and self._bd_aspects_sign(p, asc, ctx) for p in ("Jupiter", "Venus")):
+                v.append("4L_9L_in_lagna_aspected_by_jup_or_ven_moon_7th")
+        if self._bd_house("Rahu", ctx) == 6 and self._bd_house("Jupiter", ctx) in KENDRA_HOUSES:
+            if not (self._bd_opts(ctx).get("ashta_lakshmi_jupiter_not_debilitated") and self._bd_dig("Jupiter", ctx) == "Debilitated"):
+                v.append("rahu_6th_jupiter_kendra")
+        return {"is_formed": True, "variants": v} if v else False
 
     def _check_homeless(self, ctx):
         """Homeless Yoga: No planets in kendra houses (1/4/7/10)."""
@@ -8882,59 +8169,58 @@ class YogaVerifier:
     # Dashavarga hierarchy: Planet in N beneficial vargas → yoga name
     # Beneficial = Exalted, Moolatrikona, Own, or Friend sign in that divisional chart
 
+    # ---------------- BPHS 6.42-53 varga-group yogas ----------------
     def _count_beneficial_vargas(self, planet, ctx):
-        """Count how many divisional charts the planet is in a beneficial sign.
-        Beneficial = Exalted, Own, Moolatrikona, or Friend in that varga.
-        Dashavarga: D1, D2, D3, D4, D7, D9, D10, D12, D16, D30"""
-        planets = ctx["planets"]
-        charts = ctx.get("charts", {})
-        dashavarga_keys = [
-            None,
-            "D2",
-            "D3",
-            "D4",
-            "D7",
-            "D9",
-            "D10",
-            "D12",
-            "D16",
-            "D30",
-        ]
+        """BPHS 6.42-53 (Santhanam ch. 6; Dasavarga per 7.17-20 notes):
+        D1, D2, D3, D7, D9, D10, D12, D16, D30, D60. A varga is 'good' if
+        the planet is there in exaltation, moolatrikona or own sign, OR in a
+        sign owned by the lord of a kendra (1/4/7/10) from the Arudha Lagna
+        (sloka 52 'svarudhat'; Santhanam notes this liberal clause but it is
+        in the verse - option varga_arudha_kendra_lords=False drops it).
+        Vargottama counts too only with option varga_count_vargottama=True
+        (JP 1.44-46). Friendly signs never count. Combust (and, if supplied,
+        'is_defeated'/'is_weak'/'avastha'=='Sayana') planets score 0 -
+        'these destroy the good yogas'."""
+        opts = self._bd_opts(ctx)
+        st = (ctx.get("planetary_states", {}) or {}).get(planet, {})
+        if st.get("is_combust") or st.get("is_defeated") or st.get("is_weak") or st.get("avastha") == "Sayana":
+            return 0
+        keys = [None, "D2", "D3", "D7", "D9", "D10", "D12", "D16", "D30", "D60"]
+        good_signs = set()
+        if opts.get("varga_arudha_kendra_lords", True):
+            al = self._get_arudha_lagna(ctx)
+            kl = {get_sign_lord((al + h - 1) % 12) for h in KENDRA_HOUSES}
+            good_signs = {s for s in range(12) if get_sign_lord(s) in kl}
+        d1 = self._bd_sign(planet, ctx)
         count = 0
-        # D1 (Rashi chart)
-        if planet in planets:
-            dig = get_planet_dignity(planet, planets[planet])
-            if dig in ["Exalted", "Own", "Moolatrikona", "Friend"]:
-                count += 1
-        # Other divisional charts
-        for dk in dashavarga_keys:
-            if dk is None:
-                continue  # D1 already handled
-            d_chart = charts.get(dk, {})
-            if planet in d_chart:
-                dig = get_planet_dignity(planet, d_chart[planet])
-                if dig in ["Exalted", "Own", "Moolatrikona", "Friend"]:
-                    count += 1
+        for k in keys:
+            dig = self._bd_dig(planet, ctx, k)
+            if dig is None:
+                continue
+            s = self._bd_sign(planet, ctx, k)
+            good = dig in ("Exalted", "Moolatrikona", "Own") or s in good_signs
+            if not good and opts.get("varga_count_vargottama") and k is not None and s == d1:
+                good = True
+            count += 1 if good else 0
         return count
 
     def _check_lomasa_varga_yoga(self, ctx, required_count, yoga_name, note):
-        """Generic Lomasa Varga yoga: any planet with >= required_count beneficial vargas."""
-        planets = ctx["planets"]
+        """Designation is by the exact number of good vargas (BPHS 6.42-53:
+        2 Parijata, 3 Uttama, 4 Gopura, 5 Simhasana, 6 Paravata, 7 Devaloka,
+        8 Brahmaloka, 9 Sakravahana, 10 Sridhama). Option varga_at_least=True
+        treats N as a minimum."""
+        opts = self._bd_opts(ctx)
         found = []
         for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]:
-            if p not in planets:
+            if p not in ctx["planets"]:
                 continue
-            cnt = self._count_beneficial_vargas(p, ctx)
-            if cnt >= required_count:
-                found.append({"planet": p, "beneficial_vargas": cnt})
+            c = self._count_beneficial_vargas(p, ctx)
+            if (c >= required_count) if opts.get("varga_at_least") else (c == required_count):
+                found.append({"planet": p, "beneficial_vargas": c})
         if not found:
             return False
-        return {
-            "qualifying_planets": found,
-            "required_vargas": required_count,
-            "is_formed": True,
-            "note": note,
-        }
+        return {"qualifying_planets": found, "required_vargas": required_count, "is_formed": True,
+                "note": note, "source": "BPHS 6.42-53 (Dasavarga)"}
 
     def _check_bahistree(self, ctx):
         """Bahistree (Lomasa): 4th house aspected by Moon AND 10th conjunct/aspected by 2+ malefics.
@@ -9054,3 +8340,223 @@ class YogaVerifier:
             "is_formed": True,
             "note": "10L Navamsa lord exalted + LL in 10th. Grace of Goddess Gauri per Shiva Hora.",
         }
+
+    # ------------------------------------------------------------------
+    # Batch D audit helpers (no rounding; None-safe; 0.0 deg is a valid lon)
+    # ------------------------------------------------------------------
+    def _bd_moon_waxing(self, ctx):
+        """Paksha (research/moon_paksha/report.md): Shukla iff
+        0 <= (Moon-Sun) mod 360 < 180. Pluggable: yoga_options['moon_paksha_fn'](ctx)
+        -> ctx['moon_waxing'] -> elongation. None if Sun/Moon missing."""
+        fn = self._bd_opts(ctx).get("moon_paksha_fn")
+        if callable(fn):
+            return fn(ctx)
+        if ctx.get("moon_waxing") is not None:
+            return bool(ctx["moon_waxing"])
+        sun, moon = ctx["planets"].get("Sun"), ctx["planets"].get("Moon")
+        if sun is None or moon is None:
+            return None
+        return (moon - sun) % 360.0 < 180.0
+
+    def _bd_moon_benefic(self, ctx):
+        """Moon's functional nature for yoga benefic sets.
+        yoga_options:
+          moon_benefic_requires_waxing (default True): if False Moon is always benefic.
+          moon_benefic_mode: "paksha" (default; BPHS 3 / PVR / PL: waxing=benefic)
+             | "ashtami" (Shukla-8 to Krishna-8: Uttara Kalamrita gloss, Raman GBB 52-55;
+               90 <= el < 270, or with moon_ashtami_edge="tithi_start" 84 <= el < 264).
+          moon_benefic_aspect_override (default False): a non-benefic Moon joined or
+             rasi-aspected by Jupiter/Venus/Mercury counts benefic (JP 2.10; Santhanam
+             note to BPHS 3.11)."""
+        o = self._bd_opts(ctx)
+        if not o.get("moon_benefic_requires_waxing", True):
+            return True
+        if o.get("moon_benefic_mode", "paksha") == "ashtami" and not callable(o.get("moon_paksha_fn")) and ctx.get("moon_waxing") is None:
+            sun, moon = ctx["planets"].get("Sun"), ctx["planets"].get("Moon")
+            if sun is None or moon is None:
+                res = None
+            else:
+                el = (moon - sun) % 360.0
+                lo, hi = (84.0, 264.0) if o.get("moon_ashtami_edge") == "tithi_start" else (90.0, 270.0)
+                res = lo <= el < hi
+        else:
+            res = self._bd_moon_waxing(ctx)
+        if res is not True and o.get("moon_benefic_aspect_override"):
+            ms = self._bd_sign("Moon", ctx)
+            if ms is not None:
+                for b in ("Jupiter", "Venus", "Mercury"):
+                    bs = self._bd_sign(b, ctx)
+                    if bs is not None and (bs == ms or self._bd_aspects_sign(b, ms, ctx)):
+                        return True
+        return res
+
+    def _bd_benefics(self, ctx):
+        """NATURAL_BENEFICS with the Moon included only when _bd_moon_benefic is True."""
+        if self._bd_moon_benefic(ctx) is not True:
+            return tuple(p for p in NATURAL_BENEFICS if p != "Moon")
+        return tuple(NATURAL_BENEFICS)
+
+    def _bd_malefics(self, ctx):
+        if self._bd_moon_benefic(ctx) is False:
+            return tuple(NATURAL_MALEFICS) + ("Moon",)
+        return tuple(NATURAL_MALEFICS)
+
+    def _bd_opts(self, ctx):
+        return ctx.get("yoga_options", {}) or {}
+
+    def _bd_sign(self, p, ctx, chart=None):
+        src = ctx["planets"] if chart is None else ctx.get("charts", {}).get(chart, {})
+        lon = src.get(p) if p else None
+        return None if lon is None else get_sign(lon)
+
+    def _bd_house(self, p, ctx, ref_sign=None):
+        s = self._bd_sign(p, ctx)
+        if s is None:
+            return None
+        ref = ctx["asc_sign"] if ref_sign is None else ref_sign
+        return ((s - ref) % 12) + 1
+
+    def _bd_dig(self, p, ctx, chart=None):
+        src = ctx["planets"] if chart is None else ctx.get("charts", {}).get(chart, {})
+        lon = src.get(p) if p else None
+        return None if lon is None else get_planet_dignity(p, lon)
+
+    def _bd_strong(self, p, ctx):
+        # "Strong" (बलिनि / सबले / बलाढ्य) in BPHS 36. Default (red-team D,
+        # Notes 1) = BPHS 27.32-33 Shadbala minimums: "390, 360, 300, 420,
+        # 390, 330 and 300 Virupas are the Shadbala Pindas needed" (Sun..Sat;
+        # Santhanam tr., shadbala_avastha/santhanam_v1.txt L22841-22842;
+        # = constants.MINIMUM_SHADBALA_REQUIREMENTS). Pinda >= minimum is strong.
+        # Shadbala is supplied by the caller in yoga_options["shadbala_virupas"]
+        # ({planet: virupas}) or ctx["shadbala"]. Option strength_mode="dignity":
+        # own/MT/exalted (operational proxy, not a verse). If strength_mode is
+        # "shadbala" and no pinda is supplied for p, falls back to the dignity
+        # proxy (recorded in ctx["_bd_strength_basis"]).
+        opts = self._bd_opts(ctx)
+        mode = opts.get("strength_mode", "shadbala")
+        if mode == "shadbala":
+            sb = opts.get("shadbala_virupas") or ctx.get("shadbala") or {}
+            if p in sb and p in MINIMUM_SHADBALA_REQUIREMENTS:
+                ctx.setdefault("_bd_strength_basis", {})[p] = "shadbala_bphs_27_32_33"
+                return float(sb[p]) >= float(MINIMUM_SHADBALA_REQUIREMENTS[p])
+            ctx.setdefault("_bd_strength_basis", {})[p] = "dignity_fallback"
+        return self._bd_dig(p, ctx) in ("Exalted", "Moolatrikona", "Own")
+
+    def _bd_occ(self, sign, ctx, pool=None):
+        pool = pool if pool is not None else list(ctx["planets"].keys())
+        return [p for p in pool if p in ctx["planets"] and get_sign(ctx["planets"][p]) == sign]
+
+    def _bd_hsign(self, h, ctx, ref_sign=None):
+        ref = ctx["asc_sign"] if ref_sign is None else ref_sign
+        return (ref + h - 1) % 12
+
+    def _bd_aspects_sign(self, p, target_sign, ctx):
+        from astrology.horoscope.aspects import GRAHA_DRISHTI_RULES
+
+        s = self._bd_sign(p, ctx)
+        if s is None or p not in GRAHA_DRISHTI_RULES:
+            return False
+        return (((target_sign - s) % 12) + 1) in GRAHA_DRISHTI_RULES[p]
+
+    def _bd_is_day(self, ctx):
+        """Exact day/night from longitudes: the Sun (ecliptic latitude ~0) is
+        above the horizon iff it lies in the half of the ecliptic from the
+        Descendant to the Ascendant through the MC, i.e. (Sun - Asc) mod 360
+        in (180, 360). Sun exactly on the Ascendant (= sunrise) counts as day,
+        exactly on the Descendant (= sunset) as night. ctx["is_day_birth"]
+        (e.g. from a sunrise/sunset table using upper-limb + refraction)
+        overrides when supplied."""
+        if "is_day_birth" in ctx:
+            return bool(ctx["is_day_birth"])
+        sun = ctx["planets"].get("Sun")
+        if sun is None or ctx.get("asc_lon") is None:
+            return None
+        d = (sun - ctx["asc_lon"]) % 360.0
+        return d == 0.0 or d > 180.0
+
+    def _bd_conj(self, a, b, ctx):
+        sa, sb = self._bd_sign(a, ctx), self._bd_sign(b, ctx)
+        return sa is not None and sa == sb
+
+    def _bd_mutual_kendra(self, a, b, ctx):
+        sa, sb = self._bd_sign(a, ctx), self._bd_sign(b, ctx)
+        if sa is None or sb is None:
+            return False
+        return (((sb - sa) % 12) + 1) in KENDRA_HOUSES
+
+    def _bd_annotate(self, res, participants, ctx):
+        """Strength qualifiers (not formation conditions). BPHS 36 gives no
+        bhanga verses for these yogas; Santhanam's note to 36.1-2 says dignity,
+        strength and relations must be weighed. We report, never round."""
+        st = ctx.get("planetary_states", {}) or {}
+        res["participants"] = {
+            p: {
+                "house": self._bd_house(p, ctx),
+                "dignity": self._bd_dig(p, ctx),
+                "combust": bool(st.get(p, {}).get("is_combust", False)),
+                "retrograde": bool(st.get(p, {}).get("is_retrograde", False)),
+            }
+            for p in dict.fromkeys(x for x in participants if x)
+        }
+        return res
+
+    def _check_trimurti_bphs(self, ctx):
+        """BPHS 36.35-36 (Santhanam: three separate yogas; "Harihara Brahma"
+        as one name is a later conflation - JP 7.162, Raman #51):
+        Hari  = benefics in 2nd, 12th, 8th from the 2nd lord;
+        Hara  = benefics in 4th, 9th, 8th from the 7th lord;
+        Brahma= benefics in 4th, 10th, 11th from the lagna lord.
+        Each listed house must hold >=1 natural benefic.
+        Option harihara_school="raman": Hari as above but "8th or 12th";
+        Hara = Jupiter, Moon, Mercury in 4th, 9th, 8th from 7th lord;
+        Brahma = Sun, Venus, Mars in 4th, 10th, 11th from lagna lord."""
+        opts = self._bd_opts(ctx)
+        asc = ctx["asc_sign"]
+        raman = opts.get("harihara_school") in ("raman", "jataka_parijata")
+        formed = []
+
+        def ben_in(ref, h):
+            return bool(self._bd_occ((ref + h - 1) % 12, ctx, self._bd_benefics(ctx)))
+
+        r2 = self._bd_sign(get_house_lord(2, asc), ctx)
+        if r2 is not None:
+            if raman:
+                if ben_in(r2, 2) and (ben_in(r2, 12) or ben_in(r2, 8)):
+                    formed.append("Hari")
+            elif all(ben_in(r2, h) for h in (2, 12, 8)):
+                formed.append("Hari")
+        r7 = self._bd_sign(get_house_lord(7, asc), ctx)
+        if r7 is not None:
+            if raman:
+                trio = [("Jupiter", 4), ("Moon", 9), ("Mercury", 8)]
+                if all(self._bd_house(p, ctx, r7) == h for p, h in trio):
+                    formed.append("Hara")
+            elif all(ben_in(r7, h) for h in (4, 9, 8)):
+                formed.append("Hara")
+        r1 = self._bd_sign(get_house_lord(1, asc), ctx)
+        if r1 is not None:
+            if raman:
+                trio = [("Sun", 4), ("Venus", 10), ("Mars", 11)]
+                if all(self._bd_house(p, ctx, r1) == h for p, h in trio):
+                    formed.append("Brahma")
+            elif all(ben_in(r1, h) for h in (4, 10, 11)):
+                formed.append("Brahma")
+        if not formed:
+            return False
+        return {"is_formed": True, "formed": formed, "source": "BPHS 36.35-36"}
+
+    def _bd_pd28_trio(self, trio, ctx, name):
+        """PD 6.28 (Srikantha / Virinchi): each listed planet in a kendra or
+        trikona AND in exaltation, own (incl. MT) or friendly sign."""
+        good = ("Exalted", "Moolatrikona", "Own", "Friend")
+        for p in trio:
+            if self._bd_house(p, ctx) not in (1, 4, 7, 10, 5, 9):
+                return False
+            if self._bd_dig(p, ctx) not in good:
+                return False
+        return self._bd_annotate({"is_formed": True, "yoga": name, "source": "Phaladeepika 6.28"}, list(trio), ctx)
+
+    def _check_bhu_dhana(self, ctx):
+        """DB rule: Venus conjunct Rahu (Bhrigu Nandi Nadi - unverified)."""
+        return self._bd_conj("Venus", "Rahu", ctx)
+
