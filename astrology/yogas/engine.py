@@ -8017,25 +8017,30 @@ class YogaVerifier:
 
     def _check_subhakartari(self, ctx):
         """
-        Subhakartari: Benefics in 2nd and 12th from Lagna.
+        Subhakartari Yoga - Phaladeepika 6.8 (cf. BPHS 36.1-2 Subha yoga).
+        Formation: benefics in BOTH the 12th and the 2nd from Lagna.
+        Option subhakartari_pure (default False): additionally require that
+        every occupant of the 2nd and 12th is a benefic (prior engine rule,
+        not stated in the text).
         """
-        p_2 = get_planet_in_house(2, ctx["asc_sign"], ctx["planets"])
-        p_12 = get_planet_in_house(12, ctx["asc_sign"], ctx["planets"])
-
-        if not p_2 or not p_12:
-            return False
-
+        p_2 = get_planet_in_house(2, ctx["asc_sign"], ctx["planets"]) or []
+        p_12 = get_planet_in_house(12, ctx["asc_sign"], ctx["planets"]) or []
         bens_2 = [p for p in p_2 if p in NATURAL_BENEFICS]
         bens_12 = [p for p in p_12 if p in NATURAL_BENEFICS]
+        if not bens_2 or not bens_12:
+            return False
+        if self._opt(ctx, "subhakartari_pure", False):
+            if len(bens_2) != len(p_2) or len(bens_12) != len(p_12):
+                return False
+        return {
+            "house_2_planets": p_2,
+            "house_12_planets": p_12,
+            "is_formed": True,
+            "note": f"Lagna hemmed by benefics {', '.join(bens_12)} (12th) and {', '.join(bens_2)} (2nd).",
+        }
 
-        if len(bens_2) == len(p_2) and len(bens_12) == len(p_12):
-            return {
-                "house_2_planets": p_2,
-                "house_12_planets": p_12,
-                "is_formed": True,
-                "note": f"Lagna protected by {', '.join(p_2)} and {', '.join(p_12)}.",
-            }
-        return False
+
+
 
     def _check_nihsva(self, ctx):
         """
