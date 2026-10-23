@@ -554,8 +554,6 @@ class YogaVerifier:
             return self._check_nabhasa_akriti("veena yoga", ctx)
         if n == "vesi yoga":
             return self._check_vesi(ctx)
-        if n == "vibhuka pravrajya yoga":
-            return self._check_brihat_dhana(ctx)
         if n == "vihaga":
             return self._check_vihaga(ctx)
         if n == "virinchi yoga":
@@ -6613,33 +6611,6 @@ class YogaVerifier:
                 # Check if Jupiter is in this group and strongest
                 if "Jupiter" in planet_list:
                     # For simplicity, we'll consider Jupiter strong if it's in the group
-                    # A more detailed strength calculation would be needed for full accuracy
-                    return True
-
-        return False
-
-    def _check_sanyasa_vibhuka(self, ctx):
-        """
-        Sanyasa - Vibhuka Yoga - BPHS Ch 79 (Sanyasa Yogas)
-        Formation: Four or more planets conjoin in a single sign AND Venus is the strongest planet among them (highest Shadbala or dignity).
-        Effects: The native becomes an ascetic of the Vibhuka order; pious; knowledgeable in arts and aesthetics; dedicated to spiritual pursuits; respected by others.
-        Context: Indicates renunciation driven by aesthetic or artistic detachment rather than harsh austerity.
-        """
-        # Rule: 4+ planets conjoined in one sign AND Venus is the strongest planet in the group.
-        # Count planets by sign
-        planets_by_sign = {}
-        for p, lon in ctx["planets"].items():
-            sign = get_sign(lon)
-            if sign not in planets_by_sign:
-                planets_by_sign[sign] = []
-            planets_by_sign[sign].append(p)
-
-        # Find signs with 4+ planets
-        for _sign, planet_list in planets_by_sign.items():
-            if len(planet_list) >= 4:
-                # Check if Venus is in this group and strongest
-                if "Venus" in planet_list:
-                    # For simplicity, we'll consider Venus strong if it's in the group
                     # A more detailed strength calculation would be needed for full accuracy
                     return True
 
