@@ -1,6 +1,6 @@
-"""Constructed-chart tests for audit batch A (Pancha Mahapurusha + Chandra/Surya).
+"""Constructed-chart tests for the Pancha Mahapurusha and Chandra/Surya yogas.
 Signs 0-based (0=Aries). Longitude = sign*30 + deg (deg default 15.0).
-Run from repo root: PYTHONPATH=. pytest /workspace/research/yogas/tests/test_batch_A.py
+Run from repo root: PYTHONPATH=. pytest tests/test_batch_A.py
 """
 import pytest
 
@@ -64,21 +64,24 @@ def test_asubha_only_2nd_fails():
 # ---- Pancha Mahapurusha ---------------------------------------------------
 def test_hamsa_basic_and_combust():
     assert lib("hamsa yoga", ctx(AR, Jupiter=CN, Sun=LE))
-    assert not lib("hamsa yoga", ctx(AR, Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
-    assert lib("hamsa yoga", ctx(AR, {"mahapurusha_combust_gate": False},
-                                 Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
+    # BPHS 75.1 / PD 6.1 state no combustion gate: formed by default
+    assert lib("hamsa yoga", ctx(AR, Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
+    assert not lib("hamsa yoga", ctx(AR, {"mahapurusha_combust_gate": True},
+                                     Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
 
 
 def test_malavya_retro_orb():
     # Venus 9 deg from Sun: combust direct (orb 10), not combust retro (orb 8)
-    c = ctx(LI, Venus=(LI, 10.0), Sun=(LI, 19.0))
+    G = {"mahapurusha_combust_gate": True}
+    c = ctx(LI, G, Venus=(LI, 10.0), Sun=(LI, 19.0))
     assert not lib("malavya yoga", c)
-    c = ctx(LI, states={"Venus": {"is_retrograde": True}}, Venus=(LI, 10.0), Sun=(LI, 19.0))
+    c = ctx(LI, G, states={"Venus": {"is_retrograde": True}}, Venus=(LI, 10.0), Sun=(LI, 19.0))
     assert lib("malavya yoga", c)
 
 
 def test_planetary_states_override():
-    c = ctx(AR, states={"Mars": {"is_combust": True}}, Mars=CP, Sun=PI)
+    c = ctx(AR, {"mahapurusha_combust_gate": True},
+            states={"Mars": {"is_combust": True}}, Mars=CP, Sun=PI)
     assert not lib("ruchaka yoga", c)
     assert lib("ruchaka yoga", ctx(AR, Mars=CP, Sun=PI))
 
@@ -456,7 +459,7 @@ def test_yuti_orb_budhaditya_and_chandra_mangala():
     assert lib("chandra mangala yoga", c)
 
 
-# ---- pass 4: occult.md sweep options + Moon nature hook ----------------------
+# ---- alternate-reading options + Moon nature hook ----------------------
 
 def test_moon_nature_paksha_default():
     # elongation 100 -> Shukla benefic; 200 -> Krishna malefic
@@ -569,3 +572,44 @@ def test_kalanidhi_ckn_mode():
     c["is_day_birth"] = False
     assert not lib("kalanidhi yoga", c)
     assert not lib("kalanidhi yoga", ctx(TA, o, Venus=LE, Jupiter=LE, Sun=PI))
+
+
+# ---- Mahapurusha weak-luminary "mixed" option (Brihat Samhita 68.4/68.6) ----
+def test_mahapurusha_weak_luminary_mixed():
+    # Saturn exalted in Libra (7th from Aries) joined by debilitated Sun
+    c = ctx(AR, Saturn=(LI, 20.0), Sun=(LI, 5.0))
+    assert V.check_library("sasa yoga", c) is True
+    c["yoga_options"] = {"mahapurusha_weak_luminary_mixed": True}
+    r = V.check_library("sasa yoga", c)
+    assert r["status"] == "Mixed" and r["weak_luminaries"] == ["Sun"]
+    assert r["provisional"] is True
+    # Shadbala supplied: Sun above the 390-virupa minimum -> not weak
+    c["yoga_options"]["shadbala_virupas"] = {"Sun": 400.0}
+    assert V.check_library("sasa yoga", c) is True
+    c["yoga_options"]["shadbala_virupas"] = {"Sun": 300.0}
+    r = V.check_library("sasa yoga", c)
+    assert r["status"] == "Mixed" and "provisional" not in r
+
+
+# ---- Gaja-Kesari enemy sign: BPHS 3.55-58 compound relationship ------------
+def test_gk_enemy_sign_compound_default():
+    # Jupiter in Gemini; Mercury 2nd from Jupiter = temporary friend:
+    # natural enemy + temporary friend = Neutral -> not inimical (compound)
+    c = ctx(AR, Jupiter=GE, Mercury=CN, Moon=SG, Sun=LE)
+    assert lib("gaja-kesari", c)
+    c["yoga_options"] = {"gk_enemy_sign_basis": "guest"}
+    assert not lib("gaja-kesari", c)
+    # Mercury 7th from Jupiter: enemy + temporary enemy = Great Enemy
+    c = ctx(AR, Jupiter=GE, Mercury=SG, Moon=SG, Sun=LE)
+    c["yoga_options"] = {"gk_enemy_sign_basis": "off"}
+    assert lib("gaja-kesari", c)
+    c["yoga_options"] = {}
+    assert not lib("gaja-kesari", c)
+
+
+def test_compound_relation_table():
+    P = {"Jupiter": GE * 30 + 15, "Mercury": CN * 30 + 15, "Sun": LE * 30 + 15,
+         "Saturn": SG * 30 + 15}
+    assert V._compound_relation("Jupiter", "Mercury", P) == "Neutral"
+    assert V._compound_relation("Jupiter", "Sun", P) == "Great Friend"  # friend + 3rd
+    assert V._compound_relation("Jupiter", "Saturn", P) == "Enemy"  # neutral + 7th

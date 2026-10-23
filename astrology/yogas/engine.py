@@ -725,10 +725,17 @@ class YogaVerifier:
         kujadibhih"), Phaladeepika 6.1, Raman 300.
         Formation: the planet in its own or exaltation sign AND in a kendra
         (1/4/7/10) from Lagna, and strong (balibhih).
-        Strength gate: not combust (planetary_states when supplied, else the
-        engine orbs incl. retrograde orbs). "balibhih" is the textual basis;
-        combustion as the operative test is an interpretation -
-        option mahapurusha_combust_gate (default True).
+        Strength: neither BPHS 75.1 nor PD 6.1 states a combustion gate, so
+        none is applied by default. Options:
+          mahapurusha_combust_gate (default False) - reject a combust planet
+              (an operational reading of "balibhih"; not a verse).
+          mahapurusha_weak_luminary_mixed (default False) - Brihat Samhita
+              68.4 / 68.6 (GRETIL numbering): "abala-ravi-indu-yutais taih
+              sankirnah" - a Mahapurusha planet joined with a weak Sun or Moon
+              gives the "mixed" (sankirna) type, "sankirnah syur na nrpah".
+              Reported with status "Mixed". Weak = below the BPHS 27.32-33
+              Shadbala minimum when Shadbala is supplied, else debilitated
+              (provisional).
         Option mahapurusha_from_moon (default False): Phaladeepika 6.4 also
         counts the kendras from the Moon.
         Brihat Samhita 69.1-2 agrees with BPHS 75.1 (strong, own/exaltation,
@@ -756,7 +763,7 @@ class YogaVerifier:
                 in_kendra = check_kendra(self._rel_house(get_sign(mon), s_idx))
         if not in_kendra:
             return False
-        if self._opt(ctx, "mahapurusha_combust_gate", True) and self._combust_state(planet, ctx):
+        if self._opt(ctx, "mahapurusha_combust_gate", False) and self._combust_state(planet, ctx):
             return False
         P = ctx["planets"]
         if self._opt(ctx, "mahapurusha_luminary_conjunction_denies", False):
@@ -770,7 +777,34 @@ class YogaVerifier:
             # a king. Only the malefic-aspect limb is coded.
             if set(NATURAL_MALEFICS) & set(get_aspects_to_planet(planet, P)):
                 return False
+        if self._opt(ctx, "mahapurusha_weak_luminary_mixed", False):
+            weak = []
+            for l in ("Sun", "Moon"):
+                if P.get(l) is None or get_sign(P[l]) != s_idx:
+                    continue
+                w, basis = self._luminary_weak(l, ctx)
+                if w:
+                    weak.append((l, basis))
+            if weak:
+                res = {"is_formed": True, "status": "Mixed",
+                       "weak_luminaries": [l for l, _ in weak],
+                       "source": "Brihat Samhita 68.4, 68.6"}
+                if any(b == "dignity_fallback" for _, b in weak):
+                    res["provisional"] = True
+                return res
         return True
+
+    def _luminary_weak(self, planet, ctx):
+        """Weakness test for BS 68.4 "abala": Shadbala below the BPHS
+        27.32-33 minimum (Sun 390, Moon 360 virupas) when the caller supplies
+        yoga_options["shadbala_virupas"]; otherwise debilitation (fallback,
+        returned with basis "dignity_fallback")."""
+        mins = {"Sun": 390.0, "Moon": 360.0}
+        sb = self._opt(ctx, "shadbala_virupas", None) or {}
+        if planet in sb and sb[planet] is not None:
+            return float(sb[planet]) < mins[planet], "shadbala_bphs_27_32_33"
+        lon = ctx["planets"].get(planet)
+        return (lon is not None and get_planet_dignity(planet, lon) == "Debilitated"), "dignity_fallback"
 
 
 
@@ -960,7 +994,7 @@ class YogaVerifier:
             return states[planet_name].get("is_combust", False)
         return False
 
-    # ---- Batch-A audit helpers -------------------------------------------
+    # ---- Chandra/Surya and Mahapurusha helpers ----------------------------
     def _opt(self, ctx, key, default):
         """Classical-variant switch. Defaults are the Arsha (BPHS) reading;
         alternates (Phaladeepika, Raman, etc.) are selected via
@@ -979,7 +1013,7 @@ class YogaVerifier:
                 Balas 52-55): Shukla 8 to Krishna 8 = benefic; edges per
                 moon_ashtami_edge "half_moon" (90 <= e < 270, default) or
                 "tithi_start" (84 <= e < 264).
-            "always": Moon always benefic (pre-audit engine behaviour).
+            "always": Moon always benefic (previous engine behaviour).
           moon_benefic_aspect_override (default False; JP 2.10, Santhanam
               note on BPHS 3.11): a malefic-by-phase Moon conjunct or
               aspected by Jupiter/Venus/Mercury counts as benefic.
@@ -1025,6 +1059,28 @@ class YogaVerifier:
         if d > 180:
             d = 360 - d
         return d < orb
+
+    def _compound_relation(self, planet, other, P):
+        """BPHS 3.55-58 panchadha relationship of `planet` toward `other`.
+        Temporary (3.56): `other` in the 2/3/4/10/11/12 from `planet` is a
+        friend, otherwise an enemy. Compound (3.57-58): friend+friend = Great
+        Friend; friend+neutral = Friend; friend+enemy = Neutral;
+        neutral+enemy = Enemy; enemy+enemy = Great Enemy."""
+        if planet == other:
+            return "Own"
+        if P.get(planet) is None or P.get(other) is None:
+            return None
+        rel = PARASHARA_RELATIONSHIPS.get(planet, {})
+        if other in rel.get("friends", []):
+            nat = 1
+        elif other in rel.get("enemies", []):
+            nat = -1
+        else:
+            nat = 0
+        h = self._rel_house(get_sign(P[planet]), get_sign(P[other]))
+        tmp = 1 if h in (2, 3, 4, 10, 11, 12) else -1
+        return {2: "Great Friend", 1: "Friend", 0: "Neutral",
+                -1: "Enemy", -2: "Great Enemy"}[nat + tmp]
 
     def _rel_house(self, from_sign, to_sign):
         return ((to_sign - from_sign) % 12) + 1
@@ -1729,7 +1785,7 @@ class YogaVerifier:
     def _check_adhi_yoga(self, ctx):
         """
         Adhi Yoga (Chandradhi).
-        Arsha default - BPHS 37.5 (as recorded in audit_A.md): benefics
+        Arsha default - BPHS 37.5: benefics
         (Mercury, Jupiter, Venus) in the 6th, 7th and/or 8th from the Moon;
         Brihat Jataka 13.2 and Sarvartha Chintamani 9.1.8 agree on 6/7/8 from
         the Moon. At least one benefic so placed (Uttara Kalamrita, Sastri
@@ -1834,8 +1890,12 @@ class YogaVerifier:
               in a kendra from the Moon only, no further conditions.
           gaja_kesari_mode="jp" -> Jataka Parijata 7.116 (see branch).
           gk_moon_counts_as_benefic (default True).
-          gk_enemy_sign_basis: "guest" (default, Jupiter's view of the sign
-              lord), "host" (engine's get_sign_relationship_for_planet) or "off".
+          gk_enemy_sign_basis: "compound" (default) - BPHS 3.55-58
+              panchadha relationship of Jupiter toward the sign lord
+              (natural + temporary; enemy or great enemy = inimical sign;
+              BPHS 3.58 "evam vivichya daivajno jatakasya phalam vadet").
+              "guest" - natural relationship only, Jupiter's view of the lord;
+              "host" - engine's get_sign_relationship_for_planet; "off".
           gk_reject_moon_debilitated (default False; prior engine behaviour,
               not Arsha).
         """
@@ -1890,8 +1950,10 @@ class YogaVerifier:
             return False
         if self._combust_state("Jupiter", ctx):
             return False
-        basis = self._opt(ctx, "gk_enemy_sign_basis", "guest")
+        basis = self._opt(ctx, "gk_enemy_sign_basis", "compound")
         lord = get_sign_lord(js)
+        if basis == "compound" and self._compound_relation("Jupiter", lord, P) in ("Enemy", "Great Enemy"):
+            return False
         if basis == "guest" and lord in PARASHARA_RELATIONSHIPS["Jupiter"]["enemies"]:
             return False
         if basis == "host":
@@ -5793,7 +5855,7 @@ class YogaVerifier:
         Jupiter in the 2nd or 5th from Lagna AND EITHER (i) joined with or
         aspected by BOTH Mercury and Venus (each conjunct Jupiter or casting
         its 7th aspect on it) OR (ii) Jupiter in a sign of Mercury/Venus.
-        (Red-team A-1: the sign branch is Arsha and is the default.)
+        (The sign branch is Arsha and is the default.)
         "strict" = branch (i) only.
         Option kalanidhi_link: "yuti_or_drishti" (default), "drishti" (aspect
         only), "yuti" (conjunction only), "jp" (yuti_or_drishti, OR Jupiter
