@@ -45,11 +45,10 @@ A(Y('Daridra Yoga','E','DEFINED (T0)','DARIDRA','lagna_lon, lon of 9 grahas, d9 
 [('T1','42.17','Lagna Ar 5; Su 40 (Ta=H2), Sa 250 (Sg=H9; Saturn aspects 3rd/7th/10th → H11, H3, H6)…','Saturn from H9 aspects H11/H3/H6, not H2 → 42.17 false; place Sa 220 (Sc=H8): 7th = H2 → TRUE','FORMED (Sa 220)','FORMED'),
  ('T2','42.16 negated','Lagna Ar; Ma 35, Sa 50 (Ta H2); Me 230 (Sc H8, 7th aspect = H2)','Mercury aspects H2 → 42.16 false; no other clause','NOT_FORMED','NOT_FORMED')],
 inputs=[LAG,G7,NOD,('d9 lagna, d9 sign of Moon','42.10, 42.11','INPUT_MISSING')],options=[('daridra_42_5_ripu','"sixth"','"enemy_sign"','audit_E §3 — T1'),MOON_OPT],prims=['P1','P2','P3','P4.1','P6','P8']))
-for nm,pl,code in (('Goluka Pravrajya Yoga','Moon','GOLUKA'),('Hamsa Pravrajya Yoga','Jupiter','HAMSA_PR'),('Shakti Pravrajya Yoga','Mars','SHAKTI_PR'),('Vibhuka Pravrajya Yoga','Saturn','VIBHUKA')):
+for nm,pl,code in (('Goluka Pravrajya Yoga','Moon','GOLUKA'),('Hamsa Pravrajya Yoga','Jupiter','HAMSA_PR'),('Shakti Pravrajya Yoga','Mars','SHAKTI_PR')):  # q29: Vibhuka is a Gada form, defined in reconcile.py
     opt=[STRONG_OPT,('pravrajya_kendra_trikona','FALSE','TRUE (group in kendra/trikona, JP 15.15; PD 27.8)','T0 alt'),('pravrajya_war_mode','"bphs_79_10"','"bj_15_2" (defeated AND aspected)','T0 alt'),('pravrajya_jataka_tattva','FALSE','TRUE (JT bhangas, OCR-garbled sutra nos.)','T2')]
-    if code=='VIBHUKA': opt.append(('vibhuka_planet','"Saturn" (engine DB key)','"Venus" (audit_E label)','no text names Vibhuka; T3 either way'))
     A(Y(nm,'E','DEFINED (T0 rule; T3 label)',code,'lon of 7 grahas, shadbala',
-f'''    target = {pl}{' (or config.vibhuka_planet)' if code=='VIBHUKA' else ''}
+f'''    target = {pl}
     FOR EACH sign s: G = [p IN 7 grahas with SIGN(p)=s AND STRONG(p)]        # BPHS 79.2; BJ 15.1 order; q14
     pick s with COUNT(G) >= 4; IF none THEN RETURN RESULT("NOT_FORMED", FALSE, "no 4-strong group", "{code}.N0") END IF
     IF config.pravrajya_kendra_trikona AND H(s) NOT IN [1,4,5,7,9,10] THEN RETURN RESULT("NOT_FORMED", FALSE, "group not kendra/kona", "{code}.N1") END IF

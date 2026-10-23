@@ -75,4 +75,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).
-- Yavana split: 7-10 variant modelled as "Vibhuka Pravrajya Yoga" file (q29); others not separate DB names.
+- Yavana split: 7-10 variant = Vibhuka, engine _check_vibhuka in audit_B, rule in vibhuka_pravrajya_yoga.md (q29); others not separate DB names.

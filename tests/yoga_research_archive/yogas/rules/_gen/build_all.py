@@ -2,6 +2,7 @@ import reconcile, render, batch_a, batch_b, batch_c, batch_d, batch_e, batch_f, 
 from collections import Counter
 recheck.apply_AC(batch_a.Y, batch_b.Y, batch_c.Y)
 reconcile.apply(batch_a.Y,batch_b.Y,batch_c.Y,batch_d.Y,batch_e.Y,batch_f.Y,batch_g.Y)
+reconcile.apply_q30(batch_a.Y,batch_b.Y,batch_c.Y,batch_d.Y,batch_e.Y,batch_f.Y,batch_g.Y)
 rows=[]; seen=set()
 for mod in (batch_a,batch_b,batch_c,batch_d,batch_e,batch_f,batch_g):
     for y in mod.Y:

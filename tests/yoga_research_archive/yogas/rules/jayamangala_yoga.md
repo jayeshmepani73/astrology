@@ -1,5 +1,5 @@
 # Jayamangala Yoga  (batch G)
-- **Status:** NOT APPLICABLE — not natal (Asva Shastra horse markings)
+- **Status:** NO SOURCE (T3; not evaluated)
 - **Engine method / dispatch (audit):** see inventory.md
 - **Primitives used:** P8 (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -15,29 +15,28 @@ None — no text in the input set gives an alternate.
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | DB source is Asva Shastra (horse whorls) | T0 (category fact) | audit_G #25-26 |
-| 2 | Engine natal rule | no source | — |
+| 1 | Natal rule | no source | all typed and OCR library texts searched for devamaNi / jayama~Ngala (q30 M12); web: none |
+| 2 | Horse-marking (Asva Shastra) origin | T3 (unverified) | audit_G #25-26; not confirmed in Brihat Samhita GRETIL (q30) |
 
 ## 4. Pseudocode
 
 ```
 FUNCTION EVALUATE_JAYAM(chart, config, mode)
-    RETURN RESULT("NOT_APPLICABLE", FALSE, "horse-marking yoga, not natal", "JAYAM.NA")
+    RETURN RESULT("NOT_EVALUABLE_NO_SOURCE", FALSE, "no natal verse found", "JAYAM.P0")
 END FUNCTION
 ```
 
 ## 5. Decision table (every terminal path)
 | Path | Conditions (in priority order) | Mode | RESULT |
 |---|---|---|---|
-| JAYAM.NA | always | both | NOT_APPLICABLE |
+| JAYAM.P0 | always | both | NOT_EVALUABLE_NO_SOURCE |
 
 ## 6. Edge-case tests with hand traces
 Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are placed so as not to interfere and are stated in the trace when relevant.
 
 | Test | Category | Chart | Hand trace | Expected WITHOUT | Expected WITH |
 |---|---|---|---|---|---|
-| T1 | any | any chart | constant | NOT_APPLICABLE | NOT_APPLICABLE |
+| T1 | any chart | any | P0 | NOT_EVALUABLE_NO_SOURCE | NOT_EVALUABLE_NO_SOURCE |
 
 ## 7. Gaps / owner decisions
-- Recommend removing from natal DB; engine bug .get(l11, 0) → 0° Aries.
-- Engine still dispatches it (mismatches #20).
+- No natal verse; engine still fires it — code should stop (q30 M12).

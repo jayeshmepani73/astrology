@@ -4,7 +4,7 @@
 - **Primitives used:** P1, P8 (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
 
-> Vibhuka is a Gada form (BJ 12.6 notes), not a Pravrajya. DB name kept for lookup.
+> Vibhuka is a Gada form (BJ 12.6 notes), not a Pravrajya. File name kept for lookup; engine name is now "Vibhuka" (Nabhasa, audit_B).
 
 ## 1. Inputs
 | Input | Required by | Missing → |
@@ -16,6 +16,7 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | akriti_reading | "equality" | "subset" | audit_B decision 2 — T1 |
+| vibhuka_db_alias | "gada_7_10" | "pravrajya_strongest" (DB alias to Pravrajya of the strongest planet, no fixed planet — Interp.) | q30 M9 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -24,6 +25,7 @@
 | 2 | Yavanas name the 7-10 variant "Vibhuka" | T1 | BJ 12.6 notes, Sastri 2nd ed. l.16590-16597; Chidambaram Iyer l.8417-8423; JP Sastri l.26999; Raman 300 l.9295-9306 (q29) |
 | 3 | Every listed house occupied (equality reading) | T1 | audit_B decision 2 |
 | 4 | "Vibhuka Pravrajya" with a planet (Saturn/Venus) | no source | label conflation in engine DB; no text links Vibhuka to Pravrajya (q29) |
+| 5 | Pravrajya planet names: Venus = Cakradhara, Saturn = Nirgranthika; no "Vibhuka" | T0 | BPHS 79.2-3 (par7180 l.387-389); BJ 15.1; JP 15.15 |
 
 ## 4. Pseudocode
 
@@ -58,4 +60,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Bhattotpala Vivriti Sanskrit for the Yavana names not in the library (q29).
-- Engine routes Vibhuka to _pravrajya(ctx, "Venus"); rule retires vibhuka_planet (mismatches #15).
+- Engine (q29): Pravrajya dispatch and _check_vibhuka_pravrajya removed from audit_E and the DB entry dropped; audit_B adds _check_vibhuka (Gada 7-10, dispatch "vibhuka"/"vibhuka yoga") and replaces the DB entry with Nabhasa "Vibhuka". vibhuka_planet retired.

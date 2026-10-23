@@ -15,13 +15,14 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| tajika_orb_mode | "swifter_own", inclusive — the faster planet's own orb | "either_own" (max of the two orbs), "moiety" (modern, T3), "tilaka12" | T1 interpretation: TN comm. 2.5-6 + HR 3.3/3.4 formulas (q12b); TYS 6.20-22 example leans to either_own |
+| tajika_orb_mode | "swifter_own", inclusive — the faster planet's own orb | "either_own" (max of the two orbs; TYS 6.20-22 example), "slower_own" (TBh 4.13 per red-team; not verified in library), "moiety" (modern, T3), "tilaka12" | Interp. (T1): no typed Tajika e-text settles it (q30 M6) |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
 | 1 | Moon void, at sign end, future ithasala in next sign | T0 | TYS 6.25-26; ST 2.58-60 |
 | 2 | Ithasala orb = faster planet's own orb | T1 (interpretation) | TN comm. 2.5-6 (l.2952); HR 3.3, 3.4 (q12b); not stated as a verse rule |
+| 3 | Alternative evidence: TYS 6.20-22 Venus-Jupiter example presupposes ithasala at an 8° gap | T1 | HR quoting TYS 6.20-22 (q12b) — supports either_own |
 
 ## 4. Pseudocode
 

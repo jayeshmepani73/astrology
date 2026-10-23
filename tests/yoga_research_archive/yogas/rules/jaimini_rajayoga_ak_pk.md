@@ -12,7 +12,7 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| karaka_scheme | 7 | 8 | BPHS 32.1-2 (Santhanam l.22685) — T0 |
+| karaka_scheme | 7 | 8 ("kechit"), 7_rahu_on_tie | BPHS 32.1-2 "saptaiva" (par3140 l.67-70); 32.16 MK = PK — T0 (q30 M7) |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |

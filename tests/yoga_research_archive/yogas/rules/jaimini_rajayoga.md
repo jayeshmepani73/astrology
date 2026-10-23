@@ -16,7 +16,7 @@
 |---|---|---|---|
 | jaimini_ry_mode | "any" | "all" | resolved T1 |
 | jaimini_occupation_counts | FALSE | TRUE (not in text) | audit_C §16 — no source |
-| karaka_scheme | 7 | 8 | BPHS 32.1-2 (Santhanam l.22685) — T0 |
+| karaka_scheme | 7 | 8 ("kechit"), 7_rahu_on_tie | BPHS 32.1-2 "saptaiva" (par3140 l.67-70); 32.16 MK = PK — T0 (q30 M7) |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |

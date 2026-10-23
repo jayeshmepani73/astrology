@@ -14,7 +14,9 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| shashta_mode | "garga_1_7" (only branch that is verified and satisfiable; changed from saravali_10_8) | "saravali_10_8" (with saravali_10_8_benefics), "jp_4_44", "any" | textually closest satisfiable reading — T0 |
+| shashta_mode | "garga_1_7" | "saravali_10_8" (literal never fires), "jp_4_44", "any" | GH 1.7 = Pathak 1.5 — T0, only satisfiable verified verse (q30 M10) |
+| shashta_garga_houses | [2,6,8] (Sanskrit "dvitIyakaH") | [6,8,12] (Pathak Hindi) | GH Pathak l.308-309 vs l.313-315 — T0 vs T2 |
+| saravali_benefics | "all" (literal) | "capable" (Jupiter, plus Moon by paksha — emendation, Interp.) | q30 M10 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -22,15 +24,17 @@
 | 1 | Venus Cn/Le aspected by Jupiter and Mercury, in 6/8/12 | T0 (literal reading impossible: Mercury cannot aspect Venus) | Saravali 10.8 = JB 15.17 |
 | 2 | Saturn in Cancer navamsa aspected by Moon, L1 aspected by Moon | T0 | JP 4.44 |
 | 3 | Jupiter in Mars sign in 2/6/8 | T0 | Garga Hora 1.7 (verifies DB rule) |
+| 4 | Jupiter in a Mars sign in 2/6/8 → death in 6th year | T0 | Garga Hora Pathak 1.5 (l.308-309, OCR); English 1.7 (l.380-382, PDF p.7) |
+| 5 | Saravali verse number | T1 | 10.9 in Nirnaya Sagar 1907 (l.1722-1723); Santhanam numbering not checked |
 
 ## 4. Pseudocode
 
 ```
 FUNCTION EVALUATE_SHASHTA(chart, config, mode)
     IF ANY input NOT PRESENT IN [lagna_lon, lon of 7 grahas, D9] THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "SHASHTA.MISSING") END IF
-    s1 = SIGN(Venus) IN [Cancer,Leo] AND ASPECTS(Jupiter, H(Venus)) AND ASPECTS(Mercury, H(Venus)) AND H(Venus) IN [6,8,12]   # Saravali 10.8 (literal: impossible)
+    s1 = SIGN(Venus) IN [Cancer,Leo] AND ASPECTS(Jupiter, H(Venus)) AND ASPECTS(Mercury, H(Venus)) AND H(Venus) IN [6,8,12]   # Saravali 10.8 engine = 10.9 (1907 ed.); literal "all benefics" incl. Mercury: impossible
     s2 = D9SIGN(Saturn)=Cancer AND ASPECTS(Moon, H(Saturn)) AND ASPECTS(Moon, H(LORD(1)))          # JP 4.44
-    s3 = SIGN(Jupiter) IN [Aries,Scorpio] AND H(Jupiter) IN [2,6,8]                                 # Garga Hora 1.7
+    s3 = SIGN(Jupiter) IN [Aries,Scorpio] AND H(Jupiter) IN config.shashta_garga_houses                # Garga Hora 1.7 (English) = 1.5 (Pathak) "ShaShThAShTama dvitIyakaH"
     pick by config.shashta_mode: "saravali_10_8" → s1; "jp_4_44" → s2; "garga_1_7" → s3; "any" → s1 OR s2 OR s3
     IF picked THEN RETURN RESULT("FORMED", TRUE, which, "SHASHTA.F") END IF
     RETURN RESULT("NOT_FORMED", FALSE, NONE, "SHASHTA.N")
@@ -55,4 +59,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Owner decision resolved: default changed to garga_1_7 because Saravali 10.8 read literally can never fire (T0 fact); DB rule matches GH 1.7.
-- Engine default still saravali_10_8 ("db_garga" branch name; alias saravali_10_7) — mismatches #17.
+- Engine default still saravali_10_8; code must change to garga_1_7 (q30 M10).
+- Saravali renaming 10.8 → 10.9 pending a Santhanam numbering check.

@@ -1,5 +1,5 @@
 # kemadruma yoga  (batch A)
-- **Status:** DEFINED (T0)
+- **Status:** DEFINED (T0) with cancellations (bhanga) T0; engine-only options T1
 - **Engine method / dispatch (audit):** _check_kemadruma (audit_A row 17, 0011)
 - **Primitives used:** SIGN, HOUSE_FROM, KENDRA, NON_SUN, GRAHA_ASPECTS, JOINED, IS_BENEFIC, IS_MALEFIC, P8 (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -16,15 +16,16 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | kema_formation | "bphs": no planet (ex-Sun) conj Moon, in 2/12 from Moon, or in kendra from Lagna | "saravali": no 2/12, no kendra-from-Moon planet AND Moon unaspected (Saravali 13.2); "hs": no 2/12, no kendra from Moon (HS 19.8); "jp71": Moon in 1st/7th unaspected by Jupiter (JP 7.71) | audit_A row 17; audit_A_trees — T4 |
-| kema_kendra_from_moon_cancels | TRUE in WITH mode | TRUE (planet in kendra from Moon cancels — PD 6.5 "some") | PD 6.5 — red-team A-11 Overturned → T0 |
-| kema_moon_in_kendra_cancels | TRUE in WITH mode | FALSE | PD 6.5 (Santhanam reading); vedicpupil reads it as an "or" formation clause — red-team A-11, T2 |
-| kema_jp80_bhanga | TRUE in WITH mode | FALSE | JP 7.80 [V via vedicpupil] — T2 |
+| kema_kendra_from_moon_cancels | TRUE in WITH mode | FALSE | PD 6.5 e-text l.427-430 "kathitaH" (own voice, not "some"); BJ 13.3 — T0 |
+| kema_moon_in_kendra_cancels | TRUE in WITH mode | FALSE | BJ 13.3 GRETIL l.671 "kendre shItakare … kemadrumo neShyate"; PD 6.5 — T0 |
+| kema_jp80_bhanga | TRUE in WITH mode | FALSE | JP 7.80 e-text l.1764-1765 (typed; was T2 via vedicpupil) — T0 |
 | include_nodes | FALSE | TRUE | Raman excludes nodes — T2 |
-| kema_aspect_on_moon_cancels | FALSE | TRUE | Saravali 13.2 (engine citation; not re-verified, T4) |
-| kema_aspected_by_all_cancels | FALSE | TRUE | Manasagari 4.13.1 (engine citation; not re-verified, T4) |
-| kema_all_four_kendras_cancels | FALSE | TRUE | JB 13.14 (engine citation; not re-verified, T4) |
-| kema_jb_13_15 | FALSE | TRUE | JB 13.15 (engine citation; not re-verified, T4) |
-| kema_mode | "parashari" | "jaimini" | JU 1.2.119 (engine citation; not re-verified, T4) |
+| kema_aspect_on_moon_cancels | FALSE | TRUE | Saravali 13.2 (engine citation, OCR only; not re-verified — T1) |
+| kema_aspected_by_all_cancels | FALSE | TRUE | Manasagari 4.13.1 (engine citation, OCR only; not re-verified — T1) |
+| kema_all_four_kendras_cancels | FALSE | TRUE | JB 13.14 (engine citation, OCR only; not re-verified — T1) |
+| kema_jb_13_15 | FALSE | TRUE | JB 13.15 (engine citation, OCR only; not re-verified — T1) |
+| kema_mode | "parashari" | "jaimini" | JU 1.2.119 (engine citation, OCR only; not re-verified — T1) |
+| kema_navamsa_kendra | FALSE | TRUE (planets in kendra navamsas cancel) | BJ 13.3 "kechit … na te" (rejected by Varahamihira) — T0 negative |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -40,7 +41,9 @@
 | 9 | BHANGA-3 planet in kendra from Moon | T0 (alt) | PD 6.5 "some" |
 | 10 | BHANGA-4 Moon in kendra from Lagna | no source | audit_A_trees 7 |
 | 11 | Bhanga: Moon or planets in kendra (from lagna / Moon) | T0/T2 | PD 6.5 (redteam/A.md A-11) |
-| 12 | PD 6.5 cancellations attributed to "some" | T1 | PD 6.5 — default ON in WITH mode kept (WITH/WITHOUT both reported) |
+| 12 | Moon in kendra or joined by a planet → no Kemadruma | T0 | BJ 13.3 (GRETIL l.670-671), quoted JP l.1772-1774 |
+| 13 | Planet in kendra from Moon → no Kemadruma | T0 | PD 6.5 e-text l.429-430 |
+| 14 | Jupiter-aspect bhangas | T0 | JP 7.80 e-text l.1764-1765 |
 
 ## 4. Pseudocode
 
@@ -69,7 +72,7 @@ FUNCTION EVALUATE_KEMADRUMA(chart, config, mode)
     SET moon_hemmed TO EXISTS q1 WITH IS_MALEFIC(q1) AND HOUSE_FROM(SIGN(lon_moon), SIGN(lon_q1)) = 2 AND EXISTS q2 WITH IS_MALEFIC(q2) AND HOUSE_FROM(SIGN(lon_moon), SIGN(lon_q2)) = 12
     IF config.kema_jp80_bhanga AND (moon_with_benefic OR moon_hemmed) AND GRAHA_ASPECTS(Jupiter, Moon) THEN APPEND "B2_JP7.80b" TO fired END IF
     IF config.kema_kendra_from_moon_cancels AND kendra_moon THEN APPEND "B3_PD6.5" TO fired END IF
-    IF config.kema_moon_in_kendra_cancels AND H(Moon) IN KENDRA THEN APPEND "B4_PD6_5" TO fired END IF
+    IF config.kema_moon_in_kendra_cancels AND H(Moon) IN KENDRA THEN APPEND "B4_BJ13.3_PD6.5" TO fired END IF
     IF COUNT(fired) > 0 THEN RETURN RESULT("FORMED_CANCELLED", FALSE, fired, "KEMA.P3_" + FIRST(fired)) END IF
     RETURN RESULT("FORMED", TRUE, "no bhanga fired", "KEMA.P4")
 END FUNCTION
@@ -84,8 +87,8 @@ END FUNCTION
 | KEMA.P2 | formed | WITHOUT | FORMED |
 | KEMA.P3_B1_JP7.80a | formed AND (Moon or Venus in kendra aspected by Jupiter) | WITH | FORMED_CANCELLED |
 | KEMA.P3_B2_JP7.80b | formed AND Moon with benefic/hemmed AND Jupiter aspect | WITH | FORMED_CANCELLED |
-| KEMA.P3_B3_PD6.5 | formed AND planet in kendra from Moon (option) | WITH | FORMED_CANCELLED |
-| KEMA.P3_B4_PD6_5 | formed AND Moon in kendra (option) | WITH | FORMED_CANCELLED |
+| KEMA.P3_B3_PD6.5 | formed AND planet in kendra from Moon (default ON in WITH) | WITH | FORMED_CANCELLED |
+| KEMA.P3_B4_BJ13.3_PD6.5 | formed AND Moon in kendra (default ON in WITH) | WITH | FORMED_CANCELLED |
 | KEMA.P4 | formed, no bhanga | WITH | FORMED |
 
 ## 6. Edge-case tests with hand traces
@@ -106,4 +109,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 - RECHECK: JP Vol II (Adh.7) is in the library (yoga_sources/jataka_parijata); tier T2 kept until the verse line is read.
 - OVERTURNED by red-team A-11: PD 6.5 sources the kendra cancellation; now default ON in WITH mode (T0; lagna-kendra clause T2 edition note).
 - RESOLVED (T1): documented; B2 is reachable only under the alternate formation readings.
-- Engine: all bhanga options default FALSE and single evaluation (no WITH/WITHOUT) — mismatches #6.
+- Engine labels these cancellations "non-Arsha, default False"; BJ 13.3 and PD 6.5 state them in their own voice (q30 M4) — code should flip defaults and add WITH/WITHOUT.

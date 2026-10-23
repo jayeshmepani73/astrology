@@ -14,7 +14,11 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| vimsati_moon_houses | "sanskrit" [6,8] | "english" [6,9] (engine DB) | q29 — T0 vs T2 |
+| vimsati_moon_houses (engine VIMSATI_GARGA_MOON_HOUSES) | "sanskrit" [6,8] | "english" [6,9] | q29 — T0 vs T2 |
+| vimsati_saravali_10_81 (engine VIMSATI_SARAVALI_10_81) | FALSE | TRUE: also flag Sun 5th/9th from Moon | Saravali 10.81 |
+| vimsati_saravali_trine_includes_1 | FALSE | TRUE: Sun in the Moon's sign counts | Interp. |
+| vimsati_manasagari (engine VIMSATI_MANASAGARI) | FALSE | TRUE: also Rahu 4th AND Moon 6th/8th | Manasagari |
+| vimsati_extra_sources | none | "saravali_10_81", "manasagari" (different rules; not encoded) | q29/q30 M11 — not drafted |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -22,7 +26,10 @@
 | 1 | Rahu in lagna, Moon in 8th or 6th → death within 20 nights | T0 | Garga Hora 1.6, Pathak ed. l.316-328 ("janmamUrtau yadA rAhur aShTaShaShThe cha chandramAH") |
 | 2 | Rahu in 4th, Moon in a kendra → same | T0 | Garga Hora 1.7, Pathak l.331-339 |
 | 3 | English edition: Moon in 6th/9th (vv.8-9) | T2 | Sage Gargacharya Garga Hora l.393-400 — conflicts with Sanskrit; option |
-| 4 | Arishta cancellations | no source | none stated in GH 1.6-7; WITH = WITHOUT |
+| 4 | Saravali 10.81: Sun in a trine from the Moon → lives 20 days | T0 alt | Saravali 10.81 — option; whether the Moon's own sign counts is interpretation |
+| 5 | Manasagari: Rahu in 4th, Moon in 6th or 8th | T2 | Manasagari Hindi tika l.10159 — option |
+| 6 | "bhaya" = danger, reported as an arishta flag, not a death prediction | T1 | Pathak reading of GH 1.6-7 |
+| 7 | Arishta cancellations | no source | none stated in GH 1.6-7; WITH = WITHOUT |
 
 ## 4. Pseudocode
 
@@ -56,5 +63,6 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing | lon_rahu missing | MISSING | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Engine treats 0.0° as missing ("if not rahu or not moon") — code bug (mismatches #19).
-- Engine DB uses 6/9 (English edition); Sanskrit is 6/8.
+- SOURCE NOTE: Garga Hora read from an OCR scan of the Pathak edition; not verified against a typed text.
+- Engine fixed (q29, audit_A/B/G _check_vimsati_dina_mrityu): default 6/8, 0.0° handled as present, options above.
+- Engine docstring cites "BPHS" — wrong; BPHS has no 20-day rule (q30 M11).

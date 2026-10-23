@@ -15,7 +15,7 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| tajika_orb_mode | "swifter_own", inclusive — the faster planet's own orb | "either_own" (max of the two orbs), "moiety" (modern, T3), "tilaka12" | T1 interpretation: TN comm. 2.5-6 + HR 3.3/3.4 formulas (q12b); TYS 6.20-22 example leans to either_own |
+| tajika_orb_mode | "swifter_own", inclusive — the faster planet's own orb | "either_own" (max of the two orbs; TYS 6.20-22 example), "slower_own" (TBh 4.13 per red-team; not verified in library), "moiety" (modern, T3), "tilaka12" | Interp. (T1): no typed Tajika e-text settles it (q30 M6) |
 | kamboola_moon | "both" | "either" (TYS 6.24) | HR |
 | kamboola_friendship | "aspect" | "tajikasara_73" | q12 |
 | sandhi_arcsec | 1.0 | None | T3 |
@@ -28,6 +28,7 @@
 | 3 | 16 grades; friendship = aspect scheme | T0 | ST 2.37-47; TN 2.22-27 (q12) |
 | 4 | Sandhi width 1″ | T3 (operational) | ST 2.42 commentary gives no number |
 | 5 | Ithasala orb = faster planet's own orb | T1 (interpretation) | TN comm. 2.5-6 (l.2952); HR 3.3, 3.4 (q12b); not stated as a verse rule |
+| 6 | Alternative evidence: TYS 6.20-22 Venus-Jupiter example presupposes ithasala at an 8° gap | T1 | HR quoting TYS 6.20-22 (q12b) — supports either_own |
 
 ## 4. Pseudocode
 
