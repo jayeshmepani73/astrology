@@ -4113,52 +4113,6 @@ class YogaVerifier:
 
         return False
 
-    def _check_kendra_kona_rajayoga(self, ctx):
-        """
-        Kendra/Kona Rajayoga - General
-        Formation: Connection between Kendra Lord (1,4,7,10) and Trikona Lord (1,5,9).
-        Connection types: Conjunction or Mutual Aspect (7th house opposition for most).
-        Excludes L1 connecting with L1 (Self-relationship).
-        """
-        kendra_houses = KENDRA_HOUSES
-        trikona_houses = TRIKONA_HOUSES
-
-        # Get Lords
-        k_lords = set()
-        for h in kendra_houses:
-            lord = get_house_lord(h, ctx["asc_sign"])
-            if lord:
-                k_lords.add(lord)
-
-        t_lords = set()
-        for h in trikona_houses:
-            lord = get_house_lord(h, ctx["asc_sign"])
-            if lord:
-                t_lords.add(lord)
-
-        # Check pairs (KL, TL)
-        # Avoid redundant checks or self-checks (L1 is both)
-        # Only meaningful if they are two DIFFERENT planets
-
-        for kl in k_lords:
-            for tl in t_lords:
-                if kl == tl:
-                    continue  # Same planet doesn't create yoga with itself
-                if kl not in ctx["planets"] or tl not in ctx["planets"]:
-                    continue
-
-                # Check relation
-                if is_conjunct(kl, tl, ctx["planets"]):
-                    return True
-
-                # Check generic mutual aspect (house distance 7)
-                s1 = get_sign(ctx["planets"][kl])
-                s2 = get_sign(ctx["planets"][tl])
-                if abs(s1 - s2) == 6:  # 1-7 axis
-                    return True
-
-        return False
-
     def _check_parijata_classic(self, ctx, allow_own_sign=False, navamsa_of="D2"):
         """
         Parijata Yoga - Jataka Parijata 7.156; Raman 300 Comb. (1947) #49.
@@ -5091,22 +5045,6 @@ class YogaVerifier:
 
         return mars_in_jup_sign and jup_in_mars_sign
 
-    def _check_garga_arishta_rahu_moon(self, ctx):
-        # Rule: Rahu and Moon conjunction in 1st, 6th, 8th, or 9th house.
-        rahu = ctx["planets"].get("Rahu")
-        moon = ctx["planets"].get("Moon")
-        if rahu is None or moon is None:
-            return False
-
-        s_rahu = get_sign(rahu)
-        s_moon = get_sign(moon)
-
-        if s_rahu != s_moon:
-            return False  # Conjunction required
-
-        h = get_house_num_from_lagna(s_rahu, ctx["asc_sign"])
-        return h in [1, 6, 8, 9]
-
     def _check_garga_chatra(self, ctx):
         # Rule: All planets located in houses 1, 2, 7, and 12.
         core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
@@ -5671,53 +5609,6 @@ class YogaVerifier:
                 return True  # Equal malefics in both = full yoga
 
         return False
-
-    def _check_parama_raja(self, ctx):
-        """
-        Parama Raja Yoga (Jaimini) - BPHS Ch 36
-        Formation: Specific planetary combination in Jaimini system indicating supreme royal status.
-        Effects: The native attains the highest levels of authority and power;
-        becomes a supreme ruler or equivalent to a king;
-        possesses exceptional executive abilities and leadership qualities;
-        gains through righteous means and ethical conduct;
-        enjoys respect and reverence from others;
-        accumulates vast wealth and resources;
-        has a commanding presence and royal bearing;
-        may be involved in governance of large territories or organizations;
-        achieves success through systematic and disciplined approaches;
-        blessed with long life and good health.
-        Context: This is the supreme royal yoga in Jaimini system, indicating the highest level of sovereignty and authority.
-        """
-        # In Jaimini system, Parama Raja Yoga is formed by specific planetary arrangements
-        # One common formation is when all benefics are in kendra houses and malefics are in upachaya houses
-        # Another is specific planetary combinations forming through Jaimini karaka system
-
-        # Implementation based on common interpretation:
-        # Benefics in Kendra houses and malefics in Upachaya houses (3, 6, 10, 11)
-
-        benefics_in_kendra = 0
-        malefics_in_upachaya = 0
-
-        # Check for benefics in Kendra houses
-        for b in _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"]):
-            if b in ctx["planets"]:
-                h = get_house_num_from_lagna(
-                    get_sign(ctx["planets"][b]), ctx["asc_sign"]
-                )
-                if check_kendra(h):
-                    benefics_in_kendra += 1
-
-        # Check for malefics in Upachaya houses
-        for m in ["Sun", "Mars", "Saturn"]:
-            if m in ctx["planets"]:
-                h = get_house_num_from_lagna(
-                    get_sign(ctx["planets"][m]), ctx["asc_sign"]
-                )
-                if check_upachaya(h):
-                    malefics_in_upachaya += 1
-
-        # Require at least 2 benefics in Kendra and 2 malefics in Upachaya for Parama Raja
-        return benefics_in_kendra >= 2 and malefics_in_upachaya >= 2
 
     def _check_brihat_dhana(self, ctx):
         """
@@ -6519,31 +6410,6 @@ class YogaVerifier:
         # This yoga is the same as Amitayu Yoga (Limitless Life)
         # Calling the existing implementation
         return self._check_amitayu(ctx)
-
-    def _check_mullu(self, ctx):
-        """
-        Mullu Yoga - Nadi Astrology
-        Formation: Specific planetary combination in Nadi system indicating pearl-like qualities.
-        Effects: The native possesses qualities like pearls - purity, beauty, and value;
-        gains through precious stones or jewelry;
-        has a refined and elegant nature;
-        experiences prosperity through aesthetic pursuits;
-        may be involved in jewelry, cosmetics, or luxury goods business;
-        blessed with beautiful appearance and graceful mannerisms;
-        has a calming and soothing presence;
-        gains through artistic or creative activities;
-        enjoys material comfort and luxury;
-        may have connections with wealthy or elite circles.
-        Context: Named after 'Mullu' meaning 'pearl' in Malayalam - grants pearl-like qualities and wealth.
-        Rule: Mars + Ketu in conjunction.
-        """
-        mars = ctx["planets"].get("Mars")
-        ketu = ctx["planets"].get("Ketu")
-        if mars is None or ketu is None:
-            return False
-
-        # Conjunction: Same Sign
-        return get_sign(mars) == get_sign(ketu)
 
     def _check_makuta(self, ctx):
         """Raman 300 #56 (PyJHora makuta_yoga): Jupiter in the 9th from the
