@@ -1117,6 +1117,32 @@
       ]
     },
     {
+      "name": "Daridra Yoga",
+      "description": "Daridra Yoga ('Poverty') constitutes a set of planetary misfortunes described in BPHS (Chapter 42). **Formation Logic**: The planets responsible for Self (Lagna), Wealth (2nd), and Gains (11th) are destroyed by occupying evil houses (Dusthanas) or being besieged by death-inflicting planets (Marakas). **Effects**: The native faces constant financial struggles, debts, and potential penury; suffers from auditory or visual defects (if 2nd/11th afflicted); and may commit sinful or desperate acts. **Context**: Represents the destruction of the 'Artha' (Wealth) trine.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Lagna Lord in Dusthana (6/8/12) with Maraka/Malefic influence OR 2nd/11th Lords Debilitated/Combust/In Dusthana.",
+      "cancellation_rules": [
+        "Affliction/dosha tends to be mitigated when strong benefics aspect/conjoin the afflicted factors, when the Lagna/Lagna lord and Moon are strong, and when strong auspicious yogas coexist and dominate the chart.",
+        "Even when present, timing and intensity depend on da\u015b\u0101 activation; outside the relevant da\u015b\u0101s, the indications may remain latent or mild."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "bphs_42_clauses": [
+          "42.17"
+        ],
+        "maraka_lords": [
+          "Jupiter",
+          "Sun"
+        ]
+      }
+    },
+    {
       "name": "Gaja-Kesari",
       "description": "Gajakesari Yoga ('Elephant-Lion Yoga') is one of the most celebrated and auspicious yogas in Vedic astrology, formed when Jupiter and Moon are in mutual Kendras (1st, 4th, 7th, or 10th houses from each other), or when they conjoin. Named for the qualities of an elephant (Gaja - wisdom, memory) and lion (Kesari - courage, royalty), this yoga combines Jupiter's wisdom with Moon's mental stability. **Effects**: The native is virtuous, intelligent, and full of noble qualities; wealthy and accumulates significant resources; famous and enjoys lasting good reputation; long-lived with stable health; protection from enemies and obstacles; stable mind, emotional intelligence, and good memory; natural leadership abilities and royal bearing; blessed with education, learning, and wisdom. **Strongest formation**: Jupiter in Kendra from Moon while both are in benefic signs, not combust, and in good dignity. This yoga is commonly found but its full effects manifest only when both planets are strong.",
       "status": "Active",
@@ -1220,6 +1246,74 @@
       ]
     },
     {
+      "name": "Kuhu Yoga",
+      "description": "Domestic unhappiness, loss of maternal comforts, unstable early environment.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "4th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Kuhu",
+        "bhava": 4,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 4,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Rahu",
+          "Ketu"
+        ],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Nirbhagya Yoga",
+      "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "9th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Nirbhagya",
+        "bhava": 9,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 4,
+        "lord_in_dusthana": false,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Mars",
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Pamara",
+        "bhava": 5,
+        "bhava_lord": "Mercury",
+        "bhava_lord_house": 5,
+        "lord_in_dusthana": false,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Mars"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
       "name": "Vimala Yoga",
       "description": "Self-sufficiency, modest wealth, virtuous character, independent.",
       "status": "Active",
@@ -1238,13 +1332,19 @@
       "strength_conditions": []
     },
     {
-      "name": "Jaimini Ayu Yoga",
-      "description": "Jaimini Ayu Yoga classifies longevity into three tiers based on sign modality per JUS 2.1.1-6. **Input Pairs Analyzed**: (1) Lagna Lord + 8th Lord; (2) Lagna + Moon; (3) Lagna + Hora Lagna. **Classification by Sign Modality (Movable/Fixed/Dual)**: **LONG LIFE (Dirgha Ayu, 66+ years)**: One input in Movable, other in Fixed; OR both inputs in Dual signs. **MIDDLE LIFE (Madhya Ayu, 33-66 years)**: Both inputs in Movable signs; OR both in Fixed signs; OR one Movable and one Dual. **SHORT LIFE (Alpa Ayu, 0-33 years)**: Both inputs in Fixed while also in Fixed (some variants); OR one Fixed and one Dual. **Consensus Rule**: If 2 or 3 of the input pairs agree, that longevity tier is confirmed. If all three disagree, the Lagna + Hora Lagna pair takes precedence. **Modifiers (Kakshya Hrasa/Vriddhi)**: Longevity can be reduced (Hrasa) if reference points are hemmed by malefics, or increased (Vriddhi) if protected by benefics. Jupiter's strength and placement strongly influence final outcome. **Context**: This is the classical Jaimini method - not based on individual planet strengths but on the geometric relationship of sign types.",
+      "name": "Jaimini Daridra Yoga",
+      "description": "Jaimini Daridra Yoga ('Poverty') is the reversal of Raja Yoga conditions per JUS 1.2.34. **Formation Logic (Viparita)**: The Sutra states 'Daridro viparite' - when the conditions for Raja Yoga are REVERSED, poverty results. **Specific Conditions**: (1) Lords of Kendras from Karakamsa are debilitated or in Dusthanas (6/8/12). (2) Sun, Venus, OR Rahu in the **12th house from Arudha Lagna** = losses through government action, taxes, fines, royal confiscation. (3) Mercury in 12th from AL = losses through litigation or relatives. (4) Saturn in 12th from AL = losses through servants/employees. **Effects per JUS**: Extreme poverty; reversal of fortune; wealth drained through the specific signification of the planet in 12th from AL; government penalties; legal troubles; betrayal by family. **Context**: The 12th from Arudha represents 'expenditure of image' - planets there show HOW the public reputation is diminished.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Pair analysis of (Lagna Lord + 8th Lord), (Lagna + Moon), (Lagna + Hora Lagna). Modality: Movable-Fixed = Long; Both Movable/Fixed = Middle; Fixed-Dual = Short. JUS 2.1.1-6.",
+      "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
       "cancellation_rules": [],
-      "strength_conditions": []
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "conditions": [
+          "kendra_lord_Saturn_from_KK"
+        ]
+      }
     },
     {
       "name": "Jaimini Rajayoga (AK-AmK)",
@@ -1280,7 +1380,15 @@
       "system": "Jaimini",
       "rule": "ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.",
       "cancellation_rules": [],
-      "strength_conditions": []
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "mode": "bj_5_6",
+        "reasons": [
+          "Jupiter does not aspect both Lagna and Moon",
+          "Sun-Moon conjunction joined by a malefic"
+        ]
+      }
     },
     {
       "name": "Sreemanta Yoga",
@@ -1476,7 +1584,14 @@
       "system": "Garga Hora",
       "rule": "Arishta (misfortune) yoga CANCELLED by strong natural benefics (Jupiter/Venus/Mercury/Moon) in Kendras (1/4/7/10). Protection from malefic effects.",
       "cancellation_rules": [],
-      "strength_conditions": []
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "branches": [
+          "BPHS 10.2",
+          "BPHS 10.7"
+        ]
+      }
     },
     {
       "name": "Arishta Yoga (Garga - Mars/Jupiter Exchange)",
@@ -1506,6 +1621,19 @@
       "rule": "Specific whorl on the neck/chest of the horse.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Kaal Sarp Yoga",
+      "description": "The categorization of the 12 types (Anant, Kulik, Vasuki, etc.) based on Rahu/Ketu placement is a Devala contribution.",
+      "status": "Active",
+      "system": "Devala Hora",
+      "rule": "All planets hemmed between Rahu and Ketu.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "type": "Kaal Amrit (Ketu->Rahu)"
+      }
     },
     {
       "name": "Pitra-Matra Yoga",
@@ -1725,6 +1853,39 @@
           "Moon"
         ],
         "source": "Phaladeepika 6.44"
+      }
+    },
+    {
+      "name": "N\u012bh\u015bva (Nissva) Yoga",
+      "description": "N\u012bh\u015bva Yoga literally means the penniless condition \u2014 a classical poverty-arishta described by Mantre\u015bvara. This yoga is not merely low wealth; it is a structural denial of the 2nd-house themes: accumulated resources, family continuity, speech stability, and the ability to retain wealth.",
+      "status": "Active",
+      "system": "Phaladeepika (Mantre\u015bvara)",
+      "rule": "Affliction/denial of the **2nd-house** prosperity channel. **Structural denial of resources.**",
+      "cancellation_rules": [
+        "Strong dhana-yogas (especially when reinforced in wealth-related vargas) can reduce poverty into delayed wealth.",
+        "Vipar\u012bta Raja mechanisms (when truly strong) can convert deprivation into later gains.",
+        "If the 2nd lord is exalted/own sign and protected by benefic aspects, the yoga becomes weaker."
+      ],
+      "strength_conditions": [
+        "Stronger when the 2nd lord is debilitated/combust/hemmed by malefics and placed in dusth\u0101nas.",
+        "Stronger when Moon is also afflicted, creating unstable wealth-flow decisions.",
+        "Triggers most in periods of the afflicted 2nd lord, 2nd house occupants, or dominant malefics involved."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Nihsva",
+        "bhava": 2,
+        "bhava_lord": "Jupiter",
+        "bhava_lord_house": 10,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Sun",
+          "Mars"
+        ],
+        "malefics_aspecting": [
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
       }
     }
   ]

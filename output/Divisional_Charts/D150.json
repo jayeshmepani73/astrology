@@ -1190,20 +1190,125 @@
       ]
     },
     {
+      "name": "Daridra Yoga (Phaladeepika)",
+      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Daridra",
+        "bhava": 11,
+        "bhava_lord": "Mercury",
+        "bhava_lord_house": 5,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Saturn"
+        ],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Dur Yoga",
+      "description": "Poverty, misery, constant obstacles in career, failure in public life.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "10th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Duryoga",
+        "bhava": 10,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 11,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Mars"
+        ],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Kuhu Yoga",
+      "description": "Domestic unhappiness, loss of maternal comforts, unstable early environment.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "4th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Kuhu",
+        "bhava": 4,
+        "bhava_lord": "Mars",
+        "bhava_lord_house": 10,
+        "lord_in_dusthana": false,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Mars"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Nirbhagya Yoga",
+      "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "9th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Nirbhagya",
+        "bhava": 9,
+        "bhava_lord": "Mars",
+        "bhava_lord_house": 10,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Sun"
+        ],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Pamara",
+        "bhava": 5,
+        "bhava_lord": "Jupiter",
+        "bhava_lord_house": 3,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Rahu",
+          "Ketu"
+        ],
+        "malefics_aspecting": [
+          "Mars",
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
       "name": "Parijata Yoga (Parashara)",
       "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
       "status": "Active",
       "system": "Parashara/Standard",
       "rule": "Lagna Lord in auspicious sign AND its dispositor (and dispositor's dispositor) dignified in Kendra/Trine. OR Benefics strongly influencing 11th.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Jaimini Ayu Yoga",
-      "description": "Jaimini Ayu Yoga classifies longevity into three tiers based on sign modality per JUS 2.1.1-6. **Input Pairs Analyzed**: (1) Lagna Lord + 8th Lord; (2) Lagna + Moon; (3) Lagna + Hora Lagna. **Classification by Sign Modality (Movable/Fixed/Dual)**: **LONG LIFE (Dirgha Ayu, 66+ years)**: One input in Movable, other in Fixed; OR both inputs in Dual signs. **MIDDLE LIFE (Madhya Ayu, 33-66 years)**: Both inputs in Movable signs; OR both in Fixed signs; OR one Movable and one Dual. **SHORT LIFE (Alpa Ayu, 0-33 years)**: Both inputs in Fixed while also in Fixed (some variants); OR one Fixed and one Dual. **Consensus Rule**: If 2 or 3 of the input pairs agree, that longevity tier is confirmed. If all three disagree, the Lagna + Hora Lagna pair takes precedence. **Modifiers (Kakshya Hrasa/Vriddhi)**: Longevity can be reduced (Hrasa) if reference points are hemmed by malefics, or increased (Vriddhi) if protected by benefics. Jupiter's strength and placement strongly influence final outcome. **Context**: This is the classical Jaimini method - not based on individual planet strengths but on the geometric relationship of sign types.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Pair analysis of (Lagna Lord + 8th Lord), (Lagna + Moon), (Lagna + Hora Lagna). Modality: Movable-Fixed = Long; Both Movable/Fixed = Middle; Fixed-Dual = Short. JUS 2.1.1-6.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
@@ -1249,6 +1354,22 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Parajata Yoga",
+      "description": "Parajata Yoga indicates illegitimacy or scandalous birth circumstances per JUS 1.4.44-49. **Formation Logic**: The **Karakamsa** (the Navamsa sign occupied by the Atmakaraka) is occupied ONLY by **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun). No benefic planet should be conjoined or aspecting the Karakamsa. **Critical Exception**: If the **Atmakaraka itself is a natural malefic** (Mars, Saturn, Sun), the native is NOT considered illegitimate based on this yoga alone - the malefic nature is inherent to the soul, not indicative of birth circumstances. **Effects per JUS**: Birth under questionable circumstances; illegitimacy; scandal surrounding parentage; social stigma regarding birth; if the yoga is not fully present but partially indicated (mixed planets), the result is 'Apavada-matra' - mere rumor/scandal rather than actual illegitimacy. **Cancellation/Reduction**: Benefic Shadvarga strength reduces effects to rumors only. Strong Jupiter anywhere in chart provides protection. **Context**: Karakamsa is the soul's 'seat' - malefic occupation indicates karmic burden from past life regarding birth.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "mode": "bj_5_6",
+        "reasons": [
+          "Jupiter does not aspect both Lagna and Moon"
+        ]
+      }
     },
     {
       "name": "Sreemanta Yoga",
@@ -1343,6 +1464,19 @@
       "rule": "Specific whorl on the neck/chest of the horse.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Kaal Sarp Yoga",
+      "description": "The categorization of the 12 types (Anant, Kulik, Vasuki, etc.) based on Rahu/Ketu placement is a Devala contribution.",
+      "status": "Active",
+      "system": "Devala Hora",
+      "rule": "All planets hemmed between Rahu and Ketu.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "type": "Kaal Amrit (Ketu->Rahu)"
+      }
     },
     {
       "name": "Dhana-Karma Yoga",
@@ -1465,6 +1599,36 @@
         "unverified": [
           "speed: mean-motion order used (true speeds unavailable)"
         ]
+      }
+    },
+    {
+      "name": "Mrityu (M\u1e5bti) Yoga",
+      "description": "Mrityu Yoga is a classical arishta configuration indicating heightened vulnerability to life-threatening crises, severe disease, accidents, or destructive turning points. Unlike generic arishta indicators, Mrityu Yoga is treated as a named combination in Phaladeepika, meaning Mantre\u015bvara considered the pattern strong enough to deserve a distinct label. Conceptually, the yoga manifests when the life-protecting axis (Lagna, Lagna lord, Sun, and 8th house longevity factors) becomes structurally compromised.",
+      "status": "Active",
+      "system": "Phaladeepika (Mantre\u015bvara)",
+      "rule": "**8th Lord in Lagna** or Lagna Lord in 8th. **Structural compromise of longevity factors.**",
+      "cancellation_rules": [
+        "Arishta-bhanga: strong Lagna lord in kendra/trikona with benefic support mitigates.",
+        "Strong Jupiter/Venus aspecting Lagna/Lagna lord can convert fatality into recovery.",
+        "If longevity indicators are strong, yoga becomes a crisis-marker rather than a death-marker."
+      ],
+      "strength_conditions": [
+        "Stronger when Lagna lord is weak and heavily afflicted, especially in dusth\u0101nas.",
+        "Stronger when 8th house/lord is simultaneously damaged by malefics without cancellation.",
+        "Events cluster in periods of the yoga-forming planets and during harsh transits to Lagna/8th."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Mriti",
+        "bhava": 3,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 11,
+        "lord_in_dusthana": false,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Sun"
+        ],
+        "source": "Phaladeepika 6.57"
       }
     }
   ]

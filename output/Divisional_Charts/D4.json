@@ -1099,7 +1099,17 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "bphs_42_clauses": [
+          "42.9"
+        ],
+        "maraka_lords": [
+          "Jupiter",
+          "Sun"
+        ]
+      }
     },
     {
       "name": "Kendra/Kona Rajayoga",
@@ -1215,11 +1225,64 @@
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
-        "11th_lord": "Jupiter",
-        "placed_in": 12,
         "is_formed": true,
-        "status": "Arishta",
-        "note": "Lord of gains in dusthana. Financial struggles."
+        "pd_name": "Daridra",
+        "bhava": 11,
+        "bhava_lord": "Jupiter",
+        "bhava_lord_house": 12,
+        "lord_in_dusthana": true,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Dur Yoga",
+      "description": "Poverty, misery, constant obstacles in career, failure in public life.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "10th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Duryoga",
+        "bhava": 10,
+        "bhava_lord": "Mars",
+        "bhava_lord_house": 1,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Rahu"
+        ],
+        "malefics_aspecting": [
+          "Sun"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Duskrti Yoga",
+      "description": "Inclined to malefic/sinful acts under guise of knowledge, unrighteous conduct.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "7th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Dushkriti",
+        "bhava": 7,
+        "bhava_lord": "Sun",
+        "bhava_lord_house": 4,
+        "lord_in_dusthana": false,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Mars",
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
       }
     },
     {
@@ -1232,6 +1295,31 @@
       "strength_conditions": []
     },
     {
+      "name": "Kuhu Yoga",
+      "description": "Domestic unhappiness, loss of maternal comforts, unstable early environment.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "4th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Kuhu",
+        "bhava": 4,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 12,
+        "lord_in_dusthana": true,
+        "malefics_joining": [
+          "Sun",
+          "Ketu"
+        ],
+        "malefics_aspecting": [
+          "Mars"
+        ],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
       "name": "Nirbhagya Yoga",
       "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
       "status": "Active",
@@ -1240,11 +1328,37 @@
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
-        "9th_lord": "Venus",
-        "placed_in": 12,
         "is_formed": true,
-        "status": "Arishta",
-        "note": "Fortune lord in dusthana. Misfortune and lack of luck."
+        "pd_name": "Nirbhagya",
+        "bhava": 9,
+        "bhava_lord": "Venus",
+        "bhava_lord_house": 12,
+        "lord_in_dusthana": true,
+        "malefics_joining": [],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
+      }
+    },
+    {
+      "name": "Pamara Yoga",
+      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "status": "Active",
+      "system": "Parashara/Phaladeepika",
+      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Pamara",
+        "bhava": 5,
+        "bhava_lord": "Mercury",
+        "bhava_lord_house": 2,
+        "lord_in_dusthana": false,
+        "malefics_joining": [
+          "Saturn"
+        ],
+        "malefics_aspecting": [],
+        "source": "Phaladeepika 6.57"
       }
     },
     {
@@ -1263,7 +1377,16 @@
       "system": "Jaimini",
       "rule": "Raja Yoga conditions REVERSED (Kendra lords debilitated/Dusthana). OR Sun/Venus/Rahu/Mercury in 12th from AL. JUS 1.2.34.",
       "cancellation_rules": [],
-      "strength_conditions": []
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "conditions": [
+          "kendra_lord_Mercury_from_KK",
+          "kendra_lord_Jupiter_from_KK",
+          "kendra_lord_Jupiter_from_KK",
+          "kendra_lord_Mercury_from_KK"
+        ]
+      }
     },
     {
       "name": "Jaimini Rajayoga (AK-AmK)",
@@ -1282,6 +1405,22 @@
       "rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Parajata Yoga",
+      "description": "Parajata Yoga indicates illegitimacy or scandalous birth circumstances per JUS 1.4.44-49. **Formation Logic**: The **Karakamsa** (the Navamsa sign occupied by the Atmakaraka) is occupied ONLY by **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun). No benefic planet should be conjoined or aspecting the Karakamsa. **Critical Exception**: If the **Atmakaraka itself is a natural malefic** (Mars, Saturn, Sun), the native is NOT considered illegitimate based on this yoga alone - the malefic nature is inherent to the soul, not indicative of birth circumstances. **Effects per JUS**: Birth under questionable circumstances; illegitimacy; scandal surrounding parentage; social stigma regarding birth; if the yoga is not fully present but partially indicated (mixed planets), the result is 'Apavada-matra' - mere rumor/scandal rather than actual illegitimacy. **Cancellation/Reduction**: Benefic Shadvarga strength reduces effects to rumors only. Strong Jupiter anywhere in chart provides protection. **Context**: Karakamsa is the soul's 'seat' - malefic occupation indicates karmic burden from past life regarding birth.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "mode": "bj_5_6",
+        "reasons": [
+          "Jupiter does not aspect both Lagna and Moon"
+        ]
+      }
     },
     {
       "name": "Sreemanta Yoga",
@@ -1637,6 +1776,36 @@
         ],
         "is_formed": true,
         "note": "Lagna hemmed by benefics Moon, Jupiter, Venus (12th) and Mercury (2nd)."
+      }
+    },
+    {
+      "name": "N\u012bh\u015bva (Nissva) Yoga",
+      "description": "N\u012bh\u015bva Yoga literally means the penniless condition \u2014 a classical poverty-arishta described by Mantre\u015bvara. This yoga is not merely low wealth; it is a structural denial of the 2nd-house themes: accumulated resources, family continuity, speech stability, and the ability to retain wealth.",
+      "status": "Active",
+      "system": "Phaladeepika (Mantre\u015bvara)",
+      "rule": "Affliction/denial of the **2nd-house** prosperity channel. **Structural denial of resources.**",
+      "cancellation_rules": [
+        "Strong dhana-yogas (especially when reinforced in wealth-related vargas) can reduce poverty into delayed wealth.",
+        "Vipar\u012bta Raja mechanisms (when truly strong) can convert deprivation into later gains.",
+        "If the 2nd lord is exalted/own sign and protected by benefic aspects, the yoga becomes weaker."
+      ],
+      "strength_conditions": [
+        "Stronger when the 2nd lord is debilitated/combust/hemmed by malefics and placed in dusth\u0101nas.",
+        "Stronger when Moon is also afflicted, creating unstable wealth-flow decisions.",
+        "Triggers most in periods of the afflicted 2nd lord, 2nd house occupants, or dominant malefics involved."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "pd_name": "Nihsva",
+        "bhava": 2,
+        "bhava_lord": "Jupiter",
+        "bhava_lord_house": 12,
+        "lord_in_dusthana": true,
+        "malefics_joining": [],
+        "malefics_aspecting": [
+          "Saturn"
+        ],
+        "source": "Phaladeepika 6.57"
       }
     }
   ]
