@@ -275,6 +275,12 @@ def main():
 
     birth_dt = get_birth_datetime(BIRTH)  # Moved up for use in new blocks
 
+    # Shadbala totals for yoga strength tests (BPHS 27.32-33 minimums)
+    from astrology.strengths.shadbala import ShadbalaCalculator as _YogaShadbala
+
+    _yoga_shadbala_totals, _yoga_sb_detail = _YogaShadbala(planets, asc, jd, BIRTH).calculate_all()
+    yoga_options = {"shadbala_virupas": dict(_yoga_shadbala_totals)}
+
     # Pre-calculated D1 Yogas (Standard)
     d1_yogas = verifier.verify_chart(
         planets,
@@ -282,6 +288,7 @@ def main():
         all_bodies=all_bodies_d1,
         planetary_states=planetary_states,
         chart_type="D1",
+        yoga_options=yoga_options,
     )
     # Attach rules
     for yoga in d1_yogas:
@@ -315,6 +322,7 @@ def main():
             all_bodies=planets_d,
             planetary_states=build_chart_planetary_states(planets_d, planetary_states),
             chart_type=f"D{d}",
+            yoga_options=yoga_options,
         )
 
         # Attach rules
@@ -341,6 +349,7 @@ def main():
         planets["Sun"],
         all_bodies=all_bodies_d1,
         planetary_states=build_chart_planetary_states(planets, planetary_states),
+        yoga_options=yoga_options,
     )
     for yoga in sun_yogas:
         if yoga["name"] in yoga_rules:
@@ -364,6 +373,7 @@ def main():
         planets["Moon"],
         all_bodies=all_bodies_d1,
         planetary_states=build_chart_planetary_states(planets, planetary_states),
+        yoga_options=yoga_options,
     )
     for yoga in moon_yogas:
         if yoga["name"] in yoga_rules:

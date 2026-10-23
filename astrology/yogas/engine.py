@@ -1164,13 +1164,15 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
 
     def _is_strong(self, planet_name, ctx):
-        # Strong = Exalted, Own, Moolatrikona. Fixed: 0.0 deg Aries is a
-        # valid longitude (was `if not lon`).
-        lon = ctx["planets"].get(planet_name)
-        if lon is None:
+        """Strong planet. Default: Shadbala pinda at or above the BPHS 27.32-33
+        minimum (390, 360, 300, 420, 390, 330, 300 virupas, Sun..Saturn), read
+        from yoga_options["shadbala_virupas"] (or ctx["shadbala"]). When no
+        pinda is supplied for the planet, falls back to exalted/own/MT dignity
+        and the result is marked provisional. Option strength_mode="dignity"
+        uses the dignity test only. 0.0 deg Aries is a valid longitude."""
+        if ctx["planets"].get(planet_name) is None:
             return False
-        dig = get_planet_dignity(planet_name, lon)
-        return dig in ["Exalted", "Own", "Moolatrikona"]
+        return self._bd_strong(planet_name, ctx)
 
     def _is_retrograde(self, planet_name, ctx):
         """Check if planet is retrograde using planetary_states from context."""
