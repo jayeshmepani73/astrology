@@ -1375,6 +1375,15 @@
       ]
     },
     {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Vesi Yoga",
       "description": "Vesi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 2nd house from the Sun. The 2nd from Sun represents what follows and supports the Sun's conscious identity - visible resources for self-expression. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is even-sighted and fair (Samadrk); truthful in speech and dealings; long-bodied or tall stature; may be indolent or relaxed in disposition; generally happy and content; possesses modest wealth. Enhanced effects: sharp analytical abilities, strong perception, adaptability, success in investments and business, wisdom inclination. **Benefic vs Malefic**: Benefics forming Vesi enhance these positive effects; malefics may manifest contrary results. **Context**: Part of the Sun's yoga trio - Vesi indicates resources and support that visibly follow and enhance the native's identity.",
       "status": "Active",
@@ -1663,15 +1672,6 @@
         "note": "High Flight. 6+ beneficial vargas per Lomasa Shodashavarga.",
         "source": "BPHS 6.42-53 (Dasavarga)"
       }
-    },
-    {
-      "name": "Kamala Yoga (Saunaka)",
-      "description": "The Lotus. Represents perfect blossoming of life. Astronomically controversial in Rasi chart.",
-      "status": "Active",
-      "system": "Saunaka Hora",
-      "rule": "Mixed arrangement of benefics and malefics distributed across all four Kendras (1, 4, 7, 10).",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Narayana Yoga",

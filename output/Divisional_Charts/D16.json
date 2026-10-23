@@ -1278,6 +1278,15 @@
       "strength_conditions": []
     },
     {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Ubhayachari",
       "description": "Ubhayachari Yoga ('Ubhaya' = both sides) is a powerful Solar yoga from BPHS, formed when planets (EXCEPT Moon, Rahu, Ketu) occupy BOTH the 2nd AND 12th houses from the Sun. This combines Vesi (visible support from 2nd) and Vasi (hidden support from 12th), fully flanking the Sun with planetary support. **Formation Logic**: At least one planet in 2nd from Sun AND at least one planet in 12th from Sun. Moon, Rahu, Ketu excluded from either position. **Effects per BPHS**: The native becomes like a KING or equal to royalty; experiences great happiness and contentment. Enhanced effects: strong physique, natural leadership qualities, wealth accumulation, comfortable life, intellectual and social balance, attractive appearance, royal disposition, ability to handle significant responsibilities, aura of authority. **Benefic vs Malefic**: Benefic planets greatly strengthen the yoga; malefic planets may introduce impulsiveness, aggression, financial challenges, or health concerns. **Context**: The most complete Solar yoga - the Sun (self/soul) is protected and enhanced on both sides, creating comprehensive support for identity and life purpose.",
       "status": "Active",

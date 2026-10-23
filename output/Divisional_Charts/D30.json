@@ -1255,22 +1255,6 @@
       }
     },
     {
-      "name": "Vapi",
-      "description": "Vapi Yoga ('Well/Tank') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets occupy either: (a) all FOUR Panaphara houses (2nd, 5th, 8th, 11th) - the succedent houses; OR (b) all FOUR Apoklima houses (3rd, 6th, 9th, 12th) - the cadent houses. Named after a well or water tank that accumulates resources. **Formation Logic**: Either all 7 planets in houses 2/5/8/11 (Panapharas), OR all 7 planets in houses 3/6/9/12 (Apoklimas). Kendras remain empty. **Effects per BPHS**: The native is capable of accumulating wealth effectively; blessed with lasting, stable wealth; enjoys happiness and prosperity; blessed with sons and progeny; free from eye afflictions and vision problems; may become a king or powerful leader. **Context**: A favorable yoga for steady accumulation - like a well that stores water. Success through gradual collection rather than sudden windfalls.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 classical planets occupy either all FOUR Panapharas (2/5/8/11) OR all FOUR Apoklimas (3/6/9/12). Kendras remain empty. Well-like accumulation pattern.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Parijata Yoga (Parashara)",
       "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
       "status": "Active",

@@ -1296,6 +1296,15 @@
       }
     },
     {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Sunapha Yoga",
       "description": "Sunapha Yoga is a Lunar yoga from BPHS, formed when any planet EXCEPT Sun, Rahu, and Ketu occupies the 2nd house from the Moon. The 2nd house represents wealth, speech, and family - planets here enhance the Moon's material and communicative qualities. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Moon. Sun, Rahu, Ketu excluded. 31 possible variations exist. **Effects per BPHS and Phaladeepika**: The native is king-like with significant property and possessions; widely respected in society; renowned for intellectual capabilities; accumulates substantial wealth. **Planet-specific effects**: Mars = courage and determination; Mercury = intelligence and communication skills; Jupiter = wisdom and prosperity; Venus = creativity and charm; Saturn = discipline and hard work leading to success. **Context**: Second of the trio with Anapha and Durudhara - Sunapha emphasizes material acquisition, wealth-building, and intellectual growth from planetary support ahead of the Moon.",
       "status": "Active",

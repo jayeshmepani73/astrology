@@ -1116,54 +1116,6 @@
       ]
     },
     {
-      "name": "Chapa",
-      "description": "Chapa Yoga ('Bow', also called Dhanushi Yoga) is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy seven consecutive houses starting from the 10th house (houses 10-11-12-1-2-3-4). The bow shape symbolizes tension, hidden power, and the ability to strike from distance. **Formation Logic**: All 7 planets must be in consecutive houses 10 through 4 (wrapping around the zodiac). **Effects per BPHS and Saravali**: The native tends to be a liar or speaks untruth when convenient; skilled at protecting secrets and concealing information; may have thieving tendencies or association with such activities; fond of wandering, especially in forests, wilderness, or isolated places; lacks consistent fortune or luck in early/late life; experiences happiness and success primarily in the middle portion of life; may be elusive, unpredictable, or hard to pin down; skilled in matters requiring stealth, strategy, or indirect approach. **Context**: This is a challenging yoga indicating unconventional life path and moral flexibility, but grants survival skills and adaptability.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 classical planets occupy 7 consecutive houses starting from the 10th house (10\u219211\u219212\u21921\u21922\u21923\u21924). Houses 5-9 remain empty.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "name": "Chatra",
-      "description": "Chatra Yoga ('Umbrella/Parasol') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy seven consecutive houses starting from the 7th house (houses 7-8-9-10-11-12-1). The umbrella/parasol symbolizes protection, royal dignity, and shelter. **Formation Logic**: All 7 planets must be in consecutive houses 7 through 1 (wrapping around). **Effects per BPHS and Saravali**: The native is characterized by intelligence and wisdom; genuinely helpful and supportive to relatives and kinfolk; kind-hearted, compassionate, and nurturing; dear to kings, rulers, and persons of authority; happy at both the beginning and end of life (a rare blessing); blessed with longevity and good health; provides protection and shelter to others like an umbrella; enjoys a generally fortunate and blessed existence; respected in society as a protector or benefactor. **Context**: This is one of the most favorable Akriti yogas, indicating a life of giving, protection, and earned respect through genuine kindness.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 classical planets occupy 7 consecutive houses starting from the 7th house (7\u21928\u21929\u219210\u219211\u219212\u21921). Houses 2-6 remain empty.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
-      "name": "Danda",
-      "description": "Danda Yoga ('Staff/Rod') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets occupy four consecutive houses starting from the 10th house (houses 10-11-12-1). The staff symbolizes punishment, servitude, and rigidity. **Formation Logic**: All 7 planets must be in consecutive houses 10, 11, 12, and 1. Houses 2-9 remain empty. **Effects per BPHS and Saravali**: The native may experience loss of spouse and children; can become indigent or impoverished; tends to be unkind or harsh in behavior; alienated from or rejected by kinfolk; lives a miserable, unhappy existence; may find themselves serving mean, lowly, or unworthy people; lacks happiness from wife and children. **Context**: One of the challenging Akriti yogas. The staff analogy suggests one who is beaten down or must carry the burden of punishment - a rigid, difficult life path.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 classical planets occupy 4 consecutive houses starting from 10th house (10\u219211\u219212\u21921). Houses 2-9 remain empty. Named 'Staff' indicating servitude and hardship.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Daridra Yoga",
       "description": "Daridra Yoga ('Poverty') constitutes a set of planetary misfortunes described in BPHS (Chapter 42). **Formation Logic**: The planets responsible for Self (Lagna), Wealth (2nd), and Gains (11th) are destroyed by occupying evil houses (Dusthanas) or being besieged by death-inflicting planets (Marakas). **Effects**: The native faces constant financial struggles, debts, and potential penury; suffers from auditory or visual defects (if 2nd/11th afflicted); and may commit sinful or desperate acts. **Context**: Represents the destruction of the 'Artha' (Wealth) trine.",
       "status": "Active",
@@ -1338,6 +1290,15 @@
           }
         }
       }
+    },
+    {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Sunapha Yoga",

@@ -1176,6 +1176,22 @@
       ]
     },
     {
+      "name": "Veena Yoga",
+      "description": "Veena Yoga (also called Vallaki Yoga, both meaning 'Lute/Musical Instrument') is one of the seven Nabhasa Sankhya Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy exactly SEVEN Rashis (signs/houses). Named after the divine Veena (lute) of Goddess Saraswati, this is considered the most auspicious of the Sankhya yogas, representing harmony, balance, and artistic expression. **Formation Logic**: Count the distinct signs occupied by the 7 planets; if exactly 7 signs are occupied (each planet in a different sign, 5 houses remain empty), this yoga forms. This creates the most balanced distribution among Sankhya yogas. **Effects per BPHS and Saravali**: The native is fond of songs, dance, and musical instruments; demonstrates skill and expertise in fine arts; happy and content in life; wealthy through artistic or creative pursuits; becomes a leader among people; possesses natural leadership and charisma; expert in various fields; may be interested in politics or public affairs; harmonious personality that attracts others; appreciation for beauty and aesthetics; potential for fame through artistic expression. **Context**: The most favorable Sankhya yoga, as the planets are distributed evenly without extreme concentration. **Sankhya Rule**: Operates only when no other Nabhasa yoga is formed.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "All 7 classical planets occupy exactly 7 distinct signs (Rashis).",
+      "cancellation_rules": [
+        "Superseded if any Asraya, Dala, or Akriti Nabhasa yoga is present.",
+        "Effects enhanced rather than cancelled when planets are in good dignity."
+      ],
+      "strength_conditions": [
+        "Most auspicious when all 7 planets are in good dignity (own/exalted/moolatrikona).",
+        "Artistic talents enhanced when Venus is particularly strong.",
+        "Leadership abilities strengthened when Sun/Jupiter are well-placed."
+      ]
+    },
+    {
       "name": "Vesi Yoga",
       "description": "Vesi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 2nd house from the Sun. The 2nd from Sun represents what follows and supports the Sun's conscious identity - visible resources for self-expression. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is even-sighted and fair (Samadrk); truthful in speech and dealings; long-bodied or tall stature; may be indolent or relaxed in disposition; generally happy and content; possesses modest wealth. Enhanced effects: sharp analytical abilities, strong perception, adaptability, success in investments and business, wisdom inclination. **Benefic vs Malefic**: Benefics forming Vesi enhance these positive effects; malefics may manifest contrary results. **Context**: Part of the Sun's yoga trio - Vesi indicates resources and support that visibly follow and enhance the native's identity.",
       "status": "Active",

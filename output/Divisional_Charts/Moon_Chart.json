@@ -1182,22 +1182,6 @@
       ]
     },
     {
-      "name": "Maala",
-      "description": "Maala Yoga ('Garland') is one of the 2 Nabhasa Dala Yogas from BPHS Chapter 35, formed when natural BENEFIC planets (Jupiter, Venus, Mercury, Moon) occupy three or more Kendra houses (1st, 4th, 7th, 10th) with NO natural malefics in Kendras. The garland symbolizes auspiciousness, celebration, and honor. **Formation Logic**: Benefics (Jupiter, Venus, Mercury, waxing Moon) must occupy 3+ Kendras AND malefics (Sun, Mars, Saturn) must NOT be in any Kendra. **Effects per BPHS and Saravali**: The native is generally happy and content; blessed with conveyances and vehicles; enjoys fine clothes and good appearance; has abundant food and material comforts; experiences various sensory pleasures; possesses splendor and radiance; may be associated with many women or have harmonious female relationships. **Context**: One of the most auspicious Nabhasa yogas. The garland analogy indicates a life adorned with blessings, like wearing a flower garland of honors.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Natural BENEFICS (Jupiter/Venus/Mercury/Moon) in 3+ Kendras (1/4/7/10) AND NO natural malefics (Sun/Mars/Saturn) in Kendras. Opposite of Sarpa - benefic dominance in angles.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Malavya Yoga",
       "description": "Malavya Yoga is one of the 5 Pancha Mahapurusha Yogas from BPHS, formed when VENUS occupies a Kendra house (1st, 4th, 7th, or 10th) in its OWN sign (Taurus or Libra) or EXALTATION sign (Pisces). Named 'Malavya' meaning 'garlanded/adorned,' it indicates artistic excellence and luxury. **Formation Logic**: Venus must be in Kendra AND in Taurus, Libra, or Pisces. Not valid if Venus is combust or severely afflicted. **Effects per BPHS**: The native possesses exceptional charm, beauty, and attractive personality; strong appreciation for art, music, and aesthetics; creative and artistic talents; enjoys luxury, comfort, and sensory pleasures; blessed with loving spouse and harmonious relationships; success in media, fashion, entertainment, beauty, or diplomacy; accumulates wealth and fine possessions; refined tastes and cultural sophistication. **Context**: The most sensual of the Mahapurusha yogas - grants worldly pleasures while maintaining grace and refinement.",
       "status": "Active",
@@ -1228,6 +1212,15 @@
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ]
+    },
+    {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Ubhayachari",

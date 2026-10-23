@@ -1101,22 +1101,6 @@
       ]
     },
     {
-      "name": "Ardhachandra",
-      "description": "Ardhachandra Yoga ('Half Moon') is one of the 20 Akriti Nabhasa Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy seven consecutive houses starting from a Panaphara (2nd, 5th, 8th, 11th) or Apoklima (3rd, 6th, 9th, 12th) house - NOT from a Kendra. The half-moon shape symbolizes incomplete but significant power. **Formation Logic**: All 7 planets must be in 7 consecutive houses where the starting house is NOT a Kendra (1st, 4th, 7th, 10th). Examples: Houses 2-8, 3-9, 5-11, 6-12, etc. **Effects per BPHS and Saravali**: The native leads or commands armies, military forces, or large groups; possesses a splendid, magnetic, and impressive physical appearance; naturally strong, both physically and mentally; honored and favored by kings, rulers, or influential authority figures; receives gifts of gems, gold, and ornaments; commands respect and admiration from others; has a natural leadership presence and charisma; successful in competitive or strategic endeavors. **Context**: This is one of the more favorable Akriti yogas, granting power through service rather than inheritance (since it starts from Panaphara/Apoklima, not Kendra).",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "All 7 classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy 7 consecutive houses starting from a Panaphara (2/5/8/11) or Apoklima (3/6/9/12) house. NOT starting from a Kendra (1/4/7/10).",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Kendra/Kona Rajayoga",
       "description": "Kendra/Kona Rajayoga is the fundamental building block of most Raja yogas in BPHS. It forms when KENDRA lords (1/4/7/10 - Vishnu Sthanas) combine with KONA lords (1/5/9 - Lakshmi Sthanas) through conjunction, mutual aspect, or exchange. The union of Vishnu (preservation/action) and Lakshmi (fortune/grace) creates royal status. **Formation Logic**: Any connection between Kendra and Kona lords: (1) Conjunction in same house; (2) Mutual aspect; (3) House exchange (Parivartana). The 1st lord can participate as both Kendra and Kona lord. **Effects per BPHS**: Creates potential for royal status (Raja Yoga); success and recognition in chosen field; authority and power; wealth accumulation; fame and reputation; respect from society; ability to influence others; protection from major obstacles. **Strength factors**: Stronger when both planets are well-dignified; strongest when occurring in Kendras or Konas themselves; results manifest primarily during related Dasha periods. **Context**: This is the theoretical foundation - most named Raja yogas are specific applications of this principle.",
       "status": "Active",

@@ -1151,6 +1151,15 @@
       ]
     },
     {
+      "name": "Subha Yoga",
+      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Sunapha Yoga",
       "description": "Sunapha Yoga is a Lunar yoga from BPHS, formed when any planet EXCEPT Sun, Rahu, and Ketu occupies the 2nd house from the Moon. The 2nd house represents wealth, speech, and family - planets here enhance the Moon's material and communicative qualities. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Moon. Sun, Rahu, Ketu excluded. 31 possible variations exist. **Effects per BPHS and Phaladeepika**: The native is king-like with significant property and possessions; widely respected in society; renowned for intellectual capabilities; accumulates substantial wealth. **Planet-specific effects**: Mars = courage and determination; Mercury = intelligence and communication skills; Jupiter = wisdom and prosperity; Venus = creativity and charm; Saturn = discipline and hard work leading to success. **Context**: Second of the trio with Anapha and Durudhara - Sunapha emphasizes material acquisition, wealth-building, and intellectual growth from planetary support ahead of the Moon.",
       "status": "Active",
@@ -1164,6 +1173,22 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Veena Yoga",
+      "description": "Veena Yoga (also called Vallaki Yoga, both meaning 'Lute/Musical Instrument') is one of the seven Nabhasa Sankhya Yogas from BPHS Chapter 35, formed when ALL seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) occupy exactly SEVEN Rashis (signs/houses). Named after the divine Veena (lute) of Goddess Saraswati, this is considered the most auspicious of the Sankhya yogas, representing harmony, balance, and artistic expression. **Formation Logic**: Count the distinct signs occupied by the 7 planets; if exactly 7 signs are occupied (each planet in a different sign, 5 houses remain empty), this yoga forms. This creates the most balanced distribution among Sankhya yogas. **Effects per BPHS and Saravali**: The native is fond of songs, dance, and musical instruments; demonstrates skill and expertise in fine arts; happy and content in life; wealthy through artistic or creative pursuits; becomes a leader among people; possesses natural leadership and charisma; expert in various fields; may be interested in politics or public affairs; harmonious personality that attracts others; appreciation for beauty and aesthetics; potential for fame through artistic expression. **Context**: The most favorable Sankhya yoga, as the planets are distributed evenly without extreme concentration. **Sankhya Rule**: Operates only when no other Nabhasa yoga is formed.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "All 7 classical planets occupy exactly 7 distinct signs (Rashis).",
+      "cancellation_rules": [
+        "Superseded if any Asraya, Dala, or Akriti Nabhasa yoga is present.",
+        "Effects enhanced rather than cancelled when planets are in good dignity."
+      ],
+      "strength_conditions": [
+        "Most auspicious when all 7 planets are in good dignity (own/exalted/moolatrikona).",
+        "Artistic talents enhanced when Venus is particularly strong.",
+        "Leadership abilities strengthened when Sun/Jupiter are well-placed."
       ]
     },
     {
