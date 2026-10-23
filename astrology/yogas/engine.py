@@ -1281,24 +1281,27 @@ class YogaVerifier:
 
     def _check_shakata(self, ctx):
         """
-        Shakata Yoga - BPHS
-        Formation: Moon in 6th, 8th, or 12th from Jupiter.
-        Effects: The native may face obstacles and challenges, especially in emotional and mental well-being.
-        Cancellation: If Moon is in Kendra from Lagna.
+        Shakata Yoga (Moon-Jupiter) - Phaladeepika 6.14; Raman 300.
+        Formation: Moon in the 6th, 8th or 12th from Jupiter.
+        Cancellation (PD 6.14): absent if the Moon is in a kendra from Lagna.
+        Option shakata_lagna_kendra_cancels (default True).
+        Distinct from Nabhasa "Sakata" (BPHS 35, all planets in 1 & 7),
+        which is dispatched separately.
         """
-        # Moon in 6th, 8th, or 12th from Jupiter.
-        # Cancellation: If Moon is in Kendra from Lagna?
-        mon = ctx["planets"].get("Moon")
-        jup = ctx["planets"].get("Jupiter")
-        if not mon or not jup:
+        P = ctx["planets"]
+        mon, jup = P.get("Moon"), P.get("Jupiter")
+        if mon is None or jup is None:
             return False
+        ms = get_sign(mon)
+        if self._rel_house(get_sign(jup), ms) not in (6, 8, 12):
+            return False
+        if self._opt(ctx, "shakata_lagna_kendra_cancels", True):
+            if check_kendra(get_house_num_from_lagna(ms, ctx["asc_sign"])):
+                return False
+        return True
 
-        s_m = get_sign(mon)
-        s_j = get_sign(jup)
 
-        # House of Moon from Jupiter
-        h = ((s_m - s_j) % 12) + 1
-        return h in [6, 8, 12]
+
 
     def _check_parajata(self, ctx):
         """
