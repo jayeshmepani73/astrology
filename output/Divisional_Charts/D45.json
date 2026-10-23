@@ -1147,13 +1147,7 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
+      ]
     },
     {
       "name": "Parijata Yoga",
@@ -1449,10 +1443,6 @@
         "qualifying_planets": [
           {
             "planet": "Venus",
-            "beneficial_vargas": 8
-          },
-          {
-            "planet": "Saturn",
             "beneficial_vargas": 8
           }
         ],

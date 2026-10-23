@@ -1194,13 +1194,7 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
+      ]
     },
     {
       "name": "Parijata Yoga",
@@ -1290,11 +1284,8 @@
             "combust": false,
             "retrograde": false
           }
-        },
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
+        }
+      }
     },
     {
       "name": "Ubhayachari",
@@ -1573,27 +1564,6 @@
         "sign": 7,
         "is_formed": true,
         "note": "Saturn-Jupiter pair. Profession with wisdom, success after delay per Kashyapa."
-      }
-    },
-    {
-      "name": "Devaloka Yoga",
-      "description": "Signifies 'Realm of Gods'. Ruler of a province, divine nature, and leadership in assemblies.",
-      "status": "Active",
-      "system": "Lomasa Samhita",
-      "rule": "Planet occupies 7 beneficial Vargas.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "qualifying_planets": [
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 7
-          }
-        ],
-        "required_vargas": 7,
-        "is_formed": true,
-        "note": "7 good vargas (Dasavarga).",
-        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {

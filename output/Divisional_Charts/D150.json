@@ -1085,6 +1085,22 @@
       ]
     },
     {
+      "name": "Lakshmi Yoga",
+      "description": "Lakshmi Yoga is one of the most auspicious wealth and fortune yogas from BPHS, formed when: (1) The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10); AND (2) The 9th lord is in Moolatrikona, own sign, or exaltation; AND (3) The Lagna Lord is strong (endowed with strength). Named after Goddess Lakshmi, the deity of wealth, fortune, and prosperity, this yoga grants Her blessings. **Formation Logic**: 9th lord must be angular AND dignified AND Lagna lord must be strong. All conditions required. **Effects per BPHS**: The native is charming and attractive; virtuous and ethical in conduct; attains kingly status or great authority; blessed with many sons and progeny; accumulates abundant wealth; achieves lasting fame and recognition; possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi. **Context**: The Konas (1/5/9) are called 'Lakshmi Sthanas' (Lakshmi's houses) - this yoga maximizes the 9th house fortune potential.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th lord in Kendra (1/4/7/10) in own/exalted/moolatrikona AND Lagna Lord strong. Named after Goddess Lakshmi - grants wealth, fortune, virtue.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
       "name": "Mridanga",
       "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
       "status": "Active",
@@ -1098,13 +1114,7 @@
         "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
         "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
         "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
+      ]
     },
     {
       "name": "Sarpa",
@@ -1422,10 +1432,6 @@
           },
           {
             "planet": "Moon",
-            "beneficial_vargas": 5
-          },
-          {
-            "planet": "Saturn",
             "beneficial_vargas": 5
           }
         ],

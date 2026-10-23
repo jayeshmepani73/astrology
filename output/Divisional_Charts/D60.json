@@ -1133,48 +1133,6 @@
       ]
     },
     {
-      "name": "Kahala Yoga",
-      "description": "Kahala Yoga ('Drum') is a dynamic power yoga described in BPHS Ch 36. **Formation Logic**: Two variants exist: (1) The **4th Lord** and **9th Lord** are in mutual Kendra positions (1, 4, 7, 10 from each other) AND the **Lagna Lord** is strong. (2) The **4th Lord** is Exalted or in its Own Sign AND is conjoined with the **10th Lord**. **Effects per BPHS**: The native is aggressive; daring; head of a village/army or organization; wealthy; commands resources. **Context**: Combines heart/home (4th) with fortune (9th) or career (10th) to create a leader with emotional/foundational strength.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "(Lords of 4th and 9th in Mutual Kendras AND Lagna Lord strong) OR (4th Lord Exalted/Own conjoined 10th Lord).",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "variants": [
-          "4th_lord_and_jupiter_mutual_kendra_strong_lagna_lord"
-        ],
-        "source": "BPHS 36.9-10",
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
-    },
-    {
-      "name": "Lakshmi Yoga",
-      "description": "Lakshmi Yoga is one of the most auspicious wealth and fortune yogas from BPHS, formed when: (1) The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10); AND (2) The 9th lord is in Moolatrikona, own sign, or exaltation; AND (3) The Lagna Lord is strong (endowed with strength). Named after Goddess Lakshmi, the deity of wealth, fortune, and prosperity, this yoga grants Her blessings. **Formation Logic**: 9th lord must be angular AND dignified AND Lagna lord must be strong. All conditions required. **Effects per BPHS**: The native is charming and attractive; virtuous and ethical in conduct; attains kingly status or great authority; blessed with many sons and progeny; accumulates abundant wealth; achieves lasting fame and recognition; possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi. **Context**: The Konas (1/5/9) are called 'Lakshmi Sthanas' (Lakshmi's houses) - this yoga maximizes the 9th house fortune potential.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "9th lord in Kendra (1/4/7/10) in own/exalted/moolatrikona AND Lagna Lord strong. Named after Goddess Lakshmi - grants wealth, fortune, virtue.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
-    },
-    {
       "name": "Malavya Yoga",
       "description": "Malavya Yoga is one of the 5 Pancha Mahapurusha Yogas from BPHS, formed when VENUS occupies a Kendra house (1st, 4th, 7th, or 10th) in its OWN sign (Taurus or Libra) or EXALTATION sign (Pisces). Named 'Malavya' meaning 'garlanded/adorned,' it indicates artistic excellence and luxury. **Formation Logic**: Venus must be in Kendra AND in Taurus, Libra, or Pisces. Not valid if Venus is combust or severely afflicted. **Effects per BPHS**: The native possesses exceptional charm, beauty, and attractive personality; strong appreciation for art, music, and aesthetics; creative and artistic talents; enjoys luxury, comfort, and sensory pleasures; blessed with loving spouse and harmonious relationships; success in media, fashion, entertainment, beauty, or diplomacy; accumulates wealth and fine possessions; refined tastes and cultural sophistication. **Context**: The most sensual of the Mahapurusha yogas - grants worldly pleasures while maintaining grace and refinement.",
       "status": "Active",
@@ -1189,28 +1147,6 @@
         "Stronger if it also forms from the Moon (the planet is in Kendra from Moon as well), and if Sun and Moon are not weak (classics caution that weak luminaries can reduce 'kingly' outcomes).",
         "Gives peak results in the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planet and its dispositors."
       ]
-    },
-    {
-      "name": "Mridanga",
-      "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "Lagna Lord STRONG (own/exalted) AND other planets in Kendras/Konas or own/exalted signs. Named after royal drum - announces kingly status and recognition.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
     },
     {
       "name": "Neechabhanga",
@@ -1266,64 +1202,6 @@
         "Negative effects (entanglement) stronger when Saturn/Mars/Rahu dominate.",
         "Context of the 5 occupied signs (benefic vs malefic ruled) affects interpretation."
       ]
-    },
-    {
-      "name": "Shankha Yoga",
-      "description": "Shankha Yoga ('Conch Shell') is formed when the 5th and 6th lords are in mutual Kendras from each other, while the Lagna lord is strong. Named after the sacred conch shell blown in temples and ceremonies, it indicates dharmic and auspicious life. **Formation Logic**: (1) 5th lord and 6th lord in Kendra positions from each other (e.g., one in 1st, other in 4th/7th/10th from first), (2) Lagna lord is strong. **Effects per BPHS**: The native is fond of righteousness and dharmic living; soft-hearted and compassionate; blessed by spouse with children; possesses good intellect; lives until old age; prosperous with good fortune; strong moral character. **Context**: The Shankha (conch) is sacred in Hindu tradition, representing the primordial sound. This yoga grants a life of dharmic significance and auspicious actions, with the unique combination of 5th (purva punya) and 6th (service/obstacles) lords creating both fortune and the ability to overcome challenges.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "5th lord and 6th lord in mutual Kendras from each other + Lagna lord strong. Named 'Conch Shell' - dharmic life and auspicious fortune.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
-      "strength_analysis": {
-        "is_formed": true,
-        "variants": [
-          "strong_lagna_lord_5th_6th_lords_mutual_kendra"
-        ],
-        "source": "BPHS 36.13-14",
-        "participants": {
-          "Saturn": {
-            "house": 12,
-            "dignity": "Own",
-            "combust": false,
-            "retrograde": false
-          },
-          "Mercury": {
-            "house": 5,
-            "dignity": "Own",
-            "combust": false,
-            "retrograde": true
-          },
-          "Moon": {
-            "house": 2,
-            "dignity": "Friend",
-            "combust": true,
-            "retrograde": false
-          },
-          "Venus": {
-            "house": 4,
-            "dignity": "Own",
-            "combust": false,
-            "retrograde": false
-          },
-          "Mars": {
-            "house": 2,
-            "dignity": "Friend",
-            "combust": true,
-            "retrograde": false
-          }
-        },
-        "provisional": true,
-        "strength_basis": "dignity_fallback"
-      },
-      "provisional": true
     },
     {
       "name": "Ardhargala",
@@ -1687,27 +1565,6 @@
         "sign": 11,
         "is_formed": true,
         "note": "Sun-Moon pair. Father travels, support from eminent persons per Kashyapa."
-      }
-    },
-    {
-      "name": "Devaloka Yoga",
-      "description": "Signifies 'Realm of Gods'. Ruler of a province, divine nature, and leadership in assemblies.",
-      "status": "Active",
-      "system": "Lomasa Samhita",
-      "rule": "Planet occupies 7 beneficial Vargas.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "qualifying_planets": [
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 7
-          }
-        ],
-        "required_vargas": 7,
-        "is_formed": true,
-        "note": "7 good vargas (Dasavarga).",
-        "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },
     {

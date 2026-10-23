@@ -1119,6 +1119,49 @@
       "strength_conditions": []
     },
     {
+      "name": "Bheri Yoga",
+      "description": "Bheri Yoga ('Kettledrum') is a specific wealth and status yoga from BPHS Ch 36. **Formation Logic**: (1) The **9th Lord** (Lord of Fortune/Dharma) must be strong (i.e., in Exaltation, Own Sign, or Vargottama, and placed in a Kendra/Trikona). (2) **ALL** seven classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) must be distributed within the 1st (Lagna), 2nd, 7th, and 12th houses. **Singularity/Plurality**: Typically requires multiple planets filling these specific houses. **Effects per BPHS**: The native is blessed with long life; possesses substantial wealth and property; is happy and religiously inclined; commands respect and authority like a king; enjoys family bliss. **Context**: The placement in 1/7 (Self/Partner) and 2/12 (Wealth/Expenditure) creates a balanced axis of resources and relationships supported by strong Dharma (9th).",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th Lord strong (Exalted/Own/Kendra/Trikona) AND All 7 planets occupy ONLY 1st, 2nd, 7th, and 12th houses.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "variants": [
+          "venus_jupiter_lagna_lord_in_kendras"
+        ],
+        "source": "BPHS 36.15-16",
+        "participants": {
+          "Moon": {
+            "house": 10,
+            "dignity": "Friend",
+            "combust": false,
+            "retrograde": false
+          },
+          "Jupiter": {
+            "house": 7,
+            "dignity": "Debilitated",
+            "combust": false,
+            "retrograde": false
+          },
+          "Venus": {
+            "house": 1,
+            "dignity": "Neutral",
+            "combust": false,
+            "retrograde": false
+          }
+        }
+      }
+    },
+    {
       "name": "Chamara",
       "description": "Chamara Yoga ('Royal Whisk/Fly-whisk') is a powerful Raja yoga from BPHS, indicating royal status and scholarly excellence. **Formation Options**: (1) Lagna Lord EXALTED in a Kendra (1/4/7/10) AND aspected by Jupiter; OR (2) Two benefic planets occupy the Lagna, 7th, 9th, or 10th house. The Chamara (royal whisk) was carried behind kings as a symbol of authority. **Effects per BPHS**: The native is like royalty or highly respected by rulers and authorities; long-lived with good health; scholarly and learned in various subjects; eloquent in speech and writing; skilled in multiple arts and disciplines; achieves name, fame, and riches; attains high social and official status; strong administrative abilities; intellectual brilliance; exhibits self-control, discipline, and helpful nature; makes wise decisions; courageous and determined; optimistic outlook; children bring pride. **Caution**: Effects diminish if Jupiter is weak or afflicted. **Context**: The Chamara was the ultimate symbol of royalty in ancient India - this yoga grants qualities worthy of such royal treatment.",
       "status": "Active",
@@ -1158,6 +1201,29 @@
       ]
     },
     {
+      "name": "Kahala Yoga",
+      "description": "Kahala Yoga ('Drum') is a dynamic power yoga described in BPHS Ch 36. **Formation Logic**: Two variants exist: (1) The **4th Lord** and **9th Lord** are in mutual Kendra positions (1, 4, 7, 10 from each other) AND the **Lagna Lord** is strong. (2) The **4th Lord** is Exalted or in its Own Sign AND is conjoined with the **10th Lord**. **Effects per BPHS**: The native is aggressive; daring; head of a village/army or organization; wealthy; commands resources. **Context**: Combines heart/home (4th) with fortune (9th) or career (10th) to create a leader with emotional/foundational strength.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "(Lords of 4th and 9th in Mutual Kendras AND Lagna Lord strong) OR (4th Lord Exalted/Own conjoined 10th Lord).",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "variants": [
+          "4th_lord_and_jupiter_mutual_kendra_strong_lagna_lord"
+        ],
+        "source": "BPHS 36.9-10"
+      }
+    },
+    {
       "name": "Kalpadruma Yoga",
       "description": "Kalpadruma Yoga ('Tree of Wishes') is a powerful dispositor chain yoga described in BPHS Ch 36. **Formation Logic (Step-by-Step Chain)**: (1) Identify the **Lagna Lord (Planet A)**. (2) Identify the Dispositor of Planet A, i.e., the lord of the sign occupied by Planet A (**Planet B**). (3) Identify the Dispositor of Planet B (**Planet C**). (4) Identify the Navamsa Lord of Planet C (**Planet D**). **Condition**: All four planets (A, B, C, D) must be placed in either a Kendra (1, 4, 7, 10), a Trikona (1, 5, 9), or be in their Own or Exaltation sign. The strength must be unbroken across the chain. **Effects per BPHS**: The native becomes a king or equal; possesses vast influence and wealth; is righteous, merciful, and strong-minded; engages in successful battles (literal or metaphorical). **Context**: This yoga tests the 'genetic' strength of the chart's foundation (Lagna) deep into the Navamsa (D9) level, ensuring the root support is unshakeable.",
       "status": "Active",
@@ -1179,6 +1245,38 @@
       "status": "Active",
       "system": "Parashara",
       "rule": "KENDRA lord (1/4/7/10) combines with KONA lord (1/5/9) through conjunction, mutual aspect, or house exchange. Foundation of all Raja yogas - Vishnu-Lakshmi union.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Lakshmi Yoga",
+      "description": "Lakshmi Yoga is one of the most auspicious wealth and fortune yogas from BPHS, formed when: (1) The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10); AND (2) The 9th lord is in Moolatrikona, own sign, or exaltation; AND (3) The Lagna Lord is strong (endowed with strength). Named after Goddess Lakshmi, the deity of wealth, fortune, and prosperity, this yoga grants Her blessings. **Formation Logic**: 9th lord must be angular AND dignified AND Lagna lord must be strong. All conditions required. **Effects per BPHS**: The native is charming and attractive; virtuous and ethical in conduct; attains kingly status or great authority; blessed with many sons and progeny; accumulates abundant wealth; achieves lasting fame and recognition; possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi. **Context**: The Konas (1/5/9) are called 'Lakshmi Sthanas' (Lakshmi's houses) - this yoga maximizes the 9th house fortune potential.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th lord in Kendra (1/4/7/10) in own/exalted/moolatrikona AND Lagna Lord strong. Named after Goddess Lakshmi - grants wealth, fortune, virtue.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
+      "name": "Mridanga",
+      "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "Lagna Lord STRONG (own/exalted) AND other planets in Kendras/Konas or own/exalted signs. Named after royal drum - announces kingly status and recognition.",
       "cancellation_rules": [
         "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
         "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
@@ -1548,10 +1646,6 @@
         "qualifying_planets": [
           {
             "planet": "Mercury",
-            "beneficial_vargas": 6
-          },
-          {
-            "planet": "Saturn",
             "beneficial_vargas": 6
           }
         ],

@@ -1166,6 +1166,22 @@
       ]
     },
     {
+      "name": "Lakshmi Yoga",
+      "description": "Lakshmi Yoga is one of the most auspicious wealth and fortune yogas from BPHS, formed when: (1) The 9th lord (lord of fortune/dharma) is in a Kendra (1/4/7/10); AND (2) The 9th lord is in Moolatrikona, own sign, or exaltation; AND (3) The Lagna Lord is strong (endowed with strength). Named after Goddess Lakshmi, the deity of wealth, fortune, and prosperity, this yoga grants Her blessings. **Formation Logic**: 9th lord must be angular AND dignified AND Lagna lord must be strong. All conditions required. **Effects per BPHS**: The native is charming and attractive; virtuous and ethical in conduct; attains kingly status or great authority; blessed with many sons and progeny; accumulates abundant wealth; achieves lasting fame and recognition; possesses high moral merits; enjoys the complete blessings of Goddess Lakshmi. **Context**: The Konas (1/5/9) are called 'Lakshmi Sthanas' (Lakshmi's houses) - this yoga maximizes the 9th house fortune potential.",
+      "status": "Active",
+      "system": "Parashara",
+      "rule": "9th lord in Kendra (1/4/7/10) in own/exalted/moolatrikona AND Lagna Lord strong. Named after Goddess Lakshmi - grants wealth, fortune, virtue.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ]
+    },
+    {
       "name": "Parijata Yoga",
       "description": "Parijata Yoga ('Coral Tree') is formed when the Lord of the sign where the Lagna Lord is placed, is in a Kendra or Trikona from the Lagna. Named after the divine Parijata tree, it indicates a life of comfort, luxury, and fulfillment. **Formation Logic**: (1) Identify the Lagna Lord. (2) Identify the Lord of the sign where the Lagna Lord is placed (this is the dispositor of the Lagna Lord). (3) This dispositor must be in a Kendra (1/4/7/10) or Trikona (1/5/9) from the Lagna. **Effects per BPHS**: The native is a king or equal; enjoys all material comforts and luxuries; possesses a strong and healthy physique; lives a long life; respected and honored by society; charitable and generous; achieves success in all endeavors. **Context**: The Parijata tree is a wish-fulfilling tree in Hindu mythology, granting beauty and abundance. This yoga grants similar blessings through a strong connection between the self (Lagna) and its foundational support (Lagna Lord's dispositor).",
       "status": "Active",
@@ -1529,27 +1545,6 @@
         "required_vargas": 10,
         "is_formed": true,
         "note": "Abode of Vishnu. Planet in ALL 10 beneficial vargas per Lomasa.",
-        "source": "BPHS 6.42-53 (Dasavarga)"
-      }
-    },
-    {
-      "name": "Simhasana Yoga",
-      "description": "Signifies 'The Throne'. Indicates high government position, association with kings, and a fearless nature.",
-      "status": "Active",
-      "system": "Lomasa Samhita",
-      "rule": "Planet occupies 5 beneficial Vargas.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "qualifying_planets": [
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 5
-          }
-        ],
-        "required_vargas": 5,
-        "is_formed": true,
-        "note": "5 good vargas (Dasavarga).",
         "source": "BPHS 6.42-53 (Dasavarga)"
       }
     },

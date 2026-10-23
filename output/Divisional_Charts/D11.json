@@ -1430,10 +1430,6 @@
           {
             "planet": "Jupiter",
             "beneficial_vargas": 8
-          },
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 8
           }
         ],
         "required_vargas": 8,

@@ -1598,27 +1598,6 @@
       }
     },
     {
-      "name": "Simhasana Yoga",
-      "description": "Signifies 'The Throne'. Indicates high government position, association with kings, and a fearless nature.",
-      "status": "Active",
-      "system": "Lomasa Samhita",
-      "rule": "Planet occupies 5 beneficial Vargas.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "qualifying_planets": [
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 5
-          }
-        ],
-        "required_vargas": 5,
-        "is_formed": true,
-        "note": "5 good vargas (Dasavarga).",
-        "source": "BPHS 6.42-53 (Dasavarga)"
-      }
-    },
-    {
       "name": "Karmadhipati Yoga",
       "description": "Karmadhipati Yoga forms when the 10th Lord (Karmesha) is strongly placed in a Kendra, specifically the Lagna, 4th, 7th, or 10th. **Formation Logic**: The planet ruling the profession (10th) takes a commanding position (Kendra) in the chart. **Effects**: The native becomes a leader in their field; commands respect and authority; achieves high professional success; is action-oriented and dutiful. **Context**: A specific form of 'Kendra-Adhipati' strength applied to the 10th Lord.",
       "status": "Active",

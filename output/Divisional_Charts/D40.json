@@ -1506,10 +1506,6 @@
           {
             "planet": "Moon",
             "beneficial_vargas": 5
-          },
-          {
-            "planet": "Saturn",
-            "beneficial_vargas": 5
           }
         ],
         "required_vargas": 5,
