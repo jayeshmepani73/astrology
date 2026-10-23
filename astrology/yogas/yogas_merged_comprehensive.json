@@ -3024,6 +3024,42 @@
       }
     },
     {
+      "name": "Vibhuka",
+      "category": "Nabhasa",
+      "system": "Yavana (via Varahamihira)",
+      "description": "Vibhuka is the Yavana name for the Gada form of the Akriti Nabhasa yogas in which all seven grahas occupy the 7th and 10th houses (both occupied). It is a sub-type/alias of Gada, not a Pravrajya (ascetic) yoga. Results are those of Gada.",
+      "rule": "All 7 classical planets occupy ONLY the 7th and 10th houses (each occupied).",
+      "aliases": [
+        "Gada (7th & 10th)"
+      ],
+      "systems": [
+        "Yavana"
+      ],
+      "categories": [
+        "Nabhasa"
+      ],
+      "sources": [
+        {
+          "text": "Brihat Jataka (V. Subrahmanya Sastri, notes)",
+          "chapter": "12",
+          "verse": "6"
+        },
+        {
+          "text": "Brihat Jataka (Chidambaram Iyer)",
+          "chapter": "12",
+          "verse": "6"
+        },
+        {
+          "text": "Jataka Parijata (J.N. Sastri)"
+        },
+        {
+          "text": "B.V. Raman, Three Hundred Important Combinations",
+          "note": "Gada"
+        }
+      ],
+      "note": "Formerly listed as 'Vibhuka Pravrajya Yoga' (4+ planets, Venus/Saturn strongest); no primary text names a Vibhuka Pravrajya. Pravrajya names per BJ 15.1: Saturn = Nirgrantha, Venus = Caraka."
+    },
+    {
       "name": "Vihaga",
       "category": "Nabhasa",
       "system": "Parashara",
