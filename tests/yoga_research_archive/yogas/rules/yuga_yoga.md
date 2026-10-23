@@ -19,7 +19,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Yuga: grahas occupy exactly 2 distinct sign(s) | T0 | BPHS 35.16-17; BJ 12.10 |
 | 4 | only if no earlier Nabhasa yoga forms | T0 | BPHS 35.16-17 "vihāyānyān"; BJ 12.10; JP 7.173; PD 6.39-41; Raman |
@@ -64,5 +64,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Mars missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Ashraya in precedence check — owner (OPEN-B1).
+- RESOLVED: Ashraya suppression applies in WITH mode (BJ 12.12; Saravali 21.7).
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).

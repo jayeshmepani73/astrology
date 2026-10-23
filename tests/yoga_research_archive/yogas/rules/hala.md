@@ -19,7 +19,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Pattern: occupied = {2,6,10} OR occupied = {3,7,11} OR occupied = {4,8,12} | T0 | BPHS 35.10 |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
@@ -29,7 +29,7 @@
 ```
 FUNCTION EVALUATE_HALA(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "HALA.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     IF config.akriti_reading = "subset" THEN
         IF occupied IS SUBSET OF [2,6,10] THEN RETURN RESULT("FORMED", TRUE, "subset of [2,6,10] (alt)", "HALA.S1") END IF
         IF occupied IS SUBSET OF [3,7,11] THEN RETURN RESULT("FORMED", TRUE, "subset of [3,7,11] (alt)", "HALA.S2") END IF

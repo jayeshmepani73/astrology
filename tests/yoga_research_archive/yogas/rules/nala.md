@@ -20,7 +20,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | All 7 grahas in dual signs | T0 | BPHS 35.7; BJ 12.2; Saravali 21 (audit_B) |
 | 4 | Ashraya mixed with other yoga gives no result | T0 (alt text) | BJ 12.12; Saravali 21.7 (audit_B OPEN-B1) |
@@ -64,6 +64,6 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Saturn missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- OPEN-B1 Ashraya suppression (BJ 12.12 / Saravali 21.7) — owner.
-- BJ 12.3 / JP 7.167 say Ashraya coincides with Yava, Abja, Vajra, Andaja, Gola — ordering vs Sankhya unresolved.
+- RESOLVED (T0): applied in WITH mode, off in WITHOUT mode — BJ 12.12 / Saravali 21.7; owner rule [t1u] "apply cancellations wherever applicable".
+- RESOLVED (T0, red-team B-4): Sankhya yields to every previously stated yoga ("vihāyānyān udīritān", BPHS 35.17), Ashraya included.
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).

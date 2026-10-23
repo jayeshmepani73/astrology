@@ -19,7 +19,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Pattern: occupied = {2,5,8,11} OR occupied = {3,6,9,12} | T0 | BPHS 35.12 (Santhanam); BJ 12.5 वापि तद्यदि केन्द्रबाह्यतः; Raman |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
@@ -29,7 +29,7 @@
 ```
 FUNCTION EVALUATE_VAPI(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "VAPI.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     IF config.akriti_reading = "subset" THEN
         IF occupied IS SUBSET OF [2,5,8,11] THEN RETURN RESULT("FORMED", TRUE, "subset of [2,5,8,11] (alt)", "VAPI.S1") END IF
         IF occupied IS SUBSET OF [3,6,9,12] THEN RETURN RESULT("FORMED", TRUE, "subset of [3,6,9,12] (alt)", "VAPI.S2") END IF
@@ -65,5 +65,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Moon missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Vapi literal vs Santhanam/BJ — owner (audit_B open 2).
+- RESOLVED (red-team B-3): exclusive (Santhanam/BJ) default; literal subset reading as option.
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).

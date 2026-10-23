@@ -1,5 +1,5 @@
 # kalanidhi yoga  (batch A)
-- **Status:** DEFINED (T0) — link type T4
+- **Status:** DEFINED (T0)
 - **Engine method / dispatch (audit):** _check_kalanidhi (audit_A row 15, 0009)
 - **Primitives used:** H, JOINED, GRAHA_ASPECTS, LORD (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -15,7 +15,7 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| kalanidhi_link | "yuti_or_drishti" (each of Mercury and Venus joins or aspects Jupiter) | "yuti" only; "drishti" only; "jp": joined/aspected by Me and Ve OR Jupiter in a sign of Me/Ve (JP 7.158) | audit_A row 15; progress_A_pass1 — T4 |
+| kalanidhi_link | "jp" (Me and Ve join/aspect Jupiter OR Jupiter in a sign of Me/Ve) | "yuti" only; "drishti" only; "jp": joined/aspected by Me and Ve OR Jupiter in a sign of Me/Ve (JP 7.158) | BPHS 36.31 "kṣetre tayor vā" — red-team A-1 Overturned → T0 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -23,6 +23,7 @@
 | 1 | Jupiter in 2nd or 5th | T0 | BPHS 36.31-32 (audit_A row 15) |
 | 2 | joined or aspected by both Mercury and Venus | T0/T4 | BPHS 36.31-32; Sanskrit yuti/drishti unverified |
 | 3 | ALT or in the sign of Me/Ve | T0 | JP 7.158 (progress_A_pass1) |
+| 4 | Sign branch: Jupiter in a sign of Mercury or Venus | T0 | BPHS 36.31 "kṣetre tayor vā" (redteam/A.md A-1) |
 
 ## 4. Pseudocode
 
@@ -59,5 +60,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lon_jupiter missing | P8 → KALANIDHI.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Sanskrit yuti/drishti unverified (audit_A open 4).
+- RESOLVED (red-team A-1): sign branch "kṣetre tayor vā" restored as OR (default "jp"); yuti/drishti branch retained.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

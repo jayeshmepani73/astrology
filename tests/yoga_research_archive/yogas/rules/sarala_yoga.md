@@ -14,7 +14,7 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | viparita_require_malefic_on_bhava | FALSE | TRUE: the 8th bhava also joined/aspected by a malefic (PD 6.57 as read by some translators) | audit_C §1 ALT-1, C15 — T4 |
-| viparita_mode | "pd": L8 in 6/8/12 | "uk": UK 4.22 — L8 in 6/12, L6 in 8/12, L12 in 6/8, linked by exchange/conjunction/aspect with no link to any other lord; own house excluded | audit_C §1 ALT-2, C19 — T2 (secondary quote) |
+| viparita_mode | "pd657" (lord in 6/8/12; malefic clause per PD 6.57) | "raman_respectively"; "uk" | red-team C-8 Confirmed — T0 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -71,6 +71,6 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → SARALA.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Malefic-on-bhava reading (T4) and UK mode — owner.
-- Lagna-lord-is-also-dusthana-lord (e.g. Mars for Aries owns 8) not addressed by any text in input set — no source.
+- RESOLVED (red-team C-8): PD 6.57 default — dusthana lord in 6/8/12 OR the bhava joined/aspected by malefics as the extra clause; Raman "respectively" and UK mode kept as options.
+- RESOLVED (T1): texts silent → no exclusion.
 - Qualifier sweep (audit_C "Qualifiers asked for"): no verse fetched for these yogas (BPHS 34/36/39/40, PD 6.57 & 7.26-30, JP 7.13 & 7.156, JUS 1.3.24/31-36, Raman) states retrograde, combustion, orb, nakshatra/pada, avastha or shadbala thresholds; none modelled. Only qualifiers found: PD 7.28 (strength+), BPHS 34.15 (dual evil lordship), UK 4.22 (no link with other lords).

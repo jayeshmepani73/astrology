@@ -13,7 +13,7 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| kalpadruma_accept_own | FALSE | TRUE (own sign also qualifies — SJC) | audit_A row 16 — T2 |
+| kalpadruma_accept_own | FALSE (exaltation only) | TRUE (own or exalted) | "svatuṅga" tatpurusha = own exaltation; Santhanam English "or are exalted" (open_questions/q22) — T0/T1. red-team A-2 asked for both readings: own sign is the labelled ALT |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -58,5 +58,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → KALPADRUMA.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Chain definition copied from audit summary "Chain A→B→C→D"; exact verse wording of each link not quoted in inputs (verify navamsa link at D).
+- RESOLVED (q22; red-team A-2): chain L1 → dispositor → its dispositor → navamsha dispositor; each in kendra/kona or exalted. Own sign is the ALT.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

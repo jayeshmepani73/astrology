@@ -53,5 +53,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T4 | missing | allow TRUE; Mars missing | P1 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Owner must supply a verse or drop the yoga.
+- SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3).
 - No classical source found (audit_A source table). DB says conjunction only; code also allows mutual 7th — option gurumangala_mutual_7th (default FALSE per DB).

@@ -283,7 +283,7 @@ Strength and timing remarks in Raman's introduction are commentary and are not e
 - **JP 7.156** Parijata: "the lord of the 2nd Rasi thus ascertained or the lord of the Navamsa occupied by the lord of the secondly found Rasi". The navamsa branch therefore belongs to **D2's** navamsa, not D1's.
   - New default: `navamsa_of="D2"`.
   - The old reading of "tad-amsha-natha" is kept as `navamsa_of="D1"`.
-  - Verdict: **Wrong** (the primary verse in translation contradicts the old code). The old reading is kept as an alternate because the Sanskrit "tat" is ambiguous.
+  - Verdict: **Unconfirmed / alternate reading** (revised per red-team C_v2 C2-1). Sastri's English supports the D2 navamsa lord, which is now the default. The old D1 reading is an alternate parse of "tad-" (e-text l.1956 "tadaMshanAdhaH") and is grammatically possible, so it is kept as `navamsa_of="D1"`. It is not wrong.
 - **JP 7.162** Hariharabrahma: "benefic planets in the 2nd, 12th and 8th … from lord of the 2nd; … Jupiter, the Moon and Mercury in the 4th, 9th and 8th … from lord of the 7th; … the Sun, Venus and Mars occupy the 4th, 10th and 11th from the lord of the Lagna".
   - Added `school="jataka_parijata"` to `_check_hari_trimurti`, `_check_hara` and `_check_brahma_trimurti`.
   - The BPHS 36.35-36 benefic version stays the default.
@@ -361,7 +361,7 @@ Shakra, Vishwa, Kala, Narayana, Subhapada, Karmadhipati (as named), Manipravala,
 - Own, exaltation and moolatrikona signs are never enemy signs. Nodes never count.
 - Fixed a dead gate in Srikantha and Virinchi: they compared against "Enemy Sign", which `get_planet_dignity` never returns. They now use `_enemy_sign`.
 - Saraswati (Nadi) used the host-centric dignity; it now uses `_enemy_sign` too.
-- Gaja Kesari has a new option `bphs_36_3_gates=False` (par3140.itx l.543-544, "nIchAstArigR^ihairhIne"): Jupiter must not be combust or in an enemy sign. Whether 'ari' means natural or compound enmity is **open**.
+- ~~Gaja Kesari `bphs_36_3_gates=False`~~ **Withdrawn in pass 7.** Batch A owns Gaja Kesari, with the BPHS 36.3 gates ON. See below.
 
 **q19 (C26, `astrology/horoscope/aspects.py`)**:
 - `NODE_GRAHA_DRISHTI="none"` by default. `get_graha_drishti_houses`, `get_aspects_to_planet` and `get_aspects_to_house` take `node_mode` ∈ {none, 7_only, 5_7_9, jyotistattva_full}.
@@ -369,3 +369,18 @@ Shakra, Vishwa, Kala, Narayana, Subhapada, Karmadhipati (as named), Manipravala,
 - Rashi drishti is unchanged and still includes the nodes.
 
 **Tests**: `test_raja_batch_c_pass6.py` (14). Batch C: 93 passed. Repo suite: 187 passed, 1 skipped, 1 failed. The failure is `test_panchang_module_sync`, which needs `/workspace/audit_C/panchang-core/.../today.json`; that file doesn't exist. It is an environment problem, not caused by these changes.
+
+
+## Pass 7: red-team C_v2 conditions
+
+1. **Argala family: NON-ARSHA default.** The code docstrings, the section comment `_ARGALA_SOURCE` and this report now label the Rangacharya (modern) rules for Subhargala, Poornargala, Tripadargala, Ardhargala and Padargala as the non-Arsha default. They are a reading, not a correction (C2-8).
+   - The old behaviour is available as `school="legacy"`. For Subhargala this is an alias of `legacy_lagna`; for Padargala, of `legacy_ak`.
+   - Poornargala, Tripadargala and Ardhargala had lost their pre-audit rule. It is restored as `school="legacy"` (`_legacy_argala_from_sign_class`). That rule is any planet in a movable, fixed or dual sign with planets in all of 2/4/11 from it (movable and fixed) or any of them (dual).
+   - Its citation is "pre-audit engine rule at b797f46, unsourced". Neither school has an Arsha verse.
+2. **JP 7.156:** `navamsa_of="D1"` is relabelled "alternate parse of tad-", not wrong. This is in both the code comment and the Pass 4–5 verdict above (C2-1).
+3. **Gaja Kesari: single implementation.** Batch C's `_check_gaja_kesari` is reverted to byte-identical b797f46 code, so it has no batch C flag and no lift. Batch A's implementation, with the BPHS 36.3 "nIchAstArigR^ihair hIne" gates ON by default, is the only one when it is merged.
+   - The lift option (`neechabhanga_lifts_debility`) still applies through `_is_debilitated` to the other yogas that use it.
+4. **C2-7, BPHS 34.11 "ekabhe.anyataraH sthitaH":** this relation was **missing**. Only exchange, conjunction and mutual aspect were coded. It is now added to `_check_kendra_kona_rajayoga` and `_check_dharma_karmadhipati` as `one_sided_occupation=True`, the default because it is text-confirmed. `False` gives the pre-C27 behaviour.
+   - This widens the default results.
+5. **C2-2, JP 7.156 "svatuNgago":** whether own sign counts is **OPEN** (owner decision, same as A-2). `allow_own_sign=False` is unchanged.
+6. **C2-9 and C-7 (Siva #63):** these remain **unconfirmed**. They are pinned by tests and are not changed.

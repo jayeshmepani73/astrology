@@ -15,7 +15,7 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | lagnadhi_mode | "bphs": benefics in 7 and 8 from Lagna | "jp": benefics in 6/7/8, unafflicted, AND 4th free of malefics (JP 7.114); "raman_678": 6/7/8 without 4th test | audit_A row 18; progress_A_pass1 — T0/T2 |
-| lagnadhi_require_all_houses | FALSE (any benefic in the set) | TRUE (each listed house holds a benefic) | no source either way — T4 |
+| lagnadhi_require_all_houses | FALSE (any benefic in the set) | TRUE (each listed house holds a benefic) | resolved T1 (collective plural); red-team A-7 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -66,7 +66,7 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → LAGNADHI.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Whether every listed house must hold a benefic (T4).
-- Node aspects: G-PRIM-6.
-- "aspect" uses full graha drishti only (T3).
+- RESOLVED (T1): any benefic in the house set suffices (plural "śubhaiḥ" collective; Raman). Option lagnadhi_require_all_houses.
+- RESOLVED (T1): nodes cast no aspect (P4.1).
+- RESOLVED (T0): BPHS 26.2-5 full aspects (P4.1).
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

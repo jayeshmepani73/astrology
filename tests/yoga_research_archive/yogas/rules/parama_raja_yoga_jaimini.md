@@ -42,4 +42,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T1 | delegation | any | mirrors JRY | = JRY | = JRY |
 
 ## 7. Gaps / owner decisions
-- Owner: should "Parama Raja" instead map to BPHS 39.48 (benefics in kendras, malefics 3/6/11)? Verse not read in inputs.
+- RESOLVED: no "Parama Raja" verse in the library (grep 2026-10-23); stays an alias of Jaimini rajayoga.

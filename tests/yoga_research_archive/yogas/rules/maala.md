@@ -20,7 +20,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Benefics in three kendras | T0 | BPHS 35.8 (audit_B key verses) |
 | 4 | three kendras | T2 | Garga via BJ 12.2 note |
@@ -33,7 +33,7 @@
 ```
 FUNCTION EVALUATE_MAALA(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "MAALA.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     SET g_kendras TO SET OF H(p) FOR p IN SEVEN_GRAHAS WITH IS_BENEFIC(p) AND H(p) IN KENDRA AND NOT EXCLUDED_BY_SCHEME(p)
     SET o_in_kendra TO EXISTS p IN SEVEN_GRAHAS WITH NOT IS_BENEFIC(p) AND H(p) IN KENDRA AND NOT EXCLUDED_BY_SCHEME(p)
     IF config.dala_min_kendras = "exactly_3" THEN SET count_ok TO COUNT(g_kendras) = 3 ELSE SET count_ok TO COUNT(g_kendras) >= config.dala_min_kendras END IF
@@ -65,7 +65,7 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Venus missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Kendra count 1 / ≥3 / =3 — owner (default BPHS/Garga ≥3).
-- Badarayana exclusivity default TRUE (T2).
-- G-PRIM-3 waning threshold.
+- RESOLVED (T0, red-team B-1): three kendras (BPHS 35 "kendratraya"); BJ 12.2 "kendraiḥ" is the alternate.
+- RESOLVED (T2): exclusive default kept.
+- RESOLVED (T0/T1): paksha rule 0 ≤ e < 180 (P3).
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).

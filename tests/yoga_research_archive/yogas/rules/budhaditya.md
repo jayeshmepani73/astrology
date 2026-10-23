@@ -14,6 +14,7 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | budhaditya_min_separation | NONE (same sign suffices) | 10 (Mercury must be ≥ 10° from Sun — "about 10°", Raman) | audit_A row 10 — T2; numeric = T1 |
+| budhaditya_max_sep | none (same sign) | degrees | Raman gives no number — T1 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -59,4 +60,4 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - No classical (Arsha) source in input set; Raman only (T2).
-- Exact value of "about 10°" — T1.
+- RESOLVED (T1): Raman gives no number; default no degree limit (same-sign conjunction); option budhaditya_max_sep (degrees).

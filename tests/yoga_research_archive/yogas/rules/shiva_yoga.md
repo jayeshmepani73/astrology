@@ -1,5 +1,5 @@
 # shiva yoga  (batch C)
-- **Status:** DEFINED (T2 — Raman later ed. #50 via secondary quote)
+- **Status:** DEFINED (T2, Unverified — red-team C-7)
 - **Engine method / dispatch (audit):** _check_siva (C06)
 - **Primitives used:** LORD_OF_HOUSE, H (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -46,5 +46,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → SHIVA.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Only secondary quote of a later Raman edition.
+- RECHECK (red-team C-7): Raman 1947 OCR has only the TOC entry for #63 — Unverified, T2.
 - Qualifier sweep (audit_C "Qualifiers asked for"): no verse fetched for these yogas (BPHS 34/36/39/40, PD 6.57 & 7.26-30, JP 7.13 & 7.156, JUS 1.3.24/31-36, Raman) states retrograde, combustion, orb, nakshatra/pada, avastha or shadbala thresholds; none modelled. Only qualifiers found: PD 7.28 (strength+), BPHS 34.15 (dual evil lordship), UK 4.22 (no link with other lords).

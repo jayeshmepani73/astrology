@@ -63,14 +63,14 @@ END FUNCTION
 ```
 FUNCTION IS_BENEFIC(p, chart, config)
     IF config.benefic_scheme = "static" THEN
-        RETURN p IN {Moon, Mercury, Jupiter, Venus}                              # T3 engine constants.py:137-138
+        RETURN p IN [Moon, Mercury, Jupiter, Venus]                              # T3 engine constants.py:137-138
     END IF
     IF config.benefic_scheme = "garga_bj12_2" THEN
-        RETURN p IN {Mercury, Jupiter, Venus}                                    # T2 Garga via BJ 12.2 note (audit_B decision 3)
+        RETURN p IN [Mercury, Jupiter, Venus]                                    # T2 Garga via BJ 12.2 note (audit_B decision 3)
     END IF
     # default "bphs_3_11"                                                        # T0 BPHS 3.11 (vedicpupil numbering) via audit_B Task 3
-    IF p IN {Jupiter, Venus} THEN RETURN TRUE END IF
-    IF p IN {Sun, Mars, Saturn, Rahu, Ketu} THEN RETURN FALSE END IF
+    IF p IN [Jupiter, Venus] THEN RETURN TRUE END IF
+    IF p IN [Sun, Mars, Saturn, Rahu, Ketu] THEN RETURN FALSE END IF
     IF p = Moon THEN RETURN MOON_WAXING(chart, config) END IF
     IF p = Mercury THEN RETURN NOT MERCURY_JOINED_MALEFIC(chart, config) END IF
     RETURN FALSE                                                                 # fallback: unknown body is not benefic
@@ -96,9 +96,9 @@ END FUNCTION
 FUNCTION GRAHA_ASPECTS(a, b)        # does planet a aspect the sign of b
     SET n TO HOUSE_FROM(SIGN(lon_a), SIGN(lon_b))
     IF n = 7 THEN RETURN TRUE END IF
-    IF a = Mars AND n IN {4, 8} THEN RETURN TRUE END IF
-    IF a = Jupiter AND n IN {5, 9} THEN RETURN TRUE END IF
-    IF a = Saturn AND n IN {3, 10} THEN RETURN TRUE END IF
+    IF a = Mars AND n IN [4, 8] THEN RETURN TRUE END IF
+    IF a = Jupiter AND n IN [5, 9] THEN RETURN TRUE END IF
+    IF a = Saturn AND n IN [3, 10] THEN RETURN TRUE END IF
     RETURN FALSE
 END FUNCTION
 ```
@@ -129,7 +129,7 @@ END FUNCTION
 
 ```
 FUNCTION COMBUST(p, chart, config)
-    IF p IN {Sun, Rahu, Ketu} THEN RETURN FALSE END IF
+    IF p IN [Sun, Rahu, Ketu] THEN RETURN FALSE END IF
     IF chart.planetary_states[p].combust IS PRESENT THEN RETURN chart.planetary_states[p].combust END IF   # T3 audit_A Systemic 3: states first
     SET orb TO COMBUSTION_ORBS[p]
     IF RETROGRADE(p) AND p IN COMBUSTION_ORBS_RETRO THEN SET orb TO COMBUSTION_ORBS_RETRO[p] END IF

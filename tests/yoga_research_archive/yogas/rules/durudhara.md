@@ -77,5 +77,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 
 ## 7. Gaps / owner decisions
 - Saravali 13.3 180 permutations are result-level only (no formation effect).
-- Waning-Moon threshold = G-PRIM-3.
+- RESOLVED (T0 rule / T1 edge): Moon benefic ⇔ 0 ≤ e < 180 (Shukla paksha) — moon_paksha/report.md; primitives P3.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

@@ -70,7 +70,7 @@ index 56eed52..896111d 100644
  
      return aspecting
 diff --git a/astrology/yogas/engine.py b/astrology/yogas/engine.py
-index 89ef2a4..01cbaf0 100644
+index 89ef2a4..c563290 100644
 --- a/astrology/yogas/engine.py
 +++ b/astrology/yogas/engine.py
 @@ -380,7 +380,7 @@ class YogaVerifier:
@@ -165,41 +165,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_harihara_brahma(self, ctx):
          """
-@@ -1816,7 +1812,7 @@ class YogaVerifier:
- 
-         return True
- 
--    def _check_gaja_kesari(self, ctx):
-+    def _check_gaja_kesari(self, ctx, bphs_36_3_gates=False):
-         """
-         Gaja-Kesari Yoga ('Elephant-Lion') - BPHS Ch 36
-         Formation: Jupiter in Kendra (1st, 4th, 7th, or 10th) from Moon, or when they conjoin.
-@@ -1848,16 +1844,18 @@ class YogaVerifier:
-         # NOTE: In Parashara, Moon's relationship with Saturn is NEUTRAL (not Enemy).
-         # So Moon in Capricorn/Aquarius does NOT disqualify Gaja-Kesari.
-         # Only true debilitation (Scorpio) weakens the yoga significantly.
--        moon_dignity = get_planet_dignity("Moon", mon)
--
--        if moon_dignity == "Debilitated":
-+        if self._is_debilitated(ctx, "Moon"):
-             return False  # Moon in Scorpio - yoga significantly weakened
- 
--        # Check Jupiter strength (not debilitated)
--        jup_dignity = get_planet_dignity("Jupiter", jup)
--        if jup_dignity == "Debilitated":
-+        if self._is_debilitated(ctx, "Jupiter"):
-             return False  # Jupiter in Capricorn - yoga nullified
- 
-+        # BPHS 36.3 (par3140.itx l.543-544) "nIchAstArigR^ihair hIne": Jupiter
-+        # free of debilitation, combustion and enemy sign. Option (off: legacy).
-+        # Which friendship ('ari') is meant is open (q17); _enemy_sign default compound.
-+        if bphs_36_3_gates and (self._is_combust("Jupiter", ctx) or self._enemy_sign(ctx, "Jupiter")):
-+            return False
-+
-         return True
- 
-     def _check_kemadruma(self, ctx):
-@@ -1919,40 +1917,38 @@ class YogaVerifier:
+@@ -1919,40 +1915,38 @@ class YogaVerifier:
  
          return True
  
@@ -270,9 +236,12 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_amala(self, ctx):
          """
-@@ -2029,68 +2025,25 @@ class YogaVerifier:
+@@ -2027,70 +2021,30 @@ class YogaVerifier:
+         # All three conditions must be met
+         return lagna_has_malefic and house2_has_malefic and house12_has_malefic
  
-     def _check_dharma_karmadhipati(self, ctx):
+-    def _check_dharma_karmadhipati(self, ctx):
++    def _check_dharma_karmadhipati(self, ctx, one_sided_occupation=True):
          """
 -        Dharma-Karmadhipati Yoga - BPHS
 -        Formation: 9th lord and 10th lord connected through:
@@ -286,7 +255,8 @@ index 89ef2a4..01cbaf0 100644
 -        the perfect alignment of destiny and effort.
 +        Dharma-Karmadhipati - BPHS 34.11, 39.37; Raman 300 Comb.
 +        9th and 10th lords: same planet, conjunction, full mutual aspect, or
-+        exchange. (The former 'mutual kendra/trikona from lagna' test was not
++        exchange, or (34.11 "ekabhe.anyataraH sthitaH", default on) one lord
++        in the other's sign. (The former 'mutual kendra/trikona from lagna' test was not
 +        classical and measured from lagna, not from each other: removed.)
          """
 +        from astrology.utils import SIGN_LORDS
@@ -302,13 +272,15 @@ index 89ef2a4..01cbaf0 100644
 -
 -        # OR Conjunction
 -        if is_conjunct(l9, l10, ctx["planets"]):
--            return True
--
--        # OR Mutual Aspect (7th house mainly or special mutual)
--        if has_mutual_aspect(l9, l10, ctx["planets"]):
 +        if l9 not in pl or l10 not in pl:
 +            return False
 +        if is_conjunct(l9, l10, pl) or has_mutual_aspect(l9, l10, pl):
+             return True
+-
+-        # OR Mutual Aspect (7th house mainly or special mutual)
+-        if has_mutual_aspect(l9, l10, ctx["planets"]):
++        s9, s10 = get_sign(pl[l9]), get_sign(pl[l10])
++        if one_sided_occupation and (SIGN_LORDS[s9] == l10 or SIGN_LORDS[s10] == l9):
              return True
 -
 -        # Get longitudes first
@@ -345,12 +317,11 @@ index 89ef2a4..01cbaf0 100644
 -                return True
 -
 -        return False
-+        s9, s10 = get_sign(pl[l9]), get_sign(pl[l10])
 +        return SIGN_LORDS[s9] == l10 and SIGN_LORDS[s10] == l9
  
      def _check_ubhayachari(self, ctx):
          """
-@@ -2191,92 +2144,182 @@ class YogaVerifier:
+@@ -2191,92 +2145,182 @@ class YogaVerifier:
  
          return True
  
@@ -616,7 +587,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_sunapha(self, ctx):
          # Rule: Any planet (except Sun) in 2nd from Moon.
-@@ -3001,90 +3044,102 @@ class YogaVerifier:
+@@ -3001,90 +3045,102 @@ class YogaVerifier:
  
          return len(occupied_signs) == 7
  
@@ -790,7 +761,7 @@ index 89ef2a4..01cbaf0 100644
          return True
  
      def _check_vishnu(self, ctx):
-@@ -3721,94 +3776,55 @@ class YogaVerifier:
+@@ -3721,94 +3777,55 @@ class YogaVerifier:
  
          return l7_house in [6, 8, 12]
  
@@ -934,7 +905,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_jaimini_ak_amk(self, ctx):
          return self._check_jaimini_karaka_relation("Atmakaraka", "Amatyakaraka", ctx)
-@@ -3816,8 +3832,33 @@ class YogaVerifier:
+@@ -3816,8 +3833,33 @@ class YogaVerifier:
      def _check_jaimini_ak_dk(self, ctx):
          return self._check_jaimini_karaka_relation("Atmakaraka", "Darakaraka", ctx)
  
@@ -970,7 +941,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_jaimini_amk_pk(self, ctx):
          return self._check_jaimini_karaka_relation("Amatyakaraka", "Putrakaraka", ctx)
-@@ -3831,7 +3872,7 @@ class YogaVerifier:
+@@ -3831,7 +3873,7 @@ class YogaVerifier:
              return False
          p1 = k.get(k1_name)
          p2 = k.get(k2_name)
@@ -979,7 +950,7 @@ index 89ef2a4..01cbaf0 100644
              return False
  
          # Check Conjunction
-@@ -3868,96 +3909,6 @@ class YogaVerifier:
+@@ -3868,96 +3910,6 @@ class YogaVerifier:
  
          return False
  
@@ -1076,7 +1047,7 @@ index 89ef2a4..01cbaf0 100644
      def _check_manipravala(self, ctx):
          # Rule: Benefics and Malefics in specific sequence (2, 3, 4, etc.) from Atmakaraka or Lagna.
          # "Manipravala" implies alternation or sequence.
-@@ -4069,33 +4020,41 @@ class YogaVerifier:
+@@ -4069,33 +4021,43 @@ class YogaVerifier:
  
          return False
  
@@ -1124,9 +1095,11 @@ index 89ef2a4..01cbaf0 100644
 +            return False
 +        d2 = get_sign_lord(get_sign(pl[d1]))
 +        cands = [d2]
-+        # JP 7.156 (Sastri Vol I): "the lord of the Navamsa occupied by the lord
-+        # of the secondly found Rasi" = navamsa lord of D2 (default).
-+        # navamsa_of="D1": earlier reading of Sanskrit "tad-amsha-natha".
++        # JP 7.156 (e-text l.1956 "...sthAneshvaro vA.api tadaMshanAdhaH"):
++        # default navamsa_of="D2" follows Sastri's English ("the lord of the
++        # Navamsa occupied by the lord of the secondly found Rasi").
++        # navamsa_of="D1": ALTERNATE parse of "tad-" (referring to the
++        # rashinatha) - grammatically possible, not wrong (red-team C2-1).
 +        src = d1 if navamsa_of == "D1" else d2
 +        if src in pl:
 +            d9 = ctx.get("charts", {}).get("D9", {})
@@ -1143,7 +1116,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_trimurti_yoga(self, ctx):
          """
-@@ -4351,8 +4310,7 @@ class YogaVerifier:
+@@ -4351,8 +4313,7 @@ class YogaVerifier:
                  return False
  
              # Dignity
@@ -1153,7 +1126,7 @@ index 89ef2a4..01cbaf0 100644
                  return False
  
          return True
-@@ -4380,8 +4338,7 @@ class YogaVerifier:
+@@ -4380,8 +4341,7 @@ class YogaVerifier:
              if not (check_kendra(h) or check_trikona(h)):
                  return False
  
@@ -1163,7 +1136,7 @@ index 89ef2a4..01cbaf0 100644
                  return False
  
          return True
-@@ -4548,47 +4505,6 @@ class YogaVerifier:
+@@ -4548,47 +4508,6 @@ class YogaVerifier:
          # Rule: Conjunction of Jupiter and Venus.
          return is_conjunct("Jupiter", "Venus", ctx["planets"])
  
@@ -1211,11 +1184,31 @@ index 89ef2a4..01cbaf0 100644
      def _check_upapada(self, ctx):
          """
          Upapada Yoga - Jaimini System
-@@ -4645,6 +4561,146 @@ class YogaVerifier:
+@@ -4645,6 +4564,189 @@ class YogaVerifier:
          # Rule: Conjunction of Jupiter and Sun. (Found).
          return is_conjunct("Jupiter", "Sun", ctx["planets"])
  
-+    # ---------------- Argala family (JUS 1.1 argala sutras; Rangacharya) ----------------
++    # ---------------- Argala family ----------------
++    # DEFAULT IS NON-ARSHA: formation rules follow I. Rangacharya (modern;
++    # Lessons in Jaimini Astrology 3-4 / Argala Application 1). No Arsha verse
++    # was found for either these rules or the pre-audit engine rules (red-team
++    # C_v2 C2-8; no typed JUS e-text exists). school="legacy" (Subhargala:
++    # "legacy_lagna", Padargala: "legacy_ak") reproduces the pre-audit engine
++    # rule at commit b797f46 - itself unsourced (repo's own extraction).
++    _ARGALA_SOURCE = "Rangacharya (modern, non-Arsha)"
++
++    def _legacy_argala_from_sign_class(self, ctx, signs, need_all):
++        """Pre-audit rule (b797f46): any planet in one of `signs` with planets in
++        all (need_all) / any of the 2nd, 4th, 11th from it."""
++        pl = ctx["planets"]
++        for p, lon in pl.items():
++            s0 = get_sign(lon)
++            if s0 not in signs:
++                continue
++            hits = [any(get_sign(l) == (s0 + h - 1) % 12 for l in pl.values()) for h in (2, 4, 11)]
++            if all(hits) if need_all else any(hits):
++                return True
++        return False
 +    def _argala_ap_order(self, ctx, p):
 +        """Order (0-6) of p as an aspecting planet (A.P.) - I. Rangacharya,
 +        Lessons in Jaimini Astrology 3 / Argala Application 1 (modern):
@@ -1298,12 +1291,15 @@ index 89ef2a4..01cbaf0 100644
 +    def _check_subhargala(self, ctx, school="rangacharya", min_order=1,
 +                          reverse_even="also", strict_vacant=False, rahu_spoils=True):
 +        """
-+        Subhargala - JUS 1.3.23 "shubhargale dhanasamriddhih" (sutra quoted in
-+        Rangacharya, Argala Application 1); formation rules per Rangacharya
-+        (modern): from any aspecting planet (order >= min_order), at least one
-+        unobstructed argala of any category (see _argala_formed).
-+        school="legacy_lagna": old code - a benefic in 2/4/11 from Lagna.
++        Subhargala. NAME: JUS 1.3.23 "shubhargale dhanasamriddhih" (as quoted by
++        Rangacharya; no typed JUS e-text available). FORMATION (default,
++        NON-ARSHA - Rangacharya, modern): from any aspecting planet (order >=
++        min_order), at least one unobstructed argala of any category.
++        school="legacy_lagna" (alias "legacy"): pre-audit engine rule (b797f46,
++        unsourced) - a natural benefic in 2/4/11 from Lagna.
 +        """
++        if school == "legacy":
++            school = "legacy_lagna"
 +        if school == "legacy_lagna":
 +            return self._check_argala(ctx, from_point="Lagna", nature="Benefic")
 +        for _p, f in self._argala_iter(ctx, min_order, reverse_even, strict_vacant, rahu_spoils):
@@ -1319,31 +1315,51 @@ index 89ef2a4..01cbaf0 100644
 +        return False
 +
 +    def _check_poornargala(self, ctx, min_order=4, reverse_even="also",
-+                           strict_vacant=False, rahu_spoils=True):
-+        """Poornargala - Rangacharya, Lessons in Jaimini Astrology 4 (modern;
++            strict_vacant=False, rahu_spoils=True, school="rangacharya"):
++        """Poornargala - DEFAULT NON-ARSHA: Rangacharya, Lessons in Jaimini Astrology 4 (modern;
 +        no Arsha verse names it - searched BPHS, JUS, PD, JP, Saravali, HS):
 +        Yogada (A.P. order >= 4) in a movable sign with all three primary
-+        argalas (2, 4, 11) unobstructed."""
++        argalas (2, 4, 11) unobstructed.
++        school="legacy": pre-audit engine rule (b797f46, unsourced): any planet
++        in a movable sign with planets in all of 2/4/11 from it."""
++        if school == "legacy":
++            return self._legacy_argala_from_sign_class(ctx, MOVABLE_SIGNS, True)
++        if school != "rangacharya":
++            raise ValueError(school)
 +        return self._argala_named(ctx, MOVABLE_SIGNS, 3, min_order, reverse_even, strict_vacant, rahu_spoils)
 +
 +    def _check_tripadargala(self, ctx, min_order=4, reverse_even="also",
-+                            strict_vacant=False, rahu_spoils=True):
-+        """Tripadargala - Rangacharya Lesson 4 (modern): Yogada in a fixed sign
-+        with at least two unobstructed primary argalas."""
++            strict_vacant=False, rahu_spoils=True, school="rangacharya"):
++        """Tripadargala - DEFAULT NON-ARSHA: Rangacharya Lesson 4 (modern): Yogada in a fixed sign
++        with at least two unobstructed primary argalas.
++        school="legacy": pre-audit engine rule (b797f46, unsourced): any planet
++        in a fixed sign with planets in all of 2/4/11 from it."""
++        if school == "legacy":
++            return self._legacy_argala_from_sign_class(ctx, FIXED_SIGNS, True)
++        if school != "rangacharya":
++            raise ValueError(school)
 +        return self._argala_named(ctx, FIXED_SIGNS, 2, min_order, reverse_even, strict_vacant, rahu_spoils)
 +
 +    def _check_ardhargala(self, ctx, min_order=4, reverse_even="also",
-+                          strict_vacant=False, rahu_spoils=True):
-+        """Ardhargala - Rangacharya Lesson 4 (modern): Yogada in a dual sign
-+        with at least one unobstructed primary argala."""
++            strict_vacant=False, rahu_spoils=True, school="rangacharya"):
++        """Ardhargala - DEFAULT NON-ARSHA: Rangacharya Lesson 4 (modern): Yogada in a dual sign
++        with at least one unobstructed primary argala.
++        school="legacy": pre-audit engine rule (b797f46, unsourced): any planet
++        in a dual sign with planets in any of 2/4/11 from it."""
++        if school == "legacy":
++            return self._legacy_argala_from_sign_class(ctx, DUAL_SIGNS, False)
++        if school != "rangacharya":
++            raise ValueError(school)
 +        return self._argala_named(ctx, DUAL_SIGNS, 1, min_order, reverse_even, strict_vacant, rahu_spoils)
 +
 +    def _check_padargala(self, ctx, min_order=4, reverse_even="also",
 +                         strict_vacant=False, rahu_spoils=True, school="rangacharya"):
 +        """Padargala - Rangacharya Lesson 4 (modern): from a Yogada, a benefic
 +        (or exalted malefic) in the 5th or 9th with the other trine vacant.
-+        school="legacy_ak": old code - any planet in 2/4/11 from AK."""
-+        if school == "legacy_ak":
++        DEFAULT NON-ARSHA (Rangacharya, modern).
++        school="legacy_ak" (alias "legacy"): pre-audit engine rule (b797f46,
++        unsourced) - any planet in 2/4/11 from AK."""
++        if school in ("legacy_ak", "legacy"):
 +            k = ctx.get("karakas") or {}
 +            ak = k.get("Atmakaraka")
 +            pl = ctx["planets"]
@@ -1358,13 +1374,14 @@ index 89ef2a4..01cbaf0 100644
      def _check_argala(self, ctx, from_point="Lagna", nature="Benefic"):
          # Helper for Subhargala
          if from_point == "Lagna":
-@@ -4746,40 +4802,45 @@ class YogaVerifier:
+@@ -4746,40 +4848,50 @@ class YogaVerifier:
  
          return False
  
 -    def _check_kendra_kona_rajayoga(self, ctx):
 -        # Kendra/Kona Rajayoga: Kendra Lord and Trikona Lord conjunct or mutually aspect.
-+    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=False):
++    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=False,
++                                    one_sided_occupation=True):
 +        """
 +        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).
 +        Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);
@@ -1372,6 +1389,8 @@ index 89ef2a4..01cbaf0 100644
 +        Kendra lord (1,4,7,10) and trikona lord (1,5,9) related by:
 +          exchange, conjunction, full mutual graha drishti, or the trikona lord
 +          placed in a kendra / kendra lord in a trikona (34.11-12).
++        34.11 "ekabhe.anyataraH sthitaH": one lord occupying the other's sign
++          (one_sided_occupation=True default; False = pre-C27 behaviour).
 +        34.13: one planet owning a kendra AND a trikona (yogakaraka) suffices.
 +        34.15: a lord that also owns 6/8/12 does not confer the yoga by
 +          relation alone (Lagna lord exempt).
@@ -1426,6 +1445,8 @@ index 89ef2a4..01cbaf0 100644
 -                if lord_k == tl and lord_t == kl:
 +                if SIGN_LORDS[sk] == tl and SIGN_LORDS[st] == kl:
 +                    return True
++                if one_sided_occupation and (SIGN_LORDS[sk] == tl or SIGN_LORDS[st] == kl):
++                    return True  # BPHS 34.11 "anyataraH"
 +                hk = get_house_num_from_lagna(sk, asc)
 +                ht = get_house_num_from_lagna(st, asc)
 +                if use_placement and (ht in (4, 7, 10) or hk in (5, 9)):
@@ -1434,7 +1455,7 @@ index 89ef2a4..01cbaf0 100644
          return False
  
      def _check_karakamsa_guru(self, ctx):
-@@ -4842,10 +4903,10 @@ class YogaVerifier:
+@@ -4842,10 +4954,10 @@ class YogaVerifier:
          # Agni Marutha Yoga: Conjunction of Mars and Saturn.
          mars = ctx["planets"].get("Mars")
          saturn = ctx["planets"].get("Saturn")
@@ -1447,7 +1468,7 @@ index 89ef2a4..01cbaf0 100644
          smars = get_sign(mars)
          ssaturn = get_sign(saturn)
  
-@@ -4964,38 +5025,6 @@ class YogaVerifier:
+@@ -4964,38 +5076,6 @@ class YogaVerifier:
      # TRIPADARGALA (Jaimini Raja Yoga)
      # Rule: Yogada in Fixed sign receiving benefic Argalas.
      # =========================================================================
@@ -1486,7 +1507,7 @@ index 89ef2a4..01cbaf0 100644
      def _check_garga_auspicious_jupiter_lagna(self, ctx):
          """
          Rule: Jupiter in Lagna; Mars NOT in 7th; Venus NOT in 8th; Sun NOT in 9th.
-@@ -6438,7 +6467,8 @@ class YogaVerifier:
+@@ -6438,7 +6518,8 @@ class YogaVerifier:
          rah = ctx["planets"].get("Rahu")
          jup = ctx["planets"].get("Jupiter")
  
@@ -1496,7 +1517,7 @@ index 89ef2a4..01cbaf0 100644
              return False
  
          return (
-@@ -7230,10 +7260,8 @@ class YogaVerifier:
+@@ -7230,10 +7311,8 @@ class YogaVerifier:
          )
  
      def _check_karmadhipati(self, ctx):
@@ -1509,7 +1530,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_bhagya_yoga(self, ctx):
          l9 = get_house_lord(9, ctx["asc_sign"])
-@@ -7247,122 +7275,99 @@ class YogaVerifier:
+@@ -7247,122 +7326,99 @@ class YogaVerifier:
          return is_conjunct(l2, l5, ctx["planets"])
  
      def _check_indra_yoga(self, ctx):
@@ -1705,7 +1726,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_kashyapa_dhana(self, ctx):
          # Rule: Saturn and Venus planetary pair (Conjunction or Mutual Aspect).
-@@ -7407,73 +7412,75 @@ class YogaVerifier:
+@@ -7407,73 +7463,75 @@ class YogaVerifier:
          return False
  
      def _check_parama_raja(self, ctx):
@@ -1714,6 +1735,13 @@ index 89ef2a4..01cbaf0 100644
 +
 +    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False,
 +                              school="phaladeepika"):
++        """
++        Harsha (6), Sarala (8), Vimala (12).
++        Default: lord of the n-th house in 6/8/12 from Lagna
++          [PD 6.57; Raman 300 Comb. 1947 #109-111].
++        Option require_malefic_on_bhava: additionally the n-th bhava is
++          occupied or graha-aspected by a natural malefic (alternate reading
++          of PD 6.57 by some translators).
          """
 -        Parama Raja Yoga (Jaimini)
 -        Rule: ONE planet aspects Janma Lagna, Hora Lagna, and Ghatika Lagna via Jaimini Rashi Drishti.
@@ -1779,13 +1807,6 @@ index 89ef2a4..01cbaf0 100644
 -            p_aspects.add(p_sign)  # Include presence
 -
 -            if targets.issubset(p_aspects):
-+        Harsha (6), Sarala (8), Vimala (12).
-+        Default: lord of the n-th house in 6/8/12 from Lagna
-+          [PD 6.57; Raman 300 Comb. 1947 #109-111].
-+        Option require_malefic_on_bhava: additionally the n-th bhava is
-+          occupied or graha-aspected by a natural malefic (alternate reading
-+          of PD 6.57 by some translators).
-+        """
 +        from astrology.horoscope.aspects import get_graha_drishti_houses
 +        pl = ctx["planets"]
 +        asc = ctx["asc_sign"]
@@ -1804,9 +1825,9 @@ index 89ef2a4..01cbaf0 100644
 +                continue
 +            s = get_sign(pl[m])
 +            if s == target or ((target - s) % 12) + 1 in get_graha_drishti_houses(m):
-+                return True
+                 return True
 +        return False
-+
+ 
 +    def _check_viparita_uk(self, ctx, only_house=None):
 +        """
 +        Viparita Rajayoga - Uttara Kalamrita 4.22 (P.S. Sastri tr., library copy):
@@ -1823,10 +1844,10 @@ index 89ef2a4..01cbaf0 100644
 +
 +        def rel(a, b):
 +            if is_conjunct(a, b, pl) or has_mutual_aspect(a, b, pl):
-                 return True
++                return True
 +            sa, sb = get_sign(pl[a]), get_sign(pl[b])
 +            return SIGN_LORDS[sa] == b and SIGN_LORDS[sb] == a
- 
++
 +        allowed = {6: (8, 12), 8: (6, 12), 12: (6, 8)}
 +        for h in ([only_house] if only_house else (6, 8, 12)):
 +            p = L[h]
@@ -1845,7 +1866,7 @@ index 89ef2a4..01cbaf0 100644
          return False
  
      def _check_vipareeta_raja(self, l_house, ctx):
-@@ -8215,32 +8222,8 @@ class YogaVerifier:
+@@ -8215,32 +8273,8 @@ class YogaVerifier:
          }
  
      def _check_parijata_yoga(self, ctx):
@@ -1880,7 +1901,7 @@ index 89ef2a4..01cbaf0 100644
  
      def _check_shakti_pravrajya(self, ctx):
          """Shakti Pravrajya Yoga: 4+ planets in one house AND Moon conjunct/aspected by Saturn."""
-@@ -8419,7 +8402,7 @@ class YogaVerifier:
+@@ -8419,7 +8453,7 @@ class YogaVerifier:
              if not (check_kendra(h) or check_trikona(h) or h == 2):
                  return False
              dig = get_planet_dignity(p, planets[p])
@@ -1889,7 +1910,7 @@ index 89ef2a4..01cbaf0 100644
                  return False
              details[p] = {"house": h, "dignity": dig}
          return {
-@@ -8442,7 +8425,7 @@ class YogaVerifier:
+@@ -8442,7 +8476,7 @@ class YogaVerifier:
          jup_h = get_house_num_from_lagna(get_sign(jup), asc_sign)
          if rahu_h != 6 or not check_kendra(jup_h):
              return False
@@ -1898,7 +1919,7 @@ index 89ef2a4..01cbaf0 100644
              return False
          return {
              "rahu_house": 6,
-@@ -9018,39 +9001,46 @@ class YogaVerifier:
+@@ -9018,39 +9052,46 @@ class YogaVerifier:
  
      # --- Group 8: Gauri ---
  

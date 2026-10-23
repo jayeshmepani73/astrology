@@ -1,5 +1,5 @@
 # hamsa yoga  (batch A)
-- **Status:** DEFINED (T0 placement; strength node T1/T4)
+- **Status:** DEFINED (T0)
 - **Engine method / dispatch (audit):** _check_mahapurusha (single implementation, audit_A 0004)
 - **Primitives used:** PRESENT, SIGN, HOUSE_FROM, KENDRA, OWN/EXALTED/MOOLATRIKONA, COMBUST, RETROGRADE, STRONG_MAHAPURUSHA (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -12,13 +12,15 @@
 | lon_moon | only if mahapurusha_from_moon | INPUT_MISSING |
 | lon_sun | COMBUST | if mahapurusha_combust_gate: INPUT_MISSING |
 | planetary_states (combust, retrograde, speed) | COMBUST / RETROGRADE | fallback to P5 orb computation; if lon_sun missing → INPUT_MISSING |
+| shadbala (virupas) of the planet | STRONG (q09) | INPUT_MISSING when strength_mode = shadbala |
 
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | mahapurusha_from_moon | FALSE (kendra from Lagna only) | TRUE: kendra from Lagna OR Moon | PD 6.4 [V] (audit_A) — T0 alt |
-| mahapurusha_combust_gate | TRUE (combust ⇒ not "bali") | FALSE | BPHS 75.1 [S] "balibhih" operationalised; owner decision audit_A open 2 — T4 |
+| mahapurusha_combust_gate | FALSE | TRUE (combust ⇒ not "bali") | option per red-team A-12 — T1 |
 | include_moolatrikona | TRUE | FALSE | JP 7.59 [V]; no practical effect (every MT sign is also own) — T0 |
+| strength_mode | "shadbala" (STRONG: BPHS 27.32-33 minimums) | "positional"; "none" (kendra+dignity only) | q09 — T0 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -55,6 +57,8 @@ FUNCTION EVALUATE_HAMSA(chart, config, mode)
 END FUNCTION
 # The combust gate is a FORMATION condition ("balibhih"), not a cancellation: it runs in both modes.
 # No cancellation verse exists in the input set; WITH = WITHOUT.
+# Recheck 2026-10-23: STRONG_MAHAPURUSHA(p) = STRONG(p) (shadbala ≥ BPHS 27.32-33 minimum, q09);
+#   AND NOT COMBUST(p) only if config.mahapurusha_combust_gate = TRUE.
 ```
 
 ## 5. Decision table (every terminal path)
@@ -82,7 +86,7 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lon_jupiter missing | P8 → HAMSA.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- BPHS 75.1 read only via secondary quotes (audit_A open 5).
-- Combust gate default is an owner decision (audit_A open 2).
-- Orb value: G-PRIM-1.
+- RECHECK: BPHS Santhanam OCR is in the library (yoga_sources/bphs); Mahapurusha chapter located — tier stays T0 for the kendra+own/exalted rule.
+- RESOLVED (T0): "bali/balishtha" = STRONG(p) by BPHS 27.32-33 shadbala minimums (q09); combust gate is an option (default FALSE).
+- RESOLVED (T0): combustion orbs from Surya Siddhanta 9.6-9 (P5, q16).
 - No dignity cancellation (e.g. neecha-bhanga interplay) in source; none modelled.

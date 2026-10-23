@@ -10,7 +10,9 @@
 | AK, PK identities and longitudes | formation | INPUT_MISSING |
 
 ## 2. Configuration options (named alternates)
-None — no text in the input set gives an alternate.
+| Option | Default (Arsha unless stated) | Alternates | Basis |
+|---|---|---|---|
+| karaka_scheme | 7 | 8 | BPHS 32.1-2 (Santhanam l.22685) — T0 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -47,5 +49,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing | PK unknown | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Karaka scheme G-PRIM-2.
+- RESOLVED (T0): 7 karakas default (BPHS 32.1 own wording); 8 and 7_rahu_on_tie options (q18 prefers 8 — conflict recorded).
 - Qualifier sweep (audit_C "Qualifiers asked for"): no verse fetched for these yogas (BPHS 34/36/39/40, PD 6.57 & 7.26-30, JP 7.13 & 7.156, JUS 1.3.24/31-36, Raman) states retrograde, combustion, orb, nakshatra/pada, avastha or shadbala thresholds; none modelled. Only qualifiers found: PD 7.28 (strength+), BPHS 34.15 (dual evil lordship), UK 4.22 (no link with other lords).

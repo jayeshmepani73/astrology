@@ -1,5 +1,5 @@
 # chandra mouleeswara yoga  (batch A)
-- **Status:** NO SOURCE in input set (Unverifiable) — rule recorded from engine DB only; config default = NOT_EVALUABLE
+- **Status:** DEFINED (T2)
 - **Engine method / dispatch (audit):** _check_chandra_mouleeswara (0018 0.0 fix)
 - **Primitives used:** JOINED, HOUSE_FROM, TRIKONA (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -15,43 +15,50 @@
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
 | allow_unsourced_rules | FALSE (return NOT_EVALUABLE_NO_SOURCE) | TRUE (evaluate the DB rule, tier T3) | owner — no verse found |
+| chandra_mouleeswara_rule | "bnn" (Moon in Leo with Ketu) | "db" (Jupiter, Moon, Ketu in one sign; T3) | Bhrigu Nandi Nadi (R.G. Rao) OCR l.15520 "If the Moon be in Leo with Ketu, then he will have Chandramouli Yoga" — T2 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
 | 1 | DB rule: Jupiter, Moon and Ketu in the same sign | T3 (no source) | audit_A row 26 (BNN per DB) |
 | 2 | Classical source | no source | BNN / Atri searched, not found (audit_A source table). |
+| 3 | Moon in Leo with Ketu | T2 | Bhrigu Nandi Nadi OCR l.15520 (yoga_sources/nadi_bhrigu_nandi) |
 
 ## 4. Pseudocode
 
 ```
 FUNCTION EVALUATE_CHANDRA_MOULEESWARA(chart, config, mode)
-    IF config.allow_unsourced_rules = FALSE THEN RETURN RESULT("NOT_EVALUABLE_NO_SOURCE", FALSE, "Jupiter, Moon and Ketu in the same sign", "CHANDRA_MOULEESWARA.P0") END IF
-    IF NOT PRESENT(lon_jupiter) OR NOT PRESENT(lon_moon) OR NOT PRESENT(lon_ketu) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "CHANDRA_MOULEESWARA.P1") END IF
-    IF SIGN(lon_jupiter) = SIGN(lon_moon) AND SIGN(lon_moon) = SIGN(lon_ketu) THEN RETURN RESULT("FORMED", TRUE, SIGN(lon_moon), "CHANDRA_MOULEESWARA.P2") END IF
+    IF NOT PRESENT(lon_moon) OR NOT PRESENT(lon_ketu) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "CHANDRA_MOULEESWARA.MISSING") END IF
+    IF config.chandra_mouleeswara_rule = "bnn" THEN
+        IF SIGN(lon_moon) = 4 AND SIGN(lon_ketu) = 4 THEN RETURN RESULT("FORMED", TRUE, "Moon+Ketu in Leo (BNN)", "CHANDRA_MOULEESWARA.B1") END IF
+        RETURN RESULT("NOT_FORMED", FALSE, "", "CHANDRA_MOULEESWARA.B2")
+    END IF
+    IF config.allow_unsourced_rules = FALSE THEN RETURN RESULT("NOT_EVALUABLE_NO_SOURCE", FALSE, "db rule", "CHANDRA_MOULEESWARA.P0") END IF
+    IF NOT PRESENT(lon_jupiter) THEN RETURN RESULT("INPUT_MISSING", FALSE, "jupiter", "CHANDRA_MOULEESWARA.MISSING") END IF
+    IF SIGN(lon_jupiter) = SIGN(lon_moon) AND SIGN(lon_moon) = SIGN(lon_ketu) THEN RETURN RESULT("FORMED", TRUE, "DB rule (T3)", "CHANDRA_MOULEESWARA.P2") END IF
     RETURN RESULT("NOT_FORMED", FALSE, "", "CHANDRA_MOULEESWARA.P3")
 END FUNCTION
-# No cancellation is attested. WITH = WITHOUT.
 ```
 
 ## 5. Decision table (every terminal path)
 | Path | Conditions (in priority order) | Mode | RESULT |
 |---|---|---|---|
-| CHANDRA_MOULEESWARA.P0 | allow_unsourced_rules = FALSE | both | NOT_EVALUABLE_NO_SOURCE |
-| CHANDRA_MOULEESWARA.P1 | inputs missing | both | INPUT_MISSING |
-| CHANDRA_MOULEESWARA.P2 | DB rule true | both | FORMED (T3) |
-| CHANDRA_MOULEESWARA.P3 | DB rule false | both | NOT_FORMED |
+| CHANDRA_MOULEESWARA.MISSING | Moon or Ketu missing | both | INPUT_MISSING |
+| CHANDRA_MOULEESWARA.B1 | bnn: Moon and Ketu in Leo | both | FORMED (T2) |
+| CHANDRA_MOULEESWARA.B2 | bnn: otherwise | both | NOT_FORMED |
+| CHANDRA_MOULEESWARA.P0 | db rule, allow FALSE | both | NOT_EVALUABLE_NO_SOURCE |
+| CHANDRA_MOULEESWARA.P2 | db: Ju, Mo, Ke same sign | both | FORMED (T3) |
+| CHANDRA_MOULEESWARA.P3 | db: otherwise | both | NOT_FORMED |
 
 ## 6. Edge-case tests with hand traces
 Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are placed so as not to interfere and are stated in the trace when relevant.
 
 | Test | Category | Chart | Hand trace | Expected WITHOUT | Expected WITH |
 |---|---|---|---|---|---|
-| T1 | default | any | no source | NOT_EVALUABLE_NO_SOURCE | same |
-| T2 | 0.0 present | allow TRUE; Jupiter 0.0, Moon 5, Ketu 29.99 | all sign 0; 0.0 not missing | FORMED P2 | same |
-| T3 | cusp | Ketu 30.0 | sign 1 | NOT_FORMED | same |
-| T4 | missing | Ketu missing | P1 | INPUT_MISSING | INPUT_MISSING |
+| T1 | construct | Moon 125.0 Leo, Ketu 130.0 Leo | SIGN 4 = 4 → B1 | FORMED | FORMED (no cancellation in source) |
+| T2 | 0° boundary | Moon 120.0 (Leo 0°), Ketu 149.999 | both sign 4 → B1 | FORMED | FORMED |
+| T3 | DB-only chart | Moon, Ketu, Jupiter all in Cancer (90-119) | bnn: Moon not in Leo → B2 | NOT_FORMED | NOT_FORMED |
+| T4 | missing | Ketu absent | P8 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Owner must supply a verse or drop the yoga.
-- BNN / Atri searched, not found (audit_A source table).
+- BNN is a Nadi (R.G. Rao English); results-level "father a wanderer" — formation T2. DB rule differs (Jupiter added) and is the T3 option.

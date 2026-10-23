@@ -75,6 +75,6 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T9 | missing other graha | Saturn missing | P0b (not treated as absent) | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Sunapha/Anapha exclusivity: whether Sunapha requires the 12th to be EMPTY (else Durudhara) is implied by the three-way BPHS 37.7-10 split; T1. Engine reports Durudhara separately — confirm whether Sunapha/Anapha should also fire when Durudhara fires (default here: NO, mutually exclusive).
-- Waning-Moon threshold = G-PRIM-3.
+- RESOLVED (T1): mutually exclusive with Durudhara (default) — BPHS 37.7-10 three-way split names Durudhara when both 2nd and 12th are occupied; option keeps the non-exclusive reading.
+- RESOLVED (T0 rule / T1 edge): Moon benefic ⇔ 0 ≤ e < 180 (Shukla paksha) — moon_paksha/report.md; primitives P3.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

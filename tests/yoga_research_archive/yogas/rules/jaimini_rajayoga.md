@@ -14,8 +14,9 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| jaimini_ry_mode | "all": one graha whose rashi drishti covers Janma L, HL and GL | "any": aspects Lagna OR HL OR GL (BPHS 39.12, Santhanam English) | audit_C §16 — T4 |
+| jaimini_ry_mode | "any" | "all" | resolved T1 |
 | jaimini_occupation_counts | FALSE | TRUE (not in text) | audit_C §16 — no source |
+| karaka_scheme | 7 | 8 | BPHS 32.1-2 (Santhanam l.22685) — T0 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -60,6 +61,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T4 | production defect | special_lagnas absent | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- G1 wiring in main.py (C14).
-- Mode all vs any — owner.
+- RESOLVED (T1): "any" pair default (each JUS pair is an independent sutra); "all" option.
 - Qualifier sweep (audit_C "Qualifiers asked for"): no verse fetched for these yogas (BPHS 34/36/39/40, PD 6.57 & 7.26-30, JP 7.13 & 7.156, JUS 1.3.24/31-36, Raman) states retrograde, combustion, orb, nakshatra/pada, avastha or shadbala thresholds; none modelled. Only qualifiers found: PD 7.28 (strength+), BPHS 34.15 (dual evil lordship), UK 4.22 (no link with other lords).

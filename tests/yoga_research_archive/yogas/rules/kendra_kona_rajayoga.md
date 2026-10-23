@@ -13,9 +13,10 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| evil_houses | {6,8,12} | {3,6,8,11,12} | BPHS 34.15 scope unverifiable (audit_C §3, C17) — T4 |
-| kk_use_placement | TRUE (tl in kendra or kl in trikona counts) | FALSE | BPHS 34.11-12 (audit_C) — T0; C17 |
+| evil_houses | {6,8,12} | {3,6,8,11,12} | BPHS 34.15 (Santhanam OCR l.24005) — T1 (resolved) |
+| kk_use_placement | FALSE | TRUE (trikona lord in kendra or vice versa) | red-team C-5 Unverified in vedicpupil Sanskrit; Santhanam English 34.11-12 (OCR l.23964-23966) does include it — T4→ default textually-closest Sanskrit (FALSE), T2 option |
 | kk_lagna_lord_exempt | TRUE | FALSE | audit_C §3 "L1 exempt" — T1 |
+| kk_mt_override | FALSE | TRUE (Santhanam note: if the kendra/trikona sign is the lord's moolatrikona the evil lordship is suppressed) | Santhanam note on 34.15 — T2 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -25,6 +26,7 @@
 | 3 | exclusion: either owns an evil house (L1 exempt) | T0 rule / T4 scope | BPHS 34.15 |
 | 4 | extra readings 39.33-34, 39.37 | T0 (recorded, not separate gates) | audit_C §3 |
 | 5 | graha drishti incl. special | T3 | P4.1 |
+| 6 | Evil-lord exclusion | T0 | BPHS 34.15 (Santhanam OCR l.24005-24012; red-team C-4) |
 
 ## 4. Pseudocode
 
@@ -73,6 +75,6 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → KK.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- 34.15 evil-house scope (3/11?) — owner.
+- RESOLVED (T0/T1): BPHS 34.15 (Santhanam OCR l.24005-24012) — "evil house" = 6/8/12 by default (Santhanam note on Moola-trikona override added as option kk_mt_override); 3/11 is option.
 - L1 counts as both kendra and trikona lord; whether L1 alone pairs with itself — excluded (kl≠tl).
 - Qualifier sweep (audit_C "Qualifiers asked for"): no verse fetched for these yogas (BPHS 34/36/39/40, PD 6.57 & 7.26-30, JP 7.13 & 7.156, JUS 1.3.24/31-36, Raman) states retrograde, combustion, orb, nakshatra/pada, avastha or shadbala thresholds; none modelled. Only qualifiers found: PD 7.28 (strength+), BPHS 34.15 (dual evil lordship), UK 4.22 (no link with other lords).

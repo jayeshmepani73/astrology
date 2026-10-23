@@ -18,7 +18,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Pattern: occupied = {1,2,3,4} | T0 | BPHS 35.13; BJ 12.7 |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
@@ -28,7 +28,7 @@
 ```
 FUNCTION EVALUATE_YUPA(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "YUPA.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     IF config.akriti_reading = "subset" THEN
         IF occupied IS SUBSET OF [1,2,3,4] THEN RETURN RESULT("FORMED", TRUE, "subset of [1,2,3,4] (alt)", "YUPA.S1") END IF
         RETURN RESULT("NOT_FORMED", FALSE, occupied, "YUPA.N")

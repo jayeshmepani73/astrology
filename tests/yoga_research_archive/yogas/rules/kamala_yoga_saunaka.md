@@ -18,7 +18,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Pattern: occupied = {1,4,7,10} | T0 | DB rule; Brihat Saunaka Hora UNVERIFIED (audit_B) |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
@@ -28,7 +28,7 @@
 ```
 FUNCTION EVALUATE_KAMALA_SAUNAKA(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "KAMALA_SAUNAKA.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     IF config.akriti_reading = "subset" THEN
         IF occupied IS SUBSET OF [1,4,7,10] THEN RETURN RESULT("FORMED", TRUE, "subset of [1,4,7,10] (alt)", "KAMALA_SAUNAKA.S1") END IF
         RETURN RESULT("NOT_FORMED", FALSE, occupied, "KAMALA_SAUNAKA.N")
@@ -60,5 +60,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | Moon missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Brihat Saunaka Hora not found — citation is "no source"; routed to Kamala logic.
+- SOURCE GAP: Brihat Saunaka Hora not found on archive.org (yoga_sources/index.md "Not found"); routed to Kamala.
 - Qualifier sweep (audit_B Task 3): no text in BPHS 35/36, BJ 12, Saravali 21, JP 7, PD 6, HS 19, Raman 71–107 attaches retrograde, combustion, debilitation, strength, degree, aspect, nakshatra/pada or dasha conditions to any Nabhasa yoga or Subha; none are modelled and tests pin that planetary_states are ignored. Results operate in all dashas (BPHS 35.50; Saravali 21.20).

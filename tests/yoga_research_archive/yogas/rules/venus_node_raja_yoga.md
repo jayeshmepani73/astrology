@@ -55,5 +55,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | allow TRUE; lagna missing | P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Owner must supply a verse or drop the yoga.
-- Option venus_node_variant ("code" default / "db") — both unsourced.
+- SOURCE GAP (not an owner decision): no verse in the library after the recheck (yoga_headings grep 2026-10-23). Default NOT_EVALUABLE_NO_SOURCE; DB rule kept as option allow_unsourced_rules (T3).
+- SOURCE GAP: both variants unsourced; default "code" kept behind allow_unsourced_rules.

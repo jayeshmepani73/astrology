@@ -18,7 +18,7 @@
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
 |---|---|---|---|
-| 1 | N0: seven grahas only; all positions known | T0 | BPHS 35 "sapta"; BJ 12.1 (audit_B decision 1, N0) |
+| 1 | N0: seven grahas only; all positions known | T0 | Raman 1947 Nabhasa note; BJ 12.10 (red-team B-5 re-cite) |
 | 2 | Whole-sign houses from Lagna | T0 | audit_B N0 |
 | 3 | Pattern: occupied = {2,3,4,5,6,7,8} OR occupied = {3,4,5,6,7,8,9} OR occupied = {5,6,7,8,9,10,11} OR occupied = {6,7,8,9,10,11,12} OR occupied = {8,9,10,11,12,1,2} OR occupied = {9,10,11,12,1,2,3} OR occupied = {11,12,1,2,3,4,5} OR occupied = {12,1,2,3,4,5,6} | T0 | BJ 12.8 अर्धचन्द्रस्तु नावाद्यैः…; Raman lists 8 variants; BPHS 35.5 names, 35.40 effects, no defining verse found |
 | 4 | Every listed house occupied (equality reading) | T1 | audit_B decision 2: Santhanam "seven continuous houses"; structural argument (subset makes Gola impossible) |
@@ -29,7 +29,7 @@
 ```
 FUNCTION EVALUATE_ARDHACHANDRA(chart, config, mode)
     IF NOT PRESENT(lagna_lon) OR ANY p IN SEVEN_GRAHAS WITH NOT PRESENT(lon_p) THEN RETURN RESULT("INPUT_MISSING", FALSE, missing_list, "ARDHACHANDRA.P0") END IF
-    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (BPHS 35 "sapta")
+    SET occupied TO SET OF H(p) FOR p IN SEVEN_GRAHAS          # Rahu/Ketu excluded (Raman 1947; BJ 12.10 — red-team B-5)
     IF config.akriti_reading = "subset" THEN
         IF occupied IS SUBSET OF [2,3,4,5,6,7,8] THEN RETURN RESULT("FORMED", TRUE, "subset of [2,3,4,5,6,7,8] (alt)", "ARDHACHANDRA.S1") END IF
         IF occupied IS SUBSET OF [3,4,5,6,7,8,9] THEN RETURN RESULT("FORMED", TRUE, "subset of [3,4,5,6,7,8,9] (alt)", "ARDHACHANDRA.S2") END IF

@@ -76,7 +76,7 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lon_sun missing | P8 → VASI.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- "3 or more planets" (HS 19.9) unconfirmed in Sanskrit — T4.
-- Exclusivity of Vesi/Vasi vs Ubhayachari is T1.
-- FRIEND_SIGN uses the engine friendship table (T3).
+- RESOLVED (T0 default): one planet suffices (BPHS 38.1-4 "any planet other than the Moon"); HS 19.9 "3 or more" kept as option, T4.
+- RESOLVED (T1): exclusive (default) — BPHS 38.1-4 names Ubhayachari when both sides are occupied.
+- RESOLVED (T0): friendship = BPHS 3.55 naisargika table (Santhanam OCR l.1773); engine table identical.
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.

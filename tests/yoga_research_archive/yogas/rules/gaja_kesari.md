@@ -18,7 +18,7 @@
 |---|---|---|---|
 | gaja_kesari_mode | "bphs": Jupiter kendra from Lagna OR Moon + benefic link + 3 exclusions | "phaladeepika": kendra from Moon only, no further nodes (PD 6.14, Raman); "jp": (a) kendra from Moon OR (b) Moon aspected by Venus, Jupiter and Mercury, none debilitated/combust (JP 7.116) | audit_A row 13; progress_A_pass1 — T4 |
 | gk_moon_counts_as_benefic | TRUE | FALSE (P3 paksha) | audit_A 0007 — T3 |
-| gk_enemy_sign_basis | "guest" | "host" | audit_A Systemic 5 — T4 owner |
+| gk_enemy_sign_basis | "guest" with compound relation | "host"; natural relation | open_questions/q17 — T1 (resolved) |
 | gk_reject_moon_debilitated | FALSE | TRUE | no verse found (audit_A_trees GK node 7) — no source |
 
 ## 3. Evidence table
@@ -100,7 +100,7 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lon_jupiter missing | P8 → GK.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- Enemy-sign basis (G-PRIM-4) — owner.
-- Combust orb (G-PRIM-1).
-- Mode default BPHS vs PD (most popular) — owner may override.
-- Moon-debilitated rejection has no source.
+- RESOLVED (T1, q17): occupant viewpoint, compound relation (P6); natural relation is ALT.
+- RESOLVED (T0): Surya Siddhanta 9.6-9 table (P5, q16).
+- RESOLVED: BPHS default (Arsha; red-team A-5 Confirmed); PD/JP Moon-only kendra rule is option.
+- RESOLVED: default FALSE (no verse); option retained as T3.

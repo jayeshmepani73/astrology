@@ -1,5 +1,5 @@
 # amala  (batch A)
-- **Status:** DEFINED (T0); exclusivity T4
+- **Status:** DEFINED (T0)
 - **Engine method / dispatch (audit):** _check_amala (audit_A row 2, patch 0002)
 - **Primitives used:** SIGN, HOUSE_FROM, IS_BENEFIC (see `primitives.md`)
 - **Mode contract:** P0 EVALUATE_BOTH — this file is evaluated WITH and WITHOUT cancellations and both results are reported.
@@ -14,9 +14,10 @@
 ## 2. Configuration options (named alternates)
 | Option | Default (Arsha unless stated) | Alternates | Basis |
 |---|---|---|---|
-| amala_exclusive | TRUE: only benefic(s) in the 10th ("kevala") | FALSE: a benefic in the 10th suffices (JP 7.118-119) | BPHS 36.5 vs JP (progress_A_pass1) — T4 |
+| amala_exclusive | TRUE (≥1 benefic, no malefic) | FALSE (JP: any benefic) | BPHS kevala — red-team A-3 Confirmed, T0 |
 | amala_reference | "lagna_or_moon" | "lagna","moon" | BPHS 36.5-6; PD 6.19 — T0 |
 | amala_moon_as_benefic | TRUE | FALSE (Moon by paksha per P3) | engine option (audit_A 0002) — T3 |
+| amala_reference_combiner | "or" | "and" (both lagna and moon) | red-team A-3 edition choice — T2 |
 
 ## 3. Evidence table
 | # | Rule / node | Tier | Citation |
@@ -66,5 +67,5 @@ Charts list longitudes in sidereal degrees; signs 0=Aries. Unlisted planets are 
 | T-MISS | missing input | lagna_lon missing | P8 → AMALA.P0 | INPUT_MISSING | INPUT_MISSING |
 
 ## 7. Gaps / owner decisions
-- BPHS "kevala" (only) vs JP (any) — T4, owner.
+- RESOLVED: BPHS default (only benefics, ≥1, no malefic — red-team A-3 Confirmed); JP "any" is option; reference lagna OR moon default, AND as option (A-3 Downgrade).
 - No retrograde, combustion, degree/orb, nakshatra/pada or avastha qualifier is stated for this yoga in any text read (audit qualifier sweep); such nodes are deliberately absent and tests pin that they are ignored.
