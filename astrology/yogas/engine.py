@@ -1244,9 +1244,10 @@ class YogaVerifier:
 
         return strong_others_count >= 2
 
-    def _check_budha_aditya(self, ctx):
-        # Sun + Mercury in same sign.
-        return is_conjunct("Sun", "Mercury", ctx["planets"])
+
+
+
+
 
     def _check_chandra_mangala(self, ctx):
         """
@@ -5433,23 +5434,30 @@ class YogaVerifier:
 
     def _check_budhaditya(self, ctx):
         """
-        Budhaditya Yoga ('Mercury + Sun') - BPHS Ch 38
-        Formation: Sun and Mercury in conjunction (same house). As the Sun never separates far from Mercury (maximum 28°),
-        this yoga is common but varies in strength based on degree separation and house placement.
-        Effects: The native possesses sharp intellect and quick thinking; excellent communication skills, both verbal and written;
-        strong analytical and problem-solving abilities; mental clarity and decisiveness; leadership qualities and confidence;
-        success in career, especially government roles; financial prosperity; harmonious family relationships.
-        Caution - Combustion: If Mercury is within 6° of Sun, it becomes combust, reducing positive effects: intelligence may suffer,
-        communication issues, financial instability. Ideal separation: 7-14° for full benefits.
-        Context: One of the most common yet powerful yogas - the intellectual planet (Mercury) energized by the soul planet (Sun).
+        Budha-Aditya Yoga - Raman, 300 Important Combinations (Sun and Mercury
+        together). Not found as a named yoga in BPHS (the earlier "BPHS Ch 38"
+        citation is unverifiable).
+        Formation: Sun and Mercury in the same sign.
+        Option budhaditya_min_separation (default None): Raman's remark that
+        Mercury should not be too close to the Sun; e.g. 10.0 rejects
+        separations below 10 degrees.
+        Effects: sharp intellect, skill in work, reputation (per Raman).
         """
         sun = ctx["planets"].get("Sun")
         mer = ctx["planets"].get("Mercury")
-        if not sun or not mer:
+        if sun is None or mer is None or get_sign(sun) != get_sign(mer):
             return False
+        min_sep = self._opt(ctx, "budhaditya_min_separation", None)
+        if min_sep is not None:
+            d = abs(sun - mer) % 360
+            if d > 180:
+                d = 360 - d
+            if d < min_sep:
+                return False
+        return True
 
-        # Check if Sun and Mercury are in the same sign (conjunction)
-        return get_sign(sun) == get_sign(mer)
+
+
 
     def _check_devendra(self, ctx):
         """
