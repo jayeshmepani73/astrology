@@ -361,8 +361,6 @@ class YogaVerifier:
             return self._check_nabhasa_akriti("veena yoga", ctx)
         if n == "vesi yoga":
             return self._check_vesi(ctx)
-        if n == "vibhuka pravrajya yoga":
-            return self._check_vibhuka_pravrajya(ctx)
         if n == "vihaga":
             return self._check_vihaga(ctx)
         if n == "virinchi yoga":
@@ -7257,10 +7255,6 @@ class YogaVerifier:
     def _check_shakti_pravrajya(self, ctx):
         """Mars strongest (BPHS 79.2: Raktavastra; BJ 15.1: shakya; Saravali 20.30-36; PD 27.5). 'Shakti' is the project DB key; the order comes from pravrajya_order_table."""
         return self._pravrajya(ctx, "Mars")
-
-    def _check_vibhuka_pravrajya(self, ctx):
-        """Venus strongest (BPHS 79.3: Chakradhara; BJ 15.1: charaka; Saravali 20.30-36; PD 27.5). 'Vibhuka' is the project DB key; the order comes from pravrajya_order_table."""
-        return self._pravrajya(ctx, "Venus")
 
     # ------------------------------------------------------------------
     def _check_muni_ayu(self, ctx):

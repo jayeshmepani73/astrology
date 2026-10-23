@@ -140,3 +140,12 @@ def test_maheshwara_is_significator():
     ctx = {"planets": {"Sun": 10.0}, "karakas": {"Atmakaraka": "Sun"}}
     assert v.get_maheshwara(ctx) == "Mars"  # 8th from Aries = Scorpio
     assert v._check_maheshwara(ctx) is False
+
+
+def test_q29_vibhuka_pravrajya_removed():
+    import json, pathlib
+    from astrology.yogas.engine import YogaVerifier
+    assert not hasattr(YogaVerifier, "_check_vibhuka_pravrajya")
+    db = pathlib.Path(__file__).resolve().parents[1] / "astrology/yogas/yogas_merged_comprehensive.json"
+    names = [y["name"] for y in json.loads(db.read_text())["yogas"]] if isinstance(json.loads(db.read_text()), dict) else [y["name"] for y in json.loads(db.read_text())]
+    assert "Vibhuka Pravrajya Yoga" not in names
