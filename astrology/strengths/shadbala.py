@@ -21,9 +21,9 @@ from astrology.constants import (
     JME_PLANET_IDS,
     MINIMUM_SHADBALA_REQUIREMENTS,
     NAISARGIKA_BALA_VALUES,
+    SAPTAVARGAJA_SCHEMES,
     SHADBALA_GRAHAS,
     SIGN_LORDS,
-    SAPTAVARGAJA_SCHEMES,
 )
 from astrology.core import (
     get_angular_distance,
