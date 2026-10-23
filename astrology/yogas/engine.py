@@ -1266,14 +1266,10 @@ class YogaVerifier:
 
 
 
-    def _check_guru_mangala(self, ctx):
-        """
-        Guru Mangala Yoga - BPHS
-        Formation: Jupiter and Mars in conjunction.
-        Effects: The native gains wealth and power through the combination of wisdom (Jupiter) and courage (Mars).
-        """
-        # Jupiter + Mars conjunction.
-        return is_conjunct("Jupiter", "Mars", ctx["planets"])
+
+
+
+
 
     def _check_shakata(self, ctx):
         """
@@ -4586,30 +4582,27 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
 
     def _check_dhana_lunar(self, ctx):
-        # Dhana Yoga (Lunar): Benefic planets in Upachaya houses (3rd, 6th, 10th, 11th) from Moon.
-        moon = ctx["planets"].get("Moon")
-        if not moon:
+        """
+        Dhana Yoga from the Moon - BPHS 37.6. NOT DISPATCHED (no DB entry).
+        Benefics (Mercury, Jupiter, Venus) in upachayas (3/6/10/11) from the
+        Moon: 3 -> great wealth, 2 -> medium, 1 -> little.
+        Fixed: previously compared a 1-based house with 0-based offsets.
+        """
+        P = ctx["planets"]
+        moon = P.get("Moon")
+        if moon is None:
             return False
+        ms = get_sign(moon)
+        n = sum(1 for b in ("Mercury", "Jupiter", "Venus")
+                if P.get(b) is not None
+                and self._rel_house(ms, get_sign(P[b])) in UPACHAYA_HOUSES)
+        if n == 0:
+            return False
+        return {"is_formed": True, "benefics": n,
+                "grade": {3: "great", 2: "medium", 1: "little"}[n]}
 
-        moon_sign = get_sign(moon)
-        upachaya_offsets = [
-            h - 1 for h in UPACHAYA_HOUSES
-        ]  # Convert 1-based to 0-based offsets
 
-        benefics = ["Jupiter", "Venus", "Mercury"]
-        for b in benefics:
-            if b not in ctx["planets"]:
-                continue
-            b_sign = get_sign(ctx["planets"][b])
 
-            # Calculate house from Moon
-            # 1-based house = (Sign - MoonSign)%12 + 1
-            h_from_moon = ((b_sign - moon_sign) % 12) + 1
-
-            if h_from_moon in upachaya_offsets:
-                return True
-
-        return False
 
     def _check_rajabhanga(self, ctx):
         # Rule: Cancellation of Raja Yoga.
