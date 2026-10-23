@@ -8,6 +8,7 @@ def L(s, d=10.0):
 
 def run(name, p, asc, options=None, **kw):
     v = YogaVerifier(options=options); v.yogas = [{"name": name}]
+    kw.setdefault("yoga_options", {"allow_unsourced_rules": True})  # DB-rule tests
     r = v.verify_chart(p, asc, **kw)
     return (r[0].get("strength_analysis", True)) if r else None
 

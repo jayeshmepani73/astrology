@@ -280,9 +280,80 @@ DALA_MOON = "exclude"
 DALA_KENDRAS = 3
 
 
+# Rules with no primary-text source (DB rule only; research/yogas/rules/index.md,
+# status NO SOURCE, 61 entries). Not evaluated unless
+# yoga_options["allow_unsourced_rules"] is True; skipped names are listed in
+# YogaVerifier.not_evaluated as "not evaluated (no primary source)".
+UNSOURCED_RULES = frozenset({
+    'ardhargala',
+    'ashta lakshmi yoga',
+    'bahistree yoga',
+    'bhu dhana yoga',
+    'brahma yoga (specific)',
+    'brahmanda buddhi yoga',
+    'brihaspati raja yoga',
+    'brihat dhana yoga',
+    'chandratreya yoga',
+    'dattatreya yoga',
+    'deva mani yoga',
+    'devendra yoga',
+    'dhana-karma yoga',
+    'dharma-karma yoga (kashyapa)',
+    'dharma-karma yoga (saptarishi)',
+    'dharma-karmadhipati yoga (bhrigu)',
+    'guru gangadhara yoga',
+    'guru-chandra yoga',
+    'gurumangala yoga',
+    'hara yoga (specific)',
+    'hari yoga (specific)',
+    'homeless yoga',
+    'jaimini kemadruma yoga',
+    'jaimini rajayoga (ak-amk)',
+    'jaimini rajayoga (ak-dk)',
+    'jaimini rajayoga (amk-pk)',
+    'jayamangala yoga',
+    'jivatma yoga',
+    'kaal sarp yoga',
+    'kala yoga',
+    'kamala yoga (saunaka)',
+    'kantaka yoga (nadi)',
+    'karma-klesha yoga',
+    'karmadhipati yoga',
+    'lakshmi-narayana yoga',
+    'maheshwara yoga',
+    'makuta yoga',
+    'narayana yoga',
+    'paramparagat vivah yoga',
+    'pitra-dosha yoga (kashyapa)',
+    'pitra-matra yoga',
+    'poornargala',
+    'rashmi yoga',
+    'sanjeevani yoga',
+    'satkalatra yoga',
+    'shakra yoga',
+    'sharada yoga',
+    'shoola yoga (arishta)',
+    'shrapit yoga',
+    'sivaraja yoga',
+    'sthira-rashi raja yoga',
+    'subhapada yoga',
+    'subharya yoga',
+    'suki nadi yoga',
+    'tejo agni yoga',
+    'trimurti yoga',
+    'tripadargala',
+    'vajra yoga (saunaka)',
+    'venus-node raja yoga',
+    'vidya yoga',
+    'vishwa yoga',
+})
+NOT_EVALUATED_NO_SOURCE = "not evaluated (no primary source)"
+
+
 class YogaVerifier:
     def __init__(self, yoga_db_path=None, options=None):
         self.yogas = []
+        self.not_evaluated = []
         # Interpretation switches (see _ARISHTA_DEFAULT_OPTIONS)
         self.options = dict(options or {})
         if yoga_db_path:
@@ -337,7 +408,9 @@ class YogaVerifier:
             planetary_states: Optional dict of planetary states {planet: {is_retrograde, is_combust, ...}}
                               From compute_retrograde_and_combust()
             chart_type: String identifier for the chart (e.g., "D1", "D9"). Defaults to "D1".
-            yoga_options: Optional dict of rule options; "shadbala_virupas"
+            yoga_options: Optional dict of rule options; "allow_unsourced_rules"
+                          (default False) evaluates the UNSOURCED_RULES;
+                          "shadbala_virupas"
                           ({planet: virupas}) enables the BPHS 27.32-33
                           strength test.
         """
@@ -389,8 +462,13 @@ class YogaVerifier:
                     d_planets[p] = (s_idx * 30) + d_deg
                 ctx["charts"][d_key] = d_planets
 
+        allow_unsourced = bool(ctx["yoga_options"].get("allow_unsourced_rules", False))
+        self.not_evaluated = []
         for yoga_def in self.yogas:
             name = yoga_def.get("name")
+            if not allow_unsourced and (name or "").strip().lower() in UNSOURCED_RULES:
+                self.not_evaluated.append({"name": name, "status": NOT_EVALUATED_NO_SOURCE})
+                continue
             ctx["_bd_strength_basis"] = {}
             check_res = self.check_library(name, ctx)
             if check_res and "dignity_fallback" in ctx["_bd_strength_basis"].values():

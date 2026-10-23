@@ -12,6 +12,7 @@ def run(name, planets, asc, options=None, **kw):
     except TypeError:
         v = YogaVerifier()
     v.yogas = [{"name": name}]
+    kw.setdefault("yoga_options", {"allow_unsourced_rules": True})  # DB-rule tests
     res = v.verify_chart(planets, asc, **kw)
     return res[0] if res else None
 

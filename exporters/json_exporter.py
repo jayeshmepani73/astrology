@@ -23,6 +23,7 @@ def export_chart(
     d9_planets=None,
     yogas=None,
     out_dir="output",
+    yogas_not_evaluated=None,
     filename=None,
     chart_name=None,
 ):
@@ -132,6 +133,8 @@ def export_chart(
 
     if yogas:
         chart["yogas"] = yogas
+    if yogas_not_evaluated:
+        chart["yogas_not_evaluated"] = yogas_not_evaluated
 
     out_path = os.path.join(out_dir, f"{final_filename}.json")
     os.makedirs(os.path.dirname(out_path), exist_ok=True)

@@ -341,6 +341,7 @@ def main():
             d1_planets=all_bodies_d1,
             d9_planets=d9_planets,
             yogas=chart_yogas,
+            yogas_not_evaluated=list(verifier.not_evaluated),
         )
 
     # RESTORED: Chart Name and Planetary States (Sun/Moon Charts)
@@ -364,6 +365,7 @@ def main():
         d1_planets=all_bodies_d1,
         d9_planets=d9_planets,
         yogas=sun_yogas,
+        yogas_not_evaluated=list(verifier.not_evaluated),
         filename="Divisional_Charts/Sun_Chart",
         chart_name="Surya Lagna (Sun Chart)",
     )
@@ -388,6 +390,7 @@ def main():
         d1_planets=all_bodies_d1,
         d9_planets=d9_planets,
         yogas=moon_yogas,
+        yogas_not_evaluated=list(verifier.not_evaluated),
         filename="Divisional_Charts/Moon_Chart",
         chart_name="Chandra Lagna (Moon Chart)",
     )

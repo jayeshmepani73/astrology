@@ -126,6 +126,7 @@ def generate_main_equivalent_charts(birth, divisions):
                 d1_planets=all_bodies_d1,
                 d9_planets=d9_planets,
                 yogas=chart_yogas,
+                yogas_not_evaluated=list(verifier.not_evaluated),
                 out_dir=str(out_dir),
             )
             charts.append(
@@ -154,6 +155,7 @@ def generate_main_equivalent_charts(birth, divisions):
             d1_planets=all_bodies_d1,
             d9_planets=d9_planets,
             yogas=sun_yogas,
+            yogas_not_evaluated=list(verifier.not_evaluated),
             out_dir=str(out_dir),
             filename="Divisional_Charts/Sun_Chart",
             chart_name="Surya Lagna (Sun Chart)",
@@ -182,6 +184,7 @@ def generate_main_equivalent_charts(birth, divisions):
             d1_planets=all_bodies_d1,
             d9_planets=d9_planets,
             yogas=moon_yogas,
+            yogas_not_evaluated=list(verifier.not_evaluated),
             out_dir=str(out_dir),
             filename="Divisional_Charts/Moon_Chart",
             chart_name="Chandra Lagna (Moon Chart)",
