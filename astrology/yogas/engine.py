@@ -2021,11 +2021,12 @@ class YogaVerifier:
         # All three conditions must be met
         return lagna_has_malefic and house2_has_malefic and house12_has_malefic
 
-    def _check_dharma_karmadhipati(self, ctx):
+    def _check_dharma_karmadhipati(self, ctx, one_sided_occupation=True):
         """
         Dharma-Karmadhipati - BPHS 34.11, 39.37; Raman 300 Comb.
         9th and 10th lords: same planet, conjunction, full mutual aspect, or
-        exchange. (The former 'mutual kendra/trikona from lagna' test was not
+        exchange, or (34.11 "ekabhe.anyataraH sthitaH", default on) one lord
+        in the other's sign. (The former 'mutual kendra/trikona from lagna' test was not
         classical and measured from lagna, not from each other: removed.)
         """
         from astrology.utils import SIGN_LORDS
@@ -2041,6 +2042,8 @@ class YogaVerifier:
         if is_conjunct(l9, l10, pl) or has_mutual_aspect(l9, l10, pl):
             return True
         s9, s10 = get_sign(pl[l9]), get_sign(pl[l10])
+        if one_sided_occupation and (SIGN_LORDS[s9] == l10 or SIGN_LORDS[s10] == l9):
+            return True
         return SIGN_LORDS[s9] == l10 and SIGN_LORDS[s10] == l9
 
     def _check_ubhayachari(self, ctx):
@@ -4845,7 +4848,8 @@ class YogaVerifier:
 
         return False
 
-    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=False):
+    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=False,
+                                    one_sided_occupation=True):
         """
         Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).
         Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);
@@ -4853,6 +4857,8 @@ class YogaVerifier:
         Kendra lord (1,4,7,10) and trikona lord (1,5,9) related by:
           exchange, conjunction, full mutual graha drishti, or the trikona lord
           placed in a kendra / kendra lord in a trikona (34.11-12).
+        34.11 "ekabhe.anyataraH sthitaH": one lord occupying the other's sign
+          (one_sided_occupation=True default; False = pre-C27 behaviour).
         34.13: one planet owning a kendra AND a trikona (yogakaraka) suffices.
         34.15: a lord that also owns 6/8/12 does not confer the yoga by
           relation alone (Lagna lord exempt).
@@ -4880,6 +4886,8 @@ class YogaVerifier:
                     return True
                 if SIGN_LORDS[sk] == tl and SIGN_LORDS[st] == kl:
                     return True
+                if one_sided_occupation and (SIGN_LORDS[sk] == tl or SIGN_LORDS[st] == kl):
+                    return True  # BPHS 34.11 "anyataraH"
                 hk = get_house_num_from_lagna(sk, asc)
                 ht = get_house_num_from_lagna(st, asc)
                 if use_placement and (ht in (4, 7, 10) or hk in (5, 9)):
