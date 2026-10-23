@@ -1272,20 +1272,6 @@
       ]
     },
     {
-      "name": "Vahan Yoga (Jaimini)",
-      "description": "Vahan Yoga ('Vehicle/Conveyance') in Jaimini system is from JUS 1.4.44: 'Sukra Chandrau Va' (Venus and Moon, alternatively). **Formation Logic**: **Venus** AND/OR **Moon** occupy the **4th house from the Karakamsa** (4th from the Navamsa sign of the Atmakaraka). **Singularity/Plurality**: Venus alone OR Moon alone creates Vahan Yoga; both together amplify the results. **Effects per JUS 1.4.44**: The native acquires vehicles, conveyances, and means of transport; luxury items (Venus signification); comfort and property (4th house + Moon signification); palanquins/royal conveyances in classical context = modern cars, aircraft, boats. **Strength Considerations**: Venus/Moon exalted or in own sign = high-end/luxury vehicles. Venus/Moon debilitated = vehicles with problems or losses through vehicles. **Important Distinction**: This is the Jaimini Karakamsa-based definition from the Sutras - distinct from the general Vedic '4th house + Venus' rule which is Parashari.",
-      "status": "Active",
-      "system": "Jaimini",
-      "rule": "Venus AND/OR Moon in the 4th house from Karakamsa. JUS 1.4.44.",
-      "cancellation_rules": [
-        "Malefics (especially Saturn, Rahu) in 4th from Karakamsa reduce or deny vehicles."
-      ],
-      "strength_conditions": [
-        "Venus/Moon exalted in 4th from Karakamsa = luxury vehicles.",
-        "Both Venus AND Moon together = multiple vehicles or fleet ownership."
-      ]
-    },
-    {
       "name": "Subharya Yoga",
       "description": "Indicates a beautiful, intelligent, and loyal spouse with strong moral character.",
       "status": "Active",
@@ -1318,15 +1304,6 @@
       "status": "Active",
       "system": "Nadi",
       "rule": "Sun and Mars in Conjunction (Same Sign) or Mutual Aspect.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Surya-Vyaya Daridra Yoga (Garga)",
-      "description": "Surya-Vyaya Daridra Yoga is a specific dictum from Garga Hora (Sutra 33.5). **Formation Logic**: **Sun** occupies the **12th House**. **Effects per Garga Hora**: The native will be subjected to 'penury' (extreme poverty/dissipation of wealth). **Analytical Insight**: Sun is the source of vitality and power; in the 12th (house of loss), it cannot hold resources. Garga is very specific about this placement being 'wealth-destroying' compared to standard interpretations.",
-      "status": "Active",
-      "system": "Garga Hora",
-      "rule": "Sun in 12th House. (Sutra 33.5).",
       "cancellation_rules": [],
       "strength_conditions": []
     },

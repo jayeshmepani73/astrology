@@ -1464,6 +1464,20 @@
       ]
     },
     {
+      "name": "Vahan Yoga (Jaimini)",
+      "description": "Vahan Yoga ('Vehicle/Conveyance') in Jaimini system is from JUS 1.4.44: 'Sukra Chandrau Va' (Venus and Moon, alternatively). **Formation Logic**: **Venus** AND/OR **Moon** occupy the **4th house from the Karakamsa** (4th from the Navamsa sign of the Atmakaraka). **Singularity/Plurality**: Venus alone OR Moon alone creates Vahan Yoga; both together amplify the results. **Effects per JUS 1.4.44**: The native acquires vehicles, conveyances, and means of transport; luxury items (Venus signification); comfort and property (4th house + Moon signification); palanquins/royal conveyances in classical context = modern cars, aircraft, boats. **Strength Considerations**: Venus/Moon exalted or in own sign = high-end/luxury vehicles. Venus/Moon debilitated = vehicles with problems or losses through vehicles. **Important Distinction**: This is the Jaimini Karakamsa-based definition from the Sutras - distinct from the general Vedic '4th house + Venus' rule which is Parashari.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Venus AND/OR Moon in the 4th house from Karakamsa. JUS 1.4.44.",
+      "cancellation_rules": [
+        "Malefics (especially Saturn, Rahu) in 4th from Karakamsa reduce or deny vehicles."
+      ],
+      "strength_conditions": [
+        "Venus/Moon exalted in 4th from Karakamsa = luxury vehicles.",
+        "Both Venus AND Moon together = multiple vehicles or fleet ownership."
+      ]
+    },
+    {
       "name": "Rashmi Yoga",
       "description": "A high-order Raja Yoga specific to Bhrigu Nadi. It represents a 'royal pivot' in the chart. Unlike standard conjunctions, this is formed by a harmonic link between the Sun's rays (soul/illumination) and the Moon's receptivity (mind), functioning as a singular unit of authority without nodal interference. It is often used in 'Blank Chart' predictions.",
       "status": "Active",

@@ -1410,6 +1410,20 @@
       ]
     },
     {
+      "name": "Vahan Yoga (Jaimini)",
+      "description": "Vahan Yoga ('Vehicle/Conveyance') in Jaimini system is from JUS 1.4.44: 'Sukra Chandrau Va' (Venus and Moon, alternatively). **Formation Logic**: **Venus** AND/OR **Moon** occupy the **4th house from the Karakamsa** (4th from the Navamsa sign of the Atmakaraka). **Singularity/Plurality**: Venus alone OR Moon alone creates Vahan Yoga; both together amplify the results. **Effects per JUS 1.4.44**: The native acquires vehicles, conveyances, and means of transport; luxury items (Venus signification); comfort and property (4th house + Moon signification); palanquins/royal conveyances in classical context = modern cars, aircraft, boats. **Strength Considerations**: Venus/Moon exalted or in own sign = high-end/luxury vehicles. Venus/Moon debilitated = vehicles with problems or losses through vehicles. **Important Distinction**: This is the Jaimini Karakamsa-based definition from the Sutras - distinct from the general Vedic '4th house + Venus' rule which is Parashari.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Venus AND/OR Moon in the 4th house from Karakamsa. JUS 1.4.44.",
+      "cancellation_rules": [
+        "Malefics (especially Saturn, Rahu) in 4th from Karakamsa reduce or deny vehicles."
+      ],
+      "strength_conditions": [
+        "Venus/Moon exalted in 4th from Karakamsa = luxury vehicles.",
+        "Both Venus AND Moon together = multiple vehicles or fleet ownership."
+      ]
+    },
+    {
       "name": "Satkalatra Yoga",
       "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
       "status": "Active",
@@ -1417,6 +1431,32 @@
       "rule": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
       "cancellation_rules": [],
       "strength_conditions": []
+    },
+    {
+      "name": "Saraswati Yoga (Nadi)",
+      "description": "Saraswati Yoga, named after the Goddess of Knowledge, Music, and Arts, is formed when Jupiter, Venus, and Mercury are in specific powerful positions, especially in Kendras, Trikonas, or 2nd house. This yoga grants exceptional learning, artistic ability, and eloquence. **Formation Logic**: Jupiter, Venus, and Mercury in Kendras or Trikonas or 2nd house, preferably with good dignity. Stronger when all three are unafflicted and well-placed. **Effects per classical texts (including Nadi)**: Exceptional intellect and learning ability; mastery in music, arts, and sciences; sweet, eloquent speech; fame through knowledge or artistic pursuits; writing and teaching abilities; wisdom and scholarship; spiritual inclinations; blessed by Goddess Saraswati; success in education and creative fields. **Context**: Saraswati represents pure knowledge and artistic excellence - this yoga grants Her blessings when the three wisdom planets (Jupiter-expansion, Venus-arts, Mercury-intellect) combine favorably.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Jupiter, Venus, and Mercury in Kendras/Trikonas/2nd house with good dignity. Named after Goddess Saraswati - grants knowledge, arts, and eloquence.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planets": {
+          "Jupiter": {
+            "house": 7,
+            "dignity": "Own"
+          },
+          "Venus": {
+            "house": 1
+          },
+          "Mercury": {
+            "house": 4
+          }
+        },
+        "is_formed": true,
+        "strength_mode": "bphs27_sthana",
+        "note": "Phaladeepika 6.26."
+      }
     },
     {
       "name": "Arishta Bhanga (Kendra-Shubha)",
@@ -1435,21 +1475,6 @@
       "rule": "Specific whorl on the neck/chest of the horse.",
       "cancellation_rules": [],
       "strength_conditions": []
-    },
-    {
-      "name": "Pushkala Yoga (Bharadvaja)",
-      "description": "A powerful yoga attributed to Bharadvaja tradition.",
-      "status": "Active",
-      "system": "Bharadvaja Hora",
-      "rule": "Moon with Lagna Lord in a Kendra, aspected by a strong planet.",
-      "cancellation_rules": [],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "lagna_lord": "Mercury",
-        "moon_house": 4,
-        "is_formed": true,
-        "note": "Moon+LL in kendra aspected by strong planet per Bharadvaja."
-      }
     },
     {
       "name": "Devaloka Yoga",

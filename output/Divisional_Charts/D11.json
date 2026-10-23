@@ -1347,6 +1347,36 @@
       ]
     },
     {
+      "name": "Upapada Yoga",
+      "description": "Upapada Yoga is a Jaimini system yoga related to the Upapada Lagna (Arudha of the 12th house), which signifies marriage and the nature of the spouse. Auspicious Upapada Yoga forms when the Upapada Lagna and its lord are well-placed, benefic planets occupy or aspect it, and connections exist with Venus and 7th lord. **Formation Logic**: Calculate Upapada (Arudha of 12th house). Check if: (1) Upapada lord is strong; (2) Benefics aspect/occupy Upapada; (3) Venus and 7th lord are connected to Upapada. **Effects per Jaimini Sutras**: Fortunate marriage and spouse; partner of good character and status; harmonious marital life; wealth through marriage; spouse supports life goals; lasting marriage; children from marriage. **Negative formations**: Malefics in/aspecting Upapada indicate marriage challenges. **Context**: Upapada is the 'image' of the 12th house (bed pleasures, losses) - it specifically reveals marriage destiny and spouse's nature in Jaimini.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Strong Upapada Lagna (Arudha of 12th) with benefic aspects, well-placed lord, Venus/7th lord connections. Jaimini system - marriage and spouse indicator.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "ul_sign": 5,
+        "benefics": [
+          "Jupiter",
+          "Mercury"
+        ],
+        "malefic_affliction": [
+          "Rahu",
+          "Moon"
+        ],
+        "benefic_protection": true,
+        "note": "UL per BPHS 29.1-5; JS 1.4.2 affliction cancelled by JS 1.4.3 when benefic_protection."
+      }
+    },
+    {
       "name": "Satkalatra Yoga",
       "description": "Indicates a cultured spouse who follows traditional values (Dharma) and supports the native's social standing.",
       "status": "Active",
@@ -1372,22 +1402,6 @@
       "rule": "Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine relationship. Bhrigu Nadi.",
       "cancellation_rules": [],
       "strength_conditions": []
-    },
-    {
-      "name": "Arishta Yoga (Garga - Rahu/Moon)",
-      "description": "Arishta Yoga (Rahu/Moon) from Garga Hora is formed when Rahu and Moon are in conjunction or specific afflicting positions. This combination, also known as Grahan Yoga (eclipse), indicates mental and emotional challenges. **Formation Logic**: Rahu conjunct Moon, OR Rahu aspecting Moon, OR Moon in Rahu's nakshatra. The closer the conjunction, the stronger the effect. **Effects per Garga Hora**: Mental disturbances and anxiety; emotional instability; mother-related concerns; confusion and unclear thinking; past-life karmic issues manifesting through psychological patterns; potential for unusual or unconventional thinking; obsessive tendencies; possible sudden events in life. **Remedial context**: Worship of Moon deity, Chandra mantras, white charity on Mondays. **Positive potential**: If well-placed, can give intuitive abilities, unconventional wisdom, and success in foreign lands. **Context**: Rahu eclipses the Moon (mind) - this creates the Arishta (adversity) of mental fog, but can also grant unique psychological insights.",
-      "status": "Active",
-      "system": "Garga Hora",
-      "rule": "Rahu conjunct or afflicting Moon. Garga Hora - creates mental/emotional Arishta (adversity). Also called Grahan (eclipse) yoga. Remedies prescribed.",
-      "cancellation_rules": [
-        "Benefic aspects can mitigate."
-      ],
-      "strength_conditions": [],
-      "strength_analysis": {
-        "is_formed": true,
-        "status": "Arishta",
-        "note": "Rahu-Moon conjunction (Grahan Yoga per Garga). Mental disturbance."
-      }
     },
     {
       "name": "Gurumangala Yoga",

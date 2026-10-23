@@ -1383,20 +1383,37 @@
       ]
     },
     {
+      "name": "Upapada Yoga",
+      "description": "Upapada Yoga is a Jaimini system yoga related to the Upapada Lagna (Arudha of the 12th house), which signifies marriage and the nature of the spouse. Auspicious Upapada Yoga forms when the Upapada Lagna and its lord are well-placed, benefic planets occupy or aspect it, and connections exist with Venus and 7th lord. **Formation Logic**: Calculate Upapada (Arudha of 12th house). Check if: (1) Upapada lord is strong; (2) Benefics aspect/occupy Upapada; (3) Venus and 7th lord are connected to Upapada. **Effects per Jaimini Sutras**: Fortunate marriage and spouse; partner of good character and status; harmonious marital life; wealth through marriage; spouse supports life goals; lasting marriage; children from marriage. **Negative formations**: Malefics in/aspecting Upapada indicate marriage challenges. **Context**: Upapada is the 'image' of the 12th house (bed pleasures, losses) - it specifically reveals marriage destiny and spouse's nature in Jaimini.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "Strong Upapada Lagna (Arudha of 12th) with benefic aspects, well-placed lord, Venus/7th lord connections. Jaimini system - marriage and spouse indicator.",
+      "cancellation_rules": [
+        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
+        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
+      ],
+      "strength_conditions": [
+        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
+        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
+        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+      ],
+      "strength_analysis": {
+        "is_formed": true,
+        "ul_sign": 4,
+        "benefics": [
+          "Venus"
+        ],
+        "malefic_affliction": [],
+        "benefic_protection": true,
+        "note": "UL per BPHS 29.1-5; JS 1.4.2 affliction cancelled by JS 1.4.3 when benefic_protection."
+      }
+    },
+    {
       "name": "Brahmanda Buddhi Yoga",
       "description": "Brammaanda Buddhi Yoga ('Cosmic Intelligence') is a Bhrigu Nadi combination for exceptional mental capacity. **Formation Logic**: **Mercury** (Buddhi/Intellect) and **Rahu** (Infinite/Boundless) in **conjunction**. **Planetary Mechanics**: Mercury governs analytical thinking; Rahu amplifies and expands beyond normal limits. Together they create a mind capable of grasping vast, complex systems. **Effects per Bhrigu Nandi Nadi**: Genius-level intellect; ability to see patterns in massive datasets; success in software engineering, astronomy, mathematics, or any field requiring processing of complex systems; unconventional thinking; may be seen as eccentric; mental restlessness. **Caution**: Can indicate mental obsession or overthinking if Mercury is weak or Rahu is afflicted. **Strength Conditions**: Mercury should be in own/exalted sign (Gemini/Virgo) for constructive results; afflicted Mercury+Rahu can indicate mental disorders. **Context**: 'Brammaanda' means cosmic egg/universe - the mind expands to universal scale.",
       "status": "Active",
       "system": "Nadi",
       "rule": "Mercury + Rahu in Conjunction. Bhrigu Nandi Nadi.",
-      "cancellation_rules": [],
-      "strength_conditions": []
-    },
-    {
-      "name": "Surya-Vyaya Daridra Yoga (Garga)",
-      "description": "Surya-Vyaya Daridra Yoga is a specific dictum from Garga Hora (Sutra 33.5). **Formation Logic**: **Sun** occupies the **12th House**. **Effects per Garga Hora**: The native will be subjected to 'penury' (extreme poverty/dissipation of wealth). **Analytical Insight**: Sun is the source of vitality and power; in the 12th (house of loss), it cannot hold resources. Garga is very specific about this placement being 'wealth-destroying' compared to standard interpretations.",
-      "status": "Active",
-      "system": "Garga Hora",
-      "rule": "Sun in 12th House. (Sutra 33.5).",
       "cancellation_rules": [],
       "strength_conditions": []
     },

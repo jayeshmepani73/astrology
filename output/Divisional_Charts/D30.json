@@ -1337,6 +1337,32 @@
       "strength_conditions": []
     },
     {
+      "name": "Saraswati Yoga (Nadi)",
+      "description": "Saraswati Yoga, named after the Goddess of Knowledge, Music, and Arts, is formed when Jupiter, Venus, and Mercury are in specific powerful positions, especially in Kendras, Trikonas, or 2nd house. This yoga grants exceptional learning, artistic ability, and eloquence. **Formation Logic**: Jupiter, Venus, and Mercury in Kendras or Trikonas or 2nd house, preferably with good dignity. Stronger when all three are unafflicted and well-placed. **Effects per classical texts (including Nadi)**: Exceptional intellect and learning ability; mastery in music, arts, and sciences; sweet, eloquent speech; fame through knowledge or artistic pursuits; writing and teaching abilities; wisdom and scholarship; spiritual inclinations; blessed by Goddess Saraswati; success in education and creative fields. **Context**: Saraswati represents pure knowledge and artistic excellence - this yoga grants Her blessings when the three wisdom planets (Jupiter-expansion, Venus-arts, Mercury-intellect) combine favorably.",
+      "status": "Active",
+      "system": "Nadi",
+      "rule": "Jupiter, Venus, and Mercury in Kendras/Trikonas/2nd house with good dignity. Named after Goddess Saraswati - grants knowledge, arts, and eloquence.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "planets": {
+          "Jupiter": {
+            "house": 5,
+            "dignity": "Own"
+          },
+          "Venus": {
+            "house": 2
+          },
+          "Mercury": {
+            "house": 5
+          }
+        },
+        "is_formed": true,
+        "strength_mode": "bphs27_sthana",
+        "note": "Phaladeepika 6.26."
+      }
+    },
+    {
       "name": "Homeless Yoga",
       "description": "Indicates the native will have no residence of their own or live in places meant for orphans.",
       "status": "Active",
@@ -1349,15 +1375,6 @@
         "status": "Arishta",
         "note": "No planets in angular houses. Lack of stability."
       }
-    },
-    {
-      "name": "Surya-Vyaya Daridra Yoga (Garga)",
-      "description": "Surya-Vyaya Daridra Yoga is a specific dictum from Garga Hora (Sutra 33.5). **Formation Logic**: **Sun** occupies the **12th House**. **Effects per Garga Hora**: The native will be subjected to 'penury' (extreme poverty/dissipation of wealth). **Analytical Insight**: Sun is the source of vitality and power; in the 12th (house of loss), it cannot hold resources. Garga is very specific about this placement being 'wealth-destroying' compared to standard interpretations.",
-      "status": "Active",
-      "system": "Garga Hora",
-      "rule": "Sun in 12th House. (Sutra 33.5).",
-      "cancellation_rules": [],
-      "strength_conditions": []
     },
     {
       "name": "Deva Mani Yoga",
