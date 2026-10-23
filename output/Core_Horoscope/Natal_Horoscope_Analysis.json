@@ -81,11 +81,12 @@
       }
     },
     "Pitra_Dosha": {
-      "Has_Dosha": true,
-      "Type": "Pitru-Shrap",
-      "Description": "Pitra Dosha is a Karmic Debt of the ancestors and manifests as obstacles in life.",
+      "Has_Dosha": false,
+      "Type": "None",
+      "Mode": "jp_8_34",
+      "Description": "No Pitra Dosha.",
       "Effects": [
-        "Rahu in House 1"
+        "None"
       ]
     },
     "Kaalsarp_Dosha": {

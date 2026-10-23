@@ -1111,23 +1111,6 @@
       }
     },
     {
-      "name": "Kemadruma Yoga",
-      "description": "Kemadruma Yoga is an inauspicious lunar yoga from BPHS formed when NO planets occupy the 2nd or 12th houses from the Moon (Sun excluded from consideration). Per classical texts, this yoga indicates poverty, struggle, and lack of support\u2014the Moon stands alone without planetary companionship. **Effects**: Financial difficulties and poverty; lack of education or learning despite intelligence; separated from family or lacking support; mental distress and emotional isolation; struggles despite inherent capabilities. **IMPORTANT Cancellations (Kemadruma Bhanga)**: The yoga is cancelled and loses malefic effects if: (1) Any planet is in Kendra from Lagna or Moon; (2) Moon is in Kendra with benefic aspect; (3) Full Moon in benefic sign with aspect; (4) Moon conjunct benefic; (5) Strong Moon in Navamsha. When cancelled, the native rises from humble beginnings to prominence. Many successful people have cancelled Kemadruma, achieving greatness through perseverance.",
-      "status": "Active",
-      "system": "Parashara",
-      "rule": "No planets (excluding Sun) in 2nd or 12th from Moon. Often cancelled by planets in Kendras.",
-      "cancellation_rules": [
-        "Kemadruma is cancelled if there is at least one planet (other than the Sun) in the 2nd or 12th from the Moon.",
-        "Kemadruma is also cancelled if the Moon is in a Kendra from the Lagna, or if benefic planets occupy Kendras from the Moon (Gajakesari/Adhi-type supports).",
-        "Strong Jupiter aspect/conjunction to the Moon is a classic mitigation and can convert outcomes to resilience rather than deprivation."
-      ],
-      "strength_conditions": [
-        "Most harmful when the Moon is weak (waning, combust/afflicted, in debilitation or enemy sign) and simultaneously isolated with no supporting Kendras.",
-        "More pronounced if the Lagna/Lagna lord are also weak and the chart lacks counterbalancing dhanayogas/rajayogas.",
-        "Particularly eventful during Moon da\u015b\u0101/antarda\u015b\u0101 or when Moon-related houses are activated."
-      ]
-    },
-    {
       "name": "Kendra/Kona Rajayoga",
       "description": "Kendra/Kona Rajayoga is the fundamental building block of most Raja yogas in BPHS. It forms when KENDRA lords (1/4/7/10 - Vishnu Sthanas) combine with KONA lords (1/5/9 - Lakshmi Sthanas) through conjunction, mutual aspect, or exchange. The union of Vishnu (preservation/action) and Lakshmi (fortune/grace) creates royal status. **Formation Logic**: Any connection between Kendra and Kona lords: (1) Conjunction in same house; (2) Mutual aspect; (3) House exchange (Parivartana). The 1st lord can participate as both Kendra and Kona lord. **Effects per BPHS**: Creates potential for royal status (Raja Yoga); success and recognition in chosen field; authority and power; wealth accumulation; fame and reputation; respect from society; ability to influence others; protection from major obstacles. **Strength factors**: Stronger when both planets are well-dignified; strongest when occurring in Kendras or Konas themselves; results manifest primarily during related Dasha periods. **Context**: This is the theoretical foundation - most named Raja yogas are specific applications of this principle.",
       "status": "Active",

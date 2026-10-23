@@ -1484,6 +1484,21 @@
       }
     },
     {
+      "name": "Shashta-Varsha Mrityu Yoga",
+      "description": "6th Year Death Trap is a specific longevity warning from Garga Hora. **Formation Logic**: **Jupiter** occupies a sign of **Mars** (Aries or Scorpio) AND is placed in the **2nd, 6th, or 8th** house. **Effects per Garga Hora**: Death in the 6th year of life. **Analytical Insight**: Jupiter (Jiva/Life) is trapped in the 'Martian' (Death/Injury) signs within the houses of endings/disease (6/8) or Maraka (2).",
+      "status": "Active",
+      "system": "Garga Hora",
+      "rule": "Jupiter in signs of Mars (Aries/Scorpio) AND in 2nd, 6th, or 8th house.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
+      "strength_analysis": {
+        "is_formed": true,
+        "branches": [
+          "Garga Hora 1.7"
+        ]
+      }
+    },
+    {
       "name": "Brahmaloka Yoga",
       "description": "Signifies 'Realm of the Creator'. Founder of a lineage or institution, spiritual authority, and vast knowledge.",
       "status": "Active",
