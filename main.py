@@ -280,6 +280,7 @@ def main():
         planets,
         asc,
         all_bodies=all_bodies_d1,
+        special_lagnas=special_lagnas_raw,
         planetary_states=planetary_states,
         chart_type="D1",
     )
