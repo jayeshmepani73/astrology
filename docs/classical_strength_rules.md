@@ -31,3 +31,41 @@ GBB Art.30 (following Sripati) gives 45 / 30 / 22.5 / 15 / 7.5 / 3.75 /
   and not in the concerned divisional chart".
 - A planet in its debilitation sign in any varga keeps the existing score of
   0 under both scales.
+
+## Drik Bala and Bhava Drishti Bala
+
+`astrology/horoscope/bhava_chalit.py`: `drishti_kendra`, `drishti_value`,
+`visesha_drishti_bonus`, `total_drishti`. All arithmetic is exact
+(`fractions.Fraction`); values become floats only in the returned results.
+
+- Drishti Kendra (GBB Art.114): "Subtract the longitude of the aspecting
+  planet from that of the aspected planet", reduced to 0..360. The angle is
+  directional, so the 4th (90) and 10th (270) are different.
+- Drishti value (GBB Art.114, BPHS ch.26):
+
+  | DK (deg) | Virupas |
+  |---|---|
+  | 30-60 | (DK - 30) / 2 |
+  | 60-90 | DK - 60 + 15 |
+  | 90-120 | (120 - DK) / 2 + 30 |
+  | 120-150 | 150 - DK |
+  | 150-180 | (DK - 150) x 2 |
+  | 180-300 | (300 - DK) / 2 |
+  | other | 0 |
+
+- Special aspects (GBB Art.115) are flat additions over the whole range:
+  Mars +15 for DK 90-120 and 210-240, Jupiter +30 for 120-150 and 240-270,
+  Saturn +45 for 60-90 and 270-300. Each range includes its lower bound and
+  excludes its upper bound.
+- Planetary Drik Bala, default `drik_bala_method="BPHS"`, BPHS ch.27 v.19:
+  "Reduce one fourth of the Drishti, if a planet is aspected by a malefic
+  and add a fourth if aspected by a benefic. Super add the entire aspect of
+  Mercury and Jupiter". The aspects of Mercury and Jupiter are therefore
+  added in full and are not also counted in the quarter sums.
+- `drik_bala_method="Raman"`, GBB Art.120: the Drishti Pinda (benefic aspects
+  minus malefic aspects, all planets) divided by 4.
+- Mercury counts as a benefic when it shares a sign with Jupiter or Venus.
+- Bhava Drishti Bala uses the same Drishti Kendra (Bhava Madhya minus the
+  planet), curve and special additions, weighted as before (Jupiter and
+  Mercury full, others one fourth).
+- `calculate_aspect_virupas` keeps its existing limit of 60 Virupas.

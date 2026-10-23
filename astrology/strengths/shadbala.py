@@ -10,6 +10,7 @@ Constraints:
 from __future__ import annotations
 
 import math
+from fractions import Fraction
 from typing import Any
 
 from astrology.constants import (
@@ -36,8 +37,7 @@ from astrology.core import (
     get_sign_lon as deg_in_sign,
 )
 from astrology.horoscope.bhava_chalit import (
-    _drishti_value_curve,
-    _visesha_drishti_bonus,
+    total_drishti,
 )
 from astrology.horoscope.divisional import divisional
 from astrology.horoscope.relationships import compound_relation, own_signs_of
@@ -103,10 +103,14 @@ class ShadbalaCalculator:
         jd_ut: float,
         birth_data: dict[str, Any],
         saptavargaja_scheme: str = "BPHS",
+        drik_bala_method: str = "BPHS",
     ):
         if saptavargaja_scheme not in SAPTAVARGAJA_SCHEMES:
             raise ValueError(f"Unknown saptavargaja scheme: {saptavargaja_scheme}")
         self.saptavargaja_scheme = saptavargaja_scheme
+        if drik_bala_method not in ("BPHS", "Raman"):
+            raise ValueError(f"Unknown drik bala method: {drik_bala_method}")
+        self.drik_bala_method = drik_bala_method
         self.all_bodies = {k: float(v) for k, v in planets.items()}
         self.planets = {
             p: float(self.all_bodies[p])
@@ -598,7 +602,16 @@ class ShadbalaCalculator:
     # ========================== DRIK BALA ==========================
 
     def drik_bala(self) -> dict[str, float]:
-        # Recalc Mercury benefic status for Drik context
+        """
+        Drik Bala from directional aspects (GBB Art.114/115).
+
+        "BPHS" (default), BPHS ch.27 v.19: one fourth of the aspect of each
+        benefic is added and of each malefic deducted; the entire aspect of
+        Mercury and Jupiter is added.
+        "Raman", GBB Art.120: (sum of benefic aspects - sum of malefic
+        aspects) / 4 over all aspecting planets.
+        Mercury is benefic when sharing a sign with Jupiter or Venus.
+        """
         m_sign = sign_index(self.planets["Mercury"])
         mercury_benefic = any(
             sign_index(self.planets[b]) == m_sign for b in ["Jupiter", "Venus"]
@@ -606,150 +619,24 @@ class ShadbalaCalculator:
 
         out = {p: 0.0 for p in SHADBALA_GRAHAS}
         for aspected in SHADBALA_GRAHAS:
-            net_score = 0.0
+            net = Fraction(0)
             for aspector in SHADBALA_GRAHAS:
                 if aspector == aspected:
                     continue
-                # Angle = Aspected - Aspector (Forward Aspect from Aspector to Target)
-                # Note: get_angular_distance gives shortest arc. Drik expects full circle angle?
-                # _drishti_value_curve handles 0..360 input.
-                # If we use Aspected - Aspector:
-                # Sat(0) -> Target(270). Angle 270.
-                # Curve handles it?
-                # _drishti_value_curve from bhava_chalit expects reduced 0..180?
-                # Let's check bhava_chalit.py code.
-                # "angle is reduced to 0..180".
-                # "a = float(angle) % 360; if a > 180: a = 360 - a"
-                # So it is symmetric!
-                # Does that match BPHS 3rd/10th aspect distinction?
-                # Sat aspects 3rd (60 deg) and 10th (270 deg -> 90 dist).
-                # _visesha_drishti_bonus checks 60 and 270 (300?).
-                # Wait. bhava_chalit: "Saturn: 60 (and 300? No, 270 is 10th if forward?)"
-                # 3rd House = 60 deg. 10th House = 270 deg.
-                # If curve reduces 270 to 90.
-                # _visesha_drishti_bonus in bhava_chalit:
-                #  "if planet == 'Saturn' and abs(a - 60.0) <= tol: return 45 (add)"
-                #  "Does it check 270?"
-                #  Let's check imports.
-
-                dist = normalize(self.planets[aspected] - self.planets[aspector])
-
-                # We need to manually handle 'full' angle logic because imported `_drishti_value_curve` reduces 180+.
-                # Actually, bhava_chalit reduces internally.
-                # But does it verify 270 correctly?
-                # bhava_chalit code: "if planet == 'Saturn' and abs(a - 60) ... return 45".
-                # It doesn't seem to check 270/300 explicitly?
-                # Wait. 10th aspect is 270 deg. 360-270 = 90.
-                # Does Saturn have special aspect at 90 dist? Yes, 10th aspect.
-                # But 4th aspect is also 90 dist. Saturn doesn't aspect 4th.
-                # So symmetric reduction is WRONG for special aspects if direction matters (it does).
-                # IMPORTANT: I must check if `_drishti_value_curve` + `_visesha` from `bhava_chalit` is adequate.
-                # If `_visesha` there only checks reduced angle, it implies it treats 90 (4th) same as 270 (10th).
-                # That would be a bug in `bhava_chalit` too?
-                # BPHS: "Saturn aspects 3rd and 10th".
-                # 3rd is 60. 10th is 270.
-                # If I use `bhava_chalit` logic, I inherit its potential bugs or logic.
-                # Let's assume for Refactor I strictly use what's there.
-                # BUT, shadbala correctness > re-use if re-use is broken.
-                # Let's verify `drik_bala` logic locally if in doubt.
-                # I will stick to my local robust logic for Drik to be safe, but use the imported curve for the standard part.
-
-                # Actually, `drik_bala` in my previous `shadbala.py` was robust.
-                # I will RE-IMPLEMENT drik_bala using the imported functions ONLY IF they are correct.
-                # I will keep my local Drik implementation to ensure 10th aspect (270) is distinguished from 4th (90).
-                # So I won't use `_visesha_drishti_bonus` from bhava_chalit if it assumes symmetry.
-                # (Checking bhava_chalit.py content: It does "if a > 180: a = 360 - a". Then checks "abs(a - 90)". This conflates 90 and 270).
-                # So `bhava_chalit.py` Visesha is likely symmetric (wrong for Sat 10th vs 4th?).
-                # I will keep my local explicit checks for Mars/Jup/Sat overrides.
-
-                # Raw Value
-                a = dist
-                if a > 0:
-                    # Use imported curve for the piecewise part?
-                    # The curve function does reduction.
-                    # Piecewise is symmetric 0..180?
-                    # 30-60, 60-90... 120-150, 150-180.
-                    # Aspects are usually felt forward.
-                    # BPHS Ch 26 Sloka 2: "Planets aspect 3rd + 10th... full".
-                    # Sloka 5: "Aspects 7th fully".
-                    # 7th is 180.
-                    # The values given are for 0..180 range?
-                    # Yes, 1/4 at 30, 2/4 at 60...
-                    # Does aspect exist backwards? (e.g. Aspector at 0, Aspected at 330 (-30)).
-                    # Usually NOT.
-                    # So if angle > 180, raw score should be 0.
-                    # `_drishti_value_curve` returns logic for 0..180 (symmetric).
-                    # If I pass 300, it treats as 60.
-                    # This yields a score for 300 (11th house). Planets don't aspect 11th.
-                    # So `_drishti_value_curve` is dangerous if angle > 180.
-                    pass
-
-                # My Implementation (Safe + Gradient for Special):
-                raw = 0.0
-                if 0 < dist <= 180:
-                    raw = _drishti_value_curve(dist)  # Import used for 0..180
-
-                # Special Aspects (Explicit Overrides with Gradient)
-                # Formula: Treat the special angle as a peak (like 180 is for 7th)
-                # Curve: _drishti_value_curve(180 - abs(dist - Target))
-                # Effectively maps the distance from Target to the distance from 180.
-
-                special_val = 0.0
-                if aspector == "Mars":
-                    # 4th (90), 8th (210)
-                    if abs(dist - 90) < 30:  # Within orbital range of check
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 90.0))
-                        )
-                    if abs(dist - 210) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 210.0))
-                        )
-
-                elif aspector == "Jupiter":
-                    # 5th (120), 9th (240)
-                    if abs(dist - 120) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 120.0))
-                        )
-                    if abs(dist - 240) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 240.0))
-                        )
-
-                elif aspector == "Saturn":
-                    # 3rd (60), 10th (270)
-                    if abs(dist - 60) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 60.0))
-                        )
-                    if abs(dist - 270) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 270.0))
-                        )
-
-                if special_val > raw:
-                    raw = special_val
-
-                # BPHS: Special Aspects are FULL. _drishti_value_curve(180) returns 60.
-                # So this correctly assigns 60 at peak and decays.
-
-                if raw == 0:
-                    continue
-
-                # Apply Scores
+                raw = total_drishti(
+                    aspector, self.planets[aspected], self.planets[aspector]
+                )
                 is_ben = (aspector in {"Jupiter", "Venus", "Moon"}) or (
                     aspector == "Mercury" and mercury_benefic
                 )
-
-                if aspector in {"Jupiter", "Mercury"}:
-                    net_score += raw
-                elif is_ben:
-                    net_score += raw / 4.0
+                if self.drik_bala_method == "BPHS" and aspector in {
+                    "Jupiter",
+                    "Mercury",
+                }:
+                    net += raw
                 else:
-                    net_score -= raw / 4.0
-
-            out[aspected] = net_score
+                    net += raw / 4 if is_ben else -raw / 4
+            out[aspected] = float(net)
         return out
 
     # ========================== MAIN ==========================
@@ -887,68 +774,21 @@ class ShadbalaCalculator:
 
     def get_drig_bala_matrix(self) -> dict[str, dict[str, float]]:
         """
-        Full 7x7 matrix of aspect values (Virupas) between planets.
+        Full 7x7 matrix of aspect values (Virupas) between planets,
+        directional Drishti Kendra with special additions (GBB Art.114/115).
         """
         matrix = {}
         for aspected in SHADBALA_GRAHAS:
             row = {}
-            lon2 = self.planets[aspected]
             for aspector in SHADBALA_GRAHAS:
                 if aspector == aspected:
                     row[aspector] = 0.0
                     continue
-                lon1 = self.planets[aspector]
-                ang = float(normalize(lon2 - lon1))
-                # Use imported functions directly
-                val = _drishti_value_curve(ang) + _visesha_drishti_bonus(aspector, ang)
-
-                # BUG FIX: _drishti_value_curve is symmetric 0..180.
-                # _visesha_drishti_bonus is also strictly increasing at peaks?
-                # But we just implemented a robust gradient logic in drik_bala().
-                # get_drig_bala_matrix is supposedly just an API exposure.
-                # Ideally, it should use the SAME logic as drik_bala().
-                # I will COPY the robust logic here or REFACTOR to use a shared method.
-                # For now, let's just make sure it returns consistent data.
-                # Using the imported curve+bonus is "okay" for standard display,
-                # but might miss the gradients we just added for Drik.
-                # Let's apply the gradient logic here too to match results.
-
-                # Apply gradient logic for Special Aspects
-                raw = val  # Start with standard curve
-                special_val = 0.0
-                dist = ang
-                if aspector == "Mars":
-                    if abs(dist - 90) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 90.0))
-                        )
-                    if abs(dist - 210) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 210.0))
-                        )
-                elif aspector == "Jupiter":
-                    if abs(dist - 120) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 120.0))
-                        )
-                    if abs(dist - 240) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 240.0))
-                        )
-                elif aspector == "Saturn":
-                    if abs(dist - 60) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 60.0))
-                        )
-                    if abs(dist - 270) < 30:
-                        special_val = max(
-                            special_val, _drishti_value_curve(180.0 - abs(dist - 270.0))
-                        )
-
-                if special_val > raw:
-                    raw = special_val
-
-                row[aspector] = raw
+                row[aspector] = float(
+                    total_drishti(
+                        aspector, self.planets[aspected], self.planets[aspector]
+                    )
+                )
             matrix[aspected] = row
         return matrix
 
@@ -1044,10 +884,7 @@ def calculate_ishta_kashta_phala(
 
 
 def calculate_aspect_virupas(aspector_lon, aspected_lon, aspector_name=None):
-    diff = normalize(aspected_lon - aspector_lon)
-    val = _drishti_value_curve(diff)
-    if aspector_name:
-        val += _visesha_drishti_bonus(aspector_name, diff)
-    if val > 60.0:
-        val = 60.0
-    return val
+    val = total_drishti(aspector_name or "", aspected_lon, aspector_lon)
+    if val > 60:
+        val = Fraction(60)
+    return float(val)

@@ -22,6 +22,7 @@ Numeric outputs are returned without applying project-level precision rounding.
 
 from __future__ import annotations
 
+from fractions import Fraction
 from typing import Any
 
 from astrology.constants import SIGN_LORDS, ZODIAC_SIGNS
@@ -273,46 +274,62 @@ def _is_mercury_benefic(planets: dict[str, float]) -> bool:
     return True
 
 
-def _drishti_value_curve(angle: float) -> float:
+def drishti_kendra(aspected_lon: float, aspecting_lon: float) -> Fraction:
     """
-    Parashari drishti curve (0..60) used in B.V. Raman Art. 114 / 132.
-    angle is reduced to 0..180.
+    Directional Drishti Kendra (GBB Art.114): longitude of the aspected body
+    minus longitude of the aspecting planet, taken 0..360. Exact arithmetic.
     """
-    a = float(angle) % 360.0
-    if a > 180.0:
-        a = 360.0 - a
-    if a < 30.0:
-        return 0.0
-    if a < 60.0:
-        return (a - 30.0) / 2.0
-    if a < 90.0:
-        return (a - 60.0) + 15.0
-    if a < 120.0:
-        return ((120.0 - a) / 2.0) + 30.0
-    if a < 150.0:
-        return 150.0 - a
-    return (a - 150.0) * 2.0
+    return (Fraction(aspected_lon) - Fraction(aspecting_lon)) % 360
 
 
-def _visesha_drishti_bonus(planet: str, angle: float) -> float:
+def drishti_value(dk: Fraction) -> Fraction:
     """
-    Visesha drishti additions:
-      Mars: 90° (and 210°) => +15
-      Jupiter: 120° (and 240°) => +30
-      Saturn: 60° (and 300°) => +45
-    Applied only when reduced angle matches exactly (floating tolerance).
+    Drishti value in Virupas for a directional Drishti Kendra (GBB Art.114,
+    BPHS ch.26): 30-60 (DK-30)/2; 60-90 DK-60+15; 90-120 (120-DK)/2+30;
+    120-150 150-DK; 150-180 (DK-150)*2; 180-300 (300-DK)/2; otherwise 0.
     """
-    a = float(angle) % 360.0
-    if a > 180.0:
-        a = 360.0 - a
-    tol = 1e-9
-    if planet == "Mars" and abs(a - 90.0) <= tol:
-        return 15.0
-    if planet == "Jupiter" and abs(a - 120.0) <= tol:
-        return 30.0
-    if planet == "Saturn" and abs(a - 60.0) <= tol:
-        return 45.0
-    return 0.0
+    if 30 <= dk < 60:
+        return (dk - 30) / 2
+    if 60 <= dk < 90:
+        return dk - 60 + 15
+    if 90 <= dk < 120:
+        return (120 - dk) / 2 + 30
+    if 120 <= dk < 150:
+        return 150 - dk
+    if 150 <= dk < 180:
+        return (dk - 150) * 2
+    if 180 <= dk < 300:
+        return (300 - dk) / 2
+    return Fraction(0)
+
+
+VISESHA_DRISHTI = {
+    "Mars": (Fraction(15), ((90, 120), (210, 240))),
+    "Jupiter": (Fraction(30), ((120, 150), (240, 270))),
+    "Saturn": (Fraction(45), ((60, 90), (270, 300))),
+}
+
+
+def visesha_drishti_bonus(planet: str, dk: Fraction) -> Fraction:
+    """
+    Flat special-aspect additions (GBB Art.115): Mars +15 for DK in 90-120
+    and 210-240, Jupiter +30 for 120-150 and 240-270, Saturn +45 for 60-90
+    and 270-300.
+    """
+    spec = VISESHA_DRISHTI.get(planet)
+    if spec is None:
+        return Fraction(0)
+    bonus, ranges = spec
+    for lo, hi in ranges:
+        if lo <= dk < hi:
+            return bonus
+    return Fraction(0)
+
+
+def total_drishti(planet: str, aspected_lon: float, aspecting_lon: float) -> Fraction:
+    """Drishti value plus special-aspect addition, exact."""
+    dk = drishti_kendra(aspected_lon, aspecting_lon)
+    return drishti_value(dk) + visesha_drishti_bonus(planet, dk)
 
 
 def calculate_bhava_drishti_bala(
@@ -323,8 +340,8 @@ def calculate_bhava_drishti_bala(
 
     For each Bhava Madhya:
       - For each planet:
-          drishti_kendra = (bhava_madhya - planet_lon) reduced 0..360
-          value = curve(drishti_kendra) + visesha_bonus
+          drishti_kendra = (bhava_madhya - planet_lon) mod 360
+          value = drishti_value(drishti_kendra) + visesha bonus (Art.114/115)
       - Weighting:
           Jupiter & Mercury full, others quarter.
       - Sign:
@@ -341,14 +358,12 @@ def calculate_bhava_drishti_bala(
     out: dict[int, float] = {}
     for i in range(12):
         bhava_num = i + 1
-        bh_lon = float(midpoints[i])
-        total = 0.0
+        total = Fraction(0)
         for p, plon in planets.items():
-            ang = norm360(bh_lon - float(plon))
-            v = _drishti_value_curve(ang) + _visesha_drishti_bonus(p, ang)
+            v = total_drishti(p, midpoints[i], plon)
 
-            w = 1.0 if p in {"Jupiter", "Mercury"} else 0.25
-            v *= w
+            if p not in {"Jupiter", "Mercury"}:
+                v = v / 4
 
             is_benefic = (p in benefic_planets) or (p == "Mercury" and mercury_benefic)
             is_malefic = (p in malefic_planets) or (
@@ -361,7 +376,7 @@ def calculate_bhava_drishti_bala(
                 total -= v
             else:
                 total += v
-        out[bhava_num] = total
+        out[bhava_num] = float(total)
     return out
 
 
