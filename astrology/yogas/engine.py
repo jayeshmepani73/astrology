@@ -2061,63 +2061,44 @@ class YogaVerifier:
 
     def _check_kalpadruma(self, ctx):
         """
-        Kalpadruma Yoga ('Tree of Wishes') - BPHS Ch 36
-        Formation Logic (Step-by-Step Chain):
-        (1) Identify the Lagna Lord (Planet A).
-        (2) Identify the Dispositor of Planet A, i.e., the lord of the sign occupied by Planet A (Planet B).
-        (3) Identify the Dispositor of Planet B (Planet C).
-        (4) Identify the Navamsa Lord of Planet C (Planet D).
-        Condition: All four planets (A, B, C, D) must be placed in either a Kendra (1, 4, 7, 10), a Trikona (1, 5, 9),
-        or be in their Own or Exaltation sign. The strength must be unbroken across the chain.
-        Effects: The native becomes a king or equal; possesses vast influence and wealth; is righteous, merciful, and strong-minded;
-        engages in successful battles (literal or metaphorical).
+        Kalpadruma (Parijata) Yoga - BPHS 36.33-34.
+        Chain: A = Lagna lord; B = dispositor of A; C = dispositor of B;
+        D = Navamsa dispositor of C.
+        Condition (Arsha): each of A, B, C, D is in a kendra or kona
+        (1/4/5/7/9/10) from Lagna, OR is exalted. BPHS does not list own sign
+        or moolatrikona; option kalpadruma_accept_own=True accepts them as
+        well (later/SJC reading).
         """
-        # 1. P1: Lagna Lord
+        P = ctx["planets"]
         p1 = get_house_lord(1, ctx["asc_sign"])
-        if not p1 or p1 not in ctx["planets"]:
+        if P.get(p1) is None:
             return False
-
-        # 2. P2: Dispositor of P1
-        s1 = get_sign(ctx["planets"][p1])
-        p2 = get_sign_lord(s1)
-        if not p2 or p2 not in ctx["planets"]:
+        p2 = get_sign_lord(get_sign(P[p1]))
+        if P.get(p2) is None:
             return False
-
-        # 3. P3: Dispositor of P2
-        s2 = get_sign(ctx["planets"][p2])
-        p3 = get_sign_lord(s2)
-        if not p3 or p3 not in ctx["planets"]:
+        p3 = get_sign_lord(get_sign(P[p2]))
+        if P.get(p3) is None:
             return False
-
-        # 4. P4: Navamsa Dispositor of P3
-        # Look up P3 in D9 charts (stored as longitude floats)
-        if "D9" not in ctx["charts"]:
+        d9 = (ctx.get("charts") or {}).get("D9") or {}
+        if d9.get(p3) is None:
             return False
-        p3_d9_lon = ctx["charts"]["D9"].get(p3)
-        if p3_d9_lon is None:
+        p4 = get_sign_lord(get_sign(d9[p3]))
+        if P.get(p4) is None:
             return False
-        s3_d9 = int(p3_d9_lon / 30)  # Get sign from longitude
-        p4 = get_sign_lord(s3_d9)
-        if not p4 or p4 not in ctx["planets"]:
+        ok_dig = {"Exalted"}
+        if self._opt(ctx, "kalpadruma_accept_own", False):
+            ok_dig |= {"Own", "Moolatrikona"}
+        for p in (p1, p2, p3, p4):
+            h = get_house_num_from_lagna(get_sign(P[p]), ctx["asc_sign"])
+            if h in (1, 4, 5, 7, 9, 10):
+                continue
+            if get_planet_dignity(p, P[p]) in ok_dig:
+                continue
             return False
-
-        # Check Condition for ALL P1, P2, P3, P4
-        check_list = [p1, p2, p3, p4]
-        valid_houses = [1, 4, 7, 10, 5, 9]
-
-        for p in check_list:
-            # Check House in D1
-            lon = ctx["planets"][p]
-            s = get_sign(lon)
-            h = get_house_num_from_lagna(s, ctx["asc_sign"])
-
-            in_k_t = h in valid_houses
-            is_strong = self._is_strong(p, ctx)  # Exalt/Own/Mool
-
-            if not (in_k_t or is_strong):
-                return False
-
         return True
+
+
+
 
     def _check_neechabhanga(self, ctx):
         """
