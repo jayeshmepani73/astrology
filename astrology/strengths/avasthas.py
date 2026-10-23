@@ -5,7 +5,8 @@ from astrology.constants import (
     PLANETS_LIST,
     SAYANAADI_AVASTHAS_LIST,
 )
-from astrology.core import get_house_num_from_lagna, get_navamsa_sign
+from astrology.core import get_house_num_from_lagna
+from astrology.zodiac_division import nakshatra_index, zodiac_segment
 from astronomy.sun_times import get_sunrise_sunset
 
 # -----------------------------------------------------------------------------
@@ -93,110 +94,73 @@ def get_jagradadi_avastha(planet, lon, planets):
 # -----------------------------------------------------------------------------
 
 
+def sayanaadi_remainder(s, p, n, a, g, r):
+    """
+    BPHS ch.45 v.30-32 (Santhanam): multiply the planet's Nakshatra number (s)
+    by the planet's number (p) and by the Navamsa it occupies (n); add the
+    Moon's Nakshatra number (a), the Ghatis elapsed at birth (g) and the
+    Lagna sign number (r); divide by 12. The remainder gives the Avastha,
+    counted from Sayana.
+
+    A remainder of 0 is taken as the 12th state (Nidra). This is an
+    interpretation: the text lists 12 states and does not discuss an exact
+    multiple of 12.
+    """
+    rem = (s * p * n + a + g + r) % 12
+    return 12 if rem == 0 else rem
+
+
+def sayanaadi_ghatis(birth_dt, sunrise):
+    """
+    Ghatis elapsed since sunrise, a part-Ghati counted as a whole one
+    (Santhanam's example: 30 Ghatis 33 Vighatis is taken as 31). Exact integer
+    microsecond arithmetic; 1 Ghati = 1440 seconds. A birth before sunrise is
+    counted from the previous sunrise (24 hours added).
+    """
+    diff = birth_dt - sunrise
+    us = (diff.days * 86400 + diff.seconds) * 1_000_000 + diff.microseconds
+    if us < 0:
+        us += 86400 * 1_000_000
+    return -(-us // 1_440_000_000)
+
+
 def get_sayanaadi_avastha(planet, lon, birth_data, name_first_syllable_value=1):
     """
     Calculates the 12 Sayanaadi Avasthas and the 3 Sub-states (Drishti, Cheshta, Vicheshta).
 
-    Formula: (C * p * a + m + g + _l) / 12
-    c = Nakshatra Index of Planet (1-27)
-    p = Planet Index (Sun=1... Sat=7)
-    a = Navamsa Index occupied by Planet (1-12? Or 1-9? BPHS says 'Amsa').
-        Research clarifies: 'A' is the count of Navamsa from Aries (Navamsa Sign Index + 1). (1-12).
-    m = Moon's Nakshatra Index (1-27)
-    g = Ghati running at birth (Time since sunrise / 24 mins).
-    _l = Lagna Sign Index (Aries=1... Pisces=12).
+    Primary state: see ``sayanaadi_remainder``.
+    S = Nakshatra number of the planet (1-27)
+    P = Planet number (Sun=1 ... Saturn=7)
+    N = Navamsa occupied within its sign (1-9)
+    A = Moon's Nakshatra number (1-27)
+    G = Ghatis elapsed since sunrise, rounded up
+    R = Lagna sign number (Aries=1 ... Pisces=12)
 
     Args:
         planet (str): Planet Name
         lon (float): Planet Longitude
         birth_data (dict): Includes 'ascendant', 'date', 'lat', 'lon' for sunrise calc.
         name_first_syllable_value (int): 'Anka' value of name (Default 1 if unknown).
-
-    Returns:
-        dict: {
-            "primary": "Sayana",
-            "sub_state": "Cheshta (Effort)",
-            "description": "..."
-        }
     """
-    from astrology.panchanga.panchanga import get_nakshatra_info
-
     if planet not in PLANET_INDICES:
         return None  # Rahu/Ketu usually excluded or special
 
-    # --- 1. Gather Variables ---
-
-    # C: Planet Nakshatra (1-based)
-    _, nak_idx_p, _ = get_nakshatra_info(lon)
-    c = nak_idx_p + 1
-
-    # P: Planet Index
+    s = nakshatra_index(lon) + 1
     p = PLANET_INDICES[planet]
+    n = zodiac_segment(lon, 108) % 9 + 1
 
-    # A: Navamsa Sign Index (1-12) occupied by Planet
-    # Caution: Some sources say "Navamsa count within sign (1-9)".
-    # BPHS translation: "Multiply that by the number of the Navamsa..." often implies the absolute Sign of the Navamsa.
-    # Let's check reliability. Many calculators use the Navamsa Rashi (1-12).
-    # We will use Navamsa Sign (1-12).
-    a = int(get_navamsa_sign(lon) + 1)  # 1-based
-
-    # M: Moon's Nakshatra (1-based)
     moon_lon = birth_data["planets"].get("Moon")
     if not moon_lon:
         return None
-    _, nak_idx_m, _ = get_nakshatra_info(moon_lon)
-    m = nak_idx_m + 1
+    a = nakshatra_index(moon_lon) + 1
 
-    # G: Ghatis elapsed since Sunrise
-    # 1 Ghati = 24 minutes.
-    # Need Ishta Kaal (Time since Sunrise).
     sunrise, _ = get_sunrise_sunset(birth_data)
+    g = sayanaadi_ghatis(birth_data["date"], sunrise)
 
-    # Calculate difference in minutes
-    # Note: sunrise is datetime with TZ. birth_data['date'] is datetime with TZ.
-    # Ensure TZ compatibility.
+    r = int((birth_data["ascendant"] / 30) + 1)
 
-    diff = birth_data["date"] - sunrise
-    minutes_elapsed = diff.total_seconds() / 60.0
-
-    if minutes_elapsed < 0:
-        # Born before sunrise? Should use previous sunrise?
-        # Usually standard implementation handles this by taking prevalent sunrise.
-        # Assuming birth_data["date"] is correct local time and sunrise is for that day.
-        # If negative, it means birth is 'before' sunrise of that civil day.
-        # Vedic day starts at Sunrise. So we might need Sunrise of PREVIOUS civil day.
-        # For simplicity, if negative, add 24 hours? No, Ishta counts from Sunrise.
-        # If negative, it implies birth is late night previous Vedic day.
-        minutes_elapsed += 24 * 60
-
-    g = minutes_elapsed / 24.0  # Ghatis
-
-    # L: Lagna Sign (1-12)
-    asc_lon = birth_data["ascendant"]
-    _l = int((asc_lon / 30) + 1)
-
-    # --- 2. Primary Formula ---
-
-    # Product = c * p * a
-    prod = c * p * a
-
-    # Sum = Product + m + g + _l
-    total = prod + m + g + _l
-
-    # Remainder mod 12
-    # If using float G, the result is float. Avastha is discrete.
-    # BPHS: "Ghatis elapsed". Usually integer Ghatis or rounded?
-    # "The number of Ghatis...".
-    # Research: Usually taken as Integer Ghati count (e.g. 5th Ghati running).
-    # So ceil(G) or floor(G)? "Running" means current (ceil). 0-1 Ghati = 1st Ghati.
-
-    g_int = int(g) + 1
-
-    total = prod + m + g_int + _l
-
-    remainder = int(total % 12)
-    if remainder == 0:
-        remainder = 12
+    total = s * p * n + a + g + r
+    remainder = sayanaadi_remainder(s, p, n, a, g, r)
 
     primary_state = SAYANAADI_AVASTHAS_LIST[remainder - 1]
 
@@ -235,12 +199,12 @@ def get_sayanaadi_avastha(planet, lon, birth_data, name_first_syllable_value=1):
         "sub_state": sub_state,
         "description": sub_desc,
         "calc_details": {
-            "C": c,
+            "S": s,
             "P": p,
+            "N": n,
             "A": a,
-            "M": m,
-            "G": g_int,
-            "L": _l,
+            "G": g,
+            "R": r,
             "Total": total,
             "Rem": remainder,
         },

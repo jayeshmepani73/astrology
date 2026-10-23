@@ -69,3 +69,32 @@ GBB Art.30 (following Sripati) gives 45 / 30 / 22.5 / 15 / 7.5 / 3.75 /
   planet), curve and special additions, weighted as before (Jupiter and
   Mercury full, others one fourth).
 - `calculate_aspect_virupas` keeps its existing limit of 60 Virupas.
+
+## Sayanaadi Avastha (`astrology/strengths/avasthas.py`)
+
+BPHS ch.45 v.30-32 (Santhanam): the planet's Nakshatra number is multiplied
+by the planet's number and by the Navamsa it occupies; to this are added the
+Moon's Nakshatra number, the Ghatis elapsed at birth and the Lagna sign
+number. The sum is divided by 12 and the remainder gives the Avastha,
+counted from Sayana.
+
+| Term | Value |
+|---|---|
+| S | Nakshatra number of the planet, 1-27 (not the pada) |
+| P | Planet number, Sun 1 ... Saturn 7 |
+| N | Navamsa within the sign, 1-9 |
+| A | Moon's Nakshatra number, 1-27 |
+| G | Ghatis since sunrise, a part-Ghati counted whole |
+| R | Lagna sign number, 1-12 |
+
+- Worked example (Santhanam, notes to v.30-37): Sun in Krittika (3),
+  planet number 1, 3rd Navamsa, Moon in Krittika (3), 30 Ghatis 33 Vighatis
+  taken as 31, Scorpio Lagna (8). 3 x 1 x 3 + 3 + 31 + 8 = 51, remainder 3:
+  Netrapani. This is checked in `tests/test_sayanaadi_classical.py`.
+- A remainder of 0 is taken as the 12th state, Nidra. This is an
+  interpretation; the text does not address an exact multiple of 12.
+- A birth before sunrise is counted from the previous sunrise.
+- Rahu and Ketu are not computed.
+- The Drishti / Cheshta / Vicheshta sub-state depends on the name-syllable
+  (Anka) table, which is not legible in the available copies. That step is
+  unchanged.
