@@ -382,6 +382,7 @@ class YogaVerifier:
     def __init__(self, yoga_db_path=None, options=None):
         self.yogas = []
         self.not_evaluated = []
+        self.kemadruma_detail = None
         # Interpretation switches (see _ARISHTA_DEFAULT_OPTIONS)
         self.options = dict(options or {})
         if yoga_db_path:
@@ -496,6 +497,7 @@ class YogaVerifier:
 
         allow_unsourced = bool(ctx["yoga_options"].get("allow_unsourced_rules", False))
         self.not_evaluated = []
+        self.kemadruma_detail = None
         for yoga_def in self.yogas:
             name = yoga_def.get("name")
             if not allow_unsourced and (name or "").strip().lower() in UNSOURCED_RULES:
@@ -2181,15 +2183,19 @@ class YogaVerifier:
           (a) in the 2nd or 12th from the Moon,
           (b) conjunct the Moon, or
           (c) in a kendra from the Lagna.
-        Options (all non-Arsha, default off):
+        Options (non-Arsha unless stated; default off unless stated):
           kema_kendra_from_moon_cancels - Phaladeepika 6.5 "some say";
               Hora Sara 19.8: a planet in a kendra from the Moon cancels.
-          kema_moon_in_kendra_cancels - Phaladeepika 6.5, Brihat Jataka 13.3 / Sarvartha
+          kema_moon_in_kendra_cancels (default True) - Phaladeepika 6.5, Brihat Jataka 13.3 / Sarvartha
               Chintamani 9.1.7: the Moon itself in a kendra cancels.
           kema_aspect_on_moon_cancels - Saravali 13.2 ("samasta-graha-
               adrishte"): any planet (non-Sun) aspecting the Moon cancels.
           kema_aspected_by_all_cancels - Manasagari 4.13.1: the Moon
               aspected by all the (non-luminary) planets cancels.
+          Default ON: kema_moon_in_kendra_cancels and kema_jp_bhanga (the
+          cancellation verses PD 6.5, BJ 13.3, JP 7.80). The result both
+          WITH and WITHOUT cancellation is kept in ctx["kemadruma_detail"]
+          and YogaVerifier.kemadruma_detail.
           kema_jp_bhanga - Jataka Parijata 7.80: cancels if (i) the Moon or
               Venus is in a kendra (from Lagna) aspected by Jupiter, or
               (ii) the Moon is conjunct a benefic, or hemmed between
@@ -2246,42 +2252,55 @@ class YogaVerifier:
             return True
         others = [p for p in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")
                   if P.get(p) is not None]
+        formed = True
         for p in others:
             ps = get_sign(P[p])
             rh = self._rel_house(ms, ps)
             if rh in (2, 12):
-                return False
+                formed = False
             if rh == 1 and self._opt(ctx, "kema_conjunction_cancels", True):
-                return False
+                formed = False
             if self._opt(ctx, "kema_lagna_kendra_cancels", True) and \
                     check_kendra(get_house_num_from_lagna(ps, asc)):
-                return False
-            if self._opt(ctx, "kema_kendra_from_moon_cancels", False) and check_kendra(rh):
-                return False
-        if self._opt(ctx, "kema_moon_in_kendra_cancels", False) and check_kendra(mh):
-            return False
+                formed = False
+        if self._opt(ctx, "kema_jp71_formation", False) and mh in (1, 7) \
+                and "Jupiter" not in asp_moon:
+            formed = True
+        cancel = []
+        if self._opt(ctx, "kema_kendra_from_moon_cancels", False) and \
+                any(check_kendra(self._rel_house(ms, get_sign(P[p]))) for p in others):
+            cancel.append("kendra_from_moon (PD 6.5 some say)")
+        if self._opt(ctx, "kema_moon_in_kendra_cancels", True) and check_kendra(mh):
+            cancel.append("moon_in_kendra (PD 6.5, BJ 13.3)")
         if self._opt(ctx, "kema_aspect_on_moon_cancels", False):
             if any(p in asp_moon for p in others):
-                return False
+                cancel.append("aspect_on_moon (Saravali 13.2)")
         if self._opt(ctx, "kema_aspected_by_all_cancels", False):
             if others and all(p in asp_moon for p in ("Mars", "Mercury", "Jupiter", "Venus", "Saturn")):
-                return False
+                cancel.append("aspected_by_all (Manasagari 4.13.1)")
         if self._opt(ctx, "kema_all_four_kendras_cancels", False):
             occ = {get_house_num_from_lagna(get_sign(P[p]), asc) for p in others}
             if occ.issuperset({1, 4, 7, 10}):
-                return False
+                cancel.append("all_four_kendras (Jatakabharana 13.14)")
         if self._opt(ctx, "kema_jb_13_15", False):
             sg = lambda p: get_sign(P[p]) if P.get(p) is not None else None
             if sg("Jupiter") == 6 and sg("Mars") == 6 and sg("Sun") == 5 \
                     and ms == 0 and not ({"Mercury", "Venus", "Saturn"} & asp_moon):
-                return False
-        if self._opt(ctx, "kema_jp_bhanga", False):
-            # JP 7.80 (i) Moon in a kendra aspected by Jupiter. The other
-            # JP 7.80 limbs (Venus in kendra; Moon with a benefic or between
-            # malefics) are already cancellations under BPHS (a)-(c).
-            if check_kendra(mh) and "Jupiter" in asp_moon:
-                return False
-        return True
+                cancel.append("jb_13_15")
+        if self._opt(ctx, "kema_jp_bhanga", True):
+            # JP 7.80 (i) Moon in a kendra aspected by Jupiter; Venus in a
+            # kendra aspected by Jupiter. (ii) Moon with a benefic or between
+            # malefics is already a non-formation under BPHS (a)-(c).
+            ven = P.get("Venus")
+            ven_k = ven is not None and check_kendra(get_house_num_from_lagna(get_sign(ven), asc)) \
+                and "Jupiter" in set(get_aspects_to_planet("Venus", P))
+            if (check_kendra(mh) and "Jupiter" in asp_moon) or ven_k:
+                cancel.append("jp_7_80")
+        ctx["kemadruma_detail"] = {"formed_without_cancellation": formed,
+                                   "cancelled_by": cancel,
+                                   "with_cancellation": formed and not cancel}
+        self.kemadruma_detail = ctx["kemadruma_detail"]
+        return formed and not cancel
 
 
 

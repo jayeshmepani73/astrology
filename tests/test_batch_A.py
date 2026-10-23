@@ -204,7 +204,8 @@ def test_kemadruma_options():
     c = ctx(TA, Moon=AR, Sun=TA, Mars=GE, Mercury=CN, Jupiter=VI, Venus=LI, Saturn=CP)
     c["yoga_options"] = {"kema_kendra_from_moon_cancels": True}
     assert not lib("kemadruma yoga", c)
-    c2 = ctx(CN, Moon=AR, Sun=TA, Mars=GE, Mercury=LE, Jupiter=VI, Venus=SG, Saturn=AQ)
+    c2 = ctx(CN, {"kema_moon_in_kendra_cancels": False, "kema_jp_bhanga": False},
+             Moon=AR, Sun=TA, Mars=GE, Mercury=LE, Jupiter=VI, Venus=SG, Saturn=AQ)
     assert lib("kemadruma yoga", c2)  # Moon 10th from CN Lagna; Arsha: no cancel
     c2["yoga_options"] = {"kema_moon_in_kendra_cancels": True}
     assert not lib("kemadruma yoga", c2)
@@ -264,6 +265,10 @@ def test_dhana_lunar_grading():
 # ======================= passes 1-3: alternate branches =====================
 def _o(**kw):
     return kw
+
+
+# Kemadruma without the default cancellations (PD 6.5 / BJ 13.3, JP 7.80)
+_KOFF = {"kema_moon_in_kendra_cancels": False, "kema_jp_bhanga": False}
 
 
 # ---- engine-wide 0.0 deg ---------------------------------------------------
@@ -346,16 +351,16 @@ def test_kema_saravali_aspect_and_hora_sara_kendra_from_moon():
 
 
 def test_kema_moon_in_kendra_bj_and_jp80():
-    c = ctx(AR, Moon=CN, Jupiter=SC)  # Jupiter aspects Cancer by its 9th
+    c = ctx(AR, dict(_KOFF), Moon=CN, Jupiter=SC)  # Jupiter aspects Cancer by its 9th
     assert lib("kemadruma yoga", c)
-    c["yoga_options"] = _o(kema_moon_in_kendra_cancels=True)
+    c["yoga_options"] = dict(_KOFF, kema_moon_in_kendra_cancels=True)
     assert not lib("kemadruma yoga", c)
-    c["yoga_options"] = _o(kema_jp_bhanga=True)
+    c["yoga_options"] = dict(_KOFF, kema_jp_bhanga=True)
     assert not lib("kemadruma yoga", c)
 
 
 def test_kema_jp80_needs_jupiter_aspect():
-    c = ctx(AR, _o(kema_jp_bhanga=True), Moon=CN, Mars=SC)
+    c = ctx(AR, dict(_KOFF, kema_jp_bhanga=True), Moon=CN, Mars=SC)
     assert lib("kemadruma yoga", c)
 
 
@@ -541,7 +546,7 @@ def test_kema_all_four_kendras_jb13_14():
     # Aries Moon, Libra Lagna: kendras LI,CP,AR,CN. Planets: Mars LI, Saturn CP,
     # Jupiter CN, Moon itself in AR but not counted -> not all four
     o = {"kema_lagna_kendra_cancels": False, "kema_conjunction_cancels": False,
-         "kema_all_four_kendras_cancels": True}
+         "kema_all_four_kendras_cancels": True, **_KOFF}
     c = ctx(LI, o, Moon=AR, Mars=LI, Saturn=CP, Jupiter=CN)
     assert lib("kemadruma yoga", c)
     c = ctx(LI, o, Moon=AR, Mars=LI, Saturn=CP, Jupiter=CN, Venus=AR)
@@ -549,7 +554,7 @@ def test_kema_all_four_kendras_jb13_14():
 
 
 def test_kema_jb13_15_chart():
-    o = {"kema_lagna_kendra_cancels": False}
+    o = {"kema_lagna_kendra_cancels": False, **_KOFF}
     pl = dict(Moon=AR, Jupiter=LI, Mars=LI, Sun=VI, Mercury=VI, Venus=LE, Saturn=CP)
     c = ctx(CP, o, **pl)
     assert lib("kemadruma yoga", c)
@@ -558,9 +563,9 @@ def test_kema_jb13_15_chart():
 
 
 def test_kema_moon_in_kendra_pd65():
-    c = ctx(AR, **_kema_base())  # Moon in Lagna (kendra); Mars 6th from Moon & Lagna
+    c = ctx(AR, dict(_KOFF), **_kema_base())  # Moon in Lagna (kendra); Mars 6th from Moon & Lagna
     assert lib("kemadruma yoga", c)
-    c["yoga_options"] = {"kema_moon_in_kendra_cancels": True}
+    c["yoga_options"] = dict(_KOFF, kema_moon_in_kendra_cancels=True)
     assert not lib("kemadruma yoga", c)
 
 
