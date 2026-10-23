@@ -1269,10 +1269,10 @@ def main():
     ghatak = get_ghatak_details(moon_sign_idx)
 
     # 4. Favourable Points
-    try:
-        from tests.scripts.debug.config import name
-    except ImportError:
-        user_name = "User"
+    # The native's name comes from config.NAME. (The previous import of a
+    # non-existent `name` always failed and silently used a leaked loop
+    # variable - the last yoga name - for the name numbers.)
+    from config import NAME as name
 
     b_date = (BIRTH["day"], BIRTH["month"], BIRTH["year"])
     favourable = get_favourable_points(
