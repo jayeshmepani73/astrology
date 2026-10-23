@@ -108,7 +108,8 @@ class MasterMarriageEngine:
             raise ValueError("birth_data, planets, and asc_lon are required arguments.")
 
         self.asc_sign = get_sign(self.asc_lon)
-        self.moon_lon = kwargs.get("moon_lon") or self.planets.get("Moon", 0.0)
+        _ml = kwargs.get("moon_lon")
+        self.moon_lon = _ml if _ml is not None else self.planets.get("Moon", 0.0)
 
         # D1 7H info
         self.seventh_sign = (self.asc_sign + 6) % 12
