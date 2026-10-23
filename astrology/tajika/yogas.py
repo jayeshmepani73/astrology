@@ -554,60 +554,40 @@ class TajikaYogaEngine:
     # --------------------------------------------------------------------------
 
     def calculate_all_yogas(self, p_lagna: str, p_karya: str, ctx: dict) -> list[str]:
-        """
-        Calculates all applicable Yogas between two primary significators.
-        """
-        yogas = []
+        """Names of formed configurations, computed by the canonical
+        astrology.tajika.configurations module (Hayanaratna ch.3). The legacy
+        check_* methods above are retained only for API compatibility; they do
+        not follow the texts (see research/yogas/audit_F.md)."""
+        r = self.analyze(p_lagna, p_karya, ctx)
+        names = []
+        ii = r["ikkavala_induvara"]
+        if ii.get("ikkavala"):
+            names.append("Ikkavala")
+        if ii.get("induvara"):
+            names.append("Induvara")
+        if r["itthasala"]:
+            names.append("Ithasala")
+        if r["isarapha"]:
+            names.append("Easarpha")
+        for key, label in (("nakta", "Nakta"), ("yamaya", "Yamaya")):
+            if r[key]["formed"]:
+                names.append(f"{label} (via {r[key]['matches'][0]['mediator']})")
+        for key, label in (("manau", "Manau"), ("kamboola", "Kamboola"),
+                           ("gairi_kamboola", "Gairi-Kamboola"), ("khallasara", "Khallasara"),
+                           ("radda", "Rudda"), ("duhphali_kuttha", "Duhphali Kutth"),
+                           ("dutthottha_davira", "Dutthota Davira"), ("tambira", "Tambira")):
+            if r[key]["formed"]:
+                names.append(label)
+        for key, label in (("kuttha", "Kutta"), ("duruhpha", "Durapha")):
+            for p, v in r[key].items():
+                if v.get("formed"):
+                    names.append(f"{label} ({p})")
+        return names
 
-        # 1. Ithasala Group
-        has_ithasala = False
-        if self.check_ithasala(p_lagna, p_karya, ctx) or self.check_ithasala(
-            p_karya, p_lagna, ctx
-        ):
-            yogas.append("Ithasala")
-            has_ithasala = True
+    def analyze(self, p_lagna: str, p_karya: str, ctx: dict) -> dict:
+        from astrology.tajika.configurations import TajikaChart, analyze
 
-        if self.check_easarpha(p_lagna, p_karya, ctx) or self.check_easarpha(
-            p_karya, p_lagna, ctx
-        ):
-            yogas.append("Easarpha")
-
-        nakta = self.check_nakta(p_lagna, p_karya, ctx)
-        if nakta:
-            yogas.append(f"Nakta (via {nakta})")
-
-        yamaya = self.check_yamaya(p_lagna, p_karya, ctx)
-        if yamaya:
-            yogas.append(f"Yamaya (via {yamaya})")
-
-        if has_ithasala:
-            if self.check_manau(p_lagna, p_karya, ctx):
-                yogas.append("Manau")
-            if self.check_kamboola(p_lagna, p_karya, ctx):
-                yogas.append("Kamboola")
-            if self.check_rudda(p_lagna, p_karya, ctx):
-                yogas.append("Rudda")
-            if self.check_duhphali_kutth(p_lagna, p_karya, ctx):
-                yogas.append("Duhphali Kutth")
-            if self.check_dutthota_davira(p_lagna, p_karya, ctx):
-                yogas.append("Dutthota Davira")
-            if self.check_durapha(p_lagna, p_karya, ctx):
-                yogas.append("Durapha")
-
-        # Non-Ithasala dependent
-        if self.check_gairi_kamboola(p_lagna, p_karya, ctx):
-            yogas.append("Gairi-Kamboola")
-        if self.check_tambira(p_lagna, p_karya, ctx):
-            yogas.append("Tambira")
-        if self.check_kutta(p_lagna, p_karya, ctx):
-            yogas.append("Kutta")
-
-        # Global Chart Yogas (Context Check)
-        if self.check_khallasara(ctx):
-            yogas.append("Khallasara")
-        if self.check_ikkavala(ctx):
-            yogas.append("Ikkavala")
-        if self.check_induvara(ctx):
-            yogas.append("Induvara")
-
-        return yogas
+        ch = TajikaChart(ctx["planets"], asc_lon=ctx.get("asc_lon"),
+                         states=ctx.get("planetary_states"), houses=ctx.get("houses"),
+                         retrograde_list=ctx.get("retrograde_list"))
+        return analyze(ch, p_lagna, p_karya)

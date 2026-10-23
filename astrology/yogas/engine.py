@@ -442,37 +442,37 @@ class YogaVerifier:
 
         # New Tajika Yogas
         if n == "ikkabala yoga":
-            return self._check_ikkabala(ctx)
+            return self._tajika_canonical(ctx, "ikkavala")
         if n == "induvara yoga":
-            return self._check_induvara(ctx)
+            return self._tajika_canonical(ctx, "induvara")
         if n == "ithasala yoga":
-            return self._check_ithasala_general(ctx)
+            return self._tajika_canonical(ctx, "itthasala")
         if n == "isharafa yoga":
-            return self._check_isharafa_general(ctx)
+            return self._tajika_canonical(ctx, "isarapha")
         if n == "nakta yoga":
-            return self._check_nakta(ctx)
+            return self._tajika_canonical(ctx, "nakta")
         if n == "yamaya yoga":
-            return self._check_yamaya(ctx)
+            return self._tajika_canonical(ctx, "yamaya")
         if n == "manau yoga":
-            return self._check_manau(ctx)
+            return self._tajika_canonical(ctx, "manau")
         if n == "kamboola yoga":
-            return self._check_kamboola(ctx)
+            return self._tajika_canonical(ctx, "kamboola")
         if n == "gairi-kamboola yoga":
-            return self._check_gairi_kamboola(ctx)
+            return self._tajika_canonical(ctx, "gairi_kamboola")
         if n == "khallasara yoga":
-            return self._check_khallasara(ctx)
+            return self._tajika_canonical(ctx, "khallasara")
         if n == "rudda yoga":
-            return self._check_rudda(ctx)
+            return self._tajika_canonical(ctx, "radda")
         if n == "duphali-kuttha yoga":
-            return self._check_duphali_kuttha(ctx)
+            return self._tajika_canonical(ctx, "duhphali_kuttha")
         if n == "dutthottha-davira yoga":
-            return self._check_dutthottha_davira(ctx)
+            return self._tajika_canonical(ctx, "dutthottha_davira")
         if n == "tambira yoga":
-            return self._check_tambira(ctx)
+            return self._tajika_canonical(ctx, "tambira")
         if n == "kuttha yoga":
-            return self._check_kuttha(ctx)
+            return self._tajika_canonical(ctx, "kuttha")
         if n == "durpaha yoga":
-            return self._check_durpaha(ctx)
+            return self._tajika_canonical(ctx, "duruhpha")
 
         # New Phaladeepika Yogas
         if n == "dhenu yoga":
@@ -7686,6 +7686,36 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
     # NEW TAJIKA YOGAS IMPLEMENTATION
     # -------------------------------------------------------------------------
+
+    def _tajika_canonical(self, ctx, key):
+        """Delegates to astrology.tajika.configurations (Hayanaratna ch.3 rules).
+        Significators: lagna lord (L) and 10th lord (K) for the natal context; the
+        L-Moon pair is also tried for configurations that do not require the Moon
+        as third planet. Returns the full analysis dict of the first formed pair."""
+        from astrology.tajika.configurations import TajikaChart, analyze
+
+        ch = TajikaChart(ctx["planets"], asc_lon=ctx.get("asc_lon"),
+                         states=ctx.get("planetary_states") or {})
+        L = ctx["asc_lord"]
+        K = get_house_lord(10, ctx["asc_sign"])
+        pairs = [(L, K)] if L != K else []
+        if key not in ("kamboola", "gairi_kamboola", "khallasara") and L != "Moon":
+            pairs.append((L, "Moon"))
+        for a, b in pairs:
+            res = analyze(ch, a, b)
+            if key in ("ikkavala", "induvara"):
+                r = res["ikkavala_induvara"]
+                return dict(r, is_formed=True, configuration=key) if r.get(key) else False
+            r = res[key]
+            if key in ("kuttha", "duruhpha"):
+                hit = {p: v for p, v in r.items() if v.get("formed")}
+                if hit:
+                    return {"pair": (a, b), "is_formed": True, "planets": hit,
+                            "unverified": res["unverified_global"]}
+                continue
+            if r and (r.get("formed") or key in ("itthasala", "isarapha")):
+                return dict(r, pair=(a, b), is_formed=True, unverified_global=res["unverified_global"])
+        return False
 
     def _check_tajika_pair_condition(self, ctx, condition_func):
         """
