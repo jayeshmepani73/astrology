@@ -97,6 +97,12 @@ DALA_MOON = "exclude"
 DALA_KENDRAS = 3
 
 
+# q29 Vimsati-dina arishta options (Garga Hora 1.6-7 default; OCR source, unverified)
+VIMSATI_GARGA_MOON_HOUSES = (6, 8)  # (6, 9) = English edition 1.8-9
+VIMSATI_SARAVALI_10_81 = False
+VIMSATI_SARAVALI_TRINE_INCLUDES_1 = False
+VIMSATI_MANASAGARI = False
+
 class YogaVerifier:
     def __init__(self, yoga_db_path=None):
         self.yogas = []
@@ -410,8 +416,8 @@ class YogaVerifier:
             return self._check_vallaki(ctx)
         if n == "vesi yoga":
             return self._check_vesi(ctx)
-        if n == "vibhuka pravrajya yoga":
-            return self._check_brihat_dhana(ctx)
+        if n in ("vibhuka", "vibhuka yoga"):
+            return self._check_vibhuka(ctx)
         if n == "vihaga":
             return self._check_vihaga(ctx)
         if n == "virinchi yoga":
@@ -2867,6 +2873,21 @@ class YogaVerifier:
                 return True
 
         return False
+
+    def _check_vibhuka(self, ctx):
+        """
+        Vibhuka - Yavana name for the Gada form with all seven grahas in the 7th and
+        10th houses (each occupied). Sub-type / alias of Gada, NOT a Pravrajya.
+        Sources (T1): BJ 12.6 with V. Subrahmanya Sastri's notes (Yavana names of the
+        Gada forms); BJ 12.6 tr. Chidambaram Iyer; Jataka Parijata (J.N. Sastri);
+        B.V. Raman, 300 Important Combinations (Gada).
+        Occupancy follows the shared AKRITI_OCCUPANCY rule (_akriti_eq), as for Gada.
+        """
+        core_7 = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+        if any(p not in ctx["planets"] for p in core_7):
+            return False
+        occ = {get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"]) for p in core_7}
+        return self._akriti_eq(occ, {7, 10})
 
     def _check_7_consecutive_houses(self, ctx, start_from):
         # Helper: Check if all 7 planets are in 7 consecutive houses starting from a given house
@@ -6960,31 +6981,39 @@ class YogaVerifier:
 
     def _check_vimsati_dina_mrityu(self, ctx):
         """
-        Vimsati-Dina Mrityu Yoga ('20-Day Death Yoga') - BPHS
-        Formation: Specific planetary combinations indicating death within 20 days of birth or during specific dasa periods.
-        Effects: The native may face death or serious health crisis within 20 days;
-        requires careful monitoring of dasa periods and transits during critical times;
-        may experience near-death experiences or major health challenges in early life or during specific periods.
-        Context: This yoga specifically indicates a critical period within 20 days.
-        Rule: (Rahu Lagna + Moon 6/9) OR (Rahu 4th + Moon in Angle 1/4/7/10).
+        Vimsati-dina arishta: danger (bhaya) within 20 nights of birth. An arishta
+        flag, not a death prediction.
+        Default (Garga Hora ch.1 vv.6-7, Pathak Sanskrit ed.):
+          v.6  Rahu in the lagna AND Moon in the 6th or 8th;
+          v.7  Rahu in the 4th AND Moon in a kendra (1/4/7/10).
+        Options (module constants):
+          VIMSATI_GARGA_MOON_HOUSES = (6, 9): English edition (1.8-9) reading of v.6.
+          VIMSATI_SARAVALI_10_81: also flag Saravali 10.81 (Sun in a trine, 5th/9th,
+            from the Moon -> lives 20 days); VIMSATI_SARAVALI_TRINE_INCLUDES_1 adds the
+            Moon's own sign (interpretation; default False).
+          VIMSATI_MANASAGARI: also flag Manasagari (Rahu 4th AND Moon 6th or 8th).
+        SOURCE NOTE: Garga text read from OCR scan, not verified against typed text.
         """
         rahu = ctx["planets"].get("Rahu")
         moon = ctx["planets"].get("Moon")
-        if not rahu or not moon:
+        if rahu is None or moon is None:
             return False
-
         asc = ctx["asc_sign"]
         rahu_h = get_house_num_from_lagna(get_sign(rahu), asc)
         moon_h = get_house_num_from_lagna(get_sign(moon), asc)
-
-        # Condition 1: Rahu in Lagna AND Moon in 6 or 9
-        if rahu_h == 1 and moon_h in [6, 9]:
+        if rahu_h == 1 and moon_h in tuple(VIMSATI_GARGA_MOON_HOUSES):
             return True
-
-        # Condition 2: Rahu in 4th AND Moon in Angle (1, 4, 7, 10)
-        if rahu_h == 4 and check_kendra(moon_h):
+        if rahu_h == 4 and moon_h in (1, 4, 7, 10):
             return True
-
+        if VIMSATI_MANASAGARI and rahu_h == 4 and moon_h in (6, 8):
+            return True
+        if VIMSATI_SARAVALI_10_81:
+            sun = ctx["planets"].get("Sun")
+            if sun is not None:
+                d = (get_sign(sun) - get_sign(moon)) % 12 + 1
+                trines = (1, 5, 9) if VIMSATI_SARAVALI_TRINE_INCLUDES_1 else (5, 9)
+                if d in trines:
+                    return True
         return False
 
     def _check_sage_life_span(self, ctx):
@@ -7111,33 +7140,6 @@ class YogaVerifier:
                 # Check if Jupiter is in this group and strongest
                 if "Jupiter" in planet_list:
                     # For simplicity, we'll consider Jupiter strong if it's in the group
-                    # A more detailed strength calculation would be needed for full accuracy
-                    return True
-
-        return False
-
-    def _check_sanyasa_vibhuka(self, ctx):
-        """
-        Sanyasa - Vibhuka Yoga - BPHS Ch 79 (Sanyasa Yogas)
-        Formation: Four or more planets conjoin in a single sign AND Venus is the strongest planet among them (highest Shadbala or dignity).
-        Effects: The native becomes an ascetic of the Vibhuka order; pious; knowledgeable in arts and aesthetics; dedicated to spiritual pursuits; respected by others.
-        Context: Indicates renunciation driven by aesthetic or artistic detachment rather than harsh austerity.
-        """
-        # Rule: 4+ planets conjoined in one sign AND Venus is the strongest planet in the group.
-        # Count planets by sign
-        planets_by_sign = {}
-        for p, lon in ctx["planets"].items():
-            sign = get_sign(lon)
-            if sign not in planets_by_sign:
-                planets_by_sign[sign] = []
-            planets_by_sign[sign].append(p)
-
-        # Find signs with 4+ planets
-        for _sign, planet_list in planets_by_sign.items():
-            if len(planet_list) >= 4:
-                # Check if Venus is in this group and strongest
-                if "Venus" in planet_list:
-                    # For simplicity, we'll consider Venus strong if it's in the group
                     # A more detailed strength calculation would be needed for full accuracy
                     return True
 

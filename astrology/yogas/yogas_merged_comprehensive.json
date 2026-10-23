@@ -3020,22 +3020,40 @@
       }
     },
     {
-      "name": "Vibhuka Pravrajya Yoga",
-      "category": "Sanyasa Yogas",
-      "system": "Parashara",
-      "description": "Sanyasa - Vibhuka Yoga is a specific ascetic combination from BPHS Ch 79. **Formation Logic**: (1) **Four or more planets** conjoin in a single sign. (2) **Saturn** is the strongest planet among them. **Effects per BPHS**: The native becomes an ascetic of the Vibhuka order; detached; austere; unlikely to stay in one place; lives on alms; deep renunciation. **Context**: Indicates a path of severe austerity and detachment from worldly comforts.",
-      "rule": "4+ planets conjoined in one sign AND Saturn is the strongest planet in the group.",
+      "name": "Vibhuka",
+      "category": "Nabhasa",
+      "system": "Yavana (via Varahamihira)",
+      "description": "Vibhuka is the Yavana name for the Gada form of the Akriti Nabhasa yogas in which all seven grahas occupy the 7th and 10th houses (both occupied). It is a sub-type/alias of Gada, not a Pravrajya (ascetic) yoga. Results are those of Gada.",
+      "rule": "All 7 classical planets occupy ONLY the 7th and 10th houses (each occupied).",
       "aliases": [
-        "Vibhuka Sanyasa",
-        "Sanyasa - Vibhuka"
+        "Gada (7th & 10th)"
+      ],
+      "systems": [
+        "Yavana"
+      ],
+      "categories": [
+        "Nabhasa"
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Brihat Parashara Hora Shastra",
-          "chapter": "79"
+          "text": "Brihat Jataka (V. Subrahmanya Sastri, notes)",
+          "chapter": "12",
+          "verse": "6"
+        },
+        {
+          "text": "Brihat Jataka (Chidambaram Iyer)",
+          "chapter": "12",
+          "verse": "6"
+        },
+        {
+          "text": "Jataka Parijata (J.N. Sastri)"
+        },
+        {
+          "text": "B.V. Raman, Three Hundred Important Combinations",
+          "note": "Gada"
         }
-      ]
+      ],
+      "audit_note": "q29: formerly 'Vibhuka Pravrajya Yoga' (4+ planets, Venus/Saturn strongest); no primary text names a Vibhuka Pravrajya. Pravrajya names per BJ 15.1: Saturn = Nirgrantha, Venus = Caraka."
     },
     {
       "name": "Vihaga",
