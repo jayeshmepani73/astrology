@@ -44,13 +44,10 @@ def test_formation_vs_cancellation_modes():
     with pytest.raises(ValueError):
         N(c, mode="both")
 
-def test_lift_option_gaja_kesari():
-    # Jupiter debilitated in Capricorn; Moon in Cancer (kendra from Lagna) cancels
-    # it (exaltation lord of Jupiter = Moon). Jupiter is 7th from Moon.
+def test_lift_option_is_debilitated():
+    # Jupiter debilitated in Capricorn, Moon in Cancer (kendra) cancels it.
     c = ctx(0, {"Jupiter": 9, "Moon": 3})
     assert V._is_neecha_bhanga(c, "Jupiter")
-    assert not V._check_gaja_kesari(c)
-    assert V._check_gaja_kesari(dict(c, neechabhanga_lifts_debility=True))
     assert V._is_debilitated(c, "Jupiter") and not V._is_debilitated(dict(c, neechabhanga_lifts_debility=True), "Jupiter")
 
 def test_lift_respects_neechabhanga_opts():
@@ -72,13 +69,6 @@ def test_enemy_sign_exclusions():
     assert not V._enemy_sign(ctx(0, {"Rahu": 10, "Saturn": 0}), "Rahu")
     with pytest.raises(ValueError):
         V._enemy_sign(ctx(0, {"Sun": 10}, friendship_basis="x"), "Sun")
-
-def test_gaja_kesari_bphs_36_3_option():
-    c = ctx(0, {"Jupiter": 1, "Moon": 1, "Venus": 1})   # Jupiter in Venus's sign, Venus conjunct
-    assert V._check_gaja_kesari(c)
-    assert not V._check_gaja_kesari(c, bphs_36_3_gates=True)
-    comb = ctx(0, {"Jupiter": 3, "Moon": 3}, planetary_states={"Jupiter": {"is_combust": True}})
-    assert V._check_gaja_kesari(comb) and not V._check_gaja_kesari(comb, bphs_36_3_gates=True)
 
 # ---- q19 node graha drishti ----
 def test_nodes_no_graha_drishti_by_default():

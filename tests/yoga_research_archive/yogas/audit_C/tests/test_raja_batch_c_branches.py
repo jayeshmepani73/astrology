@@ -44,7 +44,9 @@ def test_nb_opt_self_in_kendra():
     assert not N(c) and N(c, include_self_in_kendra=True)
 
 # ---------- Kendra-kona (Aries lagna) ----------
-K = V._check_kendra_kona_rajayoga
+import functools
+# pre-C27 relation set; one-sided occupation (BPHS 34.11) tested in pass7
+K = functools.partial(V._check_kendra_kona_rajayoga, one_sided_occupation=False)
 KB = {"Mars": 1, "Sun": 2, "Moon": 5, "Venus": 11, "Saturn": 10, "Jupiter": 0, "Mercury": 0}
 def test_kk_baseline_false():
     assert not K(ctx(0, KB))
