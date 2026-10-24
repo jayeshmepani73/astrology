@@ -61,24 +61,3 @@ def test_karaka_pairs():
         assert fn(ctx(0, {"Sun": 0, "Mars": 0}, karakas=k))
         assert not fn(ctx(0, {"Sun": 0, "Mars": 1}, karakas=k))
         assert not fn(ctx(0, {"Sun": 0}, karakas=k))
-def test_parivartana_dead():
-    assert V._check_parivartana("Maha Parivartana", ctx(0, {"Mars": 1, "Venus": 0}))
-    d = ctx(0, {"Mars": 5, "Mercury": 0})
-    assert V._check_parivartana("Dainya", d) and not V._check_parivartana("Maha", d)
-    k = ctx(0, {"Mercury": 0, "Mars": 2})
-    assert V._check_parivartana("Khala", k)
-    assert not V._check_parivartana("Parivartana", ctx(0, {"Mars": 0, "Venus": 1}))
-def test_manipravala_dead():
-    assert V._check_manipravala(ctx(0, {"Sun": 1, "Moon": 2, "Mars": 3}))
-    assert not V._check_manipravala(ctx(0, {"Sun": 1, "Mars": 3}))
-def test_prasiddhi_dead():
-    assert V._check_prasiddhi(ctx(0, {"Jupiter": 3, "Sun": 3}))
-    assert not V._check_prasiddhi(ctx(0, {"Jupiter": 3, "Sun": 4}))
-def test_rajabhanga_dead():
-    assert V._check_rajabhanga(ctx(0, {"Saturn": 0}))          # L10/L11 debilitated
-    assert V._check_rajabhanga(ctx(0, {"Saturn": 5}))          # L11 in 6th
-    assert not V._check_rajabhanga(ctx(0, {"Saturn": 9}))
-def test_agni_marutha_dead_zero_longitude():
-    assert V._check_agni_marutha(ctx(0, {"Mars": 0, "Saturn": 0}, deg={"Mars": 0.0}))
-    assert not V._check_agni_marutha(ctx(0, {"Mars": 0, "Saturn": 1}))
-    assert not V._check_agni_marutha(ctx(0, {"Mars": 0}))

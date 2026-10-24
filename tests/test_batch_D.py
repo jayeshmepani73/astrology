@@ -271,17 +271,6 @@ def test_makuta():
 
 
 # ---- dead methods (direct) ----
-def test_gandharva():
-    assert V._check_gandharva(ctx(AR, Saturn=GE, Mars=CN, Jupiter=CN, Sun=AR, Moon=SG))
-
-def test_garuda():
-    c = ctx(CN, asc_lon=100.0, Moon=(TA, 15.0), Sun=(AR, 10.0), charts={"D9": {"Moon": CN * 30 + 2.0}})
-    assert V._check_garuda(c)
-
-def test_gouri():
-    c = ctx(CN, Mars=LE, Sun=AR, Moon=AR, charts={"D9": {"Mars": LE * 30 + 2.0}})
-    assert V._check_gouri(c)
-
 
 # ---- Pluggable Moon paksha (definition researched in research/moon_paksha) ----
 def test_moon_waxing_default_elongation():

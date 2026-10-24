@@ -63,42 +63,6 @@ def test_pravrajya_needs_four_strong():
     assert run("hamsa pravrajya yoga", P4, L(0), options={"strength_mode": "dignity"}, planetary_states=ps) is None
 
 # --- Saturn pravrajya, tirthakrit, diksha raja (BPHS 79.6-8, 79.14-15) ---
-def test_shani_pravrajya_79_6():
-    # Moon in Aries -> lord Mars in Cancer; Saturn in Libra aspects Cancer (10th); no other aspect on Cancer
-    p = {"Sun": L(1), "Moon": L(0, 5), "Mars": L(3), "Mercury": L(1, 5), "Jupiter": L(4),
-         "Venus": L(1, 9), "Saturn": L(6), "Rahu": L(5), "Ketu": L(11)}
-    r = method("_check_shani_pravrajya", p, L(0))
-    assert r and "BPHS 79.6" in r["branches"]
-
-def test_shani_pravrajya_79_6_blocked_by_other_aspect():
-    p = {"Sun": L(1), "Moon": L(0, 5), "Mars": L(3), "Mercury": L(1, 5), "Jupiter": L(11),
-         "Venus": L(1, 9), "Saturn": L(6), "Rahu": L(5), "Ketu": L(11)}  # Jupiter Pisces aspects Cancer (5th)
-    r = method("_check_shani_pravrajya", p, L(0))
-    assert not r or "BPHS 79.6" not in r["branches"]
-
-def test_shani_pravrajya_79_8_drekkana():
-    # Moon at Taurus 25 -> 3rd drekkana = Capricorn (Saturn); Saturn in Scorpio aspects Taurus (7th)
-    p = {"Sun": L(5), "Moon": L(1, 25), "Mars": L(5, 3), "Mercury": L(5, 5), "Jupiter": L(5, 8),
-         "Venus": L(4), "Saturn": L(7), "Rahu": L(2), "Ketu": L(8)}
-    r = method("_check_shani_pravrajya", p, L(0))
-    assert r and "BPHS 79.8" in r["branches"]
-
-def test_tirthakrit_79_14():
-    # Aries lagna; Jupiter in Sagittarius (9th); Moon Sagittarius; Saturn Gemini aspects Sag (7th), Aries (11th? no)
-    # Saturn in Cancer: 3rd->Virgo, 7th->Capricorn, 10th->Aries. Need Sag too -> Saturn in Virgo: 3rd Scorpio,7th Pisces,10th Gemini. Use Saturn in Gemini: 3rd Leo, 7th Sag, 10th Pisces -> lagna not aspected.
-    # Choose lagna Pisces: 9th = Scorpio; Jupiter+Moon in Scorpio; Saturn in Taurus: 3rd Cancer, 7th Scorpio, 10th Aquarius -> no.
-    # Saturn in Virgo: 3rd Scorpio, 7th Pisces, 10th Gemini -> Scorpio & Pisces both aspected.
-    p = {"Sun": L(0), "Moon": L(7, 5), "Mars": L(1), "Mercury": L(0, 5), "Jupiter": L(7, 9),
-         "Venus": L(1, 9), "Saturn": L(5), "Rahu": L(2), "Ketu": L(8)}
-    assert method("_check_tirthakrit", p, L(11)) 
-    assert not method("_check_tirthakrit", dict(p, Saturn=L(4)), L(11))
-
-def test_diksha_raja_79_15():
-    # Aries lagna; Saturn Sagittarius (9th); nobody aspects Sag
-    p = {"Sun": L(0), "Moon": L(0, 5), "Mars": L(0, 7), "Mercury": L(0, 9), "Jupiter": L(1, 5),
-         "Venus": L(1, 9), "Saturn": L(8), "Rahu": L(3), "Ketu": L(9)}
-    assert method("_check_diksha_raja", p, L(0))
-    assert not method("_check_diksha_raja", dict(p, Mars=L(2)), L(0))  # Mars Gemini aspects Sag (7th)
 
 # --- Gulika houses option ---
 def test_gulika_7th_option():
@@ -279,16 +243,3 @@ def test_pd_25_30_gulika_lord():
     assert r["gulika_lord"] == "Mars" and r["pd_25_30"]["kendra_trikona"] is True
     assert r["pd_25_30"]["favourable"] is True
 
-def test_hora_sara_24_50():
-    p = dict(P, Saturn=L(9, 10), Moon=L(0, 20), Mars=L(3))
-    r = method("_check_hora_sara_sannyasa", p, L(0), planetary_states={"Saturn": {"shadbala": 5.0}})
-    assert "Hora Sara 24.50" in _br(r)
-    # without Shadbala, Saturn in own sign passes only via the provisional dignity fallback
-    v = YogaVerifier(); v.yogas = [{"name": "x"}]; box = {}
-    v.check_library = lambda n, c: box.setdefault("ctx", c) and False
-    v.verify_chart(p, L(0))
-    c = box["ctx"]; c["_bd_strength_basis"] = {}
-    assert v._check_hora_sara_sannyasa(c)
-    assert c["_bd_strength_basis"]["Saturn"] == "dignity_fallback"
-    low = method("_check_hora_sara_sannyasa", p, L(0), planetary_states={"Saturn": {"shadbala": 4.0}})
-    assert not low

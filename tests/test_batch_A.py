@@ -257,10 +257,6 @@ def test_solar_lunar_adjacency():
 
 
 # ---- dead method fix ------------------------------------------------------
-def test_dhana_lunar_grading():
-    r = V._check_dhana_lunar(ctx(AR, Moon=AR, Mercury=GE, Jupiter=VI, Venus=CP))
-    assert r["benefics"] == 3 and r["grade"] == "great"
-
 
 # ======================= passes 1-3: alternate branches =====================
 def _o(**kw):

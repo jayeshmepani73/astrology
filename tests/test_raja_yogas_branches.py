@@ -118,11 +118,6 @@ def test_senadhipa_jus_or():
     assert V._check_senadhipa(c, refs=("L1",), need_both=False)
 
 # ---------- Rajalakshana (dead method) ----------
-def test_rajalakshana_raman_and_jaimini():
-    c = ctx(0, {"Jupiter": 0, "Venus": 3, "Mercury": 6, "Moon": 9, "Sun": 1, "Mars": 0, "Saturn": 1})
-    assert V._check_rajalakshana(c)
-    c2 = ctx(0, {"Mars": 0, "Jupiter": 1, "Venus": 3, "Mercury": 4, "Moon": 4, "Sun": 8, "Saturn": 8})
-    assert not V._check_rajalakshana(c2) and V._check_rajalakshana(c2, school="jaimini")
 
 # ---------- main.py wiring ----------
 def test_main_passes_special_lagnas_to_d1():

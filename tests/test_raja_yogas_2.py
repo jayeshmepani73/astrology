@@ -39,10 +39,7 @@ def test_brahma_trimurti_jp():
     c = ctx(2, {"Mercury": 0, "Sun": 3, "Venus": 9, "Mars": 10})
     assert V._check_brahma_trimurti(c, school="jataka_parijata")
     assert not V._check_brahma_trimurti(ctx(2, {"Mercury": 0, "Sun": 3, "Venus": 9, "Mars": 11}), school="jataka_parijata")
-def test_hara_jp_and_bphs():
-    c = ctx(0, {"Venus": 0, "Jupiter": 3, "Moon": 8, "Mercury": 7})
-    assert V._check_hara(c, school="jataka_parijata")
-    assert not V._check_hara(ctx(0, {"Venus": 0, "Jupiter": 3, "Moon": 8, "Mercury": 6}), school="jataka_parijata")
+
 def test_hari_trimurti():
     # Aries: L2 Venus in Aries; benefics in 2 (Taurus), 12 (Pisces), 8 (Scorpio)
     c = ctx(0, {"Venus": 0, "Jupiter": 1, "Mercury": 11, "Moon": 7, "Sun": 4})
