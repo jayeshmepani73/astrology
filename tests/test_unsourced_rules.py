@@ -8,14 +8,15 @@ DB = str(Path(__file__).resolve().parents[1] / "astrology/yogas/yogas_merged_com
 
 
 def test_unsourced_list():
-    assert len(eng.UNSOURCED_RULES) == 61
-    for n in ("deva mani yoga", "jayamangala yoga", "kaal sarp yoga", "shrapit yoga"):
+    assert len(eng.UNSOURCED_RULES) == 45
+    for n in ("kaal sarp yoga", "shrapit yoga"):
         assert n in eng.UNSOURCED_RULES
+    assert "trimurti yoga" not in eng.UNSOURCED_RULES
 
 
 def _run(opts=None):
     v = YogaVerifier()
-    v.yogas = [{"name": "Shrapit Yoga"}, {"name": "Deva Mani Yoga"}]
+    v.yogas = [{"name": "Shrapit Yoga"}, {"name": "Kaal Sarp Yoga"}]
     calls = []
     v.check_library = lambda n, c: calls.append(n) or True
     res = v.verify_chart({"Sun": 10.0, "Saturn": 20.0, "Rahu": 25.0}, 0.0, yoga_options=opts)
@@ -31,7 +32,7 @@ def test_default_skips_and_reports():
 
 def test_allow_unsourced_option():
     v, res, calls = _run({"allow_unsourced_rules": True})
-    assert calls == ["Shrapit Yoga", "Deva Mani Yoga"] and len(res) == 2
+    assert calls == ["Shrapit Yoga", "Kaal Sarp Yoga"] and len(res) == 2
     assert v.not_evaluated == []
 
 

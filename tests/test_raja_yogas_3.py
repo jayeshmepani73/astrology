@@ -21,11 +21,14 @@ def test_subhapada():
     assert not V._check_subhapada(ctx(0, dict(ok, Jupiter=9)))
     assert not V._check_subhapada(ctx(0, {"Mars": 0, "Moon": 1}))
 def test_venus_node():
-    r = V._check_venus_node_raja(ctx(0, {"Venus": 0, "Rahu": 0}))
-    assert r and r["node"] == "Rahu" and r["venus_house"] == 1
-    assert V._check_venus_node_raja(ctx(0, {"Venus": 4, "Ketu": 4}))["node"] == "Ketu"
+    r = V._check_venus_node_raja(ctx(0, {"Venus": 0, "Rahu": 5, "Ketu": 11}))
+    assert r and r["node"] == "Rahu" and r["node_house"] == 6 and r["variant"] == "6th" and r["venus_house"] == 1
+    r8 = V._check_venus_node_raja(ctx(0, {"Venus": 0, "Ketu": 7, "Rahu": 1}))
+    assert r8 and r8["node"] == "Ketu" and r8["node_house"] == 8 and r8["variant"] == "8th"
+    assert not V._check_venus_node_raja(ctx(0, {"Venus": 0, "Rahu": 0}))
     assert not V._check_venus_node_raja(ctx(0, {"Venus": 0}))
-    assert not V._check_venus_node_raja(ctx(0, {"Venus": 1, "Rahu": 1}))
+    assert not V._check_venus_node_raja(ctx(0, {"Venus": 1, "Rahu": 5}))
+    assert not V._check_venus_node_raja(ctx(0, {"Venus": 4, "Ketu": 4}))
 def test_sthira_rashi_garga():
     ok = {"Saturn": 5, "Moon": 5, "Mars": 9, "Rahu": 10, "Jupiter": 4}
     assert V._check_sthira_rashi_raja(ctx(0, ok))
@@ -50,9 +53,9 @@ def test_parama_raja_delegates():
     c = ctx(0, {"Jupiter": 4}, special_lagnas={"HL": 6 * 30 + 15, "GL": 9 * 30 + 15})
     assert V._check_parama_raja(c)
     assert not V._check_parama_raja(ctx(0, {"Jupiter": 4}))
-def test_trimurti_2_9_11():
-    assert V._check_trimurti_yoga(ctx(0, {"Jupiter": 1, "Venus": 8, "Mercury": 10}))
-    assert not V._check_trimurti_yoga(ctx(0, {"Jupiter": 1, "Venus": 8, "Mercury": 9}))
+def test_trimurti_name_is_not_a_yoga():
+    c = ctx(0, {"Jupiter": 1, "Venus": 8, "Mercury": 10})
+    assert not V.check_library("trimurti yoga", c)
 def test_karaka_pairs():
     for fn, a, b in ((V._check_jaimini_ak_amk, "Atmakaraka", "Amatyakaraka"),
                      (V._check_jaimini_ak_dk, "Atmakaraka", "Darakaraka"),

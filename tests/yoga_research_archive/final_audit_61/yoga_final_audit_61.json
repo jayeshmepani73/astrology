@@ -1,0 +1,1443 @@
+{
+  "title": "Final reconciliation audit of 61 formerly unsourced Jyotisha records",
+  "audit_date": "2026-10-24",
+  "starting_records": 61,
+  "dispositions": {
+    "HOLD": 45,
+    "RETAIN_CORRECT": 8,
+    "REMOVE_FROM_NATAL_YOGAS": 4,
+    "MERGE": 4
+  },
+  "unresolved_evidence_classes": {
+    "L": 18,
+    "M": 8,
+    "U": 19
+  },
+  "pending_implementation_note": "16 are disposition-resolvable, NOT yet committed to engine.py or tested; default exclusion currently remains in force.",
+  "resulting_rule_count": "8 old records mapped to 9 proposed source-backed definitions, 4 merged, 4 removed/reclassified, 45 held. Net total in this 61-item scope after proposed actions: 54 distinct records = 9 ready + 45 held; excludes already-existing canonical merge targets.",
+  "proposed_source_backed_rules": [
+    {
+      "source_entry": "Devendra Yoga",
+      "id": "raman_devendra_55",
+      "source": "Raman no.55",
+      "action": "correct source and test"
+    },
+    {
+      "source_entry": "Makuta Yoga",
+      "id": "raman_makuta_56",
+      "source": "Raman no.56",
+      "action": "correct source and test"
+    },
+    {
+      "source_entry": "Satkalatra Yoga",
+      "id": "raman_satkalatra_239",
+      "source": "Raman no.239",
+      "action": "correct source and test"
+    },
+    {
+      "source_entry": "Jaimini Kemadruma Yoga",
+      "id": "jaimini_kemadruma_1_2_119",
+      "source": "Jaimini 1.2.119–120",
+      "action": "fix reference points/false cancellation and test"
+    },
+    {
+      "source_entry": "Sthira-Rashi Raja Yoga",
+      "id": "garga_raja_planetary_geometry_39",
+      "source": "Garga English compilation statement 39 (numbering variant 41–42)",
+      "action": "rename and preserve exact geometry"
+    },
+    {
+      "source_entry": "Brahma Yoga (Specific)",
+      "id": "raman_brahma_63",
+      "source": "Raman no.63",
+      "action": "replace DB rule, correct code citation and test"
+    },
+    {
+      "source_entry": "Homeless Yoga",
+      "id": "suka_nadi_housing_shelter_r60",
+      "source": "Santhanam 1984 ch4 rules 58–60 pp66–67",
+      "action": "implement three conjunctive levels (Venus/4L; Saturn aspect; Saturn/Ketu)"
+    },
+    {
+      "source_entry": "Homeless Yoga",
+      "id": "suka_nadi_no_own_residence_r61",
+      "source": "Santhanam 1984 ch4 rule 61 p67",
+      "action": "implement Rahu4 + malefic conjunction + Saturn aspect"
+    },
+    {
+      "source_entry": "Venus-Node Raja Yoga",
+      "id": "suka_nadi_raja_r16",
+      "source": "Santhanam 1984 ch4 rule16 p61",
+      "action": "Venus lagna, node in 6th/8th; separate branches"
+    }
+  ],
+  "source_register": {
+    "raman": "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman",
+    "suka": "https://ashramsofindia.com/wp-content/uploads/2026/02/Doctrines-of-Suka-Nadi-Retold.pdf",
+    "suka_biblio": "https://books.google.com/books/about/Doctrines_of_Suka_Nadi_Retold.html?id=44NRAQAAIAAJ",
+    "jaimini": "https://www.vedische-astrologie-schule.de/index_htm_files/Jaimini.pdf",
+    "bphs": "https://sanskritdocuments.org/doc_z_misc_sociology_astrology/horaashaastraEng34-45.html",
+    "bphs_sanskrit": "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/",
+    "brjataka": "https://www.siva.sh/brihat-jataka/12",
+    "garga": "https://indiagramnews.com/bhakti/astrology/astrology-books/garga-hora-2/",
+    "garga_alt": "https://storage.yandexcloud.net/j108/library/jrymerbt/Sage_Gargacharya_-_Garga_Hora.pdf"
+  },
+  "entries": [
+    {
+      "index": 1,
+      "name": "Ardhargala",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Documented Rangacharya/Jaimini-school exposition; needs Krishna Miśra textual check and obstruction algorithm.",
+      "database_rule_as_received": "Yogada in Dual Sign AND planets in ONLY 1 of the 3 primary Argala positions (2nd OR 4th OR 11th from Yogada). JUS 1.1.5-10.",
+      "original_source_assessment": "Rangacharya describes a Yogada in a dual sign with one qualifying Argala; says underlying classification derives from Krishna Mishra, but specific Sanskrit witness needs independent edition check.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+        "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 2,
+      "name": "Ashta Lakshmi Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Do not enable DB formulas as a BNN rule; identify exact Śuka source, or add correctly attributed later alternative.",
+      "database_rule_as_received": "(Lords of 4th and 9th join in Ascendant aspected by Jupiter/Venus AND Moon in 7th) OR (Rahu in 6th with Jupiter in a Kendra).",
+      "original_source_assessment": "Circulating BNN list gives Jupiter or Venus + Saturn + Rahu, NOT either of the database’s supplied alternatives.",
+      "original_sources_claimed": [
+        {
+          "text": "Suka Jataka",
+          "chapter": "Wealth Yogas"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 3,
+      "name": "Bahistree Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded until manuscript/edition and line references are obtained.",
+      "database_rule_as_received": "4th house aspected by Moon AND 10th house conjunct/aspected by 2+ malefics. (Cancelled if Jupiter aspects 4th or Ascendant).",
+      "original_source_assessment": "No traceable Lomaśa verse for the Moon-aspecting-4th and multiple malefics-to-10th formula.",
+      "original_sources_claimed": [
+        {
+          "text": "Lomasa Samhita",
+          "chapter": "Natal Analysis"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 4,
+      "name": "Bhu Dhana Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Possible Venus–Rahu duplication of Brihat Dhana, but name Bahu/Bhu/Brihat and canonical authored source unresolved: DO NOT auto-merge.",
+      "database_rule_as_received": "Venus + Rahu in Conjunction. Bhrigu Nandi Nadi.",
+      "original_source_assessment": "BNN teaching lists Venus + Rahu as bahu/brihat dhana; Bhu Dhana naming is not authenticated.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 5,
+      "name": "Brahma Yoga (Specific)",
+      "original_evidence_class": "M",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Brahma Yoga — Raman no. 63",
+      "evidence_status": "published_rule_located",
+      "action_details": "Replace contradictory JSON formula with Raman no. 63: Jupiter kendra from 9L; Venus kendra from 11L; Mercury kendra from 1L or 10L. Correct engine docstring #65 -> #63. Separate from BPHS Brahma.",
+      "database_rule_as_received": "Jupiter in Kendra from 9th Lord AND Lord 11 in Kendra from Lord 2 (simplified variant per user request).",
+      "original_source_assessment": "Engine implements Raman #63 (Jupiter kendra from 9L; Venus from 11L; Mercury from 1L or 10L). JSON instead describes Jupiter from 9L AND 11L from 2L; engine mistakenly cites #65.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36 (Yogas)"
+        }
+      ],
+      "source_links": [
+        "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 6,
+      "name": "Brahmanda Buddhi Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Optional BNN-modern rule only pending authored page/quotation.",
+      "database_rule_as_received": "Mercury + Rahu in Conjunction. Bhrigu Nandi Nadi.",
+      "original_source_assessment": "Mercury + Rahu occurs under this name in circulating BNN lists; no specific passage in R. G. Rao or historic manuscript checked.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 7,
+      "name": "Brihaspati Raja Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Saturn in the 10th House AND Moon in the 4th House (specifically in Cancer/Capricorn).",
+      "original_source_assessment": "No original Bṛhaspati Horā verse verified for Saturn 10th + Moon 4th in signs Cancer/Capricorn.",
+      "original_sources_claimed": [
+        {
+          "text": "Brihaspati Hora",
+          "chapter": "Raja Yoga"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 8,
+      "name": "Brihat Dhana Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Venus–Rahu branch overlaps Bhu Dhana; extra Jupiter–Venus/wealth-lord OR branches unverified: resolve before deduping.",
+      "database_rule_as_received": "Venus + Rahu conjunction (Bhu Dhana) OR Jupiter + Venus OR strong wealth-planet connections to 2/11. Bhrigu Nadi.",
+      "original_source_assessment": "BNN lists call Venus + Rahu brihat/bahu dhana; JSON ORs this with Jupiter+Venus and generic wealth links without proof for these alternatives.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 9,
+      "name": "Chandratreya Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Moon in trines to Mercury and Jupiter.",
+      "original_source_assessment": "Atri/Chandratreya as a mythic name is not textual evidence of Moon–Mercury–Jupiter trines.",
+      "original_sources_claimed": [
+        {
+          "text": "Atri Hora (Lineage)",
+          "chapter": "Lunar Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 10,
+      "name": "Dattatreya Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Optionally retain conjunction as BNN-list variant only; do not assume trines are supported.",
+      "database_rule_as_received": "Jupiter + Mercury + Sun in Conjunction OR 1-5-9 Trine. Bhrigu Nandi Nadi.",
+      "original_source_assessment": "Circulating BNN list records Sun + Mercury + Jupiter; the engine/JSON also allow mutual-trine variant unverified.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part III: Three Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 11,
+      "name": "Deva Mani Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "REMOVE_FROM_NATAL_YOGAS",
+      "group": "remove_reclassify",
+      "canonical_target": "—",
+      "evidence_status": "not_valid_as_distinct_natal_rule",
+      "action_details": "Horse-whorl/markings claim not sourced; not a natal planetary combination. Delete from natal database (may study equine text separately if original found).",
+      "database_rule_as_received": "Specific whorl on the neck/chest of the horse.",
+      "original_source_assessment": "No verifiable Aśvaśāstra/Śālihotra horse-whorl entry located; moreover this describes equine markings, not a natal chart configuration.",
+      "original_sources_claimed": [
+        {
+          "text": "Asva Sastra (Shalihotra)",
+          "chapter": "Markings"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 12,
+      "name": "Devendra Yoga",
+      "original_evidence_class": "B",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Devendra Yoga",
+      "evidence_status": "published_rule_located",
+      "action_details": "Raman, Three Hundred Important Combinations, no. 55; replace unverified BPHS attribution. Current double exchange matches the cited definition; check strong-lord qualification.",
+      "database_rule_as_received": "Fixed Lagna (Fixed Signs) AND Exchange between Lagna/11th Lords AND Exchange between 2nd/10th Lords.",
+      "original_source_assessment": "Exact fixed-Lagna plus double-exchange formula published as B. V. Raman, Three Hundred Important Combinations #55. Ancient BPHS provenance has not been established.",
+      "original_sources_claimed": [
+        {
+          "text": "BPHS",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [
+        "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 13,
+      "name": "Dhana-Karma Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Saturn and Venus planetary pair.",
+      "original_source_assessment": "Saturn–Venus pair claimed as Kāśyapa Horā yoga but no text/page or verse located; pairing alone is generic.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 14,
+      "name": "Dharma-Karma Yoga (Kashyapa)",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Saturn and Jupiter planetary pair.",
+      "original_source_assessment": "Saturn–Jupiter pair ascribed to Kāśyapa Horā without a citable original passage.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 15,
+      "name": "Dharma-Karma Yoga (Saptarishi)",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded pending folio/verse copy; if verified classify as chart-specific combination, not universal named rule.",
+      "database_rule_as_received": "Rahu in 2nd (Taurus) + Mercury+Jupiter in 11th + Saturn in 5th. Saptarishi Nadi (Jatakam 36).",
+      "original_source_assessment": "Exact Mesha-lagna configuration claims Saptarishi Nāḍī Jātakam 36 verse 32; verse has not been independently located/compared.",
+      "original_sources_claimed": [
+        {
+          "text": "Saptarishi Nadi (Mesha Lagnam)",
+          "chapter": "Jatakam 36, Verse 32"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 16,
+      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Separate BNN label from classical Dharma-Karmadhipati; investigate original BNN authored pages.",
+      "database_rule_as_received": "Jupiter + Saturn in Conjunction OR Mutual Aspect. Bhrigu Nandi Nadi variant.",
+      "original_source_assessment": "Modern BNN yoga list gives Jupiter + Saturn as Dharma Karmādhipati yoga; this is not the Parāśarī 9L–10L relationship rule. Mutual aspect extension not demonstrated.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 17,
+      "name": "Guru Gangadhara Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Only later-school list provenance; leave classical gate disabled.",
+      "database_rule_as_received": "Saturn, Moon, and Jupiter in Conjunction or Mutual Trines (1-5-9 relationship).",
+      "original_source_assessment": "BNN circulating list gives Saturn + Moon + Jupiter; mutual-trine extension is not evidenced by list.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part III: Three Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 18,
+      "name": "Guru-Chandra Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Moon–Jupiter themes overlap Gajakesari but not necessarily same rule; DO NOT automatically merge.",
+      "database_rule_as_received": "Jupiter + Moon in Conjunction OR both in Lagna/Trikonas. Bhrigu Nandi Nadi.",
+      "original_source_assessment": "Jupiter–Moon association is relevant to well-known Gajakeśarī rules but database BNN name plus broad conjunction/trikona conditions lack an exact original passage.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 19,
+      "name": "Gurumangala Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "BNN modern list pairing Jupiter–Mars is traceable; original Bṛhaspati verse claim unverified.",
+      "database_rule_as_received": "Conjunction of Jupiter and Mars.",
+      "original_source_assessment": "A BNN teaching list contains Jupiter + Mars as guru-maṅgala yoga; no primary Bṛhaspati Horā verse verified.",
+      "original_sources_claimed": [
+        {
+          "text": "Brihaspati Hora",
+          "chapter": "Planetary Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 20,
+      "name": "Hara Yoga (Specific)",
+      "original_evidence_class": "M",
+      "final_disposition": "MERGE",
+      "group": "merge",
+      "canonical_target": "Hara Yoga",
+      "evidence_status": "canonical_duplicate",
+      "action_details": "DB lists BPHS 36.35 formation; *_specific code has unrelated house-lord condition. Remove separate record and route to canonical Hara only.",
+      "database_rule_as_received": "Benefics in 4, 9, 8 from 7th Lord.",
+      "original_source_assessment": "BPHS 36.35 defines Hara by benefics in 4/9/8 from 7th lord. The engine’s _check_hara_specific instead tests 7L and 9L near 10L—an unrelated unverified rule.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36"
+        }
+      ],
+      "source_links": [
+        "https://sanskritdocuments.org/doc_z_misc_sociology_astrology/horaashaastraEng34-45.html",
+        "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 21,
+      "name": "Hari Yoga (Specific)",
+      "original_evidence_class": "M",
+      "final_disposition": "MERGE",
+      "group": "merge",
+      "canonical_target": "Hari (Trimurti)",
+      "evidence_status": "canonical_duplicate",
+      "action_details": "DB lists root BPHS 36.35 formation; existing *_specific code instead applies unrelated Venus 2L / 11L condition. Delete custom handler/alias and use canonical Hari, retaining only source-matched geometry.",
+      "database_rule_as_received": "Benefics in 2nd, 8th, 12th from 2nd Lord (or user variant: Venus in Kendra from Lord 2).",
+      "original_source_assessment": "BPHS 36.35 defines Hari by benefics 2/12/8 counted from 2L; engine instead tests Venus in kendra from 2L and 11L conjunct Venus.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36"
+        }
+      ],
+      "source_links": [
+        "https://sanskritdocuments.org/doc_z_misc_sociology_astrology/horaashaastraEng34-45.html",
+        "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 22,
+      "name": "Homeless Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Śuka Nāḍī — Housing conditions (rules 60–61)",
+      "evidence_status": "published_rule_located",
+      "action_details": "Retire English name and split into r60 (rules 58+59+60: Venus debilitated and conjoined 4L; Saturn aspects 4L; Saturn conjunct Ketu) and r61 (Rahu 4th with a malefic, aspected by Saturn). Former “rule 81” is a scan/OCR numbering error: 61.",
+      "database_rule_as_received": "Rule 60: Saturn with Ketu (specific house combos). Rule 81: Rahu in 4th with a malefic aspected by Saturn.",
+      "original_source_assessment": "“Śuka Jātaka rules 60/81” is not a specific independently verified source here; the two asserted formulas need edition and page.",
+      "original_sources_claimed": [
+        {
+          "text": "Suka Jataka",
+          "chapter": "Daridra Rules"
+        }
+      ],
+      "source_links": [
+        "https://ashramsofindia.com/wp-content/uploads/2026/02/Doctrines-of-Suka-Nadi-Retold.pdf",
+        "https://books.google.com/books/about/Doctrines_of_Suka_Nadi_Retold.html?id=44NRAQAAIAAJ"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 23,
+      "name": "Jaimini Kemadruma Yoga",
+      "original_evidence_class": "T",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Jaimini Kemadruma Yoga",
+      "evidence_status": "primary_or_textual_witness",
+      "action_details": "Jaimini Upadesa Sutras 1.2.119–120 (edition-dependent); include lagna and AL/pada context, equality/count interpretation and moon influence as separate flags. Remove unsourced automatic cancellation.",
+      "database_rule_as_received": "Equal number of Natural Malefics in BOTH 2nd AND 8th houses from Arudha Lagna (or Janma Lagna/AK). JUS 1.2.119-121.",
+      "original_source_assessment": "Jaimini Upadeśa Sūtras 1.2.119 text identifies equal malefics in 2nd/8th from lagna or pada; 1.2.120 adds lunar aspect emphasis. Engine checks AL only, plus a benefic cancellation requiring separate support.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Upadesha Sutras",
+          "chapter": "1.2 (Sutras 119-121)"
+        }
+      ],
+      "source_links": [
+        "https://www.vedische-astrologie-schule.de/index_htm_files/Jaimini.pdf"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 24,
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Treat as Jaimini-school derived, label rules and rāśi-dṛṣṭi details; do not attribute directly to unsupported sūtra number.",
+      "database_rule_as_received": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system.",
+      "original_source_assessment": "Jaimini chara-kārakas are textual; AK–AmK as a Raja Yoga is used in later interpretation and BPHS karaka relationship discussion, but exact rule including conjunction/aspect/exchange needs edition-specific proof.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://udaya.app/method/",
+        "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 25,
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Later interpretation only pending classical textual witness.",
+      "database_rule_as_received": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
+      "original_source_assessment": "AK–DK pairing appears in broad Jaimini-school Raja Yoga combinatorics; exact universal named sūtra and methods not established.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://udaya.app/method/",
+        "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 26,
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Later interpretation only; do not cite Jaimini 1 generically.",
+      "database_rule_as_received": "Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system.",
+      "original_source_assessment": "AmK–PK is part of modern all-pair karaka implementations, not independently demonstrated as a named Jaimini original sūtra.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://udaya.app/method/",
+        "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 27,
+      "name": "Jayamangala Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "REMOVE_FROM_NATAL_YOGAS",
+      "group": "remove_reclassify",
+      "canonical_target": "—",
+      "evidence_status": "not_valid_as_distinct_natal_rule",
+      "action_details": "Alleged horse-marking concept not established by a verified passage; does not belong in natal yoga engine. Delete, not reassign as authentic elsewhere.",
+      "database_rule_as_received": "Specific configuration of markings on the horse associated with Mars.",
+      "original_source_assessment": "No Śālihotra Aśvaśāstra primary verse found for Mars-related horse-whorl pattern; this is not natal astrology.",
+      "original_sources_claimed": [
+        {
+          "text": "Asva Sastra (Shalihotra)",
+          "chapter": "Markings"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 28,
+      "name": "Jivatma Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Sun–Jupiter pair potentially overlaps Sivaraja; no independent exact named source verified. Candidate for later-school group, not source-closed.",
+      "database_rule_as_received": "Sun and Jupiter planetary pair.",
+      "original_source_assessment": "Sun + Jupiter as Kāśyapa-Horā Jīvātmā Yoga not supported by identified original verse.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 29,
+      "name": "Kaal Sarp Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Common later astrology rule, but not reliably established as classical named yoga; only enable if explicitly supporting modern-school rules.",
+      "database_rule_as_received": "All planets hemmed between Rahu and Ketu.",
+      "original_source_assessment": "Rāhu–Ketu hemispheric enclosure is a documented modern/popular pattern, not established in the cited Devala Horā or primary classical Nabhasa yoga sources; Sarpa Nabhasa is different.",
+      "original_sources_claimed": [
+        {
+          "text": "Devala Hora",
+          "chapter": "Serpentine Yogas"
+        }
+      ],
+      "source_links": [
+        "https://www.amarujala.com/astrology/predictions/truth-of-kaal-sarp-yoga-in-kundli",
+        "https://getskybond.com/learn/doshas/kaal-sarp-dosha/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 30,
+      "name": "Kala Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded; disambiguate from calendrical Yoga or other Kālā usage.",
+      "database_rule_as_received": "Jupiter and Saturn conjoined in the 10th house.",
+      "original_source_assessment": "No distinct textual “Kalā/Kāla Yoga” defined exactly by Jupiter + Saturn in 10th verified.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Classical",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 31,
+      "name": "Kamala Yoga (Saunaka)",
+      "original_evidence_class": "M",
+      "final_disposition": "MERGE",
+      "group": "merge",
+      "canonical_target": "Kamala",
+      "evidence_status": "canonical_duplicate",
+      "action_details": "Duplicate Nabhasa Kamala in Bṛhat Jātaka 12.5; original Śaunaka attribution unverified. Remove separate record; do not claim Śaunaka as authoritative alias.",
+      "database_rule_as_received": "Mixed arrangement of benefics and malefics distributed across all four Kendras (1, 4, 7, 10).",
+      "original_source_assessment": "Kamala Nabhasa yoga is directly recorded in Bṛhat Jātaka 12.5, all planets in 4 kendras; database mixed benefic/malefic wording needs exact occupancy; attribution to Śaunaka unverified.",
+      "original_sources_claimed": [
+        {
+          "text": "Brihat Saunaka Hora",
+          "chapter": "Nabhasa"
+        }
+      ],
+      "source_links": [
+        "https://www.siva.sh/brihat-jataka/12"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 32,
+      "name": "Kantaka Yoga (Nadi)",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Keep precise school-dependent alias; verify before assigning Mars+Ketu to Kantaka universally.",
+      "database_rule_as_received": "Mars + Ketu in Conjunction. Bhrigu Nandi Nadi.",
+      "original_source_assessment": "BNN circulating list calls Mars + Ketu thorn/mullu yoga; other versions use Mars + Rahu as Kantaka. These are conflicting modern list labels.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 33,
+      "name": "Karma-Klesha Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded under this name.",
+      "database_rule_as_received": "Saturn and Rahu planetary pair.",
+      "original_source_assessment": "Saturn + Rahu is recognized in later teaching lists as different names, not independently sourced as Kāśyapa Karma-Kleśa.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 34,
+      "name": "Karmadhipati Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep separate from house-lord interpretation; do not promote generic location to named yoga.",
+      "database_rule_as_received": "10th Lord placed in a Kendra house (1, 4, 7, 10).",
+      "original_source_assessment": "A 10th-lord kendra placement is a generic house-lord condition; no exact eponymous primary yogā verse was found.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "Bhavas (10th House)"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 35,
+      "name": "Lakshmi-Narayana Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Later-school yoga only if separate from classical Lakshmi Yoga.",
+      "database_rule_as_received": "Mercury and Venus conjoined in a Kendra or Trikona house.",
+      "original_source_assessment": "Mercury–Venus association commonly bears this later popular name; no identifiable BPHS verse for named yoga with kendra/trikona requirement.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "BPHS Principles",
+          "chapter": "Raja Yoga"
+        }
+      ],
+      "source_links": [
+        "https://nidarshanavedh.com/blog/conjunctions/mercury-venus-conjunction/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 36,
+      "name": "Maheshwara Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "REMOVE_FROM_NATAL_YOGAS",
+      "group": "remove_reclassify",
+      "canonical_target": "Jaimini Maheśvara derived significator",
+      "evidence_status": "not_valid_as_distinct_natal_rule",
+      "action_details": "A karaka/significator calculation, not a yoga event. Retain as derived-kāraka computation if useful; remove from named-yoga catalog.",
+      "database_rule_as_received": "8th lord from Karakamsha (AK's Navamsha position). Jaimini Ayur yoga - relates to longevity and death circumstances. Maheshwara = Great Lord governing transition.",
+      "original_source_assessment": "Jaimini 2.1.46–48 defines Maheśvara as a significator (often 8L from AK with exceptions), NOT an activated yoga. Engine handler already returns False.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://www.astroneemo.net/articles/jaimini-sutras.html?showall=1"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 37,
+      "name": "Makuta Yoga",
+      "original_evidence_class": "B",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Makuta Yoga",
+      "evidence_status": "published_rule_located",
+      "action_details": "Raman no. 56; preserve Jupiter 9th from 9L, benefic 9th from Jupiter, Saturn in 10th; remove unverified direct BPHS claim.",
+      "database_rule_as_received": "Jupiter in 9th from 9th Lord AND Benefic in 9th from Jupiter AND Saturn in 10th House.",
+      "original_source_assessment": "Exact formula documented in B. V. Raman, Three Hundred Important Combinations #56; original BPHS attribution not established.",
+      "original_sources_claimed": [
+        {
+          "text": "Classic/BPHS",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [
+        "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 38,
+      "name": "Narayana Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded; do not confuse with Sarasvatī/Adhi or calendrical Nārāyaṇa references.",
+      "database_rule_as_received": "Mercury, Jupiter, and Venus all in Kendra houses.",
+      "original_source_assessment": "No precise primary verse found defining 3 benefics (Mercury, Jupiter, Venus) all in kendra as a named Nārāyaṇa Yoga.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "BPHS/Classical",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 39,
+      "name": "Paramparagat Vivah Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Modern-school label, no primary Bhaṛgu witness; do not guarantee arranged marriage outcomes.",
+      "database_rule_as_received": "Moon in the 7th house aspected by Jupiter.",
+      "original_source_assessment": "The exact Moon-7th aspected by Jupiter formula appears in later astrology report templates, but not as a sourced Bhṛgu Yoga-vālī verse.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Yogavali",
+          "chapter": "Karma Vipaka"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/751488352/Adele-Vedic-Yogas"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 40,
+      "name": "Pitra-Dosha Yoga (Kashyapa)",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep disabled as Kāśyapa yoga, separate non-deterministic later-school tradition.",
+      "database_rule_as_received": "Sun and Rahu planetary pair.",
+      "original_source_assessment": "Sun + Rahu pair exists as popular Pitṛ-doṣa shorthand; named Kāśyapa Hora verse unverified.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 41,
+      "name": "Pitra-Matra Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Sun and Moon planetary pair.",
+      "original_source_assessment": "Sun + Moon pair is basic conjunction geometry, not an independently sourced Kāśyapa yoga by that name.",
+      "original_sources_claimed": [
+        {
+          "text": "Kashyapa Hora",
+          "chapter": "Planetary Pairs"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 42,
+      "name": "Poornargala",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Documented Rangacharya/Jaimini-school exposition; needs Krishna Miśra original and obstruction algorithm.",
+      "database_rule_as_received": "Yogada in Movable Sign + Planets in 3+ Argala signs (2/4/11/5/9) without obstruction. Highest Jaimini Rajayoga.",
+      "original_source_assessment": "Rangacharya explicitly describes graded Argala Rajayogas (from Krishna Miśra’s Phalaratnamālā) involving a qualifying Yogada, movable sign and Argala occupancy/obstruction.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+        "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 43,
+      "name": "Rashmi Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Keep custom Sun/Moon formula excluded; separately support Rasmi Bala calculation if desired.",
+      "database_rule_as_received": "Harmonic link/ray connection between Sun and Moon (distinct from Amavasya/Purnima) without Rahu/Ketu interference.",
+      "original_source_assessment": "BPHS chapter 73 contains Raśmiphala (planetary rays); this does not validate the database’s Sun–Moon conjunction/trine without nodes as a named Yoga.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Samhita",
+          "chapter": "Rashmi Context"
+        }
+      ],
+      "source_links": [
+        "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-73/verse-1"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 44,
+      "name": "Sanjeevani Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Modern BNN-list variant only pending independent primary.",
+      "database_rule_as_received": "Jupiter and Venus in Conjunction (occupying the same sign).",
+      "original_source_assessment": "BNN teaching list names Jupiter + Venus as Sañjīvanī/Athi Kāma, but an authored BNN original page/verse remains unverified.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 45,
+      "name": "Satkalatra Yoga",
+      "original_evidence_class": "B",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Satkalatra Yoga",
+      "evidence_status": "published_rule_located",
+      "action_details": "Raman no. 239; 7L OR Venus joins/receives aspect of Mercury or Jupiter; change incorrect Bhrigu Yogavali attribution. Note gendered original language without asserting outcomes as fact.",
+      "database_rule_as_received": "Lord of 7th house OR Venus associates (conjuncts/aspects) with Mercury or Jupiter.",
+      "original_source_assessment": "Raman, Three Hundred Important Combinations #239 explicitly defines 7L or Venus conjoined/aspected by Jupiter/Mercury; exact formula matches database.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Yogavali",
+          "chapter": "Karma Vipaka"
+        }
+      ],
+      "source_links": [
+        "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 46,
+      "name": "Shakra Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded; do not conflate with Raman Indra Yoga #64 (5L–11L exchange + Moon 5th).",
+      "database_rule_as_received": "Venus in 9th from Moon AND Jupiter in 4th from Venus.",
+      "original_source_assessment": "No exact classical text identified for Venus 9th from Moon and Jupiter 4th from Venus; name Shakra/Indra can produce false search matches.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Classical",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [
+        "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 47,
+      "name": "Sharada Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Database Śuka-specific 4L↔10L exchange is NOT BPHS Śāradā; keep source-hold, separate from canonical Sarada Yoga.",
+      "database_rule_as_received": "10th Lord in 4th + 4th Lord in 10th (exchange) + Lagna Lord in Kendra + Moon in 5th/9th. Shuka Nadi.",
+      "original_source_assessment": "BPHS 36.19–20 defines Śāradā via 10L 5th, Mercury kendra, strong own-sign Sun, Jupiter/Mercury trine from Moon, Mars 11th (interpretation variants). Database instead supplies a 4L–10L exchange under Śuka Nāḍī. Engine already implements classic _check_sarada separately.",
+      "original_sources_claimed": [
+        {
+          "text": "Shuka Nadi",
+          "chapter": "Vidya Yogas"
+        }
+      ],
+      "source_links": [
+        "https://vedicpupil.in/hi/library/books/brihat-parashara-hora-shastra/chapter-36/verse-19"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 48,
+      "name": "Shoola Yoga (Arishta)",
+      "original_evidence_class": "M",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "source_mismatch",
+      "action_details": "Do not conflate with fully different classical Nabhasa Śūla; keep source-hold.",
+      "database_rule_as_received": "Malefics in 6th, 8th, and 12th houses. 'Thorn' - indicates adversity and resilience.",
+      "original_source_assessment": "The named classical Śūla is a Nabhasa/Saṅkhyā yoga for seven planets confined to three houses; the database malefics-in-6/8/12 rule is a different unsourced combination, not BPHS ch35 Śūla.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "35"
+        }
+      ],
+      "source_links": [
+        "https://www.futuresamachar.com/en/nabhasa-yogas-1025",
+        "https://chestofbooks.com/new-age/astrology/Brihat-Jataka/Chapter-XII-On-Nabhasa-Yogas.html"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 49,
+      "name": "Shrapit Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Contemporary Saturn–Rahu label; do not attribute to ancient source without witness; optional modern tag only.",
+      "database_rule_as_received": "Saturn and Rahu in Conjunction (occupying the same sign).",
+      "original_source_assessment": "Saturn + Rahu “Shrapit” appears in 2004 practitioner discussion; no ancient original text for name/formula established. Some BNN lists instead call Saturn + Rahu Kāla Bhairava.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.indiadivine.org/content/topic/1199758-shrapit-yoga/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 50,
+      "name": "Sivaraja Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Sun–Jupiter conjunction overlaps Jivatma pair; trine extension unverified. Optional modern/BNN group pending original.",
+      "database_rule_as_received": "Jupiter and Sun in Conjunction (same sign) OR 1-5-9 Trine relationship. Bhrigu Nadi.",
+      "original_source_assessment": "BNN circulated list uses Jupiter + Sun = Śivarāja/Jīvātmā; 1-5-9 variation not evidenced there.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 51,
+      "name": "Sthira-Rashi Raja Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Garga Hora — Raja Yoga (statement 39)",
+      "evidence_status": "published_rule_located",
+      "action_details": "Retain exact Saturn+Moon Virgo; Mars Capricorn; Rahu Aquarius; Jupiter Leo geometry. Remove uncorroborated name Sthira-Rashi; Garga numbering is 39 in one edition, 41–42 in another.",
+      "database_rule_as_received": "Saturn+Moon in Virgo, Mars in Capricorn, Rahu in Aquarius, Jupiter in Leo. (Sutra 39).",
+      "original_source_assessment": "Garga Horā compilation statement 39 records exact Saturn/Moon Virgo + Mars Capricorn + Rahu Aquarius + Jupiter Leo arrangement and favorable Raja Yoga effect, but does not name it Sthira-Rashi Raja Yoga.",
+      "original_sources_claimed": [
+        {
+          "text": "Garga Hora Shastra",
+          "chapter": "Sutra 39"
+        }
+      ],
+      "source_links": [
+        "https://indiagramnews.com/bhakti/astrology/astrology-books/garga-hora-2/",
+        "https://storage.yandexcloud.net/j108/library/jrymerbt/Sage_Gargacharya_-_Garga_Hora.pdf"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 52,
+      "name": "Subhapada Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Lords of 1, 4, and 9 are all in Own Sign or Exalted.",
+      "original_source_assessment": "Own/exalted lords of 1/4/9 is a plausible generic auspicious arrangement but an exact named classical Subhapada verse was not identified.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Classical",
+          "chapter": "General Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 53,
+      "name": "Subharya Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "**Lagna Lord strong** AND 2nd house supported by Benefics. **Marital bliss and wealth support.**",
+      "original_source_assessment": "No source recovered naming strong lagna lord plus benefic-supported 2nd as Subhārya Yoga; generic marital/wealth prediction is unsupported.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "BPHS",
+          "chapter": "Effects of 2nd House"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 54,
+      "name": "Suki Nadi Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Venus in Lagna + Saturn aspectsit + Rahu/Ketu axis involved. Shuka Nadi.",
+      "original_source_assessment": "No identifiable Śuka Nāḍī page/verse for Venus lagna plus Saturn aspect and node axis.",
+      "original_sources_claimed": [
+        {
+          "text": "Shuka Nadi",
+          "chapter": "Adhyatmika Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 55,
+      "name": "Tejo Agni Yoga",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "BNN-list-only conjunction; withhold broader aspects.",
+      "database_rule_as_received": "Sun and Mars in Conjunction (Same Sign) or Mutual Aspect.",
+      "original_source_assessment": "A circulating BNN list uses Sun + Mars = Tejo Agni; database adds mutual-aspect option not established.",
+      "original_sources_claimed": [
+        {
+          "text": "Bhrigu Nandi Nadi",
+          "chapter": "Part II: Two Planet Combinations"
+        }
+      ],
+      "source_links": [
+        "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
+        "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 56,
+      "name": "Trimurti Yoga",
+      "original_evidence_class": "M",
+      "final_disposition": "REMOVE_FROM_NATAL_YOGAS",
+      "group": "remove_reclassify",
+      "canonical_target": "Hari/Hara/Brahma group heading",
+      "evidence_status": "not_valid_as_distinct_natal_rule",
+      "action_details": "BPHS 36.35–36 uses Trimurti as a group for Hari, Hara, Brahma; no support for distinct fixed benefics in 2nd,9th,11th rule. Delete false distinct rule; keep group metadata only.",
+      "database_rule_as_received": "Natural Benefic planets occupy the 2nd, 9th, and 11th houses (one in each).",
+      "original_source_assessment": "BPHS 36.35–36 names Hari, Hara and Brahma together as Trimūrti Yogas; this is NOT 2nd/9th/11th from lagna populated by benefics.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Brihat Parashara Hora Shastra",
+          "chapter": "36"
+        }
+      ],
+      "source_links": [
+        "https://sanskritdocuments.org/doc_z_misc_sociology_astrology/horaashaastraEng34-45.html",
+        "https://enjoylearningsanskrit.com/scriptures/parashara/chapter-36/"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 57,
+      "name": "Tripadargala",
+      "original_evidence_class": "L",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "later_school_unverified_original",
+      "action_details": "Documented Rangacharya/Jaimini-school exposition; needs Krishna Miśra original and obstruction algorithm.",
+      "database_rule_as_received": "Yogada in Fixed Sign AND planets in 2 of 3 primary Argala positions (2 out of: 2nd, 4th, 11th from Yogada). JUS 1.1.5-10.",
+      "original_source_assessment": "Rangacharya defines a Yogada in fixed sign with two qualifying Argala occupancy positions, citing Krishna Miśra’s Phalaratnamālā; source is modern authored exposition pending edition check.",
+      "original_sources_claimed": [
+        {
+          "text": "Jaimini Sutras",
+          "chapter": "1"
+        }
+      ],
+      "source_links": [
+        "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+        "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+      ],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 58,
+      "name": "Vajra Yoga (Saunaka)",
+      "original_evidence_class": "M",
+      "final_disposition": "MERGE",
+      "group": "merge",
+      "canonical_target": "Vajra",
+      "evidence_status": "canonical_duplicate",
+      "action_details": "Duplicate Nabhasa Vajra in Bṛhat Jātaka 12.5; unverified separate Śaunaka authorship; merge into canonical Vajra.",
+      "database_rule_as_received": "All Benefics in 1st and 7th houses; All Malefics in 4th and 10th houses.",
+      "original_source_assessment": "Exact all-benefics 1/7, all-malefics 4/10 is Bṛhat Jātaka 12.5 Vajra (also BPHS nabhasa), not a newly verified Śaunaka formulation.",
+      "original_sources_claimed": [
+        {
+          "text": "Brihat Saunaka Hora",
+          "chapter": "Nabhasa"
+        }
+      ],
+      "source_links": [
+        "https://www.siva.sh/brihat-jataka/12"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 59,
+      "name": "Venus-Node Raja Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "RETAIN_CORRECT",
+      "group": "resolve_repair",
+      "canonical_target": "Śuka Nāḍī — Raja Yoga (rule 16)",
+      "evidence_status": "published_rule_located",
+      "action_details": "Retire invented English label; Venus must occupy lagna AND Rahu or Ketu must occupy 6th or 8th. Current checker incorrectly searches Venus-node conjunction; replace condition. Record sixth versus eighth branch.",
+      "database_rule_as_received": "Rahu or Ketu in 6th or 8th house AND Venus occupies the Ascendant.",
+      "original_source_assessment": "Śuka Jātaka attribution for Venus Lagna plus Rahu/Ketu 6th/8th not independently verified.",
+      "original_sources_claimed": [
+        {
+          "text": "Suka Jataka",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [
+        "https://ashramsofindia.com/wp-content/uploads/2026/02/Doctrines-of-Suka-Nadi-Retold.pdf",
+        "https://books.google.com/books/about/Doctrines_of_Suka_Nadi_Retold.html?id=44NRAQAAIAAJ"
+      ],
+      "implementation_state": "actionable_pending_implementation"
+    },
+    {
+      "index": 60,
+      "name": "Vidya Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep distinct from other named Vidyā yogas; do not invent source citation.",
+      "database_rule_as_received": "Conjunction of 2nd Lord and 5th Lord.",
+      "original_source_assessment": "Conjunction of 2L/5L is a generic education-related relation; exact named verse in Phaladīpikā/BPHS not identified.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Phaladeepika/BPHS",
+          "chapter": "Education Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    },
+    {
+      "index": 61,
+      "name": "Vishwa Yoga",
+      "original_evidence_class": "U",
+      "final_disposition": "HOLD",
+      "group": "unresolved",
+      "canonical_target": null,
+      "evidence_status": "exact_source_unverified",
+      "action_details": "Keep excluded.",
+      "database_rule_as_received": "Jupiter and Venus conjoined in the 10th house.",
+      "original_source_assessment": "Jupiter and Venus together in 10th has no verified original reference under the specific name Viśva Yoga.",
+      "original_sources_claimed": [
+        {
+          "system": "Parashara",
+          "text": "Classical",
+          "chapter": "Raja Yogas"
+        }
+      ],
+      "source_links": [],
+      "implementation_state": "source_or_formula_unresolved"
+    }
+  ],
+  "compatibility_rules": {
+    "do_not_enable_unsourced_globally": true,
+    "source_provenance_is_not_engine_correctness": true,
+    "keep_original_legacy_aliases_for_import_only": true,
+    "do_not_merge_without_exact_equivalent_formula": true,
+    "do_not_describe_astrological_predictions_as_established_scientific_facts": true
+  },
+  "global_catalog_warnings": [
+    "Devendra Yoga currently has alias Indra Yoga; Raman 300 no. 64 Indra Yoga is a separate 5th/11th exchange plus Moon-in-5th rule. Delete alias.",
+    "The original full database has Vajra Yoga (Parashara) in addition to canonical Vajra and Vajra Yoga (Saunaka). Another merge is sensible but outside the 61-record denominator."
+  ]
+}

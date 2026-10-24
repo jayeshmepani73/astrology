@@ -401,19 +401,25 @@ def test_jaimini_daridra_kk_kendra_lord():
     for k, v in {'conditions': ['kendra_lord_Jupiter_from_KK', 'kendra_lord_Jupiter_from_KK']}.items():
         assert r[k] == v, k
 
-def test_homeless_rule60():
+def test_homeless_rule60_saturn_ketu_alone():
     p = {"Sun": 14.5, "Mercury": 15.41, "Venus": 21.19, "Moon": 287.35, "Mars": 126.75, "Jupiter": 193.55, "Saturn": 357.35, "Rahu": 151.45, "Ketu": 331.45}
-    r = run('homeless yoga', p, 263.35, options=None, **{})
-    assert r is not None
-    for k, v in {'rules': ['rule60_saturn_ketu']}.items():
-        assert r[k] == v, k
+    r = run('suka nadi — housing deprivation, rule 60', p, 263.35, options=None, **{})
+    assert r is None
 
 def test_homeless_rule81():
     p = {"Sun": 144.5, "Mercury": 131.72, "Venus": 122.16, "Moon": 79.15, "Mars": 345.15, "Jupiter": 158.05, "Saturn": 75.25, "Rahu": 341.35, "Ketu": 161.35}
-    r = run('homeless yoga', p, 269.15000000000003, options=None, **{})
-    assert r is not None
-    for k, v in {'rules': ['rule81_rahu_4th']}.items():
-        assert r[k] == v, k
+    r = run('suka nadi — residence ownership, rule 61', p, 269.15000000000003, options=None, **{})
+    assert r is not None and r["rule"] == 61
+
+def test_suka_housing_rule60_formed():
+    p = {"Venus": 160, "Moon": 165, "Saturn": 245, "Ketu": 250, "Rahu": 70, "Sun": 20, "Mars": 40, "Mercury": 30, "Jupiter": 100}
+    r = run('suka nadi — housing deprivation, rule 60', p, 10.0, options=None, **{})
+    assert r is not None and r["rule"] == 60 and r["fourth_lord"] == "Moon"
+
+def test_suka_raja_rule16_formed():
+    p = {"Venus": 15, "Rahu": 160, "Ketu": 340, "Sun": 40, "Moon": 50, "Mars": 80, "Mercury": 90, "Jupiter": 100, "Saturn": 200}
+    r = run('suka nadi — raja yoga, rule 16', p, 10.0, options=None, **{})
+    assert r is not None and r["node"] == "Rahu" and r["node_house"] == 6
 
 def test_bahistree_formed():
     p = {"Sun": 11.5, "Mercury": 10.38, "Venus": 24.1, "Moon": 180.85, "Mars": 195.45, "Jupiter": 78.85, "Saturn": 239.95, "Rahu": 3.75, "Ketu": 183.75}

@@ -1071,51 +1071,30 @@
   "yogas": [
     {
       "name": "Anapha Yoga",
-      "description": "Anapha Yoga is a Lunar yoga from BPHS, formed when any planet EXCEPT Sun, Rahu, and Ketu occupies the 12th house from the Moon. The 12th house represents expenses, spirituality, and subconscious - planets here enhance the Moon's spiritual and inner qualities. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 12th from Moon. Sun, Rahu, Ketu excluded. 31 possible variations exist based on planetary combinations. **Effects per BPHS**: The native is likened to a king - possessing royal qualities; free from diseases and health issues; virtuous and ethical in conduct; famous and well-recognized; charming and attractive personality; happy and content in life. **Planet-specific effects**: Mars = power and authority; Mercury = communication excellence; Jupiter = truthfulness and affluence; Venus = charm and material wealth; Saturn = wealth but association with difficult people. **Context**: One of the trio with Sunapha and Durudhara - Anapha emphasizes inner security, spiritual development, and subconscious strength from planetary support behind the Moon.",
+      "description": "Anapha Yoga is included when Mars, Mercury, Jupiter, Venus, or Saturn occupies the 12th sign from the Moon. The Sun, Rahu, Ketu, and the Moon do not count toward it. A missing Moon means the combination does not form.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 12th house from Moon. Sun, Rahu, Ketu excluded. Grants king-like qualities and inner strength.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "Mars, Mercury, Jupiter, Venus, or Saturn is in the 12th sign from the Moon. The Sun, Rahu, Ketu, and the Moon do not count. If the Moon is missing, the combination does not form.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Asubha Yoga",
-      "description": "Asubha Yoga ('Inauspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Malefics (Saturn, Mars, Sun, Rahu/Ketu) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Malefics** in these three houses (Lagna, 2nd, and 12th). **Effects per BPHS**: The native is lustful; inclined to sinful deeds; unhappy; may be treacherous or work against others; suffers from poverty or loss of status. **Context**: A crushing yoga where the self (1st) is besieged by negative energy from wealthy/family (2nd) and loss (12th) houses.",
+      "description": "Asubha Yoga is included when a malefic occupies the ascendant, or when the 2nd and the 12th each hold a malefic. One malefic in the ascendant is enough, and other planets may share the 2nd or the 12th. If the benefic pattern Subha is also present, Asubha still forms and the result is mixed.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Malefics occupy Lagna (1st) AND 2nd House AND 12th House.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "A malefic is in the ascendant, or malefics occupy both the 12th and the 2nd. One malefic in the ascendant is enough. The 2nd and the 12th must each hold a malefic, and they need not be the only planets there. Among the seven planets, the Sun, Mars, and Saturn are malefic. The Moon is malefic when it is waning. The Moon is waning when it is at least 180 degrees ahead of the Sun. If the Sun or the Moon is missing, the Moon is not treated as malefic. Mercury is malefic when it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or that waning Moon. Rahu and Ketu are malefics when they are in the chart. If benefics also satisfy Subha, Asubha still forms, and the result is mixed.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Daridra Yoga",
-      "description": "Daridra Yoga ('Poverty') constitutes a set of planetary misfortunes described in BPHS (Chapter 42). **Formation Logic**: The planets responsible for Self (Lagna), Wealth (2nd), and Gains (11th) are destroyed by occupying evil houses (Dusthanas) or being besieged by death-inflicting planets (Marakas). **Effects**: The native faces constant financial struggles, debts, and potential penury; suffers from auditory or visual defects (if 2nd/11th afflicted); and may commit sinful or desperate acts. **Context**: Represents the destruction of the 'Artha' (Wealth) trine.",
+      "description": "Daridra Yoga is included when any one of its patterns is present. The patterns use a lord of the 2nd or the 7th as the planet that joins or aspects, and they use the Sun, Mars, Saturn, Rahu, and Ketu as malefics. One pattern is enough, whether it falls on the ascendant, the 2nd, an exchange of lords, or the ninth division.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Lagna Lord in Dusthana (6/8/12) with Maraka/Malefic influence OR 2nd/11th Lords Debilitated/Combust/In Dusthana.",
-      "cancellation_rules": [
-        "Affliction/dosha tends to be mitigated when strong benefics aspect/conjoin the afflicted factors, when the Lagna/Lagna lord and Moon are strong, and when strong auspicious yogas coexist and dominate the chart.",
-        "Even when present, timing and intensity depend on da\u015b\u0101 activation; outside the relevant da\u015b\u0101s, the indications may remain latent or mild."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
+      "rule": "Any one of the following is enough. A lord of the 2nd or the 7th is the planet meant wherever a joining or aspecting lord of those houses is named. The malefics are the Sun, Mars, Saturn, Rahu, and Ketu. Where a benefic aspect is used, the benefics are Jupiter, Venus, the Moon, and Mercury. Mercury is left out when it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon. The Moon is waning when it is at least 180 degrees ahead of the Sun. Joined means the same sign. The ascendant lord is in the 12th and the 12th lord is in the 1st, and a lord of the 2nd or the 7th joins or aspects either of those two lords. Or the ascendant lord is in the 6th and the 6th lord is in the 1st, with that same join or aspect. Or Ketu and the Moon are in the ascendant sign, the ascendant lord is in the 8th, and a lord of the 2nd or the 7th joins or aspects the ascendant lord. Or the ascendant lord is in the 6th, 8th, or 12th and shares that sign with one of the Sun, Mars, Saturn, Rahu, or Ketu other than itself, and the 2nd lord is in the 6th or is debilitated. Or the ascendant lord shares its sign with a different lord of the 6th, 8th, or 12th, and at least one of these is also true: a malefic aspects that sign, Saturn shares the sign, or no qualifying benefic aspects that sign. Rahu and Ketu count as aspecting malefics in that pattern, from the 5th, 7th, and 9th signs from themselves. Or the 5th lord is in the 6th and the 9th lord is in the 12th, and a lord of the 2nd or the 7th aspects either of them. Or one of the Sun, Mars, Saturn, Rahu, or Ketu is in the ascendant, that planet does not rule the 9th or the 10th, and a lord of the 2nd or the 7th joins or aspects it. Or a lord of the 6th, 8th, or 12th occupies a sign, the lord of that sign is in the 6th, 8th, or 12th, and the sign is shared by a malefic other than that lord, or is aspected by the Sun, Mars, or Saturn other than that lord. Rahu and Ketu do not count by aspect in that last pattern, though they can still count by sharing the sign. Or the lord of the sign the Moon occupies in the ninth division is in the same sign as a lord of the 2nd or the 7th, or is itself in the 2nd or the 7th. That ninth-division place of the Moon is used only when the ninth division contains the Moon. It is not taken from the birth degree when the ninth division omits the Moon. Or the ascendant lord and the lord of the ninth-division ascendant are each in the 6th, 8th, or 12th, and a lord of the 2nd or the 7th joins or aspects either. The ninth-division ascendant is taken from the ascendant's degree. Or Mars and Saturn are both in the 2nd, and Mercury does not aspect the 2nd. Or the Sun is in the 2nd, and Saturn aspects the 2nd.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "bphs_42_clauses": [
@@ -1129,51 +1108,30 @@
     },
     {
       "name": "Kalpadruma Yoga",
-      "description": "Kalpadruma Yoga ('Tree of Wishes') is a powerful dispositor chain yoga described in BPHS Ch 36. **Formation Logic (Step-by-Step Chain)**: (1) Identify the **Lagna Lord (Planet A)**. (2) Identify the Dispositor of Planet A, i.e., the lord of the sign occupied by Planet A (**Planet B**). (3) Identify the Dispositor of Planet B (**Planet C**). (4) Identify the Navamsa Lord of Planet C (**Planet D**). **Condition**: All four planets (A, B, C, D) must be placed in either a Kendra (1, 4, 7, 10), a Trikona (1, 5, 9), or be in their Own or Exaltation sign. The strength must be unbroken across the chain. **Effects per BPHS**: The native becomes a king or equal; possesses vast influence and wealth; is righteous, merciful, and strong-minded; engages in successful battles (literal or metaphorical). **Context**: This yoga tests the 'genetic' strength of the chart's foundation (Lagna) deep into the Navamsa (D9) level, ensuring the root support is unshakeable.",
+      "description": "Kalpadruma Yoga follows four planets in a chain from the ascendant lord, the lord of that planet's sign, the lord of the next sign, and the lord of that third planet's ninth-division sign. Each of the four is in the 1st, 4th, 5th, 7th, 9th, or 10th from the ascendant, or is exalted. Own sign and moolatrikona do not qualify on their own, and the third planet's ninth-division place must already be in the chart.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Dispositor Chain: Lagna Lord (A) -> Dispositor (B) -> Dispositor (C) -> Navamsa Lord (D). ALL 4 planets must be in Kendra/Trikona or Exaltation/Own Sign.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "Call the ascendant lord the first planet, the lord of the first planet's sign the second, the lord of the second planet's sign the third, and the lord of the third planet's ninth-division sign the fourth. All four are in the birth chart, and the third planet has a longitude in the ninth-division chart. That ninth-division place is not calculated from the birth degree. If it is missing, the combination does not form. Each of the four is in the 1st, 4th, 5th, 7th, 9th, or 10th from the ascendant, or is exalted. Own sign and moolatrikona do not qualify unless the planet is already in one of those houses.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Kendra/Kona Rajayoga",
-      "description": "Kendra/Kona Rajayoga is the fundamental building block of most Raja yogas in BPHS. It forms when KENDRA lords (1/4/7/10 - Vishnu Sthanas) combine with KONA lords (1/5/9 - Lakshmi Sthanas) through conjunction, mutual aspect, or exchange. The union of Vishnu (preservation/action) and Lakshmi (fortune/grace) creates royal status. **Formation Logic**: Any connection between Kendra and Kona lords: (1) Conjunction in same house; (2) Mutual aspect; (3) House exchange (Parivartana). The 1st lord can participate as both Kendra and Kona lord. **Effects per BPHS**: Creates potential for royal status (Raja Yoga); success and recognition in chosen field; authority and power; wealth accumulation; fame and reputation; respect from society; ability to influence others; protection from major obstacles. **Strength factors**: Stronger when both planets are well-dignified; strongest when occurring in Kendras or Konas themselves; results manifest primarily during related Dasha periods. **Context**: This is the theoretical foundation - most named Raja yogas are specific applications of this principle.",
+      "description": "Kendra/Kona Rajayoga is included when a planet other than the ascendant lord rules both an angle and a trine without also ruling the 6th, 8th, or 12th. That planet need not be placed in the chart. It is also included when a different angle lord and trine lord, each free of the 6th, 8th, and 12th unless it is the ascendant lord, share a sign, aspect each other, exchange signs, or one occupies a sign the other owns.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "KENDRA lord (1/4/7/10) combines with KONA lord (1/5/9) through conjunction, mutual aspect, or house exchange. Foundation of all Raja yogas - Vishnu-Lakshmi union.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "Either way is enough. A yogakaraka forms it: a planet other than the ascendant lord that owns at least one of the 1st, 4th, 7th, and 10th and at least one of the 1st, 5th, and 9th, and that does not also own the 6th, 8th, or 12th. That planet does not have to be placed in the chart. Otherwise an angle lord and a different trine lord form it. Each of those two is either the ascendant lord or not a lord of the 6th, 8th, or 12th. Both are in the chart, and they are in the same sign, each aspects the other, they exchange signs, or one sits in a sign owned by the other. A trine lord merely occupying an angle, or an angle lord merely occupying a trine, does not form it.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Mahabhagya",
-      "description": "Mahabhagya Yoga ('Great Fortune') is a gender-specific fortune yoga from BPHS with different formations for males and females. **For Males**: Birth during DAYTIME + Lagna, Sun, and Moon ALL in ODD signs (Aries, Gemini, Leo, Libra, Sagittarius, Aquarius). **For Females**: Birth during NIGHTTIME + Lagna, Sun, and Moon ALL in EVEN signs (Taurus, Cancer, Virgo, Scorpio, Capricorn, Pisces). Named 'Mahabhagya' meaning 'great fortune,' it indicates exceptional luck from birth. **Formation Logic**: Time of birth (day/night) must match the odd/even requirement for all three points (Lagna, Sun, Moon). **Effects per BPHS**: The native is blessed with immense luck and fortune from birth; often born into wealthy families; possesses charming, attractive personality; uninterrupted educational journey; continuous flow of wealth and money; lives a luxurious, comfortable life; good character and compassionate nature; harmonious married life; happiness from children. **Caution**: Effects may be reduced during Dasha periods of malefic planets.",
+      "description": "Mahabhagya is included for a man born by day with the Sun, the Moon, and the ascendant all in odd signs, or for a woman born by night with all three in even signs. Odd signs are Aries, Gemini, Leo, Libra, Sagittarius, and Aquarius, and even signs are Taurus, Cancer, Virgo, Scorpio, Capricorn, and Pisces. If the chart does not give the person as male or female, either pattern can be noted only with gender still to be confirmed.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "MALES: Day birth + Lagna/Sun/Moon all in ODD signs. FEMALES: Night birth + Lagna/Sun/Moon all in EVEN signs. Gender-specific formation for great fortune.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
+      "rule": "When the chart already records day or night, that record is used. Otherwise day is used when the Sun's longitude minus the ascendant's longitude, reduced to a value from 0 inclusive up to but not including 360, is 0 or greater than 180. That places the Sun above the horizon. If the Sun's longitude or the ascendant's longitude is missing, and day or night is not already recorded, the combination does not form. Odd signs are Aries, Gemini, Leo, Libra, Sagittarius, and Aquarius. Even signs are Taurus, Cancer, Virgo, Scorpio, Capricorn, and Pisces. For a man, birth is by day and the Sun, the Moon, and the ascendant are all in odd signs. For a woman, birth is by night and the Sun, the Moon, and the ascendant are all in even signs. If gender is missing, or is neither male nor female, either of those two patterns can be noted, but only with gender still to be confirmed.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "requires_gender_confirmation": true,
@@ -1183,51 +1141,32 @@
     },
     {
       "name": "Mridanga",
-      "description": "Mridanga Yoga ('Drum') is a royal yoga from BPHS, formed when: (1) The Lagna Lord is STRONG (own sign, exaltation, or good dignity); AND (2) Other planets occupy Kendras (1/4/7/10), Konas (1/5/9), or their own/exaltation signs. Named after the Mridanga drum that announces royalty, it indicates kingly status. **Formation Logic**: Strong Lagna lord is essential, then multiple planets in powerful positions (Kendras/Konas) with good dignity. **Effects per BPHS**: The native becomes a king or attains status equal to royalty; enjoys happiness and contentment; commands respect like the announcement of the royal drum; powerful presence and authority; material abundance and comfortable life; celebrated and honored by others. **Context**: The Mridanga drum was played to announce the arrival of kings - this yoga grants the recognition and status worthy of such announcement.",
+      "description": "Mridanga is included when the ascendant lord is strong and at least one other planet, not the ascendant lord itself, is exalted, in moolatrikona, or in its own sign and stands in the 1st, 4th, 5th, 7th, 9th, or 10th. One such planet is enough, and Rahu and Ketu count when the chart gives them one of those three dignities.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Lagna Lord STRONG (own/exalted) AND other planets in Kendras/Konas or own/exalted signs. Named after royal drum - announces kingly status and recognition.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
+      "rule": "The ascendant lord is strong. At least one other planet, from the Sun through Ketu and excluding the ascendant lord, is exalted, in moolatrikona, or in its own sign, and is in the 1st, 4th, 5th, 7th, 9th, or 10th. One such planet is enough. Rahu and Ketu count when their dignity is exaltation, moolatrikona, or own sign. Those other planets are judged by dignity and house, not by Shadbala.",
+      "cancellation_rules": [],
       "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
+        "The ascendant lord is strong when that planet's Shadbala total reaches the minimum used for it: Sun 390, Moon 360, Mars 300, Mercury 420, Jupiter 390, Venus 330, and Saturn 300. When no Shadbala total is available, exaltation, moolatrikona, or own sign is used instead, and the result stays provisional. Only the ascendant lord is measured by Shadbala."
       ]
     },
     {
       "name": "Parijata Yoga",
-      "description": "Parijata Yoga ('Coral Tree') is formed when the Lord of the sign where the Lagna Lord is placed, is in a Kendra or Trikona from the Lagna. Named after the divine Parijata tree, it indicates a life of comfort, luxury, and fulfillment. **Formation Logic**: (1) Identify the Lagna Lord. (2) Identify the Lord of the sign where the Lagna Lord is placed (this is the dispositor of the Lagna Lord). (3) This dispositor must be in a Kendra (1/4/7/10) or Trikona (1/5/9) from the Lagna. **Effects per BPHS**: The native is a king or equal; enjoys all material comforts and luxuries; possesses a strong and healthy physique; lives a long life; respected and honored by society; charitable and generous; achieves success in all endeavors. **Context**: The Parijata tree is a wish-fulfilling tree in Hindu mythology, granting beauty and abundance. This yoga grants similar blessings through a strong connection between the self (Lagna) and its foundational support (Lagna Lord's dispositor).",
+      "description": "Parijata Yoga starts from the ascendant lord and the lord of that planet's sign, both of which must be in the chart. The lord of the second planet's sign, or the lord of that third planet's ninth-division sign, then stands in the 1st, 4th, 5th, 7th, 9th, or 10th, or is exalted. Own sign and moolatrikona do not qualify, and the chain stops if that third planet is missing.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Dispositor of Lagna Lord in Kendra or Trikona from Lagna.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "The ascendant lord is in the chart, and the lord of the ascendant lord's sign is in the chart. Take the lord of that second planet's sign. The combination forms when that third planet, or the lord of the third planet's ninth-division sign, is in the chart and is in the 1st, 4th, 5th, 7th, 9th, or 10th from the ascendant, or is exalted. Own sign and moolatrikona do not qualify. The ninth-division sign is taken from the ninth-division chart when that position is present, and otherwise it is calculated from the birth degree. If the third planet is missing, its ninth-division lord is not used, and the combination does not form.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Parvata Yoga",
-      "description": "Parvata Yoga ('Mountain') is an auspicious yoga from BPHS indicating eminence, stability, and elevated status like a mountain. **Formation Options**: (1) BENEFIC planets (Jupiter/Venus/Mercury) in Kendras (1/4/7/10) AND 6th & 8th houses are either EMPTY or contain ONLY benefics; OR (2) Lagna lord and 12th lord in mutual Kendras with benefic aspects. The mountain symbolizes stability, height, and permanence. **Effects per BPHS**: The native is wealthy and financially secure; eloquent and persuasive speaker; charitable and generous; learned in scriptures (Shastras); joyful and content; famous and renowned; becomes leader of community or city; attains distinguished social status and prominence; intellectual pursuits and material comforts; charismatic personality; leadership roles; financial growth; social influence; harmonious relationships; generous and popular; reaches pinnacle of chosen field; long, healthy, prosperous life. **Context**: The mountain represents someone who stands tall, stable, and visible to all - this yoga grants such elevated and unmovable status.",
+      "description": "The chart includes this combination when at least one benefic is in an angle and both the 7th and the 8th are empty or hold only benefics. Benefics are Jupiter, Venus, Mercury unless it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon, and the Moon only while waxing. A malefic may still occupy the 1st, 4th, or 10th.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Benefics in Kendras + 6th/8th houses empty or only benefics, OR Lagna lord and 12th lord in mutual Kendras with benefic aspects. Named 'Mountain' - stable eminence.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
+      "rule": "At least one benefic occupies the 1st, 4th, 7th, or 10th, and each of the 7th and the 8th is empty or occupied only by benefics. Benefics are Jupiter and Venus, Mercury unless it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon, and the Moon only while waxing. The Moon is waxing when it is less than half the zodiac ahead of the Sun, and waning from half the zodiac onward. If the Sun or the Moon is missing, the Moon is not a benefic. Any other body in the 7th or the 8th blocks the combination, including the Sun, Mars, Saturn, Rahu, Ketu, a non-benefic Moon, or Mercury that has lost benefic status. A malefic in the 1st, 4th, or 10th does not block it by itself. Houses are whole signs.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "variants": [
@@ -1238,51 +1177,37 @@
     },
     {
       "name": "Ruchaka Yoga",
-      "description": "Ruchaka Yoga is one of the 5 Pancha Mahapurusha Yogas from BPHS, formed when MARS occupies a Kendra house (1st, 4th, 7th, or 10th) in its OWN sign (Aries or Scorpio) or EXALTATION sign (Capricorn). Named 'Ruchaka' meaning 'radiant/lustrous,' it indicates martial excellence. **Formation Logic**: Mars must be in Kendra AND in Aries, Scorpio, or Capricorn. Not valid if Mars is combust, severely afflicted, or retrograde with weakness. **Effects per BPHS**: The native possesses exceptional courage, determination, and willpower; natural leadership qualities with ability to command; strong, well-built, athletic physique; excels in military, police, sports, surgery, engineering, or real estate; strategic thinking and competitive excellence; assertive personality that overcomes obstacles; adventurous and pioneering spirit. **Cautions**: If Mars is afflicted, may manifest as anger, aggression, or violent tendencies. Results strongest during Mars Dasha.",
+      "description": "The chart includes this combination when Mars is in Aries, Scorpio, or Capricorn and that sign is an angle from the ascendant.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "MARS in Kendra (1/4/7/10) in own signs (Aries/Scorpio) or exaltation (Capricorn). Must not be combust or severely afflicted. One of 5 Pancha Mahapurusha yogas - martial excellence.",
-      "cancellation_rules": [
-        "Combustion, heavy malefic affliction, or weakness of the yoga-forming planet can reduce the yoga from 'great person' status to ordinary competence.",
-        "If the planet is in Kendra but not in own/exaltation (or otherwise lacks strength), results become partial/conditional."
-      ],
-      "strength_conditions": [
-        "Strong when the planet is in a Kendra (1/4/7/10) and in own or exaltation sign, with good Shadbala and minimal affliction.",
-        "Stronger if it also forms from the Moon (the planet is in Kendra from Moon as well), and if Sun and Moon are not weak (classics caution that weak luminaries can reduce 'kingly' outcomes).",
-        "Gives peak results in the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planet and its dispositors."
-      ]
+      "rule": "Mars is in Aries, Scorpio, or Capricorn, by whole sign, and that sign falls in the 1st, 4th, 7th, or 10th from the ascendant.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Subha Yoga",
-      "description": "Subha Yoga ('Auspicious') is described in BPHS Ch 36. **Formation Logic**: The Lagna (1st House) is hemmed in or occupied by Natural Benefics (Jupiter, Venus, Mercury, strong Moon) in the 1st, 2nd, and 12th houses. **Condition**: Specifically requires **Natural Benefics** in these three houses (Lagna, 2nd, and 12th). If Malefics are mixed, the yoga acts as a 'Misra' (mixed) yoga or is cancelled. **Effects per BPHS**: The native is eloquent, beautiful, and virtuous; possesses stable wealth; virtuous character; long life. **Context**: Strengthening the Lagna with positive energy from both sides (2nd/12th) and within (1st).",
+      "description": "The chart includes this combination when a benefic occupies the 1st, or when benefics occupy both the 2nd and the 12th. It does not need benefics in all three houses, and malefics in those houses do not remove it. Jupiter, Venus, a waxing Moon, and a Mercury not joined with a malefic are the benefics.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Natural Benefics occupy Lagna (1st) AND 2nd House AND 12th House.",
+      "rule": "A benefic is in the 1st, or at least one benefic is in the 2nd and at least one benefic is in the 12th. Benefics in all three houses are not required. Benefics are Jupiter and Venus, Mercury unless it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon, and the Moon when it is waxing. The Moon is waxing when it is less than half the zodiac ahead of the Sun, and waning from half the zodiac onward. If the Sun is missing, the Moon stays benefic. The Sun, Mars, and Saturn are not benefics, and neither are Rahu and Ketu. A waning Moon, while the Sun is in the chart, is not a benefic. Malefics in the same houses do not remove the combination. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
     {
       "name": "Vesi Yoga",
-      "description": "Vesi Yoga is a Solar yoga from BPHS, formed when any planet EXCEPT Moon, Rahu, and Ketu occupies the 2nd house from the Sun. The 2nd from Sun represents what follows and supports the Sun's conscious identity - visible resources for self-expression. **Formation Logic**: Any of Mars, Mercury, Jupiter, Venus, or Saturn in the 2nd from Sun. Moon, Rahu, Ketu excluded. **Effects per BPHS**: The native is even-sighted and fair (Samadrk); truthful in speech and dealings; long-bodied or tall stature; may be indolent or relaxed in disposition; generally happy and content; possesses modest wealth. Enhanced effects: sharp analytical abilities, strong perception, adaptability, success in investments and business, wisdom inclination. **Benefic vs Malefic**: Benefics forming Vesi enhance these positive effects; malefics may manifest contrary results. **Context**: Part of the Sun's yoga trio - Vesi indicates resources and support that visibly follow and enhance the native's identity.",
+      "description": "The chart includes this combination when Mars, Mercury, Jupiter, Venus, or Saturn is in the 2nd sign from the Sun. One such planet is enough. The Sun, the Moon, Rahu, and Ketu do not count.",
       "status": "Active",
       "system": "Parashara",
-      "rule": "Any planet (Mars/Mercury/Jupiter/Venus/Saturn) in 2nd house from Sun. Moon, Rahu, Ketu excluded. Grants fairness, truth, happiness, analytical ability.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ]
+      "rule": "At least one of Mars, Mercury, Jupiter, Venus, and Saturn is in the 2nd sign from the Sun, by whole sign. One planet is enough. Whether that planet is benefic or malefic does not change the inclusion. The Sun, the Moon, Rahu, and Ketu are not counted.",
+      "cancellation_rules": [],
+      "strength_conditions": []
     },
     {
       "name": "Daridra Yoga (Phaladeepika)",
-      "description": "Poverty combination. Financial struggles, unable to retain money, debts.",
+      "description": "The chart includes this combination for the 11th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 11th. Rahu and Ketu can join the 11th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "11th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 11th is in the 6th, 8th, or 12th from the ascendant, or the 11th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1302,10 +1227,10 @@
     },
     {
       "name": "Dur Yoga",
-      "description": "Poverty, misery, constant obstacles in career, failure in public life.",
+      "description": "The chart includes this combination for the 10th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 10th. Rahu and Ketu can join the 10th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "10th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 10th is in the 6th, 8th, or 12th from the ascendant, or the 10th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1324,10 +1249,10 @@
     },
     {
       "name": "Duskrti Yoga",
-      "description": "Inclined to malefic/sinful acts under guise of knowledge, unrighteous conduct.",
+      "description": "The chart includes this combination for the 7th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 7th. Rahu and Ketu can join the 7th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "7th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 7th is in the 6th, 8th, or 12th from the ascendant, or the 7th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1346,10 +1271,10 @@
     },
     {
       "name": "Kuhu Yoga",
-      "description": "Domestic unhappiness, loss of maternal comforts, unstable early environment.",
+      "description": "The chart includes this combination for the 4th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 4th. Rahu and Ketu can join the 4th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "4th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 4th is in the 6th, 8th, or 12th from the ascendant, or the 4th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1368,10 +1293,10 @@
     },
     {
       "name": "Nirbhagya Yoga",
-      "description": "Fortune-less. Bad luck regarding paternal legacy, disrespect to elders.",
+      "description": "The chart includes this combination for the 9th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 9th. Rahu and Ketu can join the 9th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "9th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 9th is in the 6th, 8th, or 12th from the ascendant, or the 9th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1390,10 +1315,10 @@
     },
     {
       "name": "Pamara Yoga",
-      "description": "Vulgar/ignoble character, unethical behavior, deceitful, low company.",
+      "description": "The chart includes this combination for the 5th when its lord is in the 6th, 8th, or 12th, or when a malefic joins or aspects the 5th. Rahu and Ketu can join the 5th, but they do not aspect it, and the Moon is not counted as a malefic.",
       "status": "Active",
       "system": "Parashara/Phaladeepika",
-      "rule": "5th Lord in 6th, 8th, or 12th house.",
+      "rule": "The lord of the 5th is in the 6th, 8th, or 12th from the ascendant, or the 5th sign is joined or aspected by a malefic. Planets that count by sharing the sign are the Sun, Mars, Saturn, Rahu, and Ketu. Only the Sun, Mars, and Saturn count by aspect: the Sun aspects the 7th sign from itself, Mars the 4th, 7th, and 8th, and Saturn the 3rd, 7th, and 10th. Rahu and Ketu do not aspect the sign. The Moon is not a malefic here. Houses are whole signs.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1413,19 +1338,19 @@
     },
     {
       "name": "Parijata Yoga (Parashara)",
-      "description": "Exalted status, privilege, virtue, enduring prosperity. Note: Distinct from Lomasa's Parijata.",
+      "description": "The ascendant lord, and the lord of the sign the ascendant lord occupies, must both be in the chart. The combination forms when the lord of that second planet's sign, or the lord of that further lord's navamsa sign, is in the 1st, 4th, 5th, 7th, 9th, or 10th, or is exalted. Own sign and moolatrikona do not qualify on their own, while a debilitated planet still qualifies in one of those houses.",
       "status": "Active",
       "system": "Parashara/Standard",
-      "rule": "Lagna Lord in auspicious sign AND its dispositor (and dispositor's dispositor) dignified in Kendra/Trine. OR Benefics strongly influencing 11th.",
+      "rule": "The ascendant lord is in the chart, and the lord of the ascendant lord's sign is in the chart. Take the lord of that second planet's sign. The candidates are that third lord, and the lord of the third lord's navamsa sign. Either candidate, when in the chart, forms the combination if it is in the 1st, 4th, 5th, 7th, 9th, or 10th from the ascendant, or if it is exalted. Own sign and moolatrikona do not qualify. A debilitated planet in one of those houses still qualifies. The third lord's navamsa sign is taken from the navamsa chart when that placement is stored, and otherwise from that planet's birth longitude.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
     {
       "name": "Parajata Yoga",
-      "description": "Parajata Yoga indicates illegitimacy or scandalous birth circumstances per JUS 1.4.44-49. **Formation Logic**: The **Karakamsa** (the Navamsa sign occupied by the Atmakaraka) is occupied ONLY by **Natural Malefic planets** (Mars, Saturn, Rahu, Ketu, Sun). No benefic planet should be conjoined or aspecting the Karakamsa. **Critical Exception**: If the **Atmakaraka itself is a natural malefic** (Mars, Saturn, Sun), the native is NOT considered illegitimate based on this yoga alone - the malefic nature is inherent to the soul, not indicative of birth circumstances. **Effects per JUS**: Birth under questionable circumstances; illegitimacy; scandal surrounding parentage; social stigma regarding birth; if the yoga is not fully present but partially indicated (mixed planets), the result is 'Apavada-matra' - mere rumor/scandal rather than actual illegitimacy. **Cancellation/Reduction**: Benefic Shadvarga strength reduces effects to rumors only. Strong Jupiter anywhere in chart provides protection. **Context**: Karakamsa is the soul's 'seat' - malefic occupation indicates karmic burden from past life regarding birth.",
+      "description": "The chart includes this when the Sun, the Moon, and Jupiter are present and Jupiter fails to cover both the ascendant and the Moon. When the Sun and Moon share a sign, it is also included if Jupiter misses that sign or if Mars, Saturn, Rahu, or Ketu sits there with them.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "ONLY Natural Malefics occupy the Karakamsa (Navamsa of AK). Exception: AK itself is malefic. JUS 1.4.44-49.",
+      "rule": "The Sun, the Moon, and Jupiter must all be present. Jupiter covers a sign by occupying it or by his 5th, 7th, or 9th aspect. The combination is included when Jupiter does not cover both the ascendant and the Moon's sign. When the Sun and Moon share a sign, it is also included if Jupiter does not cover that sign, or if Mars, Saturn, Rahu, or Ketu occupies it.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "strength_analysis": {
@@ -1438,18 +1363,12 @@
     },
     {
       "name": "Sreemanta Yoga",
-      "description": "Sreemanta Yoga (Srimanta, 'The Wealthy') is a prosperity yoga from Jaimini Upadesha Sutras 1.3.15: 'Chandra Guru Shukreshu Srimantah'. **Formation Logic**: The **Moon**, **Jupiter**, OR **Venus** (any one or more of these Natural Benefics) occupies the **2nd House from the Arudha Lagna (AL)**. The 2nd from AL is also called the **Koshapada** (treasury of the image). **Singularity/Plurality**: Even ONE of these planets creates Srimanta; multiple planets amplify wealth. **Alternative per JUS**: If the Koshapada (2nd from AL or Patni Lagna) falls in signs ruled by Moon, Jupiter, or Venus, it also indicates prosperity. **Exaltation Enhancement**: If the planet is exalted (Moon in Taurus, Venus in Pisces, Jupiter in Cancer), the wealth is dynastic/institutional level. **Effects per JUS 1.3.15**: The native is exceptionally wealthy ('Srimanta'); resources flow to sustain reputation; prosperity through public-facing activities (since AL = public image); wealth sustains the native's status in society. **Context**: This is the TRUE Jaimini definition - NOT the Indu Lagna/Tara Lagna version from later commentaries like Phalaratnamala.",
+      "description": "The chart includes this when any planet occupies the 11th sign from the arudha of the ascendant, or sign-aspects that sign.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Moon OR Jupiter OR Venus in the 2nd house from Arudha Lagna (Koshapada). JUS 1.3.15.",
-      "cancellation_rules": [
-        "Malefics in 2nd from AL diminish or negate the yoga.",
-        "If the benefic is combust or debilitated without cancellation, results are reduced."
-      ],
-      "strength_conditions": [
-        "Exalted benefic in 2nd from AL = dynastic wealth.",
-        "Multiple benefics (Moon + Jupiter + Venus) = extreme prosperity."
-      ],
+      "rule": "The arudha of the ascendant is counted from the ascendant to its lord and the same count onward. A result in the ascendant moves to the 10th, and a result in the 7th moves to the 4th. Any planet in the 11th sign from that arudha, or any planet whose sign aspect reaches that 11th sign, includes the combination. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "arudha_lagna_sign": 11,
@@ -1483,19 +1402,12 @@
     },
     {
       "name": "Upapada Yoga",
-      "description": "Upapada Yoga is a Jaimini system yoga related to the Upapada Lagna (Arudha of the 12th house), which signifies marriage and the nature of the spouse. Auspicious Upapada Yoga forms when the Upapada Lagna and its lord are well-placed, benefic planets occupy or aspect it, and connections exist with Venus and 7th lord. **Formation Logic**: Calculate Upapada (Arudha of 12th house). Check if: (1) Upapada lord is strong; (2) Benefics aspect/occupy Upapada; (3) Venus and 7th lord are connected to Upapada. **Effects per Jaimini Sutras**: Fortunate marriage and spouse; partner of good character and status; harmonious marital life; wealth through marriage; spouse supports life goals; lasting marriage; children from marriage. **Negative formations**: Malefics in/aspecting Upapada indicate marriage challenges. **Context**: Upapada is the 'image' of the 12th house (bed pleasures, losses) - it specifically reveals marriage destiny and spouse's nature in Jaimini.",
+      "description": "The chart includes this when a benefic occupies the Upapada, the arudha of the 12th, or when that Upapada's sign aspect reaches the benefic. Jupiter, Venus, and Mercury can serve, and so can the Moon in the bright half.",
       "status": "Active",
       "system": "Jaimini",
-      "rule": "Strong Upapada Lagna (Arudha of 12th) with benefic aspects, well-placed lord, Venus/7th lord connections. Jaimini system - marriage and spouse indicator.",
-      "cancellation_rules": [
-        "Results are reduced or delayed if the key planets are weak/afflicted (combustion, debilitation without cancellation, heavy malefic aspects/conjunctions, severe house/lord affliction).",
-        "If the relevant house lords are placed in dusth\u0101nas and are themselves weak, the yoga\u2019s promise may manifest in a narrower, more conditional way (e.g., success with struggle or late rise)."
-      ],
-      "strength_conditions": [
-        "Stronger when the yoga-forming planets/houses are themselves strong (high Shadbala, own/exaltation/m\u016blatriko\u1e47a, vargottama), and relatively unafflicted (not severely combust, debilitated without cancellation, or defeated in war).",
-        "Stronger when supported by benefic influences (Jupiter/Venus/Mercury waxing Moon) on the yoga-forming factors, and when the yoga is also seen from the Moon and/or relevant divisional charts (especially D9; and D2/D10 when applicable).",
-        "Gives concrete results primarily during the da\u015b\u0101/antarda\u015b\u0101 of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
-      ],
+      "rule": "When the chart already gives the Upapada, that sign is used. Otherwise count from the 12th house to its lord and the same count onward. A result in the 12th itself moves to the 10th from the 12th, and a result in the 7th from the 12th moves to the 4th from the 12th. For Scorpio the lord used is the stronger of Mars and Ketu, and for Aquarius the stronger of Saturn and Rahu, taking the one with more planets in its sign and, if those counts match, the higher degree in the sign. A benefic must occupy the Upapada sign, or the Upapada's sign aspect must reach the benefic's sign. Benefics are Jupiter, Venus, and Mercury, plus the Moon when the Moon is less than 180 degrees ahead of the Sun. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "ul_sign": 4,
@@ -1511,13 +1423,24 @@
       }
     },
     {
+      "name": "Satkalatra Yoga",
+      "description": "The chart includes this when the 7th lord or Venus is in the same sign as Mercury or Jupiter, or under that planet's aspect.",
+      "status": "Active",
+      "system": "Raman",
+      "rule": "The 7th lord, when it is in the chart, and Venus are each tested against Mercury and against Jupiter. A planet is not tested against itself. The link holds when they share a sign, when each aspects the other, when Mercury aspects the other from the 7th sign, or when Jupiter aspects it from the 5th, 7th, or 9th sign.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Saraswati Yoga (Nadi)",
-      "description": "Saraswati Yoga, named after the Goddess of Knowledge, Music, and Arts, is formed when Jupiter, Venus, and Mercury are in specific powerful positions, especially in Kendras, Trikonas, or 2nd house. This yoga grants exceptional learning, artistic ability, and eloquence. **Formation Logic**: Jupiter, Venus, and Mercury in Kendras or Trikonas or 2nd house, preferably with good dignity. Stronger when all three are unafflicted and well-placed. **Effects per classical texts (including Nadi)**: Exceptional intellect and learning ability; mastery in music, arts, and sciences; sweet, eloquent speech; fame through knowledge or artistic pursuits; writing and teaching abilities; wisdom and scholarship; spiritual inclinations; blessed by Goddess Saraswati; success in education and creative fields. **Context**: Saraswati represents pure knowledge and artistic excellence - this yoga grants Her blessings when the three wisdom planets (Jupiter-expansion, Venus-arts, Mercury-intellect) combine favorably.",
+      "description": "The chart includes this when Jupiter, Venus, and Mercury are each in the 1st, 4th, 7th, 10th, 5th, 9th, or 2nd, Jupiter is exalted, in moolatrikona, in its own sign, in a friend's sign, or in a great friend's sign, and Jupiter's positional strength reaches 165.",
       "status": "Active",
       "system": "Nadi",
-      "rule": "Jupiter, Venus, and Mercury in Kendras/Trikonas/2nd house with good dignity. Named after Goddess Saraswati - grants knowledge, arts, and eloquence.",
+      "rule": "Jupiter, Venus, and Mercury must each occupy the 1st, 4th, 7th, 10th, 5th, 9th, or 2nd. Jupiter's sign dignity must be exaltation, moolatrikona, own sign, a friend's sign, or a great friend's sign. Jupiter's positional strength must reach 165.",
       "cancellation_rules": [],
-      "strength_conditions": [],
+      "strength_conditions": [
+        "Jupiter's positional strength must reach 165. If that total is missing, Jupiter is not strong."
+      ],
       "strength_analysis": {
         "planets": {
           "Jupiter": {
@@ -1538,12 +1461,15 @@
     },
     {
       "name": "Arishta Bhanga (Kendra-Shubha)",
-      "description": "Arishta Bhanga ('Cancellation of Misfortune') occurs when an Arishta (misfortune) yoga in the chart is cancelled by the presence of strong benefic planets in Kendra houses (1st, 4th, 7th, 10th). Benefics in angles protect the chart from malefic effects. **Formation Logic**: When an Arishta yoga exists (malefic combinations indicating hardship), check if natural benefics (Jupiter, Venus, Mercury, waxing Moon) occupy Kendras. Strong Kendra benefics can cancel or significantly reduce Arishta effects. **Effects per BPHS**: Protection from the harshest effects of malefic combinations; recovery from setbacks; divine protection through benefic influence; obstacles overcome; health recovery despite challenging indications; financial recovery; relationship harmony restored. **Strength factors**: Multiple benefics in Kendras = stronger protection; dignified benefics (exalted, own sign) = more effective cancellation. **Context**: The Kendras are Vishnu Sthanas (protective houses) - benefics here provide divine shielding against chart weaknesses.",
+      "description": "The chart includes this when any one benefic pattern is present. Mercury, Jupiter, or Venus may occupy an angle (the 1st, 4th, 7th, or 10th), a strong Jupiter may occupy the ascendant, a strong ascendant lord may occupy an angle, or Jupiter may join Mars or cast his 5th, 7th, or 9th aspect on Mars. A bright-half or dark-half condition of the Sun, or benefics in the signs on both sides of a malefic, can also include it.",
       "status": "Active",
       "system": "Garga Hora",
-      "rule": "Arishta (misfortune) yoga CANCELLED by strong natural benefics (Jupiter/Venus/Mercury/Moon) in Kendras (1/4/7/10). Protection from malefic effects.",
+      "rule": "Any one pattern is enough. Mercury, Jupiter, or Venus occupies an angle (the 1st, 4th, 7th, or 10th). Mercury is omitted when it shares its sign with the Sun, Mars, Saturn, Rahu, Ketu, or the Moon in the dark half. Jupiter is in the ascendant and is strong. The ascendant lord is in an angle and is strong. Jupiter shares Mars's sign, or Jupiter's 5th, 7th, or 9th aspect reaches Mars. In the bright half, when the Moon is less than 180 degrees ahead of the Sun, the Sun is in the 1st, 2nd, 3rd, 4th, 5th, or 6th, and Jupiter, Venus, or Mercury aspects the ascendant by planetary aspect, with Mercury omitted when it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or the Moon in the dark half. In the dark half, the Sun is in the 7th, 8th, 9th, 10th, 11th, or 12th. Or at least one benefic occupies the 1st, 4th, 5th, 7th, 9th, or 10th, and at least one malefic has benefics in both neighboring signs. Benefics there are Jupiter, Venus, Mercury unless it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or the Moon in the dark half, and the Moon in the bright half. Malefics there are the Sun, Mars, Saturn, and the Moon in the dark half. Rahu and Ketu are not counted in that flanking pattern. The half of the month has to be known, and the Sun has to be in the chart, before the half-month patterns can apply.",
       "cancellation_rules": [],
-      "strength_conditions": [],
+      "strength_conditions": [
+        "Jupiter in the ascendant counts only when it is strong, and the ascendant lord in an angle counts only when it is strong.",
+        "When a sixfold-strength total is available, it must reach the planet's minimum: Sun 390, Moon 360, Mars 300, Mercury 420, Jupiter 390, Venus 330, and Saturn 300. If no total is available, the planet must be exalted, in moolatrikona, or in its own sign."
+      ],
       "strength_analysis": {
         "is_formed": true,
         "branches": [
@@ -1554,12 +1480,14 @@
     },
     {
       "name": "Paravata Yoga",
-      "description": "Signifies 'High Flight'. Indicates supreme wisdom, ownership of vehicles (elephants/horses), and renunciation of base desires.",
+      "description": "One of the Sun, Moon, Mars, Mercury, Jupiter, Venus, or Saturn has exactly six beneficial divisional placements. Fewer or more than that does not qualify, and a friendly sign does not add a placement.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 6 beneficial Vargas.",
+      "rule": "At least one of the Sun, Moon, Mars, Mercury, Jupiter, Venus, and Saturn has exactly 6 beneficial divisional placements, not more and not fewer. The placements are counted in D1, D2, D3, D7, D9, D10, D12, D16, D30, and D60. A division counts when the planet is exalted, in moolatrikona, or in its own sign there, or when the lord of that divisional sign rules the 1st, 4th, 7th, or 10th from the Arudha ascendant. A friendly sign does not count. A division with no longitude is left out of the count and does not reject the planet. A planet absent from the chart is skipped. The Arudha ascendant is counted from the ascendant lord by as many signs as that lord stands from the ascendant. If the sign reached is the ascendant, the 10th is used. If the sign reached is the 7th, the 4th is used. If the ascendant lord is missing, the Arudha ascendant is the ascendant. A planet's count is cleared when that planet is combust, defeated, debilitated in the birth chart, weak, or in Sayana, the sleeping state. Defeat, weakness, and Sayana are used only when the chart marks them. Weakness is also used when a strength total is supplied and falls short of the minimum for that planet. Combustion is taken from a combustion mark, and, when there is no mark, from the planet's nearness to the Sun.",
       "cancellation_rules": [],
-      "strength_conditions": [],
+      "strength_conditions": [
+        "A division counted by dignity is exalted, in moolatrikona, or in the planet's own sign. A friendly sign is not enough."
+      ],
       "strength_analysis": {
         "qualifying_planets": [
           {
@@ -1583,12 +1511,14 @@
     },
     {
       "name": "Simhasana Yoga",
-      "description": "Signifies 'The Throne'. Indicates high government position, association with kings, and a fearless nature.",
+      "description": "One of the Sun, Moon, Mars, Mercury, Jupiter, Venus, or Saturn has exactly five beneficial divisional placements. Fewer or more than that does not qualify, and a friendly sign does not add a placement.",
       "status": "Active",
       "system": "Lomasa Samhita",
-      "rule": "Planet occupies 5 beneficial Vargas.",
+      "rule": "At least one of the Sun, Moon, Mars, Mercury, Jupiter, Venus, and Saturn has exactly 5 beneficial divisional placements, not more and not fewer. The placements are counted in D1, D2, D3, D7, D9, D10, D12, D16, D30, and D60. A division counts when the planet is exalted, in moolatrikona, or in its own sign there, or when the lord of that divisional sign rules the 1st, 4th, 7th, or 10th from the Arudha ascendant. A friendly sign does not count. A division with no longitude is left out of the count and does not reject the planet. A planet absent from the chart is skipped. The Arudha ascendant is counted from the ascendant lord by as many signs as that lord stands from the ascendant. If the sign reached is the ascendant, the 10th is used. If the sign reached is the 7th, the 4th is used. If the ascendant lord is missing, the Arudha ascendant is the ascendant. A planet's count is cleared when that planet is combust, defeated, debilitated in the birth chart, weak, or in Sayana, the sleeping state. Defeat, weakness, and Sayana are used only when the chart marks them. Weakness is also used when a strength total is supplied and falls short of the minimum for that planet. Combustion is taken from a combustion mark, and, when there is no mark, from the planet's nearness to the Sun.",
       "cancellation_rules": [],
-      "strength_conditions": [],
+      "strength_conditions": [
+        "A division counted by dignity is exalted, in moolatrikona, or in the planet's own sign. A friendly sign is not enough."
+      ],
       "strength_analysis": {
         "qualifying_planets": [
           {
@@ -1603,17 +1533,22 @@
       }
     },
     {
+      "name": "Brahma Yoga (Specific)",
+      "description": "The chart includes this when Jupiter is in an angle from the 9th lord, Venus is in an angle from the 11th lord, and Mercury is in an angle from the ascendant lord or from the 10th lord.",
+      "status": "Active",
+      "system": "Raman",
+      "rule": "Jupiter is in the 1st, 4th, 7th, or 10th counted from the sign of the 9th lord. Venus is in the 1st, 4th, 7th, or 10th counted from the sign of the 11th lord. Mercury is in the 1st, 4th, 7th, or 10th counted from the sign of the ascendant lord, or counted from the sign of the 10th lord. If a lord used as the starting point is missing from the chart, that part does not hold.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Durpaha Yoga",
-      "description": "Durpaha Yoga is the Tajika yoga of difficulty \u2014 it indicates that the matter is hard to obtain, requires exceptional effort, or faces repeated complications. Effects: struggle, repeated attempts, postponement, high effort-to-result ratio. Context: Durpaha does not always deny \u2014 it warns: the native will have to push hard, or the outcome comes late/with cost.",
+      "description": "The ascendant lord or the 10th lord may form it, and the Moon is tried with the ascendant lord only if neither does. The planet is marked combust or retrograde, the Sun, Mars, or Saturn contacts its sign, it is in the 6th, 8th, or 12th, it rules the sign opposite the one it occupies, or it applies to a planet in fall.",
       "status": "Active",
       "system": "Tajika Neelakanthi",
-      "rule": "Lagna Lord is in **6th, 8th, or 12th house** or Debilitated. **High effort and persistent difficulty.**",
-      "cancellation_rules": [
-        "Strong benefics or powerful Kamboola/Ithasala chains can convert difficulty into delayed success."
-      ],
-      "strength_conditions": [
-        "Harder when malefics dominate and key planets lack dignity."
-      ],
+      "rule": "The ascendant lord is paired with the 10th lord when they differ, and either planet of that pair can form the combination. If neither does, the ascendant lord is paired with the Moon when the ascendant lord is not the Moon, and either of those can form it. If the ascendant lord is both the 10th lord and the Moon, there is no pair and the combination is absent. Only the Sun, Moon, Mars, Mercury, Jupiter, Venus, and Saturn are used. Any one of these is enough for that planet. It is marked combust. It is retrograde. The Sun, Mars, or Saturn aspects its sign, and conjunction counts. It occupies the 6th, 8th, or 12th. It rules the sign opposite the sign it occupies. Or it has an applying link with another planet that is in that other planet's fall. An applying link means the connection has reached exactness, is still applying, has passed exactness by no more than one degree, or meets the limit of the applying range. A meeting that stays beyond that range does not count. If combustion is not indicated, that reason is not met.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "pair": [
           "Moon",
@@ -1651,15 +1586,14 @@
     },
     {
       "name": "Khyati Yoga",
-      "description": "Khyati Yoga is a reputation and fame yoga. Khy\u0101ti means renown. Effects: recognition, fame, public visibility, respect from people, and strong name-image. It often manifests through career achievements, merit, and network reach.",
+      "description": "The 10th house is occupied by a natural benefic or aspected by one from another sign. The lord of the 10th is not in the 6th, 8th, or 12th, is not combust, and is exalted, in its own sign, or in moolatrikona. Mercury counts as a benefic only when it does not share a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon, and the Moon counts only while waxing.",
       "status": "Active",
       "system": "Phaladeepika",
-      "rule": "Benefic in **10th House** AND Strong 10th Lord. **Public renoun and lasting fame.**",
-      "cancellation_rules": [
-        "If public/reputation houses are severely damaged, fame can shift into notoriety or controversy."
-      ],
+      "rule": "The 10th house is occupied by a natural benefic, or aspected by a natural benefic that stands in a different sign. Jupiter and Venus count. Mercury counts only when it does not share its sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon. The Moon counts only while waxing, which means it has traveled less than half the zodiac ahead of the Sun. A waning Moon has traveled half the zodiac or more ahead of the Sun. If the Sun or the Moon is absent, the Moon is not counted as a benefic. The lord of the 10th house is in the chart, it is not in the 6th, 8th, or 12th, it is not combust, and it is exalted, in its own sign, or in moolatrikona. All of those lord conditions are required together.",
+      "cancellation_rules": [],
       "strength_conditions": [
-        "Best when benefics support the career/reputation axis and the relevant lord(s) are strong and unafflicted."
+        "The lord of the 10th house is not combust.",
+        "The lord of the 10th house is exalted, in its own sign, or in moolatrikona."
       ],
       "strength_analysis": {
         "is_formed": true,
@@ -1677,20 +1611,12 @@
     },
     {
       "name": "Mrityu (M\u1e5bti) Yoga",
-      "description": "Mrityu Yoga is a classical arishta configuration indicating heightened vulnerability to life-threatening crises, severe disease, accidents, or destructive turning points. Unlike generic arishta indicators, Mrityu Yoga is treated as a named combination in Phaladeepika, meaning Mantre\u015bvara considered the pattern strong enough to deserve a distinct label. Conceptually, the yoga manifests when the life-protecting axis (Lagna, Lagna lord, Sun, and 8th house longevity factors) becomes structurally compromised.",
+      "description": "This uses the 3rd house, not the 8th: its lord is in the 6th, 8th, or 12th, or a malefic joins or aspects the 3rd. Joining malefics include Rahu and Ketu. Aspecting malefics are the Sun, Mars, and Saturn.",
       "status": "Active",
       "system": "Phaladeepika (Mantre\u015bvara)",
-      "rule": "**8th Lord in Lagna** or Lagna Lord in 8th. **Structural compromise of longevity factors.**",
-      "cancellation_rules": [
-        "Arishta-bhanga: strong Lagna lord in kendra/trikona with benefic support mitigates.",
-        "Strong Jupiter/Venus aspecting Lagna/Lagna lord can convert fatality into recovery.",
-        "If longevity indicators are strong, yoga becomes a crisis-marker rather than a death-marker."
-      ],
-      "strength_conditions": [
-        "Stronger when Lagna lord is weak and heavily afflicted, especially in dusth\u0101nas.",
-        "Stronger when 8th house/lord is simultaneously damaged by malefics without cancellation.",
-        "Events cluster in periods of the yoga-forming planets and during harsh transits to Lagna/8th."
-      ],
+      "rule": "This is judged from the 3rd house, not the 8th. The lord of the 3rd occupies the 6th, 8th, or 12th, or a malefic joins the 3rd or aspects it. A malefic that joins the 3rd may be the Sun, Mars, Saturn, Rahu, or Ketu. A malefic that aspects the 3rd is the Sun, Mars, or Saturn. If the 3rd lord is missing, only the lord's placement fails, and a malefic joining or aspecting the 3rd can still form the combination.",
+      "cancellation_rules": [],
+      "strength_conditions": [],
       "strength_analysis": {
         "is_formed": true,
         "pd_name": "Mriti",
@@ -1708,27 +1634,11 @@
   ],
   "yogas_not_evaluated": [
     {
-      "name": "Devendra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Makuta Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
       "name": "Shoola Yoga (Arishta)",
       "status": "not evaluated (no primary source)"
     },
     {
-      "name": "Trimurti Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
       "name": "Ardhargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Kemadruma Yoga",
       "status": "not evaluated (no primary source)"
     },
     {
@@ -1741,10 +1651,6 @@
     },
     {
       "name": "Jaimini Rajayoga (AmK-PK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Maheshwara Yoga",
       "status": "not evaluated (no primary source)"
     },
     {
@@ -1761,10 +1667,6 @@
     },
     {
       "name": "Rashmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Satkalatra Yoga",
       "status": "not evaluated (no primary source)"
     },
     {
@@ -1836,26 +1738,6 @@
       "status": "not evaluated (no primary source)"
     },
     {
-      "name": "Homeless Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Venus-Node Raja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sthira-Rashi Raja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Deva Mani Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jayamangala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
       "name": "Chandratreya Yoga",
       "status": "not evaluated (no primary source)"
     },
@@ -1900,14 +1782,6 @@
       "status": "not evaluated (no primary source)"
     },
     {
-      "name": "Kamala Yoga (Saunaka)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vajra Yoga (Saunaka)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
       "name": "Lakshmi-Narayana Yoga",
       "status": "not evaluated (no primary source)"
     },
@@ -1937,18 +1811,6 @@
     },
     {
       "name": "Narayana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brahma Yoga (Specific)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Hari Yoga (Specific)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Hara Yoga (Specific)",
       "status": "not evaluated (no primary source)"
     }
   ]

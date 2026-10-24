@@ -308,23 +308,20 @@ DALA_MOON = "exclude"
 DALA_KENDRAS = 3
 
 
-# Rules with no primary-text source (DB rule only; research/yogas/rules/index.md,
-# status NO SOURCE, 61 entries). Not evaluated unless
-# yoga_options["allow_unsourced_rules"] is True; skipped names are listed in
-# YogaVerifier.not_evaluated as "not evaluated (no primary source)".
+# Rules with no primary-text source (DB rule only). 46 entries remain.
+# Sharada Yoga stays. 2026-10-24 closures are not ancient primary-text verification.
+# Not evaluated unless yoga_options["allow_unsourced_rules"] is True; skipped names
+# are listed in YogaVerifier.not_evaluated as "not evaluated (no primary source)".
 UNSOURCED_RULES = frozenset({
     'ardhargala',
     'ashta lakshmi yoga',
     'bahistree yoga',
     'bhu dhana yoga',
-    'brahma yoga (specific)',
     'brahmanda buddhi yoga',
     'brihaspati raja yoga',
     'brihat dhana yoga',
     'chandratreya yoga',
     'dattatreya yoga',
-    'deva mani yoga',
-    'devendra yoga',
     'dhana-karma yoga',
     'dharma-karma yoga (kashyapa)',
     'dharma-karma yoga (saptarishi)',
@@ -332,24 +329,16 @@ UNSOURCED_RULES = frozenset({
     'guru gangadhara yoga',
     'guru-chandra yoga',
     'gurumangala yoga',
-    'hara yoga (specific)',
-    'hari yoga (specific)',
-    'homeless yoga',
-    'jaimini kemadruma yoga',
     'jaimini rajayoga (ak-amk)',
     'jaimini rajayoga (ak-dk)',
     'jaimini rajayoga (amk-pk)',
-    'jayamangala yoga',
     'jivatma yoga',
     'kaal sarp yoga',
     'kala yoga',
-    'kamala yoga (saunaka)',
     'kantaka yoga (nadi)',
     'karma-klesha yoga',
     'karmadhipati yoga',
     'lakshmi-narayana yoga',
-    'maheshwara yoga',
-    'makuta yoga',
     'narayana yoga',
     'paramparagat vivah yoga',
     'pitra-dosha yoga (kashyapa)',
@@ -357,21 +346,16 @@ UNSOURCED_RULES = frozenset({
     'poornargala',
     'rashmi yoga',
     'sanjeevani yoga',
-    'satkalatra yoga',
     'shakra yoga',
     'sharada yoga',
     'shoola yoga (arishta)',
     'shrapit yoga',
     'sivaraja yoga',
-    'sthira-rashi raja yoga',
     'subhapada yoga',
     'subharya yoga',
     'suki nadi yoga',
     'tejo agni yoga',
-    'trimurti yoga',
     'tripadargala',
-    'vajra yoga (saunaka)',
-    'venus-node raja yoga',
     'vidya yoga',
     'vishwa yoga',
 })
@@ -608,9 +592,9 @@ class YogaVerifier:
             return self._check_hamsa_pravrajya(ctx)
         if n == "hamsa yoga":
             return self._check_hamsa(ctx)
-        if n == "hara yoga":
+        if n == "hara yoga" or n == "hara yoga (specific)":
             return self._check_hara_bphs(ctx)
-        if n == "hari (trimurti)":
+        if n == "hari (trimurti)" or n == "hari yoga (specific)":
             return self._check_hari_trimurti(ctx)
         if n == "harihara brahma yoga":
             return self._check_trimurti_bphs(ctx)
@@ -708,8 +692,6 @@ class YogaVerifier:
             return self._check_subha(ctx)
         if n == "sunapha yoga":
             return self._check_sunapha(ctx)
-        if n == "trimurti yoga":
-            return self._check_trimurti_yoga(ctx)
         if n == "ubhayachari":
             return self._check_ubhayachari(ctx)
         if n == "vajra":
@@ -902,9 +884,11 @@ class YogaVerifier:
             return self._check_tejo_agni(ctx)
         if n == "ashta lakshmi yoga":
             return self._check_ashta_lakshmi(ctx)
-        if n == "homeless yoga":
-            return self._check_homeless(ctx)
-        if n == "venus-node raja yoga":
+        if n == "suka nadi — housing deprivation, rule 60":
+            return self._check_suka_housing_deprivation(ctx)
+        if n == "suka nadi — residence ownership, rule 61":
+            return self._check_suka_residence_ownership(ctx)
+        if n == "venus-node raja yoga" or n == "suka nadi — raja yoga, rule 16":
             return self._check_venus_node_raja(ctx)
         if n == "arishta bhanga (kendra-shubha)":
             return self._check_arishta_bhanga_kendra_shubha(ctx)
@@ -938,7 +922,7 @@ class YogaVerifier:
             return self._check_shashta_varsha_mrityu(ctx)
         if n == "shubha yoga (garga - jiva lagna)":
             return self._check_garga_shubha_jiva_lagna(ctx)
-        if n == "sthira-rashi raja yoga":
+        if n == "sthira-rashi raja yoga" or n == "garga hora — statement 39":
             return self._check_sthira_rashi_raja(ctx)
         if n == "surya-vyaya daridra yoga (garga)":
             return self._check_surya_vyaya_daridra_garga(ctx)
@@ -946,10 +930,6 @@ class YogaVerifier:
             return self._check_vimsati_dina_mrityu(ctx)
         if n == "vishesha raja yoga (garga)":
             return self._check_vishesha_raja_garga(ctx)
-        if n == "deva mani yoga":
-            return self._check_deva_mani_yoga(ctx)
-        if n == "jayamangala yoga":
-            return self._check_jayamangala(ctx)
         if n == "chandratreya yoga":
             return self._check_chandratreya(ctx)
         if n == "pushkala yoga (bharadvaja)":
@@ -1020,10 +1000,6 @@ class YogaVerifier:
             return self._check_shiva_yoga_raj(ctx)
         if n == "brahma yoga (specific)":
             return self._check_brahma_specific(ctx)
-        if n == "hari yoga (specific)":
-            return self._check_hari_specific(ctx)
-        if n == "hara yoga (specific)":
-            return self._check_hara_specific(ctx)
 
         return False
 
@@ -3628,36 +3604,6 @@ class YogaVerifier:
                 return True
         return False
 
-    def _check_trimurti_yoga(self, ctx):
-        """
-        Trimurti Yoga ('The Trinity') - BPHS Ch 36
-        Formation: Natural Benefic Planets (Jupiter, Venus, Mercury) must occupy the 2nd, 9th, and 11th houses.
-        One in each house.
-        """
-        # Check 2, 9, 11 for Benefics
-        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury"])
-        # Moon can count if strong, but standard rule implies the major benefics
-        # Let's check strict placement: One benefic in 2, One in 9, One in 11.
-
-        houses_to_check = [2, 9, 11]
-        occupied_count = 0
-
-        for h in houses_to_check:
-            has_ben = False
-            for p in benefics:
-                if p not in ctx["planets"]:
-                    continue
-                ph = get_house_num_from_lagna(
-                    get_sign(ctx["planets"][p]), ctx["asc_sign"]
-                )
-                if ph == h:
-                    has_ben = True
-                    break
-            if has_ben:
-                occupied_count += 1
-
-        return occupied_count == 3
-
     def _check_sharada(self, ctx):
         """
         Sharada Yoga ('Blessing of Goddess Sharada/Saraswati') - Shuka Nadi Tradition
@@ -4488,56 +4434,59 @@ class YogaVerifier:
     # -------------------------------------------------------------------------
 
     def _check_jaimini_kemadruma(self, ctx):
-        """
-        Jaimini Kemadruma Yoga - JUS 1.2.119-121 (DISTINCT from Parashari)
-        Formation: Natural Malefics in BOTH 2nd AND 8th from Arudha Lagna (AL).
-        Critical: EQUAL number of malefics must occupy both houses.
-        Cancellation: Benefic in 2nd or 8th from AL cancels the yoga.
-        """
-        # Get AL from arudhas or calculate
-        al_sign = None
-        if "arudhas" in ctx and "AL" in ctx["arudhas"]:
-            al_sign = get_sign(ctx["arudhas"]["AL"])
+        """JUS 1.2.119 only. Equal counts of natural malefics (Sun, Mars,
+        Saturn, Rahu, Ketu) in the 2nd and the 8th, at least one in each,
+        from the lagna or from the arudha lagna. Either reference is enough.
+        The Moon is not a malefic here. No cancellation."""
+        planets = ctx["planets"]
+        malefics = ("Sun", "Mars", "Saturn", "Rahu", "Ketu")
+
+        def split(ref):
+            s2 = (ref + 1) % 12
+            s8 = (ref + 7) % 12
+            m2, m8 = [], []
+            for p in malefics:
+                lon = planets.get(p)
+                if lon is None:
+                    continue
+                s = get_sign(lon)
+                if s == s2:
+                    m2.append(p)
+                elif s == s8:
+                    m8.append(p)
+            return m2, m8
+
+        def formed(pair):
+            m2, m8 = pair
+            return len(m2) > 0 and len(m2) == len(m8)
+
+        lagna_pair = split(ctx["asc_sign"])
+        arudhas = ctx.get("arudhas") or {}
+        if "AL" in arudhas and arudhas["AL"] is not None:
+            al_sign = get_sign(arudhas["AL"])
         else:
             al_sign = self._get_arudha_lagna(ctx)
-
-        if al_sign is None:
+        lagna_ok = formed(lagna_pair)
+        arudha_ok = False
+        arudha_pair = ([], [])
+        if al_sign is not None and al_sign != ctx["asc_sign"]:
+            arudha_pair = split(al_sign)
+            arudha_ok = formed(arudha_pair)
+        if not lagna_ok and not arudha_ok:
             return False
-
-        # Calculate 2nd and 8th from AL
-        second_from_al = (al_sign + 1) % 12
-        eighth_from_al = (al_sign + 7) % 12
-
-        malefics = ["Sun", "Mars", "Saturn", "Rahu", "Ketu"]
-        benefics = _bf(ctx, ["Jupiter", "Venus", "Mercury", "Moon"])
-
-        malefics_in_2nd = []
-        malefics_in_8th = []
-        benefics_in_2nd_or_8th = False
-
-        for p, lon in ctx["planets"].items():
-            p_sign = get_sign(lon)
-
-            if p in malefics:
-                if p_sign == second_from_al:
-                    malefics_in_2nd.append(p)
-                if p_sign == eighth_from_al:
-                    malefics_in_8th.append(p)
-
-            if p in benefics:
-                if p_sign == second_from_al or p_sign == eighth_from_al:
-                    benefics_in_2nd_or_8th = True
-
-        # Cancellation: Benefic in 2nd or 8th from AL
-        if benefics_in_2nd_or_8th:
-            return False
-
-        # Formation: Malefics in BOTH + EQUAL count
-        if len(malefics_in_2nd) > 0 and len(malefics_in_8th) > 0:
-            if len(malefics_in_2nd) == len(malefics_in_8th):
-                return True  # Equal malefics in both = full yoga
-
-        return False
+        if lagna_ok and arudha_ok:
+            reference, m2, m8 = "lagna_and_arudha", lagna_pair[0], lagna_pair[1]
+        elif lagna_ok:
+            reference, m2, m8 = "lagna", lagna_pair[0], lagna_pair[1]
+        else:
+            reference, m2, m8 = "arudha", arudha_pair[0], arudha_pair[1]
+        return {
+            "is_formed": True,
+            "reference": reference,
+            "malefics_2nd": m2,
+            "malefics_8th": m8,
+            "source": "JUS 1.2.119",
+        }
 
     def _check_brihat_dhana(self, ctx):
         """
@@ -4723,10 +4672,9 @@ class YogaVerifier:
 
 
     def _check_sthira_rashi_raja(self, ctx):
-        """
-        Sthira-Rashi Raja Yoga ('Fixed Sign Royal') - Garga Hora Sutra 39
-        Formation: Saturn + Moon in Virgo, Mars in Capricorn, Rahu in Aquarius, Jupiter in Leo.
-        Strict Geometric Formation.
+        """Catalog name is Garga Hora statement 39. Another compilation numbers
+        the same arrangement 41-42. "Sthira-Rashi Raja Yoga" is only an alias.
+        Saturn and Moon in sign 5, Mars in sign 9, Rahu in sign 10, Jupiter in sign 4.
         """
         # Rule: Sat+Moon in Virgo (Sign 5)
         # Mars in Capricorn (Sign 9)
@@ -5804,22 +5752,61 @@ class YogaVerifier:
                     return False
         return {"is_formed": True, "malefics_on_10th": mal}
 
-    def _check_homeless(self, ctx):
-        """Project-DB rule (Suka Nadi rules 60/81 - unverified): (a) Saturn with Ketu, or
-        (b) Rahu in the 4th with a malefic, aspected by Saturn. Rule 60's 'specific house
-        combos' (Rule 59) are not available, so (a) is the bare conjunction."""
+    def _check_suka_housing_deprivation(self, ctx):
+        """Doctrines of Suka Nadi—Retold, Santhanam 1984, ch. 4.
+        Rule 60 is the stack of rules 58, 59, and 60. Not an ancient named yoga.
+
+        All of: (58) Venus debilitated and in the 4th lord's sign, already
+        true when Venus is the 4th lord; (59) Saturn graha-aspects that sign
+        (same sign is not an aspect); (60) Saturn conjunct Ketu.
+        """
         planets = ctx["planets"]
-        hits = []
-        if "Saturn" in planets and "Ketu" in planets and get_sign(planets["Saturn"]) == get_sign(planets["Ketu"]):
-            hits.append("rule60_saturn_ketu")
-        if "Rahu" in planets and self._house_of("Rahu", ctx) == 4:
-            rs = get_sign(planets["Rahu"])
-            with_mal = any(m in planets and get_sign(planets[m]) == rs for m in ("Sun", "Mars", "Saturn", "Ketu"))
-            if with_mal and self._sign_aspected_by(rs, planets, ["Saturn"]):
-                hits.append("rule81_rahu_4th")
-        if not hits:
+        ven = planets.get("Venus")
+        if ven is None or get_planet_dignity("Venus", ven) != "Debilitated":
             return False
-        return {"is_formed": True, "rules": hits, "source": "Suka Nadi (unverified)"}
+        ven_sign = get_sign(ven)
+        fourth_lord = get_house_lord(4, ctx["asc_sign"])
+        if fourth_lord not in planets:
+            return False
+        if fourth_lord != "Venus" and get_sign(planets[fourth_lord]) != ven_sign:
+            return False
+        lord_sign = get_sign(planets[fourth_lord])
+        if not self._sign_aspected_by(lord_sign, planets, ["Saturn"]):
+            return False
+        if "Ketu" not in planets or "Saturn" not in planets:
+            return False
+        if get_sign(planets["Saturn"]) != get_sign(planets["Ketu"]):
+            return False
+        return {
+            "is_formed": True,
+            "rule": 60,
+            "fourth_lord": fourth_lord,
+            "source": "Doctrines of Suka Nadi—Retold, ch. 4, rules 58-60",
+        }
+
+    def _check_suka_residence_ownership(self, ctx):
+        """Doctrines of Suka Nadi—Retold, Santhanam 1984, ch. 4, rule 61
+        (not rule 81). Rahu in the 4th, sharing that sign with Sun, Mars,
+        Saturn, or Ketu, and Saturn graha-aspecting the sign. Same sign is
+        not an aspect: Saturn in the sign can be the malefic companion, but
+        the aspect then fails.
+        """
+        planets = ctx["planets"]
+        if self._house_of("Rahu", ctx) != 4:
+            return False
+        rs = get_sign(planets["Rahu"])
+        malefics = [
+            m for m in ("Sun", "Mars", "Saturn", "Ketu")
+            if m in planets and get_sign(planets[m]) == rs
+        ]
+        if not malefics or not self._sign_aspected_by(rs, planets, ["Saturn"]):
+            return False
+        return {
+            "is_formed": True,
+            "rule": 61,
+            "malefics": malefics,
+            "source": "Doctrines of Suka Nadi—Retold, ch. 4, rule 61",
+        }
 
     def _check_arishta_bhanga_kendra_shubha(self, ctx):
         """Arishta-bhanga - BPHS 10.2-10.4, 10.7 (Arsha default).
@@ -6193,8 +6180,8 @@ class YogaVerifier:
         return self._bd_conj(l2, l5, ctx)
 
     def _check_indra_yoga(self, ctx):
-        """Indra Yoga - Raman 300 Comb. (1947) #66: lords of 5 and 11
-        interchange houses and the Moon is in the 5th."""
+        """Indra Yoga, Raman 300 combination 64: lords of 5 and 11
+        interchange houses and the Moon is in the 5th. Not Devendra (55)."""
         a = ctx["asc_sign"]
         l5, l11 = get_house_lord(5, a), get_house_lord(11, a)
         if l5 == l11:
@@ -6247,7 +6234,7 @@ class YogaVerifier:
                 and self._hn(ctx, get_house_lord(10, a)) == 5)
 
     def _check_brahma_specific(self, ctx):
-        """Brahma Yoga - Raman 300 Comb. (1947) #65: Jupiter in a kendra from
+        """Brahma Yoga - Raman 300 Comb. (1947) #63: Jupiter in a kendra from
         the 9th lord, Venus in a kendra from the 11th lord, and Mercury in a
         kendra from the Lagna lord or the 10th lord."""
         a = ctx["asc_sign"]
@@ -6927,29 +6914,25 @@ class YogaVerifier:
         return {"is_formed": True, "variants": v} if v else False
 
     def _check_venus_node_raja(self, ctx):
-        """Venus-Node Raja Yoga: Venus conjunct Rahu/Ketu in kendra/trikona."""
-        planets = ctx["planets"]
-        asc_sign = ctx["asc_sign"]
-        ven = planets.get("Venus")
-        if ven is None:
+        """Doctrines of Suka Nadi—Retold, ch. 4, rule 16. Venus in the 1st,
+        and Rahu or Ketu in the 6th or the 8th (Rahu checked first). The 6th
+        is the milder reading; the 8th adds adverse longevity and family
+        notes. Conjunction is not required.
+        """
+        if self._house_of("Venus", ctx) != 1:
             return False
-        ven_sign = get_sign(ven)
-        ven_h = get_house_num_from_lagna(ven_sign, asc_sign)
-        if not (check_kendra(ven_h) or check_trikona(ven_h)):
-            return False
-        node = None
-        for n in ["Rahu", "Ketu"]:
-            if n in planets and get_sign(planets[n]) == ven_sign:
-                node = n
-                break
-        if not node:
-            return False
-        return {
-            "venus_house": ven_h,
-            "node": node,
-            "is_formed": True,
-            "note": f"Venus-{node} amplifies Venusian powers. Material success.",
-        }
+        for node in ("Rahu", "Ketu"):
+            node_house = self._house_of(node, ctx)
+            if node_house in (6, 8):
+                return {
+                    "is_formed": True,
+                    "node": node,
+                    "node_house": node_house,
+                    "venus_house": 1,
+                    "variant": "6th" if node_house == 6 else "8th",
+                    "source": "Doctrines of Suka Nadi—Retold, ch. 4, rule 16",
+                }
+        return False
 
     # --- Group 4: Garga (12 yogas) ---
 

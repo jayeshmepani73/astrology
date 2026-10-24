@@ -1,6 +1,6 @@
 {
   "report_type": "World Status (Dynamic Samhita Snapshot)",
-  "timestamp": "2026-10-23T17:34:52.019822+00:00",
+  "timestamp": "2026-10-24T12:54:12.885948+00:00",
   "ephemeris_context": "Reflects current transit-time coordinates",
   "astrological_meta": {
     "is_solar_point_active": false,
@@ -9,12 +9,12 @@
   "geopolitical_kurma_vibhaga": [
     {
       "planet": "Sun",
-      "kurma_direction": "North (Uttara)",
-      "nakshatra_idx": 13,
+      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
+      "nakshatra_idx": 14,
       "hierarchical_affected_regions": {
-        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
-        "national_regions": "Russia (North), Northern China, Mongolia",
-        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
+        "global_regions": "North-Eastern Eurasia",
+        "national_regions": "Nepal, Bhutan, Tibet (East)",
+        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
       },
       "impact_category": "Malefic Pressure (Destructive)",
       "predicted_consequences": [
@@ -104,12 +104,12 @@
     },
     {
       "planet": "Venus",
-      "kurma_direction": "North-East (Ai\u015b\u0101nya)",
-      "nakshatra_idx": 14,
+      "kurma_direction": "North (Uttara)",
+      "nakshatra_idx": 13,
       "hierarchical_affected_regions": {
-        "global_regions": "North-Eastern Eurasia",
-        "national_regions": "Nepal, Bhutan, Tibet (East)",
-        "local_regions": "Sikkim, North-East India, Arunachal Pradesh"
+        "global_regions": "Arctic/Sub-Arctic regions, Northern Asia",
+        "national_regions": "Russia (North), Northern China, Mongolia",
+        "local_regions": "Himalayan belt, Kashmir, Ladakh, Tibet"
       },
       "impact_category": "Benefic Influence (Prosperity)",
       "predicted_consequences": [

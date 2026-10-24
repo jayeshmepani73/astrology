@@ -5,12 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 13,
+    "tithi": 14,
     "nakshatra": "Uttara Bhadrapada",
-    "hora_lord": "Saturn",
+    "hora_lord": "Moon",
     "malefic_count": 1
   },
   "details": [
-    "Hora Lord (Saturn) is a natural malefic."
+    "Tithi (14) is harsh/rikta."
   ]
 }

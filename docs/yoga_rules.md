@@ -9,7 +9,7 @@ passed to `YogaVerifier.verify_chart(..., yoga_options={...})` unless marked
 
 | Topic | Default | Options | Source |
 |---|---|---|---|
-| Rules with no primary source | not evaluated; listed in `yogas_not_evaluated` as "not evaluated (no primary source)" | `allow_unsourced_rules=True` | none found (61 rules) |
+| Rules with no primary source | not evaluated; listed in `yogas_not_evaluated` as "not evaluated (no primary source)" | `allow_unsourced_rules=True` | 45 rules remain without a primary source |
 | Mercury's nature | benefic only when not in the same sign as a malefic (Sun, Mars, Saturn, Rahu, Ketu, waning Moon); applied to every benefic test, Amala included | `mercury_benefic_rule="always"` (earlier rule) | BPHS 3.11 "krurah krurayuto budhah" |
 | Strength ("strong", "balavan") | Shadbala at or above the BPHS minimum; the pipeline passes `shadbala_virupas` | dignity fallback when Shadbala is absent (result marked provisional) | BPHS 27.32-33 |
 | 0 deg longitudes | treated as valid everywhere (`is None` tests) | - | - |
@@ -51,7 +51,8 @@ nirgrantha) are an option (constructor `pravrajya_order_table="bj_15_1"`). There
 |---|---|---|---|
 | Shashta-varsha | Jupiter in a sign of Mars in the 2nd, 6th or 8th (constructor `shashta_mode="garga_1_7"`) | `shashta_garga_houses=(6, 8, 12)` (Pathak's Hindi); `shashta_mode="saravali_10_8"` (Saravali 10.9 in the 1907 ed.; the literal reading never fires), `"jp_4_44"`, `"any"` | Garga Hora 1.7 (Eng.) = 1.5 (Pathak) |
 | Vimsati-dina (20 days) | Rahu in the lagna and Moon in the 6th or 8th; or Rahu in the 4th and Moon in a kendra | `VIMSATI_GARGA_MOON_HOUSES=(6, 9)`, Saravali 10.81, Manasagari | Garga Hora 1.6-7 (Pathak) |
-| Deva Mani, Jayamangala | not evaluated | `allow_unsourced_rules` | no natal verse found |
+
+Deva Mani and Jayamangala are horse-omen texts and are not natal yogas (removed from the catalog). Trimurti is the BPHS 36.35-36 heading for Hari, Hara, and Brahma, not a separate combination of benefics in the 2nd, 9th, and 11th.
 
 ## Doshas (`astrology/doshas`)
 

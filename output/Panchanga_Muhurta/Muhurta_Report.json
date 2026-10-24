@@ -1,39 +1,39 @@
 {
   "Hora": {
-    "hora_number": 17,
+    "hora_number": 13,
     "is_day_hora": false,
-    "ruler": "Moon",
-    "hora_duration_seconds": 3765.0833333333335,
-    "hora_duration_minutes": "1h 2m 45.083333333333s"
+    "ruler": "Mercury",
+    "hora_duration_seconds": 3771.4166666666665,
+    "hora_duration_minutes": "1h 2m 51.416666666667s"
   },
   "Chogadiya": {
     "mode": "Night",
-    "division": 4,
-    "name": "Udveg",
-    "is_auspicious": false,
-    "division_duration_minutes": "1h 34m 7.625s"
+    "division": 1,
+    "name": "Labh",
+    "is_auspicious": true,
+    "division_duration_minutes": "1h 34m 17.125s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "11:09:36 AM",
-      "end": "12:35:32 PM",
-      "duration_min": "1h 25m 56s",
-      "start_iso": "23/10/2026 11:09:36 AM",
-      "end_iso": "23/10/2026 12:35:32 PM"
+      "start": "09:43:50 AM",
+      "end": "11:09:37 AM",
+      "duration_min": "1h 25m 46.625s",
+      "start_iso": "24/10/2026 09:43:50 AM",
+      "end_iso": "24/10/2026 11:09:37 AM"
     },
     "Gulika": {
-      "start": "08:17:44 AM",
-      "end": "09:43:40 AM",
-      "duration_min": "1h 25m 56s",
-      "start_iso": "23/10/2026 08:17:44 AM",
-      "end_iso": "23/10/2026 09:43:40 AM"
+      "start": "06:52:17 AM",
+      "end": "08:18:04 AM",
+      "duration_min": "1h 25m 46.625s",
+      "start_iso": "24/10/2026 06:52:17 AM",
+      "end_iso": "24/10/2026 08:18:04 AM"
     },
     "Yamaganda": {
-      "start": "03:27:24 PM",
-      "end": "04:53:20 PM",
-      "duration_min": "1h 25m 56s",
-      "start_iso": "23/10/2026 03:27:24 PM",
-      "end_iso": "23/10/2026 04:53:20 PM"
+      "start": "02:01:10 PM",
+      "end": "03:26:57 PM",
+      "duration_min": "1h 25m 46.625s",
+      "start_iso": "24/10/2026 02:01:10 PM",
+      "end_iso": "24/10/2026 03:26:57 PM"
     }
   },
   "Panchaka_Rahita": {
@@ -47,6 +47,11 @@
     {
       "name": "Sagraha Chandra",
       "desc": "Moon conjunct Saturn. Mental stress/instability.",
+      "severity": "Medium"
+    },
+    {
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Sun in Ascendant or 7th house.",
       "severity": "Medium"
     }
   ],
@@ -92,10 +97,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "12:12:37 PM",
-    "abhijit_end": "12:58:27 PM",
-    "solar_noon": "12:35:32 PM",
-    "muhurta_duration_minutes": "45m 49.866666666667s",
+    "abhijit_start": "12:12:31 PM",
+    "abhijit_end": "12:58:16 PM",
+    "solar_noon": "12:35:24 PM",
+    "muhurta_duration_minutes": "45m 44.866666666667s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

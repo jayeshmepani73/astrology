@@ -293,8 +293,8 @@
     "janma_nakshatra": "Uttarashadha",
     "transits": {
       "Sun": {
-        "nakshatra": "Chitra",
-        "region": "Bahya (Exterior)",
+        "nakshatra": "Swati",
+        "region": "Prakaara (Boundary)",
         "path": "Ingress",
         "danger_level": "Low"
       },
@@ -323,8 +323,8 @@
         "danger_level": "Low"
       },
       "Venus": {
-        "nakshatra": "Swati",
-        "region": "Prakaara (Boundary)",
+        "nakshatra": "Chitra",
+        "region": "Bahya (Exterior)",
         "path": "Ingress",
         "danger_level": "Low"
       },
