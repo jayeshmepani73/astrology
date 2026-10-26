@@ -372,16 +372,15 @@ DALA_MOON = "exclude"
 DALA_KENDRAS = 3
 
 
-# Rules with no primary-text source (DB rule only). 45 entries remain.
-# Sharada Yoga stays. 2026-10-24 closures are not ancient primary-text verification.
-# Not evaluated unless yoga_options["allow_unsourced_rules"] is True or a list of
-# names. A match is reported as Experimental and keeps its source status.
-# Skipped names are listed in YogaVerifier.not_evaluated as
+# Rules whose stored formula still has no settled published source. 34 remain.
+# The 2026-10-26 closures are published or textual-tradition witnesses.
+# They are not a claim that every cited work is ancient.
+# Sharada Yoga stays. Not evaluated unless yoga_options["allow_unsourced_rules"]
+# is True or a list of names. A match is reported as Experimental and keeps
+# its source status. Skipped names are listed in YogaVerifier.not_evaluated as
 # "not evaluated (no primary source)".
 UNSOURCED_RULES = frozenset(
     {
-        "ardhargala",
-        "ashta lakshmi yoga",
         "bahistree yoga",
         "bhu dhana yoga",
         "brahmanda buddhi yoga",
@@ -390,15 +389,9 @@ UNSOURCED_RULES = frozenset(
         "chandratreya yoga",
         "dattatreya yoga",
         "dhana-karma yoga",
-        "dharma-karma yoga (kashyapa)",
         "dharma-karma yoga (saptarishi)",
         "dharma-karmadhipati yoga (bhrigu)",
         "guru gangadhara yoga",
-        "guru-chandra yoga",
-        "gurumangala yoga",
-        "jaimini rajayoga (ak-amk)",
-        "jaimini rajayoga (ak-dk)",
-        "jaimini rajayoga (amk-pk)",
         "jivatma yoga",
         "kaal sarp yoga",
         "kala yoga",
@@ -410,10 +403,8 @@ UNSOURCED_RULES = frozenset(
         "paramparagat vivah yoga",
         "pitra-dosha yoga (kashyapa)",
         "pitra-matra yoga",
-        "poornargala",
         "rashmi yoga",
         "sanjeevani yoga",
-        "shakra yoga",
         "sharada yoga",
         "shoola yoga (arishta)",
         "shrapit yoga",
@@ -422,7 +413,6 @@ UNSOURCED_RULES = frozenset(
         "subharya yoga",
         "suki nadi yoga",
         "tejo agni yoga",
-        "tripadargala",
         "vidya yoga",
         "vishwa yoga",
     }
@@ -1063,7 +1053,7 @@ class YogaVerifier:
             return self._check_kaalsarp(ctx)
         if n == "dhana-karma yoga":
             return self._check_kashyapa_dhana(ctx)
-        if n == "dharma-karma yoga (kashyapa)":
+        if n in ("dharma-karma yoga", "dharma-karma yoga (kashyapa)"):
             return self._check_kashyapa_dharma_karma(ctx)
         if n == "jivatma yoga":
             return self._check_jivatma(ctx)
@@ -3789,9 +3779,18 @@ class YogaVerifier:
         )
 
     def _check_jaimini_ak_amk(self, ctx):
+        """AK–AmK. Marc Boney, The Essentials of Jaimini, chapter 3, item 1,
+        in the K. N. Rao teaching line. Conjunction or mutual rashi aspect.
+        Boney states that this pair list is not in the surviving Jaimini
+        sutras. Significators are the chart's chara karakas. The engine's
+        default scheme is seven karakas.
+        """
         return self._check_jaimini_karaka_relation("Atmakaraka", "Amatyakaraka", ctx)
 
     def _check_jaimini_ak_dk(self, ctx):
+        """AK–DK. Boney, The Essentials of Jaimini, chapter 3, item 3.
+        Later school teaching, not a surviving Jaimini sutra. See AK–AmK.
+        """
         return self._check_jaimini_karaka_relation("Atmakaraka", "Darakaraka", ctx)
 
     def _check_jaimini_ak_pk(self, ctx, school="bphs_39_3"):
@@ -3831,6 +3830,9 @@ class YogaVerifier:
         return True
 
     def _check_jaimini_amk_pk(self, ctx):
+        """AmK–PK. Boney, The Essentials of Jaimini, chapter 3, item 5.
+        Later school teaching, not a surviving Jaimini sutra. See AK–AmK.
+        """
         return self._check_jaimini_karaka_relation("Amatyakaraka", "Putrakaraka", ctx)
 
     def _check_jaimini_karaka_relation(self, k1_name, k2_name, ctx):
@@ -3856,7 +3858,9 @@ class YogaVerifier:
         dual = DUAL_SIGNS  # Ge, Vi, Sa, Pi
 
         if s1 in dual and s2 in dual:
-            return True
+            # Same sign is conjunction, already returned above. A sign does
+            # not aspect the sign it occupies.
+            return s1 != s2
 
         # If one is Dual and other is not Dual, NO aspect.
         if (s1 in dual and s2 not in dual) or (s1 not in dual and s2 in dual):
@@ -4244,6 +4248,52 @@ class YogaVerifier:
                 return True
         return False
 
+    def _argala_best_primary(
+        self, ctx, min_order, reverse_even, strict_vacant, rahu_spoils
+    ):
+        """Highest unobstructed primary-support count for each yogada.
+
+        Even-sign reverse reckoning is a separate count. The larger of the
+        two directions sets the grade. That planet then carries only the
+        highest name.
+        """
+        pl = ctx["planets"]
+        best = {}
+        for planet, formed in self._argala_iter(
+            ctx, min_order, reverse_even, strict_vacant, rahu_spoils
+        ):
+            count = len(formed["primary"])
+            if count > best.get(planet, (0, None))[0]:
+                best[planet] = (count, get_sign(pl[planet]))
+        return best
+
+    def _argala_grade(
+        self, ctx, kind, min_order, reverse_even, strict_vacant, rahu_spoils
+    ):
+        """Krishna Mishra via Rangacharya. NON-ARSHA. Not a Jaimini sutra.
+
+        Poornargala: three unobstructed primary supports, in any sign class,
+        including promotion from a fixed or dual yogada.
+        Tripadargala: exactly two, in a fixed sign or by promotion from a
+        dual sign. A movable sign with two supports is not this name.
+        Ardhargala: exactly one, and only in a dual sign.
+        Padargala (5th/9th) is not folded into these names.
+        """
+        for _planet, (count, sign) in self._argala_best_primary(
+            ctx, min_order, reverse_even, strict_vacant, rahu_spoils
+        ).items():
+            if kind == "poorna" and count >= 3:
+                return True
+            if (
+                kind == "tripada"
+                and count == 2
+                and (sign in FIXED_SIGNS or sign in DUAL_SIGNS)
+            ):
+                return True
+            if kind == "ardha" and count == 1 and sign in DUAL_SIGNS:
+                return True
+        return False
+
     def _check_poornargala(
         self,
         ctx,
@@ -4253,18 +4303,19 @@ class YogaVerifier:
         rahu_spoils=True,
         school="rangacharya",
     ):
-        """Poornargala - DEFAULT NON-ARSHA: Rangacharya, Lessons in Jaimini Astrology 4 (modern;
-        no Arsha verse names it - searched BPHS, JUS, PD, JP, Saravali, HS):
-        Yogada (A.P. order >= 4) in a movable sign with all three primary
-        argalas (2, 4, 11) unobstructed.
+        """Poornargala - DEFAULT NON-ARSHA: Krishna Mishra as reproduced by
+        Rangacharya (Argala Application 2). Three unobstructed primary
+        supports (2, 4, 11) from a yogada. A fixed or dual yogada with three
+        supports is promoted to this name. No independent Phalaratnamala
+        manuscript is claimed.
         school="legacy": earlier engine rule (b797f46, unsourced): any planet
         in a movable sign with planets in all of 2/4/11 from it."""
         if school == "legacy":
             return self._legacy_argala_from_sign_class(ctx, MOVABLE_SIGNS, True)
         if school != "rangacharya":
             raise ValueError(school)
-        return self._argala_named(
-            ctx, MOVABLE_SIGNS, 3, min_order, reverse_even, strict_vacant, rahu_spoils
+        return self._argala_grade(
+            ctx, "poorna", min_order, reverse_even, strict_vacant, rahu_spoils
         )
 
     def _check_tripadargala(
@@ -4276,16 +4327,18 @@ class YogaVerifier:
         rahu_spoils=True,
         school="rangacharya",
     ):
-        """Tripadargala - DEFAULT NON-ARSHA: Rangacharya Lesson 4 (modern): Yogada in a fixed sign
-        with at least two unobstructed primary argalas.
+        """Tripadargala - DEFAULT NON-ARSHA: Rangacharya. A yogada in a fixed
+        sign with exactly two unobstructed primary supports, or a dual-sign
+        yogada promoted from Ardhargala by a second support. Three supports
+        are Poornargala instead.
         school="legacy": earlier engine rule (b797f46, unsourced): any planet
         in a fixed sign with planets in all of 2/4/11 from it."""
         if school == "legacy":
             return self._legacy_argala_from_sign_class(ctx, FIXED_SIGNS, True)
         if school != "rangacharya":
             raise ValueError(school)
-        return self._argala_named(
-            ctx, FIXED_SIGNS, 2, min_order, reverse_even, strict_vacant, rahu_spoils
+        return self._argala_grade(
+            ctx, "tripada", min_order, reverse_even, strict_vacant, rahu_spoils
         )
 
     def _check_ardhargala(
@@ -4297,16 +4350,17 @@ class YogaVerifier:
         rahu_spoils=True,
         school="rangacharya",
     ):
-        """Ardhargala - DEFAULT NON-ARSHA: Rangacharya Lesson 4 (modern): Yogada in a dual sign
-        with at least one unobstructed primary argala.
+        """Ardhargala - DEFAULT NON-ARSHA: Rangacharya. A yogada in a dual
+        sign with exactly one unobstructed primary support. Two or three
+        supports promote the name and do not also keep this one.
         school="legacy": earlier engine rule (b797f46, unsourced): any planet
         in a dual sign with planets in any of 2/4/11 from it."""
         if school == "legacy":
             return self._legacy_argala_from_sign_class(ctx, DUAL_SIGNS, False)
         if school != "rangacharya":
             raise ValueError(school)
-        return self._argala_named(
-            ctx, DUAL_SIGNS, 1, min_order, reverse_even, strict_vacant, rahu_spoils
+        return self._argala_grade(
+            ctx, "ardha", min_order, reverse_even, strict_vacant, rahu_spoils
         )
 
     def _check_padargala(
@@ -5107,20 +5161,11 @@ class YogaVerifier:
         return False
 
     def _check_guru_chandra(self, ctx):
-        """
-        Guru-Chandra Yoga ('Jupiter-Moon') - Bhrigu Nandi Nadi (no classical verse verified).
-        Formation: Jupiter and Moon in the same sign OR in mutual trine (1/5/9).
-        Effects: The native possesses wisdom combined with emotional intelligence;
-        has a balanced approach to knowledge and feelings;
-        gains through teaching, counseling, or advisory roles;
-        enjoys mental peace and emotional stability;
-        has a compassionate and understanding nature;
-        combines spiritual wisdom with practical emotional intelligence;
-        blessed with good health and mental well-being;
-        may be involved in education, psychology, or healing professions;
-        has the ability to guide others with both wisdom and empathy;
-        experiences harmony between intellectual and emotional faculties.
-        Context: Combines Guru (Jupiter - wisdom, knowledge) with Chandra (Moon - mind, emotions) - creates balanced wisdom-emotion integration.
+        """Guru-Chandra Yoga. R. G. Rao, Core of Nadi Astrology, p. 49, names
+        it; the printed example is the Moon in Taurus and Jupiter in Virgo.
+        Devi and Kalaivani (2022) define Jupiter and the Moon in conjunction
+        or in a 5th/9th relationship. A waxing Moon is a result note, not a
+        formation requirement. Not Gaja-Kesari and not a BNN list entry.
         """
         jup = ctx["planets"].get("Jupiter")
         moon = ctx["planets"].get("Moon")
@@ -6997,14 +7042,28 @@ class YogaVerifier:
         )
 
     def _check_shakra_yoga(self, ctx):
-        """Unverified rule kept: Venus 9th from Moon, Jupiter 4th from Venus."""
-        pl = ctx["planets"]
-        if "Moon" not in pl or "Venus" not in pl:
+        """Shakra Yoga. Bhrigu Yogavali Part 1, verse 186, inspected
+        translation: Gemini rising, the Sun in Aries (11th), Jupiter in
+        Cancer (2nd), and Venus and Mercury both in Pisces (10th). Another
+        transcription leaves Mercury out. This checker follows the inspected
+        translation and requires Mercury. Not Indra Yoga. The older count of
+        Venus 9th from the Moon and Jupiter 4th from Venus is retired.
+        """
+        if ctx.get("asc_sign") != 2:
             return False
-        return (
-            self._hn(ctx, "Venus", get_sign(pl["Moon"])) == 9
-            and self._hn(ctx, "Jupiter", get_sign(pl["Venus"])) == 4
-        )
+        places = {"Sun": 0, "Jupiter": 3, "Venus": 11, "Mercury": 11}
+        houses = {"Sun": 11, "Jupiter": 2, "Venus": 10, "Mercury": 10}
+        pl = ctx["planets"]
+        for planet, sign in places.items():
+            if planet not in pl or get_sign(pl[planet]) != sign:
+                return False
+            if self._hn(ctx, planet) != houses[planet]:
+                return False
+        return {
+            "is_formed": True,
+            "ascendant": "Gemini",
+            "source": "Bhrigu Yogavali Part 1 verse 186",
+        }
 
     def _check_vishwa_yoga(self, ctx):
         """Unverified rule kept: Jupiter and Venus in the 10th."""
@@ -7759,34 +7818,27 @@ class YogaVerifier:
         }
 
     def _check_ashta_lakshmi(self, ctx):
-        """DB rule (Suka Jataka - text not found): (a) 4th & 9th lords
-        together in the lagna aspected by Jupiter or Venus AND Moon in the
-        7th; OR (b) Rahu in 6th with Jupiter in a kendra. The extra
-        'Jupiter not debilitated' check is not in the DB rule; kept only as
-        option ashta_lakshmi_jupiter_not_debilitated=True."""
-        asc = ctx["asc_sign"]
-        l4, l9 = get_house_lord(4, asc), get_house_lord(9, asc)
-        v = []
-        if (
-            self._bd_house(l4, ctx) == 1
-            and self._bd_house(l9, ctx) == 1
-            and self._bd_house("Moon", ctx) == 7
-        ):
-            if any(
-                p not in (l4, l9) and self._bd_aspects_sign(p, asc, ctx)
-                for p in ("Jupiter", "Venus")
-            ):
-                v.append("4L_9L_in_lagna_aspected_by_jup_or_ven_moon_7th")
-        if (
-            self._bd_house("Rahu", ctx) == 6
-            and self._bd_house("Jupiter", ctx) in KENDRA_HOUSES
-        ):
-            if not (
-                self._bd_opts(ctx).get("ashta_lakshmi_jupiter_not_debilitated")
-                and self._bd_dig("Jupiter", ctx) == "Debilitated"
-            ):
-                v.append("rahu_6th_jupiter_kendra")
-        return {"is_formed": True, "variants": v} if v else False
+        """Ashta Lakshmi. Santhanam, Doctrines of Suka Nadi—Retold, the note
+        on rule 121: Rahu in the 6th and Jupiter strong in a kendra.
+        Rule 120, the 4th and 9th lords in the ascendant with the Moon in
+        the 7th, is a different wealth combination and is not this name.
+        Rule 121 itself also names strong 4th and 9th lords in Devalokamsa,
+        with Mars and the 3rd lord dignified. That branch is not implemented:
+        the engine has no Devalokamsa table, and one is not invented here.
+        Published secondary retelling, not Suka Jataka.
+        """
+        if self._bd_house("Rahu", ctx) != 6:
+            return False
+        if self._bd_house("Jupiter", ctx) not in KENDRA_HOUSES:
+            return False
+        if not self._bd_strong("Jupiter", ctx):
+            return False
+        return {
+            "is_formed": True,
+            "variant": "rahu_6th_jupiter_strong_kendra",
+            "source": "Doctrines of Suka Nadi—Retold, rule 121 note",
+            "devalokamsa_branch": "not_implemented",
+        }
 
     def _check_venus_node_raja(self, ctx):
         """Doctrines of Suka Nadi—Retold, ch. 4, rule 16. Venus in the 1st,
@@ -8167,22 +8219,30 @@ class YogaVerifier:
         }
 
     def _check_gurumangala(self, ctx):
-        """Gurumangala: Jupiter+Mars conjunction or mutual aspect."""
+        """Guru-Mangala Yoga. P. V. R. Narasimha Rao, Vedic Astrology: An
+        Integrated Approach (2000), section 11.6. Jupiter and Mars in the
+        same sign, or seventh from one another. Mars's 4th and 8th aspects
+        do not qualify, nor do Jupiter's 5th and 9th. Modern published
+        definition. Not Brihaspati Hora and not an ancient verse.
+        """
         planets = ctx["planets"]
         jup = planets.get("Jupiter")
         mars = planets.get("Mars")
         if jup is None or mars is None:
             return False
-        conjunct = get_sign(jup) == get_sign(mars)
-        mutual = (
-            has_mutual_aspect("Jupiter", "Mars", planets) if not conjunct else False
-        )
-        if not conjunct and not mutual:
+        jupiter_sign = get_sign(jup)
+        mars_sign = get_sign(mars)
+        if jupiter_sign == mars_sign:
+            link = "Conjunction"
+        elif (jupiter_sign - mars_sign) % 12 == 6:
+            link = "Seventh"
+        else:
             return False
         return {
-            "link": "Conjunction" if conjunct else "Mutual Aspect",
+            "link": link,
             "is_formed": True,
-            "note": "Guru-Mangal. Courage with wisdom. Success in ventures.",
+            "note": "Jupiter and Mars in one sign or opposite.",
+            "source": "P. V. R. Narasimha Rao, section 11.6",
         }
 
     # --- Group 6: Kashyapa Hora (5 yogas — ALL are "planetary pair" = conjunction/same sign) ---
@@ -8203,13 +8263,16 @@ class YogaVerifier:
         }
 
     def _check_kashyapa_dharma_karma(self, ctx):
-        """Dharma-Karma (Kashyapa): Saturn AND Jupiter planetary pair (conjunction)."""
+        """Dharma-Karma Yoga. R. G. Rao, Core of Nadi Astrology, pp. 47 and
+        124-125: Saturn conjunct Jupiter. Opposition is not this yoga and
+        stays on the separate Bhrigu entry, which remains excluded. Not a
+        Kashyapa Hora rule. Moderate confidence in the printed name.
+        """
         result = self._check_kashyapa_pair("Saturn", "Jupiter", ctx["planets"])
         if not result:
             return False
-        result["note"] = (
-            "Saturn-Jupiter pair. Profession with wisdom, success after delay per Kashyapa."
-        )
+        result["note"] = "Saturn and Jupiter in one sign. Duty joined to work."
+        result["source"] = "R. G. Rao, Core of Nadi Astrology"
         return result
 
     def _check_jivatma(self, ctx):

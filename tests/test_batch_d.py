@@ -367,8 +367,10 @@ def test_lakshmi_narayana_needs_kendra_trikona():
     assert lib("lakshmi-narayana yoga", ctx(AR, Mercury=CN, Venus=CN))
 
 
-def test_ashta_lakshmi_first_variant():
-    assert lib("ashta lakshmi yoga", ctx(TA, Sun=TA, Saturn=TA, Moon=SC, Jupiter=VI))
+def test_ashta_lakshmi_rule_120_is_not_this_yoga():
+    assert not lib(
+        "ashta lakshmi yoga", ctx(TA, Sun=TA, Saturn=TA, Moon=SC, Jupiter=VI)
+    )
 
 
 def test_bhu_dhana_is_venus_rahu_only():

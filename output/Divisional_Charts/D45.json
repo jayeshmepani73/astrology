@@ -1281,6 +1281,17 @@
       "strength_conditions": []
     },
     {
+      "name": "Ardhargala",
+      "description": "Ardhargala means a half intervention, support from one side rather than full command. A planet in Gemini, Virgo, Sagittarius, or Pisces then qualifies when it sign-aspects the ascendant at the required reach and has exactly one unobstructed support from the 2nd, the 4th, or the 11th. Two such supports are Tripadargala, and three are Poornargala. The traditional reading is partial support toward status, not the full form of this pattern. Rahu and Ketu do not qualify as that planet.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The planet is in a dual sign: Gemini, Virgo, Sagittarius, or Pisces. Rahu and Ketu never qualify, and neither does a planet that does not sign-aspect the ascendant. Sign aspect to the ascendant alone, or to the ascendant and the 7th from it, is not enough. The planet qualifies when it rules the Moon's sign, is not the Moon, and also sign-aspects the Moon's sign. When the ascendant's degree is known, it also qualifies by sign-aspecting the navamsa ascendant from the planet's navamsa sign, or the drekkana ascendant from the planet's drekkana sign in the Parashari count, and it must still sign-aspect the birth ascendant. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies. Exactly one primary support forms this name. Two such supports are Tripadargala, and three are Poornargala. It is the 2nd, the 4th, or the 11th from the planet, holding at least one planet other than Rahu and Ketu, with strictly fewer such planets in the blocking place: the 12th blocks the 2nd, the 10th blocks the 4th, and the 3rd blocks the 11th. The blocking place may still be occupied. From an even sign, Taurus, Cancer, Virgo, Scorpio, Capricorn, or Pisces, those places are also counted backward, so the 12th, 10th, and 3rd can support while the 2nd, 4th, and 11th block. An odd sign is counted forward only.",
+      "cancellation_rules": [
+        "Rahu in the same sign removes that planet, and another planet may still form the combination."
+      ],
+      "strength_conditions": []
+    },
+    {
       "name": "Jaimini Kemadruma Yoga",
       "description": "Jaimini Kemadruma names a poverty combination, with malefics pressing the 2nd and the 8th in equal number. The chart includes it when the 2nd and the 8th from the ascendant each hold at least one of the Sun, Mars, Saturn, Rahu, and Ketu and the two counts are equal, or when the same is true of the 2nd and the 8th from the arudha of the ascendant. Either reference is enough. The traditional reading gives blocked gains, debt and sudden loss, money that does not stay, and a hard public standing. The Moon is not one of these malefics, and a benefic in those houses does not remove the combination.",
       "status": "Active",
@@ -1673,188 +1684,6 @@
         ],
         "source": "Phaladeepika 6.57"
       }
-    }
-  ],
-  "yogas_not_evaluated": [
-    {
-      "name": "Shoola Yoga (Arishta)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ardhargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-AmK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-DK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AmK-PK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Poornargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tripadargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Paramparagat Vivah Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Rashmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subharya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bhu Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brahmanda Buddhi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihat Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dattatreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Saptarishi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru Gangadhara Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru-Chandra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kantaka Yoga (Nadi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sanjeevani Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sharada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shrapit Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sivaraja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Suki Nadi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tejo Agni Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ashta Lakshmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Chandratreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihaspati Raja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Gurumangala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kaal Sarp Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dhana-Karma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jivatma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karma-Klesha Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Dosha Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Matra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bahistree Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Lakshmi-Narayana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karmadhipati Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vidya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shakra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vishwa Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subhapada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Narayana Yoga",
-      "status": "not evaluated (no primary source)"
     }
   ]
 }

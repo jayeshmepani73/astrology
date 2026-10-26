@@ -28,4 +28,5 @@ def test_jayesh_mepani():
 
 def test_main_uses_config_name():
     src = open("main.py", encoding="utf-8").read()
-    assert "from config import NAME as name" in src
+    assert "from config import NAME" in src
+    assert "name = NAME" in src

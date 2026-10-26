@@ -1266,11 +1266,29 @@
       }
     },
     {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "description": "This royal pairing joins the Atmakaraka, the significator of the self, with the Darakaraka, the significator of the spouse. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a partnership at the center of life and a spouse who elevates that life. If either significator is not identified, the combination is not included.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The Atmakaraka and the Darakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Jaimini Rajayoga (AK-PK)",
       "description": "This pairing joins the Atmakaraka, the significator of the self, with the Putrakaraka, the significator of children and creative work. The chart includes it when the two share a sign or sign-aspect each other, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading gives children and creative work a central place, with intelligence and fortune through progeny or what one makes. If either significator is not identified, the combination is not included.",
       "status": "Active",
       "system": "Jaimini",
       "rule": "The Atmakaraka and the Putrakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
+      "name": "Jaimini Rajayoga (AmK-PK)",
+      "description": "This pairing joins the Amatyakaraka, the significator of career, with the Putrakaraka, the significator of children and creative work. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career in creative or intellectual work and recognition through what one makes. If either significator is not identified, the combination is not included.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The Amatyakaraka and the Putrakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
       "cancellation_rules": [],
       "strength_conditions": []
     },
@@ -1342,6 +1360,17 @@
       "rule": "A planet other than Rahu or Ketu must sign-aspect the ascendant. From that planet, at least one support must be clear. For the 2nd, 4th, or 11th, the sign holds a planet other than Rahu or Ketu, and its blocking sign \u2014 the 12th, the 10th, or the 3rd \u2014 is empty or holds strictly fewer such planets. An equal count blocks that place. For the 3rd, more than two malefics stand there, counted as the Sun, Mars, Saturn, or a Moon that is not benefic, and no blocking sign is used. For the trines, the 5th holds only benefics or exalted planets and the 9th is empty, or the 9th holds only benefics or exalted planets and the 5th is empty. Benefics are Jupiter, Venus, and Mercury, dropping Mercury when it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or the Moon at 180 degrees or more ahead of the Sun, plus the Moon when it is less than 180 degrees ahead of the Sun. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
       "cancellation_rules": [
         "Rahu in the same sign as the aspecting planet removes that planet from the combination."
+      ],
+      "strength_conditions": []
+    },
+    {
+      "name": "Tripadargala",
+      "description": "Tripadargala names a three-quarter bolt of support, high standing with one pillar missing. The chart includes it when a planet other than Rahu or Ketu occupies a fixed sign, Taurus, Leo, Scorpio, or Aquarius, or a dual sign, Gemini, Virgo, Sagittarius, or Pisces, sign-aspects the ascendant, and also qualifies by ruling the Moon's sign and sign-aspecting the Moon, or, when the ascendant's degree is known, by sign-aspecting the navamsa ascendant from its navamsa or the drekkana ascendant from its drekkana, while exactly two of the 2nd, the 4th, and the 11th from it each hold a planet other than Rahu or Ketu and the blocking sign, the 12th, the 10th, or the 3rd, is empty or holds strictly fewer. The traditional reading is success in most areas rather than all, with one kind of support lacking. Support from the 3rd, or from the 5th and the 9th, does not count, the Moon does not qualify by ruling its own sign, an equal count blocks that place, Rahu and Ketu never count as occupants, from an even sign the count is also taken backward, without the ascendant's degree only the Moon's-lord qualification can succeed, and sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs. Three such supports are Poornargala. A dual sign with only one support is Ardhargala. A movable sign with two supports is not this name.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The planet cannot be Rahu or Ketu. Its sign aspect must reach the ascendant, and it must also either rule the Moon's sign and sign-aspect the Moon (the Moon itself does not qualify by ruling its own sign), or, when the ascendant's degree is known, sign-aspect the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana. Without that degree, only the Moon's-lord qualification can succeed. The planet occupies a fixed sign (Taurus, Leo, Scorpio, or Aquarius) or a dual sign (Gemini, Virgo, Sagittarius, or Pisces). Exactly two of the 2nd, 4th, and 11th from it must each hold a planet other than Rahu or Ketu, with the blocking sign \u2014 the 12th, the 10th, or the 3rd \u2014 empty or holding strictly fewer such planets. An equal count blocks that place. Support from the 3rd, or from the 5th and 9th, does not count. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs. Three such supports are Poornargala instead. A dual sign with one support is Ardhargala instead. A movable sign with two supports is not this name.",
+      "cancellation_rules": [
+        "Rahu in the same sign as that planet removes the planet from the combination."
       ],
       "strength_conditions": []
     },
@@ -1684,188 +1713,6 @@
         ],
         "source": "Phaladeepika 6.57"
       }
-    }
-  ],
-  "yogas_not_evaluated": [
-    {
-      "name": "Shoola Yoga (Arishta)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ardhargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-AmK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-DK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AmK-PK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Poornargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tripadargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Paramparagat Vivah Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Rashmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subharya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bhu Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brahmanda Buddhi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihat Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dattatreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Saptarishi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru Gangadhara Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru-Chandra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kantaka Yoga (Nadi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sanjeevani Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sharada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shrapit Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sivaraja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Suki Nadi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tejo Agni Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ashta Lakshmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Chandratreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihaspati Raja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Gurumangala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kaal Sarp Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dhana-Karma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jivatma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karma-Klesha Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Dosha Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Matra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bahistree Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Lakshmi-Narayana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karmadhipati Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vidya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shakra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vishwa Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subhapada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Narayana Yoga",
-      "status": "not evaluated (no primary source)"
     }
   ]
 }

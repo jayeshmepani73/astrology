@@ -1,15 +1,15 @@
 {
   "Hora": {
-    "hora_number": 5,
+    "hora_number": 9,
     "is_day_hora": true,
-    "ruler": "Sun",
+    "ruler": "Saturn",
     "hora_duration_seconds": 3418.8333333333335,
     "hora_duration_minutes": "56m 58.833333333333s"
   },
   "Chogadiya": {
     "mode": "Day",
-    "division": 4,
-    "name": "Rog",
+    "division": 6,
+    "name": "Chal",
     "is_auspicious": false,
     "division_duration_minutes": "1h 25m 28.25s"
   },
@@ -37,17 +37,17 @@
     }
   },
   "Panchaka_Rahita": {
-    "sum": 28,
-    "remainder": 1,
-    "panchaka_name": "Mrityu Panchaka",
-    "description": "Highly Inauspicious - Danger",
-    "is_auspicious": false
+    "sum": 30,
+    "remainder": 3,
+    "panchaka_name": "Shubha Panchaka",
+    "description": "Auspicious",
+    "is_auspicious": true
   },
   "Mahadoshas": [
     {
-      "name": "Kujasthama",
-      "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
-      "severity": "High"
+      "name": "Udayasta Ashuddhi",
+      "desc": "Malefics Rahu, Ketu in Ascendant or 7th house.",
+      "severity": "Medium"
     }
   ],
   "Tarabala": {

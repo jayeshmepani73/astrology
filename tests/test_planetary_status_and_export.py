@@ -110,6 +110,7 @@ def test_export_chart_includes_status_flags_and_vargottama(tmp_path):
     )
 
     chart = _load_exported_chart(tmp_path / "Divisional_Charts" / "D1.json")
+    assert "yogas_not_evaluated" not in chart
     mars = _find_planet(chart, "Mars")
     mercury = _find_planet(chart, "Mercury")
 

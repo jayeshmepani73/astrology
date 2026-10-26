@@ -1300,6 +1300,24 @@
       }
     },
     {
+      "name": "Jaimini Rajayoga (AK-AmK)",
+      "description": "This royal pairing joins the Atmakaraka, the significator of the self, with the Amatyakaraka, the significator of career and counsel. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career that fits the life, status through that work, and the support of advisers. If either significator is not identified, the combination is not included.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The Atmakaraka and the Amatyakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
+      "name": "Jaimini Rajayoga (AK-DK)",
+      "description": "This royal pairing joins the Atmakaraka, the significator of the self, with the Darakaraka, the significator of the spouse. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a partnership at the center of life and a spouse who elevates that life. If either significator is not identified, the combination is not included.",
+      "status": "Active",
+      "system": "Jaimini",
+      "rule": "The Atmakaraka and the Darakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
+      "cancellation_rules": [],
+      "strength_conditions": []
+    },
+    {
       "name": "Padargala",
       "description": "Padargala names a supporting foot, the foundation under a rise in status. The chart includes it when a planet, which may stand in any kind of sign, sign-aspects the ascendant and also qualifies, either because it rules the Moon's sign, is not the Moon, and sign-aspects the Moon's sign, or, when the ascendant's degree is known, because it sign-aspects the navamsa ascendant from its navamsa or the drekkana ascendant from its drekkana while still sign-aspecting the birth ascendant. From that planet the 5th holds at least one planet other than Rahu or Ketu and the 9th holds none, or the 9th is occupied that way and the 5th is empty, and every planet counted there is a benefic or is exalted. Jupiter and Venus are benefic, Mercury is benefic unless it shares a sign with the Sun, Mars, Saturn, Rahu, Ketu, or a waning Moon, and the Moon is benefic while waxing, less than half the zodiac ahead of the Sun, and also when the Sun is missing, while from half the zodiac onward the Moon is waning. The traditional reading is success through intelligence, children, or luck, with spiritual merit supporting status. Rahu and Ketu never qualify and are not counted in either place, a sign aspect to the ascendant alone or only with the 7th is not enough, an exalted malefic counts but a malefic that is not exalted does not, a movable sign aspects every fixed sign except the next one, a fixed sign aspects every movable sign except the previous one, a dual sign aspects the other dual signs, a sign does not aspect the sign it occupies, and from an even sign, Taurus, Cancer, Virgo, Scorpio, Capricorn, or Pisces, the count is also taken backward, which swaps the 5th and the 9th, while an odd sign is counted forward only.",
       "status": "Active",
@@ -1651,188 +1669,6 @@
         ],
         "source": "Phaladeepika 6.57"
       }
-    }
-  ],
-  "yogas_not_evaluated": [
-    {
-      "name": "Shoola Yoga (Arishta)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ardhargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-AmK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AK-DK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jaimini Rajayoga (AmK-PK)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Poornargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tripadargala",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Paramparagat Vivah Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Rashmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subharya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bhu Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brahmanda Buddhi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihat Dhana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dattatreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Saptarishi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karmadhipati Yoga (Bhrigu)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru Gangadhara Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Guru-Chandra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kantaka Yoga (Nadi)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sanjeevani Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sharada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shrapit Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Sivaraja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Suki Nadi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Tejo Agni Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Ashta Lakshmi Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Chandratreya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Brihaspati Raja Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Gurumangala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kaal Sarp Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dhana-Karma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Dharma-Karma Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Jivatma Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karma-Klesha Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Dosha Yoga (Kashyapa)",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Pitra-Matra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Bahistree Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Lakshmi-Narayana Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Karmadhipati Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vidya Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Shakra Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Vishwa Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Kala Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Subhapada Yoga",
-      "status": "not evaluated (no primary source)"
-    },
-    {
-      "name": "Narayana Yoga",
-      "status": "not evaluated (no primary source)"
     }
   ]
 }

@@ -5218,8 +5218,8 @@
       "category": "Raja Yoga",
       "system": "Jaimini",
       "name": "Ardhargala",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Ardhargala means a half intervention, support from one side rather than full command. A planet in Gemini, Virgo, Sagittarius, or Pisces then qualifies when it sign-aspects the ascendant at the required reach and has at least one unobstructed support from the 2nd, the 4th, or the 11th. The traditional reading is partial support toward status, not the full form of this pattern. Rahu and Ketu do not qualify as that planet.",
-      "rule": "The planet is in a dual sign: Gemini, Virgo, Sagittarius, or Pisces. Rahu and Ketu never qualify, and neither does a planet that does not sign-aspect the ascendant. Sign aspect to the ascendant alone, or to the ascendant and the 7th from it, is not enough. The planet qualifies when it rules the Moon's sign, is not the Moon, and also sign-aspects the Moon's sign. When the ascendant's degree is known, it also qualifies by sign-aspecting the navamsa ascendant from the planet's navamsa sign, or the drekkana ascendant from the planet's drekkana sign in the Parashari count, and it must still sign-aspect the birth ascendant. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies. One primary support is enough. It is the 2nd, the 4th, or the 11th from the planet, holding at least one planet other than Rahu and Ketu, with strictly fewer such planets in the blocking place: the 12th blocks the 2nd, the 10th blocks the 4th, and the 3rd blocks the 11th. The blocking place may still be occupied. From an even sign, Taurus, Cancer, Virgo, Scorpio, Capricorn, or Pisces, those places are also counted backward, so the 12th, 10th, and 3rd can support while the 2nd, 4th, and 11th block. An odd sign is counted forward only.",
+      "description": "Ardhargala means a half intervention, support from one side rather than full command. A planet in Gemini, Virgo, Sagittarius, or Pisces then qualifies when it sign-aspects the ascendant at the required reach and has exactly one unobstructed support from the 2nd, the 4th, or the 11th. Two such supports are Tripadargala, and three are Poornargala. The traditional reading is partial support toward status, not the full form of this pattern. Rahu and Ketu do not qualify as that planet.",
+      "rule": "The planet is in a dual sign: Gemini, Virgo, Sagittarius, or Pisces. Rahu and Ketu never qualify, and neither does a planet that does not sign-aspect the ascendant. Sign aspect to the ascendant alone, or to the ascendant and the 7th from it, is not enough. The planet qualifies when it rules the Moon's sign, is not the Moon, and also sign-aspects the Moon's sign. When the ascendant's degree is known, it also qualifies by sign-aspecting the navamsa ascendant from the planet's navamsa sign, or the drekkana ascendant from the planet's drekkana sign in the Parashari count, and it must still sign-aspect the birth ascendant. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies. Exactly one primary support forms this name. Two such supports are Tripadargala, and three are Poornargala. It is the 2nd, the 4th, or the 11th from the planet, holding at least one planet other than Rahu and Ketu, with strictly fewer such planets in the blocking place: the 12th blocks the 2nd, the 10th blocks the 4th, and the 3rd blocks the 11th. The blocking place may still be occupied. From an even sign, Taurus, Cancer, Virgo, Scorpio, Capricorn, or Pisces, those places are also counted backward, so the 12th, 10th, and 3rd can support while the 2nd, 4th, and 11th block. An odd sign is counted forward only.",
       "aliases": [
         "Ardhargala",
         "Ardhargala Rajayoga"
@@ -5232,8 +5232,10 @@
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Krishna Mishra, Phalaratnamala, as reproduced by Iranganti Rangacharya",
+          "work": "Argala Application 2",
+          "url": "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+          "note": "Rangacharya prints two Sanskrit stanzas attributed to Krishna Mishra and the criteria for Ardhargala, Tripadargala, and Poornargala, including promotion when more supports form. This is not an independent Phalaratnamala manuscript and not a Jaimini sutra."
         }
       ],
       "nadi_attribution": null,
@@ -5252,30 +5254,31 @@
         "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ],
       "engine_check": "_check_ardhargala",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "rule_options": [
         "school 'legacy' (not default): any planet in a dual sign with any planet in the 2nd, 4th, or 11th from it. No Yogada test.",
         "min_order, reverse_even, strict_vacant, and rahu_spoils are method defaults. check_library does not override them. strict_vacant True would require the virodha sign empty.",
         "reverse_even 'only' uses reverse alone for even signs; 'never' never reverses."
       ],
       "engine_sources": [
-        "Rangacharya, Lessons in Jaimini Astrology 4 (modern, non-Arsha)"
+        "Iranganti Rangacharya, Argala Application 2, citing Krishna Mishra"
       ],
       "engine_gaps": [
-        "In UNSOURCED_RULES: verify() records not_evaluated and skips check_library unless yoga_options allow_unsourced_rules is true. The rule is what that check would then run.",
-        "The docstring says no Arsha verse names this rule (BPHS, JUS, PD, JP, Saravali, Hora Sara searched) and marks the default non-Arsha."
+        "school='legacy' keeps the earlier unsourced count and does not promote.",
+        "Padargala from the 5th and 9th stays a separate combination.",
+        "The weaker-obstruction branch is still not modelled. An equal count blocks that support."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "Rangacharya describes a Yogada in a dual sign with one qualifying Argala; says underlying classification derives from Krishna Mishra, but specific Sanskrit witness needs independent edition check.",
-        "recommended_action": "Treat as later Jaimini commentary; separate from generic Argala, verify specific obstruction/sign-modal conditions.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "published exposition reproduces the attributed stanzas and the grade rules",
+        "source_assessment": "Rangacharya reproduces stanzas attributed to Krishna Mishra and states this grade: exactly one dual-sign support, with promotion above that count.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
-          "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Provenance is Krishna Mishra via Rangacharya, not a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Ardhargala Rajayoga ('Half Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Dual Sign** (Gemini, Virgo, Sagittarius, Pisces). (3) Planets occupy **only ONE** of the three primary Argala positions (2nd, 4th, OR 11th from Yogada). **Quantification**: 'Ardha' means half/partial. This is the weakest form of Argala Raja Yoga - having support from only one direction. **Effects per JUS**: Moderate success; wealth with effort; position gains but not supreme authority; status that requires continued effort to maintain. **Obstruction**: If the corresponding obstructing house (12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th) has equal or stronger planets, the Argala fails. **Context**: Part of the Poornargala > Tripadargala > Ardhargala hierarchy representing full, 3/4, and partial support respectively."
     },
@@ -5472,81 +5475,91 @@
       "name": "Jaimini Rajayoga (AK-AmK)",
       "category": "Raja",
       "system": "Jaimini",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. This royal pairing joins the Atmakaraka, the significator of the self, with the Amatyakaraka, the significator of career and counsel. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career that fits the life, status through that work, and the support of advisers. If either significator is not identified, the combination is not included.",
+      "description": "This royal pairing joins the Atmakaraka, the significator of the self, with the Amatyakaraka, the significator of career and counsel. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career that fits the life, status through that work, and the support of advisers. If either significator is not identified, the combination is not included.",
       "rule": "The Atmakaraka and the Amatyakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
       "aliases": [
         "Jaimini Raja Yoga 1"
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Marc Boney, The Essentials of Jaimini",
+          "chapter": "3",
+          "url": "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology",
+          "note": "K. N. Rao school teaching. Boney states that these pairs are not explicitly listed in the surviving Jaimini sutras. The engine identifies the significators with its default seven-karaka scheme.",
+          "item": "1"
         }
       ],
       "recorded_rule": "Atmakaraka (highest degree planet) and Amatyakaraka (2nd highest) connected through conjunction, Jaimini aspect, or same sign. Career aligned with soul purpose. Jaimini system.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_jaimini_ak_amk",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_gaps": [
-        "In UNSOURCED_RULES: verify() records not_evaluated and skips check_library unless yoga_options allow_unsourced_rules is true. The rule is what that check would then run.",
-        "The wrapper and _check_jaimini_karaka_relation have no docstring citation."
+        "Later school teaching. Not an explicit list in the surviving Jaimini sutras. Default significators use the seven-karaka scheme."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "Jaimini chara-kārakas are textual; AK–AmK as a Raja Yoga is used in later interpretation and BPHS karaka relationship discussion, but exact rule including conjunction/aspect/exchange needs edition-specific proof.",
-        "recommended_action": "Treat as Jaimini-school derived, label rules and rāśi-dṛṣṭi details; do not attribute directly to unsupported sūtra number.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored teaching text supports the pair; not a surviving sutra",
+        "source_assessment": "Boney chapter 3 item 1 includes this kāraka pair among later-school raja combinations and distinguishes the list from the surviving Jaimini sutras.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://udaya.app/method/",
-          "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+          "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Not attributed to a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Jaimini Rajayoga (Atmakaraka-Amatyakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Amatyakaraka (AmK, planet with second-highest degree - minister/career significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's purpose (AK) with the practical path to success (AmK). **Formation Logic**: Identify AK (highest degree planet) and AmK (second-highest degree planet). They must be conjunct, in mutual Jaimini aspect (sign-based), or in the same house/sign. **Effects per Jaimini Sutras**: Success in career and professional life; status and power achievement; the career aligns with soul purpose; mentors and advisors support life goals; leadership qualities manifest; financial stability through career; recognition for professional achievements; the 'minister' serves the 'king' (soul). **Context**: In Jaimini, AK is the king (soul) and AmK is the minister (career guidance) - their union indicates career success aligned with soul purpose.",
       "recorded_cancellation_rules": [],
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_sources": [
+        "Marc Boney, The Essentials of Jaimini, chapter 3, item 1"
+      ]
     },
     {
       "name": "Jaimini Rajayoga (AK-DK)",
       "category": "Raja",
       "system": "Jaimini",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. This royal pairing joins the Atmakaraka, the significator of the self, with the Darakaraka, the significator of the spouse. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a partnership at the center of life and a spouse who elevates that life. If either significator is not identified, the combination is not included.",
+      "description": "This royal pairing joins the Atmakaraka, the significator of the self, with the Darakaraka, the significator of the spouse. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a partnership at the center of life and a spouse who elevates that life. If either significator is not identified, the combination is not included.",
       "rule": "The Atmakaraka and the Darakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
       "aliases": [
         "Jaimini Raja Yoga 3"
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Marc Boney, The Essentials of Jaimini",
+          "chapter": "3",
+          "url": "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology",
+          "note": "K. N. Rao school teaching. Boney states that these pairs are not explicitly listed in the surviving Jaimini sutras. The engine identifies the significators with its default seven-karaka scheme.",
+          "item": "3"
         }
       ],
       "recorded_rule": "Connection (Conjunction or Aspect) between Atmakaraka (AK) and Darakaraka (DK).",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_jaimini_ak_dk",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_gaps": [
-        "In UNSOURCED_RULES: verify() records not_evaluated and skips check_library unless yoga_options allow_unsourced_rules is true. The rule is what that check would then run.",
-        "The wrapper and _check_jaimini_karaka_relation have no docstring citation."
+        "Later school teaching. Not an explicit list in the surviving Jaimini sutras. Default significators use the seven-karaka scheme."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "AK–DK pairing appears in broad Jaimini-school Raja Yoga combinatorics; exact universal named sūtra and methods not established.",
-        "recommended_action": "Later interpretation only pending classical textual witness.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored teaching text supports the pair; not a surviving sutra",
+        "source_assessment": "Boney chapter 3 item 3 includes this kāraka pair among later-school raja combinations and distinguishes the list from the surviving Jaimini sutras.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://udaya.app/method/",
-          "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+          "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Not attributed to a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Jaimini Rajayoga (Atmakaraka-Darakaraka) is formed in the Jaimini system when the Atmakaraka (AK, planet with highest degree - soul significator) and Darakaraka (DK, planet with lowest degree among Sun-Saturn - spouse significator) are connected through conjunction, mutual aspect, or placement in the same house. This yoga unites the soul's journey with partnership destiny. **Formation Logic**: Identify AK (highest degree) and DK (lowest degree among 7 planets). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Marriage or partnership becomes central to life purpose; spouse plays crucial role in soul evolution; success through partnerships; karmic lessons learned through marriage; partner may be of high status or bring elevation; marriage aligned with destiny; deep soul connection with spouse. **Context**: AK represents the soul, DK represents the spouse - their union indicates a karmically significant marriage where the partner is integral to the soul's journey.",
       "recorded_cancellation_rules": [],
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_sources": [
+        "Marc Boney, The Essentials of Jaimini, chapter 3, item 3"
+      ]
     },
     {
       "name": "Jaimini Rajayoga (AK-PK)",
@@ -5583,41 +5596,46 @@
       "name": "Jaimini Rajayoga (AmK-PK)",
       "category": "Raja",
       "system": "Jaimini",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. This pairing joins the Amatyakaraka, the significator of career, with the Putrakaraka, the significator of children and creative work. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career in creative or intellectual work and recognition through what one makes. If either significator is not identified, the combination is not included.",
+      "description": "This pairing joins the Amatyakaraka, the significator of career, with the Putrakaraka, the significator of children and creative work. They form it by sharing a sign or by sign aspect, not by ordinary planetary aspect, and both must already be identified in the chart. The traditional reading is a career in creative or intellectual work and recognition through what one makes. If either significator is not identified, the combination is not included.",
       "rule": "The Amatyakaraka and the Putrakaraka are both identified. They form the combination in the same sign, with no degree limit, or by sign aspect. Sign aspect holds when both are in dual signs, or when one is in a movable sign and the other is in a fixed sign other than the sign immediately after that movable sign. Two different movable signs do not aspect each other, nor do two different fixed signs, nor a dual sign and a sign that is not dual. Ordinary planetary aspect does not count. If either significator is not identified, the combination is not included. A movable sign, Aries, Cancer, Libra, or Capricorn, aspects every fixed sign except the next one. A fixed sign, Taurus, Leo, Scorpio, or Aquarius, aspects every movable sign except the previous one. A dual sign, Gemini, Virgo, Sagittarius, or Pisces, aspects the other dual signs. A sign does not aspect the sign it occupies.",
       "aliases": [
         "Jaimini Raja Yoga 4"
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Marc Boney, The Essentials of Jaimini",
+          "chapter": "3",
+          "url": "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology",
+          "note": "K. N. Rao school teaching. Boney states that these pairs are not explicitly listed in the surviving Jaimini sutras. The engine identifies the significators with its default seven-karaka scheme.",
+          "item": "5"
         }
       ],
       "recorded_rule": "Amatyakaraka (2nd highest) and Putrakaraka (5th highest) connected. Career success through creativity, intellect, or children-related fields. Jaimini system.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_jaimini_amk_pk",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_gaps": [
-        "In UNSOURCED_RULES: verify() records not_evaluated and skips check_library unless yoga_options allow_unsourced_rules is true. The rule is what that check would then run.",
-        "The wrapper and _check_jaimini_karaka_relation have no docstring citation."
+        "Later school teaching. Not an explicit list in the surviving Jaimini sutras. Default significators use the seven-karaka scheme."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "AmK–PK is part of modern all-pair karaka implementations, not independently demonstrated as a named Jaimini original sūtra.",
-        "recommended_action": "Later interpretation only; do not cite Jaimini 1 generically.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored teaching text supports the pair; not a surviving sutra",
+        "source_assessment": "Boney chapter 3 item 5 includes this kāraka pair among later-school raja combinations and distinguishes the list from the surviving Jaimini sutras.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://udaya.app/method/",
-          "https://jaiminicommentary.wordpress.com/2010/01/30/sutra-1-1-13-1-1-14-1-1-15-1-1-16-1-1-17-1-1-18/"
+          "https://www.scribd.com/document/860339108/The-Essentials-of-Jaimini-Astrology"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Not attributed to a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Jaimini Rajayoga (Amatyakaraka-Putrakaraka) is formed in the Jaimini system when the Amatyakaraka (AmK, second-highest degree - career/minister significator) and Putrakaraka (PK, fifth-highest degree - children/creativity significator) are connected. This yoga links career success with creative/intellectual pursuits. **Formation Logic**: Identify AmK (2nd highest degree) and PK (5th highest degree). They must be conjunct, in Jaimini aspect, or same sign. **Effects per Jaimini Sutras**: Career in creative or intellectual fields; success through children-related professions (education, pediatrics); creative works bring professional recognition; intelligence applied to career advancement; children facilitate career success; advisory roles in creative/educational fields. **Context**: AmK (minister/career) connected to PK (creativity/children) indicates professional success through creative, intellectual, or children-related pursuits.",
       "recorded_cancellation_rules": [],
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_sources": [
+        "Marc Boney, The Essentials of Jaimini, chapter 3, item 5"
+      ]
     },
     {
       "name": "Karakamsa-Guru Krishi Yoga",
@@ -5801,8 +5819,8 @@
       "category": "Raja Yoga",
       "system": "Jaimini",
       "name": "Poornargala",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Poornargala names a full bolt of support, help from every quarter. The chart then includes it when a planet other than Rahu or Ketu occupies a movable sign, Aries, Cancer, Libra, or Capricorn, sign-aspects the ascendant, and also qualifies by ruling the Moon's sign while sign-aspecting the Moon, or, when the ascendant's degree is known, by sign-aspecting the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana, with the 2nd, the 4th, and the 11th from it each holding at least one planet other than Rahu or Ketu, while the blocking signs, the 12th for the 2nd, the 10th for the 4th, and the 3rd for the 11th, are empty or hold strictly fewer such planets. The traditional reading is a kingly fortune and support from wealth, home, and gains, with obstacles giving way. The Moon does not qualify by ruling its own sign, an equal count blocks that place, Rahu and Ketu never count as occupants, from an even sign the count is also taken backward, without the ascendant's degree only the Moon's-lord qualification can succeed, and sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
-      "rule": "The planet cannot be Rahu or Ketu. Its sign aspect must reach the ascendant, and it must also either rule the Moon's sign and sign-aspect the Moon (the Moon itself does not qualify by ruling its own sign), or, when the ascendant's degree is known, sign-aspect the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana. Without that degree, only the Moon's-lord qualification can succeed. The planet must occupy a movable sign: Aries, Cancer, Libra, or Capricorn. From it, the 2nd, 4th, and 11th signs must each hold at least one planet other than Rahu or Ketu, and the blocking signs — the 12th for the 2nd, the 10th for the 4th, and the 3rd for the 11th — must be empty or hold strictly fewer such planets. An equal count blocks that place. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
+      "description": "Poornargala names a full bolt of support, help from every quarter. The chart includes it when a planet other than Rahu or Ketu occupies a movable, fixed, or dual sign, sign-aspects the ascendant, and also qualifies by ruling the Moon's sign while sign-aspecting the Moon, or, when the ascendant's degree is known, by sign-aspecting the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana, with the 2nd, the 4th, and the 11th from it each holding at least one planet other than Rahu or Ketu, while the blocking signs, the 12th for the 2nd, the 10th for the 4th, and the 3rd for the 11th, are empty or hold strictly fewer such planets. The traditional reading is a kingly fortune and support from wealth, home, and gains, with obstacles giving way. The Moon does not qualify by ruling its own sign, an equal count blocks that place, Rahu and Ketu never count as occupants, from an even sign the count is also taken backward, without the ascendant's degree only the Moon's-lord qualification can succeed, and sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
+      "rule": "The planet cannot be Rahu or Ketu. Its sign aspect must reach the ascendant, and it must also either rule the Moon's sign and sign-aspect the Moon (the Moon itself does not qualify by ruling its own sign), or, when the ascendant's degree is known, sign-aspect the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana. Without that degree, only the Moon's-lord qualification can succeed. The planet may occupy a movable sign (Aries, Cancer, Libra, or Capricorn), a fixed sign (Taurus, Leo, Scorpio, or Aquarius), or a dual sign (Gemini, Virgo, Sagittarius, or Pisces). From it, the 2nd, 4th, and 11th signs must each hold at least one planet other than Rahu or Ketu, and the blocking signs — the 12th for the 2nd, the 10th for the 4th, and the 3rd for the 11th — must be empty or hold strictly fewer such planets. An equal count blocks that place. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs. Fewer than three such supports is not this name.",
       "aliases": [
         "Poornargala",
         "Poornargala Rajayoga"
@@ -5815,8 +5833,10 @@
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Krishna Mishra, Phalaratnamala, as reproduced by Iranganti Rangacharya",
+          "work": "Argala Application 2",
+          "url": "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+          "note": "Rangacharya prints two Sanskrit stanzas attributed to Krishna Mishra and the criteria for Ardhargala, Tripadargala, and Poornargala, including promotion when more supports form. This is not an independent Phalaratnamala manuscript and not a Jaimini sutra."
         }
       ],
       "nadi_attribution": null,
@@ -5835,31 +5855,30 @@
         "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ],
       "engine_check": "_check_poornargala",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "rule_options": [
         "school=legacy: any planet in a movable sign with some planet in each of the 2nd, 4th, and 11th from it (b797f46 rule; no order, virodha, or Rahu test).",
         "min_order, reverse_even (only/never), strict_vacant=True (virodha must be empty), rahu_spoils=False are parameter switches; check_library passes none of them."
       ],
       "engine_sources": [
-        "Rangacharya, Lessons in Jaimini Astrology 4 (modern, non-Arsha)",
-        "JUS 1.1 argala sutras via Rangacharya; 'na nyuna vibalas ca'",
-        "Docstring: no Arsha verse names it (searched BPHS, JUS, PD, JP, Saravali, HS); no typed JUS e-text"
+        "Iranganti Rangacharya, Argala Application 2, citing Krishna Mishra"
       ],
       "engine_gaps": [
-        "_argala_formed: the 'weaker' virodha branch is not modelled; obstruction is a head-count (strictly fewer planets), not strength.",
-        "Equal occupant counts on an argala house and its virodha house do not form that primary argala."
+        "school='legacy' keeps the earlier unsourced count and does not promote.",
+        "Padargala from the 5th and 9th stays a separate combination.",
+        "The weaker-obstruction branch is still not modelled. An equal count blocks that support."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "Rangacharya explicitly describes graded Argala Rajayogas (from Krishna Miśra’s Phalaratnamālā) involving a qualifying Yogada, movable sign and Argala occupancy/obstruction.",
-        "recommended_action": "Reattribute to later school and independently examine Phalaratnamālā edition before primary-level promotion.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "published exposition reproduces the attributed stanzas and the grade rules",
+        "source_assessment": "Rangacharya reproduces stanzas attributed to Krishna Mishra and states this grade: three supports in any sign class, including promotion.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
-          "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Provenance is Krishna Mishra via Rangacharya, not a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Poornargala Rajayoga ('Full Bolt/Support') is the highest form of Argala yoga in Jaimini astrology. **Formation Logic**: A Yogada planet (Aspecting Planet) placed in a Movable Sign, supported by planets in at least THREE Argala positions (2nd, 4th, 11th, 5th, or 9th from it) without obstruction (Virodha). **Effects**: Supreme Royal Status; kingly fortune; unstoppable rise; support from all quarters (financial, social, political); obstacles are removed automatically. **Context**: 'Poorna' means Full/Complete - maximum planetary support mechanism."
     },
@@ -6021,8 +6040,8 @@
       "category": "Raja Yoga",
       "system": "Jaimini",
       "name": "Tripadargala",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Tripadargala names a three-quarter bolt of support, high standing with one pillar missing. The chart then includes it when a planet other than Rahu or Ketu occupies a fixed sign, Taurus, Leo, Scorpio, or Aquarius, sign-aspects the ascendant, and also qualifies by ruling the Moon's sign and sign-aspecting the Moon, or, when the ascendant's degree is known, by sign-aspecting the navamsa ascendant from its navamsa or the drekkana ascendant from its drekkana, while at least two of the 2nd, the 4th, and the 11th from it each hold a planet other than Rahu or Ketu and the blocking sign, the 12th, the 10th, or the 3rd, is empty or holds strictly fewer. The traditional reading is success in most areas rather than all, with one kind of support lacking. Support from the 3rd, or from the 5th and the 9th, does not count, the Moon does not qualify by ruling its own sign, an equal count blocks that place, Rahu and Ketu never count as occupants, from an even sign the count is also taken backward, without the ascendant's degree only the Moon's-lord qualification can succeed, and sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
-      "rule": "The planet cannot be Rahu or Ketu. Its sign aspect must reach the ascendant, and it must also either rule the Moon's sign and sign-aspect the Moon (the Moon itself does not qualify by ruling its own sign), or, when the ascendant's degree is known, sign-aspect the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana. Without that degree, only the Moon's-lord qualification can succeed. The planet must occupy a fixed sign: Taurus, Leo, Scorpio, or Aquarius. At least two of the 2nd, 4th, and 11th from it must each hold a planet other than Rahu or Ketu, with the blocking sign — the 12th, the 10th, or the 3rd — empty or holding strictly fewer such planets. An equal count blocks that place. Support from the 3rd, or from the 5th and 9th, does not count. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs.",
+      "description": "Tripadargala names a three-quarter bolt of support, high standing with one pillar missing. The chart includes it when a planet other than Rahu or Ketu occupies a fixed sign, Taurus, Leo, Scorpio, or Aquarius, or a dual sign, Gemini, Virgo, Sagittarius, or Pisces, sign-aspects the ascendant, and also qualifies by ruling the Moon's sign and sign-aspecting the Moon, or, when the ascendant's degree is known, by sign-aspecting the navamsa ascendant from its navamsa or the drekkana ascendant from its drekkana, while exactly two of the 2nd, the 4th, and the 11th from it each hold a planet other than Rahu or Ketu and the blocking sign, the 12th, the 10th, or the 3rd, is empty or holds strictly fewer. The traditional reading is success in most areas rather than all, with one kind of support lacking. Support from the 3rd, or from the 5th and the 9th, does not count, the Moon does not qualify by ruling its own sign, an equal count blocks that place, Rahu and Ketu never count as occupants, from an even sign the count is also taken backward, without the ascendant's degree only the Moon's-lord qualification can succeed, and sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs. Three such supports are Poornargala. A dual sign with only one support is Ardhargala. A movable sign with two supports is not this name.",
+      "rule": "The planet cannot be Rahu or Ketu. Its sign aspect must reach the ascendant, and it must also either rule the Moon's sign and sign-aspect the Moon (the Moon itself does not qualify by ruling its own sign), or, when the ascendant's degree is known, sign-aspect the navamsa ascendant from its own navamsa or the drekkana ascendant from its own drekkana. Without that degree, only the Moon's-lord qualification can succeed. The planet occupies a fixed sign (Taurus, Leo, Scorpio, or Aquarius) or a dual sign (Gemini, Virgo, Sagittarius, or Pisces). Exactly two of the 2nd, 4th, and 11th from it must each hold a planet other than Rahu or Ketu, with the blocking sign — the 12th, the 10th, or the 3rd — empty or holding strictly fewer such planets. An equal count blocks that place. Support from the 3rd, or from the 5th and 9th, does not count. Rahu and Ketu never count as occupants. From an even sign the same count is also taken backward. Sign aspect means a movable sign (Aries, Cancer, Libra, or Capricorn) looks at every fixed sign except the one beside it, a fixed sign (Taurus, Leo, Scorpio, or Aquarius) looks at every movable sign except the one beside it, and a dual sign (Gemini, Virgo, Sagittarius, or Pisces) looks at the other dual signs. Three such supports are Poornargala instead. A dual sign with one support is Ardhargala instead. A movable sign with two supports is not this name.",
       "aliases": [
         "Tripadargala",
         "Tripadargala Rajayoga"
@@ -6035,8 +6054,10 @@
       ],
       "sources": [
         {
-          "text": "Jaimini Sutras",
-          "chapter": "1"
+          "text": "Krishna Mishra, Phalaratnamala, as reproduced by Iranganti Rangacharya",
+          "work": "Argala Application 2",
+          "url": "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
+          "note": "Rangacharya prints two Sanskrit stanzas attributed to Krishna Mishra and the criteria for Ardhargala, Tripadargala, and Poornargala, including promotion when more supports form. This is not an independent Phalaratnamala manuscript and not a Jaimini sutra."
         }
       ],
       "nadi_attribution": null,
@@ -6055,29 +6076,30 @@
         "Gives concrete results primarily during the daśā/antardaśā of the yoga-forming planets and the houses/lords they activate; supportive transits can trigger events."
       ],
       "engine_check": "_check_tripadargala",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "rule_options": [
         "school=legacy: any planet in a fixed sign with some planet in each of the 2nd, 4th, and 11th from it.",
         "min_order, reverse_even only/never, strict_vacant=True, rahu_spoils=False are parameter switches; check_library passes none of them."
       ],
       "engine_sources": [
-        "Rangacharya, Lessons in Jaimini Astrology lesson 4 (modern, non-Arsha)",
-        "Docstring: earlier legacy rule is b797f46 and unsourced"
+        "Iranganti Rangacharya, Argala Application 2, citing Krishna Mishra"
       ],
       "engine_gaps": [
-        "_argala_formed: the 'weaker' virodha branch is not modelled; equal occupant counts do not leave the primary argala unobstructed."
+        "school='legacy' keeps the earlier unsourced count and does not promote.",
+        "Padargala from the 5th and 9th stays a separate combination.",
+        "The weaker-obstruction branch is still not modelled. An equal count blocks that support."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "Rangacharya defines a Yogada in fixed sign with two qualifying Argala occupancy positions, citing Krishna Miśra’s Phalaratnamālā; source is modern authored exposition pending edition check.",
-        "recommended_action": "Later-school option with careful occupancy/obstruction algorithm.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "published exposition reproduces the attributed stanzas and the grade rules",
+        "source_assessment": "Rangacharya reproduces stanzas attributed to Krishna Mishra and states this grade: exactly two supports in a fixed sign, or promotion from a dual sign.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/",
-          "https://saptarishisshop.com/lessons-in-jaimini-astrology-4-by-iranganti-rangacharya/"
+          "https://saptarishisastrology.com/argala-application-2-by-iranganti-rangacharya/"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Provenance is Krishna Mishra via Rangacharya, not a Jaimini sutra.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Tripadargala Rajayoga ('Three-Quarter Argala') is a Jaimini Argala yoga from JUS 1.1.5-10. **Formation Logic**: (1) Identify the **Yogada** planet (planet aspecting both Janma Lagna and Ghatika/Hora Lagna). (2) The Yogada is in a **Fixed Sign** (Taurus, Leo, Scorpio, Aquarius). (3) Planets occupy **TWO out of THREE** primary Argala positions (2nd, 4th, 11th from Yogada) without full obstruction. **Quantification**: 'Tripada' means three-footed or three-quarters. One support pillar is missing. **Effects per JUS**: High status with one element lacking (e.g., power without liquid wealth, or wealth without emotional support); success in most but not all areas; requires attention to the missing pillar. **Obstruction Rules**: 12th blocks 2nd, 10th blocks 4th, 3rd blocks 11th - if obstructing house is stronger than Argala house, that pillar fails. **Context**: Middle tier in hierarchy - stronger than Ardhargala, weaker than Poornargala."
     },
@@ -6706,21 +6728,27 @@
       "name": "Guru-Chandra Yoga",
       "category": "Named",
       "system": "Nadi",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Guru-Chandra names the teacher and the mind together, merit showing in the present life. The chart then includes it when Jupiter and the Moon share a sign, or the Moon stands in the 5th or the 9th counted from Jupiter. The traditional reading is an ethical nature, skill in practical and financial affairs, and prosperity that comes without a constant struggle. An opposition, or a 4th or 10th between them, is not enough.",
+      "description": "Guru-Chandra names the teacher and the mind together, merit showing in the present life. The chart includes it when Jupiter and the Moon share a sign, or the Moon stands in the 5th or the 9th counted from Jupiter. The traditional reading is an ethical nature, skill in practical and financial affairs, and prosperity that comes without a constant struggle. An opposition, or a 4th or 10th between them, is not enough.",
       "rule": "Jupiter and the Moon are in the same sign, or the Moon counted from Jupiter falls in the 5th or the 9th. An opposition, or a 4th or 10th house between them, is not enough.",
       "aliases": [
         "Guru Chandri",
         "Jupiter-Moon Yoga",
         "Guru-Chandri Yoga"
       ],
-      "nadi_attribution": {
-        "sage": "Bhrigu",
-        "tradition": "Bhrigu Nandi Nadi"
-      },
+      "nadi_attribution": null,
       "sources": [
         {
-          "text": "Bhrigu Nandi Nadi",
-          "chapter": "Part II: Two Planet Combinations"
+          "text": "R. G. Rao, Core of Nadi Astrology",
+          "page": "49",
+          "url": "https://pdfcoffee.com/core-of-nadi-astrology-pdf-pdf-free.html",
+          "note": "Names Guru-Chandra Yoga. The printed example places the Moon in Taurus and Jupiter in Virgo."
+        },
+        {
+          "text": "Devi and Kalaivani",
+          "year": 2022,
+          "page": "28",
+          "url": "https://ijerme.crystalpen.in/uploads/67e627a5090d4_246.pdf",
+          "note": "Defines the yoga as Jupiter and the Moon in conjunction or in a fifth or ninth relationship. A waxing Moon is a result note, not a formation requirement."
         }
       ],
       "cancellation_rules": [],
@@ -6730,23 +6758,27 @@
       ],
       "strength_conditions": [],
       "engine_check": "_check_guru_chandra",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_sources": [
-        "Bhrigu Nandi Nadi (docstring: no classical verse verified)"
+        "R. G. Rao, Core of Nadi Astrology, p. 49",
+        "Devi and Kalaivani (2022), p. 28"
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "M",
-        "evidence_label": "source exists for related/differently named yoga, but rule/source mismatch or category error",
-        "source_assessment": "Jupiter–Moon association is relevant to well-known Gajakeśarī rules but database BNN name plus broad conjunction/trikona conditions lack an exact original passage.",
-        "recommended_action": "Avoid duplicate/overbroad BNN formulation without source; distinguish Gajakeśarī.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored book supports the formation; a later paper states the same test",
+        "source_assessment": "R. G. Rao names Guru-Chandra Yoga, and the 2022 paper defines Jupiter and the Moon in conjunction or in a 5th/9th relationship. Not Gaja-Kesari.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://vedicpupil.in/library/books/brihat-parashara-hora-shastra/chapter-36"
+          "https://pdfcoffee.com/core-of-nadi-astrology-pdf-pdf-free.html",
+          "https://ijerme.crystalpen.in/uploads/67e627a5090d4_246.pdf"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Guru-Chandri Yoga (Jupiter-Moon) is a prosperity yoga from Bhrigu Nadi indicating past-life merit manifesting as current success. **Formation Logic**: **Jupiter** (Guru/Jiva) and **Moon** (Chandra/Mind) in **conjunction** (same sign) or in **Lagna/Trikona (1/5/9 houses)**. **Planetary Mechanics**: Jupiter represents accumulated merit (Punya); Moon represents the mind and emotional wealth. Their union brings past-life blessings into present consciousness. **Effects per Bhrigu Nandi Nadi**: Fair and ethical disposition; skilled in business and finance; natural prosperity without excessive effort; good judgment in practical matters; emotional wealth and contentment; favored by fortune. **Exception (Shadowed Yoga)**: If afflicted by Saturn OR Rahu conjunction/aspect, becomes a 'Shadowed Yoga' - prosperity marred by unresolved past karma, health issues, or secret troubles despite apparent success. **Strength Conditions**: Moon should be waxing (Shukla Paksha) for best results; Jupiter not combust.",
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_gaps": []
     },
     {
       "name": "Kantaka Yoga (Nadi)",
@@ -7104,40 +7136,46 @@
       "name": "Ashta Lakshmi Yoga",
       "category": "Dhana",
       "system": "Suka Nadi",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Ashta Lakshmi names eight forms of prosperity, including wealth, grain, courage, and children, and either pattern is enough. In the first, the lord of the 4th and the lord of the 9th are both in the ascendant, the Moon is in the 7th, and Jupiter or Venus casts a planetary aspect on the ascendant, unless that aspecting planet is itself the lord of the 4th or the 9th. In the second, Rahu is in the 6th while Jupiter is in an angle (the 1st, 4th, 7th, or 10th). Sitting in the ascendant is not that aspect, and Jupiter's debilitation does not keep the second pattern out.",
-      "rule": "One of two patterns is enough. In the first, the lord of the 4th and the lord of the 9th are both in the ascendant, the Moon is in the 7th, and Jupiter or Venus casts a planetary aspect on the ascendant, unless that aspecting planet is itself the lord of the 4th or the 9th. Sitting in the ascendant is not that aspect. In the second, Rahu is in the 6th and Jupiter is in the 1st, 4th, 7th, or 10th. Jupiter's debilitation does not keep the second pattern out.",
+      "description": "Ashta Lakshmi names eight forms of prosperity, including wealth, grain, courage, and children. The chart includes it when Rahu is in the 6th and Jupiter is in an angle and is strong. The angles are the 1st, the 4th, the 7th, and the 10th.",
+      "rule": "Rahu is in the 6th. Jupiter is in the 1st, the 4th, the 7th, or the 10th, and Jupiter is strong. Jupiter in an angle without strength does not form it. The lords of the 4th and the 9th in the ascendant, with the Moon in the 7th, do not form it.",
       "aliases": [],
       "sources": [
         {
-          "text": "Suka Jataka",
-          "chapter": "Wealth Yogas"
+          "text": "Doctrines of Suka Nadi—Retold",
+          "author": "R. Santhanam",
+          "year": 1984,
+          "publisher": "Ranjan Publications",
+          "chapter": "4",
+          "rule": "121 note",
+          "url": "https://ashramsofindia.com/wp-content/uploads/2026/02/Doctrines-of-Suka-Nadi-Retold.pdf",
+          "note": "Published secondary retelling, not Suka Jataka. The note on rule 121 names Rahu in the 6th with Jupiter strongly placed in an angle. Rule 121 also names strong 4th and 9th lords in Devalokamsa, with Mars and the 3rd lord dignified. That branch is not evaluated. Rule 120 is a different wealth combination and does not carry this name."
         }
       ],
       "recorded_rule": "(Lords of 4th and 9th join in Ascendant aspected by Jupiter/Venus AND Moon in 7th) OR (Rahu in 6th with Jupiter in a Kendra).",
       "cancellation_rules": [],
-      "strength_conditions": [],
-      "engine_check": "_check_ashta_lakshmi",
-      "evaluation": "not evaluated (no primary source)",
-      "rule_options": [
-        "yoga_options ashta_lakshmi_jupiter_not_debilitated=True: variant (b) fails when Jupiter is debilitated. Docstring says this check is not in the DB rule."
+      "strength_conditions": [
+        "Jupiter is strong."
       ],
+      "engine_check": "_check_ashta_lakshmi",
+      "evaluation": "evaluated",
+      "rule_options": [],
       "engine_sources": [
-        "DB rule (Suka Jataka - text not found)"
+        "R. Santhanam, Doctrines of Suka Nadi—Retold (1984), rule 121 note"
       ],
       "engine_gaps": [
-        "In variant (a), Jupiter or Venus is ignored as the aspector when that planet is the 4th or 9th lord. Sitting in the lagna is not treated as an aspect."
+        "Rule 121's Devalokamsa branch is not implemented. The engine has no Devalokamsa table, and none is invented. Only the Rahu-in-6th and strong-angular-Jupiter note is evaluated."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "M",
-        "evidence_label": "source exists for related/differently named yoga, but rule/source mismatch or category error",
-        "source_assessment": "Circulating BNN list gives Jupiter or Venus + Saturn + Rahu, NOT either of the database’s supplied alternatives.",
-        "recommended_action": "Do not enable DB formulas as a BNN rule; identify exact Śuka source, or add correctly attributed later alternative.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "published secondary retelling supports the Rahu and Jupiter branch",
+        "source_assessment": "Santhanam's note on rule 121 names Rahu in the 6th with a strong angular Jupiter as Ashta Lakshmi. The Devalokamsa branch of rule 121 is identified and not evaluated. Rule 120 is excluded from this name.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
-          "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+          "https://ashramsofindia.com/wp-content/uploads/2026/02/Doctrines-of-Suka-Nadi-Retold.pdf"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Branch limited to the published Rahu and Jupiter note.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Yields eight types of prosperity (wealth, grains, courage, progeny, etc.).",
       "recorded_cancellation_rules": [],
@@ -8091,36 +8129,43 @@
     {
       "name": "Gurumangala Yoga",
       "category": "Raja/Wisdom",
-      "system": "Brihaspati Hora",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Gurumangala names an auspicious bond of Jupiter and Mars, wisdom with force. When such combinations are requested, the chart includes it if both are present and share a sign or, if they do not, each casts a planetary aspect on the other. The traditional reading is aggressive wisdom, logic joined to force, and the strength said to establish duty. If either planet is missing, the combination is absent.",
-      "rule": "Jupiter and Mars are both present and occupy the same sign or, if not, each casts a planetary aspect on the other.",
+      "system": "Narasimha Rao",
+      "description": "Gurumangala names Jupiter and Mars joined in counsel and force. The chart includes it when they share a sign or stand opposite one another, so each is in the 7th sign from the other. The traditional reading is courage joined to judgment. Mars's 4th and 8th aspects do not form it, and Jupiter's 5th and 9th aspects do not form it. If either planet is missing, the combination is absent.",
+      "rule": "Jupiter and Mars are both in the chart. They occupy the same sign, or they occupy opposite signs. Any other aspect between them is not enough. If either planet is missing, the combination is absent.",
       "aliases": [],
       "sources": [
         {
-          "text": "Brihaspati Hora",
-          "chapter": "Planetary Combinations"
+          "text": "P. V. R. Narasimha Rao, Vedic Astrology: An Integrated Approach",
+          "year": 2000,
+          "chapter": "11.6",
+          "url": "https://studylib.net/doc/28263579/vedic-astro-textbook",
+          "note": "Modern published definition. Not Brihaspati Hora and not an ancient verse."
         }
       ],
       "recorded_rule": "Conjunction of Jupiter and Mars.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_gurumangala",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "L",
-        "evidence_label": "later tradition/list/commentary attested; not validated primary verse",
-        "source_assessment": "A BNN teaching list contains Jupiter + Mars as guru-maṅgala yoga; no primary Bṛhaspati Horā verse verified.",
-        "recommended_action": "Later-school option, not verified ancient attribution.",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored later book supports the exact formation (not an ancient verse)",
+        "source_assessment": "Section 11.6 defines Guru-Mangala Yoga when Jupiter and Mars share a sign or stand seventh from one another.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://www.scribd.com/document/434171967/Bnn-Yoga-List",
-          "https://books.google.com/books/about/Bhrigu_Nandi_Nadi.html?id=0pmtQwAACAAJ"
+          "https://studylib.net/doc/28263579/vedic-astro-textbook"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Not Brihaspati Hora.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Aggressive wisdom or logic with force. Necessary for establishing Dharma.",
       "recorded_cancellation_rules": [],
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_sources": [
+        "P. V. R. Narasimha Rao, Vedic Astrology: An Integrated Approach (2000), section 11.6"
+      ],
+      "engine_gaps": []
     },
     {
       "name": "Kaal Sarp Yoga",
@@ -8199,37 +8244,44 @@
       "recorded_strength_conditions": []
     },
     {
-      "name": "Dharma-Karma Yoga (Kashyapa)",
+      "name": "Dharma-Karma Yoga",
       "category": "Functional/Nadi",
-      "system": "Kashyapa Hora",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Dharma-Karma names duty joined to work. When such combinations are requested, the chart includes it if Saturn and Jupiter are both present and occupy the same sign. The traditional reading is a profession carried with wisdom, following a prominent person, and success that comes after delay. An aspect between them, without that shared sign, is not enough.",
+      "system": "Nadi",
+      "description": "Dharma-Karma names duty joined to work. The chart includes it when Saturn and Jupiter occupy the same sign. The traditional reading is a profession carried with wisdom and success that comes after delay. An aspect between them, without that shared sign, is not enough.",
       "rule": "Saturn and Jupiter are both in the chart and occupy the same sign. An aspect between them, without that shared sign, is not enough. If either planet is missing, the combination is absent.",
-      "aliases": [],
+      "aliases": [
+        "Dharma-Karma Yoga (Kashyapa)"
+      ],
       "sources": [
         {
-          "text": "Kashyapa Hora",
-          "chapter": "Planetary Pairs"
+          "text": "R. G. Rao, Core of Nadi Astrology",
+          "pages": "47, 124-125",
+          "url": "https://pdfcoffee.com/core-of-nadi-astrology-pdf-pdf-free.html",
+          "note": "Calls Saturn with Jupiter Dharma-Karma Yoga. Conjunction is the recurring element. Not a Kashyapa Hora rule. The opposition claimed for a separate Bhrigu entry is not part of this combination."
         }
       ],
       "recorded_rule": "Saturn and Jupiter planetary pair.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_kashyapa_dharma_karma",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_sources": [
-        "Kashyapa"
+        "R. G. Rao, Core of Nadi Astrology, pp. 47 and 124-125"
       ],
       "engine_gaps": [
-        "Not dispatched by verify_chart unless yoga_options['allow_unsourced_rules'] is true (lowercase name is in UNSOURCED_RULES)."
+        "Moderate confidence: the printed pages name the conjunction. The old Kashyapa attribution is withdrawn."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "U",
-        "evidence_label": "no independently located exact original rule within research",
-        "source_assessment": "Saturn–Jupiter pair ascribed to Kāśyapa Horā without a citable original passage.",
-        "recommended_action": "Keep excluded.",
-        "urls": [],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "authored book supports the conjunction; confidence in the printed name is moderate",
+        "source_assessment": "R. G. Rao calls Saturn conjunct Jupiter Dharma-Karma Yoga. Opposition is not authenticated for this name and stays on the excluded Bhrigu entry.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
+        "urls": [
+          "https://pdfcoffee.com/core-of-nadi-astrology-pdf-pdf-free.html"
+        ],
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. The Kashyapa attribution is removed. Opposition stays excluded.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Combining profession with wisdom. Native follows a prominent person; success comes after delay.",
       "recorded_cancellation_rules": [],
@@ -9036,42 +9088,47 @@
     {
       "name": "Shakra Yoga",
       "category": "Raja",
-      "system": "Parashara",
-      "description": "A standard chart leaves this combination out. It is included only when combinations without a settled classical source are requested. Shakra names royal standing. The chart includes it when Venus occupies the 9th sign counted from the Moon and Jupiter occupies the 4th sign counted from Venus. The traditional reading is wealth, learning, the respect of rulers, authority, and royal luxury. If the Moon or Venus is missing the combination is absent, and if Jupiter is missing the count from Venus fails.",
-      "rule": "The Moon and Venus are in the chart. Venus occupies the 9th sign counted from the Moon. Jupiter occupies the 4th sign counted from Venus. If the Moon or Venus is missing, the combination is absent. If Jupiter is missing, the count from Venus fails.",
+      "system": "Bhrigu Yogavali",
+      "description": "Shakra names a royal combination for Gemini rising. The chart includes it when the Sun is in Aries, Jupiter is in Cancer, and Venus and Mercury are both in Pisces. The traditional reading is wealth, learning, and the respect of rulers.",
+      "rule": "The ascendant is Gemini. The Sun is in Aries, which is the 11th. Jupiter is in Cancer, which is the 2nd. Venus and Mercury are both in Pisces, which is the 10th. All four planets are required. The Moon's position is not part of this combination.",
       "aliases": [
         "Crown Yoga"
       ],
       "sources": [
         {
-          "system": "Parashara",
-          "text": "Classical",
-          "chapter": "Raja Yogas"
+          "text": "Bhrigu Yogavali",
+          "part": "1",
+          "verse": "186",
+          "url": "https://pdfcoffee.com/bhrighu-yogavali-pdf-free.html",
+          "note": "Inspected translation of verse 186 places Venus and Mercury in the 10th. Another transcription omits Mercury. This record follows the inspected translation. Not Indra Yoga, and not the retired Moon, Venus, and Jupiter count."
         }
       ],
       "recorded_rule": "Venus in 9th from Moon AND Jupiter in 4th from Venus.",
       "cancellation_rules": [],
       "strength_conditions": [],
       "engine_check": "_check_shakra_yoga",
-      "evaluation": "not evaluated (no primary source)",
+      "evaluation": "evaluated",
       "engine_gaps": [
-        "Not dispatched by verify_chart unless yoga_options['allow_unsourced_rules'] is true (lowercase name is in UNSOURCED_RULES).",
-        "Docstring: unverified rule kept."
+        "Edition variant: one transcription includes Mercury in the 10th and another does not. The checker requires Mercury."
       ],
       "source_audit": {
-        "date": "2026-10-24",
-        "evidence_class": "U",
-        "evidence_label": "no independently located exact original rule within research",
-        "source_assessment": "No exact classical text identified for Venus 9th from Moon and Jupiter 4th from Venus; name Shakra/Indra can produce false search matches.",
-        "recommended_action": "Keep excluded; do not conflate with Raman Indra Yoga #64 (5L–11L exchange + Moon 5th).",
+        "date": "2026-10-26",
+        "evidence_class": "B",
+        "evidence_label": "printed verse witness; an edition differs on Mercury",
+        "source_assessment": "The inspected translation of verse 186 is Gemini rising, the Sun in Aries, Jupiter in Cancer, and Venus and Mercury in the 10th. The previous Moon-Venus-Jupiter formula is replaced.",
+        "recommended_action": "Enabled. The checker matches the cited witness.",
         "urls": [
-          "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
+          "https://pdfcoffee.com/bhrighu-yogavali-pdf-free.html"
         ],
-        "engine_decision": "remain in UNSOURCED_RULES. The checker stays off unless allow_unsourced_rules is true. Do not enable from this citation alone."
+        "engine_decision": "Enabled after the checker was aligned with the cited published witness. Not a claim that the witness is an ancient primary text. Mercury in the 10th is required. Not Indra Yoga.",
+        "verification_status": "verified_secondary"
       },
       "recorded_description": "Shakra Yoga confers royal status. **Formation Logic**: Venus in 9th from Moon AND Jupiter in 4th from Venus. **Effects**: The native is wealthy, learned, and respected by kings; commands authority; enjoys luxuries comparable to Indra (Shakra). **Context**: Strong lunar-relative placement of the two Gurus (Venus and Jupiter).",
       "recorded_cancellation_rules": [],
-      "recorded_strength_conditions": []
+      "recorded_strength_conditions": [],
+      "engine_sources": [
+        "Bhrigu Yogavali Part 1, verse 186"
+      ]
     },
     {
       "name": "Vishwa Yoga",

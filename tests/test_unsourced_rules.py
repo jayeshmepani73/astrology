@@ -12,10 +12,26 @@ DB = str(
 
 
 def test_unsourced_list():
-    assert len(eng.UNSOURCED_RULES) == 45
+    assert len(eng.UNSOURCED_RULES) == 34
     for n in ("kaal sarp yoga", "shrapit yoga"):
         assert n in eng.UNSOURCED_RULES
     assert "trimurti yoga" not in eng.UNSOURCED_RULES
+    for closed in (
+        "guru-chandra yoga",
+        "gurumangala yoga",
+        "dharma-karma yoga",
+        "dharma-karma yoga (kashyapa)",
+        "jaimini rajayoga (ak-amk)",
+        "jaimini rajayoga (ak-dk)",
+        "jaimini rajayoga (amk-pk)",
+        "ashta lakshmi yoga",
+        "ardhargala",
+        "tripadargala",
+        "poornargala",
+        "shakra yoga",
+    ):
+        assert closed not in eng.UNSOURCED_RULES
+    assert "jivatma yoga" in eng.UNSOURCED_RULES
 
 
 def _run(opts=None):

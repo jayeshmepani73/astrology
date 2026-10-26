@@ -5,10 +5,17 @@ from tests.test_raja_yogas_branches import V, ctx
 
 
 def test_shakra():
-    assert V._check_shakra_yoga(ctx(0, {"Moon": 0, "Venus": 8, "Jupiter": 11}))
-    assert not V._check_shakra_yoga(ctx(0, {"Moon": 0, "Venus": 8, "Jupiter": 10}))
-    assert not V._check_shakra_yoga(ctx(0, {"Moon": 0, "Venus": 7, "Jupiter": 10}))
-    assert not V._check_shakra_yoga(ctx(0, {"Venus": 8}))
+    formed = {
+        "Sun": 0,
+        "Jupiter": 3,
+        "Venus": 11,
+        "Mercury": 11,
+        "Moon": 0,
+    }
+    assert V._check_shakra_yoga(ctx(2, formed))
+    assert not V._check_shakra_yoga(ctx(0, {"Moon": 0, "Venus": 8, "Jupiter": 11}))
+    assert not V._check_shakra_yoga(ctx(2, dict(formed, Mercury=0)))
+    assert not V._check_shakra_yoga(ctx(0, formed))
 
 
 def test_narayana_angular():
