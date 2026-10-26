@@ -1,4 +1,5 @@
 """Name numbers for the configured native (config.NAME)."""
+
 from astrology.horoscope.horoscope import get_favourable_points
 
 
@@ -12,6 +13,7 @@ def _nums(name):
                 if k.startswith("Name_Number"):
                     out[k] = v
                 walk(v)
+
     walk(r)
     return out
 

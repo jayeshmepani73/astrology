@@ -1,15 +1,21 @@
 # Pass 2 patches (run AFTER apply.py). Batch G audit.
 import re
-P="/workspace/audit_G/repo/astrology/yogas/engine.py"
-src=open(P).read()
+
+P = "/workspace/audit_G/repo/astrology/yogas/engine.py"
+src = open(P).read()
+
+
 def replace(name, body):
     global src
-    ms=list(re.finditer(r"\n    def %s\(self, ctx\):\n"%name, src)); assert ms, name
-    m=ms[-1]; n=re.search(r"\n    def \w+\(", src[m.end():])
-    end=m.end()+n.start() if n else len(src)
-    src=src[:m.start()]+"\n"+body.rstrip()+"\n"+src[end:]
+    ms = list(re.finditer(rf"\n    def {name}\(self, ctx\):\n", src))
+    assert ms, name
+    m = ms[-1]
+    n = re.search(r"\n    def \w+\(", src[m.end() :])
+    end = m.end() + n.start() if n else len(src)
+    src = src[: m.start()] + "\n" + body.rstrip() + "\n" + src[end:]
 
-HELP='''
+
+HELP = '''
 from astrology.constants import SIGN_LORDS  # noqa: E402
 from astrology.utils import get_rashi_aspects  # noqa: E402
 # ---- BPHS 27 sthana bala (textual strength) ---------------------------------
@@ -106,18 +112,23 @@ def _gh_arudha_sign(ctx, house, co_lord_mode="primary"):
         ar = (h_sign + 3) % 12
     return ar
 '''
-src=src.replace("\n\nclass YogaVerifier", HELP+"\n\nclass YogaVerifier",1)
+src = src.replace("\n\nclass YogaVerifier", HELP + "\n\nclass YogaVerifier", 1)
 
 # GH 21 -> textual sthana bala
-old='''        if h in (1, 4, 7, 10) and get_planet_dignity(p, pl[p]) in ("Exalted", "Own", "Own Sign", "Moolatrikona"):'''
+old = """        if h in (1, 4, 7, 10) and get_planet_dignity(p, pl[p]) in ("Exalted", "Own", "Own Sign", "Moolatrikona"):"""
 assert old in src
-src=src.replace('''    # GH 21: one of Jup/Ven/Mer in kendra with sthana-bala.  Proxy for
-    # sthana-bala = Exalted/Own/Moolatrikona dignity (text gives no metric).''','''    # GH 21: one of Jup/Ven/Mer in kendra "with sthana bala".  Metric per
+src = src.replace(
+    """    # GH 21: one of Jup/Ven/Mer in kendra with sthana-bala.  Proxy for
+    # sthana-bala = Exalted/Own/Moolatrikona dignity (text gives no metric).""",
+    """    # GH 21: one of Jup/Ven/Mer in kendra "with sthana bala".  Metric per
     # BPHS 27.34-35 (default); ctx["strength_mode"]="dignity_proxy" = labelled
-    # approximation.''')
-src=src.replace(old,'''        if h in (1, 4, 7, 10) and _gh_is_strong(ctx, p):''')
+    # approximation.""",
+)
+src = src.replace(old, """        if h in (1, 4, 7, 10) and _gh_is_strong(ctx, p):""")
 
-replace("_check_upapada", '''    def _check_upapada(self, ctx):
+replace(
+    "_check_upapada",
+    '''    def _check_upapada(self, ctx):
         """Upapada Yoga (Jaimini).
 
         UL = pada of the 12th (Jaimini US 1.4.1), computed per BPHS 29.1-5
@@ -155,9 +166,12 @@ replace("_check_upapada", '''    def _check_upapada(self, ctx):
             "malefic_affliction": mal_aff,
             "benefic_protection": protect,
             "note": "UL per BPHS 29.1-5; JS 1.4.2 affliction cancelled by JS 1.4.3 when benefic_protection.",
-        }''')
+        }''',
+)
 
-replace("_check_saraswati_nadi", '''    def _check_saraswati_nadi(self, ctx):
+replace(
+    "_check_saraswati_nadi",
+    '''    def _check_saraswati_nadi(self, ctx):
         """Saraswati Yoga - Phaladeepika 6.26 (V. Subrahmanya Sastri 1950).
 
         (1) Venus, Jupiter and Mercury EACH in a kendra, trikona or the 2nd; AND
@@ -187,9 +201,12 @@ replace("_check_saraswati_nadi", '''    def _check_saraswati_nadi(self, ctx):
             "is_formed": True,
             "strength_mode": ctx.get("strength_mode", STRENGTH_MODE),
             "note": "Phaladeepika 6.26.",
-        }''')
+        }''',
+)
 
-replace("_check_pushkala_bharadvaja", '''    def _check_pushkala_bharadvaja(self, ctx):
+replace(
+    "_check_pushkala_bharadvaja",
+    '''    def _check_pushkala_bharadvaja(self, ctx):
         """Pushkala Yoga.  Bharadvaja Hora text: searched, not found.
         Default = Phaladeepika 6.19 (Sastri tr.):
           (1) lord of Moon-sign conjoined with lagna lord; AND
@@ -253,9 +270,12 @@ replace("_check_pushkala_bharadvaja", '''    def _check_pushkala_bharadvaja(self
         if not strong_in_lagna and reading != "raman_optional":
             return False
         return {"is_formed": True, "reading": "Raman 300 #26", "dispositor": disp,
-                "strong_in_lagna": strong_in_lagna}''')
+                "strong_in_lagna": strong_in_lagna}''',
+)
 
-replace("_check_garga_raja_sun9_leo", '''    def _check_garga_raja_sun9_leo(self, ctx):
+replace(
+    "_check_garga_raja_sun9_leo",
+    '''    def _check_garga_raja_sun9_leo(self, ctx):
         """Garga Hora 27 (Santhanam): Sun in Leo in the 9th (=> Sagittarius
         lagna) kills co-born; IF one survives, the native becomes a king.
         So the royal result is CONDITIONAL.  The unconditional Sun-in-Leo
@@ -272,28 +292,39 @@ replace("_check_garga_raja_sun9_leo", '''    def _check_garga_raja_sun9_leo(self
             "arishta": "GH 27: co-born die",
             "condition": "royal result only if a co-born survives",
             "note": "GH 27; see GH 54(a) (Sun in Leo in 10th) for rajayoga.",
-        }''')
+        }''',
+)
 
 # 0-degree / missing-planet truthiness bugs
-METHODS=["_check_vishesha_raja_garga","_check_garga_mula_raja","_check_kashyapa_dhana",
-         "_check_dharma_karma_saptarishi","_check_suki_nadi","_check_garga_sun_9th_leo_new"]
-VARS="rahu|sat|mer|jup|ven|mon|mar|sun|saturn|venus|moon|mars|jupiter|mercury"
+METHODS = [
+    "_check_vishesha_raja_garga",
+    "_check_garga_mula_raja",
+    "_check_kashyapa_dhana",
+    "_check_dharma_karma_saptarishi",
+    "_check_suki_nadi",
+    "_check_garga_sun_9th_leo_new",
+]
+VARS = "rahu|sat|mer|jup|ven|mon|mar|sun|saturn|venus|moon|mars|jupiter|mercury"
 for name in METHODS:
-    m=list(re.finditer(r"\n    def %s\(self, ctx\):\n"%name, src))[-1]
-    n=re.search(r"\n    def \w+\(", src[m.end():]); end=m.end()+n.start()
-    body=src[m.start():end]
-    body=re.sub(r"\bnot (%s)\b(?!\()"%VARS, r"\1 is None", body)
-    body=re.sub(r"\bif (%s) and\b"%VARS, r"if \1 is not None and", body)
-    src=src[:m.start()]+body+src[end:]
-old='''        l11 = get_house_lord(11, ctx["asc_sign"])
+    m = list(re.finditer(rf"\n    def {name}\(self, ctx\):\n", src))[-1]
+    n = re.search(r"\n    def \w+\(", src[m.end() :])
+    end = m.end() + n.start()
+    body = src[m.start() : end]
+    body = re.sub(rf"\bnot ({VARS})\b(?!\()", r"\1 is None", body)
+    body = re.sub(rf"\bif ({VARS}) and\b", r"if \1 is not None and", body)
+    src = src[: m.start()] + body + src[end:]
+old = """        l11 = get_house_lord(11, ctx["asc_sign"])
         h = get_house_num_from_lagna(
             get_sign(ctx["planets"].get(l11, 0)), ctx["asc_sign"]
-        )'''
+        )"""
 assert old in src
-src=src.replace(old,'''        l11 = get_house_lord(11, ctx["asc_sign"])
+src = src.replace(
+    old,
+    """        l11 = get_house_lord(11, ctx["asc_sign"])
         if ctx["planets"].get(l11) is None:
             return False
         h = get_house_num_from_lagna(
             get_sign(ctx["planets"][l11]), ctx["asc_sign"]
-        )''')
-open(P,"w").write(src)
+        )""",
+)
+open(P, "w").write(src)

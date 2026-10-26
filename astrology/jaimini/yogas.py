@@ -13,7 +13,17 @@ def check_rashi_aspect(aspecting_sign, aspected_sign):
     return aspected_sign in get_rashi_aspects(aspecting_sign)
 
 
-_YOGADA_GRAHAS = ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu")
+_YOGADA_GRAHAS = (
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+)
 
 
 def calculate_yogada(planets, asc_lon, charts=None, special_lagnas=None):
@@ -48,7 +58,13 @@ def calculate_yogada(planets, asc_lon, charts=None, special_lagnas=None):
             continue
         s_p = int(lon / 30)
         lag = sees(s_p, s_asc)
-        if lag and s_hl is not None and s_gl is not None and sees(s_p, s_hl) and sees(s_p, s_gl):
+        if (
+            lag
+            and s_hl is not None
+            and s_gl is not None
+            and sees(s_p, s_hl)
+            and sees(s_p, s_gl)
+        ):
             yogadas.append({"planet": p, "type": "Lagna + HL + GL (Maha Yogada)"})
         else:
             if lag and s_hl is not None and sees(s_p, s_hl):
@@ -56,10 +72,22 @@ def calculate_yogada(planets, asc_lon, charts=None, special_lagnas=None):
             if lag and s_gl is not None and sees(s_p, s_gl):
                 yogadas.append({"planet": p, "type": "Lagna + GL"})
         if lag and sees(s_p, s_moon):
-            yogadas.append({"planet": p, "type": "Lagna + Moon (D1)",
-                            "moon_sign_lord": p == moon_lord})
+            yogadas.append(
+                {
+                    "planet": p,
+                    "type": "Lagna + Moon (D1)",
+                    "moon_sign_lord": p == moon_lord,
+                }
+            )
         for dn in ("D9", "D3"):
-            if charts and dn in charts and "Ascendant" in charts[dn] and charts[dn].get(p) is not None:
-                if lag and sees(int(charts[dn][p] / 30), int(charts[dn]["Ascendant"] / 30)):
+            if (
+                charts
+                and dn in charts
+                and "Ascendant" in charts[dn]
+                and charts[dn].get(p) is not None
+            ):
+                if lag and sees(
+                    int(charts[dn][p] / 30), int(charts[dn]["Ascendant"] / 30)
+                ):
                     yogadas.append({"planet": p, "type": f"Lagna(D1) + Lagna ({dn})"})
     return yogadas

@@ -1,5 +1,6 @@
 """BPHS 3.11: Mercury is benefic only when not joined with a malefic."""
-from astrology.yogas.engine import _mercury_benefic, _bf
+
+from astrology.yogas.engine import _bf, _mercury_benefic
 
 
 def _c(**pl):
@@ -24,12 +25,17 @@ def test_mercury_with_waning_moon_malefic():
 
 
 def test_old_behaviour_option():
-    c = {"planets": {"Mercury": 70.0, "Sun": 65.0}, "yoga_options": {"mercury_benefic_rule": "always"}}
+    c = {
+        "planets": {"Mercury": 70.0, "Sun": 65.0},
+        "yoga_options": {"mercury_benefic_rule": "always"},
+    }
     assert _mercury_benefic(c)
 
 
 def test_amala_drops_afflicted_mercury():
     from astrology.yogas.engine import YogaVerifier
+
     v = YogaVerifier.__new__(YogaVerifier)
     import inspect
+
     assert "_bf(ctx, NATURAL_BENEFICS)" in inspect.getsource(YogaVerifier._check_amala)

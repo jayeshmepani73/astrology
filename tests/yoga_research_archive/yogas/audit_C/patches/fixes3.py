@@ -1,16 +1,26 @@
 def f_uk(src, rm, s1):
-    src = s1(src, "    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False):",
-             "    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False,\n                              school=\"phaladeepika\"):")
-    src = s1(src, '''        lord = get_house_lord(l_house, asc)
+    src = s1(
+        src,
+        "    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False):",
+        '    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False,\n                              school="phaladeepika"):',
+    )
+    src = s1(
+        src,
+        """        lord = get_house_lord(l_house, asc)
         if not lord or lord not in pl:
             return False
-        if get_house_num_from_lagna(get_sign(pl[lord]), asc) not in (6, 8, 12):''', '''        lord = get_house_lord(l_house, asc)
+        if get_house_num_from_lagna(get_sign(pl[lord]), asc) not in (6, 8, 12):""",
+        """        lord = get_house_lord(l_house, asc)
         if not lord or lord not in pl:
             return False
         if school == "uttara_kalamrita":
             return self._check_viparita_uk(ctx, l_house)
-        if get_house_num_from_lagna(get_sign(pl[lord]), asc) not in (6, 8, 12):''')
-    src = s1(src, "    def _check_vipareeta_raja(self, l_house, ctx):", '''    def _check_viparita_uk(self, ctx, only_house=None):
+        if get_house_num_from_lagna(get_sign(pl[lord]), asc) not in (6, 8, 12):""",
+    )
+    src = s1(
+        src,
+        "    def _check_vipareeta_raja(self, l_house, ctx):",
+        '''    def _check_viparita_uk(self, ctx, only_house=None):
         """
         Viparita Rajayoga - Uttara Kalamrita 4.22 (P.S. Sastri tr., library copy):
         (i) L8 in 6/12, (ii) L6 in 8/12, (iii) L12 in 6/8 (own house excluded);
@@ -47,6 +57,9 @@ def f_uk(src, rm, s1):
             return True
         return False
 
-    def _check_vipareeta_raja(self, l_house, ctx):''')
+    def _check_vipareeta_raja(self, l_house, ctx):''',
+    )
     return src
+
+
 FIXES = [("C19_viparita_uttara_kalamrita_option", f_uk)]

@@ -1,5 +1,8 @@
 def f_vip_opt(src, rm, s1):
-    return rm(src, "_check_viparita_named", '''    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False):
+    return rm(
+        src,
+        "_check_viparita_named",
+        '''    def _check_viparita_named(self, l_house, ctx, require_malefic_on_bhava=False):
         """
         Harsha (6), Sarala (8), Vimala (12).
         Default: lord of the n-th house in 6/8/12 from Lagna
@@ -26,27 +29,52 @@ def f_vip_opt(src, rm, s1):
             if s == target or ((target - s) % 12) + 1 in get_graha_drishti_houses(m):
                 return True
         return False
-''')
+''',
+    )
+
 
 def f_neecha_opt(src, rm, s1):
-    src = s1(src, "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False):",
-             "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,\n                            include_self_in_kendra=False):")
-    src = s1(src, '''            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
-                return True''', '''            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+    src = s1(
+        src,
+        "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False):",
+        "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,\n                            include_self_in_kendra=False):",
+    )
+    src = s1(
+        src,
+        """            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
+                return True""",
+        """            if include_exalted_here_variant and in_kendra(exalts_here.get(s)):
                 return True
             if include_self_in_kendra and in_kendra(p):  # translator note to PD 7.26-30
-                return True''')
+                return True""",
+    )
     return src
+
 
 def f_kk_opt(src, rm, s1):
-    src = s1(src, "    def _check_kendra_kona_rajayoga(self, ctx):\n        \"\"\"\n        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).",
-             "    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=True):\n        \"\"\"\n        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).\n        Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);\n        use_placement=False keeps only exchange/conjunction/mutual aspect.")
-    src = s1(src, "        evil = {lords[h] for h in (6, 8, 12)}", "        evil = {lords[h] for h in evil_houses}")
-    src = s1(src, "                if ht in (4, 7, 10) or hk in (5, 9):", "                if use_placement and (ht in (4, 7, 10) or hk in (5, 9)):")
+    src = s1(
+        src,
+        '    def _check_kendra_kona_rajayoga(self, ctx):\n        """\n        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).',
+        '    def _check_kendra_kona_rajayoga(self, ctx, evil_houses=(6, 8, 12), use_placement=True):\n        """\n        Kendra-Kona Rajayoga - BPHS 34.11-13, 34.15 (Santhanam).\n        Options: evil_houses (34.15 scope unverified; (3,6,8,11,12) alt);\n        use_placement=False keeps only exchange/conjunction/mutual aspect.',
+    )
+    src = s1(
+        src,
+        "        evil = {lords[h] for h in (6, 8, 12)}",
+        "        evil = {lords[h] for h in evil_houses}",
+    )
+    src = s1(
+        src,
+        "                if ht in (4, 7, 10) or hk in (5, 9):",
+        "                if use_placement and (ht in (4, 7, 10) or hk in (5, 9)):",
+    )
     return src
 
+
 def f_rajalakshana(src, rm, s1):
-    return rm(src, "_check_rajalakshana", '''    def _check_rajalakshana(self, ctx, school="raman"):
+    return rm(
+        src,
+        "_check_rajalakshana",
+        '''    def _check_rajalakshana(self, ctx, school="raman"):
         """
         Rajalakshana (dead method: not dispatched).
         school="raman": Jupiter, Venus, Mercury and Moon all in Lagna/kendras
@@ -72,7 +100,9 @@ def f_rajalakshana(src, rm, s1):
             if all(occ(n, ben) and not occ(n, mal) for n in (2, 4, 5)):
                 return True
         return False
-''')
+''',
+    )
+
 
 FIXES = [
     ("C15_viparita_malefic_option", f_vip_opt),

@@ -1084,8 +1084,8 @@
     {
       "name": "Devendra Yoga",
       "category": "Named",
-      "rule": "The ascendant is Taurus, Leo, Scorpio, or Aquarius. The ascendant lord is in the 11th and the 11th lord is in the 1st. The 2nd lord is in the 10th and the 10th lord is in the 2nd. Dignity is not required.",
-      "description": "Devendra names a royal combination, read as the station of someone who rules others. The chart includes it when the ascendant is Taurus, Leo, Scorpio, or Aquarius, the ascendant lord has exchanged signs with the lord of the 11th, and the lord of the 2nd has exchanged signs with the lord of the 10th. The traditional reading ties the self, gains, wealth, and work together: a high reputation, command of resources, and a regal bearing. The lords do not have to be strong.",
+      "rule": "The ascendant is Taurus, Leo, Scorpio, or Aquarius. The ascendant lord is in the 11th and the 11th lord is in the 1st. The 2nd lord is in the 10th and the 10th lord is in the 2nd. Sign dignity does not satisfy the further condition that these lords be powerful. That condition stays unassessed until a strength total is supplied for each lord.",
+      "description": "Devendra names a royal combination, read as the station of someone who rules others. The chart includes the exchanges when the ascendant is Taurus, Leo, Scorpio, or Aquarius, the ascendant lord has exchanged signs with the lord of the 11th, and the lord of the 2nd has exchanged signs with the lord of the 10th. The traditional reading ties the self, gains, wealth, and work together: a high reputation, command of resources, and a regal bearing. The published remark also asks that these lords be powerful. Sign dignity is not that strength. Until a strength total is supplied for each lord, the exchanges are present and the powerful-lords condition stays unassessed.",
       "aliases": [],
       "system": "Raman",
       "sources": [
@@ -1096,11 +1096,13 @@
       ],
       "recorded_rule": "Fixed Lagna (Fixed Signs) AND Exchange between Lagna/11th Lords AND Exchange between 2nd/10th Lords.",
       "cancellation_rules": [],
-      "strength_conditions": [],
+      "strength_conditions": [
+        "The lords taking part in the two exchanges are powerful. Sign dignity is not that strength."
+      ],
       "engine_check": "_check_devendra",
       "evaluation": "evaluated",
       "rule_options": [
-        "devendra_require_strong=True also requires each of those four lords to be exalted, in moolatrikona, in own sign, or in a friendly sign."
+        "devendra_require_strong=True reports the yoga only when each distinct lord has a supplied strength total at or above the usual minimum. Sign dignity does not pass that test. Without a strength total the exchanges are still reported and the powerful-lords condition stays unassessed."
       ],
       "engine_sources": [
         "Raman 300 #55"
@@ -1111,11 +1113,11 @@
         "evidence_class": "B",
         "evidence_label": "independently located authored later book supports exact rule (not proof of ancient origin)",
         "source_assessment": "Exact fixed-Lagna plus double-exchange formula published as B. V. Raman, Three Hundred Important Combinations #55. Ancient BPHS provenance has not been established.",
-        "recommended_action": "Enabled. Strength is not required unless a later pass chooses to enforce Raman's commentary. Indra Yoga is not an alias. Raman combination 64 is the 5th-lord and 11th-lord exchange with the Moon in the 5th.",
+        "recommended_action": "Enabled. The exchanges are the structural formation. Full qualification needs a supplied strength total for each lord. Sign dignity is not that test. Indra Yoga is not an alias. Raman combination 64 is the 5th-lord and 11th-lord exchange with the Moon in the 5th.",
         "urls": [
           "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
         ],
-        "engine_decision": "Enabled. Checker matches Raman, Three Hundred Important Combinations, number 55. Strength stays optional and off. Not an alias of Indra Yoga (combination 64). Not established as an ancient BPHS yoga.",
+        "engine_decision": "Enabled. The exchanges match Raman, Three Hundred Important Combinations, number 55. A supplied strength total at the usual minimum marks the result fully qualified. With no total, the result stays provisional and the powerful-lords condition is unassessed. Sign dignity is not used as that strength. Not an alias of Indra Yoga (combination 64). Not established as an ancient BPHS yoga.",
         "verification_status": "verified_secondary"
       },
       "recorded_description": "Devendra Yoga is a superior Raja Yoga described in BPHS/various classics, named after the King of Gods (Indra). **Formation Logic**: It requires specific Parivartana (Exchange) combinations in a Fixed Lagna (Taurus/Leo/Scorpio/Aquarius): (1) Exchange between Lagna Lord and 11th Lord. (2) Exchange between 2nd Lord and 10th Lord. **Effects**: The native becomes a ruler of men, comparable to Indra; possesses immense wealth (2nd/11th connection); enjoys a high reputation; commands vast resources; is beautiful or attractive; and has a regal demeanor. It creates a powerful link between Self (1st), Gains (11th), Wealth (2nd), and Career (10th). **Context**: Indra is the deity of thunder, rain, and the heavens, symbolizing supreme sovereignty.",
@@ -9259,8 +9261,8 @@
       "name": "Brahma Yoga (Specific)",
       "category": "Raja/Wisdom",
       "system": "Raman",
-      "description": "Brahma names the creator, read as the power to shape knowledge. The chart includes it when Jupiter is in an angle counted from the sign of the 9th lord, Venus is in an angle counted from the sign of the 11th lord, and Mercury is in an angle counted from the sign of the ascendant lord or from the sign of the 10th lord. An angle here is the 1st, 4th, 7th, or 10th sign from that starting sign. The traditional reading is a creative station, long life, learning in the Vedas and the sciences, and high respect. If a lord used as the starting point is missing from the chart, that part does not hold.",
-      "rule": "Jupiter is in the 1st, 4th, 7th, or 10th counted from the sign of the 9th lord. Venus is in the 1st, 4th, 7th, or 10th counted from the sign of the 11th lord. Mercury is in the 1st, 4th, 7th, or 10th counted from the sign of the ascendant lord, or counted from the sign of the 10th lord. If a lord used as the starting point is missing from the chart, that part does not hold.",
+      "description": "Brahma names the creator, read as the power to shape knowledge. The chart includes it when Jupiter is in an angle counted from the sign of the 9th lord, Venus is in an angle counted from the sign of the 11th lord, and Mercury is in an angle counted from the sign of the ascendant lord or from the sign of the 10th lord. An angle here is the 1st, 4th, 7th, or 10th sign from that starting sign. A planet does not count as standing in an angle from its own sign. For Aries the 9th lord is Jupiter, and for Cancer the 9th lord is Jupiter and the 11th lord is Venus, so the full combination does not form in those charts. The same limit applies when Mercury would have to stand in an angle from Mercury. The traditional reading is a creative station, long life, learning in the Vedas and the sciences, and high respect. If a lord used as the starting point is missing from the chart, that part does not hold.",
+      "rule": "Jupiter is in the 1st, 4th, 7th, or 10th counted from the sign of the 9th lord. Venus is in the 1st, 4th, 7th, or 10th counted from the sign of the 11th lord. Mercury is in the 1st, 4th, 7th, or 10th counted from the sign of the ascendant lord, or counted from the sign of the 10th lord. A planet does not count as standing in an angle from its own sign. If Jupiter is the 9th lord, or Venus is the 11th lord, or Mercury is both the ascendant lord and the 10th lord, that part does not hold and the full combination is absent. If a lord used as the starting point is missing from the chart, that part does not hold.",
       "aliases": [
         "Wise Support Yoga"
       ],
@@ -9283,8 +9285,8 @@
         "date": "2026-10-24",
         "evidence_class": "M",
         "evidence_label": "source exists for related/differently named yoga, but rule/source mismatch or category error",
-        "source_assessment": "The checker and the rule text are Raman number 63: Jupiter in an angle from the 9th lord, Venus from the 11th lord, Mercury from the ascendant lord or the 10th lord. It is not the BPHS Brahma yoga. The old number 65 citation was wrong.",
-        "recommended_action": "Enabled as Raman 63. Not merged with BPHS Brahma.",
+        "source_assessment": "The checker and the rule text are Raman number 63: Jupiter in an angle from the 9th lord, Venus from the 11th lord, Mercury from the ascendant lord or the 10th lord. A planet in the sign of its own lordship does not satisfy that angle. Raman names Aries for Jupiter and Cancer for Jupiter and Venus. It is not the BPHS Brahma yoga. The old number 65 citation was wrong.",
+        "recommended_action": "Enabled as Raman 63. A self-lord limb does not form the full yoga. Not merged with BPHS Brahma.",
         "urls": [
           "https://studylib.net/doc/27411399/300-important-combinations-b.v.-raman"
         ],

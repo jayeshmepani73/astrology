@@ -1,5 +1,6 @@
 """Mangal dosha houses: {1,4,7,8,12} from the Lagna by default (Piyushadhara
 on MC 6.7); the 2nd-house (Kerala) scheme and Moon/Venus references are options."""
+
 from astrology.doshas import check_mangal_dosha
 
 

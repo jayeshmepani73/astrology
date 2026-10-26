@@ -278,7 +278,9 @@ def main():
     # Shadbala totals for yoga strength tests (BPHS 27.32-33 minimums)
     from astrology.strengths.shadbala import ShadbalaCalculator as _YogaShadbala
 
-    _yoga_shadbala_totals, _yoga_sb_detail = _YogaShadbala(planets, asc, jd, BIRTH).calculate_all()
+    _yoga_shadbala_totals, _yoga_sb_detail = _YogaShadbala(
+        planets, asc, jd, BIRTH
+    ).calculate_all()
     yoga_options = {"shadbala_virupas": dict(_yoga_shadbala_totals)}
 
     # Pre-calculated D1 Yogas (Standard)
@@ -1286,7 +1288,9 @@ def main():
     # The native's name comes from config.NAME. (The previous import of a
     # non-existent `name` always failed and silently used a leaked loop
     # variable - the last yoga name - for the name numbers.)
-    from config import NAME as name
+    from config import NAME
+
+    name = NAME
 
     b_date = (BIRTH["day"], BIRTH["month"], BIRTH["year"])
     favourable = get_favourable_points(

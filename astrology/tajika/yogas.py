@@ -572,10 +572,16 @@ class TajikaYogaEngine:
         for key, label in (("nakta", "Nakta"), ("yamaya", "Yamaya")):
             if r[key]["formed"]:
                 names.append(f"{label} (via {r[key]['matches'][0]['mediator']})")
-        for key, label in (("manau", "Manau"), ("kamboola", "Kamboola"),
-                           ("gairi_kamboola", "Gairi-Kamboola"), ("khallasara", "Khallasara"),
-                           ("radda", "Rudda"), ("duhphali_kuttha", "Duhphali Kutth"),
-                           ("dutthottha_davira", "Dutthota Davira"), ("tambira", "Tambira")):
+        for key, label in (
+            ("manau", "Manau"),
+            ("kamboola", "Kamboola"),
+            ("gairi_kamboola", "Gairi-Kamboola"),
+            ("khallasara", "Khallasara"),
+            ("radda", "Rudda"),
+            ("duhphali_kuttha", "Duhphali Kutth"),
+            ("dutthottha_davira", "Dutthota Davira"),
+            ("tambira", "Tambira"),
+        ):
             if r[key]["formed"]:
                 names.append(label)
         for key, label in (("kuttha", "Kutta"), ("duruhpha", "Durapha")):
@@ -587,7 +593,11 @@ class TajikaYogaEngine:
     def analyze(self, p_lagna: str, p_karya: str, ctx: dict) -> dict:
         from astrology.tajika.configurations import TajikaChart, analyze
 
-        ch = TajikaChart(ctx["planets"], asc_lon=ctx.get("asc_lon"),
-                         states=ctx.get("planetary_states"), houses=ctx.get("houses"),
-                         retrograde_list=ctx.get("retrograde_list"))
+        ch = TajikaChart(
+            ctx["planets"],
+            asc_lon=ctx.get("asc_lon"),
+            states=ctx.get("planetary_states"),
+            houses=ctx.get("houses"),
+            retrograde_list=ctx.get("retrograde_list"),
+        )
         return analyze(ch, p_lagna, p_karya)

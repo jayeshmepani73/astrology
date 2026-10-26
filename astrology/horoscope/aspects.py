@@ -16,7 +16,6 @@ from astrology.constants import (
 )
 from astrology.core import get_angular_distance, get_sign
 
-
 # Node graha drishti (open_questions/q19.md). Default "none": Varahamihira /
 # Bhattotpala - Rahu is not a graha, so no aspect is stated (BJ 2.13 lists the
 # seven only); the Rahu-aspect verse is absent from the sanskritdocuments BPHS.
@@ -25,7 +24,12 @@ from astrology.core import get_angular_distance, get_sign
 # Shabdakalpadruma: full on 5, 7, 9, 12). Rashi drishti always includes nodes.
 NODE_GRAHA_DRISHTI = "none"
 KETU_FOLLOWS_RAHU = True
-_NODE_MODES = {"none": [], "7_only": [7], "5_7_9": [5, 7, 9], "jyotistattva_full": [5, 7, 9, 12]}
+_NODE_MODES = {
+    "none": [],
+    "7_only": [7],
+    "5_7_9": [5, 7, 9],
+    "jyotistattva_full": [5, 7, 9, 12],
+}
 _NODES = ("Rahu", "Ketu")
 
 
@@ -39,7 +43,9 @@ def _node_houses(planet, node_mode=None, ketu_aspects=None):
     return list(_NODE_MODES[mode])
 
 
-def get_graha_drishti_houses(planet: str, node_mode=None, ketu_aspects=None) -> list[int]:
+def get_graha_drishti_houses(
+    planet: str, node_mode=None, ketu_aspects=None
+) -> list[int]:
     """Returns the list of houses (1-based) a planet aspects via graha drishti.
     Nodes: governed by node_mode / NODE_GRAHA_DRISHTI (default none, q19)."""
     if planet in _NODES:
@@ -75,7 +81,9 @@ def get_aspects_to_house(
     return aspecting_planets
 
 
-def get_aspects_to_planet(target_planet: str, planets: dict[str, float], node_mode=None) -> list[str]:
+def get_aspects_to_planet(
+    target_planet: str, planets: dict[str, float], node_mode=None
+) -> list[str]:
     """
     Returns list of planets aspecting the target planet via Parashara Graha Drishti.
 

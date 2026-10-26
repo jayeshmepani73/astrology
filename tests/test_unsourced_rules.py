@@ -1,10 +1,14 @@
 """Rules with no primary source are not evaluated unless allow_unsourced_rules."""
+
 from pathlib import Path
 
 import astrology.yogas.engine as eng
 from astrology.yogas.engine import YogaVerifier
 
-DB = str(Path(__file__).resolve().parents[1] / "astrology/yogas/yogas_merged_comprehensive.json")
+DB = str(
+    Path(__file__).resolve().parents[1]
+    / "astrology/yogas/yogas_merged_comprehensive.json"
+)
 
 
 def test_unsourced_list():
@@ -19,14 +23,19 @@ def _run(opts=None):
     v.yogas = [{"name": "Shrapit Yoga"}, {"name": "Kaal Sarp Yoga"}]
     calls = []
     v.check_library = lambda n, c: calls.append(n) or True
-    res = v.verify_chart({"Sun": 10.0, "Saturn": 20.0, "Rahu": 25.0}, 0.0, yoga_options=opts)
+    res = v.verify_chart(
+        {"Sun": 10.0, "Saturn": 20.0, "Rahu": 25.0}, 0.0, yoga_options=opts
+    )
     return v, res, calls
 
 
 def test_default_skips_and_reports():
     v, res, calls = _run()
     assert res == [] and calls == []
-    assert {"name": "Shrapit Yoga", "status": "not evaluated (no primary source)"} in v.not_evaluated
+    assert {
+        "name": "Shrapit Yoga",
+        "status": "not evaluated (no primary source)",
+    } in v.not_evaluated
     assert len(v.not_evaluated) == 2
 
 
@@ -34,6 +43,21 @@ def test_allow_unsourced_option():
     v, res, calls = _run({"allow_unsourced_rules": True})
     assert calls == ["Shrapit Yoga", "Kaal Sarp Yoga"] and len(res) == 2
     assert v.not_evaluated == []
+    assert all(row["status"] == "Experimental" and row["experimental"] for row in res)
+    assert all(
+        row["evidence_status"] == "not evaluated (no primary source)" for row in res
+    )
+    assert all("no settled classical source" in row["warning"] for row in res)
+
+
+def test_allow_unsourced_one_name():
+    v, res, calls = _run({"allow_unsourced_rules": ["Shrapit Yoga"]})
+    assert calls == ["Shrapit Yoga"] and len(res) == 1
+    assert res[0]["status"] == "Experimental"
+    assert {
+        "name": "Kaal Sarp Yoga",
+        "status": "not evaluated (no primary source)",
+    } in v.not_evaluated
 
 
 def test_every_unsourced_name_exists_in_db():

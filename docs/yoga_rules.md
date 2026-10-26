@@ -9,7 +9,7 @@ passed to `YogaVerifier.verify_chart(..., yoga_options={...})` unless marked
 
 | Topic | Default | Options | Source |
 |---|---|---|---|
-| Rules with no primary source | not evaluated; listed in `yogas_not_evaluated` as "not evaluated (no primary source)" | `allow_unsourced_rules=True` | 45 rules remain without a primary source |
+| Rules with no primary source | not evaluated; listed in `yogas_not_evaluated` as "not evaluated (no primary source)" | `allow_unsourced_rules=True` tries all 45; a string or list tries only those names. A match is status `Experimental` and keeps `evidence_status`, `source_class`, `source_ref`, and `rule_version` | 45 rules remain without a primary source |
 | Mercury's nature | benefic only when not in the same sign as a malefic (Sun, Mars, Saturn, Rahu, Ketu, waning Moon); applied to every benefic test, Amala included | `mercury_benefic_rule="always"` (earlier rule) | BPHS 3.11 "krurah krurayuto budhah" |
 | Strength ("strong", "balavan") | Shadbala at or above the BPHS minimum; the pipeline passes `shadbala_virupas` | dignity fallback when Shadbala is absent (result marked provisional) | BPHS 27.32-33 |
 | 0 deg longitudes | treated as valid everywhere (`is None` tests) | - | - |

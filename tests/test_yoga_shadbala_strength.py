@@ -1,4 +1,5 @@
 """Strength test for yogas: Shadbala pinda vs BPHS 27.32-33 minimums."""
+
 import ast
 from pathlib import Path
 
@@ -36,7 +37,10 @@ def test_dignity_fallback_is_flagged():
 
 
 def test_dignity_mode_option():
-    c = ctx({"Jupiter": 275.0}, {"shadbala_virupas": {"Jupiter": 500.0}, "strength_mode": "dignity"})
+    c = ctx(
+        {"Jupiter": 275.0},
+        {"shadbala_virupas": {"Jupiter": 500.0}, "strength_mode": "dignity"},
+    )
     assert V._is_strong("Jupiter", c) is False
 
 
@@ -47,8 +51,11 @@ def test_zero_degree_aries_longitude():
 
 def _calls_pass_options(path):
     tree = ast.parse((ROOT / path).read_text(encoding="utf-8"))
-    calls = [n for n in ast.walk(tree) if isinstance(n, ast.Call)
-             and getattr(n.func, "attr", "") == "verify_chart"]
+    calls = [
+        n
+        for n in ast.walk(tree)
+        if isinstance(n, ast.Call) and getattr(n.func, "attr", "") == "verify_chart"
+    ]
     assert calls
     return all(any(k.arg == "yoga_options" for k in c.keywords) for c in calls)
 

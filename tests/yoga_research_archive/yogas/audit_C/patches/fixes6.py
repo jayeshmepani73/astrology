@@ -32,8 +32,10 @@ def get_graha_drishti_houses(planet: str, node_mode=None, ketu_aspects=None) -> 
     return GRAHA_DRISHTI_RULES.get(planet, [7])
 '''
 
+
 def f25(src_unused, rm, s1):
     raise RuntimeError("aspects handled separately")
+
 
 NEECH = '''    def _neechabhanga_rules(self, ctx, p, pd727_reference="lagna", include_pd_7_30=False,
                             include_pd_7_28_aspect=False, include_exalted_here_variant=False,
@@ -169,41 +171,65 @@ NEECH = '''    def _neechabhanga_rules(self, ctx, p, pd727_reference="lagna", in
         return compound_relation(p, lord, dict(pl, **{p: lon})) in ("Enemy", "GreatEnemy")
 '''
 
+
 def f25n(src, rm, s1):
     import re
-    s = src.index("    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,")
+
+    s = src.index(
+        "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,"
+    )
     e = src.index("    def _check_sunapha(self, ctx):", s)
     src = src[:s] + NEECH + "\n" + src[e:]
     # gates: use _is_debilitated / _enemy_sign (fixes "Enemy Sign" never matching)
-    old = '''            dig = get_planet_dignity(p, lon)
+    old = """            dig = get_planet_dignity(p, lon)
             if dig in ["Debilitated", "Enemy Sign"]:
-                return False'''
+                return False"""
     assert src.count(old) == 2
-    src = src.replace(old, '''            if self._is_debilitated(ctx, p, lon) or self._enemy_sign(ctx, p, lon):
-                return False''')
-    src = s1(src, '''            dig = get_planet_dignity(p, planets[p])
+    src = src.replace(
+        old,
+        """            if self._is_debilitated(ctx, p, lon) or self._enemy_sign(ctx, p, lon):
+                return False""",
+    )
+    src = s1(
+        src,
+        """            dig = get_planet_dignity(p, planets[p])
             if dig in ["Debilitated", "Enemy", "GreatEnemy"]:
-                return False''', '''            dig = get_planet_dignity(p, planets[p])
+                return False""",
+        """            dig = get_planet_dignity(p, planets[p])
             if self._is_debilitated(ctx, p) or self._enemy_sign(ctx, p):
-                return False''')
-    src = src.replace('''        dig = get_planet_dignity(planet_name, lon)
+                return False""",
+    )
+    src = src.replace(
+        """        dig = get_planet_dignity(planet_name, lon)
         if dig == "Debilitated":
             return True
 
-        if self._is_combust''', '''        if self._is_debilitated(ctx, planet_name, lon):
+        if self._is_combust""",
+        """        if self._is_debilitated(ctx, planet_name, lon):
             return True
 
-        if self._is_combust''')
-    src = s1(src, '''        if get_planet_dignity("Jupiter", jup) == "Debilitated":
+        if self._is_combust""",
+    )
+    src = s1(
+        src,
+        """        if get_planet_dignity("Jupiter", jup) == "Debilitated":
             return False
         return {
-            "rahu_house": 6,''', '''        if self._is_debilitated(ctx, "Jupiter"):
+            "rahu_house": 6,""",
+        """        if self._is_debilitated(ctx, "Jupiter"):
             return False
         return {
-            "rahu_house": 6,''')
+            "rahu_house": 6,""",
+    )
     # Gaja Kesari
-    src = s1(src, "    def _check_gaja_kesari(self, ctx):", "    def _check_gaja_kesari(self, ctx, bphs_36_3_gates=False):")
-    src = s1(src, '''        moon_dignity = get_planet_dignity("Moon", mon)
+    src = s1(
+        src,
+        "    def _check_gaja_kesari(self, ctx):",
+        "    def _check_gaja_kesari(self, ctx, bphs_36_3_gates=False):",
+    )
+    src = s1(
+        src,
+        """        moon_dignity = get_planet_dignity("Moon", mon)
 
         if moon_dignity == "Debilitated":
             return False  # Moon in Scorpio - yoga significantly weakened
@@ -213,7 +239,8 @@ def f25n(src, rm, s1):
         if jup_dignity == "Debilitated":
             return False  # Jupiter in Capricorn - yoga nullified
 
-        return True''', '''        if self._is_debilitated(ctx, "Moon"):
+        return True""",
+        """        if self._is_debilitated(ctx, "Moon"):
             return False  # Moon in Scorpio - yoga significantly weakened
 
         if self._is_debilitated(ctx, "Jupiter"):
@@ -225,7 +252,9 @@ def f25n(src, rm, s1):
         if bphs_36_3_gates and (self._is_combust("Jupiter", ctx) or self._enemy_sign(ctx, "Jupiter")):
             return False
 
-        return True''')
+        return True""",
+    )
     return src
+
 
 FIXES = [("C25_neechabhanga_pd727_ref_pd730_modes_lift_q17_enemy_sign", f25n)]

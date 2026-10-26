@@ -12,8 +12,8 @@ from astrology.horoscope.points import (
     compute_pranapada,
     get_all_special_lagnas_raw,
 )
-from astrology.strengths.shadbala import ShadbalaCalculator
 from astrology.planetary_status import build_chart_planetary_states
+from astrology.strengths.shadbala import ShadbalaCalculator
 from astrology.yogas.engine import YogaVerifier
 from astronomy.ephemeris import get_ascendant, get_julian_day, get_planets
 from astronomy.retro_combust import compute_retrograde_and_combust
@@ -83,7 +83,9 @@ def generate_main_equivalent_charts(birth, divisions):
         get_all_special_lagnas_raw(birth, planets["Sun"], planets["Moon"], asc, pp_lon)
     )
 
-    shadbala_totals, _sb_detail = ShadbalaCalculator(planets, asc, jd, birth).calculate_all()
+    shadbala_totals, _sb_detail = ShadbalaCalculator(
+        planets, asc, jd, birth
+    ).calculate_all()
     yoga_options = {"shadbala_virupas": dict(shadbala_totals)}
 
     yoga_rules = _load_yoga_rules()

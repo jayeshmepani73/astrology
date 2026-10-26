@@ -1,6 +1,7 @@
 """Kemadruma: BPHS 37.11-13 formation; cancellations of PD 6.5, BJ 13.3 and
 JP 7.80 on by default, with the result both with and without them."""
-from tests.test_batch_A import ctx, lib, AR, GE, LE, VI, SG, AQ
+
+from tests.test_batch_a import AQ, AR, GE, LE, SG, VI, ctx, lib
 
 
 def test_moon_in_kendra_cancels_by_default():
@@ -13,9 +14,21 @@ def test_moon_in_kendra_cancels_by_default():
 
 
 def test_without_cancellation_option():
-    c = ctx(AR, Moon=AR, Mars=GE, Mercury=LE, Jupiter=LE, Venus=GE, Saturn=SG, Sun=VI,
-            opts={"kema_kendra_from_moon_cancels": False, "kema_moon_in_kendra_cancels": False,
-                  "kema_jp_bhanga": False})
+    c = ctx(
+        AR,
+        Moon=AR,
+        Mars=GE,
+        Mercury=LE,
+        Jupiter=LE,
+        Venus=GE,
+        Saturn=SG,
+        Sun=VI,
+        opts={
+            "kema_kendra_from_moon_cancels": False,
+            "kema_moon_in_kendra_cancels": False,
+            "kema_jp_bhanga": False,
+        },
+    )
     assert lib("kemadruma yoga", c)
 
 

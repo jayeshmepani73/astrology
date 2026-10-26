@@ -5,12 +5,12 @@
   "base_interpretation": "Auspicious",
   "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 14,
-    "nakshatra": "Uttara Bhadrapada",
-    "hora_lord": "Moon",
+    "tithi": 16,
+    "nakshatra": "Ashwini",
+    "hora_lord": "Mars",
     "malefic_count": 1
   },
   "details": [
-    "Tithi (14) is harsh/rikta."
+    "Hora Lord (Mars) is a natural malefic."
   ]
 }

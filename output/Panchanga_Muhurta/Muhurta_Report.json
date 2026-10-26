@@ -1,68 +1,63 @@
 {
   "Hora": {
-    "hora_number": 13,
-    "is_day_hora": false,
-    "ruler": "Mercury",
-    "hora_duration_seconds": 3771.4166666666665,
-    "hora_duration_minutes": "1h 2m 51.416666666667s"
+    "hora_number": 5,
+    "is_day_hora": true,
+    "ruler": "Sun",
+    "hora_duration_seconds": 3418.8333333333335,
+    "hora_duration_minutes": "56m 58.833333333333s"
   },
   "Chogadiya": {
-    "mode": "Night",
-    "division": 1,
-    "name": "Labh",
-    "is_auspicious": true,
-    "division_duration_minutes": "1h 34m 17.125s"
+    "mode": "Day",
+    "division": 4,
+    "name": "Rog",
+    "is_auspicious": false,
+    "division_duration_minutes": "1h 25m 28.25s"
   },
   "Rahu_Kaal_Gulika_Yamaganda": {
     "Rahu Kaal": {
-      "start": "09:43:50 AM",
-      "end": "11:09:37 AM",
-      "duration_min": "1h 25m 46.625s",
-      "start_iso": "24/10/2026 09:43:50 AM",
-      "end_iso": "24/10/2026 11:09:37 AM"
+      "start": "08:18:45 AM",
+      "end": "09:44:13 AM",
+      "duration_min": "1h 25m 28.25s",
+      "start_iso": "26/10/2026 08:18:45 AM",
+      "end_iso": "26/10/2026 09:44:13 AM"
     },
     "Gulika": {
-      "start": "06:52:17 AM",
-      "end": "08:18:04 AM",
-      "duration_min": "1h 25m 46.625s",
-      "start_iso": "24/10/2026 06:52:17 AM",
-      "end_iso": "24/10/2026 08:18:04 AM"
+      "start": "02:00:38 PM",
+      "end": "03:26:06 PM",
+      "duration_min": "1h 25m 28.25s",
+      "start_iso": "26/10/2026 02:00:38 PM",
+      "end_iso": "26/10/2026 03:26:06 PM"
     },
     "Yamaganda": {
-      "start": "02:01:10 PM",
-      "end": "03:26:57 PM",
-      "duration_min": "1h 25m 46.625s",
-      "start_iso": "24/10/2026 02:01:10 PM",
-      "end_iso": "24/10/2026 03:26:57 PM"
+      "start": "11:09:41 AM",
+      "end": "12:35:10 PM",
+      "duration_min": "1h 25m 28.25s",
+      "start_iso": "26/10/2026 11:09:41 AM",
+      "end_iso": "26/10/2026 12:35:10 PM"
     }
   },
   "Panchaka_Rahita": {
-    "sum": 48,
-    "remainder": 3,
-    "panchaka_name": "Shubha Panchaka",
-    "description": "Auspicious",
-    "is_auspicious": true
+    "sum": 28,
+    "remainder": 1,
+    "panchaka_name": "Mrityu Panchaka",
+    "description": "Highly Inauspicious - Danger",
+    "is_auspicious": false
   },
   "Mahadoshas": [
     {
-      "name": "Sagraha Chandra",
-      "desc": "Moon conjunct Saturn. Mental stress/instability.",
-      "severity": "Medium"
-    },
-    {
-      "name": "Udayasta Ashuddhi",
-      "desc": "Malefics Sun in Ascendant or 7th house.",
-      "severity": "Medium"
+      "name": "Kujasthama",
+      "desc": "Mars in 8th House. Indicates accidents or sudden breaks.",
+      "severity": "High"
     }
   ],
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 26,
-    "count": 6,
-    "tara_number": 6,
-    "tara_name": "Sadhana",
-    "tara_english": "Achievement Star",
+    "transit_nakshatra_idx": 1,
+    "count": 8,
+    "tara_number": 8,
+    "tara_name": "Mitra",
+    "tara_english": "Friendly Star",
     "tara_nature": "Auspicious",
     "is_tarabala_good": true,
     "paryaya": 1,
@@ -72,11 +67,11 @@
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 11,
-    "house_from_moon": 3,
-    "nature": "Auspicious",
-    "effect": "Courage & victory",
-    "is_chandrabala_good": true,
+    "transit_moon_sign_idx": 0,
+    "house_from_moon": 4,
+    "nature": "Inauspicious",
+    "effect": "Fear & anxiety",
+    "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [
       1,
@@ -97,10 +92,10 @@
   },
   "Abhijit_Muhurta": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
-    "abhijit_start": "12:12:31 PM",
-    "abhijit_end": "12:58:16 PM",
-    "solar_noon": "12:35:24 PM",
-    "muhurta_duration_minutes": "45m 44.866666666667s",
+    "abhijit_start": "12:12:22 PM",
+    "abhijit_end": "12:57:57 PM",
+    "solar_noon": "12:35:10 PM",
+    "muhurta_duration_minutes": "45m 35.066666666667s",
     "muhurta_number": "8th of 15 (Abhijit)",
     "nature": "Sarva Dosha Nashaka \u2014 destroys all doshas",
     "suitable_for": "ALL auspicious activities (except funerals/antya-karma)",

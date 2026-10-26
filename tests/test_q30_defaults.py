@@ -1,8 +1,9 @@
 """Defaults: Amala reference/occupants, Neechabhanga PD 7.27 lagna_or_moon,
 Shashta-varsha Garga 1.7, Pitra dosha JP putra ch. v.34."""
-from tests.test_batch_A import ctx, lib, AR, TA, GE, CN, LE, VI, LI, SC, SG, CP, AQ, PI
+
 from astrology.doshas import check_pitra_dosha
 from astrology.yogas.engine import YogaVerifier
+from tests.test_batch_a import AQ, AR, CN, CP, GE, LE, LI, PI, SC, SG, TA, VI, ctx, lib
 
 
 def test_amala_reference_options():
@@ -24,14 +25,18 @@ def test_amala_nodes_break_by_default_seven_grahas_option():
 
 def test_neechabhanga_pd727_default_lagna_or_moon():
     import inspect
+
     sig = inspect.signature(YogaVerifier._neechabhanga_rules)
     assert sig.parameters["pd727_reference"].default == "lagna_or_moon"
 
 
 def test_shashta_default_garga():
-    from astrology.yogas.engine import YogaVerifier as engine
-    assert engine._ARISHTA_DEFAULT_OPTIONS["shashta_mode"] == "garga_1_7"
-    assert tuple(engine._ARISHTA_DEFAULT_OPTIONS["shashta_garga_houses"]) == (2, 6, 8)
+    assert YogaVerifier._ARISHTA_DEFAULT_OPTIONS["shashta_mode"] == "garga_1_7"
+    assert tuple(YogaVerifier._ARISHTA_DEFAULT_OPTIONS["shashta_garga_houses"]) == (
+        2,
+        6,
+        8,
+    )
 
 
 def _deg(s, d=10.0):
@@ -40,8 +45,17 @@ def _deg(s, d=10.0):
 
 def test_pitra_jp_default():
     # Aries Lagna: 5th = Leo, lord Sun; Sun with Saturn in GE; Mars in 9th (SG); Mandi in 5th
-    pl = {"Sun": _deg(GE), "Saturn": _deg(GE, 15), "Mars": _deg(SG), "Moon": _deg(TA),
-          "Rahu": _deg(VI), "Ketu": _deg(PI), "Venus": _deg(TA), "Jupiter": _deg(CN), "Mercury": _deg(TA)}
+    pl = {
+        "Sun": _deg(GE),
+        "Saturn": _deg(GE, 15),
+        "Mars": _deg(SG),
+        "Moon": _deg(TA),
+        "Rahu": _deg(VI),
+        "Ketu": _deg(PI),
+        "Venus": _deg(TA),
+        "Jupiter": _deg(CN),
+        "Mercury": _deg(TA),
+    }
     assert check_pitra_dosha(pl, 0.0, mandi=_deg(LE))["Has_Dosha"]
     assert not check_pitra_dosha(pl, 0.0, mandi=_deg(GE))["Has_Dosha"]
     r = check_pitra_dosha(pl, 0.0)
@@ -50,5 +64,9 @@ def test_pitra_jp_default():
 
 def test_pitra_db_is_unsourced():
     pl = {"Sun": 10.0, "Moon": 50.0, "Rahu": 10.0, "Ketu": 190.0}
-    assert not check_pitra_dosha(pl, 0.0, options={"pitra_dosha_mode": "db"})["Has_Dosha"]
-    assert check_pitra_dosha(pl, 0.0, options={"pitra_dosha_mode": "db", "allow_unsourced_rules": True})["Has_Dosha"]
+    assert not check_pitra_dosha(pl, 0.0, options={"pitra_dosha_mode": "db"})[
+        "Has_Dosha"
+    ]
+    assert check_pitra_dosha(
+        pl, 0.0, options={"pitra_dosha_mode": "db", "allow_unsourced_rules": True}
+    )["Has_Dosha"]
