@@ -227,6 +227,10 @@ D81’s Moon-and-Jupiter 4th continues to 17:12:10. D72 refuses the minutes afte
 
 The occupancy chain, read by planets sitting in houses, ends at **17:11:02–17:11:21 IST**. That is the finest frozen sky. It is a sub-slice of 17:11:02–17:12:15, not a birth time by itself, because D20 and D12 fail it while D150 and D300 pass it.
 
+For casting one chart, the second inside that frozen sky is **17:11:11 IST**. The sidereal ascendant there is Aquarius 1°33′00″, Dhanishta pada 3. The slice itself opens at 17:11:02 with Aquarius 1°30′14″ and is still Aquarius 1°35′47″ at 17:11:20. D9 is Libra, D10 is Aquarius, D16 is Leo, D24 is Virgo, D27 is Scorpio, D60 is Cancer, and D300 is Sagittarius for every second of that slice.
+
+The other working second, the middle of 17:15:53–17:16:57, is **17:16:25 IST**, Aquarius 3°10′07″, still Dhanishta pada 3. D9 is Libra, D10 is Pisces, D16 is Virgo, D24 is Libra, D27 is Sagittarius, D60 is Libra, and D300 is Leo. D300 is not one sign for that whole 64 seconds, so 17:16:25 is only a convenient chart time inside the family-and-worship piece.
+
 `house_rectification.py` scores a house by the planets sitting in it. It does not score the lord of the house, and it does not score graha drishti. That is a limit of the script, and the sky it computed is the sky in the zone files. Jupiter in the 7th of D12 Aquarius does aspect the lagna, and Jupiter is the lord of the Pisces 2nd. Mars remains in that 2nd, Ketu remains in the 4th, and Jupiter’s aspects from the 7th fall on the 1st, 3rd, and 11th, not on the 2nd or the 4th. The family chart is softened. It is not cleared.
 
 In D24 Libra, 17:14:16–17:18:18, Mercury is in the 1st, Venus is in the 11th, the Moon is in the 3rd, and Jupiter is in the 8th. Jupiter’s 5th, 7th, and 9th aspects from the 8th fall on the 12th, 2nd, and 4th. Mars and Saturn are in the 9th, and Mars also aspects the 4th and the 12th. The education chart is a real candidate through that aspect. It is not the same as the Moon sitting in the D24 4th at 17:10–17:14.

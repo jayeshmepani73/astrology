@@ -31,32 +31,38 @@
       ]
     },
     "Moon": {
-      "transit_sign": "Aries",
+      "transit_sign": "Taurus",
       "transit_type": "fast",
       "links": [
         {
           "type": "Trine (5/9)",
-          "natal_planet": "Sun",
-          "sign": "Leo",
-          "desc": "Transit Moon connects to Natal Sun."
+          "natal_planet": "Moon",
+          "sign": "Capricorn",
+          "desc": "Transit Moon connects to Natal Moon."
         },
         {
           "type": "Trine (5/9)",
-          "natal_planet": "Mars",
-          "sign": "Leo",
-          "desc": "Transit Moon connects to Natal Mars."
-        },
-        {
-          "type": "Opposition (7)",
-          "natal_planet": "Venus",
-          "sign": "Libra",
-          "desc": "Transit Moon aspects Natal Venus."
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Mercury."
         },
         {
           "type": "2nd House (Next)",
+          "natal_planet": "Saturn",
+          "sign": "Gemini",
+          "desc": "Transit Moon is moving towards Natal Saturn."
+        },
+        {
+          "type": "Conjunction (1)",
           "natal_planet": "Rahu",
           "sign": "Taurus",
-          "desc": "Transit Moon is moving towards Natal Rahu."
+          "desc": "Transit Moon is with Natal Rahu."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Ketu",
+          "sign": "Scorpio",
+          "desc": "Transit Moon aspects Natal Ketu."
         }
       ]
     },
@@ -305,9 +311,9 @@
         "danger_level": "Low"
       },
       "Moon": {
-        "nakshatra": "Ashvini",
+        "nakshatra": "Mrigashirsha",
         "region": "Prakaara (Boundary)",
-        "path": "Ingress",
+        "path": "Egress",
         "danger_level": "Low"
       },
       "Mars": {
@@ -357,24 +363,24 @@
   "Tarabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
     "birth_nakshatra_idx": 21,
-    "transit_nakshatra_idx": 1,
-    "count": 8,
-    "tara_number": 8,
-    "tara_name": "Mitra",
-    "tara_english": "Friendly Star",
-    "tara_nature": "Auspicious",
-    "is_tarabala_good": true,
-    "paryaya": 1,
-    "paryaya_rejected": false,
-    "rejection_reason": ""
+    "transit_nakshatra_idx": 5,
+    "count": 12,
+    "tara_number": 3,
+    "tara_name": "Vipat",
+    "tara_english": "Danger Star",
+    "tara_nature": "Inauspicious",
+    "is_tarabala_good": false,
+    "paryaya": 2,
+    "paryaya_rejected": true,
+    "rejection_reason": "Vipat Tara in 2nd Paryaya (Nakshatras 10-18) \u2014 reject"
   },
   "Chandrabala": {
     "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
     "birth_moon_sign_idx": 9,
-    "transit_moon_sign_idx": 0,
-    "house_from_moon": 4,
+    "transit_moon_sign_idx": 1,
+    "house_from_moon": 5,
     "nature": "Inauspicious",
-    "effect": "Fear & anxiety",
+    "effect": "Loss of position",
     "is_chandrabala_good": false,
     "is_ashtama_chandra": false,
     "auspicious_houses": [

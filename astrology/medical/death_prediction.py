@@ -16,6 +16,7 @@ from astrology.constants import (
 )
 from astrology.core import get_house_num_from_lagna, get_sign, normalize
 from astrology.doshas.engine import check_kaalsarp
+from astrology.horoscope.aspects import get_aspects_to_house
 from astrology.horoscope.divisional import divisional
 from astrology.horoscope.points import calculate_bhrigu_bindu, check_mrityu_bhaga
 from astrology.strengths.avasthas import get_baaladi_avastha
@@ -548,7 +549,11 @@ class DeathPredictionEngine:
         }
 
     def synthesize_ayurdaya_danger_zone(self) -> dict[str, Any]:
-        """Calculates mathematical Danger Zone from internal Pindayu/Amsayu/Nisargayu calculations."""
+        """Span from the strength-selected Ayurdaya method.
+
+        The three year-counts stay in the report. They are averaged only when
+        the selection itself is an average of tied strengths.
+        """
         if not self.longevity_report:
             return {"status": "Longevity data not provided"}
 
@@ -572,28 +577,44 @@ class DeathPredictionEngine:
             else (nis_data if isinstance(nis_data, (int, float)) else 0)
         )
 
-        # Handle string "Not Applicable" or similar edge cases
-        values = [v for v in (pindayu, amsayu, nisargayu) if v > 0]
-        if not values:
-            return {"status": "Insufficient Ayurdaya mathematical data"}
-
-        avg_longevity = sum(values) / len(values)
         j_factors = self.longevity_report.get("Jaimini_Lung_Factors", {})
-
-        return {
-            "Pindayu_Years": (
-                pindayu if isinstance(pindayu, (int, float)) else pindayu
-            ),
-            "Amsayu_Years": (amsayu if isinstance(amsayu, (int, float)) else amsayu),
+        selection = self.longevity_report.get("BPHS_Selection") or {}
+        selected_years = selection.get("Selected_Years")
+        method = selection.get("Method_Selected")
+        report = {
+            "Pindayu_Years": pindayu if isinstance(pindayu, (int, float)) else pindayu,
+            "Amsayu_Years": amsayu if isinstance(amsayu, (int, float)) else amsayu,
             "Nisargayu_Years": (
                 nisargayu if isinstance(nisargayu, (int, float)) else nisargayu
             ),
             "Jaimini_Brahma": j_factors.get("Brahma", "Unknown"),
             "Jaimini_Maheshwara": j_factors.get("Maheshwara", "Unknown"),
             "Jaimini_Rudra": j_factors.get("Rudra", "Unknown"),
-            "Calculated_Average_Lifespan": avg_longevity,
-            "Mathematical_Danger_Zone": f"Critical vulnerability peaks aggressively between ages {math.floor(avg_longevity - 2)} and {math.ceil(avg_longevity + 2)}.",
+            "Method_Selected": method,
+            "Selected_Years": selected_years,
+            "Strengths_Virupas": selection.get("Strengths_Virupas"),
+            "Calculated_Average_Lifespan": None,
         }
+        if not isinstance(selected_years, (int, float)) or isinstance(
+            selected_years, bool
+        ):
+            report["Mathematical_Danger_Zone"] = (
+                "No strength selection was supplied. Pindayu, Amsayu, and "
+                "Nisargayu are not averaged into a lifespan."
+            )
+            return report
+
+        span = float(selected_years)
+        lo = math.floor(span - 2)
+        hi = math.ceil(span + 2)
+        tied = selection.get("Tied_Methods") or []
+        if len(tied) > 1:
+            report["Calculated_Average_Lifespan"] = span
+        report["Mathematical_Danger_Zone"] = (
+            f"Selected {method} span is {span:.2f} years. A band of two years "
+            f"on either side runs from age {lo} to {hi}. The band is not a death date."
+        )
+        return report
 
     def overlay_dasha_transits(self) -> dict[str, Any]:
         """Exhaustively scans Vimshottari/Yogini/Nadi overlapping Maraka/Trisadaya/Kharesh periods."""
@@ -892,49 +913,112 @@ class DeathPredictionEngine:
 
         return modifiers
 
+    def _eighth_sign_agency(self) -> dict[str, Any]:
+        """Phaladeepika 14.12-14: strongest graha occupying or aspecting the 8th.
+
+        Houses and graha drishti are whole sign. Nodes do not cast graha drishti.
+        A weaker occupant keeps that planet's own agency. This is not a death date.
+        """
+        occupants = self.get_planet_in_house(1, 8)
+        aspectors = get_aspects_to_house(8, self.asc_sign, self.planets)
+        bala = self.longevity_report.get("Shadbala_Virupas") or {}
+        sun = self.planets.get("Sun")
+        rows = []
+        seen: set[str] = set()
+        for planet in list(occupants) + list(aspectors):
+            if planet in seen or planet not in self.planets:
+                continue
+            seen.add(planet)
+            roles = []
+            if planet in occupants:
+                roles.append("occupies the 8th sign")
+            if planet in aspectors:
+                roles.append("aspects the 8th sign")
+            combust = False
+            if sun is not None and planet != "Sun":
+                combust = check_combustion_simple(planet, self.planets[planet], sun)
+            raw = bala.get(planet)
+            measured = raw if isinstance(raw, (int, float)) else None
+            rows.append(
+                {
+                    "planet": planet,
+                    "role": "; ".join(roles),
+                    "shadbala_virupas": measured,
+                    "combust": combust,
+                }
+            )
+        measured_rows = [row for row in rows if row["shadbala_virupas"] is not None]
+        measured_rows.sort(key=lambda row: row["shadbala_virupas"], reverse=True)
+        return {
+            "occupants": occupants,
+            "aspectors": aspectors,
+            "candidates": rows,
+            "strongest": measured_rows[0] if measured_rows else None,
+        }
+
     def synthesize_final_prediction(self) -> dict[str, Any]:
         """
-        Part 8: Final Synthesis — Exact Date, Cause, Place, and Reason.
-        Per BPHS and Laghu Parashari, death requires 3-condition convergence:
-        1. Dasha Activation (Maraka MD + Trisadaya/Malefic AD)
-        2. Longevity Exhaustion (calculated average lifespan nearing end)
-        3. Transit Trigger (Saturn/Rahu over 64th Navamsha or 22nd Drekkana)
-        This function filters all Dasha triggers to the danger zone and produces a final verdict.
+        Part 8: Span, manner, place, and dasha overlaps.
+
+        The year-count is the strength-selected Ayurdaya method. It is not the
+        mean of Pindayu, Amsayu, and Nisargayu, and it is not a death date.
+        Dasha overlaps inside a band around that span stay ranked. The highest
+        score is not a unique death second.
         """
         synthesis = {}
 
         # --- 1. Calculate the Longevity Window ---
         ayurdaya = self.synthesize_ayurdaya_danger_zone()
-        avg_lifespan = ayurdaya.get("Calculated_Average_Lifespan", 80)
-        pindayu = ayurdaya.get("Pindayu_Years", 80)
-        amsayu = ayurdaya.get("Amsayu_Years", 80)
-        nisargayu = ayurdaya.get("Nisargayu_Years", 80)
+        span = ayurdaya.get("Selected_Years")
+        pindayu = ayurdaya.get("Pindayu_Years")
+        amsayu = ayurdaya.get("Amsayu_Years")
+        nisargayu = ayurdaya.get("Nisargayu_Years")
+        method = ayurdaya.get("Method_Selected")
 
-        # Classical longevity categories: Alpayu (0-32), Madhyayu (32-64), Purnayu (64-100+)
-        if avg_lifespan < 32:
-            longevity_class = "Alpayu (Short Life)"
-        elif avg_lifespan < 64:
-            longevity_class = "Madhyayu (Medium Life)"
+        if not isinstance(span, (int, float)) or isinstance(span, bool):
+            synthesis["Longevity_Assessment"] = {
+                "Pindayu": pindayu,
+                "Amsayu": amsayu,
+                "Nisargayu": nisargayu,
+                "Method_Selected": None,
+                "Selected_Years": None,
+                "Note": (
+                    "No strength selection was supplied. The three year-counts "
+                    "are not averaged, and no death window is drawn from them."
+                ),
+            }
+            span = None
+            danger_start_date = None
+            danger_end_date = None
         else:
-            longevity_class = "Purnayu (Full Life)"
+            # Year-count bands only. This is not the three-pair Short/Middle class.
+            if span < 32:
+                longevity_class = "Alpayu (Short Life)"
+            elif span < 64:
+                longevity_class = "Madhyayu (Medium Life)"
+            else:
+                longevity_class = "Purnayu (Full Life)"
+            danger_start_age = max(0, math.floor(span - 3))
+            danger_end_age = math.ceil(span + 3)
+            synthesis["Longevity_Assessment"] = {
+                "Pindayu": pindayu,
+                "Amsayu": amsayu,
+                "Nisargayu": nisargayu,
+                "Method_Selected": method,
+                "Selected_Years": span,
+                "Calculated_Average": ayurdaya.get("Calculated_Average_Lifespan"),
+                "Longevity_Class_From_Selected_Span": longevity_class,
+                "Span_Band_Ages": f"{danger_start_age} to {danger_end_age}",
+                "Note": (
+                    "The class is the band of the selected year-count. It is not "
+                    "the Jaimini three-pair class, and the band is not a death date."
+                ),
+            }
 
-        # Danger window: ±3 years around the average
-        danger_start_age = max(0, math.floor(avg_lifespan - 3))
-        danger_end_age = math.ceil(avg_lifespan + 3)
-
-        synthesis["Longevity_Assessment"] = {
-            "Pindayu": pindayu,
-            "Amsayu": amsayu,
-            "Nisargayu": nisargayu,
-            "Calculated_Average": avg_lifespan,
-            "Longevity_Class": longevity_class,
-            "Danger_Zone_Ages": f"{danger_start_age} to {danger_end_age}",
-        }
-
-        # --- 2. Convert ages to calendar dates if birth_datetime available ---
+        # --- 2. Convert the span band to dates when the birth instant is known ---
         danger_start_date = None
         danger_end_date = None
-        if self.birth_datetime:
+        if span is not None and self.birth_datetime:
             birth_year = self.birth_datetime.year
             danger_start_date = datetime.datetime(
                 birth_year + danger_start_age,
@@ -1024,14 +1108,18 @@ class DeathPredictionEngine:
 
         for trigger in all_triggers:
             dr = trigger.get("Date_Range", "")
+            # The empty-alignment placeholder has no date range. It is not a window.
+            if " to " not in dr:
+                continue
             start, end = _parse_date_range(dr)
             if not start or not end:
                 continue
 
-            # Filter: must be within the danger zone
-            if danger_start_date and danger_end_date:
-                if end < danger_start_date or start > danger_end_date:
-                    continue
+            # Keep only overlaps inside the selected span. No span, no dated window.
+            if not danger_start_date or not danger_end_date:
+                continue
+            if end < danger_start_date or start > danger_end_date:
+                continue
 
             score = _score_trigger(trigger)
             scored_windows.append(
@@ -1060,23 +1148,32 @@ class DeathPredictionEngine:
                 "Antardasha_Lord": top["antardasha"],
                 "Pratyantardasha_Lord": top["pratyantardasha"],
                 "Maraka_Score": top["maraka_score"],
-                "Confidence": (
+                "Score_Label": (
                     "HIGH"
                     if top["maraka_score"] >= 20
                     else "MEDIUM"
                     if top["maraka_score"] >= 12
                     else "LOW"
                 ),
+                "Note": (
+                    "Highest-scoring dasha overlap inside the selected span. "
+                    "It is not a death date."
+                ),
             }
 
-            # Predicted age at death
             if self.birth_datetime:
                 mid_date = datetime.datetime.strptime(top["date_start"], "%Y-%m-%d")
-                predicted_age = mid_date.year - self.birth_datetime.year
-                synthesis["Primary_Predicted_Window"]["Predicted_Age"] = predicted_age
+                age_at_start = mid_date.year - self.birth_datetime.year
+                synthesis["Primary_Predicted_Window"]["Age_At_Window_Start"] = (
+                    age_at_start
+                )
         else:
             synthesis["Primary_Predicted_Window"] = {
-                "Note": "No Dasha trigger windows fall within the calculated longevity danger zone. This suggests strong protective factors are active."
+                "Note": (
+                    "No dasha overlap is dated inside the selected span. "
+                    "That is not a death date, and it is not a finding that "
+                    "protection cancelled death."
+                )
             }
 
         # --- 5. Predicted Cause of Death (D30 + 22nd Drekkana + 8th house cascade) ---
@@ -1098,35 +1195,58 @@ class DeathPredictionEngine:
         else:
             drekkana_mode = "Airy — death by respiratory failure, nerve disorders, or brain-related conditions"
 
-        # 8th house planet cascade (Phaladipika rule)
+        # Phaladeepika 14.12-14: strongest graha occupying or aspecting the 8th sign.
+        # Other occupants and aspectors keep their own agencies. Not one manner.
         eighth_sign = (self.asc_sign + 7) % 12
-        eighth_occupants = self.get_planet_in_house(1, 8)
         eighth_lord = SIGN_LORDS[eighth_sign]
+        agency = self._eighth_sign_agency()
 
         planet_cause_map = {
             "Sun": "Fire, high fever, bile disorders, or heart failure",
-            "Moon": "Cholera, watery diseases, or pulmonary disease",
+            "Moon": "Cholera, watery disease (jalodara), or pulmonary disease",
             "Mars": "Weapons, surgery, blood disorders, or violent trauma",
-            "Mercury": "Nervous exhaustion, skin diseases, or trade disputes",
-            "Jupiter": "Phlegmatic disorders, peaceful passing, or consumption",
+            "Mercury": "Anemia, giddiness, nervous exhaustion, or skin disease",
+            "Jupiter": "Phlegmatic disorders, consumption, or a peaceful passing",
             "Venus": "Venereal diseases, kidney failure, or diabetes",
-            "Saturn": "Chronic wasting, wind diseases, typhoid, or nervous collapse",
+            "Saturn": "Wind disease, chronic wasting, or a typhoid-like fever",
             "Rahu": "Poisoning, food poisoning, leprosy, or venomous bites",
             "Ketu": "Unnatural death, suicide, worm-related ailments, or assassination",
         }
 
-        primary_cause = ""
-        if eighth_occupants:
-            strongest_occ = eighth_occupants[0]  # First occupant
-            primary_cause = planet_cause_map.get(strongest_occ, "Unknown")
-            cause_source = f"Planet in 8th house ({strongest_occ})"
-        else:
+        strongest = agency["strongest"]
+        if strongest:
+            primary_planet = strongest["planet"]
+            primary_cause = planet_cause_map.get(primary_planet, "Unknown")
+            cause_source = (
+                f"Phaladeepika 14.12-14: {primary_planet} "
+                f"({strongest['role']}) is the strongest measured graha "
+                "that occupies or aspects the 8th sign."
+            )
+        elif not agency["occupants"] and not agency["aspectors"]:
+            primary_planet = eighth_lord
             primary_cause = planet_cause_map.get(eighth_lord, "Unknown")
-            cause_source = f"8th Lord ({eighth_lord}) — no planets in 8th house"
+            cause_source = (
+                f"No graha occupies or aspects the 8th sign. "
+                f"The later test is the 8th lord ({eighth_lord})."
+            )
+        else:
+            primary_planet = None
+            primary_cause = None
+            cause_source = (
+                "Grahas occupy or aspect the 8th sign, but no shadbala was "
+                "supplied, so none of them is crowned as the strongest."
+            )
 
         synthesis["Predicted_Cause_of_Death"] = {
+            "Primary_Planet": primary_planet,
             "Primary_Cause": primary_cause,
             "Source": cause_source,
+            "House_System": "Whole sign. Graha aspect is by sign.",
+            "Eighth_Sign_Candidates": agency["candidates"],
+            "Other_Agencies_Remain": (
+                "A weaker occupant or aspector keeps that planet's own agency. "
+                "Combustion and the 22nd drekkana are separate tests."
+            ),
             "22nd_Drekkana_Mode": drekkana_mode,
             "22nd_Drekkana_Sign": drekkana_sign,
             "Kharesh": kharesh,
@@ -1282,7 +1402,11 @@ class DeathPredictionEngine:
                 "Acute_Accident_Modifiers": self.analyze_acute_modifiers(),
             },
             "Part_4_The_Location_Engine_Where": {
-                "Bhava_Chalit_Modifiers": "Bhava chalit cusps strictly utilized to align Rasi-based Marakas.",
+                "Bhava_Chalit_Modifiers": (
+                    "Maraka occupants and lords in this report are whole-sign "
+                    "houses from the lagna. Bhava-chalit cusps are stored on the "
+                    "engine and are not read by the maraka list."
+                ),
                 "D1_D8_Modality_Location": self.determine_location(),
             },
             "Part_5_The_Karmic_Engine_Why": {

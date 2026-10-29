@@ -709,12 +709,14 @@ def check_condition_dashas(birth_data, planets, asc_sign, sun_lon, moon_lon):
         "reason": "LagnaLord in 7th or 7thLord in Lagna",
     }
 
-    # Dwadashottari
+    # Dwadashottari applies when the ascendant is in a navamsha of Venus
+    # (BPHS 27-28, shukramshake): Taurus or Libra, not Leo.
     asc_navamsa = int((asc_sign * 9 + int((ad % 30) / (30 / 9))) % 12)
-    app = asc_navamsa == 4  # Leo Navamsa
+    venus_owned = asc_navamsa in (1, 6)
+    ownership = "Venus Owned" if venus_owned else "Not Venus Owned"
     res["Dwadashottari"] = {
-        "applicable": app,
-        "reason": f"Lagna Navamsa is {ZODIAC_SIGNS[asc_navamsa]}. (Not Venus Owned)",
+        "applicable": venus_owned,
+        "reason": f"Lagna Navamsa is {ZODIAC_SIGNS[asc_navamsa]}. ({ownership})",
     }
 
     # Shat-Trimshat Sama

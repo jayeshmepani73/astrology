@@ -495,7 +495,7 @@ NAKSHATRAS = {
             "meaning": "Power to make things grow and create; signifies fertility, development, and rising to prominence.",
         },
         "nature": {
-            "gana": "Deva (Divine)",
+            "gana": "Manushya (Human)",
             "gotra": "Atri",
             "yoni": "Serpent (Female)",
             "animal": "Female Serpent",
@@ -1082,7 +1082,7 @@ NAKSHATRAS = {
             "meaning": "Power to create spiritual energy/light; signifies the ability to illuminate the mind and spirit caused by the practice of devotion.",
         },
         "nature": {
-            "gana": "Rakshasa (Demonic/Fierce)",
+            "gana": "Deva (Divine)",
             "gotra": "Vasistha",
             "yoni": "Cat (Male)",
             "animal": "Male Cat",

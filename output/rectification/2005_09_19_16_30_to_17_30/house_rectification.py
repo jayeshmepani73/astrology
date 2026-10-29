@@ -6,6 +6,7 @@ sign in that division stay fixed, so all twelve houses stay fixed. Nakshatra is
 not a test inside a division. The next range is the next real change of sign or
 occupant, not a rearranged combination.
 """
+
 from __future__ import annotations
 
 import importlib.util
@@ -27,7 +28,34 @@ SPEC = importlib.util.spec_from_file_location("rect1630", HERE / "run_rectificat
 RECT = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(RECT)
 
-DIVS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 20, 24, 27, 30, 40, 45, 60, 72, 81, 108, 144, 150, 300]
+DIVS = [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    20,
+    24,
+    27,
+    30,
+    40,
+    45,
+    60,
+    72,
+    81,
+    108,
+    144,
+    150,
+    300,
+]
 PLANETS = RECT.PLANETS
 CARE = ("Moon", "Venus", "Jupiter")
 SPEECH = ("Moon", "Venus", "Mercury")
@@ -60,12 +88,14 @@ def house_table(lagna_idx: int, signs: dict[str, int]) -> list[dict]:
     for house in range(1, 13):
         sign_idx = (lagna_idx + house - 1) % 12
         occupants = [name for name in PLANETS if signs[name] == sign_idx]
-        rows.append({
-            "house": house,
-            "sign": sign_name(sign_idx),
-            "lord": SIGN_LORDS[sign_idx],
-            "planets": occupants,
-        })
+        rows.append(
+            {
+                "house": house,
+                "sign": sign_name(sign_idx),
+                "lord": SIGN_LORDS[sign_idx],
+                "planets": occupants,
+            }
+        )
     return rows
 
 
@@ -111,7 +141,9 @@ def judge(division: int, houses: list[dict]) -> dict:
             add("pass", "9th holds Venus or Jupiter")
         else:
             add("partial", "9th does not clearly show moderate dharma")
-        if has(by_house[10], CARE + ("Mercury",)) or has(by_house[6], ("Saturn", "Moon")):
+        if has(by_house[10], CARE + ("Mercury",)) or has(
+            by_house[6], ("Saturn", "Moon")
+        ):
             add("pass", "6th or 10th carries service or care")
         elif has(by_house[8], ("Mercury", "Jupiter")) and has(by_house[6], ("Saturn",)):
             add("pass", "Saturn is in the 6th and Mercury or Jupiter is in the 8th")
@@ -120,7 +152,11 @@ def judge(division: int, houses: list[dict]) -> dict:
     elif division == 2:
         add("not_scored", "D2 is wealth; this hour does not describe her wealth")
     elif division == 3:
-        if has(by_house[1], SPEECH) or has(by_house[2], SPEECH) or has(by_house[3], SPEECH):
+        if (
+            has(by_house[1], SPEECH)
+            or has(by_house[2], SPEECH)
+            or has(by_house[3], SPEECH)
+        ):
             add("pass", "Moon, Venus, or Mercury is in the 1st, 2nd, or 3rd")
         else:
             add("fail", "speech planets are absent from the 1st, 2nd, and 3rd")
@@ -140,27 +176,46 @@ def judge(division: int, houses: list[dict]) -> dict:
     elif division in (7, 8, 11):
         add("not_scored", "no child, longevity, or Rudramsha event was supplied")
     elif division == 5:
-        if has(by_house[1], ("Mercury", "Jupiter")) or has(by_house[2], ("Mercury",)) or has(by_house[5], ("Mercury", "Jupiter", "Moon")):
+        if (
+            has(by_house[1], ("Mercury", "Jupiter"))
+            or has(by_house[2], ("Mercury",))
+            or has(by_house[5], ("Mercury", "Jupiter", "Moon"))
+        ):
             add("pass", "learning houses hold Mercury, Jupiter, or the Moon")
         else:
             add("partial", "learning houses do not hold the study planets")
     elif division == 6:
-        if has(by_house[1], ("Saturn", "Moon", "Jupiter")) or has(by_house[6], ("Saturn", "Moon", "Mars")) or has(by_house[12], ("Moon", "Jupiter", "Saturn")):
+        if (
+            has(by_house[1], ("Saturn", "Moon", "Jupiter"))
+            or has(by_house[6], ("Saturn", "Moon", "Mars"))
+            or has(by_house[12], ("Moon", "Jupiter", "Saturn"))
+        ):
             add("pass", "illness or service houses hold Saturn, Moon, or Jupiter")
         else:
             add("partial", "cold and illness are not on the 1st, 6th, or 12th")
     elif division == 9:
         if has(by_house[1], ("Ketu",)) or has(by_house[9], ("Ketu",)):
             add("fail", "Ketu rises or occupies the 9th")
-        elif has(by_house[1], ("Jupiter", "Venus")) or has(by_house[5], ("Jupiter", "Venus")) or has(by_house[9], ("Jupiter", "Venus")):
+        elif (
+            has(by_house[1], ("Jupiter", "Venus"))
+            or has(by_house[5], ("Jupiter", "Venus"))
+            or has(by_house[9], ("Jupiter", "Venus"))
+        ):
             add("pass", "Jupiter or Venus is in the 1st, 5th, or 9th")
         elif has(by_house[1], ("Moon",)) or has(by_house[4], ("Moon",)):
-            add("partial", "the Moon is in the 1st or 4th, without Jupiter or Venus in a dharma house")
+            add(
+                "partial",
+                "the Moon is in the 1st or 4th, without Jupiter or Venus in a dharma house",
+            )
         else:
             add("fail", "dharma houses lack Jupiter and Venus")
     elif division == 10:
         care_houses = (1, 6, 10, 12)
-        if any(has(by_house[house], CARE + ("Mercury",)) for house in care_houses) or has(by_house[6], ("Saturn",)) or has(by_house[10], ("Saturn",)):
+        if (
+            any(has(by_house[house], CARE + ("Mercury",)) for house in care_houses)
+            or has(by_house[6], ("Saturn",))
+            or has(by_house[10], ("Saturn",))
+        ):
             add("pass", "care, skill, or Saturn is in the 1st, 6th, 10th, or 12th")
         else:
             add("fail", "career houses lack Moon, Venus, Mercury, Jupiter, and Saturn")
@@ -181,15 +236,26 @@ def judge(division: int, houses: list[dict]) -> dict:
     elif division == 20:
         if has(by_house[1], ("Ketu",)) or has(by_house[9], ("Ketu",)):
             add("fail", "Ketu rises or occupies the 9th")
-        elif any(has(by_house[house], ("Jupiter", "Venus")) for house in (1, 5, 9)) or has(by_house[12], ("Jupiter",)):
-            add("pass", "Jupiter or Venus is in a worship house, or Jupiter is in the 12th")
+        elif any(
+            has(by_house[house], ("Jupiter", "Venus")) for house in (1, 5, 9)
+        ) or has(by_house[12], ("Jupiter",)):
+            add(
+                "pass",
+                "Jupiter or Venus is in a worship house, or Jupiter is in the 12th",
+            )
         else:
             add("fail", "worship houses lack Jupiter and Venus")
     elif division == 24:
         commerce = any(has(by_house[house], ("Mercury",)) for house in (1, 2, 4, 5, 10))
-        care = any(has(by_house[house], ("Moon", "Venus", "Jupiter")) for house in (1, 4, 5, 6, 10, 12))
+        care = any(
+            has(by_house[house], ("Moon", "Venus", "Jupiter"))
+            for house in (1, 4, 5, 6, 10, 12)
+        )
         if commerce and care:
-            add("pass", "Mercury is in a study house and Moon, Venus, or Jupiter is in a care house")
+            add(
+                "pass",
+                "Mercury is in a study house and Moon, Venus, or Jupiter is in a care house",
+            )
         elif commerce or care:
             add("partial", "only one of commerce and care is present")
         else:
@@ -198,11 +264,16 @@ def judge(division: int, houses: list[dict]) -> dict:
         if any(has(by_house[house], CARE) for house in (1, 4, 5)):
             add("pass", "Moon, Venus, or Jupiter is in the 1st, 4th, or 5th")
         elif has(by_house[1], ("Mars", "Saturn")):
-            add("fail", "Mars or Saturn rises and the mild planets are off the 1st, 4th, and 5th")
+            add(
+                "fail",
+                "Mars or Saturn rises and the mild planets are off the 1st, 4th, and 5th",
+            )
         else:
             add("partial", "strength houses are mixed")
     elif division == 30:
-        mild = any(has(by_house[house], ("Moon", "Venus", "Jupiter")) for house in (1, 2, 4, 5))
+        mild = any(
+            has(by_house[house], ("Moon", "Venus", "Jupiter")) for house in (1, 2, 4, 5)
+        )
         cold = any(has(by_house[house], ("Saturn", "Moon")) for house in (1, 4, 6, 12))
         if has(by_house[1], ("Mars",)) and not mild:
             add("fail", "Mars rises and the mild planets are off the temper houses")
@@ -219,7 +290,9 @@ def judge(division: int, houses: list[dict]) -> dict:
             add("partial", "those houses lack Moon, Venus, and Jupiter")
     else:
         # D60 and finer. The same house test is recorded, then set aside.
-        mild = any(has(by_house[house], CARE + ("Mercury",)) for house in (1, 4, 5, 9, 10))
+        mild = any(
+            has(by_house[house], CARE + ("Mercury",)) for house in (1, 4, 5, 9, 10)
+        )
         if mild:
             add("pass", "a care or skill planet is in the 1st, 4th, 5th, 9th, or 10th")
         else:
@@ -286,25 +359,29 @@ def main() -> None:
                 continue
             houses = house_table(lagna0, signs0)
             verdict = judge(division, houses)
-            zones.append({
-                "start": clock(open_at),
-                "end": clock(cursor),
-                "seconds": int((cursor - open_at).total_seconds()),
-                "lagna": sign_name(lagna0),
-                "houses": houses,
-                **verdict,
-            })
+            zones.append(
+                {
+                    "start": clock(open_at),
+                    "end": clock(cursor),
+                    "seconds": int((cursor - open_at).total_seconds()),
+                    "lagna": sign_name(lagna0),
+                    "houses": houses,
+                    **verdict,
+                }
+            )
             open_at, lagna0, signs0 = cursor, lagna, signs
         houses = house_table(lagna0, signs0)
         verdict = judge(division, houses)
-        zones.append({
-            "start": clock(open_at),
-            "end": clock(END),
-            "seconds": int((END - open_at).total_seconds()),
-            "lagna": sign_name(lagna0),
-            "houses": houses,
-            **verdict,
-        })
+        zones.append(
+            {
+                "start": clock(open_at),
+                "end": clock(END),
+                "seconds": int((END - open_at).total_seconds()),
+                "lagna": sign_name(lagna0),
+                "houses": houses,
+                **verdict,
+            }
+        )
         by_division[f"D{division}"] = zones
 
     decisive = [1, 3, 4, 6, 9, 10, 12, 16, 20, 24, 27, 30]
@@ -314,15 +391,33 @@ def main() -> None:
         summary[f"D{division}"] = {
             "zones": len(zones),
             "pass": [
-                {"start": row["start"], "end": row["end"], "seconds": row["seconds"], "lagna": row["lagna"], "notes": row["notes"]}
+                {
+                    "start": row["start"],
+                    "end": row["end"],
+                    "seconds": row["seconds"],
+                    "lagna": row["lagna"],
+                    "notes": row["notes"],
+                }
                 for row in merge_intervals(zones, {"pass"})
             ],
             "partial": [
-                {"start": row["start"], "end": row["end"], "seconds": row["seconds"], "lagna": row["lagna"], "notes": row["notes"]}
+                {
+                    "start": row["start"],
+                    "end": row["end"],
+                    "seconds": row["seconds"],
+                    "lagna": row["lagna"],
+                    "notes": row["notes"],
+                }
                 for row in merge_intervals(zones, {"partial"})
             ],
             "fail": [
-                {"start": row["start"], "end": row["end"], "seconds": row["seconds"], "lagna": row["lagna"], "notes": row["notes"]}
+                {
+                    "start": row["start"],
+                    "end": row["end"],
+                    "seconds": row["seconds"],
+                    "lagna": row["lagna"],
+                    "notes": row["notes"],
+                }
                 for row in merge_intervals(zones, {"fail"})
             ],
         }
@@ -336,17 +431,43 @@ def main() -> None:
     payload = {
         "method": "Fixed sky at each second. A zone ends when the division lagna or a planet sign in that division changes. Houses are whole-sign houses from that division lagna.",
         "decisive_divisions": [f"D{division}" for division in decisive],
-        "not_used_to_choose_a_second": ["D2", "D5", "D7", "D8", "D11", "D40", "D45", "D60", "D72", "D81", "D108", "D144", "D150", "D300"],
+        "not_used_to_choose_a_second": [
+            "D2",
+            "D5",
+            "D7",
+            "D8",
+            "D11",
+            "D40",
+            "D45",
+            "D60",
+            "D72",
+            "D81",
+            "D108",
+            "D144",
+            "D150",
+            "D300",
+        ],
         "pass_intersection": [{"start": start, "end": end} for start, end in surviving],
         "summary": summary,
     }
-    (HERE / "house_tests_summary.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    (HERE / "house_zones_all_divisions.json").write_text(json.dumps(by_division, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({
-        "zones": {key: value["zones"] for key, value in summary.items()},
-        "pass_counts": {key: len(value["pass"]) for key, value in summary.items()},
-        "intersection": payload["pass_intersection"],
-    }, indent=2))
+    (HERE / "house_tests_summary.json").write_text(
+        json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+    )
+    (HERE / "house_zones_all_divisions.json").write_text(
+        json.dumps(by_division, indent=2) + "\n", encoding="utf-8"
+    )
+    print(
+        json.dumps(
+            {
+                "zones": {key: value["zones"] for key, value in summary.items()},
+                "pass_counts": {
+                    key: len(value["pass"]) for key, value in summary.items()
+                },
+                "intersection": payload["pass_intersection"],
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":

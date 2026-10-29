@@ -159,9 +159,9 @@
   "Svara_Shastra": {
     "source": "Shiva Svarodaya (395 Verses) \u2014 Lord Shiva to Parvati",
     "timing": {
-      "minutes_since_sunrise": 476.72420655,
-      "current_hour_block": 8,
-      "minutes_in_current_tattva": 0.7242065500000194
+      "minutes_since_sunrise": 580.6121707833333,
+      "current_hour_block": 10,
+      "minutes_in_current_tattva": 4.61217078333334
     },
     "system_1_nadi_dominance": {
       "initial_at_sunrise": "Left (Ida)",
@@ -169,15 +169,15 @@
       "nadi_type": "Solar/Surya"
     },
     "system_2_tattva_cycle": {
-      "active_tattva": "Akasha (Ether)",
-      "description": "Inauspicious, Spiritual/Void (4 mins)",
+      "active_tattva": "Tejas (Fire)",
+      "description": "Mixed, Conflict/Action/Digestion (12 mins)",
       "cycle_order": "Prithvi(20m) \u2192 Aap(16m) \u2192 Tejas(12m) \u2192 Vayu(8m) \u2192 Akasha(4m)"
     },
     "system_3_breath_length": {
-      "tattva": "Akasha (Ether)",
-      "exhalation_length_fingers": 0,
-      "exhalation_length_inches": 0,
-      "identification_quality": "Bitter taste, Black/Indistinct, Scattered dots on mirror"
+      "tattva": "Tejas (Fire)",
+      "exhalation_length_fingers": 4,
+      "exhalation_length_inches": 3,
+      "identification_quality": "Pungent/Hot taste, Red, Triangular shape on mirror"
     },
     "system_4_directional_prediction": {
       "auspicious_travel_directions": [
@@ -192,16 +192,18 @@
     },
     "system_5_activity_compatibility": {
       "by_tattva": {
-        "nature": "Inauspicious for all material work",
+        "nature": "Mixed \u2014 sharp/destructive work",
         "suitable_activities": [
-          "Meditation & spiritual practice",
-          "Worship & devotion",
-          "Yoga & Pranayama",
-          "Contemplation of Brahman"
+          "Warfare & competition",
+          "Difficult tasks requiring aggression",
+          "Fire oblations (specific Homas)",
+          "Metallurgy & forge work",
+          "Debate & confrontation",
+          "Administration of poison/medicine"
         ],
-        "unsuitable_for": "ALL material ventures \u2014 will not bring any material gain",
-        "general_outcome": "Ordinary or nil results for worldly activities",
-        "special_rule": "In Prashna (questioning): if Akasha flows, 'there is NO question at all'"
+        "unsuitable_for": "Peaceful work, charity, marriage, new ventures",
+        "general_outcome": "Loss or damage likely for peaceful activities; success for sharp work",
+        "special_rule": "If Fire flows in Ida (Left) Nadi, it is auspicious; otherwise destructive"
       },
       "by_nadi": {
         "nature": "Solar/Surya Swara \u2014 active, assertive, physical",
@@ -227,7 +229,7 @@
     },
     "overall_auspiciousness": {
       "is_auspicious": false,
-      "reason": "Akasha (Ether) is inauspicious in Pingala Nadi for material work"
+      "reason": "Tejas (Fire) is inauspicious in Pingala Nadi for material work"
     },
     "reference_constants": {
       "system_7_longevity_rules": {
@@ -261,10 +263,10 @@
     "current_state": {
       "mode": "Day",
       "paksha": "Krishna",
-      "yama_number": 4,
+      "yama_number": 5,
       "activity": "Die",
-      "minutes_into_yama": 66.46003152000006,
-      "yama_duration_min": 136.75472501,
+      "minutes_into_yama": 36.482883183333314,
+      "yama_duration_min": 136.0323219,
       "night_activity": null
     }
   },

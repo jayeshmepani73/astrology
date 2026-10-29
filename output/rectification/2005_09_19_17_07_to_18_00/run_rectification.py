@@ -12,6 +12,7 @@ Coordinates are the ones stated for this case: 23.25 N, 69.67 E. Altitude
 110 m is the repository's Bhuj station height; this brief did not give one.
 Ayanamsa is the repository TRUE_LAHIRI setting, which is True Citra.
 """
+
 from __future__ import annotations
 
 import csv
@@ -30,7 +31,12 @@ from astrology.horoscope.aspects import get_aspects_to_planet
 from astrology.horoscope.divisional import divisional
 from astrology.jaimini.engine import all_arudhas, chara_karakas
 from astrology.utils import get_planet_dignity
-from astronomy.ephemeris import get_ascendant, get_ayanamsa, get_full_orbital_data, get_julian_day
+from astronomy.ephemeris import (
+    get_ascendant,
+    get_ayanamsa,
+    get_full_orbital_data,
+    get_julian_day,
+)
 
 BIRTH_DATE = (2005, 9, 19)
 START = datetime(2005, 9, 19, 17, 0, 0)
@@ -42,7 +48,17 @@ LONGITUDE = 69.67
 ALTITUDE_M = 110.0
 PLACE = "Bhuj, Gujarat, India"
 
-PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+PLANETS = [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+]
 GRAHAS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
 DIVISIONS = [1, 2, 3, 4, 7, 9, 10, 12, 16, 20, 24, 27, 30, 40, 45, 60]
 PRIMARY_DIVISIONS = [1, 9, 10, 24]
@@ -52,13 +68,45 @@ OUTPUT_DIR = Path(__file__).resolve().parent
 SNAPSHOT_DIR = OUTPUT_DIR / "full_chart_snapshots"
 
 NAKSHATRAS = [
-    "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashirsha", "Ardra",
-    "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni",
-    "Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha",
-    "Jyeshtha", "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana",
-    "Dhanishta", "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati",
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashirsha",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati",
 ]
-NAKSHATRA_LORDS = ["Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"] * 3
+NAKSHATRA_LORDS = [
+    "Ketu",
+    "Venus",
+    "Sun",
+    "Moon",
+    "Mars",
+    "Rahu",
+    "Jupiter",
+    "Saturn",
+    "Mercury",
+] * 3
 NAKSHATRA_SPAN = 360.0 / 27.0
 PADA_SPAN = NAKSHATRA_SPAN / 4.0
 
@@ -201,16 +249,22 @@ def compute(dt: datetime) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
             lon = float(longitudes[role])
             degree = sign_degree(lon)
             effective = (30.0 - degree) if role == "Rahu" else degree
-            rows.append({
-                "role": name,
-                "planet": role,
-                "degree_in_sign": degree,
-                "effective_degree": effective,
-            })
+            rows.append(
+                {
+                    "role": name,
+                    "planet": role,
+                    "degree_in_sign": degree,
+                    "effective_degree": effective,
+                }
+            )
         karaka_rank[scheme] = rows
 
-    arudha_longitudes = {key: float(value) for key, value in all_arudhas(asc, seven).items()}
-    arudha_signs = {key: sign_name(sign_index(value)) for key, value in arudha_longitudes.items()}
+    arudha_longitudes = {
+        key: float(value) for key, value in all_arudhas(asc, seven).items()
+    }
+    arudha_signs = {
+        key: sign_name(sign_index(value)) for key, value in arudha_longitudes.items()
+    }
 
     def karakamsha(mapping: dict[str, str]) -> str | None:
         ak = mapping.get("Atmakaraka")
@@ -222,14 +276,20 @@ def compute(dt: datetime) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any
     for house in range(1, 13):
         h_sign = (asc_sign + house - 1) % 12
         lord = SIGN_LORDS[h_sign]
-        houses.append({
-            "house": house,
-            "sign": sign_name(h_sign),
-            "lord": lord,
-            "lord_sign": signs[lord],
-            "lord_house": planets[lord]["whole_sign_house"],
-            "occupants": [name for name in PLANETS if planets[name]["whole_sign_house"] == house],
-        })
+        houses.append(
+            {
+                "house": house,
+                "sign": sign_name(h_sign),
+                "lord": lord,
+                "lord_sign": signs[lord],
+                "lord_house": planets[lord]["whole_sign_house"],
+                "occupants": [
+                    name
+                    for name in PLANETS
+                    if planets[name]["whole_sign_house"] == house
+                ],
+            }
+        )
 
     snapshot = {
         "timestamp_local_ist": dt.isoformat(timespec="seconds"),
@@ -325,7 +385,9 @@ def changed_fields(old: dict[str, Any], new: dict[str, Any]) -> list[dict[str, A
 
 
 def write_json(path: Path, data: Any) -> None:
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
 
 
 def decision_card(snapshot: dict[str, Any]) -> dict[str, Any]:
@@ -358,7 +420,18 @@ def decision_card(snapshot: dict[str, Any]) -> dict[str, Any]:
         "supporting_asc": {
             key: charts[key]["ascendant"]["sign"]
             for key in (
-                "D2", "D3", "D4", "D7", "D12", "D16", "D20", "D27", "D30", "D40", "D45", "D60"
+                "D2",
+                "D3",
+                "D4",
+                "D7",
+                "D12",
+                "D16",
+                "D20",
+                "D27",
+                "D30",
+                "D40",
+                "D45",
+                "D60",
             )
         },
         "varga_planet_houses": {
@@ -388,12 +461,14 @@ def zones_from(points: list[tuple[datetime, str]]) -> list[dict[str, Any]]:
     for (left, left_label), (right, _right_label) in zip(points, points[1:]):
         if right <= left:
             continue
-        rows.append({
-            "start_local_ist": clock(left),
-            "end_local_ist": clock(right),
-            "duration_seconds": int((right - left).total_seconds()),
-            "opened_by": left_label,
-        })
+        rows.append(
+            {
+                "start_local_ist": clock(left),
+                "end_local_ist": clock(right),
+                "duration_seconds": int((right - left).total_seconds()),
+                "opened_by": left_label,
+            }
+        )
     return rows
 
 
@@ -408,41 +483,45 @@ def main() -> None:
         snapshot, primary, supporting = compute(current)
         minute_states.append((current, primary, supporting))
         asc = snapshot["ascendant_d1"]
-        minute_rows.append({
-            "time_local_ist": clock(current),
-            "asc_longitude_deg": repr(asc["longitude_deg"]),
-            "asc_sign": asc["sign"],
-            "asc_degree_in_sign": repr(asc["degree_in_sign"]),
-            "asc_nakshatra": asc["nakshatra"],
-            "asc_pada": asc["pada"],
-            "d9_asc": snapshot["divisional_charts"]["D9"]["ascendant"]["sign"],
-            "d10_asc": snapshot["divisional_charts"]["D10"]["ascendant"]["sign"],
-            "d24_asc": snapshot["divisional_charts"]["D24"]["ascendant"]["sign"],
-            "d3_asc": snapshot["divisional_charts"]["D3"]["ascendant"]["sign"],
-            "d4_asc": snapshot["divisional_charts"]["D4"]["ascendant"]["sign"],
-            "d12_asc": snapshot["divisional_charts"]["D12"]["ascendant"]["sign"],
-            "d20_asc": snapshot["divisional_charts"]["D20"]["ascendant"]["sign"],
-            "d27_asc": snapshot["divisional_charts"]["D27"]["ascendant"]["sign"],
-            "d30_asc": snapshot["divisional_charts"]["D30"]["ascendant"]["sign"],
-            "d60_asc": snapshot["divisional_charts"]["D60"]["ascendant"]["sign"],
-            "ak7": snapshot["jaimini"]["chara_karakas_7"].get("Atmakaraka", ""),
-            "dk7": snapshot["jaimini"]["chara_karakas_7"].get("Darakaraka", ""),
-            "ak8": snapshot["jaimini"]["chara_karakas_8"].get("Atmakaraka", ""),
-            "dk8": snapshot["jaimini"]["chara_karakas_8"].get("Darakaraka", ""),
-            "karakamsha7": snapshot["jaimini"]["karakamsha_7"] or "",
-            "karakamsha8": snapshot["jaimini"]["karakamsha_8"] or "",
-            "AL": snapshot["jaimini"]["arudha_signs"]["AL"],
-            "A7": snapshot["jaimini"]["arudha_signs"]["A7"],
-            "UL": snapshot["jaimini"]["arudha_signs"]["UL"],
-            "ayanamsa_deg": repr(snapshot["ayanamsa_deg"]),
-        })
+        minute_rows.append(
+            {
+                "time_local_ist": clock(current),
+                "asc_longitude_deg": repr(asc["longitude_deg"]),
+                "asc_sign": asc["sign"],
+                "asc_degree_in_sign": repr(asc["degree_in_sign"]),
+                "asc_nakshatra": asc["nakshatra"],
+                "asc_pada": asc["pada"],
+                "d9_asc": snapshot["divisional_charts"]["D9"]["ascendant"]["sign"],
+                "d10_asc": snapshot["divisional_charts"]["D10"]["ascendant"]["sign"],
+                "d24_asc": snapshot["divisional_charts"]["D24"]["ascendant"]["sign"],
+                "d3_asc": snapshot["divisional_charts"]["D3"]["ascendant"]["sign"],
+                "d4_asc": snapshot["divisional_charts"]["D4"]["ascendant"]["sign"],
+                "d12_asc": snapshot["divisional_charts"]["D12"]["ascendant"]["sign"],
+                "d20_asc": snapshot["divisional_charts"]["D20"]["ascendant"]["sign"],
+                "d27_asc": snapshot["divisional_charts"]["D27"]["ascendant"]["sign"],
+                "d30_asc": snapshot["divisional_charts"]["D30"]["ascendant"]["sign"],
+                "d60_asc": snapshot["divisional_charts"]["D60"]["ascendant"]["sign"],
+                "ak7": snapshot["jaimini"]["chara_karakas_7"].get("Atmakaraka", ""),
+                "dk7": snapshot["jaimini"]["chara_karakas_7"].get("Darakaraka", ""),
+                "ak8": snapshot["jaimini"]["chara_karakas_8"].get("Atmakaraka", ""),
+                "dk8": snapshot["jaimini"]["chara_karakas_8"].get("Darakaraka", ""),
+                "karakamsha7": snapshot["jaimini"]["karakamsha_7"] or "",
+                "karakamsha8": snapshot["jaimini"]["karakamsha_8"] or "",
+                "AL": snapshot["jaimini"]["arudha_signs"]["AL"],
+                "A7": snapshot["jaimini"]["arudha_signs"]["A7"],
+                "UL": snapshot["jaimini"]["arudha_signs"]["UL"],
+                "ayanamsa_deg": repr(snapshot["ayanamsa_deg"]),
+            }
+        )
         current += timedelta(minutes=1)
 
     transitions: list[dict[str, Any]] = []
     snapshot_times = {START, END, FOCUS_START}
-    for (left, left_primary, left_supporting), (right, right_primary, right_supporting) in zip(
-        minute_states, minute_states[1:]
-    ):
+    for (left, left_primary, left_supporting), (
+        right,
+        right_primary,
+        right_supporting,
+    ) in zip(minute_states, minute_states[1:]):
         if left_primary == right_primary and left_supporting == right_supporting:
             continue
         prev_dt = left
@@ -455,18 +534,20 @@ def main() -> None:
             supporting_changes = changed_fields(prev_supporting, supporting)
             if not primary_changes and not supporting_changes:
                 continue
-            transitions.append({
-                "time_local_ist": clock(probe),
-                "previous_second": clock(prev_dt),
-                "primary_change_count": len(primary_changes),
-                "supporting_change_count": len(supporting_changes),
-                "primary_changes": primary_changes,
-                "supporting_changes": supporting_changes,
-                "changed_fields": "; ".join(
-                    f"{row['field']}: {row['old']} -> {row['new']}"
-                    for row in primary_changes + supporting_changes
-                ),
-            })
+            transitions.append(
+                {
+                    "time_local_ist": clock(probe),
+                    "previous_second": clock(prev_dt),
+                    "primary_change_count": len(primary_changes),
+                    "supporting_change_count": len(supporting_changes),
+                    "primary_changes": primary_changes,
+                    "supporting_changes": supporting_changes,
+                    "changed_fields": "; ".join(
+                        f"{row['field']}: {row['old']} -> {row['new']}"
+                        for row in primary_changes + supporting_changes
+                    ),
+                }
+            )
             snapshot_times.add(probe)
             prev_dt = probe
             prev_primary = primary
@@ -480,12 +561,20 @@ def main() -> None:
         write_json(SNAPSHOT_DIR / filename, snapshot)
         is_focus = dt in {START, END, FOCUS_START}
         is_transition = any(row["time_local_ist"] == clock(dt) for row in transitions)
-        manifest.append({
-            "time_local_ist": clock(dt),
-            "file": f"full_chart_snapshots/{filename}",
-            "kind": "endpoint_or_focus" if is_focus and not is_transition else "transition",
-        })
-        if is_focus or any(row["primary_change_count"] for row in transitions if row["time_local_ist"] == clock(dt)):
+        manifest.append(
+            {
+                "time_local_ist": clock(dt),
+                "file": f"full_chart_snapshots/{filename}",
+                "kind": "endpoint_or_focus"
+                if is_focus and not is_transition
+                else "transition",
+            }
+        )
+        if is_focus or any(
+            row["primary_change_count"]
+            for row in transitions
+            if row["time_local_ist"] == clock(dt)
+        ):
             cards.append(decision_card(snapshot))
 
     primary_points = [(START, "START")]
@@ -503,22 +592,31 @@ def main() -> None:
 
     csv_rows = []
     for row in transitions:
-        csv_rows.append({
-            "time_local_ist": row["time_local_ist"],
-            "previous_second": row["previous_second"],
-            "primary_change_count": row["primary_change_count"],
-            "supporting_change_count": row["supporting_change_count"],
-            "changed_fields": row["changed_fields"],
-        })
+        csv_rows.append(
+            {
+                "time_local_ist": row["time_local_ist"],
+                "previous_second": row["previous_second"],
+                "primary_change_count": row["primary_change_count"],
+                "supporting_change_count": row["supporting_change_count"],
+                "changed_fields": row["changed_fields"],
+            }
+        )
 
-    with (OUTPUT_DIR / "minute_grid.csv").open("w", newline="", encoding="utf-8") as handle:
+    with (OUTPUT_DIR / "minute_grid.csv").open(
+        "w", newline="", encoding="utf-8"
+    ) as handle:
         writer = csv.DictWriter(handle, fieldnames=list(minute_rows[0].keys()))
         writer.writeheader()
         writer.writerows(minute_rows)
-    with (OUTPUT_DIR / "transitions.csv").open("w", newline="", encoding="utf-8") as handle:
+    with (OUTPUT_DIR / "transitions.csv").open(
+        "w", newline="", encoding="utf-8"
+    ) as handle:
         fieldnames = [
-            "time_local_ist", "previous_second", "primary_change_count",
-            "supporting_change_count", "changed_fields",
+            "time_local_ist",
+            "previous_second",
+            "primary_change_count",
+            "supporting_change_count",
+            "changed_fields",
         ]
         writer = csv.DictWriter(handle, fieldnames=fieldnames)
         writer.writeheader()
@@ -544,7 +642,9 @@ def main() -> None:
         "ephemeris": "JPL Moshier",
         "minute_samples": len(minute_rows),
         "transition_count": len(transitions),
-        "primary_transition_count": sum(1 for row in transitions if row["primary_change_count"]),
+        "primary_transition_count": sum(
+            1 for row in transitions if row["primary_change_count"]
+        ),
         "snapshot_count": len(manifest),
         "primary_zone_count": len(primary_points) - 1,
         "divisions": DIVISIONS,

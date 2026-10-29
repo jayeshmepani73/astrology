@@ -1080,6 +1080,7 @@ def main():
         calculate_amsayu,
         calculate_nisargayu,
         calculate_pindayu,
+        calculate_varahamihira_ayurdaya,
     )
 
     # Jaimini Longevity Factors
@@ -1087,16 +1088,46 @@ def main():
     rudra = calculate_rudra(planets, asc)
     maheshwara = calculate_maheshwara(planets)
 
+    pindayu_result = calculate_pindayu(
+        planets,
+        asc,
+        planets["Sun"],
+        planets["Moon"],
+        planetary_states=planetary_states,
+    )
+    amsayu_result = calculate_amsayu(planets, asc)
+    nisargayu_result = calculate_nisargayu(planets, asc, sun_lon=planets.get("Sun", 0))
+    lagna_bhava_bala = bhava_bala["houses"][1]["bhava_bala_total"]
+    varahamihira = calculate_varahamihira_ayurdaya(
+        planets,
+        asc,
+        planets["Sun"],
+        planets["Moon"],
+        planetary_states=planetary_states,
+        shadbala=total_shadbala,
+        lagna_bala=lagna_bhava_bala,
+        pindayu_result=pindayu_result,
+        amsayu_result=amsayu_result,
+        nisargayu_result=nisargayu_result,
+    )
     longevity_report = {
-        "Pindayu": calculate_pindayu(
-            planets,
-            asc,
-            planets["Sun"],
-            planets["Moon"],
-            planetary_states=planetary_states,
-        ),
-        "Amsayu": calculate_amsayu(planets, asc),
-        "Nisargayu": calculate_nisargayu(planets, asc, sun_lon=planets.get("Sun", 0)),
+        "Pindayu": pindayu_result,
+        "Amsayu": amsayu_result,
+        "Nisargayu": nisargayu_result,
+        "BPHS_Selection": varahamihira,
+        "Shadbala_Virupas": {
+            p_name: total_shadbala[p_name]
+            for p_name in (
+                "Sun",
+                "Moon",
+                "Mars",
+                "Mercury",
+                "Jupiter",
+                "Venus",
+                "Saturn",
+            )
+            if p_name in total_shadbala
+        },
         "Jaimini_Lung_Factors": {
             "Brahma": brahma,
             "Rudra": rudra,
@@ -1849,11 +1880,6 @@ def main():
     # NEW: Varahamihira Ayurdaya (Longevity Selector)
     # -------------------------------------------------------------------------
     logger.debug("  Exporting Varahamihira Longevity...")
-    from astrology.medical.longevity import calculate_varahamihira_ayurdaya
-
-    varahamihira = calculate_varahamihira_ayurdaya(
-        planets, asc, planets["Sun"], planets["Moon"], planetary_states=planetary_states
-    )
     export_generic_data("Medical_Gemology/Varahamihira_Longevity", varahamihira)
 
     # -------------------------------------------------------------------------
@@ -2019,12 +2045,15 @@ def main():
     tenth_house_sign = (lagna_sign_id + 9) % 12
     tenth_lord = lord_mapping[tenth_house_sign]
 
-    # Need house mapping for context
+    # Whole-sign houses from the lagna. int(lon/30)+1 is the sign counted
+    # from Aries, not a house, and must not feed Hemadri, Tajika, or debts.
+    from astrology.core import get_house_num_from_lagna, get_sign
+
+    asc_sign_idx = get_sign(asc)
     planets_houses = {
-        p: int(lon / 30) + 1 for p, lon in planets.items()
-    }  # Simple Rasi houses for now or Bhava?
-    # Use Bhava mapping if available or simple
-    # Context requires 'houses' map
+        p: get_house_num_from_lagna(get_sign(lon), asc_sign_idx)
+        for p, lon in planets.items()
+    }
 
     t_ctx = {
         "planets": planets,
@@ -2315,9 +2344,11 @@ def main():
     # Testing for a standard house plot of 45ft x 30ft
     ayadi = calculate_ayadi_vargas(45.0, 30.0)
 
-    # G. Katapayadi Numerology (Precision Alphanumeric encoding)
-    # Applying the Right-to-Left (Ankaanam Vaamato Gatih) rule
+    # G. Katapayadi cipher on the Sanskrit word Veda. Not the native's name.
     katapayadi_val = get_katapayadi_number("Veda")
+    katapayadi_val["applies_to"] = (
+        "The Sanskrit word Veda. This is not the native's name and is not a name number."
+    )
 
     # -------------------------------------------------------------------------
     # PARADIGM 5: Ultra-Present Physiological Anchor (Svara Shastra)

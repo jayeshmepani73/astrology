@@ -934,7 +934,13 @@ PLANETS = {
         "house_effects": {
             "1st": "Strong body, scars, brave, impulsive, technical skill, leadership.",
             "2nd": "Harsh speech, wealth from land/metals, family friction, eye trouble.",
-            "3rd": "Very brave, success in sports/army, trouble for siblings, adventurous.",
+            "3rd": (
+                "Phaladeepika 8.8: good qualities, wealth, brave, unassailable, "
+                "happy, and without brothers. Compilations also give success in "
+                "sport or the army and an adventurous temper. The fourth-house "
+                "clause of that verse, without friends, mother, lands, and "
+                "vehicles, belongs to the 4th house only."
+            ),
             "4th": "Property disputes, domestic friction, strong vehicles, mother's health "
             "issues.",
             "5th": "Sharp intellect, few children, speculative risks, interest in technology.",
@@ -2365,7 +2371,13 @@ PLANETS = {
             "3rd": "Brave in hardship, serious younger siblings, success in technical labor.",
             "4th": "Heavy domestic responsibility, old/traditional home, deep emotional discipline.",
             "5th": "Delayed progeny, serious mental outlook, interest in ancient scriptures.",
-            "6th": "Vanquishes enemies through endurance, success in labor, bone/nerve issues.",
+            "6th": (
+                "Phaladeepika 8.22: a voracious eater, endowed with wealth, "
+                "struck by the enemy (ripu-hata), stubborn, and proud. "
+                "Saravali is a different text and says he conquers enemies; "
+                "that reading is weakened in an enemy sign. Labor and bone "
+                "or nerve strain remain house themes."
+            ),
             "7th": "Older/Mature spouse, delayed marriage, serious partnerships, long-lasting bonds.",
             "8th": "Long life, gains from inheritance, interest in deep occult, chronic health focus.",
             "9th": "Traditional religious beliefs, long journeys for duty, serious father figures.",

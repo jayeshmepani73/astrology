@@ -15,8 +15,15 @@
       "planet": "Mercury",
       "reasoning": "Mercury is the lord of the 2nd house and is mathematically stronger than the 8th lord Jupiter by structural sign strength rules. Thus it functions as Prani Rudra (Stronger Destroyer)."
     },
-    "Calculated_Average_Lifespan": 85.08621939862732,
-    "Mathematical_Danger_Zone": "Critical vulnerability peaks aggressively between ages 83 and 88."
+    "Method_Selected": "Amsayu",
+    "Selected_Years": 93.57326194676412,
+    "Strengths_Virupas": {
+      "Lagna": 533.6574809801366,
+      "Sun": 402.35750076979764,
+      "Moon": 497.17747251420246
+    },
+    "Calculated_Average_Lifespan": null,
+    "Mathematical_Danger_Zone": "Selected Amsayu span is 93.57 years. A band of two years on either side runs from age 91 to 96. The band is not a death date."
   },
   "Part_2_The_Timing_Engine_When_Dasha_Transits": {
     "Maraka_Hierarchy_Analysis": {
@@ -377,47 +384,47 @@
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-07-22"
+          "Date": "2029-07-25"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-08-01"
+          "Date": "2029-08-04"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-09-05"
+          "Date": "2029-09-03"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2029-10-05"
+          "Date": "2029-10-03"
         },
         {
           "Event": "Saturn_Trine_Sun",
           "Planet": "Saturn",
-          "Date": "2030-04-08"
+          "Date": "2030-04-11"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2026-10-26"
+          "Date": "2026-10-29"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2026-11-05"
+          "Date": "2026-11-03"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2027-01-14"
+          "Date": "2027-01-17"
         },
         {
           "Event": "Saturn_Trine_Jupiter",
           "Planet": "Saturn",
-          "Date": "2027-02-03"
+          "Date": "2027-02-01"
         }
       ]
     }
@@ -429,7 +436,7 @@
     "Acute_Accident_Modifiers": []
   },
   "Part_4_The_Location_Engine_Where": {
-    "Bhava_Chalit_Modifiers": "Bhava chalit cusps strictly utilized to align Rasi-based Marakas.",
+    "Bhava_Chalit_Modifiers": "Maraka occupants and lords in this report are whole-sign houses from the lagna. Bhava-chalit cusps are stored on the engine and are not read by the maraka list.",
     "D1_D8_Modality_Location": "Death occurs on a journey to a specific destination or in a public facility like a hospital. Specifically: Near kitchens, electrical environments, or hot outdoors."
   },
   "Part_5_The_Karmic_Engine_Why": {
@@ -466,55 +473,106 @@
       "Pindayu": 80.08060799039595,
       "Amsayu": 93.57326194676412,
       "Nisargayu": 81.6047882587219,
-      "Calculated_Average": 85.08621939862732,
-      "Longevity_Class": "Purnayu (Full Life)",
-      "Danger_Zone_Ages": "82 to 89"
+      "Method_Selected": "Amsayu",
+      "Selected_Years": 93.57326194676412,
+      "Calculated_Average": null,
+      "Longevity_Class_From_Selected_Span": "Purnayu (Full Life)",
+      "Span_Band_Ages": "90 to 97",
+      "Note": "The class is the band of the selected year-count. It is not the Jaimini three-pair class, and the band is not a death date."
     },
     "Danger_Zone_Dates": {
-      "from": "2084-09-16",
-      "to": "2091-09-16"
+      "from": "2092-09-16",
+      "to": "2099-09-16"
     },
     "Ranked_Death_Windows": [
       {
-        "date_start": "2087-09-17",
-        "date_end": "2088-02-02",
-        "mahadasha": "Mercury",
+        "date_start": "2093-12-10",
+        "date_end": "2094-01-15",
+        "mahadasha": "Ketu",
+        "antardasha": "Moon",
+        "pratyantardasha": "Venus",
+        "trigger_type": "Exact (MD Maraka + AD Trisadaya + PD Trigger)",
+        "maraka_score": 23
+      },
+      {
+        "date_start": "2095-12-26",
+        "date_end": "2096-02-21",
+        "mahadasha": "Ketu",
         "antardasha": "Jupiter",
         "pratyantardasha": "Venus",
         "trigger_type": "Exact (MD Maraka + AD Trisadaya + PD Trigger)",
-        "maraka_score": 21
+        "maraka_score": 23
       },
       {
-        "date_start": "2088-02-02",
-        "date_end": "2088-03-13",
-        "mahadasha": "Mercury",
+        "date_start": "2094-01-15",
+        "date_end": "2094-01-26",
+        "mahadasha": "Ketu",
+        "antardasha": "Moon",
+        "pratyantardasha": "Sun",
+        "trigger_type": "Exact (MD Maraka + AD Trisadaya + PD Trigger)",
+        "maraka_score": 22
+      },
+      {
+        "date_start": "2096-02-21",
+        "date_end": "2096-03-09",
+        "mahadasha": "Ketu",
         "antardasha": "Jupiter",
         "pratyantardasha": "Sun",
         "trigger_type": "Exact (MD Maraka + AD Trisadaya + PD Trigger)",
-        "maraka_score": 20
+        "maraka_score": 22
       },
       {
-        "date_start": "2086-08-08",
-        "date_end": "2088-11-14",
-        "mahadasha": "Mercury",
+        "date_start": "2091-12-23",
+        "date_end": "2093-02-22",
+        "mahadasha": "Ketu",
+        "antardasha": "Venus",
+        "pratyantardasha": "N/A",
+        "trigger_type": "Secondary (MD Maraka + AD Trisadaya)",
+        "maraka_score": 15
+      },
+      {
+        "date_start": "2093-06-28",
+        "date_end": "2094-01-27",
+        "mahadasha": "Ketu",
+        "antardasha": "Moon",
+        "pratyantardasha": "N/A",
+        "trigger_type": "Secondary (MD Maraka + AD Trisadaya)",
+        "maraka_score": 15
+      },
+      {
+        "date_start": "2095-07-11",
+        "date_end": "2096-06-17",
+        "mahadasha": "Ketu",
         "antardasha": "Jupiter",
         "pratyantardasha": "N/A",
         "trigger_type": "Secondary (MD Maraka + AD Trisadaya)",
-        "maraka_score": 13
+        "maraka_score": 15
       }
     ],
     "Primary_Predicted_Window": {
-      "Date_Range": "2087-09-17 to 2088-02-02",
-      "Mahadasha_Lord": "Mercury",
-      "Antardasha_Lord": "Jupiter",
+      "Date_Range": "2093-12-10 to 2094-01-15",
+      "Mahadasha_Lord": "Ketu",
+      "Antardasha_Lord": "Moon",
       "Pratyantardasha_Lord": "Venus",
-      "Maraka_Score": 21,
-      "Confidence": "HIGH",
-      "Predicted_Age": 85
+      "Maraka_Score": 23,
+      "Score_Label": "HIGH",
+      "Note": "Highest-scoring dasha overlap inside the selected span. It is not a death date.",
+      "Age_At_Window_Start": 91
     },
     "Predicted_Cause_of_Death": {
-      "Primary_Cause": "Phlegmatic disorders, peaceful passing, or consumption",
-      "Source": "8th Lord (Jupiter) \u2014 no planets in 8th house",
+      "Primary_Planet": "Saturn",
+      "Primary_Cause": "Wind disease, chronic wasting, or a typhoid-like fever",
+      "Source": "Phaladeepika 14.12-14: Saturn (aspects the 8th sign) is the strongest measured graha that occupies or aspects the 8th sign.",
+      "House_System": "Whole sign. Graha aspect is by sign.",
+      "Eighth_Sign_Candidates": [
+        {
+          "planet": "Saturn",
+          "role": "aspects the 8th sign",
+          "shadbala_virupas": 288.0757711346681,
+          "combust": false
+        }
+      ],
+      "Other_Agencies_Remain": "A weaker occupant or aspector keeps that planet's own agency. Combustion and the 22nd drekkana are separate tests.",
       "22nd_Drekkana_Mode": "Fiery \u2014 death by fire, high fever, sudden heart failure, weapons, or acute inflammation",
       "22nd_Drekkana_Sign": "Leo",
       "Kharesh": "Sun",

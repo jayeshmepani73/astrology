@@ -532,46 +532,133 @@ def calculate_nisargayu(planets, asc_lon, sun_lon=None, planetary_states=None):
 # ==============================================================================
 
 
+# Strengths within this many virupas count as equal (Santhanam: equal shadbala).
+_STRENGTH_TIE_VIRUPAS = 1e-4
+
+
+def _bala_number(value):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return float(value)
+
+
 def calculate_varahamihira_ayurdaya(
-    planets, asc_lon, sun_lon, moon_lon, planetary_states=None
+    planets,
+    asc_lon,
+    sun_lon,
+    moon_lon,
+    planetary_states=None,
+    shadbala=None,
+    lagna_bala=None,
+    pindayu_result=None,
+    amsayu_result=None,
+    nisargayu_result=None,
 ):
     """
-    Calculates Longevity based on Varahamihira's principles (Brihat Jataka).
-    Logic:
-    1. Compare strengths of Sun and Lagna (Ascendant).
-    2. If Sun is stronger -> Use Pindayu.
-    3. If Lagna is stronger -> Use Amsayu.
-    4. Apply Haranas (Reductions) - Chakrapatha, Enemy Sign, Combustion.
+    Select Pindayu, Amsayu, or Nisargayu by BPHS longevity (Santhanam ch. 43).
 
-    Note: Varahamihira and Parashara share the core algorithms for Pindayu/Amsayu.
-    This function acts as a selector.
+    The strongest of Lagna, Sun, and Moon chooses Amsayu, Pindayu, or Nisargayu.
+    Two equal strengths average only those two methods. Three equal strengths
+    average all three. Unequal methods are not averaged.
+
+    Sun and Moon strengths are shadbala virupas. Lagna strength is the 1st-house
+    bhava bala in virupas, not the lagna lord's shadbala and not a dignity bucket.
     """
-    # 1. Determine Strength (Shadbala-based ideally, here using crude dignity/placement)
-    # Sun Strength
-    sun_dignity = get_planet_dignity("Sun", sun_lon)
-    sun_strength = (
-        10 if sun_dignity == "Exalted" else (5 if sun_dignity == "Own" else 1)
+    pind = pindayu_result or calculate_pindayu(
+        planets, asc_lon, sun_lon, moon_lon, planetary_states
     )
-
-    # Lagna Strength (Lord's strength + Occupancy)
-    l1 = SIGN_LORDS[int(asc_lon / 30)]
-    l1_lon = planets.get(l1, 0)
-    l1_dignity = get_planet_dignity(l1, l1_lon)
-    lagna_strength = (
-        10 if l1_dignity == "Exalted" else (5 if l1_dignity == "Own" else 1)
+    amsa = amsayu_result or calculate_amsayu(planets, asc_lon)
+    nis = nisargayu_result or calculate_nisargayu(
+        planets, asc_lon, sun_lon=sun_lon, planetary_states=planetary_states
     )
+    year_of = {
+        "Amsayu": amsa.get("Total_Years", 0.0),
+        "Pindayu": pind.get("Total_Years", 0.0),
+        "Nisargayu": nis.get("Total_Years", 0.0),
+    }
+    full = {"Amsayu": amsa, "Pindayu": pind, "Nisargayu": nis}
 
-    method = "Pindayu"
-    if lagna_strength > sun_strength:
-        method = "Amsayu"
-        result = calculate_amsayu(planets, asc_lon)
-    else:
-        result = calculate_pindayu(
-            planets, asc_lon, sun_lon, moon_lon, planetary_states
+    sun_bala = _bala_number((shadbala or {}).get("Sun"))
+    moon_bala = _bala_number((shadbala or {}).get("Moon"))
+    lagna = _bala_number(lagna_bala)
+    base = {
+        "Pindayu_Years": year_of["Pindayu"],
+        "Amsayu_Years": year_of["Amsayu"],
+        "Nisargayu_Years": year_of["Nisargayu"],
+        "Strength_Source": (
+            "Sun and Moon are shadbala virupas. Lagna is 1st-house bhava bala "
+            "in virupas, not the lagna lord's shadbala."
+        ),
+    }
+    if sun_bala is None or moon_bala is None or lagna is None:
+        return {
+            **base,
+            "Method_Selected": None,
+            "Selected_Years": None,
+            "Tied_Methods": [],
+            "Strengths_Virupas": {
+                "Lagna": lagna,
+                "Sun": sun_bala,
+                "Moon": moon_bala,
+            },
+            "Reason": (
+                "Lagna, Sun, and Moon strengths were not supplied. "
+                "Dignity buckets are not used, and the three year-counts "
+                "are not averaged."
+            ),
+            "Result": None,
+        }
+
+    strengths = (
+        ("Lagna", lagna, "Amsayu"),
+        ("Sun", sun_bala, "Pindayu"),
+        ("Moon", moon_bala, "Nisargayu"),
+    )
+    top = max(item[1] for item in strengths)
+    tied = [item for item in strengths if abs(item[1] - top) <= _STRENGTH_TIE_VIRUPAS]
+    tied_methods = [item[2] for item in tied]
+    named = ", ".join(f"{name} {value:.2f}" for name, value, _method in strengths)
+    if len(tied_methods) == 1:
+        method = tied_methods[0]
+        selected = year_of[method]
+        who = tied[0][0]
+        reason = (
+            f"{named} virupas. The {who} is strongest, so {method}. "
+            "Unequal methods are not averaged."
         )
+        result = full[method]
+    else:
+        method = "Average of " + " and ".join(tied_methods)
+        selected = sum(year_of[name] for name in tied_methods) / len(tied_methods)
+        if len(tied_methods) == 3:
+            reason = (
+                f"{named} virupas. All three strengths are equal, so Amsayu, "
+                "Pindayu, and Nisargayu are averaged."
+            )
+        else:
+            left_out = next(
+                item[2] for item in strengths if item[2] not in tied_methods
+            )
+            reason = (
+                f"{named} virupas. {' and '.join(tied_methods)} are tied and "
+                f"stronger than {left_out}, so only the tied methods are averaged."
+            )
+        result = {
+            "Total_Years": selected,
+            "Averaged_Methods": tied_methods,
+            "Components": {name: full[name] for name in tied_methods},
+            "Note": (
+                "Average of methods whose reference strengths are equal. "
+                "Methods that are not tied are excluded."
+            ),
+        }
 
     return {
+        **base,
         "Method_Selected": method,
-        "Reason": f"Sun Strength ({sun_strength}) vs Lagna Strength ({lagna_strength})",
+        "Selected_Years": selected,
+        "Tied_Methods": tied_methods,
+        "Strengths_Virupas": {"Lagna": lagna, "Sun": sun_bala, "Moon": moon_bala},
+        "Reason": reason,
         "Result": result,
     }

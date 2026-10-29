@@ -19,6 +19,7 @@ nakshatra/pada is also emitted for the transformed longitude in each varga; trea
 that as coordinate metadata, not a claim that every varga traditionally uses its own
 nakshatra placement.
 """
+
 from __future__ import annotations
 
 import csv
@@ -47,37 +48,93 @@ LONGITUDE = 69.666667
 ALTITUDE = 110.0
 PLACE = "Bhuj, Gujarat, India"
 
-PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+PLANETS = [
+    "Sun",
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+]
 CHART_DIVISIONS = sorted({int(n) for n in DIVISIONS} | {1})
 OUTPUT_DIR = ROOT / "output" / "rectification" / "2005_09_19_17_00_to_18_00"
 
 # Standard 27-nakshatra sequence (Abhijit is intentionally not included here).
 NAKSHATRAS = [
-    "Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashirsha", "Ardra",
-    "Punarvasu", "Pushya", "Ashlesha", "Magha", "Purva Phalguni",
-    "Uttara Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha",
-    "Jyeshtha", "Mula", "Purva Ashadha", "Uttara Ashadha", "Shravana",
-    "Dhanishta", "Shatabhisha", "Purva Bhadrapada", "Uttara Bhadrapada", "Revati",
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashirsha",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati",
 ]
-NAKSHATRA_LORDS = ["Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"] * 3
+NAKSHATRA_LORDS = [
+    "Ketu",
+    "Venus",
+    "Sun",
+    "Moon",
+    "Mars",
+    "Rahu",
+    "Jupiter",
+    "Saturn",
+    "Mercury",
+] * 3
 NAKSHATRA_SPAN = 360.0 / 27.0
 PADA_SPAN = NAKSHATRA_SPAN / 4.0
 
 KARAKA_SHORT = {
-    "AK": "Atmakaraka", "AmK": "Amatyakaraka", "BK": "Bhratrikaraka",
-    "MK": "Matrikaraka", "PK": "Putrakaraka", "GK": "Gnatikaraka", "DK": "Darakaraka",
+    "AK": "Atmakaraka",
+    "AmK": "Amatyakaraka",
+    "BK": "Bhratrikaraka",
+    "MK": "Matrikaraka",
+    "PK": "Putrakaraka",
+    "GK": "Gnatikaraka",
+    "DK": "Darakaraka",
 }
 
 
 def birth_for_dt(dt: datetime) -> dict[str, Any]:
     birth = dict(BIRTH)
-    birth.update({
-        "year": BIRTH_DATE[0], "month": BIRTH_DATE[1], "day": BIRTH_DATE[2],
-        "hour": dt.hour, "minute": dt.minute, "second": dt.second,
-        "microsecond": dt.microsecond,
-        "timezone": TIMEZONE, "latitude": LATITUDE, "longitude": LONGITUDE,
-        "altitude": ALTITUDE, "place": PLACE,
-    })
+    birth.update(
+        {
+            "year": BIRTH_DATE[0],
+            "month": BIRTH_DATE[1],
+            "day": BIRTH_DATE[2],
+            "hour": dt.hour,
+            "minute": dt.minute,
+            "second": dt.second,
+            "microsecond": dt.microsecond,
+            "timezone": TIMEZONE,
+            "latitude": LATITUDE,
+            "longitude": LONGITUDE,
+            "altitude": ALTITUDE,
+            "place": PLACE,
+        }
+    )
     # Avoid inherited historical local-mean-time configuration, if ever enabled.
     birth.pop("utc_offset_seconds", None)
     birth.pop("time_system", None)
@@ -137,8 +194,14 @@ def karaka_order(planets: dict[str, float], scheme: str) -> dict[str, Any]:
             continue
         d = sign_degree(lon)
         effective = 30.0 - d if planet == "Rahu" else d
-        values.append({"planet": planet, "longitude_deg": lon, "degree_in_sign": d,
-                       "effective_degree_for_ranking": effective})
+        values.append(
+            {
+                "planet": planet,
+                "longitude_deg": lon,
+                "degree_in_sign": d,
+                "effective_degree_for_ranking": effective,
+            }
+        )
     values.sort(key=lambda item: item["effective_degree_for_ranking"], reverse=True)
     return {"role_map": mapping, "ranked_planets": values}
 
@@ -218,14 +281,21 @@ def compute_snapshot(dt: datetime) -> tuple[dict[str, Any], dict[str, Any]]:
         categorical[f"Arudha {key}"] = value
 
     swamsha_planet = karakas7["role_map"].get("Atmakaraka")
-    swamsha = charts["D9"]["planets"][swamsha_planet]["sign"] if swamsha_planet else None
+    swamsha = (
+        charts["D9"]["planets"][swamsha_planet]["sign"] if swamsha_planet else None
+    )
     categorical["Swamsha_Karakamsha D7-scheme AK"] = swamsha or ""
 
     snapshot = {
         "timestamp_local": dt.isoformat(timespec="microseconds"),
         "timezone": TIMEZONE,
         "birth_date": f"{BIRTH_DATE[0]:04d}-{BIRTH_DATE[1]:02d}-{BIRTH_DATE[2]:02d}",
-        "location": {"place": PLACE, "latitude": LATITUDE, "longitude": LONGITUDE, "altitude_m": ALTITUDE},
+        "location": {
+            "place": PLACE,
+            "latitude": LATITUDE,
+            "longitude": LONGITUDE,
+            "altitude_m": ALTITUDE,
+        },
         "ayanamsa_mode": "The repository config.py setting (currently TRUE_LAHIRI on main; verify before running)",
         "ascendant_d1": {
             **chart_point(asc, asc),
@@ -290,7 +360,10 @@ def main() -> None:
     first_state = dict(state)
     event_rows: list[dict[str, Any]] = []
     manifest: list[dict[str, Any]] = []
-    snapshot_times: dict[str, datetime] = {time_label(start): start, time_label(end): end}
+    snapshot_times: dict[str, datetime] = {
+        time_label(start): start,
+        time_label(end): end,
+    }
 
     prev_grid = start
     prev_state = state
@@ -301,36 +374,80 @@ def main() -> None:
             trigger = find_trigger(prev_grid, current, prev_state)
             trigger_snapshot, trigger_state = compute_snapshot(trigger)
             changes = [
-                {"field": key, "old": prev_state.get(key), "new": trigger_state.get(key)}
+                {
+                    "field": key,
+                    "old": prev_state.get(key),
+                    "new": trigger_state.get(key),
+                }
                 for key in sorted(trigger_state)
                 if prev_state.get(key) != trigger_state.get(key)
             ]
-            event_rows.append({
-                "Time_local_IST": time_label(trigger),
-                "Previous_grid_sample": time_label(prev_grid),
-                "Next_grid_sample": time_label(current),
-                "Change_count": len(changes),
-                "Changed_fields": "; ".join(f"{c['field']}: {c['old']} -> {c['new']}" for c in changes),
-                "Changes_JSON": json.dumps(changes, ensure_ascii=False),
-                "D1_Asc": trigger_snapshot["ascendant_d1"]["sign"],
-                "D1_Asc_degree_in_sign": trigger_snapshot["ascendant_d1"]["degree_in_sign"],
-                "D9_Asc": trigger_snapshot["divisional_charts"].get("D9", {}).get("ascendant", {}).get("sign", ""),
-                "D10_Asc": trigger_snapshot["divisional_charts"].get("D10", {}).get("ascendant", {}).get("sign", ""),
-                "D20_Asc": trigger_snapshot["divisional_charts"].get("D20", {}).get("ascendant", {}).get("sign", ""),
-                "D24_Asc": trigger_snapshot["divisional_charts"].get("D24", {}).get("ascendant", {}).get("sign", ""),
-                "D27_Asc": trigger_snapshot["divisional_charts"].get("D27", {}).get("ascendant", {}).get("sign", ""),
-                "D30_Asc": trigger_snapshot["divisional_charts"].get("D30", {}).get("ascendant", {}).get("sign", ""),
-                "D60_Asc": trigger_snapshot["divisional_charts"].get("D60", {}).get("ascendant", {}).get("sign", ""),
-                "AK_7": trigger_snapshot["jaimini_chara_karakas_7"]["role_map"].get("Atmakaraka", ""),
-                "AmK_7": trigger_snapshot["jaimini_chara_karakas_7"]["role_map"].get("Amatyakaraka", ""),
-                "DK_7": trigger_snapshot["jaimini_chara_karakas_7"]["role_map"].get("Darakaraka", ""),
-                "AK_8": trigger_snapshot["jaimini_chara_karakas_8"]["role_map"].get("Atmakaraka", ""),
-                "DK_8": trigger_snapshot["jaimini_chara_karakas_8"]["role_map"].get("Darakaraka", ""),
-                "Swamsha_Karakamsha": trigger_snapshot["swamsha_karakamsha_from_7_karaka_AK"] or "",
-                "UL": trigger_snapshot["jaimini_arudha_pada_signs"].get("UL", ""),
-                "A7": trigger_snapshot["jaimini_arudha_pada_signs"].get("A7", ""),
-                "AL": trigger_snapshot["jaimini_arudha_pada_signs"].get("AL", ""),
-            })
+            event_rows.append(
+                {
+                    "Time_local_IST": time_label(trigger),
+                    "Previous_grid_sample": time_label(prev_grid),
+                    "Next_grid_sample": time_label(current),
+                    "Change_count": len(changes),
+                    "Changed_fields": "; ".join(
+                        f"{c['field']}: {c['old']} -> {c['new']}" for c in changes
+                    ),
+                    "Changes_JSON": json.dumps(changes, ensure_ascii=False),
+                    "D1_Asc": trigger_snapshot["ascendant_d1"]["sign"],
+                    "D1_Asc_degree_in_sign": trigger_snapshot["ascendant_d1"][
+                        "degree_in_sign"
+                    ],
+                    "D9_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D9", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D10_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D10", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D20_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D20", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D24_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D24", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D27_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D27", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D30_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D30", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "D60_Asc": trigger_snapshot["divisional_charts"]
+                    .get("D60", {})
+                    .get("ascendant", {})
+                    .get("sign", ""),
+                    "AK_7": trigger_snapshot["jaimini_chara_karakas_7"]["role_map"].get(
+                        "Atmakaraka", ""
+                    ),
+                    "AmK_7": trigger_snapshot["jaimini_chara_karakas_7"][
+                        "role_map"
+                    ].get("Amatyakaraka", ""),
+                    "DK_7": trigger_snapshot["jaimini_chara_karakas_7"]["role_map"].get(
+                        "Darakaraka", ""
+                    ),
+                    "AK_8": trigger_snapshot["jaimini_chara_karakas_8"]["role_map"].get(
+                        "Atmakaraka", ""
+                    ),
+                    "DK_8": trigger_snapshot["jaimini_chara_karakas_8"]["role_map"].get(
+                        "Darakaraka", ""
+                    ),
+                    "Swamsha_Karakamsha": trigger_snapshot[
+                        "swamsha_karakamsha_from_7_karaka_AK"
+                    ]
+                    or "",
+                    "UL": trigger_snapshot["jaimini_arudha_pada_signs"].get("UL", ""),
+                    "A7": trigger_snapshot["jaimini_arudha_pada_signs"].get("A7", ""),
+                    "AL": trigger_snapshot["jaimini_arudha_pada_signs"].get("AL", ""),
+                }
+            )
             snapshot_times[time_label(trigger)] = trigger
             prev_state = trigger_state
         else:
@@ -344,40 +461,68 @@ def main() -> None:
         stamp = dt.strftime("%H_%M_%S_%f")
         filename = f"snapshot_{stamp}.json"
         write_json(snapshots_dir / filename, snapshot)
-        manifest.append({"time_local_IST": label, "file": f"full_chart_snapshots/{filename}",
-                         "is_change_point": label not in {time_label(start), time_label(end)}})
+        manifest.append(
+            {
+                "time_local_IST": label,
+                "file": f"full_chart_snapshots/{filename}",
+                "is_change_point": label not in {time_label(start), time_label(end)},
+            }
+        )
 
     # Derive stable zones from exact event times; endpoint entries are always included.
     def parse_local_label(label: str) -> datetime:
         clock = datetime.strptime(label, "%H:%M:%S.%f")
-        return datetime(BIRTH_DATE[0], BIRTH_DATE[1], BIRTH_DATE[2],
-                        clock.hour, clock.minute, clock.second, clock.microsecond)
+        return datetime(
+            BIRTH_DATE[0],
+            BIRTH_DATE[1],
+            BIRTH_DATE[2],
+            clock.hour,
+            clock.minute,
+            clock.second,
+            clock.microsecond,
+        )
 
-    points = [(start, "START")] + [(parse_local_label(r["Time_local_IST"]), r["Changed_fields"]) for r in event_rows] + [(end, "END")]
+    points = (
+        [(start, "START")]
+        + [
+            (parse_local_label(r["Time_local_IST"]), r["Changed_fields"])
+            for r in event_rows
+        ]
+        + [(end, "END")]
+    )
     points.sort(key=lambda pair: pair[0])
     stable_zones = []
     for (left, left_label), (right, right_label) in zip(points, points[1:]):
         if right > left:
-            stable_zones.append({
-                "start_local_IST": time_label(left), "end_local_IST": time_label(right),
-                "duration_seconds": (right - left).total_seconds(),
-                "state_after_start_change": left_label,
-                "next_change": right_label,
-            })
+            stable_zones.append(
+                {
+                    "start_local_IST": time_label(left),
+                    "end_local_IST": time_label(right),
+                    "duration_seconds": (right - left).total_seconds(),
+                    "state_after_start_change": left_label,
+                    "next_change": right_label,
+                }
+            )
 
     write_json(OUTPUT_DIR / "change_points_1s.json", event_rows)
     write_json(OUTPUT_DIR / "stable_zones.json", stable_zones)
     write_json(OUTPUT_DIR / "snapshot_manifest.json", manifest)
-    with (OUTPUT_DIR / "change_points_1s.csv").open("w", newline="", encoding="utf-8") as f:
+    with (OUTPUT_DIR / "change_points_1s.csv").open(
+        "w", newline="", encoding="utf-8"
+    ) as f:
         if event_rows:
             writer = csv.DictWriter(f, fieldnames=list(event_rows[0].keys()))
             writer.writeheader()
             writer.writerows(event_rows)
 
     summary = {
-        "date": "2005-09-19", "time_range_local_IST": [time_label(start), time_label(end)],
+        "date": "2005-09-19",
+        "time_range_local_IST": [time_label(start), time_label(end)],
         "analysis_focus_note": "The interval begins at 17:00 rather than assuming 17:07 is the exact D1 Ascendant transition; use the JME-computed D1 boundary to delimit the Capricorn/Aquarius subwindows.",
-        "timezone": TIMEZONE, "place": PLACE, "latitude": LATITUDE, "longitude": LONGITUDE,
+        "timezone": TIMEZONE,
+        "place": PLACE,
+        "latitude": LATITUDE,
+        "longitude": LONGITUDE,
         "division_set_used": CHART_DIVISIONS,
         "sampling_grid_seconds": 1,
         "trigger_refinement": "binary search within each 1-second bracket to microsecond resolution",
@@ -385,7 +530,13 @@ def main() -> None:
         "snapshot_count": len(manifest),
         "stable_zone_count": len(stable_zones),
         "first_state_signature_fields": len(first_state),
-        "outputs": ["change_points_1s.csv", "change_points_1s.json", "stable_zones.json", "snapshot_manifest.json", "full_chart_snapshots/"],
+        "outputs": [
+            "change_points_1s.csv",
+            "change_points_1s.json",
+            "stable_zones.json",
+            "snapshot_manifest.json",
+            "full_chart_snapshots/",
+        ],
         "warning": "This is a computed chart-state change-point dataset, not an automatic personality score or proof of a birth time. Review the repository's divisional rules and configured ayanamsha before interpretation.",
     }
     write_json(OUTPUT_DIR / "summary.json", summary)

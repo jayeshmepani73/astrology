@@ -3,14 +3,14 @@
   "omen_observed": "cat",
   "direction": "Right",
   "base_interpretation": "Auspicious",
-  "final_interpretation": "Highly Auspicious (Unobstructed)",
+  "final_interpretation": "Auspicious",
   "astrological_weather": {
-    "tithi": 16,
-    "nakshatra": "Ashwini",
-    "hora_lord": "Jupiter",
-    "malefic_count": 0
+    "tithi": 19,
+    "nakshatra": "Mrigashira",
+    "hora_lord": "Mercury",
+    "malefic_count": 1
   },
   "details": [
-    "Astrological conditions are pure, securing the omen's blessing."
+    "Tithi (19) is harsh/rikta."
   ]
 }
